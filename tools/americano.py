@@ -20,7 +20,7 @@ R = [(re.compile(a), b) for a, b in [
     (r"that far, mind\.", "that far, though."),
     (r"\bhaven't got\b(?! (?:on|is|as)\b)", "don't have"),
     (r"\bhasn't got\b(?! (?:on|is|as)\b)", "doesn't have"),
-    (r"((?:'s|\b[Hh]as|\b[Hh]ave|\b[Hh]ad)(?: \w+){0,3}) got to(?=[.,?!])", r"\1 gotten to"),
+    (r"((?:'s|\b[Hh]as|\b[Hh]ave|\b[Hh]ad)(?: (?!where)\w+){0,3}) got to(?=[.,?!])", r"\1 gotten to"),
     (r"\bloads of\b", "lots of"),
     (r"\bI fancy I heard\b", "I thought I heard"),
 ]]
@@ -35,7 +35,7 @@ def americano(t):
 if __name__ == "__main__":
     assert americano("My eyes go round and round. Come round, you lot. You look ever so well.") == "My eyes go round and round. Come around, you people. You look so well."
     assert americano("Get a move on, you lot! Thank you ever so much.") == "Get a move on, all of you! Thank you ever so much."
-    assert americano("I haven't got any. Where's Old Miguel got to, I wonder. I've got to go.") == "I don't have any. Where's Old Miguel gotten to, I wonder. I've got to go."
+    assert americano("So that's where you got to.") == "So that's where you got to."; assert americano("I haven't got any. Where's Old Miguel got to, I wonder. I've got to go.") == "I don't have any. Where's Old Miguel gotten to, I wonder. I've got to go."
     raiz, fora = Path(__file__).resolve().parent.parent, set(sys.argv[1:])
     for f in [*raiz.glob("traducao/ed?/en/*.tsv"), *raiz.glob("work/lotes/ed?/*/passo2.tsv")]:
         j, l = (f.parts[-3], f.stem) if f.parent.name == "en" else (f.parts[-3], f.parts[-2])
