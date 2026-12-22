@@ -160,8 +160,8 @@
 | `c0_m058_05` | `c0_m058_05.json` | dialogo | - | 11 | 219 | lint_ok |
 | `c0_m058_06` | `c0_m058_06.json` | dialogo | - | 34 | 974 | lint_ok |
 | `c0_m058_07` | `c0_m058_07.json` | dialogo | - | 25 | 596 | lint_ok |
-| `c0_m058_08` | `c0_m058_08.json` | dialogo | - | 30 | 882 | passo1_ok |
-| `c0_m058_09` | `c0_m058_09.json` | dialogo | - | 30 | 605 | passo1_ok |
+| `c0_m058_08` | `c0_m058_08.json` | dialogo | - | 30 | 882 | lint_ok |
+| `c0_m058_09` | `c0_m058_09.json` | dialogo | - | 30 | 605 | lint_ok |
 | `c0_m058_10` | `c0_m058_10.json` | dialogo | - | 25 | 632 | lint_ok |
 | `c0_m058_11` | `c0_m058_11.json` | dialogo | - | 39 | 1085 | lint_ok |
 | `c0_m058_12` | `c0_m058_12.json` | dialogo | - | 21 | 655 | revisado |
@@ -497,7 +497,7 @@
 | `c2_m064_02` | `c2_m064_02.json` | dialogo | - | 33 | 637 | lint_ok |
 | `c2_m064_03` | `c2_m064_03.json` | dialogo | - | 30 | 506 | lint_ok |
 | `c2_m064_04` | `c2_m064_04.json` | dialogo | - | 40 | 745 | lint_ok |
-| `c2_m064_05` | `c2_m064_05.json` | dialogo | - | 24 | 445 | passo1_ok |
+| `c2_m064_05` | `c2_m064_05.json` | dialogo | - | 24 | 445 | lint_ok |
 | `c2_m064_06` | `c2_m064_06.json` | dialogo | - | 27 | 422 | pendente |
 | `c2_m064_07` | `c2_m064_07.json` | dialogo | - | 31 | 751 | pendente |
 | `c2_m064_08` | `c2_m064_08.json` | dialogo | - | 34 | 918 | pendente |
