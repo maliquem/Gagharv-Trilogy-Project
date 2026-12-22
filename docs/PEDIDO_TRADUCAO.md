@@ -48,6 +48,7 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
 Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, seção "Passo 3: auditoria" (só leitura), trocando coreano por japonês. Também bloqueia: nome comum da trilogia diferente do glossário e fato de outro jogo revelado antes da hora.
 
 ## Lotes U: itens, golpes, monstros, mapas, menus, sistema
+- "On a list or menu label ... write exactly": forma curta obrigatória na lista; em fala, usar o nome inteiro do glossário.
 - `[2x18]` = no máximo 2 linhas de 18 letras; `confere` recusa o que passa. Encurtar sem abreviar.
 - Nome: iniciais maiúsculas, sem artigo, palavra que identifica no começo. Mesma coleção, mesmo molde. Nomes diferentes em japonês, nomes diferentes em inglês. O mesmo item nos três jogos, o mesmo inglês.
 - Descrição: frase curta e viva, sem repetir o nome. Menu: a palavra mais curta que um jogador entende.

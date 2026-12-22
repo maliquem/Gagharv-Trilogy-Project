@@ -72,6 +72,8 @@ class Jogo:
         self.lim = {k: v for k, v in le(f).items() if v and all(v)} if f.exists() else {}
         with open(self.dir / "cenas.tsv", encoding="utf-8-sig", newline="") as f:
             self.tsv = {r["cena"]: r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+        f = self.dir / "rotulos.tsv"  # japonês<TAB>forma curta do nome, só para a lista ou o menu onde o nome inteiro não cabe
+        self.rot = dict(l.split("\t")[:2] for l in f.read_text("utf-8").splitlines() if l) if f.exists() else {}
         self.pronto = {}  # inglês já aprovado, por id
         for p in sorted((self.dir / "en").glob("*.tsv")): self.pronto.update(tsv(p)[0])
 
@@ -168,7 +170,8 @@ def contexto(J, cenas, fal, txt):
     o += ["", "## Glossary (binding)"]
     for g in J.b["glossary"]:
         ss = [s for s in [g["source"], *g.get("aliases", [])] if tem(s, plano)]
-        if ss: o.append(f"- {'/'.join(ss)} = {g['en']}" + (f" ({g['notes']})" if g.get("notes") else ""))
+        if ss: o.append(f"- {'/'.join(ss)} = {g['en']}" + (f" ({g['notes']})" if g.get("notes") else "")
+                        + "".join(f". On a list or menu label ({r}), write exactly: {J.rot[r]}" for r in ss if r in J.rot))
     o += ["", "## Recurring lines (use this English exactly when the Japanese recurs)"]
     o += [f"- {' | '.join(c['trigger_phrases'])} = {c['canonical_en']} {c['notes']}" for c in J.b["callbacks"]
           if any(re.sub(r"\s", "", t) in plano for t in c["trigger_phrases"])]
@@ -218,6 +221,8 @@ def confere(j, lote, passo):
             er, av = confere_ingles(abre(x)[3], t[i], J.limite(x))
             if "{P}" not in x["source"] and re.search(r"[\w',]\{P\}", t[i]): avisos.append(f"{i}: balão trocado no meio da frase; enxugar para caber num só ou trocar em fim de frase: {t[i]}")
             if re.search(r"\{N\} +\S", t[i]) and not re.search(r"\{N\} +\S", x["source"]): e.append(f"{i}: espaço depois de {{N}} que o original não tem: {t[i]}")
+            r = J.rot.get(abre(x)[3].strip())
+            if lote[0] == "U" and r and J.limite(x) and t[i].strip() != r: e.append(f"{i}: rótulo curto obrigatório: {r}")
             for m in av: (e if lote[0] == "U" and m.startswith("ocupa") else avisos).append(f"{i}: {m}")
             e += [f"{i}: {m}" for m in er]
             if i.startswith("exe_") and [x["source"][:1] == " ", x["source"][-1:] == " "] != [t[i][:1] == " ", t[i][-1:] == " "]: avisos.append(f"{i}: espaço na ponta difere do original: {x['source']!r} x {t[i]!r}")
