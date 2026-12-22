@@ -1,0 +1,110 @@
+[
+ {
+  "scene_id": "c8_010_ev04",
+  "approved": true,
+  "summary": "Despedidas curtas, cada uma na voz de quem fala, e narração no passado que lê bem em voz alta. A linha mais arriscada é c8_010_ev04_015: mantém o caminho para casa, a tristeza, a alegria e o fim da peregrinação sem acrescentar nada.",
+  "issues": [
+   {
+    "line_id": "c8_010_ev04_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Alfred repete o convite de c8_010_ev02_001 ('Come and visit us in Ambisch, too.'); o eco saiu com outro verbo. Sugestão: Come and visit us in Ambisch, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_103_ev",
+  "approved": true,
+  "summary": "Carta fiel, paternal e sem contrações; as duas ocorrências de 'Never lose the heart of a hero' estão iguais e Ortega não é ligado a Lap. A linha mais arriscada é c8_103_ev_007: 'a castle clerk's with a few trimmings' dá o 'pouco mais que um funcionário' e o tom de autoironia.",
+  "issues": [
+   {
+    "line_id": "c8_103_ev_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'what a splendid, good thing' soa decalcado em voz alta. Sugestão: It may not feel real to you yet, just how splendid a thing you have done, or how much good, but you truly gave it your all. It is all thanks to you. You have my gratitude.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_103_ev_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Inversão travada ('into the staff ... was poured something'). Sugestão: Beside the fallen White Witch lay a single staff. I could not shake the feeling that the staff she left behind held something of Gerd's sorrow for the world.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_103_ev_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'does not know his age' parece que ele esqueceu a idade; a expressão inglesa é 'act his age'. Sugestão: I am getting on in years, and I would hate to be laughed at as an old fool who will not act his age. This seems a good time to retire.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_107_ev",
+  "approved": true,
+  "summary": "Duelo seco e a palavra hope presente nas três falas; Lodi como nova esperança está claro. A linha mais arriscada é c8_107_ev_018: conserva o dito de que a esperança nunca é uma só e o nascimento de outra em outro lugar.",
+  "issues": [
+   {
+    "line_id": "c8_107_ev_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Fecho fraco para uma máxima de tom antigo (かくあらん). Sugestão: {N}So, too, must it be in the world of men.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_122_ev",
+  "approved": true,
+  "summary": "Aprovada: as falas sobre Old Lap repetem o inglês de c7_050 e nada sugere sonho. A linha mais arriscada é c8_122_ev_006: 'He's not here.' é mais afirmativa que a do sonho porque o japonês também é (いないわね contra いないみたい).",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_120_ev01",
+  "approved": true,
+  "summary": "Revelação do sonho clara e medo contido. A linha mais arriscada é c8_120_ev01_024: 'The dream's coming true...?' resolve 正夢 sem explicar demais.",
+  "issues": [
+   {
+    "line_id": "c8_120_ev01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: へんね retoma o へんだよ de c7_048_ev_001 ('Th-This is strange.'). Sugestão: That's strange, there's no one here at all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_120_ev01_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete a narração do sonho (c7_048_np_007, 'did not stir at all'). Sugestão: {x14}{LIMPA}{N}Log did not stir at all.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_120_ev02",
+  "approved": true,
+  "summary": "Alívio cômico funciona e o sono de Log está claro. A linha mais arriscada é c8_120_ev02_027: mensageiro, ontem, noite em claro e preparativos estão todos lá.",
+  "issues": [
+   {
+    "line_id": "c8_120_ev02_029",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ヤグラ aqui é o palanque da festa de boas-vindas, não uma torre de vigia. Sugestão: They had me put up a platform all by myself, and I'm completely worn out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_126_ev",
+  "approved": true,
+  "summary": "Aprovada: festa leve e conversa calma; a fala fixa sobre a estrada está exata e nada mais é dito sobre Lap. A linha mais arriscada é c8_126_ev_027: o sujeito oculto de それと一緒 é a vida de Gerd comparada à viagem deles, e 'It was surely the same for her.' diz isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_130_ev",
+  "approved": true,
+  "summary": "Final terno, Lap soa como conversa de banco e o fecho fixo está sem comentário. A linha mais arriscada é c8_130_ev_021: 'strength with its roots in the earth' prepara 'Like Gerd's heart.'.",
+  "issues": [
+   {
+    "line_id": "c8_130_ev_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'do their best' para 頑張る é decalque. Sugestão: From now on, each and every person has to put their own gifts to use, right where they live, and work hard for the good of all.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
