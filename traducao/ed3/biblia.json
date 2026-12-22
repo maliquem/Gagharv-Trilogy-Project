@@ -14967,6 +14967,13 @@
    "notes": "pessoa; ed4"
   },
   {
+   "source": "一級剣士",
+   "aliases": [],
+   "en": "Swordsman of the First Rank",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "三都橋",
    "aliases": [],
    "en": "Three Capitals Bridge",
@@ -15889,6 +15896,13 @@
    "en": "Official",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "御前試合",
+   "aliases": [],
+   "en": "tournament before the throne",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "御者",

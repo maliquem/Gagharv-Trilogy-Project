@@ -258,7 +258,7 @@ def exe_strings(b):
         except UnicodeDecodeError:
             continue
         wide = any(ord(c) > 0x3000 and not "｡" <= c <= "ﾟ" for c in t)
-        if JP.search(t) and (wide or t == " ﾅｼ"):
+        if JP.search(t) and (wide or t == " ﾅｼ" or 0x4533C4 <= a < 0x453424):   # a última faixa são os países
             out.append((a, s, refs[a]))
     return out
 
@@ -490,6 +490,28 @@ def units(b, kind):
         if x.end > y.start:
             raise ValueError(f"textos sobrepostos em {x.start:04x} e {y.start:04x}")
     return us
+
+
+CLEARS = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1F, 0x20, 0x54}   # comandos que começam caixa limpa
+
+
+def follows(b, kind):
+    """{comando 0F: [comandos 0F cujo texto ainda está na caixa quando ele começa]}."""
+    ins = walk(b, kind)[0]
+    out = {}
+    for i in ins.values():
+        todo, seen = [i.end] if i.op == 0x0F else [], set()
+        while todo:
+            j = ins.get(todo.pop())
+            if j is None or j.pos in seen or j.op in CLEARS:
+                continue
+            seen.add(j.pos)
+            if j.op == 0x0F:
+                out.setdefault(j.pos, []).append(i.pos)
+                continue
+            todo += [j.end] if j.op not in STOP else []
+            todo += [v for k, _, v in j.args if k == "p"]
+    return out
 
 
 def rebuild(b, kind, edits):

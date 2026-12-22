@@ -2728,7 +2728,7 @@
   },
   {
    "speaker_id": "クローヌ",
-   "display_name_en": "Clone",
+   "display_name_en": "Clonne",
    "formality": "neighborly gossip",
    "vocabulary": "",
    "cadence": "friendly, curious",
@@ -9642,9 +9642,9 @@
   {
    "source": "クローヌ",
    "aliases": [],
-   "en": "Clone",
+   "en": "Clonne",
    "category": "character",
-   "notes": "pessoa; gênero f; ed4"
+   "notes": "ed4; pessoa; gênero f; pessoa; gênero f; ed4"
   },
   {
    "source": "クーン",
@@ -15975,6 +15975,13 @@
    "notes": "magia/golpe; ed4"
   },
   {
+   "source": "指圧術",
+   "aliases": [],
+   "en": "art of pressure points",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "放蕩イカ",
    "aliases": [],
    "en": "Prodigal Squid",
@@ -18388,6 +18395,13 @@
    "en": "Silver Vial",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "銀鉱山",
+   "aliases": [],
+   "en": "silver mine",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "鏡",

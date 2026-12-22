@@ -1,19 +1,22 @@
 # 白き魔女 (ED3, Falcom, Windows 2007): formatos
 
 ## Estado
-- Extração e reinserção prontas: 843 cenas, 19214 linhas, 348300 letras japonesas.
-- Prova (a): sem mudar texto, 23 arquivos iguais byte a byte e 609 roteiros regravados iguais.
-- Prova (b): 19214 textos mais longos relidos iguais; 595 roteiros com os mesmos comandos e alvos de salto.
-- Prova (c): varredura feita em todos os arquivos; sobras na seção "Fora da extração".
-- Nada foi executado: jogo e instalador nunca abertos. O exe alterado pelo `insert.py` nunca rodou.
-- Próximo passo: gerar uma cópia com poucos textos trocados e testar no jogo a seção nova do exe e a memória aumentada.
+- Extração: 843 cenas, 19218 linhas, 348318 letras japonesas.
+- `insert.py --check` passa: (a) sem mudar texto, 23 arquivos iguais e 609 roteiros regravados iguais; exe com 332 textos e 390 ponteiros.
+- (b) 19218 textos longos relidos iguais, 595 roteiros com os mesmos comandos e alvos, 1612 páginas a mais.
+- (c) quebra, página e recusa de campo.
+- Visto no jogo (2026-12-22, `work/teste/fotos/ed3_v2_*.png`): abertura em inglês, país, escolha de 40 letras, fala em duas páginas, moradores, menus, itens, livro, status, loja.
+- Visto no jogo: gravar e carregar sem travar, save do original carregado, batalha com vitória, save em 2 mapas e automático.
+- `x_paises_005` a `x_paises_008` (país só em kana estreito) entraram depois do corte dos lotes: faltam em `work/lotes/ed3`.
+- Não visto no jogo: capítulos 1 a 8, magia, aviso com 3 inimigos, subida de nível, nome trocado de `c0_000_np_003`.
+- Próximo passo: traduzir os lotes e as 4 linhas acima.
 - Depois: redesenhar as imagens de `ed3_imagens.tsv`. A narração da abertura e a do final são imagem, não texto.
 
 ## Como rodar
 - `python -X utf8 -I tools/ed3/extract.py [JOGO [SAÍDA]]`: cenas e manifesto, cerca de 20 s.
 - `python -X utf8 -I tools/ed3/insert.py TEXTOS SAÍDA`: TEXTOS é um `.json` {id: texto} ou uma pasta com vários.
-- `python -X utf8 -I tools/ed3/insert.py --check`: provas (a) e (b), cerca de 90 s.
-- `python -X utf8 -I tools/ed3/leftover.py 0,1,2` (ou `exe`, `outros`): prova (c).
+- `python -X utf8 -I tools/ed3/insert.py --check`: provas (a), (b) e (c), cerca de 90 s.
+- `python -X utf8 -I tools/ed3/leftover.py 0,1,2` (ou `exe`, `outros`): varredura de sobras em japonês.
 - `python -X utf8 -I tools/ed3/images.py`: 39 PNG em `work/img/ed3`.
 
 ## Cenas e contagem
@@ -21,7 +24,7 @@
 - A ordem do disco não é garantia de ordem da história. As condições estão em `notes` (F flag, M memória, V variável).
 - `ev` = eventos e gatilhos (cutscene). `np` = fala ao conversar (dialogo). `bt` = batalha. `tx` = texto direto.
 - `w_` = pacote 12 (itens, livros, magias, mapa-múndi). `x_` = exe. `y_` = nomes, monstros e lugares sem repetição.
-- cutscene 12279, dialogo 5438, nome 670, ui 201, mapa 182, item 155, livro 113, monstro 82, habilidade 50.
+- cutscene 12279, dialogo 5438, nome 670, ui 201, mapa 186, item 155, livro 113, monstro 82, habilidade 50.
 - batalha 21, sistema 14, missao 9 (títulos de capítulo), credito 0 (os créditos são imagem: DT14/0317).
 - 2647 linhas trazem "igual a <id>" em `notes`.
 
@@ -48,7 +51,10 @@
 - Cabeçalho da batalha: +2 vitória, +4 início, +6 nomes dos inimigos, +8 ações, +A formações.
 
 ## Códigos no texto (0x42CB70, tabela 0x42CFD8)
-- 01 = {N}. 02 (espera e página nova) e 03 (página nova) separam linhas e não aparecem no texto.
+- 01 = {N}. 02 (0x42CCAF) mostra a seta, espera o botão, limpa o texto e segue na mesma fala, com o nome mantido.
+- 03 = página nova sem esperar. 02 e 03 separam linhas do extrato e não aparecem no texto.
+- 09 {LIMPA} apaga a caixa inteira e o nome: depois dele cabem 4 linhas.
+- Cor continua de uma página para a outra; nome e cor não precisam ser repetidos depois do 02.
 - 04 {ITEM}, 05 {PRECO}, 06 {MEIO_PRECO}, 07 {NUM}, 08 {MAGIA}, 09 {LIMPA}.
 - 0A/0B/0C {F16}/{F24}/{F32} tamanho da letra. De 0D em diante, cor: {xNN}.
 - {x18} nome e título; {x14} som e narração (585 usos); {x1F} 170 usos; {x12} erro.
@@ -63,17 +69,56 @@
 
 ## Caixas e limites
 - Caixa 432×104 px. Texto em x=80, y=60 ou 260. 384 px por linha = 48 letras ASCII ou 24 japonesas.
-- 4 linhas de 20 px; 3 quando há nome de quem fala. O motor quebra por letra, não por palavra: a tradução leva {N}.
-- Na 4ª linha o {N} vira página nova. `insert.py` avisa quando passa da caixa.
+- 4 linhas de 20 px; 3 quando há nome de quem fala. O motor quebra por letra, não por palavra.
+- Na 4ª linha o {N} vira página nova, igual ao 02.
+- Fala, narração, livro e descrição usam a mesma caixa. Livro e narração sem nome: 4 linhas.
+- Fala que continua na mesma caixa (0F depois de 0F sem 10, 11, 12, 13, 15, 1F, 20, 54): 450 casos; `F.follows` acha.
+- Descrição de item e magia: 3 linhas, a primeira das 4 é o nome.
+- Etiquetas contam a maior largura: ITEM e MAGIA 16; PRECO, MEIO_PRECO e NUM 9.
 - Fala e narração: tamanho livre em bytes. O roteiro inteiro tem teto (0x8000 no mapa, 0x4000 na batalha, já aumentado).
-- Nome de lugar: 15 bytes antes do primeiro {N}; também é o título do save (campo de 16 bytes em 0x4C4CEC).
-- Inimigo 16, magia 16, personagem 12, item 31 bytes. Magia e personagem: maior original, teto real não descoberto.
-- Opção de menu 99 (3B), 29 (57), 19 (63). Duas mensagens de batalha (0x452384 e 0x452398) são fixas em 18 bytes.
+- Larguras por campo: `traducao/ed3/limites.json`, gerado pelo `extract.py` (`EXE_PARTS`, `box`, `CAT_BOX`); não editar à mão.
+- `caixa=cAxB` nas notas = A colunas por B linhas. `max_bytes` = teto do campo na memória. `insert.py` recusa os dois.
+- Nome de quem fala: 45 bytes (campo de 48 na caixa, com cor antes e depois), 1 linha.
+- Nome de lugar: 12 colunas x 2 linhas no painel da direita, e 15 bytes antes do primeiro {N}.
+- A primeira linha do nome de lugar é o título do save (16 bytes em 0x4C4CEC; a cópia em 0x437799 não confere tamanho).
+- Capítulo: 12x2 no painel; em 0x453424 o {F16} é quebra de linha, não tamanho de letra. País: 12x1.
+- Personagem: 12 bytes (centrado em campo de 16 por 0x43D8A0; maior que 12 escreve antes do campo).
+- Item 16 colunas (janela de itens; campo de 22 bytes com cor). Magia 16 (campo de 30, `%-16s`). Inimigo 16.
+- Aviso de inimigos: 64 bytes em 0x464788; 3 nomes de 16 e até 13 letras de frase. Janela 24 -> 26 colunas pelo `insert.py`.
+- 0x452348 (`%c%sが現れた。`, um inimigo só) não é extraído; `insert.py` tira a frase da tradução de `x_batalha_003`.
+- 0x4583FC (`x_menu02_022`): cópia de 20 bytes na pilha em 0x4275F7; o jogo escreve os algarismos nas posições 12 e 13.
+- Por isso o rótulo da página tem até 11 letras e o `insert.py` completa com espaços até a posição 13. Era a trava ao gravar.
+- 0x452384 e 0x452398: cópia de 18 bytes fixos em 0x40C631 e 0x40C773; ficam no lugar.
+- 0x452910: campo de 21 bytes; o volume é escrito entre `< >`, na coluna 16. Rótulos com valor mantêm a coluna do original.
+- Rótulos do status 6 letras (`%-7s`); ganho de nível 11 letras + valor em linha de 32 bytes; menus 6, 8, 10, 14, 16 ou 20.
+- Opção de menu: 3B até 40 colunas (campo de 100 bytes), 57 até 29 (30), 63 até 18 (20), 5C até 6 (8).
+- Janela de 3B, 57 e 63: a largura é um byte do comando; `insert.py` aumenta até caber a maior opção.
+- Descrição montada pelo exe: 160 bytes na loja e na lista de magias, 256 no uso do item; aumentada para 512 e 768.
 
 ## O que o insert.py muda no exe
-- Seção nova `.texto` (RVA 0xCF000) com os textos; 384 ponteiros passam a apontar para ela.
-- 9 números aumentam a memória de roteiros (lista `GROW`), só quando há texto trocado.
-- Risco: se o save guardar posição de roteiro, save antigo pode falhar com roteiro traduzido. Não descoberto.
+- Seção nova `.texto` (RVA 0xCF000) com os textos; 390 ponteiros passam a apontar para ela.
+- 14 números aumentam memórias e uma janela (lista `GROW`), só quando há texto trocado.
+- Também aumenta 3 memórias de descrição e a janela do aviso de inimigos.
+
+## Quebra e página (insert.py)
+- `width()` é a única medida de largura; `COLS` = 48. Letra proporcional na DLL muda só esses dois pontos.
+- `wrap()` quebra entre palavras, mantém os {N} escritos na tradução (poema, canção, lista) e abre página com 02.
+- `restore()` repõe {N} das pontas e da troca de cor, e o espaço que cola ou alinha; a tradução não precisa trazê-los.
+- Menu do título (20 colunas): centrado pelo `fit()`.
+- `fit()` trata campo de tamanho certo: recusa o que passa.
+- Nome trocado do original: `RENAME`; トリタ村長 usa a tradução de トルタ村長.
+
+## Save
+- `ED3SDnnn.DAT` = 0xA00 bytes, cópia cifrada da memória 0x4C43AC a 0x4C4DAB, com soma nos 2 últimos bytes (0x437590).
+- `ED3SD00_.DAT` = save automático: troca de mapa (comando 14), 30, 56 e 5B chamam 0x437730.
+- Não guarda posição de roteiro: o ponto de execução vive só na pilha (0x43C870), e nenhum código grava ponteiro menos base.
+- Ao carregar, o mapa recomeça pelo cabeçalho. Texto maior não quebra save antigo.
+- Guarda texto em 0x920 (moedas Pia, Goa, ラピカ) e 0x940 (nome do lugar): save antigo mostra o lugar em japonês.
+- `ED3SD200.DAT` = outro automático, gravado no mapa e antes da batalha.
+- Campos: +0/+1 canto da tela, +6 a +0xD início do cabeçalho do mapa, +0xE número do mapa, +0x20 jogador, +0x40 NPC (32 bytes cada).
+- Campos: +0x820 personagens do mapa + 1 (número errado faz o motor ler a tabela de movimento além do fim e cair).
+- Campos: +0x890 itens (1 byte cada), +0x900 Pia.
+- Leitor: `work/tmp/ed3/save.py`. Save de teste em outro mapa: `work/tmp/ed3/tele.py`.
 
 ## Nome do jogador
 - Não há tela de digitar nome: nenhum comando achado. Nomes fixos na tabela 0x452B20.
