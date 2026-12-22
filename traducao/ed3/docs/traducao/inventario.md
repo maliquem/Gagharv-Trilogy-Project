@@ -694,7 +694,7 @@
 | `c7_006_ev` | `c7_006_ev.json` | dialogo | - | 11 | 150 | pendente |
 | `c7_010_ev` | `c7_010_ev.json` | dialogo | - | 30 | 617 | lint_ok |
 | `c7_010_np` | `c7_010_np.json` | dialogo | - | 22 | 647 | lint_ok |
-| `c7_012_ev` | `c7_012_ev.json` | dialogo | - | 32 | 564 | passo1_ok |
+| `c7_012_ev` | `c7_012_ev.json` | dialogo | - | 32 | 564 | lint_ok |
 | `c7_012_np01` | `c7_012_np01.json` | dialogo | - | 40 | 944 | pendente |
 | `c7_012_np02` | `c7_012_np02.json` | dialogo | - | 15 | 434 | pendente |
 | `c7_016_ev` | `c7_016_ev.json` | dialogo | - | 34 | 606 | pendente |
@@ -727,7 +727,7 @@
 | `c7_127_ev` | `c7_127_ev.json` | dialogo | - | 11 | 150 | pendente |
 | `c7_128_ev` | `c7_128_ev.json` | dialogo | - | 30 | 617 | revisado |
 | `c7_128_np` | `c7_128_np.json` | dialogo | - | 22 | 647 | lint_ok |
-| `c7_129_ev` | `c7_129_ev.json` | dialogo | - | 32 | 564 | passo1_ok |
+| `c7_129_ev` | `c7_129_ev.json` | dialogo | - | 32 | 564 | lint_ok |
 | `c7_129_np01` | `c7_129_np01.json` | dialogo | - | 40 | 944 | pendente |
 | `c7_129_np02` | `c7_129_np02.json` | dialogo | - | 15 | 434 | pendente |
 | `c8_000_ev` | `c8_000_ev.json` | dialogo | - | 9 | 176 | pendente |

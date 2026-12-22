@@ -26,4 +26,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c0_m085_02_036 | ウーナ | マルヴァ (provável) | tom e conteúdo (tradução do 018) |
 | ed4 | 1_164_TN41100_06_008 e 028 | マイル | ジャマネー | voz de Jamaney (tradução do 033) |
 | ed4 | 1_082_TN47000_04_022 | baú dá ITEM399, mas "deixou" ITEM400 com a mochila cheia | o mesmo item nas duas | mantido como no original |
-| ed4 | 1_222_CV13000_01_002 | アヴィン | ミューズ ou ルティス | a fala chama o Avin (tradução do 032) |
+| ed4 | 1_222_CV13000_01_002 | アヴィン | ルティス | fala da Lutice; a Muse ainda não chegou (auditoria do 032) |
