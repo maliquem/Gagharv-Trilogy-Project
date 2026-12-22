@@ -11147,6 +11147,13 @@
    "notes": "ed5; monstro, 12 letras; monstro; ed5"
   },
   {
+   "source": "ぬいぐるみ捜索",
+   "aliases": [],
+   "en": "Stuffed Toy Search",
+   "category": "concept",
+   "notes": "ed4; pedido da guilda"
+  },
+  {
    "source": "ねずみ",
    "aliases": [],
    "en": "Mouse",
@@ -20555,6 +20562,13 @@
    "notes": "rótulo; ed4"
   },
   {
+   "source": "歌姫",
+   "aliases": [],
+   "en": "diva",
+   "category": "concept",
+   "notes": "termo; ed4 e ed5"
+  },
+  {
    "source": "歌姫ウェンディ",
    "aliases": [],
    "en": "Wendy the Diva",
@@ -21050,6 +21064,13 @@
    "en": "Fire Spirit Alimage",
    "category": "skill",
    "notes": "magia; ed5"
+  },
+  {
+   "source": "火酒",
+   "aliases": [],
+   "en": "firewater",
+   "category": "concept",
+   "notes": "termo"
   },
   {
    "source": "灯台の鍵",
@@ -21743,6 +21764,13 @@
    "en": "Old Woman's Voice",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "聖水",
+   "aliases": [],
+   "en": "holy water",
+   "category": "concept",
+   "notes": "termo"
   },
   {
    "source": "聞き覚えのある声",

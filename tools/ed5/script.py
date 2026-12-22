@@ -55,14 +55,28 @@ def rebuild(data, texts, refs, new):
     return bytes(out)
 
 
+def wide(b):
+    """Largura de uma opção de escolha; script.py não conhece as etiquetas de game.py."""
+    from game import largura, show
+    return largura(show(b))
+
+
 class Script:
     def __init__(self, data):
         self.d, self.cover, self.ops = data, bytearray(len(data)), {}
-        self.ends = {}
+        self.ends, self.patch = {}, {}  # patch: {posição: bytes} de comando trocado sem mudar de tamanho
         self.refs, self.texts, self.todo = {}, {}, []
 
     def build(self, new):
-        return rebuild(self.d, self.texts, self.refs, new)
+        d = bytearray(self.d)
+        for p, b in self.patch.items():
+            d[p:p + len(b)] = b
+        for p, op in self.ops.items():
+            if op in (0x3B, 0x85):  # o 2º número do comando é a largura do menu de escolha, com 2 de margem
+                opts = [q for q in range(p + 5, self.ends[p]) if q in self.texts]
+                if any(q in new and new[q] != self.d[q:self.texts[q].end] for q in opts):
+                    d[p + 2] = max(wide(new.get(q, self.d[q:self.texts[q].end])) for q in opts) + 2
+        return rebuild(bytes(d), self.texts, self.refs, new)
 
     def u16(self, p):
         return struct.unpack_from("<H", self.d, p)[0]

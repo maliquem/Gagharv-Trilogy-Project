@@ -1,0 +1,959 @@
+[
+ {
+  "scene_id": "1_015_TN12000_04",
+  "summary": "Doyle says goodbye, hints that something awaits if Avin wins, has no news of the black-haired or red-haired girls, and frets over finding a champion for the water match.",
+  "tone_profile": "warm small-town chatter with a self-satisfied mayor",
+  "beats": [
+   {
+    "start_line_id": "1_015_TN12000_04_001",
+    "end_line_id": "1_015_TN12000_04_033",
+    "mood": "curious, then a little let down",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Luca's sister has black hair and black eyes, about 16; Aimel has red hair and green eyes",
+   "Do not reveal that the earlier visitor is Douglas or that the matter is a sword",
+   "Avin does not yet know what Doyle is worrying about"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_015_TN12000_04_004",
+    "resolved_subject": "Doyle",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the visitor is left unnamed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_015_TN12000_04_011",
+    "resolved_subject": "Doyle",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "お楽しみ",
+    "subtext": "a surprise prize",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_18",
+  "summary": "Avin draws the prize sword and learns it is Douglas's master's Lightning Sword; he refuses to keep it and leaves for New Bornn; narration recaps the festival match.",
+  "tone_profile": "delight turning to indignation, then storybook recap",
+  "beats": [
+   {
+    "start_line_id": "1_015_TN12000_18_001",
+    "end_line_id": "1_015_TN12000_18_036",
+    "mood": "admiring, then hot-headed",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The sword is Douglas's keepsake of his master, the Lightning Sword",
+   "Doyle bought it and believes Douglas is the one in the wrong",
+   "Myle guesses Douglas hid the reason so Avin would not go easy on him",
+   "Avin owes Douglas for the bandit fight"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_015_TN12000_18_006",
+    "resolved_subject": "Douglas",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "'him' is Douglas, New Bornn's champion",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_015_TN12000_18_012",
+    "resolved_subject": "Douglas",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "盗っ人猛々しい",
+    "subtext": "the nerve of a thief",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_177_RD12000_01",
+  "summary": "Hunters corner a girl who is shielding a Meefa; the new High Priest's decree rewards the hunt. Avin, Myle and Douglas step in; the hunters recognise the water-match champion.",
+  "tone_profile": "tense but comic confrontation",
+  "beats": [
+   {
+    "start_line_id": "1_177_RD12000_01_001",
+    "end_line_id": "1_177_RD12000_01_036",
+    "mood": "tense",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The girl is not named yet",
+   "Myle says it was mistaken identity: Aimel has red hair, this girl does not",
+   "The hunt is encouraged by the Church of Baldus under the new High Priest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_177_RD12000_01_023",
+    "resolved_subject": "she",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Douglas asks whether the girl is Avin's sister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_177_RD12000_01_036",
+    "resolved_subject": "Douglas",
+    "addressee": "hunters",
+    "register_level": "casual",
+    "idiom_or_pun": "呼んだかい",
+    "subtext": "Douglas answers to his epithet",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_388_RD33000_01",
+  "summary": "Avin and Myle meet Nereid, a guild adventurer guarding the broken elevator to Garden Hill; she has not seen a red-haired girl.",
+  "tone_profile": "friendly first meeting",
+  "beats": [
+   {
+    "start_line_id": "1_388_RD33000_01_001",
+    "end_line_id": "1_388_RD33000_01_035",
+    "mood": "open, lightly teasing",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "First meeting with Nereid",
+   "Aimel left the convent about a month ago; the elevator has been faulty for about as long",
+   "The boys conclude Aimel went toward Gear",
+   "Women adventurers are rare here but common in Dusis across the sea"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_388_RD33000_01_006",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Myle's deduction from the date",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_388_RD33000_01_026",
+    "resolved_subject": "Nereid",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "女だてらに",
+    "subtext": "for a woman",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_177_RD12000_02",
+  "summary": "A real Meefa appears; Douglas persuades the hunters to leave, Rob admits their reluctance, and the girl sends the Meefa home. Its scent clears the air.",
+  "tone_profile": "tension easing into gentleness",
+  "beats": [
+   {
+    "start_line_id": "1_177_RD12000_02_001",
+    "end_line_id": "1_177_RD12000_02_023",
+    "mood": "relief",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Meefa were traditionally held sacred",
+   "Only the High Priest's decree made the hunt possible",
+   "The Meefa's scent calms the heart and purifies the air"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_177_RD12000_02_006",
+    "resolved_subject": "Douglas",
+    "addressee": "hunters",
+    "register_level": "casual",
+    "idiom_or_pun": "顔に免じて",
+    "subtext": "do it for my sake",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_177_RD12000_02_009",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Rob owes him favors",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_177_RD12000_03",
+  "summary": "The girl introduces herself as Alchem, explains she can feel animals' feelings, and accepts an escort home; then she senses the Meefa have vanished.",
+  "tone_profile": "soft, then uneasy",
+  "beats": [
+   {
+    "start_line_id": "1_177_RD12000_03_001",
+    "end_line_id": "1_177_RD12000_03_035",
+    "mood": "gentle, then worried",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Alchem lives with her grandfather deep in the forest",
+   "She senses feelings, not words",
+   "Meefa presence is gone but the forest is undamaged; something is linked to the town's trouble"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_177_RD12000_03_034",
+    "resolved_subject": "town",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "街がああなった",
+    "subtext": "the town's new state (miasma); keep vague",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_177_RD12000_03_022",
+    "resolved_subject": "Avin",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "アテが外れて",
+    "subtext": "our lead fell through",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_019_RD09000_01",
+  "summary": "Road sign.",
+  "tone_profile": "plain signage",
+  "beats": [
+   {
+    "start_line_id": "1_019_RD09000_01_001",
+    "end_line_id": "1_019_RD09000_01_001",
+    "mood": "neutral",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Distances in milo: Bornn 427 to the east"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_056_TN13010_01",
+  "summary": "Miasma aftermath: Emmet looks after Shannon upstairs, Kukri mentions Douglas has gone to Valkud and pets the Meefa.",
+  "tone_profile": "quiet relief with baby talk",
+  "beats": [
+   {
+    "start_line_id": "1_056_TN13010_01_001",
+    "end_line_id": "1_056_TN13010_01_019",
+    "mood": "gentle",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "It is easier to breathe upstairs",
+   "Citta has already run outside",
+   "Douglas has apparently left for Valkud; Kukri will miss him a little"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_056_TN13010_01_002",
+    "resolved_subject": "Emmet",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the air is easier up here than below",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_056_TN13010_01_010",
+    "resolved_subject": "Douglas",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "repeat of 008, same English",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_020_CH06000_01",
+  "summary": "Companions say there is no time to detour toward Bornn.",
+  "tone_profile": "quick travel banter",
+  "beats": [
+   {
+    "start_line_id": "1_020_CH06000_01_001",
+    "end_line_id": "1_020_CH06000_01_003",
+    "mood": "brisk",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "No side trip to Bornn"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_056_TN13010_02",
+  "summary": "Kukri pets the Meefa, says her brother brought Citta in coughing, condemns the hunt, parries Douglas's flirting and compares Avin's eyes to her brother's; Citta hugs the Meefa.",
+  "tone_profile": "comedy over worry",
+  "beats": [
+   {
+    "start_line_id": "1_056_TN13010_02_001",
+    "end_line_id": "1_056_TN13010_02_040",
+    "mood": "teasing, then fond",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The Church had banned Meefa hunting until the recent decree",
+   "Kukri's brother was a famous adventurer who retired after a bad injury",
+   "Douglas lost the water match when he lost his footing",
+   "The brother is not named"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_056_TN13010_02_027",
+    "resolved_subject": "Douglas",
+    "addressee": "Kukri",
+    "register_level": "casual",
+    "idiom_or_pun": "口説き文句 / 殺し文句",
+    "subtext": "pickup line versus killer line",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_056_TN13010_02_031",
+    "resolved_subject": "Douglas",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "no platform left to stand on",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_056_TN13010_02_009",
+    "resolved_subject": "brother",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Citta was carried in by Kukri's brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_056_TN13010_03",
+  "summary": "Citta still coughs; Shannon has turned up chasing Myle. The party suspects the haze is Grandpa's 'calamity' and Myle insists on leaving before Shannon wakes.",
+  "tone_profile": "worry mixed with romantic comedy",
+  "beats": [
+   {
+    "start_line_id": "1_056_TN13010_03_001",
+    "end_line_id": "1_056_TN13010_03_039",
+    "mood": "concerned, comic, then resolute",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Shannon followed Myle on her own",
+   "Myle denies they are sweethearts",
+   "The calamity is said to follow if the Meefa die out",
+   "Myle does not want to drag Shannon into danger",
+   "Shannon's dream stays innocent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_056_TN13010_03_019",
+    "resolved_subject": "I",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "ち・が・い・ま・す",
+    "subtext": "spaced out for emphasis",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_056_TN13010_03_025",
+    "resolved_subject": "Alchem",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she starts to say something and drops it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_056_TN13010_04",
+  "summary": "Myle wants to flee before Shannon wakes while Avin teases; innkeeper lines.",
+  "tone_profile": "light comedy",
+  "beats": [
+   {
+    "start_line_id": "1_056_TN13010_04_001",
+    "end_line_id": "1_056_TN13010_04_019",
+    "mood": "teasing",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Shannon talks in her sleep, innocently",
+   "A night costs 60 roze"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_056_TN13010_04_001",
+    "resolved_subject": "Myle",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he only wants to get away from her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_187_RD11200_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system text",
+  "beats": [
+   {
+    "start_line_id": "1_187_RD11200_01_001",
+    "end_line_id": "1_187_RD11200_01_002",
+    "mood": "neutral",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Codes stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_186_RD11100_01",
+  "summary": "Road sign; Myle says this is the wrong way and to go south.",
+  "tone_profile": "signage and a short remark",
+  "beats": [
+   {
+    "start_line_id": "1_186_RD11100_01_001",
+    "end_line_id": "1_186_RD11100_01_002",
+    "mood": "neutral",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "East New Bornn 262, south Gear 367, west Garden Hill 1302 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_188_RD11300_01",
+  "summary": "Road sign.",
+  "tone_profile": "plain signage",
+  "beats": [
+   {
+    "start_line_id": "1_188_RD11300_01_001",
+    "end_line_id": "1_188_RD11300_01_001",
+    "mood": "neutral",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "West Gear, east New Bornn 629 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_017_TN13000_13",
+  "summary": "Avin tries to return the sword; Douglas feigns ignorance, then refuses pity, and the two quarrel over pride.",
+  "tone_profile": "proud quarrel",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_13_001",
+    "end_line_id": "1_017_TN13000_13_036",
+    "mood": "awkward, then heated",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Fixed wording: a line you've got to hold",
+   "Douglas blames himself for losing the sword and the match",
+   "Douglas calls Avin a brat or kid; Avin resents it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_13_023",
+    "resolved_subject": "Douglas",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "bitter self-mockery",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_13_028",
+    "resolved_subject": "a man",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "自分のツケ",
+    "subtext": "pay your own tab",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_02",
+  "summary": "Old Caraba explains High Mentor Esperius asked him to guard the forest for the Meefa, tells of their near extinction and the hunting ban now being ignored.",
+  "tone_profile": "slow old woodsman's account",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_02_001",
+    "end_line_id": "1_058_TN16000_02_023",
+    "mood": "grave",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Meefa are said to be sacred beasts sent by Durga",
+   "The ban is decades old and came from the royal family at the High Mentor's urging",
+   "Their scent purifies poison and miasma",
+   "Alchem breaks off about what the hunters said"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_02_004",
+    "resolved_subject": "your sister",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "why the boys thought she might be here",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_14",
+  "summary": "Avin and Douglas trade insults until Myle snaps, shows Douglas his real line, and Douglas accepts the sword and asks to buy it.",
+  "tone_profile": "quarrel broken by Myle, then sincere",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_14_001",
+    "end_line_id": "1_017_TN13000_14_039",
+    "mood": "heated, then humbled",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Myle: throwing away pride and taking the sword is the line Douglas must truly hold",
+   "Douglas is 28",
+   "Douglas asks to have the sword at any price Avin names",
+   "Last line is addressed to Douglas's dead master"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_14_015",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "喧嘩腰にならない",
+    "subtext": "an instruction: don't start out spoiling for a fight",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_14_030",
+    "resolved_subject": "Douglas",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "いい所ナシ",
+    "subtext": "not my finest hour",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_15",
+  "summary": "Douglas stows the sword until he is worthy; Avin refuses payment; Douglas asks why they travel.",
+  "tone_profile": "calm, stubborn good humor",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_15_001",
+    "end_line_id": "1_017_TN13000_15_014",
+    "mood": "settling",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Douglas will not fight with the sword until he can succeed his master",
+   "Avin will not take money he did not earn"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_017_TN13000_16",
+  "summary": "Douglas offers to guard them for free, passes on the rumor of a strange girl in Echo Woods who obstructs hunters; Avin hopes it is Aimel. The miasma appears.",
+  "tone_profile": "hopeful, then alarmed",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_16_001",
+    "end_line_id": "1_017_TN13000_16_033",
+    "mood": "warm, hopeful, shock",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The girl is not named",
+   "Aimel was gentle but stubborn about animals, as with a kitten",
+   "Douglas joins",
+   "Last line reacts to something seen, not yet explained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_16_027",
+    "resolved_subject": "Aimel",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "past tense: as Avin knew her as a child",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_03",
+  "summary": "Mayor Leblanc greets both champions with a strained smile and explains the town began as a hunting and lumber settlement fed by the forest wind.",
+  "tone_profile": "civic pride and comedy",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_03_001",
+    "end_line_id": "1_017_TN13000_03_028",
+    "mood": "cheerful",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "New Bornn is called the town of wind and woods",
+   "Myle's parenthesis is a thought",
+   "Repeated blocks get identical English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_017_TN13000_19",
+  "summary": "Douglas wolfs a three-person plate of sandwiches; diner and weaponsmith lines.",
+  "tone_profile": "slapstick and shop talk",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_19_001",
+    "end_line_id": "1_017_TN13000_19_026",
+    "mood": "comic",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Plate was for three",
+   "Next year's Idun Festival is in New Bornn",
+   "Weaponsmith stock lines keep the fixed English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_017_TN13000_11",
+  "summary": "Calamus, on the run from Jamaney and stuck on Ravin the Gale, gets an idea from Myle's account of the journey.",
+  "tone_profile": "literary farce",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_11_001",
+    "end_line_id": "1_017_TN13000_11_028",
+    "mood": "comic",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Fixed inspiration lines",
+   "Calamus fled Jamaney because work is not going well",
+   "Silva's line shouts at being called cute"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_11_001",
+    "resolved_subject": "me",
+    "addressee": "someone",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Silva objects to being called cute",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_11_010",
+    "resolved_subject": "it",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "ミもフタもない",
+    "subtext": "to put it bluntly",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_12",
+  "summary": "Jamaney hunts Calamus again, flirts with Douglas, hands over volume one; the Meefa begs a cookie from Alchem.",
+  "tone_profile": "showy farce, then tender animal talk",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_12_001",
+    "end_line_id": "1_017_TN13000_12_036",
+    "mood": "comic, then soft",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Jamaney wants to be told ideas be passed to Calamus and promises a reward",
+   "Douglas is flustered",
+   "Book: Ravin the Gale, Volume One"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_12_009",
+    "resolved_subject": "this one",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "asks who the newcomers are",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_12_012",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "カレ",
+    "subtext": "flirting at Douglas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_12_014",
+    "resolved_subject": "us",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fate between us",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_04",
+  "summary": "Guildmaster and hunter's wife Polna in states before, during and after the miasma.",
+  "tone_profile": "townsfolk states",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_04_001",
+    "end_line_id": "1_017_TN13000_04_033",
+    "mood": "varied",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Douglas left for the holy city",
+   "Silva is a rookie with no partner",
+   "The new High Priest lifted the hunting ban"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_04_001",
+    "resolved_subject": "Douglas",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "聖都",
+    "subtext": "Valkud, call it the holy city",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_05",
+  "summary": "Hunter Rob's lines across states: relief, choking, and his hunter's creed.",
+  "tone_profile": "gruff",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_05_001",
+    "end_line_id": "1_017_TN13000_05_016",
+    "mood": "varied",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The High Priest at the convent lifted the Church's old ban",
+   "Rob vows by the forest spirit never to hunt them again in the after state"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_017_TN13000_06",
+  "summary": "Old Giron quotes the saying about the fragrant beast and prays to Alchem; Tony dithers about hunting.",
+  "tone_profile": "comic piety with warning",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_06_001",
+    "end_line_id": "1_017_TN13000_06_033",
+    "mood": "comic, ominous",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Fixed saying: Woe to those who harm the fragrant beast",
+   "Giron's admiration stays harmless",
+   "Tony's Hamlet-like dilemma"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_06_010",
+    "resolved_subject": "Giron",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "ぷりちー",
+    "subtext": "comic borrowed slang: cutie",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_06_026",
+    "resolved_subject": "I",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "why should I pray to sweaty men",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_07",
+  "summary": "Tony and Gratz react to Alchem: excuses, sickness, and Gratz's remorse.",
+  "tone_profile": "guilt and gentleness",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_07_001",
+    "end_line_id": "1_017_TN13000_07_031",
+    "mood": "ashamed",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Meefa love people and never hate them",
+   "Gratz was a dock porter before",
+   "Tony does not intend to stop in the unrepentant state"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_07_029",
+    "resolved_subject": "Meefa",
+    "addressee": "Gratz",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "family-loving animal",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_02",
+  "summary": "Mayor Leblanc backs the appeal to the High Priest, chokes during the miasma, and puzzles over the decree before it.",
+  "tone_profile": "worried civic duty",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_02_001",
+    "end_line_id": "1_017_TN13000_02_040",
+    "mood": "strained, then thoughtful",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The High Priest stays at Benequia Convent",
+   "It was the Church itself that banned the hunt",
+   "Lines identical to the _03 greeting get identical English"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_02_003",
+    "resolved_subject": "Church",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "saving people is the Church's duty",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_01",
+  "summary": "Caraba's house: arrival, thanks, introductions, directions to Golda Cave and a request to deliver a letter.",
+  "tone_profile": "homely courtesy",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_01_001",
+    "end_line_id": "1_058_TN16000_01_026",
+    "mood": "warm",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Alchem takes after her mother in stubbornness and helpfulness",
+   "Large monster tracks seen on the mountain path",
+   "The letter is for the High Priest at Benequia Convent",
+   "Myle says their lead fell through"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_01_021",
+    "resolved_subject": "house",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "polite old-fashioned welcome",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_10",
+  "summary": "Sister Milch mistakes the party for Abaris's messengers and redirects them; men are not allowed inside.",
+  "tone_profile": "courteous barbs",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_10_001",
+    "end_line_id": "1_023_TN15000_10_010",
+    "mood": "prickly",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Men are barred from the building",
+   "Abaris is in the superior's room right of the bell tower"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_10_001",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she refers to Abaris without his title",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_10_003",
+    "resolved_subject": "I",
+    "addressee": "Milch",
+    "register_level": "casual",
+    "idiom_or_pun": "オッオー",
+    "subtext": "Douglas's mock protest",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

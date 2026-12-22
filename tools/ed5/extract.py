@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from game import CFG, ROOT, XP, Exe, load_all, pages, show  # noqa: E402
+from game import CFG, ROOT, XP, Exe, campo, load_all, pages, show  # noqa: E402
 
 OUT = ROOT / "traducao" / "ed5" / "extracted"
 MAX = 40
@@ -237,7 +237,7 @@ def main():
     lines, left = [], []  # cena, texto, quem, notas, cat, lugares
     seen = {}
 
-    def add(scene, key, p, page, text, cat, note, who=None, limit=None):
+    def add(scene, key, p, page, text, cat, note, who=None, limit=None, box=None):
         if text.isascii() and not (cat in TALK and text):
             if text:
                 left.append([*key, p, page, text])
@@ -247,8 +247,9 @@ def main():
             row = seen[cat, text]
             row["at"].append(place)
             row["limit"] = min(filter(None, (row["limit"], limit)), default=None)
+            row["box"] = min(filter(None, (row["box"], box)), default=None)
             return
-        row = {"scene": scene, "source": text, "speaker": who, "cat": cat, "note": note, "limit": limit, "at": [place]}
+        row = {"scene": scene, "source": text, "speaker": who, "cat": cat, "note": note, "limit": limit, "box": box, "at": [place]}
         lines.append(row)
         if cat not in TALK:
             seen[cat, text] = row
@@ -270,7 +271,7 @@ def main():
                 if t.op in (0x12, 0x15, 0x90, 0x94):
                     enemy = t.op >= 0x90
                     add("a_inimigos" if enemy else "a_nomes", (pack, i), p, 0, show(read(s, p)), "monstro" if enemy else "nome",
-                        "nome do grupo inimigo no aviso de batalha" if enemy else "nome na caixa de fala", None, 45)
+                        "nome do grupo inimigo no aviso de batalha" if enemy else "nome na caixa de fala", None, 14 if enemy else 45)
 
     def namer(i):
         def one(n):
@@ -316,7 +317,7 @@ def main():
                                                 "falante incerto: " + "/".join(r["said"]) if r["said"][1:] else "",
                                                 f"a caixa mostra o nome {r['left']}" if r["left"] else "",
                                                 f"página {r['page'] + 1} de {r['pages']}" if r["pages"] > 1 else "")))
-                add(scene, ("ED5_DT00", i), p, r["page"], show(r["raw"], r["kata"]), cat, note, r["who"], 99 if op != 0x0F else None)
+                add(scene, ("ED5_DT00", i), p, r["page"], show(r["raw"], r["kata"]), cat, note, r["who"], 99 if op != 0x0F else None, {0x3B: (66, "escolha"), 0x85: (66, "escolha"), 0x6F: (48, "legenda")}.get(op))
 
     for i, scene, cat, note in ((0, "s_lugares", "mapa", "nome do lugar ao chegar"), (7, "s_lojas", "dialogo", ""), (8, "s_magias", "habilidade", "descrição"),
                                 (15, "s_livro", "livro", ""), (30, "s_monstros", "monstro", "caderno de monstros; campo fixo")):
@@ -328,17 +329,21 @@ def main():
             who = m[1] if i == 7 and not item and (m := re.match(r"\{C14\}(.+?)\{N\}", show(b))) else None
             for g, (page, kata) in enumerate(ps):
                 nt = (f"descrição do item {n - 50}" if item else f"loja, linha {n}" if i == 7 else f"livro {n}, página {g + 1} de {len(ps)}" if i == 15 else f"{note}, número {n}")
-                add(f"s_itens_{(n - 50) // 40:02}" if item else f"s_livro_{n:02}" if i == 15 else scene, ("ED5_DT09", i), p, g, show(page, kata), "item" if item else cat, nt, who, 12 if i == 30 else None)
+                add(f"s_itens_{(n - 50) // 40:02}" if item else f"s_livro_{n:02}" if i == 15 else scene, ("ED5_DT09", i), p, g, show(page, kata), "item" if item else cat, nt, who, campo("ED5_DT09", i, 0, n)[2], (48, "loja") if i == 7 and not item else None)
 
     for name in (XP, CFG):
         s = objs[name, None]
-        for p in sorted(s.texts):
-            va = p + Exe.BASE
+        for p in sorted({*s.texts, *(a - Exe.BASE for a in s.FAKE if name == XP)}):
+            va, box = p + Exe.BASE, s.box(p)
+            if name == XP and va in s.FAKE:  # não é texto, mas segura o número: os lotes já estão cortados
+                lines.append({"scene": f"x_exe_{next(c for hi, c, t in XP_CAT if va < hi)}", "cat": None})
+                continue
             if name == XP and va in SKIP_XP:
                 left.append([name, None, p, 0, show(read(s, p))])
                 continue
             cat, note = next((c, t) for hi, c, t in XP_CAT if va < hi) if name == XP else ("ui", "configurador")
-            add(f"x_{'exe' if name == XP else 'cfg'}_{cat}", (name, None), p, 0, s.show(p), cat, f"{note} | {va:06x}", None, 2 if 0x4BF2B8 <= va < 0x4BF2C4 and name == XP else s.INSIDE.get(va) if name == XP else None)
+            add(f"x_{'exe' if name == XP else 'cfg'}_{cat}", (name, None), p, 0, s.show(p), cat, f"{note} | {va:06x}" + (f" | janela de {box[0]} letras" if box and "%" in s.show(p) else ""), None,
+                s.ROOM.get(va) if name == XP else None, (box[0], f"t{box[0]:02}x{box[1]}") if box and "%" not in s.show(p) else None)
 
     # numeração, depois de juntar os iguais; cena grande que não é roteiro também vira blocos de 40
     count, manifest, scenes = Counter(), {}, defaultdict(list)
@@ -348,13 +353,15 @@ def main():
         if name[0] != "c":
             name = f"{name}_{(n - 1) // MAX + 1:02}"
             n = (n - 1) % MAX + 1
+        if not r["cat"]:
+            continue
         pack, entry, p, page = r["at"][0]
         id_ = f"{name}_{n:03}"
         row = {"id": id_, "source": r["source"]}
         if r["speaker"]:
             row["speaker"] = r["speaker"]
         more = f" | igual em mais {len(r['at']) - 1}" if len(r["at"]) > 1 else ""
-        row["notes"] = f"file={pack}{'' if entry is None else f'/{entry:04}'}@{p:04x} | cat={r['cat']} | max_bytes={r['limit'] or 'livre'}" + (f" | {r['note']}" if r["note"] else "") + more
+        row["notes"] = f"file={pack}{'' if entry is None else f'/{entry:04}'}@{p:04x} | cat={r['cat']} | max_bytes={r['limit'] or 'livre'}" + (f" | caixa={r['box'][1]}" if r["box"] else "") + (f" | {r['note']}" if r["note"] else "") + more
         scenes[name].append(row)
         manifest[id_] = r["at"]
     (OUT / "scenes").mkdir(parents=True, exist_ok=True)
@@ -362,6 +369,7 @@ def main():
         f.unlink()
     for name, rows in scenes.items():
         (OUT / "scenes" / f"{name}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+    lines = [r for r in lines if r["cat"]]
     cats = Counter(r["cat"] for r in lines)
     (OUT / "manifest.json").write_text(json.dumps({"lugares": "id -> [arquivo, entrada, posição, página]", "cenas": sorted(scenes), "categorias": cats, "fora": left, "ids": manifest},
                                                   ensure_ascii=False), encoding="utf-8")

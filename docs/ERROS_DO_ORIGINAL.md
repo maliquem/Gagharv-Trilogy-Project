@@ -1,5 +1,5 @@
 # Erros do jogo original achados na leitura
-Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido na reinserção (troca do comando de nome). Estado (2026-12-22): lista aberta, nenhuma correção feita.
+Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido na reinserção (troca do comando de nome). Estado (2026-12-22): lista aberta, ed5: os quatro casos corrigidos pelo `tools/ed5/insert.py`, sem foto ainda; ed4: por fazer.
 | jogo | ids | mostra | certo | prova |
 |---|---|---|---|---|
 | ed5 | c0_m325_10_026 | フォルト | セッハ | a fala chama o próprio フォルト e oferece apoio |
@@ -8,4 +8,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed4 | 1_222_CV13000_01, "アヴィン、挟まれたわ！" | アヴィン | ミューズ (provável) | chama アヴィン, fim de frase feminino |
 | ed3 | c0_000_np_003 | トリタ村長 | トルタ村長 | mesma pessoa, nome trocado |
 | ed4 | 1_012_TN09000_07_013 e 014 | マイル | シャノン | a fala diz シャノンは e chama マイル様; falta ver no jogo se o erro é dele ou da extração |
-| ed5 | c7_m145_01 (parte) | 女王宮の衛兵 | Levas XIV | visto na leitura; conferir os ids |
+| ed5 | c7_m145_01_029 a 031 e 033 a 035 | 女王宮の衛兵 | Levas XIV | visto na leitura |

@@ -1,22 +1,33 @@
 # 英雄伝説V 海の檻歌 (Falcom, Windows 2007): formatos
 
 ## Estado
-- Extração e reinserção prontas: 33292 linhas, 1247 cenas, 37302 lugares.
+- Extração e reinserção prontas: 33283 linhas, 1247 cenas, 37293 lugares.
 - Prova (a): texto original regravado dá todos os arquivos idênticos byte a byte (`insert.py --check`).
-- Prova (b): 28562 textos mais longos relidos iguais; 150008 endereços continuam no mesmo comando ou texto.
+- Prova (b): 28322 textos no tamanho máximo do campo relidos iguais; 149720 endereços continuam no mesmo comando ou texto.
+- Prova (d), `--check` letra c: quebra entre palavras, página, título, linha em branco e colunas do menu.
 - Prova (c): varredura feita, sobras na seção "Fora da extração".
 - Quem fala: segue o fluxo do roteiro; 4 falas incertas; 13665 de 22962 textos (opções na conta) executados com sorteio nos desvios, 0 divergência.
 - Imagens: 97 com texto japonês em `work/img/ed5`, lista em `ed5_imagens.tsv`. Só exportadas; falta quem as regrave.
-- Nada foi executado: tudo vem de leitura estática. O exe aumentado e a seção `.trad` nunca rodaram.
-- Próximo passo: traduzir e, na primeira cópia de teste, abrir um mapa com texto maior que o original e a tela de itens.
+- Jogo aberto com a tradução de teste (2026-12-22): exe aumentado, `.trad` e textos maiores rodam. Fotos `work/teste/fotos/ed5_v2_*.png`.
+- Visto no jogo: título, início do jogo novo (`c0_m024_03_001` a `_031` em inglês; `c0_m007_07`, `c0_m007_08`, `c0_m024_10`, `c0_m312_01`, `c0_m024_09` com texto de enchimento), 3 moradores, casa, menu, itens, status, livro, gravar, carregar.
+- Visto só por atalho posto na cópia de teste: fala em duas páginas, escolha, loja, batalha até o fim.
+- Não visto: loja "Cash", falantes corrigidos (`FALANTE`), capítulos 1 em diante, Ed5_cfg.exe.
+- Próximo passo: dar forma curta aos cerca de 110 nomes da bíblia que passam do limite (seção Limites) e traduzir.
 
 ## Como rodar
 - `python -X utf8 -I tools/ed5/extract.py`: cenas e manifesto (10 a 15 s).
-- `python -X utf8 -I tools/ed5/insert.py --check`: provas (a) e (b).
+- `python -X utf8 -I tools/ed5/insert.py --check`: provas (a), (b) e (d), 30 s.
 - `python -X utf8 -I tools/ed5/insert.py TEXTOS.json PASTA`: grava só os arquivos mudados.
 - `python -X utf8 -I tools/ed5/speaker_check.py 40`: executa o roteiro e confere quem fala.
 - `python -X utf8 -I tools/ed5/images.py --texto`: PNG das imagens da lista. Sem argumento: todas (668), em `work/tmp/ed5/img`.
 - `python -X utf8 -I tools/ed5/sweep.py [PASTA]`: procura japonês fora do que foi extraído (3 min).
+
+## Teste no jogo
+- Menu de depuração do próprio jogo: byte 0x4D692C = 1 (`liga:d692c,1` em `tools/play.py`, a cada partida) põe "Debug" no menu.
+- Debug tem: mapa, colisão (Off atravessa parede), inimigos, itens, dinheiro, nível, música. Fica em japonês.
+- `esc` abre o menu. Título e sair começam em "No". A abertura do jogo novo dura cerca de 3 min.
+- "Continue" com dado suspenso: "Yes" volta ao último estado; "No" abre a última vaga usada.
+- `foto:` prende o `play.py` se o jogo travou: usar `quadro:`.
 
 ## Cenas
 - `cN_mEEE_NN`: N = capítulo, EEE = entrada do ED5_DT00, NN = parte de até 40 linhas.
@@ -33,8 +44,13 @@
 - 01 `{N}` linha; 02 = página (vira outra linha da cena); 03 `{CLR}` limpa; 04 `{NEW}`; 0D `{WAIT}`.
 - 06 `{ITEM}`, 07 `{GENT}`, 08 `{RIL}`, 09 `{NUM}`: valor posto pelo motor.
 - 0A `{S20}`, 0B `{S28}`, 0C `{S36}`, 0E `{S16}`: altura da linha. 0F a 1F `{C0F}` a `{C1F}`: cor.
-- `@` troca para a letra 8 x 8: não usar na tradução. Byte 80 muda o modo; efeito não descoberto.
-- `insert.py` recusa: `{N}` em opção de escolha, página nova dentro de uma linha, nome de monstro acima de 12 bytes.
+- `@` troca para a letra 8 x 8 e `|` para o modo de um byte por letra: `insert.py` recusa os dois. Byte 80 muda o modo; efeito não descoberto.
+- `insert.py` recusa: `{N}` em campo de uma linha, página nova dentro de uma linha da tradução, e texto maior que o campo (seção Limites).
+- `insert.py` quebra entre palavras (`quebra`, `monta`); a largura sai só de `largura` em `tools/ed5/game.py`. `{N}` escrito na tradução fica.
+- `recua`: linha que o original afasta com espaços (assinatura, つづく, verso) sai afastada de novo.
+- Repõe os `{N}` de enfeite: depois do título `{C14}`, linha em branco do começo e do fim, se couberem.
+- Página a mais: no `{N}` com y >= 60 o motor (0x467200) espera o botão, limpa e segue com o mesmo nome. Não precisa de comando.
+- Mensagem 0F seguida de outra 0F sem 10, 11, 2B, 12, 13 ou 15 no meio continua na mesma linha (151 casos): `seguidas` conta a coluna e põe o espaço.
 
 ## Quem fala
 - Janela 0x6B9820; bit 2 de 0x6B9898 = caixa com nome. Ligam: 12, 13, 15 (0x467B33).
@@ -59,20 +75,32 @@
 - Batalha (DT03): 02 e 04 código, 06 lista de nomes dos grupos, 08 e 0A posições. Comando 94 troca o nome do grupo.
 - Tamanho de cada comando 00 a 9A: tabela `OPS` em `tools/ed5/script.py`, lida do motor (despacho 0x4C0278).
 - Principais: 01 se/senão, 02 salto, 03 escolha por valor, 04 conta, 07 e 21 sub-rotina, 0F mensagem, 10 fecha, 11 espera.
+- 0F mostra sem esperar; 11 espera o botão e segue; 10 espera e fecha.
+- `14 f mm mm LL dd` troca de mapa: mapa u16, ligação, direção.
+- `30 T 3` e `5B T T 3` batalha: T = sinal ligado na vitória. Com o sinal já ligado, não há luta.
+- `36 T`: 1 chance em 3 de apagar o sinal (o inimigo volta). `37 n` abre a loja n (0x47D670).
+- `3B a L R 0 opções`: a = variável do resultado, L = largura, R = linhas. R maior que o número de opções trava em 0x456B38.
 - 12, 13 e 15 nome na caixa; 14 troca de mapa; 30 e 5B batalha; 3B escolha; 85 lista grande; 6F letreiro (só na entrada 167).
 - Contas em pilha (0x47B2A0): C0+ constante, 80 a BF memória, 60 fim, 61 testa sinal, 72 a 7A guardam na memória.
 - 0B liga um sinal e devolve 1 só na primeira vez: é o "primeira vez (F[n])" das notas.
 - Endereços são u16 na entrada: cada uma tem de caber em 64 KB. O pior caso do teste coube.
 - Memória do roteiro: um bloco de 0x17000 (0x42ADAA): mapa até 0xF000, batalha em +0xF000, biblioteca em +0x13000.
-- Texto maior que isso: `insert.py` aumenta o bloco e move batalha e biblioteca (`ROOM`). No teste, 16 entradas pediram.
+- Texto maior que isso: `insert.py` aumenta o bloco e move batalha e biblioteca (`ROOM`). No teste, 15 entradas pediram.
+- Teto de 64 KB por entrada: a mais apertada é DT00/140, que aceita até 2,8 letras em inglês por letra japonesa; depois DT00/4 (3,4) e DT09/15 (3,5).
+- 3B e 85: o 2º número é a largura do menu (texto + 2). `script.py` recalcula quando uma opção muda.
+- Saves: o arquivo é uma cópia de 0x7070 bytes do estado (0x6A6BD0), embaralhada. Ao carregar (0x480784) o mapa é relido do pacote; não achei no código posição de roteiro guardada.
+- Saves, teste no jogo: gravação do jogo original aberta na versão traduzida, e gravação de uma versão aberta em outra com textos de outro tamanho: os moradores falam certo. Os comandos não precisam ficar no lugar.
+- Troca de falante errado do original: `FALANTE` em `tools/ed5/insert.py`.
 
 ## Tabelas
 - DT09/0 lugares (124); /7 falas de loja (0 a 49) e descrição de itens (50+n); /8 descrição de 200 magias.
 - DT09/15 livros: 人形の騎士 (22 volumes), 詐欺師フロード (12), 水底のメロディー, 闇の太陽, 泥湖の原生生物, キメラの研究.
 - DT09/30 caderno de monstros: 200 fichas de 29 bytes, nome fixo de 12 bytes em +9.
 - Exe: itens (56 bytes) perto de 0x4B3B0C; magias (16 bytes) perto de 0x4BAFxx; nomes fixos em 0x4B3610.
-- Exe: texto que cresce vai para a seção nova `.trad` e os ponteiros são trocados.
-- Exe 0x4C0170 (dados de save estragados): copiado sem ponteiro, limite 35 bytes. Símbolos de elemento: 2 bytes.
+- Exe: texto que cresce vai para a seção nova `.trad` (gravável) e os ponteiros são trocados.
+- Exe, falsos textos fora da extração (`Exe.FAKE`): 4BF5DC, 4BF750, 4BF754, 4BF758, 4BF7D4, 4BF7E0, 4BF7E8 (tabelas de ponteiros), 4C052C (ponteiros de código), 4BF800 (desenho da seta). Os números deles ficam vagos.
+- Exe 0x469A2C: código com os mesmos bytes do endereço de um texto; não é referência (`NOT_REF`).
+- Exe 0x4C0170 (dados de save estragados): copiado sem ponteiro, limite 35 bytes. Símbolos de elemento (4BF2B8, 4BF2BC e os itens 風 闇 光 水): o motor lê as 2 primeiras letras (0x42DFC0).
 - Ed5_cfg.exe: textos soltos e a janela 101 (com listas), todos regraváveis.
 
 ## Letras
@@ -85,10 +113,23 @@
 ## Caixas
 - Fala: janela 448 x 104, texto a partir de x = 120, cerca de 50 letras ASCII por linha.
 - 4 linhas sem nome, 3 com nome. Quem quebra a linha é o roteiro; o motor só vira a página ao passar de y = 60.
-- Largura não é cortada nem quebrada pelo motor. O original tem linhas de até 60, comum até 48.
+- Largura não é cortada nem quebrada pelo motor. O original tem linhas de até 60, comum até 48. `insert.py` usa 48: a marca de página fica em x + 384.
 - Nome na caixa: maior original com 28 letras, limite do espaço 45 bytes.
 - Escolha 3B: até 99 bytes por opção, maior original 56 letras. Lista 85: 8 linhas à vista, até 32 opções.
-- Descrição de item: até 4 linhas de 50. Magia: 3 de 46. Livro: 4 por página, 50. Medidas do original, não limite lido no código.
+- Livro e fala de loja usam a mesma janela e o mesmo motor da fala (0x466730): 48 letras, página automática.
+- Descrição de item e de magia: janela própria de 52 x 4 (0x414530), 50 letras; sem página automática, contando a linha do nome.
+
+## Limites
+- `traducao/ed5/limites.json`: [letras, linhas] por categoria ou por `caixa=` da nota. `tNNxM` = janela do exe.
+- Fonte única no código: `campo` (roteiro e DT09), `Exe.BOX` (janela) e `Exe.ROOM` (bytes de memória), em `tools/ed5/game.py`.
+- Nome de falante: 45 bytes. Nome dos 22 personagens fixos (moldura de baixo e tela de experiência): 14.
+- Item: 16 (listas de equipamento e loja têm 19, com 3 do ícone). Magia e técnica: 20. Lugar: 16 (o save copia 16 bytes, 0x47A6B0). Grupo inimigo: 14. Caderno de monstros: 12.
+- Escolha: 66 letras e 99 bytes. Letreiro 6F: 48.
+- Rótulo com valor (4BF6A8 a 4BF7A0 e 4BF814 a 4BF970): o motor escreve o valor na coluna 14. Traduzir "rótulo  valor", com 2 espaços; `insert.py` alinha. Rótulo até 13; valor até 6 ou 8.
+- 0x4BF500 (página): o motor lê 16 bytes e escreve o número nas colunas 12 e 13. Até 11 letras.
+- Textos com `%`: sem `caixa=` na nota, porque `lote.py` não sabe contar o valor; `insert.py` confere.
+- Nomes da bíblia acima do limite, cerca de 110: itens 16, lugares 16, magias e técnicas 20, inimigos 12. `insert.py` recusa. Ex.: Puppet Knight Vol. 22, Melherose Entry Stamp, Song of Love: Awakening.
+- `lote.py` tira os espaços das pontas dos `x_exe_*`; `Exe.fit` os repõe ou centra (menu do título e "Joystick" sempre no centro).
 - Entrada de nome: não existe tela achada. Os nomes são fixos (0x4B3610). A lista de kana de 0x4BED10 só adianta o desenho das letras (0x4283D0).
 
 ## Imagens
@@ -146,4 +187,3 @@
 
 ## Não descoberto
 - Efeito de vários comandos do roteiro (o tamanho de todos é conhecido). Formato de `.M`/`.W`. Camadas do mapa.
-- Como o jogo se comporta com texto maior: só dá para saber rodando.

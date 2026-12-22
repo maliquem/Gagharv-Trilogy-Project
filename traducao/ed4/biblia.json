@@ -15142,6 +15142,13 @@
    "notes": "pessoa; gênero m; ed4"
   },
   {
+   "source": "喜捨目録",
+   "aliases": [],
+   "en": "Register of Alms",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "喜捨箱",
    "aliases": [],
    "en": "Alms Box",
@@ -17772,6 +17779,13 @@
    "en": "Holy Hammer Frysten",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "聖水",
+   "aliases": [],
+   "en": "holy water",
+   "category": "concept",
+   "notes": "termo"
   },
   {
    "source": "聖盾エクレイル",

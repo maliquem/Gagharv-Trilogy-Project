@@ -1,0 +1,325 @@
+[
+ {
+  "scene_id": "1_055_TN12010_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_05_002: \"you bandit\" guarda o falso desespero de vendedor de もってけドロボー.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_06_033: \"a bug had stung me\" mantém o que Myle achou antes de dormir; nome Douglas só sai na 038.",
+  "issues": [
+   {
+    "line_id": "1_055_TN12010_06_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: むむむ já aprovado como \"Hmmm...\". Sugestão: Hmmm...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_06_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"quit while I can\" não é inglês natural. Sugestão: (Maybe I ought to call it quits.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_09",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_09_008: o conselho \"run rings around him\" mantém tática e motivo inteiros.",
+  "issues": [
+   {
+    "line_id": "1_055_TN12010_09_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Opção de menu já aprovada. Sugestão: We'll stay the night",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_09_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Opção de menu já aprovada. Sugestão: Keep going a bit longer",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_09_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase de loja já aprovada. Sugestão: I'm afraid you don't have enough roze.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_09_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase de loja já aprovada. Sugestão: Please come again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_366_TN12001_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_366_TN12001_01_031: \"your man who fell\" dá corretamente a queda ao lado de New Bornn (そちら).",
+  "issues": [
+   {
+    "line_id": "1_366_TN12001_01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that man\" para conhecido é decalque de あの人. Sugestão: Wait... Isn't that...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_366_TN12001_01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"make up your mind to it\" soa traduzido. Sugestão: So brace yourself, and get out there and give it your best!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_174_TN12100_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_174_TN12100_02_029: a dívida com o mestre fica explícita sem revelar mais.",
+  "issues": [
+   {
+    "line_id": "1_174_TN12100_02_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Don't you look down on me\" é decalque de なめるな. Sugestão: Don't underestimate me...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_174_TN12100_02_029",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"If I don't win, I couldn't\" mistura tempos. Sugestão: ...If I don't win, I can't face my master.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_366_TN12001_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_366_TN12001_02_011: é Avin narrando mais tarde; a pergunta \"Do you remember\" fica sem destinatário nomeado, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_174_TN12100_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_174_TN12100_03_006: \"the will of Idun was at work\" mantém o argumento do prefeito de Bornn.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_016_RD07000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_016_RD07000_01_004: distância e direções da placa conferem (371 milo).",
+  "issues": [
+   {
+    "line_id": "1_016_RD07000_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase de baú já aprovada. Sugestão: {C3}{N}Avin and the others got {C4}{ITEM258}{C3}.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_016_RD07000_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase de baú já aprovada. Sugestão: {C3}{N}The chest holds {C4}{ITEM258}{C3}.{N}Avin and the others are carrying too much,{N}so they left {C4}{ITEM258}{C3} behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_09",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_09_012: o sussurro de Lance guarda os dois motivos do dinheiro: a ajuda e as flores.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_09_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Why...\" sozinho lê como pergunta. Sugestão: Well, well...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_10",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_10_033: só Sir Gawain igualava Castor, e o passado \"while he lived\" mantém que Castor morreu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_01_008: cores e prêmios da mesa conferem.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_01_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: Welcome, and thank you for coming. This is the Bornn raffle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_015_TN12000_01_006",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: We hold our raffle on the second floor.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_015_TN12000_01_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: The raffle is held on the second floor.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_19",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_19_003: a troca de cinco vales pelo de um nível acima confere.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_19_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: Welcome. This is where raffle prizes are exchanged.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_20",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_20_009: {NUM} preservado numa frase que aceita qualquer valor; demais são frases fixas de loja.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_23",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_23_015: \"He's in the same boat as me\" acerta que o sujeito é Luca.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_018_RD08000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_018_RD08000_01_010: a fala do bandido mantém que devem roubar o que os caídos carregam.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_03_002: o caminho até Torcas (sul a partir da Twin Towns Road) confere.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_03_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase da guilda já aprovada no lote 004. Sugestão: ...That aside, it looks like one of you has learned a new spell.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_02_028: a lista vem da guilda da capital e o mérito é de Tibri, sem exagero.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_11",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_11_033: o \"doing Bornn a kindness\" mantém a autocorreção de \"me\" para Bornn.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_12",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_12_023: a estalajadeira esperava um grandalhão; o gênero de Avin e o tom maternal ficam.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_13",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_13_012: \"what Sage Dinarken had to say\" não adianta o conteúdo da revelação.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_14",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_14_012: três anos de separação e irmã única família, sem nomear Lutice antes da hora.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_15",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_15_006: o bilhete \"Be happy\" fica seco como no original; nada liga Lutice à moça da emboscada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_16",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_16_007: Douglas reclama a espada do mestre; o prefeito segue sem ceder.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_21",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_21_023: \"so I don't take them for sweethearts\" guarda a conclusão do barman sem nomear o casal.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_22",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_22_011: 交替 confere: Bornn e New Bornn se revezam, um festival a cada dois anos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_05_006: o ciúme de Dyke fica leve, sem acréscimo.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_05_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"some guys\" é o uso genérico proibido; refeito. Sugestão: Some people have all the luck. The girls who were watching couldn't stop talking about you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_07_011: ふれいず é a frase musical que as crianças ainda não acertam.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_07_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"settle on\" sugere escolher; elas ensaiam a mesma frase e não acertam. Sugestão: Aww, there's hardly any time left till the festival! And we still can't get that one phrase right...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_015_TN12000_07_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Mesma frase musical. Sugestão: We just can't get the phrase right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_015_TN12000_07_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the sister\" soa traduzido. Sugestão: Hey, have you found his sister yet?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_08",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_08_018: o velho quer rezar para Avin (拝む), e a fala mantém isso em voz rústica.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_06_026: o boato de Phildin fica como boato (\"they say\").",
+  "issues": []
+ },
+ {
+  "scene_id": "1_015_TN12000_17",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_17_024: Myle torce pela irmã de Luca e Avin responde pensando na própria; sem explicar.",
+  "issues": []
+ }
+]

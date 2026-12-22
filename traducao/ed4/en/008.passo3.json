@@ -1,0 +1,312 @@
+[
+ {
+  "scene_id": "1_015_TN12000_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_04_008: \"something that concerns you too\" não entrega que o assunto é a espada nem o nome do visitante.",
+  "issues": [
+   {
+    "line_id": "1_015_TN12000_04_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"somebody's sister. Somebody we know\" soa traduzido aos pedaços. Sugestão: No, she's the sister of someone we know.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_015_TN12000_18",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_015_TN12000_18_012: \"thief crying thief\" dá o sentido de 盗っ人猛々しい na boca de Doyle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_177_RD12000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_177_RD12000_01_023: Douglas pergunta se é a irmã de Avin e Myle descarta pelo cabelo; a moça segue sem nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_388_RD33000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_388_RD33000_01_006: a dedução pela data (um mês) e o destino Gear conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_177_RD12000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_177_RD12000_02_006: \"as a favor to me\" é o sentido de 顔に免じて.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_177_RD12000_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_177_RD12000_03_034: o estado da cidade continua vago, sem nomear o miasma antes da hora.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_019_RD09000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_019_RD09000_01_001: 427 milo a leste até Bornn conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_056_TN13010_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_056_TN13010_01_008: Douglas \"has gone off to Valkud\" guarda o みたい de boato.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_020_CH06000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_020_CH06000_01_003: a pergunta de Douglas sobre o desvio mantém o tom de cobrança leve.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_056_TN13010_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_056_TN13010_02_028: \"knockout line\" responde a \"pickup line\" e mantém o jogo 口説き/殺し文句.",
+  "issues": [
+   {
+    "line_id": "1_056_TN13010_02_031",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 足場 é o chão do palco que cedeu; \"nothing left to stand on\" lê como falta de argumento. Sugestão: Even \"Douglas the Thunderbolt\" can't do much when the floor goes out from under him, can he?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_056_TN13010_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_056_TN13010_03_019: a negação soletrada de Myle fica soletrada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_056_TN13010_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_056_TN13010_04_007: o sonho de Shannon fica inocente e a provocação de Avin é só curiosidade.",
+  "issues": [
+   {
+    "line_id": "1_056_TN13010_04_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Opção de menu já aprovada. Sugestão: We'll stay the night",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_056_TN13010_04_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Opção de menu já aprovada. Sugestão: Keep going a bit longer",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_056_TN13010_04_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase de loja já aprovada. Sugestão: I'm afraid you don't have enough roze.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_187_RD11200_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_187_RD11200_01_001: {NUM} e códigos mantidos.",
+  "issues": [
+   {
+    "line_id": "1_187_RD11200_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mensagem de baú já aprovada. Sugestão: {N}{C3}You got {NUM}.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_186_RD11100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_186_RD11100_01_002: Myle manda ir para o sul, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_188_RD11300_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_188_RD11300_01_001: Gear a oeste e New Bornn a 629 milo conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_13",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_13_031: a recusa de Douglas mantém o condicional sobre a espada que ele finge não reconhecer.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_13_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"a line I hold\" não casa com a frase fixa. Sugestão: Quit calling me \"kid\"! I've got a line to hold, too!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_058_TN16000_02_018: quem apela à casa real é o High Mentor, e a proibição é decreto real.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_14",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_14_004: ひと回り é cerca de doze anos; \"a good ten years\" mantém a bronca com a idade certa.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_14_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"won't even look twice when...\" não é inglês natural. Sugestão: A thickheaded old man who can't even see when somebody's doing him a kindness!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_14_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: まず abre a lista de broncas; \"to begin with, don't\" soa traduzido. Sugestão: Avin, first off, don't come out spoiling for a fight. It's a bad habit of yours.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_14_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Ordem da frase refeita mantendo a frase fixa e pride no lugar certo. Sugestão: Swallow your pride and take it. Doing that, I think, is truly a line you've got to hold, Douglas.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_15",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_15_004: a promessa de só usar a espada quando puder suceder o mestre fica inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_16",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_16_027: o passado \"was\" mostra Aimel como Avin a conheceu em criança.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_16_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"settle it with himself\" é decalque de 収まりがつかない. Sugestão: Douglas would never feel square about it if he didn't do something like this.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_03_007: o pensamento de Myle fica entre parênteses e o prefeito segue cordial.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_19",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_19_005: o prato era para três, e é isso que dá a graça.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_11",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_11_022: o bordão de inspiração de Calamus está idêntico ao fixado.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_11_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Bordão já aprovado no lote 006. Sugestão: Indeed! I thank you for your cooperation!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_11_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Bordão já aprovado no lote 006. Sugestão: Right, time to write!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_11_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Bordão já aprovado no lote 006. Sugestão: ...And here... like so... Mm-hm, mm-hm... Now I'm getting into my stride...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_11_028",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Bordão já aprovado no lote 006. Sugestão: Yes, yes! A guaranteed million-seller!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_12",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_12_007: o sumiço de Calamus e a comparação com truques de romance ficam.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_12_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mensagem de item já aprovada. Sugestão: {C3}{N}Avin and the others got {C4}{ITEM418}{C3}.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_04_033: 大神官様 vira \"His Grace the High Priest\" na fala respeitosa de Polna.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_04_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase da guilda já aprovada. Sugestão: Keep working at it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_04_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase da guilda já aprovada. Sugestão: ...That aside, it looks like one of you has learned a new spell.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_04_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Frase da guilda já aprovada. Sugestão: Keep working at it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_05_009: é o High Priest no convento que libera a caça proibida pela Igreja.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_06_010: \"cutie\" guarda o empréstimo cômico ぷりちー sem nada além disso.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_07_019: Alchem hesita e a ternura fica como na voz fixada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_017_TN13000_02_025: a dúvida do prefeito é um sumo sacerdote incentivar a caça, não a caça em si.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_058_TN16000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_058_TN16000_01_026: \"our lead didn't pan out\" é o sentido de アテが外れて, sem falar em Aimel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_10",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_023_TN15000_10_003: fala masculina (だぜ): é Douglas, não a freira.",
+  "issues": []
+ }
+]

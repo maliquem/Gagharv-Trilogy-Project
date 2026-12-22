@@ -40,7 +40,7 @@ def raw(s):
             if tag not in CODE:
                 raise ValueError(f"etiqueta desconhecida {{{tag}}}")
             c = chr(CODE[tag])
-        elif c in "{}@\n":  # @ liga a letra 8x8 do motor
+        elif c in "{}@|\n":  # @ liga a letra 8x8 do motor e | o modo de um byte por letra
             raise ValueError(f"letra {c!r} não pode")
         need = table if c in TO_HALF[table] else next((k for k in KANA if c in TO_HALF[k]), HIRA)
         if need != table:
@@ -50,6 +50,22 @@ def raw(s):
     if table != HIRA:
         out.append("｣")
     return "".join(out).encode("cp932")
+
+
+VALOR = {"ITEM": 16, "GENT": 12, "RIL": 10, "NUM": 6}  # letras que o motor põe no lugar da etiqueta (maior caso)
+
+
+def largura(s):
+    """Letras de 8 pontos que um texto ocupa na tela. Único lugar que sabe a largura: letra proporcional muda só aqui."""
+    s = re.sub(r"\{(\w+)\}", lambda m: "x" * VALOR.get(m[1], 0), s)
+    return sum(1 if c.isascii() else 2 for c in s)
+
+
+def campo(pack, i, op, n):
+    """(letras por linha, linhas, bytes) de um texto fora do exe. Sem linhas: caixa de fala, que o motor continua em outra página."""
+    if pack == "ED5_DT09":
+        return {0: (16, 1, 16), 7: (48, None, None) if n < 50 else (50, 4, None), 8: (50, 4, None), 15: (48, None, None), 30: (12, 1, 12)}[i]
+    return {0x3B: (66, 1, 99), 0x85: (66, 1, 99), 0x6F: (48, 1, 99), 0x12: (45, 1, 45), 0x15: (45, 1, 45), 0x90: (14, 1, 45), 0x94: (14, 1, 45)}.get(op, (48, None, None))
 
 
 def pages(b):
@@ -115,6 +131,27 @@ class Exe:
                   (0x4BE830, 0x4BECE8), (0x4BEE5C, 0x4BF130), (0x4BF2B8, 0x4BFAFC), (0x4BFCCC, 0x4BFCD8), (0x4BFE70, 0x4BFE84), (0x4C0018, 0x4C0030),
                   (0x4C0118, 0x4C0278), (0x4C0500, 0x4C0944), (0x4C1A54, 0x4C1B60)),
              CFG: ((0x40A030, 0x40A160),)}
+    # parecem texto e não são: tabelas de ponteiros (4BF5DC, 4BF750 a 758, 4BF7D4 a 7E8), de código (4C052C) e o desenho da seta (4BF800)
+    FAKE = {0x4BF5DC, 0x4BF750, 0x4BF754, 0x4BF758, 0x4BF7D4, 0x4BF7E0, 0x4BF7E8, 0x4BF800, 0x4C052C}
+    NOT_REF = {0x469A2C}  # código que por acaso tem os bytes de um endereço de texto
+    # (de, até, letras, linhas) da janela que o motor abre para cada texto: 0x451F50 menus, 0x451860 e 0x49E3A0 janelas
+    BOX = ((0x4B133C, 0x4B1364, 48, 4), (0x4B1364, 0x4B13B0, 24, 3), (0x4B13B0, 0x4B1404, 39, 1), (0x4B1404, 0x4B1424, 32, 1), (0x4B1434, 0x4B1450, 20, 1),
+           (0x4B1458, 0x4B147C, 14, 1), (0x4B147C, 0x4B1490, 16, 1), (0x4B1490, 0x4B14B0, 12, 1), (0x4B1B74, 0x4B1BCC, 14, 1), (0x4B1BCC, 0x4B1BDC, 6, 1),
+           (0x4B1BDC, 0x4B1C00, 14, 1), (0x4B2F78, 0x4B2FB0, 6, 1), (0x4B2FB0, 0x4B2FC8, 20, 1), (0x4B2FC8, 0x4B2FE0, 8, 1), (0x4B2FE0, 0x4B3008, 18, 2),
+           (0x4B3008, 0x4B3028, 6, 1), (0x4B3028, 0x4B3040, 22, 2), (0x4B3040, 0x4B3090, 10, 1), (0x4B3090, 0x4B30A0, 9, 2), (0x4B30E8, 0x4B30F0, 14, 1),
+           (0x4B30F0, 0x4B3128, 10, 1), (0x4B3128, 0x4B3150, 2, 1), (0x4B320C, 0x4B3230, 8, 1), (0x4B3230, 0x4B3248, 10, 1), (0x4B3248, 0x4B3284, 19, 1),
+           (0x4B3284, 0x4B329C, 8, 1), (0x4B329C, 0x4B32AC, 6, 1), (0x4B32AC, 0x4B32D0, 8, 1), (0x4B32D0, 0x4B3324, 16, 1), (0x4BBEBC, 0x4BC7C0, 20, 1),
+           (0x4BC7C0, 0x4BE400, 16, 1), (0x4BE400, 0x4BE4F0, 14, 1), (0x4BEA70, 0x4BEBF0, 16, 9), (0x4BEBF0, 0x4BEC00, 16, 1), (0x4BF2B8, 0x4BF2C0, 2, 1),
+           (0x4BF33C, 0x4BF39C, 20, 1), (0x4BF500, 0x4BF510, 14, 1), (0x4BF588, 0x4BF668, 8, 1), (0x4BF720, 0x4BF738, 13, 1), (0x4BF6A8, 0x4BF750, 20, 1), (0x4BF770, 0x4BF7D0, 22, 1),
+           (0x4BF808, 0x4BF988, 20, 1), (0x4BF9DC, 0x4BFA3C, 8, 1), (0x4BFE70, 0x4BFE84, 14, 1), (0x4C01F0, 0x4C0230, 48, 4), (0x4C0230, 0x4C0278, 30, 2),
+           (0x4C0570, 0x4C05B0, 6, 1), (0x4C05B0, 0x4C0604, 11, 9), (0x4C0604, 0x4C073C, 18, 9), (0x4C073C, 0x4C0890, 11, 9), (0x4C0890, 0x4C08A8, 18, 1), (0x4C08A8, 0x4C0934, 22, 4))
+    # bytes: espaço na memória onde o motor monta o texto, menos o 00, menos o que os números e nomes crescem (0x49FF9E) ou as cópias de valor de 4 bytes (0x457490)
+    ROOM = {0x4B1364: 243, 0x4B1384: 243, 0x4B139C: 243, 0x4B13B0: 50, 0x4B13D0: 127, 0x4B1404: 127, 0x4B1434: 127, 0x4B1458: 60, 0x4B1468: 127, 0x4B3090: 243,
+            0x4BEA70: 239, 0x4BEB14: 127, 0x4BEB28: 227, 0x4BECB8: 69, 0x4BECD0: 69, 0x4BF2B8: 2, 0x4BF2BC: 2, 0x4BF2C4: 235, 0x4BF500: 15, 0x4BFE70: 59, 0x4BFE78: 59,
+            0x4C0170: 35, 0x4C05B0: 243, 0x4C0604: 231, 0x4C06B8: 249, 0x4C073C: 239, 0x4C07A0: 243, 0x4C07F4: 239, 0x4C085C: 243, 0x4C0890: 250, 0x4C08A8: 250,
+            0x4C1A90: 17, 0x4C1AAC: 21}
+    PAGE = 0x4BF500  # o motor lê 16 bytes daqui e escreve os dois algarismos em 12 e 13
+    LABEL = ((0x4BF6A8, 0x4BF750, 6), (0x4BF770, 0x4BF7B8, 8), (0x4BF814, 0x4BF888, 6), (0x4BF970, 0x4BF988, 8))  # o motor escreve o valor (até n letras) na coluna 14 do rótulo
     INSIDE = {0x4C0170: 35}  # sem ponteiro: vai junto na cópia da ficha de save vazia (0x47A8D5); não pode crescer
 
     def __init__(self, d, name):
@@ -122,6 +159,8 @@ class Exe:
         for lo, hi in self.AREAS[name]:
             for m in re.finditer(rb"[^\0]+", d[lo - self.BASE:hi - self.BASE]):
                 a, b = lo + m.start(), m[0]
+                if name == XP and a in self.FAKE:
+                    continue
                 try:
                     s = decode(b)
                 except UnicodeDecodeError:
@@ -132,7 +171,7 @@ class Exe:
                 z = e
                 while not d[z + 1]:
                     z += 1
-                at = [w.start() for w in re.finditer(re.escape(struct.pack("<I", a)), d)]
+                at = [w.start() for w in re.finditer(re.escape(struct.pack("<I", a)), d) if w.start() + self.BASE not in self.NOT_REF]
                 if at:
                     self.texts[p], self.refs[p], self.slot[p] = Text(p, e, 0), at, z - p
         if name == CFG:
@@ -144,7 +183,7 @@ class Exe:
 
     def dialog(self):
         """Diálogo do configurador (recurso 5 e 240): textos em posição própria, refeitos inteiros."""
-        self.dlg = {}
+        self.dlg, self.ctl = {}, {}
         for kind, data in resources(self.d):
             if kind not in (5, 240):
                 continue
@@ -154,6 +193,9 @@ class Exe:
                 self.texts[q] = Text(q, q + n, 5)
                 parts.append((q, n, u16))
             self.dlg[data] = (a, p[1], parts, kind)
+            for x, y in dlg_items(self.d, a)[1][1:] if kind == 5 else ():  # controle: largura em quartos de letra; botão redondo gasta 3
+                w = struct.unpack_from("<H", self.d, x + 16)[0] // 4 - 3 * (self.d[x + 8] & 15 == 9)
+                self.ctl |= {q: (w, 1) for q, *_ in parts if x <= q < y}
 
     def delta(self, rva):
         """rva -> quanto tirar para virar posição no arquivo."""
@@ -172,6 +214,44 @@ class Exe:
     def show(self, p):
         """O configurador usa a letra do Windows: meia largura ali é katakana mesmo."""
         return self.text(p).decode("cp932") if self.name == CFG else show(self.text(p))
+
+    def box(self, p):
+        """(letras, linhas) da janela, ou None."""
+        return next(((w, n) for lo, hi, w, n in self.BOX if lo <= p + self.BASE < hi), None) if self.name == XP else self.ctl.get(p)
+
+    def fit(self, p, s):
+        """Texto traduzido com o preenchimento e as colunas que o motor espera; recusa o que não cabe."""
+        va, old, box = p + self.BASE, self.show(p), self.box(p)
+        if not box:
+            return s
+        if va == self.PAGE:
+            s = re.sub(r"\{C1[45]\}", "", s).strip()
+            if len(s) > 11:
+                raise ValueError(f"{len(s)} letras, cabem 11 antes do número da página")
+            return "{C14}" + s.ljust(13) + "{C15}"
+        n = next((n for lo, hi, n in self.LABEL if lo <= va < hi), None)
+        if n:
+            label, value = (re.split(r"\s{2,}", s.strip(), maxsplit=1) + [""])[:2]
+            if re.search(r"\s{2,}\S", old) and not value:
+                raise ValueError(f"separe o rótulo do valor com dois espaços ou mais: {s!r}")
+            if largura(label) > 13 or largura(value) > n:
+                raise ValueError(f"rótulo até 13 letras e valor até {n}: {s!r}")
+            return label + " " * (14 - largura(label)) + value.ljust(n)
+        if s == s.strip():  # o lote tira os espaços das pontas; o original alinha com eles
+            lead = largura(old) - largura(old.lstrip())
+            if (lead or 0x4BF33C <= va < 0x4BF39C or va == 0x4B32D0) and "%" not in old:  # título centrado; no menu do título o original enche a linha
+                s = " " * ((box[0] - largura(s)) // 2) + s
+            elif lead:
+                s = " " * lead + s
+            if old != old.rstrip():
+                s += " " * (largura(old) - largura(s))
+        lines = re.split(r"\{N\}|%c", s.replace("{NUM}", "").replace("&", ""))
+        for x, y in ((r"%\$?-?(\d+)%?[sd]", None), (r"%w|%d6", 6), (r"%d2|%b|%s", 2), (r"%[.(]", 0)):
+            lines = [re.sub(x, lambda m: "x" * (int(m[1]) if y is None else y), v) for v in lines]
+        worst = max(lines, key=largura)
+        if largura(worst) > box[0] or "%" not in s and len(lines) > box[1]:
+            raise ValueError(f"cabem {box[1]} linhas de {box[0]} letras: {worst!r}")
+        return s
 
     def raw(self, s):
         return s.encode("cp932") if self.name == CFG else raw(s)
@@ -235,7 +315,7 @@ def add_section(d, extra):
         raise ValueError("sem lugar para mais uma seção no cabeçalho")
     va, d = new_va(d), d + b"\0" * (-len(d) % 0x1000)
     size = (len(extra) + 0xFFF) & ~0xFFF
-    struct.pack_into("<8s4I12xI", d, p, b".trad", size, va, size, len(d), 0x40000040)
+    struct.pack_into("<8s4I12xI", d, p, b".trad", size, va, size, len(d), 0xC0000040)
     struct.pack_into("<H", d, pe + 6, struct.unpack_from("<H", d, pe + 6)[0] + 1)
     struct.pack_into("<I", d, pe + 24 + 56, va + size)
     return bytes(d + extra.ljust(size, b"\0"))
