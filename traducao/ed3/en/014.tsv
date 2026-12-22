@@ -1,0 +1,786 @@
+c4_059_ev_001	Ugh... Urgh...
+c4_059_ev_002	That's funny... I've felt heavy all over for a while now.
+c4_059_ev_003	You don't mean--?!
+c4_059_ev_004	Could this be Kazim's curse...?
+c4_059_ev_005	Come on... Is there really such a thing as a curse that fiddly?
+c4_059_ev_006	Oh, Chris. Are you all right?
+c4_059_ev_007	Morrison, something's wrong with Chris. What do we do...?
+c4_059_ev_008	{x14}Chris's brow was knotted with pain.
+c4_059_ev_009	Are you all right, Chris?
+c4_059_ev_010	So that was it...
+c4_059_ev_011	Kazim's dying curse was a sickness that eats away at the body, and grows worse the nearer one comes to Oldos...
+c4_059_ev_012	W-well, then, how about we go back to Sifur?
+c4_059_ev_013	If we get away from Oldos, it'll get better, right?
+c4_059_ev_014	I wonder... I am afraid that is not something I can promise.
+c4_059_ev_015	Julio, I'm fine... We've come this far. Oldos is almost right there.
+c4_059_ev_016	I'm not turning back.
+c4_059_ev_017	But...
+c4_059_ev_018	Besides, if we go back to Sifur and can't get to Oldos, we'll never finish our journey.
+c4_059_ev_019	It's Oldos...
+c4_059_ev_020	If we just hang on and get there, I'm sure there'll be a doctor who can cure this with some amazing magic.
+c4_059_ev_021	Julio. I'm with Chris on this one.
+c4_059_ev_022	My reason's a little different, though.
+c4_059_ev_023	Thanks to this curse, I've figured out what Kazim was after.
+c4_059_ev_024	He was trying to stop you two from getting to Oldos.
+c4_059_ev_025	Indeed.
+c4_059_ev_026	I don't know why... but it must be bad for them if you make it to Oldos.
+c4_059_ev_027	That's why they lay in wait at the Sharine, and at the very last moment put a curse on me and Chris. That's how I figure it.
+c4_059_ev_028	What I'm saying is...
+c4_059_ev_029	if we turn back here, things go exactly the way Kazim planned.
+c4_059_ev_030	And I don't like it one bit.
+c4_059_ev_031	You are quite right.
+c4_059_ev_032	As Miss Chris says, I have heard that Oldos has fine physicians who use Chapel magic.
+c4_059_ev_033	There is no hope for us in Sifur. Let us go on to Oldos.
+c4_059_ev_034	There is no hope for us in Sifur. Let us go on to Oldos.
+c4_094_ev01_001	For now, please let them rest here.
+c4_094_ev01_002	I'll take care of the entry formalities for you.
+c4_094_ev01_003	Thank you most sincerely. We have put you to a great deal of trouble.
+c4_094_ev01_004	I have to get back to the checkpoint, but you'd better have a doctor see them soon.
+c4_094_ev01_005	If it's curse-breaking you need, there's a good doctor in Oldos. Have Dr. Philo take a look at them.
+c4_094_ev01_006	Well, I'll be going.
+c4_094_ev01_007	You have been most kind. Thank you.
+c4_094_ev01_008	I'll go get Dr. Philo.
+c4_094_ev01_009	Morrison, you stay with the two of them.
+c4_094_ev01_010	Very good, Master Julio.
+c4_094_ev01_011	Hmmm...
+c4_094_ev01_012	This is not good.
+c4_094_ev01_013	H-how is it?
+c4_094_ev01_014	...
+c4_094_ev01_015	Hmm.
+c4_094_ev01_016	This is a powerful curse. I've never come across one like it.
+c4_094_ev01_017	Whether I have the power to cure it... that's hard to say. Anyway, let's give it everything we've got.
+c4_094_ev01_018	Oh, dear, that didn't work...
+c4_094_ev01_019	...
+c4_094_ev01_020	Let's see about the other one.
+c4_094_ev01_021	It did it again.
+c4_094_ev01_022	What a powerful curse.
+c4_094_ev01_023	Now this is a tough customer.
+c4_094_ev01_024	Dr. Philo, isn't there anything you can do?
+c4_094_ev01_025	We are relying on you, Doctor.
+c4_094_ev01_026	Hmm, let me think.
+c4_094_ev01_027	Oh, I know!
+c4_094_ev01_028	If I remember right, there was a book at Palen's house that told how to break a curse with symptoms like these.
+c4_094_ev01_029	I hate to ask, but would you go over to Palen's and borrow that book for me?
+c4_094_ev01_030	Palen's place, got it.
+c4_094_ev01_031	Hah!
+c4_092_ev_001	Why, hello there.
+c4_092_ev_002	My shop's full of goods I'm proud of. Go on, have a look around.
+c4_092_ev_003	What may I get for you?
+c4_092_ev_004	Oh, {ITEM}? You have a fine eye.
+c4_092_ev_005	Just between you and me, I use the magic of Oldos to give my goods all sorts of effects.
+c4_092_ev_006	The price is {PRECO}, but I'm sure you'll find it useful.
+c4_092_ev_007	What will you sell me?
+c4_092_ev_008	{ITEM}, is it? I'll take it off your hands for {MEIO_PRECO}.
+c4_092_ev_009	The exchange rate is 15 pia to the goa. Will that do?
+c4_092_ev_010	That comes to {NUM} in all.
+c4_092_ev_011	You have no lapica, I see. Once you have saved some, please come by any time.
+c4_092_ev_012	Is there anything else I can do for you?
+c4_092_ev_013	Drop in any time you want something again.
+c5_006_ev_001	Why, hello there.
+c5_006_ev_002	My shop's full of goods I'm proud of. Go on, have a look around.
+c5_006_ev_003	What may I get for you?
+c5_006_ev_004	Oh, {ITEM}? You have a fine eye.
+c5_006_ev_005	Just between you and me, I use the magic of Oldos to give my goods all sorts of effects.
+c5_006_ev_006	The price is {PRECO}, but I'm sure you'll find it useful.
+c5_006_ev_007	What will you sell me?
+c5_006_ev_008	{ITEM}, is it? I'll take it off your hands for {MEIO_PRECO}.
+c5_006_ev_009	The exchange rate is 15 pia to the goa. Will that do?
+c5_006_ev_010	That comes to {NUM} in all.
+c5_006_ev_011	You have no lapica, I see. Once you have saved some, please come by any time.
+c5_006_ev_012	Is there anything else I can do for you?
+c5_006_ev_013	Drop in any time you want something again.
+c4_092_np_001	Oldos is a holy city, so weapons can't be sold inside the town.
+c4_092_np_002	If you need a weapon, there are stalls outside the checkpoint. Go have a look.
+c4_092_np_003	My, what cute little pilgrims.
+c4_092_np_004	The parents who sent you off must have been worried sick.
+c4_092_np_005	Once you've paid your respects at the Grand Basilica, go straight home, with no dawdling.
+c4_092_np_006	What the priests at the Oldos Grand Basilica have to say is such a blessing to hear.
+c4_092_np_007	I'm sure it will guide you all the rest of your life.
+c4_092_np_008	Hey, you're the mister who was looking for Dr. Philo before. So it was your friend who was sick?
+c4_092_np_009	You can't beat Dr. Philo. What a great doctor.
+c4_092_np_010	Huh?
+c4_092_np_011	Oh, is that all?
+c4_092_np_012	So Dr. Philo didn't cure them?
+c4_092_np_013	Well, I'm glad they're better, anyway.
+c4_092_np_014	Dr. Philo is the great doctor of Oldos.
+c4_092_np_015	So your friend is sick, mister? I hope they get better soon.
+c4_092_np_016	If you want Dr. Philo, I saw him just now by the windmill up ahead. I bet he's still there.
+c4_092_np_017	Even with all the beautiful streets in Oldos, this spot is still my favorite.
+c4_092_np_018	Excuse me. Um, are you Dr. Philo?
+c4_092_np_019	Why, yes, I am.
+c4_092_np_020	Oh, good.
+c4_092_np_021	I finally found you.
+c4_092_np_022	A friend I'm traveling with got cursed by an illusionist, and it's really bad.
+c4_092_np_023	An illusionist's curse, you say!
+c4_092_np_024	That's very serious indeed. Where is your friend?
+c4_092_np_025	At the inn.
+c4_092_np_026	Right, let's go at once!
+c5_006_np_001	Oldos is a holy city, so weapons can't be sold inside the town.
+c5_006_np_002	If you need a weapon, there are stalls outside the checkpoint. Go have a look.
+c5_006_np_003	My, what cute little pilgrims.
+c5_006_np_004	The parents who sent you off must have been worried sick.
+c5_006_np_005	Once you've paid your respects at the Grand Basilica, go straight home, with no dawdling.
+c5_006_np_006	What the priests at the Oldos Grand Basilica have to say is such a blessing to hear.
+c5_006_np_007	I'm sure it will guide you all the rest of your life.
+c5_006_np_008	Hey, you're the mister who was looking for Dr. Philo before. So it was your friend who was sick?
+c5_006_np_009	You can't beat Dr. Philo. What a great doctor.
+c5_006_np_010	Huh?
+c5_006_np_011	Oh, is that all?
+c5_006_np_012	So Dr. Philo didn't cure them?
+c5_006_np_013	Well, I'm glad they're better, anyway.
+c4_090_ev_001	Here you are. This is the book. Please, take it with you.
+c4_090_ev_002	Thank you. I'll borrow it.
+c4_090_ev_003	{x14}Julio got Palen's book.
+c4_090_ev_004	Welcome to the Cando of Oldos.
+c4_090_ev_005	Who wishes to learn magic?
+c4_090_ev_006	Which spell do you wish for?
+c4_090_ev_007	{MAGIA}, is it?
+c4_090_ev_008	Please put it to good use.
+c4_090_ev_009	I heard Dr. Philo's coming back soon.
+c4_090_ev_010	So I think I'll stay in bed a little longer.
+c4_090_ev_011	So Dr. Philo went to the inn on a house call, huh.
+c4_090_ev_012	I'm getting tired of lying around. Maybe I'll go home, too.
+c4_090_ev_013	Where did Dr. Philo go, leaving a sick person like me all alone?
+c4_090_ev_014	He's so cold, that doctor...
+c4_090_np01_001	I'm sorry. I'm in the middle of my meditation training, so would you come back later?
+c4_090_np01_002	What? Dr. Philo asked you to borrow a book?
+c4_090_np01_003	Oh, so you're the one who's come for the book.
+c4_090_np01_004	There is no nobler deed than helping others. Wait just a moment. I'll go get the book on curse-breaking.
+c4_090_np01_005	I don't mind, but it looks as if you're carrying too many things for me to give it to you.
+c4_090_np01_006	Dr. Philo gave me back the book. I'm so glad it was of use.
+c4_090_np01_007	I'll have Dr. Philo return the book when he's done with it, so don't you worry about it.
+c4_090_np01_008	Have you seen the Three Capitals Bridge?
+c4_090_np01_009	The water in the canals of Oldos, you know, comes from the Condotta River, which flows under the Three Capitals Bridge.
+c4_090_np01_010	When the High Priest of Oldos passes his office on to the next one, they say, he quietly hands down a lore that no one but a High Priest may ever know.
+c4_090_np01_011	Whatever could he be teaching him? I'm mighty curious...
+c4_090_np01_012	Dr. Philo's clinic is the house just south of mine.
+c4_090_np01_013	He fixed up that back of mine once.
+c4_090_np01_014	Good as new. That doctor knows his business.
+c4_090_np01_015	Congratulations on your recovery.
+c4_090_np01_016	Julio worked so very hard, running all over the place.
+c4_090_np01_017	I'm sorry we worried you.
+c4_090_np01_018	I'm truly grateful to Julio.
+c4_090_np01_019	Cut it out, you're embarrassing me.
+c4_090_np01_020	Julio's such a sweetie. Just my kind of boy.
+c4_090_np01_021	Please rest assured.
+c4_090_np01_022	With the doctor looking after them, their symptoms won't get any worse.
+c4_090_np01_023	All that's left is the medicine. If only we could get that secret remedy.
+c4_090_np01_024	That Ubi. It's nothing but a tummyache from eating too much, and there he goes bad-mouthing the doctor again.
+c4_090_np01_025	Honestly, he's hopeless...
+c4_090_np01_026	Dr. Philo has gone out for a walk to clear his head.
+c4_090_np01_027	I expect you'll find him down by the south windmill.
+c4_090_np01_028	Ha ha ha. Ubi hasn't noticed, but I've been here the whole time.
+c4_090_np01_029	It'd be a shame to chase him out, after all. I've decided to let him stay until he feels like leaving.
+c4_090_np01_030	Well, take care on your way home to your village.
+c4_090_np01_031	Say, traveler, don't you just love the canals that run through Oldos?
+c4_090_np01_032	That's why this town is also called the City of Water.
+c4_090_np01_033	Ten bridges cross the canals, and eleven windmills spin round and round, catching the wind from Sifur.
+c4_090_np01_034	So peaceful.
+c4_090_np01_035	Cando magic can be granted in most towns besides Oldos.
+c4_090_np01_036	Even so, there are those who say that receiving it in Oldos is the proper way, and come all the way here to do so.
+c4_090_np01_037	Oldos, you see, is split into three districts: the town, the priests' district, and the Grand Basilica.
+c4_090_np01_038	To get to the Grand Basilica, you have to pass through the priests' district.
+c4_090_np01_039	The priests' district is where the priests who serve at the Grand Basilica have their homes.
+c4_090_np01_040	And the bridge into the priests' district is only open to people who've visited the other four Sharines.
+c5_004_np_001	Dr. Philo gave me back the book. I'm so glad it was of use.
+c5_004_np_002	Have you seen the Three Capitals Bridge?
+c5_004_np_003	The water in the canals of Oldos, you know, comes from the Condotta River, which flows under the Three Capitals Bridge.
+c5_004_np_004	When the High Priest of Oldos passes his office on to the next one, they say, he quietly hands down a lore that no one but a High Priest may ever know.
+c5_004_np_005	Whatever could he be teaching him? I'm mighty curious...
+c5_004_np_006	Congratulations on your recovery.
+c5_004_np_007	Julio worked so very hard, running all over the place.
+c5_004_np_008	I'm sorry we worried you.
+c5_004_np_009	I'm truly grateful to Julio.
+c5_004_np_010	Cut it out, you're embarrassing me.
+c5_004_np_011	Julio's such a sweetie. Just my kind of boy.
+c5_004_np_012	Ha ha ha. Ubi hasn't noticed, but I've been here the whole time.
+c5_004_np_013	It'd be a shame to chase him out, after all. I've decided to let him stay until he feels like leaving.
+c5_004_np_014	Well, take care on your way home to your village.
+c5_004_np_015	Say, traveler, don't you just love the canals that run through Oldos?
+c5_004_np_016	That's why this town is also called the City of Water.
+c5_004_np_017	Ten bridges cross the canals, and eleven windmills spin round and round, catching the wind from Sifur.
+c5_004_np_018	So peaceful.
+c5_004_np_019	Cando magic can be granted in most towns besides Oldos.
+c5_004_np_020	Even so, there are those who say that receiving it in Oldos is the proper way, and come all the way here to do so.
+c5_004_np_021	Oldos, you see, is split into three districts: the town, the priests' district, and the Grand Basilica.
+c5_004_np_022	To get to the Grand Basilica, you have to pass through the priests' district.
+c5_004_np_023	The priests' district is where the priests who serve at the Grand Basilica have their homes.
+c5_004_np_024	And the bridge into the priests' district is only open to people who've visited the other four Sharines.
+c5_004_np_025	Oldos here is something like the birthplace of Cando and Chapel.
+c5_004_np_026	That's why, as long as you have the talent, you can be granted almost any spell here.
+c5_004_np_027	You've come on a pilgrimage, haven't you?
+c5_004_np_028	Is that so? A pilgrimage is your village's coming-of-age rite.
+c5_004_np_029	What a lovely custom your village has held on to.
+c5_004_np_030	The High Priest of Oldos is the most important man here.
+c5_004_np_031	Well, he's like what a king would be in an ordinary country. He's a wonderful human being, too, a very good man.
+c5_004_np_032	This town is just what I imagined. It's beautiful, and everyone is so kind. I'm so glad I came.
+c5_004_np_033	So many people come to Oldos from all over Tirasweel, on pilgrimage or to train.
+c5_004_np_034	Is that why you're here?
+c5_004_np_035	Me too.
+c4_090_np02_001	Oldos here is something like the birthplace of Cando and Chapel.
+c4_090_np02_002	That's why, as long as you have the talent, you can be granted almost any spell here.
+c4_090_np02_003	You've come on a pilgrimage, haven't you?
+c4_090_np02_004	Is that so? A pilgrimage is your village's coming-of-age rite.
+c4_090_np02_005	What a lovely custom your village has held on to.
+c4_090_np02_006	The High Priest of Oldos is the most important man here.
+c4_090_np02_007	Well, he's like what a king would be in an ordinary country. He's a wonderful human being, too, a very good man.
+c4_090_np02_008	This town is just what I imagined. It's beautiful, and everyone is so kind. I'm so glad I came.
+c4_090_np02_009	So many people come to Oldos from all over Tirasweel, on pilgrimage or to train.
+c4_090_np02_010	Is that why you're here?
+c4_090_np02_011	Me too.
+c4_094_ev02_001	Ah, thanks for your trouble.
+c4_094_ev02_002	That's it, that's the one.
+c4_094_ev02_003	{x14}Julio handed Palen's book to Philo.
+c4_094_ev02_004	{x14}{LIMPA}Philo began turning the pages at once, searching for a way to break a curse that matched what ailed Chris and the others.
+c4_094_ev02_005	Hmm, not here either. No, no, not that.
+c4_094_ev02_006	I could've sworn it was in here.
+c4_094_ev02_007	I hope it'll be all right...
+c4_094_ev02_008	Oh, here it is!
+c4_094_ev02_009	This is it. Let's see, what does it say...
+c4_094_ev02_010	"In the case of a curse that repels healing magic..." and so on.
+c4_094_ev02_011	"When a curse is so strong that ordinary curse-breaking cannot touch it, it can be lifted by means of a specially prepared secret remedy.
+c4_094_ev02_012	"At present, however, the only one said to have inherited the method of preparing it is Liz, an apothecary in the land of Phenthe."
+c4_094_ev02_013	Phenthe?
+c4_094_ev02_014	That is the country next door.
+c4_094_ev02_015	In other words, I'm sorry to say, there's nothing to be done here in Oldos.
+c4_094_ev02_016	...Oh, no.
+c4_094_ev02_017	...
+c4_094_ev02_018	I'm going to go see Liz.
+c4_094_ev02_019	I beg your pardon?
+c4_094_ev02_020	Morrison, I'm sorry, but please nurse the two of them till I get back.
+c4_094_ev02_021	That I will gladly do...
+c4_094_ev02_022	But going alone is dangerous, Master Julio. There are sure to be monsters along the way.
+c4_094_ev02_023	I'll be all right.
+c4_094_ev02_024	I'll explain everything and get Liz to come to Oldos.
+c4_094_ev02_025	Then I see there is no stopping you. If you watch the mileposts as you go, I do not think you will lose your way...
+c4_094_ev02_026	I beg you, be very wary of monsters.
+c4_094_ev02_027	Julio, thank you...
+c4_094_ev02_028	Let's go to the Grand Basilica together.
+c4_094_ev02_029	Julio... We made it to Oldos, didn't we...
+c4_094_ev02_030	Yeah.
+c4_094_ev02_031	Heh... As soon as I knew we'd made it to Oldos, I just felt so relieved...
+c4_094_ev02_032	You'll get better soon. And when you do, we'll go to the Grand Basilica together.
+c4_094_ev02_033	Yeah.
+c4_094_ev02_034	{x14}Chris was in great pain.
+c4_094_ev02_035	Now you're looking like a real hero...
+c4_094_ev02_036	It's nothing but some illusionist's curse.
+c4_094_ev02_037	I'll be fine. I'm always lucky.
+c4_094_ev02_038	Ugh...
+c4_094_np_001	If you watch the mileposts as you go, I do not think you will lose your way...
+c4_094_np_002	I beg you, be very wary of monsters.
+c4_094_np_003	Yeah, I'll explain to Liz and make sure she comes to Oldos.
+c4_094_np_004	With Dr. Philo getting on like this, I must confess I am beginning to feel a little uneasy.
+c4_094_np_005	I shall watch over the two of them.
+c4_094_np_006	About all I can do is keep their condition from getting worse, but don't you worry.
+c4_094_np_007	I hate to ask, but go and borrow that book from Palen.
+c4_094_np_008	I'll do all I can on my end to keep them from getting worse.
+c4_094_np_009	You've done well. I'm sure this experience has helped you grow by leaps and bounds.
+c4_094_np_010	You're going all the way to Phenthe?
+c4_094_np_011	Leave those two to me. You take care on the road, now.
+c4_094_np_012	I'll do everything I can, too.
+c4_094_np_013	How are your companions doing?
+c4_094_np_014	Dr. Philo's clinic is the tall, narrow building over to the west.
+c4_094_np_015	The house is built right across the river, so you can't miss it.
+c4_094_np_016	Well, hello there.
+c4_094_np_017	I've finally paid my respects at the Grand Basilica, like I always wanted, so I'm heading home.
+c4_094_np_018	I hope we run into each other again somewhere.
+c4_094_np_019	Oldos really is an amazing town. Just what you'd expect of a town of sages. There's so much to learn here.
+c4_094_np_020	The town of Oldos spreads out all around the Grand Basilica.
+c4_094_np_021	It's a very big town, so don't get lost.
+c4_094_np_022	Lost...
+c4_094_np_023	This is a town of holy men, so there are no taverns or anything.
+c4_094_np_024	It's a little dull.
+c4_094_np_025	Good for you. I hear the curse on your friends is broken.
+c4_094_np_026	There's an old saying in Oldos that hardship is a blessing from God.
+c4_094_np_027	If you're going through something like this in Oldos, God must have mighty high hopes for you.
+c4_094_np_028	Dr. Philo is the finest doctor in Oldos. He'll cure any sickness in no time.
+c4_094_np_029	Hi there, what is it?
+c4_094_np_030	What, you're going to fetch Dr. Philo? Is somebody sick?
+c4_094_np_031	Don't worry. Dr. Philo is the finest doctor in Oldos. He'll have them well in no time.
+c4_094_np_032	Up until twenty years or so ago, there was nothing in Oldos but the Grand Basilica.
+c4_094_np_033	And before you knew it, it had turned into a fine big town.
+c4_094_np_034	Did you know?
+c4_094_np_035	People who train here go on to be priests and sages everywhere, and work all over the world.
+c4_094_np_036	Lots of the people serving at Cando and Chapel trained here, too.
+c4_114_ev02_001	Welcome to Oldos.
+c4_114_ev02_002	Oh, some of you look very pale. Please, hurry on in.
+c4_114_ev02_003	The entry formalities can wait till later.
+c4_114_ev02_004	Come, this way.
+c4_114_ev02_005	Welcome back.
+c4_114_ev02_006	You did it. Good job bringing help.
+c4_114_ev02_007	Actually, not yet. I still don't have everything we need to make the secret remedy.
+c4_114_ev02_008	I see...
+c4_114_ev02_009	But I'm almost there. I'll find it, I promise, and be right back.
+c4_114_ev02_010	All right. I'll pass the word to the people at the inn.
+c4_114_ev02_011	Thank you.
+c4_114_ev02_012	Hang in there, Julio.
+c4_114_ev02_013	I'll pass the word to the people at the inn.
+c4_114_ev02_014	Your friends seem to have recovered.
+c4_114_ev02_015	You haven't been to the Grand Basilica yet? Go on, hurry. That's what you came for, isn't it?
+c4_114_ev02_016	How are your friends doing?
+c4_114_ev02_017	The thing is, now I've got to go to Phenthe.
+c4_114_ev02_018	What? To Phenthe!
+c4_114_ev02_019	All by yourself?
+c4_114_ev02_020	There's someone in Phenthe named Liz who can make a secret remedy that breaks curses.
+c4_114_ev02_021	I see. You be careful on the way.
+c4_114_ev02_022	To get to Phenthe, go south at the fork up ahead. Got that? South.
+c4_114_ev02_023	Yeah, got it.
+c4_114_ev02_024	I found Dr. Philo, but he says he can't tell without seeing a book Palen has.
+c4_114_ev02_025	Yeah. I'm looking for Dr. Philo right now.
+c4_114_ev02_026	I see, that's rough. I hope they get better soon.
+c4_114_np01_001	Step right up. We're open under the big blue sky and raring to go. I stock a selection of armor I'd put up against anyone's.
+c4_114_np01_002	What'll it be?
+c4_114_np01_003	Oh, {ITEM}? Let's call it {PRECO}.
+c4_114_np01_004	What do you want me to buy?
+c4_114_np01_005	{ITEM}? What am I supposed to do with a thing like that?
+c4_114_np01_006	Well, {MEIO_PRECO} is the best I can do.
+c4_114_np01_007	It's 15 pia to the goa. You changing some?
+c4_114_np01_008	Right, here's your {NUM}.
+c4_114_np01_009	You can't change money if you haven't got any lapica.
+c4_114_np01_010	Didn't you even know that?
+c4_114_np01_011	Anything else?
+c4_114_np01_012	Much obliged!
+c4_114_np01_013	Hey there, come on in! Nobody in three countries has a choice of weapons like mine. Go on, have a look.
+c4_114_np01_014	Any weapon you like. Hurry up and pick.
+c4_114_np01_015	{ITEM}, huh...
+c4_114_np01_016	All right, what the heck, make it {PRECO}.
+c4_114_np01_017	So what are you going to sell me? Something useful, I hope...
+c4_114_np01_018	Th-that's the legendary {ITEM}! I'll give you {MEIO_PRECO}. You've just got to sell it to me.
+c4_114_np01_019	I give a high exchange rate here.
+c4_114_np01_020	I can't say this too loud, but it's 20 pia to the goa. Want to change some?
+c4_114_np01_021	Huh?
+c4_114_np01_022	Oh, right, that reminds me.
+c4_114_np01_023	That rate was good up till last month. It's 15 pia now. Still all right with you?
+c4_114_np01_024	Sorry about the mix-up. That's {NUM} altogether, remember.
+c4_114_np01_025	Well, well, looks like you've got no lapica. Hurry up and save some.
+c4_114_np01_026	Oh... Sorry I got your hopes up like that.
+c4_114_np01_027	Anything else I can do for you?
+c4_114_np01_028	Drop by again, now.
+c4_114_np01_029	Oldos is a town of holy men, you see. Weapon sellers who deal in arms for fighting aren't let into the town.
+c4_114_np01_030	Oldos is a holy city, so weapons can't be sold inside the town.
+c4_114_np01_031	But travelers do need weapons to protect themselves from monsters. So selling them is allowed outside the checkpoint.
+c4_114_np01_032	It's only the weapon sellers who are outside town. The other shops are inside, so you can do your shopping there.
+c5_000_np_001	Step right up. We're open under the big blue sky and raring to go. I stock a selection of armor I'd put up against anyone's.
+c5_000_np_002	What'll it be?
+c5_000_np_003	Oh, {ITEM}? Let's call it {PRECO}.
+c5_000_np_004	What do you want me to buy?
+c5_000_np_005	{ITEM}? What am I supposed to do with a thing like that?
+c5_000_np_006	Well, {MEIO_PRECO} is the best I can do.
+c5_000_np_007	It's 15 pia to the goa. You changing some?
+c5_000_np_008	Right, here's your {NUM}.
+c5_000_np_009	You can't change money if you haven't got any lapica.
+c5_000_np_010	Didn't you even know that?
+c5_000_np_011	Anything else?
+c5_000_np_012	Much obliged!
+c5_000_np_013	Hey there, come on in! Nobody in three countries has a choice of weapons like mine. Go on, have a look.
+c5_000_np_014	Any weapon you like. Hurry up and pick.
+c5_000_np_015	{ITEM}, huh...
+c5_000_np_016	All right, what the heck, make it {PRECO}.
+c5_000_np_017	So what are you going to sell me? Something useful, I hope...
+c5_000_np_018	Th-that's the legendary {ITEM}! I'll give you {MEIO_PRECO}. You've just got to sell it to me.
+c5_000_np_019	I give a high exchange rate here.
+c5_000_np_020	I can't say this too loud, but it's 20 pia to the goa. Want to change some?
+c5_000_np_021	Huh?
+c5_000_np_022	Oh, right, that reminds me.
+c5_000_np_023	That rate was good up till last month. It's 15 pia now. Still all right with you?
+c5_000_np_024	Sorry about the mix-up. That's {NUM} altogether, remember.
+c5_000_np_025	Well, well, looks like you've got no lapica. Hurry up and save some.
+c5_000_np_026	Oh... Sorry I got your hopes up like that.
+c5_000_np_027	Anything else I can do for you?
+c5_000_np_028	Drop by again, now.
+c5_000_np_029	Oldos is a town of holy men, you see. Weapon sellers who deal in arms for fighting aren't let into the town.
+c5_000_np_030	I'm so glad.
+c5_000_np_031	To come all the way to Oldos and then stay cursed forever would be just too sad.
+c5_000_np_032	Hey, that was quite an ordeal. I can see it all from up here, so I was worried, too.
+c5_000_np_033	Lunel down there was standing at the gate the whole time with a worried look, from the moment you left Oldos in search of medicine.
+c5_000_np_034	He's got his good points.
+c5_000_np_035	Looks like your companions have recovered. That's great.
+c5_000_np_036	Your entry formalities have been completed. There is no problem at all.
+c5_000_np_037	Your friends seem to be completely well again. I am truly glad.
+c5_000_np_038	I always think it when I travel: there's nothing as lonely as getting sick on the road. Take care of yourselves.
+c4_114_np02_001	I'm so glad.
+c4_114_np02_002	To come all the way to Oldos and then stay cursed forever would be just too sad.
+c4_114_np02_003	Will you really be all right on your own...?
+c4_114_np02_004	Say, kid. Have you got a good sense of direction?
+c4_114_np02_005	Yep, perfect
+c4_114_np02_006	No, it's awful
+c4_114_np02_007	Then there's nothing to worry about.
+c4_114_np02_008	Head south and you'll come to a checkpoint where the road forks, to Ambisch and to Phenthe. Be sure you go out the Phenthe side.
+c4_114_np02_009	Now, hold on. Listen carefully.
+c4_114_np02_010	Head south and you'll come to a checkpoint where the road forks, to Ambisch and to Phenthe. You must go out the Phenthe side.
+c4_114_np02_011	If you start feeling the least bit unsure, speak to someone nearby, anyone at all, and ask if you're on the right road.
+c4_114_np02_012	Hey, that was quite an ordeal. I can see it all from up here, so I was worried, too.
+c4_114_np02_013	Lunel down there was standing at the gate the whole time with a worried look, from the moment you left Oldos in search of medicine.
+c4_114_np02_014	He's got his good points.
+c4_114_np02_015	There's no one in Oldos so godless as to stir up trouble, so there's really no need to keep watch.
+c4_114_np02_016	Oh, well, standing watch is an important duty, too.
+c4_114_np02_017	I won't complain.
+c4_114_np02_018	Looks like your companions have recovered. That's great.
+c4_114_np02_019	Hey, are your companions all right?
+c4_114_np02_020	Take good care of them.
+c4_114_np02_021	You've come all the way to Oldos. Hurry up and get well so you can go to the Grand Basilica.
+c4_114_np02_022	Yes. Philly's formalities have been completed, too.
+c4_114_np02_023	I must say, the companions Julio brings with him are all in such a hurry.
+c4_114_np02_024	Ah, yes.
+c4_114_np02_025	Your entry formalities have been completed. There is no problem at all.
+c4_114_np02_026	From now on you may come and go from Oldos as you please, so there is no need to show your silver dagger.
+c4_114_np02_027	Your friends seem to be completely well again. I am truly glad.
+c4_114_np02_028	Oh, your friend has fallen ill. That is most unfortunate.
+c4_114_np02_029	I do hope they recover soon.
+c4_114_np02_030	I always think it when I travel: there's nothing as lonely as getting sick on the road. Take care of yourselves.
+c4_114_np02_031	So this is Oldos.
+c4_114_np02_032	It's smaller than I expected.
+c4_114_np02_033	There's a town back there, and behind that there's the Grand Basilica. Have you been?
+c4_114_np02_034	What?
+c4_114_np02_035	Oh, is that so...? I had no idea.
+c4_114_np02_036	Good thing I didn't jump the gun and head back to my village.
+c4_114_np02_037	I think I'll take my time and see the sights of Oldos.
+c4_114_np02_038	I came to see the Grand Basilica, but I hear they only let in people who've been to all the Sharines.
+c4_114_np02_039	Darn it, I didn't know.
+c4_114_np02_040	So, you've been to all of them. Lucky you...
+c4_028_ev01_001	Oh! It's Shara...
+c4_028_ev01_002	Shara!!
+c4_028_ev01_003	Huh?
+c4_028_ev01_004	(There's nobody there...)
+c4_028_ev01_005	(I lost my temper) (and walked out on him,) (and now I'm hearing things...)
+c4_028_ev01_006	(Maybe it's too late now,) (but I'm still worried about him, aren't I?)
+c4_028_ev01_007	Shara, it's me!!
+c4_028_ev01_008	There it is again!
+c4_028_ev01_009	Shara!
+c4_028_ev01_010	...Well, look who it is. The little pilgrim who got in our way every single time.
+c4_028_ev01_011	Lucky for me, you seem to be alone. I'm the type who holds a grudge.
+c4_028_ev01_012	Ready for this?
+c4_028_ev01_013	W-wait, hold on! There's no time for that.
+c4_028_ev01_014	Goose is in big trouble!
+c4_028_ev01_015	Hmph, that lug...
+c4_028_ev01_016	Kazim put a curse on him at the Sharine of Sifur!
+c4_028_ev01_017	Kazim? Who's he?
+c4_028_ev01_018	A really, really scary illusionist!
+c4_028_ev01_019	So where's Goose now?
+c4_028_ev01_020	He's in Oldos with Chris.
+c4_028_ev01_021	A doctor there had a look at him, but he says it takes a special medicine to break the curse.
+c4_028_ev01_022	Is it that nasty a curse?
+c4_028_ev01_023	Goose is Goose, so he acts like it's nothing, but one look at Chris tells you.
+c4_028_ev01_024	Even a tomboy like Chris looks really miserable.
+c4_028_ev01_025	...
+c4_028_ev01_026	They say a woman named Liz in Phenthe knows how to make the secret remedy.
+c4_028_ev01_027	Liz? Oh, the apothecary who lives in that lone house.
+c4_028_ev01_028	You know her?
+c4_028_ev01_029	Well, I know there's somebody like that, at least.
+c4_028_ev01_030	Oh, all right... Phenthe's practically my own backyard.
+c4_028_ev01_031	Come on, we're going.
+c4_028_ev01_032	Going?
+c4_028_ev01_033	Where do you think? To get that secret remedy made.
+c4_028_ev01_034	You'll come with me?
+c4_028_ev01_035	We're both missing our partners. Why not team up for a while?
+c4_028_ev01_036	{x14}Shara joined the party.
+c4_028_ev01_037	Now, to get to Liz's house, at the three-way fork below, you can go west around by way of Haizen, or straight there from the south.
+c4_028_ev01_038	The south way's shorter, though.
+c4_028_ev01_039	Wow, you really know your way around, Shara!
+c4_028_ev01_040	Heh heh heh heh... Hold it right there. You'll be leaving every coin you've got.
+c4_028_ev02_001	Huh? Where, where...? Who, who?
+c4_028_ev02_002	Uh-oh-oh...
+c4_028_ev02_003	And who might you be?
+c4_028_ev02_004	Well, well, so these are the bandits.
+c4_028_ev02_005	Every last one has the face of a dunce.
+c4_028_ev02_006	What'd you say!?
+c4_028_ev02_007	Take us lightly and you'll get hurt.
+c4_028_ev02_008	Don't think we'll go easy on you just 'cause you're a woman.
+c4_028_ev02_009	All right, hand over anything worth money.
+c4_028_ev02_010	Do you have any idea who you're picking a fight with?
+c4_028_ev02_011	Wh-what's that supposed to mean...?
+c4_028_ev02_012	If you don't, I'll tell you.
+c4_028_ev02_013	Huh...!?
+c4_028_ev02_014	My name is Shara.
+c4_028_ev02_015	Shara, the woman thief who knows no borders! That's me! And don't you forget it!
+c4_028_ev02_016	Ow, ow... Dang it.
+c4_028_ev02_017	You're the one... who'd better not forget this...
+c4_028_ev02_018	Like anybody'd remember...
+c4_028_ev02_019	Hag.
+c4_028_ev02_020	Whaaat did you say!?
+c4_028_ev02_021	Weird bandits.
+c4_028_ev02_022	You're so strong, Shara.
+c4_028_ev02_023	If that's all they've got, they're not even worth the bother. Come on, let's go.
+c4_028_ev02_024	We've got no time to waste.
+c4_028_ev02_025	{x14}{N}Udor Border{N}South: Haizen, 1460 milo
+c4_028_ev02_026	{x14}West: Haizen, 1240 milo{N}South: North-South Road, 648 milo{N}North: Udor Border, 220 milo
+c4_032_ev_001	Halt there!!
+c4_032_ev_002	The North-South Road is closed.
+c4_032_ev_003	If you're heading south, go through Ambisch by way of the Trif Checkpoint, and cross into South Phenthe from the east.
+c4_032_np_001	The North-South Road is closed.
+c4_032_np_002	Go around by another route.
+c4_032_np_003	This highway leads to Holk. However, civilians cannot be permitted to pass.
+c4_032_np_004	South Phenthe is doing construction to improve the road.
+c4_032_np_005	It's closed until the work is finished. Take another road.
+c4_037_ev_001	Just where do you think you're going!
+c4_037_ev_002	We're heading to Liz's house, and be quick about it!
+c4_037_ev_003	If we go that way, we'll end up back in Oldos.
+c4_037_ev_004	{x14}Trif Checkpoint
+c4_037_np_001	Hello there. You've had quite a walk. From here you can get to Sifur and Oldos, and toward Phenthe, too.
+c4_037_np_002	Don't take the wrong exit, now.
+c4_037_np_003	If you're leaving for Udor, go right on through. If you're bound for Haizen or Holk, please show your pass to the officer for each.
+c4_037_np_004	For the Haizen side, go through the room on the left. For the Holk side, the room on the right.
+c4_037_np_005	{x14}Julio showed his silver dagger.
+c4_037_np_006	Oh, a silver dagger. This is the way to Haizen. Is that what you want?
+c4_037_np_007	Yeah. That's the one.
+c4_037_np_008	Oh, I remember. You're the one who showed me the silver dagger. Go ahead, you may pass.
+c4_037_np_009	Traveling all by yourself? Good for you.
+c4_037_np_010	Please, go right through.
+c4_037_np_011	{x14}Julio showed his silver dagger.
+c4_037_np_012	A silver dagger, I see.
+c4_037_np_013	You're welcome to pass, but this is the way to Holk. Are you sure about that?
+c4_037_np_014	Oh, I got it wrong. Sorry. This isn't the one.
+c4_037_np_015	Good day. I am Cando Master Epol.
+c4_037_np_016	If any of you can wield Cando magic, I will grant you a spell.
+c4_037_np_017	Whom shall I bestow it upon?
+c4_037_np_018	Which spell do you wish for?
+c4_037_np_019	{MAGIA}, is it?
+c4_037_np_020	Come and see me whenever you feel inclined.
+c4_037_np_021	A little while ago a real gorgeous lady went walking off toward Phenthe.
+c4_037_np_022	What a beauty she was...
+c4_037_np_023	Oh, you're that gorgeous lady I saw here the other day...
+c4_037_np_024	{x14}Ulba turned red at the sight of Shara.
+c4_037_np_025	I wanted just one more look at you. I'm so glad I waited here.
+c4_037_np_026	Huh?
+c4_037_np_027	Why are you with that gorgeous lady? What are you to each other?
+c4_037_np_028	N-nothing... We're not anything.
+c4_037_np_029	Lucky you. Getting to travel with a gorgeous lady...
+c4_037_np_030	A gorgeous lady and a little cutie. My, what a treat for the eyes.
+c4_070_ev_001	{x14}Liz and Philly's House{N}Herbal Remedies of All Kinds Made to Order
+c5_075_ev_001	{x14}Liz and Philly's House{N}Herbal Remedies of All Kinds Made to Order
+c4_071_ev_001	There, we made it.
+c4_071_ev_002	I wonder if Liz is home...
+c4_071_ev_003	Don't you go getting cold feet after coming all this way.
+c4_071_ev_004	Why, Banban. So she's come home, has she?
+c4_071_ev_005	Go on, off you go to meet her.
+c4_071_ev_006	He can tell when she's coming home?
+c4_071_ev_007	They grew up like brother and sister, you see.
+c4_071_ev_008	I know. If you like, go on out there and greet her.
+c4_071_ev_009	She just loves having visitors.
+c4_071_ev_010	Oh, Banban, that tickles.
+c4_071_ev_011	Oh! We have guests.
+c4_071_ev_012	Welcome, and thank you for coming.
+c4_071_ev_013	How do you do? I'm Philly.
+c4_071_ev_014	(Wow, what a really cute girl.)
+c4_071_ev_015	H-h-h-h-hello! I-I'm J-Julio.
+c4_071_ev_016	What're you getting all flustered for? You must be used to beautiful women by now.
+c4_071_ev_017	Huh? Where? Where?
+c4_071_ev_018	Hmph, that's just what Goose would say.
+c4_071_ev_019	My, what delightful people. Please, do come into the house.
+c4_071_ev_020	{x14}Liz told Philly the whole story.
+c4_071_ev_021	Yes. I understand.
+c4_071_ev_022	Mother, I'm going with Julio and the others to look for Algres.
+c4_071_ev_023	I can't very well leave people in trouble to fend for themselves.
+c4_071_ev_024	No, of course not. You go and help them.
+c4_071_ev_025	I'm sorry, but would you mind stopping by Haizen?
+c4_071_ev_026	There's an old woman in the town of Haizen who's waiting on some medicine from me.
+c4_071_ev_027	Sure, Haizen's on the way, right?
+c4_071_ev_028	So we should go around by the north.
+c4_071_ev_029	Yes. Shall we be going, then?
+c4_071_ev_030	{x14}Philly joined the party.
+c4_071_ev_031	Oh, you want to come too, Banban.
+c4_071_ev_032	He's such a big baby. I really don't know what to do with him.
+c4_071_ev_033	Just like somebody I know.
+c4_071_ev_034	Like who?
+c4_071_ev_035	I'm sorry. I wasn't paying attention.
+c4_071_ev_036	We have to take the north road to get to Haizen.
+c4_071_ev_037	I'm sorry. The way to Haizen is the north road.
+c4_071_ev_038	Let's take the northern highway around.
+c4_071_np01_001	Yes, welcome. You'd like some medicine made up? What sort shall I prepare for you?
+c4_071_np01_002	You're Liz?
+c4_071_np01_003	You can't do that, Shara... Don't talk to her so rudely. We're here to ask a favor.
+c4_071_np01_004	It's quite all right.
+c4_071_np01_005	If you've come all the way out to a lonely house like this, your business must be very urgent indeed.
+c4_071_np01_006	Please, tell me whatever you need.
+c4_071_np01_007	That's very kind of you. Thank you.
+c4_071_np01_008	Our partners got cursed by an illusionist, and they're flat on their backs.
+c4_071_np01_009	Oh, my... That's dreadful.
+c4_071_np01_010	It's a really tough curse. Even the doctor in Oldos couldn't do anything.
+c4_071_np01_011	So he looked through the records, and it turned out you're the only one now who can make a secret remedy for what they've got.
+c4_071_np01_012	If you try to heal them with Chapel magic, the magic just bounces off. And curse-breaking doesn't work at all...
+c4_071_np01_013	That would be a kind of thousand-year curse. A nasty one: once it's cast, it won't lift for a thousand years.
+c4_071_np01_014	Oh, this is a problem...
+c4_071_np01_015	What? A problem...?
+c4_071_np01_016	Can't you make the secret remedy?
+c4_071_np01_017	Yes.
+c4_071_np01_018	I know how to prepare it. The problem is whether the ingredients for it can be gathered.
+c4_071_np01_019	Are they expensive? We can just steal them, if that's what it takes. Nothing to worry about there.
+c4_071_np01_020	No, it's not that.
+c4_071_np01_021	It would be one thing if they were sold in some town or village, or were herbs growing in the woods.
+c4_071_np01_022	But to make a secret remedy that breaks curses, one needs something very special.
+c4_071_np01_023	Quit putting on airs and spit it out! We'll get you anything you like.
+c4_071_np01_024	{x14}Liz spoke, her voice a little downcast.
+c4_071_np01_025	The horn of the sacred beast Algres.
+c4_071_np01_026	Algres?
+c4_071_np01_027	Algres...? Oh, no. I heard they died out a good twenty years ago...
+c4_071_np01_028	Without the horn of an Algres, the remedy that breaks the curse can't be made.
+c4_071_np01_029	Oh, no...
+c4_071_np01_030	Hey, even if they say it died out, it's a big world, right?
+c4_071_np01_031	There's got to be one hiding somewhere, still alive, don't you think?
+c4_071_np01_032	You dope... If it's hiding, we won't be able to find it!
+c4_071_np01_033	We've just got to find it!
+c4_071_np01_034	That's right.
+c4_071_np01_035	The Algres of Phenthe died out, but in Udor, where there are still deep forests, there may yet be some.
+c4_071_np01_036	In Udor?
+c4_071_np01_037	Well, that's... a long way off.
+c4_071_np01_038	It's only a rumor, but I've heard that there are Lost Woods in Udor.
+c4_071_np01_039	If Algres still exists, that forest is where it would be.
+c4_071_np01_040	Lost Woods? Is there really such a place?
+c4_071_np02_001	Like I keep telling you, it's a rumor.
+c4_071_np02_002	I don't care if it's a rumor. I'm going.
+c4_071_np02_003	Because if I can't find Algres, Chris and Goose won't get better!
+c4_071_np02_004	You think I don't know that!
+c4_071_np02_005	Now, now, you two, don't quarrel. The first thing is to decide what you're going to do next.
+c4_071_np02_006	All right, I've decided. I'm going to find those Lost Woods and look for Algres.
+c4_071_np02_007	Making up your mind that fast and looking on the bright side like that... it's unbelievable...
+c4_071_np02_008	But I like it. Let's go find these Lost Woods.
+c4_071_np02_009	Then let's do this. My only daughter, Philly, should be back from gathering herbs any time now.
+c4_071_np02_010	Philly is young, but she has thoroughly mastered the art of compounding medicines, so take her with you.
+c4_071_np02_011	She knows what must be done with the Algres horn, too, of course, so once you find it, she can make the remedy right there in Oldos.
+c4_071_np02_012	Do take care on your way.
+c4_071_np02_013	If you should lose your way in the Lost Woods, you mustn't panic.
+c4_071_np02_014	So long as you don't anger the spirits of the forest, a path is sure to open.
+c4_071_np02_015	The forest, you see, never does harm to those whose hearts are true.
+c4_071_np02_016	Search for your way with an easy mind.
+c4_071_np02_017	Wow, what a cute dog!
+c4_071_np02_018	Listen, you. That's a bear. A bear.
+c4_071_np02_019	Bear, bear. He's cute.
+c4_071_np02_020	Banban, you be good and mind the house.
+c4_071_np02_021	You mustn't climb trees trying to get at the honey.
+c4_071_np02_022	You'll only get stung by the bees again and cry.
+c4_073_ev_001	{x14}{N}Haizen, Royal Capital of Phenthe{N}South: North-South Road, 437 milo
+c5_078_ev_001	{x14}{N}Haizen, Royal Capital of Phenthe{N}South: North-South Road, 437 milo
+c4_078_ev_001	Huh? A soldier's running this way.
+c4_078_ev_002	What's up?
+c4_078_ev_003	The man we sent to scout for bandits on the highway just came back.
+c4_078_ev_004	Luckily, there's been no sign of bandits for 500 milo from here. If you're going to use this highway, now's the time.
+c4_078_ev_005	Hey, Philly! All of you!
+c4_078_ev_006	Seems bandits have been showing up a little way out of town lately.
+c4_078_ev_007	The patrol will be back soon, so would you wait in town a little longer, till we know it's safe?
+c4_078_ev_008	Cando magic is taught here.
+c4_078_ev_009	Who is it that wishes to receive it?
+c4_078_ev_010	Which spell do you wish for?
+c4_078_ev_011	{MAGIA}, is it? Very well. I shall teach it to you.
+c4_078_ev_012	Please call again.
+c4_078_ev_013	Welcome to the Chapel of Haizen. Do you have need of our Chapel's power?
+c4_078_ev_014	Who is it that seeks this power?
+c4_078_ev_015	Which spell is it that you desire?
+c4_078_ev_016	{MAGIA}, I see. Very well, I shall impart it to you.
+c4_078_ev_017	Whenever you have need of our Chapel's power, do not hesitate to return.
+c4_078_ev_018	Welcome. Some good weapons came in recently. If you can handle them, they're a real bargain.
+c4_078_ev_019	What do you need?
+c4_078_ev_020	{ITEM}, eh? That'll be {PRECO}. No need to be scared of monsters now!
+c4_078_ev_021	Which one don't you want?
+c4_078_ev_022	{ITEM}, eh? I'll pay you {MEIO_PRECO} for that.
+c4_078_ev_023	The rate's 15 pia to the goa. All right by you?
+c4_078_ev_024	That comes to {NUM} in all. You're doing all right for someone so young!
+c4_078_ev_025	You've got no lapica. Go on, get out there and earn some!
+c4_078_ev_026	That so? Too bad.
+c4_078_ev_027	Anything else you need?
+c4_078_ev_028	Much obliged. Be sure to check your weapons and armor often.
+c4_078_np01_001	Even if you haven't come to learn magic, stay and make yourself at home.
+c4_078_np01_002	Magic is a third power, unseen by the eye. And so it must be used with the utmost prudence.
+c4_078_np01_003	It's not like I'm directing traffic. Stand here and you can see just what's going on in town. You could say I'm the town lookout.
+c4_078_np01_004	We take turns standing watch here.
+c4_078_np01_005	If any trouble crops up, the idea is that I dash out from here and settle it.
+c4_078_np01_006	Why, if it isn't Philly! Helloooo! Cute as ever.
+c4_078_np01_007	Hello, Corte.
+c4_078_np01_008	Come to bring Granny Melia her medicine?
+c4_078_np01_009	Yes, that's right.
+c4_078_np01_010	Philly's really popular...
+c4_078_np01_011	Philly, come visit us in Haizen every single day.
+c4_078_np01_012	There's no doctor in this town, but a famous mother-and-daughter pair of apothecaries live a little way south, so we don't have to worry.
+c4_078_np01_013	Lately the daughter, Philly, has gotten very good herself, and seems to be a real help to her mother, Liz.
+c4_078_np01_014	Hi, Philly. You're looking well today.
+c4_078_np01_015	Have you come to bring Granny Melia her medicine?
+c4_078_np01_016	Yes, that's right.
+c4_078_np01_017	The medicine they make up at your place really does work wonders, Philly.
+c4_078_np01_018	We use the stage for karataru, so I give it a good thorough cleaning.
+c4_078_np01_019	Karataru is all the rage right now.
+c4_078_np01_020	We use the stage for karataru, so I give it a good thorough cleaning.
+c4_078_np01_021	You should sing next time, Philly.
+c4_078_np01_022	What, me...? Oh, I'd be too shy.
+c4_078_np01_023	Do give it a try and sing next time, Philly. Everyone would be delighted.
+c4_078_np01_024	This here tavern's got a stage, see.
+c4_078_np01_025	You can dance on it, you can sing on it, and the customers, see, cheer you on by banging on those empty barrels there.
+c4_078_np01_026	Kara, empty; taru, barrel. So I named it karataru.
+c4_078_np01_027	Why, Philly dear. Hello.
+c4_078_np01_028	Hello, Ronder. How's your back?
+c4_078_np01_029	Oh, it's all better now. That's thanks to the herbal poultice you made for me, Philly dear.
+c4_078_np01_030	I've been feeling fine lately. Thank you kindly.
+c4_078_np01_031	The drink here is something special.
+c4_078_np01_032	But children mustn't drink it. Nobody underage gets a drop.
+c4_078_np01_033	Folks dance and sing up on that stage, and the customers watching bang on empty barrels to cheer 'em on. That's what they call karataru, so I hear.
+c4_078_np01_034	By the by, Philly dear. You're always such a pretty little thing.
+c4_078_np01_035	What do you say? Won't you be my granddaughter?
+c4_078_np01_036	Never mind that, Old Euro. Don't you drink too much, now. Too much drink is poison to the body.
+c4_078_np01_037	Ha ha ha, you got me there. Too much drink is poison, is it?
+c4_078_np02_001	Oh, a traveler? We don't see many.
+c4_078_np02_002	I know, let me tell you something useful. If you ever fall sick, go to Liz in the lone house to the south and have her make you some medicine.
+c4_078_np02_003	Liz's medicines are made from blends of herbs. And my, how well they work.
+c4_078_np02_004	Why, Philly. Come in.
+c4_078_np02_005	Granny Greer, is your cold better?
+c4_078_np02_006	Yes, thanks to you. I'm right as rain.
+c4_078_np02_007	Give Liz my best, now.
+c4_078_np02_008	Take a look at the weapons on the wall. It's a lot of work getting them that shiny all the way up there.
+c4_078_np02_009	I wish Grandma would hurry up and get better...
+c4_078_np02_010	Philly, come in. We've been waiting for you.
+c4_078_np02_011	Please hurry and see Grandma. I know she'll be so happy.
+c4_078_np02_012	Thank you for always coming.
+c4_078_np02_013	Grandma seems to be doing a lot better since you came, Philly.
+c4_078_np02_014	Oh, I thought you were Philly.
+c4_078_np02_015	Isn't Philly here yet, I wonder...
+c4_078_np02_016	Philly, dear. How good of you to come.
+c4_078_np02_017	Well, you've brought a friend along today?
+c4_078_np02_018	Yes. I'm about to go on a little journey.
+c4_078_np02_019	I brought a bit of extra medicine for you, Granny Melia.
+c4_078_np02_020	Well, you take care on your way.
+c4_078_np02_021	{x14}Philly gave Granny Melia her medicine.
+c4_078_np02_022	You're always so good to me.
+c4_078_np02_023	You know, just seeing your face has perked me right up, Philly dear.
+c4_078_np02_024	Hurry back and let me see that bright face of yours again.
+c4_078_np02_025	I hear something called karataru's been catching on at the tavern lately, but what is this karataru, anyway?
+c4_078_np02_026	Hey, Philly! Hi there!
+c4_078_np02_027	Oh, yeah. They say bandits have been showing up on the highway lately, so you be careful.
+c4_078_np02_028	You're the darling of Phenthe, you know. We worry about you.
+c4_078_np02_029	There may be bandits out on this highway. A report should be coming in soon, so I'm sorry, but would you stay in town?
+c4_078_np02_030	Looks like there aren't any bandits right now. Take care on your way.
+c4_082_np_001	This is the castle of North Phenthe. Haizen Castle.
+c4_082_np_002	North and South Phenthe are independent of each other, and Haizen Castle here is ruled by the elder brother, King Eneton.
+c4_082_np_003	Hello, Philly. Brought a friend with you today?
+c4_082_np_004	Welcome. This is the castle of North Phenthe, Haizen Castle.
+c4_082_np_005	Hi, Philly. Cute as ever today.
+c4_082_np_006	Are you here for an audience?
+c4_082_np_007	If it's King Eneton you want, he's on the second floor.
+c4_082_np_008	Hi, Philly. Always so full of life.
+c4_082_np_009	I hear bandits have been showing up on the highway lately. Ugh... I hope we don't get busy...
+c4_082_np_010	Oh, Philly...
+c4_082_np_011	I-I-it's not like... I'm not slacking off or anything.
+c4_082_np_012	I'm on my break right now.
+c4_082_np_013	I'm waiting here until it's time to change shifts.
+c4_082_np_014	Whew. Patrols wear you out. Time for a little rest, just a little one.
+c4_082_np_015	We have to clean the dining hall really thoroughly.
+c4_082_np_016	It's where everyone comes to relax, after all. We want to keep it clean at all times.
+c4_082_np_017	Oh, Philly.
+c4_082_np_018	Those herbs you gave me the other day made the most delicious herbal tea.
+c4_082_np_019	That was great, thanks.
+c4_082_np_020	Bandits turning up, and things don't seem to be going so well with the younger brother down at the Holk residence in the south, either...
+c4_082_np_021	King Eneton's got hard times ahead of him...
+c4_082_np_022	Why, Philly dear. Hello.
+c4_082_np_023	Hello, Reverie.
+c4_082_np_024	That herbal tea you brought the other day, Philly dear, was mighty tasty.
+c4_082_np_025	You bring me some more of the good stuff, now.
+c4_086_ev_001	{x14}There was a book with <<On the Shores of Lake Lupinus>> written on its spine.
+c4_086_ev_002	Julio picked it up and opened it.
+c4_086_ev_003	The land of Phenthe, which spreads along the shores of Lake Lupinus, is divided into two regions, north and south. The north belongs to the elder brother, King Eneton.
+c4_086_ev_004	{LIMPA}The south is ruled by the younger brother, Carrack. At first the realm was governed from the castle of Haizen in the north, its capital, but when twin princes were born, a residence was built in Holk as well, and the land was divided.
+c4_086_ev_005	And so the two capitals of Holk and Haizen came to be. It was hoped that the power of two kings would build a new kind of country. The brothers labored at it as though in a race, and for good and for ill, each strove to outdo the other.
+c4_086_ev_006	Did a traveling witch see in this act a cause for grief? Here are the words she left behind: "When a mother shares her blood, it is not to divide a nation." They can be read as words of fear for the future of Phenthe.
+c4_086_ev_007	It's too hard. I don't really get it.
+c4_086_ev_008	{x14}There was a book with <<The Daring Wildcat>> written on its spine. It seemed to be a story for children.
+c4_086_ev_009	Julio picked it up and opened it.
+c4_086_ev_010	The Wildcat is on our side. He comes out of the forest like the wind, and when we are in trouble, he saves us.
+c4_086_ev_011	The grown-ups call him a bandit, but the Wildcat is a good man.
+c4_086_ev_012	The other day, too, when a bear was about to attack me, he sprang out and saved me. The Wildcat, noble outlaw of the forest. I want to see him again.
+c4_086_ev_013	It's a little too much of a kids' book. But the name Wildcat is really neat.
+c4_086_ev_014	You think so...?

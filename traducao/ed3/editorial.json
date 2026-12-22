@@ -3468,12 +3468,11 @@
    "id": "cb_wildcat",
    "kind": "running_gag",
    "trigger_phrases": [
-    "ワイルドキャットはボクたちの味方だ",
     "怪傑ワイルドキャット団だ"
    ],
    "origin_scene_id": "c4_086_ev",
    "canonical_en": "We're the Daring Wildcat Gang!",
-   "notes": "Julio reads the children's book (c4_086_ev), Shara needs a name in a hurry and takes it (c5_106_ev01_027). Book, hero and gang must share one adjective; the names table has Daring for the gang and Mysterious for the book: see duvidas."
+   "notes": "Julio reads the children's book (c4_086_ev), Shara needs a name in a hurry and takes it (c5_106_ev01_027). Book, hero and gang must share one adjective; the names table has Daring for the gang and Mysterious for the book: see duvidas. The book line ワイルドキャットはボクたちの味方だ is \"The Wildcat is on our side.\""
   },
   {
    "id": "cb_arm_leg",

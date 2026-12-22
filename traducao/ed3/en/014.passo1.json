@@ -1,0 +1,1067 @@
+[
+ {
+  "scene_id": "c4_059_ev",
+  "summary": "Goose and Chris fall sick on the highlands; Morrison sees it is Kazim's dying curse, worse nearer Oldos. Both insist on going on; Goose reasons the curse proves Kazim did not want them there.",
+  "tone_profile": "worried, stubborn",
+  "beats": [
+   {
+    "start_line_id": "c4_059_ev_001",
+    "end_line_id": "c4_059_ev_034",
+    "mood": "alarm turning to resolve",
+    "pacing_hint": "slow at first, firm at the end"
+   }
+  ],
+  "invariants": [
+   "The sickness worsens the closer they get to Oldos",
+   "Turning back would play into Kazim's plan"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_059_ev_022",
+    "resolved_subject": "Goose",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "His reason differs from Chris's: spite and logic",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_094_ev01",
+  "summary": "In Oldos, Lunel gets the sick to shelter; Julio fetches Dr. Philo, whose spell bounces off both patients. He sends Julio to Palen for a book.",
+  "tone_profile": "kind, tense with light comedy",
+  "beats": [
+   {
+    "start_line_id": "c4_094_ev01_001",
+    "end_line_id": "c4_094_ev01_031",
+    "mood": "concern",
+    "pacing_hint": "quick exchanges"
+   }
+  ],
+  "invariants": [
+   "The curse repels the doctor's power"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_094_ev01_018",
+    "resolved_subject": "the spell",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "The spell just bounced off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_ev01_020",
+    "resolved_subject": "the patient beside (the other one)",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "He tries the second patient",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_ev01_031",
+    "resolved_subject": "Dr. Philo",
+    "addressee": "",
+    "register_level": "shout",
+    "idiom_or_pun": "",
+    "subtext": "Casting grunt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_092_ev",
+  "summary": "Oldos item shop formulas.",
+  "tone_profile": "cheerful shopkeeper",
+  "beats": [
+   {
+    "start_line_id": "c4_092_ev_001",
+    "end_line_id": "c4_092_ev_013",
+    "mood": "commerce",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Oldos magic gives the goods their effects"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_006_ev",
+  "summary": "Repeat of the item shop.",
+  "tone_profile": "cheerful shopkeeper",
+  "beats": [
+   {
+    "start_line_id": "c5_006_ev_001",
+    "end_line_id": "c5_006_ev_013",
+    "mood": "commerce",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_092_np",
+  "summary": "Townsfolk on Oldos: no weapons in the holy city; Port talks about Dr. Philo; Julio finds the doctor by the windmill.",
+  "tone_profile": "friendly",
+  "beats": [
+   {
+    "start_line_id": "c4_092_np_001",
+    "end_line_id": "c4_092_np_026",
+    "mood": "small talk then urgency",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Weapons are only sold outside the checkpoint"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_092_np_008",
+    "resolved_subject": "Port",
+    "addressee": "Julio",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃん = mister",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_092_np_011",
+    "resolved_subject": "Port",
+    "addressee": "Julio",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Disappointed that Philo did not cure them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_006_np",
+  "summary": "Repeat of c4_092_np after the cure.",
+  "tone_profile": "friendly",
+  "beats": [
+   {
+    "start_line_id": "c5_006_np_001",
+    "end_line_id": "c5_006_np_013",
+    "mood": "small talk",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_090_ev",
+  "summary": "Palen hands over the book; Cando instruction; Ubi fakes being sick to stay in bed.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c4_090_ev_001",
+    "end_line_id": "c4_090_ev_014",
+    "mood": "errand and comedy",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Ubi is faking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_090_ev_012",
+    "resolved_subject": "Ubi",
+    "addressee": "himself",
+    "register_level": "boyish, boku",
+    "idiom_or_pun": "",
+    "subtext": "Bored of pretending",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_090_np01",
+  "summary": "Oldos townsfolk: canals, three districts, the High Priest's secret lore, Nurse Epine and Dr. Philo after the cure.",
+  "tone_profile": "gentle, informative",
+  "beats": [
+   {
+    "start_line_id": "c4_090_np01_001",
+    "end_line_id": "c4_090_np01_040",
+    "mood": "sightseeing",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Three districts; only those who visited the other four Sharines may cross the bridge",
+   "Ten bridges, eleven windmills, wind from Sifur",
+   "Only the High Priest may know the lore"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_090_np01_005",
+    "resolved_subject": "you (player)",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "Inventory is full",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c4_090_np01_020",
+    "resolved_subject": "Epine",
+    "addressee": "herself/Chris",
+    "register_level": "playful",
+    "idiom_or_pun": "",
+    "subtext": "Light compliment to a child, nothing more",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_090_np01_028",
+    "resolved_subject": "Ubi has not noticed Philo is here",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Philo lets Ubi stay",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_004_np",
+  "summary": "Repeat of Oldos townsfolk plus Haima, Encia, Niesen, Tina.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c5_004_np_001",
+    "end_line_id": "c5_004_np_035",
+    "mood": "sightseeing",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_090_np02",
+  "summary": "Pilgrims and residents praise Oldos.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c4_090_np02_001",
+    "end_line_id": "c4_090_np02_011",
+    "mood": "sightseeing",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_090_np02_011",
+    "resolved_subject": "Tina",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "I came for the same reason",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_094_ev02",
+  "summary": "The book says only Liz of Phenthe can still make the secret remedy. Julio decides to go alone; Chris, very ill, says they will see the Basilica together; Goose claims he is lucky, then groans.",
+  "tone_profile": "tender, quiet",
+  "beats": [
+   {
+    "start_line_id": "c4_094_ev02_001",
+    "end_line_id": "c4_094_ev02_038",
+    "mood": "resolve and worry",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Only Liz in Phenthe inherited the recipe",
+   "Julio goes alone",
+   "Goose keeps up a brave front"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_094_ev02_015",
+    "resolved_subject": "nothing can be done in Oldos",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_ev02_035",
+    "resolved_subject": "Goose",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "最高にカッコいい",
+    "subtext": "Praise of Julio going alone, weak bravado",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_ev02_036",
+    "resolved_subject": "the curse",
+    "addressee": "himself/Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "It is only an illusionist's curse",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_094_np",
+  "summary": "Townsfolk and helpers while the party is sick; Innkeeper Kraft offers to look after them.",
+  "tone_profile": "kind",
+  "beats": [
+   {
+    "start_line_id": "c4_094_np_001",
+    "end_line_id": "c4_094_np_036",
+    "mood": "support",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_094_np_001",
+    "resolved_subject": "you",
+    "addressee": "Julio",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "Morrison",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_np_022",
+    "resolved_subject": "Julio",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "The word lost touches his weak spot",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_094_np_026",
+    "resolved_subject": "",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "苦難は神の祝福",
+    "subtext": "Oldos saying: hardship is a blessing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_114_ev02",
+  "summary": "Lunel at the great gate reacts as Julio leaves and returns.",
+  "tone_profile": "friendly elder brother",
+  "beats": [
+   {
+    "start_line_id": "c4_114_ev02_001",
+    "end_line_id": "c4_114_ev02_026",
+    "mood": "encouragement",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Head south at the fork"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_114_ev02_006",
+    "resolved_subject": "Julio brought the person",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Liz/the helper has been brought",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_ev02_024",
+    "resolved_subject": "Dr. Philo found, but the book is needed",
+    "addressee": "Lunel",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c4_114_ev02_026",
+    "resolved_subject": "friend",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_114_np01",
+  "summary": "Weapon and armor stalls outside Oldos; Aurey tries an outdated exchange rate.",
+  "tone_profile": "loud hawkers",
+  "beats": [
+   {
+    "start_line_id": "c4_114_np01_001",
+    "end_line_id": "c4_114_np01_032",
+    "mood": "comedy",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Aurey says 20 pia, then corrects to 15"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_114_np01_022",
+    "resolved_subject": "Aurey",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Pretends to have just remembered",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_np01_026",
+    "resolved_subject": "Aurey",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Sorry for raising hopes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_000_np",
+  "summary": "Repeat of stalls; Lunel, the lookout and the immigration officer rejoice at the recovery.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c5_000_np_001",
+    "end_line_id": "c5_000_np_038",
+    "mood": "relief",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_000_np_033",
+    "resolved_subject": "Lunel down below",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "He worried the whole time",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_114_np02",
+  "summary": "Gate folk: Lunel doubts Julio's sense of direction; visitors learn the Basilica rule.",
+  "tone_profile": "warm, comic",
+  "beats": [
+   {
+    "start_line_id": "c4_114_np02_001",
+    "end_line_id": "c4_114_np02_040",
+    "mood": "small talk",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Take the Phenthe side at the forked checkpoint",
+   "Basilica admits only those who visited all Sharines"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_114_np02_005",
+    "resolved_subject": "Julio",
+    "addressee": "Lunel",
+    "register_level": "menu answer",
+    "idiom_or_pun": "",
+    "subtext": "Choice: yes",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_np02_006",
+    "resolved_subject": "Julio",
+    "addressee": "Lunel",
+    "register_level": "menu answer",
+    "idiom_or_pun": "",
+    "subtext": "Choice: no",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_np02_033",
+    "resolved_subject": "the town",
+    "addressee": "Lisbe",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Did you go to the Basilica?",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_np02_035",
+    "resolved_subject": "Lisbe",
+    "addressee": "herself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "She did not know there was more",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_028_ev01",
+  "summary": "Julio, alone, calls after Shara, who thinks she is imagining voices because she regrets leaving Goose. Told of the curse, she joins him. A bandit interrupts.",
+  "tone_profile": "coarse, then softening",
+  "beats": [
+   {
+    "start_line_id": "c4_028_ev01_001",
+    "end_line_id": "c4_028_ev01_040",
+    "mood": "surprise to partnership",
+    "pacing_hint": "snappy, then quieter"
+   }
+  ],
+  "invariants": [
+   "Shara cares about Goose but will not say so much",
+   "Parentheses are her thoughts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_028_ev01_005",
+    "resolved_subject": "Shara",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "かんしゃく",
+    "subtext": "She stormed off and left Goose",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_028_ev01_006",
+    "resolved_subject": "Shara",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "あいつ = Goose",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_028_ev01_023",
+    "resolved_subject": "you can tell from Chris how bad it is",
+    "addressee": "Shara",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Goose hides it",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c4_028_ev01_035",
+    "resolved_subject": "both lack partners",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Julio misses Chris, she Goose",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_028_ev01_040",
+    "resolved_subject": "bandit",
+    "addressee": "the party",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "Unseen man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_028_ev02",
+  "summary": "Four inept bandits; Shara names herself the borderless woman thief and routs them. Road signs.",
+  "tone_profile": "comic fight",
+  "beats": [
+   {
+    "start_line_id": "c4_028_ev02_001",
+    "end_line_id": "c4_028_ev02_026",
+    "mood": "bravado",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Shara calls herself the thief with no borders"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_028_ev02_019",
+    "resolved_subject": "Conta",
+    "addressee": "Shara",
+    "register_level": "childish insult",
+    "idiom_or_pun": "ブス",
+    "subtext": "Parting shot",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_028_ev02_020",
+    "resolved_subject": "Shara",
+    "addressee": "Conta",
+    "register_level": "shout",
+    "idiom_or_pun": "ぬわん",
+    "subtext": "Exaggerated rage",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_032_ev",
+  "summary": "Holk soldiers close the North-South Road and give the detour.",
+  "tone_profile": "official",
+  "beats": [
+   {
+    "start_line_id": "c4_032_ev_001",
+    "end_line_id": "c4_032_ev_003",
+    "mood": "order",
+    "pacing_hint": "clipped"
+   }
+  ],
+  "invariants": [
+   "Road closed; go via Trif and Ambisch"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_032_np",
+  "summary": "Soldiers at the closed road: South Phenthe is doing roadwork.",
+  "tone_profile": "official",
+  "beats": [
+   {
+    "start_line_id": "c4_032_np_001",
+    "end_line_id": "c4_032_np_005",
+    "mood": "routine",
+    "pacing_hint": "clipped"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_037_ev",
+  "summary": "Shara scolds, Julio warns about a wrong direction.",
+  "tone_profile": "bickering",
+  "beats": [
+   {
+    "start_line_id": "c4_037_ev_001",
+    "end_line_id": "c4_037_ev_004",
+    "mood": "prompt",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_037_np",
+  "summary": "Trif Checkpoint: soldiers, Cando teacher, Ulba smitten with Shara.",
+  "tone_profile": "official then comic",
+  "beats": [
+   {
+    "start_line_id": "c4_037_np_001",
+    "end_line_id": "c4_037_np_030",
+    "mood": "small talk",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Ulba stares at Shara"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_037_np_030",
+    "resolved_subject": "Ulba",
+    "addressee": "Shara and Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "かわい子ちゃん",
+    "subtext": "かわい子ちゃん = the little cutie with her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_070_ev",
+  "summary": "Sign of Liz's house.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c4_070_ev_001",
+    "end_line_id": "c4_070_ev_001",
+    "mood": "notice",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_075_ev",
+  "summary": "Repeat of the sign.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_075_ev_001",
+    "end_line_id": "c5_075_ev_001",
+    "mood": "notice",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_071_ev",
+  "summary": "Arrival at Liz's; Banban greets Philly; Julio is flustered; Philly joins to find Algres. Route prompts.",
+  "tone_profile": "homely, shy",
+  "beats": [
+   {
+    "start_line_id": "c4_071_ev_001",
+    "end_line_id": "c4_071_ev_038",
+    "mood": "delight",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Julio is flustered at Philly, kept childlike",
+   "Banban is not yet said to be a bear"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_071_ev_004",
+    "resolved_subject": "Philly",
+    "addressee": "Banban",
+    "register_level": "warm",
+    "idiom_or_pun": "あの子",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_071_ev_007",
+    "resolved_subject": "Banban and Philly",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "姉弟",
+    "subtext": "Grew up like sister and brother",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_071_ev_016",
+    "resolved_subject": "you",
+    "addressee": "Julio",
+    "register_level": "mocking",
+    "idiom_or_pun": "アガる",
+    "subtext": "Stage fright",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_071_ev_020",
+    "resolved_subject": "Liz",
+    "addressee": "Philly",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_071_np01",
+  "summary": "Liz explains the thousand-year curse: the remedy needs the horn of the sacred beast Algres, thought extinct in Phenthe for twenty years; Udor's Lost Woods may still hold them.",
+  "tone_profile": "serious, calm",
+  "beats": [
+   {
+    "start_line_id": "c4_071_np01_001",
+    "end_line_id": "c4_071_np01_040",
+    "mood": "dismay to determination",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Algres died out in Phenthe some 20 years ago",
+   "Lost Woods is only a rumor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_071_np01_032",
+    "resolved_subject": "they",
+    "addressee": "Julio",
+    "register_level": "scolding",
+    "idiom_or_pun": "",
+    "subtext": "If they hide you cannot find them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_071_np02",
+  "summary": "Julio decides at once; Liz sends Philly along and advises; Julio takes the bear for a dog.",
+  "tone_profile": "hopeful, funny",
+  "beats": [
+   {
+    "start_line_id": "c4_071_np02_001",
+    "end_line_id": "c4_071_np02_022",
+    "mood": "resolve",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Forest does no harm to those with a true heart",
+   "Julio calls Banban a dog"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_071_np02_017",
+    "resolved_subject": "Banban",
+    "addressee": "Banban/others",
+    "register_level": "child",
+    "idiom_or_pun": "かわいい犬だね",
+    "subtext": "Recurring joke: What a cute dog!",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_073_ev",
+  "summary": "Road sign to Haizen.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c4_073_ev_001",
+    "end_line_id": "c4_073_ev_001",
+    "mood": "notice",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_078_ev",
+  "summary": "Repeat of road sign.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_078_ev_001",
+    "end_line_id": "c5_078_ev_001",
+    "mood": "notice",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep the information and wording of repeated formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_078_ev",
+  "summary": "Haizen: a scout reports on bandits; Cando, Chapel and weapon shop formulas.",
+  "tone_profile": "town bustle",
+  "beats": [
+   {
+    "start_line_id": "c4_078_ev_001",
+    "end_line_id": "c4_078_ev_028",
+    "mood": "information",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Safe for 500 milo"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_078_ev_003",
+    "resolved_subject": "a scout",
+    "addressee": "Julio",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c4_078_ev_005",
+    "resolved_subject": "Philly and friends",
+    "addressee": "Philly",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_078_np01",
+  "summary": "Haizen adores Philly; the tavern barkeep explains karataru, stage singing with crowd drumming on empty barrels.",
+  "tone_profile": "warm small town",
+  "beats": [
+   {
+    "start_line_id": "c4_078_np01_001",
+    "end_line_id": "c4_078_np01_037",
+    "mood": "banter",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Karataru = kara (empty) + taru (barrel)",
+   "No drinks for children"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_078_np01_026",
+    "resolved_subject": "Ronder",
+    "addressee": "Julio",
+    "register_level": "old man",
+    "idiom_or_pun": "karaoke + kara no taru",
+    "subtext": "Barrel pun broken once",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_078_np01_037",
+    "resolved_subject": "Euro",
+    "addressee": "Philly",
+    "register_level": "old man",
+    "idiom_or_pun": "一本取られた",
+    "subtext": "She got him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_078_np02",
+  "summary": "Philly's patients and neighbors; bandit warning.",
+  "tone_profile": "affectionate",
+  "beats": [
+   {
+    "start_line_id": "c4_078_np02_001",
+    "end_line_id": "c4_078_np02_030",
+    "mood": "visiting",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Philly brings medicine to Granny Melia"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_078_np02_002",
+    "resolved_subject": "you",
+    "addressee": "traveler",
+    "register_level": "old woman",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_078_np02_009",
+    "resolved_subject": "Grandma",
+    "addressee": "herself",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Rieta wishes her grandmother well",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_082_np",
+  "summary": "Haizen Castle 1F: soldiers, maids, Reverie; King Eneton and his younger brother are on poor terms.",
+  "tone_profile": "relaxed court",
+  "beats": [
+   {
+    "start_line_id": "c4_082_np_001",
+    "end_line_id": "c4_082_np_025",
+    "mood": "gossip",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "North and south Phenthe are separate; Eneton is the elder",
+   "Relations with the younger brother at Holk are strained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_082_np_011",
+    "resolved_subject": "soldier",
+    "addressee": "Philly",
+    "register_level": "flustered",
+    "idiom_or_pun": "",
+    "subtext": "He is slacking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_086_ev",
+  "summary": "Two books: the history of the twin kings with the traveling witch's words, and a children's tale of the Daring Wildcat; Julio likes the name, Shara is unsure.",
+  "tone_profile": "storybook",
+  "beats": [
+   {
+    "start_line_id": "c4_086_ev_001",
+    "end_line_id": "c4_086_ev_014",
+    "mood": "reading",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "When a mother shares her blood, it is not to divide a nation",
+   "Eneton north, Carrack south; twins",
+   "The Wildcat name is planted for later"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_086_ev_006",
+    "resolved_subject": "the witch; reaction to the division",
+    "addressee": "reader",
+    "register_level": "book prose",
+    "idiom_or_pun": "嘆き",
+    "subtext": "She grieved at this act",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c4_086_ev_010",
+    "resolved_subject": "the Wildcat",
+    "addressee": "reader",
+    "register_level": "child book",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

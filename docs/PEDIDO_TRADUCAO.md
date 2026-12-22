@@ -85,3 +85,4 @@ Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, s
 - あの子, お姉ちゃんたち: o nome da pessoa ou "him/her/us", nunca "that child", "we misses". お姉ちゃん e おじさん falando de si mesmo é "I".
 - Aviso "britanismo" do `confere`: usar a forma que ele sugere, ou outra americana. No fim, `tools/americano.py` troca o que sobrou.
 - `{N}` no meio de fala corrida: tirar (a gravação quebra as linhas). Fica só em lista, placa, baú, carta e verso.
+- Narração (`{x14}` no ed3, caixa sem falante) fica no passado ("There was a book..."). Aviso que fala com quem joga (あります, ますか) fica no presente ("There is a book... Will you read it?").

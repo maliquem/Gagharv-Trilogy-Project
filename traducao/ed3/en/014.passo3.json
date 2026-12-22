@@ -1,0 +1,311 @@
+[
+ {
+  "scene_id": "c4_059_ev",
+  "approved": true,
+  "summary": "A doença, a teimosia de Chris e a lógica de Goose saem em fala viva. Risco c4_059_ev_005: 手の込んだ呪い vira a curse that fiddly, a descrença de rua de Goose.",
+  "issues": [
+   {
+    "line_id": "c4_059_ev_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Narração é no passado. Sugestão: {x14}Chris's brow was knotted with pain.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_059_ev_018",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"our journey never ends\" soa como algo bom; o sentido é não conseguir terminar. Sugestão: Besides, if we go back to Sifur and can't get to Oldos, we'll never finish our journey.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_094_ev01",
+  "approved": true,
+  "summary": "Lunel, Morrison e o médico têm cada um sua voz e a magia ricocheteia sem explicação a mais. Risco c4_094_ev01_023: てごわい vira a tough customer, jeito bonachão do doutor.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_092_ev",
+  "approved": true,
+  "summary": "Loja de Oldos com fórmulas consistentes. Risco c4_092_ev_005: o segredo do vendedor mantém o uso da magia de Oldos nas mercadorias.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_006_ev",
+  "approved": true,
+  "summary": "Repetição exata da loja anterior. Risco c5_006_ev_008: mesma fórmula de compra de c4_092_ev_008.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_092_np",
+  "approved": true,
+  "summary": "Moradores e a busca do doutor. Risco c4_092_np_008: お兄ちゃん é chamado de criança a um conhecido, por isso mister.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_006_np",
+  "approved": true,
+  "summary": "Mesmas falas da praça, iguais às de c4_092_np. Risco c5_006_np_012: a decepção da criança por não ter sido o doutor fica como pergunta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_090_ev",
+  "approved": true,
+  "summary": "Palen empresta o livro e Ubi finge doença sem o texto entregar além do japonês. Risco c4_090_ev_010: 寝てよっと vira a decisão marota de ficar na cama.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_090_np01",
+  "approved": true,
+  "summary": "Cidade, segredo do sumo sacerdote e clínica em registros variados. Risco c4_090_np01_020: a enfermeira elogia uma criança de leve, sem nada a mais.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_004_np",
+  "approved": true,
+  "summary": "Repetição coerente da cidade com falas novas. Risco c5_004_np_028: 成人の儀式 usa o termo do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_090_np02",
+  "approved": true,
+  "summary": "Elogios a Oldos, iguais aos de c5_004_np. Risco c4_090_np02_007: a comparação com um rei de país comum está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_094_ev02",
+  "approved": true,
+  "summary": "A decisão de Julio e a fraqueza de Chris contidas. Risco c4_094_ev02_035: lido como elogio de Goose ao garoto, seguido da bravata sobre a própria sorte.",
+  "issues": [
+   {
+    "line_id": "c4_094_ev02_034",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Narração é no passado. Sugestão: {x14}Chris was in great pain.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_094_np",
+  "approved": true,
+  "summary": "Moradores e Kraft com o ritmo de velho onde cabe. Risco c4_094_np_022: 迷子 ecoa o ponto fraco de Julio numa palavra só.",
+  "issues": [
+   {
+    "line_id": "c4_094_np_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"after all\" decalca さすが e \"town of the sages\" fica solto. Sugestão: Oldos really is an amazing town. Just what you'd expect of a town of sages. There's so much to learn here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_114_ev02",
+  "approved": true,
+  "summary": "Lunel acompanha idas e voltas com clareza. Risco c4_114_ev02_024: o sujeito oculto é o doutor, que precisa ver o livro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_114_np01",
+  "approved": true,
+  "summary": "Vendedores de rua com vozes diferentes e a taxa corrigida. Risco c4_114_np01_023: a taxa antiga vale até o mês passado e a nova é 15.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_000_np",
+  "approved": true,
+  "summary": "Barracas repetidas e a alegria pela cura. Risco c5_000_np_034: あいつもいいところある fala de Lunel com afeto seco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_114_np02",
+  "approved": true,
+  "summary": "Portão, sentido de direção e a regra da basílica. Risco c4_114_np02_010: a ordem de sair pelo lado de Phenthe fica mais firme que em c4_114_np02_008.",
+  "issues": [
+   {
+    "line_id": "c4_114_np02_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O ああ do funcionário é de quem se dá conta, não um sim. Sugestão: Ah, yes.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_114_np02_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 行ったの？ aqui pergunta se ela já esteve lá. Sugestão: There's a town back there, and behind that there's the Grand Basilica. Have you been?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_028_ev01",
+  "approved": true,
+  "summary": "Shara disfarça o cuidado por Goose em fala ríspida. Risco c4_028_ev01_030: あたしの庭 vira my own backyard.",
+  "issues": [
+   {
+    "line_id": "c4_028_ev01_039",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Julio fala com a própria Shara, não dela. Sugestão: Wow, you really know your way around, Shara!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_028_ev02",
+  "approved": true,
+  "summary": "Bandidos patetas e a bravata de Shara, com placas certas. Risco c4_028_ev02_019: ブス vira Hag, o insulto de saída.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_032_ev",
+  "approved": true,
+  "summary": "Soldado de Holk formal e rota de desvio clara.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_032_np",
+  "approved": true,
+  "summary": "Avisos de estrada fechada em tom oficial. Risco c4_032_np_004: quem faz a obra é South Phenthe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_037_ev",
+  "approved": true,
+  "summary": "Broncas de Shara e aviso de Julio curtos e naturais.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_037_np",
+  "approved": true,
+  "summary": "Posto de Trif e o encanto de Ulba por Shara. Risco c4_037_np_030: かわい子ちゃん é quem acompanha a moça, por isso a little cutie.",
+  "issues": [
+   {
+    "line_id": "c4_037_np_024",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Narração é no passado. Sugestão: {x14}Ulba turned red at the sight of Shara.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_070_ev",
+  "approved": true,
+  "summary": "Placa da casa de Liz.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_075_ev",
+  "approved": true,
+  "summary": "Mesma placa de c4_070_ev.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_071_ev",
+  "approved": true,
+  "summary": "Chegada, urso, timidez de Julio e entrada de Philly. Risco c4_071_ev_009: 子 é Philly, que adora visitas, e por isso Liz pede que vão recebê-la.",
+  "issues": [
+   {
+    "line_id": "c4_071_ev_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A ordem natural em inglês é \"brother and sister\". Sugestão: They grew up like brother and sister, you see.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_071_ev_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O 子 que adora visitas é Philly (motivo para irem recebê-la), não o urso. Sugestão: She just loves having visitors.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_071_np01",
+  "approved": true,
+  "summary": "Liz explica a maldição e o chifre com calma. Risco c4_071_np01_013: a maldição de mil anos fica concreta sem pompa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_071_np02",
+  "approved": true,
+  "summary": "Decisão de Julio, conselhos de Liz e a piada do cão no molde fixado. Risco c4_071_np02_015: 心ある者 vira those whose hearts are true.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_073_ev",
+  "approved": true,
+  "summary": "Placa para Haizen.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_078_ev",
+  "approved": true,
+  "summary": "Mesma placa de c4_073_ev.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_078_ev",
+  "approved": true,
+  "summary": "Batedor, magia e armas em vozes distintas. Risco c4_078_ev_004: os 500 milo sem bandidos estão exatos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_078_np01",
+  "approved": true,
+  "summary": "Haizen mima Philly e o trocadilho do barril aparece uma vez. Risco c4_078_np01_026: a explicação segue a solução fixada na Bíblia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_078_np02",
+  "approved": true,
+  "summary": "Pacientes de Philly com ternura. Risco c4_078_np02_009: a neta deseja que a avó melhore, sem adiantar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_082_np",
+  "approved": true,
+  "summary": "Castelo de Haizen, criadas e a tensão entre os irmãos. Risco c4_082_np_002: Eneton é o mais velho, ao norte.",
+  "issues": [
+   {
+    "line_id": "c4_082_np_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Ugh... things getting busy...\" é frase quebrada. Sugestão: I hear bandits have been showing up on the highway lately. Ugh... I hope we don't get busy...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_082_np_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Velho de Haizen diz Philly dear (Bíblia), como em c4_078_np01_027. Sugestão: Why, Philly dear. Hello.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_082_np_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesmo velho, mesmo trato. Sugestão: That herbal tea you brought the other day, Philly dear, was mighty tasty.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_086_ev",
+  "approved": true,
+  "summary": "Os dois livros leem como narração e o nome Wildcat fica plantado. Risco c4_086_ev_006: o lamento é atribuído à bruxa viajante, cujas palavras vêm a seguir.",
+  "issues": [
+   {
+    "line_id": "c4_086_ev_001",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Narração é no passado. Sugestão: {x14}There was a book with <<On the Shores of Lake Lupinus>> written on its spine.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_086_ev_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Não se entende quem lamentou; é a bruxa viajante citada a seguir. Sugestão: Did a traveling witch see in this act a cause for grief? Here are the words she left behind: \"When a mother shares her blood, it is not to divide a nation.\" They can be read as words of fear for the future of Phenthe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_086_ev_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Narração é no passado. Sugestão: {x14}There was a book with <<The Daring Wildcat>> written on its spine. It seemed to be a story for children.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

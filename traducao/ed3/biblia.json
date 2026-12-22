@@ -2310,7 +2310,7 @@
   },
   {
    "speaker_id": "神官長レゾン",
-   "display_name_en": "Head Priest Raison",
+   "display_name_en": "Chief Priest Raison",
    "formality": "solemn clergy",
    "vocabulary": "",
    "cadence": "Measured, no contractions, aphoristic",
@@ -4159,7 +4159,7 @@
   },
   {
    "speaker_id": "漁師ラバ",
-   "display_name_en": "Fisherman Lava",
+   "display_name_en": "Fisherman Raba",
    "formality": "Loose-lipped fisherman",
    "vocabulary": "",
    "cadence": "Rustic-light, blurts secrets",
@@ -8268,12 +8268,11 @@
    "id": "cb_wildcat",
    "kind": "running_gag",
    "trigger_phrases": [
-    "ワイルドキャットはボクたちの味方だ",
     "怪傑ワイルドキャット団だ"
    ],
    "origin_scene_id": "c4_086_ev",
    "canonical_en": "We're the Daring Wildcat Gang!",
-   "notes": "Julio reads the children's book (c4_086_ev), Shara needs a name in a hurry and takes it (c5_106_ev01_027). Book, hero and gang must share one adjective; the names table has Daring for the gang and Mysterious for the book: see duvidas."
+   "notes": "Julio reads the children's book (c4_086_ev), Shara needs a name in a hurry and takes it (c5_106_ev01_027). Book, hero and gang must share one adjective; the names table has Daring for the gang and Mysterious for the book: see duvidas. The book line ワイルドキャットはボクたちの味方だ is \"The Wildcat is on our side.\""
   },
   {
    "id": "cb_arm_leg",
@@ -10937,9 +10936,9 @@
   {
    "source": "シンディ",
    "aliases": [],
-   "en": "Sandy",
+   "en": "Cindy",
    "category": "concept",
-   "notes": "erro de nome; gênero m; ed3"
+   "notes": "ed3; nome errado que Ethos dá a Lodi; erro de nome; gênero m; ed3"
   },
   {
    "source": "シーア",
@@ -13910,6 +13909,13 @@
    "notes": "comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5"
   },
   {
+   "source": "ミロポスト",
+   "aliases": [],
+   "en": "milepost",
+   "category": "concept",
+   "notes": "ed3,ed4; placa de estrada"
+  },
+  {
    "source": "ミンケ",
    "aliases": [],
    "en": "Minke",
@@ -14668,9 +14674,9 @@
   {
    "source": "ルピナス湖のほとりで",
    "aliases": [],
-   "en": "By the Shores of Lake Lupinus",
+   "en": "On the Shores of Lake Lupinus",
    "category": "title",
-   "notes": "obra; ed3"
+   "notes": "ed3; livro; obra; ed3"
   },
   {
    "source": "ルング",
@@ -15709,6 +15715,13 @@
    "notes": "pessoa; ed3"
   },
   {
+   "source": "寄生獣",
+   "aliases": [],
+   "en": "parasite beast",
+   "category": "concept",
+   "notes": "ed3; termo"
+  },
+  {
    "source": "寄生獣バゼラー",
    "aliases": [],
    "en": "parasite beast Bazeller",
@@ -15747,8 +15760,8 @@
    "source": "小川",
    "aliases": [],
    "en": "Ogawa",
-   "category": "concept",
-   "notes": "meta; ed5"
+   "category": "character",
+   "notes": "ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5"
   },
   {
    "source": "小林",
@@ -16054,9 +16067,9 @@
   {
    "source": "抗夫ザイル",
    "aliases": [],
-   "en": "Miner Zyle",
+   "en": "Miner Zeil",
    "category": "character",
-   "notes": "pessoa; ed3"
+   "notes": "ed3; pessoa; pessoa; ed3"
   },
   {
    "source": "抗夫シラフ",
@@ -16092,6 +16105,13 @@
    "en": "Manager Ribale",
    "category": "character",
    "notes": "pessoa; ed3"
+  },
+  {
+   "source": "料理コンテスト",
+   "aliases": [],
+   "en": "cooking contest",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "料理長",
@@ -16141,6 +16161,13 @@
    "en": "Quickhand Dagger",
    "category": "item",
    "notes": "item; ed3"
+  },
+  {
+   "source": "昼寝村長",
+   "aliases": [],
+   "en": "Napping Mayor",
+   "category": "concept",
+   "notes": "ed3; apelido"
   },
   {
    "source": "時空停止",
@@ -16679,7 +16706,7 @@
    "aliases": [],
    "en": "Fisherman Bibul",
    "category": "character",
-   "notes": "pessoa; ed3"
+   "notes": "ed3; pessoa; pessoa; ed3"
   },
   {
    "source": "漁師モルサ",
@@ -16698,9 +16725,9 @@
   {
    "source": "漁師ラバ",
    "aliases": [],
-   "en": "Fisherman Lava",
+   "en": "Fisherman Raba",
    "category": "character",
-   "notes": "pessoa; ed3"
+   "notes": "ed3; pessoa; pessoa; ed3"
   },
   {
    "source": "漁師リック",
@@ -17099,19 +17126,19 @@
    "aliases": [],
    "en": "Chief Priest",
    "category": "title",
-   "notes": "título; ed3"
+   "notes": "ed3,ed4; título; título; ed3"
   },
   {
    "source": "神官長レゾン",
    "aliases": [],
-   "en": "Head Priest Raison",
+   "en": "Chief Priest Raison",
    "category": "character",
-   "notes": "pessoa; ed3"
+   "notes": "ed3; pessoa; ed3"
   },
   {
    "source": "神官長レゾンの声",
    "aliases": [],
-   "en": "Voice of Head Priest Raison",
+   "en": "Voice of Chief Priest Raison",
    "category": "character",
    "notes": "pessoa; ed3"
   },
