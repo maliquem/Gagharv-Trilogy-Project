@@ -3104,6 +3104,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 宿酒場のキリム	Tavern Keeper Kilim	pessoa; ed3
 宿酒場のジャルテ	Tavern Keeper Jarte	pessoa; ed3
 宿酒場のドミンゴ	Tavern Keeper Domingo	pessoa; ed3
+寄生獣	parasite beast	ed3; termo
 寄生獣バゼラー	parasite beast Bazeller	criatura; ed3
 富豪の道	Rich Man's Road	lugar; ed4
 寝坊のタッド	Sleepyhead Tad	música; ed5
@@ -3256,6 +3257,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 放蕩イカ	Prodigal Squid	monstro; ed4
 教区長	parish head	titulo; ed4
 文官ミハイル	Official Mikhail	pessoa; gênero m; ed4
+料理コンテスト	cooking contest	ed3
 料理長	Head Chef	pessoa; ed5
 斥候鳥	Scout Bird	monstro; ed4
 斬撃バサミ	Slashing Pincer	monstro; ed4
@@ -3284,6 +3286,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 星屑のカンタータ	Stardust Cantata	música,obra,obra musical; ed5
 星屑の剣	Stardust Sword	item; ed5
 春風のロンド	Spring Breeze Rondo	obra; ed4
+昼寝村長	Napping Mayor	ed3; apelido
 時を越える水晶玉	Time-Leaping Crystal Ball	item; ed4
 時空停止	Time Stop	magia; ed3
 時空間迷宮	Space-Time Labyrinth	lugar; ed4
@@ -3826,6 +3829,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 船乗りポール	Sailor Paul	pessoa; gênero m; ed4
 船員	Crewman	rótulo; ed5
 船員全員	Whole Crew	pessoa; ed5
+船員酒場	sailors' tavern	ed4; lugar
 船着場	Landing	lugar; ed3
 船舶協会	Shipping Association	ed5; termo
 船長	Captain	rótulo; ed5

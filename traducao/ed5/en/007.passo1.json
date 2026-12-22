@@ -1,0 +1,852 @@
+[
+ {
+  "scene_id": "c1_m025_02",
+  "summary": "Trim after the Swing Gang scare. Bruce frets; Pat warns about his robbed grandmother; Gary apologizes for the mistake but still will not come, and drops a rumor of a strange stone in a cave south of town.",
+  "tone_profile": "wary small talk, grudging warmth",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_02_001",
+    "end_line_id": "c1_m025_02_033",
+    "mood": "wary small talk, grudging warmth",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Pat's grandmother had her savings taken by the gang",
+   "The stone is in a cave to the south; nobody has reached it",
+   "Gary knows the troupe is innocent yet still flinches at traveling players"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_02_024",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "Gary half-remembers what the stone is called",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_04",
+  "summary": "A soldier forbids posters; the children Cammy and Lin go from calling the troupe Swing Gang to being fans.",
+  "tone_profile": "officious soldier, gushing children",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_04_001",
+    "end_line_id": "c1_m025_04_025",
+    "mood": "officious soldier, gushing children",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Posting here is forbidden",
+   "Lin calls herself by name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_04_008",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "お兄ちゃんたち is not kinship: mister",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_05",
+  "summary": "Lisping Koo adores Forte's kithara; the old woman Shiema refuses any show for fear of theft.",
+  "tone_profile": "baby talk against sour refusal",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_05_001",
+    "end_line_id": "c1_m025_05_023",
+    "mood": "baby talk against sour refusal",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Koo lisps",
+   "Shiema fears being robbed again"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_05_002",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "きょーこー is Koo's childish kogyo, the show",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_06",
+  "summary": "Torn posters; mother Keet drives the troupe off; Dim is grumpy and hopeless about any audience.",
+  "tone_profile": "discouraging",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_06_001",
+    "end_line_id": "c1_m025_06_031",
+    "mood": "discouraging",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The wind is against them",
+   "Dim says he hates music"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_06_005",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "風当たり: people's hostility",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_07",
+  "summary": "Tavern: the bartender would like music but declines posters and solicitation, mentions a cave with an eye drawn on the ground; traveller Luba fears being glared at.",
+  "tone_profile": "polite refusals",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_07_001",
+    "end_line_id": "c1_m025_07_025",
+    "mood": "polite refusals",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Cave south of town with a picture of an eye, treasure rumor, many monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_07_002",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "off the record: he does not dislike music",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_08",
+  "summary": "Joke townsfolk: Muckn has nothing to steal, a 99-year-old, and a fanboy who raves about tears, laughs and action.",
+  "tone_profile": "silly in-joke comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_08_001",
+    "end_line_id": "c1_m025_08_023",
+    "mood": "silly in-joke comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The old man is 99",
+   "Chiba's list tears, laughter, action, more action"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m025_09",
+  "summary": "An angler sympathizes; the troupe is stuck for ideas and Rachel suggests the cave; Shao tries to cheer a hurt Una and Rachel tells her to hold her head high. Mother Keet shouts at Cammy, then at the troupe.",
+  "tone_profile": "low mood, clowning, pep talk",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_09_001",
+    "end_line_id": "c1_m025_09_037",
+    "mood": "low mood, clowning, pep talk",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "If you trust your craft you stand tall whatever anyone says",
+   "Shao's chest and belly pun",
+   "Cammy calls his mother unreasonable"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_09_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "胸を張る / 腹まで張る: chest out, belly out",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m027_01",
+  "summary": "In Glicis Cave Forte finds a riddle of five directions; a wrong path throws them back; hearing the Mind's Eye phrase gives Shao the idea of using it as Bruce's spice. Forte praises Shao's imitation of Una.",
+  "tone_profile": "adventure comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m027_01_001",
+    "end_line_id": "c1_m027_01_032",
+    "mood": "adventure comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Directions right, right, left, right, left in order",
+   "Mac forbids cashing in on resonance stones",
+   "心眼 sounds as if it would open people's hearts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m027_01_006",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "right eye/left eye confusion: 目 is in the riddle's gaze",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m027_01_028",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "Shao's impression of Una",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m049_01",
+  "summary": "The Leone crest wall opens when struck; Mac reads the inscription and they get the Mind's Eye stone.",
+  "tone_profile": "wonder with jokes",
+  "beats": [
+   {
+    "start_line_id": "c1_m049_01_001",
+    "end_line_id": "c1_m049_01_018",
+    "mood": "wonder with jokes",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Inscription wording is fixed",
+   "Only one stone found so far (Ablution)",
+   "Staff lines carved on a plain pebble"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m049_01_006",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "禊 = Ablution",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_04",
+  "summary": "Ambassador Galenno invites them to an audition at a party on Rytom Island; McBain says town audiences come first but will go if timing allows. Bruce delivers Open Your Heart and Forte's solo carries it.",
+  "tone_profile": "gracious, then triumphant",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_04_001",
+    "end_line_id": "c1_m023_04_036",
+    "mood": "gracious, then triumphant",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "McBain puts townspeople first",
+   "Forte's solo is the pillar",
+   "Debug line about a computer exploding"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_04_031",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ダミ = childish for no good",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_05",
+  "summary": "On show day every poster has been torn down; McBain says the only way is sincerity.",
+  "tone_profile": "excitement to shock to resolve",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_05_001",
+    "end_line_id": "c1_m023_05_035",
+    "mood": "excitement to shock to resolve",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The anger at the Swing Gang is stronger than Bruce thought",
+   "Shao's garbled heart-pounding idiom is corrected by Rachel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_05_007",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ドキがムネムネ is a scrambled ドキドキ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_09",
+  "summary": "Shao and Rachel join; Una is discouraged, Shao clowns and Rachel rallies her; they start rehearsing.",
+  "tone_profile": "cheer and pep talk",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_09_001",
+    "end_line_id": "c1_m023_09_020",
+    "mood": "cheer and pep talk",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Same exchange as the stage talk in c1_m025_09",
+   "Count-in"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_09_001",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "よ、大統領 is a crowd cheer for McBain",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_10",
+  "summary": "Bruce finds the playing good but lacking spice; then nobody comes. McBain calls it the worst pinch; Rachel swears she will play even alone, and a child's voice calls.",
+  "tone_profile": "low point with a spark",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_10_001",
+    "end_line_id": "c1_m023_10_037",
+    "mood": "low point with a spark",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Not bad, but needs spice because this show must clear musicians' names",
+   "No one has come",
+   "Rachel will play even alone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_10_032",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "no work means no food",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_11",
+  "summary": "Three children sneak out to listen; the small show goes ahead with all their heart.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_11_001",
+    "end_line_id": "c1_m023_11_016",
+    "mood": "tender",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Cammy slipped away from his mother",
+   "Only small audience, truly delighted"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m023_01",
+  "summary": "Farewell to Bruce; Shao and Rachel tag along toward Viento.",
+  "tone_profile": "warm, teasing",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_01_001",
+    "end_line_id": "c1_m023_01_025",
+    "mood": "warm, teasing",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Bruce once wanted to compose",
+   "McBain wants to play for those who will listen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_01_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "おじいちゃん is Rachel teasing McBain",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m026_01",
+  "summary": "Cammy, lost far from town and chased by monsters, is saved.",
+  "tone_profile": "quick rescue",
+  "beats": [
+   {
+    "start_line_id": "c1_m026_01_001",
+    "end_line_id": "c1_m026_01_034",
+    "mood": "quick rescue",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Road sign distances",
+   "Variants by who is thanked"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m010_01",
+  "summary": "At his home bakery Altos tells that he plays violin so the older sister parted from him as a child might come to hear him; his mother brings an order from the quarry.",
+  "tone_profile": "quiet, wistful",
+  "beats": [
+   {
+    "start_line_id": "c0_m010_01_001",
+    "end_line_id": "c0_m010_01_040",
+    "mood": "quiet, wistful",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The sister sang well and sang at parting",
+   "His parents look sad when she is mentioned",
+   "Who she is stays secret",
+   "30 portions of bread"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m010_01_016",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "姉さん: his older sister, identity secret",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m028_01",
+  "summary": "A starved flying squirrel is revived by Rachel's hidden sweets that Jan takes.",
+  "tone_profile": "gentle comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m028_01_001",
+    "end_line_id": "c1_m028_01_025",
+    "mood": "gentle comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The nuts failed to grow",
+   "A sweet will not last it long"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m028_02",
+  "summary": "A shopkeeper greets travelers.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c1_m028_02_001",
+    "end_line_id": "c1_m028_02_001",
+    "mood": "plain",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Friendly greeting"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m010_02",
+  "summary": "The troupe leaves Altos to work; Mayu and her sister can finally leave Bozar.",
+  "tone_profile": "plain farewell",
+  "beats": [
+   {
+    "start_line_id": "c0_m010_02_001",
+    "end_line_id": "c0_m010_02_008",
+    "mood": "plain farewell",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Altos invites them to eat his bread",
+   "The gang trouble had kept the sisters in town"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_07",
+  "summary": "Arrival in Viento; they split up; the butler, expecting part-timers Shao arranged, hands out jobs.",
+  "tone_profile": "brisk comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_07_001",
+    "end_line_id": "c1_m031_07_036",
+    "mood": "brisk comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Shao promised five and one extra",
+   "Cellar hauling, sewing, flower picking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_07_020",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "約束通り: Shao already arranged it",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_02",
+  "summary": "At the tavern Shao reveals he took an advance from rich Brion; McBain grumbles that musicians earn by music but is talked round.",
+  "tone_profile": "bickering",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_02_001",
+    "end_line_id": "c1_m031_02_032",
+    "mood": "bickering",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "200 gent each",
+   "Advance already taken for McBain, Forte, Una",
+   "The party is on Rytom Island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_02_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "先方 = Brion's side",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_08",
+  "summary": "The butler gives Forte and Jan the cellar rat job; later Brion thanks them.",
+  "tone_profile": "polite comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_08_001",
+    "end_line_id": "c1_m031_08_017",
+    "mood": "polite comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Forte runs fast; rats in the food cellar"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_12",
+  "summary": "Reminders not to leave town.",
+  "tone_profile": "reminders",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_12_001",
+    "end_line_id": "c1_m031_12_006",
+    "mood": "reminders",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Meet Shao first"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_13",
+  "summary": "A debug list and townspeople lines about Brion, parties, dogs and a squirrel ditty.",
+  "tone_profile": "chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_13_001",
+    "end_line_id": "c1_m031_13_022",
+    "mood": "chatter",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Ditty wording fixed",
+   "Child mispronounces Brion"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_13_014",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぶいーおん is a child's mangled Brion",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m053_02",
+  "summary": "In the cellar McBain sneaks a drink; Forte finds the rats are flying squirrels and feeds them Rachel's sweets.",
+  "tone_profile": "playful, kind",
+  "beats": [
+   {
+    "start_line_id": "c1_m053_02_001",
+    "end_line_id": "c1_m053_02_039",
+    "mood": "playful, kind",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Food is scarce in the forest",
+   "Only today"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m053_02_023",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "Forte reads Jan's barks",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_01",
+  "summary": "Rachel, pricked and irritated by sewing, asks what Forte thinks of Una; servant Deck frets.",
+  "tone_profile": "grumbly comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_01_001",
+    "end_line_id": "c1_m031_01_017",
+    "mood": "grumbly comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Forte says childhood friend and nothing more",
+   "Deck likes the part-time sewing girl"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_01_009",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ししゅー = embroidery",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m053_01",
+  "summary": "Rachel and Shao quit; McBain hands over the sweets she left.",
+  "tone_profile": "grumbling",
+  "beats": [
+   {
+    "start_line_id": "c1_m053_01_001",
+    "end_line_id": "c1_m053_01_025",
+    "mood": "grumbling",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "They worked only as long as the advance covered",
+   "Rachel left sweets for Forte and Una"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_10",
+  "summary": "A ransom letter: the Swing Gang holds Una and two maids; Forte insists on going and McBain backs him.",
+  "tone_profile": "urgent, then confident",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_10_001",
+    "end_line_id": "c1_m031_10_031",
+    "mood": "urgent, then confident",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "One million gent",
+   "Water Harp Cave",
+   "Only a child or an old man may bring it",
+   "Fit men and the hostages die"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_10_015",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "the gang may take money and ask again",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_11",
+  "summary": "Brion agrees; directions; townspeople.",
+  "tone_profile": "confident",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_11_001",
+    "end_line_id": "c1_m031_11_023",
+    "mood": "confident",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Not one gent will be paid",
+   "East fork"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m033_01",
+  "summary": "A timid underling is bullied by his boss into collecting; McBain and Forte frighten him; flying squirrels rout the gang.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c1_m033_01_001",
+    "end_line_id": "c1_m033_01_039",
+    "mood": "farce",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The underling does not want to do bad things",
+   "Forte echoes McBain's threat",
+   "Money first, then hostages"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m033_01_022",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "取引: it is a deal",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m033_02",
+  "summary": "Reunion; Una's piccolo kept the maids calm; squirrels helped. A warning inscription about the Mind's Eye.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c1_m033_02_001",
+    "end_line_id": "c1_m033_02_018",
+    "mood": "relief",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Una played the piccolo",
+   "Those without Mind's Eye should go no further"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_05",
+  "summary": "Butler and seamstress Memul: preparations for Rytom, Rachel quits, kidnapping reactions.",
+  "tone_profile": "busy, tart",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_05_001",
+    "end_line_id": "c1_m031_05_020",
+    "mood": "busy, tart",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Rachel said it was not for her",
+   "Water Harp Cave east fork"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m031_03",
+  "summary": "Brion and townsfolk at several story states; Gilia asks Forte for a private tune.",
+  "tone_profile": "mixed chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_03_001",
+    "end_line_id": "c1_m031_03_025",
+    "mood": "mixed chatter",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "200 gent a day",
+   "Gang caught, now working at the quarry",
+   "Grasino was robbed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_03_020",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "coy, he is a boy: keep it innocent",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

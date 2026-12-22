@@ -1,0 +1,398 @@
+[
+ {
+  "scene_id": "c1_m025_02",
+  "approved": true,
+  "summary": "Trim scare reads well once granny is robbed rather than hurt. c1_m025_02_015 stays right: McBain says their tunes reached the audience that never came, which is his usual brave face.",
+  "issues": [
+   {
+    "line_id": "c1_m025_02_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 被害に遭う is being robbed, not physically hurt. Sugestão: Don't you go scaring my granny. The Swing Gang got to her, and she's been a bundle of nerves ever since.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m025_02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: British phrasing (lot, about). Sugestão: I wonder where that Swing Gang bunch has gotten to by now.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_04",
+  "approved": true,
+  "summary": "Children and soldier keep their voices. c1_m025_04_002 is the riskiest: the soldier cannot scold anyone for pulling posters that were put up without leave, and the English keeps that dry logic.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m025_05",
+  "approved": true,
+  "summary": "Koo's lisp and Shiema's fear hold. c1_m025_05_006 is right: Cammy and Lin are named in Koo's lisp and the promise to come is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m025_06",
+  "approved": true,
+  "summary": "Keet and Dim are distinct. c1_m025_06_005 renders the wind against them as public hostility, which the figure means here.",
+  "issues": [
+   {
+    "line_id": "c1_m025_06_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: British 'about'. Sugestão: You folks better watch out too. There's a band of thieves called the Swing Gang going around.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_07",
+  "approved": true,
+  "summary": "Tavern talk is faithful after removing a British idiom. c1_m025_07_010 keeps the wind blowing against traveling players, echoing McBain's figure.",
+  "issues": [
+   {
+    "line_id": "c1_m025_07_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Touting for custom' is British. Sugestão: I know how you feel, I do. But I'd rather you didn't drum up business inside my place.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_08",
+  "approved": true,
+  "summary": "Joke townsfolk work. c1_m025_08_019 keeps Chiba's escalating list ending in a second shouted action.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m025_09",
+  "approved": true,
+  "summary": "Rachel's pep talk works with the chest and belly joke restored and Shao speaking of himself as I. c1_m025_09_032 is right: Keet accepts being called stubborn.",
+  "issues": [
+   {
+    "line_id": "c1_m025_09_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: おじさん about himself is 'I'. Sugestão: Come on now, smile, smile. I'm gonna make a funny faaace!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m025_09_025",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: おじさん about himself is 'I', and the chest/belly pun answers holding the head high. Sugestão: ...Th-That's right. Me, I hold my belly high too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m027_01",
+  "approved": true,
+  "summary": "Riddle order is intact and Shao's copy of Una now has her drawn-out vowels. c1_m027_01_005 keeps right, right, left, right, left.",
+  "issues": [
+   {
+    "line_id": "c1_m027_01_025",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Shao says this in Una's drawn-out way; Forte then praises the impression. Sugestão: Let's get goooing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m027_01_031",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: なぁに、もぅ is a pouting 'oh, stop it'; 'what a thiing' means nothing. Sugestão: Whaaat? Oh, honestlyyy...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m049_01",
+  "approved": true,
+  "summary": "Inscriptions follow the fixed verse. c1_m049_01_010 uses the Recurring lines wording line by line.",
+  "issues": [
+   {
+    "line_id": "c1_m049_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Forte and the others' bags' is clumsy. Sugestão: {C13}The chest held a resonance stone, '{ITEM}.' But their bags were full, so Forte and the others had to leave the {ITEM} behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_04",
+  "approved": true,
+  "summary": "Galenno's invitation and McBain's answer are complete. c1_m023_04_008 keeps the condition of arriving in time without promising to go.",
+  "issues": [
+   {
+    "line_id": "c1_m023_04_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It's spot on' is British and odd for a finished score. Sugestão: Finished and polished!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_05",
+  "approved": true,
+  "summary": "The scrambled idiom now lands and Rachel's correction answers it. c1_m023_05_027 keeps sincerity as the only way and the separation from the Swing Gang.",
+  "issues": [
+   {
+    "line_id": "c1_m023_05_007",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: The scrambled idiom is not a readable joke. Sugestão: Aww, I've got stomachs in my butterflies!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m023_05_008",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: The correction must answer the scramble. Sugestão: Butterflies in your stomach, you mean. Are you nervous, Dad?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_09",
+  "approved": true,
+  "summary": "Same exchange as the stage talk, fixed alike. c1_m023_09_013 keeps the bible's sample line for holding the head high.",
+  "issues": [
+   {
+    "line_id": "c1_m023_09_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: おじさん about himself is 'I'. Sugestão: Come on now, smile, smile. I'm gonna make a funny faaace!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m023_09_014",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Same as 025_09_025. Sugestão: ...Th-That's right. Me, I hold my belly high too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_10",
+  "approved": true,
+  "summary": "The low point reads naturally. c1_m023_10_014 is right: the show must clear the names of musicians everywhere, which is why good is not enough.",
+  "issues": [
+   {
+    "line_id": "c1_m023_10_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Have a stroll' is British. Sugestão: Guess we'll take a little stroll and hunt for spice.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_11",
+  "approved": true,
+  "summary": "The children's arrival is warm. c1_m023_11_014 credits Bruce as arranger and keeps the piece's title.",
+  "issues": [
+   {
+    "line_id": "c1_m023_11_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Calqued word order. Sugestão: The little audience truly delighted in the music Forte and the others played.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_01",
+  "approved": true,
+  "summary": "Farewell is faithful. c1_m023_01_017 keeps Rachel teasing McBain that he will grow young with a beauty along.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m026_01",
+  "approved": true,
+  "summary": "Sign and variants are consistent. c1_m026_01_025 keeps Cammy's small adventure that went too far.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m010_01",
+  "approved": true,
+  "summary": "Altos's story stays gentle and gives nothing away about who the sister is. c0_m010_01_024 keeps the field, the bell-clear voice and the mother's arms.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m028_01",
+  "approved": true,
+  "summary": "Starved squirrel scene is clear. c1_m028_01_024 keeps McBain's inference that the nut crop failed.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m028_02",
+  "approved": true,
+  "summary": "Single greeting, faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m010_02",
+  "approved": true,
+  "summary": "Leave-taking fixed where Altos answers McBain's apology. c0_m010_02_007 keeps that the gang trouble is over and they may set out.",
+  "issues": [
+   {
+    "line_id": "c0_m010_02_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: こちらこそ answers McBain's apology; 'The pleasure's mine' does not. Sugestão: No, I'm the one who should apologize. I'm sorry everything's been such a rush.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_07",
+  "approved": true,
+  "summary": "Job assignment is clear after removing British idioms. c1_m031_07_020 keeps the headcount of five plus one extra.",
+  "issues": [
+   {
+    "line_id": "c1_m031_07_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'A spot of' is British. Sugestão: Guess I'll do a little nosing around. So, Master, let's split into two parties.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_07_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Hang on here a tick' is British. Sugestão: Hang tight a second.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_02",
+  "approved": true,
+  "summary": "Shao's advance and McBain's pride come through. c1_m031_02_021 keeps the creed that a musician eats by his music.",
+  "issues": [
+   {
+    "line_id": "c1_m031_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Have got touchy' is British. Sugestão: It's not as bad as Trim, but folks here seem to have gotten touchy about traveling players too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Rushed off his feet' is British. Sugestão: That rich Mr. Brion is running himself ragged getting ready to go to the party.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_08",
+  "approved": true,
+  "summary": "Rat job is faithful. c1_m031_08_009 keeps the butler's turn from runner to rat.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_12",
+  "approved": true,
+  "summary": "Reminders agree with each other. c1_m031_12_005 names Shao and Rachel for the party to be met.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_13",
+  "approved": true,
+  "summary": "Townspeople and debug lines are fine. c1_m031_13_015 uses the fixed ditty, one verse per line.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m053_02",
+  "approved": true,
+  "summary": "Cellar scene is warm and plain. c1_m053_02_024 reads Jan's meaning correctly before the food request.",
+  "issues": [
+   {
+    "line_id": "c1_m053_02_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Tell me off' is British. Sugestão: But if I feed them anything that's lying around here, the butler will scold me. ...Oh, I know.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_01",
+  "approved": true,
+  "summary": "Rachel's sewing grumbles fixed for American idiom. c1_m031_01_007 keeps Forte's plain childhood friendship with nothing added.",
+  "issues": [
+   {
+    "line_id": "c1_m031_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Winds me up' is British. Sugestão: And that only gets on my nerves even more...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: British 'about' and 'don't much fancy it'. Sugestão: I've got to go on an errand, but with the Swing Gang around, I really don't want to.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m053_01",
+  "approved": true,
+  "summary": "Quitting and sweets are clear. c1_m053_01_020 keeps that Rachel left them for Forte and Una out of guilt.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_10",
+  "approved": true,
+  "summary": "The ransom letter is now complete and sounds like a villain's note. c1_m031_10_012 keeps place, who may bring the money and the threat.",
+  "issues": [
+   {
+    "line_id": "c1_m031_10_011",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Ransom letter was trimmed. Sugestão: 'We have the three girls in our hands. If you value their lives, have one million gent ready.'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_10_012",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Ransom letter was trimmed to a note. Sugestão: 'We trade at Water Harp Cave. A child or an old man must bring the money. Send a strong man, and the hostages die at once.'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_10_028",
+    "kind": "omission",
+    "detail": "CORRIGIDO: McBain's line was clipped. Sugestão: Long story short, we're traveling players by trade, and that bunch has ruined business. We were just thinking something had to be done.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_11",
+  "approved": true,
+  "summary": "Terms and directions are faithful. c1_m031_11_007 keeps that not a single gent will be paid.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m033_01",
+  "approved": true,
+  "summary": "Bluster and echo work. c1_m033_01_030 echoes McBain's childish threat as Forte does.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m033_02",
+  "approved": true,
+  "summary": "Reunion is faithful. c1_m033_02_004 keeps that Una's piccolo gave them heart.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_05",
+  "approved": true,
+  "summary": "Butler stays formal and Memul tart. c1_m031_05_015 keeps Rachel's reason for quitting.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_03",
+  "approved": true,
+  "summary": "Townsfolk states are consistent. c1_m031_03_020 keeps Gilia's coy request innocent.",
+  "issues": [
+   {
+    "line_id": "c1_m031_03_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'How welcome' is translationese. Sugestão: You know something of the martial arts? What a comfort. I'm counting on you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m031_03_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Wordy and over the box. Sugestão: You people mustn't go to Grasino's. The Swing Gang only just robbed him. If he sees traveling players, he'll fly into a rage.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
