@@ -1281,7 +1281,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ツインコンペ	Twin Compe	monstro; ed4
 ツインテイル	Twin Tail	monstro; ed3
 ツイン・ローリング	Twin Rolling	magia/golpe; ed4
-ツノりす	Horn Squirel	monstro; ed5
+ツノりす	Hornsquirrel	ed5; monstro; ed5
 ツノギャイ	Horn Gyai	monstro; ed5
 ツベルフ	Zwolf	pessoa; ed5
 ティア	Tia	pessoa; gênero f; ed4
@@ -1495,7 +1495,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ヌメロス	Numeros	lugar,país; ed5
 ヌメロス    入国	Numeros Entry Stamp	item; ed5
 ヌメロス    出国	Numeros Exit Stamp	item; ed5
-ヌメロス兵	Numeros Army	monstro; ed5
+ヌメロス兵	NumerosGuard	ed5; monstro; ed5
 ヌメロス兵士	Numeros Soldier	pessoa; ed5
 ヌメロス軍艦	Numeros Warship	lugar; ed5
 ヌルー	Nuru	pessoa; gênero m; ed3
@@ -1988,13 +1988,13 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ペスカ	Pesca	pessoa,pessoa (figurante); gênero m; ed3,ed4
 ペスター	Pester	pessoa,pessoa (figurante); gênero m; ed3
 ペドロ	Pedro	marionete,pessoa; gênero m; ed5
-ペニソラ	Penisola	ed5; península em italiano; lugar,país; ed5
-ペニソラ    入国	Penisola Entry Stamp	item; ed5
-ペニソラ    出国	Penisola Exit Stamp	item; ed5
-ペニソラ公国	Duchy of Penisola	país; ed5
-ペニソラ公爵	Duke Penisola	título; gênero m; ed5
-ペニソラ兵士	Penisola Soldier	pessoa; ed5
-ペニソラ大使	Penisola Ambassador	pessoa; ed5
+ペニソラ	Peninsola	ed5; península em italiano; lugar,país; ed5
+ペニソラ    入国	Peninsola Entry Stamp	ed5; item; ed5
+ペニソラ    出国	Peninsola Exit Stamp	ed5; item; ed5
+ペニソラ公国	Duchy of Peninsola	ed5; país; ed5
+ペニソラ公爵	Duke Peninsola	ed5; título; gênero m; ed5
+ペニソラ兵士	Peninsola Soldier	pessoa; ed5
+ペニソラ大使	Peninsola Ambassador	pessoa; ed5
 ペネ	Penne	ed3; "Pene" é pênis em espanhol e italiano; pessoa; gênero f; ed3
 ペブラ	Pebra	pessoa,pessoa (figurante); gênero m; ed3
 ペブル	Pebble	personagem; gênero m; ed5
@@ -2039,7 +2039,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ボツ最終巻	Scrapped Final Vol.	item; ed4
 ボツ１０巻	Scrapped Vol. 10	item; ed4
 ボツ１１巻	Scrapped Vol. 11	item; ed4
-ボムトータス	Bomb Tortois	monstro; ed5
+ボムトータス	Bomb Turtle	ed5; monstro; ed5
 ボラン	Bolan	pessoa; ed3
 ボリー	Bolly	pessoa; gênero m; ed3
 ボルカノン	Volcanon	monstro; ed5
@@ -3188,9 +3188,9 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 戦士の鎧	Warrior's Armor	item; ed5
 戦士シドール	Sidor the Warrior	pessoa; ed5
 戦槌トール	War Hammer Thor	item; ed4
-戸惑い	Wavering	item; ed5
-戸惑い　ハリイアップ	Wavering: Hurry Up	golpe; ed5
-戸惑いの共鳴石	Wavering Resonance Stone	item; ed5
+戸惑い	Doubt	ed5; item; ed5
+戸惑い　ハリイアップ	Doubt: Hurry Up	ed5; golpe; ed5
+戸惑いの共鳴石	Doubt Resonance Stone	ed5; item; ed5
 手下	Henchman	pessoa; ed4
 手下たち	Henchmen	pessoa; ed4
 手下の声	Henchman's Voice	rótulo; ed4
@@ -3381,7 +3381,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 水夫ライアン	Ryan the Sailor	pessoa; ed5
 水底のメロディー	Melody of the Deep	ed5; livro de Leone e música perdida; item,obra,obra musical; ed5
 水底の子守唄	Lullaby of the Deep	ed5
-水底の子守歌	Undersea Lullaby	música; ed5
+水底の子守歌	Lullaby of the Deep	ed5; música; ed5
 水底の民	People of the Deep	ed5; descendem do Blue People; povo; ed5
 水晶のロッド	Crystal Rod	item; ed3
 水晶の衣	Crystal Raiment	magia/golpe; ed4
@@ -3672,7 +3672,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 神速カリメ	Swift Calime	monstro; ed4
 神鎧クリュプトン	Divine Armor Krypton	item; ed4
 祠の鍵	Shrine Key	item; ed5
-禊	Purification	frase,item; ed5
+禊	Ablution	ed5; frase,item; ed5
 禊　コンテレクト	Ablution: Contelect	magia; ed5
 禊　リカバリー	Ablution: Recovery	magia; ed5
 禊の共鳴石	Ablution Resonance Stone	item; ed5
