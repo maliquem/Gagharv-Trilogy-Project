@@ -21,7 +21,14 @@
   "scene_id": "c1_088_ev02",
   "approved": true,
   "summary": "Aprovada. Risco em c1_088_ev02_002: profecia fixada; 'short pants' mantido em 007, 009 e 020.",
-  "issues": []
+  "issues": [
+   {
+    "line_id": "c1_088_ev02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"you lot\" é britanismo. Sugestão: Sorry, but with you people along, you'd only slow me down.",
+    "blocks_approval": false
+   }
+  ]
  },
  {
   "scene_id": "c1_088_np",
@@ -145,6 +152,12 @@
     "kind": "stiff",
     "detail": "CORRIGIDO: ヒマでヒマで virou \"sitting and sitting\". Sugestão: With all the Galga uproar, every sailing's been canceled. So I've got nothing, and I mean nothing, to do at work.",
     "blocks_approval": false
+   },
+   {
+    "line_id": "c1_110_np01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"ever so\" é britanismo. Sugestão: Usually it's so busy here, with passengers and cargo from Ambisch.",
+    "blocks_approval": false
    }
   ]
  },
@@ -237,6 +250,12 @@
     "line_id": "c2_052_np_012",
     "kind": "stiff",
     "detail": "CORRIGIDO: Final da fala com cara de tradução. Sugestão: The people here watch Dice next door prospering more and more, and it's made them gloomy. I know it does no good to compare and feel low, but we just can't help it. We're so fed up we don't even want to work, and now even the will to keep going is about to give out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_052_np_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that lot\" é britanismo. Sugestão: The people here may not have much life in them, but they're not like those folks who think money is everything.",
     "blocks_approval": false
    }
   ]

@@ -1,0 +1,876 @@
+[
+ {
+  "scene_id": "c2_053_np",
+  "summary": "After the song breaks off, Darts people give up again; smith Gil still believes in them and opens his shop to the pilgrims.",
+  "tone_profile": "quiet resignation, one warm craftsman",
+  "beats": [
+   {
+    "start_line_id": "c2_053_np_001",
+    "end_line_id": "c2_053_np_030",
+    "mood": "defeat then warmth",
+    "pacing_hint": "separate speakers, slow"
+   }
+  ],
+  "invariants": [
+   "Angie blames the strangers for jinxing things",
+   "Gil asks them not to talk about him in other towns"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_053_np_004",
+    "resolved_subject": "our luck",
+    "addressee": "Julio and Chris",
+    "register_level": "child",
+    "idiom_or_pun": "げんが切れた = the luck was broken",
+    "subtext": "hurt child lashing out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_053_np_008",
+    "resolved_subject": "Troba is too good for Darts",
+    "addressee": "pilgrims",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "self-blame",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_051_ev01",
+  "summary": "Troba leaves, Darts has found its will again; mayor promises to beat Dice; Roulet brings lentils.",
+  "tone_profile": "hopeful farewell",
+  "beats": [
+   {
+    "start_line_id": "c2_051_ev01_001",
+    "end_line_id": "c2_051_ev01_037",
+    "mood": "gratitude",
+    "pacing_hint": "easy, unhurried"
+   }
+  ],
+  "invariants": [
+   "Troba only played what everyone felt",
+   "lentils will turn the poison marsh into fields",
+   "Roulet always brings lentils"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_051_ev01_013",
+    "resolved_subject": "Lodi's words",
+    "addressee": "Lodi",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "Lodi's tough talk revived Troba",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_051_ev01_035",
+    "resolved_subject": "Julio and company",
+    "addressee": "narration",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_024_ev01",
+  "summary": "Arrival at Dice; Roulet rushes off; the kids remember Ragpick's Thanksgiving Festival; item shop.",
+  "tone_profile": "light comedy, homesickness",
+  "beats": [
+   {
+    "start_line_id": "c2_024_ev01_001",
+    "end_line_id": "c2_024_ev01_030",
+    "mood": "eager, then wistful",
+    "pacing_hint": "quick banter"
+   }
+  ],
+  "invariants": [
+   "Lodi does not know brioche or Jack Rose",
+   "brioche is Chris's mother's, Jack Rose Julio's father's"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_024_ev01_007",
+    "resolved_subject": "these townsfolk",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "まいった = they are too much",
+    "subtext": "all obsessed with gambling",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_024_ev01_019",
+    "resolved_subject": "Roulet",
+    "addressee": "to himself",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_051_ev02",
+  "summary": "Angie and the children show Roulet their dance; she calls him old man.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_051_ev02_001",
+    "end_line_id": "c2_051_ev02_012",
+    "mood": "joy",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "Roulet minds being called old man and is not heard"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_051_ev02_004",
+    "resolved_subject": "we practiced for Roulet",
+    "addressee": "Roulet",
+    "register_level": "child",
+    "idiom_or_pun": "ルーレ without さん",
+    "subtext": "childlike familiarity",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_052_ev",
+  "summary": "Julio, Chris and Lodi react to a sudden letdown; Lodi grudgingly admires a woman's nerve.",
+  "tone_profile": "surprised complaint",
+  "beats": [
+   {
+    "start_line_id": "c2_052_ev_001",
+    "end_line_id": "c2_052_ev_003",
+    "mood": "shock",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Lodi's line praises nerve in a woman"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_052_ev_003",
+    "resolved_subject": "a woman, unnamed",
+    "addressee": "unnamed woman",
+    "register_level": "rough",
+    "idiom_or_pun": "女にしとくのが惜しい = too good to be a woman",
+    "subtext": "dry admiration",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_051_np",
+  "summary": "Revived Darts villagers talk of work and welcome.",
+  "tone_profile": "hopeful",
+  "beats": [
+   {
+    "start_line_id": "c2_051_np_001",
+    "end_line_id": "c2_051_np_005",
+    "mood": "energy",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "the poison marsh will be filled in"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_024_ev02",
+  "summary": "Weapon shop menu in Dice; 14 pia to the goa, the Chanom going rate.",
+  "tone_profile": "polite shop talk",
+  "beats": [
+   {
+    "start_line_id": "c2_024_ev02_001",
+    "end_line_id": "c2_024_ev02_011",
+    "mood": "neutral",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "rate is low but standard in Chanom"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_054_np",
+  "summary": "After the concert Darts is grateful and hopeful; Gil will put his skill to work for the village.",
+  "tone_profile": "gratitude",
+  "beats": [
+   {
+    "start_line_id": "c2_054_np_001",
+    "end_line_id": "c2_054_np_024",
+    "mood": "hope",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "Gil now serves the village"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_054_np_006",
+    "resolved_subject": "Darts",
+    "addressee": "pilgrims",
+    "register_level": "child",
+    "idiom_or_pun": "おいら, ダイスみたく",
+    "subtext": "boy's dream",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_024_np01",
+  "summary": "Dice townspeople praise the casino wealth, while some note the gap with Darts; Glark cannot choose what to play.",
+  "tone_profile": "cheerful surface, unease underneath",
+  "beats": [
+   {
+    "start_line_id": "c2_024_np01_001",
+    "end_line_id": "c2_024_np01_038",
+    "mood": "boast and doubt",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "Baron started the national casino",
+   "Chanom: rich Dice next to poor Darts",
+   "rumor: Darts poison swamp is a witch's curse",
+   "casino in place for 20 years"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_024_np01_018",
+    "resolved_subject": "travel advice",
+    "addressee": "travelers",
+    "register_level": "polite",
+    "idiom_or_pun": "備えあれば憂いなし",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_024_np01_021",
+    "resolved_subject": "my husband",
+    "addressee": "stranger",
+    "register_level": "plain",
+    "idiom_or_pun": "うちの人 = husband",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_024_np02",
+  "summary": "Camil swaps an item for three swordsman primers because he wants to impress girls.",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c2_024_np02_001",
+    "end_line_id": "c2_024_np02_013",
+    "mood": "dreamy",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "he wants all three volumes"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_024_np02_002",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "まさかとは思うけど = long shot question",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_025_ev",
+  "summary": "Dice Cando, Chapel, money changer menu; gossip about the slums and an old woman who met the White Witch.",
+  "tone_profile": "shop formulas, gossip",
+  "beats": [
+   {
+    "start_line_id": "c2_025_ev_001",
+    "end_line_id": "c2_025_ev_037",
+    "mood": "neutral then curious",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "old woman says she met the witch 20 years ago",
+   "the slums are properly called Darts",
+   "no coins may leave the casino"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_025_ev_019",
+    "resolved_subject": "you need 100 pia",
+    "addressee": "customer",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_025_ev_035",
+    "resolved_subject": "the old woman",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "会ったとか会わないとか = so the story goes",
+    "subtext": "disbelief",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_026_ev02",
+  "summary": "Chance's gossip about the slums shown again.",
+  "tone_profile": "gossip",
+  "beats": [
+   {
+    "start_line_id": "c2_026_ev02_001",
+    "end_line_id": "c2_026_ev02_006",
+    "mood": "curious",
+    "pacing_hint": "same as before"
+   }
+  ],
+  "invariants": [
+   "same wording as c2_025_ev"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_059_ev01",
+  "summary": "Blackjack with dealer Kiddy: rules, taunts, wins and losses.",
+  "tone_profile": "playful, teasing",
+  "beats": [
+   {
+    "start_line_id": "c2_059_ev01_001",
+    "end_line_id": "c2_059_ev01_040",
+    "mood": "game",
+    "pacing_hint": "snappy, random order"
+   }
+  ],
+  "invariants": [
+   "ties go to the dealer, who shows her second card",
+   "8 cards maximum",
+   "convert coins at Manny's before leaving"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_059_ev01_005",
+    "resolved_subject": "dealer wins ties",
+    "addressee": "player",
+    "register_level": "feminine casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_059_ev01_019",
+    "resolved_subject": "you have won a lot",
+    "addressee": "player",
+    "register_level": "casual",
+    "idiom_or_pun": "勝ち逃げ = quit while ahead",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_059_ev02",
+  "summary": "Player bets more coins than held.",
+  "tone_profile": "sharp",
+  "beats": [
+   {
+    "start_line_id": "c2_059_ev02_001",
+    "end_line_id": "c2_059_ev02_001",
+    "mood": "warning",
+    "pacing_hint": "one line"
+   }
+  ],
+  "invariants": [
+   "not enough coins"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_025_np01",
+  "summary": "Casino regulars, inn, Manny's coin math; word that manager Ribale has marked Roulet.",
+  "tone_profile": "chatty",
+  "beats": [
+   {
+    "start_line_id": "c2_025_np01_001",
+    "end_line_id": "c2_025_np01_040",
+    "mood": "gambling talk",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "Ribale means to strip Roulet of his winnings",
+   "10 coins cost 100 pia, sell at 7 each",
+   "Lodi asks to share the room"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_025_np01_012",
+    "resolved_subject": "Roulet's odds are bad",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "ブが悪い",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_025_np01_038",
+    "resolved_subject": "either of the two",
+    "addressee": "Julio/Chris",
+    "register_level": "theatrical",
+    "idiom_or_pun": "",
+    "subtext": "coins ringing or dizziness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_025_np02",
+  "summary": "Waiter's greeting.",
+  "tone_profile": "formal",
+  "beats": [
+   {
+    "start_line_id": "c2_025_np02_001",
+    "end_line_id": "c2_025_np02_001",
+    "mood": "neutral",
+    "pacing_hint": "one line"
+   }
+  ],
+  "invariants": [
+   "stock welcome"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_063_ev",
+  "summary": "Three Capitals Bridge: Julio says sightseeing only, Chris corrects him; no toll or pass.",
+  "tone_profile": "light banter",
+  "beats": [
+   {
+    "start_line_id": "c2_063_ev_001",
+    "end_line_id": "c2_063_ev_015",
+    "mood": "arrival",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "only the head count is taken",
+   "Lodi was moved the first time he crossed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_063_np",
+  "summary": "Keepers and tourists on the bridge; Iter warns of soldiers and Galga at Bolt; Lodi wants to arrive first.",
+  "tone_profile": "sightseeing with rising alarm",
+  "beats": [
+   {
+    "start_line_id": "c2_063_np_001",
+    "end_line_id": "c2_063_np_014",
+    "mood": "calm then urgent",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "Galga has not yet appeared",
+   "soldiers from Amdera Castle are gathering"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_063_np_003",
+    "resolved_subject": "Oldos cannot be crossed",
+    "addressee": "pilgrims",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_026_ev01",
+  "summary": "Casino floor rules; going up to look for Roulet; shop formulas repeated.",
+  "tone_profile": "practical, formulas",
+  "beats": [
+   {
+    "start_line_id": "c2_026_ev01_001",
+    "end_line_id": "c2_026_ev01_039",
+    "mood": "worry then routine",
+    "pacing_hint": "mixed"
+   }
+  ],
+  "invariants": [
+   "coins are floor specific",
+   "Red asked them to look after Roulet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_026_ev01_002",
+    "resolved_subject": "Red asked us",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_026_ev01_021",
+    "resolved_subject": "card truth and bluff",
+    "addressee": "player",
+    "register_level": "theatrical",
+    "idiom_or_pun": "虚実 = feints and truths",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_064_ev",
+  "summary": "Guide Ex explains the bridge name and the Witch's Stepping Stone; 10,000th crosser gag.",
+  "tone_profile": "cheerful tour, then comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_064_ev_001",
+    "end_line_id": "c2_064_ev_036",
+    "mood": "curious then comic",
+    "pacing_hint": "chirpy"
+   }
+  ],
+  "invariants": [
+   "Chanom, Ambisch and Oldos paid for the bridge; Oldos gave aid without being connected",
+   "witches walked the whole land",
+   "either Passin or the party is the 10,000th"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_064_ev_022",
+    "resolved_subject": "you just missed it",
+    "addressee": "crosser",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_064_ev_034",
+    "resolved_subject": "I was too late",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_064_np",
+  "summary": "Tourists and keepers; soap prize gag.",
+  "tone_profile": "comic small talk",
+  "beats": [
+   {
+    "start_line_id": "c2_064_np_001",
+    "end_line_id": "c2_064_np_025",
+    "mood": "light",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "Passin guesses the prize is soap"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_064_np_013",
+    "resolved_subject": "a small child thinks she can fly",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_064_np_018",
+    "resolved_subject": "that man",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "花を持たせる = let him have the glory",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_026_np01",
+  "summary": "Casino blocks on a return visit, inn, Dealer Kiddy.",
+  "tone_profile": "chatty",
+  "beats": [
+   {
+    "start_line_id": "c2_026_np01_001",
+    "end_line_id": "c2_026_np01_040",
+    "mood": "gambling talk",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "same lines as c2_025_np01 where identical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_026_np01_036",
+    "resolved_subject": "slum children too",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sympathy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_026_np02",
+  "summary": "Glark wins thanks to them and tips them; Blume lost again.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_026_np02_001",
+    "end_line_id": "c2_026_np02_011",
+    "mood": "joy and grumbling",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Glark followed their advice (card or roulette)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_026_np02_011",
+    "resolved_subject": "Blume jokes that he funds the state",
+    "addressee": "self",
+    "register_level": "rough",
+    "idiom_or_pun": "名誉市民 = model citizen",
+    "subtext": "sarcasm",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_069_ev01",
+  "summary": "Fort Dotta blocks the road because of Galga; the kids pester the gatekeeper and Chris climbs the lookout.",
+  "tone_profile": "comic urgency",
+  "beats": [
+   {
+    "start_line_id": "c2_069_ev01_001",
+    "end_line_id": "c2_069_ev01_040",
+    "mood": "nagging then scouting",
+    "pacing_hint": "rapid repetition"
+   }
+  ],
+  "invariants": [
+   "Galga is still at Lop Island",
+   "there is a little time"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_069_ev01_017",
+    "resolved_subject": "last time",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "they slipped past before",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_069_ev01_020",
+    "resolved_subject": "I'll pass",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "ボクはいいよ = no thanks",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_069_np01",
+  "summary": "Stranded travelers; peddler Comel; Passin suggests luring the east gatekeeper away.",
+  "tone_profile": "plotting comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_069_np01_001",
+    "end_line_id": "c2_069_np01_039",
+    "mood": "frustration then plan",
+    "pacing_hint": "separate speakers"
+   }
+  ],
+  "invariants": [
+   "pester the gatekeeper until he chases, then run through",
+   "Galga is being led by torchlight, special torches from Nelva",
+   "Passin beat them to the 10,000th prize (branch)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_069_np01_022",
+    "resolved_subject": "guards cannot be persuaded",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "スキをつく",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_069_np02",
+  "summary": "A stranded woman traveler.",
+  "tone_profile": "polite complaint",
+  "beats": [
+   {
+    "start_line_id": "c2_069_np02_001",
+    "end_line_id": "c2_069_np02_003",
+    "mood": "waiting",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "she was going to Bolt too"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_069_ev02",
+  "summary": "The guard is slipped; Julio giggles to Lodi about glimpsed underpants (childish gag); arrival greeting, sign, watch tower.",
+  "tone_profile": "comic, childish",
+  "beats": [
+   {
+    "start_line_id": "c2_069_ev02_001",
+    "end_line_id": "c2_069_ev02_040",
+    "mood": "triumph, then worry",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "keep the peek gag childish, nothing sensual",
+   "sign distances 1101 and 1227 milo",
+   "east road is closed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_069_ev02_002",
+    "resolved_subject": "Lodi did not lure well",
+    "addressee": "Lodi",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_069_ev02_020",
+    "resolved_subject": "underpants",
+    "addressee": "Lodi, whispered",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "childish giggle",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_069_ev02_023",
+    "resolved_subject": "someone up high",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "envy, subject hidden",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_028_np",
+  "summary": "Roulet on an endless roulette streak against manager Ribale; Chris tells him to stop.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_028_np_001",
+    "end_line_id": "c2_028_np_031",
+    "mood": "gleeful and despairing",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Roulet never cheats and has not lost once",
+   "Ribale fears Baron's scolding"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_028_np_007",
+    "resolved_subject": "me a mark",
+    "addressee": "Ribale",
+    "register_level": "old man",
+    "idiom_or_pun": "カモ = easy mark",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_028_np_023",
+    "resolved_subject": "I can win and leave",
+    "addressee": "Ribale",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "cheerful confidence that he can",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_029_ev01",
+  "summary": "Meyer offers to lend casino gold coins for a red-or-black bet, then suggests doubling up.",
+  "tone_profile": "silky lure",
+  "beats": [
+   {
+    "start_line_id": "c2_029_ev01_001",
+    "end_line_id": "c2_029_ev01_040",
+    "mood": "tempting",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "0 means the house wins",
+   "Meyer takes back the loan",
+   "the trick must not be hinted"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_029_ev01_013",
+    "resolved_subject": "let's do it",
+    "addressee": "Julio and Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_029_ev01_039",
+    "resolved_subject": "Julio does not know the rule",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "あれね",
+    "subtext": "bluffing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

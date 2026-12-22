@@ -1,0 +1,300 @@
+[
+ {
+  "scene_id": "c2_053_np",
+  "approved": true,
+  "summary": "Risco em c2_053_np_004: げんが切れた virou 'broke our luck', sentido certo.",
+  "issues": [
+   {
+    "line_id": "c2_053_np_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that lot\" é britanismo. Sugestão: The people here may not have much life in them, but they're not like those folks who think money is everything.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_051_ev01",
+  "approved": true,
+  "summary": "Risco em c2_051_ev01_035: narração diz que Julio e os outros entregam as lentilhas.",
+  "issues": [
+   {
+    "line_id": "c2_051_ev01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"you see if we don't\" é britanismo. Sugestão: Oh, don't lose to Dice, eh? That's right! We'll make this a finer village than Dice, just you wait and see!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_024_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_024_ev01_015: Lodi não conhece brioche nem Jack Rose e o inglês mostra isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_051_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_051_ev02_011: Roulet reclama do 'Old Man' e não é ouvido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_052_ev",
+  "approved": true,
+  "summary": "Risco em c2_052_ev_003: alvo do elogio é incerto; a nova linha serve aos dois casos.",
+  "issues": [
+   {
+    "line_id": "c2_052_ev_003",
+    "kind": "address",
+    "detail": "CORRIGIDO: Não se sabe se Lodi fala com a mulher ou dela; \"she\" decide o que o japonês deixa aberto. Sugestão: Well, now. That's some nerve. Almost wasted on a woman.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_051_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_051_np_005: o pântano será aterrado, 'fill in' certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_024_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_024_ev02_006: 14 pia por goa e taxa de Chanom mantidos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_054_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_054_np_009: a fala junta o convite de Gil com a frase repetida e continua coerente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_024_np01",
+  "approved": true,
+  "summary": "Risco em c2_024_np01_026: escolha entre cartas e roleta casa com as opções 028-031.",
+  "issues": [
+   {
+    "line_id": "c2_024_np01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"too\" solto no meio. Sugestão: And we have Lord Baron to thank for that, too. He's the one who first proposed that the nation run a casino.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_024_np01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"most ideal\" é decalque. Sugestão: Dice is planned down to the last block. It's about as ideal as a city gets. Everybody who comes here is jealous.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_024_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_024_np02_002: pede os três volumes, mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_025_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_025_ev_035: o boato sobre a velha que viu a bruxa fica incerto, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_026_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_026_ev02_005: igual à cena 025.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_059_ev01",
+  "approved": true,
+  "summary": "Risco em c2_059_ev01_005: empate é da banca e limite de 8 cartas corretos.",
+  "issues": [
+   {
+    "line_id": "c2_059_ev01_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: やったわ não é \"I did it\". Sugestão: Yes! Got you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_059_ev02",
+  "approved": true,
+  "summary": "Aprovada. Só uma fala, apostar mais do que tem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_025_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_025_np01_038: moedas ou tontura preservados.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_025_np02",
+  "approved": true,
+  "summary": "Aprovada. Saudação do garçom.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_063_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_063_ev_007: Chris corrige Julio e confirma a entrada em Ambisch.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_063_np",
+  "approved": true,
+  "summary": "Risco em c2_063_np_011: soldados de Amdera e Galga como boato.",
+  "issues": [
+   {
+    "line_id": "c2_063_np_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"stick to the land\" é decalque de 陸づたい. Sugestão: You can't pass through Oldos, so travelers had no choice but to go the long way around overland through Udor.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_026_ev01",
+  "approved": true,
+  "summary": "Risco em c2_026_ev01_021: 虚実 virou verdade e mentira das cartas. 001-002 diferem do lote 009, ainda não aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_064_ev",
+  "approved": true,
+  "summary": "Risco em c2_064_ev_010: Oldos deu auxílio sem ter ligação, mantido.",
+  "issues": [
+   {
+    "line_id": "c2_064_ev_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 記念すべき pendurado no fim soa traduzido. Sugestão: What a moment! You're number ten thousand to use the Three Capitals Bridge!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_064_ev_029",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"You're the ten thousandth people\" é erro. Sugestão: What a moment! Your party is number ten thousand to cross the Three Capitals Bridge!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_064_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_064_np_018: 花を持たせる virou deixar o velho ter o seu momento.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_026_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_026_np01_036: compaixão pelas crianças dos slums mantida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_026_np02",
+  "approved": true,
+  "summary": "Risco em c2_026_np02_011: piada do cidadão honorário mantida.",
+  "issues": [
+   {
+    "line_id": "c2_026_np02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Cauda \"I am\" é britânica. Sugestão: That makes me a model citizen, huh?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_069_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_069_ev01_026: Galga ainda não cruzou o mar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_069_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_069_np01_022: plano de pegar o porteiro desprevenido claro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_069_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_069_np02_002: ela também ia a Bolt.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_069_ev02",
+  "approved": true,
+  "summary": "Risco em c2_069_ev02_023: rótulo Chris e sujeito oculto; o inglês não diz quem sobe.",
+  "issues": [
+   {
+    "line_id": "c2_069_ev02_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: へ、へへ é a risadinha de Julio, não \"nada\". Sugestão: Heh,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_069_ev02_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: へ、へへ é a risadinha de Julio, não \"nada\". Sugestão: heh heh,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_069_ev02_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: へ、へへ é a risadinha de Julio, não \"nada\". Sugestão: oh, it's nothing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_069_ev02_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 命には変えられない soa decalcado. Sugestão: Nothing's worth your life, you know. You'd better take it easy here for a while.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_069_ev02_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"all over\" ambíguo. Sugestão: What, coming back to the fort? I don't mind letting you in, but if you want out again, you'll have to play tag with me all over again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_028_np",
+  "approved": true,
+  "summary": "Risco em c2_028_np_023: Roulet responde que consegue sair ganhando.",
+  "issues": [
+   {
+    "line_id": "c2_028_np_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 無欲 é não ter cobiça; \"wants for nothing\" é não lhe faltar nada, e quebra a réplica de 010. Sugestão: Very well, I'll tell you. You might call it the victory of a man with no greed in him.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_028_np_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Get hooked by a customer\" é decalque. Sugestão: Honestly... Get stuck with a customer like Roulet, and you might as well close up shop. But if I let him go home like this, Baron will give me an earful later. I've got to win it back somehow...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_028_np_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの強さは並みじゃない saiu decalcado. Sugestão: It's amazing. That's no ordinary luck. I've been watching Roulet and the manager's game from the start. They've played dozens of rounds already, and Roulet hasn't lost a single one.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_028_np_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the wrong way round\" é britanismo. Sugestão: It's like everything's the wrong way around.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_029_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_029_ev01_020: zero dá a vitória à banca, sem sugerir o truque.",
+  "issues": []
+ }
+]
