@@ -19131,6 +19131,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "内海",
+   "aliases": [],
+   "en": "inland sea",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "円形の盾",
    "aliases": [],
    "en": "Round Shield",
@@ -19493,6 +19500,13 @@
    "en": "Cellar Key",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "地下水路",
+   "aliases": [],
+   "en": "underground waterway",
+   "category": "concept",
+   "notes": "ed5; termo"
   },
   {
    "source": "地下水路跡",
@@ -20832,6 +20846,13 @@
    "notes": "lugar; ed5"
   },
   {
+   "source": "水門番",
+   "aliases": [],
+   "en": "sluice keeper",
+   "category": "concept",
+   "notes": "ed5; termo"
+  },
+  {
    "source": "氷精",
    "aliases": [],
    "en": "Ice Imp",
@@ -21777,6 +21798,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "義勇兵",
+   "aliases": [],
+   "en": "volunteer soldier",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "老婆の声",
    "aliases": [],
    "en": "Old Woman's Voice",
@@ -21866,6 +21894,13 @@
    "en": "Landing",
    "category": "location",
    "notes": "lugar; ed3"
+  },
+  {
+   "source": "船舶協会",
+   "aliases": [],
+   "en": "Shipping Association",
+   "category": "concept",
+   "notes": "ed5; termo"
   },
   {
    "source": "船長",

@@ -1,0 +1,285 @@
+[
+ {
+  "scene_id": "c0_109_np",
+  "approved": true,
+  "summary": "Cais de Neeri com vozes distintas. Risco em c0_109_np_017: 俺よりはマシ = o soldado admite que Kai nao e tao afobado quanto ele, \"not as bad as me\".",
+  "issues": [
+   {
+    "line_id": "c0_109_np_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"by this Harbor Bureau\" e calque de 本監理局. Sugestão: Right now the Harbor Bureau is inspecting the Hawk's Talon for stowaways and contraband. So I can't let you past this point.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_109_np_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"turn out so unlike what anybody expected\" soa traduzido. Sugestão: I've been on ships a long time, but I never did see anything so out of the blue happen before.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_109_np_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クリス嬢ちゃん como no aprovado 002. Sugestão: Thanks to Julio and Miss Chris, it was a right enjoyable voyage.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_101_ev01",
+  "approved": true,
+  "summary": "Chegada e lojas fieis. Risco em c0_101_ev01_018: a ironia do rum farto em ano de fome fica clara com \"how come there's plenty of liquor\".",
+  "issues": [
+   {
+    "line_id": "c0_101_ev01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"What did I...\" nao se entende; Julio repete a pergunta. Sugestão: What for? Well...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_128_ev",
+  "approved": true,
+  "summary": "Formulas de loja com tres vozes. Risco em c7_128_ev_026: a condicao do mestre Cando fica inteira e sem genero.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_101_np",
+  "approved": true,
+  "summary": "Falas de rua claras. Risco em c0_101_np_014: o lapso sobre o rei Nordic e o recuo \"No, it's nothing\" preservados.",
+  "issues": [
+   {
+    "line_id": "c0_101_np_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"This is what they mean by\" e decalque de とはこのことだ. Sugestão: The bouillabaisse here is as superb as ever. Now that's what I call warmed to the core.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_101_ev02",
+  "approved": true,
+  "summary": "Sumico do punhal sem entregar nada. Risco em c0_101_ev02_007: \"when he bumped into you\" resolve o sujeito certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_102_np",
+  "approved": true,
+  "summary": "Gentileza exagerada e pescador rabugento. Risco em c0_102_np_003: \"(I am in trouble...)\" guarda a graca de nao conseguir pedir.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_102_ev",
+  "approved": true,
+  "summary": "Comedia do rio funciona. Risco em c0_102_ev_011: resposta \"N-No\" a pergunta negativa esta certa em ingles.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_103_ev",
+  "approved": true,
+  "summary": "Devolucao do punhal e estalagem. Risco em c0_103_ev_030: Chris adota o lema com o ingles fixado.",
+  "issues": [
+   {
+    "line_id": "c0_103_ev_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"What did I...\" nao se entende; Julio repete a pergunta. Sugestão: What for? Well...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_103_ev_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"about all fish\" nao e ingles natural. Sugestão: I've got a room free, but it's fish and not much else at mealtimes. And I'll tell you now, I can't serve you much rice or wheat, either.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_103_np01",
+  "approved": true,
+  "summary": "Carta de Raspa clara. Risco em c0_103_np01_023: rotulo diz Chris, a fala e do prefeito e o ingles segue a voz dele; 015 e 016 sao uma desculpa dele em duas caixas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_103_np02",
+  "approved": true,
+  "summary": "White Stone e blocos repetidos. Risco em c0_103_np02_021: \"They say\" mantem o poder como boato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_115_ev",
+  "approved": true,
+  "summary": "Placa de Neeri com distancia e direcao exatas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_117_ev",
+  "approved": true,
+  "summary": "Placa com os dois destinos certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_121_ev",
+  "approved": true,
+  "summary": "Placa de Arude: Citta a leste, Neeri a oeste, como no japones.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_126_ev",
+  "approved": true,
+  "summary": "Lojas e pescador rude. Risco em c0_126_ev_007: cambio de 14 pia, diferente do de Neeri, mantido.",
+  "issues": [
+   {
+    "line_id": "c0_126_ev_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"No good, no good\" e calque de ダミ、ダミ. Sugestão: Kids like you would get gobbled right up. Nope, nope. Off with you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_126_np01",
+  "approved": true,
+  "summary": "Tobai antes e depois da noticia. Risco em c0_126_np01_004: \"Don't 'oh, it's you' us\" usa o tique da Chris.",
+  "issues": [
+   {
+    "line_id": "c0_126_np01_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Chris e bem-educada com adulto: オヤジさん nao e \"old man\" na boca dela. Sugestão: There's been a landslide on the highway. Your father's sprained his ankle, mister, and he's stuck.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_126_np02",
+  "approved": true,
+  "summary": "Focas, carta e trigo secreto. Risco em c0_126_np02_026: Lava confessa que acreditou na profecia, sem enfeite.",
+  "issues": [
+   {
+    "line_id": "c0_126_np02_021",
+    "kind": "addition",
+    "detail": "CORRIGIDO: \"have someone take you\" acrescenta um terceiro. Sugestão: I'd love to see you over to Negar, but the seals are in the way and the boats can't get out. I'm sorry.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_126_np02_029",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"be prepared and...\" nao e ditado em ingles; o proverbio esquecido se perde. Sugestão: Like they say, better safe than... something or other, right?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_127_ev01",
+  "approved": true,
+  "summary": "Criancas, Miguel e isca. Risco em c0_127_ev01_018: a isca tira as focas so por um tempo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_127_ev02",
+  "approved": true,
+  "summary": "Cando e estalagem. Risco em c0_127_ev02_007: os motivos (viajante de Citta, mercador a caminho) ficam inteiros, sem o resto de quebra do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_127_np01",
+  "approved": true,
+  "summary": "Brincadeira de piratas. Risco em c0_127_np01_006: \"Captain Tomato\" guarda o erro da menina e 007 corrige.",
+  "issues": [
+   {
+    "line_id": "c0_127_np01_034",
+    "kind": "addition",
+    "detail": "CORRIGIDO: \"have someone take you\" acrescenta um terceiro. Sugestão: I'd love to see you over to Negar, but the seals are in the way and the boats can't get out. I'm sorry.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_127_np02",
+  "approved": true,
+  "summary": "Doce que e isca. Risco em c0_127_np02_017: Julio mente para Chris provar e o ingles deixa a malandragem.",
+  "issues": [
+   {
+    "line_id": "c0_127_np02_004",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"be prepared and...\" nao e ditado em ingles; o proverbio esquecido se perde. Sugestão: Like they say, better safe than... something or other, right?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_131_ev",
+  "approved": true,
+  "summary": "Tobai leva o pai e Julio junta tralha. Risco em c0_131_ev_005: a bronca chama o filho de covarde por causa das focas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_131_np",
+  "approved": true,
+  "summary": "Miguel manhoso. Risco em c0_131_np_013: ele conta que as criancas vao ceder, tom preservado.",
+  "issues": [
+   {
+    "line_id": "c0_131_np_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Call yourselves human beings?\" e britanico. Sugestão: Y-You're joking, surely? Leaving a frail old man behind? And you call yourselves human?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_111_ev",
+  "approved": true,
+  "summary": "Foca acordada pelo grito do Tobai, ordem clara. Risco em c0_111_ev_004: jogar a isca para o lado do mar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_089_ev",
+  "approved": true,
+  "summary": "Embarque rustico. Risco em c0_089_ev_010: 海原号 vira \"the Open Sea\", que responde a estranheza do nome.",
+  "issues": [
+   {
+    "line_id": "c0_089_ev_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Formula よろしくお願いします traduzida ao pe da letra. Sugestão: Well then, we're counting on you to get us to Negar Island.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_090_ev",
+  "approved": true,
+  "summary": "Galga e fim do prologo. Risco em c0_090_ev_019: a montanha atravessando o mar fica simples.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_091_ev",
+  "approved": true,
+  "summary": "Refeicao e conto em voz de narrador. Risco em c0_091_ev_020: 風上をとる = tomar o vento, e a queixa de Ramon confirma.",
+  "issues": [
+   {
+    "line_id": "c0_091_ev_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"but will you read it?\" soa traduzido. Sugestão: It is a little long. Would you like to read it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_091_np",
+  "approved": true,
+  "summary": "Dois fas do Thomas. Risco em c0_091_np_004: Julio defende a Chris sem romance.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_000_ev",
+  "approved": true,
+  "summary": "Ameaca a Nelva sem nomear o homem do barco. Risco em c1_000_ev_013: \"that man in the little boat\" nao revela quem e.",
+  "issues": [
+   {
+    "line_id": "c1_000_ev_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"in it\" sem referente. Sugestão: Look, somebody's out there in a boat. Should we call to him?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

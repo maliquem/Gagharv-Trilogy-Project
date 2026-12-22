@@ -7858,6 +7858,16 @@
    "origin_scene_id": "3_307_EP00005_01",
    "canonical_en": "'Paradise of the Gods' / 'That which opens the way to hope.'",
    "notes": "Elysion is 'Paradise of the Gods' in the ancient tongue; the new name is Esperancer, whose meaning is asked in 3_307_EP00005_01_031 and answered only in the picture CHR 645: 『希望を拓くもの』という意味です, 'It means \"that which opens the way to hope.\"' ed3 (c8_107_ev_015) calls it 'a sword whose name means hope': keep the word 'hope' in both."
+  },
+  {
+   "id": "cb_ojimanai",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "おじまない"
+   ],
+   "origin_scene_id": "1_042_TN45000_13",
+   "canonical_en": "chagic marm",
+   "notes": "Little Nita swaps the sounds of おまじない (magic charm). Whoever corrects her says \"a magic charm\"."
   }
  ],
  "glossary": [
@@ -14778,6 +14788,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "内海",
+   "aliases": [],
+   "en": "inland sea",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "円形の盾",
    "aliases": [],
    "en": "Round Shield",
@@ -15814,6 +15831,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "幻の民",
+   "aliases": [],
+   "en": "phantom people",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "庭師カピラ",
    "aliases": [],
    "en": "Kapila the Gardener",
@@ -16099,6 +16123,13 @@
    "en": "Traveler",
    "category": "character",
    "notes": "pessoa; ed3"
+  },
+  {
+   "source": "日曜学校",
+   "aliases": [],
+   "en": "Sunday school",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "旧聖都街道",
@@ -16547,6 +16578,13 @@
    "en": "peat",
    "category": "item",
    "notes": "item; ed3"
+  },
+  {
+   "source": "泥炭の沼",
+   "aliases": [],
+   "en": "peat pool",
+   "category": "concept",
+   "notes": "ed3; termo"
   },
   {
    "source": "活性剤",
@@ -17828,6 +17866,13 @@
    "en": "Binding Hexstone",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "義勇兵",
+   "aliases": [],
+   "en": "volunteer soldier",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "老人の声",

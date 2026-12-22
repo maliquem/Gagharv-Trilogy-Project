@@ -1,0 +1,470 @@
+[
+ {
+  "scene_id": "c0_076_np01",
+  "approved": true,
+  "summary": "Conversa com Roger e Tess fiel e leve. Risco em c0_076_np01_034: o rotulo diz Julio, mas a fala e da Tess, e o ingles segue a fala (se desencontraram, ele desceu ao porao).",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_076_ev",
+  "approved": true,
+  "summary": "Porta trancada, direto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_069_ev01",
+  "approved": true,
+  "summary": "Sumicos e bronca da Chris. Risco em c0_069_ev01_025: よろしい de veredito sai \"Very well, I'll believe you\", tique da Chris, depois da logica do peixe cru.",
+  "issues": [
+   {
+    "line_id": "c0_069_ev01_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de 正直に白状しなさい. Sugestão: All right, out with it. Confess!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_ev01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Believe me? There's nothing to...\" nao se entende; 信じるもなにも = nao ha o que acreditar. Sugestão: It's not a question of believing me...{N}Never mind that, Chris.{N}Come here a second.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_069_np",
+  "approved": true,
+  "summary": "Tripulacao e capitao nas suas vozes. Risco em c0_069_np_024: a fala em dupla mantem o rotulo interno e \"Aye aye, sir!!\", igual a 015 e 022.",
+  "issues": [
+   {
+    "line_id": "c0_069_np_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Formula japonesa ごくろうだった traduzida ao pe da letra. Sugestão: You've done your bit. Good job!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_np_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"lend your strength\" e calque de 力になる. Sugestão: Look into it as you see fit. Mr. and Mrs. Roger need your help, and so do I.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_np_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クリス嬢ちゃん no aprovado 002 e \"Miss Chris\". Sugestão: Miss Chris...{N}The busiest part is just coming up.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_069_ev02",
+  "approved": true,
+  "summary": "Troca de roupa e diario. Risco em c0_069_ev02_005: \"I'm a daughter of the Chapel\" guarda a origem dela sem explicar.",
+  "issues": [
+   {
+    "line_id": "c0_069_ev02_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クリス嬢ちゃん no aprovado 002 e \"Miss Chris\". Sugestão: What is it, Miss Chris?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_ev02_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_ev02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_069_ev02_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do aprovado 002. Sugestão: Tirasweel sure is big...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_084_ev01",
+  "approved": true,
+  "summary": "Gag e revelacao do Huck funcionam. Risco em c0_084_ev01_017: a frase nao tem 避けられない, entao \"a trick of fate\" sem \"unavoidable\" esta certo; 019 traz a forma completa.",
+  "issues": [
+   {
+    "line_id": "c0_084_ev01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"proof that cannot be budged\" e calque de 動かぬ証拠. Sugestão: There you are. Now that is what I call ironclad proof.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_084_np",
+  "approved": true,
+  "summary": "Cheiro de peixe claro. Risco em c0_084_np_014: ごくりっ vira \"Gulp...!\" e 015 pergunta sobre a mesma palavra.",
+  "issues": [
+   {
+    "line_id": "c0_084_np_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"have a go\" soa britanico. Sugestão: We've never had trouble like that aboard the Hawk's Talon before... If it weren't for my work, I'd be the first to look into it. I know, Julio!{N}Why don't you give it a shot!{N}I bet the captain would be glad to leave it to you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_084_np_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"you famous pair\" nao passa a brincadeira de めいコンビ. Sugestão: Oh, you've got Chris with you too.{N}Go get 'em. You two make some team!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_084_ev02",
+  "approved": true,
+  "summary": "Rato, apresentacao e teatro da Shara ok. Risco em c0_084_ev02_027: a voz de dama (\"my little dears\") contrasta com 032, como pede o japones.",
+  "issues": [
+   {
+    "line_id": "c0_084_ev02_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Formula いつもお世話に: \"always\" nao cabe com quem acabou de conhecer. Sugestão: Thank you for looking after my niece.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_084_ev02_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"blue blazes\" esta na lista proibida (in blazes). Sugestão: Now hold on a minute!{N}...Where the heck did you come from? What're you doing in a place like this?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_084_ev02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: なんでって responde \"por que aqui\"; \"What am I doing?\" troca a pergunta. Sugestão: Why? Well, I was sleeping there, and so now I am here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_084_ev03",
+  "approved": true,
+  "summary": "Briga sobre o punhal fiel. Risco em c0_084_ev03_009: a culpa fica com o Julio (\"it's on your head\").",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_070_ev01",
+  "approved": true,
+  "summary": "Julgamento seco e cortes, sem entregar o Heston. Risco em c0_070_ev01_024: ゴマの灰 = \"road sharpers who work the sea lanes\", e 025/026 perguntam e explicam o termo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_070_np",
+  "approved": true,
+  "summary": "Blocos curtos fieis. Risco em c0_070_np_006: 仕事 de ladrao vira \"done a job\", que mantem o jargao.",
+  "issues": [
+   {
+    "line_id": "c0_070_np_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クリス嬢ちゃん no aprovado 002 e \"Miss Chris\". Sugestão: Miss Chris.{N}Still got your hands full, have you?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_070_ev02",
+  "approved": true,
+  "summary": "Diario e cartazes em tom de documento. Risco em c0_070_ev02_011: apelidos 86/87 e a lingua solta (\"Loose tongues\") preservados.",
+  "issues": [
+   {
+    "line_id": "c0_070_ev02_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_070_ev02_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_070_ev02_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do aprovado 002. Sugestão: Tirasweel sure is big...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_070_ev02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 vira <<>> como no resto do jogo. Sugestão: {x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at burgling empty houses.{N}Loose tongues have left many of their crimes unfinished.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_070_ev02_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 vira <<>> como no resto do jogo. Sugestão: {x18}<<Thief No. A-14 (male)>>{N}{x1F}Commits repeated thefts disguised as a middle-aged gentleman.{N}Generally works alone, but an organization appears to be behind him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_085_ev01",
+  "approved": true,
+  "summary": "Comedia do remedio ok. Risco em c0_085_ev01_024: 兄さんゆずり e o pai da Chris, irmao do Huck: \"straight from my brother\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_085_np",
+  "approved": true,
+  "summary": "Pratico e claro. Risco em c0_085_np_002: \"what they say\" mantem o beneficio da duvida do capitao ao casal.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_085_ev02",
+  "approved": true,
+  "summary": "Porao fiel, repeticoes iguais a 084_ev03. Risco em c0_085_ev02_034: o tique \"smeel\" segue o ingles fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_085_ev03",
+  "approved": true,
+  "summary": "Ratos e biscoitos, doce e simples. Risco em c0_085_ev03_007: \"That was the last of them\" guarda a piada do Julio em 008.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_077_ev",
+  "approved": true,
+  "summary": "Heston liso, sem pista alem do texto. Risco em c0_077_ev_011: conselho sobre o punhal soa cuidadoso e nao suspeito.",
+  "issues": [
+   {
+    "line_id": "c0_077_ev_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"You there, you there\" e calque de きみ、きみ. Sugestão: Ah, ah! Hold on there.{N}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_077_np",
+  "approved": true,
+  "summary": "Blocos leves. Risco em c0_077_np_017: o cha aos marinheiros fica cortes, sem sugerir o sonifero.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_076_np02",
+  "approved": true,
+  "summary": "Tonja sonolento e Heston polido. Risco em c0_076_np02_018: elogio longo ao punhal, sem insinuacao.",
+  "issues": [
+   {
+    "line_id": "c0_076_np02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"there's no helping it\" e decalque de 仕方ない. Sugestão: If it's as precious as that, I quite understand. It is I who should apologize for making such a forward request.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_078_np",
+  "approved": true,
+  "summary": "Sono geral e falas dormindo. Risco em c0_078_np_003: o sonho da Tess com Roger fica inocente.",
+  "issues": [
+   {
+    "line_id": "c0_078_np_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"That's got to be wrong\" nao diz 変 (estranho). Sugestão: Everybody falling asleep? There's something really weird going on!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_086_np",
+  "approved": true,
+  "summary": "Alarme comico. Risco em c0_086_np_001: とりかじ e ordem de leme a bombordo, \"Ha-ard a-port\" arrastado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_086_ev",
+  "approved": true,
+  "summary": "Checagem de quem esta acordado. Risco em c0_086_ev_007: a duvida do Huck sobre a voz de homem continua aberta.",
+  "issues": [
+   {
+    "line_id": "c0_086_ev_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"too cruel by half\" e britanico. Sugestão: You call on me yourself and then leave it at that? That is simply too cruel.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_086_ev_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Are you safe?\" nao se diz a quem esta no quarto. Sugestão: Um, excuse me.{N}Are you all right in there?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_086_ev_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Acompanha a correcao de 016. Sugestão: All right? What do you mean?{N}I told you, my companion's seasick!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_086_ev_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Acompanha a correcao de 016. Sugestão: Looks like they're all right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_086_ev_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Acompanha a correcao de 016. Sugestão: And I'm telling you I'm not all right!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_071_ev",
+  "approved": true,
+  "summary": "Diario e cartazes iguais aos anteriores. Risco em c0_071_ev_006: \"This is no time\" repete 072_ev01_039.",
+  "issues": [
+   {
+    "line_id": "c0_071_ev_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_071_ev_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 como no aprovado 002. Sugestão: {x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_071_ev_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 vira <<>> como no resto do jogo. Sugestão: {x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at burgling empty houses.{N}Loose tongues have left many of their crimes unfinished.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_071_ev_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titulo entre 《》 vira <<>> como no resto do jogo. Sugestão: {x18}<<Thief No. A-14 (male)>>{N}{x1F}Commits repeated thefts disguised as a middle-aged gentleman.{N}Generally works alone, but an organization appears to be behind him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_071_np01",
+  "approved": true,
+  "summary": "Quiz com opcoes paralelas. Risco em c0_071_np01_036: \"that kind of uncle, but still my uncle\" mantem a alfinetada.",
+  "issues": [
+   {
+    "line_id": "c0_071_np01_033",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 迷っちゃったの aqui e indecisao na escolha, nao perder o caminho. Sugestão: Can't make up your mind?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_072_np",
+  "approved": true,
+  "summary": "Roncos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_071_np02",
+  "approved": true,
+  "summary": "Solucao clara. Risco em c0_071_np02_006: Julio so nao gosta de cha, sem esperteza inventada.",
+  "issues": [
+   {
+    "line_id": "c0_071_np02_008",
+    "kind": "addition",
+    "detail": "CORRIGIDO: \"That's my Julio\" acrescenta posse/romance que さっすが nao diz. Sugestão: Now we know for certain that Mr. Heston is the culprit!{N}That's Julio for you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_078_ev",
+  "approved": true,
+  "summary": "Curto e direto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_072_ev01",
+  "approved": true,
+  "summary": "Climax com vozes distintas. Risco em c0_072_ev01_034: 彼女 e \"your girlfriend\", provocacao da Shara sem nomear a Chris; o susto do Julio em 035 basta.",
+  "issues": [
+   {
+    "line_id": "c0_072_ev01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"leave this debt outstanding\" e linguagem de contabilidade. Sugestão: Khh...!{N}I shall pay you back for this another day.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_072_ev01_034",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"go off you\" e britanico. Sugestão: Oh, honestly!{N}Keep pestering like this and your girlfriend will get sick of you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_072_ev02",
+  "approved": true,
+  "summary": "Dois gritos da perseguicao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_079_ev",
+  "approved": true,
+  "summary": "Uma fala, a Shara percebe que nao precisa fugir.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_073_ev01",
+  "approved": true,
+  "summary": "Tregua bem montada. Risco em c0_073_ev01_001: a frase do Goose apenas descarta a idade, sem nada sensual.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_073_ev02",
+  "approved": true,
+  "summary": "Navegacao do Huck pomposa e narracao no passado. Risco em c0_073_ev02_008: \"great ship\" mantem o trocadilho que a Shara devolve em 009.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_073_ev03",
+  "approved": true,
+  "summary": "Manha afetuosa. Risco em c0_073_ev03_007: desculpa do Huck com \"a trick of fate\", sem \"unavoidable\" porque o japones nao tem.",
+  "issues": [
+   {
+    "line_id": "c0_073_ev03_002",
+    "kind": "addition",
+    "detail": "CORRIGIDO: O japones nao diz de quem e o quarto; Huck esta confinado. Sugestão: Captain Silva, the course is in good order. Julio and the others worked hard for it, you see. Chris also recovered the stolen goods, and they are safely stored away in the cabin.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_087_ev",
+  "approved": true,
+  "summary": "Chegada simples. Risco em c0_087_ev_005: ジュリオらしい = \"That's you all over\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_074_ev",
+  "approved": true,
+  "summary": "Despedidas calorosas. Risco em c0_074_ev_017: \"Cooking is all about love\", maxima fixada.",
+  "issues": [
+   {
+    "line_id": "c0_074_ev_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クリス嬢ちゃん no aprovado 002 e \"Miss Chris\". Sugestão: Now then, Miss Chris.{N}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_109_ev",
+  "approved": true,
+  "summary": "Cais de Neeri fiel. Risco em c0_109_ev_018: a correcao do Julio (\"the money you borrowed\") corta o discurso do Huck.",
+  "issues": []
+ }
+]

@@ -2848,6 +2848,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 兵士たち	Soldiers	pessoa; ed5
 兵士の声	Soldier's Voice	pessoa; ed5
 兵士の槍	Soldier's Spear	item; ed5
+内海	inland sea	ed4; termo
 円形の盾	Round Shield	item; ed5
 再戦の時	Rematch	obra; ed3
 冒険者の地図	Adventurer's Map	item; ed4
@@ -2976,6 +2977,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 地×風	Earth x Wind	magia; ed5
 地下倉庫	Underground Storeroom	lugar; ed5
 地下室の鍵	Cellar Key	item; ed5
+地下水路	underground waterway	ed5; termo
 地下水路跡	Old Underground Canal	lugar; ed5
 地下水道	Sewers	lugar; ed4
 地下遺跡	Underground Ruins	lugar; ed5
@@ -3159,6 +3161,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 幸運の指輪	Luck Ring	item; ed3
 幸運の服	Lucky Clothes	item; ed3
 幻のメロディー	Phantom Melody	ed5; música,obra; ed5
+幻の民	phantom people	ed4; termo
 幻の釣り場を求めて	In Search of the Phantom Fishing Spot	obra; ed5
 幻術使い	illusionist	conceito; ed3
 幻術使いカジム	Kazim the Illusionist	pessoa; gênero m; ed3
@@ -3229,7 +3232,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 投網グモ	Net Spider	monstro; ed3
 抗夫のベン	Miner Ben	pessoa; ed3
 抗夫のモック	Miner Mock	pessoa; ed3
-抗夫アイル	Miner Isle	pessoa; ed3
+抗夫アイル	Miner Ail	ed3; pessoa; é o アイル; pessoa; ed3
 抗夫ザイル	Miner Zyle	pessoa; ed3
 抗夫シラフ	Miner Siraf	pessoa; ed3
 抗夫テッド	Miner Ted	pessoa; ed3
@@ -3263,6 +3266,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 旅芸人の盾	Minstrel's Shield	item; ed5
 旅芸人の竹光	Minstrel's Bamboo Sword	item; ed5
 旋風の弓	Whirlwind Bow	item; ed5
+日曜学校	Sunday school	ed4; termo
 日本ファルコム	Nihon Falcom	obra; ed3
 旧型木人兵	Old Soldier	ed5; monstro, 12 letras; monstro; ed5
 旧式木人兵	Old Soldier	ed5; monstro, 12 letras; monstro; ed5
@@ -3425,6 +3429,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 水精ネランディア	Water Spirit Neraidia	magia; ed5
 水連激衝	Chain Torrent Strike	magia/golpe; ed4
 水門小屋	Sluice Gate Hut	lugar; ed5
+水門番	sluice keeper	ed5; termo
 氷の神殿	Temple of Ice	lugar; ed4
 氷精	Ice Imp	monstro; ed5
 氷雪の槍	Frost Spear	item; ed3
@@ -3439,6 +3444,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 泥濘の呪符	Mire Ofuda	item; ed4
 泥濘洞窟	Mire Cave	lugar; ed5
 泥炭	peat	item; ed3
+泥炭の沼	peat pool	ed3; termo
 洞窟道	Cave Path	lugar; ed5
 活性剤	Stimulant	item; ed4
 流星の呪符	Meteor Ofuda	item; ed4
@@ -3448,6 +3454,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 浮遊魚	Floating Fish	monstro; ed3
 海の白鷲	White Eagle of the Sea	ed4; apelido do Planetos; epíteto,titulo; ed4,ed5
 海の英雄	Hero of the Seas	titulo; gênero m; ed4
+海原号	Open Sea	ed3; navio
 海底洞窟	Seabed Cave	lugar; ed5
 海獣ガルガ	Galga the sea beast	criatura; ed3
 海賊	Pirate	monstro; ed5
@@ -3456,6 +3463,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 海賊ダン	Dan the Pirate	pessoa; ed5
 海賊パオ	Pao the Pirate	pessoa; ed5
 海賊ライアン	Ryan the Pirate	pessoa; ed5
+海賊島	Pirate Island	ed3; lugar
 海賊王ラモン	Ramon the Pirate King	epíteto,lenda,monstro,título; gênero m; ed3,ed5
 海賊王ラモンの隠し財宝	The Hidden Treasure of Ramon the Pirate King	comum; livro; obra; ed3
 海賊船	Pirate Ship	lugar; ed5
@@ -3608,6 +3616,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 疾風のラヴィン９	Ravin the Gale, Vol. 9	ed4; livro; item; ed4
 疾風の槍	Gale Spear	item; ed3
 癒しの光	Healing Light	magia/golpe; ed4
+白い渡り鳥	White Bird of Passage	ed3
 白い花束	White Bouquet	item; ed4
 白き魔女	White Witch	comum; ゲルド; lenda,pessoa,título; gênero f; ed3
 白き魔女の言葉	Words of the White Witch	obra; ed3
@@ -3778,6 +3787,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 編集員	Editor	pessoa; ed5
 縛の呪石	Binding Hexstone	item; ed4
 羊飼いムトン	Shepherd Mouton	pessoa; ed3
+義勇兵	volunteer soldier	ed4; termo
 老人の声	Old Man's Voice	pessoa; gênero m; ed4
 老婆の声	Old Woman's Voice	pessoa; ed5
 聖兜ミストラル	Holy Helm Mistral	item; ed4
@@ -3809,6 +3819,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 船員	Crewman	rótulo; ed5
 船員全員	Whole Crew	pessoa; ed5
 船着場	Landing	lugar; ed3
+船舶協会	Shipping Association	ed5; termo
 船長	Captain	rótulo; ed5
 若い船乗り	Young Sailor	pessoa; gênero m; ed4
 若い隊長	Young Captain	pessoa; ed5

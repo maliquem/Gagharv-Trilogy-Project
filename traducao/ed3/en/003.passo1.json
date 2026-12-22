@@ -1,0 +1,719 @@
+[
+ {
+  "scene_id": "c0_076_np01",
+  "summary": "Roger asks about the Ragpick pilgrimage; Julio explains five Sharines, magic mirrors, Oldos; later small talk while Julio hunts for work from the captain.",
+  "tone_profile": "friendly, homely",
+  "beats": [
+   {
+    "start_line_id": "c0_076_np01_001",
+    "end_line_id": "c0_076_np01_037",
+    "mood": "friendly, homely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Fourteen-year-olds visit five Sharines and go to Oldos",
+   "Julio saw something like grassland in the mirror at Deane, not clear",
+   "Captain went by door / stairs / deck / hold"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_076_np01_034",
+    "resolved_subject": "Tess speaking (label says Julio)",
+    "addressee": "Julio",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "missed each other",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_076_ev",
+  "summary": "A locked door.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c0_076_ev_001",
+    "end_line_id": "c0_076_ev_001",
+    "mood": "plain",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "It is locked"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_069_ev01",
+  "summary": "Coat and pocket watch are missing, then the fish; Julio cannot believe there is a thief; Chris accuses him, then goads him into solving it.",
+  "tone_profile": "comic mystery",
+  "beats": [
+   {
+    "start_line_id": "c0_069_ev01_001",
+    "end_line_id": "c0_069_ev01_039",
+    "mood": "comic mystery",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Coat was a honeymoon present",
+   "Julio promised the captain he would find out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_069_ev01_025",
+    "resolved_subject": "Chris on raw fish",
+    "addressee": "Julio",
+    "register_level": "bossy verdict",
+    "idiom_or_pun": "yoroshii as verdict",
+    "subtext": "clears him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_069_ev01_037",
+    "resolved_subject": "the people aboard",
+    "addressee": "Julio",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "she agrees they are good people",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_069_np",
+  "summary": "Crew and captain react; captain asks the children to investigate; Chris learns to say aye aye.",
+  "tone_profile": "shipboard comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_069_np_001",
+    "end_line_id": "c0_069_np_028",
+    "mood": "shipboard comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Cook blames a rat",
+   "Captain repeats his words so Chris can answer"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_069_ev02",
+  "summary": "Chris insists on changing into pilgrim clothes; ship's log and sea chart.",
+  "tone_profile": "bossy, then storybook",
+  "beats": [
+   {
+    "start_line_id": "c0_069_ev02_001",
+    "end_line_id": "c0_069_ev02_017",
+    "mood": "bossy, then storybook",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Log: two second-class passengers never come out"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_084_ev01",
+  "summary": "Changing room gag; a man's voice calls them: Uncle Huck, a stowaway fleeing debts; his growling stomach proves he did not eat the fish.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_084_ev01_001",
+    "end_line_id": "c0_084_ev01_036",
+    "mood": "comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck fled moneylenders and stowed away",
+   "The stomach growl is his proof",
+   "Bosley finds gnawed fish, a rat"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_084_ev01_004",
+    "resolved_subject": "the changing",
+    "addressee": "Julio",
+    "register_level": "huffy",
+    "idiom_or_pun": "nanka = the likes of you, quoted back",
+    "subtext": "offended",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_084_np",
+  "summary": "Bosley smells fish; the children and he trace the culprit below.",
+  "tone_profile": "comic suspense",
+  "beats": [
+   {
+    "start_line_id": "c0_084_np_001",
+    "end_line_id": "c0_084_np_020",
+    "mood": "comic suspense",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The smell started after Bosley talked with the cook"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_084_ev02",
+  "summary": "A giant rat is the fish thief; Huck introduces himself; Shara fakes a ladylike voice about a seasick partner while Goose grumbles.",
+  "tone_profile": "comedy, con act",
+  "beats": [
+   {
+    "start_line_id": "c0_084_ev02_001",
+    "end_line_id": "c0_084_ev02_037",
+    "mood": "comedy, con act",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The two have not left the cabin",
+   "Shara changes her speech to lie"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_084_ev03",
+  "summary": "Chris and Julio argue about leaving the dagger in the cabin; he keeps it.",
+  "tone_profile": "bickering friends",
+  "beats": [
+   {
+    "start_line_id": "c0_084_ev03_001",
+    "end_line_id": "c0_084_ev03_012",
+    "mood": "bickering friends",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio decides to carry the dagger himself"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_070_ev01",
+  "summary": "Captain confines Huck to cabin 6; Heston also reports a lost gold brooch; wanted list and the suspicious pair.",
+  "tone_profile": "dry, courteous",
+  "beats": [
+   {
+    "start_line_id": "c0_070_ev01_001",
+    "end_line_id": "c0_070_ev01_037",
+    "mood": "dry, courteous",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stowing away is Huck's only offence",
+   "Heston must not be revealed",
+   "Ludo and Nelva posters not yet read"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_070_ev01_024",
+    "resolved_subject": "a thief",
+    "addressee": "the children",
+    "register_level": "grave",
+    "idiom_or_pun": "goma no hai = sharper posing as a traveller",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_070_np",
+  "summary": "Separate blocks: orders forgotten, wanted posters, seasickness medicine.",
+  "tone_profile": "practical",
+  "beats": [
+   {
+    "start_line_id": "c0_070_np_001",
+    "end_line_id": "c0_070_np_013",
+    "mood": "practical",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Wanted posters go to checkpoints and ships between nations"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_070_np_006",
+    "resolved_subject": "criminals",
+    "addressee": "the children",
+    "register_level": "explanatory",
+    "idiom_or_pun": "shigoto = a job, a theft",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_070_ev02",
+  "summary": "Log, chart, two wanted posters; medicine box is empty.",
+  "tone_profile": "narration, list",
+  "beats": [
+   {
+    "start_line_id": "c0_070_ev02_001",
+    "end_line_id": "c0_070_ev02_025",
+    "mood": "narration, list",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Poster 86/87: young pair, woman disguises, man burgles, loose tongues",
+   "A-14 poses as middle-aged gentleman, uses sleeping drugs, organisation behind him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_085_ev01",
+  "summary": "Captain offers the pair medicine, Goose panics in thought; children fetch it; Huck banter.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_085_ev01_001",
+    "end_line_id": "c0_085_ev01_030",
+    "mood": "comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Goose has not stolen anything yet",
+   "Huck takes after nobody: Chris's father has his sharp tongue"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_085_np",
+  "summary": "Spare medicine is deep in the lower hold; Huck stays locked until Neeri.",
+  "tone_profile": "practical",
+  "beats": [
+   {
+    "start_line_id": "c0_085_np_001",
+    "end_line_id": "c0_085_np_018",
+    "mood": "practical",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Bosley holds the key"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_085_ev02",
+  "summary": "Dark hold: Julio is scared, hungry, then tipsy on rum fumes.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_085_ev02_001",
+    "end_line_id": "c0_085_ev02_034",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "smeel slip",
+   "Ragpick walnut pie"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_085_ev03",
+  "summary": "A family of giant rats; Chris gives them her last biscuits.",
+  "tone_profile": "sweet",
+  "beats": [
+   {
+    "start_line_id": "c0_085_ev03_001",
+    "end_line_id": "c0_085_ev03_008",
+    "mood": "sweet",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Those were the last biscuits"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_077_ev",
+  "summary": "The children question Heston; he says his brooch is gone and urges them to leave the dagger in the cabin; his bag is precious to him.",
+  "tone_profile": "smooth gentleman",
+  "beats": [
+   {
+    "start_line_id": "c0_077_ev_001",
+    "end_line_id": "c0_077_ev_021",
+    "mood": "smooth gentleman",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nothing gives Heston away",
+   "Even his wife may not touch the bag"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_077_np",
+  "summary": "Blocks: Roger's watch, Tess's coat, Tonja asleep, Heston brewing tea.",
+  "tone_profile": "light, slightly uneasy",
+  "beats": [
+   {
+    "start_line_id": "c0_077_np_001",
+    "end_line_id": "c0_077_np_017",
+    "mood": "light, slightly uneasy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Heston offers tea and will serve it to the crew"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_076_np02",
+  "summary": "Tonja stays groggy after Heston's water; Heston asks to see the dagger and about village treasures.",
+  "tone_profile": "sleepy and polite",
+  "beats": [
+   {
+    "start_line_id": "c0_076_np02_001",
+    "end_line_id": "c0_076_np02_023",
+    "mood": "sleepy and polite",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Heston brought the water",
+   "Heston stays courteous"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_078_np",
+  "summary": "Everyone is asleep; sleep-talk.",
+  "tone_profile": "alarm, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_078_np_001",
+    "end_line_id": "c0_078_np_015",
+    "mood": "alarm, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "This is not natural sleep"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_086_np",
+  "summary": "Captain and Bosley snore; the children blame Heston.",
+  "tone_profile": "alarm, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_086_np_001",
+    "end_line_id": "c0_086_np_013",
+    "mood": "alarm, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Captain mumbles a helm order"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_086_np_001",
+    "resolved_subject": "captain dreaming",
+    "addressee": "",
+    "register_level": "sleep talk",
+    "idiom_or_pun": "torikaji = helm to port",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_086_ev",
+  "summary": "Checking who is awake: Huck and the pair in the cabin are.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c0_086_ev_001",
+    "end_line_id": "c0_086_ev_029",
+    "mood": "urgent",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck may have heard a man's voice",
+   "Goose and Shara are puzzled"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_071_ev",
+  "summary": "Log and posters again, no time to look.",
+  "tone_profile": "narration",
+  "beats": [
+   {
+    "start_line_id": "c0_071_ev_001",
+    "end_line_id": "c0_071_ev_010",
+    "mood": "narration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same texts as before"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_071_np01",
+  "summary": "Chris leads a deduction quiz with choices.",
+  "tone_profile": "quiz",
+  "beats": [
+   {
+    "start_line_id": "c0_071_np01_001",
+    "end_line_id": "c0_071_np01_040",
+    "mood": "quiz",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Parallel options"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_072_np",
+  "summary": "Snoring repeats.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_072_np_001",
+    "end_line_id": "c0_072_np_002",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Asleep"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_071_np02",
+  "summary": "Solution: Heston drugged Tonja to get into the Rogers' cabin, lied about the brooch; Julio did not drink tea because he dislikes it; wrong-answer rebuttals; cook mumbles.",
+  "tone_profile": "eureka, comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_071_np02_001",
+    "end_line_id": "c0_071_np02_024",
+    "mood": "eureka, comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio's reason for refusing tea is that he dislikes it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_078_ev",
+  "summary": "Heston found.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c0_078_ev_001",
+    "end_line_id": "c0_078_ev_004",
+    "mood": "urgent",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Found him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_072_ev01",
+  "summary": "Heston, unmasked as A-14, is cornered by Goose and Shara, jumps overboard; the pair are the dagger thieves and run off with the bag; chase.",
+  "tone_profile": "action comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_072_ev01_001",
+    "end_line_id": "c0_072_ev01_040",
+    "mood": "action comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "A-14 did not get the dagger",
+   "A friendly ship waits near",
+   "Goose's motto",
+   "Shara jokes Julio's girlfriend will tire of him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_072_ev01_034",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "teasing",
+    "idiom_or_pun": "kanojo = girlfriend",
+    "subtext": "teases him about Chris",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_072_ev02",
+  "summary": "Two shouts in the chase.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c0_072_ev02_001",
+    "end_line_id": "c0_072_ev02_002",
+    "mood": "urgent",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris says below"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_079_ev",
+  "summary": "Shara realises she need not run.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c0_079_ev_001",
+    "end_line_id": "c0_079_ev_001",
+    "mood": "dry",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "She stops"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_073_ev01",
+  "summary": "Cornered thieves; the drifting ship forces a truce; Chris fetches Huck.",
+  "tone_profile": "banter to truce",
+  "beats": [
+   {
+    "start_line_id": "c0_073_ev01_001",
+    "end_line_id": "c0_073_ev01_030",
+    "mood": "banter to truce",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Under eighteen does not count for Goose's courtesy",
+   "Galga nests are the danger",
+   "Goose keeps his word"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_073_ev02",
+  "summary": "Huck, no sailor, directs five through the night to Menarth; narration.",
+  "tone_profile": "comic grand, then storybook",
+  "beats": [
+   {
+    "start_line_id": "c0_073_ev02_001",
+    "end_line_id": "c0_073_ev02_034",
+    "mood": "comic grand, then storybook",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nothing is absolute",
+   "Coast of Menarth sighted",
+   "Captain still asleep"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_073_ev03",
+  "summary": "Morning: captain and passengers admire the sleeping children.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c0_073_ev03_001",
+    "end_line_id": "c0_073_ev03_007",
+    "mood": "tender",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stolen goods are in the cabin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_087_ev",
+  "summary": "Waking to the bell at Neeri.",
+  "tone_profile": "cosy",
+  "beats": [
+   {
+    "start_line_id": "c0_087_ev_001",
+    "end_line_id": "c0_087_ev_010",
+    "mood": "cosy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Arrival"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_074_ev",
+  "summary": "Farewells aboard; captain pays them; thieves already left.",
+  "tone_profile": "warm farewell",
+  "beats": [
+   {
+    "start_line_id": "c0_074_ev_001",
+    "end_line_id": "c0_074_ev_026",
+    "mood": "warm farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Keep the medicine",
+   "Cooking is all about love",
+   "The pair left at once"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_109_ev",
+  "summary": "Neeri pier: Bosley, Roger and Tess, Huck goes after the White Witch; customs soldiers.",
+  "tone_profile": "farewell",
+  "beats": [
+   {
+    "start_line_id": "c0_109_ev_001",
+    "end_line_id": "c0_109_ev_037",
+    "mood": "farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Captain gives pilgrims work because plain money embarrasses him (Bosley's guess)",
+   "White Witch left prophecies in Menarth",
+   "Entry check closes the ship"
+  ],
+  "cjk_notes": []
+ }
+]

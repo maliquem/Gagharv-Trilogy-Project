@@ -1,0 +1,632 @@
+[
+ {
+  "scene_id": "c0_109_np",
+  "summary": "Small talk at the Neeri pier: Bosley's nickname, two soldiers, captain and cook say goodbye.",
+  "tone_profile": "warm, wry farewell",
+  "beats": [],
+  "invariants": [
+   "Bosley coined JuliChris for the two children",
+   "famine in Menarth this year",
+   "the Hawk's Talon is being inspected by the Harbor Bureau",
+   "the Silva trip ends at Laguna until the drift ice goes"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_109_np_002",
+    "resolved_subject": "Bosley",
+    "addressee": "to Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "JuliChris",
+    "subtext": "hopes for more passengers like them",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_109_np_017",
+    "resolved_subject": "Kai",
+    "addressee": "to the children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Kai is famous for haste; the soldier says he is still better than Kai at least",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_101_ev01",
+  "summary": "Arrival in Neeri: officer Marsha, barkeep Neuro, weaponsmith Cario, a meat rush.",
+  "tone_profile": "friendly, comic",
+  "beats": [],
+  "invariants": [
+   "pilgrims need no declaration",
+   "silver dagger is precious",
+   "Neeri people offer help to anyone in trouble",
+   "rum arrived on the Hawk's Talon; Silva had to turn straight back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_101_ev01_016",
+    "resolved_subject": "Chris",
+    "addressee": "to Julio",
+    "register_level": "scolding",
+    "idiom_or_pun": "",
+    "subtext": "agrees with the barkeep and blames Julio",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_128_ev",
+  "summary": "Dolphes shops and Cando master: stock trade formulas.",
+  "tone_profile": "polite shop talk",
+  "beats": [],
+  "invariants": [
+   "goa trade at 15 pia",
+   "Lloyd supplies the Dolphes guard"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_128_ev_024",
+    "resolved_subject": "Mecken",
+    "addressee": "customer",
+    "register_level": "formal, old-fashioned",
+    "idiom_or_pun": "",
+    "subtext": "gender unknown",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_101_np",
+  "summary": "Townsfolk on the crop failure and the White Witch's prophecy; Mayor Raspa.",
+  "tone_profile": "low, everyday worry",
+  "beats": [],
+  "invariants": [
+   "rumor blames the White Witch's curse",
+   "she prophesied the failure about twenty years ago",
+   "King Nordic did not believe her and Raspa stops himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_101_np_014",
+    "resolved_subject": "King Nordic",
+    "addressee": "to travelers",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "a slip he takes back",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_101_np_022",
+    "resolved_subject": "peddler",
+    "addressee": "to Julio",
+    "register_level": "sales",
+    "idiom_or_pun": "",
+    "subtext": "one per person",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_101_ev02",
+  "summary": "Kai bumps into Julio and the silver dagger goes missing; Julio lets the boy go.",
+  "tone_profile": "quick, sudden alarm",
+  "beats": [],
+  "invariants": [
+   "the dagger is lost by the collision, as far as they know",
+   "Julio kindly sends Kai on his way"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_101_ev02_009",
+    "resolved_subject": "Kai",
+    "addressee": "Kai",
+    "register_level": "gentle",
+    "idiom_or_pun": "いいよ = no need to help",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_102_np",
+  "summary": "Overeager helpers and a fisherman on the breakwater.",
+  "tone_profile": "gentle comedy",
+  "beats": [],
+  "invariants": [
+   "the sand beach was filled in for the ferry pier",
+   "Julio cannot bring himself to ask because they offer first"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_102_np_005",
+    "resolved_subject": "Eel",
+    "addressee": "to the children",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_102_ev",
+  "summary": "The whole town dives into the river for the dagger the moment anyone is in trouble.",
+  "tone_profile": "slapstick",
+  "beats": [],
+  "invariants": [
+   "Kai finds the dagger",
+   "the river is deep and cold",
+   "saying 'trouble' summons everybody",
+   "without the dagger they cannot stay at inns or continue"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_102_ev_017",
+    "resolved_subject": "townspeople",
+    "addressee": "to Chris",
+    "register_level": "",
+    "idiom_or_pun": "もぐってる = they are diving",
+    "subtext": "astonishment",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_102_ev_019",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "村長 = Ragpick's mayor",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_103_ev",
+  "summary": "Dagger recovered; thanks all round; innkeeper Cup offers a bed because pilgrims are lucky.",
+  "tone_profile": "relief, warmth",
+  "beats": [],
+  "invariants": [
+   "Kai wants to give them something before they leave",
+   "a pilgrim guest is a good omen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_103_ev_030",
+    "resolved_subject": "Chris",
+    "addressee": "Gene",
+    "register_level": "bright",
+    "idiom_or_pun": "お互いさま creed",
+    "subtext": "she adopts the Neeri creed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_103_np01",
+  "summary": "Raspa asks them to carry a letter to Arude so more merchants come; travelers' sayings.",
+  "tone_profile": "earnest, homely",
+  "beats": [],
+  "invariants": [
+   "Arude has ties with Negar Island and Citta",
+   "Tegra is half a day by Arude fishing boat",
+   "Arude fishermen are rough"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_103_np01_023",
+    "resolved_subject": "Raspa (tag says Chris)",
+    "addressee": "to the children",
+    "register_level": "elderly polite",
+    "idiom_or_pun": "",
+    "subtext": "mistagged speaker",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_103_np01_024",
+    "resolved_subject": "Raspa (tag says Chris)",
+    "addressee": "to the children",
+    "register_level": "elderly polite",
+    "idiom_or_pun": "",
+    "subtext": "mistagged speaker",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_103_np01_033",
+    "resolved_subject": "Saji",
+    "addressee": "to them",
+    "register_level": "proverb",
+    "idiom_or_pun": "疲れた足は影に捕まる",
+    "subtext": "do not rush when tired",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_103_np02",
+  "summary": "Kai gives the White Stone; idle lines.",
+  "tone_profile": "sweet",
+  "beats": [],
+  "invariants": [
+   "the White Stone is said to have a mysterious power",
+   "it wards against monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_103_np02_023",
+    "resolved_subject": "Julio",
+    "addressee": "Luna urges Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "もらってあげて",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_115_ev",
+  "summary": "Signpost at Neeri.",
+  "tone_profile": "plain sign",
+  "beats": [],
+  "invariants": [
+   "distances and directions exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_117_ev",
+  "summary": "Signpost at Surfsound Road.",
+  "tone_profile": "plain sign",
+  "beats": [],
+  "invariants": [
+   "distances and directions exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_121_ev",
+  "summary": "Signpost at Arude.",
+  "tone_profile": "plain sign",
+  "beats": [],
+  "invariants": [
+   "distances and directions exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_126_ev",
+  "summary": "Arude: shops, Cando master, a fisherman warns of a seal, inn full.",
+  "tone_profile": "rustic",
+  "beats": [],
+  "invariants": [
+   "a big seal at the landing",
+   "goa trade at 14 pia here",
+   "inn is taken by a Citta traveler and an expected merchant"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_126_ev_018",
+    "resolved_subject": "Yutta",
+    "addressee": "to children",
+    "register_level": "rustic",
+    "idiom_or_pun": "ダミ = no good",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_126_np01",
+  "summary": "A girl playing hide-and-seek; gruff Tobai refuses, then rushes off on hearing of his father.",
+  "tone_profile": "comic, gruff",
+  "beats": [],
+  "invariants": [
+   "Tobai's father sprained his ankle at the landslide",
+   "drift ice came early and seals hold the beach",
+   "Julio hands the explaining to Chris out of fear"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_126_np01_009",
+    "resolved_subject": "Tobai (narration)",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "third person past",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_126_np02",
+  "summary": "Arude townsfolk: seals, Raspa's letter, peat, and a man who secretly believed the White Witch.",
+  "tone_profile": "grumbling, rustic",
+  "beats": [],
+  "invariants": [
+   "Lava grew wheat because he trusted the prophecy, and keeps it secret",
+   "seal food might move the seals",
+   "road to Citta blocked by a landslide",
+   "peat is shipped from Negar"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_126_np02_008",
+    "resolved_subject": "Raspa",
+    "addressee": "to himself",
+    "register_level": "gruff",
+    "idiom_or_pun": "ピーピー = hard up",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_126_np02_029",
+    "resolved_subject": "Lava",
+    "addressee": "",
+    "register_level": "rustic",
+    "idiom_or_pun": "そなえあれば憂いなし, half remembered",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_127_ev01",
+  "summary": "Kids hiding in a sack; Old Miguel has ordered his son to sail; seal food.",
+  "tone_profile": "playful then helpful",
+  "beats": [],
+  "invariants": [
+   "Miguel ordered Tobai to take them to Negar",
+   "seal food moves the seals only for a while"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_127_ev01_011",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "huffy",
+    "idiom_or_pun": "おてんば = tomboy",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_127_ev02",
+  "summary": "Cando master formulas; the inn is full.",
+  "tone_profile": "polite",
+  "beats": [],
+  "invariants": [
+   "inn full"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_127_np01",
+  "summary": "Children play pirates; Tobai, scolded by his father, will sail; Nadal and others repeat.",
+  "tone_profile": "comic",
+  "beats": [],
+  "invariants": [
+   "Minke says Captain Tomato for Captain Thomas",
+   "Tobai was told off and is waiting at the landing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_127_np01_002",
+    "resolved_subject": "Julio",
+    "addressee": "Ross",
+    "register_level": "play-acting sailor",
+    "idiom_or_pun": "",
+    "subtext": "joins the game",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_127_np01_010",
+    "resolved_subject": "fishermen",
+    "addressee": "",
+    "register_level": "rustic saying",
+    "idiom_or_pun": "男は船、女は港",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_127_np02",
+  "summary": "Peddler Polbe's candy turns out to be seal food.",
+  "tone_profile": "gag",
+  "beats": [],
+  "invariants": [
+   "Julio hides the awful taste to trick Chris into trying",
+   "the candy was really seal food",
+   "trade at 14 pia"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_127_np02_017",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "mischief",
+    "idiom_or_pun": "",
+    "subtext": "he lies to get her to eat it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_131_ev",
+  "summary": "Tobai carries his cursing father home; Julio picks up junk. Narration.",
+  "tone_profile": "comic",
+  "beats": [],
+  "invariants": [
+   "Miguel scorns Tobai for not fishing because of a seal",
+   "Julio picks up junk secretly, Chris notices"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_131_ev_005",
+    "resolved_subject": "Tobai",
+    "addressee": "Tobai",
+    "register_level": "rough",
+    "idiom_or_pun": "根性なし = gutless",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_131_ev_009",
+    "resolved_subject": "Julio and Chris",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "untagged narration",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_131_np",
+  "summary": "Old Miguel with a sprained ankle asks them to fetch his son.",
+  "tone_profile": "slow, stoic then comic",
+  "beats": [],
+  "invariants": [
+   "he climbed the rocks and slipped",
+   "he guilt-trips them if they refuse",
+   "be back before dark"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_131_np_010",
+    "resolved_subject": "the children",
+    "addressee": "children",
+    "register_level": "mock outrage",
+    "idiom_or_pun": "",
+    "subtext": "they refused",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_111_ev",
+  "summary": "Tobai's shout wakes a seal; Julio throws bait.",
+  "tone_profile": "slapstick",
+  "beats": [],
+  "invariants": [
+   "Tobai's own loud voice wakes the seal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_089_ev",
+  "summary": "Boarding the Thalatta.",
+  "tone_profile": "rustic banter",
+  "beats": [],
+  "invariants": [
+   "Tobai was scolded by his father",
+   "Thalatta means 'sea plain' in the local tongue"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_089_ev_010",
+    "resolved_subject": "boat",
+    "addressee": "Julio",
+    "register_level": "rustic",
+    "idiom_or_pun": "海原号",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_090_ev",
+  "summary": "At sea: Garga passes; prologue ends; idle lines about favorite spots.",
+  "tone_profile": "light then awe",
+  "beats": [],
+  "invariants": [
+   "Galga moves south off Negar Island, like a mountain",
+   "end of prologue Little Pilgrims",
+   "Chris's favorite spot is the top of the mast",
+   "Silva chose to be captain because of the view"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_090_ev_002",
+    "resolved_subject": "Julio's stomach",
+    "addressee": "",
+    "register_level": "sound",
+    "idiom_or_pun": "",
+    "subtext": "Chris jokes that the seals were hungry too",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_090_ev_018",
+    "resolved_subject": "hump",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "コブ = hump",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_091_ev",
+  "summary": "Meal aboard; the Captain Thomas tale; Huck remembered.",
+  "tone_profile": "cozy then storybook adventure",
+  "beats": [],
+  "invariants": [
+   "Thomas sinks three ships, rams Ramon; Ramon lights explosives; nobody saw Thomas again",
+   "Huck is fondly remembered at the sight of barrels",
+   "do not connect Ramon or Thomas to anyone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_091_ev_020",
+    "resolved_subject": "Thomas",
+    "addressee": "reader",
+    "register_level": "storybook",
+    "idiom_or_pun": "風上を取る = take the windward side",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_091_ev_039",
+    "resolved_subject": "Julio",
+    "addressee": "Tobai",
+    "register_level": "sheepish",
+    "idiom_or_pun": "いや、つい",
+    "subtext": "did it without thinking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_091_np",
+  "summary": "Tobai and Julio bond over Captain Thomas.",
+  "tone_profile": "boyish enthusiasm",
+  "beats": [],
+  "invariants": [
+   "Tobai thinks girls do not get it; Chris bristles"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_000_ev",
+  "summary": "Galga has struck Tegra and heads for Nelva; a grim man passes in a small boat.",
+  "tone_profile": "shaken, grave",
+  "beats": [],
+  "invariants": [
+   "Galga is heading toward the capital Nelva",
+   "the man in the boat is not named",
+   "the landing is undamaged; the Sharine of Tegra is near"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_000_ev_013",
+    "resolved_subject": "stranger",
+    "addressee": "Julio",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "unnamed man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
