@@ -2935,12 +2935,14 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 力強い声	Powerful Voice	rótulo; ed4
 動物の声	Animal's Cry	pessoa; ed5
 勝者のグローブ	Victor's Gloves	item; ed5
+化石の森	Fossil Forest	ed5; lugar
 化石樹の森	Fossil Tree Forest	lugar; ed5
 北ヒーツ街道	North Heats Road	lugar; ed3
 十三工房	Thirteen Workshops	facção; ed5
 十字の弓	Cross Bow	item; ed5
 千年呪い	thousand-year curse	magia; ed3
 千葉さん	Mr. Chiba	pessoa; gênero m; ed5
+千里眼	second sight	ed5
 南	Minami	pessoa; ed5
 南ヒーツ街道	South Heats Road	lugar; ed3
 南北街道	North-South Road	estrada; ed3
@@ -3095,6 +3097,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 女性の声	Woman's Voice	pessoa; gênero f; ed4
 女性の悲鳴	Woman's Scream	rótulo; gênero f; ed5
 女性？	Woman?	rótulo; gênero f; ed5
+女王宮	Queen's Palace	ed5; lugar
 女王宮の衛兵	Palace Guard	pessoa; ed5
 妖精の弓	Fairy Bow	item; ed5
 妖術使いゲッペウス	Geppeus the Sorcerer	lenda; gênero m; ed3
@@ -3113,6 +3116,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 守りの指輪	Guard Ring	item; ed3
 守衛	Guard	pessoa; ed5
 守護の盾	Guardian Shield	item; ed5
+安らぎの女神	Goddess of Peace	ed5
 宝剣エルフィード	Treasured Sword Elfeed	item; ed4
 宝剣カシュナード	Treasured Sword Cashnard	item; ed4
 宝石商	Jeweler	pessoa; ed5
@@ -3974,9 +3978,11 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 詩人ロラン	Rolan the Poet	ed4; pessoa; gênero m; ed4
 誕生	Birth	item; ed5
 誕生の共鳴石	Birth Resonance Stone	item; ed5
+誕生祭	Birth Festival	ed5
 語り部	lorekeeper	título; ed5
 誰かの声	Someone's Voice	rótulo; ed4
 諸刃の剣	Double-Edged Sword	item; ed5
+謁見室	audience chamber	ed5; lugar
 謎のおじさん	Mystery Man	pessoa; ed5
 謎のおねいさん	Mystery Lady	pessoa; ed5
 謎の声	Mysterious Voice	rótulo; ed4
@@ -4129,6 +4135,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 門番	Gatekeeper	pessoa; ed4
 門衛	Gate Guard	pessoa; ed5
 閃光の槍	Flash Spear	item; ed5
+開かずの間	sealed chamber	ed5; lugar
 開発室の鍵	Dev Room Key	item; ed5
 関所	Checkpoint	lugar; ed5
 関所の兵士	Checkpoint Soldier	pessoa; gênero m; ed3
@@ -4302,5 +4309,6 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 Ｆａｌｃｏｍ	Falcom	lugar; ed3
 ＨＦ－Ⅰ型	HF-I	máquina; ed4
 ＨＦ－Ⅰ型溶鉱炉	HF-I blast furnace	outro; ed4
+ＨＦ６号型改	HF-6 Modified	ed5; invenção
 ＶＰ回復	Restore VP	magia; ed3
 ＶＰ消費	VP Drain	magia; ed3
