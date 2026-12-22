@@ -1,0 +1,1318 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+ガガーブ	Gagharv	mundo	-	2_375_TN07105_07_030	comum; grande falha que divide o mundo; calendário ガガーブ暦 = Gagharv Era
+エル・フィルディン	El Phildin	lugar	-	3_303_EP00001_01_019	comum; grafia Bandai, o mapa do jogo usa Phildin
+ティラスイール	Tirasweel	lugar	-	efeito44	comum (ed3); grafia a fechar pela série
+ヴェルトルーナ	Weltluna	lugar	-	efeito44	comum (ed5); só na imagem dos créditos
+デュシス	Dysis	lugar	-	3_304_EP00002_03_007	comum; região oeste (grego dysis)
+ボレアス	Boreas	lugar	-	3_302_EP00000_01	região norte (vento grego)
+ノトス	Notos	lugar	-	lugares_140	região sul (vento grego)
+東の大陸	the eastern continent	lugar	-	3_304_EP00002_01_010	eastern/western continent = os dois lados de El Phildin
+第3の大地	the third land	lugar	-	3_307_EP00005_01_010	comum; 南にある, referência a outro dos três mundos
+バルドゥス	Baldus	deus	m	2_167_TN56005_02_030	comum; deus da luz
+バルドゥス教会	Church of Baldus	organização	-	3_303_EP00001_01_004	comum
+バルドゥス僧兵団	Baldus Temple Guard	organização	-	itens_252	
+オクトゥム	Octum	deus	m	2_172_TN53015_01	comum; deus das trevas
+オクトゥムの使徒	Apostles of Octum	organização	-	2_170_TN59005_01	闇の使徒 = Apostles of Darkness
+ドゥルガー	Durga	deus	f	2_240_TN28005_01_001	comum; deusa-espírito, rege o submundo
+ドゥルガーの娘	Daughter of Durga	título	f	2_167_TN56005_03_015	comum; Dominique e depois Aimel
+冥府	the underworld	mundo	-	2_338_TN32005_01_015	
+冥府門	Gate of the Underworld	mundo	-	2_228_TN62005_02_022	
+神宝	Sacred Treasure	termo	-	2_167_TN56005_02_034	バルドゥスの神宝, 5 partes + espada
+御魂	sacred soul	termo	-	2_170_TN59005_01_015	
+神剣エリュシオン	Divine Sword Elysion	artefato	-	2_170_TN59005_01_027	comum; 古代語「神々の楽園」
+エスペランサー	Esperancer	artefato	-	3_307_EP00005_01_029	comum; novo nome de Elysion; 古代語; sentido 希望を拓くもの (CHR 645, imagens tsv): quem abre caminho para a esperança
+青の民	the Blue People	povo	-	2_228_TN62005_02_015	comum
+赤の部族	the Red Tribe	povo	-	2_375_TN07105_06_025	comum
+シャリネ	Sharine	lugar	-	2_228_TN62005_02_015	ruína dos Blue People; decisão: Sharine
+朱紅い雫	Vermillion Tear	termo	-	3_304_EP00002_03_027	título do jogo
+巣立ち	leaving the nest	termo	-	3_303_EP00001_01_007	tema: humanidade deixa os deuses
+ミロ	milo	moeda/unidade	-	2_189_RD11105_01_006	comum; distância
+ロゼ	rose	moeda	-	2_172_TN53015_01_016	comum; dinheiro
+ピスカ	pisca	moeda	-	2_241_TN28015_01_039	
+収穫祭	Harvest Festival	evento	-	3_313_EP00011_01_001	
+お札流し	wish-slip floating	rito	-	3_313_EP00011_01_009	
+護人	Keeper	título	-	2_168_TN57005_01_012	leitura まもりびと
+力の賢者	Sage of Might	título	-	2_252_CV11005_01_015	Gawain
+知恵の賢者	Sage of Wisdom	título	-	2_348_TN10005_02_012	Dinerken
+慈悲の賢者	Sage of Mercy	título	-	lugares_096	Lemuras
+エル・フィルディン三賢者	the Three Sages of El Phildin	título	-	2_252_CV11005_03_004	
+生命の書	Book of Life	livro	-	2_256_CV14005_02_003	
+古代語	the ancient tongue	termo	-	3_307_EP00005_01_021	comum
+レアメタル	rare metal	material	-	2_240_TN28005_02_006	
+ガーデンヒル	Garden Hill	lugar	-	2_189_RD11105_01_002	
+ラップ先生	Professor Lap	apelido	m	3_307_EP00005_01_006	comum; Thomas chama Michel assim; ed3 ラップじいさん
+ミルディーヌ	Mildine	pessoa	f	2_345_TN09005_02_001	princesa herdeira; Muse é o nome de aventureira
+ウリエル王妃	Queen Uriel	pessoa	f	2_345_TN09005_02_002	mãe de Muse, falecida
+ドミニク	Dominique	pessoa	f	2_167_TN56005_02_016	filha de Durga anterior, morta há 15 anos
+ミリガン・ノルド・エル・フィルディニア	Milligan Nord El Phildinia	pessoa	m	2_375_TN07105_07	assinatura 918
+テンペスト	Tempest	pessoa	m	livros_01_038	comum (cronologia)
+ザムザ	Zamza	pessoa	m	livros_01_004	Sword Emperor
+アルブレヒト	Albrecht	criatura	m	livros_01_013	dragão de Milligan
+リーボル	Lybol	pessoa	m	livros_01_004	ajudante de Zamza
+ラヴィン	Lavin	pessoa	m	livros_03_025	herói de romance
+マール	Marl	pessoa	m	livros_03_025	amigo de Lavin
+ルディ	Rudy	pessoa	f	livros_04_034	personagem de romance
+ドルク	Dolk	pessoa	m	livros_04_020	vilão de romance
+ロドリゲス	Rodriguez	pessoa	m	livros_05_028	personagem do melodrama
+アストラド	Astrado	pessoa	f	livros_05_028	personagem do melodrama
+サフィー	Saffie	pessoa	f	2_375_TN07105_02_026	personagem de Calamus inspirada em Lucias
+サファイア・アイ	Sapphire Eye	apelido	f	2_300_TN27005_07_002	Lucias
+シャムシール団	Shamshir Gang	organização	-	2_300_TN27005_07_018	
+冒険者ギルド	Adventurers' Guild	organização	-	2_375_TN07105_07	
+カストル	Castor	pessoa	m	itens_221	剣聖
+ブリューナク	Brionac	pessoa	m	itens_241	mestre ferreiro
+コルナ犬	Colna dog	criatura	-	lugares_073	
+ミーファ	meepha	criatura	-	lugares_047	
+剣帝ザムザ	Sword Emperor Zamza	livro	-	livros_01_001	romance de guerra, 12 vol.: 銀杏輪舞 Ginkgo Rondo/開戦 War Begins/剣帝 Sword Emperor/秋雨 Autumn Rain/妖術師 The Sorcerer/暗転 Darkening/邂逅 Encounter/窮境 Dire Straits/決意 Resolve/対決 Confrontation/剣閃 Flashing Blades/剣帝没す The Sword Emperor Falls
+疾風のラヴィン	Gale Lavin	livro	-	livros_03_023	Calamus, 9 vol. (真・英雄伝説 True Legend of Heroes): 風に吹かれて In the Wind/作戦変更 Change of Plans/迎撃 Counterattack/黒い瞳 Black Eyes/鳴く虫 Chirping Insects/遠い日の夢 Dream of a Distant Day/少女 The Girl/魔道師 The Mage/希望は嵐の中に Hope Within the Storm
+狼ラヴィン	Lavin the Wolf	livro	-	itens_importantes_289	Calamus, 12 vol.: 狼の子 Wolf Child/初めての微笑み First Smile/森の少女 Girl of the Forest/再び狼の子 Wolf Child Again/暁の聖女 Saint of the Dawn/善と悪 Good and Evil/刺客 The Assassin/黒髪の娘 The Black-Haired Girl/いばらの道 Path of Thorns/司祭 The Priest/アレクスの指輪 Alex's Ring/英雄と伝説 Heroes and Legend
+生命の絆	The Bond of Life	livro	-	livros_05_027	melodrama antigo em japonês arcaico (Rodriguez, Astrado)
+カラムロ・カラムス	Calamro Calamus	pessoa	m	livros_03_023	romancista
+宮廷料理百選	A Hundred Court Dishes	livro	-	2_375_TN07105_04_003	
+エル・フィルディンの魔法体系	The Magic Systems of El Phildin	livro	-	2_300_TN27005_08_023	
+古代魔法の系譜	Lineage of Ancient Magic	livro	-	2_300_TN27005_09_001	
+白魔法概論	Outline of White Magic	livro	-	2_300_TN27005_09_011	
+黒魔法概論	Outline of Black Magic	livro	-	2_300_TN27005_09_021	
+精霊魔法概論	Outline of Spirit Magic	livro	-	2_300_TN27005_09_030	
+いにしえの民を訪ねる	In Search of the Ancient People	livro	-	2_375_TN07105_06_018	
+フィルディン周辺の民俗学	Folklore Around Phildin	livro	-	2_375_TN07105_07_001	
+エル・フィルディン正史　年表編	Official History of El Phildin: Chronology	livro	-	2_375_TN07105_07_019	
+冒険者ギルド設立に関する規約	Charter for the Founding of the Adventurers' Guild	livro	-	2_375_TN07105_08_005	
+ミルディーヌ姫殿下　ご成長の記録	Princess Mildine: A Record of Her Growth	livro	-	2_375_TN07105_07_038	
+レアの秘薬	Rea Elixir	item	-	itens_001	
+プレアの秘薬	Prea Elixir	item	-	itens_003	
+プレアラの秘薬	Preala Elixir	item	-	itens_005	
+スプリの霊薬	Spri Tincture	item	-	itens_007	
+スプリアの霊薬	Spria Tincture	item	-	itens_009	
+スプレリアの霊薬	Sprelia Tincture	item	-	itens_011	
+テレシアの輝水	Theresia's Radiant Water	item	-	itens_013	
+もぎたてトマト	Fresh-Picked Tomato	item	-	itens_016	
+手作り弁当	Homemade Boxed Lunch	item	-	itens_018	
+おにぎり弁当	Rice Ball Lunch	item	-	itens_020	
+焼き肉弁当	Grilled Meat Lunch	item	-	itens_022	
+幕の内弁当	Deluxe Boxed Lunch	item	-	itens_024	
+ロイヤルパウダー	Royal Powder	item	-	itens_034	
+スクルドの仙薬	Skuld's Panacea	item	-	itens_036	
+衝撃ゼリー	Shock Jelly	item	-	itens_038	
+プピルプディング	Pupil Pudding	item	-	itens_040	
+コンペイ糖	Konpeito	item	-	itens_042	
+剣帝ザムザ１	Sword Emperor Zamza 1	item	-	itens_048	
+剣帝ザムザ２	Sword Emperor Zamza, Vol. 2	item	-	itens_050	
+剣帝ザムザ３	Sword Emperor Zamza, Vol. 3	item	-	itens_052	
+剣帝ザムザ４	Sword Emperor Zamza, Vol. 4	item	-	itens_054	
+剣帝ザムザ５	Sword Emperor Zamza, Vol. 5	item	-	itens_056	
+剣帝ザムザ６	Sword Emperor Zamza, Vol. 6	item	-	itens_058	
+剣帝ザムザ７	Sword Emperor Zamza, Vol. 7	item	-	itens_060	
+剣帝ザムザ８	Sword Emperor Zamza, Vol. 8	item	-	itens_062	
+剣帝ザムザ９	Sword Emperor Zamza, Vol. 9	item	-	itens_064	
+剣帝ザムザ１０	Sword Emperor Zamza, Vol. 10	item	-	itens_066	
+剣帝ザムザ１１	Sword Emperor Zamza, Vol. 11	item	-	itens_068	
+剣帝ザムザ１２	Sword Emperor Zamza, Vol. 12	item	-	itens_070	
+疾風のラヴィン１	Gale Lavin 1	item	-	itens_072	
+疾風のラヴィン２	Gale Lavin, Vol. 2	item	-	itens_074	
+疾風のラヴィン３	Gale Lavin, Vol. 3	item	-	itens_076	
+疾風のラヴィン４	Gale Lavin, Vol. 4	item	-	itens_078	
+疾風のラヴィン５	Gale Lavin, Vol. 5	item	-	itens_080	
+疾風のラヴィン６	Gale Lavin, Vol. 6	item	-	itens_082	
+疾風のラヴィン７	Gale Lavin, Vol. 7	item	-	itens_084	
+疾風のラヴィン８	Gale Lavin, Vol. 8	item	-	itens_086	
+疾風のラヴィン９	Gale Lavin, Vol. 9	item	-	itens_088	
+ボツ１０巻	Scrapped Vol. 10	item	-	itens_090	
+ボツ１１巻	Scrapped Vol. 11	item	-	itens_091	
+ボツ最終巻	Scrapped Final Vol.	item	-	itens_092	
+真鍮の鍵	Brass Key	item	-	itens_093	
+福引き券	Raffle Ticket	item	-	itens_096	
+福引き所で１枚につき１回、福引きがで きる	(one draw per ticket)	item	-	itens_097	dev/descrição, não é nome
+巨大な真紅の炎	Huge Crimson Flame	item	-	itens_098	
+格子扉の鍵	Grate Key	item	-	itens_100	
+レミュラスの護符	Lemuras's Talisman	item	-	itens_102	
+工場長の手紙	Manager's Letter	item	-	itens_104	
+蛍茸	Glowcap	item	-	itens_106	
+大神官への手紙	Letter to the High Priest	item	-	itens_108	
+紅いビー玉	Red Marble	item	-	itens_110	
+賢者への手紙	Letter to the Sage	item	-	itens_112	
+ジェニスの輝水	Janice's Radiant Water	item	-	itens_114	
+男爵の手紙	Baron's Letter	item	-	itens_116	
+白い花束	White Bouquet	item	-	itens_119	
+赤い装丁の本	Red-Bound Book	item	-	itens_121	
+ネフティスの御札	Nephthys Charm Slip	item	-	itens_133	
+かんしゃく玉	Cracker Ball	item	-	itens_142	
+ビー玉	Marble	item	-	itens_144	
+火焔の呪符	Flame Ofuda	item	-	itens_146	
+礫石の呪符	Pebble Ofuda	item	-	itens_148	
+竜巻の呪符	Tornado Ofuda	item	-	itens_150	
+水泡の呪符	Bubble Ofuda	item	-	itens_152	
+雷雨の呪符	Thunderstorm Ofuda	item	-	itens_154	
+流星の呪符	Meteor Ofuda	item	-	itens_156	
+魔陣の呪符	Circle Ofuda	item	-	itens_158	
+業火の呪符	Hellfire Ofuda	item	-	itens_160	
+烈震の呪符	Quake Ofuda	item	-	itens_162	
+輪廻の呪符	Samsara Ofuda	item	-	itens_164	
+泥濘の呪符	Mire Ofuda	item	-	itens_166	
+睡魔の呪符	Slumber Ofuda	item	-	itens_168	
+束縛の呪符	Binding Ofuda	item	-	itens_170	
+沈黙の呪符	Silence Ofuda	item	-	itens_172	
+惑乱の呪符	Daze Ofuda	item	-	itens_174	
+神速の呪符	Swiftness Ofuda	item	-	itens_176	
+抗魔の呪符	Warding Ofuda	item	-	itens_178	
+修羅の呪符	Asura Ofuda	item	-	itens_180	
+金剛の呪符	Adamant Ofuda	item	-	itens_182	
+破魔の呪符	Spellbreak Ofuda	item	-	itens_184	
+跳躍の呪符	Leap Ofuda	item	-	itens_186	
+イカの照り焼き	Teriyaki Squid	item	-	itens_188	
+スクイラの壺焼き	Grilled Squilla in Shell	item	-	itens_190	
+カエルの甘露煮	Candied Frog	item	-	itens_192	
+塩カルゴ焼き	Salt-Grilled Cargot	item	-	itens_194	
+カリメサラダ	Calime Salad	item	-	itens_196	
+１等引換券	1st Prize Voucher	item	-	itens_198	
+２等引換券	2nd Prize Voucher	item	-	itens_200	
+３等引換券	3rd Prize Voucher	item	-	itens_202	
+４等引換券	4th Prize Voucher	item	-	itens_204	
+５等引換券	5th Prize Voucher	item	-	itens_206	
+６等引換券	6th Prize Voucher	item	-	itens_208	
+７等引換券	7th Prize Voucher	item	-	itens_210	
+８等引換券	8th Prize Voucher	item	-	itens_212	
+９等引換券	9th Prize Voucher	item	-	itens_214	
+１０等引換券	10th Prize Voucher	item	-	itens_216	
+木刀	Wooden Sword	item	-	itens_225	
+ザン・スーの牙	Zan Su Fang	item	-	itens_228	
+ワルーンソード	Walloon Sword	item	-	itens_231	
+レイテルバーシュ	Reiterpallasch	item	-	itens_234	
+エストック	Estoc	item	-	itens_238	
+宝剣カシュナード	Treasured Sword Cashnard	item	-	itens_240	
+クレイモア	Claymore	item	-	itens_242	
+ヘリオスブレード	Helios Blade	item	-	itens_246	
+フリッサ	Flyssa	item	-	itens_249	
+奇剣ティアマト	Strange Sword Tiamat	item	-	itens_253	
+宝剣エルフィード	Treasured Sword Elfeed	item	-	itens_256	
+睡眠	Sleep (dummy)	item	-	itens_259	
+敵用	(enemy use, dummy)	item	-	itens_260	dev/descrição, não é nome
+バトルピック	Battle Pick	item	-	itens_278	
+ゼピュロスハンマ	Zephyrus Hammer	item	-	itens_284	
+聖槌フリュステン	Holy Hammer Frysten	item	-	itens_288	
+ダーツ	Darts	item	-	itens_291	
+カタール	Katar	item	-	itens_295	
+スティレット	Stiletto	item	-	itens_297	
+アキナス	Akinakes	item	-	itens_299	
+ククリ	Kukri	item	-	itens_301	
+バゼラード	Baselard	item	-	itens_304	
+霊刀ティルフィン	Spirit Blade Tyrfing	item	-	itens_307	
+なわとびの縄	Jump Rope	item	-	itens_309	
+レイドブーメラン	Raid Boomerang	item	-	itens_323	
+カタリア	Cataria	item	-	itens_328	
+ブレードエッジ	Blade Edge	item	-	itens_330	
+クロスブレード	Cross Blade	item	-	itens_332	
+ナイトブリンガー	Nightbringer	item	-	itens_335	
+銀敵用ブーメラン	(enemy boomerang, dummy)	item	-	itens_337	dev/descrição, não é nome
+ミニスカート	Miniskirt	item	-	itens_338	
+ハーフプレート	Half Plate	item	-	itens_347	
+マーヴェルメイル	Marvel Mail	item	-	itens_349	
+アーキュヴァス	Arquebus Cuirass	item	-	itens_352	leitura incerta
+バンディツメイル	Bandit Mail	item	-	itens_354	
+グレイブアーマー	Grave Armor	item	-	itens_357	
+ガーディアン	Guardian	item	-	itens_360	
+聖鎧リュミエール	Holy Armor Lumiere	item	-	itens_362	
+霊鎧ロストルム	Spirit Armor Rostrum	item	-	itens_365	
+神鎧クリュプトン	Divine Armor Krypton	item	-	itens_367	
+魔鎧トライデント	Demon Armor Trident	item	-	itens_369	
+ウッドシールド	Wood Shield	item	-	itens_371	
+ディフェンダー	Defender	item	-	itens_375	
+タージェ	Targe	item	-	itens_378	
+デルタシールド	Delta Shield	item	-	itens_386	
+カウター	Couter	item	-	itens_388	
+聖盾エクレイル	Holy Shield Eclair	item	-	itens_390	
+封盾アスタルテ	Seal Shield Astarte	item	-	itens_393	
+霊盾イーリス	Spirit Shield Iris	item	-	itens_396	
+神盾アルテッツァ	Divine Shield Altezza	item	-	itens_398	
+魔盾ワルクス	Demon Shield Walx	item	-	itens_400	
+ネコミミ	Cat Ears	item	-	itens_404	
+レザーマント	Leather Cloak	item	-	itens_406	
+レザーブーツ	Leather Boots	item	-	itens_408	
+レザーヘルム	Leather Helm	item	-	itens_410	
+シルバーアンク	Silver Ankh	item	-	itens_412	
+スターリング	Star Ring	item	-	itens_415	
+毒の呪石	Venom Hexstone	item	-	itens_417	
+乱の呪石	Confusion Hexstone	item	-	itens_419	
+縛の呪石	Binding Hexstone	item	-	itens_421	
+カチューシャ	Hairband	item	-	itens_423	
+リストバンド	Wristband	item	-	itens_425	
+緑の晶石	Green Crystal	item	-	itens_427	
+青の晶石	Blue Crystal	item	-	itens_429	
+赤の晶石	Red Crystal	item	-	itens_431	
+黄の晶石	Yellow Crystal	item	-	itens_433	
+フォレストマント	Forest Cloak	item	-	itens_435	
+クロスヘルム	Close Helm	item	-	itens_437	
+パワーリスト	Power Wrist	item	-	itens_439	
+ハーミットブーツ	Hermit Boots	item	-	itens_441	
+ムーンリング	Moon Ring	item	-	itens_443	
+エレメントアンク	Element Ankh	item	-	itens_445	
+赤の輝石	Red Gem	item	-	itens_447	
+緑の輝石	Green Gem	item	-	itens_449	
+黄の輝石	Yellow Gem	item	-	itens_451	
+青の輝石	Blue Gem	item	-	itens_453	
+サークレット	Circlet	item	-	itens_455	
+フェザーマント	Feather Cloak	item	-	itens_457	
+竜の咆吼	Dragon's Roar	item	-	itens_459	
+ルーンブーツ	Rune Boots	item	-	itens_461	
+真珠石の護符	Pearlstone Talisman	item	-	itens_463	
+ゴールドアンク	Gold Ankh	item	-	itens_465	
+光の呪石	Light Hexstone	item	-	itens_467	
+メビウスリング	Moebius Ring	item	-	itens_469	
+バトルリスト	Battle Wrist	item	-	itens_471	
+グランドヘルム	Grand Helm	item	-	itens_473	
+聖兜ミストラル	Holy Helm Mistral	item	-	itens_475	
+理力の指輪	Ring of Reason	item	-	itens_477	
+ダッシュブーツ	Dash Boots	item	-	itens_480	
+インパクトオーブ	Impact Orb	item	-	itens_482	
+プロテクトオーブ	Protect Orb	item	-	itens_484	
+シールドオーブ	Shield Orb	item	-	itens_486	
+白の輝石	White Gem	item	-	itens_489	
+ゼロ・フィールド	Zero Field	item	-	itens_492	
+絆の耳飾り	Earring of Bonds	item	-	itens_494	
+オクトゥム用	(for Octum, dummy)	item	-	itens_496	dev/descrição, não é nome
+オクトゥム戦用	(Octum battle, dummy)	item	-	itens_497	dev/descrição, não é nome
+1	(dummy)	item	-	itens_498	dev/descrição, não é nome
+レアの護符	Rea Talisman	item	-	itens_importantes_003	
+プレアの護符	Prea Talisman	item	-	itens_importantes_005	
+プレアラの護符	Preala Talisman	item	-	itens_importantes_007	
+毒消し草	Antidote Herb	item	-	itens_importantes_009	
+テント	Tent	item	-	itens_importantes_011	
+冒険者の地図	Adventurer's Map	item	-	itens_importantes_013	
+長老への手紙	Letter to the Elder	item	-	itens_importantes_015	
+デレピエ	Derepie	item	-	itens_importantes_017	perna direita
+アイメルの手紙	Aimel's Letter	item	-	itens_importantes_019	
+ミーファの毛皮	Meepha Pelt	item	-	itens_importantes_021	
+メノウの鍵	Agate Key	item	-	itens_importantes_023	
+魔獣の角	Beast Horn	item	-	itens_importantes_025	
+イスブラ	Isbra	item	-	itens_importantes_027	braço esquerdo
+イスピエ	Ispie	item	-	itens_importantes_029	perna esquerda
+カベッサ	Cabeza	item	-	itens_importantes_031	espanhol: cabeça
+お弁当	Boxed Lunch	item	-	itens_importantes_035	
+ミューズの手紙	Muse's Letter	item	-	itens_importantes_037	
+ネフティスのお札	Nephthys Wish Slip	item	-	itens_importantes_039	
+バンバン	BanBan	item	-	itens_importantes_041	
+クエルポ	Cuerpo	item	-	itens_importantes_043	espanhol: corpo; descrita como 心臓 e como 躯
+活性剤	Stimulant	item	-	itens_importantes_045	
+真紅の炎	Crimson Flame	item	-	itens_importantes_047	
+銀色の小瓶	Silver Vial	item	-	itens_importantes_049	
+とれたてキャベツ	Fresh Cabbage	item	-	itens_importantes_051	
+喜捨箱	Alms Box	item	-	itens_importantes_053	
+魔獣のハサミ	Beast Claw	item	-	itens_importantes_055	
+クリスタルの鍵	Crystal Key	item	-	itens_importantes_057	
+デレブラ	Derebra	item	-	itens_importantes_059	braço direito (dere+bra)
+護りの鈴	Warding Bell	item	-	itens_importantes_061	
+アラクネの符	Arachne Tag	item	-	itens_importantes_063	
+エントの符	Ent Tag	item	-	itens_importantes_065	
+ベヒモスの符	Behemoth Tag	item	-	itens_importantes_066	
+バジリスクの符	Basilisk Tag	item	-	itens_importantes_067	
+オベロンの符	Oberon Tag	item	-	itens_importantes_068	
+ウンディーネの符	Undine Tag	item	-	itens_importantes_069	
+セイレーンの符	Siren Tag	item	-	itens_importantes_070	
+フェンリルの符	Fenrir Tag	item	-	itens_importantes_071	
+レヴィヤタンの符	Leviathan Tag	item	-	itens_importantes_072	
+ウロボロスの符	Ouroboros Tag	item	-	itens_importantes_073	
+サラマンダーの符	Salamander Tag	item	-	itens_importantes_074	
+ケルベロスの符	Cerberus Tag	item	-	itens_importantes_075	
+オルマズドの符	Ormazd Tag	item	-	itens_importantes_076	
+フェニックスの符	Phoenix Tag	item	-	itens_importantes_077	
+ウラエウスの符	Uraeus Tag	item	-	itens_importantes_078	
+ジンの符	Jinn Tag	item	-	itens_importantes_079	
+ミネルバの符	Minerva Tag	item	-	itens_importantes_080	
+トールの符	Thor Tag	item	-	itens_importantes_081	
+フリッグの符	Frigg Tag	item	-	itens_importantes_082	
+メビウスの符	Moebius Tag	item	-	itens_importantes_083	
+雷光剣	Lightning Sword	item	-	itens_importantes_084	
+ショートソード	Short Sword	item	-	itens_importantes_087	
+ロングソード	Long Sword	item	-	itens_importantes_089	
+ブロードソード	Broadsword	item	-	itens_importantes_091	
+バスタードソード	Bastard Sword	item	-	itens_importantes_093	
+グレートソード	Greatsword	item	-	itens_importantes_095	
+エンペラーソード	Emperor Sword	item	-	itens_importantes_097	
+ルナブレード	Luna Blade	item	-	itens_importantes_099	
+ダークブレード	Dark Blade	item	-	itens_importantes_101	
+スウェアブレード	Swear Blade	item	-	itens_importantes_103	
+ファントムキラー	Phantom Killer	item	-	itens_importantes_105	
+名剣ブリューナク	Master Sword Brionac	item	-	itens_importantes_107	
+レアメタルソード	Rare Metal Sword	item	-	itens_importantes_109	
+ハンドアクス	Hand Axe	item	-	itens_importantes_111	
+トマホーク	Tomahawk	item	-	itens_importantes_113	
+バトルアクス	Battle Axe	item	-	itens_importantes_115	
+ウィルドハーケン	Wyrd Haken	item	-	itens_importantes_117	
+バルディッツ	Bardiche	item	-	itens_importantes_119	
+セルティス	Celtis	item	-	itens_importantes_121	
+ハルバード	Halberd	item	-	itens_importantes_123	
+グレートアクス	Great Axe	item	-	itens_importantes_125	
+カイザーアクス	Kaiser Axe	item	-	itens_importantes_127	
+クレセントアクス	Crescent Axe	item	-	itens_importantes_129	
+名斧ハンニバル	Master Axe Hannibal	item	-	itens_importantes_131	
+クラブ	Club	item	-	itens_importantes_133	
+メイス	Mace	item	-	itens_importantes_135	
+ヘヴィメイス	Heavy Mace	item	-	itens_importantes_137	
+ライトフレイル	Light Flail	item	-	itens_importantes_138	
+メギドフレイル	Megiddo Flail	item	-	itens_importantes_139	
+モール	Maul	item	-	itens_importantes_141	
+ウォーハンマ	War Hammer	item	-	itens_importantes_143	
+ラファールハンマ	Rafale Hammer	item	-	itens_importantes_145	
+オクトパスハンマ	Octopus Hammer	item	-	itens_importantes_147	
+モーニングスター	Morning Star	item	-	itens_importantes_149	
+戦槌トール	War Hammer Thor	item	-	itens_importantes_151	
+ナイフ	Knife	item	-	itens_importantes_153	
+ダーク	Dirk	item	-	itens_importantes_155	
+ダガー	Dagger	item	-	itens_importantes_156	
+テレクナイフ	Telek Knife	item	-	itens_importantes_158	
+名刀インパルス	Master Blade Impulse	item	-	itens_importantes_159	
+レザーベルト	Leather Belt	item	-	itens_importantes_161	
+チェーンベルト	Chain Belt	item	-	itens_importantes_163	
+ラプチャーロッド	Rapture Rod	item	-	itens_importantes_165	
+ハイパーウィップ	Hyper Whip	item	-	itens_importantes_167	
+パイルウィップ	Pile Whip	item	-	itens_importantes_169	
+ゴージャスリボン	Gorgeous Ribbon	item	-	itens_importantes_171	
+スピンテイル	Spin Tail	item	-	itens_importantes_172	
+ラッシュビュート	Rush Whip	item	-	itens_importantes_174	
+クィーンビュート	Queen Whip	item	-	itens_importantes_175	
+カノンストラップ	Cannon Strap	item	-	itens_importantes_177	
+宝鞭エスプリ	Treasured Whip Esprit	item	-	itens_importantes_179	
+ブーメラン	Boomerang	item	-	itens_importantes_181	
+ロングブーメラン	Long Boomerang	item	-	itens_importantes_182	
+チャクラム	Chakram	item	-	itens_importantes_184	
+ラージチャクラム	Large Chakram	item	-	itens_importantes_186	
+スピンソーサー	Spin Saucer	item	-	itens_importantes_188	
+クロスアーマー	Cloth Armor	item	-	itens_importantes_190	
+レザーアーマー	Leather Armor	item	-	itens_importantes_192	
+ベザントアーマー	Bezant Armor	item	-	itens_importantes_194	
+チェインメイル	Chain Mail	item	-	itens_importantes_196	
+リングメイル	Ring Mail	item	-	itens_importantes_198	
+メタルジャケット	Metal Jacket	item	-	itens_importantes_200	
+クイルブイリ	Cuir Bouilli	item	-	itens_importantes_202	
+スケールメイル	Scale Mail	item	-	itens_importantes_204	
+プレートメイル	Plate Mail	item	-	itens_importantes_206	
+ブリガンディン	Brigandine	item	-	itens_importantes_208	
+名鎧プレアデス	Master Armor Pleiades	item	-	itens_importantes_210	
+バックラー	Buckler	item	-	itens_importantes_212	
+ライトシールド	Light Shield	item	-	itens_importantes_214	
+ファインシールド	Fine Shield	item	-	itens_importantes_216	
+トンキー	Tonkee	item	-	itens_importantes_218	
+カイトシールド	Kite Shield	item	-	itens_importantes_220	
+ラウンドシールド	Round Shield	item	-	itens_importantes_222	
+リックシールド	Lick Shield	item	-	itens_importantes_224	
+ナイトシールド	Knight Shield	item	-	itens_importantes_226	
+ホブライト	Hoplite Shield	item	-	itens_importantes_228	provável Hoplite
+カークシュタイン	Kirkstein	item	-	itens_importantes_230	
+名盾プラティカ	Master Shield Pratica	item	-	itens_importantes_232	
+スプリの護符	Spri Talisman	item	-	itens_importantes_234	
+スプリアの護符	Spria Talisman	item	-	itens_importantes_236	
+パワーエンブレム	Power Emblem	item	-	itens_importantes_238	
+プロテクトブーツ	Protect Boots	item	-	itens_importantes_240	
+ムーンイヤリング	Moon Earrings	item	-	itens_importantes_242	
+ミラクルバンダナ	Miracle Bandanna	item	-	itens_importantes_244	
+ストライクトルク	Strike Torc	item	-	itens_importantes_246	
+火竜の牙	Fire Dragon Fang	item	-	itens_importantes_248	
+シールドベルト	Shield Belt	item	-	itens_importantes_250	
+キュラヌイの水鏡	Curanui Water Mirror	item	-	itens_importantes_252	
+テレシアの護符	Theresia Talisman	item	-	itens_importantes_254	
+リーベの葉	Liebe Leaf	item	-	itens_importantes_256	
+気付け薬	Smelling Salts	item	-	itens_importantes_258	
+詠唱のティアラ	Tiara of Chanting	item	-	itens_importantes_260	
+クロッサスの羽	Crossus Feather	item	-	itens_importantes_262	
+バルドゥスの剣	Sword of Baldus	item	-	itens_importantes_264	
+とれたてトマト	Fresh Tomato	item	-	itens_importantes_265	
+真珠石の腕輪	Pearlstone Bracelet	item	-	itens_importantes_267	
+精霊の護符	Spirit Talisman	item	-	itens_importantes_269	
+黄金酒	Golden Liquor	item	-	itens_importantes_271	
+フルーツサンド	Fruit Sandwich	item	-	itens_importantes_272	
+リンデの手紙	Linde's Letter	item	-	itens_importantes_273	
+手作りのお弁当	Homemade Lunch	item	-	itens_importantes_275	
+月影の護符	Moonshadow Talisman	item	-	itens_importantes_277	
+回復の指輪	Ring of Recovery	item	-	itens_importantes_279	
+灼熱の魂	Blazing Soul	item	-	itens_importantes_281	
+ガッツメダル	Guts Medal	item	-	itens_importantes_283	
+瞑想のイアリング	Meditation Earrings	item	-	itens_importantes_285	
+心眼の帯	Mind's Eye Sash	item	-	itens_importantes_287	
+狼ラヴィン１巻	Lavin the Wolf, Vol. 1	item	-	itens_importantes_289	
+狼ラヴィン２巻	Lavin the Wolf, Vol. 2	item	-	itens_importantes_291	
+狼ラヴィン３巻	Lavin the Wolf, Vol. 3	item	-	itens_importantes_293	
+狼ラヴィン４巻	Lavin the Wolf, Vol. 4	item	-	itens_importantes_295	
+狼ラヴィン５巻	Lavin the Wolf, Vol. 5	item	-	itens_importantes_297	
+狼ラヴィン６巻	Lavin the Wolf, Vol. 6	item	-	itens_importantes_299	
+狼ラヴィン７巻	Lavin the Wolf, Vol. 7	item	-	itens_importantes_301	
+狼ラヴィン８巻	Lavin the Wolf, Vol. 8	item	-	itens_importantes_303	
+狼ラヴィン９巻	Lavin the Wolf, Vol. 9	item	-	itens_importantes_305	
+狼ラヴィン１０巻	Lavin the Wolf, Vol. 10	item	-	itens_importantes_307	
+狼ラヴィン１１巻	Lavin the Wolf, Vol. 11	item	-	itens_importantes_309	
+狼ラヴィン最終巻	Lavin the Wolf, Final Vol.	item	-	itens_importantes_311	
+アルテ街道	Arte Highway	lugar	-	lugares_001	
+アノール街道	Anor Highway	lugar	-	lugares_003	
+バロア	Valois	lugar	-	lugares_005	
+ベネキア修道院	Benekia Convent	lugar	-	lugares_007	
+ボレアス橋	Boreas Bridge	lugar	-	lugares_009	
+ボルン	Born	lugar	-	lugares_011	
+ブリザック	Brissac	lugar	-	lugares_013	
+フィルディン城	Phildin Castle	lugar	-	lugares_015	
+カテドラール	Kathedral	lugar	-	lugares_017	
+森の一軒家	House in the Woods	lugar	-	lugares_019	
+アルチェムんち	Archem's Place	lugar	-	lugares_020	
+ゴルダ洞窟	Golda Cave	lugar	-	lugares_021	
+ギア鉱山	Gear Mine	lugar	-	lugares_023	
+アイトン洞窟	Aiton Cave	lugar	-	lugares_024	
+ジジキ洞窟	Jijiki Cave	lugar	-	lugares_026	
+プレゴン洞窟	Pregon Cave	lugar	-	lugares_028	
+バロア銀鉱山	Valois Silver Mine	lugar	-	lugares_030	
+トルカス洞窟	Torcas Cave	lugar	-	lugares_032	
+賢者の館	Sage's Manor	lugar	-	lugares_034	
+ディオス参道	Dios Approach	lugar	-	lugares_036	
+ドミナス橋	Dominus Bridge	lugar	-	lugares_038	
+ドークス	Dokes	lugar	-	lugares_039	
+イコーヌ街道	Icone Highway	lugar	-	lugares_041	
+ドゥルガー神域	Durga's Sanctuary	lugar	-	lugares_043	
+大峡谷	Great Gorge	lugar	-	lugares_044	
+木霊の森	Echo Spirit Forest	lugar	-	lugares_046	
+転位門	Transfer Gate	lugar	-	lugares_048	
+ゴルダ山道	Golda Trail	lugar	-	lugares_051	
+墓地	Graveyard	lugar	-	lugares_053	
+ギア	Gear	lugar	-	lugares_055	
+行者の道	Ascetic's Path	lugar	-	lugares_057	
+氷の神殿	Ice Temple	lugar	-	lugares_059	
+イドゥンの祠	Shrine of Idunn	lugar	-	lugares_061	
+タルーガ街道	Taluga Highway	lugar	-	lugares_062	
+アイトン山道	Aiton Trail	lugar	-	lugares_064	
+ジュエルロード	Jewel Road	lugar	-	lugares_066	
+ジジキ山道	Jijiki Trail	lugar	-	lugares_068	
+カナピア	Canapia	lugar	-	lugares_070	
+コルナ	Colna	lugar	-	lugares_072	
+コルナ山道	Colna Trail	lugar	-	lugares_074	
+時空間迷宮	Space-Time Labyrinth	lugar	-	lugares_076	
+見晴らし小屋	Lookout Cabin	lugar	-	lugares_077	
+聖女の道	Holy Maiden's Path	lugar	-	lugares_079	
+王都街道	Capital Highway	lugar	-	lugares_081	
+聖都街道	Holy City Highway	lugar	-	lugares_083	
+宝石採掘所	Gem Quarry	lugar	-	lugares_085	
+ネフティスの祠	Shrine of Nephthys	lugar	-	lugares_087	
+ニューボルン	New Born	lugar	-	lugares_088	
+旧聖都街道	Old Holy City Road	lugar	-	lugares_090	
+ウルト村	Urt Village	lugar	-	lugares_091	
+ウルトの外れ	Outskirts of Urt	lugar	-	lugares_093	
+惜別の道	Road of Farewell	lugar	-	lugares_095	
+フィルディン	Phildin	lugar	-	lugares_097	
+プラネトス号	the Planetos	lugar	-	lugares_099	
+プレアウッド	Preawood	lugar	-	lugares_100	
+プレゴン山道	Pregon Trail	lugar	-	lugares_102	
+キト	Kito	lugar	-	lugares_104	
+キト間道	Kito Byway	lugar	-	lugares_106	
+富豪の道	Rich Man's Road	lugar	-	lugares_108	
+大聖堂	Great Cathedral	lugar	-	lugares_110	
+魔法大学校	University of Magic	lugar	-	lugares_111	
+スコティアの祠	Shrine of Scotia	lugar	-	lugares_113	
+スコティア号	the Scotia	lugar	-	lugares_114	
+封印の地	Land of the Seal	lugar	-	lugares_115	
+シープ街道	Sheep Highway	lugar	-	lugares_116	
+雪原道	Snowfield Road	lugar	-	lugares_118	
+ソフィアス街道	Sophias Highway	lugar	-	lugares_120	
+ティア橋	Tia Bridge	lugar	-	lugares_122	
+セータ	Seta	lugar	-	lugares_124	
+チブリ	Chibli	lugar	-	lugares_126	
+チブリ街道	Chibli Highway	lugar	-	lugares_128	
+トルカス廃道	Abandoned Torcas Road	lugar	-	lugares_130	
+真実の島	Isle of Truth	lugar	-	lugares_132	
+二都街道	Twin Towns Highway	lugar	-	lugares_134	
+ヴァルクド	Valkd	lugar	-	lugares_136	
+地下水道	Sewers	lugar	-	lugares_138	
+ノトスの森	Notos Forest	lugar	-	lugares_139	
+ザールの祠	Shrine of Zaal	lugar	-	lugares_141	
+アヴィン	Avin	pessoa	m	lutadores_001	
+マイル	Myle	pessoa	m	lutadores_002	Bandai Mile colide com a unidade; Myle
+ミューズ	Muse	pessoa	f	lutadores_003	
+マーティ	Marty	pessoa	m	lutadores_004	
+ルキアス	Lucias	pessoa	f	lutadores_005	mulher; sapphire eye
+エレノア	Eleanor	pessoa	f	lutadores_006	
+アルチェム	Archem	pessoa	f	lutadores_007	
+ダグラス	Douglas	pessoa	m	lutadores_008	
+ラエル	Rael	pessoa	m	lutadores_009	
+コンロッド	Conrod	pessoa	m	lutadores_010	
+ルティス	Lutice	pessoa	f	lutadores_011	
+ガウェイン	Gawain	pessoa	m	lutadores_012	comum
+ミッシェル	Michel	pessoa	m	lutadores_013	comum
+エルカルゴ	Elcargot	monstro	-	lutadores_014	
+ハマカゲス	Shorekages	monstro	-	lutadores_015	
+プピル	Pupil	monstro	-	lutadores_016	
+リクカゲス	Landkages	monstro	-	lutadores_017	
+治癒クラゲ	Healing Jellyfish	monstro	-	lutadores_018	
+斥候鳥	Scout Bird	monstro	-	lutadores_019	
+懐血コウモリ	Scurvy Bat	monstro	-	lutadores_020	
+碧草蜂	Jadegrass Bee	monstro	-	lutadores_021	
+メスチス	Mesthis	monstro	-	lutadores_022	evitar "Mestizo"
+カリメ	Calime	monstro	-	lutadores_023	
+ア・バータル	A-Baatar	monstro	-	lutadores_024	
+オビス	Ovis	monstro	-	lutadores_025	
+ザン・シェン	Zan Shen	monstro	-	lutadores_026	
+風切マンティス	Windcutter Mantis	monstro	-	lutadores_027	
+ビートン	Beaton	monstro	-	lutadores_028	
+衝撃シビル	Shock Sibyl	monstro	-	lutadores_029	
+蒼角ガエル	Bluehorn Frog	monstro	-	lutadores_030	
+甲殻スクィラ	Armored Squilla	monstro	-	lutadores_031	
+特甲虫	Superarmor Bug	monstro	-	lutadores_032	
+神速カリメ	Swift Calime	monstro	-	lutadores_033	
+コンペ	Compe	monstro	-	lutadores_034	
+ゴートコンペ	Goat Compe	monstro	-	lutadores_035	
+ツインコンペ	Twin Compe	monstro	-	lutadores_036	
+蒼甲虫	Blue Beetle	monstro	-	lutadores_037	
+アーヴ・タル	Arv Tal	monstro	-	lutadores_038	
+ザン・スー	Zan Su	monstro	-	lutadores_039	
+オブセス	Obsess	monstro	-	lutadores_040	
+ジャウバック	Jawback	monstro	-	lutadores_041	
+侠客イカ	Outlaw Squid	monstro	-	lutadores_042	
+甲殻パグルス	Armored Pagurus	monstro	-	lutadores_043	
+イェドラ	Yedra	monstro	-	lutadores_044	
+ハザマン	Hazaman	monstro	-	lutadores_045	
+ゼノビウス	Xenobius	monstro	-	lutadores_046	
+アサシン0	Assassin 0	monstro	-	lutadores_047	
+魔道師	Mage	monstro	-	lutadores_048	
+クラスタ蜂	Cluster Bee	monstro	-	lutadores_049	
+魔剣士	Dark Swordsman	monstro	-	lutadores_050	
+邪神官	Dark Priest	monstro	-	lutadores_051	
+放蕩イカ	Prodigal Squid	monstro	-	lutadores_052	
+豪快ガニ	Bruiser Crab	monstro	-	lutadores_053	
+ヒュノビウス	Hypnobius	monstro	-	lutadores_054	
+ラケルタ竜	Lacerta Drake	monstro	-	lutadores_055	
+ブースカン	Booskan	monstro	-	lutadores_056	
+タゴス	Tagos	monstro	-	lutadores_057	
+ダルダ	Darda	monstro	-	lutadores_058	
+ダルディーム	Dardeem	monstro	-	lutadores_059	
+オオハマカゲス	Giant Shorekages	monstro	-	lutadores_060	
+山刀使い	Machete Wielder	monstro	-	lutadores_061	
+呪術使い	Hexer	monstro	-	lutadores_062	
+吹き矢使い	Blowgunner	monstro	-	lutadores_063	
+ファティマ	Fatima	pessoa	f	lutadores_064	
+大ビートン	Great Beaton	monstro	-	lutadores_065	
+ジャウモス	Jawmoth	monstro	-	lutadores_066	
+スコティア	Scotia	monstro	-	lutadores_067	
+イドゥン	Idunn	monstro	-	lutadores_068	
+ネフティス	Nephthys	monstro	-	lutadores_069	
+水精	Water Spirit	monstro	-	lutadores_070	
+風魔	Wind Fiend	monstro	-	lutadores_071	
+地霊	Earth Spirit	monstro	-	lutadores_072	
+アークガード	Arc Guard	monstro	-	lutadores_073	
+アラクネ	Arachne	monstro	-	lutadores_074	
+エント	Ent	monstro	-	lutadores_075	
+ベヒモス	Behemoth	monstro	-	lutadores_076	
+バジリスク	Basilisk	monstro	-	lutadores_077	
+オベロン	Oberon	monstro	-	lutadores_078	
+サラマンダー	Salamander	monstro	-	lutadores_079	
+ケルベロス	Cerberus	monstro	-	lutadores_080	
+オルマズド	Ormazd	monstro	-	lutadores_081	
+フェニックス	Phoenix	monstro	-	lutadores_082	
+ウラエウス	Uraeus	monstro	-	lutadores_083	
+ジン	Jinn	monstro	-	lutadores_084	
+ミネルバ	Minerva	monstro	-	lutadores_085	
+トール	Thor	monstro	-	lutadores_086	
+フリッグ	Frigg	monstro	-	lutadores_087	
+メビウス	Moebius	monstro	-	lutadores_088	
+ウンディーネ	Undine	monstro	-	lutadores_089	
+セイレーン	Siren	monstro	-	lutadores_090	
+フェンリル	Fenrir	monstro	-	lutadores_091	
+レヴィヤタン	Leviathan	monstro	-	lutadores_092	
+ウロボロス	Ouroboros	monstro	-	lutadores_093	
+深緑マイマイ	Deepgreen Snail	monstro	-	lutadores_094	
+陽炎カリメ	Mirage Calime	monstro	-	lutadores_095	
+炎撃シビル	Flame Sibyl	monstro	-	lutadores_096	
+甲毒虫	Venom Beetle	monstro	-	lutadores_097	
+赤鰭ガエル	Redfin Frog	monstro	-	lutadores_098	
+碧水カマキリ	Jadewater Mantis	monstro	-	lutadores_099	
+ラプピ	Lapupi	monstro	-	lutadores_100	
+遊撃鳥	Raider Bird	monstro	-	lutadores_101	
+漿血コウモリ	Plasma Bat	monstro	-	lutadores_102	
+投擲カルゴ	Slinger Cargot	monstro	-	lutadores_103	
+落石ザル	Rockfall Ape	monstro	-	lutadores_104	
+メスチゾア	Mesthoa	monstro	-	lutadores_105	
+斬撃バサミ	Slashing Pincer	monstro	-	lutadores_106	
+エクソムドリス	Exomdris	monstro	-	lutadores_107	
+ラ・ルヴァ	La Luva	monstro	-	lutadores_108	
+ラルヴァス	Larvas	monstro	-	lutadores_109	
+魔甲冑	Cursed Armor	monstro	-	lutadores_110	
+ボルゲイド	Borgeid	pessoa	m	lutadores_111	
+ベリアス	Berias	pessoa	m	lutadores_113	
+ダークロア	Darkloa	monstro	-	lutadores_114	
+生命を司る魂	Soul Governing Life	monstro	-	lutadores_115	
+武力を司る右	Right Hand Governing Might	monstro	-	lutadores_116	
+ガードコア	Guard Core	monstro	-	lutadores_118	
+アサシン	Assassin	monstro	-	lutadores_119	
+沈黙トード	Silence Toad	monstro	-	lutadores_120	
+渓谷コウモリ	Gorge Bat	monstro	-	lutadores_121	
+突撃鳥	Charger Bird	monstro	-	lutadores_122	
+アシスト蜂	Assist Bee	monstro	-	lutadores_123	
+プピレム	Pupilem	monstro	-	lutadores_124	
+メスチゼル	Mesthel	monstro	-	lutadores_125	
+震撃マンティス	Quake Mantis	monstro	-	lutadores_126	
+爆炎シビル	Blast Sibyl	monstro	-	lutadores_127	
+ザラ・ストラ	Zara Stra	monstro	-	lutadores_128	
+轟腕クラブ	Ironarm Crab	monstro	-	lutadores_129	
+ジャウオム	Jaworm	monstro	-	lutadores_130	
+ザン・ゼム	Zan Zem	monstro	-	lutadores_131	
+根治ヤドカリ	Cure-All Hermit Crab	monstro	-	lutadores_132	
+ヴァダルタ竜	Vadarta Drake	monstro	-	lutadores_133	
+ハザミスト	Hazamist	monstro	-	lutadores_134	
+レイビウス	Raybius	monstro	-	lutadores_135	
+バシレス竜	Basiles Drake	monstro	-	lutadores_136	
+魔法詠唱アニメ	(cast anim, dev)	magia/golpe	-	magias_001	dev/descrição, não é nome
+(-.-)	(-.-)	magia/golpe	-	magias_002	dev/descrição, não é nome
+アンチマジック	Anti-Magic	magia/golpe	-	magias_003	
+アクア・スプラッシュ	Aqua Splash	magia/golpe	-	magias_005	
+通常攻撃	Attack	magia/golpe	-	magias_007	
+バインド	Bind	magia/golpe	-	magias_009	
+コンフュージョン	Confusion	magia/golpe	-	magias_011	
+リフレッシュ	Refresh	magia/golpe	-	magias_013	
+キュア・ポイズン	Cure Poison	magia/golpe	-	magias_015	
+ダッシュ	Dash	magia/golpe	-	magias_017	
+デス・クエイク	Death Quake	magia/golpe	-	magias_019	
+エレクトロ・キューブ	Electro Cube	magia/golpe	-	magias_021	
+ファイアー・ボール	Fireball	magia/golpe	-	magias_023	
+フレア・ゴースト	Flare Ghost	magia/golpe	-	magias_025	
+マジックシールド	Magic Shield	magia/golpe	-	magias_027	
+オキサイド・サークル	Oxide Circle	magia/golpe	-	magias_029	
+ポイズン	Poison	magia/golpe	-	magias_031	
+毒	Poison	magia/golpe	-	magias_032	
+プレア	Prea	magia/golpe	-	magias_033	
+プレアラ	Preala	magia/golpe	-	magias_035	
+レア	Rea	magia/golpe	-	magias_037	
+リーン・カルナシオン	Reincarnation	magia/golpe	-	magias_039	trocadilho reincarnation/carnation
+リストア	Restore	magia/golpe	-	magias_041	
+シャイン・ブレット	Shine Bullet	magia/golpe	-	magias_043	
+スリープ	Sleep	magia/golpe	-	magias_045	
+ストーン・ブラスト	Stone Blast	magia/golpe	-	magias_047	
+エアリアル・ラブリス	Aerial Labrys	magia/golpe	-	magias_049	
+スクルドの秘薬	Skuld's Elixir	magia/golpe	-	magias_051	
+インパクト	Impact	magia/golpe	-	magias_053	
+プロテクション	Protection	magia/golpe	-	magias_055	
+自然治癒	Regeneration	magia/golpe	-	magias_057	
+少しずつＨＰが回復していく	(HP regen desc.)	magia/golpe	-	magias_058	dev/descrição, não é nome
+スロー	Slow	magia/golpe	-	magias_059	
+サイレス	Silence	magia/golpe	-	magias_061	
+ワープ	Warp	magia/golpe	-	magias_063	
+瞬時に敵の後ろに跳ぶ	(warp desc.)	magia/golpe	-	magias_064	dev/descrição, não é nome
+ラプレアラ	La Preala	magia/golpe	-	magias_065	
+アルチェムの「大地の祈り」専用	(dev: Archem only)	magia/golpe	-	magias_066	dev/descrição, não é nome
+ファイアブレス	Fire Breath	magia/golpe	-	magias_067	
+火の吐息で敵を攻撃する	(fire breath desc.)	magia/golpe	-	magias_068	dev/descrição, não é nome
+雷球	Thunder Orb	magia/golpe	-	magias_069	
+稲妻弾で攻撃する	(thunder orb desc.)	magia/golpe	-	magias_070	dev/descrição, não é nome
+真空波	Vacuum Wave	magia/golpe	-	magias_071	
+鋭利な空気の刃で攻撃する	(vacuum desc.)	magia/golpe	-	magias_072	dev/descrição, não é nome
+身体構成物質・硬化	Body Hardening	magia/golpe	-	magias_073	
+ベリアスちょっぷ	Berias Chop	magia/golpe	-	magias_074	
+ちょわ～(滅)	Hi-yah! (Doom)	magia/golpe	-	magias_075	
+魔法高速詠唱 デス・クエイク	Quickcast Death Quake	magia/golpe	-	magias_076	
+魔法高速詠唱 オキサイド・サークル	Quickcast Oxide Circle	magia/golpe	-	magias_077	
+ラレア	La Rea	magia/golpe	-	magias_078	
+ラプレア	La Prea	magia/golpe	-	magias_080	
+リストア1	Restore 1	magia/golpe	-	magias_082	
+ハイド	Hide	magia/golpe	-	magias_083	
+全完全回復	Full Restoration	magia/golpe	-	magias_085	
+ＨＰ／ＭＰ／ステータス異常を全て 完全に回復する	(full restore desc.)	magia/golpe	-	magias_086	dev/descrição, não é nome
+圧縮した水球を敵にぶつける	(water orb desc.)	magia/golpe	-	magias_087	dev/descrição, não é nome
+麻痺針	Paralysis Needle	magia/golpe	-	magias_088	
+毒針	Poison Needle	magia/golpe	-	magias_089	
+眠り針	Sleep Needle	magia/golpe	-	magias_090	
+邪眼	Evil Eye	magia/golpe	-	magias_091	
+常時回復	Constant Regen	magia/golpe	-	magias_093	
+蘇生能力始動	Revival Activated	magia/golpe	-	magias_094	
+混乱鱗粉	Confusion Scales	magia/golpe	-	magias_096	
+麻痺鱗粉	Paralysis Scales	magia/golpe	-	magias_097	
+精霊アラクネ	Spirit Arachne	magia/golpe	-	magias_098	
+精霊エント	Spirit Ent	magia/golpe	-	magias_100	
+精霊ベヒモス	Spirit Behemoth	magia/golpe	-	magias_102	
+精霊バジリスク	Spirit Basilisk	magia/golpe	-	magias_104	
+精霊オベロン	Spirit Oberon	magia/golpe	-	magias_106	
+精霊ウンディーネ	Spirit Undine	magia/golpe	-	magias_108	
+精霊セイレーン	Spirit Siren	magia/golpe	-	magias_110	
+精霊フェンリル	Spirit Fenrir	magia/golpe	-	magias_112	
+精霊レヴィヤタン	Spirit Leviathan	magia/golpe	-	magias_114	
+精霊ウロボロス	Spirit Ouroboros	magia/golpe	-	magias_116	
+精霊サラマンダー	Spirit Salamander	magia/golpe	-	magias_118	
+精霊ケルベロス	Spirit Cerberus	magia/golpe	-	magias_120	
+精霊オルマズド	Spirit Ormazd	magia/golpe	-	magias_122	
+精霊フェニックス	Spirit Phoenix	magia/golpe	-	magias_124	
+精霊ウラエウス	Spirit Uraeus	magia/golpe	-	magias_126	
+精霊ジン	Spirit Jinn	magia/golpe	-	magias_128	
+精霊ミネルバ	Spirit Minerva	magia/golpe	-	magias_130	
+精霊トール	Spirit Thor	magia/golpe	-	magias_132	
+精霊フリッグ	Spirit Frigg	magia/golpe	-	magias_134	
+精霊メビウス	Spirit Moebius	magia/golpe	-	magias_136	
+毒無効	Poison Immunity	magia/golpe	-	magias_138	
+麻痺無効	Paralysis Immunity	magia/golpe	-	magias_139	
+混乱無効	Confusion Immunity	magia/golpe	-	magias_140	
+魔法の影響範囲がのびる	(wider spell range)	magia/golpe	-	magias_141	dev/descrição, não é nome
+毒混乱麻痺無効	Poison/Confuse/Paralyze Immunity	magia/golpe	-	magias_143	
+テレポート	Teleport	magia/golpe	-	magias_144	
+ボルゲイド用	(Borgeid, dev)	magia/golpe	-	magias_145	dev/descrição, não é nome
+邪焔連撃	Unholy Flame Barrage	magia/golpe	-	magias_147	
+拡散ファイア攻撃	Scatter Fire	magia/golpe	-	magias_148	
+ボス用テレポート	Teleport (boss)	magia/golpe	-	magias_149	
+闇ノ吐息	Breath of Darkness	magia/golpe	-	magias_152	
+魔法詠唱アニメ3	(cast anim 3)	magia/golpe	-	magias_153	dev/descrição, não é nome
+(-_-)	(-_-)	magia/golpe	-	magias_154	dev/descrição, não é nome
+魔法詠唱アニメ4	(cast anim 4)	magia/golpe	-	magias_155	dev/descrição, não é nome
+岩ヲ降リ注グ	Rain of Rocks	magia/golpe	-	magias_156	
+自爆	Self-Destruct	magia/golpe	-	magias_157	
+簡易復活	Minor Revival	magia/golpe	-	magias_158	
+通常死亡	(death, dev)	magia/golpe	-	magias_159	dev/descrição, não é nome
+特殊ユニット用死亡	(death, dev)	magia/golpe	-	magias_160	dev/descrição, não é nome
+中ボス用死亡	(death, dev)	magia/golpe	-	magias_161	dev/descrição, não é nome
+コンバットアニメ	(combat anim, dev)	magia/golpe	-	magias_162	dev/descrição, não é nome
+魔法タイトル	(spell title, dev)	magia/golpe	-	magias_163	dev/descrição, não é nome
+精霊死亡	(spirit death, dev)	magia/golpe	-	magias_164	dev/descrição, não é nome
+神剣エリュシオン発動　－光 臨－	Elysion Awakens - Advent of Light	magia/golpe	-	magias_168	
+オクトゥム死亡（腕）	(Octum death, arm)	magia/golpe	-	magias_169	dev/descrição, não é nome
+オクトゥム死亡（コア）	(Octum death, core)	magia/golpe	-	magias_170	dev/descrição, não é nome
+ダーク・ロア無限蘇生	(Darkloa endless revival)	magia/golpe	-	magias_171	dev/descrição, não é nome
+RESERVE28	RESERVE28	magia/golpe	-	magias_172	
+眠りへと誘う	Lure to Sleep	magia/golpe	-	magias_173	
+カマキリ弾	Mantis Shot	magia/golpe	-	magias_174	
+吸血	Blood Drain	magia/golpe	-	magias_175	
+怒り心頭	Boiling Rage	magia/golpe	-	magias_176	
+ＡＴブレイク	AT Break	magia/golpe	-	magias_177	
+巨イナル「右」ハ堕落セシ者ニ裁キノ鉄槌ヲ下ス	The Great RIGHT Brings Down the Hammer of Judgment on the Fallen	magia/golpe	-	magias_179	
+巨イナル「左」ハ罪深キ者ニ永遠ノ安ラギヲ与エル	The Great LEFT Grants Eternal Rest to the Sinful	magia/golpe	-	magias_180	
+右腕－力ヲ統ベシモノ－封印解除	Right Arm, Ruler of Might: Seal Broken	magia/golpe	-	magias_184	
+左腕－法ヲ統ベシモノ－封印解除	Left Arm, Ruler of Law: Seal Broken	magia/golpe	-	magias_185	
+頭－全テヲ超越セシモノ－封印解除	Head, Transcender of All: Seal Broken	magia/golpe	-	magias_186	
+オクトゥムモーション	(Octum motion, dev)	magia/golpe	-	magias_187	dev/descrição, não é nome
+ファイアブラスト	Fire Blast	magia/golpe	-	magias_188	
+ナパームブレス	Napalm Breath	magia/golpe	-	magias_190	
+フレイムブラスト	Flame Blast	magia/golpe	-	magias_192	
+フレアレーザー	Flare Laser	magia/golpe	-	magias_194	
+ヘル・フレア	Hell Flare	magia/golpe	-	magias_196	
+アーススタンプ	Earth Stamp	magia/golpe	-	magias_198	
+ルートウィップ	Root Whip	magia/golpe	-	magias_200	
+ヘビーテイル	Heavy Tail	magia/golpe	-	magias_202	
+グラビティクロー	Gravity Claw	magia/golpe	-	magias_204	
+メテオ	Meteor	magia/golpe	-	magias_206	
+ライトニングボルト	Lightning Bolt	magia/golpe	-	magias_208	
+ソニックスクリーム	Sonic Scream	magia/golpe	-	magias_210	
+ライトニングストーム	Lightning Storm	magia/golpe	-	magias_212	
+クリスタルコフィン	Crystal Coffin	magia/golpe	-	magias_214	
+コズミックブラスティス	Cosmic Blastis	magia/golpe	-	magias_216	
+ウォーターカッター	Water Cutter	magia/golpe	-	magias_218	
+サイレントクロー	Silent Claw	magia/golpe	-	magias_220	
+アイスジャベリン	Ice Javelin	magia/golpe	-	magias_222	
+アクアブレス	Aqua Breath	magia/golpe	-	magias_224	
+アクアストリーム	Aqua Stream	magia/golpe	-	magias_226	
+ヒートスラッシュ	Heat Slash	magia/golpe	-	magias_228	
+ダブルファング	Double Fang	magia/golpe	-	magias_230	
+ソニックスラッシュ	Sonic Slash	magia/golpe	-	magias_232	
+ブレイブラッシュ	Brave Rush	magia/golpe	-	magias_234	
+ロングスマッシャー	Long Smasher	magia/golpe	-	magias_236	
+すずかけ落とし	Sycamore Drop	magia/golpe	-	magias_238	
+オールアタック	All Attack	magia/golpe	-	magias_240	
+レジーナラッシュ	Regina Rush	magia/golpe	-	magias_242	
+バインドウィップ	Bind Whip	magia/golpe	-	magias_244	
+ドラゴンティル	Dragon Tail	magia/golpe	-	magias_246	
+オニオンスライサー	Onion Slicer	magia/golpe	-	magias_248	
+剣聖・風神斬	Sword Saint: Wind God Slash	magia/golpe	-	magias_250	
+剣聖・剣風閃	Sword Saint: Blade Gale Flash	magia/golpe	-	magias_252	
+滅－ホロビ－	Horobi - Ruin	magia/golpe	-	magias_254	
+ディバインロッド	Divine Rod	magia/golpe	-	magias_256	
+水激衝	Torrent Strike	magia/golpe	-	magias_258	
+水晶の衣	Crystal Raiment	magia/golpe	-	magias_260	
+水連激衝	Chain Torrent Strike	magia/golpe	-	magias_262	
+バニッシュロッド	Banish Rod	magia/golpe	-	magias_264	
+癒しの光	Healing Light	magia/golpe	-	magias_266	
+風の子守歌	Lullaby of the Wind	magia/golpe	-	magias_268	
+大地の祈り	Prayer of the Earth	magia/golpe	-	magias_270	
+雷光斬	Lightning Slash	magia/golpe	-	magias_272	
+剣風閃	Blade Gale Flash	magia/golpe	-	magias_274	
+雷神斬	Thunder God Slash	magia/golpe	-	magias_276	
+雷王降臨斬	Thunder King's Advent	magia/golpe	-	magias_278	
+スラップラッシュ	Slap Rush	magia/golpe	-	magias_280	
+ハーキュリーブロー	Hercules Blow	magia/golpe	-	magias_282	
+グラビティ・アックス	Gravity Axe	magia/golpe	-	magias_284	
+デス・サイズ	Death Scythe	magia/golpe	-	magias_286	
+スピットニードル	Spit Needle	magia/golpe	-	magias_288	
+影縫い	Shadow Stitch	magia/golpe	-	magias_290	
+ニードルシャワー	Needle Shower	magia/golpe	-	magias_292	
+ヘッドクラッシュ	Head Crush	magia/golpe	-	magias_294	
+ジャスティスハンマー	Justice Hammer	magia/golpe	-	magias_296	
+メテオブレイカー	Meteor Breaker	magia/golpe	-	magias_298	
+ラップ・ビー・ラップ	Lap Be Lap	magia/golpe	-	magias_300	golpe de Michel (Lap); comum
+漆黒の翼	Jet-Black Wings	magia/golpe	-	magias_302	
+フライング・マイマイ	Flying Snail	magia/golpe	-	magias_304	
+タックル	Tackle	magia/golpe	-	magias_305	
+エレクトロタックル	Electro Tackle	magia/golpe	-	magias_306	
+封呪刀	Spellseal Blade	magia/golpe	-	magias_307	
+怒濤の突っつき	Raging Pecks	magia/golpe	-	magias_308	
+ホッピングボム	Hopping Bomb	magia/golpe	-	magias_309	
+アイ・レーザー	Eye Laser	magia/golpe	-	magias_310	
+シードレイン	Seed Rain	magia/golpe	-	magias_311	
+魂を削る	Soul Shave	magia/golpe	-	magias_312	
+シェルチャージ	Shell Charge	magia/golpe	-	magias_313	
+バンパイアフィアー	Vampire Fear	magia/golpe	-	magias_314	
+突き刺す	Skewer	magia/golpe	-	magias_315	
+ビー・ニードル	Bee Needle	magia/golpe	-	magias_316	
+バニッシュウェーブ	Banish Wave	magia/golpe	-	magias_317	
+ドラゴンブレス	Dragon Breath	magia/golpe	-	magias_318	
+テン・レッグ	Ten Legs	magia/golpe	-	magias_319	
+ウォータープレッシャー	Water Pressure	magia/golpe	-	magias_320	
+サーペント・ポイズン	Serpent Poison	magia/golpe	-	magias_321	
+ツイン・ローリング	Twin Rolling	magia/golpe	-	magias_322	
+ちびコンペファイア	Mini Compe Fire	magia/golpe	-	magias_323	
+一撃必殺・ギガント・クロー	Lethal Blow: Gigant Claw	magia/golpe	-	magias_324	
+エレ・ライトニング	Ele-Lightning	magia/golpe	-	magias_325	
+エクスキュージョナー	Executioner	magia/golpe	-	magias_326	
+アシッドテンタクル	Acid Tentacle	magia/golpe	-	magias_327	
+ブラッドテンタクル	Blood Tentacle	magia/golpe	-	magias_328	
+グレイブキャノン	Grave Cannon	magia/golpe	-	magias_329	
+クリムゾンダイブ	Crimson Dive	magia/golpe	-	magias_330	
+２段突き	Double Thrust	magia/golpe	-	magias_331	
+-殺-	-KILL-	magia/golpe	-	magias_332	
+シェルスタンプ	Shell Stamp	magia/golpe	-	magias_333	
+気孔弾	Ki Shot	magia/golpe	-	magias_334	
+ポイズンラッシュ	Poison Rush	magia/golpe	-	magias_335	
+目標ヲ粉砕スル	Target Will Be Crushed	magia/golpe	-	magias_336	
+噛み砕く	Crunch	magia/golpe	-	magias_337	
+スクウィッドサンダー	Squid Thunder	magia/golpe	-	magias_338	
+大激流	Great Torrent	magia/golpe	-	magias_339	
+闇ニ穢ガレシ生命ノ水	Waters of Life Defiled by Darkness	magia/golpe	-	magias_340	
+邪悪ナル風ノ波動ハ空間ヲネジ曲ゲル	Waves of Evil Wind Warp Space	magia/golpe	-	magias_341	
+黒ク染マリシ大地ノ断末魔	Death Cry of the Blackened Earth	magia/golpe	-	magias_342	
+イーヴィル・ストーム	Evil Storm	magia/golpe	-	magias_343	
+フィアー・ガープ	Fear Garp	magia/golpe	-	magias_344	
+ダークノヴァ	Dark Nova	magia/golpe	-	magias_345	
+ひゃは！　蝕まれてしまえっ	Hyaha! Rot away!	magia/golpe	-	magias_346	
+ひゃははは！　燃えろ！　砕けろ！	Hyahaha! Burn! Shatter!	magia/golpe	-	magias_347	
+アクア・バニッシュ	Aqua Banish	magia/golpe	-	magias_348	
+ガイア・クエイク	Gaia Quake	magia/golpe	-	magias_351	
+エレクトロ・ブラスト	Electro Blast	magia/golpe	-	magias_353	
+フレイム・バースト	Flame Burst	magia/golpe	-	magias_355	
+フレア・ガイスト	Flare Geist	magia/golpe	-	magias_357	
+オキサイド・リング	Oxide Ring	magia/golpe	-	magias_359	
+ブルー・アセンション	Blue Ascension	magia/golpe	-	magias_361	
+レイン・ブレット	Rain Bullet	magia/golpe	-	magias_363	
+アース・ブラスト	Earth Blast	magia/golpe	-	magias_365	
+エアロ・ストーム	Aero Storm	magia/golpe	-	magias_367	
+眷属技行使「ウロボロス」アクアストリーム	Kin Art "Ouroboros": Aqua Stream	magia/golpe	-	magias_369	
+眷属技行使「メビウス」コズミックブラスティス	Kin Art "Moebius": Cosmic Blastis	magia/golpe	-	magias_370	
+眷属技行使「オベロン」メテオストーム	Kin Art "Oberon": Meteor Storm	magia/golpe	-	magias_371	
+ザール魔法（没？）	(Zaal magic, cut?)	magia/golpe	-	magias_372	dev/descrição, não é nome
+究極魔法・インフィニティ	Ultimate Magic: Infinity	magia/golpe	-	magias_373	
+邪怨刀	Grudge Blade	magia/golpe	-	magias_374	
+剛剣デ貫ク	Pierced by the Mighty Sword	magia/golpe	-	magias_375	
+ソノ巨イナル「咆哮」ハ天空ニ虚無ナル孔ヲ穿ツ	Its Great ROAR Bores a Void in the Heavens	magia/golpe	-	magias_376	
+ジェノサイド・サークル	Genocide Circle	magia/golpe	-	magias_378	
+ミミちゃん	Mimi	pessoa	f	nomes_001	
+アイメル	Aimel	pessoa	f	nomes_002	
+子猫	Kitten	pessoa	-	nomes_004	
+神官オレシア	Priestess Olesia	pessoa	f	nomes_005	
+僧兵	Temple Guard	rótulo	-	nomes_006	
+不気味な声	Eerie Voice	rótulo	-	nomes_007	
+ベリアス卿	Lord Berias	pessoa	m	nomes_008	
+最高導師エスペリウス	Grand Master Esperius	pessoa	m	nomes_009	
+賢者ガウェイン	Sage Gawain	pessoa	m	nomes_011	
+オレシア	Olesia	pessoa	f	nomes_012	
+女の子の声	Girl's Voice	pessoa	f	nomes_014	
+シャノン	Shannon	pessoa	f	nomes_015	
+娘の声	Young Woman's Voice	pessoa	f	nomes_016	
+ロアン長老	Elder Roan	pessoa	m	nomes_018	
+マイルの父	Myle's Father	pessoa	m	nomes_019	
+マイルの母	Myle's Mother	pessoa	f	nomes_020	
+道具屋トリノ	Torino the Shopkeeper	rótulo	-	nomes_021	
+アルサ	Alsa	pessoa	-	nomes_022	
+ユズ	Yuzu	pessoa	-	nomes_023	
+ファム	Pham	pessoa	-	nomes_024	
+村人たち	Villagers	pessoa	-	nomes_025	
+ジャンプちゃん	Jumpy (debug)	rótulo	-	nomes_026	
+賢者レミュラス	Sage Lemuras	pessoa	m	nomes_027	
+老人の声	Old Man's Voice	pessoa	m	nomes_028	
+さうんどちゃん	Soundy (debug)	rótulo	-	nomes_029	
+パディ	Paddy	pessoa	-	nomes_030	
+道具屋の主人	Shopkeeper	pessoa	m	nomes_032	
+トリーヌ	Torine	pessoa	f	nomes_033	
+フルル	Fleur	pessoa	f	nomes_034	
+バーテン	Bartender	pessoa	-	nomes_035	
+ヤン	Jan	pessoa	m	nomes_037	
+マロニア	Maronia	pessoa	f	nomes_038	
+エルシー	Elsie	pessoa	f	nomes_039	
+イザック	Isaac	pessoa	m	nomes_040	
+ジャック	Jack	pessoa	m	nomes_041	
+カラムス	Calamus	pessoa	m	nomes_042	
+アヴィン＆マイル	Avin & Myle	rótulo	-	nomes_043	
+ジャマネー	Jamane	pessoa	-	nomes_044	
+{MAGIA}{MAGIA}{MAGIA}	{MAGIA}{MAGIA}{MAGIA}	rótulo	-	nomes_045	
+武器屋の主人	Weaponsmith	pessoa	m	nomes_046	
+クロード	Claude	pessoa	m	nomes_047	
+ズッカ	Zucca	pessoa	-	nomes_048	
+テキスト	Text (debug)	rótulo	-	nomes_049	
+ザリア教区長	Parish Head Zaria	rótulo	-	nomes_050	
+兵士	Soldier	pessoa	-	nomes_051	
+フルルの母	Fleur's Mother	pessoa	f	nomes_052	
+ピエルナ	Pierna	pessoa	-	nomes_053	
+トア	Toa	pessoa	-	nomes_054	
+モック	Mock	pessoa	-	nomes_055	
+マイスター	Guildmaster	pessoa	-	nomes_056	
+子供の声	Child's Voice	rótulo	-	nomes_057	
+アメリア	Amelia	pessoa	f	nomes_058	
+ニルス	Nils	pessoa	m	nomes_059	
+ジール夫人	Mrs. Ziel	pessoa	f	nomes_060	
+エッダ	Edda	pessoa	f	nomes_061	
+ランス	Lance	pessoa	m	nomes_062	
+ハンナ	Hannah	pessoa	f	nomes_063	
+ランス＆ハンナ	Lance & Hannah	rótulo	-	nomes_064	
+ロゴス先生	Professor Logos	pessoa	m	nomes_065	
+司書	Librarian	pessoa	-	nomes_066	
+ラピス	Lapis	pessoa	f	nomes_067	
+いねむり少女	Dozing Girl	pessoa	f	nomes_068	
+ディアナ	Diana	pessoa	f	nomes_069	
+歌姫ディアナ	Diva Diana	pessoa	f	nomes_070	
+宿屋のおかみ	Innkeeper	pessoa	f	nomes_071	
+声	Voice	pessoa	-	nomes_072	
+青年	Young Man	pessoa	m	nomes_073	
+ルド村長	Chief Rudd	pessoa	m	nomes_074	
+村長夫人	Chief's Wife	pessoa	f	nomes_075	
+シャノンの父	Shannon's Father	pessoa	m	nomes_076	
+シャノンの母	Shannon's Mother	pessoa	f	nomes_077	
+木こりのビクトル	Victor the Woodcutter	pessoa	m	nomes_078	
+テッサ	Tessa	pessoa	f	nomes_079	
+一同	Everyone	pessoa	-	nomes_080	
+ハリック	Harrick	pessoa	m	nomes_081	
+ディレン将軍	General Dylan	pessoa	m	nomes_082	
+賢者ディナーケン	Sage Dinerken	pessoa	m	nomes_083	
+黒髪の少女	Black-Haired Girl	pessoa	f	nomes_084	
+男	Man	pessoa	m	nomes_085	
+バスター	Buster	pessoa	m	nomes_086	
+少女の声	Girl's Voice	pessoa	f	nomes_087	
+ティア	Tia	pessoa	f	nomes_088	
+ドイル町長	Mayor Doyle	pessoa	m	nomes_090	
+ダイク	Dyke	pessoa	m	nomes_091	
+クマン親方	Foreman Kuman	pessoa	m	nomes_092	
+ソルバン	Solvan	pessoa	-	nomes_093	
+ルカ	Luca	pessoa	m	nomes_094	irmão de Lutice; comum (ed5); Bandai Rouca
+チャイム	Chime	pessoa	-	nomes_095	
+パーン	Parn	pessoa	-	nomes_096	
+ケド	Kedo	pessoa	-	nomes_097	
+チッタ	Citta	pessoa	-	nomes_099	
+ジロン老人	Old Man Giron	pessoa	m	nomes_100	
+歌声	Singing Voice	rótulo	-	nomes_101	
+子供たち	Children	pessoa	-	nomes_102	
+男の声	Man's Voice	pessoa	m	nomes_103	
+食堂のおかみ	Diner Hostess	pessoa	f	nomes_104	
+小柄な少年	Small Boy	pessoa	m	nomes_105	
+マイルの声	Myle's Voice	pessoa	m	nomes_106	
+エリス	Elise	pessoa	f	nomes_107	
+ルブラン町長	Mayor Leblanc	pessoa	m	nomes_108	
+ポルナ	Porna	pessoa	-	nomes_109	
+猟師ロブ	Rob the Hunter	pessoa	m	nomes_110	
+トニィ	Tony	pessoa	m	nomes_112	
+グラッツ	Glatz	pessoa	m	nomes_113	
+ラミカム	Lamicam	pessoa	-	nomes_114	
+シルバ	Silva	pessoa	-	nomes_115	
+エメット	Emmet	pessoa	m	nomes_117	
+武器屋ヒルト	Hilt the Weaponsmith	rótulo	-	nomes_118	
+青いバンダナの男	Man in the Blue Bandanna	pessoa	m	nomes_121	
+マドラム	Madram	pessoa	m	nomes_122	
+修道女クーン	Sister Kuhn	pessoa	f	nomes_123	
+修道女セラス	Sister Ceras	pessoa	f	nomes_124	
+修道院長	Abbess	pessoa	f	nomes_125	
+修道女シュナ	Sister Shuna	pessoa	f	nomes_126	
+女性の声	Woman's Voice	pessoa	f	nomes_127	
+アバリス大神官	High Priest Abaris	pessoa	m	nomes_128	
+修道女ミルヒ	Sister Milch	pessoa	f	nomes_129	
+修道女オリエ	Sister Orie	pessoa	f	nomes_130	
+修道女イリア	Sister Ilia	pessoa	f	nomes_131	
+見習い修道女	Novice	pessoa	f	nomes_132	
+大神官アバリス	High Priest Abaris	pessoa	m	nomes_133	
+大神官の声	High Priest's Voice	pessoa	m	nomes_134	
+アヴィン＆ダグラス	Avin & Douglas	rótulo	-	nomes_135	
+カラバ老人	Old Man Caraba	pessoa	m	nomes_136	
+門番	Gatekeeper	pessoa	-	nomes_137	
+ジョゼ	Jose	pessoa	-	nomes_138	
+バッソ老人	Old Man Basso	pessoa	m	nomes_139	
+工員	Factory Worker	rótulo	-	nomes_140	
+グラハム親方	Foreman Graham	pessoa	m	nomes_142	
+テオ	Theo	pessoa	m	nomes_143	
+技師ダルトン	Engineer Dalton	pessoa	m	nomes_144	
+サビア	Sabia	pessoa	f	nomes_146	
+アンヌ	Anne	pessoa	f	nomes_147	
+フェイ	Faye	pessoa	-	nomes_148	
+セシル	Cecil	pessoa	-	nomes_149	
+ジャマネー＆ラエル	Jamane & Rael	rótulo	-	nomes_150	
+男の子の声	Boy's Voice	pessoa	m	nomes_151	
+男の子	Boy	pessoa	m	nomes_152	
+優しげな女性	Gentle Woman	pessoa	f	nomes_153	
+ラオ婆さん	Granny Lao	pessoa	f	nomes_154	
+低い声	Low Voice	rótulo	-	nomes_155	
+カッセル工場長	Manager Cassel	pessoa	m	nomes_156	
+男性の声	Man's Voice	pessoa	m	nomes_157	
+覆面の男	Masked Man	pessoa	m	nomes_158	
+太った魔道師	Fat Mage	pessoa	m	nomes_159	
+邪神官ボルゲイド	Dark Priest Borgeid	pessoa	m	nomes_160	
+ジャンプさん	Jump (debug)	rótulo	-	nomes_161	
+マックス	Max	pessoa	m	nomes_162	
+身なりの良い男性	Well-Dressed Man	pessoa	m	nomes_163	
+船乗りの青年	Young Sailor	pessoa	m	nomes_164	
+コンロッド男爵	Baron Conrod	pessoa	m	nomes_165	
+鉱夫	Miner	pessoa	-	nomes_167	
+リットン	Lytton	pessoa	-	nomes_168	
+コーネル	Cornell	pessoa	-	nomes_169	
+オーセ	Ose	pessoa	-	nomes_170	
+ルゥイ	Louie	pessoa	-	nomes_171	
+ベネア婆さん	Granny Benea	pessoa	f	nomes_172	
+ヤト老人	Old Man Yato	pessoa	m	nomes_173	
+デミシュ	Demish	pessoa	-	nomes_174	
+チェリー	Cherry	pessoa	f	nomes_175	
+あやしい商人	Shady Merchant	rótulo	-	nomes_176	
+クローヌ	Clone	pessoa	-	nomes_177	
+手下	Henchman	pessoa	-	nomes_178	
+テレサ	Teresa	pessoa	f	nomes_179	
+水夫	Deckhand	pessoa	-	nomes_180	
+詩人ロラン	Roland the Poet	pessoa	m	nomes_181	
+マスター	Barkeep	pessoa	-	nomes_182	
+コンロド男爵	Baron Conrod	pessoa	m	nomes_183	
+パティ	Patty	pessoa	f	nomes_184	
+ジョイ老人	Old Man Joy	pessoa	m	nomes_185	
+ディック	Dick	pessoa	m	nomes_186	
+レーヤ	Leya	pessoa	f	nomes_187	
+船乗りトーマス	Sailor Thomas	pessoa	m	nomes_188	
+案内係	Guide	pessoa	-	nomes_189	
+ラセリア	Laceria	pessoa	f	nomes_190	
+水夫ベレス	Deckhand Beres	pessoa	m	nomes_191	
+マリオン隊長	Captain Marion	rótulo	-	nomes_192	
+新兵ラビオ	Recruit Labio	pessoa	m	nomes_193	
+新兵トッド	Recruit Todd	pessoa	m	nomes_194	
+水夫ケルジュ	Deckhand Kerj	pessoa	m	nomes_195	
+水夫ボーメ	Deckhand Baume	pessoa	m	nomes_196	
+大商人ガルシア	Garcia the Magnate	pessoa	m	nomes_197	
+バルク	Balk	pessoa	-	nomes_198	
+リセット	Lisette	pessoa	f	nomes_199	
+マリオン小隊長	Platoon Leader Marion	rótulo	-	nomes_200	
+水夫アルノー	Deckhand Arnaud	pessoa	m	nomes_201	
+フント	Hund	pessoa	-	nomes_202	
+アミ	Ami	pessoa	f	nomes_203	
+下卑た声	Coarse Voice	pessoa	m	nomes_204	
+カボル老人	Old Man Cabor	pessoa	m	nomes_205	
+ハイネ婆さん	Granny Heine	pessoa	f	nomes_206	
+アダン	Adan	pessoa	-	nomes_207	
+ラジエル	Raziel	pessoa	-	nomes_208	
+セルカ	Serka	pessoa	-	nomes_209	
+リラ	Lila	pessoa	f	nomes_210	
+ペスカ	Pesca	pessoa	-	nomes_211	
+キルシェ	Kirsche	pessoa	f	nomes_212	
+キケル	Kikel	pessoa	-	nomes_213	
+ニール	Neil	pessoa	m	nomes_214	
+執事ロナルド	Butler Ronald	pessoa	m	nomes_215	
+アーツ	Arts	pessoa	-	nomes_216	
+クレア	Claire	pessoa	f	nomes_217	
+エイベル	Abel	pessoa	m	nomes_218	
+ロイアス	Roias	pessoa	-	nomes_219	
+商人ノックス	Knox the Merchant	pessoa	m	nomes_220	
+ソシエ	Socie	pessoa	f	nomes_221	
+ロッジ親方	Foreman Lodge	pessoa	m	nomes_222	
+タリム	Tarim	pessoa	-	nomes_224	
+ルキアス＆ダグラス	Lucias & Douglas	rótulo	-	nomes_225	
+太い声	Deep Voice	rótulo	-	nomes_226	
+ラモナ	Ramona	pessoa	f	nomes_227	
+ブレイド	Blade	pessoa	-	nomes_228	
+マハト老人	Old Man Macht	pessoa	m	nomes_229	
+シエラ婆さん	Granny Sierra	pessoa	f	nomes_230	
+ホーリィ	Holly	pessoa	-	nomes_231	
+ムーチェ	Muche	pessoa	-	nomes_232	
+デイトス	Deitos	pessoa	-	nomes_233	
+タンド	Tando	pessoa	-	nomes_234	
+商人バーラク	Barak the Merchant	pessoa	m	nomes_235	
+ティオ	Tio	pessoa	-	nomes_236	
+ロネット	Ronette	pessoa	f	nomes_238	
+左の僧兵	Left Temple Guard	rótulo	-	nomes_239	
+右の僧兵	Right Temple Guard	rótulo	-	nomes_240	
+神官エオリア	Priest Aeolia	rótulo	-	nomes_241	
+神官デイビス	Priest Davis	pessoa	m	nomes_242	
+デイビス	Davis	pessoa	m	nomes_243	
+クラソン	Corazon	pessoa	-	nomes_244	
+マーニャ	Manya	pessoa	f	nomes_245	
+ニータ	Nita	pessoa	f	nomes_246	
+ミレイユ先生	Professor Mireille	pessoa	f	nomes_247	
+プリム	Prim	pessoa	f	nomes_248	
+ルル	Lulu	pessoa	f	nomes_249	
+プロクル神官長	Head Priest Procul	rótulo	-	nomes_250	
+グスカ師範	Master Guska	rótulo	-	nomes_251	
+神官ペルディ	Priest Perdi	rótulo	-	nomes_252	
+神官テワム	Priest Tewam	rótulo	-	nomes_253	
+神官カリオン	Priest Carrion	rótulo	-	nomes_254	
+Ｄｒ．バンドル	Dr. Bundle	rótulo	-	nomes_255	
+ロネ	Rone	pessoa	-	nomes_256	
+神官アザリィ	Priest Azary	rótulo	-	nomes_257	
+神官ルナール	Priest Renard	rótulo	-	nomes_258	
+神官ギリアム	Priest Gilliam	pessoa	m	nomes_259	
+神官クリステル	Priestess Christel	pessoa	f	nomes_260	
+神官カドフェル	Priest Cadfael	pessoa	m	nomes_261	
+神官イクシオン	Priest Ixion	rótulo	-	nomes_262	
+アロン	Aron	pessoa	m	nomes_263	
+生意気そうな少年	Cheeky Boy	pessoa	m	nomes_264	
+ジミー	Jimmy	pessoa	m	nomes_265	
+ゴダル村長	Chief Godal	pessoa	m	nomes_266	
+オスカー	Oscar	pessoa	m	nomes_267	
+ロベール	Robert	pessoa	m	nomes_268	
+アンリ	Henri	pessoa	m	nomes_269	
+リタ	Rita	pessoa	f	nomes_270	
+セリーヌ	Celine	pessoa	f	nomes_271	
+凛とした声	Crisp Voice	rótulo	-	nomes_272	
+若者の声	Youth's Voice	rótulo	-	nomes_273	
+リタの声	Rita's Voice	pessoa	f	nomes_274	
+ジミーの声	Jimmy's Voice	pessoa	m	nomes_276	
+ルック	Luke	pessoa	m	nomes_277	
+交易商ゴメス	Gomez the Trader	pessoa	m	nomes_278	
+ライゼ老人	Old Man Reise	pessoa	m	nomes_279	
+ホッブス	Hobbes	pessoa	m	nomes_280	
+キール教区長	Parish Head Kiel	rótulo	-	nomes_281	
+ロヒッチ	Rohitch	pessoa	-	nomes_282	
+カナータ	Kanata	pessoa	-	nomes_283	
+キャスミン	Casmine	pessoa	f	nomes_284	
+船乗りポール	Sailor Paul	pessoa	m	nomes_285	
+船乗りハンス	Sailor Hans	pessoa	m	nomes_286	
+船乗りベンマ	Sailor Benma	pessoa	m	nomes_287	
+若い船乗り	Young Sailor	pessoa	m	nomes_288	
+ウルマ婆さん	Granny Ulma	pessoa	f	nomes_289	
+ジェラール	Gerard	pessoa	m	nomes_290	
+ルネ	Rene	pessoa	-	nomes_291	
+アヴィンの声	Avin's Voice	pessoa	m	nomes_292	
+オスカーの声	Oscar's Voice	pessoa	m	nomes_293	
+スコティアの声	Scotia's Voice	pessoa	f	nomes_294	
+村の青年たち	Village Youths	rótulo	-	nomes_295	
+ロベルス老人	Old Man Robels	pessoa	m	nomes_296	
+ファナ	Fana	pessoa	f	nomes_297	
+カラムス先生	Master Calamus	pessoa	m	nomes_298	
+シャムシール団手下	Shamshir Gang Member	rótulo	-	nomes_299	
+小隊長の声	Platoon Leader's Voice	rótulo	-	nomes_301	
+小隊長	Platoon Leader	rótulo	-	nomes_302	
+女性	Woman	pessoa	f	nomes_303	
+フリック	Flick	pessoa	m	nomes_304	
+剣士風の男	Swordsman	pessoa	m	nomes_305	
+イドゥン祭り実行委員	Idunn Festival Committee	rótulo	-	nomes_306	
+修道女リンデ	Sister Linde	pessoa	f	nomes_307	
+修道女ロミュ	Sister Romu	pessoa	f	nomes_308	
+修道女アイサ	Sister Aisa	pessoa	f	nomes_309	
+修道女サライ	Sister Sarai	pessoa	f	nomes_310	
+工場長夫人	Manager's Wife	pessoa	f	nomes_311	
+ベック	Beck	pessoa	m	nomes_312	
+マゴット先生	Professor Magot	pessoa	m	nomes_313	
+アイナ	Aina	pessoa	f	nomes_314	
+ビヒータ	Vihita	pessoa	f	nomes_315	
+ノサップ	Nosap	pessoa	m	nomes_316	
+犬	Dog	pessoa	-	nomes_317	
+きつい女の声	Shrill Woman	pessoa	f	nomes_318	
+ワッツ	Watts	pessoa	m	nomes_319	
+ノエル	Noelle	pessoa	f	nomes_320	
+ミゼル夫人	Mrs. Mizel	pessoa	f	nomes_321	
+ボルカン	Volkan	pessoa	m	nomes_322	
+パド	Pado	pessoa	m	nomes_323	
+受付係	Receptionist	pessoa	-	nomes_325	
+シオン学長	President Sion	pessoa	m	nomes_326	
+サクヤ先生	Professor Sakuya	pessoa	f	nomes_327	
+ガストン先生	Professor Gaston	pessoa	m	nomes_328	
+ウェヌカ	Wenuka	pessoa	f	nomes_329	
+シャロ	Charo	pessoa	-	nomes_330	
+キルケ	Kirke	pessoa	-	nomes_331	
+リリエナ	Liliena	pessoa	f	nomes_332	
+庭師カピラ	Kapila the Gardener	pessoa	m	nomes_333	
+ローブ姿の男	Robed Man	pessoa	m	nomes_334	
+ミッシェルの声	Michel's Voice	pessoa	m	nomes_335	
+女剣士	Swordswoman	pessoa	f	nomes_336	
+精霊スコティア	Spirit Scotia	pessoa	f	nomes_338	
+バルザ老人	Old Man Balza	pessoa	m	nomes_339	
+ヨッシュ	Josh	pessoa	m	nomes_340	
+イオナ	Iona	pessoa	f	nomes_341	
+船乗り	Sailor	pessoa	-	nomes_342	
+精霊ザール	Spirit Zaal	pessoa	m	nomes_343	
+司会者	Emcee	pessoa	-	nomes_344	
+観客	Spectator	pessoa	-	nomes_345	
+女の子	Girl	pessoa	f	nomes_346	
+見張り	Lookout	pessoa	-	nomes_347	
+ミーファたち	Meephas	pessoa	-	nomes_348	
+フードの男	Hooded Man	pessoa	m	nomes_349	
+闇の魔道師	Dark Mage	rótulo	-	nomes_350	
+ルティスの声	Lutice's Voice	pessoa	f	nomes_351	
+将軍	General	pessoa	-	nomes_352	
+遠い声	Distant Voice	rótulo	-	nomes_353	
+娘	Young Woman	pessoa	f	nomes_354	
+邪僧兵	Dark Monk	rótulo	-	nomes_356	
+鉱夫たち	Miners	pessoa	-	nomes_357	
+盗賊	Thief	pessoa	-	nomes_358	
+オクトゥム神	the God Octum	rótulo	-	nomes_359	
+最高導師クロワール	Grand Master Croire	pessoa	m	nomes_360	
+力強い声	Powerful Voice	rótulo	-	nomes_361	
+柔和そうな老人	Kindly Old Man	pessoa	m	nomes_362	
+手下たち	Henchmen	pessoa	-	nomes_363	
+手下の声	Henchman's Voice	rótulo	-	nomes_364	
+鳴き声	Cry	pessoa	-	nomes_365	
+司会者の声	Emcee's Voice	rótulo	-	nomes_366	
+観客の声	Crowd	pessoa	-	nomes_367	
+変化したベリアス	Transformed Berias	pessoa	m	nomes_368	
+バルドゥスの声	Voice of Baldus	pessoa	m	nomes_369	
+ダグラスの声	Douglas's Voice	pessoa	m	nomes_370	
+ラエルの声	Rael's Voice	pessoa	m	nomes_371	
+精霊ドゥルガー	Spirit Durga	pessoa	f	nomes_372	
+青年の声	Young Man's Voice	pessoa	m	nomes_373	
+ネレイド	Nereid	pessoa	f	nomes_374	
+船乗りの声	Sailor's Voice	rótulo	-	nomes_375	
+カトル	Quatre	pessoa	-	nomes_376	
+レイク	Lake	pessoa	-	nomes_377	
+シュゼット	Suzette	pessoa	f	nomes_378	
+リッチモンド	Richmond	pessoa	-	nomes_379	
+ワッシュ老人	Old Man Wash	pessoa	m	nomes_380	
+工場長	Manager	pessoa	-	nomes_381	
+ラパン長老	Elder Lapin	pessoa	m	nomes_382	
+行者レイトル	Raitor the Ascetic	pessoa	m	nomes_383	
+コッペル婆さん	Granny Koppel	pessoa	f	nomes_384	
+ヤヌート	Yanut	pessoa	-	nomes_385	
+ユタ	Yuta	pessoa	-	nomes_386	
+タラ	Tara	pessoa	f	nomes_387	
+レイトル	Raitor	pessoa	m	nomes_388	
+ミーファの声	Meepha's Voice	rótulo	-	nomes_389	
+ロレッタ	Loretta	pessoa	f	nomes_390	
+メイリン	Meilin	pessoa	f	nomes_391	
+不思議な声	Mysterious Voice	rótulo	-	nomes_392	
+アルチェムの声	Archem's Voice	pessoa	f	nomes_393	
+シュナ	Shuna	pessoa	f	nomes_394	
+倒れた修道女	Fallen Sister	pessoa	f	nomes_395	
+闇の暗殺者	Dark Assassin	rótulo	-	nomes_396	
+女の声	Woman's Voice	pessoa	f	nomes_397	
+悲鳴	Scream	pessoa	-	nomes_398	
+修道女たち	Sisters	pessoa	-	nomes_399	
+ミラルメ長老	Elder Miralme	rótulo	-	nomes_400	
+カッシュ	Cash	pessoa	m	nomes_401	
+ワイリー	Wiley	pessoa	m	nomes_402	
+リステル	Lister	pessoa	-	nomes_403	
+ウィニア	Winia	pessoa	f	nomes_404	
+マルカ	Marka	pessoa	f	nomes_405	
+謎の声	Mysterious Voice	rótulo	-	nomes_406	
+変化したイドゥン	Transformed Idunn	pessoa	f	nomes_407	
+精霊イドゥン	Spirit Idunn	pessoa	f	nomes_408	
+右の衛兵	Right Guard	rótulo	-	nomes_409	
+左の衛兵	Left Guard	rótulo	-	nomes_410	
+男性	Man	pessoa	m	nomes_411	
+侍女マーシャ	Maid Marsha	pessoa	f	nomes_412	
+侍女ミーシャ	Maid Misha	pessoa	f	nomes_413	
+ミリガン１６世	Milligan XVI	pessoa	m	nomes_414	
+ジョーカー	Joker	pessoa	-	nomes_415	
+威厳のある男性	Dignified Man	pessoa	m	nomes_416	
+ベリアスの声	Berias's Voice	pessoa	m	nomes_417	
+マーティの声	Marty's Voice	pessoa	m	nomes_418	
+村のみんな	Villagers	pessoa	-	nomes_419	
+右の兵士	Right Soldier	rótulo	-	nomes_420	
+左の兵士	Left Soldier	rótulo	-	nomes_421	
+冒険者イザック	Isaac the Adventurer	pessoa	m	nomes_422	
+変化したネフティス	Transformed Nephthys	pessoa	f	nomes_423	
+精霊ネフティス	Spirit Nephthys	pessoa	f	nomes_424	
+ポッポ	Poppo	pessoa	-	nomes_425	
+低い男性の声	Low Male Voice	pessoa	m	nomes_426	
+ミラボー夫人	Marchioness Mirabeau	pessoa	f	nomes_427	
+ビッキィ	Bikky	pessoa	-	nomes_428	
+エスペリウスの霊	Esperius's Spirit	pessoa	m	nomes_429	
+虚ろな表情のマイル	Blank-Faced Myle	pessoa	m	nomes_430	
+アヴィン＆ルティス	Avin & Lutice	rótulo	-	nomes_431	
+哀しげな女性	Sorrowful Woman	pessoa	f	nomes_432	
+ルド長老	Elder Rudd	pessoa	m	nomes_433	
+ディナーケンの声	Dinerken's Voice	pessoa	m	nomes_434	
+エルマー伯爵	Count Elmar	pessoa	m	nomes_435	
+司書ルイーズ	Louise the Librarian	pessoa	f	nomes_436	
+アナベル女史	Ms. Annabel	pessoa	f	nomes_437	
+文官ミハイル	Official Mikhail	pessoa	m	nomes_438	
+ロイド宰相	Chancellor Lloyd	pessoa	m	nomes_439	
+侍女カリン	Maid Karin	pessoa	f	nomes_440	
+レミュラスの霊	Lemuras's Spirit	pessoa	m	nomes_441	
+誰かの声	Someone's Voice	rótulo	-	nomes_442	

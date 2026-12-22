@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools" / "ed4")]
 import lbdat  # noqa: E402
-from script import ARGS, OPS, header, linear, u16  # noqa: E402
+from script import ARGS, OPS, STOPS, Ins, header, linear, u16  # noqa: E402
 
 GAME = ROOT / "work" / "game" / "ed4"
 OUT = ROOT / "traducao" / "ed4" / "extracted"
@@ -143,9 +143,30 @@ def group(code):
     return {"OP": 0, "EP": 3, "TS": 9, "VS": 9}.get(kind, 2 if last == "5" else 1)
 
 
+def speakers(d, starts, stop):
+    """Segue o fluxo do roteiro -> {posição: [quem pode estar falando ali]}; o nome vale só dentro do seu ramo."""
+    who, ins, todo = {}, {}, [(t, "") for t in sorted(starts, reverse=True)]
+    while todo:
+        p, name = todo.pop()
+        if not 0 < p < stop or name in who.setdefault(p, []):
+            continue
+        who[p].append(name)
+        i = ins[p] = ins.get(p) or Ins(d, p)
+        if i.op in (0x42, 0x43, 0x45):
+            name = ""
+        elif i.op == 0x49:
+            name = plain(tag(d[slice(*i.texts[0])]))
+        # 16, 57, 58 e 89 registram outro roteiro: ele começa sem nome
+        todo += [(t, "" if i.op in (0x16, 0x57, 0x58, 0x89) else name) for _, t in reversed(i.refs) if t]
+        if i.op not in STOPS:
+            todo.append((i.end, name))
+    return who
+
+
 def talk(book, file, entry, d, code, begin, labels, stop, names, cat):
     """Roteiro inteiro -> cenas de até 40 linhas, cortadas em troca de evento ou fim de conversa."""
     rows, speaker, label, ifs, cases, case, brk = [], "", "", [], {}, "", True
+    flow = speakers(d, labels, stop)
     for i in linear(d, begin, stop):
         if i.at in labels:
             label, brk, speaker = labels[i.at], True, ""
@@ -166,12 +187,14 @@ def talk(book, file, entry, d, code, begin, labels, stop, names, cat):
             a, b = i.texts[0]
             speaker = plain(tag(d[a:b]))
             book.add("nomes", d[a:b], [file, entry, a], "nome", "nome de quem fala")
+        said = [x for x in flow.get(i.at, [speaker]) if x] or [""]
+        doubt = "falante incerto: " + "/".join(said) if i.op != 0x1E and (said[1:] or said[0] and i.at not in flow) else ""
         for n, (a, b) in enumerate(i.texts if i.op != 0x49 else []):
             what = {0x1E: f"opção {n + 1}/{len(i.texts)}", 0x74: "página de livro", 0x85: "uma vez por pessoa do grupo"}.get(i.op, "")
             cond = " e ".join(x[1] for x in ifs[-3:])
-            note = "; ".join(x for x in (label, what, case and f"caso {case}", cond and f"se {cond}") if x)
+            note = "; ".join(x for x in (label, what, case and f"caso {case}", cond and f"se {cond}", doubt) if x)
             c = "livro" if i.op == 0x74 and cat == "livro" else "ui" if i.op == 0x1E else cat
-            rows.append((brk, d[a:b], a, speaker if i.op != 0x1E else "", note, c))
+            rows.append((brk, d[a:b], a, said[0] if i.op != 0x1E else "", note, c))
             brk = False
         if i.op in (0x00, 0x0A):
             brk = True
