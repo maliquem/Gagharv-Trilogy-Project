@@ -365,7 +365,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 エメナ	Emena	pessoa; gênero f; ed3
 エメラルド	Emerald	item; ed5
 エメラルド海	Emerald Sea	lugar; ed3
-エリス	Elise	pessoa; gênero f; ed4
+エリス	Ellis	ed4; não é a Elise (エリーゼ) do V; pessoa; gênero f; ed4
 エリム婆さん	Granny Erim	pessoa; ed5
 エリュシオン	Elysion	ed4; espada,objeto,outro; ed4
 エリーゼ	Elise	monstro,pessoa; gênero f; ed5
@@ -975,7 +975,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 シュラー	Schuller	pessoa (figurante); ed3
 シュリンパス	Shrimpus	monstro; ed3
 シュルフ	Schulf	ed5; lugar; ed5
-シューベル	Schubel	pessoa; gênero m; ed3
+シューベル	Shubel	ed3; não é o Schubel (シュベール) do V; pessoa; gênero m; ed3
 シューメ	Schume	pessoa; ed5
 ショットダガー	Shot Dagger	item; ed5
 ショートソード	Short Sword	item; ed4
@@ -1848,6 +1848,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 フラッシュダガー	Flash Dagger	item; ed5
 フラッタ	Flatta	pessoa,pessoa (figurante); gênero f; ed3
 フラン	Fran	pessoa; gênero m; ed5
+フリオ	Fulio	ed5; engraxate; não é o Julio (ジュリオ) do III
 フリゼ夫人	Mrs. Frise	pessoa,pessoa (figurante); gênero f; ed3
 フリック	Flick	pessoa; gênero m; ed4
 フリッグ	Frigg	monstro; ed4
@@ -2688,7 +2689,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ロミュ	Romy	pessoa; gênero f; ed4
 ロムコ	Romco	pessoa; gênero m; ed5
 ロムコ先生	Mr. Romko	pessoa; ed5
-ロラン	Roland	pessoa; gênero m; ed4
+ロラン	Rolan	ed4; poeta; não é o Roland (ローランド) do V; pessoa; gênero m; ed4
 ロレッタ	Loretta	pessoa; gênero f; ed4
 ロレン	Loren	pessoa (figurante); ed3
 ロンク	Ronk	pessoa,pessoa (figurante); ed3
@@ -2853,7 +2854,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 元・スイング団	Ex-Swing Gang	pessoa; ed5
 元・スイング団・下っ端	Ex-Swing Gang Underling	pessoa; ed5
 元・スイング団・頭目	Ex-Swing Gang Boss	pessoa; ed5
-元締め	Ringleader	pessoa; ed5
+元締め	Boss	pessoa; ed5
 先輩兵士	Senior Soldier	pessoa; ed5
 先輩石工の声	Senior Mason's Voice	pessoa; ed5
 光	Light	item; ed5
@@ -3013,6 +3014,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 地下水路	underground waterway	ed5; termo
 地下水路跡	Old Underground Canal	lugar; ed5
 地下水道	Sewers	lugar; ed4
+地下神殿	underground temple	ed5
 地下遺跡	Underground Ruins	lugar; ed5
 地法　グランドル	Earth: Grandol	magia; ed5
 地法　ランドブル	Earth: Landbull	magia; ed5
@@ -3963,7 +3965,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 詐欺師フロードの華麗なる冒険・第８巻	Froude the Swindler's Splendid Adventures, Vol. 8	livro; ed5
 詐欺師フロードの華麗なる冒険・第９巻	Froude the Swindler's Splendid Adventures, Vol. 9	livro; ed5
 詠唱のティアラ	Tiara of Chanting	item; ed4,ed5
-詩人ロラン	Roland the Poet	pessoa; gênero m; ed4
+詩人ロラン	Rolan the Poet	ed4; pessoa; gênero m; ed4
 誕生	Birth	item; ed5
 誕生の共鳴石	Birth Resonance Stone	item; ed5
 語り部	lorekeeper	título; ed5
@@ -4103,6 +4105,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 鋼鉄の剣	Steel Sword	item; ed5
 鍛冶屋のジル	Blacksmith Gil	pessoa; ed3
 鍵盤の魔術師	Magician of the Keys	título; ed5
+鍾乳洞	limestone cave	ed5
 鎖かたびら	Chain Mail	item; ed5
 鎖のかたびら	Chain Shirt	item; ed3
 鎖の鎧	Chain Armor	item; ed3
@@ -4190,7 +4193,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 静寂の海	Silent Sea	lugar; ed3
 革のグローブ	Leather Gloves	item; ed5
 革鎧	Leather Armor	item; ed5
-靴磨きのフリオ	Julio the Shoeshine	pessoa; ed5
+靴磨きのフリオ	Fulio the Shoeshine	não é o Julio do III; pessoa; ed5
 頭目	Ringleader	monstro; ed5
 頭－全テヲ超越セシモノ－封印解除	Head, Transcender of All: Seal Broken	magia/golpe; ed4
 風	Wind	item; ed5

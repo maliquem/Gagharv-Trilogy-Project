@@ -91,7 +91,14 @@
   "scene_id": "c6_090_ev02",
   "approved": true,
   "summary": "Aprovada. Risco em c6_090_ev02_013: comparação com Julio indo dormindo até a cama; fiel.",
-  "issues": []
+  "issues": [
+   {
+    "line_id": "c6_090_ev02_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: いいね tem inglês fixado em Recurring lines. Sugestão: Understood?",
+    "blocks_approval": false
+   }
+  ]
  },
  {
   "scene_id": "c6_090_ev03",
@@ -252,15 +259,8 @@
  {
   "scene_id": "c7_050_ev",
   "approved": true,
-  "summary": "Aprovada. Nunca chamado de sonho; risco em c7_050_ev_005, a ausência de Old Lap, fiel.",
-  "issues": [
-   {
-    "line_id": "c7_050_ev_002",
-    "kind": "mistranslation",
-    "detail": "CORRIGIDO: 元気にしてるかな pergunta como ele está, não se está em casa. Sugestão: I wonder how Old Lap's been getting on.",
-    "blocks_approval": false
-   }
-  ]
+  "summary": "Aprovada. Nunca chamado de sonho; risco em c7_050_ev_002: o inglês é o fixado na Bíblia, que c8_122 vai espelhar.",
+  "issues": []
  },
  {
   "scene_id": "c7_048_ev",

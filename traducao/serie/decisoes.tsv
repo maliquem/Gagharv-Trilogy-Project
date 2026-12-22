@@ -480,7 +480,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 古物商	Antique Dealer	pessoa; ed5
 反物屋	Draper	pessoa; ed5
 行商人	Peddler	pessoa; ed5
-靴磨きのフリオ	Julio the Shoeshine	pessoa; ed5
+靴磨きのフリオ	Fulio the Shoeshine	não é o Julio do III; pessoa; ed5
 バサラ	Basara	pessoa; ed5
 シューメ	Schume	pessoa; ed5
 フィン	Fin	pessoa; ed5
@@ -546,7 +546,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ルイン	Ruin	pessoa; ed5
 シノリ	Shinori	pessoa; ed5
 少年	Boy	pessoa; ed5
-元締め	Ringleader	pessoa; ed5
+元締め	Boss	pessoa; ed5
 ミッピ	Mippi	pessoa; ed5
 役人	Official	pessoa; ed5
 メイド	Maid	pessoa; ed5
@@ -768,3 +768,10 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 アッザム	Azzam	ed4
 渡し橋	drawbridge	ed3
 牢名主	cell boss	ed3
+フリオ	Fulio	ed5; engraxate; não é o Julio (ジュリオ) do III
+鍾乳洞	limestone cave	ed5
+地下神殿	underground temple	ed5
+エリス	Ellis	ed4; não é a Elise (エリーゼ) do V
+ロラン	Rolan	ed4; poeta; não é o Roland (ローランド) do V
+詩人ロラン	Rolan the Poet	ed4
+シューベル	Shubel	ed3; não é o Schubel (シュベール) do V
