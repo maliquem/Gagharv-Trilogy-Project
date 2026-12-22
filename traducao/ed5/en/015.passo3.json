@@ -60,6 +60,12 @@
   "summary": "Sem pista do impostor; c2_m179_05_007 é a mais arriscada: a troca 俺/私 precisa passar de um 'Huh, me?' solto a uma autocorreção formal.",
   "issues": [
    {
+    "line_id": "c2_m179_05_026",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O original não tem sujeito e o McBain também está; o Forgen devolve a partitura. Sugestão: {C13}The score of \"{ITEM}\" was handed back.",
+    "blocks_approval": false
+   },
+   {
     "line_id": "c2_m179_05_007",
     "kind": "joke_lost",
     "detail": "CORRIGIDO: A troca de 俺 para 私 quase não se ouvia. Sugestão: Huh, me? Ahem... that is, myself?",
@@ -222,6 +228,12 @@
   "approved": true,
   "summary": "História da venda completa; c0_m073_03_016 é a mais arriscada e mantém a ordem causa (piratas) e decisão.",
   "issues": [
+   {
+    "line_id": "c0_m073_03_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: フォルトたち como no 014. Sugestão: {C13}Forte and the others received {GENT}.",
+    "blocks_approval": false
+   },
    {
     "line_id": "c0_m073_03_004",
     "kind": "stiff",

@@ -78,7 +78,7 @@ c2_m179_03_003	Don't make me laugh! Now that it's gone, what good does it do to 
 c2_m179_03_004	The island belongs to Riche. Going on thinking of it as yours forever is just plain selfish!
 c2_m179_03_005	But...
 c2_m179_03_006	Oh, I'm going to say it, all right.
-c2_m179_03_007	When you come down to it, you just want to hate your old man, the headman who sold Riche the island, so you can feel you're nothing like him!
+c2_m179_03_007	When you come down to it, you just want to hate your old man, the mayor who sold Riche the island, so you can feel you're nothing like him!
 c2_m179_03_008	Coming back as hired help -- does that make you any different from your old man!? Does it mean you love this island more than anyone!?
 c2_m179_03_009	So you're saying the folks who cried their eyes out leaving didn't love the island, is that it!
 c2_m179_03_010	Answer me, Elise!
@@ -88,7 +88,7 @@ c2_m179_03_013	And all because my father gave the island up...
 c2_m179_03_014	The island doesn't change.
 c2_m179_03_015	The island in our memories stays the same forever.
 c2_m179_03_016	Your old man agonized over it plenty before he decided, and he was thinking of everybody on the island.
-c2_m179_03_017	I know it. If the headman hadn't decided to give up the island back then, the pirates would've slaughtered every last one of us.
+c2_m179_03_017	I know it. If the mayor hadn't decided to give up the island back then, the pirates would've slaughtered every last one of us.
 c2_m179_03_018	Would you have liked that better?
 c2_m179_03_019	...
 c2_m179_03_020	Then don't go wobbling over some speech of Riche's.
@@ -169,7 +169,7 @@ c2_m179_05_022	All right, off we go.
 c2_m179_05_023	Good morning...
 c2_m179_05_024	Oh, it's the Principal.
 c2_m179_05_025	I somehow managed to finish copying it. Thank you very much indeed.
-c2_m179_05_026	{C13}Forte and Una received the score of "{ITEM}".
+c2_m179_05_026	{C13}The score of "{ITEM}" was handed back.
 c2_m179_05_027	You haven't had much sleep, have you?
 c2_m179_05_028	Oh, pshaw... next to this sense of fulfillment filling me from head to toe...
 c2_m179_05_029	what's a little thing like drowsiness...
@@ -497,7 +497,7 @@ c0_m073_02_019	At times like this, you can't help looking up to Shao. He's so go
 c0_m073_02_020	There's no need to look up to any such thing.
 c0_m073_02_021	That was a big job for you, Forte. Let's take it easy for a while.
 c0_m073_03_001	Thank you very much. Here's your fee for the performance. Please, take it.
-c0_m073_03_002	{C13}Forte and Una received {GENT}.
+c0_m073_03_002	{C13}Forte and the others received {GENT}.
 c0_m073_03_003	Why, thank you kindly. We'll gratefully accept.
 c0_m073_03_004	Still, what a surprise. I never dreamed I'd get to hear "{ITEM}"...
 c0_m073_03_005	The truth is, I was born on Rytom Island too. I've known that tune since I was small.
@@ -853,17 +853,17 @@ c2_m181_01_019	(What did he say...?)
 c2_m181_01_020	(Then the ones who attacked the island were...)
 c2_m181_01_021	(So that's how it was.)
 c2_m181_01_022	...The ones who ran wild back then were those thugs Riche sent along.
-c2_m181_01_023	Thanks to them, I ended up having to go apologize to the headman of Rytom.
+c2_m181_01_023	Thanks to them, I ended up having to go apologize to the mayor of Rytom.
 c2_m181_01_024	An entirely needless expense, I must say.
 c2_m181_01_025	I asked him to drive the islanders out, and what does Ramon do? Tells me to put up moving money for them.
 c2_m181_01_026	Soft.
 c2_m181_01_027	Can you carry out tomorrow's plan, going soft like that?
-c2_m181_01_028	That headman was a fine man. Up against pirates like us, he tried to hold on to the island for his people...
+c2_m181_01_028	That mayor was a fine man. Up against pirates like us, he tried to hold on to the island for his people...
 c2_m181_01_029	You show courtesy to a man like that.
 c2_m181_01_030	Is that so.
 c2_m181_01_031	His daughter would weep to hear it.
-c2_m181_01_032	The headman's daughter. She's working as hired help on this island now.
-c2_m181_01_033	The headman's daughter is?
+c2_m181_01_032	The mayor's daughter. She's working as hired help on this island now.
+c2_m181_01_033	The mayor's daughter is?
 c2_m181_01_034	What's she still doing on this island, now that it's nothing but rock?
 c2_m181_01_035	It seems she feels guilty over her father selling the island.
 c2_m181_01_036	And you've hired a girl like that? You've got rotten taste.
@@ -886,7 +886,7 @@ c2_m181_02_014	His name is Roland. He's a cook I hired for the party.
 c2_m181_02_015	Koff, koff... I won't... let you... get away with it.
 c2_m181_02_016	If you'd never... set your sights on the island, Elise... Elise would...!
 c2_m181_02_017	Who's this Elise?
-c2_m181_02_018	The headman's daughter.
+c2_m181_02_018	The mayor's daughter.
 c2_m181_02_019	I had no idea Roland came from Rytom Island too.
 c2_m181_02_020	Kill him and be done with it.
 c2_m181_02_021	But his cooking is exquisite, you see. It'd be rather a waste to kill him.

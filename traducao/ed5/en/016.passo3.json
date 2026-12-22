@@ -1,0 +1,457 @@
+[
+ {
+  "scene_id": "c2_m180_04",
+  "approved": true,
+  "summary": "Alanna atrapalhada e mordomo formal; c2_m180_04_005 é a mais arriscada e mantém a hesitação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m180_01",
+  "approved": true,
+  "summary": "Notícia política inteira; c2_m180_01_009 é a mais arriscada: órfão de rei e líder sendo príncipe, sem perder nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m183_01",
+  "approved": true,
+  "summary": "Vozes distintas; c2_m183_01_030 é a mais arriscada ('odd jobs' para アルバイト) e está certa.",
+  "issues": [
+   {
+    "line_id": "c2_m183_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'last supper' puxa a referência bíblica. Sugestão: A pity, when it was our last dinner here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m183_02",
+  "approved": true,
+  "summary": "Convite e recusa fiéis; c2_m183_02_007 traduz 大ヒット sem gíria do ramo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m175_01",
+  "approved": true,
+  "summary": "Shao e a cerca claros; c2_m175_01_006 mantém o 'yours truly' como exibição.",
+  "issues": [
+   {
+    "line_id": "c2_m175_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Please do' não é o que se diz aqui para お願いします. Sugestão: We're counting on you, Uncle Shao.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_01_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'in a place like that' é decalque de あんな所. Sugestão: Um... Slade? What are you doing in there?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m175_02",
+  "approved": true,
+  "summary": "Raciocínio completo, sem pista sobre Slade; c2_m175_02_019 é a mais arriscada e explica o sinal pela música.",
+  "issues": [
+   {
+    "line_id": "c2_m175_02_004",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'It came out' soa como se fosse público; foi o Roland que descobriu. Sugestão: He found out Riche and Ramon teamed up to attack Rytom Island three years ago. So to stop him telling anyone else...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_02_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: Music carries far at sea. By listening, they can tell how things stand on the Banquet. It's just the thing for timing an attack.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque de なんて. Sugestão: I can't believe they'd use us for something like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_02_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'quite some traveling performers' não é natural. Sugestão: Well, well. You're really something, for traveling performers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m175_03",
+  "approved": true,
+  "summary": "Cantiga refeita; c2_m175_03_010 'pull the wool over' cobre ケムに巻く.",
+  "issues": [
+   {
+    "line_id": "c2_m175_03_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Cantiga de obviedade sem ritmo de cantiga. Sugestão: Ohhh, when the dog looks weeest, his tail points eeeast,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_03_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Segundo verso com cadência e rima. Sugestão: And when old Mister Sun climbs up the eeeastern waaay,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_03_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fecho rimado; とくらぁ é o remate de cantiga. Sugestão: Tomorrow's wind will blow tomorrow, or so they saaay!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m175_03_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 'Just what one would expect' é decalque; igual ao c0_m073_05_003. Sugestão: Congratulations to you all. Truly, the heroes who put down the Swing Gang!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m175_04",
+  "approved": true,
+  "summary": "Curta; o Shao muda de tom depois da bronca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m176_01",
+  "approved": true,
+  "summary": "Guarda formal; c2_m176_01_007 'bamboozled' guarda a lábia do Shao.",
+  "issues": [
+   {
+    "line_id": "c2_m176_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Beyond this point are Lord Riche's private rooms. Please refrain from entering.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m176_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Beyond this point are Lord Riche's private rooms. Please refrain from entering.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m176_01_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Beyond this point are Lord Riche's private rooms. Please refrain from entering.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m176_01_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Beyond this point are Lord Riche's private rooms. Please refrain from entering.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m176_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Please be so good as to turn back.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m177_01",
+  "approved": true,
+  "summary": "Aprendiz ofegante; c2_m177_01_007 é a mais arriscada e mantém o retrato do chef.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m173_01",
+  "approved": true,
+  "summary": "c2_m173_01_031 é a mais arriscada: a moral do McBain sai inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m173_04",
+  "approved": true,
+  "summary": "Iton e Cyrano com vozes próprias; c2_m173_04_005 é a mais arriscada (apito em vez de sino) e está certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m173_05",
+  "approved": true,
+  "summary": "Despedidas naturais; c2_m173_05_009 guarda a queixa do Shao.",
+  "issues": [
+   {
+    "line_id": "c2_m173_05_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: Honestly, Master, you're something else. Your pupil's downhearted over losing a fortune, and you could at least cheer him up some more.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m173_06",
+  "approved": true,
+  "summary": "c2_m173_06_004 é a mais arriscada: 'regional preliminary' é o 地方予選 literal.",
+  "issues": [
+   {
+    "line_id": "c2_m173_06_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'has been a great gain' é decalque de 収穫. Sugestão: I've gained a great deal by coming to Rytom Island.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m173_02",
+  "approved": true,
+  "summary": "c2_m173_02_018 é a mais arriscada: ele ainda não embarcou (ver _020), então 'No' está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m173_03",
+  "approved": true,
+  "summary": "Preparativos claros; c2_m173_03_006 'pay their respects' guarda o orgulho do McBain.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m174_01",
+  "approved": true,
+  "summary": "Falas iguais ao 014; c2_m174_01_006 guarda a queixa de dormir de bruços.",
+  "issues": [
+   {
+    "line_id": "c2_m174_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: What do you say we catch a little sleep?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m174_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Fwaaah. That was a good sleep.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m174_01_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma placa do 014. Sugestão: {C13}We keep crabs in place of watchdogs. Please take care when strolling on the rocks.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m075_04",
+  "approved": true,
+  "summary": "Deslize do falso timoneiro intacto em c2_m075_04_017.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m075_05",
+  "approved": true,
+  "summary": "Uma fala sincera.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m012_02",
+  "approved": true,
+  "summary": "Briga e sono fiéis; c2_m012_02_005 é a mais arriscada: segundo lugar, pois a trupe venceu.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m012_03",
+  "approved": true,
+  "summary": "c2_m012_03_005 é a mais arriscada e mantém a união em crise.",
+  "issues": [
+   {
+    "line_id": "c2_m012_03_009",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Tempo verbal quebrado na condicional. Sugestão: If there had been such a thing as second prize, it would have gone to Wendy, of course.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m012_04",
+  "approved": true,
+  "summary": "Cozinha em pânico; c2_m012_04_010 é a mais arriscada e a ameaça do caldo está certa.",
+  "issues": [
+   {
+    "line_id": "c2_m012_04_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Repetia o 'worn out' da fala anterior. Sugestão: Nice work. You've earned a rest.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m012_01",
+  "approved": true,
+  "summary": "Plano completo e sussurros; c2_m012_01_005 é a mais arriscada: 人質代表 como porta-vozes dos reféns.",
+  "issues": [
+   {
+    "line_id": "c2_m012_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: Once we're in Prima Islands waters, the music opening the party is the signal. Ramon shows up in the Black Dragon and fires on the Banquet.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m012_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: The Banquet stops, the Black Dragon pulls alongside, and we cross over as spokesmen for the hostages. You put on a good act too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m075_03",
+  "approved": true,
+  "summary": "c2_m075_03_021 é a mais arriscada: o Planetos II como boato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m075_01",
+  "approved": true,
+  "summary": "Plano e música claros; c2_m075_01_019 é a mais arriscada: quem cuida do timoneiro é o Slade.",
+  "issues": [
+   {
+    "line_id": "c2_m075_01_034",
+    "kind": "omission",
+    "detail": "CORRIGIDO: スレイドさんたち é plural. Sugestão: (Hey, Forty. Isn't that Slade and the others over there, talking with Riche?)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m075_01_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Acompanha o plural da fala anterior. Sugestão: (What are they up to, chatting away all smiles like that?)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m075_02",
+  "approved": true,
+  "summary": "Sussurros e susto fiéis; c2_m075_02_020 lembra o ataque antigo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m016_01",
+  "approved": true,
+  "summary": "Ordens curtas; c2_m016_01_004 mantém os reféns vivos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m076_01",
+  "approved": true,
+  "summary": "Encenação clara; c2_m076_01_017 é a mais arriscada e o servilismo do Riche está certo.",
+  "issues": [
+   {
+    "line_id": "c2_m076_01_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'dumb show' é pantomima; サル芝居 é encenação barata. Sugestão: (Putting on a cheap little act, are they...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m076_02",
+  "approved": true,
+  "summary": "c2_m076_02_032 é a mais arriscada: 'snooty dame' cobre タカビー.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m076_03",
+  "approved": true,
+  "summary": "c2_m076_03_034 mantém a dúvida do Ramon sem entregar Slade.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m076_04",
+  "approved": true,
+  "summary": "c2_m076_04_015 e 020 ficam como o original, invertidos entre si.",
+  "issues": [
+   {
+    "line_id": "c2_m076_04_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A ordem japonesa ficou calcada. Sugestão: What's keeping them...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m076_04_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Fight with your minds at ease' soa traduzido. Sugestão: The others have taken refuge in the stern. Go ahead and fight without a worry!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m076_05",
+  "approved": true,
+  "summary": "c2_m076_05_005 é a mais arriscada: nota de teste, 'se der para falar com o Slade é bug'.",
+  "issues": [
+   {
+    "line_id": "c2_m076_05_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma mensagem dos aprovados 001-005. Sugestão: If you see this message, please report it to Ogawa or post it as a bug on DebuDebu. Thank you for your help.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m078_01",
+  "approved": true,
+  "summary": "Gagueira e pânico preservados; c2_m078_01_012 prepara 'Planetos'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m077_01",
+  "approved": true,
+  "summary": "c2_m077_01_033 é a mais arriscada: a confissão fica incompleta como no original.",
+  "issues": [
+   {
+    "line_id": "c2_m077_01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase emperrada. Sugestão: Your father so impressed Ramon the Pirate King that he got him to make Riche cough up the money for the islanders to resettle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m077_01_028",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 村長 é 'headman' no resto do arco. Sugestão: Now that's a fine headman.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m077_02",
+  "approved": true,
+  "summary": "Fecho do capítulo; c2_m077_02_026 liga 束縛 à pedra Binding.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m227_01",
+  "approved": true,
+  "summary": "Título fixado do capítulo 3.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m106_01",
+  "approved": true,
+  "summary": "c3_m106_01_008 mantém o tropeço do Slade sem explicar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m079_01",
+  "approved": true,
+  "summary": "Placa no molde pedido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m079_02",
+  "approved": true,
+  "summary": "Recepção e comilão sem revelar nada; c3_m079_02_024 é a mais arriscada: calor e pressa sem dialeto.",
+  "issues": [
+   {
+    "line_id": "c3_m079_02_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Para moças, 人形 é boneca. Sugestão: And the dolls of Ecul, made from ancient cedar, are a great favorite with young ladies.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
