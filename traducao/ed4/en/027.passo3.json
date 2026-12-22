@@ -1,0 +1,314 @@
+[
+ {
+  "scene_id": "1_047_TN53000_06",
+  "approved": true,
+  "summary": "Fiel e em voz certa; Gawain sem contrações. Mais arriscada: 1_047_TN53000_06_010, '鳴らした' virou 'had quite a name as a sailor', que dá a fama sem inventar feito.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_275_EV06100_01",
+  "approved": true,
+  "summary": "Cômica e rápida. Mais arriscada: 1_275_EV06100_01_004, 'Shannon, for instance' mantém a provocação sobre quem estaria falando de Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_150_TN07005_01",
+  "approved": true,
+  "summary": "Vozes das criadas e de Muse bem marcadas. Mais arriscada: 2_150_TN07005_01_015, ラク é conforto ('so much more comfortable'), não o nome Raku.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_047_TN53000_04",
+  "approved": true,
+  "summary": "Aprovada após o conserto da caverna. Mais arriscada: 1_047_TN53000_04_022, 'something interesting lying about' guarda o eufemismo de Gawain para a gema enorme.",
+  "issues": [
+   {
+    "line_id": "1_047_TN53000_04_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 手つかず é 'deixado sem mexer'; 'lay a hand on that place' soa como agredir. Sugestão: Hmm, Aiton Cave... We've been too short of adventurers to do anything about that place.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_047_TN53000_04_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma frase repetida: 'lay a hand on' soa como agredir. Sugestão: But Aiton Cave... We've been too short of adventurers to do anything about that place.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_02",
+  "approved": true,
+  "summary": "Aprovada após tratamento do rei e naturalidade. Mais arriscada: 2_150_TN07005_02_027, nota da equipe: 余裕があったら como 'If we have time to spare' é leitura correta.",
+  "issues": [
+   {
+    "line_id": "2_150_TN07005_02_019",
+    "kind": "address",
+    "detail": "CORRIGIDO: Com o rei o tratamento fixado é 'Your Majesty'. Sugestão: ...Thank you, Your Majesty.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'mind' no fim é britanismo. Sugestão: But you are to refrain from any rash behavior.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_02_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'No harm will come of it to your acquaintance' é decalque torto. Sugestão: No harm will come to your acquaintance over this, so you may rest easy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_02_026",
+    "kind": "address",
+    "detail": "CORRIGIDO: Com o rei o tratamento fixado é 'Your Majesty'. Sugestão: ...Thank you, Your Majesty.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_05",
+  "approved": true,
+  "summary": "Falas de loja iguais às aprovadas. Mais arriscada: 1_047_TN53000_05_001, {C3} e sujeito 'You' corretos para mensagem de sistema.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_048_TN54000_06",
+  "approved": true,
+  "summary": "Michel cortês, Gawain sem contrações, pistas de Tirasweel intactas. Mais arriscada: 1_048_TN54000_06_031, deuses deixados para trás quando o Gagharv surgiu, sem acrescentar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_150_TN07005_03",
+  "approved": true,
+  "summary": "Aprovada após três ajustes; Marty e Muse em voz. Mais arriscada: 2_150_TN07005_03_016, a morte de Myle dita como os personagens a creem, sem pista do segredo.",
+  "issues": [
+   {
+    "line_id": "2_150_TN07005_03_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta ('as a traitor, it would be no surprise if he were punished'). Sugestão: By rights, no one would be surprised to see him punished as a traitor, but...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_03_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'terribly' repetido em duas falas seguidas. Sugestão: She was awfully worried about you, Avin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_03_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 胸に手を当てて é 'consulte a consciência'; 'lay your hand on your heart' é decalque e lê como juramento. Sugestão: ...Search your own conscience, please.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_07",
+  "approved": true,
+  "summary": "Plano claro e completo. Mais arriscada: 1_048_TN54000_07_010, '火が消えて' como o pavio apagando no mar mantém o argumento contra a pólvora.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_150_TN07005_04",
+  "approved": true,
+  "summary": "Aprovada após gramática e tratamento. Mais arriscada: 2_150_TN07005_04_024, 'he is just who you imagine' mantém o subentendido.",
+  "issues": [
+   {
+    "line_id": "2_150_TN07005_04_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'isn't up ahead...' não é inglês. Sugestão: Hey, up ahead, isn't that...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_150_TN07005_04_030",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 entre iguais é o nome, como nos lotes aprovados; 'Lord Gawain' inventa título. Sugestão: I have heard of you from Mildine and from Gawain.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_04",
+  "approved": true,
+  "summary": "Aprovada após 'miss' das crianças; frases da Dr. Bandol fixas. Mais arriscada: 1_048_TN54000_04_024, sujeito é o menino, correto.",
+  "issues": [
+   {
+    "line_id": "1_048_TN54000_04_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: おねーちゃん dito por criança a conhecida: 'miss', como nos aprovados. Sugestão: Miss, Canata's not gonna die, is he? Is he all right?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_048_TN54000_04_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: おねーちゃん dito por criança: 'miss'. Sugestão: (Don't worry, miss. I'll keep him busy, so do it while he's not looking.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_05",
+  "approved": true,
+  "summary": "Rei sem gíria, Avin formal e travado. Mais arriscada: 2_150_TN07005_05_005, a fórmula de corte tropeçada de propósito.",
+  "issues": [
+   {
+    "line_id": "2_150_TN07005_05_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: Com o rei o tratamento é 'Your Majesty', não 'sir'. Sugestão: Yes, Your Majesty... I'll take it to heart.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_08",
+  "approved": true,
+  "summary": "Segredo de Michel continua oculto. Mais arriscada: 1_048_TN54000_08_016, 'save that as a treat' não revela o método.",
+  "issues": [
+   {
+    "line_id": "1_048_TN54000_08_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a convulsion of nature' é linguagem de livro na boca de um marinheiro. Sugestão: It's not your fault, miss. There's no fighting it when nature goes wild.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_048_TN54000_08_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: お耳を拝借 = 'If I might have your ear'; 'borrow your ears' é decalque. Sugestão: If I might have your ear.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_07",
+  "approved": true,
+  "summary": "Aprovada após ajustes. Mais arriscada: 2_145_TN05105_07_025, o feitiço que faz um fantoche, sem adiantar quem o lançou.",
+  "issues": [
+   {
+    "line_id": "2_145_TN05105_07_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'if it isn't Avin as well' não é frase natural; serve também se o mestre já o tinha reconhecido. Sugestão: ...Oh, you're here too, Avin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_07_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'turn to that gentleman' presume alguém já citado; aqui Marty só está anunciando. Sugestão: Instead, perhaps we ought to go to a certain gentleman for help.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_07_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Acompanha a fala anterior. Sugestão: ...And who would that be?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_05",
+  "approved": true,
+  "summary": "Frases de loja aprovadas e silêncio do pai mantidos. Mais arriscada: 2_144_TN05005_05_038, おじさんたち são os pais de Myle, correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_145_TN05105_03",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes. Mais arriscada: 2_145_TN05105_03_025, o 'white ash' guarda a paródia de 燃え尽きた.",
+  "issues": [
+   {
+    "line_id": "2_145_TN05105_03_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'such a rotten lot' é britânico. Sugestão: Why are the nobles in Phildin such a rotten bunch, every last one?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_03_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'Lord Abaris' não existe; ele é o High Priest. Sugestão: Oh... what shall I do... Who would have thought High Priest Abaris would be arrested...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_05",
+  "approved": true,
+  "summary": "Choque contido, sem indício de controle. Mais arriscada: 2_145_TN05105_05_036, 寝ぼけてる como 'still half asleep'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_145_TN05105_06",
+  "approved": true,
+  "summary": "Cabelo sem explicação, sussurros entre parênteses. Mais arriscada: 2_145_TN05105_06_019, sussurro de Lutice sobre a mente do pai, sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_145_TN05105_08",
+  "approved": true,
+  "summary": "Aprovada após um ajuste; não revela o controle. Mais arriscada: 2_145_TN05105_08_009, 'Myle did not die' é exatamente a conclusão de Muse.",
+  "issues": [
+   {
+    "line_id": "2_145_TN05105_08_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Was it not said that' é decalque. Sugestão: Were we not told that Myle had died?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_073_TN33010_01",
+  "approved": true,
+  "summary": "Bandol leve e precisa. Mais arriscada: 1_073_TN33010_01_013, a recusa de chamar aquilo de tratamento.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_153_RD02005_01",
+  "approved": true,
+  "summary": "Aprovada após o pensamento de Avin. Mais arriscada: 2_153_RD02005_01_005, frase trocada de Isaac mantida como fixada.",
+  "issues": [
+   {
+    "line_id": "2_153_RD02005_01_020",
+    "kind": "address",
+    "detail": "CORRIGIDO: Aqui Avin pensa na mãe de Myle; 'Ma'am' solto, fora do vocativo, não diz quem é. Sugestão: Myle's mom... Yuzu... Elder Roan...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_154_RD02105_01",
+  "approved": true,
+  "summary": "Placa conforme o molde.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_073_TN33010_02",
+  "approved": true,
+  "summary": "Garcia pomposo e frases repetidas iguais. Mais arriscada: 1_073_TN33010_02_024, 一本取られた como 'you've got me there'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_01",
+  "approved": true,
+  "summary": "Ancião e mãe de Myle em voz. Mais arriscada: 2_152_TN04005_01_009, o 淵 e a maldição ao santuário, correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_02",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes em Yuzu. Mais arriscada: 2_152_TN04005_02_028, 相棒 aqui é 'partners', forma da Bíblia para Yuzu.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_02_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: これでも = 'acredite ou não'; 'for all that' não tem a que se referir. Sugestão: Because, believe it or not... he's my precious little brother.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_02_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'This boy's...' sobre Avin presente soa traduzido. Sugestão: He's short-tempered, reckless and thick-headed, but he never means any harm by it.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

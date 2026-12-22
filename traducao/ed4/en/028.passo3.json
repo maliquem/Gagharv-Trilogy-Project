@@ -1,0 +1,396 @@
+[
+ {
+  "scene_id": "2_152_TN04005_03",
+  "approved": true,
+  "summary": "Pensamentos entre parênteses e ancião em voz. Mais arriscada: 2_152_TN04005_03_031, 'far too different' mantém o mistério sem apontar Belias.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_04",
+  "approved": true,
+  "summary": "Aprovada após três ajustes. Mais arriscada: 2_152_TN04005_04_037, o 青い voltado ao feitiço de Lutice, sem revelar quem fala.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_04_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 人の心を奪う é tomar a mente; 'steals people's hearts' lê como sedução. Sugestão: He is a man cold to the core, who steals people's minds with wicked arts.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_04_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'But mind you do nothing rash' é britanismo. Sugestão: But don't you go doing anything rash.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_04_037",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 成長ぶり é da Lutice, citada na frase anterior, não de Avin. Sugestão: She's come along quite nicely... but she's still green.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_05",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes; 'Myle' suave e com contrações. Mais arriscada: 2_152_TN04005_05_002, o tom liso demais está certo.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_05_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I mean it' não traduz 本当に e quebra a pergunta. Sugestão: What in the world happened to you!!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_05_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Ordem torta, com 'rotten' solto no fim. Sugestão: The Myle I know... would never call this precious world rotten. Not with his mom and dad in it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_073_TN33010_03",
+  "approved": true,
+  "summary": "Aprovada após o episódio das agulhas. Mais arriscada: 1_073_TN33010_03_039, a alfinetada de Myle no mercador de segunda.",
+  "issues": [
+   {
+    "line_id": "1_073_TN33010_03_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'The poison needle business' não se entende como lembrança. Sugestão: That's it, Avin! The time with the poison needles!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_06",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes; sem contrações depois da máscara. Mais arriscada: 2_152_TN04005_06_005, そのくらいにしておけ como 'That will do', ordem fria e certa.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_06_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'So you are the brother ... after all' soa como descoberta de parentesco; é 'digno do irmão'. Sugestão: To talk like that even now... Only to be expected, I suppose, from the brother of the Daughter of Durga.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_06_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: それはこちらのセリフ: 'I should be saying that' é decalque. Sugestão: I might say the very same to you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_07",
+  "approved": true,
+  "summary": "Belias nomeado só em 2_152_TN04005_07_006, etiquetas {C} na ordem. Mais arriscada: 2_152_TN04005_07_004, 'bestowed the truth' guarda o mestre de Lutice.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_08",
+  "approved": true,
+  "summary": "Fatos sobre controle e Guardiões fiéis. Mais arriscada: 2_152_TN04005_08_013, 百倍マシ sem adiantar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_09",
+  "approved": true,
+  "summary": "Aprovada após o tratamento ao pai de Myle. Mais arriscada: 2_152_TN04005_09_007, ご苦労様 como agradecimento régio.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_09_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: おじさん ao pai de Myle: o lote 027 e os aprovados usam 'Sir', 'Mister' é voz de criança. Sugestão: Sir!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_152_TN04005_09_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo tratamento ao pai de Myle. Sugestão: When did you get back, sir?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_11",
+  "approved": true,
+  "summary": "Loja e pensamentos alternados consistentes. Mais arriscada: 2_152_TN04005_11_017, o sujeito é a cabana onde Avin viveu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_073_TN33010_04",
+  "approved": true,
+  "summary": "Aimel chama Avin pelo nome. Mais arriscada: 1_073_TN33010_04_005, なんでもない responde ao cansaço.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_158_TN00005_01",
+  "approved": true,
+  "summary": "Luto contido e Muse em voz. Mais arriscada: 2_158_TN00005_01_014, 不肖の弟子 como 'not his star pupil'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_158_TN00005_02",
+  "approved": true,
+  "summary": "Aprovada após a imagem da saída. Mais arriscada: 2_158_TN00005_02_024, a visão da Ilha da Verdade, correta.",
+  "issues": [
+   {
+    "line_id": "2_158_TN00005_02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the light at the way out' não é inglês. Sugestão: (I've been walking in the dark all this time, but I think I can finally see the light at the end of it.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_03",
+  "approved": true,
+  "summary": "Carta calorosa com a frase fixa em 2_158_TN00005_03_010. Mais arriscada: 2_158_TN00005_03_003, a brincadeira da previsão mantida como piada.",
+  "issues": [
+   {
+    "line_id": "2_158_TN00005_03_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 挨拶 antes de partir ao santuário não é necessariamente despedida (neste ramo ele ainda não falou no túmulo). Sugestão: Before that, I ought to have a word with the old man.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_04",
+  "approved": true,
+  "summary": "Textos de livros iguais aos aprovados. Mais arriscada: 2_158_TN00005_04_001, título curto 神々の系譜 traduzido curto, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_159_TN01005_01",
+  "approved": true,
+  "summary": "Aprovada após um ajuste; inscrição fixa. Mais arriscada: 2_159_TN01005_01_009, primeira metade conforme a Bíblia.",
+  "issues": [
+   {
+    "line_id": "2_159_TN01005_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 悠長: 'that leisurely' não é inglês corrente. Sugestão: I don't think we'll get to take our time and enjoy it...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_160_TN02005_01",
+  "approved": true,
+  "summary": "Baús no molde aprovado. Mais arriscada: 2_160_TN02005_01_002, 持ち物が一杯 como 'carrying too much', com os códigos de item na ordem.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_161_TN03005_01",
+  "approved": true,
+  "summary": "Aprovada após três ajustes; Nephthys sem contrações. Mais arriscada: 2_161_TN03005_01_013, ご苦労でした como 'you have labored well'.",
+  "issues": [
+   {
+    "line_id": "2_161_TN03005_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'mistress of the whip' tem conotação errada em inglês. Sugestão: A born adept of the spirit magic of flame, and wielder of the whip that tamed the great dragon Albrecht!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_161_TN03005_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いざ、尋常に: 'let us fairly and squarely' é decalque. Sugestão: Now then, in fair and honorable combat...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_161_TN03005_01_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'was obtained' é cara de tradução; os aprovados usam 'You got'. Sugestão: {N}You got {C4}{ITEM270}{C3}.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_01",
+  "approved": true,
+  "summary": "Aprovada após ajustes em Toa; paixão infantil fica simples. Mais arriscada: 2_145_TN05105_01_016, o pensamento de Lutice não exagera.",
+  "issues": [
+   {
+    "line_id": "2_145_TN05105_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Criança alternando 'Toa' e 'me'; 'watch me study' não é o que se diz. Sugestão: But when you get some free time, you have to stay with me for ages and ages and help me study.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_01_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Marty é educado; 'Yeah, got it' é gíria fora da voz. Sugestão: Yes, I haven't forgotten.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'looking forward to you making it up to me' é travado na boca de criança. Sugestão: Nope, nothing. I can't wait for you to make it up to me.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_01_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 勉強見て é ajudar a estudar. Sugestão: It's no fun... You promised you'd help me study.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_04",
+  "approved": true,
+  "summary": "Mestre da guilda em voz. Mais arriscada: 2_145_TN05105_04_025, オヤジさん é o pai de Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_152_TN04005_10",
+  "approved": true,
+  "summary": "Aprovada após o tratamento. Mais arriscada: 2_152_TN04005_10_017, 'long way to grow' responde a 'grown up'.",
+  "issues": [
+   {
+    "line_id": "2_152_TN04005_10_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo tratamento ao pai de Myle. Sugestão: Well then... sir, ma'am, Elder Roan.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_074_TN1400Z_01",
+  "approved": true,
+  "summary": "Narração no passado, 'you' para Avin. Mais arriscada: 1_074_TN1400Z_01_001, a separação sem acrescentar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_162_TN06005_01",
+  "approved": true,
+  "summary": "Saudações curtas e certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_172_TN53015_01",
+  "approved": true,
+  "summary": "Aprovada após vocativo e cumprimento. Mais arriscada: 2_172_TN53015_01_017, a gema oferecida de graça se houvesse.",
+  "issues": [
+   {
+    "line_id": "2_172_TN53015_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'How very good' solto soa traduzido. Sugestão: It has been some while since I saw you, but I am pleased to find you looking as robust as ever.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_172_TN53015_01_010",
+    "kind": "address",
+    "detail": "CORRIGIDO: Como vocativo, 'Marchioness' não se usa; 様 de nobre é Lady. Sugestão: And you, Lady Mirabeau, are as beautiful as ever.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_05",
+  "approved": true,
+  "summary": "Estalagem no molde. Mais arriscada: 2_172_TN53015_05_001, o preço de 200 roze correto para esta estalagem.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_162_TN06005_02",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes. Mais arriscada: 2_162_TN06005_02_019, さすが como 'Sharp as ever'.",
+  "issues": [
+   {
+    "line_id": "2_162_TN06005_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: それは構いません responde ao agradecimento; 'That is all very well' soa reprovação. Sugestão: You are quite welcome, but...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_162_TN06005_02_038",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'could it be that' é decalque de ひょっとして na boca de Gawain. Sugestão: What's this? Don't tell me you are frightened.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_162_TN06005_03",
+  "approved": true,
+  "summary": "Provocação e despedida certas. Mais arriscada: 2_162_TN06005_03_004, お人が悪い como 'a wicked man', gracejo cortês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_075_TN1500Z_01",
+  "approved": true,
+  "summary": "Narração de Aimel fiel. Mais arriscada: 1_075_TN1500Z_01_008, 先生 é a irmã Olesia.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_163_TN06015_01",
+  "approved": true,
+  "summary": "Aprovada após tirar 'for real'. Mais arriscada: 2_163_TN06015_01_018, a fala de Myle sobre ter ouvido quando controlado.",
+  "issues": [
+   {
+    "line_id": "2_163_TN06015_01_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'For real' está na lista proibida da Bíblia. Sugestão: Y-You're kidding...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_02",
+  "approved": true,
+  "summary": "Aprovada após dois ajustes. Mais arriscada: 2_172_TN53015_02_004, o tamanho perigoso é o de um punho.",
+  "issues": [
+   {
+    "line_id": "2_172_TN53015_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'How very good' solto soa traduzido. Sugestão: It has been some while since I saw you, but I am pleased to find you looking as hale as ever.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_172_TN53015_02_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: それより: 'But what of this?' não é inglês corrente. Sugestão: More to the point, I was told at the Grand Basilica that the liner has stopped running.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_076_TN1501Z_01",
+  "approved": true,
+  "summary": "Voz como a da mãe morta. Mais arriscada: 1_076_TN1501Z_01_005, o sussurro do destino.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_077_TN2400Z_01",
+  "approved": true,
+  "summary": "Motivo de Aimel preservado em 1_077_TN2400Z_01_004, ver 1_077_TN2400Z_01_004.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_078_TN2800Z_01",
+  "approved": true,
+  "summary": "Duas linhas fiéis.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_079_TN3100Z_01",
+  "approved": true,
+  "summary": "Durga se nomeia sem acréscimo. Mais arriscada: 1_079_TN3100Z_01_004, 懐かしい como algo de que se sentia falta.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_01",
+  "approved": true,
+  "summary": "Aprovada após um ajuste; Gawain disfarça. Mais arriscada: 2_131_TN55005_01_018, a suposição sobre Madram fica suposição.",
+  "issues": [
+   {
+    "line_id": "2_131_TN55005_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that's why I look it' é torto. Sugestão: I got caught in the rain. That's all you're seeing.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

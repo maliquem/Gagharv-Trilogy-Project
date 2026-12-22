@@ -1,0 +1,1050 @@
+[
+ {
+  "scene_id": "1_047_TN53000_06",
+  "summary": "The rough sea blocks the way to Canapia. At Brizack harbor Gawain reveals he owns a ship and was a sailor over twenty years ago. Ends with a road sign.",
+  "tone_profile": "Plain travel talk, a small surprise.",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_06_001",
+    "end_line_id": "1_047_TN53000_06_004",
+    "mood": "stuck, thinking",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_047_TN53000_06_005",
+    "end_line_id": "1_047_TN53000_06_018",
+    "mood": "surprise at Gawain's past",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "He now leaves the ship to younger sailors.",
+   "No regular ferry because few live on Canapia.",
+   "A Crimson Flame big enough to explode may be at the marquis house."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_047_TN53000_06_010",
+    "resolved_subject": "Gawain",
+    "addressee": "Avin",
+    "register_level": "plain, proud",
+    "idiom_or_pun": "鳴らす: had a name for oneself",
+    "subtext": "Before he was called a sage he was a noted sailor.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_275_EV06100_01",
+  "summary": "Aboard the Planetos with Baron Conrod, chasing the liner to rescue Aimel. Myle sneezes; Avin teases him about Shannon.",
+  "tone_profile": "Comic then urgent.",
+  "beats": [
+   {
+    "start_line_id": "1_275_EV06100_01_001",
+    "end_line_id": "1_275_EV06100_01_006",
+    "mood": "teasing",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_275_EV06100_01_007",
+    "end_line_id": "1_275_EV06100_01_014",
+    "mood": "chase",
+    "pacing_hint": "loud, short"
+   }
+  ],
+  "invariants": [
+   "Shannon is the joke about who is talking about Myle.",
+   "Planetos is called the fastest ship in El Phildin."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_275_EV06100_01_003",
+    "resolved_subject": "someone",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "rumor sneeze: someone is talking about you",
+    "subtext": "English: someone's talking about you.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_275_EV06100_01_014",
+    "resolved_subject": "Thomas",
+    "addressee": "crew",
+    "register_level": "command",
+    "idiom_or_pun": "取舵いっぱい = hard to port",
+    "subtext": "Order.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_01",
+  "summary": "Phildin Castle: guard one-liners, then maid Marsha brings Muse a new violet dress and wants to dress Lutice; Muse orders one, Lutice declines; Avin privately wished to see it.",
+  "tone_profile": "Court bustle, gentle comedy.",
+  "beats": [
+   {
+    "start_line_id": "2_150_TN07005_01_001",
+    "end_line_id": "2_150_TN07005_01_011",
+    "mood": "guard lines",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "2_150_TN07005_01_012",
+    "end_line_id": "2_150_TN07005_01_032",
+    "mood": "dresses",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Avin's thought is shy and small.",
+   "Muse's secret outings are tolerated by the king but not by Diren and Karin.",
+   "The dress was meant as a token of acquaintance."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_150_TN07005_01_001",
+    "resolved_subject": "guard",
+    "addressee": "superior/royal",
+    "register_level": "formal",
+    "idiom_or_pun": "お役目ご苦労さま",
+    "subtext": "Greeting on duty.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_01_015",
+    "resolved_subject": "Muse",
+    "addressee": "herself/maid",
+    "register_level": "private casual",
+    "idiom_or_pun": "ラク = comfortable",
+    "subtext": "Her adventuring clothes are easier.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_01_032",
+    "resolved_subject": "Muse",
+    "addressee": "herself",
+    "register_level": "sigh",
+    "idiom_or_pun": "頭痛のタネ",
+    "subtext": "Diren and Karin are the one headache.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_04",
+  "summary": "Brizack: Parish Head Kiel on the quake, Abaris's crimes, the failed sailing; Guildmaster talks of the quake, Aiton Cave, the Crimson Flame plan and wishes Gawain luck.",
+  "tone_profile": "Grave, then brisk and hearty.",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_04_001",
+    "end_line_id": "1_047_TN53000_04_017",
+    "mood": "bishop's concern",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "1_047_TN53000_04_018",
+    "end_line_id": "1_047_TN53000_04_037",
+    "mood": "guild talk",
+    "pacing_hint": "gruff"
+   }
+  ],
+  "invariants": [
+   "Abaris was parish head here before Kiel.",
+   "Aiton Cave was left alone for lack of adventurers and reportedly holds a huge monster.",
+   "Gawain's war hammer is not for show."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_047_TN53000_04_022",
+    "resolved_subject": "Gawain",
+    "addressee": "Guildmaster",
+    "register_level": "dry",
+    "idiom_or_pun": "面白いものが転がっている",
+    "subtext": "Understatement about the oversized gem.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_047_TN53000_04_037",
+    "resolved_subject": "Gawain",
+    "addressee": "Guildmaster",
+    "register_level": "plain",
+    "idiom_or_pun": "ハプニング",
+    "subtext": "A mishap on the way.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_02",
+  "summary": "Maid Misha's cleaning chatter; King Milligan XVI pledges royal support against the Apostles of Octum, warns Muse, covers up the gate incident. Last line is a developer note.",
+  "tone_profile": "Sweet drawl, then royal and fatherly.",
+  "beats": [
+   {
+    "start_line_id": "2_150_TN07005_02_001",
+    "end_line_id": "2_150_TN07005_02_015",
+    "mood": "maid chatter",
+    "pacing_hint": "slow, drawled"
+   },
+   {
+    "start_line_id": "2_150_TN07005_02_016",
+    "end_line_id": "2_150_TN07005_02_026",
+    "mood": "audience",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "2_150_TN07005_02_027",
+    "end_line_id": "2_150_TN07005_02_027",
+    "mood": "dev note",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The king lets Muse act as she likes but asks no rashness, for the late queen's sake.",
+   "A gag order protects Avin's acquaintance.",
+   "Avin's second thank-you repeats the first."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_150_TN07005_02_022",
+    "resolved_subject": "king",
+    "addressee": "Mildine",
+    "register_level": "formal",
+    "idiom_or_pun": "亡き王妃に申しわけが立たない",
+    "subtext": "He could not face the late queen.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_02_027",
+    "resolved_subject": "dev",
+    "addressee": "Ito",
+    "register_level": "internal note",
+    "idiom_or_pun": "♯ marker",
+    "subtext": "Staff note.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_05",
+  "summary": "Guildmaster hears about the ley line trouble; magic learned message; stock shop lines.",
+  "tone_profile": "Business.",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_05_001",
+    "end_line_id": "1_047_TN53000_05_013",
+    "mood": "guild",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_047_TN53000_05_014",
+    "end_line_id": "1_047_TN53000_05_037",
+    "mood": "shops",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Gawain's mission takes them to Canapia.",
+   "Shop lines identical to the approved ones."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_048_TN54000_06",
+  "summary": "Michel says he crossed the Gagharv from Tirasweel by transfer magic, out of curiosity and because of an evil pulse from El Phildin; asks to help; joins talk turns to the ley line causing the rough sea.",
+  "tone_profile": "Wonder, then sober resolve.",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_06_001",
+    "end_line_id": "1_048_TN54000_06_009",
+    "mood": "awe",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "1_048_TN54000_06_010",
+    "end_line_id": "1_048_TN54000_06_032",
+    "mood": "reasons",
+    "pacing_hint": "calm, long"
+   },
+   {
+    "start_line_id": "1_048_TN54000_06_033",
+    "end_line_id": "1_048_TN54000_06_040",
+    "mood": "agreement and problem",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Michel is modest: his spell only jumps a long way and leaves him unable to use magic for a while.",
+   "He vanished on the Isle of Truth because he had just arrived and could not yet decide to reveal himself.",
+   "The dark god was only legend to him.",
+   "Gods were stranded when the Gagharv formed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_06_006",
+    "resolved_subject": "Michel",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "ささやか",
+    "subtext": "His magic is trifling compared to the transfer gate.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_048_TN54000_06_009",
+    "resolved_subject": "Gawain",
+    "addressee": "Michel",
+    "register_level": "courteous",
+    "idiom_or_pun": "参られた",
+    "subtext": "Asks his purpose.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_03",
+  "summary": "Muse reports Myle's father is in Guild custody thanks to her; Lutice says he was controlled by the Apostles; Marty, now a minister serving Muse, speaks of Myle's death.",
+  "tone_profile": "Haughty kindness, grief held back, comic aide complaint.",
+  "beats": [
+   {
+    "start_line_id": "2_150_TN07005_03_001",
+    "end_line_id": "2_150_TN07005_03_008",
+    "mood": "relief",
+    "pacing_hint": "restrained"
+   },
+   {
+    "start_line_id": "2_150_TN07005_03_009",
+    "end_line_id": "2_150_TN07005_03_023",
+    "mood": "truth and condolence",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "2_150_TN07005_03_024",
+    "end_line_id": "2_150_TN07005_03_040",
+    "mood": "Marty's post",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Characters believe Myle is dead.",
+   "Muse hides that she was downcast and worried.",
+   "Marty passed the Minister's Exam some time after the Tibri affair.",
+   "Myle's father summoned monsters."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_150_TN07005_03_006",
+    "resolved_subject": "Muse",
+    "addressee": "Avin",
+    "register_level": "haughty",
+    "idiom_or_pun": "せいぜい感謝して",
+    "subtext": "Be properly grateful.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_03_021",
+    "resolved_subject": "Marty",
+    "addressee": "Avin",
+    "register_level": "confiding",
+    "idiom_or_pun": "こんな事を言ってる",
+    "subtext": "For all her talk.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_03_039",
+    "resolved_subject": "Marty",
+    "addressee": "Muse",
+    "register_level": "dry",
+    "idiom_or_pun": "胸に手を当てて",
+    "subtext": "Ask yourself.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_07",
+  "summary": "Plan: the rough sea comes from a disturbed ley line; blast it with an overgrown Crimson Flame gem from Aiton Cave; Michel joins. After the cave quake Thomas meets them; the big gem is lost.",
+  "tone_profile": "Practical problem-solving.",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_07_001",
+    "end_line_id": "1_048_TN54000_07_028",
+    "mood": "planning",
+    "pacing_hint": "explanatory"
+   },
+   {
+    "start_line_id": "1_048_TN54000_07_029",
+    "end_line_id": "1_048_TN54000_07_030",
+    "mood": "join",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "1_048_TN54000_07_031",
+    "end_line_id": "1_048_TN54000_07_040",
+    "mood": "return after quake",
+    "pacing_hint": "relief"
+   }
+  ],
+  "invariants": [
+   "Belias is trying to reach Octum in the netherworld.",
+   "Gunpowder would go out in the sea; the gem explodes on impact, several times a gunpowder bomb.",
+   "Mirabeau, head of the marquis house, manages the cave.",
+   "Lutice hesitates to tell Thomas the gem is gone."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_07_028",
+    "resolved_subject": "Thomas",
+    "addressee": "Gawain",
+    "register_level": "loyal",
+    "idiom_or_pun": "オヤジさん = boss",
+    "subtext": "He will ready the ship.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_04",
+  "summary": "Muse and Marty join; Muse introduces Avin to her father the king; Avin fumbles formality.",
+  "tone_profile": "Comic awkwardness, royal ease.",
+  "beats": [
+   {
+    "start_line_id": "2_150_TN07005_04_001",
+    "end_line_id": "2_150_TN07005_04_014",
+    "mood": "joining",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_150_TN07005_04_015",
+    "end_line_id": "2_150_TN07005_04_032",
+    "mood": "audience",
+    "pacing_hint": "slow, stiff"
+   }
+  ],
+  "invariants": [
+   "Condition: Muse takes a chaperone.",
+   "The king is Milligan Nord El Phildinia, 27th king, shown as Dignified Man until named.",
+   "Myle's father may have woken."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_150_TN07005_04_024",
+    "resolved_subject": "Muse",
+    "addressee": "king",
+    "register_level": "playful formal",
+    "idiom_or_pun": "父上の想像どおり",
+    "subtext": "He is who you think.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_04_029",
+    "resolved_subject": "Avin",
+    "addressee": "king",
+    "register_level": "schoolboy",
+    "idiom_or_pun": "といいます",
+    "subtext": "Stiff self-introduction.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_04",
+  "summary": "After the quake Dr. Bandol treats Canata's scraped knee, Lohitch distracts him with a pigeon; she decides to check on the Holy City.",
+  "tone_profile": "Warm comedy, light unease.",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_04_001",
+    "end_line_id": "1_048_TN54000_04_018",
+    "mood": "child's scrape",
+    "pacing_hint": "childlike"
+   },
+   {
+    "start_line_id": "1_048_TN54000_04_019",
+    "end_line_id": "1_048_TN54000_04_034",
+    "mood": "farewell",
+    "pacing_hint": "breezy"
+   }
+  ],
+  "invariants": [
+   "Dr. Bandol is a woman.",
+   "Fixed farewell lines."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_04_010",
+    "resolved_subject": "Lohitch",
+    "addressee": "Dr. Bandol",
+    "register_level": "whisper",
+    "idiom_or_pun": "気を引く",
+    "subtext": "I'll distract him.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_150_TN07005_05",
+  "summary": "The king speaks of founding the Adventurers' Guild to keep peace among citizens, mentions two visitors at the Royal Library; Muse promises to find the truth; canopy bed banter.",
+  "tone_profile": "Stately, then homely.",
+  "beats": [
+   {
+    "start_line_id": "2_150_TN07005_05_001",
+    "end_line_id": "2_150_TN07005_05_023",
+    "mood": "royal counsel",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "2_150_TN07005_05_024",
+    "end_line_id": "2_150_TN07005_05_028",
+    "mood": "bed",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The army is only a deterrent.",
+   "The king is indebted to Diren.",
+   "One visitor is Dinarken, the other unknown."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_150_TN07005_05_005",
+    "resolved_subject": "Avin",
+    "addressee": "king",
+    "register_level": "overformal, rehearsed",
+    "idiom_or_pun": "恐悦に存じます",
+    "subtext": "Stiff court phrase he is straining for.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_150_TN07005_05_022",
+    "resolved_subject": "Muse",
+    "addressee": "king",
+    "register_level": "formal",
+    "idiom_or_pun": "例の件",
+    "subtext": "The matter they spoke of.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_08",
+  "summary": "Lutice apologizes for the lost gem; Michel whispers a secret method to Gawain and Thomas; the Planetos sails again.",
+  "tone_profile": "Mystery and cheer.",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_08_001",
+    "end_line_id": "1_048_TN54000_08_004",
+    "mood": "apology",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "1_048_TN54000_08_005",
+    "end_line_id": "1_048_TN54000_08_017",
+    "mood": "secret",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "The method stays unrevealed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_08_016",
+    "resolved_subject": "Michel",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "後のお楽しみ",
+    "subtext": "A surprise for on board.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_07",
+  "summary": "Guild: Myle's father will not wake; Marty and Lutice find an old curse that makes him a puppet; Marty suggests Dinarken.",
+  "tone_profile": "Tense, clinical.",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_07_001",
+    "end_line_id": "2_145_TN05105_07_015",
+    "mood": "arrival",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "2_145_TN05105_07_016",
+    "end_line_id": "2_145_TN05105_07_040",
+    "mood": "diagnosis",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Forcing the curse would break his mind.",
+   "Marty has never met Dinarken."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_07_008",
+    "resolved_subject": "Guildmaster",
+    "addressee": "Avin",
+    "register_level": "gruff joke",
+    "idiom_or_pun": "アヴィンもいるじゃないか",
+    "subtext": "Variant of the recognition line.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_145_TN05105_07_036",
+    "resolved_subject": "Avin",
+    "addressee": "-",
+    "register_level": "excited",
+    "idiom_or_pun": "ディナーケンさん",
+    "subtext": "Of course, Dinarken.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_05",
+  "summary": "Shop lines; then Myle's father, empty-eyed, does not know Avin; guards deliver Dinarken's message.",
+  "tone_profile": "Stock, then chilling.",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_05_001",
+    "end_line_id": "2_144_TN05005_05_022",
+    "mood": "shops",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "2_144_TN05005_05_023",
+    "end_line_id": "2_144_TN05005_05_039",
+    "mood": "empty eyes",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The father says nothing.",
+   "Avin means to report about Myle to Myle's parents."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_05_038",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "subdued",
+    "idiom_or_pun": "おじさんたち",
+    "subtext": "Myle's parents.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_03",
+  "summary": "Townsfolk gossip on corrupt nobles and the gate attack; Parish Head Zaria frets over inspection; Myle's father lies cursed.",
+  "tone_profile": "Gossip, comic villain, then worry.",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_03_001",
+    "end_line_id": "2_145_TN05105_03_032",
+    "mood": "gossip and Zaria",
+    "pacing_hint": "chatty, pompous"
+   },
+   {
+    "start_line_id": "2_145_TN05105_03_033",
+    "end_line_id": "2_145_TN05105_03_039",
+    "mood": "sickbed",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Count Elmer took Zaria's bribes; Zaria bought Garcia Trading stock with alms."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_03_025",
+    "resolved_subject": "Zaria",
+    "addressee": "himself",
+    "register_level": "melodrama",
+    "idiom_or_pun": "燃え尽きた",
+    "subtext": "Burned to white ash.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_145_TN05105_03_037",
+    "resolved_subject": "Avin",
+    "addressee": "father",
+    "register_level": "gentle",
+    "idiom_or_pun": "賢者さんの薬",
+    "subtext": "The sage's medicine.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_05",
+  "summary": "Avin brings Dinarken's water; Lutice performs the lifting; Myle's father wakes and says Myle came home to Urt. Shock.",
+  "tone_profile": "Hope, then stunned silence.",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_05_001",
+    "end_line_id": "2_145_TN05105_05_017",
+    "mood": "ritual",
+    "pacing_hint": "careful"
+   },
+   {
+    "start_line_id": "2_145_TN05105_05_018",
+    "end_line_id": "2_145_TN05105_05_029",
+    "mood": "waking",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_145_TN05105_05_030",
+    "end_line_id": "2_145_TN05105_05_040",
+    "mood": "the blow",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The father states plainly Myle returned and Avin was not with him.",
+   "Lutice learned lifting curses as an Apostle.",
+   "Do not hint at control."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_05_006",
+    "resolved_subject": "Avin",
+    "addressee": "-",
+    "register_level": "narration",
+    "idiom_or_pun": "ITEM473 = Jenice's water",
+    "subtext": "Item code.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_145_TN05105_05_036",
+    "resolved_subject": "Avin",
+    "addressee": "father",
+    "register_level": "rough",
+    "idiom_or_pun": "寝ぼけてる",
+    "subtext": "Are you half asleep?",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_06",
+  "summary": "The father recalls something odd about Myle's hair color, then his mind clouds; whispered asides; he sleeps.",
+  "tone_profile": "Uneasy, hushed.",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_06_001",
+    "end_line_id": "2_145_TN05105_06_015",
+    "mood": "probing",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "2_145_TN05105_06_016",
+    "end_line_id": "2_145_TN05105_06_030",
+    "mood": "rest",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "The hair is not explained.",
+   "Parentheses lines are whispers."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_06_009",
+    "resolved_subject": "father",
+    "addressee": "-",
+    "register_level": "halting",
+    "idiom_or_pun": "髪の色",
+    "subtext": "Something about the color.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_08",
+  "summary": "Muse concludes Myle did not die since no body was found; Avin clutches the Warding Bell; assorted route hints.",
+  "tone_profile": "Fragile hope.",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_08_001",
+    "end_line_id": "2_145_TN05105_08_020",
+    "mood": "reasoning",
+    "pacing_hint": "halting to firm"
+   },
+   {
+    "start_line_id": "2_145_TN05105_08_021",
+    "end_line_id": "2_145_TN05105_08_028",
+    "mood": "route hints",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Never say Myle is controlled.",
+   "Myle's body was not found."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_08_024",
+    "resolved_subject": "Avin",
+    "addressee": "-",
+    "register_level": "determined",
+    "idiom_or_pun": "ヒマはない",
+    "subtext": "No time for Tibri.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_145_TN05105_08_026",
+    "resolved_subject": "Avin",
+    "addressee": "party",
+    "register_level": "urgent",
+    "idiom_or_pun": "親父さんを止める",
+    "subtext": "Stop Myle's dad.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_073_TN33010_01",
+  "summary": "Dr. Bandol tends Lytton in Baloa; refuses to call it treatment; presses pressure points to restore the party.",
+  "tone_profile": "Breezy, courteous, comic surprise.",
+  "beats": [
+   {
+    "start_line_id": "1_073_TN33010_01_001",
+    "end_line_id": "1_073_TN33010_01_019",
+    "mood": "Lytton",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "1_073_TN33010_01_020",
+    "end_line_id": "1_073_TN33010_01_039",
+    "mood": "sister and pressure points",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Aimel was abducted by Fatima.",
+   "She says she only helped Lytton recover."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_073_TN33010_01_013",
+    "resolved_subject": "Dr. Bandol",
+    "addressee": "Baron",
+    "register_level": "polite",
+    "idiom_or_pun": "治療なんかしていません",
+    "subtext": "Declines payment.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_073_TN33010_01_017",
+    "resolved_subject": "Baron",
+    "addressee": "Dr. Bandol",
+    "register_level": "warm",
+    "idiom_or_pun": "かたじけない",
+    "subtext": "Deep thanks.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_153_RD02005_01",
+  "summary": "Rookie Isaac flees: Urt villagers attack; garbled speech is a joke; signpost.",
+  "tone_profile": "Comic panic turning grim.",
+  "beats": [
+   {
+    "start_line_id": "2_153_RD02005_01_001",
+    "end_line_id": "2_153_RD02005_01_014",
+    "mood": "panic",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "2_153_RD02005_01_015",
+    "end_line_id": "2_153_RD02005_01_032",
+    "mood": "account and resolve",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "The garbled phrase uses the approved 'The villagers are Urt!'.",
+   "Isaac lost the goods on his first job."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_153_RD02005_01_005",
+    "resolved_subject": "Isaac",
+    "addressee": "party",
+    "register_level": "flustered",
+    "idiom_or_pun": "村人たちがウルト村",
+    "subtext": "Swapped words.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_153_RD02005_01_009",
+    "resolved_subject": "Isaac",
+    "addressee": "himself",
+    "register_level": "comic",
+    "idiom_or_pun": "すーはー",
+    "subtext": "Breathing.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_154_RD02105_01",
+  "summary": "Signpost.",
+  "tone_profile": "Sign.",
+  "beats": [
+   {
+    "start_line_id": "2_154_RD02105_01_001",
+    "end_line_id": "2_154_RD02105_01_001",
+    "mood": "sign",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Distance 415 milo."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_073_TN33010_02",
+  "summary": "Baloa: Clonne frets over Lytton; Garcia begs the Baron to save his cargo, haggles over tariffs and insults the boys.",
+  "tone_profile": "Worry, then comic bluster.",
+  "beats": [
+   {
+    "start_line_id": "1_073_TN33010_02_001",
+    "end_line_id": "1_073_TN33010_02_008",
+    "mood": "Lytton",
+    "pacing_hint": "hurt, warm"
+   },
+   {
+    "start_line_id": "1_073_TN33010_02_009",
+    "end_line_id": "1_073_TN33010_02_036",
+    "mood": "Garcia",
+    "pacing_hint": "pompous"
+   }
+  ],
+  "invariants": [
+   "One Shamshir man was downed; the gang went to the harbor looking for someone.",
+   "Garcia's pearlstone goes to the Holy City."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_073_TN33010_02_006",
+    "resolved_subject": "Lytton",
+    "addressee": "Baron",
+    "register_level": "casual",
+    "idiom_or_pun": "大げさ",
+    "subtext": "You always overdo it.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_073_TN33010_02_024",
+    "resolved_subject": "Garcia",
+    "addressee": "Baron",
+    "register_level": "fawning",
+    "idiom_or_pun": "一本取られた",
+    "subtext": "Touche.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_01",
+  "summary": "Urt: Elder Roan advises, Myle's parents send Avin off (some lines while controlled: silence), soldiers guard the village.",
+  "tone_profile": "Warm farewell.",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_01_001",
+    "end_line_id": "2_152_TN04005_01_017",
+    "mood": "elder",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_152_TN04005_01_018",
+    "end_line_id": "2_152_TN04005_01_035",
+    "mood": "parents",
+    "pacing_hint": "tender"
+   },
+   {
+    "start_line_id": "2_152_TN04005_01_036",
+    "end_line_id": "2_152_TN04005_01_040",
+    "mood": "soldiers",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Remulas's letter opens the shrine.",
+   "Controlled Myle cursed the shrine through the pool."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_01_009",
+    "resolved_subject": "Roan",
+    "addressee": "Avin",
+    "register_level": "elder",
+    "idiom_or_pun": "淵",
+    "subtext": "The deep pool.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_01_032",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "angry",
+    "idiom_or_pun": "許さない",
+    "subtext": "They'll pay.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_02",
+  "summary": "Villagers silent (Avin's thoughts) or freed; Yuzu sends off her little brother figure and Lutice; Fam promises vegetables.",
+  "tone_profile": "Homely, teasing, moving.",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_02_001",
+    "end_line_id": "2_152_TN04005_02_006",
+    "mood": "shop",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "2_152_TN04005_02_007",
+    "end_line_id": "2_152_TN04005_02_030",
+    "mood": "Yuzu",
+    "pacing_hint": "bossy warm"
+   },
+   {
+    "start_line_id": "2_152_TN04005_02_031",
+    "end_line_id": "2_152_TN04005_02_038",
+    "mood": "Fam",
+    "pacing_hint": "rough"
+   }
+  ],
+  "invariants": [
+   "Yuzu calls Avin her precious little brother (not blood).",
+   "Yuzu has never met Aimel.",
+   "Partner line fixed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_02_025",
+    "resolved_subject": "Yuzu",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "死んだわけじゃあるまいし",
+    "subtext": "It's not as if Myle's dead.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_02_028",
+    "resolved_subject": "Yuzu",
+    "addressee": "Avin",
+    "register_level": "warm",
+    "idiom_or_pun": "最高の相棒",
+    "subtext": "The best partners there are.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

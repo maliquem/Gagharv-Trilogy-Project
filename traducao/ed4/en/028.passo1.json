@@ -1,0 +1,1141 @@
+[
+ {
+  "scene_id": "2_152_TN04005_03",
+  "summary": "Avin, hidden by Hide, sees Myle from behind, cannot make himself go in, then gets Elder Roan's attention with a pebble. Roan is sure Myle is alive but says he is terribly changed.",
+  "tone_profile": "hushed, anxious",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_03_001",
+    "end_line_id": "2_152_TN04005_03_015",
+    "mood": "doubt and stealth",
+    "pacing_hint": "short thoughts"
+   },
+   {
+    "start_line_id": "2_152_TN04005_03_016",
+    "end_line_id": "2_152_TN04005_03_028",
+    "mood": "relief",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "2_152_TN04005_03_029",
+    "end_line_id": "2_152_TN04005_03_040",
+    "mood": "dread",
+    "pacing_hint": "slow, ominous"
+   }
+  ],
+  "invariants": [
+   "Hair color has changed.",
+   "Avin fears an impostor.",
+   "Roan vouches that Myle is alive, but not the Myle he knew."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_03_009",
+    "resolved_subject": "Roan",
+    "addressee": "unseen; overheard by Avin",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "A warning spoken inside the house.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_04",
+  "summary": "Roan tells how Myle returned, bewitched the village and spoke in a cold voice. Avin refuses to give up. Then the thing in Myle's body senses Avin through Hide.",
+  "tone_profile": "grim, then resolute, then chilling",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_04_001",
+    "end_line_id": "2_152_TN04005_04_016",
+    "mood": "horror",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_152_TN04005_04_017",
+    "end_line_id": "2_152_TN04005_04_033",
+    "mood": "resolve",
+    "pacing_hint": "warmer"
+   },
+   {
+    "start_line_id": "2_152_TN04005_04_034",
+    "end_line_id": "2_152_TN04005_04_039",
+    "mood": "mock-gentle menace",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The voice was cold and mocking, not Myle's gentle one.",
+   "Do not reveal it is Belias.",
+   "Myle's hair differs but Avin is sure it is really him."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_04_006",
+    "resolved_subject": "Myle quoted",
+    "addressee": "Roan",
+    "register_level": "soft wording, cruel content",
+    "idiom_or_pun": "",
+    "subtext": "Quoted speech.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_04_037",
+    "resolved_subject": "Lutice, with her Hide spell",
+    "addressee": "Avin",
+    "register_level": "smooth",
+    "idiom_or_pun": "青い: green, unripe",
+    "subtext": "Praise turned to scorn.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_05",
+  "summary": "'Myle' coaxes Avin in his gentle manner to join the Apostles, offering life with Aimel. Avin sees that the real Myle would never call this world rotten; 'Myle' turns to torment.",
+  "tone_profile": "seductive, then cruel",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_05_001",
+    "end_line_id": "2_152_TN04005_05_012",
+    "mood": "false warmth",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_152_TN04005_05_013",
+    "end_line_id": "2_152_TN04005_05_031",
+    "mood": "temptation and refusal",
+    "pacing_hint": "building"
+   },
+   {
+    "start_line_id": "2_152_TN04005_05_032",
+    "end_line_id": "2_152_TN04005_05_039",
+    "mood": "violence",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "'Myle' stays smooth and boyish until late.",
+   "Aimel is the bait.",
+   "Uncle and aunt are Myle's parents."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_05_002",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "soft, casual",
+    "idiom_or_pun": "",
+    "subtext": "Too smooth.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_05_030",
+    "resolved_subject": "the Myle Avin knows",
+    "addressee": "Myle",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "おじさん/おばさん are Myle's mum and dad.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_073_TN33010_03",
+  "summary": "Avin and Myle remember Garcia bought Douglas's stolen Lightning Sword. Avin confronts him; Garcia shrugs it off; Myle restrains Avin and then delivers a polite jab.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_073_TN33010_03_001",
+    "end_line_id": "1_073_TN33010_03_008",
+    "mood": "recollection",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_073_TN33010_03_009",
+    "end_line_id": "1_073_TN33010_03_029",
+    "mood": "argument",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_073_TN33010_03_030",
+    "end_line_id": "1_073_TN33010_03_040",
+    "mood": "Myle's sting",
+    "pacing_hint": "deadpan then outburst"
+   }
+  ],
+  "invariants": [
+   "Sword belongs to an acquaintance (Douglas).",
+   "Garcia sold it to the Mayor of Bornn.",
+   "Myle calls him a second-rate merchant."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_073_TN33010_03_004",
+    "resolved_subject": "the job with the poison needle",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "毒針の時: the episode named for the poison needle",
+    "subtext": "Reminder of the Torcas Cave trip.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_073_TN33010_03_010",
+    "resolved_subject": "Garcia",
+    "addressee": "Avin",
+    "register_level": "old-man merchant dialect",
+    "idiom_or_pun": "",
+    "subtext": "Huffy.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_06",
+  "summary": "Muse, Marty and Lutice plan a rescue. 'Myle' drops the mask; Avin endures for Myle's sake, then realizes it is not Myle. Muse is the decoy while Lutice sprinkles Jenice's Radiant Water.",
+  "tone_profile": "tense, turning",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_06_001",
+    "end_line_id": "2_152_TN04005_06_004",
+    "mood": "planning",
+    "pacing_hint": "low"
+   },
+   {
+    "start_line_id": "2_152_TN04005_06_005",
+    "end_line_id": "2_152_TN04005_06_017",
+    "mood": "mask falls",
+    "pacing_hint": "cold"
+   },
+   {
+    "start_line_id": "2_152_TN04005_06_018",
+    "end_line_id": "2_152_TN04005_06_031",
+    "mood": "rescue",
+    "pacing_hint": "dramatic"
+   }
+  ],
+  "invariants": [
+   "'Myle' uses no contractions once unmasked.",
+   "Jenice's Radiant Water is the Sage of Wisdom's elixir that shuts off magical power.",
+   "Do not name the eerie voice."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_06_005",
+    "resolved_subject": "the thing",
+    "addressee": "Avin",
+    "register_level": "cold command",
+    "idiom_or_pun": "",
+    "subtext": "That is enough.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_06_013",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "contemptuous",
+    "idiom_or_pun": "さすがは",
+    "subtext": "Grudging acknowledgment.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_06_023",
+    "resolved_subject": "Muse",
+    "addressee": "'Myle'",
+    "register_level": "haughty",
+    "idiom_or_pun": "オトリ",
+    "subtext": "She admits she is bait.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_07",
+  "summary": "Lutice sees someone is working Myle's body; the voice reveals itself as her teacher, Belias, who has already fouled the earth spirit and leaves. Avin vows to Myle's mother to bring him back. Roan thanks the princess.",
+  "tone_profile": "confrontation then comfort",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_07_001",
+    "end_line_id": "2_152_TN04005_07_011",
+    "mood": "unmasking",
+    "pacing_hint": "charged"
+   },
+   {
+    "start_line_id": "2_152_TN04005_07_012",
+    "end_line_id": "2_152_TN04005_07_014",
+    "mood": "comfort",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "2_152_TN04005_07_015",
+    "end_line_id": "2_152_TN04005_07_022",
+    "mood": "regroup",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Belias taught Lutice her 'truth'.",
+   "The earth spirit is already tainted.",
+   "Danger is not over."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_07_004",
+    "resolved_subject": "I, Belias",
+    "addressee": "Lutice",
+    "register_level": "cold, formal",
+    "idiom_or_pun": "",
+    "subtext": "Mocking reminder.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_08",
+  "summary": "Roan, Lutice and Myle's mother make sense of it. Myle's mother refuses Avin's apology. Remulas kept the shrine for the extinct Keeper line and hid how to open it at the Lookout Cabin. Lutice's group rejoins.",
+  "tone_profile": "warm, practical",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_08_001",
+    "end_line_id": "2_152_TN04005_08_017",
+    "mood": "guilt and comfort",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_152_TN04005_08_018",
+    "end_line_id": "2_152_TN04005_08_033",
+    "mood": "next step",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Myle went of his own will.",
+   "Keeper bloodline has died out.",
+   "Remulas hid the way in somewhere in the cabin."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_08_013",
+    "resolved_subject": "Myle",
+    "addressee": "Myle's mother",
+    "register_level": "plain",
+    "idiom_or_pun": "百倍マシ",
+    "subtext": "Controlled is far better than dead.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_09",
+  "summary": "Royal soldiers arrive to guard the village; Myle's father is back home and apologizes for the trouble.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_09_001",
+    "end_line_id": "2_152_TN04005_09_009",
+    "mood": "soldiers",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "2_152_TN04005_09_010",
+    "end_line_id": "2_152_TN04005_09_017",
+    "mood": "homecoming",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "The Guild reported the strange events.",
+   "Avin feels he is the one who should apologize."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_09_007",
+    "resolved_subject": "soldiers",
+    "addressee": "soldiers",
+    "register_level": "princess to subordinates",
+    "idiom_or_pun": "ご苦労様",
+    "subtext": "Gracious dismissal.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_11",
+  "summary": "Shop stock lines and alternative thoughts for Avin as he searches the village, a locked door and a road sign.",
+  "tone_profile": "utility and longing",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_11_001",
+    "end_line_id": "2_152_TN04005_11_010",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "2_152_TN04005_11_011",
+    "end_line_id": "2_152_TN04005_11_027",
+    "mood": "search",
+    "pacing_hint": "inner"
+   }
+  ],
+  "invariants": [
+   "Stock lines match other towns.",
+   "The cabin where Avin lived with Remulas lies that way."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_073_TN33010_04",
+  "summary": "Garcia shoos them off; Aimel asks if Avin is tired; inn prompts.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "1_073_TN33010_04_001",
+    "end_line_id": "1_073_TN33010_04_006",
+    "mood": "leaving",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_073_TN33010_04_007",
+    "end_line_id": "1_073_TN33010_04_011",
+    "mood": "inn",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Inn price is 100 roze."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_073_TN33010_04_005",
+    "resolved_subject": "Avin",
+    "addressee": "Aimel",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "It's nothing.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_01",
+  "summary": "The group searches Remulas's cabin. Avin was raised here for eight years. At the grave he promises to introduce Aimel; Lutice has already prayed there.",
+  "tone_profile": "quiet, affectionate",
+  "beats": [
+   {
+    "start_line_id": "2_158_TN00005_01_001",
+    "end_line_id": "2_158_TN00005_01_019",
+    "mood": "searching",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_158_TN00005_01_020",
+    "end_line_id": "2_158_TN00005_01_034",
+    "mood": "grave",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Remulas was the Sage of Mercy.",
+   "Eight years since the Cathedral fell.",
+   "Avin wants Lutice to stay."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_158_TN00005_01_014",
+    "resolved_subject": "Avin",
+    "addressee": "Muse",
+    "register_level": "self-mocking",
+    "idiom_or_pun": "不肖の弟子",
+    "subtext": "Not much of a pupil.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_158_TN00005_01_033",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "Offers to give him privacy.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_02",
+  "summary": "Avin talks silently to Remulas, then remembers his vision of the old man by the scarecrow and finds a letter and charm.",
+  "tone_profile": "intimate, then lively",
+  "beats": [
+   {
+    "start_line_id": "2_158_TN00005_02_001",
+    "end_line_id": "2_158_TN00005_02_012",
+    "mood": "prayer",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_158_TN00005_02_013",
+    "end_line_id": "2_158_TN00005_02_032",
+    "mood": "discovery",
+    "pacing_hint": "quickening"
+   }
+  ],
+  "invariants": [
+   "Parentheses are thoughts.",
+   "The scarecrow holds letter and unsealing charm."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_158_TN00005_02_013",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "邪魔したな",
+    "subtext": "Sorry to have kept her waiting.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_03",
+  "summary": "Remulas's posthumous letter: a joke about foresight, the charm, the fifty-year promise, and encouragement. Avin laughs through it.",
+  "tone_profile": "playful, loving",
+  "beats": [
+   {
+    "start_line_id": "2_158_TN00005_03_001",
+    "end_line_id": "2_158_TN00005_03_012",
+    "mood": "letter",
+    "pacing_hint": "warm, unhurried"
+   },
+   {
+    "start_line_id": "2_158_TN00005_03_013",
+    "end_line_id": "2_158_TN00005_03_028",
+    "mood": "reaction",
+    "pacing_hint": "fond"
+   }
+  ],
+  "invariants": [
+   "Fifty years since a Keeper entrusted the duty.",
+   "Fixed line about longing and passion moving fate.",
+   "The foresight claim is a joke."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_158_TN00005_03_015",
+    "resolved_subject": "Remulas",
+    "addressee": "Avin",
+    "register_level": "affectionate grumble",
+    "idiom_or_pun": "人が悪い",
+    "subtext": "What a rascal.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_158_TN00005_04",
+  "summary": "Books on the shelves: genealogy of gods, Dinarken's essay, a sage's creed, a potato salad recipe.",
+  "tone_profile": "bookish",
+  "beats": [
+   {
+    "start_line_id": "2_158_TN00005_04_001",
+    "end_line_id": "2_158_TN00005_04_027",
+    "mood": "books",
+    "pacing_hint": "solemn"
+   },
+   {
+    "start_line_id": "2_158_TN00005_04_028",
+    "end_line_id": "2_158_TN00005_04_035",
+    "mood": "recipe and urgency",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Book texts repeat the approved English."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_159_TN01005_01",
+  "summary": "Avin opens the shrine with the charm; Marty and Muse are excited, Lutice warns of monsters; verse inscription.",
+  "tone_profile": "anticipation",
+  "beats": [
+   {
+    "start_line_id": "2_159_TN01005_01_001",
+    "end_line_id": "2_159_TN01005_01_008",
+    "mood": "entry",
+    "pacing_hint": "light and wary"
+   },
+   {
+    "start_line_id": "2_159_TN01005_01_009",
+    "end_line_id": "2_159_TN01005_01_010",
+    "mood": "inscription",
+    "pacing_hint": "solemn"
+   }
+  ],
+  "invariants": [
+   "Inscription uses fixed wording."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_160_TN02005_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "2_160_TN02005_01_001",
+    "end_line_id": "2_160_TN02005_01_009",
+    "mood": "loot",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Same wording as other chests."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_161_TN03005_01",
+  "summary": "Corrupted Nephthys is fought; Muse's grand introduction is cut off. Freed, Nephthys remembers Avin's wish slip and gives Isbra, the left arm, and her power.",
+  "tone_profile": "battle, comedy, reverence",
+  "beats": [
+   {
+    "start_line_id": "2_161_TN03005_01_001",
+    "end_line_id": "2_161_TN03005_01_012",
+    "mood": "fight and farce",
+    "pacing_hint": "punchy"
+   },
+   {
+    "start_line_id": "2_161_TN03005_01_013",
+    "end_line_id": "2_161_TN03005_01_029",
+    "mood": "blessing",
+    "pacing_hint": "solemn, gentle"
+   },
+   {
+    "start_line_id": "2_161_TN03005_01_030",
+    "end_line_id": "2_161_TN03005_01_038",
+    "mood": "aftermath",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Five shards gathered; Zaal holds the last.",
+   "Wish slip at the festival.",
+   "Road grows steeper near the end."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_161_TN03005_01_009",
+    "resolved_subject": "the monster",
+    "addressee": "monster",
+    "register_level": "outraged, lofty",
+    "idiom_or_pun": "",
+    "subtext": "Interrupted self-announcement.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_161_TN03005_01_013",
+    "resolved_subject": "you",
+    "addressee": "Avin",
+    "register_level": "gracious",
+    "idiom_or_pun": "ご苦労でした",
+    "subtext": "Thanks for your labor.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_01",
+  "summary": "In Phildin, Isaac reports to the guild; little Toa saw a huge bearded old man with Dinarken and coaxes Marty to promise her lessons; she is jealous of the princess.",
+  "tone_profile": "cute, domestic",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_01_001",
+    "end_line_id": "2_145_TN05105_01_009",
+    "mood": "report",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "2_145_TN05105_01_010",
+    "end_line_id": "2_145_TN05105_01_029",
+    "mood": "Toa and Marty",
+    "pacing_hint": "childish"
+   }
+  ],
+  "invariants": [
+   "Do not name the big old man.",
+   "Toa is a child; her crush stays simple."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_01_016",
+    "resolved_subject": "Toa",
+    "addressee": "Lutice thinks",
+    "register_level": "wry",
+    "idiom_or_pun": "",
+    "subtext": "She sees there is more than studying.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_145_TN05105_01_024",
+    "resolved_subject": "helping the princess",
+    "addressee": "herself",
+    "register_level": "muttered",
+    "idiom_or_pun": "",
+    "subtext": "Jealousy.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_04",
+  "summary": "The guildmaster praises Avin after Urt; later variants offer help and, much later, welcome the grown Avin and teach magic.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_04_001",
+    "end_line_id": "2_145_TN05105_04_018",
+    "mood": "praise",
+    "pacing_hint": "gruff warm"
+   },
+   {
+    "start_line_id": "2_145_TN05105_04_019",
+    "end_line_id": "2_145_TN05105_04_039",
+    "mood": "variants",
+    "pacing_hint": "stock and fond"
+   }
+  ],
+  "invariants": [
+   "Myle's father went home with the Royal Army.",
+   "Guild motto is fixed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_04_025",
+    "resolved_subject": "I",
+    "addressee": "guest",
+    "register_level": "gruff",
+    "idiom_or_pun": "オヤジさん is Myle's father",
+    "subtext": "He will look after him.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_152_TN04005_10",
+  "summary": "Farewell at Urt: five treasures, next to Valkud. Avin says he is part of Myle's family and will save both. Myle's mother invites Lutice back. Shop greeting.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "2_152_TN04005_10_001",
+    "end_line_id": "2_152_TN04005_10_018",
+    "mood": "vow",
+    "pacing_hint": "sincere"
+   },
+   {
+    "start_line_id": "2_152_TN04005_10_019",
+    "end_line_id": "2_152_TN04005_10_035",
+    "mood": "farewell",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Croire asked Avin to come after five treasures.",
+   "Muse arranges a royal ship.",
+   "Avin says he is still small: not enough yet."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_152_TN04005_10_013",
+    "resolved_subject": "I am family",
+    "addressee": "Myle's mother",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "Echo of her own words.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_152_TN04005_10_017",
+    "resolved_subject": "Avin",
+    "addressee": "Myle's father",
+    "register_level": "modest",
+    "idiom_or_pun": "大きくなった",
+    "subtext": "Grown up, yet still not big enough.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_074_TN1400Z_01",
+  "summary": "Aimel narrates to Avin her flight to Benequia with Sister Olesia.",
+  "tone_profile": "intimate recollection",
+  "beats": [
+   {
+    "start_line_id": "1_074_TN1400Z_01_001",
+    "end_line_id": "1_074_TN1400Z_01_002",
+    "mood": "memory",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "She became one of the sisters."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_162_TN06005_01",
+  "summary": "The sages greet Avin and Lutice.",
+  "tone_profile": "surprise",
+  "beats": [
+   {
+    "start_line_id": "2_162_TN06005_01_001",
+    "end_line_id": "2_162_TN06005_01_003",
+    "mood": "greeting",
+    "pacing_hint": "brief"
+   }
+  ],
+  "invariants": [
+   "Gawain is unexpected here."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_172_TN53015_01",
+  "summary": "Gawain asks Lady Mirabeau for overgrown Crimson Flame to calm the sea; she has none, so they offer to clear Aiton Cave of monsters.",
+  "tone_profile": "courteous business",
+  "beats": [
+   {
+    "start_line_id": "2_172_TN53015_01_001",
+    "end_line_id": "2_172_TN53015_01_006",
+    "mood": "stock and farewells",
+    "pacing_hint": "gracious"
+   },
+   {
+    "start_line_id": "2_172_TN53015_01_007",
+    "end_line_id": "2_172_TN53015_01_026",
+    "mood": "request",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Widowed marchioness keeps Brizack safe.",
+   "Overgrown gems are worthless.",
+   "Miners were hurt; cave sealed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_172_TN53015_01_017",
+    "resolved_subject": "I",
+    "addressee": "Gawain",
+    "register_level": "gracious",
+    "idiom_or_pun": "",
+    "subtext": "She would give it away free.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_05",
+  "summary": "Inn prompts.",
+  "tone_profile": "stock",
+  "beats": [
+   {
+    "start_line_id": "2_172_TN53015_05_001",
+    "end_line_id": "2_172_TN53015_05_005",
+    "mood": "inn",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Price is 200 roze."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_162_TN06005_02",
+  "summary": "Gawain and Dinarken explain the transfer gate that links the capital and Valkud.",
+  "tone_profile": "wonder, wry",
+  "beats": [
+   {
+    "start_line_id": "2_162_TN06005_02_001",
+    "end_line_id": "2_162_TN06005_02_015",
+    "mood": "riddle",
+    "pacing_hint": "teasing"
+   },
+   {
+    "start_line_id": "2_162_TN06005_02_016",
+    "end_line_id": "2_162_TN06005_02_035",
+    "mood": "explanation",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_162_TN06005_02_036",
+    "end_line_id": "2_162_TN06005_02_040",
+    "mood": "Avin's nerves",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "It is a Blue People legacy.",
+   "Dinarken was persuaded to come out.",
+   "Gawain used it to fetch Avin and Lutice."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_162_TN06005_02_031",
+    "resolved_subject": "I, Dinarken",
+    "addressee": "group",
+    "register_level": "stiff, dry",
+    "idiom_or_pun": "出不精",
+    "subtext": "A homebody forced to move.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_162_TN06005_03",
+  "summary": "Gawain teases Avin about the risks; farewell to Muse and Marty.",
+  "tone_profile": "teasing, then heartfelt",
+  "beats": [
+   {
+    "start_line_id": "2_162_TN06005_03_001",
+    "end_line_id": "2_162_TN06005_03_007",
+    "mood": "scare",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "2_162_TN06005_03_008",
+    "end_line_id": "2_162_TN06005_03_032",
+    "mood": "farewell",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "The danger talk is a joke.",
+   "Muse will not burden them with duty."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_162_TN06005_03_021",
+    "resolved_subject": "you",
+    "addressee": "Avin",
+    "register_level": "haughty encouragement",
+    "idiom_or_pun": "せいぜい",
+    "subtext": "Kindness dressed as an order.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_075_TN1500Z_01",
+  "summary": "Aimel narrates life at the convent, the voice, and Olesia sending her out with Cuerpo.",
+  "tone_profile": "intimate",
+  "beats": [
+   {
+    "start_line_id": "1_075_TN1500Z_01_001",
+    "end_line_id": "1_075_TN1500Z_01_003",
+    "mood": "loneliness",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_075_TN1500Z_01_004",
+    "end_line_id": "1_075_TN1500Z_01_008",
+    "mood": "the voice",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Olesia said the caller is the goddess Durga.",
+   "She cried in secret, thinking of Avin."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_075_TN1500Z_01_004",
+    "resolved_subject": "the voice was",
+    "addressee": "Avin",
+    "register_level": "girlish, plain",
+    "idiom_or_pun": "",
+    "subtext": "A beautiful woman's voice.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_163_TN06015_01",
+  "summary": "First jump through the gate to Valkud; later the gate at the Sealed Land with freed Myle; travel menus.",
+  "tone_profile": "awe",
+  "beats": [
+   {
+    "start_line_id": "2_163_TN06015_01_001",
+    "end_line_id": "2_163_TN06015_01_013",
+    "mood": "arrival",
+    "pacing_hint": "wondering"
+   },
+   {
+    "start_line_id": "2_163_TN06015_01_014",
+    "end_line_id": "2_163_TN06015_01_029",
+    "mood": "later visit",
+    "pacing_hint": "curious"
+   }
+  ],
+  "invariants": [
+   "Too much power breeds ruin.",
+   "The gate predates the Cathedral."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_163_TN06015_01_003",
+    "resolved_subject": "we",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "逆だ",
+    "subtext": "It is we who moved.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_02",
+  "summary": "Mirabeau gives the cave key and asks for egg-sized gems; variant lines on the stopped ferry and Gawain's ship.",
+  "tone_profile": "gracious, practical",
+  "beats": [
+   {
+    "start_line_id": "2_172_TN53015_02_001",
+    "end_line_id": "2_172_TN53015_02_009",
+    "mood": "errand",
+    "pacing_hint": "clear"
+   },
+   {
+    "start_line_id": "2_172_TN53015_02_010",
+    "end_line_id": "2_172_TN53015_02_022",
+    "mood": "sea trouble",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Fist-sized is dangerous; egg-sized is wanted.",
+   "Sudden storms stopped the liner."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_172_TN53015_02_020",
+    "resolved_subject": "I will",
+    "addressee": "Mirabeau",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "Gawain agrees to hurry.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_076_TN1501Z_01",
+  "summary": "Aimel narrates the motherly voice calling her to her destiny.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "1_076_TN1501Z_01_001",
+    "end_line_id": "1_076_TN1501Z_01_006",
+    "mood": "calling",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Voice sounded like her dead mother."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_077_TN2400Z_01",
+  "summary": "Aimel left without telling anyone, hoping to see Avin.",
+  "tone_profile": "quiet resolve",
+  "beats": [
+   {
+    "start_line_id": "1_077_TN2400Z_01_001",
+    "end_line_id": "1_077_TN2400Z_01_004",
+    "mood": "departure",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Seeing Avin mattered more than destiny."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_078_TN2800Z_01",
+  "summary": "The voice led her to the village.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "1_078_TN2800Z_01_001",
+    "end_line_id": "1_078_TN2800Z_01_002",
+    "mood": "arrival",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The voice grew louder."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_079_TN3100Z_01",
+  "summary": "At the Temple of Ice the voice named itself Durga and called her daughter.",
+  "tone_profile": "dreamlike",
+  "beats": [
+   {
+    "start_line_id": "1_079_TN3100Z_01_001",
+    "end_line_id": "1_079_TN3100Z_01_004",
+    "mood": "revelation",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "She was frightened yet it felt familiar."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_131_TN55005_01",
+  "summary": "Thomas offers passage; shop lines; Elder Miralme notes the fog has lifted, sees Gawain is downcast, speaks of lilies on Dominique's grave and offers rest.",
+  "tone_profile": "hearty, then elegiac",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_01_001",
+    "end_line_id": "2_131_TN55005_01_008",
+    "mood": "ship and shops",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_131_TN55005_01_009",
+    "end_line_id": "2_131_TN55005_01_028",
+    "mood": "graveyard aftermath",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Gawain hides his mood behind the rain.",
+   "Lilies are probably from Madram, not certain.",
+   "Fifteen years since that day."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_01_015",
+    "resolved_subject": "I look so",
+    "addressee": "Miralme",
+    "register_level": "deflecting",
+    "idiom_or_pun": "",
+    "subtext": "Cover story.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_01_020",
+    "resolved_subject": "Madram",
+    "addressee": "Gawain",
+    "register_level": "old, reflective",
+    "idiom_or_pun": "あやつ",
+    "subtext": "His time stopped.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
