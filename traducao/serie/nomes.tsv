@@ -402,6 +402,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 エントの符	Ent Tag	item; ed4
 エンペラーソード	Emperor Sword	item; ed4
 エンボリン	Embolin	ed5; lugar; ed5
+エンボリン城	Embolin Castle	ed5; lugar
 エーシル	Acil	pessoa; ed5
 エーデル	Edel	lugar; ed5
 オアシス	Oasis	lugar; ed5
@@ -2088,6 +2089,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ポラレ	Polare	pessoa; gênero f; ed3
 ポリシェ	Poliche	ed3; "Polish" lê-se como polonês; pessoa,pessoa (figurante); gênero f; ed3
 ポルカ	Polka	lugar,pessoa; gênero m; ed3,ed5
+ポルカ港	Polka Harbor	ed5; lugar
 ポルキュイン	Porcuin	monstro; ed3
 ポルトン	Porton	pessoa; gênero m; ed5
 ポルナ	Polna	ed4; "Porna" lê-se como pornô; pessoa; gênero f; ed4
@@ -2263,6 +2265,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 メルヘローズ	Melherose	ed5; lugar,país; ed5
 メルヘローズ入国	Melherose Entry Stamp	item; ed5
 メルヘローズ出国	Melherose Exit Stamp	item; ed5
+メルヘローズ大使館	Melherose embassy	ed5
 メルル	Merle	obra,pessoa; gênero f; ed4
 メルヴィール	Melvir	lugar; ed5
 メルヴィール女王	Queen Melvir	pessoa; gênero f; ed5
@@ -2972,6 +2975,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 喜捨箱	Alms Box	item; ed4
 喜捨集め	Alms Collecting	ed4; pedido da guilda
 噛み砕く	Crunch	magia/golpe; ed4
+噴水広場	fountain plaza	ed5
 四精霊	Four Spirits	ed4; conceito,termo; ed4
 回復Ⅰ	Heal I	magia; ed3
 回復Ⅱ	Heal II	magia; ed3

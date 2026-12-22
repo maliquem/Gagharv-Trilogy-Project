@@ -15,3 +15,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c0_m002_04_009 e c0_m325_04_009 | マクベイン | オクル | visto na tradução; ver se já está entre os 4 consertados no insert |
 | ed3 | c1_053_np01_030 | グレド | ユミ (provável) | visto na tradução |
 | ed3 | c1_039_ev_006 e 008 | クリス | ジュリオ (talvez) | visto na tradução |
+| ed4 | 2_144_TN05005_01_007 e 008 | アヴィン | ジャマネー | voz e conteúdo de Jamaney (tradução do 025) |
