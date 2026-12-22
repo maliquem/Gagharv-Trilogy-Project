@@ -1,6 +1,6 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): falas do ed3 e do ed4 traduzidas e auditadas; ed5 com 32 de 37 lotes aprovados e os 5 finais em auditoria; lotes U (menus) em tradução. `lote.py estado` mostra os números. Gravação vista em foto nos três; `insert.py --check` do ed3 refeito e certo. Base da modernização pronta (`runtime/`): os três abrem sem DVD.
-Próximo passo: 1) auditar ed5 033 a 037 e os lotes U; 2) passada final (`repete`, `iguala`, `americano.py`, aspas de "Dark Sun", reenvio ao banco gametrans) e `junta.py` com fotos; 3) fase 2 da modernização por jogo, começando por separar as camadas (A12, `docs/modernizacao_ed?.md`); 4) fontes: 3 opções por jogo em `docs/fotos_fonte/<jogo>/`, falta ela liberar o download.
+Estado (2026-12-22): texto dos três jogos 100% traduzido e auditado (94 lotes de falas, 7 lotes U). Textos em imagem lidos e traduzidos no ed3 e no ed4 (`traducao/<jogo>/imagens.tsv`); ed5 em leitura. Base da modernização pronta (`runtime/`): os três abrem sem DVD; camadas do ed3 em andamento.
+Próximo passo: 1) `junta.py` nos três e fotos de capítulos adiantados; 2) aplicar a passada entre jogos (`work/tmp/serie_final/propostas.tsv`) e reenviar ao banco gametrans; 3) regravador de imagens e redesenho das imagens em inglês; 4) fase 2 da modernização por jogo: camadas (A12), D3, texto em HD (A7/D7/D8), A4/B5, controle, menu, manual.
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
