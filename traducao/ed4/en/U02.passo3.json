@@ -1,0 +1,142 @@
+[
+ {
+  "scene_id": "itens",
+  "approved": true,
+  "summary": "Tabela de itens: nomes conferidos contra nomes.tsv e rotulos, atributos iguais aos da tela. Risco em itens_095: item sem nome, a frase serve a qualquer coisa inalada.",
+  "issues": [
+   {
+    "line_id": "itens_021",
+    "kind": "omission",
+    "detail": "CORRIGIDO: sumiram os bolinhos. Sugestão: Salmon, plum, and kelp rice balls.{N}Rolled omelet and fried chicken too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_041",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 大人の味わい nao e restricao de idade. Sugestão: Pudding with a green caramel sauce.{N}Creamy, bittersweet, and grown-up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_095",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 吸う serve para qualquer objeto inalado. Sugestão: Numbs you more with every breath. Casts{N}Bind when used in battle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_118",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: idem, par do 095. Sugestão: Sleepier with every breath you take. Casts{N}Sleep when used in battle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_122",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 神体 = sacred statue, como nas falas. Sugestão: A book from Durga's sacred statue,{N}in ancient Sacred Script that Avin{N}and the others cannot read.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_132",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 小隊長 = platoon leader. Sugestão: The Baron's letter to a platoon{N}leader, asking for a beast cart to{N}the holy city.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_134",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 収穫祭 = Harvest Festival, nao fair. Sugestão: A wish slip of Nephthys, the earth{N}spirit, made by Remulas for the{N}Harvest Festival.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_193",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: ingles quebrado. Sugestão: Simmered tender in honey soy. Rich,{N}and it grows on you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_220",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: frase fixa: the divine sword that drives back the dark. Sugestão: {C7}Attack {C0}170 {C7}Delay {C0}4   {C7}Ward {C0}70  {N}Scripture's divine sword that drives{N}back the dark, with Baldus's power.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_244",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 剣帝 = Sword Emperor. Sugestão: {C7}Attack {C0}46  {C7}Delay {C0}4   {N}A copy of Sword Emperor Zamza's own{N}sword, broad and made for slashing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_252",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 僧兵団 = Warrior Monks. Sugestão: {C7}Attack {C0}87  {C7}Delay {C0}4   {N}Forged by the Warrior Monks' smith,{N}it cuts down even lurking wraiths.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_276",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: descricao confusa do mangual. Sugestão: {C7}Attack {C0}22  {C7}Delay {C0}6   {N}Iron-banded clubs joined by a chain.{N}It takes some getting used to.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_399",
+    "kind": "omission",
+    "detail": "CORRIGIDO: 楕円型 sumiu. Sugestão: {C7}Defense {C0}48  {C7}Ward {C0}20  {N}Oval, and said to hold moonlight.{N}Its pale glow stops blade and spell.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_263",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: axe, como nos nomes dos itens. Sugestão: {C7}Attack {C0}32 {C7}Delay {C0}9 {C7}Range {C0}2 2-Handed{N}An axe remade for war, notable for{N}its two heads.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_264",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: axe, como nos nomes dos itens. Sugestão: {C7}Attack {C0}29  {C7}Delay {C0}6   {N}A great curved blade on a long haft,{N}swung like a battle axe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_265",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: axe, como nos nomes dos itens. Sugestão: {C7}Attack {C0}35  {C7}Delay {C0}6   {N}A battle axe with an oblong blade.{N}From the front it looks like a maul.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_266",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: axe, como nos nomes dos itens. Sugestão: {C7}Attack {C0}56 {C7}Delay {C0}9 {C7}Range {C0}2 2-Handed{N}Axe, hook, and spear in one, for{N}cutting, stabbing, and snagging.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_268",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: axe, como nos nomes dos itens. Sugestão: {C7}Attack {C0}61  {C7}Delay {C0}6   {N}A magic axe that picks its wielder.{N}An enchanted amethyst adds power.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "itens_importantes",
+  "approved": true,
+  "summary": "Itens-chave e lista antiga. Risco em itens_importantes_044: Cuerpo como coracao aqui e corpo na outra tabela, mantido como no original.",
+  "issues": [
+   {
+    "line_id": "itens_importantes_048",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: piada 天然/養殖. Sugestão: An explosive ore. This one's wild.{N}In Michel's land they farm them.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_importantes_251",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: ingles quebrado. Sugestão: Multiplies magic defense by 1.3.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "itens_importantes_284",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: survive death errado. Sugestão: 40% chance to survive a deadly blow{N}with 1 HP.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

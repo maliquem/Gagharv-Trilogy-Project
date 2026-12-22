@@ -1,0 +1,241 @@
+[
+ {
+  "scene_id": "livros_01",
+  "summary": "Zamza volumes 1-5: at dusk under a ginkgo the young Red Tribe commander learns the ten elders order total war; the war with Milligan opens, Zamza fights in the front rank and earns the name Sword Emperor; Milligan watches him beside the dragon Albrecht; the elders, ready to sue for peace, are interrupted by the sorcerer Tempest, who secretly engineered the tribe's strife.",
+  "tone_profile": "Grave, formal chronicle prose; restrained and vivid.",
+  "beats": [],
+  "invariants": [
+   "Zamza is young, fair, smaller than expected, and prefers the sword to the spear",
+   "Milligan admires Zamza and wants a one-on-one duel without Albrecht's help",
+   "Tempest is past eighty but looks twenty, is invisible to the elders, and is the hidden author of the civil war"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "livros_01_004",
+    "resolved_subject": "Lybol calls Zamza",
+    "addressee": "Zamza",
+    "register_level": "formal military",
+    "idiom_or_pun": "",
+    "subtext": "Zamza keeps his eyes closed while called back to reality",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_01_029",
+    "resolved_subject": "Milligan",
+    "addressee": "Albrecht",
+    "register_level": "gruff, warm",
+    "idiom_or_pun": "",
+    "subtext": "the word to Albrecht sets up volume 10",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_02",
+  "summary": "Zamza volumes 5-10: Tempest drains the elders' will, then enthralls Lybol and the whole army to force a battle whose blood feeds his ritual; Zamza cannot surrender his way out, so he rides alone through the enemy, badly wounded, to reach Milligan.",
+  "tone_profile": "Same solemn heroic voice with mounting dread; the sorcerer is mockingly polite.",
+  "beats": [],
+  "invariants": [
+   "Tempest is an apostle of darkness and wants blood soaked into the land for a ritual",
+   "Zamza's resolve is not explained yet at volume 9",
+   "Surrender would not stop the puppets",
+   "Only Milligan had ever blocked Albrecht's strike before"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "livros_02_015",
+    "resolved_subject": "Tempest",
+    "addressee": "Zamza",
+    "register_level": "mock polite",
+    "idiom_or_pun": "",
+    "subtext": "Zamza answers with icy courtesy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_02_018",
+    "resolved_subject": "the letter from the elders",
+    "addressee": "Zamza",
+    "register_level": "contemptuous",
+    "idiom_or_pun": "",
+    "subtext": "Zamza realizes the elders were taken too",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_03",
+  "summary": "Zamza volumes 10-12: Zamza duels Milligan, costs him his right eye, falls, and with his last breath asks him to withdraw and save the Red Tribe; Milligan later beats Tempest and unites the continent as El Phildin. Then Ravin the Gale volumes 1-3: two friends take a royal commission to recover a stolen ancient manuscript and fight the thieves.",
+  "tone_profile": "Tragic epic, then breezy adventure with boyish banter.",
+  "beats": [],
+  "invariants": [
+   "Zamza pierces Milligan's right eye",
+   "The two sayings 'Face the storm head-on' and 'Treasure hides in hard places' belong to Marl and Ravin",
+   "Marl is calm and blond; Ravin wears his hair long and uses a sword and boomerang"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "livros_03_016",
+    "resolved_subject": "Milligan",
+    "addressee": "Zamza",
+    "register_level": "formal warrior",
+    "idiom_or_pun": "",
+    "subtext": "respect between enemies",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_03_026",
+    "resolved_subject": "Marl then Ravin",
+    "addressee": "each other",
+    "register_level": "casual",
+    "idiom_or_pun": "storm and treasure sayings",
+    "subtext": "private shared motto",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_03_033",
+    "resolved_subject": "Marl",
+    "addressee": "Ravin",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "there never was a plan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_04",
+  "summary": "Ravin volumes 3-7: the thieves are beaten; a black-haired girl asks for the book; that night she and the mage Dolk attack the inn; Marl is wounded protecting Ravin, who wakes in blood not his own; the girl, Rudy, nurses him, says the book controls monsters and that she was deceived.",
+  "tone_profile": "Pulp adventure turning to grief.",
+  "beats": [],
+  "invariants": [
+   "The blood Ravin lies in is Marl's",
+   "Marl promised to protect Ravin",
+   "Rudy shakes her head to say Marl is gone, without saying it",
+   "Rudy wanted peace and was used; the book must be taken back before it reaches the organization"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "livros_04_019",
+    "resolved_subject": "Marl",
+    "addressee": "",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "the back wound is Marl's",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_04_036",
+    "resolved_subject": "Rudy",
+    "addressee": "Ravin",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "the head shake means no hope",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_04_037",
+    "resolved_subject": "Ravin",
+    "addressee": "",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "the words are a fragment of Marl's promise",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_05",
+  "summary": "Ravin volumes 8-9 end the serial: Rudy turns on Dolk; dying, Dolk hints Marl may live, and Ravin sets out into the storm with Rudy. Then short texts: Avin cannot read well yet; a mock-archaic verse from the play The Bond of Life; Aimel's letter; Princess Mildine's order for a beast cart; a nothing-happened line.",
+  "tone_profile": "Hopeful adventure close; mock-archaic verse; a small tender letter; an imperious, funny royal note.",
+  "beats": [],
+  "invariants": [
+   "Whether Marl is alive stays open",
+   "The father in the verse is a thief who stole a star and set it in the listener's eyes",
+   "Aimel lives in the house nearest the town entrance",
+   "Mildine abbreviates her own titles with 'and so on'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "livros_05_019",
+    "resolved_subject": "Marl's voice",
+    "addressee": "Ravin",
+    "register_level": "recurring saying",
+    "idiom_or_pun": "",
+    "subtext": "callback",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_05_021",
+    "resolved_subject": "Ravin",
+    "addressee": "Marl",
+    "register_level": "casual",
+    "idiom_or_pun": "hope hides in the storm",
+    "subtext": "answer to the two sayings",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "livros_05_030",
+    "resolved_subject": "Mildine",
+    "addressee": "servants",
+    "register_level": "royal, warawa/ja",
+    "idiom_or_pun": "",
+    "subtext": "she skips the rest of her long name",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_06",
+  "summary": "Development leftover: debug menu of scene codes (E4N17, E4S00 and so on).",
+  "tone_profile": "Internal codes.",
+  "beats": [],
+  "invariants": [
+   "Codes stay exactly as written"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "9_menu_teste_02",
+  "summary": "Development leftover: debug warp menu listing places with the characters met there, and late-game battles.",
+  "tone_profile": "Terse menu labels.",
+  "beats": [],
+  "invariants": [
+   "Character and place names match the script",
+   "Order of entries is kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "exe_dxwdev",
+  "summary": "Sound driver errors: failure to create the wave thread, the wave event object, and memory for BGM device management.",
+  "tone_profile": "Plain technical English.",
+  "beats": [],
+  "invariants": [
+   "Each message names what could not be created"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "exe_ed4_env",
+  "summary": "Windows configuration tool: screen mode, surface, sound, message wait, troubleshooting switches and a confirmation that cannot be undone.",
+  "tone_profile": "Standard Windows interface terms.",
+  "beats": [],
+  "invariants": [
+   "Shortcut letters after & stay",
+   "The warning says Cancel will not undo the action"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "exe_ed4_xp",
+  "summary": "Battle messages, victory screen, item and save prompts, stat labels, chapter titles and startup errors.",
+  "tone_profile": "Short game interface English.",
+  "beats": [],
+  "invariants": [
+   "Format codes keep number and order",
+   "Labels fit their tiny boxes",
+   "End spaces that align text are kept"
+  ],
+  "cjk_notes": []
+ }
+]

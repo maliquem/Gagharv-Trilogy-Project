@@ -1,0 +1,202 @@
+[
+ {
+  "scene_id": "livros_01",
+  "approved": true,
+  "summary": "Zamza 1-5: cronica no passado, nomes e titulos iguais aos itens. Linha de maior risco livros_01_006 (lamento contido de Zamza, velhos como 'old men'), mantida com contracoes so na fala.",
+  "issues": [
+   {
+    "line_id": "livros_01_034",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: os anciaos sao homens (爺さん). Sugestão: Inside a tent of gorgeous embroidery, ten old men sat crowded together.{N}{N}These were the ten elders of the Red Tribe. Every weighty matter was decided by their tribal council.{N}{N}The business of the day was, of course, the enemy army led by Milligan.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_01_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 1\"{P}{N}{N}\"The Ginkgo Rondo\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_01_011",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 2\"{P}{N}{N}\"War Begins\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_01_018",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 3\"{P}{N}{N}\"The Sword Emperor\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_01_025",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 4\"{P}{N}{N}\"Autumn Rain\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_01_033",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 5\"{P}{N}{N}\"The Sorcerer\"{N}{N}{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_02",
+  "approved": true,
+  "summary": "Zamza 5-10: feitico de Tempest e investida solitaria. Risco em livros_02_027: ameaca cortes sem perder que render-se nao para os titeres.",
+  "issues": [
+   {
+    "line_id": "livros_02_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: idem. Sugestão: The old ones' challenge was answered with a sneer. The ten elders looked about them in dismay.{N}{N}With a flutter of black robes, Tempest lifted the spell that hid him. The old men's eyes went wide with shock.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_02_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 6\"{P}{N}{N}\"The Tide Turns\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_02_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 7\"{P}{N}{N}\"The Encounter\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_02_021",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 8\"{P}{N}{N}\"Dire Straits\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_02_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 9\"{P}{N}{N}\"Resolve\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_02_036",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 10\"{P}{N}{N}\"The Duel\"{N}{N}{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_03",
+  "approved": true,
+  "summary": "Duelo, morte de Zamza e Ravin 1-3. Risco em livros_03_026: os dois ditados batem com a lista de frases fixas e com os volumes finais.",
+  "issues": [
+   {
+    "line_id": "livros_03_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Vol. 11\"{P}{N}{N}\"Flash of Steel\"{N}{N}{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "livros_03_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 戦記小説 = war novel, como na descricao dos itens. Sugestão: {C3}{N}A War Novel{N}{G}\"Sword Emperor Zamza, Final Volume\"{P}{N}{N}\"Death of the Sword Emperor\"{N}{N}{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_04",
+  "approved": true,
+  "summary": "Ravin 3-7: ferimento de Marl e Rudy. Risco em livros_04_037: o fragmento e lembranca de ter sido protegido, agora assim em ingles.",
+  "issues": [
+   {
+    "line_id": "livros_04_037",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 俺を守って e lembranca (Marl o protegeu), nao pedido. Sugestão: There are truths that have to be faced and overcome.{N}{N}\"I have one to overcome, too,\" Rudy murmured to herself.{N}{N}\"...Protecting me... protecting me...\"{N}{N}The image of his friend rose behind his closed lids. Helpless with grief, Ravin shook his shoulders.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "livros_05",
+  "approved": true,
+  "summary": "Fim da serie e textos curtos. Risco em livros_05_029: carta de Aimel agora identica a fala aprovada que a mostra.",
+  "issues": [
+   {
+    "line_id": "livros_05_029",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma carta da fala aprovada 1_025_TN24000_14_017. Sugestão: My dear, dear brother,{N}I am at the house closest to the town entrance.{N}Please come and see me.{N}{N}Aimel",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_06",
+  "approved": true,
+  "summary": "Codigos de depuracao copiados; conferido 1_001_TN00000_06_001 E4N17 e a serie ate E4S29 sem alteracao.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_02",
+  "approved": true,
+  "summary": "Menu de desvio com nomes do glossario. Risco em 9_menu_teste_02_008: santuario de Idun com o nome canonico.",
+  "issues": [
+   {
+    "line_id": "9_menu_teste_02_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: frase dura. Sugestão: Outside Shrine of Idun (Leytol)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "exe_dxwdev",
+  "approved": true,
+  "summary": "Tres erros do driver de som em ingles tecnico, cada um nomeia o que falhou.",
+  "issues": []
+ },
+ {
+  "scene_id": "exe_ed4_env",
+  "approved": true,
+  "summary": "Ferramenta de ajustes em termos de Windows. Risco em exe_ed4_env_016: Message Delay mantem o sentido da barra (mais valor, mais espera).",
+  "issues": [
+   {
+    "line_id": "exe_ed4_env_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: rotulo da barra; mais atraso, mesmo sentido. Sugestão: Message Delay(&M)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "exe_ed4_xp",
+  "approved": true,
+  "summary": "Batalha, menus e erros; formatos preservados. Risco em exe_ed4_xp_018: rotulo de 4 letras para magia de estado, Hex, palavra inteira.",
+  "issues": [
+   {
+    "line_id": "exe_ed4_xp_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: frase dura. Sugestão: Dismiss the spirit?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "exe_ed4_xp_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Ail nao e substantivo; abreviacao. Sugestão: Hex",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "exe_ed4_xp_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: magia de 土; Soil le como terra de vaso. Sugestão: Rock",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "exe_ed4_xp_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: uses rose le como flor. Sugestão: %c%-10s  %-20s more uses",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "scene_id": "itens",
+  "summary": "Item table: elixirs, food, books, keys and quest objects, relics, offensive and support ofuda, then weapons, armor, shields and accessories with stat lines; ends with dummy enemy entries.",
+  "tone_profile": "Short, lively shop-catalog prose; a few jokes (town hero, cat ears, the lunch already taste-tested).",
+  "beats": [],
+  "invariants": [
+   "Names follow the fixed glossary and short list labels",
+   "Stat values, color codes and order stay",
+   "Spell names match the script",
+   "Relics are the left/right arm and leg, head and body of Baldus"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "itens_095",
+    "resolved_subject": "the smoker",
+    "addressee": "player",
+    "register_level": "item text",
+    "idiom_or_pun": "sueba suu hodo",
+    "subtext": "something inhaled that numbs; used in battle it casts Bind",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "itens_337",
+    "resolved_subject": "boomerang for silver-type enemies",
+    "addressee": "",
+    "register_level": "dev entry",
+    "idiom_or_pun": "",
+    "subtext": "enemy-only item",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "itens_importantes",
+  "summary": "Key item table and an older equipment list: relics, letters, charms, keys, spirit tags, equipment with bare attack and defense figures, accessories and the Ravin the Wolf volumes.",
+  "tone_profile": "Terse catalog with playful asides (no sneaking bites, melts your heart).",
+  "beats": [],
+  "invariants": [
+   "Cuerpo is called the heart of Baldus here, the body in the other table; keep each as written",
+   "Michel's land farms Crimson Flame",
+   "Volume titles stay distinct from the Gale series"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "itens_importantes_034",
+    "resolved_subject": "the melodrama",
+    "addressee": "player",
+    "register_level": "playful",
+    "idiom_or_pun": "mero drama / meromero",
+    "subtext": "a pun on being smitten",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "itens_importantes_048",
+    "resolved_subject": "the ore",
+    "addressee": "player",
+    "register_level": "item text",
+    "idiom_or_pun": "tennenmono vs farmed",
+    "subtext": "food-label joke: wild-caught versus cultivated",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

@@ -326,7 +326,7 @@ x_sistema_010	Frame rate = %d{F16}
 x_sistema_011	{x12}Bad data. Cannot load.{x17}
 x_sistema_012	{x12}Disk write failed.{x17}
 x_sistema_013	{x12}Not enough disk space.{x17}
-x_sistema_014	The game appears to have hung.{N}Resume?
+x_sistema_014	The game seems to have crashed.{N}Resume?
 x_status01_001	Magic Def
 x_status01_002	Magic
 x_status01_003	Wisdom
