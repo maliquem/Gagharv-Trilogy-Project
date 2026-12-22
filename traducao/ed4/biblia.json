@@ -15121,6 +15121,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "喜捨集め",
+   "aliases": [],
+   "en": "Alms Collecting",
+   "category": "concept",
+   "notes": "ed4; pedido da guilda"
+  },
+  {
    "source": "噛み砕く",
    "aliases": [],
    "en": "Crunch",
@@ -16157,6 +16164,13 @@
    "notes": "rótulo; ed4"
   },
   {
+   "source": "歌姫",
+   "aliases": [],
+   "en": "diva",
+   "category": "concept",
+   "notes": "termo; ed4 e ed5"
+  },
+  {
    "source": "歌姫ディアナ",
    "aliases": [],
    "en": "Diva Diana",
@@ -16962,6 +16976,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "白魔法",
+   "aliases": [],
+   "en": "white magic",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "白魔法概論",
    "aliases": [],
    "en": "Outline of White Magic",
@@ -17597,6 +17618,13 @@
    "en": "Outline of the Spirit Goddess",
    "category": "title",
    "notes": "obra; ed4"
+  },
+  {
+   "source": "精霊魔法",
+   "aliases": [],
+   "en": "spirit magic",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "精霊魔法概論",
@@ -18724,6 +18752,13 @@
    "en": "Black-Haired Girl",
    "category": "character",
    "notes": "pessoa; gênero f; ed4"
+  },
+  {
+   "source": "黒魔法",
+   "aliases": [],
+   "en": "black magic",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "黒魔法概論",

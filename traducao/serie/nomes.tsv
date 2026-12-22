@@ -2948,6 +2948,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 商人ノックス	Knox the Merchant	pessoa; gênero m; ed4
 商人バーラク	Barak	pessoa; gênero m; ed4
 喜捨箱	Alms Box	item; ed4
+喜捨集め	Alms Collecting	ed4; pedido da guilda
 噛み砕く	Crunch	magia/golpe; ed4
 四精霊	Four Spirits	ed4; conceito,termo; ed4
 回復Ⅰ	Heal I	magia; ed3
@@ -3321,6 +3322,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 橋番ランド	Bridgekeeper Land	pessoa; ed3
 歌劇『水底の民』	People of the Deep	obra; ed5
 歌声	Singing Voice	rótulo; ed4
+歌姫	diva	termo; ed4 e ed5
 歌姫ウェンディ	Wendy the Diva	pessoa; gênero f; ed5
 歌姫ディアナ	Diva Diana	pessoa; gênero f; ed4
 正邪の槍	Spear of Good and Evil	item; ed3
@@ -3590,6 +3592,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 白の輝石	White Gem	item; ed4
 白川	Shirakawa	equipe Falcom; ed3
 白銀の杖	Silver-White Staff	item; ed3
+白魔法	white magic	ed4; termo
 白魔法概論	Outline of White Magic	livro; ed4
 的	Mark	item; ed5
 的　ターゲット	Mark: Target	golpe; ed5
@@ -3732,6 +3735,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 精霊神	Spirit Goddess	deus,outro; gênero f; ed4,ed5
 精霊神の巫女	priestess of the spirit goddess	título; gênero f; ed4
 精霊神概説	Outline of the Spirit Goddess	obra; ed4
+精霊魔法	spirit magic	ed4; termo
 精霊魔法概論	Outline of Spirit Magic	livro; ed4
 紀行家ジョゼフ	Travel Writer Joseph	pessoa; ed3
 紅いビー玉	Red Marble	item; ed4
@@ -4160,6 +4164,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 黒衣の老人	Old Man in Black	pessoa; ed5
 黒装束の男たち	Men in Black	pessoa; ed5
 黒髪の少女	Black-Haired Girl	pessoa; gênero f; ed4
+黒魔法	black magic	ed4; termo
 黒魔法概論	Outline of Black Magic	livro; ed4
 １等引換券	1st Prize Voucher	item; ed4
 １階の報告書	First Floor Report	item; ed5
