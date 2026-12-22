@@ -59,3 +59,11 @@ Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer s
 - Falta decisão dela (a coordenadora pergunta): cena 16:9 no lugar das laterais pretas nessas telas. Até lá valem as laterais pretas.
 - Falta: com o inglês das imagens pronto, exportar a arte sem letras em `originais_sem_texto\<categoria>\` e redesenhar o texto depois do upscale.
 - Falta: achar a paleta certa de `DT14_0014_p02` vendo a cena no jogo.
+
+## Cenário e interface em 2x (Colab)
+- Decisão dela, repassada pela coordenadora (2026-12-22): arte desenhada vai no Gemini; interface, cenário e o resto em 2x pelo Colab; sprites nunca. Formato: `C:\src\Texturas para upscale 2x\FORMATO.md`.
+- `interface` e `icones` já entregues: a coordenadora separa.
+- Cenário (tiles) em 2x: hoje não, nos três. A DLL recebe o quadro de 640x480 com cenário, sprites e interface misturados.
+- Depende do A12 (separar camadas). ed3 parece viável (0x42DF90); ed4 e ed5 sem a ordem dos sprites mapeada. Paleta das peças do ed3 não descoberta.
+- Hipótese: ampliar mapas montados, não peças soltas, para evitar emenda entre blocos.
+- Quando o A12 estiver provado em um jogo: foto de teste para ela, avisar a coordenadora e só então montar o pacote.
