@@ -1,6 +1,6 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração do ed3 e do ed4 pronta e conferida, a do ed5 em andamento; leitura do ed3 e do ed4 e base da modernização em andamento.
-Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de nomes `traducao/serie/nomes.tsv` e as três Bíblias.
+Estado (2026-12-22): extração do ed3 e do ed4 pronta e conferida (falante segue o fluxo do roteiro); ed3 e ed4 lidos inteiros; tabela única de nomes fechada para os dois (`tools/nomes.py`, decisões em `traducao/serie/decisoes.tsv`). Em andamento: extração do ed5, fichas de cena e voz (`docs/PEDIDO_FICHAS.md`), base da modernização.
+Próximo passo: leitura do ed5 com a tabela em mãos, fechar os nomes, montar as três Bíblias; depois a cópia de teste com poucos textos e a escolha de estilo.
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
