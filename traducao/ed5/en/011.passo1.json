@@ -1,0 +1,779 @@
+[
+ {
+  "scene_id": "c0_m058_13",
+  "summary": "Minstrel Tidel chats shop about the Rytom Island audition, the injured viscount and the troupe's success; traveler Donk is stuck because of a monster in the cave path.",
+  "tone_profile": "breezy shop talk; rustic grumbling",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_13_001",
+    "end_line_id": "c0_m058_13_020",
+    "mood": "breezy shop talk; rustic grumbling",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Audition pick plays at a shipboard party and may pay a fortune",
+   "Tidel claims no interest in the audition",
+   "The troupe changed the Duke's heart with their playing",
+   "Donk wants to sail from Mousse back to Melherose"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_13_001",
+    "resolved_subject": "you",
+    "addressee": "the troupe",
+    "register_level": "casual fellow-musician",
+    "idiom_or_pun": "ご同業 = fellow trouper",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_14",
+  "summary": "Lattina swoons over Viscount Egul and crushes McBain's vanity; old Riemann worries about the viscount, Riche's money and the estranged Duke.",
+  "tone_profile": "comic gushing, then grave old man",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_14_001",
+    "end_line_id": "c0_m058_14_030",
+    "mood": "comic gushing, then grave old man",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Viscount is about 100 times more handsome than McBain",
+   "The viscount's late father also sacrificed himself for the people",
+   "Duke and viscount were once close friends",
+   "Peninsola has no resources, so where the money comes from is a mystery"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_14_009",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "young woman to old man",
+    "idiom_or_pun": "",
+    "subtext": "praise immediately undercut in 011",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_15",
+  "summary": "Granny Tiana on monsters, prices and medicine; Beck searches for his son Yuto, then thanks the troupe and hopes the Duke reforms.",
+  "tone_profile": "homely gossip; worried father",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_15_001",
+    "end_line_id": "c0_m058_15_025",
+    "mood": "homely gossip; worried father",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Riche buys up food for his party",
+   "Guards were pulled from the checkpoint, which let monsters appear",
+   "Beck is secretly proud of his crybaby son"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_15_014",
+    "resolved_subject": "Yuto",
+    "addressee": "self",
+    "register_level": "rueful",
+    "idiom_or_pun": "それだけはありえない",
+    "subtext": "Beck does not believe his timid son would go out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_18",
+  "summary": "Bartender relays news over several story states; an angler sells bait.",
+  "tone_profile": "neutral courtesy",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_18_001",
+    "end_line_id": "c0_m058_18_010",
+    "mood": "neutral courtesy",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Monster in the cave path north to Embolin",
+   "Dogana was rebuilt once; old passages remain and may hold treasure"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_17",
+  "summary": "Yuto brags about a man-to-man promise with the viscount and spills it, cries, is comforted; later calls the butler Mister Bleater.",
+  "tone_profile": "childish comedy that reveals a danger",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_17_001",
+    "end_line_id": "c0_m058_17_037",
+    "mood": "childish comedy that reveals a danger",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Viscount went alone in armor to fight the monster",
+   "Yuto promised not to tell the viscount's secret to townspeople; Una argues the troupe are not townspeople",
+   "Yuto says sheep (hitsuji) for butler (shitsuji)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_17_004",
+    "resolved_subject": "Yuto",
+    "addressee": "Forte",
+    "register_level": "small child",
+    "idiom_or_pun": "giggle",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m058_17_033",
+    "resolved_subject": "butler",
+    "addressee": "troupe",
+    "register_level": "child",
+    "idiom_or_pun": "ヒツジさん = Mister Bleater",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_10",
+  "summary": "Leads about the resonance stone and follow-ups with Viscount Egul after the Mousse incident and after the Duke's change.",
+  "tone_profile": "purposeful; courteous concern",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_10_001",
+    "end_line_id": "c0_m058_10_025",
+    "mood": "purposeful; courteous concern",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "A resonance stone is in Dogana",
+   "Egul once believed the boy Duke could admit mistakes",
+   "A marble brought the Duke back to himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_10_006",
+    "resolved_subject": "we",
+    "addressee": "the party",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "party walked the wrong way, toward Graysur",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m058_10_008",
+    "resolved_subject": "Egul",
+    "addressee": "himself",
+    "register_level": "self-reproach",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_02",
+  "summary": "Bread promotion: gate guard and embassy guard taste the bread; after the fountain concert they praise the troupe.",
+  "tone_profile": "cheerful street hawking",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_02_001",
+    "end_line_id": "c0_m232_02_036",
+    "mood": "cheerful street hawking",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Bread is from Edgar's Bakery",
+   "The sailors are Riche's messengers",
+   "Gate guard apologizes for turning them away earlier",
+   "Peninsola soldiers are returning from Rytom Island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_02_009",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "さっきは",
+    "subtext": "he had joined in chasing them off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_02",
+  "summary": "At Mousse port sailors only board Riche's guests; travelers protest; McBain gives the troupe's name to probe further.",
+  "tone_profile": "bullying, indignant",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_02_001",
+    "end_line_id": "c2_m064_02_033",
+    "mood": "bullying, indignant",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Sailors claim permission from the Duke",
+   "Deckhand Dan is reluctant; orders from above",
+   "McBain's aside to Una is a thought in parentheses",
+   "Pao finds the troupe's name and then stops short"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_02_029",
+    "resolved_subject": "McBain",
+    "addressee": "Una",
+    "register_level": "aside",
+    "idiom_or_pun": "",
+    "subtext": "stay and scout",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_16",
+  "summary": "Little Lumina looks for crybaby Yuto, who ran off to avenge the viscount; later she admits he was a bit cool.",
+  "tone_profile": "child's worry and pouting",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_16_001",
+    "end_line_id": "c0_m058_16_030",
+    "mood": "child's worry and pouting",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Yuto went to avenge the injured viscount",
+   "Yuto is now forbidden to leave Dogana",
+   "She thinks a little better of him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_16_021",
+    "resolved_subject": "Yuto",
+    "addressee": "party",
+    "register_level": "child mangling adult idiom",
+    "idiom_or_pun": "ジゴージトク (just deserts)",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_03",
+  "summary": "Embassy secretary with a sweet tooth tastes the bread, stamps the Melherose entry permit and complains about ferry hogs.",
+  "tone_profile": "office formality with appetite",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_03_001",
+    "end_line_id": "c0_m232_03_031",
+    "mood": "office formality with appetite",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The bread tastes like a bakery in Cavallo",
+   "Two men, one woman, one dog; the flying squirrel is a mascot",
+   "The Duke would not act against the ferry squatters, then cancels attending Riche's party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_03_012",
+    "resolved_subject": "the taste",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Cavallo bakery: link to Master Matthew",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_04",
+  "summary": "Drunk Kanak grumbles that only wine is left, praises the concert but says it lacked glamour; Una sulks.",
+  "tone_profile": "slurred, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_04_001",
+    "end_line_id": "c0_m232_04_032",
+    "mood": "slurred, comic",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Mousse sailors took the liquor; flour was bought up before",
+   "Una is a young teen: the glamour remark stays harmless",
+   "Kanak backpedals: she was cute enough, her flute was great"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_04_022",
+    "resolved_subject": "the show",
+    "addressee": "troupe",
+    "register_level": "drunk",
+    "idiom_or_pun": "色気 / 玉にキズ",
+    "subtext": "keep it light, nothing sensual",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m232_04_032",
+    "resolved_subject": "I",
+    "addressee": "himself",
+    "register_level": "drunk",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_03",
+  "summary": "The troupe's name is already marked as boarded, so they are refused as impostors; a hungry girl and her grandpa; a bartender calls them over.",
+  "tone_profile": "suspicion, frustration, pity",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_03_001",
+    "end_line_id": "c2_m064_03_030",
+    "mood": "suspicion, frustration, pity",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Recommender on the list is Ambassador Galenno of Brodain",
+   "Someone used their name; McBain suspects who",
+   "Food has run out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_03_009",
+    "resolved_subject": "someone",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "まさか",
+    "subtext": "he suspects who used their name, not stated",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_11",
+  "summary": "The viscount's butler first hides, then admits, that Egul went alone to fight the monster; McBain goes after him.",
+  "tone_profile": "impeccable manners over worry",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_11_001",
+    "end_line_id": "c0_m058_11_039",
+    "mood": "impeccable manners over worry",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "McBain travels tracing the composer Leone",
+   "Leone once stayed at the viscount's former Embolin mansion, not this house",
+   "Butler is amazed they know",
+   "Later lines: thanks and a request about the master's letter"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_11_038",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "butler keigo",
+    "idiom_or_pun": "お手紙",
+    "subtext": "he asks them to see to the master's letter too",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_05",
+  "summary": "Townsfolk in Embolin: old Raparo on Riche and the accordion, Runca on meals, little Schenka saw a fat man and a lady performing.",
+  "tone_profile": "gossipy, warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_05_001",
+    "end_line_id": "c0_m232_05_037",
+    "mood": "gossipy, warm",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Fat man with accordion and a lady: Shao and Rachel, not named",
+   "The troupe senses trouble",
+   "Bakery was closed and is reopening"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_05_005",
+    "resolved_subject": "that performer",
+    "addressee": "himself",
+    "register_level": "old man",
+    "idiom_or_pun": "とちる = flub",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m232_05_034",
+    "resolved_subject": "them",
+    "addressee": "troupe",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "asks if they know each other",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_04",
+  "summary": "A bartender asks for bread for stranded travelers; Altos joins; soldiers return and Lupusha and Principal Forgen confront the sailors.",
+  "tone_profile": "plight, then righteous confrontation",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_04_001",
+    "end_line_id": "c2_m064_04_040",
+    "mood": "plight, then righteous confrontation",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Altos works at Edgar's Bakery",
+   "Soldiers guarding the island were all recalled",
+   "The ferry is public"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_04_028",
+    "resolved_subject": "Lupusha",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m064_04_037",
+    "resolved_subject": "you",
+    "addressee": "sailors",
+    "register_level": "ornate lady",
+    "idiom_or_pun": "輩",
+    "subtext": "she refuses to name herself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_06",
+  "summary": "Schenka loved the fat man's bad playing; Beckett and Granny Daria complain about the Duke and Riche.",
+  "tone_profile": "child glee; grumbling adults",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_06_001",
+    "end_line_id": "c0_m232_06_037",
+    "mood": "child glee; grumbling adults",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The fat man left, maybe because he got no laughs",
+   "Soldiers meant for guard duty are on Rytom Island",
+   "Daria thinks the Duke sold his soul to the devil Riche"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_06_003",
+    "resolved_subject": "fat man",
+    "addressee": "troupe",
+    "register_level": "child",
+    "idiom_or_pun": "うけなかった",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_07",
+  "summary": "Daria scolds bad performers then praises the troupe; boy Rig calls the fat man an amateur.",
+  "tone_profile": "strict then moved; boy slang",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_07_001",
+    "end_line_id": "c0_m232_07_029",
+    "mood": "strict then moved; boy slang",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Daria loves Edgar's bread",
+   "McBain apologizes for the other performers, Daria does not know why",
+   "Rig saw soldiers heading to Mousse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_07_003",
+    "resolved_subject": "those performers",
+    "addressee": "troupe",
+    "register_level": "old woman",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m232_07_024",
+    "resolved_subject": "fat man",
+    "addressee": "troupe",
+    "register_level": "kid",
+    "idiom_or_pun": "へたっぴ = amateur",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_12",
+  "summary": "Gatekeeper returns the ticket; bartender on the single ferry and stolen food; thanks once bread arrives.",
+  "tone_profile": "sympathy, shop worry, relief",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_12_001",
+    "end_line_id": "c2_m064_12_032",
+    "mood": "sympathy, shop worry, relief",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Debug error line stays technical",
+   "Only one ferry, the Grumble, between Mousse and Polka",
+   "Food was taken for the Rytom party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_12_007",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "casual",
+    "idiom_or_pun": "返す",
+    "subtext": "hands the item back as promised",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_08",
+  "summary": "Rig again; Serena and little Lana, whose father guards Riche's party, hear the concert and await him.",
+  "tone_profile": "hungry boy; lonely child, then joy",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_08_001",
+    "end_line_id": "c0_m232_08_037",
+    "mood": "hungry boy; lonely child, then joy",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Lana speaks of herself by name",
+   "Her papa is a guard on Rytom Island",
+   "Guards are coming home"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m059_01",
+  "summary": "The troupe saves the wounded Viscount Egul in the cave path and carries him home.",
+  "tone_profile": "urgent, then grateful",
+  "beats": [
+   {
+    "start_line_id": "c0_m059_01_001",
+    "end_line_id": "c0_m059_01_017",
+    "mood": "urgent, then grateful",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Egul had told the butler not to tell",
+   "Signpost distances: Embolin 380, Dogana 436"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m059_01_011",
+    "resolved_subject": "the butler",
+    "addressee": "himself",
+    "register_level": "noble",
+    "idiom_or_pun": "他言無用",
+    "subtext": "he will thank him later",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_09",
+  "summary": "Matia never finishes packing and pushes an odd item on them; brother Fran grumbles.",
+  "tone_profile": "flustered comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_09_001",
+    "end_line_id": "c0_m232_09_033",
+    "mood": "flustered comedy",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "She is off to see a friend in Polka via Mousse",
+   "Her packing produces irrelevant things"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_13",
+  "summary": "Ship enthusiast Eaton wants to see the paddle steamer Banquet; vain minstrel Cyrano boasts about the audition.",
+  "tone_profile": "gushing; insufferable vanity",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_13_001",
+    "end_line_id": "c2_m064_13_023",
+    "mood": "gushing; insufferable vanity",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Banquet is a paddle steamer that sails without wind",
+   "Sid Balthazar of Cavallo International Theater is said to be invited",
+   "McBain knows Balthazar only by name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_13_014",
+    "resolved_subject": "Cyrano",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_10",
+  "summary": "Fran on his sister; Edgar hired Shao's troupe for promotion, McBain warns him off; Edgar gives lunch.",
+  "tone_profile": "light errands",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_10_001",
+    "end_line_id": "c0_m232_10_035",
+    "mood": "light errands",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Shao's Troupe was hired to advertise",
+   "McBain advises rethinking it",
+   "The Duke may be back at the castle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_10_021",
+    "resolved_subject": "I",
+    "addressee": "himself",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "he has caught his sister's worrying",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m232_10_025",
+    "resolved_subject": "you",
+    "addressee": "Edgar",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "they are not good performers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m060_01",
+  "summary": "Yuto, lost in the dark cave, is heard crying; Forte calls him to stay put.",
+  "tone_profile": "tense, tender",
+  "beats": [
+   {
+    "start_line_id": "c0_m060_01_001",
+    "end_line_id": "c0_m060_01_025",
+    "mood": "tense, tender",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "It is Yuto",
+   "He must not move; monsters could find him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m232_11",
+  "summary": "Edgar and Altos at the bakery; Edgar recommends Master Matthew in Cavallo; guard captain and the humbled Duke after the concert.",
+  "tone_profile": "warm send-off, then formal",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_11_001",
+    "end_line_id": "c0_m232_11_034",
+    "mood": "warm send-off, then formal",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Matthew taught baking to Edgar and Altos's father",
+   "Riche talked the Duke into things",
+   "Duke will crack down on Riche's sailors"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_11_021",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "old showman",
+    "idiom_or_pun": "修行",
+    "subtext": "training in promotion",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m232_11_033",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "ducal formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_14",
+  "summary": "Stranded Donk and Matia complain about separate lines and sailors.",
+  "tone_profile": "hungry indignation",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_14_001",
+    "end_line_id": "c2_m064_14_019",
+    "mood": "hungry indignation",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Guests and ordinary travelers queue separately",
+   "Matia still has not boarded",
+   "Donk has a wife and children at home"
+  ],
+  "cjk_notes": []
+ }
+]

@@ -1,0 +1,720 @@
+[
+ {
+  "scene_id": "c3_043_np01",
+  "summary": "Julio goes round town gathering ingredients for Chris: tomato puree, onions, carrots; Ethos asks after Lodi.",
+  "tone_profile": "warm small-town comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_043_np01_001",
+    "end_line_id": "c3_043_np01_036",
+    "mood": "friendly errand",
+    "pacing_hint": "short exchanges"
+   }
+  ],
+  "invariants": [
+   "Karan's flat joke: one, two or three, it is all carrots",
+   "Ethos gets Lodi's name right here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_043_np01_030",
+    "resolved_subject": "Julio",
+    "addressee": "Karan",
+    "register_level": "plain",
+    "idiom_or_pun": "flat punchline",
+    "subtext": "polite, unimpressed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_043_np02",
+  "summary": "Potatoes from Sabbat, tips from soldiers, celery from Coles.",
+  "tone_profile": "gentle comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_043_np02_001",
+    "end_line_id": "c3_043_np02_031",
+    "mood": "chatty",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Julio says smeel and Sabbat corrects him",
+   "Coles makes Julio his celery buddy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_043_np02_003",
+    "resolved_subject": "Julio",
+    "addressee": "Sabbat",
+    "register_level": "plain",
+    "idiom_or_pun": "I thought so",
+    "subtext": "he had smelled it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_043_np02_019",
+    "resolved_subject": "the soldier",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "little hero means Chris",
+    "subtext": "admiring",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_052_np02",
+  "summary": "Menu and system lines for cooking: gathering, choosing a dish, ingredient list.",
+  "tone_profile": "brisk menu",
+  "beats": [
+   {
+    "start_line_id": "c3_052_np02_001",
+    "end_line_id": "c3_052_np02_040",
+    "mood": "bossy, practical",
+    "pacing_hint": "menu"
+   }
+  ],
+  "invariants": [
+   "fragments join around a dish name",
+   "list columns stay aligned"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_052_np02_023",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "plain",
+    "idiom_or_pun": "follows a dish name",
+    "subtext": "joins with previous fragment",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_ev01",
+  "summary": "Door to door for ingredients: fish and shellfish, garlic, spices from Anne.",
+  "tone_profile": "bustling comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_038_ev01_001",
+    "end_line_id": "c3_038_ev01_036",
+    "mood": "generous neighbors",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "fish still arrives because Bolt was saved",
+   "Marthe snaps at Rio"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_038_ev01_028",
+    "resolved_subject": "Rio",
+    "addressee": "Julio",
+    "register_level": "rough",
+    "idiom_or_pun": "dame dattara",
+    "subtext": "refusing again",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_ev02",
+  "summary": "Anne's shop formulas, a Chapel instructor, spare spices.",
+  "tone_profile": "shop politeness",
+  "beats": [
+   {
+    "start_line_id": "c3_038_ev02_001",
+    "end_line_id": "c3_038_ev02_025",
+    "mood": "service",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "identical formulas get identical English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_038_np01",
+  "summary": "Townsfolk hand out beets, sour cream, beef; recipe hints; Anne gushes about Knox.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_038_np01_001",
+    "end_line_id": "c3_038_np01_036",
+    "mood": "neighborly",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Verne takes Julio for hungry when he asks to take the beef home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_038_np01_018",
+    "resolved_subject": "Verne",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "baasan is his mother Trina",
+    "subtext": "left with extra food",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_038_np01_026",
+    "resolved_subject": "Verne",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "take it to whoever is waiting",
+    "subtext": "pity",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_np02",
+  "summary": "Granny Trina explains who eats where.",
+  "tone_profile": "rambling comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_038_np02_001",
+    "end_line_id": "c3_038_np02_007",
+    "mood": "gossipy",
+    "pacing_hint": "one speaker"
+   }
+  ],
+  "invariants": [
+   "Verne and Gouda are Trina's sons",
+   "Rene is Verne's daughter and eats fish at Gouda's"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_052_np03",
+  "summary": "Rest of the ingredient list.",
+  "tone_profile": "menu",
+  "beats": [
+   {
+    "start_line_id": "c3_052_np03_001",
+    "end_line_id": "c3_052_np03_012",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "column alignment"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_063_np02",
+  "summary": "Queen Jolina offers a Menarth spice; Old Slav finds a cookbook.",
+  "tone_profile": "courtly and gentle",
+  "beats": [
+   {
+    "start_line_id": "c3_063_np02_001",
+    "end_line_id": "c3_063_np02_018",
+    "mood": "kind",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Julio stumbles over polite speech to the queen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_063_np02_004",
+    "resolved_subject": "Julio",
+    "addressee": "Queen Jolina",
+    "register_level": "slips from casual to polite",
+    "idiom_or_pun": "un to a negative question means no",
+    "subtext": "shy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_063_ev01",
+  "summary": "Cookbook recipes, Magisa's coconut milk, and two library books: the Lake of Amdera and Words of the White Witch.",
+  "tone_profile": "cozy, then solemn",
+  "beats": [
+   {
+    "start_line_id": "c3_063_ev01_001",
+    "end_line_id": "c3_063_ev01_035",
+    "mood": "reading",
+    "pacing_hint": "slow in books"
+   }
+  ],
+  "invariants": [
+   "White Witch prophecies use the fixed English",
+   "mountain stays literal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_052_ev02",
+  "summary": "Chris cooks deftly; Julio remembers the Hawk's Talon; Lodi asks Julio to back her up.",
+  "tone_profile": "affectionate teasing",
+  "beats": [
+   {
+    "start_line_id": "c3_052_ev02_001",
+    "end_line_id": "c3_052_ev02_017",
+    "mood": "nervous",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Chris's cooking disaster on the ship"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_052_ev02_013",
+    "resolved_subject": "Chris",
+    "addressee": "Lodi",
+    "register_level": "plain",
+    "idiom_or_pun": "korite nai: has not learned her lesson",
+    "subtext": "dread",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_053_ev01",
+  "summary": "A bored guard, secretly a thief, tastes Chris's pot and is appalled; Chris has not tasted it.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c3_053_ev01_001",
+    "end_line_id": "c3_053_ev01_033",
+    "mood": "cocky",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "do not name the soldier",
+   "he is a secret cook"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_053_ev01_007",
+    "resolved_subject": "Goose",
+    "addressee": "himself",
+    "register_level": "street",
+    "idiom_or_pun": "na-nchatte: mocking his own concern",
+    "subtext": "he is a thief",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_053_ev02",
+  "summary": "The guard fixes the dish; the maid scolds him; they plan the cellar theft; Julio half recognizes her.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c3_053_ev02_001",
+    "end_line_id": "c3_053_ev02_039",
+    "mood": "sneaky",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "names Goose and Shara are spoken but Julio does not hear",
+   "he cannot place the woman"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_053_ev03",
+  "summary": "Giorno tastes and is amazed; the contest begins.",
+  "tone_profile": "ceremony and farce",
+  "beats": [
+   {
+    "start_line_id": "c3_053_ev03_001",
+    "end_line_id": "c3_053_ev03_011",
+    "mood": "surprised",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "the good taste is the thief's doing, unsaid"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_054_ev01",
+  "summary": "Formal opening of the contest; judging; Julio baffled that Chris's dish is good.",
+  "tone_profile": "ceremonious comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_054_ev01_001",
+    "end_line_id": "c3_054_ev01_031",
+    "mood": "festive",
+    "pacing_hint": "measured speech"
+   }
+  ],
+  "invariants": [
+   "Julio does not know why the dish is good"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_054_ev02",
+  "summary": "Results announced; Goose eavesdrops, secretly eager about his cooking.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_054_ev02_001",
+    "end_line_id": "c3_054_ev02_040",
+    "mood": "suspense",
+    "pacing_hint": "variant fragments"
+   }
+  ],
+  "invariants": [
+   "Goose hides his interest from Shara"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_054_ev03",
+  "summary": "Goose gloats; Julio goes for the prizes and runs into him without helmet.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c3_054_ev03_001",
+    "end_line_id": "c3_054_ev03_038",
+    "mood": "reveal",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Alfred thinks Julio's problem is not knowing where the prizes are"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_054_ev03_033",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "playful",
+    "idiom_or_pun": "king thinks he left without asking where",
+    "subtext": "misread",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_054_ev04",
+  "summary": "Thieves exposed.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c3_054_ev04_001",
+    "end_line_id": "c3_054_ev04_009",
+    "mood": "panic",
+    "pacing_hint": "very quick"
+   }
+  ],
+  "invariants": [
+   "the maid was Shara"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_055_ev01",
+  "summary": "Chase; Julio pinches Lodi's nose to wake him.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c3_055_ev01_001",
+    "end_line_id": "c3_055_ev01_036",
+    "mood": "chase",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Lodi boasts he wakes at any intruder right after sleeping through Julio"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_055_np",
+  "summary": "Soldiers report; Julio tells Alfred about the pair.",
+  "tone_profile": "light tension",
+  "beats": [
+   {
+    "start_line_id": "c3_055_np_001",
+    "end_line_id": "c3_055_np_027",
+    "mood": "searching",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Shara and Goose are a team met before"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_055_ev02",
+  "summary": "Loot is junk; Goose lost it; Shara ends the partnership.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c3_055_ev02_001",
+    "end_line_id": "c3_055_ev02_040",
+    "mood": "cornered",
+    "pacing_hint": "snappy insults"
+   }
+  ],
+  "invariants": [
+   "the sack holds cellar junk and leftover ingredients"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_055_ev02_022",
+    "resolved_subject": "Goose",
+    "addressee": "himself",
+    "register_level": "rough",
+    "idiom_or_pun": "being lectured by a kid",
+    "subtext": "wounded pride",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_055_ev02_030",
+    "resolved_subject": "Shara",
+    "addressee": "Goose",
+    "register_level": "insults",
+    "idiom_or_pun": "string of childish insults",
+    "subtext": "exasperation",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_055_ev03",
+  "summary": "Goose flees; searching beds; Shara pops out of Lodi's bed.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c3_055_ev03_001",
+    "end_line_id": "c3_055_ev03_024",
+    "mood": "search",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Heston used sleeping powder on the Hawk's Talon"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_064_ev01",
+  "summary": "Morrison awards prizes by rank.",
+  "tone_profile": "formal and warm",
+  "beats": [
+   {
+    "start_line_id": "c3_064_ev01_001",
+    "end_line_id": "c3_064_ev01_036",
+    "mood": "celebration",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "medal of Captain R. Thomas thrills Julio"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_044_ev",
+  "summary": "Leaving: gate advice, weapon shop, Domingo.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c3_044_ev_001",
+    "end_line_id": "c3_044_ev_014",
+    "mood": "send-off",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "identical shop formulas"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_044_np",
+  "summary": "Townsfolk after the contest; Marthe's son Shinon is the man met outside Ragpick.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c3_044_np_001",
+    "end_line_id": "c3_044_np_038",
+    "mood": "catching up",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Shinon's family went to see Old Lap"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_039_ev",
+  "summary": "Shops and gate soldier send-off.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c3_039_ev_001",
+    "end_line_id": "c3_039_ev_032",
+    "mood": "farewell",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "next stop is the Sifur Sharine in Udor"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_039_np",
+  "summary": "Knox and Anne get engaged, then Knox eyes Iver.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_039_np_001",
+    "end_line_id": "c3_039_np_036",
+    "mood": "gossip",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Knox's stammer",
+   "Rio is not Marthe's grandson"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_039_np_005",
+    "resolved_subject": "Gouda",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "baasan is his mother",
+    "subtext": "mild wondering",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_056_ev",
+  "summary": "Farewell to Lodi and Jolina; Morrison is charged with the children.",
+  "tone_profile": "tender, teasing",
+  "beats": [
+   {
+    "start_line_id": "c3_056_ev_001",
+    "end_line_id": "c3_056_ev_034",
+    "mood": "parting",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Lodi's advice never to overrate your strength"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_056_np",
+  "summary": "Castle farewells.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c3_056_np_001",
+    "end_line_id": "c3_056_np_006",
+    "mood": "parting",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "soldier calls them unforgettable heroes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_064_ev02",
+  "summary": "Kids announce departure; Alfred offers Morrison as escort.",
+  "tone_profile": "warm, formal",
+  "beats": [
+   {
+    "start_line_id": "c3_064_ev02_001",
+    "end_line_id": "c3_064_ev02_025",
+    "mood": "parting",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Morrison will go as far as Oldos"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_064_ev03",
+  "summary": "Morrison joins; farewell to Magisa.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c3_064_ev03_001",
+    "end_line_id": "c3_064_ev03_025",
+    "mood": "farewell",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Magisa cannot travel yet",
+   "Morrison is her master"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_065_np01",
+  "summary": "Return visits: soldiers, Alfred, the maid, Jolina, Magisa.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c3_065_np01_001",
+    "end_line_id": "c3_065_np01_040",
+    "mood": "revisit",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "the maid has a soft spot for Lodi"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_065_np02",
+  "summary": "Old Slav rhapsodizes over books; Chris teases.",
+  "tone_profile": "wry",
+  "beats": [
+   {
+    "start_line_id": "c3_065_np02_001",
+    "end_line_id": "c3_065_np02_006",
+    "mood": "lofty then teasing",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Chris's quip mocks a speech contest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_065_np02_006",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "teasing",
+    "idiom_or_pun": "parody of Youth Speaks Out contests",
+    "subtext": "dry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "scene_id": "c0_m058_13",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_13_003: rumor entre colegas e cachê altíssimo mantidos; ご同業 virou 'fellow trouper' e o caipira Donk soa rural em _014 a _020.",
+  "issues": [
+   {
+    "line_id": "c0_m058_13_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: britanismo 'our lot'. Sugestão: Word among us players is that whoever gets picked to play at the shipboard party stands to make one whale of a fee.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_13_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'mind' no fim é britanismo. Sugestão: I wonder if the viscount will be at the party. Not that the audition interests me in the slightest, of course.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_14",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_14_011: a queda da piada vem certa, avô elogiado e logo o visconde 'cem vezes' mais bonito; _019 mantém que o pai também se sacrificava.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_15",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_15_014: o 'isso é a única coisa impossível' do pai sobre o filho medroso está claro e não antecipa que ele saiu.",
+  "issues": [
+   {
+    "line_id": "c0_m058_15_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: britanismo 'got to'. Sugestão: Honestly, where has he gotten to?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_15_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: longa e passa da caixa. Sugestão: Pulling the guards off the checkpoint is what let the monsters come strolling in. I wish he'd send them back to get rid of them.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_18",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_18_010: o sistema vem logo após a venda de isca e o verbo é 釣った, então 'You caught' é pesca de verdade, não entrega de item.",
+  "issues": [
+   {
+    "line_id": "c0_m058_18_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 魔獣 é monster, como em _006; 'savage' é vetado. Sugestão: There's a cave on the highway to Embolin, and they say a vicious monster has appeared there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_17",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_17_016: a promessa é não contar o segredo ao povo da cidade, o que sustenta a saída de Una em _022 (são estrangeiros).",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_10_006: グレイスールじゃぞ é o grupo andando para o lado errado; o inglês diz isso e pergunta por que voltar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m232_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_02_010: a continuação de _009 confessa que o porteiro ajudou a enxotá-los; sentido e pessoa corretos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_02_029: os dois parênteses são o aparte de McBain a Una para continuar sondando; mantidos.",
+  "issues": [
+   {
+    "line_id": "c2_m064_02_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'clear off' é britanismo. Sugestão: Go on, beat it, beat it!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_16",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_16_021: ジゴージトク mal pronunciado vira um 'Serves him right' infantil, com o sentido certo.",
+  "issues": [
+   {
+    "line_id": "c0_m058_16_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'misses' não se diz. Sugestão: Hey, miss. Have you seen Yuto?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_16_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'misses' não se diz. Sugestão: Thank you, all of you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_16_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: gíria 'cool'. Sugestão: He looked sorta dashing... a tiny little bit.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_03_012: a pista é o gosto de uma padaria de Cavallo (mestre Matthew); o inglês diz exatamente isso, sem adiantar o nome.",
+  "issues": [
+   {
+    "line_id": "c0_m232_03_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Here am I' soa traduzido e passa da caixa. Sugestão: Here I am fretting, sent from another country, while the Duke of the country concerned won't lift a finger. Absurd. Honestly, what a bother.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_04_022: 色気 dito de Una, adolescente; 'glamour' fica inocente e sustenta o amuo de _023/_024.",
+  "issues": [
+   {
+    "line_id": "c0_m232_04_026",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: 'sharp' dito de flauta soa como desafinada. Sugestão: Oh, and your flute playin' was somethin' special, too, little lady.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_03_009: まさか mostra a suspeita de McBain sem nomear quem usou o nome do grupo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_11_013: a mansão de Leone ficava em Embolin no passado, não é esta casa; o inglês separa bem e o mordomo não contrai.",
+  "issues": [
+   {
+    "line_id": "c0_m058_11_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'entrust to you the matter of' é decalque. Sugestão: If I may trouble you further, please see to the master's letter as well.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_05_005: a acordeão 'errava mas soava bonito' aponta para Shao sem nomeá-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_04_037: Lupusha se recusa a dar o nome a rufiões, em fala ornamentada; 'Madame Lupusha' aparece completo em _028.",
+  "issues": [
+   {
+    "line_id": "c2_m064_04_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'sleep-talk' é calque de 寝ボケ. Sugestão: What is this? Are you talking in your sleep?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_06_013: a criança diz que o gordo era mais estranho e por isso mais engraçado; a lógica infantil fica.",
+  "issues": [
+   {
+    "line_id": "c0_m232_06_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: calque de ほっぺが落ちる. Sugestão: Wow, it's so yummy I could just melt!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_06_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got worse' é britânico. Sugestão: He was always a willful sort, but since the viscount left, he's only gotten worse and worse...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_07_024: へたっぴ segue o fixado 'amateur', repetido em _025 para Forte responder.",
+  "issues": [
+   {
+    "line_id": "c0_m232_07_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: Traveling performers have gone downhill lately. Skill aside, it's not playing in earnest I can't abide. You're not like that, are you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_07_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'favor us from here on' é decalque de よろしく. Sugestão: For all your bread, it's Edgar's Bakery. We'd be honored to have your business.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_07_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'some about' e 'proper' são britânicos. Sugestão: So there are still a few left. Real traveling performers like you... ...I'm glad, I truly am.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_12_007: 返す é o porteiro devolvendo o item que foi entregue na passagem, 'as promised'; correto para a cena do ticket.",
+  "issues": [
+   {
+    "line_id": "c2_m064_12_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Good, good!' é calque de ウマイ、ウマイ. Sugestão: Thank you for passing word to the baker. Every last customer was going on about how good it was, happy as could be.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_08_028: Lana fala de si pelo nome e o pai foi guardar a festa em Rytom; mantido.",
+  "issues": [
+   {
+    "line_id": "c0_m232_08_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: gíria 'cool'. Sugestão: You looked real swell, mister!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m059_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m059_01_011: Egul tinha proibido o mordomo de contar e depois pensa em agradecê-lo; sujeito certo.",
+  "issues": [
+   {
+    "line_id": "c0_m059_01_011",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'told him to breathe a word to no one' é torto. Sugestão: I had told him not to breathe a word of it. But thanks to him, I am alive. I must remember to thank him later...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_09_025: o monólogo de Matia sobre em qual bolsa pôr o pão continua atrapalhado e compreensível.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_13",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_13_016: o boato sobre Sid Balthazar e a disputa presumida por Cyrano estão inteiros.",
+  "issues": [
+   {
+    "line_id": "c2_m064_13_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: longa e passa da caixa. Sugestão: They say Sid Balthazar, genius pianist of the Cavallo International Theater, is invited, too. It'll likely come down to him and me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_10_025: McBain dá a entender que o grupo de Shao toca mal sem dizer isso; a reticência fica.",
+  "issues": [
+   {
+    "line_id": "c0_m232_10_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'let me see your faces' é calque de 顔を見せて. Sugestão: When you get back from Dogana, do drop in and see me again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m060_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m060_01_019: お兄ちゃんたち vira 'mister', que é o que Yuto usa em toda a cena 058_17.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m232_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_11_013: é Matthew quem ensinou o pai de Altos e Edgar a fazer pão; sem ligação com outro segredo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_14",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_14_002: filas separadas para viajantes e convidados de Riche, na voz rústica de Donk.",
+  "issues": []
+ }
+]

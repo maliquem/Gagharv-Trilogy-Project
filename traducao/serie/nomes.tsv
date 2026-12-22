@@ -2207,6 +2207,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ミレイユ	Mireille	pessoa; gênero f; ed4
 ミレイユ先生	Professor Mireille	pessoa; gênero f; ed4
 ミロ	milo	comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5
+ミロポスト	milepost	ed3,ed4; placa de estrada
 ミンケ	Minke	pessoa; gênero f; ed3
 ミントキャンディ	mint candy	item; ed5
 ミーシャ	Misha	pessoa; gênero f em ed4 e m em ed5; ed4,ed5
@@ -2532,7 +2533,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ルビー	Ruby	item; ed5
 ルビーの杖	Ruby Staff	item; ed3
 ルピナス湖	Lake Lupinus	ed3; o mapa diz Rupinas; lago,lugar; ed3
-ルピナス湖のほとりで	By the Shores of Lake Lupinus	obra; ed3
+ルピナス湖のほとりで	On the Shores of Lake Lupinus	ed3; livro; obra; ed3
 ルブラン	Leblanc	pessoa; gênero m; ed4
 ルブラン町長	Mayor Leblanc	pessoa; gênero m; ed4
 ルプシャ	Lupusha	ed5; pessoa; gênero f; ed5
@@ -2998,6 +2999,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 地法　ランドブル	Earth: Landbull	magia; ed5
 地精　グランティス	Earth Spirit Grantis	golpe; ed5
 地精グランティス	Earth Spirit Grantis	magia; ed5
+地脈	ley line	ed4
 地霊	Earth Spirit	monstro; ed4
 執事	Butler	rótulo; ed5
 執事のオッペル	Butler Oppel	pessoa; ed3
@@ -3977,6 +3979,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 軍人の刀	Officer's Saber	item; ed5
 軍曹	Sergeant	pessoa; ed5
 転位門	transfer gate	lugar,objeto,termo; ed4
+輝水	radiant water	ed4
 輪廻の呪符	Samsara Ofuda	item; ed4
 轟腕クラブ	Ironarm Crab	ed4; monstro; monstro; ed4
 迅雷のダグラス	Douglas the Thunderbolt	epíteto,titulo; gênero m; ed4

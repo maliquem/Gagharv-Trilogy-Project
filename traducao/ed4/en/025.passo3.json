@@ -1,0 +1,431 @@
+[
+ {
+  "scene_id": "2_139_TN12005_02",
+  "approved": true,
+  "summary": "Volta a Bornn bem contada; vozes das crianças e de Calamus separadas. Mais arriscada 2_139_TN12005_02_019: Chime fala de si em terceira pessoa e 'take Chime away' guarda o sentido de buscar a noiva que 020 confirma.",
+  "issues": [
+   {
+    "line_id": "2_139_TN12005_02_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Wouldn't you have some story' soa traduzido. Sugestão: You there, young lady with the black hair! You wouldn't have a story I could use as material, would you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_02_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: We asked the Guild to call out every adventurer it had, but we just couldn't get things under control.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_02_004",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: In the end the Royal Army stepped in, and only now have things finally settled down.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_02_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Maybe I ought to try the Guild's exam myself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_02_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: If the Royal Army keeps it up like this, they just might be able to hold the Idun Festival next year without a hitch.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_03",
+  "approved": true,
+  "summary": "Bordões de Calamus no inglês fixo e Nereid natural. Mais arriscada 2_139_TN12005_03_021: 'those two sure did a lot for me' dá o 世話になった sem calque.",
+  "issues": [
+   {
+    "line_id": "2_139_TN12005_03_025",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Thanks to the Royal Army there are fewer monsters, but we can't relax just yet...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_03_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Thanks to the Royal Army there are fewer monsters, but we can't relax just yet...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_04",
+  "approved": true,
+  "summary": "Menu e falas de troca iguais aos aprovados, patentes dos prêmios conferidas. Mais arriscada 2_139_TN12005_04_003: 'five vouchers of the same rank for one of the next rank up' mantém a conta certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_139_TN12005_05",
+  "approved": true,
+  "summary": "Consolo do barman sem revelar nada sobre Myle. Mais arriscada 2_139_TN12005_05_011: 'show it on his face' guarda o 弱気な顔 e a ideia de fazer pose em 012.",
+  "issues": [
+   {
+    "line_id": "2_139_TN12005_05_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 残念ながら聞いたことはない dito de forma torta. Sugestão: Can't say I've ever heard of any \"Avin & Myle,\" though.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_05_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Yeah?' soa como desafio; そうか é resignado. Sugestão: ........Oh.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_05_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: If the Royal Army hadn't come, there's no telling what would've happened.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_139_TN12005_05_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: If the Royal Army hadn't come, there's no telling what would've happened.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_06",
+  "approved": true,
+  "summary": "Falas de loja de armas iguais às aprovadas e placas com direções certas. Mais arriscada 2_139_TN12005_06_011: 'This way leads to New Bornn' deixa claro que estão indo para o lado errado.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_140_TN12015_01",
+  "approved": true,
+  "summary": "Lábia de Flick e opções curtas. Mais arriscada 2_140_TN12015_01_019: 'Empty your mind' é a opção de 無心, curta e clara.",
+  "issues": [
+   {
+    "line_id": "2_140_TN12015_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala idêntica já aprovada no lote 006. Sugestão: If you fancy a try, step around to the front of the counter.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_140_TN12015_02",
+  "approved": true,
+  "summary": "Cores e patentes conferidas uma a uma. Mais arriscada 2_140_TN12015_02_010: a brincadeira do falso oitavo e o cobre de terceiro ficam claros com 'Just pulling your leg'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_140_TN12015_03",
+  "approved": true,
+  "summary": "Resmungos variados, pensamentos entre parênteses. Mais arriscada 2_140_TN12015_03_001: 'The sorry-you-lost prize' guarda o ざんねん賞.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_141_RD07005_01",
+  "approved": true,
+  "summary": "Mensagens de sistema e placa corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_142_RD07105_01",
+  "approved": true,
+  "summary": "Mensagens de baú corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_143_RD07205_01",
+  "approved": true,
+  "summary": "Mensagens e placa corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_047_TN53000_01",
+  "approved": true,
+  "summary": "Jamaney exagerado sem piada acrescentada; porto parado coerente. Mais arriscada 1_047_TN53000_01_008: 'I! Most! Certainly! Am!' responde à pergunta de 007 com a mesma ênfase sílaba a sílaba.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_276_EV06200_01",
+  "approved": true,
+  "summary": "Coragem contida de Aimel e segredos preservados. Mais arriscada 1_276_EV06200_01_005: 'a certain someone' não revela quem nem o gênero.",
+  "issues": [
+   {
+    "line_id": "1_276_EV06200_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'You'll what?' não responde a 'I can't go'. Sugestão: ...What did you say?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_276_EV06200_01_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 1人じゃありません: 'alone'. Sugestão: I'm not alone.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_146_TN05205_03",
+  "approved": true,
+  "summary": "Memória e lembretes de rota claros. Mais arriscada 2_146_TN05205_03_006: 'Yeah, I'm reckless. So what?' dá o どうせ de quem assume emburrado.",
+  "issues": [
+   {
+    "line_id": "2_146_TN05205_03_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Lutice concorda com Avin; 'Very well' é consentir uma ordem. Sugestão: ...Yes, it does.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_03_014",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Avin, let's go to the Guild.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_03_020",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Myle's father is laid up at the Guild. Let's hurry over.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_01",
+  "approved": true,
+  "summary": "Espera tensa; preocupação de Muse só implícita. Mais arriscada 2_370_RD02205_01_003: 'face to face with Myle' dá o sujeito oculto (Avin) sem afirmar mais que o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_047_TN53000_02",
+  "approved": true,
+  "summary": "Mercador, narrador velho e Hobbes com vozes distintas; datas e cargos certos. Mais arriscada 1_047_TN53000_02_012: 'an ore that grows in that very peat' mantém a origem da Crimson Flame.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_144_TN05005_01",
+  "approved": true,
+  "summary": "Elsie cortês com a princesa e Muse altiva. Mais arriscada 2_144_TN05005_01_007: rótulo Avin, mas é a Jamaney quem fala; o inglês funciona como fala dela.",
+  "issues": [
+   {
+    "line_id": "2_144_TN05005_01_036",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ふう é suspiro, não hesitação. Sugestão: Oh, well... Maybe I'll do some knitting.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_02",
+  "approved": true,
+  "summary": "Pedido de Avin contido e feitiço no texto fixo. Mais arriscada 2_370_RD02205_02_033: 'You really are pushy' mostra Lutice cedendo sem acrescentar afeto.",
+  "issues": [
+   {
+    "line_id": "2_370_RD02205_02_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'Then again' introduz ressalva; aqui é réplica. Sugestão: Well, I know Urt inside out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_03",
+  "approved": true,
+  "summary": "Mordomo prolixo e formal, sem contrações. Mais arriscada 1_047_TN53000_03_018: 'had only just turned three' mantém a idade e a conta de 15 anos.",
+  "issues": [
+   {
+    "line_id": "1_047_TN53000_03_021",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: じい do mordomo da Socie é 'Ronald' (fixado). Sugestão: Ah, yes, it was from around that time that the young lady was good enough to begin calling me \"Ronald\"...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_02",
+  "approved": true,
+  "summary": "Fofoca de cidade e a lembrança do rapaz loiro sem nomeá-lo. Mais arriscada 2_144_TN05005_02_012: 'a beautiful mage with silver hair' não dá gênero.",
+  "issues": [
+   {
+    "line_id": "2_144_TN05005_02_026",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: マーティ先生 aprovado: Professor Marty. Sugestão: The tomatoes haven't been coming in from Urt lately. Professor Marty... just what is going on?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_02_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Professor Marty. Sugestão: Oh, you're going to look into it for me, Professor Marty?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_02_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Professor Marty. Sugestão: I'm counting on you, Professor Marty.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_02_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Professor Marty. Sugestão: I'm counting on you, Professor Marty.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_02_004",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: I'm off to the Guild now to put in the request.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_02_023",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: Thanks to the Royal Army's hard work in the Boreas region, the local specialties from over there are getting through just fine again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_03",
+  "approved": true,
+  "summary": "Espera e investida, bordão de Muse fixo. Mais arriscada 2_370_RD02205_03_016: a frase cortada de Marty liga com 017.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_144_TN05005_03",
+  "approved": true,
+  "summary": "Verduras e o novato encorajado. Mais arriscada 2_144_TN05005_03_029: 'Go easy on the new guy' substitui 先輩 com a mesma deferência de calouro.",
+  "issues": [
+   {
+    "line_id": "2_144_TN05005_03_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I feel like I've got some courage again' é calque. Sugestão: Th-Thank you... Hearing you say that really gives me heart.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_03_026",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: All right, maybe I'll go to the Guild and take on the next job.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_03_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: I finally got into the Guild the other day.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_04",
+  "approved": true,
+  "summary": "Farpas entre Jack e Muse e a dor por Myle sem explicação. Mais arriscada 2_144_TN05005_04_001: 'Her Highness the wild filly' dá o じゃじゃ馬 como provocação, respondida em 003.",
+  "issues": [
+   {
+    "line_id": "2_144_TN05005_04_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'run off my feet' tem cor britânica. Sugestão: Yeah, just got back. Ever since you went and retired, I've been run ragged.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_04_033",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesma expressão. Sugestão: Ever since Marty quit adventuring, I've been run ragged.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_04_036",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: And those monsters the Royal Army took care of seem to be creeping back up again...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_01",
+  "approved": true,
+  "summary": "Calamus escondido, bordões fixos, crianças simples. Mais arriscada 1_048_TN54000_01_009: 'Some people might put it that way' é a admissão que 010 rebate.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_048_TN54000_02",
+  "approved": true,
+  "summary": "Marinheiros com cadência própria e Gawain sem gíria. Mais arriscada 1_048_TN54000_02_013: 'Boss, ... sir' mantém o オヤジさん e o ッス de Hans.",
+  "issues": [
+   {
+    "line_id": "1_048_TN54000_02_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'He spares no effort toward it' é calque. Sugestão: He's dead serious about crossing the Gagharv. He'll put in whatever work it takes.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_048_TN54000_02_018",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'until I agreed' não está no japonês. Sugestão: Once he even turned up with a text of the Blue People, in the original, and got right in my face demanding that I teach him to read it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_02",
+  "approved": true,
+  "summary": "Praça e Mock infantil; identidade de Muse não é dita. Mais arriscada 2_145_TN05105_02_009: 'chaperone' mantém a alusão a Marty.",
+  "issues": [
+   {
+    "line_id": "2_145_TN05105_02_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Muse não 'visitava'; só saía por ali porque era a única saída. Sugestão: It's not so much that I was coming here... It was simply the only way I had of getting out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Well, good enough' não responde. Sugestão: Well, you might say that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_145_TN05105_02_016",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: When I grow up, I wanna be a soldier in the Royal Army.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_03",
+  "approved": true,
+  "summary": "Taverna calorosa, Benma bêbado sem exagero. Mais arriscada 1_048_TN54000_03_006: 'the very picture of a dream you can never reach' guarda o 見果てぬ夢.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_146_TN05205_01",
+  "approved": true,
+  "summary": "Família do soldado e avó agradecida. Mais arriscada 2_146_TN05205_01_006: pensamento de Lutice sobre o fim do segredo está claro sem acrescentar fato.",
+  "issues": [
+   {
+    "line_id": "2_146_TN05205_01_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの子 não é 'that child'. Sugestão: It sounds as though she's doing well. She seems to have overcome her trial and grown a great deal.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_01_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: I hear the Royal Army isn't fighting monsters, but a dreadful band that wields wicked arts...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_01_007",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: I hear the Royal Army isn't fighting monsters, but a dreadful band that wields wicked arts...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_01_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário e aprovados: Royal Army / Guild com maiúscula. Sugestão: My husband serves in the Royal Army, and he's been so busy lately. A busy husband is proof that there's fighting going on.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,871 @@
+[
+ {
+  "scene_id": "c0_m060_02",
+  "summary": "The party finds Yuto in the cave road; he went alone to avenge the viscount. The monster appears, Yuto is sent home, and they beat it.",
+  "tone_profile": "relief, then battle",
+  "beats": [
+   {
+    "start_line_id": "c0_m060_02_001",
+    "end_line_id": "c0_m060_02_012",
+    "mood": "tearful relief",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m060_02_013",
+    "end_line_id": "c0_m060_02_021",
+    "mood": "alarm",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m060_02_022",
+    "end_line_id": "c0_m060_02_025",
+    "mood": "relief",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Yuto wanted to avenge the viscount",
+   "He half thought better of it but was already lost",
+   "The cave is safe after the fight"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m060_02_008",
+    "resolved_subject": "Yuto had second thoughts on the way",
+    "addressee": "Una",
+    "register_level": "child",
+    "idiom_or_pun": "チラッと思った",
+    "subtext": "but too late: he was already lost (009)",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_12",
+  "summary": "Castle staff after the concert moved the Duke: chamberlain apologizes and recalls Leone's visit; soldiers slack off; maids and Milka say the castle feels warmer and Egul is coming back.",
+  "tone_profile": "warm, gossipy",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_12_001",
+    "end_line_id": "c0_m232_12_006",
+    "mood": "formal thanks",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m232_12_007",
+    "end_line_id": "c0_m232_12_020",
+    "mood": "slack soldiers, comedy",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m232_12_021",
+    "end_line_id": "c0_m232_12_032",
+    "mood": "tender gossip",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Leone visited Embolin about 50 years ago but apparently not the castle",
+   "The Duke is earnest and hardworking despite criticism",
+   "The music did the change",
+   "Riche sent rude deckhands as messengers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m232_12_018",
+    "resolved_subject": "McBain offers a rousing shout",
+    "addressee": "soldiers",
+    "register_level": "old man",
+    "idiom_or_pun": "喝を入れる",
+    "subtext": "a bracing bellow",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_15",
+  "summary": "At Mousse port Old Gossec chats with McBain while waiting; deckhands took all the food; the ferry leaves without them; he has heard of Captain Thomas.",
+  "tone_profile": "weary, gentle grumbling",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_15_001",
+    "end_line_id": "c2_m064_15_010",
+    "mood": "small talk",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c2_m064_15_011",
+    "end_line_id": "c2_m064_15_020",
+    "mood": "complaint",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Forte is McBain's apprentice before being his grandson",
+   "Gossec has only heard rumors of Captain Thomas"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_15_016",
+    "resolved_subject": "The bullies",
+    "addressee": "McBain",
+    "register_level": "old",
+    "idiom_or_pun": "無理が通れば道理が引っ込む",
+    "subtext": "proverb: might pushes right aside",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_05",
+  "summary": "Beck scolds Yuto at length; McBain says it is needed; they still have to beat the cave monster.",
+  "tone_profile": "comic scolding",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_05_001",
+    "end_line_id": "c0_m058_05_011",
+    "mood": "scolding",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "The cave monster is not yet beaten"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_16",
+  "summary": "Little Charme is hungry; Forte may give her his bread. One branch he decides not to.",
+  "tone_profile": "small and tender",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_16_001",
+    "end_line_id": "c2_m064_16_012",
+    "mood": "hunger",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "c2_m064_16_013",
+    "end_line_id": "c2_m064_16_025",
+    "mood": "kindness",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Charme refers to herself by name",
+   "She holds back so as not to trouble Grandpa"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_16_023",
+    "resolved_subject": "Forte",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "やめとこ",
+    "subtext": "decides against it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_09",
+  "summary": "Port receptionist stamps exit permits, sells the boarding ticket, apologizes for Riche's deckhands; variants include debug errors.",
+  "tone_profile": "polite service",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_09_001",
+    "end_line_id": "c2_m064_09_014",
+    "mood": "procedure",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c2_m064_09_015",
+    "end_line_id": "c2_m064_09_021",
+    "mood": "apology",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c2_m064_09_022",
+    "end_line_id": "c2_m064_09_034",
+    "mood": "procedure",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Fare 40 G",
+   "Melherose entry permit comes from the Melherose embassy in Embolin",
+   "Once past the gate you cannot go back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_09_008",
+    "resolved_subject": "Rumors about the Rytom party",
+    "addressee": "McBain",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "nothing but bad talk about it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_03",
+  "summary": "Egul, rescued, thanks them; he went alone because the Duke's soldiers are tied up preparing Riche's party; mentions Leone and has the butler fetch something.",
+  "tone_profile": "courteous, regretful",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_03_001",
+    "end_line_id": "c0_m058_03_013",
+    "mood": "thanks and self-reproach",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m058_03_014",
+    "end_line_id": "c0_m058_03_021",
+    "mood": "politics",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m058_03_022",
+    "end_line_id": "c0_m058_03_028",
+    "mood": "hope",
+    "pacing_hint": "lift"
+   }
+  ],
+  "invariants": [
+   "Soldiers are away for Riche's party on Rytom",
+   "The Duke is infatuated with the party",
+   "The butler is Parker"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_03_006",
+    "resolved_subject": "Egul",
+    "addressee": "Egul",
+    "register_level": "old man",
+    "idiom_or_pun": "命知らず",
+    "subtext": "teasing rebuke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_10",
+  "summary": "Gate clerk: ferry just left; pier needs a ticket; he holds it as deposit for sightseeing.",
+  "tone_profile": "casual, friendly",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_10_001",
+    "end_line_id": "c2_m064_10_005",
+    "mood": "waiting",
+    "pacing_hint": "lazy"
+   },
+   {
+    "start_line_id": "c2_m064_10_006",
+    "end_line_id": "c2_m064_10_020",
+    "mood": "gate rules",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "No ticket, no pier",
+   "The ticket is returned afterwards"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_04",
+  "summary": "Egul gives the Endurance stone with Leone's saying and asks them to slay the monster; Beck then searches for Yuto.",
+  "tone_profile": "solemn, then fretful",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_04_001",
+    "end_line_id": "c0_m058_04_019",
+    "mood": "solemn request",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m058_04_020",
+    "end_line_id": "c0_m058_04_032",
+    "mood": "worry",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Stone came to Egul's late father from Leone",
+   "Verse is fixed",
+   "Yuto made a man-to-man promise with the viscount"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_04_016",
+    "resolved_subject": "McBain: without reliable soldiers",
+    "addressee": "Egul",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "you must be in a hard spot",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_11",
+  "summary": "Gate clerk variants; Forte goes to say goodbye to Altos first; soldiers return from Rytom in a rush.",
+  "tone_profile": "casual",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_11_001",
+    "end_line_id": "c2_m064_11_024",
+    "mood": "gate rules",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c2_m064_11_025",
+    "end_line_id": "c2_m064_11_035",
+    "mood": "bustle",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Soldiers sent to Rytom all came back at once"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_06",
+  "summary": "Monster slain; McBain declines a feast; says the Duke is responsible for the missing guards; Forte suggests the Duke may have a stone.",
+  "tone_profile": "warm, then frank",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_06_001",
+    "end_line_id": "c0_m058_06_021",
+    "mood": "thanks",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m058_06_022",
+    "end_line_id": "c0_m058_06_034",
+    "mood": "frank talk",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Small monsters still roam",
+   "There is an audition at the Rytom party",
+   "The Duke bears the responsibility"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_07",
+  "summary": "Egul writes an introduction and a report for the Duke; Yuto thanks them; the butler greets their return.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_07_001",
+    "end_line_id": "c0_m058_07_015",
+    "mood": "errand",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m058_07_016",
+    "end_line_id": "c0_m058_07_022",
+    "mood": "child's joy",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "c0_m058_07_023",
+    "end_line_id": "c0_m058_07_025",
+    "mood": "return",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Introduction for the gatekeeper plus a report letter to the Duke"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m058_07_021",
+    "resolved_subject": "Yuto",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "he was scolded but now feels satisfied",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_01",
+  "summary": "Arrival at Embolin with Altos; Edgar the baker has reopened and says he closed for a reason; the city looks too clean.",
+  "tone_profile": "curious, homely",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_01_001",
+    "end_line_id": "c0_m054_01_008",
+    "mood": "wonder and unease",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m054_01_009",
+    "end_line_id": "c0_m054_01_030",
+    "mood": "reunion",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "City looks too pretty",
+   "Edgar trained with Altos's father",
+   "Edgar's closure reason is not yet told"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_01_028",
+    "resolved_subject": "Egul",
+    "addressee": "Altos",
+    "register_level": "warm",
+    "idiom_or_pun": "アニキ",
+    "subtext": "he was like a big brother to them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_17",
+  "summary": "Sailors screen the queue into travelers and guests; Deckhand Dan remembers Forte and praises the casino.",
+  "tone_profile": "rough, then comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_17_001",
+    "end_line_id": "c2_m064_17_017",
+    "mood": "bullying",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "c2_m064_17_018",
+    "end_line_id": "c2_m064_17_037",
+    "mood": "friendly banter",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "Recommendation from Ambassador Galenno of Brodain",
+   "McBain will not explain the casino to the kids"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_03",
+  "summary": "Variant talk at the bakery: flour was seized for Riche's party; McBain will return the letter to Egul.",
+  "tone_profile": "sober",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_03_001",
+    "end_line_id": "c0_m054_03_024",
+    "mood": "news",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m054_03_025",
+    "end_line_id": "c0_m054_03_035",
+    "mood": "resolve",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Shop closed because flour was taken",
+   "Edgar hired Shao for publicity",
+   "The Duke did not accept the letter"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_02",
+  "summary": "Same talk after the first castle visit; Edgar says even the Duke could not defy Egul to his face.",
+  "tone_profile": "sober",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_02_001",
+    "end_line_id": "c0_m054_02_040",
+    "mood": "news",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Flour seized for Riche's party",
+   "The letter was refused"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_18",
+  "summary": "After the Duke reforms: Altos reports, ferry arrives; soldiers back from Rytom grumble.",
+  "tone_profile": "cheerful, grumbling",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_18_001",
+    "end_line_id": "c2_m064_18_011",
+    "mood": "farewell",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c2_m064_18_012",
+    "end_line_id": "c2_m064_18_024",
+    "mood": "soldier gripes",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "All units on Rytom were recalled",
+   "The Duke quit the party"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_04",
+  "summary": "Shao and Rachel's barker calls are heard off screen; McBain holds back to watch.",
+  "tone_profile": "showy",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_04_001",
+    "end_line_id": "c0_m054_04_003",
+    "mood": "worry",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m054_04_004",
+    "end_line_id": "c0_m054_04_014",
+    "mood": "patter",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "c0_m054_04_015",
+    "end_line_id": "c0_m054_04_022",
+    "mood": "recognition",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "They know Shao from Graysur",
+   "Altos wants to greet them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_19",
+  "summary": "Townsfolk and guests react to the rowdy sailors, before and after the Duke's change.",
+  "tone_profile": "varied",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_19_001",
+    "end_line_id": "c2_m064_19_003",
+    "mood": "approval of a thrashing",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c2_m064_19_004",
+    "end_line_id": "c2_m064_19_017",
+    "mood": "worry, then relief",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Food is not arriving",
+   "The Duke promised to cut ties with Riche"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_05",
+  "summary": "Shao and Rachel's sing-song ad for Edgar's Bakery: flattery and a riddle whose answer is bread; the music itself barely happens.",
+  "tone_profile": "rhymed patter",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_05_001",
+    "end_line_id": "c0_m054_05_034",
+    "mood": "ad patter",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "c0_m054_05_035",
+    "end_line_id": "c0_m054_05_040",
+    "mood": "audience unimpressed",
+    "pacing_hint": "deflating"
+   }
+  ],
+  "invariants": [
+   "They never actually play much",
+   "It is an ad for Edgar's Bakery",
+   "Riddle answer: bread"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_05_027",
+    "resolved_subject": "Shao",
+    "addressee": "crowd",
+    "register_level": "fairground",
+    "idiom_or_pun": "ぱんぱかぱーん",
+    "subtext": "fanfare that puns on pan, bread",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_06",
+  "summary": "The ad flops; McBain calls Shao pathetic; recognition.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_06_001",
+    "end_line_id": "c0_m054_06_010",
+    "mood": "deflation then shock",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Shao calls McBain by his battle cry"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_07",
+  "summary": "Rachel meets Altos; Shao's mind is on the Rytom audition, which needs a guest's recommendation; Una lets slip they have one.",
+  "tone_profile": "comic, chiding",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_07_001",
+    "end_line_id": "c0_m054_07_035",
+    "mood": "catch-up and scolding",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_m054_07_036",
+    "end_line_id": "c0_m054_07_040",
+    "mood": "slip-up",
+    "pacing_hint": "sudden"
+   }
+  ],
+  "invariants": [
+   "Altos won the Pinsel recital; met in Bozar",
+   "Galenno recommended the McBain Troupe",
+   "Shao has no sponsor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_07_014",
+    "resolved_subject": "Altos",
+    "addressee": "Rachel",
+    "register_level": "polite",
+    "idiom_or_pun": "身内",
+    "subtext": "dodges: something like that",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_08",
+  "summary": "Shao chases them for the sponsor; they flee to the castle; the Duke comes home and will not open Egul's letter.",
+  "tone_profile": "farce, then cold",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_08_001",
+    "end_line_id": "c0_m054_08_018",
+    "mood": "chase",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m054_08_019",
+    "end_line_id": "c0_m054_08_035",
+    "mood": "arrival",
+    "pacing_hint": "stiff"
+   }
+  ],
+  "invariants": [
+   "Duke has no patience for Egul's letters and has them read for him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_20",
+  "summary": "Troy on the port's decline; old Osga longs for Lytom, where a friend was chief.",
+  "tone_profile": "wistful",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_20_001",
+    "end_line_id": "c2_m064_20_011",
+    "mood": "economic worry",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c2_m064_20_012",
+    "end_line_id": "c2_m064_20_019",
+    "mood": "nostalgia",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Cargo passes straight through",
+   "Osga's friend was island chief and did his duty to the end",
+   "Osga will never go back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_20_018",
+    "resolved_subject": "Osga",
+    "addressee": "listener",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "his home only exists in memory now",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_09",
+  "summary": "McBain challenges the Duke over the letter and is thrown out.",
+  "tone_profile": "tense, cold Duke",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_09_001",
+    "end_line_id": "c0_m054_09_021",
+    "mood": "duel of words",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m054_09_022",
+    "end_line_id": "c0_m054_09_030",
+    "mood": "dismissal",
+    "pacing_hint": "curt"
+   }
+  ],
+  "invariants": [
+   "Egul is the Duke's friend since childhood",
+   "Duke mocks old man, children and dog"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_09_010",
+    "resolved_subject": "McBain",
+    "addressee": "Duke",
+    "register_level": "mock-grand",
+    "idiom_or_pun": "問われて名乗るほど",
+    "subtext": "stage flourish: nobody worth naming",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_10",
+  "summary": "Aftermath: McBain will finish what he took on; performers' rule bars them from playing over Shao's failed show.",
+  "tone_profile": "resolute, then practical",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_10_001",
+    "end_line_id": "c0_m054_10_011",
+    "mood": "resolve",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m054_10_012",
+    "end_line_id": "c0_m054_10_017",
+    "mood": "custom",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Cannot perform where Shao failed without him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_21",
+  "summary": "Lina, child of Lytom evacuees, misses the crowds.",
+  "tone_profile": "lonely, then hopeful",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_21_001",
+    "end_line_id": "c2_m064_21_010",
+    "mood": "child's chatter",
+    "pacing_hint": "simple"
+   }
+  ],
+  "invariants": [
+   "Her family lived on Rytom Island"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_08",
+  "summary": "Back at Egul's; he tells of the old friendship turned sour; McBain decides to go to Rytom.",
+  "tone_profile": "sorrowful, hopeful",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_08_001",
+    "end_line_id": "c0_m058_08_022",
+    "mood": "confession of friendship",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m058_08_023",
+    "end_line_id": "c0_m058_08_030",
+    "mood": "resolve",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "The Duke is a little younger and looked up to Egul",
+   "Egul still believes he will understand",
+   "Riche will suck the duchy dry"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_05",
+  "summary": "Sailors draw swords; McBain announces the Duke cut ties with Riche; fight.",
+  "tone_profile": "showdown",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_05_001",
+    "end_line_id": "c2_m064_05_013",
+    "mood": "uproar",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c2_m064_05_014",
+    "end_line_id": "c2_m064_05_024",
+    "mood": "challenge",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "The duchy has declared no more dealings with Riche",
+   "Sailors recognize them from the castle"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_09",
+  "summary": "Egul entrusts childhood marbles as a last appeal; failing that he will rise. McBain plans to make the castle come to them by performing.",
+  "tone_profile": "solemn, then playful",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_09_001",
+    "end_line_id": "c0_m058_09_017",
+    "mood": "solemn entrusting",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m058_09_018",
+    "end_line_id": "c0_m058_09_030",
+    "mood": "plan",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "The marbles are ordinary ones",
+   "Egul would rise for the people if it fails",
+   "The chamberlain said the Duke still lacks a performer to recommend"
+  ],
+  "cjk_notes": []
+ }
+]

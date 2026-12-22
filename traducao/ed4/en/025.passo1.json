@@ -1,0 +1,985 @@
+[
+ {
+  "scene_id": "2_139_TN12005_02",
+  "summary": "Back in Bornn, townsfolk catch Avin up after the monster outbreak; Chime and Lutice tease him; Calamus, out of ideas and hiding from Jamaney, asks Lutice for material.",
+  "tone_profile": "warm, comic homecoming",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_02_001",
+    "end_line_id": "2_139_TN12005_02_018",
+    "mood": "news and grumbles",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_139_TN12005_02_019",
+    "end_line_id": "2_139_TN12005_02_030",
+    "mood": "children",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "2_139_TN12005_02_031",
+    "end_line_id": "2_139_TN12005_02_039",
+    "mood": "comic",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "The royal army ended the monster outbreak",
+   "Calamus is dodging Jamaney because he has no material"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_139_TN12005_02_019",
+    "resolved_subject": "Chime",
+    "addressee": "Avin",
+    "register_level": "child, third person",
+    "idiom_or_pun": "迎えにくる = come to take her as a bride",
+    "subtext": "innocent child crush",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_139_TN12005_02_022",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "dry",
+    "idiom_or_pun": "モテる",
+    "subtext": "mild jealousy, kept small",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_03",
+  "summary": "Lutice's tale inspires Calamus; Nereid, who once guarded the Great Canyon entrance, praises Avin and worries about the root cause of the monsters.",
+  "tone_profile": "comic then friendly",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_03_001",
+    "end_line_id": "2_139_TN12005_03_012",
+    "mood": "inspiration",
+    "pacing_hint": "fast build"
+   },
+   {
+    "start_line_id": "2_139_TN12005_03_013",
+    "end_line_id": "2_139_TN12005_03_030",
+    "mood": "reunion",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "2_139_TN12005_03_031",
+    "end_line_id": "2_139_TN12005_03_034",
+    "mood": "travel",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Calamus's fixed lines",
+   "Nereid met Avin while guarding the canyon entrance"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_139_TN12005_03_021",
+    "resolved_subject": "Avin",
+    "addressee": "Nereid",
+    "register_level": "casual",
+    "idiom_or_pun": "世話になる",
+    "subtext": "Douglas and Lucias helped him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_04",
+  "summary": "Raffle prize exchange counter and its menu, then shop greeting.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_04_001",
+    "end_line_id": "2_139_TN12005_04_037",
+    "mood": "service",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Prize ranks and names exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_139_TN12005_05",
+  "summary": "Shop lines; the bartender sees Avin smile weakly when Myle's name comes up, tells him to keep up a brave front and gives him an item; the diner hostess welcomes him.",
+  "tone_profile": "stock lines, then quiet hurt",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_05_001",
+    "end_line_id": "2_139_TN12005_05_010",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "2_139_TN12005_05_011",
+    "end_line_id": "2_139_TN12005_05_023",
+    "mood": "consolation",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_139_TN12005_05_024",
+    "end_line_id": "2_139_TN12005_05_032",
+    "mood": "chatter",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "The bartender does not know what happened to Myle",
+   "Nothing about Myle's fate is revealed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_139_TN12005_05_017",
+    "resolved_subject": "name Avin & Myle",
+    "addressee": "Avin",
+    "register_level": "blunt",
+    "idiom_or_pun": "残念ながら",
+    "subtext": "unwittingly touches the wound",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_139_TN12005_06",
+  "summary": "Weapon shop lines and signposts.",
+  "tone_profile": "stock",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_06_001",
+    "end_line_id": "2_139_TN12005_06_013",
+    "mood": "service",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Directions exact"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_139_TN12005_06_011",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "こっちは",
+    "subtext": "we are heading the wrong way",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_140_TN12015_01",
+  "summary": "Flick runs the raffle and offers spin choices.",
+  "tone_profile": "showman patter",
+  "beats": [
+   {
+    "start_line_id": "2_140_TN12015_01_001",
+    "end_line_id": "2_140_TN12015_01_027",
+    "mood": "patter",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "50 roze a go"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_140_TN12015_02",
+  "summary": "Flick announces prize colors and ranks; Avin reacts.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "2_140_TN12015_02_001",
+    "end_line_id": "2_140_TN12015_02_025",
+    "mood": "raffle",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "Colors and ranks exact"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_140_TN12015_02_009",
+    "resolved_subject": "the ball",
+    "addressee": "Avin",
+    "register_level": "patter",
+    "idiom_or_pun": "茶色の8等",
+    "subtext": "fake-out before revealing copper third",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_140_TN12015_03",
+  "summary": "Losing mutters and inn prompt.",
+  "tone_profile": "comic mutters",
+  "beats": [
+   {
+    "start_line_id": "2_140_TN12015_03_001",
+    "end_line_id": "2_140_TN12015_03_034",
+    "mood": "losing",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Parenthesized lines are thoughts; 160 roze"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_141_RD07005_01",
+  "summary": "Treasure message and signpost.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "2_141_RD07005_01_001",
+    "end_line_id": "2_141_RD07005_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "371 milo to Bornn"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_142_RD07105_01",
+  "summary": "Treasure messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "2_142_RD07105_01_001",
+    "end_line_id": "2_142_RD07105_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Party inventory full leaves the item"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_143_RD07205_01",
+  "summary": "Treasure message and signpost.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "2_143_RD07205_01_001",
+    "end_line_id": "2_143_RD07205_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "371 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_047_TN53000_01",
+  "summary": "Jamaney begs Avin to find the old man before the last deadline and hands over volume 8; townsfolk and barkeep complain about the quake, storms and halted ferries.",
+  "tone_profile": "comic then worried",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_01_001",
+    "end_line_id": "1_047_TN53000_01_017",
+    "mood": "Jamaney",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "1_047_TN53000_01_018",
+    "end_line_id": "1_047_TN53000_01_030",
+    "mood": "stranded traveler",
+    "pacing_hint": "grumbling"
+   },
+   {
+    "start_line_id": "1_047_TN53000_01_031",
+    "end_line_id": "1_047_TN53000_01_040",
+    "mood": "barkeep",
+    "pacing_hint": "salty"
+   }
+  ],
+  "invariants": [
+   "This is volume 8; the next volume ends the series",
+   "Ferry halted by storms; food running out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_047_TN53000_01_014",
+    "resolved_subject": "the series",
+    "addressee": "Avin",
+    "register_level": "showy",
+    "idiom_or_pun": "次回で完結予定",
+    "subtext": "the next volume is planned as the last",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_047_TN53000_01_036",
+    "resolved_subject": "barkeep",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "聖都",
+    "subtext": "holy city, Valkud",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_276_EV06200_01",
+  "summary": "On the way to the handover, kidnapped Aimel tells Fatima she will not go because her brother would blame himself and that she is not alone; a white ship is sighted.",
+  "tone_profile": "tense, quiet courage",
+  "beats": [
+   {
+    "start_line_id": "1_276_EV06200_01_001",
+    "end_line_id": "1_276_EV06200_01_009",
+    "mood": "captor lays out",
+    "pacing_hint": "drawl"
+   },
+   {
+    "start_line_id": "1_276_EV06200_01_010",
+    "end_line_id": "1_276_EV06200_01_022",
+    "mood": "Aimel stands firm",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_276_EV06200_01_023",
+    "end_line_id": "1_276_EV06200_01_026",
+    "mood": "alarm",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Who wants Aimel is not revealed, nor whose white ship it is",
+   "Fatima botched a job and has no slack left"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_276_EV06200_01_005",
+    "resolved_subject": "someone",
+    "addressee": "Aimel",
+    "register_level": "rough",
+    "idiom_or_pun": "あるお方",
+    "subtext": "identity and gender hidden",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_276_EV06200_01_017",
+    "resolved_subject": "Aimel",
+    "addressee": "Aimel",
+    "register_level": "wry",
+    "idiom_or_pun": "言ってくれるじゃないか",
+    "subtext": "grudging surprise at her nerve",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_146_TN05205_03",
+  "summary": "Arrival in the capital; Avin recalls getting his license; several reminders of where to go.",
+  "tone_profile": "reflective",
+  "beats": [
+   {
+    "start_line_id": "2_146_TN05205_03_001",
+    "end_line_id": "2_146_TN05205_03_008",
+    "mood": "memory",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "2_146_TN05205_03_009",
+    "end_line_id": "2_146_TN05205_03_021",
+    "mood": "directions",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Nothing about Myle's death or revival is stated"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_146_TN05205_03_005",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "掴む",
+    "subtext": "she was tracking him as an enemy then",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_01",
+  "summary": "Outside controlled Urt, the others wait and then Avin, Marty, Lutice and Muse weigh how to enter without hurting villagers; Lutice says she will go.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "2_370_RD02205_01_001",
+    "end_line_id": "2_370_RD02205_01_006",
+    "mood": "waiting",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "2_370_RD02205_01_007",
+    "end_line_id": "2_370_RD02205_01_020",
+    "mood": "arrival",
+    "pacing_hint": "low"
+   }
+  ],
+  "invariants": [
+   "Villagers are innocent and controlled",
+   "Muse hides her worry"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_370_RD02205_01_003",
+    "resolved_subject": "Avin",
+    "addressee": "self",
+    "register_level": "worried",
+    "idiom_or_pun": "マイル君の前で",
+    "subtext": "will he stay calm facing Myle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_02",
+  "summary": "Merchant Gomez fumes about ferries; old Reise tells of the Canapia massacre, the marquis, the Crimson Flame and the former parish head; Hobbes pines over Socie and envies Thomas.",
+  "tone_profile": "storytelling and comic jealousy",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_02_001",
+    "end_line_id": "1_047_TN53000_02_006",
+    "mood": "merchant",
+    "pacing_hint": "hurried"
+   },
+   {
+    "start_line_id": "1_047_TN53000_02_007",
+    "end_line_id": "1_047_TN53000_02_019",
+    "mood": "old tale",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_047_TN53000_02_020",
+    "end_line_id": "1_047_TN53000_02_035",
+    "mood": "jealousy",
+    "pacing_hint": "whiny"
+   }
+  ],
+  "invariants": [
+   "The truth of the raid 15 years ago is unknown",
+   "The late marquis found the ore that grows in peat",
+   "A white ship refused to take him to Bornn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_047_TN53000_02_019",
+    "resolved_subject": "priests",
+    "addressee": "Avin",
+    "register_level": "elderly",
+    "idiom_or_pun": "ああでなくては",
+    "subtext": "praise of Kiel",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_01",
+  "summary": "Capital: Jamaney and volume 7, soldiers on guard, Elsie fretting over Muse, and Marty and Muse bickering.",
+  "tone_profile": "warm, comic",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_01_001",
+    "end_line_id": "2_144_TN05005_01_010",
+    "mood": "Jamaney",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "2_144_TN05005_01_011",
+    "end_line_id": "2_144_TN05005_01_013",
+    "mood": "soldiers",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "2_144_TN05005_01_014",
+    "end_line_id": "2_144_TN05005_01_036",
+    "mood": "Elsie",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Elsie knows Muse is the princess",
+   "Lines 7-8 are labeled Avin but are clearly Jamaney speaking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_01_014",
+    "resolved_subject": "Muse",
+    "addressee": "Muse",
+    "register_level": "polite",
+    "idiom_or_pun": "お出かけ",
+    "subtext": "Elsie suspects she was in Urt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_047_TN53000_03",
+  "summary": "Butler Ronald frets about monsters and suitors and tells at length of the late marquis, the war 20 years ago, the parish head's tithes and little Socie.",
+  "tone_profile": "long-winded devotion",
+  "beats": [
+   {
+    "start_line_id": "1_047_TN53000_03_001",
+    "end_line_id": "1_047_TN53000_03_008",
+    "mood": "protective",
+    "pacing_hint": "florid"
+   },
+   {
+    "start_line_id": "1_047_TN53000_03_009",
+    "end_line_id": "1_047_TN53000_03_021",
+    "mood": "reminiscence",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "1_047_TN53000_03_022",
+    "end_line_id": "1_047_TN53000_03_027",
+    "mood": "worry",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Socie was 3 about 15 years ago",
+   "The marquis risked excommunication by appealing to High Mentor Esperius"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_047_TN53000_03_007",
+    "resolved_subject": "Ronald",
+    "addressee": "Avin",
+    "register_level": "ominous",
+    "idiom_or_pun": "フフフ",
+    "subtext": "sinister chuckle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_02",
+  "summary": "Townsfolk discuss the Urt incident and tomatoes; Torine recalls a handsome blond boy and Avin falls silent.",
+  "tone_profile": "chatty with an ache",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_02_001",
+    "end_line_id": "2_144_TN05005_02_016",
+    "mood": "shopkeepers",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_144_TN05005_02_017",
+    "end_line_id": "2_144_TN05005_02_019",
+    "mood": "the blond boy",
+    "pacing_hint": "pause"
+   },
+   {
+    "start_line_id": "2_144_TN05005_02_020",
+    "end_line_id": "2_144_TN05005_02_034",
+    "mood": "tomatoes",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "The blond boy is not named",
+   "A silver-haired mage is rumored to be behind it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_02_001",
+    "resolved_subject": "goods",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "紛失",
+    "subtext": "a rookie lost the order",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_02",
+  "summary": "Avin persuades Lutice to cast Hide on him so he can see for himself whether Myle is alive.",
+  "tone_profile": "intimate, restrained",
+  "beats": [
+   {
+    "start_line_id": "2_370_RD02205_02_001",
+    "end_line_id": "2_370_RD02205_02_009",
+    "mood": "the spell",
+    "pacing_hint": "careful"
+   },
+   {
+    "start_line_id": "2_370_RD02205_02_010",
+    "end_line_id": "2_370_RD02205_02_029",
+    "mood": "plea",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_370_RD02205_02_030",
+    "end_line_id": "2_370_RD02205_02_039",
+    "mood": "casting",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Avin had thought Myle dead but cannot give up",
+   "Fixed spell text"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_370_RD02205_02_005",
+    "resolved_subject": "spell",
+    "addressee": "Lutice",
+    "register_level": "scholarly",
+    "idiom_or_pun": "光の屈折",
+    "subtext": "refraction",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_370_RD02205_02_033",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "強引なんだから",
+    "subtext": "giving in",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_03",
+  "summary": "Townsfolk glad or worried about vegetables; rookie Isaac is cheered up by Avin and names his heroes.",
+  "tone_profile": "homely, encouraging",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_03_001",
+    "end_line_id": "2_144_TN05005_03_019",
+    "mood": "vegetables",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "2_144_TN05005_03_020",
+    "end_line_id": "2_144_TN05005_03_034",
+    "mood": "rookie",
+    "pacing_hint": "upbeat"
+   }
+  ],
+  "invariants": [
+   "Urt villagers are suspected of attacking the castle",
+   "Ramona & Blade are Valkud's famous duo"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_03_017",
+    "resolved_subject": "Urt people",
+    "addressee": "Maronia",
+    "register_level": "warm",
+    "idiom_or_pun": "もちろん",
+    "subtext": "Avin agrees they could not do wrong",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_370_RD02205_03",
+  "summary": "Invisible Avin scouts; when Hide must have worn off the others go in after him.",
+  "tone_profile": "tense with humor",
+  "beats": [
+   {
+    "start_line_id": "2_370_RD02205_03_001",
+    "end_line_id": "2_370_RD02205_03_005",
+    "mood": "leaving",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "2_370_RD02205_03_006",
+    "end_line_id": "2_370_RD02205_03_018",
+    "mood": "waiting",
+    "pacing_hint": "mounting"
+   },
+   {
+    "start_line_id": "2_370_RD02205_03_019",
+    "end_line_id": "2_370_RD02205_03_020",
+    "mood": "sign and thought",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Muse's gag about stealing a march",
+   "Hide does not last long"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_370_RD02205_03_016",
+    "resolved_subject": "Muse",
+    "addressee": "Muse",
+    "register_level": "polite",
+    "idiom_or_pun": "まったく殿下は",
+    "subtext": "he would scold but agrees",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_144_TN05005_04",
+  "summary": "At the guild Jack trades barbs with Muse, pours Avin a brandy and asks where the blond boy went; Marty has retired.",
+  "tone_profile": "rough camaraderie, a pang",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_04_001",
+    "end_line_id": "2_144_TN05005_04_009",
+    "mood": "barbs",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "2_144_TN05005_04_010",
+    "end_line_id": "2_144_TN05005_04_021",
+    "mood": "the drink",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_144_TN05005_04_022",
+    "end_line_id": "2_144_TN05005_04_038",
+    "mood": "talk",
+    "pacing_hint": "casual"
+   }
+  ],
+  "invariants": [
+   "Avin does not explain about Myle",
+   "Marty retired from adventuring"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_04_010",
+    "resolved_subject": "the blond boy",
+    "addressee": "Avin",
+    "register_level": "slangy",
+    "idiom_or_pun": "兄ちゃん",
+    "subtext": "friend, not brother",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_144_TN05005_04_030",
+    "resolved_subject": "it",
+    "addressee": "Avin",
+    "register_level": "slangy",
+    "idiom_or_pun": "仕方がねえ",
+    "subtext": "resigned",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_01",
+  "summary": "Calamus hides on the harbor wanting a twist for the finale; Avin supplies it; children play hide-and-seek.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_01_001",
+    "end_line_id": "1_048_TN54000_01_015",
+    "mood": "hiding",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_048_TN54000_01_016",
+    "end_line_id": "1_048_TN54000_01_030",
+    "mood": "inspiration",
+    "pacing_hint": "explosive"
+   },
+   {
+    "start_line_id": "1_048_TN54000_01_031",
+    "end_line_id": "1_048_TN54000_01_040",
+    "mood": "children",
+    "pacing_hint": "simple"
+   }
+  ],
+  "invariants": [
+   "Calamus's fixed lines",
+   "The final volume is near"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_01_009",
+    "resolved_subject": "some",
+    "addressee": "Avin",
+    "register_level": "old man",
+    "idiom_or_pun": "人によっては",
+    "subtext": "admitting he is hiding",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_02",
+  "summary": "Planetos crew talk about Thomas and his dream of crossing the Gagharv; boarding prompt.",
+  "tone_profile": "breezy sea talk",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_02_001",
+    "end_line_id": "1_048_TN54000_02_012",
+    "mood": "Paul",
+    "pacing_hint": "breezy"
+   },
+   {
+    "start_line_id": "1_048_TN54000_02_013",
+    "end_line_id": "1_048_TN54000_02_028",
+    "mood": "Hans",
+    "pacing_hint": "drawl"
+   },
+   {
+    "start_line_id": "1_048_TN54000_02_029",
+    "end_line_id": "1_048_TN54000_02_038",
+    "mood": "Thomas",
+    "pacing_hint": "hearty"
+   }
+  ],
+  "invariants": [
+   "Thomas studies Blue People texts to cross the Gagharv"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_02_013",
+    "resolved_subject": "boss",
+    "addressee": "Gawain",
+    "register_level": "sailor",
+    "idiom_or_pun": "オヤジさん",
+    "subtext": "captain/boss",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_145_TN05105_02",
+  "summary": "Townsfolk by the fountain, one half-recognizing Muse; Mock talks of soldiers, castle trouble and his dad.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "2_145_TN05105_02_001",
+    "end_line_id": "2_145_TN05105_02_014",
+    "mood": "fountain",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "2_145_TN05105_02_015",
+    "end_line_id": "2_145_TN05105_02_032",
+    "mood": "Mock",
+    "pacing_hint": "boyish"
+   }
+  ],
+  "invariants": [
+   "Princess identity not stated by the townsfolk"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_145_TN05105_02_008",
+    "resolved_subject": "Muse",
+    "addressee": "Pierna",
+    "register_level": "refined",
+    "idiom_or_pun": "ここから出て",
+    "subtext": "she used to sneak out this way",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_048_TN54000_03",
+  "summary": "At the sailors' tavern the owner marvels that Michel crossed the Gagharv; drunk Benma and a crying child.",
+  "tone_profile": "hearty, comic",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_03_001",
+    "end_line_id": "1_048_TN54000_03_016",
+    "mood": "dream of the Gagharv",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_048_TN54000_03_017",
+    "end_line_id": "1_048_TN54000_03_031",
+    "mood": "drunk",
+    "pacing_hint": "slurred"
+   },
+   {
+    "start_line_id": "1_048_TN54000_03_032",
+    "end_line_id": "1_048_TN54000_03_033",
+    "mood": "child",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Michel did not cross by ship"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_03_009",
+    "resolved_subject": "owner",
+    "addressee": "all",
+    "register_level": "rough",
+    "idiom_or_pun": "いい年こいて",
+    "subtext": "sheepish at his excitement",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_146_TN05205_01",
+  "summary": "Townsfolk: a soldier's wife and son worry; Mrs. Ziel receives her granddaughter's item from Avin.",
+  "tone_profile": "quiet worry and kindness",
+  "beats": [
+   {
+    "start_line_id": "2_146_TN05205_01_001",
+    "end_line_id": "2_146_TN05205_01_014",
+    "mood": "wife",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "2_146_TN05205_01_015",
+    "end_line_id": "2_146_TN05205_01_023",
+    "mood": "Nils",
+    "pacing_hint": "childlike"
+   },
+   {
+    "start_line_id": "2_146_TN05205_01_024",
+    "end_line_id": "2_146_TN05205_01_032",
+    "mood": "Mrs. Ziel",
+    "pacing_hint": "gracious"
+   }
+  ],
+  "invariants": [
+   "Rumor of the apostles of darkness is spreading",
+   "The granddaughter is at a convent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_146_TN05205_01_024",
+    "resolved_subject": "the granddaughter",
+    "addressee": "Avin",
+    "register_level": "gracious",
+    "idiom_or_pun": "あの子",
+    "subtext": "Linde",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_146_TN05205_01_005",
+    "resolved_subject": "thought",
+    "addressee": "self",
+    "register_level": "inner",
+    "idiom_or_pun": "噂が広まる",
+    "subtext": "secrecy no longer needed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

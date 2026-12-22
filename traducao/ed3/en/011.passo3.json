@@ -1,0 +1,315 @@
+[
+ {
+  "scene_id": "c3_048_ev02",
+  "approved": true,
+  "summary": "Confissão do Lodi sai calma e sem grandiloquência. Linha de risco c3_048_ev02_026: \"I suppose he isn't king for nothing\" dá o やっぱり王様だけのことはある sem perder o deboche de 変なおじさん.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_048_ev03",
+  "approved": true,
+  "summary": "Despedida quente e curta. Risco c3_048_ev03_008: o \"still a patient\" mantém que a desculpa é por tê-lo cansado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_037_np01",
+  "approved": true,
+  "summary": "Conversa de vila natural. Risco c3_037_np01_017: \"from across the table\" mantém que ela queria ter sido chamada do outro lado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_037_np02",
+  "approved": true,
+  "summary": "Gagueira do Knox contida e legível. Risco c3_037_np02_018: a tosse corta \"admirer\" e a loja vem depois, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_037_ev01",
+  "approved": true,
+  "summary": "Comédia de nervos funciona. Risco c3_037_ev01_027: a polidez empilhada (\"allowed to let myself partake\") reproduz いただかさせて e prepara a linha da Chris.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_037_ev02",
+  "approved": true,
+  "summary": "Fórmulas de loja e Chapel iguais às aprovadas. Risco c3_037_ev02_005: \"dense\" é 鈍感 na voz da Chris.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_060_np",
+  "approved": true,
+  "summary": "Piada seca do soldado preservada. Risco c3_060_np_007: \"You have me there\" dá おみそれいたしました.",
+  "issues": [
+   {
+    "line_id": "c3_060_np_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いや、失礼しました é \"ah, desculpe\"; \"No, do forgive me\" nega algo que ninguém disse. Sugestão: Oh, do forgive me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_060_ev01",
+  "approved": true,
+  "summary": "Alfred caloroso e brincalhão, sem perder a formalidade. Risco c3_060_ev01_019: a inferência da Chris (mais assustadora que Galga) está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_060_ev02",
+  "approved": true,
+  "summary": "Explicação de Cando e Chapel correta. Risco c3_060_ev02_016: a recuperação só precisa ser iniciada, e o inglês diz isso.",
+  "issues": [
+   {
+    "line_id": "c3_060_ev02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: よろしいですか chama a atenção antes da instrução; \"please attend\" lê-se como \"compareça\". Sugestão: Miss Chris, please listen carefully. If you try to force her recovery, it is your own health that will suffer next.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_060_ev03",
+  "approved": true,
+  "summary": "Alívio e agradecimento claros. Risco c3_060_ev03_019: \"How very like you\" é o クリスさんらしい.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_061_np01",
+  "approved": true,
+  "summary": "Fofoca dos soldados e das criadas leve. Risco c3_061_np01_015: \"short pants\" fixo e a piada entendida.",
+  "issues": [
+   {
+    "line_id": "c3_061_np01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_060_np_004. Sugestão: Oh, do forgive me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_061_np02",
+  "approved": true,
+  "summary": "Julio gagueja, Chris é correta, Jolina é gentil. Risco c3_061_np02_010: o convite para ser amigos \"como do Alf\" está certo.",
+  "issues": [
+   {
+    "line_id": "c3_061_np02_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"But it is wow\" não é inglês. Sugestão: Well, it's worth a \"wow.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_061_ev01",
+  "approved": true,
+  "summary": "Livros em voz de contador, profecias exatamente fixas. Risco c3_061_ev01_039: o contraste com a montanha anterior (\"the former mountain\") fica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_061_ev02",
+  "approved": true,
+  "summary": "Conto de Geppeus fluente, título em <<>>. Risco c3_061_ev02_006: 幻術使い segue \"illusionist\", diferente do \"sorcerer\" do título, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_063_ev02",
+  "approved": true,
+  "summary": "Idêntico a c3_061_ev02. Risco c3_063_ev02_004: \"art aimed only at beating Ortega\" dá o sentido de 技 sem virar golpe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_062_ev",
+  "approved": true,
+  "summary": "Alfred bondoso, livros iguais. Risco c3_062_ev_005: 宿酒場 vira \"tavern and inn\", o que explica as camas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_062_np",
+  "approved": true,
+  "summary": "Fórmulas iguais às do mesmo castelo. Risco c3_062_np_016: a piada de acordar cheio de tanto sonhar com comida funciona.",
+  "issues": [
+   {
+    "line_id": "c3_062_np_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いや、失礼 não é negação. Sugestão: Oh, forgive me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_ev02",
+  "approved": true,
+  "summary": "Domingo ruidoso e afetuoso sem grafia de sotaque. Risco c3_041_ev02_003: \"gets me right here\" é 泣かせるねー.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_041_np01",
+  "approved": true,
+  "summary": "Vila animada e a piada dos nomes rima em -dy. Risco c3_041_np01_009: a confusão do Julio (achou que cozinhariam para ele) está clara.",
+  "issues": [
+   {
+    "line_id": "c3_041_np01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"It isn't all of them\" é decalque. Sugestão: Honestly, what are you saying? \"All of them\" isn't an answer. She's asking which one she should make.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_np02",
+  "approved": true,
+  "summary": "Falas curtas e vivas. Risco c3_041_np02_034: o resmungo do Rio sobre a Rene mantém o ar de pirralho.",
+  "issues": [
+   {
+    "line_id": "c3_041_np02_005",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A regra é \"!?\", nunca \"?!\". Sugestão: What...!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_041_np02_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: お婆さん é a avó do Rio (Marthe), não \"an old lady\" qualquer. Sugestão: His granny asked me to find him. His name's Rio. He went out to buy things for her cooking and never came back.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_041_np02_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do Rio já aprovada em c3_041_ev01_005. Sugestão: It's tough being a hit with the ladies.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_np03",
+  "approved": true,
+  "summary": "Três falas de alívio corretas e simples.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_049_np",
+  "approved": true,
+  "summary": "Noite no castelo, fórmulas corretas. Risco c3_049_np_003: \"high spirits\" é ごきげん, sem ironia.",
+  "issues": [
+   {
+    "line_id": "c3_049_np_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de c3_048_np_019. Sugestão: Please do look forward to tomorrow's cooking contest.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_068_ev",
+  "approved": true,
+  "summary": "A farsa dos ladrões entrega a pista sem explicar. Risco c3_068_ev_020: \"our treasure\" mantém a graça de um tesouro ainda não roubado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_042_ev",
+  "approved": true,
+  "summary": "Ethos erra o nome até \"Cindy\", como fixado. Risco c3_042_ev_025: o arremate com Cindy está no lugar.",
+  "issues": [
+   {
+    "line_id": "c3_042_ev_037",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida de c3_022_np01_003. Sugestão: Is that so? Well, that's good to hear.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_042_np",
+  "approved": true,
+  "summary": "Duas falas gentis de Ethos, corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_063_np01",
+  "approved": true,
+  "summary": "Piada autoconsciente do soldado legível. Risco c3_063_np01_006: a previsão sobre falas iguais com um ou dois está certa.",
+  "issues": [
+   {
+    "line_id": "c3_063_np01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いや、失礼 não é negação. Sugestão: Oh, forgive me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_043_ev",
+  "approved": true,
+  "summary": "Dia do concurso, loja e vinho corretos. Risco c3_043_ev_023: \"smeel\" mantém o deslize do Julio.",
+  "issues": [
+   {
+    "line_id": "c3_043_ev_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_041_ev01_012. Sugestão: Today is the Ambisch Cooking Contest, held once a year.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_043_ev_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês da segunda frase de c3_041_ev01_012. Sugestão: Do come and watch while you rest up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_043_ev_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Saudação aprovada em c3_041_ev01_014. Sugestão: Welcome! Welcome to Madere's weapon shop! We're well stocked in both weapons and armor.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_067_np",
+  "approved": true,
+  "summary": "Guarda do porão claro. Risco c3_067_np_001: \"become His Majesty's children\" fala com os dois, como a brincadeira pede.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_051_ev01",
+  "approved": true,
+  "summary": "Flerte, remédio e provocação fluem. Risco c3_051_ev01_030: \"say goodbye to the castle girls\" é a acusação sem acrescentar romance.",
+  "issues": [
+   {
+    "line_id": "c3_051_ev01_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Mistress Mona\" soa arcaico; Giorno é cerimonioso em inglês atual. Sugestão: Three contestants will be taking part in today's cooking contest: Miss Mona, Miss Iver, and Madam Marthe.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_051_ev02",
+  "approved": true,
+  "summary": "A provocação leva Chris ao concurso com clareza. Risco c3_051_ev02_002: 口直し vira tirar o gosto do remédio com a comida dela.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_051_np",
+  "approved": true,
+  "summary": "Chris insistente, Giorno paciente. Risco c3_051_np_015: o pensamento grosseiro do soldado está entre parênteses.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_052_ev01",
+  "approved": true,
+  "summary": "Regras e ingredientes exatos; nomes dos pratos iguais aos do livro do lote 012. Risco c3_052_ev01_024: a lógica de mestre cuca da Chris fica inteira.",
+  "issues": [
+   {
+    "line_id": "c3_052_ev01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"here in town in Ambisch\" tropeça. Sugestão: There is also an understanding that dishes are to be made solely from ingredients that can be had here in the town of Ambisch or within the castle.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_052_np01",
+  "approved": true,
+  "summary": "Torcida dos soldados natural. Risco c3_052_np01_004: onde achar tempero e onde pedir verdura está certo.",
+  "issues": []
+ }
+]

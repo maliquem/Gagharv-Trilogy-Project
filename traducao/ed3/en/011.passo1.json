@@ -1,0 +1,1212 @@
+[
+ {
+  "scene_id": "c3_048_ev02",
+  "summary": "Lodi, recovering in bed, tells the children he is giving up revenge on Galga and has a new goal.",
+  "tone_profile": "calm, sincere, one comic interruption",
+  "beats": [
+   {
+    "start_line_id": "c3_048_ev02_001",
+    "end_line_id": "c3_048_ev02_026",
+    "mood": "serious confession",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_048_ev02_027",
+    "end_line_id": "c3_048_ev02_031",
+    "mood": "comic deflation",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_048_ev02_032",
+    "end_line_id": "c3_048_ev02_041",
+    "mood": "new hope",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The real culprit was the monsters living in Galga; maybe they controlled it when his parents died",
+   "Alf's advice: to live for revenge is to squander your life",
+   "New goal: court swordsman of Menarth, then help everyone in Tirasweel live happily",
+   "Alf is already known as king here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_048_ev02_005",
+    "resolved_subject": "the king",
+    "addressee": "Chris/Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "居心地は満点",
+    "subtext": "full marks for comfort",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_048_ev02_028",
+    "resolved_subject": "Alf",
+    "addressee": "Lodi",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Julio backs Chris: he really is odd",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_048_ev02_030",
+    "resolved_subject": "Lodi's recovery",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "joke: they are bad for his health",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_048_ev03",
+  "summary": "Lodi ends the talk and falls asleep; the children admire the castle.",
+  "tone_profile": "warm, quiet",
+  "beats": [
+   {
+    "start_line_id": "c3_048_ev03_001",
+    "end_line_id": "c3_048_ev03_013",
+    "mood": "admiration and goodnight",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_048_ev03_014",
+    "end_line_id": "c3_048_ev03_017",
+    "mood": "quiet wonder",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi is still a patient",
+   "Julio calls Lodi his sword teacher"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_048_ev03_008",
+    "resolved_subject": "Chris",
+    "addressee": "Lodi",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "apology for tiring him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_037_np01",
+  "summary": "Townsfolk before the cooking contest; a father mistakes the player for his daughter; Anne chats about Knox.",
+  "tone_profile": "cheerful small talk",
+  "beats": [
+   {
+    "start_line_id": "c3_037_np01_001",
+    "end_line_id": "c3_037_np01_016",
+    "mood": "town gossip",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_np01_017",
+    "end_line_id": "c3_037_np01_022",
+    "mood": "Anne distracted by Knox",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_np01_023",
+    "end_line_id": "c3_037_np01_024",
+    "mood": "a woman wishing she could cook",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Marthe sent Rio for red pepper",
+   "Marthe is the oldest contestant",
+   "Rene is Verne's daughter, Rio is Marthe's grandson",
+   "Anne is unaware of Knox's feelings but likes his talk"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_037_np01_016",
+    "resolved_subject": "Rene",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "私 is her father",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_037_np01_017",
+    "resolved_subject": "Anne",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "テーブルの向こうから",
+    "subtext": "they spoke to her from the wrong side",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_037_np02",
+  "summary": "Chris pushes shy Knox toward Anne; Granny Trina gossips; Rio has been locked out.",
+  "tone_profile": "romantic comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_037_np02_001",
+    "end_line_id": "c3_037_np02_021",
+    "mood": "Knox confesses",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_np02_022",
+    "end_line_id": "c3_037_np02_023",
+    "mood": "bliss at tea",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_np02_024",
+    "end_line_id": "c3_037_np02_025",
+    "mood": "gossip",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Knox says he is only a 'fan' of Anne",
+   "Rio's granny told him not to come home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_037_np02_012",
+    "resolved_subject": "Knox",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "いいじゃないか",
+    "subtext": "what's it to you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_037_np02_023",
+    "resolved_subject": "Knox",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "already having tea with her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_037_ev01",
+  "summary": "A soldier holds the children in town; Knox bumps into Anne and gets invited to tea; Chris drags Julio away.",
+  "tone_profile": "comedy of nerves",
+  "beats": [
+   {
+    "start_line_id": "c3_037_ev01_001",
+    "end_line_id": "c3_037_ev01_005",
+    "mood": "friendly soldier",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_ev01_006",
+    "end_line_id": "c3_037_ev01_027",
+    "mood": "stammering invitation",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_ev01_028",
+    "end_line_id": "c3_037_ev01_037",
+    "mood": "tactful retreat",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Knox garbles the polite verb",
+   "Anne invites the children too",
+   "Chris invents an errand; Julio does not get it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_037_ev01_004",
+    "resolved_subject": "the children",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "水臭い",
+    "subtext": "you shouldn't shut us out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_037_ev01_006",
+    "resolved_subject": "Anne",
+    "addressee": "Knox",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she is coming",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_037_ev01_027",
+    "resolved_subject": "Knox",
+    "addressee": "Anne",
+    "register_level": "casual",
+    "idiom_or_pun": "いただかさせて",
+    "subtext": "broken politeness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_037_ev02",
+  "summary": "Chris explains why they left; item shop and Chapel formulas.",
+  "tone_profile": "light teasing, then shop formulas",
+  "beats": [
+   {
+    "start_line_id": "c3_037_ev02_001",
+    "end_line_id": "c3_037_ev02_008",
+    "mood": "Julio is dense",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_ev02_009",
+    "end_line_id": "c3_037_ev02_022",
+    "mood": "item shop",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_ev02_023",
+    "end_line_id": "c3_037_ev02_028",
+    "mood": "Chapel",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_037_ev02_029",
+    "end_line_id": "c3_037_ev02_031",
+    "mood": "leave the couple alone",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The errand was an excuse to leave the two alone",
+   "Shop formulas identical to the rest of the game"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_060_np",
+  "summary": "Second floor soldiers joke badly; a maid swoons over Lodi.",
+  "tone_profile": "dry humor",
+  "beats": [
+   {
+    "start_line_id": "c3_060_np_001",
+    "end_line_id": "c3_060_np_007",
+    "mood": "failed joke",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_np_008",
+    "end_line_id": "c3_060_np_012",
+    "mood": "welcome",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_np_013",
+    "end_line_id": "c3_060_np_014",
+    "mood": "maid's crush",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The soldier's joke is that there is no admission fee",
+   "Lodi is recuperating in the castle"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_060_ev01",
+  "summary": "Audience with Alfred: thanks, Julio says he was forced to be bait, news that Lodi is fine but Magisa is badly drained.",
+  "tone_profile": "warm, playful, then worried",
+  "beats": [
+   {
+    "start_line_id": "c3_060_ev01_001",
+    "end_line_id": "c3_060_ev01_008",
+    "mood": "being shown in",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev01_009",
+    "end_line_id": "c3_060_ev01_022",
+    "mood": "banter",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev01_023",
+    "end_line_id": "c3_060_ev01_029",
+    "mood": "news of the hurt",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris threatened Julio into being bait",
+   "Lodi is on the first floor",
+   "Magisa used too much magic at once"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_060_ev01_004",
+    "resolved_subject": "the children",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "they are about to leave without seeing him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_060_ev01_020",
+    "resolved_subject": "Chris is scarier",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "of course",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_060_ev02",
+  "summary": "Chris offers to heal Magisa; Morrison guides her; a globe of light appears.",
+  "tone_profile": "tense, gentle",
+  "beats": [
+   {
+    "start_line_id": "c3_060_ev02_001",
+    "end_line_id": "c3_060_ev02_010",
+    "mood": "offer",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev02_011",
+    "end_line_id": "c3_060_ev02_022",
+    "mood": "instruction and prayer",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev02_023",
+    "end_line_id": "c3_060_ev02_029",
+    "mood": "light moves in",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Cando users cannot restore magic energy, Chapel magic can",
+   "Chris must not force it or she harms herself",
+   "She only needs to start the recovery"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_060_ev02_019",
+    "resolved_subject": "none",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "narration then prayer in parentheses",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_060_ev03",
+  "summary": "Magisa wakes and thanks Chris; back to the audience room.",
+  "tone_profile": "relief, then wonder",
+  "beats": [
+   {
+    "start_line_id": "c3_060_ev03_001",
+    "end_line_id": "c3_060_ev03_008",
+    "mood": "success",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev03_009",
+    "end_line_id": "c3_060_ev03_025",
+    "mood": "thanks",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_060_ev03_026",
+    "end_line_id": "c3_060_ev03_032",
+    "mood": "the big room",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris calls it a fluke",
+   "Magisa must rest",
+   "Julio points out it IS a castle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_060_ev03_019",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "that is just like you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_061_np01",
+  "summary": "Castle chatter; Lodi is popular with the maids.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c3_061_np01_001",
+    "end_line_id": "c3_061_np01_011",
+    "mood": "soldiers",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_np01_012",
+    "end_line_id": "c3_061_np01_020",
+    "mood": "Lodi gossip and thanks",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same soldier formulas",
+   "Short pants are the point of his popularity"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_061_np02",
+  "summary": "Meeting Queen Jolina; Julio freezes; Chris says 'wow' too; librarian Old Slav.",
+  "tone_profile": "gracious comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_061_np02_001",
+    "end_line_id": "c3_061_np02_019",
+    "mood": "stammered greeting",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_np02_020",
+    "end_line_id": "c3_061_np02_034",
+    "mood": "the view",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_np02_035",
+    "end_line_id": "c3_061_np02_037",
+    "mood": "library",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Castle is half built over the lake",
+   "Chris catches herself saying 'wow'",
+   "Contest is tomorrow"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_061_np02_022",
+    "resolved_subject": "Julio",
+    "addressee": "Jolina",
+    "register_level": "casual",
+    "idiom_or_pun": "すごいや",
+    "subtext": "Chris scolds him for only saying wow",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_061_np02_029",
+    "resolved_subject": "Chris",
+    "addressee": "herself",
+    "register_level": "casual",
+    "idiom_or_pun": "しまった",
+    "subtext": "caught",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_061_ev01",
+  "summary": "Night in the audience room, library books with the creation legend and Gerd's two prophecies, then the children cannot sleep in luxury.",
+  "tone_profile": "calm; books in storyteller voice",
+  "beats": [
+   {
+    "start_line_id": "c3_061_ev01_001",
+    "end_line_id": "c3_061_ev01_014",
+    "mood": "goodnight",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_ev01_015",
+    "end_line_id": "c3_061_ev01_029",
+    "mood": "can't sleep",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_ev01_030",
+    "end_line_id": "c3_061_ev01_040",
+    "mood": "books",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Prophecies use the fixed English",
+   "Scholars read the mountain as a new island; occultists as a giant creature",
+   "Gerd was under twenty, silver hair, called the White Witch"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_061_ev01_001",
+    "resolved_subject": "maid",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "shy, stays silent",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_061_ev01_039",
+    "resolved_subject": "this mountain",
+    "addressee": "reader",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "unlike the former mountain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_061_ev02",
+  "summary": "Book about Geppeus and Ortega; the children go to sleep.",
+  "tone_profile": "storybook",
+  "beats": [
+   {
+    "start_line_id": "c3_061_ev02_001",
+    "end_line_id": "c3_061_ev02_006",
+    "mood": "tale",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_061_ev02_007",
+    "end_line_id": "c3_061_ev02_011",
+    "mood": "bedtime",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Geppeus lost a contest of skill to Ortega, the devil offered power to kill him, they beat the devil together",
+   "Friendship is the eternal treasure"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_061_ev02_005",
+    "resolved_subject": "Geppeus",
+    "addressee": "reader",
+    "register_level": "casual",
+    "idiom_or_pun": "幻術使い vs 妖術使い",
+    "subtext": "illusionist here, sorcerer in title",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_063_ev02",
+  "summary": "Same book shown again.",
+  "tone_profile": "storybook",
+  "beats": [
+   {
+    "start_line_id": "c3_063_ev02_001",
+    "end_line_id": "c3_063_ev02_008",
+    "mood": "tale",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Identical to c3_061_ev02"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_062_ev",
+  "summary": "The children ask for plain beds; Alfred sends them to Domingo's; books again.",
+  "tone_profile": "kind, easygoing",
+  "beats": [
+   {
+    "start_line_id": "c3_062_ev_001",
+    "end_line_id": "c3_062_ev_010",
+    "mood": "plain beds",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_062_ev_011",
+    "end_line_id": "c3_062_ev_028",
+    "mood": "books",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Domingo's tavern and inn has the beds",
+   "Books identical to earlier"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_062_np",
+  "summary": "Castle at night, formulas and gossip.",
+  "tone_profile": "quiet",
+  "beats": [
+   {
+    "start_line_id": "c3_062_np_001",
+    "end_line_id": "c3_062_np_015",
+    "mood": "soldiers",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_062_np_016",
+    "end_line_id": "c3_062_np_023",
+    "mood": "Morrison, maid, queen, librarian",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "ガイド料 = guide fee, same joke",
+   "Morrison is formal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_041_ev02",
+  "summary": "Domingo welcomes them with beds and cold soda water.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "c3_041_ev02_001",
+    "end_line_id": "c3_041_ev02_004",
+    "mood": "beds",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_ev02_005",
+    "end_line_id": "c3_041_ev02_028",
+    "mood": "soda",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_ev02_029",
+    "end_line_id": "c3_041_ev02_030",
+    "mood": "soldier",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The soda was chilled in the river",
+   "Chris says soldiers and Magisa drove Galga off"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_041_ev02_013",
+    "resolved_subject": "Chris",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "おくゆかしい",
+    "subtext": "modest",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_041_ev02_024",
+    "resolved_subject": "Domingo",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "worth treating",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_np01",
+  "summary": "Townsfolk on the eve of the contest; Ethos cannot get Lodi's name right.",
+  "tone_profile": "running gag",
+  "beats": [
+   {
+    "start_line_id": "c3_041_np01_001",
+    "end_line_id": "c3_041_np01_007",
+    "mood": "contest talk",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_np01_008",
+    "end_line_id": "c3_041_np01_023",
+    "mood": "king and fame",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_np01_024",
+    "end_line_id": "c3_041_np01_037",
+    "mood": "name gag",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Hardy, Randy, Andy",
+   "Julio thought she would cook for him",
+   "The dish idea is all three piled together"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_041_np01_009",
+    "resolved_subject": "Mona",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she asked which to make, not to feed him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_041_np01_037",
+    "resolved_subject": "Lodi",
+    "addressee": "Ethos",
+    "register_level": "casual",
+    "idiom_or_pun": "ローディだってば",
+    "subtext": "we SAID Lodi",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_np02",
+  "summary": "Sabbat, soldiers, Rene looking for Rio, Rio practising marbles.",
+  "tone_profile": "comic town talk",
+  "beats": [
+   {
+    "start_line_id": "c3_041_np02_001",
+    "end_line_id": "c3_041_np02_016",
+    "mood": "contest buzz",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_np02_017",
+    "end_line_id": "c3_041_np02_028",
+    "mood": "Rene",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_041_np02_029",
+    "end_line_id": "c3_041_np02_040",
+    "mood": "Rio",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris cannot cook, Julio's alarm",
+   "Julio is good at marbles and getting lost",
+   "Rio forgot Granny's errand and will be spanked"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_041_np02_035",
+    "resolved_subject": "Rio",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "もてる男はつらい",
+    "subtext": "boastful",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_041_np03",
+  "summary": "A townsman glad of peace.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c3_041_np03_001",
+    "end_line_id": "c3_041_np03_003",
+    "mood": "peace",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Most castle soldiers were at Bolt"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_049_np",
+  "summary": "Castle at night before the contest.",
+  "tone_profile": "quiet",
+  "beats": [
+   {
+    "start_line_id": "c3_049_np_001",
+    "end_line_id": "c3_049_np_007",
+    "mood": "rest well",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The king is in high spirits"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_068_ev",
+  "summary": "A maid and a guard, really two thieves in disguise, plan to take the treasure during the contest.",
+  "tone_profile": "conspiratorial farce",
+  "beats": [
+   {
+    "start_line_id": "c3_068_ev_001",
+    "end_line_id": "c3_068_ev_013",
+    "mood": "plan",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_068_ev_014",
+    "end_line_id": "c3_068_ev_021",
+    "mood": "parting banter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "They know Julio and Chris and fear being recognized",
+   "Names Goose and Shara are spoken at the end",
+   "Treasure to be taken during tomorrow's contest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_068_ev_017",
+    "resolved_subject": "Goose",
+    "addressee": "Shara",
+    "register_level": "casual",
+    "idiom_or_pun": "ふぁいと、おー",
+    "subtext": "silly pep cheer",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_068_ev_020",
+    "resolved_subject": "thieves",
+    "addressee": "Goose",
+    "register_level": "casual",
+    "idiom_or_pun": "私たちのお宝",
+    "subtext": "'our' treasure that they have not stolen yet",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_042_ev",
+  "summary": "Contest morning: Giorno fetches them, Ethos gives medicine for Lodi, name gag again.",
+  "tone_profile": "bright morning comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_042_ev_001",
+    "end_line_id": "c3_042_ev_017",
+    "mood": "Giorno",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_042_ev_018",
+    "end_line_id": "c3_042_ev_032",
+    "mood": "Ethos",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_042_ev_033",
+    "end_line_id": "c3_042_ev_039",
+    "mood": "Domingo",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Hardy, Randy, Cindy punchline",
+   "Bitter but effective medicine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_042_ev_029",
+    "resolved_subject": "Julio",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "inventory full",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_042_ev_039",
+    "resolved_subject": "Ethos",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "少年少女",
+    "subtext": "hey, youngsters",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_042_np",
+  "summary": "Ethos after the medicine.",
+  "tone_profile": "kindly",
+  "beats": [
+   {
+    "start_line_id": "c3_042_np_001",
+    "end_line_id": "c3_042_np_002",
+    "mood": "wishes",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "He wishes Lodi well"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_063_np01",
+  "summary": "Contest morning in the castle; a self-aware soldier; Julio gets curry spice; a maid asks about Lodi.",
+  "tone_profile": "dry meta humor",
+  "beats": [
+   {
+    "start_line_id": "c3_063_np01_001",
+    "end_line_id": "c3_063_np01_018",
+    "mood": "soldier joke",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_063_np01_019",
+    "end_line_id": "c3_063_np01_032",
+    "mood": "reactions to Chris cooking",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_063_np01_033",
+    "end_line_id": "c3_063_np01_039",
+    "mood": "maids",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The soldier's lines do not change whether Julio is alone or not",
+   "Alfred's doubtful silence about Chris's cooking",
+   "Spice was entrusted by the queen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_063_np01_006",
+    "resolved_subject": "the soldier's lines",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "セリフ",
+    "subtext": "he jokes about his fixed lines",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_043_ev",
+  "summary": "Contest day: weapon shop formulas; red wine from Domingo on the king's tab.",
+  "tone_profile": "casual",
+  "beats": [
+   {
+    "start_line_id": "c3_043_ev_001",
+    "end_line_id": "c3_043_ev_014",
+    "mood": "shop",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_043_ev_015",
+    "end_line_id": "c3_043_ev_023",
+    "mood": "wine",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Charged to the king's tab",
+   "Julio says smeel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_043_ev_023",
+    "resolved_subject": "Julio",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "ニヨイ",
+    "subtext": "smeel",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_067_np",
+  "summary": "Treasury guards; Ambisch has no dungeon.",
+  "tone_profile": "friendly, ironic",
+  "beats": [
+   {
+    "start_line_id": "c3_067_np_001",
+    "end_line_id": "c3_067_np_004",
+    "mood": "joke and contest",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_067_np_005",
+    "end_line_id": "c3_067_np_010",
+    "mood": "treasury",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "No jail because nobody commits crimes (dramatic irony: thieves are inside)",
+   "The relief guard is late, a rookie who may be lost"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_051_ev01",
+  "summary": "A maid flirts with Lodi; the children make him drink Ethos's medicine; he suggests Chris should cook.",
+  "tone_profile": "teasing",
+  "beats": [
+   {
+    "start_line_id": "c3_051_ev01_001",
+    "end_line_id": "c3_051_ev01_007",
+    "mood": "contestants",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_051_ev01_008",
+    "end_line_id": "c3_051_ev01_015",
+    "mood": "maid",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_051_ev01_016",
+    "end_line_id": "c3_051_ev01_037",
+    "mood": "medicine",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_051_ev01_038",
+    "end_line_id": "c3_051_ev01_040",
+    "mood": "the hook",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi is from Negar Island",
+   "Chris suspects he does not want to get well",
+   "Three contestants, dishes due by noon"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_051_ev01_031",
+    "resolved_subject": "Lodi",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "ドキッ",
+    "subtext": "caught",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_051_ev02",
+  "summary": "Lodi goads Chris into entering; prompts keep the player on route.",
+  "tone_profile": "stubborn comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_051_ev02_001",
+    "end_line_id": "c3_051_ev02_009",
+    "mood": "goading",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_051_ev02_010",
+    "end_line_id": "c3_051_ev02_019",
+    "mood": "prompts",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris enters out of pride",
+   "Julio got lost too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_051_ev02_014",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "don't you want him better",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_051_np",
+  "summary": "Chris pesters Giorno in the kitchen.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c3_051_np_001",
+    "end_line_id": "c3_051_np_011",
+    "mood": "questions",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_051_np_012",
+    "end_line_id": "c3_051_np_016",
+    "mood": "soldiers",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Last year's winner was a girl who made pudding",
+   "Soldier dreads Julio"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_052_ev01",
+  "summary": "Chris enters; rules; only rice, cabbage, rock salt and olive oil on hand; dish list.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c3_052_ev01_001",
+    "end_line_id": "c3_052_ev01_014",
+    "mood": "entry and rules",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_052_ev01_015",
+    "end_line_id": "c3_052_ev01_024",
+    "mood": "sending Julio",
+    "pacing_hint": "natural"
+   },
+   {
+    "start_line_id": "c3_052_ev01_025",
+    "end_line_id": "c3_052_ev01_032",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Dishes to the dining hall by noon",
+   "Ingredients only from town or castle",
+   "Chris starts cooking before knowing what she makes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_052_np01",
+  "summary": "Soldiers and Giorno cheer the entry.",
+  "tone_profile": "encouraging",
+  "beats": [
+   {
+    "start_line_id": "c3_052_np01_001",
+    "end_line_id": "c3_052_np01_011",
+    "mood": "cheers",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Condiments are at Anne's shop; vegetables from townsfolk"
+  ],
+  "cjk_notes": []
+ }
+]

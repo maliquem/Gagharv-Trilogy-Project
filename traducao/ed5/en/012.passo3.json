@@ -1,0 +1,501 @@
+[
+ {
+  "scene_id": "c0_m060_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m060_02_008: チラッと思った é o segundo pensamento de Yuto, completado em _009 (já estava perdido); o par funciona.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m232_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_12_018: 喝 é o berro que acorda soldado relaxado, e os dois 'No thank you' de _019/_020 respondem a ele.",
+  "issues": [
+   {
+    "line_id": "c0_m232_12_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'call at' é britânico. Sugestão: However, it appears that he did not visit the castle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_12_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'mind the place' é britânico. Sugestão: We've got to guard the place well while he's away, to live up to His Grace's trust.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_12_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'do a proper job of minding' é britânico. Sugestão: I hear His Grace has called off the trip to Rytom Island. ...And here I was all set to do a good job of watching over the place.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_12_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'the lot who' é britânico. Sugestão: I envy the fellows who went to the island.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m232_12_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: I hear the viscount's coming back to the castle. I'm sure it'll be cheerful again, just like before. All thanks to your playing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_15",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_15_005: Forte é discípulo antes de ser neto, na boca de McBain; ordem mantida.",
+  "issues": [
+   {
+    "line_id": "c2_m064_15_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 許せんな é indignação, não 'deviam se envergonhar'. Sugestão: What a pack of brutes. There's no excusing that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m064_15_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: o provérbio trocado não se entende de primeira. Sugestão: When bullies get their way, what's right goes out the window, eh... A truly disgraceful bunch.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_05_008: McBain defende a bronca; _009 e _011 lembram que o monstro ainda não foi vencido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_16",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_16_023: やめとこ é o ramo em que Forte decide não dar o pão; '(Better not.)' é curto e certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_09_013: a frase se parte em dois ids e _014 completa; o molde repete igual em _020/_021.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_03_001: お前 aqui é Egul falando ao mordomo, por isso McBain aparece na terceira pessoa.",
+  "issues": [
+   {
+    "line_id": "c0_m058_03_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'done for me' é britânico. Sugestão: If you hadn't sent Mr. McBain and the others, that monster might well have been the end of me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_10_010: o funcionário guarda a passagem como penhor e devolve na volta; sentido mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_04_016: McBain constata que Egul está sem soldados de confiança; o 'you' é Egul, correto.",
+  "issues": [
+   {
+    "line_id": "c0_m058_04_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: Please use that resonance stone's power to slay, in my stead, the monster that has made its lair on the Cave Path.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_04_030",
+    "kind": "voice",
+    "detail": "CORRIGIDO: britanismo 'got to'. Sugestão: ...Wherever could he have gotten to?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_11_027: ainda não vão ao cais porque falta se despedir de Altos; mantido.",
+  "issues": [
+   {
+    "line_id": "c2_m064_11_035",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'the lot' e 'run off my feet' são britânicos. Sugestão: All the men posted on Rytom Island came back at once. Oh, I'm swamped, just swamped.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_06_022: a responsabilidade é do soberano, Duque Peninsola, não de Riche; o inglês mantém a distinção com _023.",
+  "issues": [
+   {
+    "line_id": "c0_m058_06_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: We beat the big cave monster, but we can't stop the ones that keep popping up on the road, so it's not all good news.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_06_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'stick his oar in' é britânico. Sugestão: It's not for a drifter to stick his nose in.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_07_010: segunda carta (o relatório) pedida com cortesia; _011 e _012 esclarecem o que é.",
+  "issues": [
+   {
+    "line_id": "c0_m058_07_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'easier in body' é decalque. Sugestão: I'm all right. Perhaps because I'm relieved you've beaten the monster, I feel a good deal better.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_07_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: duas ressalvas empilhadas. Sugestão: I hate to add to your errand, but might I ask you to deliver this as well?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_07_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I am in your hands' não é o que se diz para よろしく頼む. Sugestão: I am counting on you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_01_028: アニキ vira 'big brother' em sentido figurado, sobre o visconde.",
+  "issues": [
+   {
+    "line_id": "c0_m054_01_009",
+    "kind": "address",
+    "detail": "CORRIGIDO: Edgar não é tio; os lotes aprovados dizem só 'Edgar'. Sugestão: Edgar.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_01_023",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'keeping well' é britânico. Sugestão: Oh, from Viscount Egul. Well, that's good of you. Was the viscount doing well?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_01_027",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar, you knew Viscount Egul?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_17",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_17_035: Dan brinca que McBain quer o cassino só para si; a malícia fica leve.",
+  "issues": [
+   {
+    "line_id": "c2_m064_17_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'go wash your faces and come back' é calque de 顔洗って出直す. Sugestão: Puttin' on like you're a party guest... We know you're fakes, so wise up and get outta here!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m064_17_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: calque de 出直してこい. Sugestão: I'm tellin' ya to beat it!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_03_005: McBain vai devolver a carta, não entregar; o inglês diz 'return'.",
+  "issues": [
+   {
+    "line_id": "c0_m054_03_002",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar, I'll help out once I'm back, so will you wait for me till then?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_03_007",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: I'm back, Edgar.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_03_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: シャオおじさん é 'Uncle Shao' no lote 007. Sugestão: So that's why you asked Uncle Shao and the others to put on a publicity show?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_03_019",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: You've had a hard time too, Edgar. I'm glad I came to help.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_03_027",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar, I'll help you the moment I get back, so will you wait for me till then?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_02_022: nem o Duque ousava contrariar Egul de frente; sujeito certo.",
+  "issues": [
+   {
+    "line_id": "c0_m054_02_001",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_02_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_02_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'keeping well' é britânico. Sugestão: Oh, from Viscount Egul. Well, that's good of you. Was the viscount doing well?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_02_020",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar, you knew Viscount Egul?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_02_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: シャオおじさん é 'Uncle Shao' no lote 007. Sugestão: So that's why you asked Uncle Shao and the others to put on a publicity show?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_02_034",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: You've had a hard time too, Edgar. I'm glad I came to help.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_18",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_18_003: quem agradece é quem recebeu o pão no porto, 'They asked me to thank you all'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_04_020: são velhos conhecidos de Old Mac; o pregão de Shao e Rachel segue rimado e sem nomes antes de _017.",
+  "issues": [
+   {
+    "line_id": "c0_m054_04_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: シャオおじさん é 'Uncle Shao' no lote 007. Sugestão: It's Uncle Shao and Rachel...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_19",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_19_016: o Duque prometeu romper com Riche; a troca de estado antes e depois fica clara.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_05_027: ぱんぱかぱーん é fanfarra que brinca com pão; agora o inglês traz 'bread' na fanfarra.",
+  "issues": [
+   {
+    "line_id": "c0_m054_05_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: What do you like? What do you like? What do you liiike? Meat, veggies, fish, fruit... A growing girl like you must find it hard to choose, eh?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_05_027",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: a fanfarra brinca com パン (pão). Sugestão: {S28}Bread-a-da-daaa!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_05_031",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: (Could it be Edgar's place...?)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_06_006: grito fixado 'McBaaain!'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_07_030: Rachel fala do pai (o pregão é instinto), e o inglês passa de 'your' para 'He' corretamente.",
+  "issues": [
+   {
+    "line_id": "c0_m054_07_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: So it seems it was Edgar who asked you and Shao to do the publicity.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_07_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: passa da caixa. Sugestão: It's an old habit of yours: with something on your mind, your heart's not in your playing. In short, your mental discipline is lacking.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_08_034: 代読 é o camarista ler no lugar do Duque e informar depois.",
+  "issues": [
+   {
+    "line_id": "c0_m054_08_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'You have our sympathy for' soa a pêsames. Sugestão: Your duties never seem to end, Your Grace.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_08_034",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 代読 é o camarista ler no lugar dele, não em voz alta para ele. Sugestão: Read it in my stead and report to me afterward.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_20",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_20_016: o amigo de Osga foi chefe da ilha e cumpriu o dever até o fim; nada além é revelado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_09_010: 問われて名乗るほど é a fórmula de palco de quem não vale nomear; Duque sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m054_10_014: a regra de artista (não tocar onde Shao falhou) fica explícita.",
+  "issues": [
+   {
+    "line_id": "c0_m054_10_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'a bit horrid' é britânico. Sugestão: But Forty, that Duke is pretty awful.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_10_008",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Let's go to Edgar's for now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_10_010",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Uncle' vetado para Edgar. Sugestão: Edgar's bakery is off to the west from here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_10_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: シャオおじさん é 'Uncle Shao' no lote 007. Sugestão: Then we'd better find Uncle Shao and Rachel. I wonder where they are?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_21",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_21_003: Lina repete o elogio dos adultos à ilha; a repetição é proposital.",
+  "issues": [
+   {
+    "line_id": "c2_m064_21_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'misters and misses' não se diz. Sugestão: While they waited for the ship, the big boys and girls who were passengers used to play with me lots.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m064_21_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'loads and loads' é britânico. Sugestão: Yeah, I'm sure lots and lots will come.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_08_022: os corações se desencontraram, mas Egul ainda acredita; tom contido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_05_018: o anúncio é que o ducado não fará mais negócios com Riche; 'Madame Lupusha' não é nomeada em fala aqui.",
+  "issues": [
+   {
+    "line_id": "c2_m064_05_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'and it's laughable' é decalque de 片腹痛い. Sugestão: I've held my tongue and listened, and what a joke it all is!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m064_05_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'cheeky' é britânico. Sugestão: Heh, mouthy old geezer. I'll make an example of ya and make it hurt.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_09_010: se as bolinhas não mudarem nada, o ducado acabou; _011 traz o levante pelo povo.",
+  "issues": [
+   {
+    "line_id": "c0_m058_09_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: narração é no passado, como _003. Sugestão: Balls of colored glass glittered inside.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m058_09_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'cracking good' é britânico. Sugestão: In other words, we put on a performance so good that, come what may, they're the ones saying, \"Please, let us recommend you.\"",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,347 @@
+[
+ {
+  "scene_id": "c3_043_np01",
+  "approved": true,
+  "summary": "Coleta de ingredientes leve e clara. Risco c3_043_np01_029: a piada chata das cenouras fica seca de propósito.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_043_np02",
+  "approved": true,
+  "summary": "Sabbat, soldados e Coles com voz própria. Risco c3_043_np02_018: \"they say\" continua a frase de 017.",
+  "issues": [
+   {
+    "line_id": "c3_043_np02_011",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: A Bíblia fixa a correção do Sabbat (cb_smeel). Sugestão: It's smell, not smeel. Bit of a country accent, there?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_052_np02",
+  "approved": true,
+  "summary": "Menu montado em pedaços lê bem com todos os pratos. Risco c3_052_np02_023: \"it is.\" cola após o nome do prato em \"All right, Beef Stew it is.\"",
+  "issues": [
+   {
+    "line_id": "c3_052_np02_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ご苦労さま agradece o que o Julio trouxe; \"Keep up\" manda continuar. Sugestão: Nice work.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_ev01",
+  "approved": true,
+  "summary": "Vizinhos generosos e Marthe ríspida. Risco c3_038_ev01_011: o peixe chega porque Bolt foi salva, e o inglês diz isso.",
+  "issues": [
+   {
+    "line_id": "c3_038_ev01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: だめだったらー é \"já disse que não\"; \"you can't\" não se liga a nada. Sugestão: I told you, no!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_ev02",
+  "approved": true,
+  "summary": "Fórmulas iguais às aprovadas. Risco c3_038_ev02_015: \"lots left over\" mantém que são sobras.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_038_np01",
+  "approved": true,
+  "summary": "Vila oferece comida com graça. Risco c3_038_np01_026: \"take it home to them\" mostra a pena do Verne sem explicar.",
+  "issues": [
+   {
+    "line_id": "c3_038_np01_018",
+    "kind": "address",
+    "detail": "CORRIGIDO: 婆さん é a mãe do Verne; \"the old lady\" lê-se como a esposa. Sugestão: The truth is, I made extra thinking Ma would eat with me, but it turns out she'd already had breakfast over at Gouda's.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_038_np02",
+  "approved": true,
+  "summary": "Trina explica a família sem confusão. Risco c3_038_np02_004: quem é filho, filha e onde come está certo.",
+  "issues": [
+   {
+    "line_id": "c3_038_np02_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Funny old business\" é britanismo. Sugestão: It's all muddled and odd, isn't it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_052_np03",
+  "approved": true,
+  "summary": "Lista com o mesmo molde do resto. Risco c3_052_np03_002: \"Fish & Shellfish\" é o rótulo curto de lista.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_063_np02",
+  "approved": true,
+  "summary": "Rainha gentil e Julio tropeçando. Risco c3_063_np02_004: a correção de うん para a negativa polida fica clara.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_063_ev01",
+  "approved": true,
+  "summary": "Receitas e livros em voz de contador, profecias fixas. Risco c3_063_ev01_012: nomes dos pratos iguais aos do menu.",
+  "issues": [
+   {
+    "line_id": "c3_063_ev01_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma narração de c3_061_ev01_029 e c3_062_ev_010. Sugestão: {x14}{LIMPA}{N}Magisa was sleeping peacefully.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_052_ev02",
+  "approved": true,
+  "summary": "Cozinha e lembrança do navio naturais; o prato montado lê bem. Risco c3_052_ev02_013: \"didn't teach her a thing\" é こりてない.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_053_ev01",
+  "approved": true,
+  "summary": "Soldado bronco sem revelar o nome. Risco c3_053_ev01_014: \"Don't you 'I knew it' me\" é o tique da Chris.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_053_ev02",
+  "approved": true,
+  "summary": "Ladrões disfarçados com vozes próprias. Risco c3_053_ev02_037: a ênfase em provar com cuidado sai em \"re-e-eally\".",
+  "issues": [
+   {
+    "line_id": "c3_053_ev02_011",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: 油を売る liga a bronca ao óleo do prato; \"goofing off\" deixa a resposta sem gancho. Sugestão: Goose. Where have you been, frittering away the time?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_053_ev02_012",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Responde ao gancho de c3_053_ev02_011. Sugestão: Fritters? Don't get me started. The trouble with that dish is way too much oil.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_053_ev02_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Spot on\" é britanismo. Sugestão: Perfect. Dee-licious.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_053_ev03",
+  "approved": true,
+  "summary": "Surpresa de Giorno e narração calma. Risco c3_053_ev03_011: a ordem dos acontecimentos está inteira.",
+  "issues": [
+   {
+    "line_id": "c3_053_ev03_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: うそ é espanto; o Julio não chama o Giorno de mentiroso. Sugestão: You're joking.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_054_ev01",
+  "approved": true,
+  "summary": "Cerimônia formal, pensamento do Julio entre parênteses. Risco c3_054_ev01_010: \"at her own earnest request\" é 本人のたっての希望.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_054_ev02",
+  "approved": true,
+  "summary": "Resultado montado em pedaços lê bem com cada prato e nome. Risco c3_054_ev02_015: a vírgula cola entre prato e nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_054_ev03",
+  "approved": true,
+  "summary": "Alegria de Goose e o flagrante funcionam. Risco c3_054_ev03_033: o mal-entendido do Alfred sobre o lugar fica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_054_ev04",
+  "approved": true,
+  "summary": "Exposição rápida e cômica. Risco c3_054_ev04_005: \"the jig's up\" é バレちゃ仕方ない.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_055_ev01",
+  "approved": true,
+  "summary": "Perseguição e nariz do Lodi claros. Risco c3_055_ev01_028: a bravata do espadachim prepara a réplica do Julio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_055_np",
+  "approved": true,
+  "summary": "Relatos curtos corretos. Risco c3_055_np_011: os dois encontros anteriores (vila e navio) estão certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_055_ev02",
+  "approved": true,
+  "summary": "Saco de tralha e fim da dupla com ritmo. Risco c3_055_ev02_030: a chuva de insultos infantis tem cadência.",
+  "issues": [
+   {
+    "line_id": "c3_055_ev02_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 今日という今日は é \"desta vez chega\"; \"Today of all days\" é decalque. Sugestão: Goose. Sorry, but we're through as partners. This time even I've had it with you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_055_ev03",
+  "approved": true,
+  "summary": "Busca e frases montadas leem bem. Risco c3_055_ev03_023: o pó de dormir do Mr. Heston fica como pista.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_064_ev01",
+  "approved": true,
+  "summary": "Morrison formal, prêmios por colocação. Risco c3_064_ev01_008: ataque comum contra magia bem separados.",
+  "issues": [
+   {
+    "line_id": "c3_064_ev01_013",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A regra é \"!?\", nunca \"?!\". Sugestão: R-r-really!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_044_ev",
+  "approved": true,
+  "summary": "Despedida e loja iguais às aprovadas. Risco c3_044_ev_001: a saída pelo oeste para Udor está certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_044_np",
+  "approved": true,
+  "summary": "Conversa sobre os Shinon e os ingredientes. Risco c3_044_np_011: o encontro na saída da vila está certo.",
+  "issues": [
+   {
+    "line_id": "c3_044_np_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Julio, you and your friends\" para duas crianças soa errado. Sugestão: So do take care, both of you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_039_ev",
+  "approved": true,
+  "summary": "Fórmulas e despedida corretas. Risco c3_039_ev_026: o próximo destino, Sharine de Sifur, está certo.",
+  "issues": [
+   {
+    "line_id": "c3_039_ev_029",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ちょっとね responde a \"você voltou?\"; \"A little\" não responde. Sugestão: Sort of.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_039_np",
+  "approved": true,
+  "summary": "Noivado gaguejado e Knox de olho na Iver. Risco c3_039_np_006: Rio não é neto da Marthe.",
+  "issues": [
+   {
+    "line_id": "c3_039_np_005",
+    "kind": "address",
+    "detail": "CORRIGIDO: 婆さん é a mãe do Gouda. Sugestão: I wonder if Ma will be eating at my place today.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_039_np_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: 婆さん é a mãe do Verne. Sugestão: I wonder if Ma will be eating at my place today.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_039_np_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"like a bullet\" num mundo sem armas de mão. Sugestão: where has Rio gotten to? Honestly, that boy shoots off like an arrow and never comes back...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_039_np_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: このたび é a abertura de um anúncio; \"this time\" é decalque. Sugestão: Th-th-the news is, Anne and I have...!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_056_ev",
+  "approved": true,
+  "summary": "Despedida terna com provocação. Risco c3_056_ev_015: o conselho do Lodi sobre não confiar demais na própria força está inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_056_np",
+  "approved": true,
+  "summary": "Despedidas curtas corretas. Risco c3_056_np_005: convite do Giorno no registro formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_064_ev02",
+  "approved": true,
+  "summary": "Escolta oferecida e certificado montado em pedaços lê bem. Risco c3_064_ev02_021: \"certificate.\" fecha cada colocação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_064_ev03",
+  "approved": true,
+  "summary": "Morrison entra com a fórmula fixa e a despedida é terna. Risco c3_064_ev03_012: Morrison fala simples com a Magisa.",
+  "issues": [
+   {
+    "line_id": "c3_064_ev03_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"for my share\" é decalque de 私の分も. Sugestão: Please, help Chris and Julio on my behalf as well.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_065_np01",
+  "approved": true,
+  "summary": "Visitas de volta com vozes separadas. Risco c3_065_np01_031: a frase partida em 030 e 031 lê inteira.",
+  "issues": [
+   {
+    "line_id": "c3_065_np01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"so much as a hair\" não é a expressão. Sugestão: We haven't seen hide nor hair of that thief from the contest since.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_np01_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"go home once\" é decalque de １度. Sugestão: But your parents back home must surely be worried. Finish your pilgrimage quickly, go home first, and then come for a nice long visit.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_np01_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 頑張ってね na despedida é desejar sorte. Sugestão: I think you'll be able to learn all sorts of things in Oldos, Chris. Good luck.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_065_np02",
+  "approved": true,
+  "summary": "Elogio aos livros e o deboche da Chris. Risco c3_065_np02_006: \"soapbox speech\" substitui a paródia do concurso de oratória.",
+  "issues": []
+ }
+]

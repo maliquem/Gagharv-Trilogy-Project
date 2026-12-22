@@ -1,0 +1,913 @@
+c3_043_np01_001	You're looking for ingredients?
+c3_043_np01_002	Then of course you'll be using wine, won't you?
+c3_043_np01_003	There's just something elegant about a dish made with wine.
+c3_043_np01_004	I'm working on my dish for the contest. It's almost done.
+c3_043_np01_005	Hey, this is a funny thing to ask, but do you have anything left over?
+c3_043_np01_006	Let me see... You can take the tomato puree if you like.
+c3_043_np01_007	Thanks. I'll take it.
+c3_043_np01_008	{x14}Julio got some tomato puree.
+c3_043_np01_009	Thank you.
+c3_043_np01_010	Good luck.
+c3_043_np01_011	I will.
+c3_043_np01_012	There, it's nearly finished. I'm pretty confident this time.
+c3_043_np01_013	{x14}Noia was munching on an onion.
+c3_043_np01_014	Onions are just the thing when you've caught a cold.
+c3_043_np01_015	I've got lots of them. Want me to give you a few, too?
+c3_043_np01_016	Huh? You'd really give me some?
+c3_043_np01_017	Thank you!
+c3_043_np01_018	Hey now, that's a lot of joy over a few onions, isn't it?
+c3_043_np01_019	Go on, take as many as you like.
+c3_043_np01_020	{x14}Julio got some onions.
+c3_043_np01_021	Thank you.
+c3_043_np01_022	Yep. Onions are good for your health.
+c3_043_np01_023	You want something you can cook with?
+c3_043_np01_024	Well, sure, I'd give you anything I had, but about all I've got in the house right now is carrots.
+c3_043_np01_025	Huh?
+c3_043_np01_026	Yippeee!
+c3_043_np01_027	You've got carrots.
+c3_043_np01_028	Yeah. Here, one, two, three, take as many as you like.
+c3_043_np01_029	By the way, one carrot, two carrots, three carrots... it's carrots all the way.
+c3_043_np01_030	That's funny.
+c3_043_np01_031	{x14}Julio got some carrots.
+c3_043_np01_032	Thank you.
+c3_043_np01_033	You're welcome.
+c3_043_np01_034	Try eating a carrot right in front of a horse. It's a lot of fun.
+c3_043_np01_035	So, is Lodi all well again now?
+c3_043_np01_036	Yeah, he's a lot better.
+c3_043_np02_001	Excuse me, if you have anything that would do for cooking, could you spare me some?
+c3_043_np02_002	I baked some potatoes and ate them just now.
+c3_043_np02_003	I thought so.
+c3_043_np02_004	I've got nothing fancy, but I do have spuds. Spuds, now.
+c3_043_np02_005	Yeah, that's the stuff.
+c3_043_np02_006	If plain potatoes will do, take some along.
+c3_043_np02_007	{x14}Julio got some potatoes.
+c3_043_np02_008	Thank you.
+c3_043_np02_009	When you bake spuds, they give off a mighty good smell.
+c3_043_np02_010	Yeah. It's a nice smeel.
+c3_043_np02_011	It's smell, not smeel. Bit of a country accent, there?
+c3_043_np02_012	Is it?
+c3_043_np02_013	Out looking for ingredients?
+c3_043_np02_014	Come to think of it,
+c3_043_np02_015	I hear Verne has laid in a lot of beef. Why don't you drop by?
+c3_043_np02_016	Out looking for ingredients?
+c3_043_np02_017	Come to think of it,
+c3_043_np02_018	they say Gouda is fussy about seafood, and he's always having fresh fish and shellfish sent up from Bolt.
+c3_043_np02_019	What? Miss Chris is entering the cooking contest? Home cooking by our little hero, hm... I would dearly love to try it myself.
+c3_043_np02_020	The only people who enter the cooking contest are ones who are sure of their skills. Don't let them beat you. Go for a prize!
+c3_043_np02_021	{x14}Coles was walking along, munching on something.
+c3_043_np02_022	A closer look showed that it was celery.
+c3_043_np02_023	Say, why are you munching on celery?
+c3_043_np02_024	Why, would you like a munch too?
+c3_043_np02_025	Huh?
+c3_043_np02_026	No, I mean, why are you munching on celery?
+c3_043_np02_027	Greens are good for you. Come on, I'll share a bit, so give it a try.
+c3_043_np02_028	All right.
+c3_043_np02_029	{x14}Julio got some celery.
+c3_043_np02_030	Thank you.
+c3_043_np02_031	Now you're my celery buddy, too.
+c3_052_np02_001	There isn't much time before noon. Hurry and find me those ingredients.
+c3_052_np02_002	Nice work.
+c3_052_np02_003	Look what I found.
+c3_052_np02_004	{x14}{LIMPA}{N}Julio handed Chris the ingredients he had found.
+c3_052_np02_005	How much have we got so far?
+c3_052_np02_006	This is all the ingredients we have right now.
+c3_052_np02_007	Let's see, this much should be plenty.
+c3_052_np02_008	Now then, shall I start cooking in earnest?
+c3_052_np02_009	With just a little something more, I could make a much fancier dish.
+c3_052_np02_010	But we don't have much time, either, so maybe I'll make something out of what's here.
+c3_052_np02_011	Yes. Let's cook.
+c3_052_np02_012	Let's look for more ingredients.
+c3_052_np02_013	What shall I make?
+c3_052_np02_014	Tomato Stew
+c3_052_np02_015	Beef Tomato Stew
+c3_052_np02_016	Borscht
+c3_052_np02_017	Beef Stew
+c3_052_np02_018	Bouillabaisse
+c3_052_np02_019	Beef Curry
+c3_052_np02_020	Seafood Curry
+c3_052_np02_021	Beef in Red Wine
+c3_052_np02_022	All right,
+c3_052_np02_023	it is.
+c3_052_np02_024	You wait around here somewhere, Julio.
+c3_052_np02_025	So I shouldn't cook yet? Then, sorry, but
+c3_052_np02_026	Right. Well, sorry to ask, but
+c3_052_np02_027	go make another round and gather some more ingredients.
+c3_052_np02_028	This still isn't enough.
+c3_052_np02_029	Go and see if you can't find something else.
+c3_052_np02_030	{x18}{LIMPA}Ingredients So Far{N}
+c3_052_np02_031	{x14}Tomato Puree
+c3_052_np02_032	{x14}Onions
+c3_052_np02_033	{x14}Carrots
+c3_052_np02_034	{x14}Celery
+c3_052_np02_035	{x14}Potatoes
+c3_052_np02_036	{x14}Red Wine
+c3_052_np02_037	{x14}Garlic
+c3_052_np02_038	{x14}Olive Oil
+c3_052_np02_039	{x14}Spices
+c3_052_np02_040	{x14}Rock Salt
+c3_038_ev01_001	Oh?
+c3_038_ev01_002	You're friends of the king, aren't you?
+c3_038_ev01_003	Thank you for everything at Bolt.
+c3_038_ev01_004	Leaving town already? You shouldn't shut us out like that.
+c3_038_ev01_005	I'm not letting you through. Stay in town a while longer and take it easy.
+c3_038_ev01_006	Um, this is a funny thing to ask, but if you have anything that would do for cooking, could you maybe spare some?
+c3_038_ev01_007	Ingredients for cooking?
+c3_038_ev01_008	Yeah.
+c3_038_ev01_009	I've got some fish that just came in from Bolt. We can't eat it all anyway, so I was about to pass it around to the neighbors.
+c3_038_ev01_010	There's shellfish, too.
+c3_038_ev01_011	Go on, take the fish and shellfish. When you come right down to it, it's thanks to you protecting Bolt that fish still gets to us.
+c3_038_ev01_012	Use it, and don't be shy.
+c3_038_ev01_013	{x14}{LIMPA}{N}Julio got some fish and shellfish.
+c3_038_ev01_014	Thank you.
+c3_038_ev01_015	It's all fresh, so you're sure to make something tasty.
+c3_038_ev01_016	Hi.
+c3_038_ev01_017	Gran's busy right now making her dish for the cooking contest.
+c3_038_ev01_018	If you want something, come back later.
+c3_038_ev01_019	{x14}{LIMPA}{N}There was a strange smell.
+c3_038_ev01_020	Something stinks, doesn't it?
+c3_038_ev01_021	It's garlic. Builds up your strength!
+c3_038_ev01_022	Rio! You're breaking my concentration.
+c3_038_ev01_023	How long are you going to stand there blabbing!
+c3_038_ev01_024	Your granny's scary...
+c3_038_ev01_025	Here, if garlic's such a novelty to you, you can have some.
+c3_038_ev01_026	{x14}{LIMPA}{N}Julio got some garlic.
+c3_038_ev01_027	Thank you.
+c3_038_ev01_028	I told you, no!
+c3_038_ev01_029	You'll put Gran in a bad mood, so go somewhere else already.
+c3_038_ev01_030	Here you are. Spices, saffron, demi-glace sauce, yogurt. You can take the lot.
+c3_038_ev01_031	Thank you.
+c3_038_ev01_032	{x14}{LIMPA}{N}Julio got spices, saffron, demi-glace sauce, and yogurt.
+c3_038_ev01_033	Now, what would you like, I wonder?
+c3_038_ev01_034	Welcome.
+c3_038_ev01_035	We carry all sorts of things here. Some may not look very useful at first glance, but there isn't one you'll be sorry to have.
+c3_038_ev01_036	Please, take a look at our goods.
+c3_038_ev02_001	What may I get for you?
+c3_038_ev02_002	{ITEM}, is it? That will be {PRECO}.
+c3_038_ev02_003	What would you like us to take off your hands?
+c3_038_ev02_004	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c3_038_ev02_005	Changing money, is it? It comes to 15 pia to the goa. Will that do?
+c3_038_ev02_006	I shall pay you {NUM}.
+c3_038_ev02_007	That comes to {NUM} in all.
+c3_038_ev02_008	When you have saved up some lapica, please come again.
+c3_038_ev02_009	Is there anything else you need?
+c3_038_ev02_010	Thank you very much.
+c3_038_ev02_011	If there's ever anything else, I hope you'll come to us.
+c3_038_ev02_012	Welcome. What can I get for you?
+c3_038_ev02_013	Do you sell spices or anything for cooking?
+c3_038_ev02_014	Oh, you're going to cook?
+c3_038_ev02_015	In that case, I have lots left over, so I'll share some with you.
+c3_038_ev02_016	Huh, really?
+c3_038_ev02_017	Welcome to the Chapel.
+c3_038_ev02_018	Who wishes to learn magic?
+c3_038_ev02_019	Which spell do you wish for?
+c3_038_ev02_020	{MAGIA}, is it? I shall grant it to you.
+c3_038_ev02_021	I pray that this spell will be of help to you on your journey.
+c3_038_ev02_022	Please come again.
+c3_038_ev02_023	Oh, what is it?
+c3_038_ev02_024	Hello.
+c3_038_ev02_025	Yeees.
+c3_038_np01_001	It makes for a fancy dish, but if you've got curry spice, add yogurt and coconut milk and you can make Seafood Curry.
+c3_038_np01_002	Oh, you're looking for cooking ingredients? Well, you came at just the right time.
+c3_038_np01_003	I'll give you these beets I dug up from the field just this morning. With these, your dish can't miss.
+c3_038_np01_004	{x14}{LIMPA}{N}Julio got some beets.
+c3_038_np01_005	Thank you.
+c3_038_np01_006	Use those beets to make something healthy.
+c3_038_np01_007	What am I going to do? I made too much sour cream, and now I've got all this left.
+c3_038_np01_008	Um, if it's all right with you, could you maybe give me a little...?
+c3_038_np01_009	My, asking for cream. What a child you are.
+c3_038_np01_010	...
+c3_038_np01_011	It isn't sweet like ice cream, you know. If you still want it, you can have it.
+c3_038_np01_012	Yes, I'll take it.
+c3_038_np01_013	{x14}{LIMPA}{N}Julio got some sour cream.
+c3_038_np01_014	Thank you.
+c3_038_np01_015	If you're cooking with sour cream, you can stew it with meat, beets, and cabbage to make Borscht.
+c3_038_np01_016	Whew. I can't eat another bite.
+c3_038_np01_017	I may love beef, but a bellyful of it first thing in the morning is hard going.
+c3_038_np01_018	The truth is, I made extra thinking Ma would eat with me, but it turns out she'd already had breakfast over at Gouda's.
+c3_038_np01_019	How about it, won't you have a little before you go?
+c3_038_np01_020	Could I take it home with me instead?
+c3_038_np01_021	Huh?
+c3_038_np01_022	...You've had a hard time of it, haven't you?
+c3_038_np01_023	Sure, sure. Take as much as you like.
+c3_038_np01_024	{x14}{LIMPA}{N}Julio got some beef.
+c3_038_np01_025	Thank you.
+c3_038_np01_026	Never mind that, just hurry and take it home to them.
+c3_038_np01_027	Was the beef good?
+c3_038_np01_028	Oh, dear me. You could have just called to me from across the table.
+c3_038_np01_029	Oh, it's you two. Come in. Knox tells such fun stories. I could listen to him forever and never get tired of it.
+c3_038_np01_030	Maybe I'll bake Knox some cookies next time.
+c3_038_np01_031	Oh, I'm sorry. I got so caught up in chatting. Were you shopping for something?
+c3_038_np01_032	Then come this way.
+c3_038_np01_033	Just call me if there's anything you need.
+c3_038_np01_034	Right about now, the people entering the cooking contest must be hard at work on their dishes.
+c3_038_np01_035	Thank you. It's all thanks to you two.
+c3_038_np01_036	Miss Anne really is lovely. Getting to have tea with Miss Anne... I'm so happy.
+c3_038_np02_001	Cooking ingredients?
+c3_038_np02_002	Let's see. Verne likes beef, and Gouda likes fish. Drop by those two houses, and I expect you can get your hands on beef and fish.
+c3_038_np02_003	By the way,
+c3_038_np02_004	Verne and Gouda are my sons, you see. Rene is Verne's daughter, but she likes fish. So Rene takes her meals at Gouda's.
+c3_038_np02_005	And me, I like meat and fish both, so I decide which house to eat at depending on how I feel that day.
+c3_038_np02_006	It's all muddled and odd, isn't it?
+c3_038_np02_007	If you've got fish and shellfish, add some saffron and you can make Bouillabaisse.
+c3_052_np03_001	{x14}Beef
+c3_052_np03_002	{x14}Fish & Shellfish
+c3_052_np03_003	{x14}Cabbage
+c3_052_np03_004	{x14}Demi-Glace Sauce
+c3_052_np03_005	{x14}Beets
+c3_052_np03_006	{x14}Sour Cream
+c3_052_np03_007	{x14}Saffron
+c3_052_np03_008	{x14}Curry Spice
+c3_052_np03_009	{x14}Coconut Milk
+c3_052_np03_010	{x14}Yogurt
+c3_052_np03_011	{N}
+c3_052_np03_012	
+c3_063_np02_001	Oh, Julio. Hello.
+c3_063_np02_002	Y-Y-Your Majesty. Hello.
+c3_063_np02_003	Isn't Chris with you today?
+c3_063_np02_004	Nope. Uh, I mean, no, ma'am.
+c3_063_np02_005	Chris ended up entering the cooking contest.
+c3_063_np02_006	My, that's something to look forward to.
+c3_063_np02_007	In that case, I have just the thing.
+c3_063_np02_008	Huh?
+c3_063_np02_009	A rare spice arrived from Menarth only this morning. If you like, please use that, too.
+c3_063_np02_010	I've given it to the maid in the room across from the audience chamber, so feel free to use as much as you please.
+c3_063_np02_011	Thank you, Your Majesty.
+c3_063_np02_012	I can't wait to see what sort of dish it turns out to be.
+c3_063_np02_013	Are you looking for something?
+c3_063_np02_014	Do you have any books on cooking?
+c3_063_np02_015	Ah. In that case, I am sure there is one right here.
+c3_063_np02_016	This is the library of Amdera Castle.
+c3_063_np02_017	It holds works on the history of Ambisch, along with books gathered from all over Tirasweel.
+c3_063_np02_018	Please, browse as you please.
+c3_063_ev01_001	...
+c3_063_ev01_002	Let me see, I believe it was somewhere around here...
+c3_063_ev01_003	Oh. Here it is.
+c3_063_ev01_004	There you are. This is the one.
+c3_063_ev01_005	Thank you.
+c3_063_ev01_006	{x14}Read it again?
+c3_063_ev01_007	Thank you.
+c3_063_ev01_008	I shall leave the book here, so please look through it whenever you like.
+c3_063_ev01_009	{x14}The words "Joy of Cooking" were written on the spine. Julio opened the book.
+c3_063_ev01_010	{x18}{LIMPA}The Ten Basic Ingredients{N}{x1F}Tomato puree. Onions. Carrots. Celery.{N}Potatoes. Red wine. Garlic. Olive oil.{N}Spices. Rock salt.
+c3_063_ev01_011	{LIMPA}These ingredients alone will make a Tomato Stew. But for those who wish to enjoy cooking even more, let us add a few things to the basics and try a dish one rank higher.
+c3_063_ev01_012	{LIMPA}The basic ingredients plus beef will make "Beef Tomato Stew" or "Beef in Red Wine." The basic ingredients plus beets (red turnips), cabbage, and sour cream will make "Borscht."
+c3_063_ev01_013	{LIMPA}The basic ingredients plus beef and demi-glace sauce will make "Beef Stew." The basic ingredients plus saffron, fish, and shellfish will make "Bouillabaisse."
+c3_063_ev01_014	{LIMPA}The basic ingredients plus beef, curry spice, coconut milk, and yogurt will make "Beef Curry." Use fish and shellfish in place of the beef, and you will have a truly delicious "Seafood Curry."
+c3_063_ev01_015	{LIMPA}Now you, too, are a master cook. Do try this wonderful harmony of flavors for yourself.{N}Giorno Gourmet, Culinary Advisor to Ambisch Castle
+c3_063_ev01_016	Oh, Julio. Isn't Chris with you?
+c3_063_ev01_017	She's entering the cooking contest, so she's hard at work in the kitchen.
+c3_063_ev01_018	Oh, is that so?
+c3_063_ev01_019	I have just the thing.
+c3_063_ev01_020	Someone brought me coconut milk as a get-well present. Please use it in Chris's dish.
+c3_063_ev01_021	{x14}Julio got some coconut milk.
+c3_063_ev01_022	Thank you, Magisa.
+c3_063_ev01_023	I'm sure Chris will make something delicious.
+c3_063_ev01_024	{x14}{LIMPA}{N}Magisa was sleeping peacefully.
+c3_063_ev01_025	{x14}There was a book with "Lake of Amdera" written on its spine.
+c3_063_ev01_026	Julio picked it up and opened it.
+c3_063_ev01_027	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as big as a mountain range. Having beaten the great serpent, the giant once hoisted it onto his shoulders and raised a shout of victory.
+c3_063_ev01_028	{LIMPA}It is said that the lake was born of the weight he bore at that moment. The giant then laid the great serpent down to sprawl along the southern border of Ambisch. There it became the great mountain range of Ambisch.
+c3_063_ev01_029	{LIMPA}{N}Water filled the giant's footprint, and it became a beautiful lake, clear and blue.
+c3_063_ev01_030	{x14}There was a book with "Words of the White Witch" written on its spine.
+c3_063_ev01_031	Julio picked it up and opened it.
+c3_063_ev01_032	{x1F}{LIMPA}Her name was Gerd. She walked the length and breadth of Tirasweel, left behind words of ill omen, and vanished. She was young, a girl not yet twenty, and because of her silver-white hair, people in time came to call her the White Witch.
+c3_063_ev01_033	{LIMPA}"The mountain of woe shall rise from the sea and turn the capital to rubble." These words of Gerd's survive along the east coast of Menarth and all across Ambisch. Scholars take the mountain that rises from the sea to mean a new island thrown up by an earthquake.
+c3_063_ev01_034	{LIMPA}"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is named as the source of the evil, but unlike the former mountain, this one defies interpretation.
+c3_063_ev01_035	{LIMPA}There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.
+c3_052_ev02_001	Hey, can you really cook?
+c3_052_ev02_002	Leave it to me. I'll be fine. You ate my cooking on the Hawk's Talon, didn't you?
+c3_052_ev02_003	That's why I'm worried.
+c3_052_ev02_004	Did you say something just now?
+c3_052_ev02_005	N-no...
+c3_052_ev02_006	{x14}{LIMPA}{N}Chris cooked with a deft hand.
+c3_052_ev02_007	{N}Julio was a little impressed to see her like that.
+c3_052_ev02_008	{N}A delicious smell spread through the kitchen.
+c3_052_ev02_009	It's done. Chris's own special
+c3_052_ev02_010	.
+c3_052_ev02_011	Now, let's go and get Giorno.
+c3_052_ev02_012	Is Chris going to be all right with this?
+c3_052_ev02_013	W-well... I don't think the Hawk's Talon taught her a thing.
+c3_052_ev02_014	What happened on the Hawk's Talon?
+c3_052_ev02_015	She cooked for us on the ship, and, well...
+c3_052_ev02_016	Oh, well. Whatever happens, happens.
+c3_052_ev02_017	She can talk as tough as she likes, but Chris is still a girl. You be there for her, Julio.
+c3_053_ev01_001	Fwaaah... ah... aaaah...
+c3_053_ev01_002	I'm bored stiff.
+c3_053_ev01_003	Hm?
+c3_053_ev01_004	That's... the smell of grub.
+c3_053_ev01_005	It's coming from the kitchen.
+c3_053_ev01_006	What, nobody here? That's just asking for trouble.
+c3_053_ev01_007	Ha, listen to me.
+c3_053_ev01_008	Smells not half bad, but how does it taste, I wonder...
+c3_053_ev01_009	The food's ready!
+c3_053_ev01_010	Is that so?
+c3_053_ev01_011	Then you have tasted it thoroughly and all is well?
+c3_053_ev01_012	Now that you mention it, I forgot. I haven't tasted it at all.
+c3_053_ev01_013	I knew it.
+c3_053_ev01_014	Don't you "I knew it" me.
+c3_053_ev01_015	A cook at my level gets it just right the first time, without ever tasting it.
+c3_053_ev01_016	I wonder...
+c3_053_ev01_017	Well now, yours truly will give it a taste for you. Let's see how it is...
+c3_053_ev01_018	{x14}{LIMPA}{N}The soldier took a tiny lick from the pot.
+c3_053_ev01_019	Hmmm...
+c3_053_ev01_020	...
+c3_053_ev01_021	...Mmmm.
+c3_053_ev01_022	Ptooey!
+c3_053_ev01_023	...That's naaasty. ...What is this stuff?
+c3_053_ev01_024	It tastes horrible.
+c3_053_ev01_025	When I come across cooking like this, I just can't keep my mouth shut.
+c3_053_ev01_026	Are you quite certain that you do not need to taste it?
+c3_053_ev01_027	It's fine.
+c3_053_ev01_028	If you tasted it, you might just keel over. Ha ha ha!
+c3_053_ev01_029	And what's that supposed to mean?
+c3_053_ev01_030	...
+c3_053_ev01_031	I mean, really, who's going to eat food like this? A person ought to take cooking more seriously.
+c3_053_ev01_032	This has way too much oil, so it's heavy. You've got to bring out the flavor of what goes in, and coax out the subtle touch of the spices.
+c3_053_ev01_033	Well, talking to myself won't get me anywhere. Guess I'll fix it up a bit.
+c3_053_ev02_001	Spices and rock salt, we've got. Water... where's the water. Whoops. Oh, this much will do the trick.
+c3_053_ev02_002	Now you do this, see. Gently... there you go. Like so. A little sprinkle.
+c3_053_ev02_003	Let it come to a boil, bubble, bubble, bubble.
+c3_053_ev02_004	Right, that'll do it.
+c3_053_ev02_005	{x14}{LIMPA}{N}The soldier took a tiny lick from the pot.
+c3_053_ev02_006	Hmmm...
+c3_053_ev02_007	...
+c3_053_ev02_008	Perfect. Dee-licious.
+c3_053_ev02_009	And that's how it's done.
+c3_053_ev02_010	Uh-oh, if I don't get back to my post, they'll get suspicious.
+c3_053_ev02_011	Goose. Where have you been, frittering away the time?
+c3_053_ev02_012	Fritters? Don't get me started. The trouble with that dish is way too much oil.
+c3_053_ev02_013	Huh?
+c3_053_ev02_014	Are you half asleep? What's this nonsense you're spouting?
+c3_053_ev02_015	Oh, uh, sorry. Never mind me.
+c3_053_ev02_016	The cooking contest is about to start. Once all the bigwigs are in the dining hall, we grab the treasure in the cellar and scram.
+c3_053_ev02_017	Yeah, leave it to me.
+c3_053_ev02_018	I've got beds to make on the second floor, so I'm off. And don't you doze off.
+c3_053_ev02_019	I'll be right back once the contest gets going.
+c3_053_ev02_020	Yeah, yeah.
+c3_053_ev02_021	Shara. That getup looks pretty good on you.
+c3_053_ev02_022	Shh! Shh!
+c3_053_ev02_023	The others should be arriving with their dishes before long.
+c3_053_ev02_024	Come, let us go to the kitchen and see to the plating and such.
+c3_053_ev02_025	Coming.
+c3_053_ev02_026	Huh...?
+c3_053_ev02_027	That lady. I feel like I've seen her somewhere before...
+c3_053_ev02_028	Oh, really?
+c3_053_ev02_029	Where?
+c3_053_ev02_030	Hmm. I can't remember.
+c3_053_ev02_031	She probably just looks like somebody else.
+c3_053_ev02_032	Come on, we have to plate the food.
+c3_053_ev02_033	Yeah.
+c3_053_ev02_034	Might I perhaps be permitted to taste it first?
+c3_053_ev02_035	It is, after all, going to pass His Majesty's lips.
+c3_053_ev02_036	Oh, that's the poison-tasting thing.
+c3_053_ev02_037	Yeah. You'd better do that really, re-e-eally carefully.
+c3_053_ev02_038	Be my guest!
+c3_053_ev02_039	Then, if you will excuse me.
+c3_053_ev03_001	{x14}{N}Giorno took a tiny lick from the pot.
+c3_053_ev03_002	...
+c3_053_ev03_003	...!?
+c3_053_ev03_004	Mm, this is...
+c3_053_ev03_005	This is magnificent!
+c3_053_ev03_006	You're joking.
+c3_053_ev03_007	What did I tell you?
+c3_053_ev03_008	This is delicious. A splendid flavor. A dish like this could be served anywhere without the least embarrassment.
+c3_053_ev03_009	Pardon me. Master Giorno, the people entering the cooking contest should be arriving about now.
+c3_053_ev03_010	Yes, everything is ready on our end. We can begin at any time.
+c3_053_ev03_011	{x14}Chris's dish, too, was safely finished. Before long, the other entrants came to the castle, each carrying the dish they were proudest of. Alf and the queen took their seats, and at last the cooking contest began.
+c3_054_ev01_001	Very well, let us begin.
+c3_054_ev01_002	Show the entrants in.
+c3_054_ev01_003	Please, do come in.
+c3_054_ev01_004	Ah, curtains. How very thoughtful.
+c3_054_ev01_005	We now open the cooking contest hosted by the nation of Ambisch.
+c3_054_ev01_006	Your Majesty, your address, if you please.
+c3_054_ev01_007	Today's cooking contest is held to commemorate our having safely defended Ambisch from the attack of Galga.
+c3_054_ev01_008	As a special judge, we welcome Julio, who fought alongside us for our sake at Bolt.
+c3_054_ev01_009	Everyone, let us see the full measure of the cooking skills you have honed day by day.
+c3_054_ev01_010	Also taking part, at her own earnest request, is Chris, who together with Julio lent us her aid at Bolt.
+c3_054_ev01_011	From what I hear from Giorno, Chris's cooking is quite splendid as well. I am looking forward to it.
+c3_054_ev01_012	Allow me to explain how the judging will be done.
+c3_054_ev01_013	There are four judges: King Alf, Queen Jolina, Master Julio, and myself. We shall taste each dish and then deliberate.
+c3_054_ev01_014	We have splendid prizes prepared, so please look forward to them. And now, let us begin.
+c3_054_ev01_015	Hm?
+c3_054_ev01_016	(Good...?)
+c3_054_ev01_017	(I can't believe Chris's cooking is this delicious...)
+c3_054_ev01_018	That's weird.
+c3_054_ev01_019	What's so weird?
+c3_054_ev01_020	Huh? Oh, no, it's just, um...
+c3_054_ev01_021	The judging will take a little while, so would all the entrants please take a seat and wait.
+c3_054_ev01_022	My, every one of them tastes wonderful.
+c3_054_ev01_023	Quite so, Your Majesty.
+c3_054_ev01_024	They were all so good. Funny, even Chris's was pretty good.
+c3_054_ev01_025	Hm, it is hard to choose between them.
+c3_054_ev01_026	Yes, it's a difficult choice.
+c3_054_ev01_027	Whisper, whisper, whisper...
+c3_054_ev01_028	Psst, psst, psst...
+c3_054_ev01_029	Hm, hm...
+c3_054_ev01_030	Very well, that should do.
+c3_054_ev01_031	Then that is what we shall do.
+c3_054_ev02_001	Thank you for waiting. The judges have reached their decision.
+c3_054_ev02_002	Now, Your Majesty, if you would be so good as to announce the results.
+c3_054_ev02_003	Ahem.
+c3_054_ev02_004	Every dish was splendid. Judging them was very difficult, and to tell the truth, I wished to declare every one of you the winner.
+c3_054_ev02_005	All right, Shara. I've got the loot, neat as you please.
+c3_054_ev02_006	So, how's the cooking contest going?
+c3_054_ev02_007	They're just about to announce it.
+c3_054_ev02_008	Hmm, I wonder who wins. Might as well stick around and hear it.
+c3_054_ev02_009	I shall now announce second place, and then first.
+c3_054_ev02_010	In second place, for the
+c3_054_ev02_011	Borscht
+c3_054_ev02_012	Beef Stew
+c3_054_ev02_013	Bouillabaisse
+c3_054_ev02_014	Beef in Red Wine
+c3_054_ev02_015	,
+c3_054_ev02_016	Chris
+c3_054_ev02_017	Marthe
+c3_054_ev02_018	Mona
+c3_054_ev02_019	. Congratulations. It was delicious.
+c3_054_ev02_020	Thank you very much.
+c3_054_ev02_021	What's the good of standing around eavesdropping on this?
+c3_054_ev02_022	Hadn't we better clear out, and quick?
+c3_054_ev02_023	Aw, pipe down.
+c3_054_ev02_024	I'm a little interested, that's all.
+c3_054_ev02_025	Since when were you interested in cooking?
+c3_054_ev02_026	Hm... nah. Not really.
+c3_054_ev02_027	It's nothing like that.
+c3_054_ev02_028	{x14}{LIMPA}Goose was extremely anxious to know how the dish he had made would do, but he hid it from Shara, for fear she would call it unmanly.
+c3_054_ev02_029	And now, at last, I shall announce the winner.
+c3_054_ev02_030	The winner of the cooking contest hosted by the nation of Ambisch is...!{N}
+c3_054_ev02_031	Chris, for her Beef Curry
+c3_054_ev02_032	Chris, for her Seafood Curry
+c3_054_ev02_033	Marthe, for her Bouillabaisse
+c3_054_ev02_034	.{N}Congratulations.
+c3_054_ev02_035	Clap clap clap clap clap clap...!
+c3_054_ev02_036	Thank you very much.
+c3_054_ev02_037	Congratulations.
+c3_054_ev02_038	Thank you very much.
+c3_054_ev02_039	So it's been decided, huh.
+c3_054_ev02_040	We're going. You've had enough now, haven't you?
+c3_054_ev03_001	(Yes! That's yours truly for you.)
+c3_054_ev03_002	{x14}Goose savored his joy all by himself.
+c3_054_ev03_003	Kind of gets you right here, you know...
+c3_054_ev03_004	And now we would like to proceed to the presentation of the certificates and prizes.
+c3_054_ev03_005	Ah...!?
+c3_054_ev03_006	What is it, Giorno?
+c3_054_ev03_007	My deepest apologies. I forgot to have the certificates and prizes brought here.
+c3_054_ev03_008	Well, that is a nuisance.
+c3_054_ev03_009	I'll go and get them, then.
+c3_054_ev03_010	Oh, will you? Thank you.
+c3_054_ev03_011	Shara, how's it going? Did the cooking contest get started all right?
+c3_054_ev03_012	Goose, you're late.
+c3_054_ev03_013	They're all in there.
+c3_054_ev03_014	Time you got to work.
+c3_054_ev03_015	Now's our chance!
+c3_054_ev03_016	Shh!
+c3_054_ev03_017	You idiot.
+c3_054_ev03_018	You'll give us away.
+c3_054_ev03_019	Sorry, sorry.
+c3_054_ev03_020	Goose.
+c3_054_ev03_021	Huh?
+c3_054_ev03_022	What is it?
+c3_054_ev03_023	I'm busy right now.
+c3_054_ev03_024	What happened to your helmet?
+c3_054_ev03_025	Huh?
+c3_054_ev03_026	Oh, no. I dropped it.
+c3_054_ev03_027	You're such a klutz. They'll see your face.
+c3_054_ev03_028	Watch yourself.
+c3_054_ev03_029	Don't sweat it. As long as I don't run smack into those brats face to face, I'm fine.
+c3_054_ev03_030	See you, we're almost done.
+c3_054_ev03_031	Ah...?
+c3_054_ev03_032	Urk...!
+c3_054_ev03_033	Ha ha ha. So you noticed you never asked where they were.
+c3_054_ev03_034	...
+c3_054_ev03_035	...
+c3_054_ev03_036	Oh, dear, is that not it?
+c3_054_ev03_037	It's Goose...
+c3_054_ev03_038	Huh?
+c3_054_ev04_001	You've got to be kidding me.
+c3_054_ev04_002	See? What did I tell you.
+c3_054_ev04_003	Huh, the maid... It was you, Shara.
+c3_054_ev04_004	Oops, found out.
+c3_054_ev04_005	Well, if the jig's up, it's up.
+c3_054_ev04_006	{F32}Thieeeves!
+c3_054_ev04_007	Uh-oh-oh...
+c3_054_ev04_008	What, thieves!?
+c3_054_ev04_009	Run for it!
+c3_055_ev01_001	Found one yet?
+c3_055_ev01_002	No. But they have to be around here somewhere!
+c3_055_ev01_003	Let's look.
+c3_055_ev01_004	{x14}{N}There was someone there!
+c3_055_ev01_005	Found you!
+c3_055_ev01_006	Urk, they've spotted me!
+c3_055_ev01_007	Why do I have to be playing tag with you brats in a place like this?
+c3_055_ev01_008	So long.
+c3_055_ev01_009	Ah, damn it. Blocking my way, are you.
+c3_055_ev01_010	Julio, leave this to us!
+c3_055_ev01_011	What?
+c3_055_ev01_012	Leave Goose to us, and you go look for Shara.
+c3_055_ev01_013	Yeah. Got it.
+c3_055_ev01_014	Right, now there's just Shara.
+c3_055_ev01_015	Hup.
+c3_055_ev01_016	{x14}{LIMPA}{N}Julio pinched Lodi's nose.
+c3_055_ev01_017	...!?
+c3_055_ev01_018	Mm!?
+c3_055_ev01_019	Y-y-yeeeeOWWWWW!!
+c3_055_ev01_020	What do you think you're doing, Julio?
+c3_055_ev01_021	Oh, you're up.
+c3_055_ev01_022	Anybody would wake up if you pinched their nose!
+c3_055_ev01_023	I'm glad you woke up.
+c3_055_ev01_024	A thief has gotten into the castle. I thought you'd been put to sleep with sleeping powder.
+c3_055_ev01_025	A thief?
+c3_055_ev01_026	I guess they didn't come in here.
+c3_055_ev01_027	Who knows, I was asleep.
+c3_055_ev01_028	But I'm a trained swordsman, you know. If anyone came into this room, I'd notice at once and wake up, even from a sound sleep.
+c3_055_ev01_029	You didn't wake up when I came in.
+c3_055_ev01_030	Well, everybody has an off day now and then.
+c3_055_ev01_031	Ngh...!?
+c3_055_ev01_032	Th-that hurts...
+c3_055_ev01_033	Oh, do pardon me.
+c3_055_ev01_034	You'll pay for that.
+c3_055_ev01_035	Lodi!
+c3_055_ev01_036	Gotchaaa!
+c3_055_np_001	No sign of them over here yet.
+c3_055_np_002	The three of us are keeping watch on the exit.
+c3_055_np_003	I expect the thieves are hiding in one of the rooms.
+c3_055_np_004	Don't worry. We won't let so much as a mouse through.
+c3_055_np_005	You can leave this side to us.
+c3_055_np_006	We won't let them get away, you can be sure of that.
+c3_055_np_007	The thieves haven't come this way.
+c3_055_np_008	I see, so you found one.
+c3_055_np_009	That leaves one more.
+c3_055_np_010	Her name's Shara. Those two are a team.
+c3_055_np_011	They came to Ragpick, too, and they were on the same ship with us on the way from Pholthia to Menarth.
+c3_055_np_012	Are they vicious bandits?
+c3_055_np_013	Not really, it seems.
+c3_055_np_014	They're a little odd, though.
+c3_055_np_015	A little odd?
+c3_055_np_016	Yeah.
+c3_055_np_017	In any case, we must find this Shara.
+c3_055_np_018	She should still be on the first floor of the castle. Let's search a little more.
+c3_055_np_019	I'll search this room. You two search another.
+c3_055_np_020	How did it go? Did you find her?
+c3_055_np_021	I see. Where can she be hiding...? We've sealed off both the stairs to the second floor and the way out of the castle. She must be hiding somewhere on the first floor, but...
+c3_055_np_022	She has to be hiding on the first floor of the castle still.
+c3_055_np_023	I'm sorry to ask, but would you help me look?
+c3_055_np_024	Of course.
+c3_055_np_025	Leave it to us.
+c3_055_np_026	The contest entrants have been led up to the second floor by Her Majesty and have taken shelter there.
+c3_055_np_027	Please rest assured.
+c3_055_ev02_001	Ngh...!?
+c3_055_ev02_002	Th-that's way too much...
+c3_055_ev02_003	That one wasn't my fault.
+c3_055_ev02_004	Hey, you two. No roughhousing in a sick man's room!
+c3_055_ev02_005	S-Sorry.
+c3_055_ev02_006	If you get it, then get off me.
+c3_055_ev02_007	Yeah.
+c3_055_ev02_008	Sorry, but this is where I say goodbye. You two have fun playing together.
+c3_055_ev02_009	Ah, wait!
+c3_055_ev02_010	Oh, Shara.
+c3_055_ev02_011	Ah, Goose.
+c3_055_ev02_012	You klutz, watch where you're going!
+c3_055_ev02_013	The exit's that way, isn't it?
+c3_055_ev02_014	Stooop!
+c3_055_ev02_015	You're not getting away this time!
+c3_055_ev02_016	Oh, this is bad.
+c3_055_ev02_017	We're in a fix.
+c3_055_ev02_018	You had better give yourselves up.
+c3_055_ev02_019	That's right, give back everything you stole.
+c3_055_ev02_020	Come on, deep down you're good people, aren't you?
+c3_055_ev02_021	We won't be too hard on you, so come on.
+c3_055_ev02_022	Hmph, what are we coming to, getting a lecture from a brat.
+c3_055_ev02_023	Shara, don't you dare hand over the loot.
+c3_055_ev02_024	Huh? I don't have it.
+c3_055_ev02_025	What?
+c3_055_ev02_026	Aren't you the one carrying it?
+c3_055_ev02_027	Huh?
+c3_055_ev02_028	Oh, no!!
+c3_055_ev02_029	...I dropped it.
+c3_055_ev02_030	Klutz! Blockhead! Belly-button! Stubby legs! Nitwit!
+c3_055_ev02_031	This is the burlap sack the villains dropped.
+c3_055_ev02_032	So this is everything they stole, is it?
+c3_055_ev02_033	Just so, Your Majesty.
+c3_055_ev02_034	On examining the contents, I find odds and ends from the cellar storeroom, and a few scraps left over from Miss Chris's cooking...
+c3_055_ev02_035	That is about the extent of it.
+c3_055_ev02_036	Goose. Just what have you been stealing?
+c3_055_ev02_037	Let me see. Hmm, so it is.
+c3_055_ev02_038	It would be silly even to charge them for this. After going to the trouble of sneaking into a castle, they might at least have stolen something better.
+c3_055_ev02_039	Goose. Sorry, but we're through as partners. This time even I've had it with you.
+c3_055_ev02_040	So long. You can make your own getaway.
+c3_055_ev03_001	Ah, hey!
+c3_055_ev03_002	You can't do that to me!
+c3_055_ev03_003	There is no need to go after him.
+c3_055_ev03_004	No harm was done, and there's little point in catching a thief as bungling as that.
+c3_055_ev03_005	Now then, everyone. The commotion is over. Return to your posts.
+c3_055_ev03_006	Rest assured. There is no sign that the thief went up to the second floor.
+c3_055_ev03_007	{x14}{LIMPA}{N}Julio looked under the table
+c3_055_ev03_008	{x14}.
+c3_055_ev03_009	{N}No one was hiding there.
+c3_055_ev03_010	{x14}{LIMPA}{N}Julio searched the bed
+c3_055_ev03_011	{x14}{LIMPA}{N}Julio looked under the bed
+c3_055_ev03_012	{x14}{LIMPA}{N}Julio searched the bed.
+c3_055_ev03_013	{N}The quilt was wriggling!
+c3_055_ev03_014	Found you!
+c3_055_ev03_015	What, you're kidding!?
+c3_055_ev03_016	Well, if I've been found, I've been found.
+c3_055_ev03_017	Whoa, a beauty...
+c3_055_ev03_018	Now that's a fine-looking woman.
+c3_055_ev03_019	Thank you. They all say that.
+c3_055_ev03_020	Gotcha!
+c3_055_ev03_021	{x14}{LIMPA}{N}Lodi was sound asleep.
+c3_055_ev03_022	The castle's in an uproar, and he gets to sleep. Must be nice.
+c3_055_ev03_023	Wait. This isn't sleeping powder again, like on the Hawk's Talon...? No, that's Mr. Heston's trick...
+c3_055_ev03_024	I know, I can tell if I pinch his nose.
+c3_064_ev01_001	Sneaking into Amdera Castle... That pair of thieves certainly has some nerve.
+c3_064_ev01_002	The entrants in the cooking contest have all been sent home.
+c3_064_ev01_003	They seemed startled by the sudden appearance of thieves, but they also appeared to be delighted with it as a fine entertainment to go with the contest.
+c3_064_ev01_004	In any case, what matters most is that no one was hurt.
+c3_064_ev01_005	Precisely so, Your Majesty.
+c3_064_ev01_006	Ah, yes, there is a certificate and a prize for Miss Chris.
+c3_064_ev01_007	The winner's prize is {ITEM}.
+c3_064_ev01_008	If you wear it, it will soften the blows of a monster's ordinary attacks to some degree. For you, Miss Chris, on your travels, it is just the thing.
+c3_064_ev01_009	{x14}{LIMPA}{N}Chris received {ITEM}.
+c3_064_ev01_010	Thank you.
+c3_064_ev01_011	Lucky you.
+c3_064_ev01_012	The prize for second place is a Captain R. Thomas commemorative medal.
+c3_064_ev01_013	R-r-really!?
+c3_064_ev01_014	Whaaat! Oh, I wish I had that.
+c3_064_ev01_015	{x14}{LIMPA}{N}Chris received the Captain R. Thomas commemorative medal.
+c3_064_ev01_016	Thank you.
+c3_064_ev01_017	Lucky you.
+c3_064_ev01_018	Hey, Chris. Let me see it later.
+c3_064_ev01_019	All right.
+c3_064_ev01_020	Yaaay!
+c3_064_ev01_021	I daresay that with this medal in your possession, courage will well up in you as it did in Captain R. Thomas, and you may grow stronger than usual.
+c3_064_ev01_022	The prize for third place is {ITEM}.
+c3_064_ev01_023	If you wear it, it will soften a monster's magic attacks just a little. For you, Miss Chris, on your travels, it is just the thing.
+c3_064_ev01_024	{x14}{LIMPA}{N}Chris received {ITEM}.
+c3_064_ev01_025	Thank you.
+c3_064_ev01_026	Lucky you.
+c3_064_ev01_027	You have done well. First, please accept your certificate.
+c3_064_ev01_028	{x14}{LIMPA}{N}Chris received the certificate for fourth place in the cooking contest.
+c3_064_ev01_029	You put up a good fight. It's a pity.
+c3_064_ev01_030	But your cooking was really delicious, Chris.
+c3_064_ev01_031	Ha ha, I'm a bit relieved. If you'd gone and won, I'd never have heard the end of it.
+c3_064_ev01_032	Your prize is {ITEM}.
+c3_064_ev01_033	I am sure it will suit you very well, Miss Chris.
+c3_064_ev01_034	{x14}{LIMPA}{N}Chris received {ITEM}.
+c3_064_ev01_035	Thank you.
+c3_064_ev01_036	I bet it'll look good on you.
+c3_044_ev_001	If you're headed for the nation of Udor, it's quicker to leave by the west.
+c3_044_ev_002	Welcome! Welcome to Madere's weapon shop! We're well stocked in both weapons and armor.
+c3_044_ev_003	What may I get for you?
+c3_044_ev_004	A good choice. Would you care for anything else?
+c3_044_ev_005	What would you like us to take off your hands?
+c3_044_ev_006	For {ITEM}, we can take it for {MEIO_PRECO}.
+c3_044_ev_007	Changing money, is it? It comes to 15 pia to the goa. Will that do?
+c3_044_ev_008	I shall pay you {NUM}.
+c3_044_ev_009	You have no lapica, I see.
+c3_044_ev_010	Is there anything else you need?
+c3_044_ev_011	Thank you very much. We look forward to your next visit.
+c3_044_ev_012	Do come again. I'll be waiting for you.
+c3_044_ev_013	Hey, it's a long journey. Don't push yourselves too hard.
+c3_044_ev_014	As long as you're in this town, you're welcome to use the beds here whenever you like.
+c3_044_np_001	I hear you're making the rounds of the Sharines.
+c3_044_np_002	Magic mirrors are strange things, aren't they? Why do different people see different things in them?
+c3_044_np_003	The world's full of strange things, isn't it?
+c3_044_np_004	Oh, welcome.
+c3_044_np_005	If there's another cooking contest, let's enter it together.
+c3_044_np_006	Oh, that's right. Granny Marthe's son and his family should be coming back to town before long.
+c3_044_np_007	When they do, I'll have to pitch in with Granny Marthe and cook up a feast to welcome them.
+c3_044_np_008	She usually lives with her son Shinon and his family, but they're away traveling just now.
+c3_044_np_009	I hear they've gone to Ragpick village, in Pholthia.
+c3_044_np_010	What, Ragpick village?
+c3_044_np_011	Oh, that's right. I remember. It's Shinon and his family, the people we met just after we left the village.
+c3_044_np_012	Oh, yes. That family who said they'd come to see Old Lap.
+c3_044_np_013	You know Shinon and his family?
+c3_044_np_014	We're from Ragpick village. We passed them on the road.
+c3_044_np_015	My, what a coincidence.
+c3_044_np_016	Chris.
+c3_044_np_017	If there's another cooking contest, let's enter it together.
+c3_044_np_018	Did those onions come in handy?
+c3_044_np_019	Yeah, they were a big help. Thank you.
+c3_044_np_020	If you ever want ingredients again, drop by any time.
+c3_044_np_021	Did those carrots come in handy?
+c3_044_np_022	Yeah, they were a big help. Thank you.
+c3_044_np_023	If you ever need ingredients again, drop by any time.
+c3_044_np_024	I hear Lodi is getting a good deal better.
+c3_044_np_025	Good, good.
+c3_044_np_026	Did those potatoes come in handy?
+c3_044_np_027	Yeah, they were a big help. Thank you.
+c3_044_np_028	Girls are mighty fond of spuds, you know.
+c3_044_np_029	We're guarding the castle well, so no suspicious characters will get in again. Please don't worry.
+c3_044_np_030	Even in a peaceful country, you never know when a highway robber might turn up.
+c3_044_np_031	So do take care, both of you.
+c3_044_np_032	Think of this as your second home, and come and visit any time.
+c3_044_np_033	Rio's gone off somewhere again. Honestly, and with Granny Marthe looking for him...
+c3_044_np_034	I bet he's off playing marbles somewhere again.
+c3_044_np_035	I'm coming up with a secret marble move right now.
+c3_044_np_036	So don't bother me.
+c3_044_np_037	Hey, if it isn't my celery buddy, Julio.
+c3_044_np_038	You're looking well.
+c3_039_ev_001	Now, what would you like, I wonder?
+c3_039_ev_002	Welcome.
+c3_039_ev_003	We carry all sorts of things here. Some may not look very useful at first glance, but there isn't one you'll be sorry to have.
+c3_039_ev_004	Please, take a look at our goods.
+c3_039_ev_005	What may I get for you?
+c3_039_ev_006	{ITEM}, is it? That will be {PRECO}.
+c3_039_ev_007	What would you like us to take off your hands?
+c3_039_ev_008	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c3_039_ev_009	Changing money, is it? It comes to 15 pia to the goa. Will that do?
+c3_039_ev_010	I shall pay you {NUM}.
+c3_039_ev_011	That comes to {NUM} in all.
+c3_039_ev_012	When you have saved up some lapica, please come again.
+c3_039_ev_013	Is there anything else you need?
+c3_039_ev_014	Thank you very much.
+c3_039_ev_015	Come and see us any time, even if you don't need anything.
+c3_039_ev_016	Thank you very much.
+c3_039_ev_017	If there's ever anything else, I hope you'll come to us.
+c3_039_ev_018	Welcome to the Chapel.
+c3_039_ev_019	Who wishes to learn magic?
+c3_039_ev_020	Which spell do you wish for?
+c3_039_ev_021	{MAGIA}, is it? I shall grant it to you.
+c3_039_ev_022	I pray that this spell will be of help to you on your journey.
+c3_039_ev_023	Please come again.
+c3_039_ev_024	Well? Were you able to rest and enjoy yourselves in Ambisch?
+c3_039_ev_025	King Alf will be waiting for you too, so be sure to come and visit again.
+c3_039_ev_026	Right this way. Your next stop is the Sifur Sharine in Udor, isn't it?
+c3_039_ev_027	Huh?
+c3_039_ev_028	You've turned back?
+c3_039_ev_029	Sort of.
+c3_039_ev_030	The nation of Ambisch is all right now. There won't be any more thieves, and Lodi is on the mend.
+c3_039_ev_031	Take care as you continue your journey.
+c3_039_ev_032	You can continue your journey with an easy mind.
+c3_039_np_001	Oh?
+c3_039_np_002	Why, I thought Shinon and his family had come home.
+c3_039_np_003	And speaking of that,
+c3_039_np_004	where has Rio gotten to? Honestly, that boy shoots off like an arrow and never comes back...
+c3_039_np_005	I wonder if Ma will be eating at my place today.
+c3_039_np_006	Did you know? Granny Marthe is always sending Rio on errands, but he's not actually her grandson.
+c3_039_np_007	Well, they're still distant relations, mind you. Someone in Granny Marthe's family is away traveling, so she's looking after him.
+c3_039_np_008	Or maybe he's the one looking after her.
+c3_039_np_009	And I was so sure of my tomato stew...
+c3_039_np_010	I'll study my cooking some more, and next time I'll win for certain, you'll see.
+c3_039_np_011	If there's another cooking contest, let's enter it together.
+c3_039_np_012	I wonder if Ma will be eating at my place today.
+c3_039_np_013	Oh, dear me. You could have just called to me from across the table.
+c3_039_np_014	Oh, it's you two. Come in.
+c3_039_np_015	Knox really is such a fun person.
+c3_039_np_016	Come and see us any time, even if you don't need anything.
+c3_039_np_017	Oh, I'm sorry. I got so caught up in chatting. Were you shopping for something?
+c3_039_np_018	Then come this way.
+c3_039_np_019	Just call me if there's anything you need.
+c3_039_np_020	Chris, I hear your dish went over well at the cooking contest.
+c3_039_np_021	I'm jealous.
+c3_039_np_022	All right, maybe I'll study cooking too and give it a real try.
+c3_039_np_023	I'm so haaappy.
+c3_039_np_024	I have a big announcement to make.
+c3_039_np_025	Th-th-the news is, Anne and I have...!
+c3_039_np_026	...Urp.
+c3_039_np_027	W-we, w-we've gotten engaged.
+c3_039_np_028	Wow, really?
+c3_039_np_029	That's great. Congratulations!
+c3_039_np_030	Thank you. It's all thanks to you two, it really is.
+c3_039_np_031	Hey, what are you up to this time?
+c3_039_np_032	Iver's lovely, isn't she?
+c3_039_np_033	Boy, Anne at the item shop is nice, but Iver's lovely, too.
+c3_039_np_034	Now then, shall it be meat for supper, or fish?
+c3_039_np_035	Come to think of it, I spend every single day wondering whether to have meat or fish.
+c3_039_np_036	To be able to fret over a thing like that... Oh, I really am a lucky woman.
+c3_056_ev_001	Lodi. It seems Julio and Chris are setting off already.
+c3_056_ev_002	To tell the truth, I'd kind of like to stay until you're a bit better.
+c3_056_ev_003	We're worried about you, you know.
+c3_056_ev_004	Look who's talking. Who was it bouncing up and down on a sick man just now?
+c3_056_ev_005	Ha ha ha...
+c3_056_ev_006	Julio, you're just laughing it off.
+c3_056_ev_007	Well, there's nothing to worry about. I've already got nearly all my strength back. I'll be good as new in four or five days.
+c3_056_ev_008	We'll take full responsibility for looking after Lodi.
+c3_056_ev_009	So set your minds at rest, you two, and carry on with your pilgrimage.
+c3_056_ev_010	Thank you, Your Majesty.
+c3_056_ev_011	Julio. Well, shall we get going?
+c3_056_ev_012	Yeah.
+c3_056_ev_013	Watch yourselves out there.
+c3_056_ev_014	You've gotten a little better with a sword, Julio, but the world's crawling with bad sorts who know how to fight.
+c3_056_ev_015	The first rule of traveling is never to put too much faith in your own strength.
+c3_056_ev_016	Just because you've grown a bit stronger, don't go doing anything reckless, or you'll get hurt. Be careful.
+c3_056_ev_017	Yeah, I will. Thanks, Lodi.
+c3_056_ev_018	Come, I'll see you part of the way.
+c3_056_ev_019	Goodbye, Lodi.
+c3_056_ev_020	We'll meet again, for sure.
+c3_056_ev_021	Yeah, we're sure to meet again somewhere.
+c3_056_ev_022	See you.
+c3_056_ev_023	Well, take care, Julio. Chris.
+c3_056_ev_024	Morrison. I am counting on you to look after these two.
+c3_056_ev_025	Very good, Your Majesty.
+c3_056_ev_026	Well then, take care. Give my regards to your parents back home.
+c3_056_ev_027	Yeah.
+c3_056_ev_028	I will.
+c3_056_ev_029	It can be after your journey is over. Come and visit us again.
+c3_056_ev_030	I'll be praying for your safety on the road.
+c3_056_ev_031	Huh? You're still hanging around here?
+c3_056_ev_032	You're the one still in bed, Lodi.
+c3_056_ev_033	I wonder if he really can't stand up yet.
+c3_056_ev_034	Wh-what...? What's with that suspicious look...?
+c3_056_np_001	What with the battle at Bolt and then the uproar over the thieves, you are heroes I shall never forget!
+c3_056_np_002	If there is anything we can do for you, just say the word.
+c3_056_np_003	Take care. Give my regards to your parents back home.
+c3_056_np_004	It has been quite some time.
+c3_056_np_005	Miss Chris, when we hold another cooking contest, you really must enter.
+c3_056_np_006	I shall look forward to it.
+c3_064_ev02_001	Thank you so much. We had a wonderful time.
+c3_064_ev02_002	You even gave us a feast. I'm really glad we stopped in Ambisch.
+c3_064_ev02_003	But we have to be getting back to our pilgrimage.
+c3_064_ev02_004	Ah, that's right. You were on your pilgrimage, making for Oldos.
+c3_064_ev02_005	Will you be setting out right away?
+c3_064_ev02_006	Yeah. There's still a long way to go, and I won't feel easy until we get to Oldos, anyway.
+c3_064_ev02_007	As a matter of fact, I was talking with Morrison. Lodi is not yet fully healed, and even if he were to go with you, he would need to convalesce for a while.
+c3_064_ev02_008	We owe you a debt we can never fully repay. I was thinking of having Morrison accompany you as far as Oldos, at least. What do you say?
+c3_064_ev02_009	Huh, Morrison's going to come with us?
+c3_064_ev02_010	Morrison is the one who taught Magisa her magic, isn't he?
+c3_064_ev02_011	Yes! Then no matter what monsters turn up on the way, nothing can stop us.
+c3_064_ev02_012	Morrison, will you come with us?
+c3_064_ev02_013	Why, of course. If you will have me, Master Julio, I shall accompany you.
+c3_064_ev02_014	Well then, Morrison. I'm counting on you.
+c3_064_ev02_015	Very good, Your Majesty.
+c3_064_ev02_016	Congratulations. First, please accept your certificate.
+c3_064_ev02_017	{x14}{LIMPA}{N}In the cooking contest, Chris received{N}
+c3_064_ev02_018	{x14}the first-place
+c3_064_ev02_019	{x14}the second-place
+c3_064_ev02_020	{x14}the third-place
+c3_064_ev02_021	{x14} certificate.
+c3_064_ev02_022	Congratulations.
+c3_064_ev02_023	Congratulations, Chris.
+c3_064_ev02_024	Good for you.
+c3_064_ev02_025	Oh, I don't think I can carry any more. I'll have to throw something away.
+c3_064_ev03_001	{x14}{N}Morrison joined the party.
+c3_064_ev03_002	Now, before you set out, you would do well to say goodbye to Magisa and Lodi.
+c3_064_ev03_003	Magisa, should you be up already?
+c3_064_ev03_004	Yes, thanks to you.
+c3_064_ev03_005	I'm feeling much better. It looks as though I'll soon be my old self again.
+c3_064_ev03_006	Thank goodness.
+c3_064_ev03_007	I'm so very glad.
+c3_064_ev03_008	A sudden drain of magic power is not easily recovered from.
+c3_064_ev03_009	It was a great help indeed that Miss Chris is able to use Chapel magic.
+c3_064_ev03_010	Why, Master.
+c3_064_ev03_011	Dressed like that?
+c3_064_ev03_012	Ah, I have it in mind to escort Master Julio and Miss Chris to Oldos.
+c3_064_ev03_013	Ambisch is indebted to Master Julio and Miss Chris far beyond what words can express.
+c3_064_ev03_014	I wish to lend what small strength I have, at least until the two of them arrive safely in Oldos.
+c3_064_ev03_015	That is a fine idea.
+c3_064_ev03_016	Master, I ask it of you as well.
+c3_064_ev03_017	By rights I would like to repay Chris's kindness myself, but I don't yet have the strength to travel.
+c3_064_ev03_018	Please, help Chris and Julio on my behalf as well.
+c3_064_ev03_019	Yes, I intend to. Set your mind at rest, Magisa, and get well.
+c3_064_ev03_020	Yes, Master.
+c3_064_ev03_021	Well, Magisa, you get all better, all right?
+c3_064_ev03_022	Don't push yourself yet, and get plenty of rest.
+c3_064_ev03_023	Yes, thank you. You two keep well, too.
+c3_064_ev03_024	Yeah.
+c3_064_ev03_025	{x14}{LIMPA}{N}Julio and the others left Magisa's room and headed for Lodi's.
+c3_065_np01_001	Oh, hello there.
+c3_065_np01_002	We haven't seen hide nor hair of that thief from the contest since.
+c3_065_np01_003	It would be fun if someone like that turned up once in a while, though.
+c3_065_np01_004	This is King Alf's bedchamber.
+c3_065_np01_005	If you'd like to have a look around, please feel free to go in.
+c3_065_np01_006	But please don't take a nap in the king's bed.
+c3_065_np01_007	...
+c3_065_np01_008	Yeah. That one was a little bit funny.
+c3_065_np01_009	Yes!
+c3_065_np01_010	Is your pilgrimage over already?
+c3_065_np01_011	Nope. Not yet. We just thought we'd drop by.
+c3_065_np01_012	Of course not. You could hardly get all the way to Oldos that fast.
+c3_065_np01_013	Well,
+c3_065_np01_014	don't push yourselves too hard on your journey.
+c3_065_np01_015	Hello.
+c3_065_np01_016	Hello.
+c3_065_np01_017	Good day.
+c3_065_np01_018	Ambisch is a beautiful country, always at peace.
+c3_065_np01_019	Do be sure to enter next year's cooking contest too.
+c3_065_np01_020	I still like eating better than cooking.
+c3_065_np01_021	Honestly, you're such a glutton.
+c3_065_np01_022	There's a sudden craze for cooking sweeping all of Ambisch right now.
+c3_065_np01_023	Oh, Julio, Chris.
+c3_065_np01_024	Have you been to Oldos and back already?
+c3_065_np01_025	No, that is...
+c3_065_np01_026	Not yet, Your Majesty.
+c3_065_np01_027	What, not yet?
+c3_065_np01_028	The pilgrimage is an important custom in Ragpick village, isn't it? You had better get it done soon.
+c3_065_np01_029	Magisa is completely well again now.
+c3_065_np01_030	Now if only
+c3_065_np01_031	Lodi would get better, I could rest easy, too.
+c3_065_np01_032	Though speaking for myself, I wish Lodi would stay in this castle forever.
+c3_065_np01_033	{x14}{LIMPA}{N}The maid blushed a little.
+c3_065_np01_034	At any rate, I'm very glad to see you looking so well.
+c3_065_np01_035	But your parents back home must surely be worried. Finish your pilgrimage quickly, go home first, and then come for a nice long visit.
+c3_065_np01_036	I'm sorry to see you go, but there it is. This is your journey, after all.
+c3_065_np01_037	Why, Chris. Julio.
+c3_065_np01_038	Thanks to you, I'm completely well again.
+c3_065_np01_039	Thank goodness.
+c3_065_np01_040	I think you'll be able to learn all sorts of things in Oldos, Chris. Good luck.
+c3_065_np02_001	Books are a wonderful treasure that humankind has brought forth.
+c3_065_np02_002	They are a fountain of knowledge. Even if you forget, you have only to read to remember.
+c3_065_np02_003	You laugh, you weep, you are moved, and sometimes reading a book fills you with courage. I wish to live my life buried in books.
+c3_065_np02_004	Huh?
+c3_065_np02_005	It's like he's reciting a poem.
+c3_065_np02_006	I bet that's what you call an old man's soapbox speech.
