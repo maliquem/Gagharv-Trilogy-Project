@@ -1,0 +1,744 @@
+[
+ {
+  "scene_id": "2_129_TN15005_01",
+  "summary": "After the attack Lucias takes over the convent's defense; nuns admire her, Orie is purging miasma, Linde entrusts a letter for her grandmother in Phildin.",
+  "tone_profile": "Relief, light admiration",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_01_001",
+    "end_line_id": "2_129_TN15005_01_028",
+    "mood": "Relief, light admiration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Next destination is the Shrine of Nephthys, past the capital",
+   "Avin also has to look in at Urt",
+   "The grandmother lives in Phildin's residential district"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_01_014",
+    "resolved_subject": "Avin's thought",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "baffled that girls find Lucias dashing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_348_TN10005_03",
+  "summary": "Avin, Muse and Marty leave for the capital to break the curse; Dinarken says he will follow, over a promise to Gawain.",
+  "tone_profile": "Dry banter, grateful farewell",
+  "beats": [
+   {
+    "start_line_id": "2_348_TN10005_03_001",
+    "end_line_id": "2_348_TN10005_03_017",
+    "mood": "Dry banter, grateful farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Dinarken teases that rumor calls the princess a demure girl who never leaves the castle",
+   "The business with Gawain is not explained yet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_348_TN10005_03_010",
+    "resolved_subject": "rumor about the princess",
+    "addressee": "Muse",
+    "register_level": "formal",
+    "idiom_or_pun": "tit for tat",
+    "subtext": "he knows she is nothing like that",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_130_TN15015_01",
+  "summary": "Wounded or worried nuns: Olesia sends Avin onward; Shuna, Milch, Iria, Linde, Romy, Orie and Aisa speak in separate blocks.",
+  "tone_profile": "Urgency and worry",
+  "beats": [
+   {
+    "start_line_id": "2_130_TN15015_01_001",
+    "end_line_id": "2_130_TN15015_01_039",
+    "mood": "Urgency and worry",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The man who beat them is a fat Apostle of Octum of unusual power",
+   "Attackers went to the bell tower",
+   "Aimel is away during all this"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_130_TN15015_01_003",
+    "resolved_subject": "Aimel's brother can save her",
+    "addressee": "Avin",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_130_TN15015_01_008",
+    "resolved_subject": "these two = the two who were hurt",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_130_TN15015_01_035",
+    "resolved_subject": "Orie is fine, save Olesia",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_130_TN15015_02",
+  "summary": "More wounded nuns; the Abbess and Shuna were taken to the bell tower; Kuhn is ashamed she let the attackers through.",
+  "tone_profile": "Urgency, shaken but brave",
+  "beats": [
+   {
+    "start_line_id": "2_130_TN15015_02_001",
+    "end_line_id": "2_130_TN15015_02_026",
+    "mood": "Urgency, shaken but brave",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Borgade is second only to Belias",
+   "The convent holds little but scripture and herbs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_130_TN15015_02_016",
+    "resolved_subject": "surviving Borgade is an achievement",
+    "addressee": "Kuhn",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "comfort",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_06",
+  "summary": "Lamicam's shop lines; the bartender on Diren's army, the convent attack and Douglas; Emmet on the silent bell; Hilt greets.",
+  "tone_profile": "Town gossip, warm",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_06_001",
+    "end_line_id": "2_125_TN13005_06_039",
+    "mood": "Town gossip, warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Diren brings a large Royal Army unit to Boreas to hunt monsters",
+   "Douglas is still in the holy city on the western continent",
+   "Emmet has leftovers because Douglas is away"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_06_021",
+    "resolved_subject": "Douglas",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "yakko-san = that fellow",
+    "subtext": "fond",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_06_037",
+    "resolved_subject": "Douglas eats triple",
+    "addressee": "Emmet",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_07",
+  "summary": "Hilt, shaken by the attack, curses his injured arm, then recommits to supplying good arms; Lucias visits him.",
+  "tone_profile": "Quiet frustration turning to resolve, old friendship",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_07_001",
+    "end_line_id": "2_125_TN13005_07_040",
+    "mood": "Quiet frustration turning to resolve, old friendship",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Hilt retired because of an injury",
+   "He offers drinks, the three of them with Douglas",
+   "Lucias calls Douglas tactless and meddlesome, fondly"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_07_029",
+    "resolved_subject": "Hilt invites",
+    "addressee": "Lucias",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_07_035",
+    "resolved_subject": "Hilt's old injury",
+    "addressee": "Hilt",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she still worries",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_126_TN13015_01",
+  "summary": "Dr. Bandol, headed to the convent for herbs, agrees to hurry there; Kukri explains her brother helped Lucias get her license at Douglas's request and gushes over her.",
+  "tone_profile": "Warm, comic admiration",
+  "beats": [
+   {
+    "start_line_id": "2_126_TN13015_01_001",
+    "end_line_id": "2_126_TN13015_01_039",
+    "mood": "Warm, comic admiration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Bandol knows Olesia since her father's day and learned about herbs from her",
+   "Kukri feels a bit jealous of the three's bond"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_126_TN13015_01_004",
+    "resolved_subject": "Bandol goes as far as the convent",
+    "addressee": "Avin",
+    "register_level": "ladylike",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_126_TN13015_01_018",
+    "resolved_subject": "the three: brother, Lucias, Douglas",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "yakeru = envy",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_126_TN13015_02",
+  "summary": "Inn prompts.",
+  "tone_profile": "Service stock lines",
+  "beats": [
+   {
+    "start_line_id": "2_126_TN13015_02_001",
+    "end_line_id": "2_126_TN13015_02_005",
+    "mood": "Service stock lines",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "160 roze a night"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_216_RD19000_01",
+  "summary": "Lost in the silver mine: a miner tries to recruit Avin and Myle; Baron Conrod asks after the miners.",
+  "tone_profile": "Friendly, comic",
+  "beats": [
+   {
+    "start_line_id": "1_216_RD19000_01_001",
+    "end_line_id": "1_216_RD19000_01_023",
+    "mood": "Friendly, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "A new vein was found and hands are short",
+   "Myle declines"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_216_RD19000_01_010",
+    "resolved_subject": "Myle declines for both",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_293_RD01105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_293_RD01105_01_001",
+    "end_line_id": "2_293_RD01105_01_006",
+    "mood": "System",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Too much carried means the item is left behind"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_247_CV07100_01",
+  "summary": "Monsters cleared in the mine; Myle notices it matches the gem quarry hunt with Marty and Muse; more miners ahead.",
+  "tone_profile": "Relief with a small unease",
+  "beats": [
+   {
+    "start_line_id": "1_247_CV07100_01_001",
+    "end_line_id": "1_247_CV07100_01_037",
+    "mood": "Relief with a small unease",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Myle calls it only a coincidence and the text explains nothing",
+   "Baron wants to get back so Aimel is not kept waiting"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_247_CV07100_01_008",
+    "resolved_subject": "same situation as then",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_135_RD08005_01",
+  "summary": "Road signs and Avin's note on the mountain road.",
+  "tone_profile": "Neutral",
+  "beats": [
+   {
+    "start_line_id": "2_135_RD08005_01_001",
+    "end_line_id": "2_135_RD08005_01_003",
+    "mood": "Neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distances in milo unchanged",
+   "The highway is the better way to the capital"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_375_TN07105_01",
+  "summary": "Castle guards in separate blocks: Diren's troubles, monster at the gate, Urt villagers controlled, warrior monks, Gear equipment.",
+  "tone_profile": "Dutiful, gossipy",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_01_001",
+    "end_line_id": "2_375_TN07105_01_024",
+    "mood": "Dutiful, gossipy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The man who summoned the gate monster has reportedly not been taken to the dungeon",
+   "Sage of Strength trains the church's warrior monks",
+   "Spears and armor are mass-produced at Gear"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_137_RD09005_01",
+  "summary": "Road sign.",
+  "tone_profile": "Neutral",
+  "beats": [
+   {
+    "start_line_id": "2_137_RD09005_01_001",
+    "end_line_id": "2_137_RD09005_01_001",
+    "mood": "Neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distances unchanged"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_375_TN07105_02",
+  "summary": "Count Elmer wants the Urt villagers arrested and sneers at Avin until Muse claims him as her guest; Aron asks about the Sapphire Eye.",
+  "tone_profile": "Comic pomposity",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_02_001",
+    "end_line_id": "2_375_TN07105_02_029",
+    "mood": "Comic pomposity",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Muse and Avin's asides are silent",
+   "Saphy in Calamulo Calamus's work is modeled on the Sapphire Eye",
+   "Elmer looks down on Baron Conrod's house"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_375_TN07105_02_005",
+    "resolved_subject": "Muse approves hitting him",
+    "addressee": "Avin",
+    "register_level": "whisper",
+    "idiom_or_pun": "yatchae",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_03",
+  "summary": "Aron asks to meet the Sapphire Eye, asks Marty to play chess, flirts with Lutice; Muse cuts in and bluffs about something red on his collar.",
+  "tone_profile": "Light comedy",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_03_001",
+    "end_line_id": "2_375_TN07105_03_032",
+    "mood": "Light comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Aron is heir to a duke",
+   "The red mark is a joke of Muse's, implying lipstick"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_375_TN07105_03_009",
+    "resolved_subject": "Marty attends Her Highness",
+    "addressee": "Aron",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_375_TN07105_03_030",
+    "resolved_subject": "Aron's collar",
+    "addressee": "Aron",
+    "register_level": "arch",
+    "idiom_or_pun": "red thing = lipstick trace",
+    "subtext": "traps the flirt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_04",
+  "summary": "Library chatter: the Basilica's archive, a cookbook Marty borrowed, Annabel on documents and the sages, Mikhail on Dinarken and forbidden mind magic.",
+  "tone_profile": "Bookish, gossipy",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_04_001",
+    "end_line_id": "2_375_TN07105_04_036",
+    "mood": "Bookish, gossipy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Muse cannot cook; her late mother cooked very well",
+   "Mind-control magic is forbidden even to study"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_375_TN07105_04_012",
+    "resolved_subject": "Muse feels small",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "katami ga semai",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_05",
+  "summary": "Lloyd weighs the sages' proposal and the war news; maid Karin scolds Muse; stair to the dungeon.",
+  "tone_profile": "Grave statecraft, then nursery comedy",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_05_001",
+    "end_line_id": "2_375_TN07105_05_038",
+    "mood": "Grave statecraft, then nursery comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "What 'that room' is stays unexplained",
+   "The fall of the Cathedral was announced as a natural disaster",
+   "Muse's blue-black hair comes from the late Queen Uriel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_375_TN07105_05_002",
+    "resolved_subject": "royal house and church",
+    "addressee": "self",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "secret room",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_06",
+  "summary": "Dungeon guards after Fatima's escape; a book about the Blue People; bookshelves.",
+  "tone_profile": "Sheepish guards, then encyclopedic narration",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_06_001",
+    "end_line_id": "2_375_TN07105_06_029",
+    "mood": "Sheepish guards, then encyclopedic narration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Intruder came through the sewers",
+   "Blue People used sound to wield great power; vanished around the start of the Gagharv calendar, unconfirmed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_375_TN07105_06_009",
+    "resolved_subject": "Madram was the intruder",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "cannot blame the guard",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_07",
+  "summary": "Books on spirits and Keepers, chronology of El Phildin, shelf descriptions; Muse snatches her childhood record.",
+  "tone_profile": "Formal reference voice",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_07_001",
+    "end_line_id": "2_375_TN07105_07_039",
+    "mood": "Formal reference voice",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Spirit epithets use the fixed wording",
+   "Every year and event stays as written",
+   "Zaal's shrine is no longer recorded"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_375_TN07105_08",
+  "summary": "Muse scolds Avin; the guild charter signed by the king; guard bars the dungeon.",
+  "tone_profile": "Comic, then legal style",
+  "beats": [
+   {
+    "start_line_id": "2_375_TN07105_08_001",
+    "end_line_id": "2_375_TN07105_08_017",
+    "mood": "Comic, then legal style",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Charter dated 918, 8th month, 26th day, as written",
+   "The crown may not interfere in other details"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_041_TN44000_01",
+  "summary": "Socie lost in the forecourt, monks wishing luck, then Shannon, told Myle is a captive, begs to come.",
+  "tone_profile": "Cheerful farewells turning comic",
+  "beats": [
+   {
+    "start_line_id": "1_041_TN44000_01_001",
+    "end_line_id": "1_041_TN44000_01_038",
+    "mood": "Cheerful farewells turning comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shannon was told by Croire a softened story",
+   "Avin vows to save Myle",
+   "The last shrine is Zaal's"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_041_TN44000_01_004",
+    "resolved_subject": "jii = her old steward",
+    "addressee": "herself",
+    "register_level": "airy",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_041_TN44000_01_012",
+    "resolved_subject": "Gawain is past sixty",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_247_CV07100_02",
+  "summary": "The Baron sends the freed miners out and finds the second group.",
+  "tone_profile": "Relief, rough gratitude",
+  "beats": [
+   {
+    "start_line_id": "1_247_CV07100_02_001",
+    "end_line_id": "1_247_CV07100_02_012",
+    "mood": "Relief, rough gratitude",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Miners worked in two groups"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_138_CH06005_01",
+  "summary": "General Diren's army on the highway; news of the Apostles and the Shamshir jailbreak; Avin warns him and asks after Muse.",
+  "tone_profile": "Gruff, fond military",
+  "beats": [
+   {
+    "start_line_id": "2_138_CH06005_01_001",
+    "end_line_id": "2_138_CH06005_01_034",
+    "mood": "Gruff, fond military",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Diren doubts Fatima would help anyone",
+   "Only regret is leaving the princess behind",
+   "He corrects Avin to Princess Mildine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_138_CH06005_01_015",
+    "resolved_subject": "the jailbreak may be the Apostles' doing",
+    "addressee": "Avin",
+    "register_level": "stiff",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_138_CH06005_01_016",
+    "resolved_subject": "Avin denies it",
+    "addressee": "Diren",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he knows who did it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_041_TN44000_02",
+  "summary": "Lutice and Avin coax Shannon into waiting with a tale of a hungry Myle; Gawain smiles; guards keep a recovering Avin in.",
+  "tone_profile": "Comic",
+  "beats": [
+   {
+    "start_line_id": "1_041_TN44000_02_001",
+    "end_line_id": "1_041_TN44000_02_036",
+    "mood": "Comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The hunger story is Lutice's invention to persuade her",
+   "Gawain ordered Avin kept in until recovered"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_041_TN44000_02_009",
+    "resolved_subject": "Lutice is taken aback by Shannon",
+    "addressee": "herself",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_041_TN44000_02_012",
+    "resolved_subject": "Myle will fall for her all over again",
+    "addressee": "Shannon",
+    "register_level": "casual",
+    "idiom_or_pun": "horenaosu",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_138_CH06005_02",
+  "summary": "Avin and Lutice after the army passes, hoping it eases the burden on their helpers.",
+  "tone_profile": "Quiet hope",
+  "beats": [
+   {
+    "start_line_id": "2_138_CH06005_02_001",
+    "end_line_id": "2_138_CH06005_02_008",
+    "mood": "Quiet hope",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The Apostles will not be easy to catch"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_139_TN12005_01",
+  "summary": "Raffle explanation; the Bornn guildmaster on Diren's march, Nereid and rookies; spell learned.",
+  "tone_profile": "Service, then gruff warmth",
+  "beats": [
+   {
+    "start_line_id": "2_139_TN12005_01_001",
+    "end_line_id": "2_139_TN12005_01_033",
+    "mood": "Service, then gruff warmth",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Douglas is said to be holding out on the western continent",
+   "Nereid cannot take every job"
+  ],
+  "cjk_notes": []
+ }
+]

@@ -1,0 +1,672 @@
+[
+ {
+  "scene_id": "c1_m042_05",
+  "summary": "The quarry crane operator takes back the bucket from the departing troupe, pays them, and (in other states) explains the wedge-and-water stone splitting job and turns away sightseers from the strange place with a crest pillar.",
+  "tone_profile": "easy workplace talk",
+  "beats": [
+   {
+    "start_line_id": "c1_m042_05_001",
+    "end_line_id": "c1_m042_05_039",
+    "mood": "easy workplace talk",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Altos has decided to help catch the gang",
+   "McBain offers to work as apprentice mason only to see the place; he is short of travel money is his pretext"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_05_031",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "he reads the odd mark as a sign of a resonance stone",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m046_01",
+  "summary": "At the crest pillar the mason shows how tapping the mark makes a sound and lights a stone; McBain identifies the Earth stone and reads the inscription.",
+  "tone_profile": "curiosity, a solemn verse",
+  "beats": [
+   {
+    "start_line_id": "c1_m046_01_001",
+    "end_line_id": "c1_m046_01_031",
+    "mood": "curiosity, a solemn verse",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Inscription is fixed verse",
+   "The mark is Leone's crest",
+   "Permission from the overseer is needed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m046_02",
+  "summary": "Forte solves the tone puzzle and gets the Earth stone; the Swing boss demands it and the gang sings the troupe to sleep with a lullaby.",
+  "tone_profile": "triumph turned farce",
+  "beats": [
+   {
+    "start_line_id": "c1_m046_02_001",
+    "end_line_id": "c1_m046_02_030",
+    "mood": "triumph turned farce",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Lullaby lines are singable and fixed",
+   "The gang's song puts people to sleep, nobody knows why yet",
+   "Forte starts to remember the gang steals by putting people to sleep"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m046_02_016",
+    "resolved_subject": "boss",
+    "addressee": "gang",
+    "register_level": "rough",
+    "idiom_or_pun": "conductor count-in, a-one a-two",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_06",
+  "summary": "Masons chatter after the gang reformed or before; Altos delivers bread, finds everyone asleep, only the mint-sucking apprentice awake.",
+  "tone_profile": "alarm and relief",
+  "beats": [
+   {
+    "start_line_id": "c1_m042_06_001",
+    "end_line_id": "c1_m042_06_031",
+    "mood": "alarm and relief",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The apprentice escaped sleep because of mint candy",
+   "A dev placeholder about Mr. Ogawa stays as is",
+   "Altos is a delivery boy of the Ripple Ring"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_06_008",
+    "resolved_subject": "mason",
+    "addressee": "",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "the boss too was beaten",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_07",
+  "summary": "The Earth stone is gone; McBain is furious; Altos remembers the one mason who stayed awake; they think of mint candy and Altos joins.",
+  "tone_profile": "indignation turning into a plan",
+  "beats": [
+   {
+    "start_line_id": "c1_m042_07_001",
+    "end_line_id": "c1_m042_07_029",
+    "mood": "indignation turning into a plan",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Only the Earth stone was taken",
+   "The clue is mint candy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m043_02",
+  "summary": "The apprentice explains he sucks strong mint candy to avoid dozing on the job; everyone wants some, dog and squirrel too.",
+  "tone_profile": "chummy comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m043_02_001",
+    "end_line_id": "c1_m043_02_032",
+    "mood": "chummy comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Candy from a sailor friend, not sold in Graysur",
+   "McBain's two lines in a soft casual voice"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m043_02_006",
+    "resolved_subject": "apprentice",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "docked pay",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_01",
+  "summary": "Getting mint candy from the apprentice for the hunt; Altos suggests joining Madame Lupusha posse.",
+  "tone_profile": "practical, cheerful",
+  "beats": [
+   {
+    "start_line_id": "c1_m042_01_001",
+    "end_line_id": "c1_m042_01_038",
+    "mood": "practical, cheerful",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The dog and Rick share half each, five candies total",
+   "The apprentice jokes the Swing Gang are now his juniors"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_01_005",
+    "resolved_subject": "apprentice",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "the gang became trainees, so he is no longer the greenest",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m041_01",
+  "summary": "At the Old Quarry the posse lies unconscious; a gang underling tending them is caught, fears the death sentence, and begs for his Boss.",
+  "tone_profile": "pity under comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m041_01_001",
+    "end_line_id": "c1_m041_01_039",
+    "mood": "pity under comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The underling stayed to care for the hurt",
+   "He says the gang turned bad after finding the Lullaby stone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m041_01_018",
+    "resolved_subject": "McBain",
+    "addressee": "underling",
+    "register_level": "booming",
+    "idiom_or_pun": "shikei = death sentence, said to scare",
+    "subtext": "teasing bluff",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_09",
+  "summary": "The underling explains the Lullaby stone, the hungry night, and strangers who talk like soldiers and offered to buy stones; McBain sends him to talk the boss into surrender. Notices about the posse.",
+  "tone_profile": "confession, hope",
+  "beats": [
+   {
+    "start_line_id": "c1_m037_09_001",
+    "end_line_id": "c1_m037_09_038",
+    "mood": "confession, hope",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The strangers are unidentified; never name a country",
+   "Gang more foolish than wicked"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_09_017",
+    "resolved_subject": "underling",
+    "addressee": "",
+    "register_level": "childlike",
+    "idiom_or_pun": "big shot",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m041_02",
+  "summary": "Variant of the confession; Lupusha takes the wounded back while the troupe scouts.",
+  "tone_profile": "confession, hope",
+  "beats": [
+   {
+    "start_line_id": "c1_m041_02_001",
+    "end_line_id": "c1_m041_02_040",
+    "mood": "confession, hope",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Strangers unidentified, not from Graysur by their speech"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m055_02",
+  "summary": "In Bozar the troupe joins the posse; the underling begs for his boss.",
+  "tone_profile": "formal offer, pleading",
+  "beats": [
+   {
+    "start_line_id": "c1_m055_02_001",
+    "end_line_id": "c1_m055_02_031",
+    "mood": "formal offer, pleading",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Lupusha trusts Altos, hesitates about strangers"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m048_02",
+  "summary": "Through a speaking tube they overhear the boss beating the underling for urging surrender.",
+  "tone_profile": "discovery then dread",
+  "beats": [
+   {
+    "start_line_id": "c1_m048_02_001",
+    "end_line_id": "c1_m048_02_032",
+    "mood": "discovery then dread",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "First two narration lines are a premature summary kept as is",
+   "The two voice lines are garbled on purpose",
+   "Underling is locked up"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m048_02_012",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "speaking tube",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m055_03",
+  "summary": "Same confession as earlier, told in Bozar.",
+  "tone_profile": "confession",
+  "beats": [
+   {
+    "start_line_id": "c1_m055_03_001",
+    "end_line_id": "c1_m055_03_035",
+    "mood": "confession",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Strangers unidentified"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m041_03",
+  "summary": "Troupe with mint candy returns; McBain has a plan and asks Lupusha to rescue the underling.",
+  "tone_profile": "brisk planning",
+  "beats": [
+   {
+    "start_line_id": "c1_m041_03_001",
+    "end_line_id": "c1_m041_03_016",
+    "mood": "brisk planning",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The plan is not spoken aloud"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m048_03",
+  "summary": "McBain reassures them the gang never kills; the boss shouts through the tube and releases a monster.",
+  "tone_profile": "tension with bluff",
+  "beats": [
+   {
+    "start_line_id": "c1_m048_03_001",
+    "end_line_id": "c1_m048_03_029",
+    "mood": "tension with bluff",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Gang has stolen but never killed",
+   "Quarry closed ten years ago because of monsters",
+   "The gang could not beat the monster, only put it to sleep"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m048_03_008",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "zunbarari = the sound of a sword cut",
+    "subtext": "if they were ruthless the underling would be dead already",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m048_04",
+  "summary": "The boss is stunned that they beat the monster; voice-only gang chatter.",
+  "tone_profile": "comic bluster",
+  "beats": [
+   {
+    "start_line_id": "c1_m048_04_001",
+    "end_line_id": "c1_m048_04_019",
+    "mood": "comic bluster",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Gang speaks offscreen"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m048_01",
+  "summary": "The gang is beaten; underling and boss offer themselves; boss repents; they get quarry work and may sing again.",
+  "tone_profile": "tearful, warm",
+  "beats": [
+   {
+    "start_line_id": "c1_m048_01_001",
+    "end_line_id": "c1_m048_01_039",
+    "mood": "tearful, warm",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The boss taught the underling songs and never left him out",
+   "Gang was egged on by odd people"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m048_01_021",
+    "resolved_subject": "underling",
+    "addressee": "Lupusha",
+    "register_level": "childlike",
+    "idiom_or_pun": "never left me out",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m055_04",
+  "summary": "Farewell to Lupusha; Altos joins as far as Embolin to deliver a bread recipe; parents see him off with a boxed lunch.",
+  "tone_profile": "warm parting",
+  "beats": [
+   {
+    "start_line_id": "c1_m055_04_001",
+    "end_line_id": "c1_m055_04_036",
+    "mood": "warm parting",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Who manipulated the gang is unknown",
+   "Lupusha is invited to the Rytom party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m055_04_012",
+    "resolved_subject": "Una",
+    "addressee": "",
+    "register_level": "warm",
+    "idiom_or_pun": "party = a social party",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m039_04",
+  "summary": "A lodger who overspent on books offers to sell one for 30G.",
+  "tone_profile": "sheepish comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m039_04_001",
+    "end_line_id": "c0_m039_04_014",
+    "mood": "sheepish comedy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The last line about soldiers follows a purchase"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m045_01",
+  "summary": "Reformed gang works and sings as masons.",
+  "tone_profile": "contented",
+  "beats": [
+   {
+    "start_line_id": "c1_m045_01_001",
+    "end_line_id": "c1_m045_01_015",
+    "mood": "contented",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Only after the defeat"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m045_02",
+  "summary": "The sixth and last wedge is watered.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c1_m045_02_001",
+    "end_line_id": "c1_m045_02_002",
+    "mood": "relief",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "System line meaning stays"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m039_01",
+  "summary": "Border guards and exit procedure.",
+  "tone_profile": "service courtesy",
+  "beats": [
+   {
+    "start_line_id": "c0_m039_01_001",
+    "end_line_id": "c0_m039_01_011",
+    "mood": "service courtesy",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Gang must not get into Peninsola"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m037_08",
+  "summary": "Peninsola ambassador grants entry permits; an eerie exchange-shop jingle.",
+  "tone_profile": "cordial then eerie",
+  "beats": [
+   {
+    "start_line_id": "c1_m037_08_001",
+    "end_line_id": "c1_m037_08_026",
+    "mood": "cordial then eerie",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The jingle is fixed verse",
+   "Jan only barks"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m287_01",
+  "summary": "Forte solves a tone puzzle first try.",
+  "tone_profile": "proud, light",
+  "beats": [
+   {
+    "start_line_id": "c0_m287_01_001",
+    "end_line_id": "c0_m287_01_009",
+    "mood": "proud, light",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Forte's ear is improving"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m052_01",
+  "summary": "A chest unlocks.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c0_m052_01_001",
+    "end_line_id": "c0_m052_01_001",
+    "mood": "system",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "System line meaning stays"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m240_01",
+  "summary": "Embolin: signs and McBain steering to the duke or the bakery.",
+  "tone_profile": "busy, considerate",
+  "beats": [
+   {
+    "start_line_id": "c0_m240_01_001",
+    "end_line_id": "c0_m240_01_015",
+    "mood": "busy, considerate",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Altos came to help at the bakery"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_01",
+  "summary": "Entering Peninsola; map shows two stones.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_01_001",
+    "end_line_id": "c0_m058_01_020",
+    "mood": "cheerful",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Two stones: one near, one by Embolin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m232_01",
+  "summary": "Bartender complains sailors took the liquor on the duke account; gatekeeper says the duke is out.",
+  "tone_profile": "grumbling then formal",
+  "beats": [
+   {
+    "start_line_id": "c0_m232_01_001",
+    "end_line_id": "c0_m232_01_031",
+    "mood": "grumbling then formal",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Sailors took casks for the Rytom party",
+   "The duke is away"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m064_01",
+  "summary": "Ferry landing: the troupe suspects Shao used their name; rude sailors check the guest list and nobody gets off the boat.",
+  "tone_profile": "crowded, suspicious",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_01_001",
+    "end_line_id": "c2_m064_01_038",
+    "mood": "crowded, suspicious",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Something is off: no passengers get off",
+   "Deckhands are Ramon's men, nothing may be revealed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_01_008",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "Shao-ojisan is not necessarily kin, use Shao",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_02",
+  "summary": "Immigration officer checks passports; reports monsters and the viscount wounded; Yuto walks by pleased with his promise.",
+  "tone_profile": "polite, curious",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_02_001",
+    "end_line_id": "c0_m058_02_024",
+    "mood": "polite, curious",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "Yuto walked alone down a dangerous road",
+   "man-to-man promise is fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m058_12",
+  "summary": "Butler and guard captain explain troops left for the Rytom party and monsters overrun the road.",
+  "tone_profile": "weary official",
+  "beats": [
+   {
+    "start_line_id": "c0_m058_12_001",
+    "end_line_id": "c0_m058_12_021",
+    "mood": "weary official",
+    "pacing_hint": "natural spoken rhythm"
+   }
+  ],
+  "invariants": [
+   "The duke ordered the troops to the party",
+   "The viscount was beaten"
+  ],
+  "cjk_notes": []
+ }
+]

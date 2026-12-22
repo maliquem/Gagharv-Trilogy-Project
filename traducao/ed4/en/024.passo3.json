@@ -1,0 +1,321 @@
+[
+ {
+  "scene_id": "2_129_TN15005_01",
+  "approved": true,
+  "summary": "Admiração por Lucias e pedido de Linde certos; 2_129_TN15005_01_014 é pensamento de Avin e fica entre parênteses.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Abertura 'To think' é decalque proibido. Sugestão: I never dreamed there were people who actually worshipped Octum...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_348_TN10005_03",
+  "approved": true,
+  "summary": "Despedida seca de Dinarken; 2_348_TN10005_03_010 reescrita para a alfinetada em Muse ser entendida.",
+  "issues": [
+   {
+    "line_id": "2_348_TN10005_03_010",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: A alfinetada precisa ficar clara: o boato sobre ele vale tanto quanto o da princesa recatada. Sugestão: About as true, I should say, as the rumor that Her Royal Highness is a demure young lady who never sets foot outside the castle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_348_TN10005_03_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: む・・・ é o amuo de Muse ao acusar o golpe. Sugestão: Hmph...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_130_TN15015_01",
+  "approved": true,
+  "summary": "Freiras separadas por voz; 2_130_TN15015_01_008 'these two' são as duas feridas que Milch aponta, agora coerente com 006.",
+  "issues": [
+   {
+    "line_id": "2_130_TN15015_01_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: São as duas feridas (この２人 em 008), não 'she'. Sugestão: They have finally woken up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_130_TN15015_01_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: '*hic*' foge do padrão aprovado. Sugestão: Everyone got hurt... Why? It's so mean... Hic...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_130_TN15015_02",
+  "approved": true,
+  "summary": "2_130_TN15015_02_016 'quite a feat' consola Kuhn por sobreviver a Borgade.",
+  "issues": [
+   {
+    "line_id": "2_130_TN15015_02_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: É Kuhn que se culpa por tê-los deixado passar. Sugestão: I let them get past me...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_130_TN15015_02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'get past here' soa traduzido. Sugestão: ...I won't... let you... through......",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_06",
+  "approved": true,
+  "summary": "Taverna e Hilt certos; 2_125_TN13005_06_021 'that fellow' guarda o やっこさん sobre Douglas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_125_TN13005_07",
+  "approved": true,
+  "summary": "Hilt lacônico; 2_125_TN13005_07_020 'see to my own job' é a virada da frustração para a decisão.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_126_TN13015_01",
+  "approved": true,
+  "summary": "Bandol leve e Kukri animada; 2_126_TN13015_01_016 traz a despedida fixada de saúde.",
+  "issues": [
+   {
+    "line_id": "2_126_TN13015_01_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Fancy running into you' é britânico. Sugestão: Dr. Bandol... Funny running into you out here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_126_TN13015_02",
+  "approved": true,
+  "summary": "2_126_TN13015_02_004 usa a frase aprovada de falta de roze; o resto da estalagem segue o padrão.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_216_RD19000_01",
+  "approved": true,
+  "summary": "Mineiros rústicos e Barão cortês; 1_216_RD19000_01_009 'Offer's open any time' é o いつでも待ってる.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_293_RD01105_01",
+  "approved": true,
+  "summary": "2_293_RD01105_01_002 mantém o molde aprovado de baú com três {ITEM389}.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_247_CV07100_01",
+  "approved": true,
+  "summary": "1_247_CV07100_01_013 deixa a coincidência sem explicação, como no original.",
+  "issues": [
+   {
+    "line_id": "1_247_CV07100_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いや・・・ aqui é hesitação, não 'No'. Sugestão: Well...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_247_CV07100_01_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala de 007. Sugestão: Well...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_135_RD08005_01",
+  "approved": true,
+  "summary": "Placas e nota de Avin com distâncias conferidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_375_TN07105_01",
+  "approved": true,
+  "summary": "Guardas variados; 2_375_TN07105_01_013 liga o boato do invocador à masmorra com clareza.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_137_RD09005_01",
+  "approved": true,
+  "summary": "Placa com distância conferida.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_375_TN07105_02",
+  "approved": true,
+  "summary": "Conde pomposo; 2_375_TN07105_02_009 reescrita para o insulto ser claro.",
+  "issues": [
+   {
+    "line_id": "2_375_TN07105_02_009",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: 'up in your head' se lê como 'é imaginação'; o sentido é que o defeito é a cabeça dele. Sugestão: (What's wrong with you is between your ears.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_03",
+  "approved": true,
+  "summary": "Aron galante e Muse cortante; 2_375_TN07105_03_030 guarda o blefe do batom sem explicá-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_375_TN07105_04",
+  "approved": true,
+  "summary": "Biblioteca; 2_375_TN07105_04_012 agora diz que Muse se sente diminuída por não cozinhar.",
+  "issues": [
+   {
+    "line_id": "2_375_TN07105_04_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'my specialty is the eating' é travado. Sugestão: I am afraid my specialty is eating it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_375_TN07105_04_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 肩身が狭い = sentir-se diminuída, não 'deslocada'. Sugestão: (I-I do feel rather small just now...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_05",
+  "approved": true,
+  "summary": "2_375_TN07105_05_002 não explica 'that room'; Karin fala de si em terceira pessoa.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_375_TN07105_06",
+  "approved": true,
+  "summary": "Masmorra e livro do Blue People; 2_375_TN07105_06_009 é pensamento de Avin e não vaza Madram aos outros.",
+  "issues": [
+   {
+    "line_id": "2_375_TN07105_06_003",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'Ma'am' não se diz à princesa. Sugestão: Yes, Your Highness! Nothing amiss at present!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_375_TN07105_06_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'guard on duty was caught off his guard' repete 'guard'. Sugestão: ...There was an intruder who came in by way of the sewers. The soldier on watch got careless and was knocked out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_375_TN07105_06_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 2_341_CV02005_01_007 (lote 023). Sugestão: ...Well, she seems to have been nothing but an underling the Apostles of Octum worked like a dog.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_375_TN07105_07",
+  "approved": true,
+  "summary": "Voz de enciclopédia; 2_375_TN07105_07_005 usa os epítetos fixados e as datas batem com o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_375_TN07105_08",
+  "approved": true,
+  "summary": "Regulamento formal; 2_375_TN07105_08_016 mantém a data 26 do 8º mês de 918.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_041_TN44000_01",
+  "approved": true,
+  "summary": "Socie, monges e Shannon certos; 1_041_TN44000_01_004 troca じい por Ronald, como fixado.",
+  "issues": [
+   {
+    "line_id": "1_041_TN44000_01_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Go carefully' é britânico. Sugestão: Be careful out there! May Baldus watch over you and grant you victory!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_041_TN44000_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'He's past sixty, too' não liga com a fala anterior. Sugestão: And him past sixty! What a remarkable man.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_041_TN44000_01_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'go carefully' é britânico. Sugestão: We'll guard the Basilica while Master Gawain is away. Please have a safe journey.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_041_TN44000_01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Do take every care' é britânico. Sugestão: Please be very careful out there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_247_CV07100_02",
+  "approved": true,
+  "summary": "Resgate claro; 1_247_CV07100_02_003 separa as duas turmas de mineiros.",
+  "issues": [
+   {
+    "line_id": "1_247_CV07100_02_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Right you are' é britânico. Sugestão: Yes, sir!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_138_CH06005_01",
+  "approved": true,
+  "summary": "Diren sem contrações; 2_138_CH06005_01_016 deixa Avin negar sem contar quem abriu a cela.",
+  "issues": [
+   {
+    "line_id": "2_138_CH06005_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Ohh... you are!' não é inglês. Sugestão: Ohh... it is you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_138_CH06005_01_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'keeping well' é britânico. Sugestão: Why, if it is not that insolent boy from some while back. ...It has been a long time. Have you been well?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_041_TN44000_02",
+  "approved": true,
+  "summary": "Comédia de Shannon certa; 1_041_TN44000_02_012 'fall for you all over again' é o 惚れ直す.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_138_CH06005_02",
+  "approved": true,
+  "summary": "2_138_CH06005_02_003 explica o 尻尾は掴ませない sem perder a imagem da cauda.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_139_TN12005_01",
+  "approved": true,
+  "summary": "Sorteio igual ao aprovado; 2_139_TN12005_01_018 'holding his own' traduz 踏ん張ってる.",
+  "issues": [
+   {
+    "line_id": "2_139_TN12005_01_023",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'run off their feet' é britânico. Sugestão: The adventurers were swamped these past few days, too. Things have calmed down a lot since the Royal Army showed up.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

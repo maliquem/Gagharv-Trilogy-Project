@@ -1,0 +1,269 @@
+[
+ {
+  "scene_id": "c1_m035_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_07_017: 'That was the plan' cobre 寸法よ e a corrente Leone -> pedra fica inteira; espirros em cadeia mantidos.",
+  "issues": [
+   {
+    "line_id": "c1_m035_07_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'first for the time being' é redundante e travado. Sugestão: There's a reading over at Viento too, so I say we try that one first.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_07_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'where it was settled that' soa traduzido. Sugestão: Forte and the others returned to Cantos, and now they were to play in the recital.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m034_05_023: Forte sente que sai ganhando, e 'we're the ones coming out ahead' diz isso antes do agradecimento; placa 017 confere com o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_11_027: 'make my report to Master Rick' mantém o tom de cavalheiro que Brion usa com o esquilo; mordomo sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_12_020: 恩返し virou 'returning the favor', certo para Brion; fiador e esquecimento na estalagem intactos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_02_009: o convite para a audição em Rytom está completo; repetições iguais às das outras variantes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_08_004: 'Nowhere, that's the trouble' responde a どちらに行かれる sem perder a queixa; mordomo igual à variante 11.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_09_013: sujeito oculto resolvido (McBain fará Forte tentar se der tempo na saída de Peninsola).",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m035_10_015: fala de McBain com rótulo Forte; a voz do inglês é de McBain ('rich folk', 'honing'), o rótulo fica como no jogo.",
+  "issues": [
+   {
+    "line_id": "c1_m035_10_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Good work, holding your post' é decalque de お役目ご苦労. Sugestão: Keep up the good work. We're off to Rytom, so we'll be going through.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_10_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ちょっとね é esquiva ('é uma história'); 'it just happened' diz que foi por acaso. Sugestão: Oh, it's a long story.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m038_01",
+  "approved": true,
+  "summary": "Aprovada: duas placas, nomes do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m040_01",
+  "approved": true,
+  "summary": "Aprovada: aviso e direções conferem (norte, sul, oeste e distâncias).",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_10",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_10_014: お兄ちゃん de criança virou 'mister', sem parentesco; placas conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_11_019: Forte interpreta o rato e 'Just leave it to me!' mantém 任せておけ.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_12_032: 'One of them just moved' é a pista da pedra que anda, sem explicar nada; briga do pão com as vozes certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_13",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_13_007: paródias fixadas 'Ado* Chris*in' e 'Prince *elios'; duplicadas iguais às da cena 12.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_01_015: ウーナ diz que Altos venceu Forty; 'who beat Forty and won first place' está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_02_024: o sujeito de ゆっくりしてもらってて é a família de Forte, pedido aos pais; correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m055_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m055_01_015: o capitão não pode cobrar Lupusha sem o recibo; está inteiro.",
+  "issues": [
+   {
+    "line_id": "c1_m055_01_026",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: はい aqui é Altos entregando o recibo, não 'Good'. Sugestão: There you are. Thank you for your business, as always.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_03_001: エドガーおじさん sem 'Uncle', como manda a ficha.",
+  "issues": [
+   {
+    "line_id": "c1_m037_03_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: この人たちは大丈夫よ tranquiliza sobre essas pessoas; 'We'll be fine with these folks' inverte o foco. Sugestão: These folks will be all right. Altos, you go and help Madame Lupusha.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_07_031: 死ぬぞ、いい？ é aviso cômico ao jogador; 'You'll die, all right?' serve e as réplicas crescem até o grito.",
+  "issues": [
+   {
+    "line_id": "c1_m037_07_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Just what I'd expect from' é o decalque proibido de さすが. Sugestão: A fine performance. Trust Altos to have friends like you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m037_07_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Who will, I said?' não é inglês falado. Sugestão: {S28}I said, WHO?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_04_018: お尻を叩く virou 'crack the whip' e a fala continua mostrando que ela tem pena dos homens.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_05_028: o carpinteiro foi mandado pela mulher; inteiro. Cada homem com voz própria.",
+  "issues": [
+   {
+    "line_id": "c1_m037_05_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a tiny bit more my favorite' não é inglês. Sugestão: But I like the way Altos bakes it just a tiny bit better.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_06_015: o pilar com figura que soa ao ser batido está completo, sem adiantar o que é.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m042_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_04_023: 木片 são cunhas de pedreira que incham molhadas; a cena 042_05 (lote 010) diz que são pedaços de madeira enfiados nas fendas abertas por cunhas, então 'wood' e não 'wedges'.",
+  "issues": [
+   {
+    "line_id": "c1_m042_04_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 木片 é pedaço de madeira na fenda, não bloco; igual à fala idêntica do lote 010. Sugestão: There are six places where you have to water the wood. Water every one of them and the job's done.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m043_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m043_04_017: 見習い大先輩 é deboche, 'mighty veteran apprentice' mantém a piada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m043_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m043_01_020: McBain calcula que uma bala dura uma batalha; 'A piece this size' correto.",
+  "issues": [
+   {
+    "line_id": "c1_m043_01_004",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 木片 é pedaço de madeira, não bloco; igual ao lote 010. Sugestão: Pour some water on that wood there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_02_029: Danke tem pavor de cachorro; inteiro, e opções de menu curtas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m042_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_03_007: variante 'amigo dos animais' mantida distinta da do cachorro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m042_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_08_014: a ameaça de ficar sem comida está inteira e rude como o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m044_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m044_01_006: 専念 = ficar só no destacamento; 'full-time' está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m043_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m043_03_002: 木片 alinhado com a madeira das outras cenas.",
+  "issues": [
+   {
+    "line_id": "c1_m043_03_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 木片 é pedaço de madeira, não bloco. Sugestão: {C13}Forte poured water on the wood.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m044_02",
+  "approved": true,
+  "summary": "Aprovada: fala repetida igual às demais.",
+  "issues": []
+ }
+]

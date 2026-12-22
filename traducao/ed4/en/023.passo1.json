@@ -1,0 +1,1038 @@
+[
+ {
+  "scene_id": "2_125_TN13005_05",
+  "summary": "Citta misses Meefa and is barred from the woods; Silva admits guild work is too much alone; Lamicam has opened his item shop.",
+  "tone_profile": "Warm town chatter",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_05_001",
+    "end_line_id": "2_125_TN13005_05_040",
+    "mood": "Warm town chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Citta promised Hilt not to sneak out",
+   "Sapphire Eye Lucias is only a rumor to Silva",
+   "The counter note announces the shop is closing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_05_014",
+    "resolved_subject": "Alchem will bring the Meefa (plural) to town",
+    "addressee": "Citta",
+    "register_level": "gentle polite",
+    "idiom_or_pun": "あの子たち = the Meefa",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_05_030",
+    "resolved_subject": "Silva",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "ロゼもたまる = the money piles up",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_111_RD11005_01",
+  "summary": "Signposts; Alchem asks to come to the convent to greet Sister Olesia, Avin says no time for detours.",
+  "tone_profile": "Road talk",
+  "beats": [
+   {
+    "start_line_id": "2_111_RD11005_01_001",
+    "end_line_id": "2_111_RD11005_01_004",
+    "mood": "Road talk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Garden Hill lies beyond the great chasm"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_111_RD11005_01_004",
+    "resolved_subject": "they have no time to stop",
+    "addressee": "Alchem/party",
+    "register_level": "blunt",
+    "idiom_or_pun": "寄り道 = detour",
+    "subtext": "Avin is reluctant to detour",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_11",
+  "summary": "Direction reminders and signposts.",
+  "tone_profile": "Brief prompts",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_11_001",
+    "end_line_id": "2_125_TN13005_11_005",
+    "mood": "Brief prompts",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lutice says they cannot abandon Benequia"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_11_001",
+    "resolved_subject": "that exit leads to Gear",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_08",
+  "summary": "Shop stock lines; Alchem says goodbye and asks Lutice for a private talk; she explains she joined Avin after hearing Myle died.",
+  "tone_profile": "Quiet, tactful",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_08_001",
+    "end_line_id": "2_125_TN13005_08_036",
+    "mood": "Quiet, tactful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shop lines fixed",
+   "Alchem believed Myle dead; no revival here",
+   "Avin withdraws to the tavern"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_08_035",
+    "resolved_subject": "Lutice approves of Alchem supporting Avin",
+    "addressee": "Alchem",
+    "register_level": "plain soft",
+    "idiom_or_pun": "",
+    "subtext": "a pang she hides",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_08_026",
+    "resolved_subject": "Avin was made to be considerate",
+    "addressee": "Alchem",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_09",
+  "summary": "Alchem yields: Avin already has someone who supports him. Lutice says she is unworthy; Alchem asks her to stay by him. Lutice keeps it secret.",
+  "tone_profile": "Restrained, tender then teasing",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_09_001",
+    "end_line_id": "2_125_TN13005_09_034",
+    "mood": "Restrained, tender then teasing",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Neither woman says love",
+   "Alchem means Lutice, never names her first",
+   "Moon in the night sky image",
+   "Lutice says Alchem went back to the woods on urgent business (a cover)",
+   "Avin lived 8 years in the lookout cabin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_09_001",
+    "resolved_subject": "Lutice thinks Alchem wants help convincing Avin",
+    "addressee": "Alchem",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "misreads the request",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_09_005",
+    "resolved_subject": "someone supporting Avin = Lutice, unnamed",
+    "addressee": "Lutice",
+    "register_level": "soft",
+    "idiom_or_pun": "支えになってくれる人",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_09_028",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "exasperated",
+    "idiom_or_pun": "女の子同士の話 = girl talk",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_127_RD10005_01",
+  "summary": "Signposts.",
+  "tone_profile": "Signs",
+  "beats": [
+   {
+    "start_line_id": "2_127_RD10005_01_001",
+    "end_line_id": "2_127_RD10005_01_002",
+    "mood": "Signs",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distances 172 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_042_TN45000_10",
+  "summary": "Jamaney prays for Calamus to be found and book 5 to sell, is startled by Avin, takes a fancy to Douglas, then offers to console Avin about Myle and is turned down.",
+  "tone_profile": "Loud comedy turning briefly kind",
+  "beats": [
+   {
+    "start_line_id": "1_042_TN45000_10_001",
+    "end_line_id": "1_042_TN45000_10_040",
+    "mood": "Loud comedy turning briefly kind",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Jamaney and Douglas have met before; Douglas pretends not to know what to say",
+   "Master Castor is Douglas's teacher",
+   "Offer of comfort is not suggestive"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_042_TN45000_10_002",
+    "resolved_subject": "あのジジイ = Calamus, the old man",
+    "addressee": "God",
+    "register_level": "rude casual",
+    "idiom_or_pun": "ジジイ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_10_015",
+    "resolved_subject": "カレ = the man with Avin (Douglas)",
+    "addressee": "Avin",
+    "register_level": "gushing",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_10_021",
+    "resolved_subject": "you, handsome",
+    "addressee": "Douglas",
+    "register_level": "flirty",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_10_032",
+    "resolved_subject": "センセ = Calamus told him",
+    "addressee": "Avin",
+    "register_level": "subdued",
+    "idiom_or_pun": "センセ",
+    "subtext": "he heard of Myle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_193_RD18100_01",
+  "summary": "Monsters in Baloa; Avin and Myle clear them; the well-dressed man is Baron Conrod, lord of Baloa.",
+  "tone_profile": "Action then courteous",
+  "beats": [
+   {
+    "start_line_id": "1_193_RD18100_01_001",
+    "end_line_id": "1_193_RD18100_01_027",
+    "mood": "Action then courteous",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not call him Baron before 011 where Lytton names him; Lytton already says Baron",
+   "Conrod was away",
+   "Avin met him on the bridge"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_193_RD18100_01_018",
+    "resolved_subject": "we met",
+    "addressee": "Conrod",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_128_TN14005_01",
+  "summary": "Farewells (later moment) with Lucias, Olesia, Shuna; then Linde warns of masked attackers.",
+  "tone_profile": "Mixed farewell then alarm",
+  "beats": [
+   {
+    "start_line_id": "2_128_TN14005_01_001",
+    "end_line_id": "2_128_TN14005_01_038",
+    "mood": "Mixed farewell then alarm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lucias refers to Lutice calling herself insignificant",
+   "Jimmy changed because of Lutice",
+   "Lucias stays behind"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_128_TN14005_01_001",
+    "resolved_subject": "Linde still breathes",
+    "addressee": "narration",
+    "register_level": "narration",
+    "idiom_or_pun": "息はある",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_128_TN14005_01_012",
+    "resolved_subject": "quoted self-description",
+    "addressee": "Lutice",
+    "register_level": "warm dry",
+    "idiom_or_pun": "取るに足らない存在",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_128_TN14005_01_022",
+    "resolved_subject": "two girls",
+    "addressee": "Lutice and Alchem",
+    "register_level": "warm",
+    "idiom_or_pun": "いい女 = a fine woman",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_343_RD04005_01",
+  "summary": "Chest and signpost; Avin recalls Dinarken lives past Tibri.",
+  "tone_profile": "System and road talk",
+  "beats": [
+   {
+    "start_line_id": "2_343_RD04005_01_001",
+    "end_line_id": "2_343_RD04005_01_005",
+    "mood": "System and road talk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Jijiki Cave is east"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_344_RD04105_01",
+  "summary": "Signpost.",
+  "tone_profile": "Signs",
+  "beats": [
+   {
+    "start_line_id": "2_344_RD04105_01_001",
+    "end_line_id": "2_344_RD04105_01_001",
+    "mood": "Signs",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "North Tibri"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_365_RD04205_01",
+  "summary": "Signpost.",
+  "tone_profile": "Signs",
+  "beats": [
+   {
+    "start_line_id": "2_365_RD04205_01_001",
+    "end_line_id": "2_365_RD04205_01_001",
+    "mood": "Signs",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "West capital"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_128_TN14005_02",
+  "summary": "Octum assassins inside; they seek Olesia and Shuna; Linde prays.",
+  "tone_profile": "Tense fight",
+  "beats": [
+   {
+    "start_line_id": "2_128_TN14005_02_001",
+    "end_line_id": "2_128_TN14005_02_014",
+    "mood": "Tense fight",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Targets are Olesia and Shuna",
+   "Nun echoes the trial line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_128_TN14005_02_010",
+    "resolved_subject": "is this the trial you give",
+    "addressee": "Baldus",
+    "register_level": "prayer",
+    "idiom_or_pun": "cb trial",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_346_RD06005_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_346_RD06005_01_001",
+    "end_line_id": "2_346_RD06005_01_004",
+    "mood": "System",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "NUM code kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_347_RD06105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_347_RD06105_01_001",
+    "end_line_id": "2_347_RD06105_01_006",
+    "mood": "System",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "ITEM codes kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_129_TN15005_07",
+  "summary": "Lucias offers to guard the convent so Avin and Lutice can keep gathering treasures; then the party rescues a nun and faces a dark mage.",
+  "tone_profile": "Earnest then urgent",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_07_001",
+    "end_line_id": "2_129_TN15005_07_026",
+    "mood": "Earnest then urgent",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lucias promised Douglas to help Avin",
+   "Olesia and Shuna taken to the bell tower",
+   "Copy of TN15005_02 wording"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_07_011",
+    "resolved_subject": "I am still a woman of sorts",
+    "addressee": "Olesia",
+    "register_level": "polite self-mocking",
+    "idiom_or_pun": "女のはしくれ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_11",
+  "summary": "Avin tells Jamaney his story, gets volume 5; Lucias is Lucky to him; Shannon, novice, appears and Avin asks her to brace for news of Myle.",
+  "tone_profile": "Comedy with a soft ache",
+  "beats": [
+   {
+    "start_line_id": "1_042_TN45000_11_001",
+    "end_line_id": "1_042_TN45000_11_040",
+    "mood": "Comedy with a soft ache",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shannon waits for news of Myle safety",
+   "Croire waits in the chapel",
+   "Lucias admits grudgingly she knows Jamaney"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_042_TN45000_11_031",
+    "resolved_subject": "Shannon is a hard worker",
+    "addressee": "Avin",
+    "register_level": "Gawain grave",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_11_001",
+    "resolved_subject": "thanks for your words",
+    "addressee": "Jamaney",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_03",
+  "summary": "Borgade holds Olesia and Shuna to force Aimel; party arrives; he orders surrender; Lutice calls him weak.",
+  "tone_profile": "Polite sadism vs defiance",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_03_001",
+    "end_line_id": "2_129_TN15005_03_032",
+    "mood": "Polite sadism vs defiance",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Borgade is polite, no contractions",
+   "Aimel is not cooperating with the apostles",
+   "Shuna is Aimel's close friend"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_03_004",
+    "resolved_subject": "Aimel is lonely",
+    "addressee": "Olesia",
+    "register_level": "oily",
+    "idiom_or_pun": "ドゥルガーの娘",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_129_TN15005_03_030",
+    "resolved_subject": "do not make me laugh",
+    "addressee": "Borgade",
+    "register_level": "cold",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_345_TN09005_01",
+  "summary": "Elders of Tibri thank Avin; Shannon ran off to find her prince; they offer rest.",
+  "tone_profile": "Folksy",
+  "beats": [
+   {
+    "start_line_id": "2_345_TN09005_01_001",
+    "end_line_id": "2_345_TN09005_01_030",
+    "mood": "Folksy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shannon missing to them",
+   "Cannonball tops bullet",
+   "Line 030 labeled Avin repeats the elder line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_345_TN09005_01_012",
+    "resolved_subject": "Shannon is like a bullet",
+    "addressee": "Avin",
+    "register_level": "old-fashioned",
+    "idiom_or_pun": "鉄砲玉 = goes off and never returns",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_345_TN09005_02",
+  "summary": "Chief wife fawns on Princess Muse; Marty mutters; Shannon parents ask about her.",
+  "tone_profile": "Comic fawning",
+  "beats": [
+   {
+    "start_line_id": "2_345_TN09005_02_001",
+    "end_line_id": "2_345_TN09005_02_034",
+    "mood": "Comic fawning",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Muse is the late Queen Uriel's daughter",
+   "Marty aside: the people around her take the fallout",
+   "Shannon left after Myle saying happiness will not walk to you"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_345_TN09005_02_020",
+    "resolved_subject": "副官 = Marty, the aide",
+    "addressee": "Muse",
+    "register_level": "deferential",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_345_TN09005_02_033",
+    "resolved_subject": "Shannon",
+    "addressee": "Avin",
+    "register_level": "warm",
+    "idiom_or_pun": "あの子 = Shannon",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_12",
+  "summary": "Avin tells Shannon Myle is alive and held; she faints. Then an earlier moment: Avin slips toward the stairs despite the priest.",
+  "tone_profile": "Comic relief then lonely",
+  "beats": [
+   {
+    "start_line_id": "1_042_TN45000_12_001",
+    "end_line_id": "1_042_TN45000_12_034",
+    "mood": "Comic relief then lonely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Myle is ALIVE as far as Avin knows",
+   "Shannon was right",
+   "Later lines are a flashback of Avin waking, wanting to leave"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_042_TN45000_12_008",
+    "resolved_subject": "Shannon was right that Myle lived",
+    "addressee": "Shannon",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_12_022",
+    "resolved_subject": "you were carried in here",
+    "addressee": "Avin",
+    "register_level": "mild polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_04",
+  "summary": "Lutice defines true strength; Fatima and the Shamshir Gang break with the apostles; Madram speaks unseen.",
+  "tone_profile": "Climax confrontation",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_04_001",
+    "end_line_id": "2_129_TN15005_04_035",
+    "mood": "Climax confrontation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lutice left the apostles",
+   "Fatima escaped jail",
+   "Do not name the man voice (Madram)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_04_028",
+    "resolved_subject": "you cut us loose like a lizard tail",
+    "addressee": "Borgade",
+    "register_level": "rough",
+    "idiom_or_pun": "トカゲの尻尾 = dumped to save yourself",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_129_TN15005_04_034",
+    "resolved_subject": "who is the small fry",
+    "addressee": "Borgade",
+    "register_level": "calm",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_345_TN09005_03",
+  "summary": "Avin tells Shannon parents she is at the Grand Basilica; Victor the woodcutter wants to visit the sage.",
+  "tone_profile": "Warm village",
+  "beats": [
+   {
+    "start_line_id": "2_345_TN09005_03_001",
+    "end_line_id": "2_345_TN09005_03_032",
+    "mood": "Warm village",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Narration summary",
+   "Victor never met the sage",
+   "Manor was attacked before"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_345_TN09005_03_014",
+    "resolved_subject": "she went after you (plural: Myle and Avin)",
+    "addressee": "Avin",
+    "register_level": "jolly",
+    "idiom_or_pun": "君たち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_345_TN09005_04",
+  "summary": "Tessa overdue library books; little Harrick wants to be Shannon's adventurer; item shop and signposts.",
+  "tone_profile": "Small-town comedy",
+  "beats": [
+   {
+    "start_line_id": "2_345_TN09005_04_001",
+    "end_line_id": "2_345_TN09005_04_039",
+    "mood": "Small-town comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Harrick is a child; crush stays innocent",
+   "金髪のにーちゃん = Myle, not named",
+   "Shop lines fixed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_345_TN09005_04_024",
+    "resolved_subject": "I will not lose to the blond guy",
+    "addressee": "self",
+    "register_level": "childish",
+    "idiom_or_pun": "にーちゃん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_05",
+  "summary": "Madram saves them; Borgade flees cursing; Fatima thanks him for freeing her gang; Madram tells Olesia to leave; she refuses; Avin asks his aim.",
+  "tone_profile": "Cold calm, dry flirtation",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_05_001",
+    "end_line_id": "2_129_TN15005_05_040",
+    "mood": "Cold calm, dry flirtation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not reveal why he hunts relics",
+   "Madram freed the gang from Phildin Castle",
+   "Olesia says he and Dominique were even more self-sacrificing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_05_032",
+    "resolved_subject": "Olesia has a nature that costs her",
+    "addressee": "Olesia",
+    "register_level": "dry",
+    "idiom_or_pun": "損な性分",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_129_TN15005_05_033",
+    "resolved_subject": "I cannot hold a candle to you and Dominique",
+    "addressee": "Madram",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_341_CV02005_01",
+  "summary": "In Jijiki Cave, Muse recalls memories; jokes about Myle, then apologizes; Avin keeps the memories dear.",
+  "tone_profile": "Nostalgic, restrained grief",
+  "beats": [
+   {
+    "start_line_id": "2_341_CV02005_01_001",
+    "end_line_id": "2_341_CV02005_01_025",
+    "mood": "Nostalgic, restrained grief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Myle believed dead here",
+   "Muse regrets the joke",
+   "Ano ko = Shannon"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_341_CV02005_01_014",
+    "resolved_subject": "Shannon pushed herself on Myle",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_341_CV02005_01_006",
+    "resolved_subject": "if it was Madram no wonder",
+    "addressee": "self",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_340_CV02205_01",
+  "summary": "Party finds firefly mushroom; something clings to the ceiling.",
+  "tone_profile": "Discovery then danger",
+  "beats": [
+   {
+    "start_line_id": "2_340_CV02205_01_001",
+    "end_line_id": "2_340_CV02205_01_012",
+    "mood": "Discovery then danger",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Muse uses a whip"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_340_CV02205_01_007",
+    "resolved_subject": "insolent creature",
+    "addressee": "monster",
+    "register_level": "haughty",
+    "idiom_or_pun": "しゃらくさい",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_339_CV02105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_339_CV02105_01_001",
+    "end_line_id": "2_339_CV02105_01_003",
+    "mood": "System",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "ITEM codes kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "batalha_dica_01",
+  "summary": "Marty jokes that Muse would insist on going, using her royal We.",
+  "tone_profile": "Wry aside",
+  "beats": [
+   {
+    "start_line_id": "batalha_dica_01_001",
+    "end_line_id": "batalha_dica_01_001",
+    "mood": "Wry aside",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "わらわ appears once as joke: We"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "batalha_dica_01_001",
+    "resolved_subject": "Muse would say We shall go",
+    "addressee": "party",
+    "register_level": "polite wry",
+    "idiom_or_pun": "わらわ = royal We",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_193_RD18100_02",
+  "summary": "Young sailor Thomas recognizes them from Gear; Conrod invites them to dine and offers passenger lists; he joins; signposts.",
+  "tone_profile": "Hearty, courteous",
+  "beats": [
+   {
+    "start_line_id": "1_193_RD18100_02_001",
+    "end_line_id": "1_193_RD18100_02_033",
+    "mood": "Hearty, courteous",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Thomas not named until 006",
+   "Conrod keeps the harbor manifests",
+   "Silver mine is south"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_193_RD18100_02_033",
+    "resolved_subject": "let us go",
+    "addressee": "party",
+    "register_level": "booming",
+    "idiom_or_pun": "いざ、参ろう",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_06",
+  "summary": "Madram says Dominique, former Daughter of Durga, died in the gods war; party tends the wounded; Olesia refuses to flee; Avin offers to stay.",
+  "tone_profile": "Heavy then gentle",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_06_001",
+    "end_line_id": "2_129_TN15005_06_037",
+    "mood": "Heavy then gentle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Dominique died because of the war between light and dark",
+   "Olesia uses the fixed wish line",
+   "Avin promised to protect Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_129_TN15005_06_003",
+    "resolved_subject": "humans should not be bound to fate called gods",
+    "addressee": "Avin",
+    "register_level": "cold",
+    "idiom_or_pun": "神という運命",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_348_TN10005_01",
+  "summary": "Potion reminders; Dinarken receives Avin, Muse, Marty, Lutice; hears about Myle's father curse.",
+  "tone_profile": "Grave courtesy",
+  "beats": [
+   {
+    "start_line_id": "2_348_TN10005_01_001",
+    "end_line_id": "2_348_TN10005_01_021",
+    "mood": "Grave courtesy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lutice once stole from this house",
+   "Gawain already told Dinarken"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_348_TN10005_01_015",
+    "resolved_subject": "the girl from that time",
+    "addressee": "Lutice",
+    "register_level": "dry",
+    "idiom_or_pun": "あの時の娘",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_348_TN10005_01_016",
+    "resolved_subject": "sorry for that time (the theft)",
+    "addressee": "Dinarken",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_348_TN10005_02",
+  "summary": "Dinarken plans a curse-breaking potion needing a firefly mushroom; brews a silver liquid.",
+  "tone_profile": "Measured scholarly",
+  "beats": [
+   {
+    "start_line_id": "2_348_TN10005_02_001",
+    "end_line_id": "2_348_TN10005_02_040",
+    "mood": "Measured scholarly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The controller is far away",
+   "Unconscious people cannot be magicked",
+   "Use about half",
+   "おじさん = Myle's father"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_348_TN10005_02_011",
+    "resolved_subject": "the old man = Myle father",
+    "addressee": "Dinarken",
+    "register_level": "eager",
+    "idiom_or_pun": "おじさん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_02",
+  "summary": "Alternate copy: Olesia talks with Avin and refuses to flee; Lucias volunteers as guard.",
+  "tone_profile": "Same as scene 06/07",
+  "beats": [
+   {
+    "start_line_id": "2_129_TN15005_02_001",
+    "end_line_id": "2_129_TN15005_02_035",
+    "mood": "Same as scene 06/07",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same wording for same Japanese"
+  ],
+  "cjk_notes": []
+ }
+]

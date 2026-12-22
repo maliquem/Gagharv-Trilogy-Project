@@ -171,29 +171,40 @@ def used(raw, m):
     return len(raw.split(b"\1")[0]) if m["cat"] == "mapa" else len(raw)
 
 
+def cola(antes, t):
+    """Espaço entre dois pedaços da mesma linha: o jogo monta "All right," + prato + "it is.", e o lote não guarda espaço na ponta."""
+    word = re.sub(r"\{(?!N\}|LIMPA)\w+\}", "", t)
+    antes = re.sub(r"\{(?!N\}|x02)\w+\}", "", antes)
+    junto = antes and antes[-1] not in " }" and word[:1].isascii() and (word[:1].isalnum() or word[:1] in "\"'($-") and not word.startswith("'s")
+    return " " + t if junto else t
+
+
 def pages(b, kind, texts):
     """texts: {início: tradução} das falas de um roteiro -> {início: texto quebrado}, com cada fala no ponto da caixa onde ela começa."""
     prev = F.follows(b, kind)
     more = {p for ps in prev.values() for p in ps}
-    out, end, us = {}, {}, {u.start: u for u in F.units(b, kind)}
+    out, end, tail, us = {}, {}, {}, {u.start: u for u in F.units(b, kind)}
     for i in sorted(F.walk(b, kind)[0].values()):
         if i.op != 0x0F:
             continue
         at = max((end[p] for p in prev.get(i.pos, []) if p in end), default=(0, 0))
+        antes = next((tail[p] for p in prev.get(i.pos, []) if tail.get(p)), "") if at[1] else ""
         s = i.pos + 1
         while s < i.end:
             u = us.get(s)
             if u:
                 rows = 3 if u.speaker else 4
                 if s in texts:
-                    out[s], at = wrap(restore(u.text, texts[s], u.end == i.end - 1 and i.pos in more), COLS, rows, at, True)
+                    out[s], at = wrap(restore(u.text, texts[s] if u.text.startswith("{N}") else cola(antes, texts[s]), u.end == i.end - 1 and i.pos in more), COLS, rows, at, True)
                 else:
                     lines = u.text.split("{N}")
                     at = (at[0] + len(lines) - 1) % rows, width(lines[-1]) + (at[1] if len(lines) == 1 else 0)
-                s = u.end
+                antes, s = out.get(s, u.text), u.end
+            if s != i.end - 1:
+                antes = ""
             at, s = (at, s) if s == i.end - 1 else ((0, 0), s)
             s += 1
-        end[i.pos] = at
+        end[i.pos], tail[i.pos] = at, antes
     return out
 
 

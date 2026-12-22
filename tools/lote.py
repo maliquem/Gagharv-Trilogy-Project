@@ -294,6 +294,7 @@ def envia(j, lote, passo):
     ok, falha, lint = 0, [], []
     for c in cenas:
         for pid, L in partes(J, c):
+            L = [x for x in L if x["source"].strip()]   # o banco não guarda linha em branco
             meus = {x["id"] for x in L}
             if passo == "1":
                 x = dado[c]

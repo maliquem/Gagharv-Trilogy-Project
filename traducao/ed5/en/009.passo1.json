@@ -1,0 +1,814 @@
+[
+ {
+  "scene_id": "c1_m035_07",
+  "summary": "The troupe finds the Swing boss holding old Reisen hostage for the resonance stone. Schubel throws a pepper bomb, everyone sneezes, the gang flees, Reisen is safe and the troupe goes back to the Cantos recital.",
+  "tone_profile": "Suspense that bursts into slapstick.",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_07_001",
+    "end_line_id": "c1_m035_07_007",
+    "mood": "puzzled",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c1_m035_07_008",
+    "end_line_id": "c1_m035_07_021",
+    "mood": "standoff",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "c1_m035_07_022",
+    "end_line_id": "c1_m035_07_037",
+    "mood": "slapstick",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c1_m035_07_038",
+    "end_line_id": "c1_m035_07_039",
+    "mood": "wrap-up",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "The boss recognizes them from the Water Harp Cave",
+   "He targets Reisen because of Reisen's tie to Leone and wants the stone to become a big shot",
+   "Schubel used too much pepper; the narration says Reisen was rescued"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_07_001",
+    "resolved_subject": "the stone",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "typo for おかしいわね",
+    "subtext": "puzzled: the map says it should be here",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m035_07_017",
+    "resolved_subject": "the gang",
+    "addressee": "Reisen",
+    "register_level": "rough",
+    "idiom_or_pun": "寸法よ = that's the plan",
+    "subtext": "boasting",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m035_07_031",
+    "resolved_subject": "Schubel",
+    "addressee": "himself",
+    "register_level": "old man",
+    "idiom_or_pun": "シュベールめ",
+    "subtext": "he knows who threw it",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_05",
+  "summary": "Cantos on recital day: Mr. Mussor hurries Schubel, the bartender chats about the gang, Reisen serves as acting principal, and old Levis asks to buy or get an item and gives something back.",
+  "tone_profile": "Busy, friendly town.",
+  "beats": [],
+  "invariants": [
+   "Reisen is acting principal while Forgen is away on Rytom Island",
+   "Levis attends the concert every year"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m034_05_023",
+    "resolved_subject": "we",
+    "addressee": "Levis",
+    "register_level": "polite child",
+    "idiom_or_pun": "かえって悪いみたい",
+    "subtext": "Forte feels he's getting too much",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_11",
+  "summary": "Brion's butler runs into the troupe near the checkpoint, takes them to Brion, who offers to vouch for them; Brion also has news for Rick.",
+  "tone_profile": "Warm reunion, courtly.",
+  "beats": [],
+  "invariants": [
+   "The checkpoint requires an important guarantor",
+   "Anessa and Vanessa are looking after Rick's companions",
+   "Butler goes to pay the inn bill"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_11_027",
+    "resolved_subject": "Rick",
+    "addressee": "Brion to Rick",
+    "register_level": "playful formal",
+    "idiom_or_pun": "義侠心 = gallant",
+    "subtext": "Brion treats the squirrel as a gentleman",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m035_11_028",
+    "resolved_subject": "your companions",
+    "addressee": "Rick",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "so Rick can stay with Forte without worry",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_12",
+  "summary": "Variant: Brion, waiting for his butler, offers to be their guarantor to Bozar.",
+  "tone_profile": "Relaxed, generous.",
+  "beats": [],
+  "invariants": [
+   "Brion is heading to the party on Rytom Island and forgot something at an inn",
+   "He vouches as a return favor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_12_020",
+    "resolved_subject": "Brion",
+    "addressee": "Una",
+    "register_level": "easy",
+    "idiom_or_pun": "恩返し",
+    "subtext": "repaying what they did for him",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_02",
+  "summary": "Inn lines: the butler and Brion say goodbye or offer to vouch, depending on state.",
+  "tone_profile": "Courteous farewells.",
+  "beats": [],
+  "invariants": [
+   "Brion goes straight to Rytom; a musicians' audition is being held there",
+   "Anessa and Vanessa look after Rick's companions"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_02_009",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "an invitation to try the audition",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_08",
+  "summary": "Variant: the butler offers Brion as guarantor and brings the troupe to him.",
+  "tone_profile": "Courteous, brisk.",
+  "beats": [],
+  "invariants": [
+   "No guarantor, no passage",
+   "Brion can arrange it at once"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_08_023",
+    "resolved_subject": "we",
+    "addressee": "troupe",
+    "register_level": "butler",
+    "idiom_or_pun": "それはそれは",
+    "subtext": "polite surprise",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_09",
+  "summary": "At the checkpoint: the clerk waves through anyone Brion vouches for, the party talks about the audition, and soldiers explain the closure over the Swing Gang.",
+  "tone_profile": "Official, then chatty.",
+  "beats": [],
+  "invariants": [
+   "The road is closed by order of Madame Lupusha and because of the Swing Gang",
+   "McBain thinks the audition is rich people's entertainment but good experience",
+   "Only envoys or people they vouch for pass"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_09_010",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "力を確かめられる",
+    "subtext": "Forte wants to test himself",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m035_09_011",
+    "resolved_subject": "the audition",
+    "addressee": "Forte",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "McBain downplays it, then comes around",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_10",
+  "summary": "Brion gets them through; soldiers marvel. Audition talk (lines 015-018 are McBain under Forte's label) and bartender remarks about old Reisen.",
+  "tone_profile": "Impressed, then gossipy.",
+  "beats": [],
+  "invariants": [
+   "Brion is a Viento notable with political sway",
+   "Reisen will be principal again while Forgen is away",
+   "Reisen left with a rough crowd; bartender calls him really remarkable"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_10_015",
+    "resolved_subject": "the audition",
+    "addressee": "Forte",
+    "register_level": "McBain's old-man speech",
+    "idiom_or_pun": "",
+    "subtext": "mislabelled: McBain is speaking",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m035_10_021",
+    "resolved_subject": "Reisen",
+    "addressee": "party",
+    "register_level": "worried",
+    "idiom_or_pun": "ガラの悪い",
+    "subtext": "he left with the gang",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m038_01",
+  "summary": "Two signs: checkpoint and Bozar.",
+  "tone_profile": "Signs.",
+  "beats": [],
+  "invariants": [
+   "Place names match the glossary"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m040_01",
+  "summary": "Warning sign: the old quarry is sealed; directions.",
+  "tone_profile": "Official notice.",
+  "beats": [],
+  "invariants": [
+   "Old quarry closed because of vicious monsters"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m037_10",
+  "summary": "Bozar signposts and townsfolk; sweeper Exy gives away a discarded book.",
+  "tone_profile": "Cheerful town color.",
+  "beats": [],
+  "invariants": [
+   "Exy found the book while cleaning and gives it to them",
+   "A sign nearby is recruiting (the man wonders about the pay)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_10_008",
+    "resolved_subject": "I",
+    "addressee": "passer-by",
+    "register_level": "casual",
+    "idiom_or_pun": "俺も入ろうかなぁ",
+    "subtext": "thinking of joining up",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_10_014",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃん",
+    "subtext": "not a brother: 'mister'",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_11",
+  "summary": "Townsfolk barks, then the troupe meets the friendly mouse again and Rick chats with it.",
+  "tone_profile": "Light, cute.",
+  "beats": [],
+  "invariants": [
+   "The mouse helped them before and offers to help again"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_11_019",
+    "resolved_subject": "the mouse",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "任せておけ",
+    "subtext": "Forte interprets the squeaks",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_12",
+  "summary": "Townsfolk talk about Bozar, then the troupe bickers over bread and McBain finds two stones west of town, one of which moved.",
+  "tone_profile": "Gossip then banter.",
+  "beats": [],
+  "invariants": [
+   "Danke is the strongman of the quarry betting fights",
+   "One of the two stones just moved, as it seemed to on the road",
+   "Forte did not have seconds"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_12_002",
+    "resolved_subject": "the events",
+    "addressee": "player",
+    "register_level": "comic dialect",
+    "idiom_or_pun": "ジャン君 is the dog",
+    "subtext": "meta warning, already translated elsewhere",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_12_018",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "リルだけで",
+    "subtext": "shop that takes lil",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_13",
+  "summary": "Duplicate list of townsfolk lines, with masked parody names.",
+  "tone_profile": "Town chatter.",
+  "beats": [],
+  "invariants": [
+   "Parody names stay masked",
+   "Seron's granny opened an odd shop in her basement",
+   "Shao passed through and played accordion a little"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_13_007",
+    "resolved_subject": "a child",
+    "addressee": "self",
+    "register_level": "child",
+    "idiom_or_pun": "アドル・クリスティン parody",
+    "subtext": "hero worship, keep masked",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_13_011",
+    "resolved_subject": "a man",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "おじさん",
+    "subtext": "not an uncle",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_01",
+  "summary": "At the Ripple Ring bakery the clerk turns out to be Altos, who beat Forte at the Pinsel recital.",
+  "tone_profile": "Delighted recognition.",
+  "beats": [],
+  "invariants": [
+   "Altos is a baker's son who begged to enter the recital once to test himself",
+   "He admired Forte's kithara",
+   "He goes to take bread out of the oven"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_01_006",
+    "resolved_subject": "you",
+    "addressee": "Altos to party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "spoken while busy working",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_01_017",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "modest",
+    "idiom_or_pun": "",
+    "subtext": "sincere admiration",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_02",
+  "summary": "They taste Altos's new bread, then he remembers a delivery to Madame Lupusha.",
+  "tone_profile": "Happy eating.",
+  "beats": [],
+  "invariants": [
+   "It is Altos's new recipe",
+   "McBain asks for seconds at once",
+   "He had a delivery pending"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_02_024",
+    "resolved_subject": "Forte and party",
+    "addressee": "Altos to parents",
+    "register_level": "casual",
+    "idiom_or_pun": "ゆっくりしてもらって",
+    "subtext": "make them feel at home",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m055_01",
+  "summary": "Altos forgot the delivery slip; the troupe takes it to Lupusha's residence, then the anti-Swing squad marches out.",
+  "tone_profile": "Errand, then military show.",
+  "beats": [],
+  "invariants": [
+   "Without the slip the captain can't bill Madame Lupusha",
+   "Altos's father noticed and entrusted it to them",
+   "The squad sets out against the Swing Gang"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m055_01_031",
+    "resolved_subject": "squad",
+    "addressee": "squad",
+    "register_level": "military",
+    "idiom_or_pun": "直れ",
+    "subtext": "end of salute",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_03",
+  "summary": "State-based lines of Altos's parents and neighbor Seron.",
+  "tone_profile": "Homely, worried.",
+  "beats": [],
+  "invariants": [
+   "An urgent order for thirty",
+   "Old quarry sealed for monsters",
+   "Seron complains about his granny's strange business"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_03_001",
+    "resolved_subject": "Altos",
+    "addressee": "father",
+    "register_level": "casual",
+    "idiom_or_pun": "エドガーおじさん",
+    "subtext": "family friend, not 'Uncle'",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_03_015",
+    "resolved_subject": "granny",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "ばあさん",
+    "subtext": "his grandmother (townsfolk call her Seron's granny)",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_07",
+  "summary": "Captain's remarks, the Peninsola ambassador with a crone living in his embassy basement, Lupusha's thanks, and reminders not to leave yet.",
+  "tone_profile": "Mixed state lines.",
+  "beats": [],
+  "invariants": [
+   "Squad age limit 15 to under 60",
+   "Peninsola entry is suspended",
+   "Stones in Graysur come first",
+   "Placeholder and debug lines stay as debug"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_07_008",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "stiff",
+    "idiom_or_pun": "１５歳以上、６０歳未満",
+    "subtext": "age bracket",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_07_028",
+    "resolved_subject": "the smell",
+    "addressee": "McBain",
+    "register_level": "comic",
+    "idiom_or_pun": "後ろ髪を引く = tugs me back",
+    "subtext": "reluctant to leave the bread",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_07_031",
+    "resolved_subject": "you",
+    "addressee": "player",
+    "register_level": "debug",
+    "idiom_or_pun": "",
+    "subtext": "joke line",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_04",
+  "summary": "Madame Lupusha asks the troupe to play for her squad.",
+  "tone_profile": "Refined lady with a warrior's resolve.",
+  "beats": [],
+  "invariants": [
+   "She blames local negligence, herself included, for the unrest",
+   "She funds and drives the squad",
+   "McBain says they've been called thieves since entering Graysur"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_04_018",
+    "resolved_subject": "squad",
+    "addressee": "McBain",
+    "register_level": "refined",
+    "idiom_or_pun": "お尻を叩く = cracking the whip",
+    "subtext": "she cares for the men",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_04_012",
+    "resolved_subject": "we",
+    "addressee": "Lupusha",
+    "register_level": "old man",
+    "idiom_or_pun": "こっち = ever since",
+    "subtext": "complaint",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_05",
+  "summary": "Posse members, each a different man: awe at the gang, sleep magic, bread, loyalty to Lupusha.",
+  "tone_profile": "Good-hearted volunteers.",
+  "beats": [],
+  "invariants": [
+   "Lupusha pays for the squad out of her own fortune and is the only notable fighting",
+   "One is just a carpenter sent by his wife",
+   "Forte placed second at Pinsel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_05_008",
+    "resolved_subject": "Una",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "ピッコロの彼女",
+    "subtext": "the girl with the piccolo",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_05_015",
+    "resolved_subject": "gang",
+    "addressee": "squad man",
+    "register_level": "rough",
+    "idiom_or_pun": "首を洗って待ってろ",
+    "subtext": "your days are numbered",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m037_05_018",
+    "resolved_subject": "Altos's bread",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "味",
+    "subtext": "slight preference for the son's baking",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_06",
+  "summary": "Townsfolk and bartender react to the squad; hint of a marked pillar at the quarry.",
+  "tone_profile": "Town gossip.",
+  "beats": [],
+  "invariants": [
+   "A strange pillar with a carved figure makes a mysterious sound when struck",
+   "Men of standing do not fight; only Lupusha",
+   "The old quarry was sealed for monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m037_06_011",
+    "resolved_subject": "I",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "差し入れ",
+    "subtext": "a treat for the troops",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_04",
+  "summary": "The overseer and crane operator explain how to become apprentice masons and the watering job.",
+  "tone_profile": "Easy workplace talk.",
+  "beats": [],
+  "invariants": [
+   "Must pass Danke's test at the gym",
+   "Six wooden pieces to water; bucket is at the bottom by gondola",
+   "A strange stone was found in the mine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_04_006",
+    "resolved_subject": "we",
+    "addressee": "overseer",
+    "register_level": "dry joke",
+    "idiom_or_pun": "じいちゃんを残して",
+    "subtext": "Forte teases McBain",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m042_04_040",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "素人",
+    "subtext": "not the へたっぴ catchphrase",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m043_04",
+  "summary": "A mason ribs the sleepy apprentice, who boasts of his secret weapon, mint candy.",
+  "tone_profile": "Chummy ribbing.",
+  "beats": [],
+  "invariants": [
+   "Apprentice is a habitual dozer",
+   "Candy came from Peninsola via a sailor friend"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m043_04_009",
+    "resolved_subject": "I",
+    "addressee": "mason",
+    "register_level": "casual",
+    "idiom_or_pun": "秘密兵器",
+    "subtext": "it's just candy",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m043_01",
+  "summary": "Masons' lines and the apprentice's candy lines by state.",
+  "tone_profile": "Workaday.",
+  "beats": [],
+  "invariants": [
+   "He gives candy only when you can carry it",
+   "McBain judges one candy lasts about one battle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m043_01_014",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "身軽",
+    "subtext": "inventory is full",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_02",
+  "summary": "Foreman Danke tests newcomers by fighting; player picks a fighter.",
+  "tone_profile": "Hearty, rough.",
+  "beats": [],
+  "invariants": [
+   "The test is beating Danke",
+   "He hates dogs",
+   "Options: Forte, Jan & Rick, give up"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_02_002",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "さすが",
+    "subtext": "I had you pegged",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m042_02_006",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "ファイト",
+    "subtext": "still want a go",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_03",
+  "summary": "Duplicate test lines and the overseer paying wages and granting access to the crest.",
+  "tone_profile": "Hearty then easygoing.",
+  "beats": [],
+  "invariants": [
+   "Passing means they won't be killed by monsters",
+   "They may look around freely as fellow workers",
+   "The gang works seriously now"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_03_007",
+    "resolved_subject": "you",
+    "addressee": "player",
+    "register_level": "rough",
+    "idiom_or_pun": "動物愛護派",
+    "subtext": "variant: he loves animals",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c1_m042_03_024",
+    "resolved_subject": "the crest",
+    "addressee": "overseer",
+    "register_level": "old man",
+    "idiom_or_pun": "紋章",
+    "subtext": "strange emblem in the mine",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_08",
+  "summary": "The apprentice shows the newcomers the job amid shouting seniors; bucket and pay.",
+  "tone_profile": "Comic workplace.",
+  "beats": [],
+  "invariants": [
+   "Apprentice finally has juniors",
+   "Senior threatens no meal for slacking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_08_014",
+    "resolved_subject": "you",
+    "addressee": "apprentice",
+    "register_level": "very rough",
+    "idiom_or_pun": "メシ抜き",
+    "subtext": "threat",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m044_01",
+  "summary": "Masons react by story state; watering progress.",
+  "tone_profile": "Workaday.",
+  "beats": [],
+  "invariants": [
+   "Only the apprentice escaped the sleep magic",
+   "Ruin-like things were found in the mine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m044_01_006",
+    "resolved_subject": "Altos",
+    "addressee": "Altos",
+    "register_level": "casual",
+    "idiom_or_pun": "専念",
+    "subtext": "will he give up baking for the squad",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m043_03",
+  "summary": "Watering chores, repeated.",
+  "tone_profile": "Light.",
+  "beats": [],
+  "invariants": [
+   "Six places in total",
+   "Same Japanese, same English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m044_02",
+  "summary": "Last watering line.",
+  "tone_profile": "Light.",
+  "beats": [],
+  "invariants": [
+   "Six places in total"
+  ],
+  "cjk_notes": []
+ }
+]

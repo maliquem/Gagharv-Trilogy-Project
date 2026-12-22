@@ -1,0 +1,360 @@
+[
+ {
+  "scene_id": "c1_m042_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_05_012: クサビ são as cunhas e 木片 os pedaços de madeira nas fendas; o inglês mantém os dois separados.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m046_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m046_01_017: inscrição fixada em três versos, palavra por palavra.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m046_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m046_02_026: a frase de Forte continua a de Una e cai no sono; canção com o texto fixado.",
+  "issues": [
+   {
+    "line_id": "c1_m046_02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That's our line' é decalque de こっちのセリフ. Sugestão: Look who's talking! Do any of you even know what that stone is worth?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m046_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Réplica do mesmo decalque. Sugestão: Now THAT'S rich, coming from you, by thunder!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_06_004: texto provisório do sr. Ogawa mantido como está.",
+  "issues": [
+   {
+    "line_id": "c1_m042_06_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It's the Ripple Ring' não é como um entregador se anuncia. Sugestão: Hello, Ripple Ring here! Thank you for your business, as always.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m042_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_07_024: Altos pede para ir porque os fregueses sofreram; motivo inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m043_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m043_02_007: rótulo McBain com fala de menino (もんね, だよね); o inglês é neutro e serve a quem for.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m042_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m042_01_005: piada de que os novatos agora são o Swing Gang; está clara.",
+  "issues": [
+   {
+    "line_id": "c1_m042_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: そうか diante de uma proposta não é 'That's right'. Sugestão: ...You're right. It'll go better if we all work together. Let's join too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m042_01_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala repetida. Sugestão: ...You're right. It'll go better if we all work together. Let's join too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m041_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m041_01_035: 死刑 sempre 'the death sentence' e o pedido pelo chefe é sincero.",
+  "issues": [
+   {
+    "line_id": "c1_m041_01_026",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Oh, Madame Lupusha.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m037_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_09_015: os estranhos falam como soldados, sem país nomeado.",
+  "issues": [
+   {
+    "line_id": "c1_m037_09_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうか é descoberta; 'I knew it' diz que já sabia. Sugestão: So that's it! That hypnotizing magic the Swing Gang uses was the power of a resonance stone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m037_09_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'they were half the ones egging you on' não diz nada em inglês. Sugestão: Hmm... It seems a good half of this was those fellows egging you on.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m041_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m041_02_033: McBain diz que o chefe não mataria o rapaz; correto.",
+  "issues": [
+   {
+    "line_id": "c1_m041_02_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'they were half the ones egging you on' não diz nada em inglês. Sugestão: So that's it... It seems a good half of this was those fellows egging you on.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m041_02_034",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Madame Lupusha, you all head back to Bozar for now and see to these fellows' wounds.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m041_02_035",
+    "kind": "address",
+    "detail": "CORRIGIDO: マクベインさん dito por Lupusha a um homem mais velho: Mr. McBain. Sugestão: And what will you do, Mr. McBain?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m055_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m055_02_009: ela aceita Altos e hesita com os de fora; os dois lados estão na fala.",
+  "issues": [
+   {
+    "line_id": "c1_m055_02_028",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala das cenas 041_01 e 037_08 com inglês diferente. Sugestão: He's a good Boss, really... No matter what job I did, I always messed up, and he taught me to sing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m048_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m048_02_003: fala truncada de propósito pelo tubo; o inglês também chega picado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m055_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m055_03_015: estranhos sem identificação, igual à cena 037_09.",
+  "issues": [
+   {
+    "line_id": "c1_m055_03_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうか é descoberta; 'I knew it' diz que já sabia. Sugestão: So that's it! That hypnotizing magic the Swing Gang uses was the power of a resonance stone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m055_03_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'they were half the ones egging you on' não diz nada em inglês. Sugestão: Hmm... It seems a good half of this was those fellows egging you on.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m041_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m041_03_012: o plano não é dito em voz alta, como no original.",
+  "issues": [
+   {
+    "line_id": "c1_m041_03_008",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Madame Lupusha. Are the people in the posse all right now?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m048_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m048_03_008: ずんばらり é o som da espada, 'off with his head' mantém a ameaça cômica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m048_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m048_04_015: quem fala é o chefe fora de cena; soltar o rapaz depois de lidar com Lupusha está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m048_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m048_01_021: 仲間外れ virou 'You never left me out', o centro da cena.",
+  "issues": [
+   {
+    "line_id": "c1_m048_01_030",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Now then, Madame Lupusha. What do you mean to do with the Swing Gang?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m048_01_033",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: How about it, Madame Lupusha? Why not let them work at the quarry?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m055_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m055_04_022: 兄弟子 é colega de aprendizado mais adiantado; 'a step ahead of me' diz isso sem inventar parentesco.",
+  "issues": [
+   {
+    "line_id": "c1_m055_04_003",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Oh, we didn't do anything much. It's because you and your people worked so hard, Madame Lupusha.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m055_04_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: ルプシャさん a uma dama adulta: a tabela tem Madame, como no lote 009. Sugestão: Rytom Island? You don't mean you're going to the party too, Madame Lupusha?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m055_04_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'it turns out I'm going' soa traduzido. Sugestão: Yes, it's been settled that I'm going to Embolin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m055_04_033",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Ohoho' é riso decalcado. Sugestão: Oh my, now that's very kind of you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m039_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m039_04_014: a menção aos soldados só vem depois da compra.",
+  "issues": [
+   {
+    "line_id": "c0_m039_04_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'You buying the book was a big help' é travado. Sugestão: Buying that book really saved my skin. Now I shouldn't get nabbed by the soldiers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m045_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m045_01_001: o pedreiro reclama que já não pode enrolar; a ironia está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m045_02",
+  "approved": true,
+  "summary": "Aprovada: falas repetidas iguais ao lote 009.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m039_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m039_01_002: o motivo do bloqueio (o Swing Gang passar) está inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m037_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_m037_08_010: verso fixado com 'Lil', um verso por linha.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m287_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m287_01_003: Forte se espanta de acertar de primeira; correto.",
+  "issues": [
+   {
+    "line_id": "c0_m287_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês já aprovado no lote 005. Sugestão: Forty, you're amazing!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m052_01",
+  "approved": true,
+  "summary": "Aprovada: mensagem de sistema.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m240_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m240_01_006: a promessa ao visconde vem antes de tudo; correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m058_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_01_003: 始まり、始まり virou abertura de espetáculo.",
+  "issues": [
+   {
+    "line_id": "c0_m058_01_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Don't they just?' é britanismo. Sugestão: That they are.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m232_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m232_01_004: o taverneiro duvida que o castelo aceite a conta; inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_m064_01_008: シャオおじさんたち virou os nomes, sem parentesco; nada revela os marujos.",
+  "issues": [
+   {
+    "line_id": "c2_m064_01_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Board in order, please' é aviso escrito, não fala de marujo. Sugestão: ...Hop aboard, one at a time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_02_020: 'man-to-man promise' fixado.",
+  "issues": [
+   {
+    "line_id": "c0_m058_02_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'your identities both seem to be in order' é decalque. Sugestão: Yes, you both seem to be who you say you are. Welcome to the Duchy of Peninsola!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m058_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em c0_m058_12_015: 返り討ち, o visconde foi atacar e saiu vencido; 'beaten back' diz isso.",
+  "issues": []
+ }
+]

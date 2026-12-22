@@ -1,0 +1,307 @@
+[
+ {
+  "scene_id": "2_125_TN13005_05",
+  "approved": true,
+  "summary": "Vozes de Citta, Silva e Lamicam certas. Linha arriscada 2_125_TN13005_05_013: お姉ちゃん é a própria Alchem, e 'I have to agree with them' mantém o 'eu' e o acordo com os adultos.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_111_RD11005_01",
+  "approved": true,
+  "summary": "Placas no molde aprovado; 2_111_RD11005_01_004 é fala de Avin e 'no time for side trips' guarda a recusa.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_125_TN13005_11",
+  "approved": true,
+  "summary": "2_125_TN13005_11_002: 'We can't just abandon Benequia' mantém o aviso de Lutice; placas iguais às aprovadas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_125_TN13005_08",
+  "approved": true,
+  "summary": "Falas de loja iguais às aprovadas; 2_125_TN13005_08_035 'I think that's good' guarda a aprovação contida de Lutice.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_125_TN13005_09",
+  "approved": true,
+  "summary": "Ninguém fala em amor. 2_125_TN13005_09_005 não nomeia quem apoia Avin, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_127_RD10005_01",
+  "approved": true,
+  "summary": "Duas placas no molde aprovado, distâncias conferidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_042_TN45000_10",
+  "approved": true,
+  "summary": "Comédia de Jamaney e recusa de Avin certas; 1_042_TN45000_10_035 é a fala fixada e não sugere nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_193_RD18100_01",
+  "approved": true,
+  "summary": "Título de Barão não é antecipado pelos narradores; 1_193_RD18100_01_020 'entrusted with Baloa' traduz バロアを預かる.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_128_TN14005_01",
+  "approved": true,
+  "summary": "Despedidas e alarme certos; 2_128_TN14005_01_012 cita 'someone insignificant' igual a 2_129_TN15005_04_010.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_343_RD04005_01",
+  "approved": true,
+  "summary": "2_343_RD04005_01_005 corrigida; baú e placa no molde.",
+  "issues": [
+   {
+    "line_id": "2_343_RD04005_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'This way was the cave' é decalque de こっちは洞窟だったな. Sugestão: So the cave's this way... Sage Dinarken's manor is on past Tibri Village.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_344_RD04105_01",
+  "approved": true,
+  "summary": "Placa norte-sul conferida: Tibri Village e a capital a 384 milo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_365_RD04205_01",
+  "approved": true,
+  "summary": "Placa oeste-leste conferida: a capital e Tibri Village a 384 milo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_128_TN14005_02",
+  "approved": true,
+  "summary": "Luta clara; 2_128_TN14005_02_010 usa 'trial you give' como a Bíblia pede para a freira.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_346_RD06005_01",
+  "approved": true,
+  "summary": "Mensagens de baú iguais às aprovadas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_347_RD06105_01",
+  "approved": true,
+  "summary": "2_347_RD06105_01_002 mantém os três {ITEM542} e a frase aprovada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_129_TN15005_07",
+  "approved": true,
+  "summary": "Oferta de Lucias e resgate certos; 2_129_TN15005_07_011 corrigida para que 女のはしくれ se entenda.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_07_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 女のはしくれ = mulher também, por mais tosca; 'still a woman, after a fashion' não se entende. Sugestão: I'm a woman too, rough as I am, so I'd say I'm well suited to guard a convent.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_11",
+  "approved": true,
+  "summary": "Shannon formal e Lucky mantidos; 1_042_TN45000_11_031 é de Gawain e 'She has a name for being quite a hard worker' guarda o sentido sem contrações.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_11_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 気持ちだけ受け取っておく saiu travado. Sugestão: Thanks for the offer. I'll just take the thought.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_11_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'keeping well' soa britânico. Sugestão: And how've you been, Lucky?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_03",
+  "approved": true,
+  "summary": "Borgade sem contrações; 2_129_TN15005_03_031 reescrita como réplica de Lutice.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_03_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: くせに como réplica: a frase em 'When...' ficou solta. Sugestão: You're a fine one to talk, when you're the weak one here...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_345_TN09005_01",
+  "approved": true,
+  "summary": "Anciãos rústico-formais; 2_345_TN09005_01_030 tem rótulo Avin, mas é a despedida do ancião (variante de 029, registro de velho que Avin não usa), e o inglês segue essa voz.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_345_TN09005_02",
+  "approved": true,
+  "summary": "Muse formal, Marty à parte; 2_345_TN09005_02_007 entende o 確かに como resposta ao 'estou tomando cuidado'.",
+  "issues": [
+   {
+    "line_id": "2_345_TN09005_02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: どちらまで não é 'how far'. Sugestão: And where might you be off to today?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_12",
+  "approved": true,
+  "summary": "Myle está vivo e preso; 1_042_TN45000_12_008 devolve a razão a Shannon sem revelar mais nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_129_TN15005_04",
+  "approved": true,
+  "summary": "Discurso de Lutice e virada de Fatima certos; 2_129_TN15005_04_034 não revela que a voz é de Madram.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_345_TN09005_03",
+  "approved": true,
+  "summary": "Recado sobre Shannon certo; 2_345_TN09005_03_014 usa o provérbio fixado e 'you boys' para 君たち.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_345_TN09005_04",
+  "approved": true,
+  "summary": "Criança inocente e loja aprovada; 2_345_TN09005_04_024 não nomeia Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_129_TN15005_05",
+  "approved": true,
+  "summary": "Madram seco; 2_129_TN15005_05_033 corrigida para manter a comparação de Olesia.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_05_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 損な性分 saiu como tradução. Sugestão: ...What a thankless nature you have.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_129_TN15005_05_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 遠く及びません: nisso ela não chega perto dos dois; 'no match at all' perde a comparação. Sugestão: In that, I come nowhere near you and Dominique.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_341_CV02005_01",
+  "approved": true,
+  "summary": "Luto contido; 2_341_CV02005_01_022 'No. Of course you won't.' responde a 一生忘れない.",
+  "issues": [
+   {
+    "line_id": "2_341_CV02005_01_001",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdeu なつかしい (o lugar traz lembranças). Sugestão: Jijiki Cave... How long ago it all seems.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_341_CV02005_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a minor hand ... worked like a dog' é confuso. Sugestão: ...Well, she seems to have been nothing but an underling the Apostles of Octum worked like a dog.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_340_CV02205_01",
+  "approved": true,
+  "summary": "2_340_CV02205_01_007 mantém o tom altivo de Muse com o chicote.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_339_CV02105_01",
+  "approved": true,
+  "summary": "Baús iguais aos aprovados.",
+  "issues": []
+ },
+ {
+  "scene_id": "batalha_dica_01",
+  "approved": true,
+  "summary": "Aparte de Marty com o 'We' de Muse uma só vez, como a Bíblia pede.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_193_RD18100_02",
+  "approved": true,
+  "summary": "Thomas só se nomeia em 006; 1_193_RD18100_02_016 explica as listas de passageiros com clareza.",
+  "issues": [
+   {
+    "line_id": "1_193_RD18100_02_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa sem {N} no começo no original. Sugestão: {C7}South: Baloa{N}North: Gear, 603 milo{N}North: Corna, 797 milo{N}North: College of Magic, 758 milo{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_193_RD18100_02_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma placa já aprovada, sem {N} no começo. Sugestão: {C7}East: Gear, 509 milo{N}West: Baloa, 94 milo{N}South: Silver Mine, 146 milo{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_06",
+  "approved": true,
+  "summary": "Madram e Olesia sem contrações; 2_129_TN15005_06_021 usa a frase fixada do desejo.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_06_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês e mesma situação de 02_013. Sugestão: As I said a moment ago... I have a duty to protect this convent.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_348_TN10005_01",
+  "approved": true,
+  "summary": "Dinarken formal; 2_348_TN10005_01_015 alude ao roubo sem dizê-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_348_TN10005_02",
+  "approved": true,
+  "summary": "Explicação da poção clara depois de ajustar 2_348_TN10005_02_005.",
+  "issues": [
+   {
+    "line_id": "2_348_TN10005_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: O sentido é: quem está inconsciente não consegue usar magia (logo alguém o controla). Sugestão: For one who is not conscious cannot work magic on his own.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_129_TN15005_02",
+  "approved": true,
+  "summary": "Cópia alternativa alinhada com 06 e 07; 2_129_TN15005_02_009 mantém a intenção sobre Shuna.",
+  "issues": [
+   {
+    "line_id": "2_129_TN15005_02_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala de 07_011, com 幸い e にも. Sugestão: Luckily, I'm a woman too, rough as I am, so I'd say I'd do fine as a bodyguard for a convent.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
