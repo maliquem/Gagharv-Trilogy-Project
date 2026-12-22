@@ -24,3 +24,6 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed4 | 1_049_TN48100_06_003 e 022 | 5年前, ３年もたつ | 7年前, ５年もたつ | a cena gêmea 1_301_TN48200_02 e as idades (28 e 23) só fecham com 7 e 5; corrigido no inglês |
 | ed3 | c5_091_np_013 | フィリー | morador (elogia a Philly) | conteúdo da fala (tradução do 017) |
 | ed5 | c0_m085_02_036 | ウーナ | マルヴァ (provável) | tom e conteúdo (tradução do 018) |
+| ed4 | 1_164_TN41100_06_008 e 028 | マイル | ジャマネー | voz de Jamaney (tradução do 033) |
+| ed4 | 1_082_TN47000_04_022 | baú dá ITEM399, mas "deixou" ITEM400 com a mochila cheia | o mesmo item nas duas | mantido como no original |
+| ed4 | 1_222_CV13000_01_002 | アヴィン | ミューズ ou ルティス | a fala chama o Avin (tradução do 032) |
