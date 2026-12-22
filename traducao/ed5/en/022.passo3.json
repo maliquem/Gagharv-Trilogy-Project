@@ -1,0 +1,359 @@
+[
+ {
+  "scene_id": "c3_m087_03",
+  "approved": true,
+  "summary": "McBain prova que a sucata não é do Rozet. Risco em c3_m087_03_032: 'Grandson of \"Hi-yaaah!\"' mantém a piada seca do Forte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_04",
+  "approved": true,
+  "summary": "Aida, fio e entrada no grupo. Risco em c3_m087_04_014: 元気っていうか fica como eufemismo, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m089_01",
+  "approved": true,
+  "summary": "Pedra March no prado. Risco em c3_m089_01_006: 行進 lido como o nome da pedra, 'March'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_06",
+  "approved": true,
+  "summary": "Necros pressiona por Capri. Risco em c3_m217_06_029: ameaça velada sobre a cidade das artes sem nomear Cavallo, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_07",
+  "approved": true,
+  "summary": "McBain expulsa Necros. Risco em c3_m217_07_003: conselho do homem rejeitado, 'So long' em registro de velho.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m216_01",
+  "approved": true,
+  "summary": "Aida apresenta o show. Risco em c3_m216_01_022: シャオなみ como 'nearly in Shao's league', sujeito certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m216_02",
+  "approved": true,
+  "summary": "Depois do show e o sumiço do urso. Risco em c3_m216_02_012: Rachel se arrepende porque é mais velha, certo. Corrigido britanismo em 009.",
+  "issues": [
+   {
+    "line_id": "c3_m216_02_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'full of beans' soa britânico. Sugestão: What beats me is how you can still have so much pep.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_01",
+  "approved": true,
+  "summary": "Falas do barman e do prefeito por fase. Risco em c3_m222_01_031: 冷たい como 'That's cold, Grandpa', certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_02",
+  "approved": true,
+  "summary": "Prefeito, chave e aviso do farol. Risco em c3_m222_02_009: chave de patrimônio público, sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_03",
+  "approved": true,
+  "summary": "Mulher do prefeito. Risco em c3_m222_03_032: うちの人 é o marido dela, que ficou na oficina olhando a Aida; o inglês está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_04",
+  "approved": true,
+  "summary": "Pais da Tabby e o cedro. Risco em c3_m222_04_011: おじさんはいいのよ dito ao Jan, liberando o pai da Tabby.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_05",
+  "approved": true,
+  "summary": "Tabby e Banban. Risco em c3_m222_05_022: voz do urso 'Hell-ooo!' mantida. Corrigidos 'Mr.' e 'To think'.",
+  "issues": [
+   {
+    "line_id": "c3_m222_05_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque proibido. Sugestão: I never imagined even this town would be attacked...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque proibido. Sugestão: I never imagined even this town would be attacked... I hope Aida is all right...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Banban wants to play too!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Fine. I'll just play with Banban.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Right, Banban?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Banban talks, too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Look for Banban...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_05_030",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Did you find Banban?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_03",
+  "approved": true,
+  "summary": "Plano de busca com o faro do Jan. Risco em c3_m216_03_024: mensagem de erro de brincadeira com Ogawa e DebuDebu, forma já aprovada. Corrigido 025.",
+  "issues": [
+   {
+    "line_id": "c3_m216_03_025",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'came unlocked' diz que destrancou sozinha. Sugestão: {C13}The warehouse door was unlocked.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_08",
+  "approved": true,
+  "summary": "Corx e Clam. Risco em c3_m222_08_031: Clam quer que ela venha e finge que não, mantido. Corrigidos 014 e 028.",
+  "issues": [
+   {
+    "line_id": "c3_m222_08_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 木人兵め é xingamento; 'Wooden soldiers, huh?' perde a raiva e 'Hang on' soa britânico. Sugestão: Curse those wooden soldiers, they're not getting one step inside my house!... Wait, they aren't even attacking my place?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_08_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Riso 'Ho ho' é proibido (ほほほ pelo tom da frase). Sugestão: Oh, my... that's what they call tough love.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_09",
+  "approved": true,
+  "summary": "Clam e Mel. Risco em c3_m222_09_024: 往復でお尻ペンペン como surra dupla 'coming and going', piada retomada em 025.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_10",
+  "approved": true,
+  "summary": "Mel, Manon e despedidas. Risco em c3_m222_10_024: 商売あがったり é negócio parado, certo. Corrigido 'Mr. Banban'.",
+  "issues": [
+   {
+    "line_id": "c3_m222_10_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Banban?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_10_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: Did Banban go away somewhere?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_12",
+  "approved": true,
+  "summary": "Mercador do deserto e troca. Risco em c3_m222_12_022: atira o item enquanto foge, sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_14",
+  "approved": true,
+  "summary": "Barkas e o peixe seco. Risco em c3_m222_14_024: hipótese do urso no canal, mantida como palpite.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_08",
+  "approved": true,
+  "summary": "Conselho na oficina. Risco em c3_m217_08_012: bordão da Rachel na forma fixada. Corrigidos 002 e 003.",
+  "issues": [
+   {
+    "line_id": "c3_m217_08_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'to think ...' é decalque proibido. Sugestão: There was always a chance it might come to this, but... I never expected Numeros to show up this soon...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m217_08_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase travada: o ponto é que, para quem quer armas, os soldados ainda eram falhos. Sugestão: Numeros wants weapons, and the wooden soldiers they used in Cavallo were still clumsy duds.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_04",
+  "approved": true,
+  "summary": "Rachel vai costurar e o alarme. Risco em c3_m216_04_002: chances quase nulas, humor do Forte mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m184_01",
+  "approved": true,
+  "summary": "Quebra-cabeça das alavancas. Risco em c0_m184_01_001: enigma na forma fixada da Bíblia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m092_01",
+  "approved": true,
+  "summary": "Chegada a Ecul e placas. Risco em c3_m092_01_008: なんちゃって como 'Says you', o Forte desmente a bravata.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_09",
+  "approved": true,
+  "summary": "Entrega do fio e partida. Risco em c3_m217_09_015: 好運の風 como 'lucky wind', igual à outra cena.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m105_01",
+  "approved": true,
+  "summary": "Luta, prosa de velhos e Banban. Risco em c3_m105_01_034: quem quase morreu caiu bêbado no canal; o monstro era pouca coisa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m093_01",
+  "approved": true,
+  "summary": "Canal bloqueado. Risco em c3_m093_01_005: rota pelo porão da oficina, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m105_02",
+  "approved": true,
+  "summary": "Variantes na oficina. Risco em c3_m105_02_027: 行かないくせに como 'Says the man who isn't going'. Corrigidos 011 e 026.",
+  "issues": [
+   {
+    "line_id": "c3_m105_02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma frase em c3_m217_05_007. Sugestão: Hmm, a treasure hunt. Sounds like fun.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m105_02_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'the odd monster' soa britânico. Sugestão: Pshaw, even if a few monsters turn up in the waterway, it's nothing next to the ones out on the highway.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m101_02",
+  "approved": true,
+  "summary": "Jan segue o cheiro até a água. Risco em c3_m101_02_013: 手におえない como fora do alcance, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m105_03",
+  "approved": true,
+  "summary": "Shao e os velhos. Risco em c3_m105_03_022: pregão 'step right up and see the sights' mantém a brincadeira do Shao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_06",
+  "approved": true,
+  "summary": "Banban volta com o Dondon. Risco em c3_m222_06_019: ざっとこんなものよ como 'nothing to it', certo. Corrigidos 'Mr.' e 'guys'.",
+  "issues": [
+   {
+    "line_id": "c3_m222_06_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: I wish Banban would hurry up and come home.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_06_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: I wish Banban would hurry up and come home.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_06_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: I wish Banban would hurry up and come home.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_06_009",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'guys' é proibido; お姉ちゃんたち vira quem ela agradece. Sugestão: Welcome hooome, Banban. Thank you, both of you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_06_026",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'guys' é proibido; お姉ちゃんたち vira quem ela agradece. Sugestão: Uh-huh! Thank you so much, both of you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_06_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma frase em c3_m222_07_012. Sugestão: This is Banban's friend, Dondon.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_07",
+  "approved": true,
+  "summary": "Variante da volta do urso. Risco em c3_m222_07_028: Tabby dá o livro porque não vai lê-lo com o Banban de volta; o inglês diz isso.",
+  "issues": [
+   {
+    "line_id": "c3_m222_07_016",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'guys' é proibido; お姉ちゃんたち vira quem ela agradece. Sugestão: Thank you, both of you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_07_018",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'guys' é proibido; お姉ちゃんたち vira quem ela agradece. Sugestão: It's Banban and Dondon! Thank you, both of you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_07_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: バンバン君: くん cai para o nome puro (regra de sufixos). Sugestão: I wish Banban would hurry up and come home.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m222_07_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'guys' é proibido; お姉ちゃんたち vira quem ela agradece. Sugestão: Welcome hooome, Banban. Thank you, both of you!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "scene_id": "1_368_EV05100_02",
+  "approved": true,
+  "summary": "1_368_EV05100_02_023 estava truncada e torta; o resto preserva a calamidade, o prazo e o Gagharv.",
+  "issues": [
+   {
+    "line_id": "1_368_EV05100_02_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"put ideas in your head that have no business there\" é torto. Sugestão: So this is Esperius's ghost at work... He has been teaching you more than you needed to know.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_371_EV05101_08",
+  "approved": true,
+  "summary": "A mais arriscada é 1_371_EV05101_08_029: \"Mister\" irrita Douglas e ele responde com a idade.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_368_EV05100_03",
+  "approved": true,
+  "summary": "A mais arriscada é 1_368_EV05100_03_028: Myle devolve a palavra \"green\" de Belias, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_09",
+  "approved": true,
+  "summary": "A mais arriscada é 1_371_EV05101_09_009: a despedida a Baldus sai simples e grata.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_271_EV05000_01",
+  "approved": true,
+  "summary": "A mais arriscada é 1_271_EV05000_01_016: \"tend toward\" ecoa a fórmula de Octum de propósito.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_061_OP02000_01",
+  "approved": true,
+  "summary": "A mais arriscada é 0_061_OP02000_01_015: o desejo de Avin segue sem ser dito (0_061_OP02000_01_027).",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_14",
+  "approved": true,
+  "summary": "A mais arriscada é 1_272_TN45001_14_025: o caminho que não se recebe, mas se encontra.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_061_OP02000_02",
+  "approved": true,
+  "summary": "0_061_OP02000_02_031 entregava \"her\" onde o japonês só diz \"alguém\"; o resto mantém a volta e a narração fixa.",
+  "issues": [
+   {
+    "line_id": "0_061_OP02000_02_031",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 誰かさん não diz gênero. Sugestão: So that if a certain someone who's off traveling alone ever really needs it, I can lend a hand.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_15",
+  "approved": true,
+  "summary": "A mais arriscada é 1_272_TN45001_15_007: profecia no inglês fixado, cortável após \"sword\".",
+  "issues": []
+ },
+ {
+  "scene_id": "3_303_EP00001_01",
+  "approved": true,
+  "summary": "A mais arriscada é 3_303_EP00001_01_006: a última provação dada pelos deuses.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_061_OP02000_03",
+  "approved": true,
+  "summary": "A mais arriscada é 0_061_OP02000_03_001: o título do jogo dito em voz alta, \"vermilion tear\".",
+  "issues": []
+ },
+ {
+  "scene_id": "3_302_EP00000_01",
+  "approved": true,
+  "summary": "A mais arriscada é 3_302_EP00000_01_011: Shannon fala de si na terceira pessoa.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_302_EP00000_02",
+  "approved": true,
+  "summary": "A mais arriscada é 3_302_EP00000_02_004: a provocação de Myle sobre o que um homem faz.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_304_EP00002_01",
+  "approved": true,
+  "summary": "A mais arriscada é 3_304_EP00002_01_032: a escuridão é o outro eu, não Octum.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_304_EP00002_02",
+  "approved": true,
+  "summary": "A mais arriscada é 3_304_EP00002_02_011: quem seria derrotado pelos Apóstolos é Avin.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_304_EP00002_03",
+  "approved": true,
+  "summary": "3_304_EP00002_03_024 soava livresca e 3_304_EP00002_03_039 quebrada; a confissão continua sem a palavra.",
+  "issues": [
+   {
+    "line_id": "3_304_EP00002_03_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Be that as it may\" é livresco para Avin. Sugestão: S-So what! How am I supposed to just leave you on your own like this!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "3_304_EP00002_03_039",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"I... you're...\" não se lê. Sugestão: Because the way I feel about you...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "3_304_EP00002_04",
+  "approved": true,
+  "summary": "A mais arriscada é 3_304_EP00002_04_002: o pedido fixo de Lutice.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_307_EP00005_01",
+  "approved": true,
+  "summary": "3_307_EP00005_01_016 era decalque; a pergunta de 3_307_EP00005_01_031 segue sem resposta, como deve.",
+  "issues": [
+   {
+    "line_id": "3_307_EP00005_01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 身震いするような業物 virou decalque. Sugestão: Lost its power or not, it's still a blade to make you shiver.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "3_313_EP00011_01",
+  "approved": true,
+  "summary": "Idêntica à 0_061_OP02000_01; a mais arriscada é 3_313_EP00011_01_030, o grito de Shannon.",
+  "issues": []
+ },
+ {
+  "scene_id": "3_313_EP00011_02",
+  "approved": true,
+  "summary": "Igual à 0_061_OP02000_02, inclusive a correção de 3_313_EP00011_02_031.",
+  "issues": [
+   {
+    "line_id": "3_313_EP00011_02_031",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 誰かさん não diz gênero. Sugestão: So that if a certain someone who's off traveling alone ever really needs it, I can lend a hand.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_05",
+  "approved": true,
+  "summary": "Menu de som; 1_001_TN00000_05_017 marca o efeito cortado.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_101_TS00002_01",
+  "approved": true,
+  "summary": "Trocadilhos recriados; 9_101_TS00002_01_022 (rocha/petrified) e 9_101_TS00002_01_026 (Myle/mile) funcionam.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_01",
+  "approved": true,
+  "summary": "Menu; 9_menu_teste_01_028 usa a forma curta de lista \"Benequia\".",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_03",
+  "approved": true,
+  "summary": "Menu; sobrenomes da equipe mantidos (9_menu_teste_03_032).",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_04",
+  "approved": true,
+  "summary": "Menu; 9_menu_teste_04_022 usa a forma curta \"Magic College\".",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_05",
+  "approved": true,
+  "summary": "Menu; 9_menu_teste_05_017 usa a forma curta \"Farewell Road\".",
+  "issues": []
+ },
+ {
+  "scene_id": "9_menu_teste_06",
+  "approved": true,
+  "summary": "Menu; 9_menu_teste_06_007 usa a forma curta \"Baloa Mine\".",
+  "issues": []
+ },
+ {
+  "scene_id": "9_101_TS00002_02",
+  "approved": true,
+  "summary": "Paródia; 9_101_TS00002_02_002 mantém o nome censurado.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_173_TS10000_01",
+  "approved": true,
+  "summary": "Comandos curtos; 9_173_TS10000_01_011 é meia-volta.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_246_TS00004_01",
+  "approved": true,
+  "summary": "Paródia; 9_246_TS00004_01_026 mantém os quatro irmãos e a rainha.",
+  "issues": []
+ },
+ {
+  "scene_id": "9_367_TS00009_01",
+  "approved": true,
+  "summary": "9_367_TS00009_01_001 punha um \"za\" que o japonês não tem; o sotaque quebrado continua.",
+  "issues": [
+   {
+    "line_id": "9_367_TS00009_01_001",
+    "kind": "addition",
+    "detail": "CORRIGIDO: O original não tem \"za\". Sugestão: Aaai... amu... sutorongesuto.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

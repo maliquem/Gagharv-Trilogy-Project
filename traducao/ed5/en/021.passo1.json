@@ -1,0 +1,1153 @@
+[
+ {
+  "scene_id": "c0_m169_03",
+  "summary": "Wolf scorns travelling players, McBain reminds him Leone toured too, and Wolf softens. Theodora, Forgen's pupil, introduces herself.",
+  "tone_profile": "backstage banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m169_03_001",
+    "end_line_id": "c0_m169_03_015",
+    "mood": "proud then softening",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m169_03_016",
+    "end_line_id": "c0_m169_03_038",
+    "mood": "gracious, teasing",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Leone was both a performer and a touring player",
+   "Theodora is a cellist, Forgen's direct pupil",
+   "Stardust Cantata needs three instruments and Wendy's voice fused"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m169_03_002",
+    "resolved_subject": "the dressing room is not a place a child can wander into",
+    "addressee": "Forte's party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_03_005",
+    "resolved_subject": "we theater musicians alone",
+    "addressee": "troupe",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_03_019",
+    "resolved_subject": "you are Schubel's senior from school",
+    "addressee": "Theodora",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_03_031",
+    "resolved_subject": "your praise: I want to hear it after the concert",
+    "addressee": "McBain",
+    "register_level": "refined feminine",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_03_033",
+    "resolved_subject": "Theodora plays; 'my playing too'",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_04",
+  "summary": "Performers talk about the coming concert: a Numeros bigwig, the hard Cantata, Leone 50 years ago.",
+  "tone_profile": "excited gossip",
+  "beats": [
+   {
+    "start_line_id": "c0_m169_04_001",
+    "end_line_id": "c0_m169_04_021",
+    "mood": "anticipation",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The Stardust Cantata has never had a satisfying performance",
+   "Leone was active at this theater 50 years ago and restored the city's fame"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m169_04_019",
+    "resolved_subject": "Leone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "中興の祖: the man who revived the city",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_05",
+  "summary": "Rouge: the concert was planned jointly by Demir and Melitos; she notices more Numeros soldiers.",
+  "tone_profile": "chatty then uneasy",
+  "beats": [
+   {
+    "start_line_id": "c0_m169_05_001",
+    "end_line_id": "c0_m169_05_007",
+    "mood": "curious, uneasy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Joint project of mayor and Madame Melitos"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m103_10",
+  "summary": "Jan growls; Commander Zenon has come here; they try Altos's first practice walnut bread and Matthew approves it for sale.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m103_10_001",
+    "end_line_id": "c0_m103_10_006",
+    "mood": "puzzled",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c0_m103_10_007",
+    "end_line_id": "c0_m103_10_027",
+    "mood": "delight",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Altos learned from only a few tips",
+   "Matthew: what Altos loves is people's smiles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m103_10_004",
+    "resolved_subject": "'interesting' thing someone mentioned",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m201_01",
+  "summary": "Hideout: Zenon framed Aria; the troupe explains his plot; rescue plan by holding a concert; Palman arrives.",
+  "tone_profile": "urgent, rallying",
+  "beats": [
+   {
+    "start_line_id": "c3_m201_01_001",
+    "end_line_id": "c3_m201_01_020",
+    "mood": "outrage and analysis",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m201_01_021",
+    "end_line_id": "c3_m201_01_034",
+    "mood": "plan, surprise",
+    "pacing_hint": "rising"
+   }
+  ],
+  "invariants": [
+   "Zenon's aim was Aria from the start, plus openly taking Cavallo",
+   "His attempt to pit mayor against Melitos failed",
+   "Aria healed the injured by singing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m201_01_015",
+    "resolved_subject": "Zenon tried to set them against each other",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m201_01_029",
+    "resolved_subject": "rescue 'in that gap'",
+    "addressee": "all",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m201_02",
+  "summary": "Palman offers help; concert with Stardust Cantata to lure soldiers; Wolf's hand is hurt.",
+  "tone_profile": "planning",
+  "beats": [
+   {
+    "start_line_id": "c3_m201_02_001",
+    "end_line_id": "c3_m201_02_014",
+    "mood": "wary trust",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c3_m201_02_015",
+    "end_line_id": "c3_m201_02_038",
+    "mood": "plan and snag",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Palman will not return to the army and disbanded his squad",
+   "The Cantata cannot be played without violin",
+   "Zenon knows music"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m201_02_011",
+    "resolved_subject": "Palman cannot force his men to betray their country",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m201_02_019",
+    "resolved_subject": "we rescue Aria while soldiers gather",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_01",
+  "summary": "Altos masters the violin part; Palman reports escape routes west toward Marcia and a grassland that makes people lose their way.",
+  "tone_profile": "admiring, tactical",
+  "beats": [
+   {
+    "start_line_id": "c3_m200_01_001",
+    "end_line_id": "c3_m200_01_004",
+    "mood": "amazement",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m200_01_005",
+    "end_line_id": "c3_m200_01_022",
+    "mood": "planning",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Polka/Edel route impossible",
+   "Aria has been seen near the western grassland",
+   "Wendy owes Aria as a citizen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m200_01_010",
+    "resolved_subject": "her = Aria",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m200_01_012",
+    "resolved_subject": "Old McBain: 'I see'",
+    "addressee": "Palman",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m200_01_017",
+    "resolved_subject": "music is stronger than swords",
+    "addressee": "the absent soldiers",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_02",
+  "summary": "Theater musicians: Wolf drills Altos to repay Aria; Theodora, Blanc, Noir comment.",
+  "tone_profile": "determined",
+  "beats": [
+   {
+    "start_line_id": "c3_m200_02_001",
+    "end_line_id": "c3_m200_02_020",
+    "mood": "gratitude and resolve",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Aria's song cured Wolf's hand enough to live; he owes her violin",
+   "Noir mocks the commander's claim that the black-haired girl controlled the wooden men"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m200_02_003",
+    "resolved_subject": "'this brat' = Altos",
+    "addressee": "",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_03",
+  "summary": "Townsfolk amazed at being healed by Aria's song.",
+  "tone_profile": "awe",
+  "beats": [
+   {
+    "start_line_id": "c3_m200_03_001",
+    "end_line_id": "c3_m200_03_022",
+    "mood": "wonder",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Nobody knows who she is",
+   "Enora is Isha's older brother; broken bones healed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m200_03_018",
+    "resolved_subject": "Isha to her brother",
+    "addressee": "Enora",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_04",
+  "summary": "Hideout: healed townsfolk, Altos struggling with the piece, city clerk Rosalia.",
+  "tone_profile": "earnest, relieved",
+  "beats": [
+   {
+    "start_line_id": "c3_m200_04_001",
+    "end_line_id": "c3_m200_04_019",
+    "mood": "relief and effort",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Wolf only just approved Altos, half expressed",
+   "Rosalia works as receptionist at City Hall, now sheltering here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m200_04_010",
+    "resolved_subject": "'of course' you have not",
+    "addressee": "Altos",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_05",
+  "summary": "Citizens after the attack; dislike of the soldiers; worry about Wolf.",
+  "tone_profile": "unease",
+  "beats": [
+   {
+    "start_line_id": "c3_m200_05_001",
+    "end_line_id": "c3_m200_05_013",
+    "mood": "grumbling and worry",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Wolf's hand hurt",
+   "A wooden man broke Thomson's leg, cured by the song"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m104_03",
+  "summary": "City Hall: Zenon claimed Melitos is smuggling; the mayor saw through it; sends McBain to ask Palman.",
+  "tone_profile": "shrewd comedy then serious",
+  "beats": [
+   {
+    "start_line_id": "c0_m104_03_001",
+    "end_line_id": "c0_m104_03_022",
+    "mood": "wit",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_m104_03_023",
+    "end_line_id": "c0_m104_03_040",
+    "mood": "strategy",
+    "pacing_hint": "serious"
+   }
+  ],
+  "invariants": [
+   "Fox and vixen nickname",
+   "Palman's camp men are not rotten",
+   "Going in person would make Zenon suspicious"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m104_03_012",
+    "resolved_subject": "Zenon wants a say in Cavallo",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m104_03_015",
+    "resolved_subject": "I've trained against the Madame",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "化かし合い: foxes tricking each other",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m104_03_040",
+    "resolved_subject": "ask Palman what Zenon's true intent is",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m199_05",
+  "summary": "Mr. Mussor visiting Cavallo to study; a groaning soldier.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c3_m199_05_001",
+    "end_line_id": "c3_m199_05_011",
+    "mood": "reunion, shock",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Soldiers happened to be there and protected them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m199_05_008",
+    "resolved_subject": "showing gratitude openly is good for both",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m109_03",
+  "summary": "Cavallo Times: thieves caught by a white sailing ship; press conference on the Cantata.",
+  "tone_profile": "newspaper",
+  "beats": [
+   {
+    "start_line_id": "c0_m109_03_001",
+    "end_line_id": "c0_m109_03_006",
+    "mood": "formal report",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "The ship is not named",
+   "Wendy and Balthazar attended"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m198_01",
+  "summary": "Gates locked down; soldiers; troupe explains the thank-you concert; a guard shivers at their thoughts.",
+  "tone_profile": "comic tension",
+  "beats": [
+   {
+    "start_line_id": "c3_m198_01_001",
+    "end_line_id": "c3_m198_01_023",
+    "mood": "restriction and comedy",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Signposts: distances",
+   "Thoughts of knocking the guard out stay parenthetical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m198_01_016",
+    "resolved_subject": "I'll accept the thought only",
+    "addressee": "",
+    "register_level": "stiff",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m198_01_017",
+    "resolved_subject": "McBain thinks",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m198_02",
+  "summary": "Other gate soldiers: invitations, suspicion, resignation.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m198_02_001",
+    "end_line_id": "c3_m198_02_031",
+    "mood": "varied soldiers",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Soldier misnames it Starlight Cantata",
+   "The troupe nervously deny the plot"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m198_02_010",
+    "resolved_subject": "'so, huh' realizing the problem",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m198_02_025",
+    "resolved_subject": "you're overthinking it",
+    "addressee": "soldier",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m198_03",
+  "summary": "At City Hall the troupe bait the guard with Wendy and hand him the invitations.",
+  "tone_profile": "con comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m198_03_001",
+    "end_line_id": "c3_m198_03_028",
+    "mood": "refusal then greed",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Building is the Seventh Division's monster-response headquarters",
+   "Zenon would be furious if left out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m198_03_002",
+    "resolved_subject": "the building = City Hall",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m198_04",
+  "summary": "Newspaper editorial against martial law; citizens comment on the concert heard from afar.",
+  "tone_profile": "formal editorial then chatter",
+  "beats": [
+   {
+    "start_line_id": "c3_m198_04_001",
+    "end_line_id": "c3_m198_04_005",
+    "mood": "defiant",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c3_m198_04_006",
+    "end_line_id": "c3_m198_04_021",
+    "mood": "gossip",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Wyatt notices a different violinist by ear",
+   "Wolf can play as before once healed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m198_04_020",
+    "resolved_subject": "Wolf's injury: once healed he can play as before",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m198_05",
+  "summary": "Soldiers gone to the concert; citizens chatter; party breaks into City Hall; a guard recognizes Palman.",
+  "tone_profile": "gossip then action",
+  "beats": [
+   {
+    "start_line_id": "c3_m198_05_001",
+    "end_line_id": "c3_m198_05_015",
+    "mood": "quiet then break-in",
+    "pacing_hint": "quickening"
+   }
+  ],
+  "invariants": [
+   "Aria is said to be held in City Hall",
+   "Guard recognizes Palman respectfully"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m198_05_015",
+    "resolved_subject": "Palman apologizes before striking the guard",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m199_01",
+  "summary": "Aria meets her rescuers; Palman questions her self-sacrifice and stays as decoy.",
+  "tone_profile": "grave, tender",
+  "beats": [
+   {
+    "start_line_id": "c3_m199_01_001",
+    "end_line_id": "c3_m199_01_022",
+    "mood": "question and answer",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m199_01_023",
+    "end_line_id": "c3_m199_01_037",
+    "mood": "parting",
+    "pacing_hint": "restrained"
+   }
+  ],
+  "invariants": [
+   "Palman never declares love",
+   "Aria knew Numeros wanted her",
+   "Route: along the aqueduct to the Marcia exit, one change"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m199_01_014",
+    "resolved_subject": "even if she is content, would those saved be happy",
+    "addressee": "Aria",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "careful, personal",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m199_01_035",
+    "resolved_subject": "a person with such power must not be soiled by the world",
+    "addressee": "Aria",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m199_02",
+  "summary": "Chase on the aqueduct; two unnamed young men with boomerangs help; Matthew helps; Palman denounces Zenon.",
+  "tone_profile": "action",
+  "beats": [
+   {
+    "start_line_id": "c3_m199_02_001",
+    "end_line_id": "c3_m199_02_020",
+    "mood": "chase, rescue",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c3_m199_02_021",
+    "end_line_id": "c3_m199_02_033",
+    "mood": "escape and speech",
+    "pacing_hint": "rising"
+   }
+  ],
+  "invariants": [
+   "Never name or hint who the two men are",
+   "The wooden soldiers were released by Numeros"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m199_02_009",
+    "resolved_subject": "don't ask after you've thrown it",
+    "addressee": "Blond Man",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m199_02_013",
+    "resolved_subject": "now the other side",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m199_03",
+  "summary": "Palman resigned to die as decoy; his squad returns; escape.",
+  "tone_profile": "heroic, warm",
+  "beats": [
+   {
+    "start_line_id": "c3_m199_03_001",
+    "end_line_id": "c3_m199_03_021",
+    "mood": "resolve then rescue",
+    "pacing_hint": "rising then quick"
+   }
+  ],
+  "invariants": [
+   "Third sentence of his thought stays unfinished",
+   "Men never accepted disbanding"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m199_03_003",
+    "resolved_subject": "the least I can do for her, unfinished",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m199_03_010",
+    "resolved_subject": "you shouldn't shut us out",
+    "addressee": "Palman",
+    "register_level": "slangy",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m199_04",
+  "summary": "Matthew's farewell; townsfolk about lockdown and the concert.",
+  "tone_profile": "farewell, grumbling",
+  "beats": [
+   {
+    "start_line_id": "c3_m199_04_001",
+    "end_line_id": "c3_m199_04_023",
+    "mood": "varied",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Matthew promises walnut bread",
+   "Granny Rina and Old Till go home to Giraffe"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m199_04_013",
+    "resolved_subject": "the old woman = his wife Rina",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m086_01",
+  "summary": "Outside Cavallo: jump from the wall; McBain's back.",
+  "tone_profile": "comic escape",
+  "beats": [
+   {
+    "start_line_id": "c3_m086_01_001",
+    "end_line_id": "c3_m086_01_022",
+    "mood": "relief and farce",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Leave Cavallo to Shao; head for Austan",
+   "McBain hurts his back and denies age"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m086_01_001",
+    "resolved_subject": "leave Cavallo to Shao and company",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m086_01_002",
+    "resolved_subject": "alternative line: McBain's version",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m086_01_003",
+    "resolved_subject": "alternative line: Forte's version",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_01",
+  "summary": "Ecul: Aida returns and springs McBain's party on Rozet and Mayor Holst.",
+  "tone_profile": "playful",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_01_001",
+    "end_line_id": "c3_m217_01_019",
+    "mood": "surprise setup",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "Aida went to Marcia alone",
+   "Surprise gets a flat reaction"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_01_012",
+    "resolved_subject": "she would talk the monsters into submission",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_02",
+  "summary": "Old friends reunite; the Marcia golem misunderstanding; McBain reveals Numeros.",
+  "tone_profile": "warm then grave",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_02_001",
+    "end_line_id": "c3_m217_02_035",
+    "mood": "reunion, anger",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "About ten years since they met",
+   "Ecul dolls are ancient cedar; golem was not",
+   "Rozet is angry as a craftsman"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_02_013",
+    "resolved_subject": "we all got old",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_03",
+  "summary": "Rozet shows Capri; Aida works it with strings and ventriloquism; it smashes a rock.",
+  "tone_profile": "performance comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_03_001",
+    "end_line_id": "c3_m217_03_039",
+    "mood": "showtime",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Capri's voice is Aida's ventriloquism, puppet mark",
+   "Holst: Aida is the better operator"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_03_021",
+    "resolved_subject": "Capri, how are you",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_03_031",
+    "resolved_subject": "show them your power",
+    "addressee": "Capri",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_03_037",
+    "resolved_subject": "easy joke: just kidding",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m086_02",
+  "summary": "Formal introductions; Aria asks to go west; joins.",
+  "tone_profile": "gentle, breathless",
+  "beats": [
+   {
+    "start_line_id": "c3_m086_02_001",
+    "end_line_id": "c3_m086_02_035",
+    "mood": "introductions",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Aria says little; does not explain why she is hunted"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m086_02_002",
+    "resolved_subject": "only a little rest",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m086_02_003",
+    "resolved_subject": "you're a slave driver",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "鬼",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m086_02_024",
+    "resolved_subject": "Numeros people with a somewhat different position = Palman",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_04",
+  "summary": "Capri's strength; Rozet insists it was not made to fight; McBain explains resonance stones.",
+  "tone_profile": "admiring, earnest",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_04_001",
+    "end_line_id": "c3_m217_04_030",
+    "mood": "explanation",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Rozet did not make Capri to fight",
+   "Strength comes from Aida's handling",
+   "Stones hidden by Leone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_04_002",
+    "resolved_subject": "Capri is like you (boastful puff)",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m086_03",
+  "summary": "Peddler shut out of Cavallo sells outside.",
+  "tone_profile": "easy",
+  "beats": [
+   {
+    "start_line_id": "c3_m086_03_001",
+    "end_line_id": "c3_m086_03_001",
+    "mood": "resigned",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Speaker calls himself old man, timid"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m087_01",
+  "summary": "Marcia: the map shows two stones, one on or beyond the Backbone; head north.",
+  "tone_profile": "wonder",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_01_001",
+    "end_line_id": "c3_m087_01_039",
+    "mood": "caution then astonishment",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Do not reveal where Aria lives beyond what is said",
+   "McBain will not ask everything",
+   "Girl's voice at end is unnamed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_01_008",
+    "resolved_subject": "the invitation from the People of the Deep to solve the grassland puzzle",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m087_01_033",
+    "resolved_subject": "Great Serpent's Backbone, never crossed",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_05",
+  "summary": "Wind Cave location; Shao and Rachel arrive; joint show planned.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_05_001",
+    "end_line_id": "c3_m217_05_033",
+    "mood": "reunion",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Wind Cave is eroded by sea wind near Giraffe Tower",
+   "Could not play together on Rytom Island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_05_022",
+    "resolved_subject": "we met by fate, let's put on a show",
+    "addressee": "McBain",
+    "register_level": "sing-song",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_02",
+  "summary": "Aida confronts villagers who blame Rozet's dolls; Forte nearly says Numeros and McBain stops him.",
+  "tone_profile": "hot-headed comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_02_001",
+    "end_line_id": "c3_m087_02_040",
+    "mood": "quarrel",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "The workshop is very poor",
+   "A doll followed Aida to Marcia without her noticing",
+   "Forte must not finish 'Numeros'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_02_019",
+    "resolved_subject": "'this girl' = Aida",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m087_02_039",
+    "resolved_subject": "that wooden soldier is Nume(ros)...",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

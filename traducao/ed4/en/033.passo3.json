@@ -1,0 +1,224 @@
+[
+ {
+  "scene_id": "1_234_CV12400_01",
+  "approved": true,
+  "summary": "Fiel; a linha mais arriscada é 1_234_CV12400_01_023 (\"I'm not so sure about that\"), que mantém a dúvida de Douglas sobre Lucias.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_236_CV12700_01",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_236_CV12700_01_020, onde quem guarda a abadia são Royal Army e warrior monks, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_236_CV12700_02",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_236_CV12700_02_021: Lucias diz que não precisará cortar Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_236_CV12700_03",
+  "approved": true,
+  "summary": "Só mensagens de baú, no molde aprovado. Linha conferida: 1_236_CV12700_03_001, igual ao molde.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_257_CV14006_01",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_257_CV14006_01_021: Myle assume a culpa pelos três lugares.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_01",
+  "approved": true,
+  "summary": "Um acréscimo (falta de ar) em 1_371_EV05101_01_010; o resto preserva a ternura e não antecipa a morte de Myle; 1_371_EV05101_01_028 mantém \"Uncle Gawain?\".",
+  "issues": [
+   {
+    "line_id": "1_371_EV05101_01_010",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 苦しい não é falta de ar. Sugestão: Does it hurt anywhere? Do you feel bad at all?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_257_CV14006_02",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_257_CV14006_02_015: a queixa de Myle sobre Avin ser despreocupado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_02",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_371_EV05101_02_028, que usa a outra metade fixa do credo de Belias.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_257_CV14006_03",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_257_CV14006_03_036: o sino é o que o pai de Myle lhe deu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_03",
+  "approved": true,
+  "summary": "Voto e sino corretos (1_371_EV05101_03_015, 1_371_EV05101_03_028); 1_371_EV05101_03_017 saiu quebrada em inglês. A voz continua sem nome (1_371_EV05101_03_037).",
+  "issues": [
+   {
+    "line_id": "1_371_EV05101_03_017",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"What... happiness!\" não diz nada; é a recusa da felicidade. Sugestão: Happiness...? Don't give me that!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_257_CV14006_04",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_257_CV14006_04_012: Michel devolve o cuidado aos que partem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_04",
+  "approved": true,
+  "summary": "Fórmula espelho correta; a mais arriscada é 1_371_EV05101_04_021, igual à de Octum.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_082_TN47000_01",
+  "approved": true,
+  "summary": "1_082_TN47000_01_016 soava como suposição; o resto mantém Abaris sem nomear quem teme (1_082_TN47000_01_010).",
+  "issues": [
+   {
+    "line_id": "1_082_TN47000_01_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: たしか é lembrança, não dedução. Sugestão: So that's it... Dominique... that business fifteen years ago...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_082_TN47000_02",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_082_TN47000_02_030: a execução é adiada por causa da irmã.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_082_TN47000_03",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_082_TN47000_03_007: Madram acusa o lado de Gawain de repetir o mesmo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_082_TN47000_04",
+  "approved": true,
+  "summary": "Só baús; 1_082_TN47000_04_022 mantém a troca de código do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_04",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_164_TN41100_04_040: as aventuras deles conduziram a história.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_05",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_371_EV05101_05_007, a promessa fixa de Aimel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_05",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_164_TN41100_05_002: o final depende dos dois.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_06",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_164_TN41100_06_008, fala do Jamaney sob o rótulo Myle, traduzida como dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_07",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_164_TN41100_07_008: o \"rotten old geezer\" é Calamus.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_08",
+  "approved": true,
+  "summary": "1_164_TN41100_08_025 perdia a correção de Avin ao verbo; o resto igual à cena 04.",
+  "issues": [
+   {
+    "line_id": "1_164_TN41100_08_025",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: じゃ・・・ é Avin começando a corrigir o velho. Sugestão: Aren't you supposed to say you can still write...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_164_TN41100_09",
+  "approved": true,
+  "summary": "Fiel e igual à cena 06 onde o japonês repete; a mais arriscada é 1_164_TN41100_09_009, no singular.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_06",
+  "approved": true,
+  "summary": "Fiel; a mais arriscada é 1_371_EV05101_06_011: Myle reconhece a voz sem nomear Durga.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_380_EV07005_01",
+  "approved": true,
+  "summary": "Três falas com inglês torto (2_380_EV07005_01_009, 2_380_EV07005_01_012, 2_380_EV07005_01_038); o resto mantém ecos e despedida.",
+  "issues": [
+   {
+    "line_id": "2_380_EV07005_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"you are the limit\" soa datado. Sugestão: {C3}I never dreamed you'd go this far. Honestly... there's no one like you...{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_380_EV07005_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque \"Is there nothing to do but\". Sugestão: Do I just keep falling till I hit the bottom!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_380_EV07005_01_038",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 許さない com \"I'll never let you off\" soa torto em Lucias. Sugestão: <<If you don't make it back and you leave those girls in tears, you'll answer to me!>>",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_380_EV07005_02",
+  "approved": true,
+  "summary": "Ecos fixos corretos; 2_380_EV07005_02_003 estava agramatical.",
+  "issues": [
+   {
+    "line_id": "2_380_EV07005_02_003",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"believe in you... that\" é agramatical. Sugestão: <<I... believe... that you'll keep your promise...>>",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_368_EV05100_01",
+  "approved": true,
+  "summary": "Fiel, Belias sem contrações; a mais arriscada é 1_368_EV05100_01_006.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_371_EV05101_07",
+  "approved": true,
+  "summary": "Profecia e lágrima vermelha no inglês fixado; a mais arriscada é 1_371_EV05101_07_029.",
+  "issues": []
+ }
+]

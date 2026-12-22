@@ -49,6 +49,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 お食事	Meal	item; ed5
 かぎ爪パンダ	Claw Panda	monstro; ed3
 かくされた洞穴	Hidden Cavern	lugar; ed5
+かすみの道	Misty Path	ed4; lugar
 かんしゃく玉	Cracker Ball	item; ed4
 きつい女の声	Shrill Woman	pessoa; gênero f; ed4
 くまのぬいぐるみ	Teddy Bear	item; ed5
@@ -127,6 +128,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 アダム	Adam	pessoa; gênero m; ed5
 アダン	Adan	pessoa; ed4
 アダージョ	Adagio	magia; ed5
+アッザム	Azzam	ed4
 アッチ	Atch	pessoa; gênero m; ed3
 アッティ	Atti	pessoa,pessoa (figurante); ed3
 アッパーカット	Uppercut	golpe; ed5
@@ -298,6 +300,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ウルギット	Urgit	pessoa; gênero m; ed3
 ウルト	Urt	ed4; o mapa diz Ourt; aldeia,lugar; ed4
 ウルトの外れ	Outskirts of Urt	lugar; ed4
+ウルト山道	Urt Trail	ed4; lugar
 ウルト村	Urt	ed4; vila; lugar; ed4
 ウルバ	Ulba	pessoa; ed3
 ウルマ婆さん	Granny Ulma	pessoa; gênero f; ed4
@@ -1423,6 +1426,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 トリフの関所	Trif Checkpoint	lugar,posto; ed3
 トリム	Trim	lugar; ed5
 トリーヌ	Torine	pessoa; gênero f; ed4,ed5
+トルカス山道	Torcas Trail	ed4; lugar
 トルカス廃道	Abandoned Torcas Road	lugar; ed4
 トルカス洞窟	Torcas Cave	lugar; ed4
 トルタ村長	Mayor Torta	ed3; pessoa; gênero m; ed3
@@ -1480,6 +1484,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ドンク	Donk	pessoa; gênero m; ed5
 ドンドン	Dondon	item; ed5
 ドークス	Dawkes	ed4; cidade,lugar; ed4
+ドークス街道	Dawkes Road	ed4; lugar
 ドーサ	Doza	pessoa; gênero m; ed5
 ドームトード	Dome Toad	monstro; ed3
 ナイトシールド	Knight Shield	item; ed4
@@ -2224,6 +2229,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ミーファ	Meefa	ed4; criatura,outro; ed4
 ミーファたち	Meefa	pessoa; ed4
 ミーファの声	Meefa's Voice	rótulo; ed4
+ミーファの森	Meefa Forest	ed4; lugar
 ミーファの毛皮	Meefa Pelt	item; ed4
 ミーリャ	Mirya	pessoa; ed5
 ムソル	Mussor	ed5; de Mussorgsky; pessoa; gênero m; ed5
@@ -3297,6 +3303,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 旅芸人の盾	Minstrel's Shield	item; ed5
 旅芸人の竹光	Minstrel's Bamboo Sword	item; ed5
 旋風の弓	Whirlwind Bow	item; ed5
+族長	Chief	ed5
 日曜学校	Sunday school	ed4; termo
 日本ファルコム	Nihon Falcom	obra; ed3
 旧型木人兵	Old Soldier	ed5; monstro, 12 letras; monstro; ed5
@@ -3508,6 +3515,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 混沌の渦	Maelstrom of Chaos	ed4; lugar,outro; ed4
 渇きの砂漠	Desert of Thirst	lugar; ed3
 渓谷コウモリ	Gorge Bat	monstro; ed4
+渡し橋	drawbridge	ed3
 渡航客＆招待客	Passengers & Guests	pessoa; ed5
 湖底洞窟	Lakebed Cave	lugar; ed5
 湖畔の祠	Lakeside Shrine	lugar; ed5
@@ -3557,6 +3565,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 爆炎シビル	Blast Sibyl	monstro; ed4
 父の剣	Her Father's Sword	obra; ed3
 牙イノシシ	Tusk Boar	monstro; ed5
+牢名主	cell boss	ed3
 牢屋の鍵	Jail Key	item; ed3
 牧童の弓	Herdsman's Bow	item; ed5
 特甲虫	Superarmor Bug	monstro; ed4
@@ -4136,6 +4145,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 陽炎カリメ	Mirage Calime	monstro; ed4
 隊員たち	Troopers	pessoa; ed5
 隊長	Captain	pessoa; ed5
+隠れ里	hidden village	ed5
 隠者	Hermit	frase,item; ed5
 隠者　トランスパー	Hermit: Transpar	golpe; ed5
 隠者たちの小夜曲	Serenade of the Hermits	ed5; título do capítulo 3

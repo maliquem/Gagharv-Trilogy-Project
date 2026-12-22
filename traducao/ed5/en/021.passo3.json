@@ -1,0 +1,330 @@
+[
+ {
+  "scene_id": "c0_m169_03",
+  "approved": true,
+  "summary": "Wolf, McBain e Theodora com vozes certas. Risco em c0_m169_03_006-007: 'traveling player' para 旅芸人 mantém o argumento sobre Leone. Corrigido o calque de 先輩 em 019.",
+  "issues": [
+   {
+    "line_id": "c0_m169_03_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Schubel's seniors from school' é calque de 先輩 e 'senior' confunde em inglês americano. Sugestão: So you went to the same school as Schubel, only before him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_04",
+  "approved": true,
+  "summary": "Fala de músicos sobre o concerto e Leone. Risco em c0_m169_04_019: 中興の祖 virou 'the man who brought Cavallo back to life', sentido certo sem jargão. Cinquenta anos e título da cantata batem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m169_05",
+  "approved": true,
+  "summary": "Rouge e o plano conjunto. Risco em c0_m169_05_002: 'a well-matched pair after all' guarda o tom de fofoca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_10",
+  "approved": true,
+  "summary": "Pão de nozes do Altos. Risco em c0_m103_10_027: いや corrige o 'Boss' e o inglês mantém que Altos ama o sorriso de quem come.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m201_01",
+  "approved": true,
+  "summary": "Plano de Zenon e do concerto claros. Risco em c3_m201_01_025: 'a way that suits people like us' cobre 私たちらしいやり方; 029 completa a frase cortada sem fato novo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m201_02",
+  "approved": true,
+  "summary": "Palman entra no plano e a mão de Wolf trava o programa. Risco em c3_m201_02_019: quem resgata é o grupo enquanto os músicos tocam, o passivo resolve. Corrigidos 036 e 037.",
+  "issues": [
+   {
+    "line_id": "c3_m201_02_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'for all he is' não diz nada em inglês (あれで = apesar da cara que tem). Sugestão: Commander Zenon may not look it, but he knows quite a lot about music.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m201_02_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 腰を上げない = não se mexer para ir; ele ainda não está sentado. Sugestão: Without a program that piques his interest, he may well not stir at all.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_01",
+  "approved": true,
+  "summary": "Rota a oeste e Aria vista no campo. Risco em c3_m200_01_007: região tomada de Polka e Edel até Cavallo, certo. Corrigido 'To think' em 018.",
+  "issues": [
+   {
+    "line_id": "c3_m200_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think ...' é decalque proibido. Sugestão: I can hardly believe he's mastered that difficult part in so short a time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m200_02",
+  "approved": true,
+  "summary": "Wolf treina Altos pela dívida com Aria. Risco em c3_m200_02_009: 天賦の才能 elevado pelo esforço, mantido. 019 guarda a zombaria contra o comandante.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m200_03",
+  "approved": true,
+  "summary": "Curas pelo canto. Risco em c3_m200_03_018: お兄ちゃん é parentesco (Enora é irmão de Isha), 'Big brother' correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m200_04",
+  "approved": true,
+  "summary": "Esconderijo, Altos e Rosalia. Risco em c3_m200_04_011: 俺の立場がない em 'where would that leave me', voz de Wolf certa; Rosalia formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m200_05",
+  "approved": true,
+  "summary": "Cidadãos depois do ataque. Risco em c3_m200_05_006: 警備 contra 監視 mantido como guardar contra vigiar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m104_03",
+  "approved": true,
+  "summary": "Prefeito desmonta a intriga de Zenon. Risco em c0_m104_03_015: 化かし合い virou 'outfoxing', que sustenta o apelido em 016-018.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m199_05",
+  "approved": true,
+  "summary": "Fala do Mussor é a mesma de c3_m100_05 (018 aprovado); copiada linha a linha. Risco em c3_m199_05_008: fica o texto aprovado.",
+  "issues": [
+   {
+    "line_id": "c3_m199_05_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: Oho! Mr. Mussor, from the music school!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: Thank you for your kindness back then. I never thought we'd meet again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: This time I've come to Cavallo as a music teacher, to study.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: I'd love to send my own pupils out into the world someday, as players who perform at places like the International Theater.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: Though really, so long as they grow up loving music and giving people pleasure when they play, I couldn't ask for more.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: Oh, a special concert by way of thanks? I think that's a fine idea.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: When you show your gratitude where people can see it, you feel better for it, and they're glad, too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: Wooden men came right into the streets of Cavallo.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m199_05_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m100_05 aprovado no 018. Sugestão: If the Numeros soldiers hadn't happened to be there to protect us, I hate to think what would have become of us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m109_03",
+  "approved": true,
+  "summary": "Jornal no passado, navio sem nome. Risco em c0_m109_03_003: 'its crew took them captive' não nomeia o navio, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m198_01",
+  "approved": true,
+  "summary": "Portões e bloqueio. Risco em c3_m198_01_016: 'I will accept the thought alone' é recusa formal do guarda. Corrigida a placa 004 pela forma aprovada.",
+  "issues": [
+   {
+    "line_id": "c3_m198_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa já aprovada em c0_m085_01_003. Sugestão: {C13}South: Marshland -- Beware of Lightning",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m198_02",
+  "approved": true,
+  "summary": "Outros portões. Risco em c3_m198_02_022: o erro 'Starlight Cantata' é mantido como personagem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m198_03",
+  "approved": true,
+  "summary": "Isca da Wendy na prefeitura. Risco em c3_m198_03_014: 'we'll pass the word' mantém o blefe de McBain.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m198_04",
+  "approved": true,
+  "summary": "Editorial e ouvintes. Risco em c3_m198_04_020: cura completa devolve o toque de Wolf, sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m198_05",
+  "approved": true,
+  "summary": "Entrada na prefeitura. Risco em c3_m198_05_014: o guarda reconhece Palman com respeito sem dizer o nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m199_01",
+  "approved": true,
+  "summary": "Aria e Palman. Risco em c3_m199_01_014: pergunta sobre os salvos serem felizes, mantida sem declaração de amor.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m199_02",
+  "approved": true,
+  "summary": "Fuga no aqueduto. Risco em c3_m199_02_011: os dois rapazes seguem sem nome nem pista além do texto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m199_03",
+  "approved": true,
+  "summary": "Volta do esquadrão. Risco em c3_m199_03_003: terceira frase fica inacabada; 010 usa a forma do pedido para 水臭い.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m199_04",
+  "approved": true,
+  "summary": "Despedidas e moradores. Risco em c3_m199_04_013: バアさん é a mulher do Till (Rina); 'old woman' lia como estranha.",
+  "issues": [
+   {
+    "line_id": "c3_m199_04_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: バアさん é a esposa dele. Sugestão: The old lady seems set on coming again, though... Honestly, you have to admire her grit.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m086_01",
+  "approved": true,
+  "summary": "Salto do muro e as costas de McBain. Risco em c3_m086_01_022: やっぱり desmente o 'estou ótimo' anterior, coberto por 'No, ... after all'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_01",
+  "approved": true,
+  "summary": "Chegada em Ecul. Risco em c3_m217_01_012: 口でやり込める em 'talk them into the ground', piada mantida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_02",
+  "approved": true,
+  "summary": "Velhos amigos. Risco em c3_m217_02_019: ばず no original é erro de はず, lido certo. Corrigida a saudação repetida em 015.",
+  "issues": [
+   {
+    "line_id": "c3_m217_02_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma saudação já aprovada no 018. Sugestão: Well, hello. Come in.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_03",
+  "approved": true,
+  "summary": "Capri com a marca dos bonecos. Risco em c3_m217_03_022: カイチョウ é 快調, 'Tip-Top' responde a 調子はどう e segue a marca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m086_02",
+  "approved": true,
+  "summary": "Apresentações e Aria entra. Risco em c3_m086_02_003: 鬼 virou 'slave driver', certo para quem cobra pressa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_04",
+  "approved": true,
+  "summary": "Força de Capri e pedras. Risco em c3_m217_04_013: Rozet não fez Capri para lutar, causa e consequência mantidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m086_03",
+  "approved": true,
+  "summary": "Mascate barrado. Risco em c3_m086_03_001: おっちゃん precisa da mesma voz 'old me' do c0_m083_03.",
+  "issues": [
+   {
+    "line_id": "c3_m086_03_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Voz fixada: 'I' ou 'old me', como em c0_m083_03_001. Sugestão: How come they won't let me into Cavallo? Old me's the timid sort, so I'll just set up shop right here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_01",
+  "approved": true,
+  "summary": "Mapa e rumo norte. Risco em c3_m087_01_008: o enigma do campo é o 'convite' do povo do fundo d'água, literal é correto. Corrigidos dois calques.",
+  "issues": [
+   {
+    "line_id": "c3_m087_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that feeling of his go to waste' é decalque de その想い. Sugestão: Captain Palman risked his life to be a decoy for us. We can't let what he did for us go to waste.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m087_01_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 血眼 = perseguir desesperadamente; 'with such bloodshot eyes' é calque. Sugestão: Well, if Numeros is this desperate to run you down, there must be some deep reason. I won't ask you to spell it all out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_05",
+  "approved": true,
+  "summary": "Caverna do vento e chegada de Shao. Risco em c3_m217_05_004: geografia do cabo e do farol correta. Corrigido 022.",
+  "issues": [
+   {
+    "line_id": "c3_m217_05_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'do the swanky thing' não é inglês. Sugestão: Meeting here must be fate. How about we live it up and put on a show together in Ecul?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_02",
+  "approved": true,
+  "summary": "Aida contra os aldeões. Risco em c3_m087_02_039: 'Nume...' cortado antes de dizer Numeros, certo.",
+  "issues": []
+ }
+]

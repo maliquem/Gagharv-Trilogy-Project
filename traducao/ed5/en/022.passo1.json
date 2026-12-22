@@ -1,0 +1,1023 @@
+[
+ {
+  "scene_id": "c3_m087_03",
+  "summary": "McBain proves the wrecked wooden man is not Rozet's work because it is not ancient cedar; Aida recognizes him as her grandfather's friend Mac.",
+  "tone_profile": "village dispute that turns into a cheery meeting",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_03_001",
+    "end_line_id": "c3_m087_03_034",
+    "mood": "relief, then surprise",
+    "pacing_hint": "quick exchanges"
+   }
+  ],
+  "invariants": [
+   "Lines 001-004 are whispered between McBain and Forte",
+   "Rozet's workshop only uses ancient cedar from Ecul; the wood here is bad and unknown locally",
+   "Aida knows McBain for smashing rocks with a yell"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_03_003",
+    "resolved_subject": "we / you",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "what do we do, then",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m087_03_029",
+    "resolved_subject": "Mac",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "ほりゃ～っ is his battle yell",
+    "subtext": "Grandpa's description of him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m087_03_032",
+    "resolved_subject": "Forte",
+    "addressee": "Aida",
+    "register_level": "dry",
+    "idiom_or_pun": "introduces himself as the yell's grandson",
+    "subtext": "deadpan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_04",
+  "summary": "Aida meets Jan and Rick, orders thread from Granny Clotho and joins the party to walk to Ecul.",
+  "tone_profile": "bright, breathless",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_04_001",
+    "end_line_id": "c3_m087_04_028",
+    "mood": "lively",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Aida orders three spools and will collect them next time"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_04_014",
+    "resolved_subject": "Aida",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "元気っていうか",
+    "subtext": "trailing: energetic is one word for it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m087_04_020",
+    "resolved_subject": "spools of thread",
+    "addressee": "Clotho",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m089_01",
+  "summary": "They find the March resonance stone in the meadow.",
+  "tone_profile": "light exploring",
+  "beats": [
+   {
+    "start_line_id": "c3_m089_01_001",
+    "end_line_id": "c3_m089_01_010",
+    "mood": "curiosity",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "The stone is March; it makes them quicker than monsters",
+   "Una wonders why a resonance stone is here; McBain defers to Aria"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m089_01_003",
+    "resolved_subject": "the melody",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "not yet",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_06",
+  "summary": "Rozet sees the troupe off; an old man in black presses him to sell Capri and names himself Necros.",
+  "tone_profile": "warm farewell turning sinister",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_06_001",
+    "end_line_id": "c3_m217_06_031",
+    "mood": "menace",
+    "pacing_hint": "slow for the old man"
+   }
+  ],
+  "invariants": [
+   "Capri is like a child to Rozet and is not for sale",
+   "Necros offers to drop Capri if Rozet cooperates",
+   "He hints at what happened to the city of the arts (Cavallo)",
+   "Name Necros only appears from line 022"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_06_004",
+    "resolved_subject": "the thread Aida ordered",
+    "addressee": "McBain",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "wants the puppet's threading holes ready before it arrives",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_06_015",
+    "resolved_subject": "the visitor",
+    "addressee": "others",
+    "register_level": "casual",
+    "idiom_or_pun": "ヤナ客",
+    "subtext": "unwelcome customer",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_06_029",
+    "resolved_subject": "Cavallo",
+    "addressee": "Rozet",
+    "register_level": "false courtesy",
+    "idiom_or_pun": "かの芸術の都",
+    "subtext": "veiled threat",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_07",
+  "summary": "McBain sends Necros off; Shao catches the laugh and copies it.",
+  "tone_profile": "standoff broken by comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_07_001",
+    "end_line_id": "c3_m217_07_020",
+    "mood": "tense then silly",
+    "pacing_hint": "beat after the laugh"
+   }
+  ],
+  "invariants": [
+   "McBain identifies him as a man of the Numeros Empire",
+   "Necros promises to come back",
+   "McBain's lesson: a jilted man should smile and say so long"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_07_010",
+    "resolved_subject": "Shao",
+    "addressee": "Necros",
+    "register_level": "comic",
+    "idiom_or_pun": "",
+    "subtext": "contagious laugh",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_01",
+  "summary": "Aida emcees the troupe's Ecul concert and drives the whole town into a frenzy.",
+  "tone_profile": "stage patter",
+  "beats": [
+   {
+    "start_line_id": "c3_m216_01_001",
+    "end_line_id": "c3_m216_01_037",
+    "mood": "festive",
+    "pacing_hint": "big and fast"
+   }
+  ],
+  "invariants": [
+   "The troupe won the Rytom Island audition, beating Wendy the Diva and Sid Balthazar of the Cavallo International Theater",
+   "Shao claims he taught Aida the patter"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m216_01_022",
+    "resolved_subject": "Aida's way of hyping",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "シャオなみ",
+    "subtext": "she is as good as Shao",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m216_01_019",
+    "resolved_subject": "the townsfolk",
+    "addressee": "crowd",
+    "register_level": "showman",
+    "idiom_or_pun": "耳かっぽじって",
+    "subtext": "clean your ears and listen",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_02",
+  "summary": "After the show the troupe is exhausted; Tabby has lost her teddy bear Banban and they offer to look for it.",
+  "tone_profile": "comic fatigue then tender",
+  "beats": [
+   {
+    "start_line_id": "c3_m216_02_001",
+    "end_line_id": "c3_m216_02_036",
+    "mood": "concern",
+    "pacing_hint": "softens at Tabby"
+   }
+  ],
+  "invariants": [
+   "Banban is Tabby's precious friend",
+   "McBain and Shao rest at Rozet's; Jan goes to help"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m216_02_012",
+    "resolved_subject": "Rachel",
+    "addressee": "Aida",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "regrets asking, since she is older",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m216_02_035",
+    "resolved_subject": "you (Jan)",
+    "addressee": "Jan",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "help them out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_01",
+  "summary": "Barman and Mayor Holst lines across several stages of the story.",
+  "tone_profile": "town gossip",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_01_001",
+    "end_line_id": "c3_m222_01_035",
+    "mood": "varies",
+    "pacing_hint": "each block stands alone"
+   }
+  ],
+  "invariants": [
+   "Each block is a separate state of the story",
+   "The mayor writes down McBain's lock-up advice",
+   "The Cavallo attackers turn out to be Numeros"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_01_010",
+    "resolved_subject": "Barkeep",
+    "addressee": "bartender",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "not enough exercise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_01_031",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "冷たい",
+    "subtext": "that's cold, Grandpa",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_02",
+  "summary": "Mayor Holst after the show: the warehouse key, the bear gone down the waterway, and a warning about strangers near Giraffe lighthouse.",
+  "tone_profile": "chatty, fussy",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_02_001",
+    "end_line_id": "c3_m222_02_024",
+    "mood": "warm then wary",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "Strange men were seen near the lighthouse, maybe Numeros",
+   "The bear seems to have drifted off down the waterway"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_02_009",
+    "resolved_subject": "the key",
+    "addressee": "Aida",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "public property",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_03",
+  "summary": "The mayor's wife, several stages; gratitude for Lytum (Rytom) Island and gossip.",
+  "tone_profile": "gracious, homely",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_03_001",
+    "end_line_id": "c3_m222_03_035",
+    "mood": "kindly",
+    "pacing_hint": "leisurely"
+   }
+  ],
+  "invariants": [
+   "She thanks the troupe for Rytom Island without saying what happened",
+   "Tabby's bear is an ordinary old-style teddy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_03_032",
+    "resolved_subject": "my husband",
+    "addressee": "Aida or troupe",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "asking whether he stayed behind to watch over Aida",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_03_011",
+    "resolved_subject": "Aida",
+    "addressee": "-",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "puzzled",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_04",
+  "summary": "Caliber the lumberman and Natella, Tabby's parents, several stages.",
+  "tone_profile": "neighborly",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_04_001",
+    "end_line_id": "c3_m222_04_034",
+    "mood": "plain",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Ancient cedar is soft but fine-grained and very hard once dried; a forest spirit is said to live in it",
+   "Giraffe is also a port for shipping timber"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_04_011",
+    "resolved_subject": "Jan sniffing him",
+    "addressee": "Jan",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he is all right: he smells of Tabby because he is her father",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_05",
+  "summary": "Natella and little Tabby before and after the bear goes missing; Tabby speaks for Banban.",
+  "tone_profile": "child talk",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_05_001",
+    "end_line_id": "c3_m222_05_038",
+    "mood": "sweet, then wistful",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Lines 022 and 025 are Tabby voicing her bear",
+   "Tabby asks Jan to find Banban"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_05_002",
+    "resolved_subject": "the dog",
+    "addressee": "Jan",
+    "register_level": "sweet",
+    "idiom_or_pun": "",
+    "subtext": "offers sweets",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_05_005",
+    "resolved_subject": "Jan smelling Tabby on her",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_03",
+  "summary": "Search plan: Jan learns Tabby's scent; warehouse key from the mayor. Lines 023-024 are a developer error message.",
+  "tone_profile": "playful detective",
+  "beats": [
+   {
+    "start_line_id": "c3_m216_03_001",
+    "end_line_id": "c3_m216_03_028",
+    "mood": "brisk",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Jan takes on the scent search",
+   "Lines 023-024 are a debug message"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m216_03_014",
+    "resolved_subject": "we",
+    "addressee": "Tabby",
+    "register_level": "kind",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m216_03_020",
+    "resolved_subject": "Aida",
+    "addressee": "all",
+    "register_level": "showman",
+    "idiom_or_pun": "",
+    "subtext": "search begins",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_08",
+  "summary": "Korks talks about Grimm Bridge and the raid; Clam pretends to dislike Aida.",
+  "tone_profile": "friendly, then bratty",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_08_001",
+    "end_line_id": "c3_m222_08_031",
+    "mood": "comic",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Grimm Bridge checkpoint to the west is the largest structure in the world, hundreds of milo long",
+   "Clam secretly wants Aida to come"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_08_028",
+    "resolved_subject": "the spanking",
+    "addressee": "Clam",
+    "register_level": "mock ladylike",
+    "idiom_or_pun": "愛のムチ",
+    "subtext": "tough love",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_08_031",
+    "resolved_subject": "Aida",
+    "addressee": "self",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "he hopes she comes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_09",
+  "summary": "Clam and his little sister Mel; he hides a crush on Aida.",
+  "tone_profile": "child comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_09_001",
+    "end_line_id": "c3_m222_09_036",
+    "mood": "boisterous then forlorn",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Clam saw an old man in baggy black clothes laughing",
+   "Mel says her brother really adores Aida"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_09_024",
+    "resolved_subject": "Clam",
+    "addressee": "Clam",
+    "register_level": "teasing",
+    "idiom_or_pun": "往復でお尻ペンペン",
+    "subtext": "a double spanking, there and back",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_09_029",
+    "resolved_subject": "my brother",
+    "addressee": "Aida",
+    "register_level": "child",
+    "idiom_or_pun": "ジゴージトク",
+    "subtext": "serves him right, mispronounced by a child",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_10",
+  "summary": "Mel and Manon; farewells and the lost bear.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_10_001",
+    "end_line_id": "c3_m222_10_038",
+    "mood": "worried, warm",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Aida went to Marcia alone; her best skill is puppetry",
+   "Cavallo's trouble has stopped visitors and hurt business"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_10_024",
+    "resolved_subject": "customers from Cavallo",
+    "addressee": "Aida",
+    "register_level": "casual",
+    "idiom_or_pun": "商売あがったり",
+    "subtext": "business will suffer",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_12",
+  "summary": "Desert trader: chats about the dancers of Selbart, the bear, and trades an item.",
+  "tone_profile": "easy merchant talk",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_12_001",
+    "end_line_id": "c3_m222_12_037",
+    "mood": "chatty then worried",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "The Shanoon of Selbart danced at the Rytom audition",
+   "The thing a person truly wants is what has value"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_12_022",
+    "resolved_subject": "throwing it at monsters",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "buys time to run",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_14",
+  "summary": "Barkas feeds Jan and Rick dried fish and suggests the bear fell in the waterway.",
+  "tone_profile": "hearty fishmonger",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_14_001",
+    "end_line_id": "c3_m222_14_029",
+    "mood": "warm",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "The waterway near the square has no cover"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_14_024",
+    "resolved_subject": "the bear",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_08",
+  "summary": "Council at the workshop: Rachel, Shao and Aida stay to guard it while the others look for stones.",
+  "tone_profile": "serious with banter",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_08_001",
+    "end_line_id": "c3_m217_08_030",
+    "mood": "resolve",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Cavallo's wooden soldiers were still clumsy duds; Numeros would want Rozet's craft",
+   "Rachel will sew a Banban while on watch",
+   "The Wind Cave lies past Giraffe"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_08_012",
+    "resolved_subject": "me",
+    "addressee": "Forte",
+    "register_level": "cocky",
+    "idiom_or_pun": "お姉さんに任せ",
+    "subtext": "catchphrase",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_08_022",
+    "resolved_subject": "Mac",
+    "addressee": "McBain",
+    "register_level": "gruff",
+    "idiom_or_pun": "水臭い",
+    "subtext": "no need to thank or apologize",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m217_08_028",
+    "resolved_subject": "the dangerous wind",
+    "addressee": "Rozet",
+    "register_level": "showman",
+    "idiom_or_pun": "好運の風",
+    "subtext": "turn an ill wind to a lucky one",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m216_04",
+  "summary": "Rachel offers to sew a replacement bear; the mayor raises the alarm; then later banter about Ecul.",
+  "tone_profile": "comic surprise, then alarm",
+  "beats": [
+   {
+    "start_line_id": "c3_m216_04_001",
+    "end_line_id": "c3_m216_04_037",
+    "mood": "shift to urgency",
+    "pacing_hint": "mayor stammers"
+   }
+  ],
+  "invariants": [
+   "Rachel had a bear as a child and mended it often",
+   "Lines 025 on are later banter",
+   "Passing Man and Passing Lady are not named"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m216_04_012",
+    "resolved_subject": "clothes for old men",
+    "addressee": "Forte",
+    "register_level": "cocky",
+    "idiom_or_pun": "",
+    "subtext": "more fun than sewing for middle-aged men",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m216_04_034",
+    "resolved_subject": "passing man",
+    "addressee": "-",
+    "register_level": "sing-song",
+    "idiom_or_pun": "",
+    "subtext": "unnamed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m184_01",
+  "summary": "Lever puzzle riddle; a resonance stone for concentration is obtained.",
+  "tone_profile": "puzzle",
+  "beats": [
+   {
+    "start_line_id": "c0_m184_01_001",
+    "end_line_id": "c0_m184_01_016",
+    "mood": "curious",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Riddle fixed: Handle it precisely: no lever is used twice",
+   "The stone raises the chance of telling blows"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m184_01_015",
+    "resolved_subject": "critical hits",
+    "addressee": "Forte",
+    "register_level": "explaining",
+    "idiom_or_pun": "会心の一撃",
+    "subtext": "mighty blows",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m092_01",
+  "summary": "Arriving in Ecul: Aida steers them to the workshop; road signs; waterway key.",
+  "tone_profile": "homecoming",
+  "beats": [
+   {
+    "start_line_id": "c3_m092_01_001",
+    "end_line_id": "c3_m092_01_030",
+    "mood": "cheerful",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "McBain last visited over ten years ago",
+   "The mayor holds the key to the waterway stairs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m092_01_008",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "dry",
+    "idiom_or_pun": "なんちゃって",
+    "subtext": "calls his bluff",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m217_09",
+  "summary": "Delivering Croto's thread and leaving for the Wind Cave.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_09_001",
+    "end_line_id": "c3_m217_09_017",
+    "mood": "calm",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "No sign of Numeros yet; the Wind Cave is past Giraffe"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_09_015",
+    "resolved_subject": "the wind",
+    "addressee": "Rozet",
+    "register_level": "showman",
+    "idiom_or_pun": "好運の風",
+    "subtext": "lucky wind",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m105_01",
+  "summary": "At the workshop: Shao and Rachel fight, old friends reminisce, the lost Banban.",
+  "tone_profile": "boisterous then cozy",
+  "beats": [
+   {
+    "start_line_id": "c3_m105_01_001",
+    "end_line_id": "c3_m105_01_039",
+    "mood": "warm",
+    "pacing_hint": "alternating"
+   }
+  ],
+  "invariants": [
+   "The drunken fall into the waterway nearly killed them, not the monster",
+   "The warehouse key is with the mayor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m105_01_011",
+    "resolved_subject": "wooden soldiers",
+    "addressee": "troupe",
+    "register_level": "hearty",
+    "idiom_or_pun": "手前",
+    "subtext": "the ones on the near side",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m105_01_034",
+    "resolved_subject": "when someone fell in drunk",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m093_01",
+  "summary": "Wooden soldiers block the waterway; they must go from under the workshop.",
+  "tone_profile": "alert",
+  "beats": [
+   {
+    "start_line_id": "c3_m093_01_001",
+    "end_line_id": "c3_m093_01_007",
+    "mood": "grim",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Only route is from Rozet Workshop's cellar"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m105_02",
+  "summary": "Workshop variants: the bear drifted past a fence; banter with McBain while the others stay.",
+  "tone_profile": "homely banter",
+  "beats": [
+   {
+    "start_line_id": "c3_m105_02_001",
+    "end_line_id": "c3_m105_02_034",
+    "mood": "light",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "The bear likely slipped through the fence on the current",
+   "Aida threatens with Capri's punch and kick"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m105_02_004",
+    "resolved_subject": "the bear",
+    "addressee": "Aida",
+    "register_level": "old storyteller",
+    "idiom_or_pun": "どんぶらこ",
+    "subtext": "sound of something bobbing downstream",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m105_02_027",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "you say it but are not going",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m101_02",
+  "summary": "Jan tracks Banban's scent to where the water carried it; Aida worries how to tell Tabby.",
+  "tone_profile": "hope then letdown",
+  "beats": [
+   {
+    "start_line_id": "c3_m101_02_001",
+    "end_line_id": "c3_m101_02_016",
+    "mood": "quiet at the end",
+    "pacing_hint": "slow at end"
+   }
+  ],
+  "invariants": [
+   "They decide to tell Tabby the truth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m101_02_013",
+    "resolved_subject": "the bear",
+    "addressee": "Aida",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "beyond our reach",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m105_03",
+  "summary": "Shao and the old men at the workshop, variants.",
+  "tone_profile": "sing-song barker",
+  "beats": [
+   {
+    "start_line_id": "c3_m105_03_001",
+    "end_line_id": "c3_m105_03_029",
+    "mood": "cozy",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "Ancient cedar is the gift of the tree spirit",
+   "Shao keeps watch and nothing is wrong so far"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m105_03_020",
+    "resolved_subject": "Banban",
+    "addressee": "-",
+    "register_level": "showman",
+    "idiom_or_pun": "バンバン、海を渡る",
+    "subtext": "like a title",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m105_03_022",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "barker",
+    "idiom_or_pun": "行ってらっしゃい見てらっしゃい",
+    "subtext": "send-off patter",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_06",
+  "summary": "Banban is brought back; Rachel and Una give Tabby a second bear, Dondon.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_06_001",
+    "end_line_id": "c3_m222_06_027",
+    "mood": "joy",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Aida is resting at home and will soon be well",
+   "Banban went to fetch a friend"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_06_006",
+    "resolved_subject": "Banban",
+    "addressee": "Tabby",
+    "register_level": "gentle",
+    "idiom_or_pun": "ただいま",
+    "subtext": "said on the bear's behalf",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_06_019",
+    "resolved_subject": "sewing",
+    "addressee": "Una",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "that's all there is to it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_07",
+  "summary": "Variant of the bear return; Tabby gives a book in thanks; Korks chats with Aida.",
+  "tone_profile": "tender and comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_07_001",
+    "end_line_id": "c3_m222_07_034",
+    "mood": "joy",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Tabby gives a book because with Banban back she will not read it",
+   "Aida went to Marcia to order thread"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_07_009",
+    "resolved_subject": "the real one",
+    "addressee": "Una",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "Rachel wanted to present hers first",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_07_028",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

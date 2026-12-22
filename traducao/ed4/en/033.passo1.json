@@ -1,0 +1,597 @@
+[
+ {
+  "scene_id": "1_234_CV12400_01",
+  "summary": "Hollow armor soldiers swarm the party in the Cathedral; Douglas turns up, now wielding his master's Lightning Sword, and stays to clear the way.",
+  "tone_profile": "battle relief, friendly ribbing",
+  "beats": [
+   {
+    "start_line_id": "1_234_CV12400_01_001",
+    "end_line_id": "1_234_CV12400_01_031",
+    "mood": "battle relief, friendly ribbing",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Douglas finally draws the Lightning Sword, only to help Avin; he believes his master would forgive it",
+   "Armor soldiers are lifeless"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_234_CV12400_01_004",
+    "resolved_subject": "Douglas",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "off-screen, not yet identified",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_234_CV12400_01_022",
+    "resolved_subject": "Lucias would be glad",
+    "addressee": "Douglas",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "she wanted him to take up the sword",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_236_CV12700_01",
+  "summary": "Lucias and Alchem hold the entrance; deeper in, Myle explains Belias built an underground temple for Octum's revival; Lucias arrives to help.",
+  "tone_profile": "tense advance",
+  "beats": [
+   {
+    "start_line_id": "1_236_CV12700_01_001",
+    "end_line_id": "1_236_CV12700_01_025",
+    "mood": "tense advance",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle has never seen the inside of the temple",
+   "The bottom level is close but not the end"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_236_CV12700_02",
+  "summary": "Alchem has come despite being no fighter; Lutice smooths over Avin's scolding; Lucias sizes up the freed Myle; she and Alchem stay behind.",
+  "tone_profile": "warm reunion amid danger",
+  "beats": [
+   {
+    "start_line_id": "1_236_CV12700_02_001",
+    "end_line_id": "1_236_CV12700_02_040",
+    "mood": "warm reunion amid danger",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Lucias fought Myle at Gear Mine while Belias controlled him",
+   "Lucias no longer senses evil in him",
+   "Douglas has drawn the Lightning Sword"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_236_CV12700_02_021",
+    "resolved_subject": "Lucias",
+    "addressee": "Myle",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "I will not need to cut you down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_236_CV12700_03",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_236_CV12700_03_001",
+    "end_line_id": "1_236_CV12700_03_003",
+    "mood": "system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Item codes unchanged"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_257_CV14006_01",
+  "summary": "Myle wakes, freed from the curse, and takes on the blame for what Belias made him do; Gawain absolves him.",
+  "tone_profile": "relief with guilt under it",
+  "beats": [
+   {
+    "start_line_id": "1_257_CV14006_01_001",
+    "end_line_id": "1_257_CV14006_01_029",
+    "mood": "relief with guilt under it",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle remembers everything done through him",
+   "No hint of his death"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_01",
+  "summary": "Belias beaten, Avin finally holds Aimel again; a soft light shielded her inside Octum; Lutice and Myle share the moment.",
+  "tone_profile": "tender, happy, small teasing",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_01_001",
+    "end_line_id": "1_371_EV05101_01_037",
+    "mood": "tender, happy, small teasing",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "A gentle soft light protected Aimel (Durga, not yet named)",
+   "Lutice once told Aimel of Avin's injury in Theta",
+   "Do not foreshadow Myle's death"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_371_EV05101_01_028",
+    "resolved_subject": "Aimel",
+    "addressee": "Gawain",
+    "register_level": "childhood familiarity",
+    "idiom_or_pun": "おじさま",
+    "subtext": "recognizes him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_257_CV14006_02",
+  "summary": "Myle meets Gawain and Michel; his hair has turned silver and he brushes it off as the curse, then leads them on.",
+  "tone_profile": "calm with unease",
+  "beats": [
+   {
+    "start_line_id": "1_257_CV14006_02_001",
+    "end_line_id": "1_257_CV14006_02_019",
+    "mood": "calm with unease",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle's evasions stay evasions",
+   "He calls Avin easygoing"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_02",
+  "summary": "Myle turns pale; dying Belias says Avin cut the world's lifeline and reveals Myle had already died and lived only by Octum's power, knowing the price.",
+  "tone_profile": "grave revelation",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_02_001",
+    "end_line_id": "1_371_EV05101_02_039",
+    "mood": "grave revelation",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle knew defeating Octum would end him and has no regrets",
+   "Belias gives the other half of his creed about ideals and pain",
+   "Belias respects Lutice; their ways have parted"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_371_EV05101_02_008",
+    "resolved_subject": "Avin's deed",
+    "addressee": "Avin",
+    "register_level": "cold",
+    "idiom_or_pun": "",
+    "subtext": "Octum is one of two creator gods",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_257_CV14006_03",
+  "summary": "At the lift Myle says Aimel is the key to the Gate and insists on coming; he repeats his vow and Avin calls him partner and returns the Warding Bell.",
+  "tone_profile": "resolve, brotherly",
+  "beats": [
+   {
+    "start_line_id": "1_257_CV14006_03_001",
+    "end_line_id": "1_257_CV14006_03_040",
+    "mood": "resolve, brotherly",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle says he can probably use black magic",
+   "Vow wording: see Avin's journey through to the end",
+   "Partner is earned here",
+   "The bell came from Myle's father"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_257_CV14006_03_036",
+    "resolved_subject": "Myle's bell",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "おじさん = Myle's father",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_371_EV05101_03",
+  "summary": "Myle fades: the journey's end is Aimel saved; Avin breaks down over the bell; Gawain reproaches Baldus, and a voice answers.",
+  "tone_profile": "grief, unfinished sentences",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_03_001",
+    "end_line_id": "1_371_EV05101_03_037",
+    "mood": "grief, unfinished sentences",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle died in the Holy City Road attack",
+   "Vow repeated with the same words",
+   "The voice is not named"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_257_CV14006_04",
+  "summary": "Michel stays to guard the lift from new foes and, once alone, decides to get serious.",
+  "tone_profile": "light courtesy, quiet power",
+  "beats": [
+   {
+    "start_line_id": "1_257_CV14006_04_001",
+    "end_line_id": "1_257_CV14006_04_017",
+    "mood": "light courtesy, quiet power",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Michel stays modest until alone"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_04",
+  "summary": "Baldus speaks: as a god of principle he cannot act otherwise, but as thanks he opens the Gate of the Netherworld with Aimel's help so Avin can try to fetch Myle.",
+  "tone_profile": "solemn god voice, hope",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_04_001",
+    "end_line_id": "1_371_EV05101_04_035",
+    "mood": "solemn god voice, hope",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Baldus has watched since Avin received the Cabeza",
+   "No guarantee: failure costs Avin his life",
+   "Mirror wording of the principle of light"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_082_TN47000_01",
+  "summary": "In the dungeon the disgraced Abaris begs for his life, gloats that someone died, then recalls Dominique and denies guilt; Madram comes to kill him.",
+  "tone_profile": "pitiful, menacing",
+  "beats": [
+   {
+    "start_line_id": "1_082_TN47000_01_001",
+    "end_line_id": "1_082_TN47000_01_040",
+    "mood": "pitiful, menacing",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Abaris does not name the man he fears or says died; he first thinks him dead, then fears he will come",
+   "Dominique died 15 years ago when he was parish head of Brizack",
+   "Myle's thoughts urge compassion"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_082_TN47000_01_010",
+    "resolved_subject": "the man Abaris fears",
+    "addressee": "himself",
+    "register_level": "broken",
+    "idiom_or_pun": "",
+    "subtext": "relief he thinks someone is dead",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_082_TN47000_02",
+  "summary": "Madram reads Avin's stance, learns Aimel is the Daughter of Durga, offers to lead him out, and leaves Abaris to live in fear.",
+  "tone_profile": "dry menace turning to alliance",
+  "beats": [
+   {
+    "start_line_id": "1_082_TN47000_02_001",
+    "end_line_id": "1_082_TN47000_02_035",
+    "mood": "dry menace turning to alliance",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Madram knows every secret passage",
+   "Abaris's execution is only postponed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_082_TN47000_02_030",
+    "resolved_subject": "Madram",
+    "addressee": "Avin",
+    "register_level": "dry",
+    "idiom_or_pun": "に免じて",
+    "subtext": "for your sister's sake",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_082_TN47000_03",
+  "summary": "Madram greets Master Gawain, blinds and knocks him out and slips out with Avin; later Gawain grumbles with some pride and Avin reaches the chapel level.",
+  "tone_profile": "sharp action, wry",
+  "beats": [
+   {
+    "start_line_id": "1_082_TN47000_03_001",
+    "end_line_id": "1_082_TN47000_03_040",
+    "mood": "sharp action, wry",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Madram accuses Gawain's side of repeating the same thing",
+   "Gawain admits Madram's punch may now exceed his"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_082_TN47000_04",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_082_TN47000_04_001",
+    "end_line_id": "1_082_TN47000_04_039",
+    "mood": "system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Item codes unchanged, even the mismatch in 04_022"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_164_TN41100_04",
+  "summary": "Calamus, serial finished, meets the boys again, is moved to see Myle safe and says their adventure led the story.",
+  "tone_profile": "warm comedy, then heartfelt",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_04_001",
+    "end_line_id": "1_164_TN41100_04_040",
+    "mood": "warm comedy, then heartfelt",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The title is Ravin the Gale",
+   "Calamus wrote Saphy and Ravin from running after material"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_05",
+  "summary": "Avin leaps into the netherworld; friends arrive one by one and wait; finally a voice welcomes Avin and Myle back.",
+  "tone_profile": "anxious waiting then joy",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_05_001",
+    "end_line_id": "1_371_EV05101_05_038",
+    "mood": "anxious waiting then joy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Aimel's promise-me line is fixed",
+   "Muse does not know yet where they are",
+   "The last speaker is Michel"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_164_TN41100_05",
+  "summary": "Calamus says whether Ravin's adventure ends happily is up to the boys; drinks to the finished serial; Jamaney hands over the last volume.",
+  "tone_profile": "heartfelt then comic",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_05_001",
+    "end_line_id": "1_164_TN41100_05_023",
+    "mood": "heartfelt then comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The adventure is not over even if the serial is"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_164_TN41100_06",
+  "summary": "Jamaney fusses over Myle, gushes over Avin and asks for ideas for the next book, with a romance about a frail editor.",
+  "tone_profile": "broad comedy",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_06_001",
+    "end_line_id": "1_164_TN41100_06_040",
+    "mood": "broad comedy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Line 06_008 and 06_028 are Jamaney speaking despite the Myle label"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_164_TN41100_06_008",
+    "resolved_subject": "Jamaney speaking",
+    "addressee": "Myle",
+    "register_level": "gushing",
+    "idiom_or_pun": "",
+    "subtext": "speaker label is wrong in the game data",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_164_TN41100_07",
+  "summary": "Jamaney moans that the writer vanished before the last volume.",
+  "tone_profile": "comic gloom",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_07_001",
+    "end_line_id": "1_164_TN41100_07_011",
+    "mood": "comic gloom",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "He calls Calamus a rotten old geezer"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_164_TN41100_08",
+  "summary": "Variant without Myle: Calamus, Lutice, Michel and Gawain talk about the finished serial.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_08_001",
+    "end_line_id": "1_164_TN41100_08_039",
+    "mood": "warm comedy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Saphy the Swordswoman is the title",
+   "Avin, alone, decides the ending"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_164_TN41100_09",
+  "summary": "Variant of the final volume handover with Avin.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "1_164_TN41100_09_001",
+    "end_line_id": "1_164_TN41100_09_025",
+    "mood": "comedy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Same Japanese, same English as scene 06 where possible"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_06",
+  "summary": "Both are back; Elysion no longer holds Baldus; Aimel speaks with another's voice.",
+  "tone_profile": "joy, then hush",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_06_001",
+    "end_line_id": "1_371_EV05101_06_011",
+    "mood": "joy, then hush",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The sword has no divine presence",
+   "Myle recognizes something in the voice; do not name Durga before she does"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_380_EV07005_01",
+  "summary": "Falling in the netherworld, Avin is guided by Remulas to use the proof of his bond, finds Myle and hears friends calling.",
+  "tone_profile": "lonely, then fierce hope",
+  "beats": [
+   {
+    "start_line_id": "2_380_EV07005_01_001",
+    "end_line_id": "2_380_EV07005_01_040",
+    "mood": "lonely, then fierce hope",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Remulas says farewell for good",
+   "The bond's proof is not named (the bell)",
+   "Muse swears by being next queen"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_380_EV07005_02",
+  "summary": "More voices; Avin and Myle speak of small drops of feeling ringing together and a miracle happens.",
+  "tone_profile": "lyrical climax",
+  "beats": [
+   {
+    "start_line_id": "2_380_EV07005_02_001",
+    "end_line_id": "2_380_EV07005_02_010",
+    "mood": "lyrical climax",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Fixed lines: strength of humankind, beyond fate, keep your promise, tear that burns red"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_368_EV05100_01",
+  "summary": "Belias welcomes Avin to the rite; Octum wakes tonight.",
+  "tone_profile": "confrontation",
+  "beats": [
+   {
+    "start_line_id": "1_368_EV05100_01_001",
+    "end_line_id": "1_368_EV05100_01_006",
+    "mood": "confrontation",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Belias: no contractions"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_371_EV05101_07",
+  "summary": "Durga explains Baldus and Octum were one being, that humans needed gods, and frees Aimel; Gawain quotes the prophecy; the vermilion tear is named.",
+  "tone_profile": "serene, hopeful with loss",
+  "beats": [
+   {
+    "start_line_id": "1_371_EV05101_07_001",
+    "end_line_id": "1_371_EV05101_07_040",
+    "mood": "serene, hopeful with loss",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Fixed prophecy and vermilion tear wording",
+   "Durga: no contractions",
+   "Humans must stand on their own feet"
+  ],
+  "cjk_notes": []
+ }
+]
