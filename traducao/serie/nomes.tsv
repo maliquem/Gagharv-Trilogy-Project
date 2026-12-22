@@ -3046,8 +3046,8 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 大神官への手紙	Letter to the High Priest	item; ed4
 大神官アバリス	High Priest Abaris	pessoa; gênero m; ed4
 大神官デンケン	High Priest Denken	pessoa; gênero m; ed3
-大老	Elder	título; gênero m; ed5
-大老邸門衛	Elder's Gate Guard	pessoa; ed5
+大老	Grand Elder	ed5; título; gênero m; ed5
+大老邸門衛	Grand Elder's Gate Guard	ed5; pessoa
 大聖堂	Grand Basilica	comum; no ed4 não pode colidir com カテドラール; lugar; ed3,ed4
 大聖門	Great Holy Gate	lugar; ed3
 大臣試験	Minister's Exam	outro; ed4
@@ -3324,6 +3324,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 木の盾	Wooden Shield	item; ed3
 木人	Wooden Man	pessoa; ed5
 木人兵	wooden soldier	ed5; criatura,monstro; ed5
+木人兵計画	Wooden Soldier Plan	ed5
 木偶	Wooden Puppet	monstro; ed3
 木刀	Wooden Sword	item; ed4,ed5
 木漏れ日の詩	Song of Dappled Sunlight	item; ed5
@@ -4196,6 +4197,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 騎士の剣	Knight's Sword	item; ed5
 騎士の盾	Knight's Shield	item; ed5
 騎士の鎧	Knight's Armor	item; ed5
+高架水路	elevated aqueduct	ed5
 高速サボテン	Swift Cactus	monstro; ed5
 魂を削る	Soul Shave	magia/golpe; ed4
 魔剣士	Dark Swordsman	monstro; ed4
@@ -4219,6 +4221,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 魔獣のハサミ	Beast Claw	item; ed4
 魔獣の角	Beast Horn	item; ed4
 魔獣全書	Compendium of Beasts	obra; ed4
+魔獣対策本部	Monster Response Headquarters	ed5
 魔獣観察手帳	Beast Observation Log	item; ed5
 魔王	Demon King	lenda; ed5
 魔甲冑	Cursed Armor	monstro; ed4
