@@ -1,0 +1,1001 @@
+[
+ {
+  "scene_id": "c1_m004_11",
+  "summary": "Pinsel after the recital: Blum wants to learn an instrument to get girls; old Epol remembers a lyre-playing traveling performer, then recognises McBain and Forte and wishes them well on a round trip of Weltluna.",
+  "tone_profile": "warm town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_11_001",
+    "end_line_id": "c1_m004_11_027",
+    "mood": "girl-chasing comedy, then delighted recognition",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Forte came second (runner-up) at the recital",
+   "Next recital is in four years",
+   "Trip could take a year because they perform on the way"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_11_023",
+    "resolved_subject": "we",
+    "addressee": "Epol",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_11_024",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "Epol hears 'around Weltluna' as 'around the world'",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_12",
+  "summary": "Townsfolk talk about Grato the would-be opera singer, the quiet town, the Graysur violinist who won; Lang sees McBain off, learns the passport was stolen, later that it was recovered.",
+  "tone_profile": "gossip, then worry, then bragging",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_12_001",
+    "end_line_id": "c1_m004_12_029",
+    "mood": "chatter, alarm, triumph",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Entry stamps take months to reissue in some countries",
+   "Thieves will flee by ship from Fagott",
+   "The winner was a violinist boy from Graysur"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_12_012",
+    "resolved_subject": "people",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "人に酔う: crowds make you dizzy",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_12_025",
+    "resolved_subject": "McBain",
+    "addressee": "thieves",
+    "register_level": "",
+    "idiom_or_pun": "十年早い",
+    "subtext": "boast",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_06",
+  "summary": "Aboard the ferry: McBain deduces an important passenger is still awaited; Ambassador Galenno arrives; the Stomach sails for Trim.",
+  "tone_profile": "light, observant",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_06_001",
+    "end_line_id": "c0_m006_06_021",
+    "mood": "excitement, deduction, departure",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Forte has never been aboard a moving ship",
+   "McBain's observe-imagine-infer lesson"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_06_006",
+    "resolved_subject": "Grandpa",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_06_010",
+    "resolved_subject": "we",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "sailor turns Galenno's 'kept you waiting' into the passive",
+    "subtext": "dry complaint",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_06_021",
+    "resolved_subject": "McBain",
+    "addressee": "bartender",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "joke: he only climbed up on the stage to try it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_01",
+  "summary": "Repeat of the road scene: passport stolen, embarrassed to go home; McBain's treasure-in-the-heart creed; back to Clanca to fix the poisoned waterway.",
+  "tone_profile": "gentle, wry",
+  "beats": [
+   {
+    "start_line_id": "c0_m335_01_001",
+    "end_line_id": "c0_m335_01_030",
+    "mood": "embarrassment, sentiment, resolve",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same English as the approved earlier version"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_16",
+  "summary": "Thieves Duck, Jiri and Zab find Pinsel poor pickings; old Grato offers the stage and his eight volumes of Leone's opera, then bellows at kids.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_16_001",
+    "end_line_id": "c1_m004_16_030",
+    "mood": "grumbling crooks, hospitality, shouting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "All eight volumes; probably not even Cavallo has the set",
+   "Leone's first and last opera, verse by Leone himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_16_026",
+    "resolved_subject": "I",
+    "addressee": "kids",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "big-voice threat",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_16_030",
+    "resolved_subject": "Grato",
+    "addressee": "Grato",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "he is already shouting",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m008_01",
+  "summary": "First sea voyage: Una and Forte delight; passengers are seasick.",
+  "tone_profile": "bright, then queasy",
+  "beats": [
+   {
+    "start_line_id": "c0_m008_01_001",
+    "end_line_id": "c0_m008_01_012",
+    "mood": "wonder, nausea",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Forte's home is a wrecked ship that does not move"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m008_01_006",
+    "resolved_subject": "Forte's home",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m008_02",
+  "summary": "No seasickness medicine; sailors' saying about thinking of red peppers; McBain proposes a concert as the cure.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m008_02_001",
+    "end_line_id": "c0_m008_02_031",
+    "mood": "worry, old sea lore, showman's plan",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Forte had gone without keeping a red pepper",
+   "Willpower creed and Forte's dry reply"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m008_02_008",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m008_02_020",
+    "resolved_subject": "it",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "only McBain works that way",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m008_02_021",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "not everyone is you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m009_01",
+  "summary": "Ambassador Galenno is seasick in his cabin; the troupe invites him on deck.",
+  "tone_profile": "polite comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m009_01_001",
+    "end_line_id": "c0_m009_01_022",
+    "mood": "misery",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "They were made to bite red peppers",
+   "Galenno stays formal"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m009_01_017",
+    "resolved_subject": "we",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "カジらされた: were made to nibble",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m009_02",
+  "summary": "Gathering passengers for the show; Yugul's Stomach Claw pun.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c0_m009_02_001",
+    "end_line_id": "c0_m009_02_011",
+    "mood": "rounding people up",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stomach Claw is a wrestling hold pun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m009_02_010",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "Stomach/Stomach Claw",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_19",
+  "summary": "Leone's libretto 'The People of the Deep', read from Grato's shelf.",
+  "tone_profile": "solemn verse",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_19_001",
+    "end_line_id": "c1_m004_19_039",
+    "mood": "prophetic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Use the fixed verse exactly",
+   "The mark is never named as the Gagharv",
+   "'Strike the moon' is the finale clue"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m008_03",
+  "summary": "McBain sells the concert as a medicine taken by ear; Galenno recovers; Trim in sight.",
+  "tone_profile": "showman patter",
+  "beats": [
+   {
+    "start_line_id": "c0_m008_03_001",
+    "end_line_id": "c0_m008_03_014",
+    "mood": "performance, relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Only one precaution: enjoy it",
+   "Medicine is heard, not swallowed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m008_03_007",
+    "resolved_subject": "you",
+    "addressee": "audience",
+    "register_level": "",
+    "idiom_or_pun": "medicine-seller patter",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_20",
+  "summary": "Grato scolds grandchildren, recognises McBain and asks for a concert, offering an opera stanza instead of a fee.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_20_001",
+    "end_line_id": "c1_m004_20_028",
+    "mood": "mischief, recognition",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain retired to Lacos Palma about ten years ago",
+   "Forte says he was runner-up; Grato scored him winner"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_20_009",
+    "resolved_subject": "they",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "learn from pain",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_20_019",
+    "resolved_subject": "my daughter-in-law",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_21",
+  "summary": "Kids explain their names (milo, lapica, goa); fan girls block the road; McBain offers a fountain concert; Jiri sees his chance.",
+  "tone_profile": "bustling comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_21_001",
+    "end_line_id": "c1_m004_21_035",
+    "mood": "kid talk, fans, scheme",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Three thieves not seen lately",
+   "Names: Milo (distance), Lapica and Goa (money)",
+   "Jiri's duck pun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_21_002",
+    "resolved_subject": "my father",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "ran out of ideas",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_21_008",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "wants another recital",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_21_035",
+    "resolved_subject": "chance",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "kamo/kamo",
+    "subtext": "sitting duck",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_17",
+  "summary": "Fan girls say goodbye; one tells Forte not to learn bad habits (labelled Forte, spoken by a fan); Ketty tells Una to watch him as his girlfriend.",
+  "tone_profile": "gushing comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_17_001",
+    "end_line_id": "c1_m004_17_021",
+    "mood": "farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Una seizes on 'kanojo' and accepts gladly",
+   "Forte does not know what a fan gathering is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_17_013",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "spoken by a fan",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_17_015",
+    "resolved_subject": "fan",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "said because McBain is with him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_17_016",
+    "resolved_subject": "girlfriend",
+    "addressee": "Una",
+    "register_level": "",
+    "idiom_or_pun": "kanojo: you/girlfriend",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_18",
+  "summary": "More fan farewells and warning about shady people; Grato quotes Act Six Scene Three and offers the eight volumes to McBain.",
+  "tone_profile": "gushing, then quiet interest",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_18_001",
+    "end_line_id": "c1_m004_18_027",
+    "mood": "farewell, literary interest",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain has an unusual attachment to Leone; no hint why",
+   "Same English for Grato's repeated lines"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_18_012",
+    "resolved_subject": "fan",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "cute enough to eat",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_22",
+  "summary": "Farewell concert; thieves try to pick pockets and get beaten by fans; McBain dismisses the crowd at the fountain.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_22_001",
+    "end_line_id": "c1_m004_22_040",
+    "mood": "sneaking, beating, send-off",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Piece is Behold My Vigor!",
+   "Fans call themselves well-mannered"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_22_031",
+    "resolved_subject": "McBain",
+    "addressee": "fans",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_23",
+  "summary": "McBain on popularity; on to Fagott.",
+  "tone_profile": "wry",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_23_001",
+    "end_line_id": "c1_m004_23_006",
+    "mood": "teasing",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Popularity helps but must be earned by playing"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m005_01",
+  "summary": "McBain yields the road to young Luli; kids catch his motive.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c1_m005_01_001",
+    "end_line_id": "c1_m005_01_013",
+    "mood": "gallantry and teasing",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain's 'naturally' admits he yielded because she was young"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m005_01_009",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "ambiguous 'tozen'",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m005_01_013",
+    "resolved_subject": "we",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "they know each other well",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_07",
+  "summary": "Debug chapter-jump menu.",
+  "tone_profile": "terse labels",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_07_001",
+    "end_line_id": "c0_m018_07_037",
+    "mood": "debug",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Short literal labels"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m018_08",
+  "summary": "Debug chapter-jump menu, second page.",
+  "tone_profile": "terse labels",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_08_001",
+    "end_line_id": "c0_m018_08_037",
+    "mood": "debug",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Short literal labels"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m018_09",
+  "summary": "Debug menu with Jump the mascot.",
+  "tone_profile": "cheerful developer",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_09_001",
+    "end_line_id": "c0_m018_09_028",
+    "mood": "debug",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Short literal labels"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m018_09_004",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "fraction-style page number",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m039_02",
+  "summary": "Developer anecdote: in third grade the narrator and friend M stocked the school pool with crayfish; next year the drain clogged and they had multiplied.",
+  "tone_profile": "comic storytelling",
+  "beats": [
+   {
+    "start_line_id": "c0_m039_02_001",
+    "end_line_id": "c0_m039_02_040",
+    "mood": "nostalgia building to a punch line",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Pool 25 meters, two bucketfuls at first",
+   "Crayfish did not die: they multiplied"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m039_02_040",
+    "resolved_subject": "the crayfish",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m039_03",
+  "summary": "End of the anecdote: cannibalised carcasses, principal cancels swimming, classmates guess the culprits, teacher knew; parody fable.",
+  "tone_profile": "comic confession",
+  "beats": [
+   {
+    "start_line_id": "c0_m039_03_001",
+    "end_line_id": "c0_m039_03_026",
+    "mood": "guilt played for laughs",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "1,200 pupils lost their first pool in two years",
+   "The culprit admits it at last"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m039_03_015",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "mock surprise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m039_03_026",
+    "resolved_subject": "old man",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "parody of the grateful Jizo tale",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_03",
+  "summary": "Trim: townsfolk refuse performers because of the Swing Gang; Captain Nemo is silent; clerk checks passports.",
+  "tone_profile": "cold town",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_03_001",
+    "end_line_id": "c1_m025_03_027",
+    "mood": "refusals, formality",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Swing Gang pose as traveling performers, sing people to sleep and rob them",
+   "Repeated lines identical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_03_011",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m025_03_021",
+    "resolved_subject": "your posters",
+    "addressee": "troupe",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_10",
+  "summary": "System lines: do not leave town, immigration first; debug list.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_10_001",
+    "end_line_id": "c1_m025_10_013",
+    "mood": "guidance",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Jan must be present for events (debug)"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m023_06",
+  "summary": "Gary and Kaz seize the troupe as the Swing Gang.",
+  "tone_profile": "confrontation",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_06_001",
+    "end_line_id": "c1_m023_06_009",
+    "mood": "accusation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Line 009 is a developer note"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m023_07",
+  "summary": "A mystery man (with accordion) and mystery lady talk the townsmen down; he calls McBain Master, gives his name Shao; Rachel names herself.",
+  "tone_profile": "barker comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_07_001",
+    "end_line_id": "c1_m023_07_040",
+    "mood": "rescue, reunion",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Names not shown before 036/040",
+   "Swing Gang is a bearded leader and four men"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_07_006",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "nya-style speech",
+    "subtext": "rhythm only",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_07_014",
+    "resolved_subject": "my dad",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "jab at Shao",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_07_033",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_08",
+  "summary": "Shao delivered Leone's book by courier; explains the Swing Gang and recruits the troupe; Forte takes the bait.",
+  "tone_profile": "comic pitch",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_08_001",
+    "end_line_id": "c1_m023_08_040",
+    "mood": "family banter, recruitment",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Book was given free to Shao",
+   "Young promoter has no business either",
+   "McBain won't overlook it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_08_009",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "did it make you dance for joy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_08_012",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "courier",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_08_035",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "fell for the flattery",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_02",
+  "summary": "Bruce the Promoter will arrange a new song for five; everyone takes posters; Jan sniffs out Rachel's sweets.",
+  "tone_profile": "busy comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_02_001",
+    "end_line_id": "c1_m023_02_035",
+    "mood": "plans, slacking",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Bruce wanted to be a composer, studied at Cantos",
+   "Debug fatal error line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_02_004",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "phrase",
+    "subtext": "musical phrase",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_02_035",
+    "resolved_subject": "I",
+    "addressee": "Jan",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_03",
+  "summary": "Jan makes Rachel work; children think they are thieves; five stones shown on the map, one in Cantos.",
+  "tone_profile": "comedy, then travel",
+  "beats": [
+   {
+    "start_line_id": "c1_m023_03_001",
+    "end_line_id": "c1_m023_03_032",
+    "mood": "scolding dog, scared kids, planning",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Five resonance stones; nearest is just by Trim"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m023_03_021",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "lisp: dodobo",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m023_03_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "only a game, a nasty one",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_01",
+  "summary": "Posters and ideas for the Trim concert; Rachel caught slacking; Bruce explains the Melitos Group's trouble; Shao presents Forte as the genius kithara player.",
+  "tone_profile": "busy, hopeful",
+  "beats": [
+   {
+    "start_line_id": "c1_m025_01_001",
+    "end_line_id": "c1_m025_01_040",
+    "mood": "work, excuses, pitch",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Melitos Group is headquartered in Cavallo, Melherose",
+   "Distances: Glicis Cave 385 milo, Viento 1001 milo, both south"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m025_01_013",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "bad excuse",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m025_01_016",
+    "resolved_subject": "someone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "hopes anyone answers",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m025_01_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "the genius kithara boy Shao promised",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

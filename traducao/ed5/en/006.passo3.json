@@ -1,0 +1,347 @@
+[
+ {
+  "scene_id": "c1_m004_11",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_11_024: Epol ouve \"ao redor de Weltluna\" e responde \"all around the world\", como no japonês; o quarto lugar de Forte não é alterado (segundo).",
+  "issues": [
+   {
+    "line_id": "c1_m004_11_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: どうも aqui é cumprimento ao ser reconhecido, não agradecimento. Sugestão: Why, hello there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_12",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_12_019: a diferença entre reemitir o caderno e os carimbos de entrada está inteira e clara.",
+  "issues": [
+   {
+    "line_id": "c1_m004_12_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"It gives you a turn\" soa britânico e travado. Sugestão: Gives you quite a start if you run into that out of nowhere.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_12_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 十年早い saiu como \"ten years too early\", calque. Sugestão: We caught the sneak thieves and got it back. It'll be a good ten years before their kind can swipe anything off me!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_06",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_06_010: \"And kept waiting we were, sir\" mantém a queixa seca do marinheiro sobre o \"kept you waiting\" do embaixador.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m335_01",
+  "approved": true,
+  "summary": "Aprovada. Cópia da cena da estrada (c0_m001_01): o risco é c0_m335_01_010, que precisa ser igual à outra versão; 029-030 são próprias desta.",
+  "issues": [
+   {
+    "line_id": "c0_m335_01_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうだな concorda que não dá para voltar; \"Let's see\" está errado e diverge de c0_m001_01_010. Sugestão: No, we can't.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_16",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_16_026: \"I'll use my BIG VOICE!!\" segura a piada com 030, \"You're already using it!\".",
+  "issues": [
+   {
+    "line_id": "c1_m004_16_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"cheapskate's paradise\" diz o contrário: a cidade é ruim para ladrão. Sugestão: Aaah. This town's a dud too...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_16_008",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: カモ é sempre \"sitting duck\". Sugestão: We gotta find us a sitting duck worth pluckin'.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m008_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m008_01_006: a casa de Forte é um navio naufragado que não se mexe, e a frase diz isso sem acrescentar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m008_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m008_02_021: \"Not everything can be fixed with willpower\" é o bordão fixado, depois do \"Everything comes down to willpower!\" de 019.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m009_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m009_01_017: \"they made us bite into red peppers\" mantém o causativo passivo; Galenno segue formal.",
+  "issues": [
+   {
+    "line_id": "c0_m009_01_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"if there's any medicine going\" é britanismo. Sugestão: Even if it's only for peace of mind, if there's any medicine to be had, I'd dearly like my share.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m009_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m009_02_010: o trocadilho Stomach / Stomach Claw usa a frase fixada na Bíblia.",
+  "issues": [
+   {
+    "line_id": "c0_m009_02_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"you lot\" e \"full of beans\" são britanismos. Sugestão: You folks are full of pep. Looks like seasickness can't lay a finger on you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_19",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_19_026: o verso com \"come, strike the moon\" é o fixado, pista do final; conferi os demais trechos contra a Bíblia, sem variar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m008_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m008_03_007: \"This medicine is taken through the ears\" é o bordão fixado, e o pregão de 003-006 segue em voz de vendedor.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_20",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_20_022: \"By my scoring, you won\" mantém a teimosia de Grato contra o segundo lugar; McBain não dá pista sobre Leone.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_21",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_21_035: \"here comes our chance. Might be a sitting duck\" deixa juntos \"might be\" e \"duck\", como a Bíblia pede.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_17",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_17_013: o rótulo do jogo é Forte, mas quem fala é uma fã; o inglês é um aviso dirigido a ele, e 016-017 jogam com \"his girl\", afeto simples.",
+  "issues": [
+   {
+    "line_id": "c1_m004_17_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: なんじゃーもう é a decepção de McBain porque só pediram por Forte; \"Well, what do you know\" é surpresa. Sugestão: Oh, is that all...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_18",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_18_021: McBain diz que tem apego a Leone sem explicar; 022-025 repetem igual as falas de c1_m004_16.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_22",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_22_022-024: a frase dos três ladrões se reparte e fecha em \"just got clobbered, is all\".",
+  "issues": [
+   {
+    "line_id": "c1_m004_22_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"yours truly\" é marca do Shao, não do Duck. Sugestão: Leave this one to me.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_22_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 解散 saiu como \"where we all break up\", que não é o sentido natural. Sugestão: Well then, this is where we all go our separate ways.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_23",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_23_003-005: o conselho sobre ser reconhecido pela música e a bravata de McBain ficam com todos os argumentos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m005_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m005_01_009-011: a ambiguidade de \"naturally\" é retomada por Una e explicada por Forte, como no original.",
+  "issues": [
+   {
+    "line_id": "c1_m005_01_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"It is, yes\" é britanismo. Sugestão: Yes, isn't it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_07",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m018_07_028: \"Taking Aria to tavern\" é rótulo de depuração curto e ainda diz o que o testador vai ver.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_08",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m018_08_030: \"After Aria falls (pre-Isle)\" é rótulo de depuração, curto e legível para quem testa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_09",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m018_09_014: a instrução de depuração com a tecla ESC está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m039_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m039_02_040: \"There were mooore of themmm\" mantém a virada de que os lagostins se multiplicaram.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m039_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m039_03_020: \"am I going to be all right?\" mantém a preocupação fingida do autor depois de confessar.",
+  "issues": [
+   {
+    "line_id": "c0_m039_03_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"No way\" está na lista do que nunca escrever. Sugestão: \"Why? As if we would! I mean... what makes you think so?\" we asked, and",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m025_03_017-018: a Swing Gang finge ser artistas e faz dormir com canto; as falas repetidas estão iguais.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m025_10",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m025_10_007: o aviso de Jump sobre Jan tem a fala de mascote sem gíria japonesa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m023_06",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m023_06_009: nota de desenvolvedor, traduzida como instrução de efeito sonoro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m023_07",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m023_07_014: \"Now if you meant my dad...\" é a alfinetada no Shao, seguida do tombo dele; os nomes só aparecem quando eles os dizem.",
+  "issues": [
+   {
+    "line_id": "c1_m023_07_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A frase de Shao está travada. Sugestão: Imagine calling a poor old man and innocent little children villains!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m023_07_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: おじさん usado de si mesmo saiu como \"Your uncle here\", parentesco que não existe. Sugestão: You betcha. The name's Shao. A tenderhearted accordion player, that's meee.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_08",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m023_08_012: o livro veio por mensageiro porque Shao estava trabalhando; 035 mostra Forte caindo na bajulação.",
+  "issues": [
+   {
+    "line_id": "c1_m023_08_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"that lot\" é britanismo e a frase repete \"that/about\". Sugestão: So, that Swing Gang those gents were hollering about just now...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m023_08_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Your uncle here\" é calque de おじさん. Sugestão: Sniff, sniff... I'm gonna cry, I tell you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m023_02_004: Bruce mistura fala de espetáculo (\"goes off with a bang\"), permitida só a ele, e o nome do Melitos Group.",
+  "issues": [
+   {
+    "line_id": "c1_m023_02_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"open the eyes of people's hearts\" é calque de 心の目. Sugestão: It's as if it opens the mind's eye of whoever hears it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m023_02_026",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Pontuação dupla \"error!.\" Sugestão: {C13}Fatal error! You're carrying too many valuables.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m023_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m023_03_021: \"Wobbews!\" reproduz o ドドボー infantil; 015 fica no singular porque Jan entrega um só cartaz.",
+  "issues": [
+   {
+    "line_id": "c1_m023_03_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"mind\" no fim da frase é britanismo. Sugestão: Now, now. Just children playing a game. A rather nasty sort of game, though.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m025_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m025_01_030: a sede do Melitos Group em Cavallo, Melherose, está exata; as distâncias de 006 também.",
+  "issues": [
+   {
+    "line_id": "c1_m025_01_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: くれればいいけど é esperança; o inglês perdeu o \"tomara\". Sugestão: I just hope somebody, anybody, answers the call...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m025_01_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"a nice bit of\" é britanismo. Sugestão: How's it going? Did you find some good spice?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m025_01_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"has its sights set on ... as the enemy\" não fecha em inglês. Sugestão: It's as if the whole town has it in for every last scrap of music and every last performer...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m025_01_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"shall we give it a light little go\" é britânico e travado. Sugestão: All righty, how about we give it a little whirl?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
