@@ -2289,6 +2289,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 メルル	Merle	obra,pessoa; gênero f; ed4
 メルヴィール	Melvir	lugar; ed5
 メルヴィール女王	Queen Melvir	pessoa; gênero f; ed5
+メルヴィール年譜	Melvir Chronicle	ed5; obra
 モガン隊長	Captain Morgan	ed3; pessoa; gênero m; ed3
 モスキート	Mosquito	monstro; ed5
 モスコス	Moscos	pessoa; ed3
@@ -2967,6 +2968,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 古代魔法の系譜	Lineage of Ancient Magic	livro; ed4
 古物商	Antique Dealer	pessoa; ed5
 召喚の短刀	Summoning Knife	item; ed3
+史実会	Historical Society	ed5
 右の僧兵	Right Warrior Monk	ed4; rótulo; ed4
 右の兵士	Right Soldier	rótulo; ed4
 右の衛兵	Right Guard	rótulo; ed4
@@ -3506,6 +3508,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 浄化	Purify	magia; ed3
 浄化のお守り	Purifying Charm	item; ed5
 浮遊魚	Floating Fish	monstro; ed3
+海に消えた古代人	The Ancients Lost to the Sea	ed5; obra
 海の白鷲	White Eagle of the Sea	ed4; apelido do Planetos; epíteto,titulo; ed4,ed5
 海の英雄	Hero of the Seas	titulo; gênero m; ed4
 海原号	Open Sea	ed3; navio
@@ -4250,6 +4253,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 魔法大学校	College of Magic	ed4; instituição,lugar,organização; ed4
 魔法抵抗の指輪	Resist Ring	item; ed3
 魔法浄化	Purify Magic	magia; ed3
+魔法禁止令	Edict Banning Magic	ed5
 魔法高速詠唱 オキサイド・サークル	Quickcast Oxide Circle	magia/golpe; ed4
 魔法高速詠唱 デス・クエイク	Quickcast Death Quake	magia/golpe; ed4
 魔獣	monsters	criatura; ed3
