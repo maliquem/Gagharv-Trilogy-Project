@@ -1,0 +1,508 @@
+[
+ {
+  "scene_id": "c7_m140_16",
+  "approved": true,
+  "summary": "Revelação contida, rainha sem contrações. Risco em c7_m140_16_018: \"a symbol\" e a casa que detém o poder estão na ordem certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m140_17",
+  "approved": true,
+  "summary": "Explicação da escolha e do pedido corretas. Risco em c7_m140_17_029: a regra de morte é dita sem atenuar e sem acrescentar.",
+  "issues": [
+   {
+    "line_id": "c7_m140_17_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"as many as we can find, even one more\" é confuso. Sugestão: And we need every single person we can find who has the gifts to stand against it. I will not allow her life to be taken.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m140_17_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"tell him that is your intent\" é duro. Sugestão: I understand. If we are able to meet Leone, we will be sure to pass your wishes on to him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_18",
+  "approved": true,
+  "summary": "Cortesia tensa mantida. Risco em c7_m140_18_030: 仕方がないか é o pai cedendo, e \"what can one do?\" serve.",
+  "issues": [
+   {
+    "line_id": "c7_m140_18_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 力を借りる decalcado como \"borrow the strength\". Sugestão: Something has happened that left us no choice, and so we called here hoping to enlist the help of the minstrel Leone, who came to stay with you...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m140_18_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de guarda do 033. Sugestão: Please refrain from entering places where you do not have permission.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_19",
+  "approved": true,
+  "summary": "Descoberta da partitura natural. Risco em c7_m140_19_008: 端くれ vira \"after a fashion\", modéstia certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m140_20",
+  "approved": true,
+  "summary": "Pedido da rainha repetido. Risco em c7_m140_20_004: \"that one candidate\" é o 1人の適格者 do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m140_21",
+  "approved": true,
+  "summary": "Relato do peregrinar com números certos. Risco em c7_m140_21_037: 800 anos, gerações mortas e portal conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m140_22",
+  "approved": true,
+  "summary": "Despedida correta. Risco em c7_m140_22_007: どうぞ、お入りなさい é literal no original e não foi trocado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m146_01",
+  "approved": true,
+  "summary": "Livros alinhados a c6_m133_10. Risco em c7_m146_01_019: \"negative thought\" e \"harmful frequency\" continuam distintos.",
+  "issues": [
+   {
+    "line_id": "c7_m146_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {C13}The spine reads \"The Ancients Lost to the Sea,\" compiled by the Weltluna Historical Society.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesmo molde do aprovado para 背表紙. Sugestão: {C13}The spine reads \"Melvir Chronicle.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}{C14}The Ancients Lost to the Sea{N}{C13}Once, many hundreds of years ago, this world flourished through the wondrous arts of a people called the People of the Deep.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_028",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}Those arts, it is said, let them wield magic by playing melodies. Yet the footprints of the People of the Deep, who had prospered so greatly, vanish suddenly from history some nine hundred and fifty years ago.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_029",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}Many causes may be imagined, but to quote a children's fairy tale: \"By using too much magic they called forth the Demon King, and suffered terrible harm.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}It was most likely a side effect of the very arts on which their prosperity rested, but the truth cannot now be known. At that time, it is written, the People of the Deep sealed away the Demon King with a pure magic, the Phantom Melody.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m146_01_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}At the Selbart ruins in Austan there has been found an inscription that seems an irony of that age: \"It was magic that drove us to the brink, and magic, too, that saved the world.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m146_02",
+  "approved": true,
+  "summary": "Cronologia com datas exatas. Risco em c7_m146_02_005: o descontrole de parte da frequência que gera o Gagharv confere.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m155_01",
+  "approved": true,
+  "summary": "Alinhada a c0_m268_01. Risco em c7_m155_01_017: a paródia do vale fica como piada de capitão.",
+  "issues": [
+   {
+    "line_id": "c7_m155_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: I've got a feeling there's one more squall coming.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Maybe coming to the Otherworld has woken up a gift for prophecy in me.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Just kidding.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Anyway, you'd best keep your eyes open.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: The sea's not all that different from the one in our world, it seems. But there's no telling about the land.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Do be very careful.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: You'd better stay well on your guard.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m155_01_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Item shop here!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m267_02",
+  "approved": true,
+  "summary": "Igual à gêmea c6_m013_02 nas falas iguais; rapazes seguem anônimos. Risco em c0_m267_02_016: fala própria desta versão, sentido certo.",
+  "issues": [
+   {
+    "line_id": "c0_m267_02_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Of all the times, when we're in such a hurry...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: I'm doing it!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: The distortion has begun to form. We have only a little time left in which to cross.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Tch, with the world on the brink of destruction...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Have everyone on deck grab hold of something!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Will she hold? It's no good if she only lasts as far as the Otherworld!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Time left in which we can cross over: twelve seconds, eleven...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: ...Nothing else for it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: All hands, brace yourselves! She's going to shake!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: ...Oh?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Where's that thing headed?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: That's the direction of Brodain.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Right, get ready to dock!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: If that thing has come to life...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: ...then we have a troublesome situation on our hands.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_036",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: {NEW}{C13}The Numeros Empire, which had committed one outrage after another to fulfill its ambition, went down the road to self-destruction by way of the \"Dark Sun.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_037",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: I'm counting on you, Luca, Planetos II.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m267_02_039",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: alinhar com o aprovado do mesmo japonês. Sugestão: Plunging into the rift in space!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m272_01",
+  "approved": true,
+  "summary": "Inscrições com nomes de pedra em maiúsculas. Risco em c2_m272_01_005: os dois pares ficam entre aspas, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m141_01",
+  "approved": true,
+  "summary": "Despedidas e aldeões claros. Risco em c7_m141_01_006: 元も子もない vira \"all be for nothing\", certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m141_02",
+  "approved": true,
+  "summary": "Aldeão rústico e Michel certos. Risco em c7_m141_02_020: さすがは vira \"That's Leone for you\", sem decalque.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m141_03",
+  "approved": true,
+  "summary": "Vozes de vila resignadas. Risco em c7_m141_03_007: a recusa de abandonar as lembranças para sobreviver está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m141_06",
+  "approved": true,
+  "summary": "Susto e ameaça corretos. Risco em c7_m141_06_009: 水臭い vira reclamação afetuosa a Thomas.",
+  "issues": [
+   {
+    "line_id": "c7_m141_06_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"altogether a scare\" é decalque de 脅かし. Sugestão: It isn't all just talk to frighten you, you know.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m141_06_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: frase embolada (\"who has the aptitude to succeed to remain alive\"). Sugestão: Apart from Lady Isabel, no one with the gifts to succeed to the throne can be allowed to live.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m141_06_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Aye\" é só do McBain. Sugestão: Yeah.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m142_01",
+  "approved": true,
+  "summary": "Menus e narração consistentes. Risco em c7_m142_01_016: \"Singing Stone\" é o nome do glossário.",
+  "issues": [
+   {
+    "line_id": "c7_m142_01_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma pergunta da linha 004. Sugestão: Pick up one of the stones?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m142_02",
+  "approved": true,
+  "summary": "Armadilha e reflexão claras. Risco em c7_m142_02_018: a explosão apaga todo vestígio, sentido exato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m142_03",
+  "approved": true,
+  "summary": "Assassinos presos, mandante revelado. Risco em c7_m142_03_013: \"him and the girl\" resolve 奴と娘 sem nomear.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m142_04",
+  "approved": true,
+  "summary": "Ameaça curta. Risco em c7_m142_04_006: レオーネさんたち vira Leone e a menina, única companhia dele.",
+  "issues": [
+   {
+    "line_id": "c7_m142_04_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"is it\" é britanismo. Sugestão: So, two children...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m142_05",
+  "approved": true,
+  "summary": "Cena curta de baú, correta. Sem linha de risco maior que o grito de c7_m142_05_001.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m142_06",
+  "approved": true,
+  "summary": "Explicação dos fragmentos certa. Risco em c7_m142_06_001: おーいい é exclamação solta ao achar o item.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m143_01",
+  "approved": true,
+  "summary": "Encontro com Leone com pensamentos contidos. Risco em c7_m143_01_030: \"Melody of the Deep\" e a busca de Mac sem acréscimo.",
+  "issues": [
+   {
+    "line_id": "c7_m143_01_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"This man... that Leone\" é decalque. Sugestão: (This is him... This is really him... the Leone.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m143_01_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"has come to be needed\" é duro. Sugestão: So the time has come when the melody is needed.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_02",
+  "approved": true,
+  "summary": "Conversa serena. Risco em c7_m143_02_004: あの子 é a menina, \"The little one\" não a nomeia.",
+  "issues": [
+   {
+    "line_id": "c7_m143_02_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: clivada torta. Sugestão: So it was the Numeros Empire's actions that broke the seal on the \"Dark Sun\"...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m143_02_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"its power\" troca o objeto: é amplificar a força. Sugestão: With that, one can amplify power, and one can even destroy the \"Dark Sun.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m143_02_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"is something we still have\" é duro. Sugestão: we still have the \"Melody of the Deep\" that you recreated.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_03",
+  "approved": true,
+  "summary": "Verso fixo preservado. Risco em c7_m143_03_003: Leone confiou a pedra ao adversário por cuidado com ele.",
+  "issues": [
+   {
+    "line_id": "c7_m143_03_036",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Michel, Una and I\" se lê como lista de três. Sugestão: Una and I will go, Michel. We'll take Jan and Rick along, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_04",
+  "approved": true,
+  "summary": "Cena afetuosa, frase da trupe fixa. Risco em c7_m143_04_029: captura e escolta a Lect conferem.",
+  "issues": [
+   {
+    "line_id": "c7_m143_04_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de m143_01_001. Sugestão: If you should run into those assassins in black outside, you must never fight them, not with just you children.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m143_04_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Nnn...\" não se lê em inglês. Sugestão: Well... I hate to admit it, but people tell me that a lot.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m143_04_035",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"over the moon\" é britanismo e brinca com a Lua sem querer. Sugestão: Grandpa will be thrilled! If he hears you remembered him, I just know he'll cry for joy.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_05",
+  "approved": true,
+  "summary": "Batalha com registro formal. Risco em c7_m143_05_032: a barreira sem frequência nociva é dita sem explicar.",
+  "issues": [
+   {
+    "line_id": "c7_m143_05_028",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: faltava o ponto. Sugestão: The girl put up a barrier.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_06",
+  "approved": true,
+  "summary": "Misericórdia clara. Risco em c7_m143_06_014: \"that girl\" é fala de Leone sobre a menina que ele cria.",
+  "issues": [
+   {
+    "line_id": "c7_m143_06_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"I haven't any\" é britanismo. Sugestão: I don't have any beds to offer.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_07",
+  "approved": true,
+  "summary": "Relato de Leone inteiro. Risco em c7_m143_07_036: a modéstia sobre o acaso de ser músico está preservada.",
+  "issues": []
+ }
+]

@@ -1,0 +1,709 @@
+[
+ {
+  "scene_id": "c7_m140_16",
+  "summary": "The Queen says Leone is hiding in Endless Night; the party sees the Levas oracle room and learns who really rules Melvir and where its people came from.",
+  "tone_profile": "hushed court",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_16_001",
+    "end_line_id": "c7_m140_16_025",
+    "mood": "quiet revelation",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Leone committed no crime",
+   "The Levas family holds the real power; the queen is a symbol",
+   "Selbart people are Melvir's proxies on Weltluna"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_16_001",
+    "resolved_subject": "Leone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "彼 is Leone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m140_16_011",
+    "resolved_subject": "Levas XIII",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Michel senses what Levas is up to without naming it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_17",
+  "summary": "Isabel is introduced; the Queen explains the choosing of queens and that the second candidate was to be killed, so Leone fled with the child. She asks them to find him.",
+  "tone_profile": "grave, restrained",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_17_001",
+    "end_line_id": "c7_m140_17_040",
+    "mood": "shame without tears",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "950 years of Melvir",
+   "Children are one year old at the time",
+   "Avin refuses to promise to bring Leone back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_17_034",
+    "resolved_subject": "Leone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "secretly left with the other candidate",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m140_17_038",
+    "resolved_subject": "the Queen",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "she will not allow the child to be killed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_18",
+  "summary": "Leone is somewhere in Endless Night, only landing at Riconne; Michel and Levas XIII size each other up; the boy Levas XIV is let out to play.",
+  "tone_profile": "courteous, tense",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_18_001",
+    "end_line_id": "c7_m140_18_040",
+    "mood": "guarded",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Michel gives his full name",
+   "Levas XIV is seven"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_18_018",
+    "resolved_subject": "both men",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "silence of two men who know",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m140_18_028",
+    "resolved_subject": "Levas XIII",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "speaking to his son",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m140_18_030",
+    "resolved_subject": "Levas XIII",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "thinking of his son",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_19",
+  "summary": "In Leone's room they find a hidden score in his hand; Una memorizes it, suspecting it carries the Birth phrase.",
+  "tone_profile": "soft, domestic",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_19_001",
+    "end_line_id": "c7_m140_19_022",
+    "mood": "quiet discovery",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The sheet goes back where it was"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_20",
+  "summary": "The Queen asks them again to bring Leone and the child back.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_20_001",
+    "end_line_id": "c7_m140_20_004",
+    "mood": "earnest",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The Queen asks them again to bring Leone and the child back."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_21",
+  "summary": "Departure; the Queen tells of the old pilgrimage between worlds, the time gap and the start of the Witches' Pilgrimage.",
+  "tone_profile": "storytelling",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_21_001",
+    "end_line_id": "c7_m140_21_040",
+    "mood": "wonder",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Melvir ancestors made the Sharines in Tirasweel",
+   "800 years ago pilgrimage began, lasted 600 years, stopped 200 years ago",
+   "Time here currently runs ahead"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_22",
+  "summary": "Farewell; the Queen repeats her request.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_22_001",
+    "end_line_id": "c7_m140_22_007",
+    "mood": "parting",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Farewell; the Queen repeats her request."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m146_01",
+  "summary": "Library: a book on the People of the Deep and Melvir records of a bodily change that gave magic.",
+  "tone_profile": "book voice",
+  "beats": [
+   {
+    "start_line_id": "c7_m146_01_001",
+    "end_line_id": "c7_m146_01_032",
+    "mood": "factual",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The stele quote is fixed",
+   "950 years ago the People of the Deep vanished from history"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m146_02",
+  "summary": "The Melvir Chronicle timeline.",
+  "tone_profile": "annals",
+  "beats": [
+   {
+    "start_line_id": "c7_m146_02_001",
+    "end_line_id": "c7_m146_02_011",
+    "mood": "dry",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "All dates exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m155_01",
+  "summary": "Sailors, Luca and the ship's item seller chatter; anime parody with the engine.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c7_m155_01_001",
+    "end_line_id": "c7_m155_01_017",
+    "mood": "joking",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Parody of a famous airship film stays as a joke"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m155_01_015",
+    "resolved_subject": "Luca",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Captain with a jokey 'princess' alternative",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m155_01_017",
+    "resolved_subject": "Thomas",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "only has to hold to the valley",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m267_02",
+  "summary": "Ramon gives chase as the ship jumps the rift; two unnamed youths watch; narration of Numeros's fall.",
+  "tone_profile": "action",
+  "beats": [
+   {
+    "start_line_id": "c0_m267_02_001",
+    "end_line_id": "c0_m267_02_039",
+    "mood": "urgent",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The two youths stay anonymous",
+   "Numeros destroyed itself by the Dark Sun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m267_02_015",
+    "resolved_subject": "ship",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "it has to last beyond the crossing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m267_02_034",
+    "resolved_subject": "the Dark Sun",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "アレ kept vague",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m272_01",
+  "summary": "Riddle inscriptions for ensemble magic.",
+  "tone_profile": "inscription",
+  "beats": [
+   {
+    "start_line_id": "c2_m272_01_001",
+    "end_line_id": "c2_m272_01_005",
+    "mood": "terse",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stone names capitalized"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m141_01",
+  "summary": "Rotten signposts, sailors' send-offs, Riconne villagers give directions.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_01_001",
+    "end_line_id": "c7_m141_01_021",
+    "mood": "wary",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Old capital ruins lie north, the hut beyond them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m141_02",
+  "summary": "Villagers explain that Leone arrived two years ago with a baby and warded the village.",
+  "tone_profile": "rural",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_02_001",
+    "end_line_id": "c7_m141_02_022",
+    "mood": "weary but kind",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Two households left",
+   "Girl was a baby two years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m141_02_019",
+    "resolved_subject": "Michel",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "thought",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m141_03",
+  "summary": "Townsfolk talk of the road, the ruins and their home; three strangers ran north.",
+  "tone_profile": "rural",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_03_001",
+    "end_line_id": "c7_m141_03_021",
+    "mood": "resigned",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "They will not leave their home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m141_03_014",
+    "resolved_subject": "the three assassins",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "child's sound effect of running",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m141_06",
+  "summary": "Ashore: Thomas's scare gag, a stowaway assassin reveals the plan to kill the other candidate; singing stones.",
+  "tone_profile": "adventure",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_06_001",
+    "end_line_id": "c7_m141_06_031",
+    "mood": "sudden threat",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Zwell is after the girl"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m141_06_009",
+    "resolved_subject": "Avin",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "teasing reproach to Thomas for keeping it to himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m142_01",
+  "summary": "Stone pedestals maintaining a sound barrier; menu prompts.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_01_001",
+    "end_line_id": "c7_m142_01_018",
+    "mood": "puzzle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stone pedestals maintaining a sound barrier; menu prompts."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m142_02",
+  "summary": "Solving the pedestal trap; thoughts on a vanished capital.",
+  "tone_profile": "reflective",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_02_001",
+    "end_line_id": "c7_m142_02_021",
+    "mood": "subdued",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Capital moved 200 years ago to Esfin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m142_03",
+  "summary": "The three assassins are stuck in the trap and reveal Levas ordered it.",
+  "tone_profile": "covert",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_03_001",
+    "end_line_id": "c7_m142_03_023",
+    "mood": "tense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Levas ordered Leone and the girl removed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m142_04",
+  "summary": "Assassins spot Forte and Una and send a summoned beast.",
+  "tone_profile": "threat",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_04_001",
+    "end_line_id": "c7_m142_04_007",
+    "mood": "urgent",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Assassins spot Forte and Una and send a summoned beast."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m142_05",
+  "summary": "Una opens a chest.",
+  "tone_profile": "bright",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_05_001",
+    "end_line_id": "c7_m142_05_003",
+    "mood": "relief",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Una opens a chest."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m142_06",
+  "summary": "Michel explains the stone shards.",
+  "tone_profile": "explanation",
+  "beats": [
+   {
+    "start_line_id": "c7_m142_06_001",
+    "end_line_id": "c7_m142_06_005",
+    "mood": "curious",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Michel explains the stone shards."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m143_01",
+  "summary": "At Leone's hut: warnings, the silver-haired girl, meeting Leone.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_01_001",
+    "end_line_id": "c7_m143_01_038",
+    "mood": "awe",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The girl stays unnamed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_01_029",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "thought",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m143_01_030",
+    "resolved_subject": "Una",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "thought",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_02",
+  "summary": "Leone was expecting them; the Birth stone is not here.",
+  "tone_profile": "serene",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_02_001",
+    "end_line_id": "c7_m143_02_028",
+    "mood": "calm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The girl has special foresight"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_02_004",
+    "resolved_subject": "the girl",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "あの子",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_03",
+  "summary": "Levas holds the Birth stone; Leone explains Birth and the Resona Stone; Forte insists on going.",
+  "tone_profile": "serene, then resolute",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_03_001",
+    "end_line_id": "c7_m143_03_040",
+    "mood": "earnest",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Birth verse is fixed",
+   "Leone left the stone with Levas out of concern for him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_03_003",
+    "resolved_subject": "Leone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "entrusted it to his opponent for his safety",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m143_03_039",
+    "resolved_subject": "Grandpa McBain",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "stayed behind",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_04",
+  "summary": "Una recalls Old Mac's creed; Forte tells of his grandpa; Leone remembers the boy in Austan.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_04_001",
+    "end_line_id": "c7_m143_04_040",
+    "mood": "tender",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "McBain Troupe line is fixed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_04_024",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "reluctantly admits it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_05",
+  "summary": "The assassins break in; the three-year-old's barrier gives off no harmful frequency.",
+  "tone_profile": "battle",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_05_001",
+    "end_line_id": "c7_m143_05_035",
+    "mood": "fierce",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Girl is three"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m143_06",
+  "summary": "The assassins are spared and healed.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_06_001",
+    "end_line_id": "c7_m143_06_016",
+    "mood": "mercy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The assassins are spared and healed."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m143_07",
+  "summary": "Leone tells how he hid the stones, got himself jailed on Lect and found the gate.",
+  "tone_profile": "storytelling",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_07_001",
+    "end_line_id": "c7_m143_07_040",
+    "mood": "reflective",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "21 phrases finished when he made the stones",
+   "Gate music found by trial at the daily hour"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_07_036",
+    "resolved_subject": "Leone",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "it just happened to work for a musician",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
