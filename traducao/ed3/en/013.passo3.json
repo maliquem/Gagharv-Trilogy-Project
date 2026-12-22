@@ -1,0 +1,347 @@
+[
+ {
+  "scene_id": "c3_065_ev",
+  "approved": true,
+  "summary": "Os livros da lenda, das palavras de Gerd e de Geppeus leem como narração e as profecias seguem fixas; a receita agora copia o 012. Risco c3_065_ev_024: o japonês chama Geppeus de 幻術使い, por isso illusionist e não sorcerer.",
+  "issues": [
+   {
+    "line_id": "c3_065_ev_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do 012 (c3_063_ev01_009) com outro inglês. Sugestão: {x14}The words \"Joy of Cooking\" were written on the spine. Julio opened the book.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: {x18}The Ten Basic Ingredients{N}{x1F}Tomato puree. Onions. Carrots. Celery.{N}Potatoes. Red wine. Garlic. Olive oil.{N}Spices. Rock salt.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: These ingredients alone will make a Tomato Stew. But for those who wish to enjoy cooking even more, let us add a few things to the basics and try a dish one rank higher.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: The basic ingredients plus beef will make \"Beef Tomato Stew\" or \"Beef in Red Wine.\" The basic ingredients plus beets (red turnips), cabbage, and sour cream will make \"Borscht.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: The basic ingredients plus beef and demi-glace sauce will make \"Beef Stew.\" The basic ingredients plus saffron, fish, and shellfish will make \"Bouillabaisse.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: The basic ingredients plus beef, curry spice, coconut milk, and yogurt will make \"Beef Curry.\" Use fish and shellfish in place of the beef, and you will have a truly delicious \"Seafood Curry.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_065_ev_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Receita igual à do 012. Sugestão: Now you, too, are a master cook. Do try this wonderful harmony of flavors for yourself.{N}Giorno Gourmet, Culinary Advisor to Ambisch Castle",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_072_ev",
+  "approved": true,
+  "summary": "Placa da estrada de Amdera com direções e distâncias conferidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_074_ev",
+  "approved": true,
+  "summary": "Saudade de casa em frases curtas e Morrison cortês no convite. Risco c3_074_ev_004: o ditado da bolota usa o inglês fixado, sem explicar a provocação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_078_ev",
+  "approved": true,
+  "summary": "Rota de volta clara, Morrison formal e sem contrações. Risco c3_078_ev_003: ida pelo norte da costa e volta pelo sul até o forte, na ordem certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_080_ev",
+  "approved": true,
+  "summary": "Avisos de caminho errado, cada um na voz de quem fala. Risco c3_080_ev_003: o pedido de desculpa brincalhão de Chris fica leve.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_086_ev01",
+  "approved": true,
+  "summary": "A revelação de Michel sai limpa: só Morrison diz o nome e o cajado fica sem explicação. Risco c3_086_ev01_027: 俗姓 vira his name in the world, o nome que ele tinha fora do título de mago.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_086_ev02",
+  "approved": true,
+  "summary": "Notícia dos soldados na fronteira sem adiantar guerra. Risco c3_086_ev02_005: came home the western way diz que eles desceram por terra, sem cruzar o mar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_086_np",
+  "approved": true,
+  "summary": "Soldados, mascate, Passin e a família de Shinon com registros distintos. Risco c3_086_np_026: お兄ちゃんお姉ちゃん vira mister and miss porque não são parentes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_093_ev",
+  "approved": true,
+  "summary": "A ponte vazia inquieta sem dramatizar. Risco c3_093_ev_006: Morrison pergunta de modo indireto e formal se Chris sente algo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_093_np",
+  "approved": true,
+  "summary": "Porteiros da ponte falam com simplicidade, com travessia gratuita e pouco movimento. Risco c3_093_np_005: o boato sobre o fim da confusão fica como ouvi dizer (Sounds like).",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_094_ev",
+  "approved": true,
+  "summary": "O velho que some continua anônimo para as crianças. Risco c3_094_ev_024: おじさん é o porteiro falando de si, por isso me.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_094_np",
+  "approved": true,
+  "summary": "Porteiros riem do fantasma e confirmam que contam quem passa. Risco c3_094_np_007: observação sobre a contagem explica por que não há engano.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_088_ev01",
+  "approved": true,
+  "summary": "A cantada desastrada de Goose e os cochichos têm ritmo. Risco c3_088_ev01_012: sounds sweet enough to eat guarda a graça de o nome parecer doce.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_088_np01",
+  "approved": true,
+  "summary": "Burocracia do posto com frases de balcão. Risco c3_088_np01_026: o funcionário dispensa os formulários também para os acompanhantes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_088_np02",
+  "approved": true,
+  "summary": "A piada do nome comprido funciona e o nome vem inteiro. Risco c3_088_np02_007: Better not to ask é o conselho de não querer saber qual é o primeiro nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_088_ev02",
+  "approved": true,
+  "summary": "Goose muda de tom no instante em que precisa do grupo, e a entrada usa a fórmula fixa. Risco c3_088_ev02_031: 司書官 é quem faz os documentos do posto, por isso clerk e não librarian.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_088_ev03",
+  "approved": true,
+  "summary": "Fuga e fecho do capítulo em narração calma. Risco c3_088_ev03_010: a frase solta vira oração completa sem nomear quem controlava Galga.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_000_ev",
+  "approved": true,
+  "summary": "Goose de rua contra Morrison gelado, contraste nítido. Risco c4_000_ev_006: a recusa dos títulos mantém Master Julio e Miss Chris para a zombaria.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_008_ev",
+  "approved": true,
+  "summary": "Conversa de garotos na floresta, com smeel mantido. Risco c4_008_ev_009: aulas que não saem de graça, preparando a troca por bolinhas de gude.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_045_ev01",
+  "approved": true,
+  "summary": "Estalagem e falso sábio sem nenhuma pista a mais. Risco c4_045_ev01_018: o sábio fala com Pebra, apresentando os peregrinos e a licença.",
+  "issues": [
+   {
+    "line_id": "c4_045_ev01_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O sábio apresenta os dois a Pebra; \"Pilgrims, I see\" soa como se ele os descobrisse agora. Sugestão: These are pilgrims.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_np",
+  "approved": true,
+  "summary": "Moradores variados e a piada da alface fica chocha como deve. Risco c4_045_np_003: segue a solução fixada da Bíblia, terminando em heh sem explicar.",
+  "issues": [
+   {
+    "line_id": "c4_045_np_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: A Bíblia fixa a solução da piada, sem \"Get it?\". Sugestão: I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... heh.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_ev02",
+  "approved": true,
+  "summary": "Lojas com fórmulas iguais e o flerte de Goose contido. Risco c4_045_ev02_033: いかす vira looker, sem nada além disso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_045_ev03",
+  "approved": true,
+  "summary": "Pebra fala simples e direto. Risco c4_045_ev03_001: o conselho de ir logo à Sharine fica como o japonês diz, mesmo soando contraditório.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_020_ev01",
+  "approved": true,
+  "summary": "Labirinto, ameaça de Kazim e a última magia sob dúvida. Risco c4_020_ev01_007: o alívio do falso sábio pelo espelho fica sem pista nova.",
+  "issues": [
+   {
+    "line_id": "c4_020_ev01_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"put an end to your breathing\" é decalque de 息の根を止める. Sugestão: Come, all four at once will suit me fine. Have at me. This time I shall make certain you stop breathing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_020_ev02",
+  "approved": true,
+  "summary": "A máscara cai na ordem certa e Julio não entende eliminate. Risco c4_020_ev02_018: 賢者のように vira the way I let the sage, ligado à fala anterior sobre poupá-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_020_np",
+  "approved": true,
+  "summary": "Fala do sábio verdadeiro preocupado com a Sharine, no registro antigo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_122_bt",
+  "approved": true,
+  "summary": "Provocações de chefe em cortesia arrogante.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_123_bt",
+  "approved": true,
+  "summary": "Derrota e maldição entrecortadas, legíveis.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_046_ev01",
+  "approved": true,
+  "summary": "O despertar explica Kazim e o parasita de Galga sem adiantar nada. Risco c4_046_ev01_020: 片棒をかつぐ vira lending a hand to the wicked, ofício de aluguel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_046_ev02",
+  "approved": true,
+  "summary": "Lojas repetidas iguais e Pebra sem notícia do sábio. Risco c4_046_ev02_034: ele estranha que alguém tenha entrado, já que por ali ninguém passa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_046_np",
+  "approved": true,
+  "summary": "Mesmo japonês, mesmo inglês das falas anteriores. Risco c4_046_np_003: a piada da alface igual à de c4_045_np.",
+  "issues": [
+   {
+    "line_id": "c4_046_np_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma piada, mesma solução fixada. Sugestão: I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... heh.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_ev",
+  "approved": true,
+  "summary": "Goose fareja o sábio preso e o velho fala com ritmo de velho. Risco c4_041_ev_004: a gabolice de ladrão corrido vira worked every country there is.",
+  "issues": [
+   {
+    "line_id": "c4_041_ev_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"thank you for every last thing\" decalca 何から何まで. Sugestão: You can use Chapel magic, can you? My, what a lot you are doing for me.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_041_ev_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"So that's what you are\" soa torto para そうじゃったのか. Sugestão: Pilgrims, are you? Then let us go together.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_np01",
+  "approved": true,
+  "summary": "Castelo antes e depois do resgate, sábio distraído. Risco c4_041_np01_015: つかまらない é difícil de encontrar, não de prender.",
+  "issues": [
+   {
+    "line_id": "c4_041_np01_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん entre gente simples é o nome puro, não Mister. Sugestão: We came on our pilgrimage, but Pebra won't let us into the Sharine. Please give us leave to go in.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_np02",
+  "approved": true,
+  "summary": "Rei, cozinheiro e rainha em registros próprios, sem revelar o impostor antes. Risco c4_041_np02_016: o resmungo do rei é sobre o falso sábio sem que ele saiba.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_021_ev",
+  "approved": true,
+  "summary": "O espelho e o segredo de Goose ficam no tom certo. Risco c4_021_ev_006: a distinção entre só peregrinos e quem preza o coração de peregrino está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_047_ev01",
+  "approved": true,
+  "summary": "Despedida do sábio e lojas. Risco c4_047_ev01_003: o incentivo de falta pouco soa como conversa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_047_np01",
+  "approved": true,
+  "summary": "Cidade aliviada e trocadilho do sábio na solução fixada. Risco c4_047_np01_017: repete o agradecimento de c4_047_np01_016 e agora usa o mesmo inglês.",
+  "issues": [
+   {
+    "line_id": "c4_047_np01_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O mesmo japonês de 017 saía com dois sentidos. Sugestão: Hey there, Pebra told me. I hear you've been a great help.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_047_np01_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 016. Sugestão: I hear you've been a great help.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_026_ev",
+  "approved": true,
+  "summary": "Fraqueza de Chris e Goose sem melodrama, com a variante de Shara e Philly. Risco c4_026_ev_003: Goose responde à pergunta educada de Morrison sem se poupar na frente dele, mas pondo Chris primeiro.",
+  "issues": [
+   {
+    "line_id": "c4_026_ev_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"truth be told\" é fino demais para Goose. Sugestão: Pretty rotten, since you ask. But me... I can still hang on a while.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_055_ev",
+  "approved": true,
+  "summary": "Troca curta e contida. Risco c4_055_ev_003: ううん nega o mal-estar antes de ela disfarçar.",
+  "issues": []
+ }
+]

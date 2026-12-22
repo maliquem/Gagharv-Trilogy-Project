@@ -1947,7 +1947,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 プレゴン洞窟	Pregon Cave	lugar; ed4
 プレット	Plet	pessoa; gênero f; ed5
 プレートメイル	Plate Mail	item; ed4
-プロクル神官長	Head Priest Procul	rótulo; ed4
+プロクル神官長	Chief Priest Procul	ed4; rótulo; rótulo; ed4
 プロテクション	Protection	magia/golpe; ed4
 プロテクトオーブ	Protect Orb	item; ed4
 プロテクトブーツ	Protect Boots	item; ed4
@@ -3725,9 +3725,9 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 神官ペルディ	Priest Perdi	rótulo; ed4
 神官モース	Priest Morse	pessoa; ed3
 神官ルナール	Priest Renard	rótulo; ed4
-神官長	Chief Priest	título; ed3
-神官長レゾン	Head Priest Raison	pessoa; ed3
-神官長レゾンの声	Voice of Head Priest Raison	pessoa; ed3
+神官長	Chief Priest	ed3,ed4; título; título; ed3
+神官長レゾン	Chief Priest Raison	ed3; pessoa; ed3
+神官長レゾンの声	Voice of Chief Priest Raison	pessoa; ed3
 神宝	Sacred Treasure	ed4; item,objeto,termo; ed4
 神盾アルテッツァ	Divine Shield Altezza	item; ed4
 神聖文字	Sacred Script	conceito; ed4

@@ -1,0 +1,1263 @@
+[
+ {
+  "scene_id": "c3_065_ev",
+  "summary": "Julio rereads books in the castle: the lake creation legend, the White Witch's words, a cookbook and the tale of Geppeus.",
+  "tone_profile": "storybook reading, one light comment",
+  "beats": [
+   {
+    "start_line_id": "c3_065_ev_001",
+    "end_line_id": "c3_065_ev_025",
+    "mood": "quiet reading",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Same books already translated: same English",
+   "Gerd's two prophecies fixed",
+   "Recipes are a list ending with Giorno Gourmet's signature"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_065_ev_018",
+    "resolved_subject": "the reader",
+    "addressee": "female reader (貴女)",
+    "register_level": "polite advert",
+    "idiom_or_pun": "料理名人",
+    "subtext": "cheerful cookbook sales pitch",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_072_ev",
+  "summary": "Road sign on the Amdera road.",
+  "tone_profile": "plain sign",
+  "beats": [
+   {
+    "start_line_id": "c3_072_ev_001",
+    "end_line_id": "c3_072_ev_001",
+    "mood": "neutral",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "East Amdera 1189, West Fort Dotta 38"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_074_ev",
+  "summary": "Acorns on the road make the children homesick; they tell Morrison about Ragpick and invite him to visit with Alf.",
+  "tone_profile": "warm, gently homesick",
+  "beats": [
+   {
+    "start_line_id": "c3_074_ev_001",
+    "end_line_id": "c3_074_ev_013",
+    "mood": "nostalgic banter",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Green or not, it's an acorn is the fixed saying: Chris teases Julio for being green",
+   "Log always ends up fixing things"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_074_ev_004",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "teasing",
+    "idiom_or_pun": "青くてもドングリ",
+    "subtext": "small or green, it still counts; a jab at Julio",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_074_ev_012",
+    "resolved_subject": "Morrison",
+    "addressee": "Morrison",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "invitation includes Alf, a king, as a plain friend",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_078_ev",
+  "summary": "Morrison guides the party back west toward Fort Dotta and the Three Capitals Bridge, then to Sifur.",
+  "tone_profile": "practical travel talk",
+  "beats": [
+   {
+    "start_line_id": "c3_078_ev_001",
+    "end_line_id": "c3_078_ev_006",
+    "mood": "moving on",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Return by the southern way to the fort, then cross the bridge; next Sharine is in Sifur"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_080_ev",
+  "summary": "Wrong-turn prompts on the road, with a road sign.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c3_080_ev_001",
+    "end_line_id": "c3_080_ev_006",
+    "mood": "mild correction",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Udor lies west",
+   "Chris owns up to the mistake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_080_ev_003",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "playful",
+    "idiom_or_pun": "ごめ～ん",
+    "subtext": "sheepish sorry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_086_ev01",
+  "summary": "At Fort Dotta, soldiers salute Morrison; Shinon's talk about Old Lap leads Morrison to recognize Chris's staff and name Lap as archmage Michel de Lap Heaven.",
+  "tone_profile": "friendly, then quiet astonishment",
+  "beats": [
+   {
+    "start_line_id": "c3_086_ev01_001",
+    "end_line_id": "c3_086_ev01_040",
+    "mood": "reveal",
+    "pacing_hint": "slow at the name"
+   }
+  ],
+  "invariants": [
+   "First time Michel's full name is said",
+   "Great wizard vs archmage is a deliberate correction",
+   "He alone crossed to the Witches' Isle",
+   "Morrison stops himself from explaining the staff",
+   "Never mention Ortega"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_086_ev01_017",
+    "resolved_subject": "Lap",
+    "addressee": "Julio and Chris",
+    "register_level": "polite",
+    "idiom_or_pun": "さすがはラップ様",
+    "subtext": "just like him, still well",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_086_ev01_037",
+    "resolved_subject": "Morrison",
+    "addressee": "Chris",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "catches himself; knows more",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_086_ev02",
+  "summary": "Morrison declines to explain the staff; Shinon reports many soldiers on the Pholthia border facing Ghidona; a sign and wrong-way prompts.",
+  "tone_profile": "calm with a shadow",
+  "beats": [
+   {
+    "start_line_id": "c3_086_ev02_001",
+    "end_line_id": "c3_086_ev02_010",
+    "mood": "unease",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Soldiers massing on the border facing Ghidona; Shinon doubts it means war but wonders about Pholthia's king",
+   "One can only reach Udor through Dotta"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_086_ev02_005",
+    "resolved_subject": "Shinon",
+    "addressee": "Julio and Chris",
+    "register_level": "polite casual",
+    "idiom_or_pun": "",
+    "subtext": "came west by land, not by sea",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_086_np",
+  "summary": "Townsfolk at Fort Dotta: soldiers thank the little heroes, a stranded peddler, Passin, Ciara and Elpo.",
+  "tone_profile": "warm small talk",
+  "beats": [
+   {
+    "start_line_id": "c3_086_np_001",
+    "end_line_id": "c3_086_np_028",
+    "mood": "grateful",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Lodi is hurt but resting at Amdera Castle",
+   "Peddler rate 14 pia to the goa",
+   "Elpo met Lap"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_086_np_019",
+    "resolved_subject": "Lodi",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "剣士の兄ちゃん",
+    "subtext": "the swordsman fellow",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_086_np_026",
+    "resolved_subject": "Julio and Chris",
+    "addressee": "Julio and Chris",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃんお姉ちゃん",
+    "subtext": "not relatives",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_093_ev",
+  "summary": "The bridge is oddly empty; Morrison asks Chris, a Chapel magic user, whether she senses anything.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c3_093_ev_001",
+    "end_line_id": "c3_093_ev_010",
+    "mood": "foreboding",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Bridge was crowded on the way out",
+   "The creepiness may be a warning signal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_093_np",
+  "summary": "Bridgekeepers remark on the thin traffic and the end of the Galga trouble.",
+  "tone_profile": "cheerful shop-front talk",
+  "beats": [
+   {
+    "start_line_id": "c3_093_np_001",
+    "end_line_id": "c3_093_np_005",
+    "mood": "casual",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Crossing is free",
+   "Few people crossing today"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_094_ev",
+  "summary": "Julio sees an old man vanish; the keeper says no old man crossed; alone, Kazim notes these are the children who spoiled the Galga Plan.",
+  "tone_profile": "comic fright turning sinister",
+  "beats": [
+   {
+    "start_line_id": "c3_094_ev_001",
+    "end_line_id": "c3_094_ev_027",
+    "mood": "ghost scare then threat",
+    "pacing_hint": "quicken then drop"
+   }
+  ],
+  "invariants": [
+   "Old man is not identified to the kids",
+   "Chris first scoffs, then says she saw it too",
+   "Kazim will report to someone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_094_ev_006",
+    "resolved_subject": "the man",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Chris now sees he is gone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_094_ev_013",
+    "resolved_subject": "the man",
+    "addressee": "Morrison",
+    "register_level": "frightened",
+    "idiom_or_pun": "",
+    "subtext": "stutter",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_094_ev_024",
+    "resolved_subject": "keeper himself",
+    "addressee": "Julio",
+    "register_level": "friendly",
+    "idiom_or_pun": "おじさん",
+    "subtext": "refers to himself: me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_094_ev_027",
+    "resolved_subject": "Kazim",
+    "addressee": "himself",
+    "register_level": "formal",
+    "idiom_or_pun": "ご報告",
+    "subtext": "reports to a superior",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_094_np",
+  "summary": "Keepers laugh off ghosts and deny any old man crossed.",
+  "tone_profile": "light with a chill",
+  "beats": [
+   {
+    "start_line_id": "c3_094_np_001",
+    "end_line_id": "c3_094_np_009",
+    "mood": "ghost joke",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "They count crossers, so no mistake",
+   "Traffic has dropped since the Galga trouble"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_094_np_006",
+    "resolved_subject": "Julio",
+    "addressee": "-",
+    "register_level": "child",
+    "idiom_or_pun": "ゾーッ",
+    "subtext": "shiver sound",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_088_ev01",
+  "summary": "At Windvale Checkpoint Goose clumsily flirts with Gana and is dumped while the children and Morrison whisper.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_088_ev01_001",
+    "end_line_id": "c3_088_ev01_039",
+    "mood": "teasing",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Goose was one of the castle thieves; Morrison offers to hand him over",
+   "Kids guess Shara dumped him",
+   "Gana's name sounds sweet (joke)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_088_ev01_012",
+    "resolved_subject": "Gana",
+    "addressee": "Goose",
+    "register_level": "flirty",
+    "idiom_or_pun": "甘そうで",
+    "subtext": "name sounds sweet",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_088_ev01_029",
+    "resolved_subject": "Goose",
+    "addressee": "-",
+    "register_level": "sulky",
+    "idiom_or_pun": "",
+    "subtext": "sour grapes",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_088_ev01_037",
+    "resolved_subject": "Goose",
+    "addressee": "himself",
+    "register_level": "rough",
+    "idiom_or_pun": "俺としたことが",
+    "subtext": "how unlike me",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_088_np01",
+  "summary": "Checkpoint paperwork: clerks, Gana and her fiance's lunch, a clerk learns the children are pilgrims and waives forms.",
+  "tone_profile": "bureaucratic and friendly",
+  "beats": [
+   {
+    "start_line_id": "c3_088_np01_001",
+    "end_line_id": "c3_088_np01_035",
+    "mood": "waiting",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Three offices",
+   "Silver dagger makes the officials fill in the papers; companions are covered too",
+   "Gana does not say which man is her fiance",
+   "Oldos is nearby, hence strictness"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_088_np01_035",
+    "resolved_subject": "Kimberly",
+    "addressee": "-",
+    "register_level": "boastful",
+    "idiom_or_pun": "うっしっし",
+    "subtext": "gloating chuckle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_088_np02",
+  "summary": "Liza complains about her absurdly long name and recites it.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c3_088_np02_001",
+    "end_line_id": "c3_088_np02_007",
+    "mood": "exasperated",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "The full long name: Leewid the Cain Lancas Elizabetta Tia Kanna Forces",
+   "Her last line advises not to ask which is the first name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_088_np02_007",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "dry",
+    "idiom_or_pun": "賢明ね",
+    "subtext": "wise not to go on; she tells Chris to drop it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_088_ev02",
+  "summary": "Goose, stranded without a pass because Shara took it, attaches himself to the party.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_088_ev02_001",
+    "end_line_id": "c3_088_ev02_040",
+    "mood": "wheedling",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Partner who went ahead has the pass",
+   "Goose lets himself be called their companion only once it helps",
+   "Chris says he would cry if left behind",
+   "Goose joins"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_088_ev02_025",
+    "resolved_subject": "Goose",
+    "addressee": "Julio and Chris",
+    "register_level": "pleading",
+    "idiom_or_pun": "後生だ",
+    "subtext": "I beg you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_088_ev02_031",
+    "resolved_subject": "the librarian officer",
+    "addressee": "Julio",
+    "register_level": "official",
+    "idiom_or_pun": "司書官",
+    "subtext": "heard from the clerk",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_088_ev03",
+  "summary": "Gana's fiance chases Goose; all flee; chapter 3 narration closes on a new danger.",
+  "tone_profile": "farce then cold narration",
+  "beats": [
+   {
+    "start_line_id": "c3_088_ev03_001",
+    "end_line_id": "c3_088_ev03_017",
+    "mood": "chase then omen",
+    "pacing_hint": "fast then slow"
+   }
+  ],
+  "invariants": [
+   "Gana went home crying",
+   "Lodi is recovering; Alfred hosted them",
+   "They forgot whoever had been controlling Galga",
+   "Chapter 3 ends: Phantom of the Three Capitals Bridge"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_088_ev03_005",
+    "resolved_subject": "Goose",
+    "addressee": "Julio",
+    "register_level": "rough",
+    "idiom_or_pun": "かたいこと言うな",
+    "subtext": "don't be so stiff",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_000_ev",
+  "summary": "Safe in Udor, Morrison scolds Goose, who points out his rank means nothing here.",
+  "tone_profile": "banter",
+  "beats": [
+   {
+    "start_line_id": "c4_000_ev_001",
+    "end_line_id": "c4_000_ev_020",
+    "mood": "relief and sparring",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Goose refuses to call them Master/Miss",
+   "Morrison is the King of Ambisch's butler",
+   "Seven years a thief",
+   "One way leads back to the checkpoint and arrest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_000_ev_006",
+    "resolved_subject": "Goose",
+    "addressee": "all",
+    "register_level": "rough",
+    "idiom_or_pun": "呼び捨て",
+    "subtext": "bare names are enough",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_000_ev_011",
+    "resolved_subject": "Morrison",
+    "addressee": "Goose",
+    "register_level": "cold formal",
+    "idiom_or_pun": "そなた",
+    "subtext": "by rights you belong in a dungeon",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_000_ev_019",
+    "resolved_subject": "the road",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "wrong way: this is toward Chanom",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_008_ev",
+  "summary": "In the Udor forest Julio asks Goose for lasso lessons in exchange for marble lessons.",
+  "tone_profile": "childlike bargaining",
+  "beats": [
+   {
+    "start_line_id": "c4_008_ev_001",
+    "end_line_id": "c4_008_ev_012",
+    "mood": "playful",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Julio says smeel",
+   "Goose threw a rope on the Hawk's Talon",
+   "Chris: Goose is on Julio's level"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_008_ev_006",
+    "resolved_subject": "Goose",
+    "addressee": "Julio",
+    "register_level": "boastful",
+    "idiom_or_pun": "百発百中",
+    "subtext": "never miss",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_ev01",
+  "summary": "Sifur pilgrim inn; Goose passes himself off as an attendant; a sage leads the children to the Sharine.",
+  "tone_profile": "friendly, comic, then ceremonial",
+  "beats": [
+   {
+    "start_line_id": "c4_045_ev01_001",
+    "end_line_id": "c4_045_ev01_038",
+    "mood": "arrival",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Attendants stay free",
+   "The sage behaves helpfully; nothing hints he is false",
+   "Goose and Morrison stay at the inn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_045_ev01_008",
+    "resolved_subject": "Goose",
+    "addressee": "Goose",
+    "register_level": "teasing",
+    "idiom_or_pun": "やーい御供",
+    "subtext": "nyah, you're the servant",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_045_ev01_018",
+    "resolved_subject": "the sage",
+    "addressee": "Pebra",
+    "register_level": "old formal",
+    "idiom_or_pun": "",
+    "subtext": "sage says he has granted them entry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_np",
+  "summary": "Sifur townsfolk: Lupad's puns, shops, the sage and Sharine explained.",
+  "tone_profile": "small talk",
+  "beats": [
+   {
+    "start_line_id": "c4_045_np_001",
+    "end_line_id": "c4_045_np_030",
+    "mood": "local color",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Sharine has no building to spare the forest, so sages lodge at court",
+   "Pebra stands in for the sage",
+   "Road directions: east Chanom checkpoint, north castle, west Sharine, south Oldos"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_045_np_003",
+    "resolved_subject": "Lupad",
+    "addressee": "visitors",
+    "register_level": "casual",
+    "idiom_or_pun": "皿にサラダ",
+    "subtext": "plate/salad pun",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_045_np_005",
+    "resolved_subject": "Lupad",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "すべった",
+    "subtext": "joke fell flat",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_ev02",
+  "summary": "Sifur shops and tavern; herbal tea; Goose eyes the innkeeper girl and Chris catches him.",
+  "tone_profile": "shop talk and teasing",
+  "beats": [
+   {
+    "start_line_id": "c4_045_ev02_001",
+    "end_line_id": "c4_045_ev02_039",
+    "mood": "errands",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Shop formulas identical",
+   "The drink is herbal tea, not liquor",
+   "Goose's excuse to wait at the inn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_045_ev02_033",
+    "resolved_subject": "Goose",
+    "addressee": "himself",
+    "register_level": "rough",
+    "idiom_or_pun": "いかす",
+    "subtext": "she's a looker; keep mild",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_045_ev03",
+  "summary": "Pebra blocks the Sharine entrance without the sage's leave.",
+  "tone_profile": "simple, obedient",
+  "beats": [
+   {
+    "start_line_id": "c4_045_ev03_001",
+    "end_line_id": "c4_045_ev03_004",
+    "mood": "gatekeeping",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "No one passes without the sage's permission"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_045_ev03_002",
+    "resolved_subject": "Pebra",
+    "addressee": "kids",
+    "register_level": "country",
+    "idiom_or_pun": "おいら",
+    "subtext": "simple speech",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_020_ev01",
+  "summary": "The sage sends the children into the Sharine maze; Kazim appears, is beaten, and his last spell seems to have failed.",
+  "tone_profile": "adventure, menace",
+  "beats": [
+   {
+    "start_line_id": "c4_020_ev01_001",
+    "end_line_id": "c4_020_ev01_035",
+    "mood": "maze and fight",
+    "pacing_hint": "tense"
+   }
+  ],
+  "invariants": [
+   "Do not reveal the sage",
+   "Kazim has not broken the mirror because it is still useful",
+   "Morrison: not safe yet",
+   "Sifur town is the other way"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_020_ev01_007",
+    "resolved_subject": "the sage",
+    "addressee": "himself",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "relieved the mirror is fine",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_020_ev01_018",
+    "resolved_subject": "Kazim",
+    "addressee": "Goose",
+    "register_level": "formal",
+    "idiom_or_pun": "裏の世界",
+    "subtext": "notorious killer of the underworld",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_020_ev01_025",
+    "resolved_subject": "Julio",
+    "addressee": "Goose and Morrison",
+    "register_level": "casual",
+    "idiom_or_pun": "最後の幻術",
+    "subtext": "the last illusion he cast",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_020_ev02",
+  "summary": "The sage drops the act: he is Kazim, ordered to eliminate the children for spoiling the Galga Plan.",
+  "tone_profile": "oily then threatening",
+  "beats": [
+   {
+    "start_line_id": "c4_020_ev02_001",
+    "end_line_id": "c4_020_ev02_018",
+    "mood": "reveal",
+    "pacing_hint": "slow to sharp"
+   }
+  ],
+  "invariants": [
+   "False sage is Kazim, seen on the bridge",
+   "Real sage is asleep somewhere quiet because killing him would cause trouble",
+   "Order to eliminate came from others",
+   "Julio does not understand the word"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_020_ev02_005",
+    "resolved_subject": "Kazim",
+    "addressee": "kids",
+    "register_level": "old-man mask slipping",
+    "idiom_or_pun": "おあつらえ",
+    "subtext": "ideal spot for an ambush",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_020_ev02_010",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "マッサツ",
+    "subtext": "hard word he does not know",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_020_ev02_018",
+    "resolved_subject": "Kazim",
+    "addressee": "kids",
+    "register_level": "menace",
+    "idiom_or_pun": "身をもって",
+    "subtext": "pay with your lives",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_020_np",
+  "summary": "The real sage after the rescue frets about the Sharine.",
+  "tone_profile": "mild worry",
+  "beats": [
+   {
+    "start_line_id": "c4_020_np_001",
+    "end_line_id": "c4_020_np_001",
+    "mood": "worried",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "He asks what that man meant to do with the Sharine"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_122_bt",
+  "summary": "Kazim's battle taunts.",
+  "tone_profile": "condescending",
+  "beats": [
+   {
+    "start_line_id": "c4_122_bt_001",
+    "end_line_id": "c4_122_bt_003",
+    "mood": "combat",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "He thought them mere children"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_122_bt_003",
+    "resolved_subject": "kids",
+    "addressee": "kids",
+    "register_level": "arrogant",
+    "idiom_or_pun": "やはり",
+    "subtext": "so just children after all",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_123_bt",
+  "summary": "Defeated, Kazim casts a final curse.",
+  "tone_profile": "broken then vicious",
+  "beats": [
+   {
+    "start_line_id": "c4_123_bt_001",
+    "end_line_id": "c4_123_bt_002",
+    "mood": "curse",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "It is his last illusion and a curse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_123_bt_002",
+    "resolved_subject": "Kazim",
+    "addressee": "kids",
+    "register_level": "menace",
+    "idiom_or_pun": "おのれ",
+    "subtext": "curse you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_046_ev01",
+  "summary": "A day later the children wake; Morrison explains who Kazim is and links him to the parasite in Galga.",
+  "tone_profile": "worried then resolute",
+  "beats": [
+   {
+    "start_line_id": "c4_046_ev01_001",
+    "end_line_id": "c4_046_ev01_040",
+    "mood": "recovery",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Slept a whole day",
+   "The Sharine's holy power weakened the curse",
+   "Kazim is a hired illusionist",
+   "Magisa said someone set a monster parasite on a gentle Galga",
+   "The real sage must be found"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_046_ev01_003",
+    "resolved_subject": "someone",
+    "addressee": "all",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "after Julio and Chris",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_046_ev01_009",
+    "resolved_subject": "Julio",
+    "addressee": "Goose",
+    "register_level": "sleepy",
+    "idiom_or_pun": "",
+    "subtext": "dreaming he is full",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_046_ev01_020",
+    "resolved_subject": "Kazim",
+    "addressee": "all",
+    "register_level": "formal",
+    "idiom_or_pun": "片棒をかつぐ",
+    "subtext": "makes a living abetting wicked people",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_046_ev02",
+  "summary": "Shops and Pebra while the real sage is missing.",
+  "tone_profile": "shop talk",
+  "beats": [
+   {
+    "start_line_id": "c4_046_ev02_001",
+    "end_line_id": "c4_046_ev02_037",
+    "mood": "concern",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Attack at the Sharine is known",
+   "Sage not seen since yesterday"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_046_ev02_033",
+    "resolved_subject": "kids",
+    "addressee": "kids",
+    "register_level": "country",
+    "idiom_or_pun": "",
+    "subtext": "are you better now",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_046_np",
+  "summary": "Sifur townsfolk repeat their chatter.",
+  "tone_profile": "small talk",
+  "beats": [
+   {
+    "start_line_id": "c4_046_np_001",
+    "end_line_id": "c4_046_np_029",
+    "mood": "local",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Same Japanese as earlier: same English"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_046_np_024",
+    "resolved_subject": "Parda",
+    "addressee": "kids",
+    "register_level": "casual",
+    "idiom_or_pun": "おごる",
+    "subtext": "on the house",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_ev",
+  "summary": "Goose sniffs out the real sage shut in a box in the castle; Chris heals him.",
+  "tone_profile": "comic rescue",
+  "beats": [
+   {
+    "start_line_id": "c4_041_ev_001",
+    "end_line_id": "c4_041_ev_019",
+    "mood": "found",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Unwashed smell",
+   "Sage was locked in a chest",
+   "His back aches"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_041_ev_004",
+    "resolved_subject": "Goose",
+    "addressee": "Chris",
+    "register_level": "boastful",
+    "idiom_or_pun": "諸国を股にかける",
+    "subtext": "thief known in every country",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_041_ev_015",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "old",
+    "idiom_or_pun": "こりゃ何から何まで",
+    "subtext": "thanks for everything",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_np01",
+  "summary": "Sifur Castle soldiers and the real sage, who dozes off; he returns to his post.",
+  "tone_profile": "friendly",
+  "beats": [
+   {
+    "start_line_id": "c4_041_np01_001",
+    "end_line_id": "c4_041_np01_031",
+    "mood": "aftermath",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Lines vary before and after the rescue; the sage is easily missed",
+   "He fell asleep"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_041_np01_002",
+    "resolved_subject": "soldier",
+    "addressee": "kids",
+    "register_level": "polite",
+    "idiom_or_pun": "お世話になりました",
+    "subtext": "thanks for all your help",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_041_np01_022",
+    "resolved_subject": "the sage",
+    "addressee": "kids",
+    "register_level": "old",
+    "idiom_or_pun": "うたたね",
+    "subtext": "dozed off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_041_np02",
+  "summary": "King Stock, the cook and Queen Ateri, before and after the impostor is exposed.",
+  "tone_profile": "genial royals",
+  "beats": [
+   {
+    "start_line_id": "c4_041_np02_001",
+    "end_line_id": "c4_041_np02_033",
+    "mood": "gratitude and grumbling",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "King grumbles about the impostor's behavior without knowing",
+   "Impostor's food tastes changed",
+   "Lost Woods are unknown, probably past a small village",
+   "Sifur wind blows gently east"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_041_np02_002",
+    "resolved_subject": "the kids's companions",
+    "addressee": "kids",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "your companions have changed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_041_np02_017",
+    "resolved_subject": "King Stock",
+    "addressee": "-",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "has not noticed them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_021_ev",
+  "summary": "Seeing the Sifur mirror: forest and a buffalo-like beast; Goose will not say what he saw; Morrison scolds prying.",
+  "tone_profile": "wonder, then tact",
+  "beats": [
+   {
+    "start_line_id": "c4_021_ev_001",
+    "end_line_id": "c4_021_ev_021",
+    "mood": "vision",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Kids saw the same: forest, a figure, a buffalo-like animal",
+   "Custom: do not talk idly of mirror images",
+   "Images depend on one's heart"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_021_ev_017",
+    "resolved_subject": "what Goose saw",
+    "addressee": "Goose",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "it was Shara, wasn't it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_021_ev_021",
+    "resolved_subject": "Morrison",
+    "addressee": "Chris",
+    "register_level": "formal",
+    "idiom_or_pun": "私としたことが",
+    "subtext": "unlike me, I overstepped",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_047_ev01",
+  "summary": "The sage sends them off toward Oldos; shops.",
+  "tone_profile": "blessing and shop talk",
+  "beats": [
+   {
+    "start_line_id": "c4_047_ev01_001",
+    "end_line_id": "c4_047_ev01_036",
+    "mood": "farewell",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Oldos is not far now",
+   "Shop formulas identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_047_np01",
+  "summary": "Sifur after the impostor is exposed; Lupad's sage pun.",
+  "tone_profile": "small talk",
+  "beats": [
+   {
+    "start_line_id": "c4_047_np01_001",
+    "end_line_id": "c4_047_np01_033",
+    "mood": "relief",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Lupad's pun and his brother's apology",
+   "Nobody knows where the Lost Woods are"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_047_np01_008",
+    "resolved_subject": "Lupad",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "けんじゃ見参",
+    "subtext": "sage/stage pun",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_026_ev",
+  "summary": "On the road to Oldos Chris and Goose are badly weakened; a variant has Shara and Philly going with Julio into the Lost Woods.",
+  "tone_profile": "anxious, determined",
+  "beats": [
+   {
+    "start_line_id": "c4_026_ev_001",
+    "end_line_id": "c4_026_ev_015",
+    "mood": "ailing",
+    "pacing_hint": "heavy"
+   }
+  ],
+  "invariants": [
+   "Goose puts Chris before himself",
+   "Algres must be found in the Lost Woods",
+   "Variant: Chris waits behind"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_026_ev_003",
+    "resolved_subject": "Goose",
+    "addressee": "Morrison",
+    "register_level": "rough",
+    "idiom_or_pun": "もちこたえられる",
+    "subtext": "can still hold out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_026_ev_012",
+    "resolved_subject": "all",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "we just have to push on to the woods",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_055_ev",
+  "summary": "Julio notices Chris looks pale; she brushes it off.",
+  "tone_profile": "quiet worry",
+  "beats": [
+   {
+    "start_line_id": "c4_055_ev_001",
+    "end_line_id": "c4_055_ev_004",
+    "mood": "foreshadow",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "She insists she is fine"
+  ],
+  "cjk_notes": []
+ }
+]
