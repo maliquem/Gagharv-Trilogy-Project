@@ -1,0 +1,1453 @@
+[
+ {
+  "scene_id": "1_054_TN09001_02",
+  "summary": "Tibri: Myle talks young Harrick into guarding the village instead of chasing Shannon; soldiers see Muse off; shop lines; Avin recalls becoming an adventurer and freeing Tibri; General Diren arrives with the demanded book and meets bandit chief Fatima.",
+  "tone_profile": "warm, then military standoff",
+  "beats": [
+   {
+    "start_line_id": "1_054_TN09001_02_001",
+    "end_line_id": "1_054_TN09001_02_028",
+    "mood": "village, kind, shop routine",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_054_TN09001_02_029",
+    "end_line_id": "1_054_TN09001_02_040",
+    "mood": "retrospective line, then verbal fencing",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "Line 029 is Avin looking back.",
+   "Fatima fed the army false information at Jijiki Pass and mocks Diren's age; Diren concedes the point.",
+   "Diren says he brought the ancient manuscript."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_054_TN09001_02_004",
+    "resolved_subject": "we (Myle and party)",
+    "addressee": "Harrick",
+    "register_level": "kind adult to child",
+    "idiom_or_pun": "",
+    "subtext": "gives the boy a job so he stays safe",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_054_TN09001_02_010",
+    "resolved_subject": "Avin's thought",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "praise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_02_013",
+    "resolved_subject": "Muse",
+    "addressee": "Muse",
+    "register_level": "formal, devoted",
+    "idiom_or_pun": "",
+    "subtext": "old retainer's worry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_02",
+  "summary": "Dinarken, having pocketed the Cabeza, hears Avin's question about Aimel and reveals she is the Daughter of Durga, Durga's agent for miracles; the Church and the dark forces believe it.",
+  "tone_profile": "solemn lore",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_02_001",
+    "end_line_id": "1_013_TN10000_02_017",
+    "mood": "guarded questions",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_013_TN10000_02_018",
+    "end_line_id": "1_013_TN10000_02_038",
+    "mood": "revelation, pond analogy",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_013_TN10000_02_039",
+    "end_line_id": "1_013_TN10000_02_040",
+    "mood": "Avin's outburst",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Dinarken does not know where Aimel is.",
+   "Pond analogy: humans are fish, God lives on land, can only drop a pebble that makes ripples called miracles.",
+   "Whether it is true is uncertain; the Church and the attackers believe it."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_02_015",
+    "resolved_subject": "Aimel's existence",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "he was an outsider to the Church",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_02_037",
+    "resolved_subject": "the claim that she is Durga's daughter",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "doubt left open",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_03",
+  "summary": "Dinarken tests Avin: could he protect Aimel from the enemy that bathed the Cathedral in blood? Avin falters, Dinarken refuses to say more, Avin accepts and leaves despite Myle's protest.",
+  "tone_profile": "grave, restrained",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_03_001",
+    "end_line_id": "1_013_TN10000_03_015",
+    "mood": "challenge and refusal",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_013_TN10000_03_016",
+    "end_line_id": "1_013_TN10000_03_031",
+    "mood": "Avin gives up, humbled",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "'He who knows the dark' is a fixed line.",
+   "Avin admits he was naive, thinking seeing Aimel again would be enough; he had not steeled himself."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_03_009",
+    "resolved_subject": "Avin",
+    "addressee": "Dinarken",
+    "register_level": "broken off",
+    "idiom_or_pun": "",
+    "subtext": "cannot finish",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_03_016",
+    "resolved_subject": "Remulas",
+    "addressee": "Dinarken to Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "apology to the dead friend's request",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_03_023",
+    "resolved_subject": "we",
+    "addressee": "Myle",
+    "register_level": "resigned",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_054_TN09001_03",
+  "summary": "Hostage standoff: Fatima holds Shannon, who plays tragic heroine; the party quietly frees other villagers; another hostage had been taken; Fatima finds the book is a fake.",
+  "tone_profile": "tense with comedy",
+  "beats": [
+   {
+    "start_line_id": "1_054_TN09001_03_001",
+    "end_line_id": "1_054_TN09001_03_011",
+    "mood": "hostage shown, Shannon's theatrics",
+    "pacing_hint": "comic beat"
+   },
+   {
+    "start_line_id": "1_054_TN09001_03_012",
+    "end_line_id": "1_054_TN09001_03_027",
+    "mood": "sneaking and negotiation",
+    "pacing_hint": "tight"
+   },
+   {
+    "start_line_id": "1_054_TN09001_03_028",
+    "end_line_id": "1_054_TN09001_03_040",
+    "mood": "violence, fake discovered",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "The book Diren brought is a fake; Fatima reads Sacred Script.",
+   "Fatima wants the Book of Life for a bigger ambition than petty banditry.",
+   "Shannon's destined prince."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_054_TN09001_03_005",
+    "resolved_subject": "Shannon keeps throwing us off",
+    "addressee": "Diren",
+    "register_level": "slang",
+    "idiom_or_pun": "",
+    "subtext": "exasperated",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_03_012",
+    "resolved_subject": "a lookout is there",
+    "addressee": "party",
+    "register_level": "whisper",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_03_017",
+    "resolved_subject": "Avin to hostages",
+    "addressee": "villagers",
+    "register_level": "whisper",
+    "idiom_or_pun": "",
+    "subtext": "thought or whisper",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_03_029",
+    "resolved_subject": "subordinate",
+    "addressee": "henchman",
+    "register_level": "command",
+    "idiom_or_pun": "おやり",
+    "subtext": "order to strike Diren",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_03_039",
+    "resolved_subject": "the girl",
+    "addressee": "Avin",
+    "register_level": "worry",
+    "idiom_or_pun": "",
+    "subtext": "Shannon in danger",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_014_RD06000_01",
+  "summary": "On the road the nameless black-haired girl and a thug demand the Cabeza, paralyze the boys with Bind, find nothing, and deduce it was left at Dinarken's manor ahead.",
+  "tone_profile": "ambush, cold menace",
+  "beats": [
+   {
+    "start_line_id": "1_014_RD06000_01_001",
+    "end_line_id": "1_014_RD06000_01_017",
+    "mood": "demand and spell",
+    "pacing_hint": "taut"
+   },
+   {
+    "start_line_id": "1_014_RD06000_01_018",
+    "end_line_id": "1_014_RD06000_01_033",
+    "mood": "search, grumbling, deduction",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_014_RD06000_01_034",
+    "end_line_id": "1_014_RD06000_01_038",
+    "mood": "chest messages",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "The girl stays nameless; she regrets using force.",
+   "The Cabeza is not on them; it was entrusted to Remulas by the Church of Baldus.",
+   "The thug mocks her as stuck-up."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_014_RD06000_01_001",
+    "resolved_subject": "you two",
+    "addressee": "Avin and Myle",
+    "register_level": "commanding",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_014_RD06000_01_008",
+    "resolved_subject": "the Cabeza is a keepsake",
+    "addressee": "girl",
+    "register_level": "casual",
+    "idiom_or_pun": "大切な人の形見",
+    "subtext": "Remulas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_014_RD06000_01_021",
+    "resolved_subject": "she",
+    "addressee": "himself",
+    "register_level": "sarcastic",
+    "idiom_or_pun": "お高くとまってますこと",
+    "subtext": "mock politeness",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_014_RD06000_01_027",
+    "resolved_subject": "this youth in the bandanna (Avin)",
+    "addressee": "thug",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_054_TN09001_04",
+  "summary": "Fatima turns violent; soldiers arrive because Diren used himself as bait; the bandits flee with Shannon; Marty advises stealth; the adventurers and Muse go to Jijiki Cave.",
+  "tone_profile": "action, then planning",
+  "beats": [
+   {
+    "start_line_id": "1_054_TN09001_04_001",
+    "end_line_id": "1_054_TN09001_04_014",
+    "mood": "trap sprung",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_054_TN09001_04_015",
+    "end_line_id": "1_054_TN09001_04_036",
+    "mood": "regroup",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Diren was the decoy.",
+   "Shannon was carried off.",
+   "Muse gives an order as First Princess; signs point south to Phildin and east to Sage's Manor."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_054_TN09001_04_009",
+    "resolved_subject": "Diren",
+    "addressee": "Diren",
+    "register_level": "mocking respect",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_04_015",
+    "resolved_subject": "Muse",
+    "addressee": "Muse",
+    "register_level": "formal apology",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_04_028",
+    "resolved_subject": "enemy leader does not know our faces",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_07",
+  "summary": "Leaving Shannon's house: her family presses them to stay and eat; Avin promises to come back; then he and Myle plan to beat the paralysis spell with a Liebe Leaf (branch: have it or buy it).",
+  "tone_profile": "comedy, then practical",
+  "beats": [
+   {
+    "start_line_id": "1_012_TN09000_07_001",
+    "end_line_id": "1_012_TN09000_07_017",
+    "mood": "sticky farewell",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_012_TN09000_07_018",
+    "end_line_id": "1_012_TN09000_07_028",
+    "mood": "planning; road signs",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Lines 013-014 are labeled Myle but are Shannon speaking.",
+   "Avin promised a meal so the girl would not tag along."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_012_TN09000_07_008",
+    "resolved_subject": "we",
+    "addressee": "family",
+    "register_level": "excuse",
+    "idiom_or_pun": "忘れ物",
+    "subtext": "white lie",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_07_013",
+    "resolved_subject": "Shannon (mislabeled)",
+    "addressee": "Myle",
+    "register_level": "gushing",
+    "idiom_or_pun": "腕によりをかけて",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_07_016",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "playful grudge",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_08",
+  "summary": "Shannon packs to follow Myle, parents cheer and plan a send-off dinner; the boys slip away. Some later-route lines.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_012_TN09000_08_001",
+    "end_line_id": "1_012_TN09000_08_015",
+    "mood": "family enthusiasm",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_012_TN09000_08_016",
+    "end_line_id": "1_012_TN09000_08_026",
+    "mood": "escape",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Parents fully approve of Myle as son-in-law.",
+   "The boys break the dinner promise."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_012_TN09000_08_006",
+    "resolved_subject": "I",
+    "addressee": "Shannon",
+    "register_level": "booming",
+    "idiom_or_pun": "おもいっきり賛成",
+    "subtext": "comic reversal",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_08_011",
+    "resolved_subject": "the two",
+    "addressee": "Shannon's father",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "Avin and Myle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_04",
+  "summary": "Outside, Avin admits he was unready. The boys find the door barred; inside, the girl and Buster threaten Dinarken for the sacred treasure; they break in; Myle uses a Liebe Leaf against Bind.",
+  "tone_profile": "resolve, then threat and fight",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_04_001",
+    "end_line_id": "1_013_TN10000_04_013",
+    "mood": "soft resolve",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_013_TN10000_04_014",
+    "end_line_id": "1_013_TN10000_04_037",
+    "mood": "threat and fight",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "The girl stays nameless.",
+   "Her threat hints at reaching Avin.",
+   "Dinarken refuses to hand over the treasure."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_04_009",
+    "resolved_subject": "we",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_04_019",
+    "resolved_subject": "old man",
+    "addressee": "Dinarken",
+    "register_level": "thug",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_04_024",
+    "resolved_subject": "our hands",
+    "addressee": "Dinarken",
+    "register_level": "cold",
+    "idiom_or_pun": "手は何本もあり",
+    "subtext": "the Apostles' reach",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_04_031",
+    "resolved_subject": "moth to the flame",
+    "addressee": "Avin",
+    "register_level": "thug",
+    "idiom_or_pun": "飛んで火に入る何とやら",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_04_036",
+    "resolved_subject": "your spell won't work",
+    "addressee": "girl",
+    "register_level": "defiant",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_053_TN05410_01",
+  "summary": "Alms and errand lines in Phildin: Fururu's mother thanks them, gives a book, asks about her daughter; little Fururu chatters about Banban; Garcia gloats over furs.",
+  "tone_profile": "everyday, light",
+  "beats": [
+   {
+    "start_line_id": "1_053_TN05410_01_001",
+    "end_line_id": "1_053_TN05410_01_013",
+    "mood": "mother's thanks and alms",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_053_TN05410_01_014",
+    "end_line_id": "1_053_TN05410_01_016",
+    "mood": "child and merchant",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Fururu carries a plush toy; Banban is that toy.",
+   "Alms go to the Church of Baldus."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_053_TN05410_01_014",
+    "resolved_subject": "Banban sulks",
+    "addressee": "nobody in particular",
+    "register_level": "baby talk",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_053_TN05410_01_015",
+    "resolved_subject": "next season's sales are mine",
+    "addressee": "himself",
+    "register_level": "gloating",
+    "idiom_or_pun": "いただきじゃ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_199_CV02000_01",
+  "summary": "Hideout: Shannon dreams of her destined prince; Fatima grumbles the job went wrong; party listens, attacks; Fatima escapes.",
+  "tone_profile": "comedy and action",
+  "beats": [
+   {
+    "start_line_id": "1_199_CV02000_01_001",
+    "end_line_id": "1_199_CV02000_01_023",
+    "mood": "overheard chatter",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_199_CV02000_01_024",
+    "end_line_id": "1_199_CV02000_01_040",
+    "mood": "raid",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Shannon has never met the prince; this morning's fortune said he would appear.",
+   "The army trick worked, but plans went off, no backup came, and the book is fake."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_199_CV02000_01_019",
+    "resolved_subject": "I am past my prime",
+    "addressee": "henchman",
+    "register_level": "bitter",
+    "idiom_or_pun": "トウが立つ",
+    "subtext": "stung by the girl-talk",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_199_CV02000_01_021",
+    "resolved_subject": "their support",
+    "addressee": "herself",
+    "register_level": "grumble",
+    "idiom_or_pun": "連中の支援",
+    "subtext": "unnamed backers",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_199_CV02000_01_034",
+    "resolved_subject": "this petty rabble",
+    "addressee": "Fatima",
+    "register_level": "thug",
+    "idiom_or_pun": "ケチがつく",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_05",
+  "summary": "The girl withdraws vowing to get the treasure; Dinarken thanks them, hesitates, is won by Avin's resolve to trust himself.",
+  "tone_profile": "earnest turning point",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_05_001",
+    "end_line_id": "1_013_TN10000_05_007",
+    "mood": "retreat",
+    "pacing_hint": "taut"
+   },
+   {
+    "start_line_id": "1_013_TN10000_05_008",
+    "end_line_id": "1_013_TN10000_05_028",
+    "mood": "Avin's plea and Dinarken's yield",
+    "pacing_hint": "slow build"
+   }
+  ],
+  "invariants": [
+   "Some knowledge is better unknown.",
+   "Avin cites Aimel's trust, Remulas's last words and his friend."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_05_003",
+    "resolved_subject": "we",
+    "addressee": "Buster",
+    "register_level": "commanding",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_05_018",
+    "resolved_subject": "I",
+    "addressee": "Dinarken",
+    "register_level": "humble",
+    "idiom_or_pun": "青二才",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_05_026",
+    "resolved_subject": "Remulas",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "envy, warmth",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_06",
+  "summary": "Creation legend: Baldus, Octum, Durga; sealing; six-part divine body; Church and Apostles; the Apostles want Aimel.",
+  "tone_profile": "formal legend",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_06_001",
+    "end_line_id": "1_013_TN10000_06_016",
+    "mood": "myth",
+    "pacing_hint": "storytelling"
+   },
+   {
+    "start_line_id": "1_013_TN10000_06_017",
+    "end_line_id": "1_013_TN10000_06_029",
+    "mood": "present-day stakes",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Octum is not simply evil; he wishes to destroy and remake a corrupted world.",
+   "Baldus sealed Octum but was spent too; split his body into six, entrusted to Durga.",
+   "Eight years since the Cathedral attack."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_06_011",
+    "resolved_subject": "Baldus",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "コインの裏表",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_06_025",
+    "resolved_subject": "they",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_199_CV02000_02",
+  "summary": "Shannon wakes and declares Myle her prince; the others leave him to it; Avin looks back on it as their first adventure.",
+  "tone_profile": "farce, fond retrospective",
+  "beats": [
+   {
+    "start_line_id": "1_199_CV02000_02_001",
+    "end_line_id": "1_199_CV02000_02_026",
+    "mood": "rescue and swooning",
+    "pacing_hint": "comic timing"
+   },
+   {
+    "start_line_id": "1_199_CV02000_02_027",
+    "end_line_id": "1_199_CV02000_02_028",
+    "mood": "looking back",
+    "pacing_hint": "wistful"
+   }
+  ],
+  "invariants": [
+   "Shannon calls herself by name.",
+   "Myle is bewildered."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_199_CV02000_02_003",
+    "resolved_subject": "I have done nothing",
+    "addressee": "nobody",
+    "register_level": "feeble",
+    "idiom_or_pun": "",
+    "subtext": "gag as he is attacked",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_199_CV02000_02_024",
+    "resolved_subject": "we should not intrude",
+    "addressee": "party",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_07",
+  "summary": "Dinarken sends them to Valkud and High Mentor Croire with the Cabeza, one of six pieces of Baldus's soul; blessing; Avin starts to say he should go alone.",
+  "tone_profile": "solemn, hopeful",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_07_001",
+    "end_line_id": "1_013_TN10000_07_018",
+    "mood": "warning and direction",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_013_TN10000_07_019",
+    "end_line_id": "1_013_TN10000_07_035",
+    "mood": "errand and farewell",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Cabeza is called the Head of Baldus.",
+   "Avin decided eight years ago.",
+   "Fixed blessing and fixed dark-knowledge line.",
+   "Myle: goal now set."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_07_015",
+    "resolved_subject": "Croire",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_07_020",
+    "resolved_subject": "the old man Remulas",
+    "addressee": "Dinarken",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "told me to give it to you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_07_035",
+    "resolved_subject": "I alone",
+    "addressee": "Myle",
+    "register_level": "hesitant",
+    "idiom_or_pun": "",
+    "subtext": "he wants to spare Myle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_08",
+  "summary": "Myle refuses to be left and promises to guard Avin's back; they plan the route; shelf texts.",
+  "tone_profile": "friendship, warm",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_08_001",
+    "end_line_id": "1_013_TN10000_08_008",
+    "mood": "vow",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "1_013_TN10000_08_009",
+    "end_line_id": "1_013_TN10000_08_019",
+    "mood": "plans and shelves",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Myle vows to see Avin's journey through to the end.",
+   "Route: Bornn, New Bornn, Gear, Baloa."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_08_003",
+    "resolved_subject": "I decided",
+    "addressee": "Avin",
+    "register_level": "casual, firm",
+    "idiom_or_pun": "",
+    "subtext": "fixed promise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_08_009",
+    "resolved_subject": "we",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_08_016",
+    "resolved_subject": "you remember that",
+    "addressee": "Avin",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_278_RD04200_01",
+  "summary": "Road sign.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_278_RD04200_01_001",
+    "end_line_id": "1_278_RD04200_01_001",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_279_RD06100_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_279_RD06100_01_001",
+    "end_line_id": "1_279_RD06100_01_006",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_285_RD05100_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_285_RD05100_01_001",
+    "end_line_id": "1_285_RD05100_01_006",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_287_CV02200_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_287_CV02200_01_001",
+    "end_line_id": "1_287_CV02200_01_003",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_288_CV02100_01",
+  "summary": "Money and chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_288_CV02100_01_001",
+    "end_line_id": "1_288_CV02100_01_002",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_201_CV16000_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_201_CV16000_01_001",
+    "end_line_id": "1_201_CV16000_01_009",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_055_TN12010_07",
+  "summary": "Avin and Myle wake in a Bornn inn; Douglas, unknown to them, says they were hit by sleep darts; the Cabeza and Myle's bell are gone.",
+  "tone_profile": "waking, comic then alarmed",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_07_001",
+    "end_line_id": "1_055_TN12010_07_015",
+    "mood": "explanation",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_055_TN12010_07_016",
+    "end_line_id": "1_055_TN12010_07_031",
+    "mood": "discovery",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Purses are safe but were empty.",
+   "Bell from Myle's father; Cabeza entrusted."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_07_001",
+    "resolved_subject": "I have never heard of you",
+    "addressee": "Douglas",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "Douglas had introduced himself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_07_018",
+    "resolved_subject": "lucky",
+    "addressee": "Myle and Avin",
+    "register_level": "drawl",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_07_029",
+    "resolved_subject": "my sword",
+    "addressee": "Avin",
+    "register_level": "quiet",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_08",
+  "summary": "Douglas lost his late master's Lightning Sword the same way; refuses, then accepts the boys once they show Guild cards; innkeeper and stay options.",
+  "tone_profile": "banter, earnest",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_08_001",
+    "end_line_id": "1_055_TN12010_08_015",
+    "mood": "shared loss",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_055_TN12010_08_016",
+    "end_line_id": "1_055_TN12010_08_040",
+    "mood": "license surprise and joining",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Lightning Sword is a two-handed keepsake from Douglas's master.",
+   "Douglas got his license at 21.",
+   "He wants to be called without the honorific."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_08_007",
+    "resolved_subject": "I cannot face my dead master",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "申しわけが立たん",
+    "subtext": "shame",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_08_030",
+    "resolved_subject": "drop the mister",
+    "addressee": "Avin",
+    "register_level": "friendly",
+    "idiom_or_pun": "呼び捨て",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_08_037",
+    "resolved_subject": "Mayor Doyle",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "later variant: tournament representative",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_08_040",
+    "resolved_subject": "you",
+    "addressee": "Avin",
+    "register_level": "cheery",
+    "idiom_or_pun": "",
+    "subtext": "Bornn's champion",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_289_CV16200_01",
+  "summary": "Myle hears his father's bell in a cave; Douglas plans a rush; chest messages.",
+  "tone_profile": "hushed, then resolute",
+  "beats": [
+   {
+    "start_line_id": "1_289_CV16200_01_001",
+    "end_line_id": "1_289_CV16200_01_007",
+    "mood": "the bell",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "1_289_CV16200_01_008",
+    "end_line_id": "1_289_CV16200_01_013",
+    "mood": "chests",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "The bell's sound proves the thieves are here."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_205_RD13000_01",
+  "summary": "Chest messages; Douglas declines to enter a side cave.",
+  "tone_profile": "system, lazy",
+  "beats": [
+   {
+    "start_line_id": "1_205_RD13000_01_001",
+    "end_line_id": "1_205_RD13000_01_004",
+    "mood": "neutral",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_202_CV16100_01",
+  "summary": "Party corners the thieves; bell and Cabeza recovered; Lightning Sword already sold.",
+  "tone_profile": "comic bust",
+  "beats": [
+   {
+    "start_line_id": "1_202_CV16100_01_001",
+    "end_line_id": "1_202_CV16100_01_016",
+    "mood": "overheard thieves",
+    "pacing_hint": "slow, silly"
+   },
+   {
+    "start_line_id": "1_202_CV16100_01_017",
+    "end_line_id": "1_202_CV16100_01_040",
+    "mood": "fight and recovery",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Thieves are Shamshir Gang remnants; loot is sold on the black market for funds.",
+   "Fatima is looking for the Cabeza taken from the boys."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_202_CV16100_01_005",
+    "resolved_subject": "the bell",
+    "addressee": "himself",
+    "register_level": "dreamy",
+    "idiom_or_pun": "心が洗われる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_202_CV16100_01_009",
+    "resolved_subject": "Cabeza",
+    "addressee": "partner",
+    "register_level": "sleepy",
+    "idiom_or_pun": "カベ・・・なんたら",
+    "subtext": "cannot remember the name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_202_CV16100_01_026",
+    "resolved_subject": "good boy",
+    "addressee": "thief",
+    "register_level": "condescending",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_202_CV16100_02",
+  "summary": "Sword sold to the crooked merchant Garcia; Douglas leaves in a hurry, giving the reward to the boys.",
+  "tone_profile": "rush, fond farewell",
+  "beats": [
+   {
+    "start_line_id": "1_202_CV16100_02_001",
+    "end_line_id": "1_202_CV16100_02_010",
+    "mood": "anger",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_202_CV16100_02_011",
+    "end_line_id": "1_202_CV16100_02_026",
+    "mood": "parting and afterthoughts",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Garcia is a crooked merchant in the capital who fences goods.",
+   "Douglas took the job not for reward."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_202_CV16100_02_009",
+    "resolved_subject": "sleep again",
+    "addressee": "thief",
+    "register_level": "angry",
+    "idiom_or_pun": "",
+    "subtext": "knocks him out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_202_CV16100_02_011",
+    "resolved_subject": "these men",
+    "addressee": "boys",
+    "register_level": "earnest",
+    "idiom_or_pun": "",
+    "subtext": "report to the Guild",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_01",
+  "summary": "Dr. Bandol congratulates the boys and gives gifts; second part (earlier in play) reveals the woman is the second Dr. Bandol.",
+  "tone_profile": "breezy",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_01_001",
+    "end_line_id": "1_055_TN12010_01_016",
+    "mood": "congratulations and farewell",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_055_TN12010_01_017",
+    "end_line_id": "1_055_TN12010_01_040",
+    "mood": "identity reveal and advice",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Dr. Bandol is a woman who inherited her late father's name; no pronoun before she appears.",
+   "Fixed farewell and health lines."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_01_010",
+    "resolved_subject": "mayor arranging the inn",
+    "addressee": "Avin",
+    "register_level": "light",
+    "idiom_or_pun": "",
+    "subtext": "she overheard",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_01_024",
+    "resolved_subject": "my name is a man's",
+    "addressee": "boys",
+    "register_level": "amused",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_01_037",
+    "resolved_subject": "your own strength",
+    "addressee": "boys",
+    "register_level": "kind",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_02",
+  "summary": "Calamus, hiding from editor Jamaney, mines the boys for material and is inspired.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_02_001",
+    "end_line_id": "1_055_TN12010_02_032",
+    "mood": "old writer's frenzy",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "Fixed inspiration lines.",
+   "He is writing a story about the boys."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_02_004",
+    "resolved_subject": "we meet again",
+    "addressee": "boys",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_02_021",
+    "resolved_subject": "now",
+    "addressee": "himself",
+    "register_level": "theatrical",
+    "idiom_or_pun": "なんとなれば",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_03",
+  "summary": "Jamaney reports the new book 'Ravin the Gale' uses Avin's name; Douglas is baffled; innkeeper and lottery lines.",
+  "tone_profile": "showy comedy",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_03_001",
+    "end_line_id": "1_055_TN12010_03_027",
+    "mood": "Jamaney gushes",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_055_TN12010_03_028",
+    "end_line_id": "1_055_TN12010_03_038",
+    "mood": "inn and lottery lines",
+    "pacing_hint": "routine"
+   }
+  ],
+  "invariants": [
+   "The title borrows Avin's name.",
+   "Lottery costs 50 roze."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_03_009",
+    "resolved_subject": "the Teacher is already stuck",
+    "addressee": "boys",
+    "register_level": "gushing",
+    "idiom_or_pun": "煮詰まる",
+    "subtext": "stuck",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_03_019",
+    "resolved_subject": "this fellow",
+    "addressee": "Myle",
+    "register_level": "flirty",
+    "idiom_or_pun": "カレ",
+    "subtext": "Douglas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_03_023",
+    "resolved_subject": "this is what he is like",
+    "addressee": "Douglas",
+    "register_level": "aside",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_174_TN12100_01",
+  "summary": "Idunn Festival: townsfolk chatter, asked about a black-haired girl; children sing; Avin recalls winning by decision; emcee presents Douglas (New Bornn) against Avin (Bornn).",
+  "tone_profile": "festive",
+  "beats": [
+   {
+    "start_line_id": "1_174_TN12100_01_001",
+    "end_line_id": "1_174_TN12100_01_013",
+    "mood": "townsfolk",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_174_TN12100_01_014",
+    "end_line_id": "1_174_TN12100_01_026",
+    "mood": "song",
+    "pacing_hint": "formal, singable"
+   },
+   {
+    "start_line_id": "1_174_TN12100_01_027",
+    "end_line_id": "1_174_TN12100_01_035",
+    "mood": "memory and introductions",
+    "pacing_hint": "rousing"
+   }
+  ],
+  "invariants": [
+   "Avin won on points thanks to training with Myle.",
+   "Song lines are fixed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_174_TN12100_01_007",
+    "resolved_subject": "mayor will hire an adventurer",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_174_TN12100_01_014",
+    "resolved_subject": "hope so",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_174_TN12100_01_027",
+    "resolved_subject": "that time",
+    "addressee": "player",
+    "register_level": "retrospective",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_04",
+  "summary": "Douglas sends the boys to thank Dr. Bandol; Flick's lottery table and choice menu.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_055_TN12010_04_001",
+    "end_line_id": "1_055_TN12010_04_005",
+    "mood": "thanks to be paid",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_055_TN12010_04_006",
+    "end_line_id": "1_055_TN12010_04_029",
+    "mood": "lottery",
+    "pacing_hint": "patter"
+   }
+  ],
+  "invariants": [
+   "Do not reveal the doctor's sex."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_055_TN12010_04_003",
+    "resolved_subject": "someone else nursed you",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_055_TN12010_04_021",
+    "resolved_subject": "empty mind",
+    "addressee": "menu",
+    "register_level": "",
+    "idiom_or_pun": "無心",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

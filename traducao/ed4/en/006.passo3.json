@@ -1,0 +1,424 @@
+[
+ {
+  "scene_id": "1_054_TN09001_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_054_TN09001_02_038: \"It's your own fault\" mantém a zombaria de Fatima.",
+  "issues": [
+   {
+    "line_id": "1_054_TN09001_02_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: I hate those soldiers!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: They stopped me from leaving the village to go and rescue Shannon.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: Leave Shannon to us. We'll bring her back, I promise.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: In return, there's something I'd like to ask of you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: What is it?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: I want you to guard the village until she gets back.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: If she came all the way home and found the village taken over again, she'd be sad, wouldn't she?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: ...All right. I'll stay here and guard the village!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: You save Shannon, you hear? I'll be right here guarding the village.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: Your Highness, do take every care.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: Should matters become the least bit dangerous, you must not press on. Come back to us.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: We shall guard this place. Please take care.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_02_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: I'm hardly in the mood for business, but the shop's open. Come round to the front of the counter.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_02_015: \"An outsider such as I\" guarda que ele estava fora da Igreja.",
+  "issues": [
+   {
+    "line_id": "1_013_TN10000_02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: そうか: \"So that is it...\" soa traduzido. Sugestão: I see...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_03_009: a frase quebra antes de \"protect\", como o original.",
+  "issues": [
+   {
+    "line_id": "1_013_TN10000_03_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 申しわけないが é desculpa devida a Remulas (morto), não \"decepcionar\". Sugestão: I owe Remulas an apology, but this is my decision.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_054_TN09001_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_054_TN09001_03_029: \"Do it!\" é a ordem a um capanga, おやり.",
+  "issues": [
+   {
+    "line_id": "1_054_TN09001_03_033",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O livro falso é The Bond of Life; \"the Book of\" não está na capa. Sugestão: Hm, 'The Bond'...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_03_035",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 様 de capanga para a chefe; \"Lady\" é tratamento de nobre. Sugestão: What's wrong, Boss Fatima?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_014_RD06000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_014_RD06000_01_021: \"Ain't we high and mighty\" mantém a zombaria do polido da moça.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_054_TN09001_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_054_TN09001_04_015: o \"one of the village girls\" não troca quem foi levada.",
+  "issues": [
+   {
+    "line_id": "1_054_TN09001_04_021",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 小隊長 é \"Platoon Leader\". Sugestão: ...Platoon Leader. If the Shamshir Gang were to pull back, where would they go?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_012_TN09000_07_013: rotulada Myle no jogo, mas é Shannon falando em terceira pessoa; o inglês trata assim.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_012_TN09000_08",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_012_TN09000_08_006: a virada cômica do pai se completa entre as duas caixas.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_013_TN10000_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_04_031: \"The moth flies right into the flame\" é o provérbio truncado.",
+  "issues": [
+   {
+    "line_id": "1_013_TN10000_04_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Aren't you in there!\" não é inglês natural para quem chama à porta. Sugestão: Are you not at home!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_053_TN05410_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_053_TN05410_01_015: \"as good as mine\" é いただき.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_199_CV02000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_199_CV02000_01_019: \"past my bloom\" é トウが立つ.",
+  "issues": [
+   {
+    "line_id": "1_199_CV02000_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos é proibido pela Bíblia. Sugestão: W-Who the hell is this lot!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_199_CV02000_01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 兄貴 como \"big man\" soa traduzido. Sugestão: S-Sorry, chief!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_05_027: \"Then you mean...\" é a esperança de Avin antes da resposta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_013_TN10000_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_06_020: mantém que Octum não é mau, só quer refazer o mundo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_199_CV02000_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_199_CV02000_02_003: a piada do capanga inocente fica inteira.",
+  "issues": [
+   {
+    "line_id": "1_199_CV02000_02_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos. Sugestão: Some people just don't know when to quit.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_199_CV02000_02_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"to think\" é decalque que a Bíblia proíbe. Sugestão: Oh, you really did come! Shannon is so very happy!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_199_CV02000_02_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos. Sugestão: Huh, wait, everyone...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_199_CV02000_02_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Personagens jovens: \"throwing herself at him\" tem tom sensual que o original não tem. Sugestão: We rescued Shannon from the Shamshir Gang... and Myle was left goggle-eyed with Shannon chasing after him like that.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_07_020: quem mandou entregar foi o velho, a Dinarken.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_013_TN10000_08",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_08_003: é a promessa com a redação fixa.",
+  "issues": [
+   {
+    "line_id": "1_013_TN10000_08_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: こちらこそ: \"And I on you\" soa traduzido. Sugestão: Likewise.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_013_TN10000_08_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"liners\" é navio moderno; 定期船 é a linha regular. Sugestão: We'll travel along the highroad, looking for Aimel as we go. It should be quite a way to a port town with regular sailings, right?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_278_RD04200_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_278_RD04200_01_001: placa: oeste Phildin, leste Tibri, 384 milo, com os códigos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_279_RD06100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_279_RD06100_01_005: baús dos itens 447 e 542, redação fixa com os códigos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_285_RD05100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_285_RD05100_01_005: baús dos itens 258 e 388, redação fixa com os códigos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_287_CV02200_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_287_CV02200_01_002: baú do item 389 com o aviso de inventário cheio.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_288_CV02100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_288_CV02100_01_001: dinheiro achado, com {NUM} no lugar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_201_CV16000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_201_CV16000_01_008: baús dos itens 261, 536 e 398, redação fixa.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_07_001: Avin responde que nunca ouviu falar do nome que Douglas acabou de dar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_08",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_08_007: \"face my master in his grave\" é 申しわけが立たん.",
+  "issues": [
+   {
+    "line_id": "1_055_TN12010_08_038",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote com outro inglês. Sugestão: We'll stay the night",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_289_CV16200_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_289_CV16200_01_007: o plano de ataque de Douglas, sem dar chance de revide.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_205_RD13000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_205_RD13000_01_004: a recusa de Douglas de entrar na caverna mantém a voz solta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_202_CV16100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_202_CV16100_01_009: o capanga esquece o nome da Cabeza: \"Cabe... whatchamacallit\".",
+  "issues": [
+   {
+    "line_id": "1_202_CV16100_01_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos. Sugestão: Y-You're...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_202_CV16100_01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos. Sugestão: So you lot were Shamshir Gang... Pulling petty thefts in a place like this!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_202_CV16100_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_202_CV16100_02_015: \"Since I'm putting you out\" é 迷惑ついでに.",
+  "issues": [
+   {
+    "line_id": "1_202_CV16100_02_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"guys\" como plural de adultos. Sugestão: Still, I never figured this bunch for leftovers from the Shamshir Gang.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_055_TN12010_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_01_025: confirma que a doutora é a segunda Dr. Bandol, sem adiantar antes.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_02_021: \"And that being so\" é a fórmula já aprovada de Calamus.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_03_009: \"stuck already\" é 煮詰まる no sentido de emperrado.",
+  "issues": [
+   {
+    "line_id": "1_055_TN12010_03_002",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: おっさん para Jamaney é \"old guy\", nunca \"Mister\". Sugestão: Oh. It's that old guy, Jamaney.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_03_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: おっさん para Jamaney é \"old guy\". Sugestão: Who's this old guy?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_055_TN12010_03_037",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: Well, hello there, welcome! It's the raffle, fifty roze a go!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_174_TN12100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_174_TN12100_01_028: vitória por decisão dos juízes, 判定勝ち.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_055_TN12010_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_055_TN12010_04_003: não revela o sexo da doutora.",
+  "issues": [
+   {
+    "line_id": "1_055_TN12010_04_006",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 福引き é \"raffle\". Sugestão: Well, hello there, welcome! It's the raffle, fifty roze a go!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
