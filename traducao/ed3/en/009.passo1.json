@@ -1,0 +1,844 @@
+[
+ {
+  "scene_id": "c2_029_ev02",
+  "summary": "Julio and Chris take Meyer's double-or-nothing; the ball lands on zero and they learn they owe 2,000,000 pia.",
+  "tone_profile": "comic swindle",
+  "beats": [
+   {
+    "start_line_id": "c2_029_ev02_001",
+    "end_line_id": "c2_029_ev02_040",
+    "mood": "cheerful bet turns to shock",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The gold coin is worth 1000 pia",
+   "zero pays the house 1000 times",
+   "1000 doubled, then times 1000, is 2,000,000",
+   "Meyer's silky politeness while he does it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_029_ev02_003",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "even losing, it's money won from Meyer",
+    "subtext": "reassuring",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_029_ev02_026",
+    "resolved_subject": "the children",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "stake doubled then times 1000",
+    "subtext": "cold politeness",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_029_ev02_040",
+    "resolved_subject": "Meyer",
+    "addressee": "the children",
+    "register_level": "casual",
+    "idiom_or_pun": "左うちわ: living in clover",
+    "subtext": "gloating under polite speech",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_029_ev03",
+  "summary": "Meyer demands payment, bouncers strip them of money and dagger, Roulet faces the bouncer down and sends them to the inn.",
+  "tone_profile": "scare, then steel, then banter",
+  "beats": [
+   {
+    "start_line_id": "c2_029_ev03_001",
+    "end_line_id": "c2_029_ev03_036",
+    "mood": "threat and rescue",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi is strong against monsters but folds before a man like this",
+   "Roulet's one cold moment",
+   "how he will fix it is a secret"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_029_ev03_022",
+    "resolved_subject": "Roulet",
+    "addressee": "bouncer",
+    "register_level": "casual",
+    "idiom_or_pun": "これが最後じゃ",
+    "subtext": "ice cold threat",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_029_np",
+  "summary": "Roulet keeps winning; Ribale cannot stop first and fears ruin.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_029_np_001",
+    "end_line_id": "c2_029_np_011",
+    "mood": "light",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ribale invited Roulet upstairs so cannot quit",
+   "about 50000 pia won",
+   "Red: no kinship word"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_074_ev",
+  "summary": "On the coast road to Bolt; Alf wants to stay back, Julio and Lodi keep going.",
+  "tone_profile": "travel talk",
+  "beats": [
+   {
+    "start_line_id": "c2_074_ev_001",
+    "end_line_id": "c2_074_ev_004",
+    "mood": "calm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not expose Alf as king"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_076_ev02",
+  "summary": "Empty road; Julio wonders how Ambisch knew of the prophecy; Lodi has a secret plan.",
+  "tone_profile": "thoughtful then eager",
+  "beats": [
+   {
+    "start_line_id": "c2_076_ev02_001",
+    "end_line_id": "c2_076_ev02_019",
+    "mood": "walking talk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The prophecy only says mountains cross the sea",
+   "linking it to Galga took the magic mirror",
+   "Lodi does not reveal the plan"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_076_ev01",
+  "summary": "A soldier blocks Bolt; the ring Alf left shows the royal crest of Amdera and the kids are arrested as thieves.",
+  "tone_profile": "comic reversal",
+  "beats": [
+   {
+    "start_line_id": "c2_076_ev01_001",
+    "end_line_id": "c2_076_ev01_034",
+    "mood": "boast then arrest",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Crest of the royal house of Amdera",
+   "Alf's rank not stated",
+   "the ring was left by Alf"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_027_ev01",
+  "summary": "Roulet returns money and dagger, explains the magnet ball, repays Kratan, who tips them about an old woman who met the White Witch.",
+  "tone_profile": "warm relief",
+  "beats": [
+   {
+    "start_line_id": "c2_027_ev01_001",
+    "end_line_id": "c2_027_ev01_040",
+    "mood": "inn chat",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Meyer swapped in a magnetic ball",
+   "Kratan lost 300 pia",
+   "the old woman lives off the road to the slums by the poison marsh",
+   "Kratan's variant lines for when they already met Granny Croix"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_027_ev01_009",
+    "resolved_subject": "Meyer",
+    "addressee": "the children",
+    "register_level": "casual",
+    "idiom_or_pun": "ケツが青い: still wet behind the ears",
+    "subtext": "teasing lecture",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_027_ev01_017",
+    "resolved_subject": "Roulet",
+    "addressee": "the children",
+    "register_level": "casual",
+    "idiom_or_pun": "荷物を整理する: make room in the bags",
+    "subtext": "put them away safely",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_027_ev01_020",
+    "resolved_subject": "Roulet",
+    "addressee": "to himself",
+    "register_level": "casual",
+    "idiom_or_pun": "しかたないのぅ",
+    "subtext": "grudging kindness",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_027_ev01_040",
+    "resolved_subject": "Kratan",
+    "addressee": "innkeeper",
+    "register_level": "casual",
+    "idiom_or_pun": "はい、宿代",
+    "subtext": "pays his bill",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_027_ev02",
+  "summary": "Roulet explains he knows Baron and asks for help carrying loads; later Roulet and Baron rejoice over life stirring in Darts.",
+  "tone_profile": "friendly, then moved",
+  "beats": [
+   {
+    "start_line_id": "c2_027_ev02_001",
+    "end_line_id": "c2_027_ev02_040",
+    "mood": "request, then quiet hope",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Baron is the boss around here, the prime minister",
+   "Roulet leaves penniless",
+   "the lentils are near"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_027_ev02_040",
+    "resolved_subject": "change",
+    "addressee": "Roulet",
+    "register_level": "casual",
+    "idiom_or_pun": "一夕一朝 (garbled 一朝一夕): overnight",
+    "subtext": "patience",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_027_ev03",
+  "summary": "Roulet and Baron part; Polare advises waiting indoors.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c2_027_ev03_001",
+    "end_line_id": "c2_027_ev03_005",
+    "mood": "farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Roulet will not give up",
+   "Red worries (called son in Japanese)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_027_ev03_002",
+    "resolved_subject": "Red",
+    "addressee": "Roulet",
+    "register_level": "casual",
+    "idiom_or_pun": "息子 (grandson per elsewhere)",
+    "subtext": "Red will worry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_027_np",
+  "summary": "Inn blocks: Kratan was cheated too; Polare reassures.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c2_027_np_001",
+    "end_line_id": "c2_027_np_007",
+    "mood": "waiting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kratan lost at the same upstairs casino"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_083_ev01",
+  "summary": "Arrested kids are brought before Alf, who is King Alfred; Chris scolds him anyway.",
+  "tone_profile": "reveal, comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_083_ev01_001",
+    "end_line_id": "c2_083_ev01_033",
+    "mood": "shock then scolding",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "REVEAL: Alf is King Alfred",
+   "Lodi turns stiff",
+   "Chris stays irreverent",
+   "ring was thanks"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_030_np",
+  "summary": "Casino staff turn servile after losing to Roulet.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_030_np_001",
+    "end_line_id": "c2_030_np_012",
+    "mood": "groveling",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ribale does not want to play Roulet again",
+   "zero paying absurd multiples is being reviewed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_083_ev02",
+  "summary": "Alfred explains, returns the ring, orders the children to leave; Chris bargains and wins.",
+  "tone_profile": "warm, then stubborn",
+  "beats": [
+   {
+    "start_line_id": "c2_083_ev02_001",
+    "end_line_id": "c2_083_ev02_040",
+    "mood": "explanation then bargaining",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Alfred wanted to see them again",
+   "asks to stay Alf",
+   "Julio and Chris must not fight",
+   "Alf loses the staring contest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_083_ev02_013",
+    "resolved_subject": "Lodi",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "ガクッ: slapstick slump",
+    "subtext": "Chris kept calling the king Alf",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_083_ev02_038",
+    "resolved_subject": "Alfred",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "たじ: cornered, flinching",
+    "subtext": "he is losing the stare",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_083_ev03",
+  "summary": "Morrison questions, Alfred gives in; Bolt weapon shop and Chapel.",
+  "tone_profile": "routine",
+  "beats": [
+   {
+    "start_line_id": "c2_083_ev03_001",
+    "end_line_id": "c2_083_ev03_020",
+    "mood": "shop talk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Alf's tent is the easternmost",
+   "kids must not leave town"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_083_np",
+  "summary": "Bolt before battle: traders, inn keepers and fishermen worry or profit.",
+  "tone_profile": "uneasy, wry",
+  "beats": [
+   {
+    "start_line_id": "c2_083_np_001",
+    "end_line_id": "c2_083_np_021",
+    "mood": "townsfolk chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gerd's prophecies have all come true so far",
+   "Galga still asleep on Lop Island"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_031_ev01",
+  "summary": "Two Darts children caught peeking at Baron's mansion.",
+  "tone_profile": "shy, defensive",
+  "beats": [
+   {
+    "start_line_id": "c2_031_ev01_001",
+    "end_line_id": "c2_031_ev01_021",
+    "mood": "nervous",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Children resent being looked at as thieves though Darts is poor"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_084_ev",
+  "summary": "Soldier asks kids to stay in town; shop menus.",
+  "tone_profile": "routine",
+  "beats": [
+   {
+    "start_line_id": "c2_084_ev_001",
+    "end_line_id": "c2_084_ev_017",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same shop lines as before"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_087_ev",
+  "summary": "Elegare's item shop menu.",
+  "tone_profile": "routine",
+  "beats": [
+   {
+    "start_line_id": "c2_087_ev_001",
+    "end_line_id": "c2_087_ev_011",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stock shop phrases"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_088_ev",
+  "summary": "Same shop menu again.",
+  "tone_profile": "routine",
+  "beats": [
+   {
+    "start_line_id": "c2_088_ev_001",
+    "end_line_id": "c2_088_ev_011",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Identical English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_002_ev",
+  "summary": "Same shop menu again.",
+  "tone_profile": "routine",
+  "beats": [
+   {
+    "start_line_id": "c3_002_ev_001",
+    "end_line_id": "c3_002_ev_011",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Identical English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_087_np",
+  "summary": "Fishermen barred from sea grumble.",
+  "tone_profile": "gruff, wistful",
+  "beats": [
+   {
+    "start_line_id": "c2_087_np_001",
+    "end_line_id": "c2_087_np_014",
+    "mood": "chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "King's order keeps boats in",
+   "they deny being afraid"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_031_ev02",
+  "summary": "A soldier accuses the children; Chris scolds him until he cries; goodbyes.",
+  "tone_profile": "comic indignation",
+  "beats": [
+   {
+    "start_line_id": "c2_031_ev02_001",
+    "end_line_id": "c2_031_ev02_040",
+    "mood": "scolding then softness",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris was too harsh",
+   "Julio only echoed her",
+   "Baron is President of Chanom in the soldier's mouth"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_089_ev",
+  "summary": "Recap: Gerd's road of lights; decoy fires to lead Galga.",
+  "tone_profile": "strategy",
+  "beats": [
+   {
+    "start_line_id": "c2_089_ev_001",
+    "end_line_id": "c2_089_ev_014",
+    "mood": "explaining",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Fixed phrase Make a road of lights, and show the way",
+   "destination not yet said"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_089_np01",
+  "summary": "Soldiers admire Magisa; she tells of meeting Gerd at five.",
+  "tone_profile": "admiring, then tender",
+  "beats": [
+   {
+    "start_line_id": "c2_089_np01_001",
+    "end_line_id": "c2_089_np01_036",
+    "mood": "gossip then meeting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Magisa was five",
+   "Gerd taught attitude more than spells",
+   "her direct master is Morrison, the king's butler"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_089_np02",
+  "summary": "Cando teacher; Alfred and Morrison greet the kids before the fight.",
+  "tone_profile": "warm, serious",
+  "beats": [
+   {
+    "start_line_id": "c2_089_np02_001",
+    "end_line_id": "c2_089_np02_023",
+    "mood": "reunion",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kids must not fight",
+   "Menarth materials arrived in time",
+   "no time for goodbyes at Tyuyell"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_090_np",
+  "summary": "Line up to hear the king's speech.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c2_090_np_001",
+    "end_line_id": "c2_090_np_017",
+    "mood": "waiting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The fate of the world rides on this"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_031_ev03",
+  "summary": "The children hide as someone comes.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "c2_031_ev03_001",
+    "end_line_id": "c2_031_ev03_002",
+    "mood": "whisper",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chisel tells him to keep quiet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_031_ev03_001",
+    "resolved_subject": "someone",
+    "addressee": "Chisel",
+    "register_level": "casual",
+    "idiom_or_pun": "お姉ちゃん to an older girl",
+    "subtext": "not stated to be his sister",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_090_ev",
+  "summary": "Alfred's three-stage plan; Galga moves; Lodi insists on fighting; Chris refuses to stay.",
+  "tone_profile": "military, then stubborn",
+  "beats": [
+   {
+    "start_line_id": "c2_090_ev_001",
+    "end_line_id": "c2_090_ev_039",
+    "mood": "speech, alarm, defiance",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stage 1 fires steer Galga per Gerd",
+   "stage 2 Magisa cuts retreat in the eastern valley",
+   "stage 3 net and all-out attack",
+   "do not throw your life away"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_091_ev",
+  "summary": "Warnings not to go further.",
+  "tone_profile": "cautious",
+  "beats": [
+   {
+    "start_line_id": "c2_091_ev_001",
+    "end_line_id": "c2_091_ev_003",
+    "mood": "block",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Monsters worse than between the bridge and Bolt"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_091_np",
+  "summary": "Bolt during operation.",
+  "tone_profile": "busy",
+  "beats": [
+   {
+    "start_line_id": "c2_091_np_001",
+    "end_line_id": "c2_091_np_008",
+    "mood": "short",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Cando teacher stays while soldiers do"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_093_ev",
+  "summary": "Lookout: no sign of Galga.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c2_093_ev_001",
+    "end_line_id": "c2_093_ev_008",
+    "mood": "watching",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris bluffs that the king allowed it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_108_np",
+  "summary": "Soldiers and the big net at the gorge.",
+  "tone_profile": "nervous humor",
+  "beats": [
+   {
+    "start_line_id": "c2_108_np_001",
+    "end_line_id": "c2_108_np_013",
+    "mood": "chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Galga about 80 milo",
+   "whale boast"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_108_np_003",
+    "resolved_subject": "soldier",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "武者ぶるい: shivering with battle eagerness",
+    "subtext": "hiding fear",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_032_ev01",
+  "summary": "Baron reveals Roulet spends all winnings on lentil seed for Darts.",
+  "tone_profile": "moved, warm",
+  "beats": [
+   {
+    "start_line_id": "c2_032_ev01_001",
+    "end_line_id": "c2_032_ev01_040",
+    "mood": "reveal then errand",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Roulet keeps nothing",
+   "Darts has not sown yet",
+   "open help makes them close up",
+   "casino policy widened the gap"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_088_np",
+  "summary": "Galga appears; townsfolk and Alfred.",
+  "tone_profile": "fear, resolve",
+  "beats": [
+   {
+    "start_line_id": "c2_088_np_001",
+    "end_line_id": "c2_088_np_011",
+    "mood": "chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Alfred reassures"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_084_np",
+  "summary": "Battle starts; townsfolk address the king.",
+  "tone_profile": "hope, fear",
+  "beats": [
+   {
+    "start_line_id": "c2_084_np_001",
+    "end_line_id": "c2_084_np_017",
+    "mood": "chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Magisa is the hope",
+   "Alfred won't let Nelva repeat"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_032_ev02",
+  "summary": "Loading lentil sacks.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c2_032_ev02_001",
+    "end_line_id": "c2_032_ev02_009",
+    "mood": "menu",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Sack counts one two three"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_096_np",
+  "summary": "Soldiers explain the fire road into the valley.",
+  "tone_profile": "confident",
+  "beats": [
+   {
+    "start_line_id": "c2_096_np_001",
+    "end_line_id": "c2_096_np_004",
+    "mood": "explaining",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Galga follows flame",
+   "dead end valley"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_109_ev01",
+  "summary": "Galga will not land; Chris proposes Julio as bait.",
+  "tone_profile": "comic crisis",
+  "beats": [
+   {
+    "start_line_id": "c2_109_ev01_001",
+    "end_line_id": "c2_109_ev01_037",
+    "mood": "plan then protest",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Galga reacts to torches but stays offshore",
+   "the chance to shed Crybaby Julio"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_109_ev02",
+  "summary": "Julio agrees; Morrison asks not to disturb Magisa.",
+  "tone_profile": "nervous",
+  "beats": [
+   {
+    "start_line_id": "c2_109_ev02_001",
+    "end_line_id": "c2_109_ev02_007",
+    "mood": "resolve",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Valley has a way up for humans only",
+   "Magisa is the trump card"
+  ],
+  "cjk_notes": []
+ }
+]

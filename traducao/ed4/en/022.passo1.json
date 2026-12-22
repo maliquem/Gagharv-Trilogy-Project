@@ -1,0 +1,957 @@
+[
+ {
+  "scene_id": "2_119_TN20005_07",
+  "summary": "Leytol wakes and says the moth is Idun, corrupted with the Book of Life by a silver-haired man. The powder keeps him from opening the shrine and Lutice cannot purify so much.",
+  "tone_profile": "Urgent, then stuck",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_07_001",
+    "end_line_id": "2_119_TN20005_07_012",
+    "mood": "waking, questions",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_119_TN20005_07_013",
+    "end_line_id": "2_119_TN20005_07_030",
+    "mood": "plan that hits a wall",
+    "pacing_hint": "quickening"
+   }
+  ],
+  "invariants": [
+   "The attacker is only 'a silver-haired man'; no one knows who he is",
+   "Leytol cannot use his power after breathing the powder"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_07_025",
+    "resolved_subject": "Leytol's answer",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "それが",
+    "subtext": "reluctant bad news",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_08",
+  "summary": "Avin thinks of Meefa; they descend, fetch Alchem and the creatures, and the air clears.",
+  "tone_profile": "Spark of hope, then cute comedy",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_08_001",
+    "end_line_id": "2_119_TN20005_08_020",
+    "mood": "idea and departure",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_119_TN20005_08_021",
+    "end_line_id": "2_119_TN20005_08_037",
+    "mood": "relief, affection",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The girl who talks to Meefa is not named by Avin here",
+   "Meefa are sacred beasts of the Spirit Goddess"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_08_008",
+    "resolved_subject": "Meefa",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "やたらと高い毛皮",
+    "subtext": "Lucias knows them as pricey pelts",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_119_TN20005_08_022",
+    "resolved_subject": "the little creatures",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "チビちゃん",
+    "subtext": "fond nickname",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_10",
+  "summary": "Arrival in New Bornn: Lucias and Alchem find they both know Douglas; directions; Lucias recalls a retired senior adventurer she does not name; detour warnings.",
+  "tone_profile": "Travel talk",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_10_001",
+    "end_line_id": "2_125_TN13005_10_024",
+    "mood": "small talk, plans",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_125_TN13005_10_025",
+    "end_line_id": "2_125_TN13005_10_040",
+    "mood": "reminders",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Hilt is not named by Lucias",
+   "Lucias and Douglas share a sword teacher"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_10_003",
+    "resolved_subject": "Lucias",
+    "addressee": "Alchem",
+    "register_level": "dry",
+    "idiom_or_pun": "クサレ縁",
+    "subtext": "tie she can't shake",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_10_018",
+    "resolved_subject": "the retired man",
+    "addressee": "herself",
+    "register_level": "dry",
+    "idiom_or_pun": "彼",
+    "subtext": "someone she owes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_01",
+  "summary": "Caraba worries over Idun; Avin arrives at his house, greets Alchem, introduces Lutice and Lucias and explains.",
+  "tone_profile": "Warm reunion under strain",
+  "beats": [
+   {
+    "start_line_id": "2_124_TN16005_01_001",
+    "end_line_id": "2_124_TN16005_01_009",
+    "mood": "concern, rest offer",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_124_TN16005_01_010",
+    "end_line_id": "2_124_TN16005_01_032",
+    "mood": "greetings, then bad news",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Alchem guesses Lutice might be Aimel",
+   "Alchem asks about Aimel and Myle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_124_TN16005_01_020",
+    "resolved_subject": "Alchem guesses",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "ひょっとして",
+    "subtext": "hopeful mistake",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_02",
+  "summary": "Caraba and Alchem take in the news about Myle; Alchem asks to help; Avin is harsh on purpose; Lucias calls it out and Lutice sides with Alchem.",
+  "tone_profile": "Grief held back, then a push and pull",
+  "beats": [
+   {
+    "start_line_id": "2_124_TN16005_02_001",
+    "end_line_id": "2_124_TN16005_02_009",
+    "mood": "mourning, mission",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "2_124_TN16005_02_010",
+    "end_line_id": "2_124_TN16005_02_036",
+    "mood": "refusal and reversal",
+    "pacing_hint": "firm"
+   }
+  ],
+  "invariants": [
+   "Do not say more about Myle than the text: no death word here",
+   "Avin's harshness is protective"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_124_TN16005_02_002",
+    "resolved_subject": "Caraba",
+    "addressee": "himself",
+    "register_level": "old man",
+    "idiom_or_pun": "バルドゥスはおらぬ",
+    "subtext": "fixed line, in earnest",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_124_TN16005_02_033",
+    "resolved_subject": "Lutice understands",
+    "addressee": "herself",
+    "register_level": "wry",
+    "idiom_or_pun": "なるほどね",
+    "subtext": "she sees through Avin",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_03",
+  "summary": "Avin gives in; Alchem calls the Meefa to clear Garden Hill and joins.",
+  "tone_profile": "Light, warm",
+  "beats": [
+   {
+    "start_line_id": "2_124_TN16005_03_001",
+    "end_line_id": "2_124_TN16005_03_008",
+    "mood": "teasing surrender",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "2_124_TN16005_03_009",
+    "end_line_id": "2_124_TN16005_03_027",
+    "mood": "calling Meefa, leaving",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Meefa take the animal trails and arrive first",
+   "Avin agrees only as far as Garden Hill"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_124_TN16005_03_002",
+    "resolved_subject": "Avin's lot",
+    "addressee": "Avin",
+    "register_level": "folksy",
+    "idiom_or_pun": "男はつらい",
+    "subtext": "teasing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_155_TN24001_01",
+  "summary": "Monsters overrun Gear; a masked man summons them with the stolen Book of Life; the gatekeepers send the party to the factory.",
+  "tone_profile": "Action, urgent",
+  "beats": [
+   {
+    "start_line_id": "1_155_TN24001_01_001",
+    "end_line_id": "1_155_TN24001_01_017",
+    "mood": "attack",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_155_TN24001_01_018",
+    "end_line_id": "1_155_TN24001_01_035",
+    "mood": "masked man, wounded guards",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_155_TN24001_01_036",
+    "end_line_id": "1_155_TN24001_01_040",
+    "mood": "aftermath",
+    "pacing_hint": "steadier"
+   }
+  ],
+  "invariants": [
+   "Rael lost the Book of Life to the masked man",
+   "The fat mage-like man is not identified"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_184_RD12305_01",
+  "summary": "Alchem and Lucias point out the wrong way near the Golda Cave signpost.",
+  "tone_profile": "Plain directions",
+  "beats": [
+   {
+    "start_line_id": "2_184_RD12305_01_001",
+    "end_line_id": "2_184_RD12305_01_005",
+    "mood": "wrong turn",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Head south to the Arte Road"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_189_RD11105_01",
+  "summary": "At the fork they choose the way to Garden Hill; no time to go back to Gear.",
+  "tone_profile": "Plain directions",
+  "beats": [
+   {
+    "start_line_id": "2_189_RD11105_01_001",
+    "end_line_id": "2_189_RD11105_01_010",
+    "mood": "route",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "West is Garden Hill; Alchem lives in Echo Woods"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_190_RD11205_01",
+  "summary": "Money and empty chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_190_RD11205_01_001",
+    "end_line_id": "2_190_RD11205_01_002",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_191_RD11305_01",
+  "summary": "Signpost.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_191_RD11305_01_001",
+    "end_line_id": "2_191_RD11305_01_001",
+    "mood": "sign",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_155_TN24001_02",
+  "summary": "Urgent cries: get to the factory; signposts.",
+  "tone_profile": "Urgent",
+  "beats": [
+   {
+    "start_line_id": "1_155_TN24001_02_001",
+    "end_line_id": "1_155_TN24001_02_007",
+    "mood": "hurry",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_155_TN24001_02_008",
+    "end_line_id": "1_155_TN24001_02_009",
+    "mood": "signs",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Myle worries for Luca at the factory"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_02",
+  "summary": "The air is clean; elder, Leytol and Granny Koppel thank and chat; Koppel describes Garden Hill.",
+  "tone_profile": "Relief, folksy",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_02_001",
+    "end_line_id": "2_119_TN20005_02_007",
+    "mood": "rest and farewells",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "2_119_TN20005_02_008",
+    "end_line_id": "2_119_TN20005_02_019",
+    "mood": "thanks, Alchem shy",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_119_TN20005_02_020",
+    "end_line_id": "2_119_TN20005_02_033",
+    "mood": "village lore",
+    "pacing_hint": "leisurely"
+   }
+  ],
+  "invariants": [
+   "Meefa called Idun's messenger by Koppel is her guess",
+   "Ruins date from the age of the old gods"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_02_024",
+    "resolved_subject": "Koppel",
+    "addressee": "herself",
+    "register_level": "old",
+    "idiom_or_pun": "眠い",
+    "subtext": "powder drowsiness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_03",
+  "summary": "Weaponsmith and Yanut during and after the powder; elevator talk.",
+  "tone_profile": "Drowsy, then comic",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_03_001",
+    "end_line_id": "2_119_TN20005_03_009",
+    "mood": "powder and thanks",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "2_119_TN20005_03_010",
+    "end_line_id": "2_119_TN20005_03_021",
+    "mood": "Yanut and elevator",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "2_119_TN20005_03_022",
+    "end_line_id": "2_119_TN20005_03_030",
+    "mood": "the climb was for nothing",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "The party climbed on foot while an elevator exists",
+   "The attacker of Leytol must be highly skilled"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_04",
+  "summary": "Children and shopkeepers; a silver-haired stranger was seen.",
+  "tone_profile": "Village chatter",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_04_001",
+    "end_line_id": "2_119_TN20005_04_017",
+    "mood": "Yuta",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "2_119_TN20005_04_018",
+    "end_line_id": "2_119_TN20005_04_030",
+    "mood": "shops",
+    "pacing_hint": "homey"
+   },
+   {
+    "start_line_id": "2_119_TN20005_04_031",
+    "end_line_id": "2_119_TN20005_04_034",
+    "mood": "Meefa",
+    "pacing_hint": "cute"
+   }
+  ],
+  "invariants": [
+   "The silver-haired man is not identified",
+   "Yanut's brother is friends with Leytol"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_04_003",
+    "resolved_subject": "Yuta smelled it",
+    "addressee": "self",
+    "register_level": "child",
+    "idiom_or_pun": "コイツ",
+    "subtext": "a Meefa or plant he sniffed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_119_TN20005_04_007",
+    "resolved_subject": "Yuta's big brother",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "うちの兄ちゃん",
+    "subtext": "his own brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_05",
+  "summary": "Meefa gives Alchem a book; shop lines.",
+  "tone_profile": "Cute, then stock",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_05_001",
+    "end_line_id": "2_119_TN20005_05_011",
+    "mood": "gift",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_119_TN20005_05_012",
+    "end_line_id": "2_119_TN20005_05_035",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Stock shop lines identical to other towns"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_182_RD12105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_182_RD12105_01_001",
+    "end_line_id": "2_182_RD12105_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_183_RD12205_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_183_RD12205_01_001",
+    "end_line_id": "2_183_RD12205_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_09",
+  "summary": "Clean air; Leytol will open the shrine. Later: thanks, the attacker's power, next goal Nephthys near Avin's village, a stop at the convent.",
+  "tone_profile": "Relief and resolve",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_09_001",
+    "end_line_id": "2_119_TN20005_09_018",
+    "mood": "back to elder",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_119_TN20005_09_019",
+    "end_line_id": "2_119_TN20005_09_039",
+    "mood": "aftermath and next goal",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Attacker unidentified; compared to the Three Sages",
+   "Next shrine is Nephthys"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_09_028",
+    "resolved_subject": "the culprit",
+    "addressee": "party",
+    "register_level": "dry",
+    "idiom_or_pun": "コソコソ",
+    "subtext": "Lucias smells a scheme",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_292_RD23105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_292_RD23105_01_001",
+    "end_line_id": "2_292_RD23105_01_003",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Keep codes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_133_TN22005_01",
+  "summary": "In Idun's shrine the moth puts them to sleep and the Meefa wake them; they press on.",
+  "tone_profile": "Danger, then cute rescue",
+  "beats": [
+   {
+    "start_line_id": "2_133_TN22005_01_001",
+    "end_line_id": "2_133_TN22005_01_008",
+    "mood": "entry, chests",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "2_133_TN22005_01_009",
+    "end_line_id": "2_133_TN22005_01_019",
+    "mood": "moth attack",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "2_133_TN22005_01_020",
+    "end_line_id": "2_133_TN22005_01_032",
+    "mood": "Meefa",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "The voices 017-018 are Meefa",
+   "The moth goes further in"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_156_TN25001_01",
+  "summary": "Townspeople after the attack, each with their own worry or joke.",
+  "tone_profile": "Mixed comedy and worry",
+  "beats": [
+   {
+    "start_line_id": "1_156_TN25001_01_001",
+    "end_line_id": "1_156_TN25001_01_013",
+    "mood": "matchmaking, bar, diner",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_156_TN25001_01_014",
+    "end_line_id": "1_156_TN25001_01_026",
+    "mood": "Magot",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_156_TN25001_01_027",
+    "end_line_id": "1_156_TN25001_01_037",
+    "mood": "shops and families",
+    "pacing_hint": "worried"
+   }
+  ],
+  "invariants": [
+   "Faye's father has not come home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_156_TN25001_01_023",
+    "resolved_subject": "Magot",
+    "addressee": "Avin",
+    "register_level": "childish",
+    "idiom_or_pun": "おいらほどじゃない",
+    "subtext": "Rael brags",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_134_TN23005_01",
+  "summary": "They free Idun; she gives Derebra, the right arm, and the power to call her kin.",
+  "tone_profile": "Solemn, then warm",
+  "beats": [
+   {
+    "start_line_id": "2_134_TN23005_01_001",
+    "end_line_id": "2_134_TN23005_01_007",
+    "mood": "corrupted spirit",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "2_134_TN23005_01_008",
+    "end_line_id": "2_134_TN23005_01_020",
+    "mood": "divine gift",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_134_TN23005_01_021",
+    "end_line_id": "2_134_TN23005_01_029",
+    "mood": "explanations",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Fixed epithet: the one who takes wing, who cleanses all life",
+   "Derebra is the right arm, valiant and bold"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_156_TN25001_02",
+  "summary": "Frightened families and the Guildmaster ask for help.",
+  "tone_profile": "Worry with comedy",
+  "beats": [
+   {
+    "start_line_id": "1_156_TN25001_02_001",
+    "end_line_id": "1_156_TN25001_02_015",
+    "mood": "families",
+    "pacing_hint": "anxious"
+   },
+   {
+    "start_line_id": "1_156_TN25001_02_016",
+    "end_line_id": "1_156_TN25001_02_020",
+    "mood": "magic and machines",
+    "pacing_hint": "thoughtful"
+   },
+   {
+    "start_line_id": "1_156_TN25001_02_021",
+    "end_line_id": "1_156_TN25001_02_035",
+    "mood": "guild and shop",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Max is away on a job"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_156_TN25001_02_005",
+    "resolved_subject": "Cecile",
+    "addressee": "monsters",
+    "register_level": "polite",
+    "idiom_or_pun": "許せません",
+    "subtext": "quiet fury over dinner",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_122_TN21015_02",
+  "summary": "Leytol thanks them; the shrine inscription.",
+  "tone_profile": "Calm, solemn",
+  "beats": [
+   {
+    "start_line_id": "2_122_TN21015_02_001",
+    "end_line_id": "2_122_TN21015_02_005",
+    "mood": "thanks",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "2_122_TN21015_02_006",
+    "end_line_id": "2_122_TN21015_02_007",
+    "mood": "inscription",
+    "pacing_hint": "verse"
+   }
+  ],
+  "invariants": [
+   "Inscription uses the fixed wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_156_TN25001_03",
+  "summary": "Shop and inn lines.",
+  "tone_profile": "Stock",
+  "beats": [
+   {
+    "start_line_id": "1_156_TN25001_03_001",
+    "end_line_id": "1_156_TN25001_03_027",
+    "mood": "shops",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Stock lines identical"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_10",
+  "summary": "Farewells; Alchem talks of Olesia and Avin's childhood, Lutice is quietly put out; directions.",
+  "tone_profile": "Warm, a little jealous",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_10_001",
+    "end_line_id": "2_119_TN20005_10_014",
+    "mood": "teasing",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_119_TN20005_10_015",
+    "end_line_id": "2_119_TN20005_10_023",
+    "mood": "farewells",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_119_TN20005_10_024",
+    "end_line_id": "2_119_TN20005_10_035",
+    "mood": "reminders",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Lutice's jealousy stays unspoken",
+   "Lutice mentions a boxed lunch entrusted to them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_10_033",
+    "resolved_subject": "party is carrying a lunch",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "お弁当もあずかってる",
+    "subtext": "errand to deliver",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_01",
+  "summary": "Mayor Leblanc: royal army hunt, the convent attack, hooded men on the Saint's Road.",
+  "tone_profile": "Civic, warm",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_01_001",
+    "end_line_id": "2_125_TN13005_01_014",
+    "mood": "news",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_125_TN13005_01_015",
+    "end_line_id": "2_125_TN13005_01_040",
+    "mood": "convent and safety",
+    "pacing_hint": "concerned"
+   }
+  ],
+  "invariants": [
+   "Lucias guards the convent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_01_034",
+    "resolved_subject": "the hooded men",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "大神官みたいな俗物",
+    "subtext": "jab at the High Priest",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_297_RD15105_01",
+  "summary": "A sickly sweet rotten smell warns of trouble.",
+  "tone_profile": "Uneasy",
+  "beats": [
+   {
+    "start_line_id": "2_297_RD15105_01_001",
+    "end_line_id": "2_297_RD15105_01_006",
+    "mood": "omen",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Do not explain the smell"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_125_TN13005_02",
+  "summary": "Mayor, guildmaster and Polna on monsters and the convent.",
+  "tone_profile": "Town talk",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_02_001",
+    "end_line_id": "2_125_TN13005_02_023",
+    "mood": "guild",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_125_TN13005_02_024",
+    "end_line_id": "2_125_TN13005_02_028",
+    "mood": "Polna",
+    "pacing_hint": "homey"
+   }
+  ],
+  "invariants": [
+   "Sapphire Eye guards the convent"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_125_TN13005_03",
+  "summary": "Rob, Alchem and old Giron.",
+  "tone_profile": "Plain, then comic",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_03_001",
+    "end_line_id": "2_125_TN13005_03_015",
+    "mood": "hunter",
+    "pacing_hint": "sincere"
+   },
+   {
+    "start_line_id": "2_125_TN13005_03_016",
+    "end_line_id": "2_125_TN13005_03_028",
+    "mood": "Giron",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "Rob hunts as atonement and repayment",
+   "Durga approves hunting for life"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_03_016",
+    "resolved_subject": "General Diren",
+    "addressee": "party",
+    "register_level": "old",
+    "idiom_or_pun": "用兵家",
+    "subtext": "praise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_03_009",
+    "resolved_subject": "Rob",
+    "addressee": "Alchem",
+    "register_level": "rough",
+    "idiom_or_pun": "好かねえ",
+    "subtext": "his trade may bother her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_04",
+  "summary": "Reformed poachers Tony and Gratz; Alchem teases Tony.",
+  "tone_profile": "Comic, warm",
+  "beats": [
+   {
+    "start_line_id": "2_125_TN13005_04_001",
+    "end_line_id": "2_125_TN13005_04_016",
+    "mood": "teasing",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "2_125_TN13005_04_017",
+    "end_line_id": "2_125_TN13005_04_031",
+    "mood": "Gratz's ambitions",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Tony still likes easy money but behaves"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_125_TN13005_04_005",
+    "resolved_subject": "Tony",
+    "addressee": "Tony",
+    "register_level": "polite",
+    "idiom_or_pun": "やましい",
+    "subtext": "mock suspicion",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_125_TN13005_04_013",
+    "resolved_subject": "Alchem",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "イイ感じ",
+    "subtext": "compliment",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

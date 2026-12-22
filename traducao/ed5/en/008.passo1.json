@@ -1,0 +1,1146 @@
+[
+ {
+  "scene_id": "c1_m031_04",
+  "summary": "Viento reacts to the Swing Gang: Gilia tips Forte, Donna gossips, the bartender refuses or allows performances depending on the story state.",
+  "tone_profile": "light town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_04_001",
+    "end_line_id": "c1_m031_04_006",
+    "mood": "warm thanks",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c1_m031_04_007",
+    "end_line_id": "c1_m031_04_014",
+    "mood": "gossip",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c1_m031_04_015",
+    "end_line_id": "c1_m031_04_024",
+    "mood": "bartender",
+    "pacing_hint": "matter-of-fact"
+   }
+  ],
+  "invariants": [
+   "The gang kidnapped the Brion mansion maids; their capture news varies with the story state.",
+   "The man with a paunch and the pretty girl are not named."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_04_020",
+    "resolved_subject": "people waiting in the room",
+    "addressee": "the troupe",
+    "register_level": "casual",
+    "idiom_or_pun": "ハラの出た男: a man with a paunch",
+    "subtext": "unnamed on purpose",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_06",
+  "summary": "After the rescue the maids befriend Una, give Forte a book and go picking flowers for Brion's perfume; townspeople chat.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_06_001",
+    "end_line_id": "c1_m031_06_015",
+    "mood": "friendly maids",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c1_m031_06_016",
+    "end_line_id": "c1_m031_06_019",
+    "mood": "townspeople",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The perfume is for Brion to wear at the Rytom Island party.",
+   "Anessa admires Brion."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_06_003",
+    "resolved_subject": "Anessa",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the book is all she can give",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_09",
+  "summary": "McBain credits the flying squirrels; Forte asks Brion for food for them; Brion pledges forest-friendly policy, pays the wage, McBain has the Water stone; Una remembers Leone's crest; Deck bursts in.",
+  "tone_profile": "warm, gracious, comic haggling",
+  "beats": [
+   {
+    "start_line_id": "c1_m031_09_001",
+    "end_line_id": "c1_m031_09_008",
+    "mood": "credit and a request",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c1_m031_09_009",
+    "end_line_id": "c1_m031_09_024",
+    "mood": "forests",
+    "pacing_hint": "thoughtful"
+   },
+   {
+    "start_line_id": "c1_m031_09_025",
+    "end_line_id": "c1_m031_09_036",
+    "mood": "pay and next step",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Squirrels, not McBain, drove off the gang.",
+   "McBain modestly refuses 500 gent because Shao and Rachel slipped away.",
+   "The stone is the Water stone."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m031_09_025",
+    "resolved_subject": "Brion",
+    "addressee": "Forte",
+    "register_level": "genial",
+    "idiom_or_pun": "アルバイト料: pay for the side job",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m031_09_028",
+    "resolved_subject": "McBain",
+    "addressee": "Brion",
+    "register_level": "genial",
+    "idiom_or_pun": "律義: scrupulous",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m050_01",
+  "summary": "Tuning the dripping water in the Water Harp Cave by changing the depth with pebbles.",
+  "tone_profile": "puzzle, light",
+  "beats": [
+   {
+    "start_line_id": "c1_m050_01_001",
+    "end_line_id": "c1_m050_01_013",
+    "mood": "listening",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c1_m050_01_014",
+    "end_line_id": "c1_m050_01_020",
+    "mood": "fixing",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Pitch changes with water depth."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m050_02",
+  "summary": "The riddle on the chest asks for the discord; Forte notices the dripping, Una solves it; the Water stone's inscription warns it is offensive.",
+  "tone_profile": "puzzle turning grave",
+  "beats": [
+   {
+    "start_line_id": "c1_m050_02_001",
+    "end_line_id": "c1_m050_02_013",
+    "mood": "listening",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c1_m050_02_014",
+    "end_line_id": "c1_m050_02_028",
+    "mood": "riddle",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "c1_m050_02_029",
+    "end_line_id": "c1_m050_02_035",
+    "mood": "warning",
+    "pacing_hint": "solemn"
+   }
+  ],
+  "invariants": [
+   "Riddle and inscription use the fixed verse.",
+   "The Water stone is more attack-oriented and dangerous.",
+   "Line 35 is a developer's joke message."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m050_02_035",
+    "resolved_subject": "the engine",
+    "addressee": "developers",
+    "register_level": "debug",
+    "idiom_or_pun": "こんぴゅーたー",
+    "subtext": "joke error, names Ogawa and Endo",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m050_03",
+  "summary": "The water harp rings true and a silly talking chest offers to open.",
+  "tone_profile": "wonder then silliness",
+  "beats": [
+   {
+    "start_line_id": "c1_m050_03_001",
+    "end_line_id": "c1_m050_03_004",
+    "mood": "wonder",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "c1_m050_03_005",
+    "end_line_id": "c1_m050_03_006",
+    "mood": "chest",
+    "pacing_hint": "goofy"
+   }
+  ],
+  "invariants": [
+   "The chest talks in a stretched sing-song."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m032_01",
+  "summary": "Travel hints; Una is glad the kidnapping led to a stone; a flying squirrel wants to join and Jan translates in barks.",
+  "tone_profile": "friendly road banter",
+  "beats": [
+   {
+    "start_line_id": "c1_m032_01_001",
+    "end_line_id": "c1_m032_01_013",
+    "mood": "directions",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_m032_01_014",
+    "end_line_id": "c1_m032_01_023",
+    "mood": "looking back",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c1_m032_01_024",
+    "end_line_id": "c1_m032_01_040",
+    "mood": "the squirrel",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Animal sounds never become words; Una only guesses.",
+   "Una trusted the others to come for her."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m032_01_011",
+    "resolved_subject": "Forte",
+    "addressee": "McBain",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "McBain named the wrong way; Forte corrects",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m032_01_029",
+    "resolved_subject": "Jan",
+    "addressee": "squirrel",
+    "register_level": "animal",
+    "idiom_or_pun": "",
+    "subtext": "barks",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_01",
+  "summary": "A boy flees a teacher; the pepper bomb sets everyone sneezing; Mussor (still a gentleman) apologizes; the principal and Schubel want to chase the gang.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_01_001",
+    "end_line_id": "c1_m057_01_009",
+    "mood": "chase",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_m057_01_010",
+    "end_line_id": "c1_m057_01_016",
+    "mood": "sneezing",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c1_m057_01_017",
+    "end_line_id": "c1_m057_01_024",
+    "mood": "apology",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "The boy is not seen until named by his teacher.",
+   "Schubel wants to go catch the Swing Gang."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_01_002",
+    "resolved_subject": "gentleman",
+    "addressee": "none",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "label hides Mussor until he names himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m032_02",
+  "summary": "Naming quarrel: Rick (Una), Gregorius (McBain), Pokotaro (Forte); the squirrel picks Rick and joins.",
+  "tone_profile": "childish squabble",
+  "beats": [
+   {
+    "start_line_id": "c1_m032_02_001",
+    "end_line_id": "c1_m032_02_013",
+    "mood": "proposals",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c1_m032_02_014",
+    "end_line_id": "c1_m032_02_029",
+    "mood": "verdict",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Names exactly Rick, Gregorius, Pokotaro.",
+   "Forte garbles Gregorius into a gorilla joke."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m032_02_012",
+    "resolved_subject": "Forte",
+    "addressee": "McBain",
+    "register_level": "teasing",
+    "idiom_or_pun": "グレたゴリラ: delinquent gorilla, garble of Gregorius",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_08",
+  "summary": "Mr. Mussor meets the troupe, explains the school's link to Leone and signs them up for the recital.",
+  "tone_profile": "courteous, inviting",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_08_001",
+    "end_line_id": "c1_m057_08_013",
+    "mood": "introductions",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "c1_m057_08_014",
+    "end_line_id": "c1_m057_08_025",
+    "mood": "recital invitation",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "The school holds a score in Leone's own hand, its treasure."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m032_03",
+  "summary": "McBain sees the Cantos stone mark has moved; on the road he says a musician he met as a boy set him on his path.",
+  "tone_profile": "banter, then reflective",
+  "beats": [
+   {
+    "start_line_id": "c1_m032_03_001",
+    "end_line_id": "c1_m032_03_014",
+    "mood": "moved stone",
+    "pacing_hint": "alert"
+   },
+   {
+    "start_line_id": "c1_m032_03_015",
+    "end_line_id": "c1_m032_03_024",
+    "mood": "scenery",
+    "pacing_hint": "wide-eyed"
+   },
+   {
+    "start_line_id": "c1_m032_03_025",
+    "end_line_id": "c1_m032_03_037",
+    "mood": "McBain's past",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "The musician is not identified; McBain remembers little. No hint it was Leone.",
+   "Someone is carrying the stone."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m032_03_031",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "plain",
+    "idiom_or_pun": "その人: gender not given in Japanese",
+    "subtext": "must not reveal who",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m032_03_014",
+    "resolved_subject": "debug",
+    "addressee": "none",
+    "register_level": "debug",
+    "idiom_or_pun": "",
+    "subtext": "developer note",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m071_01",
+  "summary": "Schubel, the pepper-bomb boy, befriends Forte while Una scolds; he recommends a crowd-pleasing piece.",
+  "tone_profile": "boyish mischief",
+  "beats": [
+   {
+    "start_line_id": "c1_m071_01_001",
+    "end_line_id": "c1_m071_01_013",
+    "mood": "meeting",
+    "pacing_hint": "swaggering"
+   },
+   {
+    "start_line_id": "c1_m071_01_014",
+    "end_line_id": "c1_m071_01_026",
+    "mood": "friendship",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Schubel Explosion is his own invention.",
+   "Forte's polite 僕 is mocked as weak."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m071_01_020",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "rough",
+    "idiom_or_pun": "僕 vs 俺: soft self-reference",
+    "subtext": "Schubel thinks politeness is wimpy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m032_04",
+  "summary": "Resting on the pass, they talk about composing; McBain states his creed.",
+  "tone_profile": "relaxed, then sincere",
+  "beats": [
+   {
+    "start_line_id": "c1_m032_04_001",
+    "end_line_id": "c1_m032_04_010",
+    "mood": "rest",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_m032_04_011",
+    "end_line_id": "c1_m032_04_016",
+    "mood": "creed",
+    "pacing_hint": "solemn"
+   },
+   {
+    "start_line_id": "c1_m032_04_017",
+    "end_line_id": "c1_m032_04_023",
+    "mood": "teasing",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Creed uses the fixed English.",
+   "Forte teases McBain about age."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m032_05",
+  "summary": "Road signposts.",
+  "tone_profile": "neutral",
+  "beats": [
+   {
+    "start_line_id": "c1_m032_05_001",
+    "end_line_id": "c1_m032_05_003",
+    "mood": "signs",
+    "pacing_hint": "none"
+   }
+  ],
+  "invariants": [
+   "Distances and directions exact."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m071_02",
+  "summary": "Schubel plays Leone's Etude, hands Forte the score and coaches him.",
+  "tone_profile": "friendly rivalry",
+  "beats": [
+   {
+    "start_line_id": "c1_m071_02_001",
+    "end_line_id": "c1_m071_02_006",
+    "mood": "performance",
+    "pacing_hint": "admiring"
+   },
+   {
+    "start_line_id": "c1_m071_02_007",
+    "end_line_id": "c1_m071_02_011",
+    "mood": "coaching",
+    "pacing_hint": "eager"
+   }
+  ],
+  "invariants": [
+   "Schubel has the piece memorized and gives away the score."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m034_01",
+  "summary": "School staff lines around the recital and its disruptions, varying with story state.",
+  "tone_profile": "scattered chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m034_01_001",
+    "end_line_id": "c1_m034_01_008",
+    "mood": "Schubel and Romko",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_m034_01_009",
+    "end_line_id": "c1_m034_01_020",
+    "mood": "teachers",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "The school is 50 years old; Schubel lives with his grandfather at the pass teahouse."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m057_02",
+  "summary": "The principal stops Schubel from chasing the gang and tests him: the memorized score has done its job; students are the real treasure.",
+  "tone_profile": "tension to tenderness",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_02_001",
+    "end_line_id": "c1_m057_02_011",
+    "mood": "reckless plan",
+    "pacing_hint": "hot"
+   },
+   {
+    "start_line_id": "c1_m057_02_012",
+    "end_line_id": "c1_m057_02_027",
+    "mood": "test",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c1_m057_02_028",
+    "end_line_id": "c1_m057_02_035",
+    "mood": "lesson",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "The greater treasure is the students.",
+   "A score is only the tune on paper."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_02_010",
+    "resolved_subject": "principal",
+    "addressee": "Schubel",
+    "register_level": "sharp",
+    "idiom_or_pun": "",
+    "subtext": "breaks his gentle manner",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m057_02_032",
+    "resolved_subject": "Balza",
+    "addressee": "Schubel",
+    "register_level": "gentle",
+    "idiom_or_pun": "君たち: all of you students",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_02",
+  "summary": "Teachers, a butler and a waitress, separate lines across story states.",
+  "tone_profile": "mixed town talk",
+  "beats": [
+   {
+    "start_line_id": "c1_m034_02_001",
+    "end_line_id": "c1_m034_02_008",
+    "mood": "Mussor",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "c1_m034_02_009",
+    "end_line_id": "c1_m034_02_015",
+    "mood": "principal and butler",
+    "pacing_hint": "dry"
+   },
+   {
+    "start_line_id": "c1_m034_02_016",
+    "end_line_id": "c1_m034_02_022",
+    "mood": "waitress",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Reisen was the first principal and Mussor's teacher.",
+   "The principal is heading to Rytom Island."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m034_03",
+  "summary": "Townspeople gossip about the gang and burglaries.",
+  "tone_profile": "small-town talk",
+  "beats": [
+   {
+    "start_line_id": "c1_m034_03_001",
+    "end_line_id": "c1_m034_03_008",
+    "mood": "Yvonne",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c1_m034_03_009",
+    "end_line_id": "c1_m034_03_016",
+    "mood": "Oggi",
+    "pacing_hint": "grumbling"
+   },
+   {
+    "start_line_id": "c1_m034_03_017",
+    "end_line_id": "c1_m034_03_024",
+    "mood": "Chad",
+    "pacing_hint": "casual"
+   }
+  ],
+  "invariants": [
+   "Yvonne's household was robbed and her husband's elder brother saved them."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m034_03_007",
+    "resolved_subject": "Yvonne",
+    "addressee": "neighbor",
+    "register_level": "casual",
+    "idiom_or_pun": "お義兄さん: husband's elder brother",
+    "subtext": "the principal's brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_03",
+  "summary": "Forte asks about the stone; McBain explains; the recital opens and the gang barges in.",
+  "tone_profile": "anticipation, then farce",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_03_001",
+    "end_line_id": "c1_m057_03_015",
+    "mood": "waiting",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c1_m057_03_016",
+    "end_line_id": "c1_m057_03_022",
+    "mood": "opening",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c1_m057_03_023",
+    "end_line_id": "c1_m057_03_036",
+    "mood": "intrusion",
+    "pacing_hint": "farcical"
+   }
+  ],
+  "invariants": [
+   "Leone's condition: the right person.",
+   "The gang admits the burglary with absurd logic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_03_010",
+    "resolved_subject": "we",
+    "addressee": "Forte",
+    "register_level": "plain",
+    "idiom_or_pun": "正しい人",
+    "subtext": "fixed term",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m057_03_031",
+    "resolved_subject": "boss",
+    "addressee": "principal",
+    "register_level": "gruff",
+    "idiom_or_pun": "空き巣: burglar of an empty house",
+    "subtext": "takes offense at the word",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_04",
+  "summary": "Students named after composers talk about pieces and the gang.",
+  "tone_profile": "eager kids",
+  "beats": [
+   {
+    "start_line_id": "c1_m034_04_001",
+    "end_line_id": "c1_m034_04_006",
+    "mood": "Nadi",
+    "pacing_hint": "humming"
+   },
+   {
+    "start_line_id": "c1_m034_04_007",
+    "end_line_id": "c1_m034_04_012",
+    "mood": "Chaiko titles",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c1_m034_04_013",
+    "end_line_id": "c1_m034_04_018",
+    "mood": "Berle",
+    "pacing_hint": "passionate"
+   },
+   {
+    "start_line_id": "c1_m034_04_019",
+    "end_line_id": "c1_m034_04_023",
+    "mood": "Amadi",
+    "pacing_hint": "timid"
+   }
+  ],
+  "invariants": [
+   "Chaiko lands on the nutcracker title.",
+   "Amadi says Bruce in Trim is an alumnus promoter."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m034_04_007",
+    "resolved_subject": "Chaiko",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "クルミちゃん人形: nutcracker title gag",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_06",
+  "summary": "Townspeople, a jumping granny hint and a debug list of state lines.",
+  "tone_profile": "miscellany",
+  "beats": [
+   {
+    "start_line_id": "c1_m034_06_001",
+    "end_line_id": "c1_m034_06_004",
+    "mood": "townsfolk",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c1_m034_06_005",
+    "end_line_id": "c1_m034_06_009",
+    "mood": "debug list",
+    "pacing_hint": "terse"
+   },
+   {
+    "start_line_id": "c1_m034_06_010",
+    "end_line_id": "c1_m034_06_027",
+    "mood": "townsfolk",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "The granny's hint: start from the beginning and jump in order, never backward."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m034_06_004",
+    "resolved_subject": "granny",
+    "addressee": "player",
+    "register_level": "old",
+    "idiom_or_pun": "ゲームを最初から始める",
+    "subtext": "a meta hint about the jumping order",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_04",
+  "summary": "The boss threatens with a fake bomb, gets the score, flees; it was a flash ball; the recital resumes; the gang returns furious that the score is just paper.",
+  "tone_profile": "farce with danger",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_04_001",
+    "end_line_id": "c1_m057_04_015",
+    "mood": "threat",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c1_m057_04_016",
+    "end_line_id": "c1_m057_04_026",
+    "mood": "resume",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_m057_04_027",
+    "end_line_id": "c1_m057_04_031",
+    "mood": "return",
+    "pacing_hint": "angry"
+   }
+  ],
+  "invariants": [
+   "The bomb was only a flash ball.",
+   "The gang throws the score away."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_04_014",
+    "resolved_subject": "boss",
+    "addressee": "principal",
+    "register_level": "mocking",
+    "idiom_or_pun": "ご苦労",
+    "subtext": "sarcastic thanks",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_05",
+  "summary": "The gang wants the resonance stone, learns Reisen holds it and leaves; Schubel denies trashing the office.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_05_001",
+    "end_line_id": "c1_m057_05_016",
+    "mood": "demand",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "c1_m057_05_017",
+    "end_line_id": "c1_m057_05_029",
+    "mood": "chase",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c1_m057_05_030",
+    "end_line_id": "c1_m057_05_030",
+    "mood": "accusation",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Reisen is the first principal, about eighty.",
+   "Schubel is no sneak thief.",
+   "じっちゃん is Schubel's grandfather."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_05_010",
+    "resolved_subject": "gang",
+    "addressee": "boss",
+    "register_level": "gang slang",
+    "idiom_or_pun": "アニキ = Boss",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m057_05_022",
+    "resolved_subject": "Schubel",
+    "addressee": "teachers",
+    "register_level": "indignant",
+    "idiom_or_pun": "見そこなうな",
+    "subtext": "heard before Forte sees him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_06",
+  "summary": "Teachers blame Schubel; the principal proves a real burglar did it and teaches trust.",
+  "tone_profile": "gentle wisdom",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_06_001",
+    "end_line_id": "c1_m057_06_014",
+    "mood": "accusation",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "c1_m057_06_015",
+    "end_line_id": "c1_m057_06_031",
+    "mood": "burglar",
+    "pacing_hint": "dry"
+   },
+   {
+    "start_line_id": "c1_m057_06_032",
+    "end_line_id": "c1_m057_06_039",
+    "mood": "lesson",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "A Schubel prank always has humor; this one does not.",
+   "The principal's younger brother was robbed.",
+   "The principal's money was taken but the score is safe; students are the greatest treasure."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_06_023",
+    "resolved_subject": "principal",
+    "addressee": "himself",
+    "register_level": "polite",
+    "idiom_or_pun": "大丈夫だ",
+    "subtext": "refers to the score, listeners think money",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_03",
+  "summary": "Forte finds Schubel at the teahouse.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_03_001",
+    "end_line_id": "c1_m035_03_002",
+    "mood": "reunion",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Forte was worried."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m035_04",
+  "summary": "Old Reisen tells how, starving fifty years ago, he meant to turn bandit, seized Leone and was disarmed by his violin; Leone gave beans and stayed three months.",
+  "tone_profile": "storyteller, tender",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_04_001",
+    "end_line_id": "c1_m035_04_014",
+    "mood": "reassurance",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c1_m035_04_015",
+    "end_line_id": "c1_m035_04_033",
+    "mood": "the story",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_m035_04_034",
+    "end_line_id": "c1_m035_04_040",
+    "mood": "beans",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Fifty years ago, Reisen was just thirty.",
+   "Leone asked to play before dying.",
+   "They never actually became bandits."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_04_027",
+    "resolved_subject": "Leone",
+    "addressee": "Reisen",
+    "register_level": "story",
+    "idiom_or_pun": "",
+    "subtext": "last wish",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m035_04_033",
+    "resolved_subject": "Reisen",
+    "addressee": "himself",
+    "register_level": "story",
+    "idiom_or_pun": "ホオヒゲ: whiskers soaked",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_07",
+  "summary": "Recital ends; Reisen awards the Life stone to the right people; farewells and on to Bozar.",
+  "tone_profile": "festive, moving",
+  "beats": [
+   {
+    "start_line_id": "c1_m057_07_001",
+    "end_line_id": "c1_m057_07_011",
+    "mood": "recital",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "c1_m057_07_012",
+    "end_line_id": "c1_m057_07_022",
+    "mood": "the stone",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c1_m057_07_023",
+    "end_line_id": "c1_m057_07_038",
+    "mood": "farewell",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Reisen calls them the right people because they came to help him.",
+   "The stone is the Life stone.",
+   "Next town is Bozar, with a good bakery."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m057_07_003",
+    "resolved_subject": "adults",
+    "addressee": "others",
+    "register_level": "polite",
+    "idiom_or_pun": "オトナでは、ちょっと",
+    "subtext": "adults won't do",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m057_07_022",
+    "resolved_subject": "engine",
+    "addressee": "none",
+    "register_level": "debug",
+    "idiom_or_pun": "",
+    "subtext": "developer error text",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_05",
+  "summary": "Reisen explains that beans alone were not enough: the violin gave them the will to work; so the school began.",
+  "tone_profile": "reflective",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_05_001",
+    "end_line_id": "c1_m035_05_012",
+    "mood": "origin",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_m035_05_013",
+    "end_line_id": "c1_m035_05_022",
+    "mood": "resolve",
+    "pacing_hint": "eager"
+   }
+  ],
+  "invariants": [
+   "The school grew from the bandits' practice; Leone wrote the etudes for them."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m035_06",
+  "summary": "McBain asks about the stone; Reisen shows the Life stone but will only give it to the right person.",
+  "tone_profile": "respectful",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_06_001",
+    "end_line_id": "c1_m035_06_015",
+    "mood": "request",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c1_m035_06_016",
+    "end_line_id": "c1_m035_06_024",
+    "mood": "viewing",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c1_m035_06_025",
+    "end_line_id": "c1_m035_06_028",
+    "mood": "map",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Reisen is not saying they are not good people; 'right' means more than good.",
+   "McBain memorizes the Life phrase."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m035_06_013",
+    "resolved_subject": "Reisen",
+    "addressee": "McBain",
+    "register_level": "old polite",
+    "idiom_or_pun": "正しい人",
+    "subtext": "fixed term",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_01",
+  "summary": "Same request at the pass teahouse, asked with Forte's help.",
+  "tone_profile": "respectful",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_01_001",
+    "end_line_id": "c1_m035_01_015",
+    "mood": "request",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c1_m035_01_016",
+    "end_line_id": "c1_m035_01_026",
+    "mood": "viewing",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Same lines as c1_m035_06 get the same English.",
+   "McBain's dream is to play the Melody of the Deep."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m035_13",
+  "summary": "Leone's monument to the kindhearted bandits stands in plain view; Reisen is in danger.",
+  "tone_profile": "discovery then urgency",
+  "beats": [
+   {
+    "start_line_id": "c1_m035_13_001",
+    "end_line_id": "c1_m035_13_008",
+    "mood": "monument",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c1_m035_13_009",
+    "end_line_id": "c1_m035_13_010",
+    "mood": "danger",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Inscription uses the fixed verse; do not explain that Reisen was one of them.",
+   "Leone's crest is on it."
+  ],
+  "cjk_notes": []
+ }
+]

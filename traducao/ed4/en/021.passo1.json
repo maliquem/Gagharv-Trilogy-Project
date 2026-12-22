@@ -1,0 +1,922 @@
+[
+ {
+  "scene_id": "2_300_TN27005_04",
+  "summary": "College students talk about the Blue People ruins and the Minister's Exam; Rael boasts.",
+  "tone_profile": "Light campus chatter",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_04_001",
+    "end_line_id": "2_300_TN27005_04_017",
+    "mood": "curious, dreamy",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_300_TN27005_04_018",
+    "end_line_id": "2_300_TN27005_04_041",
+    "mood": "hopeful, unsure",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "Isle of Truth ruins show past and future, but the teacher saw nothing",
+   "Rumor only: Marty passed the exam",
+   "Max age not relevant here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_04_021",
+    "resolved_subject": "Charo heard a rumor",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "風の噂",
+    "subtext": "admiration for a senior",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_300_TN27005_04_029",
+    "resolved_subject": "Rael",
+    "addressee": "Charo",
+    "register_level": "childish",
+    "idiom_or_pun": "シツレイ in kana",
+    "subtext": "mock offense",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_05",
+  "summary": "Kirke chats about teachers and rare metal; Rael bluffs and is caught not knowing his lessons.",
+  "tone_profile": "Comic",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_05_001",
+    "end_line_id": "2_300_TN27005_05_013",
+    "mood": "casual, teasing",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "2_300_TN27005_05_014",
+    "end_line_id": "2_300_TN27005_05_024",
+    "mood": "wry",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Rael claims he escorted Eleanor, then backs off",
+   "Rare metal is a near-mythical metal that takes magic well",
+   "Eleanor silently assigns extra lessons"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_05_014",
+    "resolved_subject": "Eleanor's thought",
+    "addressee": "herself",
+    "register_level": "dry",
+    "idiom_or_pun": "補習決定と",
+    "subtext": "she is noting it down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_06",
+  "summary": "Liliena wants to teach, fears dogs, scolds Rael; Kapila the gardener talks gardens.",
+  "tone_profile": "Warm, comic",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_06_001",
+    "end_line_id": "2_300_TN27005_06_030",
+    "mood": "daydreaming, bickering",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "2_300_TN27005_06_031",
+    "end_line_id": "2_300_TN27005_06_040",
+    "mood": "plain craftsman talk",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Liliena is afraid of dogs",
+   "The Corna statue is broken",
+   "Kapila got the potted herb Eleanor ordered"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_06_018",
+    "resolved_subject": "Eleanor",
+    "addressee": "Rael",
+    "register_level": "polite threat",
+    "idiom_or_pun": "お尻百叩き",
+    "subtext": "comic discipline",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_07",
+  "summary": "Guard adventurer Max recognizes Lucias; small talk about Douglas, Gear and security.",
+  "tone_profile": "Easy, friendly",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_07_001",
+    "end_line_id": "2_300_TN27005_07_022",
+    "mood": "friendly, rueful",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "2_300_TN27005_07_023",
+    "end_line_id": "2_300_TN27005_07_040",
+    "mood": "same lines again, then staff refusals",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Max is 27 but looks like a student",
+   "Douglas went to the western continent",
+   "The Shamshir Gang was caught"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_063_TN25000_05",
+  "summary": "Magot skips class to drink in Gear, excuses himself, strikes a mutual silence pact with Rael; talks about Corna.",
+  "tone_profile": "Broad comedy",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_05_001",
+    "end_line_id": "1_063_TN25000_05_021",
+    "mood": "caught out, conspiring",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "1_063_TN25000_05_022",
+    "end_line_id": "1_063_TN25000_05_038",
+    "mood": "tipsy, shameless",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "Corna's Durga statue has no magic; the ice temple clearly has divine presence",
+   "Magot and Rael pretend not to know each other"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_05_001",
+    "resolved_subject": "Magot",
+    "addressee": "Eleanor",
+    "register_level": "flustered",
+    "idiom_or_pun": "酒は百薬の長 garbled",
+    "subtext": "nonsense excuse",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_05_020",
+    "resolved_subject": "Rael",
+    "addressee": "the others",
+    "register_level": "cheeky",
+    "idiom_or_pun": "こんなおっちゃん",
+    "subtext": "feigning not to know him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_112_TN17005_01",
+  "summary": "Signs for the direct elevator and level 1.",
+  "tone_profile": "Signage",
+  "beats": [
+   {
+    "start_line_id": "2_112_TN17005_01_001",
+    "end_line_id": "2_112_TN17005_01_003",
+    "mood": "neutral",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Level 1, 22 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_240_TN28005_01",
+  "summary": "Corna villagers, dog handler Nosap; Rael hugs a dog; Rael cries for the boys; Eleanor agrees to help with the sword.",
+  "tone_profile": "Cozy, then tender",
+  "beats": [
+   {
+    "start_line_id": "2_240_TN28005_01_001",
+    "end_line_id": "2_240_TN28005_01_023",
+    "mood": "homey",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_240_TN28005_01_024",
+    "end_line_id": "2_240_TN28005_01_031",
+    "mood": "dog talk and barks",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_240_TN28005_01_032",
+    "end_line_id": "2_240_TN28005_01_035",
+    "mood": "sorrow, resolve",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The blue-haired lady teacher went into the ice temple",
+   "Rael pities Myle and Avin",
+   "Eleanor agrees to help forge the rare metal sword"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_113_TN17015_01",
+  "summary": "Chest messages and level signs.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_113_TN17015_01_001",
+    "end_line_id": "2_113_TN17015_01_007",
+    "mood": "neutral",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Item codes kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_241_TN28015_01",
+  "summary": "Villager Watts fancies Eleanor; Noelle's chores; item shop lines.",
+  "tone_profile": "Warm village comedy",
+  "beats": [
+   {
+    "start_line_id": "2_241_TN28015_01_001",
+    "end_line_id": "2_241_TN28015_01_016",
+    "mood": "smitten, teasing",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_241_TN28015_01_017",
+    "end_line_id": "2_241_TN28015_01_026",
+    "mood": "homely",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "2_241_TN28015_01_027",
+    "end_line_id": "2_241_TN28015_01_039",
+    "mood": "shop stock",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Watts wants the broken sacred statue repaired",
+   "Shop lines identical to approved ones"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_241_TN28015_01_001",
+    "resolved_subject": "Watts",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "アタックする",
+    "subtext": "thinking of courting her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_114_TN17025_01",
+  "summary": "Level signs.",
+  "tone_profile": "Signage",
+  "beats": [
+   {
+    "start_line_id": "2_114_TN17025_01_001",
+    "end_line_id": "2_114_TN17025_01_003",
+    "mood": "neutral",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Levels 7, 6, 3"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_241_TN28015_02",
+  "summary": "Mrs. Misel mends Avin's sleeve and offers tea; Volkan talks dogs.",
+  "tone_profile": "Motherly, warm",
+  "beats": [
+   {
+    "start_line_id": "2_241_TN28015_02_001",
+    "end_line_id": "2_241_TN28015_02_024",
+    "mood": "doting",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_241_TN28015_02_025",
+    "end_line_id": "2_241_TN28015_02_035",
+    "mood": "hearty",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Misel is a widow living alone, happily",
+   "Pado is Volkan's son learning to handle dogs"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_115_TN18005_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System",
+  "beats": [
+   {
+    "start_line_id": "2_115_TN18005_01_001",
+    "end_line_id": "2_115_TN18005_01_003",
+    "mood": "neutral",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Item codes kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_241_TN28015_03",
+  "summary": "Little Pado proudly shows off dog training.",
+  "tone_profile": "Childlike",
+  "beats": [
+   {
+    "start_line_id": "2_241_TN28015_03_001",
+    "end_line_id": "2_241_TN28015_03_012",
+    "mood": "proud",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Pado skips the wait-for-food trick because he hates waiting to eat"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_241_TN28015_03_003",
+    "resolved_subject": "Pado",
+    "addressee": "Avin",
+    "register_level": "child",
+    "idiom_or_pun": "にーちゃん is not kinship",
+    "subtext": "recognizes him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_04",
+  "summary": "Drunk Magot, caught by Eleanor, agrees to guard against monsters.",
+  "tone_profile": "Comic",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_04_001",
+    "end_line_id": "1_063_TN25000_04_009",
+    "mood": "sleeping",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_063_TN25000_04_010",
+    "end_line_id": "1_063_TN25000_04_030",
+    "mood": "caught, excuses",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Magot took the day off claiming a cold",
+   "Eleanor asks him to repel monsters; he accepts"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_132_TN19005_01",
+  "summary": "Elevator signs.",
+  "tone_profile": "Signage",
+  "beats": [
+   {
+    "start_line_id": "2_132_TN19005_01_001",
+    "end_line_id": "2_132_TN19005_01_002",
+    "mood": "neutral",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Second sign: under repair"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_063_TN25000_01",
+  "summary": "The manager's wife thanks the boys and turns matchmaker on Eleanor, Avin and Myle.",
+  "tone_profile": "Comic whirlwind",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_01_001",
+    "end_line_id": "1_063_TN25000_01_020",
+    "mood": "pushy, fleeing",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_063_TN25000_01_021",
+    "end_line_id": "1_063_TN25000_01_040",
+    "mood": "matchmaking",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Weapon seller in New Bornn, ex-adventurer, is her candidate for Eleanor",
+   "Avin is looking for his red-haired sister",
+   "Guild is under the Crown"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_01_008",
+    "resolved_subject": "Avin",
+    "addressee": "the wife",
+    "register_level": "deflecting",
+    "idiom_or_pun": "ダグラスに勧めて",
+    "subtext": "palm it off on Douglas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_01_033",
+    "resolved_subject": "she",
+    "addressee": "the boys",
+    "register_level": "casual",
+    "idiom_or_pun": "うちの人 = her husband",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_118_RD14005_01",
+  "summary": "Avin, Lucias and Lutice climb toward Garden Hill, doubting a village is up there.",
+  "tone_profile": "Tired travel talk",
+  "beats": [
+   {
+    "start_line_id": "2_118_RD14005_01_001",
+    "end_line_id": "2_118_RD14005_01_006",
+    "mood": "weary, hopeful",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "High altitude, thin air"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_243_TN31005_01",
+  "summary": "Avin and Lutice find Eleanor and Rael; reunion; Avin suddenly collapses.",
+  "tone_profile": "Joyful then alarming",
+  "beats": [
+   {
+    "start_line_id": "2_243_TN31005_01_001",
+    "end_line_id": "2_243_TN31005_01_022",
+    "mood": "reunion",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "2_243_TN31005_01_023",
+    "end_line_id": "2_243_TN31005_01_031",
+    "mood": "alarm, disorientation",
+    "pacing_hint": "broken"
+   }
+  ],
+  "invariants": [
+   "Rael knows Lutice as Luca's sister",
+   "Avin was saying a Sacred Treasure flew out",
+   "Do not explain the collapse"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_338_TN32005_01",
+  "summary": "Vision in the netherworld: Esperius apologizes, Remulas encourages Avin, Buster taunts and confesses half, a woman pleads.",
+  "tone_profile": "Solemn, dreamlike",
+  "beats": [
+   {
+    "start_line_id": "2_338_TN32005_01_001",
+    "end_line_id": "2_338_TN32005_01_009",
+    "mood": "apology",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "2_338_TN32005_01_010",
+    "end_line_id": "2_338_TN32005_01_025",
+    "mood": "farewell",
+    "pacing_hint": "tender"
+   },
+   {
+    "start_line_id": "2_338_TN32005_01_026",
+    "end_line_id": "2_338_TN32005_01_035",
+    "mood": "rough, bitter",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "Buster's feeling for Lutice is left unfinished",
+   "The woman's voice is not named",
+   "Netherworld is ruled by Durga"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_338_TN32005_01_017",
+    "resolved_subject": "Remulas and Avin",
+    "addressee": "Avin",
+    "register_level": "old man's formal",
+    "idiom_or_pun": "死者と生者",
+    "subtext": "dead and living meet by Durga's grace",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_338_TN32005_01_033",
+    "resolved_subject": "Buster",
+    "addressee": "Avin",
+    "register_level": "rough",
+    "idiom_or_pun": "アイツ = Lutice",
+    "subtext": "unfinished confession of love",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_338_TN32005_02",
+  "summary": "Dominique asks Avin to save Madram and the girl after her; Myle appears, apologizes, then cries out.",
+  "tone_profile": "Grief and alarm",
+  "beats": [
+   {
+    "start_line_id": "2_338_TN32005_02_001",
+    "end_line_id": "2_338_TN32005_02_011",
+    "mood": "pleading",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_338_TN32005_02_012",
+    "end_line_id": "2_338_TN32005_02_024",
+    "mood": "farewell",
+    "pacing_hint": "tender"
+   },
+   {
+    "start_line_id": "2_338_TN32005_02_025",
+    "end_line_id": "2_338_TN32005_02_033",
+    "mood": "sudden terror",
+    "pacing_hint": "broken"
+   }
+  ],
+  "invariants": [
+   "Dominique was Daughter of Durga before Aimel",
+   "Myle's cry hints he is being called back; never explain",
+   "Myle wished to travel to the end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_338_TN32005_02_009",
+    "resolved_subject": "Dominique",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "私の後を継いだ少女",
+    "subtext": "Aimel, unnamed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_338_TN32005_02_031",
+    "resolved_subject": "they, unknown",
+    "addressee": "Avin",
+    "register_level": "urgent",
+    "idiom_or_pun": "もしかして",
+    "subtext": "warning cut off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_243_TN31005_02",
+  "summary": "Avin wakes holding the three relics, the vision forgotten; asks Eleanor and Rael to help forge the sword.",
+  "tone_profile": "Dazed, quiet",
+  "beats": [
+   {
+    "start_line_id": "2_243_TN31005_02_001",
+    "end_line_id": "2_243_TN31005_02_012",
+    "mood": "confused, then settled",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Cabeza, Cuerpo, Derepie all three present",
+   "Avin cannot remember who appeared"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_063_TN25000_02",
+  "summary": "Avin and Myle try to flee the matchmaker; tavern folk praise Rael and fuss over Avin.",
+  "tone_profile": "Comic, warm",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_02_001",
+    "end_line_id": "1_063_TN25000_02_013",
+    "mood": "escape, banter",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "1_063_TN25000_02_014",
+    "end_line_id": "1_063_TN25000_02_034",
+    "mood": "concern, hospitality",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Accident at the factory",
+   "Eleanor is heading to Corna"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_02_002",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "proverb",
+    "idiom_or_pun": "君子危うきに近寄らず",
+    "subtext": "quiet agreement to run",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_03",
+  "summary": "Diner hostess feeds Avin bread, mentions Luca; Beck the iron buyer talks about Douglas.",
+  "tone_profile": "Chatty",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_03_001",
+    "end_line_id": "1_063_TN25000_03_008",
+    "mood": "motherly",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_063_TN25000_03_009",
+    "end_line_id": "1_063_TN25000_03_021",
+    "mood": "easy talk",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Luca works at the Gear factory and looks for his sister",
+   "Douglas drinks by the barrel"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_01",
+  "summary": "Elder Lapin welcomes the party and sends them to Leytol and Idun's shrine; farewell variants.",
+  "tone_profile": "Courteous, old-fashioned",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_01_001",
+    "end_line_id": "2_119_TN20005_01_007",
+    "mood": "gratitude, welcome",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_119_TN20005_01_008",
+    "end_line_id": "2_119_TN20005_01_026",
+    "mood": "directions",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_119_TN20005_01_027",
+    "end_line_id": "2_119_TN20005_01_038",
+    "mood": "rest offer",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Garden Hill keeps an ascetic who speaks with Idun",
+   "Shrine is north of the village"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_240_TN28005_02",
+  "summary": "Rael and Eleanor join to forge the sword; Avin and Lutice arrive in Corna; signs.",
+  "tone_profile": "Determined, warm",
+  "beats": [
+   {
+    "start_line_id": "2_240_TN28005_02_001",
+    "end_line_id": "2_240_TN28005_02_011",
+    "mood": "resolve, joining",
+    "pacing_hint": "upbeat"
+   },
+   {
+    "start_line_id": "2_240_TN28005_02_012",
+    "end_line_id": "2_240_TN28005_02_020",
+    "mood": "arrival",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Forging rare metal needs great magic",
+   "Signpost: south to Gear, Baloa, College"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_119_TN20005_06",
+  "summary": "First arrival in Garden Hill; later Leytol found collapsed, a silver-haired young man seen.",
+  "tone_profile": "Wary",
+  "beats": [
+   {
+    "start_line_id": "2_119_TN20005_06_001",
+    "end_line_id": "2_119_TN20005_06_007",
+    "mood": "wonder",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_119_TN20005_06_008",
+    "end_line_id": "2_119_TN20005_06_028",
+    "mood": "concern, foreboding",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "The silver-haired youth is not identified",
+   "Lunch is left with the elder for Leytol"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_119_TN20005_06_014",
+    "resolved_subject": "Lucias: Leytol was arguing with someone",
+    "addressee": "the others",
+    "register_level": "dry",
+    "idiom_or_pun": "この若いの",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_121_TN21005_01",
+  "summary": "Loretta and Meilin: packed lunches, the Meefa, Meilin fretting over her sister's cooking.",
+  "tone_profile": "Domestic comedy",
+  "beats": [
+   {
+    "start_line_id": "2_121_TN21005_01_001",
+    "end_line_id": "2_121_TN21005_01_016",
+    "mood": "kind, grateful",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "2_121_TN21005_01_017",
+    "end_line_id": "2_121_TN21005_01_034",
+    "mood": "teasing",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "2_121_TN21005_01_035",
+    "end_line_id": "2_121_TN21005_01_040",
+    "mood": "cries, fuss",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Meefa like fruit and bread, dislike salty food",
+   "Loretta is a bad cook who loves making lunches",
+   "Leytol forgot his lunch"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_121_TN21005_01_001",
+    "resolved_subject": "the Meefa",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "おチビちゃん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_123_RD15005_01",
+  "summary": "A sickly sweet smell warns of danger.",
+  "tone_profile": "Uneasy",
+  "beats": [
+   {
+    "start_line_id": "2_123_RD15005_01_001",
+    "end_line_id": "2_123_RD15005_01_006",
+    "mood": "caution",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Smell like rotten fruit"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_121_TN21005_02",
+  "summary": "Errand to deliver Leytol's lunch; on the path, powder and a moth creature; Idun's voice begs to be stopped.",
+  "tone_profile": "Cheerful then ominous",
+  "beats": [
+   {
+    "start_line_id": "2_121_TN21005_02_001",
+    "end_line_id": "2_121_TN21005_02_025",
+    "mood": "errand",
+    "pacing_hint": "conversational"
+   },
+   {
+    "start_line_id": "2_121_TN21005_02_026",
+    "end_line_id": "2_121_TN21005_02_033",
+    "mood": "danger",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "2_121_TN21005_02_034",
+    "end_line_id": "2_121_TN21005_02_039",
+    "mood": "solemn plea",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Leytol comes from a Keeper line",
+   "The voice is not named Idun by anyone here",
+   "Villagers call lowlanders people of the world below"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_121_TN21005_02_036",
+    "resolved_subject": "mysterious voice",
+    "addressee": "Avin",
+    "register_level": "solemn, no contractions",
+    "idiom_or_pun": "光の欠片",
+    "subtext": "gatherer of fragments of light",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_121_TN21005_03",
+  "summary": "The creature is gone; they head back.",
+  "tone_profile": "Shaken",
+  "beats": [
+   {
+    "start_line_id": "2_121_TN21005_03_001",
+    "end_line_id": "2_121_TN21005_03_005",
+    "mood": "uneasy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The powder lingers"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_122_TN21015_01",
+  "summary": "Leytol refuses an unseen young man and is overpowered; the shrine shuts; the party carries him back; a giant moth flies off.",
+  "tone_profile": "Tense",
+  "beats": [
+   {
+    "start_line_id": "2_122_TN21015_01_001",
+    "end_line_id": "2_122_TN21015_01_006",
+    "mood": "confrontation",
+    "pacing_hint": "taut"
+   },
+   {
+    "start_line_id": "2_122_TN21015_01_007",
+    "end_line_id": "2_122_TN21015_01_022",
+    "mood": "alarm",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "2_122_TN21015_01_023",
+    "end_line_id": "2_122_TN21015_01_038",
+    "mood": "shrine puzzle, then monster",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The young man is unidentified",
+   "Only a Keeper can open the shrine",
+   "Idun is possessed by evil"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_122_TN21015_01_009",
+    "resolved_subject": "the other person",
+    "addressee": "Leytol",
+    "register_level": "formal",
+    "idiom_or_pun": "私の力を引き出す",
+    "subtext": "someone is drawing his power out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

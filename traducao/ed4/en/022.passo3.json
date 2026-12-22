@@ -1,0 +1,408 @@
+[
+ {
+  "scene_id": "2_119_TN20005_07",
+  "approved": true,
+  "summary": "Explicação de Leytol clara; 2_119_TN20005_07_029 mantém a recusa medida de Lutice sem culpar ninguém.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_07_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"About that\" é coloquial demais para Leytol. Sugestão: ...As to that......",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_08",
+  "approved": true,
+  "summary": "Virada com os Meefa fiel; 2_119_TN20005_08_008 guarda que Lucias os conhece pelo preço da pele.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_08_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"spacing out\" é gíria de hoje. Sugestão: What's the matter, staring off into space like that? Has the powder gotten to you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_08_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de ご苦労さま. Sugestão: You all did so well! Thank you!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_08_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"we're grateful\" é duro na boca de Avin. Sugestão: Thanks a lot, Meefa.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_10",
+  "approved": true,
+  "summary": "Chegada a New Bornn coerente; 2_125_TN13005_10_018 lembra o veterano sem dar o nome de Hilt.",
+  "issues": [
+   {
+    "line_id": "2_125_TN13005_10_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"He did all sorts of things for me\" soa traduzido e ambíguo. Sugestão: He was a great help to me when there was trouble in New Bornn a while back.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_10_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"He did all sorts of things for me\" soa traduzido e ambíguo. Sugestão: He was a great help to me when there was trouble in New Bornn a while back.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_10_020",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"from my adventuring days\" diz que Lucias já não é aventureira. Sugestão: ...A fellow adventurer, an older hand. He helped me out a lot when I was starting out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_10_027",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"from my adventuring days\" diz que Lucias já não é aventureira. Sugestão: ...A fellow adventurer, an older hand. He helped me out a lot when I was starting out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_01",
+  "approved": true,
+  "summary": "Visita a Caraba natural; 2_124_TN16005_01_020 mantém o engano esperançoso de Alchem sobre Aimel.",
+  "issues": [
+   {
+    "line_id": "2_124_TN16005_01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"borrow your strength\" é decalque de 力を借りる. Sugestão: Something's happened, and we need your help, Alchem, and the Meefa's too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_02",
+  "approved": true,
+  "summary": "Dureza proposital de Avin preservada; 2_124_TN16005_02_021 é ríspida como no original e Lucias a explica.",
+  "issues": [
+   {
+    "line_id": "2_124_TN16005_02_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"Young Myle...\" perde o choque de あの. Sugestão: Myle, of all people...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_124_TN16005_03",
+  "approved": true,
+  "summary": "Entrada de Alchem na forma fixa; 2_124_TN16005_03_019 explica bem as trilhas dos animais.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_155_TN24001_01",
+  "approved": true,
+  "summary": "Ataque urgente; 1_155_TN24001_01_030 descreve o mago gordo sem identificá-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_184_RD12305_01",
+  "approved": true,
+  "summary": "Avisos de caminho errado claros; 2_184_RD12305_01_002 aponta o sul e a Arte Road corretamente.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_189_RD11105_01",
+  "approved": true,
+  "summary": "Direções conferidas; 2_189_RD11105_01_009 mantém o oeste para Garden Hill.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_190_RD11205_01",
+  "approved": true,
+  "summary": "Mensagens de dinheiro e baú padronizadas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_191_RD11305_01",
+  "approved": true,
+  "summary": "Placa com uma linha por destino.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_155_TN24001_02",
+  "approved": true,
+  "summary": "Gritos curtos e vivos; 1_155_TN24001_02_006 mantém Eleanor formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_119_TN20005_02",
+  "approved": true,
+  "summary": "Agradecimentos variados; 2_119_TN20005_02_022 deixa o mensageiro de Idun como palpite de Koppel.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque proibido de ～とは (\"To think\"). Sugestão: You can speak with sacred beasts... That is a truly wonderful gift you have.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_03",
+  "approved": true,
+  "summary": "Vila sonolenta e desperta; 2_119_TN20005_03_025 nega que ainda subam a pé sem perder o riso.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_119_TN20005_04",
+  "approved": true,
+  "summary": "Crianças e lojas soam naturais; 2_119_TN20005_04_013 cita o homem de cabelo prateado sem identificá-lo.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_04_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque proibido de ～とは (\"To think\"). Sugestão: I never knew there was animals like that... The world down below sure is big.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_04_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 兄ちゃんたち são os dois, o irmão e Leytol. Sugestão: My dream's to go down below and travel around the world, just like those two did.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_05",
+  "approved": true,
+  "summary": "Livro e falas de loja no padrão; 2_119_TN20005_05_004 mantém a hesitação de Alchem.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_182_RD12105_01",
+  "approved": true,
+  "summary": "Baús da estrada da floresta no molde aprovado; 2_182_RD12105_01_002 lê bem com qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_183_RD12205_01",
+  "approved": true,
+  "summary": "Segundo trecho de baús conferido; 2_183_RD12205_01_002 mantém as três quebras de linha e as etiquetas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_119_TN20005_09",
+  "approved": true,
+  "summary": "Próximo objetivo claro; 2_119_TN20005_09_027 compara o atacante aos Three Sages sem nomeá-lo.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_09_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque proibido de ～とは (\"To think\"). Sugestão: You can speak with sacred beasts... That is a truly wonderful gift you have.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_09_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de ご苦労様. Sugestão: We are truly sorry to have put you to such trouble.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_09_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Termo do glossário: Shrine of Nephthys. Sugestão: I take it your next destination is the Shrine of Nephthys, \"spirit of the bountiful earth.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_292_RD23105_01",
+  "approved": true,
+  "summary": "Baús da estrada do campo corretos; 2_292_RD23105_01_002 diz que o item ficou para trás.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_133_TN22005_01",
+  "approved": true,
+  "summary": "Ataque da mariposa legível; 2_133_TN22005_01_011 fica como rubrica sem o sinal que o ASCII não tem.",
+  "issues": [
+   {
+    "line_id": "2_133_TN22005_01_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: みゅん！ é \"Myu!\" nos lotes aprovados. Sugestão: Myu!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_156_TN25001_01",
+  "approved": true,
+  "summary": "Moradores com humor próprio; 1_156_TN25001_01_034 guarda a angústia de Faye sem adiantar o destino do pai.",
+  "issues": [
+   {
+    "line_id": "1_156_TN25001_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"clear off\" é britânico. Sugestão: If only those monsters would hurry up and go away...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_134_TN23005_01",
+  "approved": true,
+  "summary": "Idun solene e sem contrações; 2_134_TN23005_01_013 usa o epíteto fixo do braço direito.",
+  "issues": [
+   {
+    "line_id": "2_134_TN23005_01_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 光の欠片 é \"shards of light\" no lote 021. Sugestão: {C3}Child of man, you who gather the shards of light.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_134_TN23005_01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"The pride of ... is that they're fast\" é decalque de 身上. Sugestão: Speed is what wind spirits are all about. Handle them well and they'll make partners you can count on.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_156_TN25001_02",
+  "approved": true,
+  "summary": "Pânico e pedido de ajuda naturais; 1_156_TN25001_02_005 agora traz a raiva quieta de Cecile sem fórmula.",
+  "issues": [
+   {
+    "line_id": "1_156_TN25001_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"This is unforgivable\" é a mania de 許せません. Sugestão: .....They are going to pay for this.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_156_TN25001_02_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fala de criança difícil de ler. Sugestão: I wonder if Merle's all wight... What if a monster gobbles her up...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_156_TN25001_02_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"nothing else for it\" é britânico. Sugestão: I suppose I'll have to go out there myself...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_122_TN21015_02",
+  "approved": true,
+  "summary": "Inscrição nas palavras fixas; 2_122_TN21015_02_007 repete a segunda metade comum aos santuários.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_156_TN25001_03",
+  "approved": true,
+  "summary": "Falas de loja e estalagem iguais às aprovadas; 1_156_TN25001_03_023 copia o preço já aprovado.",
+  "issues": [
+   {
+    "line_id": "1_156_TN25001_03_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala aprovada em 1_063_TN25000_11_023. Sugestão: Welcome. A night's stay is 80 roze.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_10",
+  "approved": true,
+  "summary": "Despedidas e ciúme contido; 2_119_TN20005_10_010 fica em silêncio como no original.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_10_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase embolada. Sugestão: Ever since we met back then, I've been going to Sister Olesia to learn all sorts of things, like how to grow herbs.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_10_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Er\" é britânico. Sugestão: Uh, um...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_01",
+  "approved": true,
+  "summary": "Prefeito cordial; 2_125_TN13005_01_034 mantém a alfinetada no High Priest.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_297_RD15105_01",
+  "approved": true,
+  "summary": "Presságio curto e sem explicar o cheiro; 2_297_RD15105_01_005 mantém o doce enjoativo de fruta podre.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_125_TN13005_02",
+  "approved": true,
+  "summary": "Guildmaster direto; 2_125_TN13005_02_011 deixa claro que ele confia o convento a Lucias.",
+  "issues": [
+   {
+    "line_id": "2_125_TN13005_02_011",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O epíteto leva artigo, como em 021. Sugestão: But I never dreamed the Sapphire Eye had come. With her there, I can rest easy leaving the convent in her hands.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_02_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O epíteto leva artigo, como em 021. Sugestão: If the Sapphire Eye is as strong as they say, we can rest easy leaving the convent's defense to her.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_02_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Silva's come along\" não diz que ele amadureceu. Sugestão: Well, it's better these days, now that Silva's coming into his own and Rob's joined our ranks.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_02_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Silva's come along\" não diz que ele amadureceu. Sugestão: Well, it's better these days, now that Silva's coming into his own and Rob's joined our ranks.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_03",
+  "approved": true,
+  "summary": "Rob franco e Giron cômico; 2_125_TN13005_03_011 mantém o sentido da caça pela vida aprovada por Durga.",
+  "issues": [
+   {
+    "line_id": "2_125_TN13005_03_005",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Decalque de おかげさまで: não é graças a Rob. Sugestão: Yes... he's doing well, thank you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_03_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ありがとうございます é \"Thank you very much.\" nos lotes aprovados. Sugestão: Thank you very much.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_125_TN13005_03_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"pay him my reverence\" é duro. Sugestão: If General Diren should pay New Bornn a visit, I've simply got to go and bow down to him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_125_TN13005_04",
+  "approved": true,
+  "summary": "Ex-caçadores soam coloquiais; 2_125_TN13005_04_005 mantém a provocação de Alchem.",
+  "issues": []
+ }
+]

@@ -1,0 +1,403 @@
+[
+ {
+  "scene_id": "c1_m031_04",
+  "approved": true,
+  "summary": "Townsfolk states read naturally. c1_m031_04_020 keeps the two strangers unnamed: a man with a paunch and a pretty young lady.",
+  "issues": [
+   {
+    "line_id": "c1_m031_04_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Hanging about' is British. Sugestão: Maybe the Swing Gang's hanging around near the Water Harp Cave.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m031_06",
+  "approved": true,
+  "summary": "Maids are distinct from Una. c1_m031_06_011 keeps that master and butler are away and the squirrels are in Vanessa's care.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m031_09",
+  "approved": true,
+  "summary": "Reward talk is complete. c1_m031_09_027 keeps McBain's reason for refusing part of the wages: Shao and Rachel slipped away.",
+  "issues": [
+   {
+    "line_id": "c1_m031_09_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Over the three-line box; same content, tighter. Sugestão: The flying squirrels are starving. I'm sure the forest has less food now, so they've been sneaking into your pantry.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m050_01",
+  "approved": true,
+  "summary": "Puzzle lines are clear. c1_m050_01_018 keeps the physical clue that water depth changes pitch.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m050_02",
+  "approved": true,
+  "summary": "Riddle and warning use the fixed verse. c1_m050_02_032 matches the Recurring lines wording word for word.",
+  "issues": [
+   {
+    "line_id": "c1_m050_02_029",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: It's carved with the word 'Water.'",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m050_03",
+  "approved": true,
+  "summary": "Chest sing-song works. c1_m050_03_002 explains the cave name through the water harp image the text gives.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m032_01",
+  "approved": true,
+  "summary": "Direction hints and the squirrel's request are faithful. c1_m032_01_038 keeps it as Una's guess, never as animal speech.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m057_01",
+  "approved": true,
+  "summary": "Chase and sneezing work. c1_m057_01_021 keeps Mussor's angry promise of punishment once the visitors are apologized to.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m032_02",
+  "approved": true,
+  "summary": "Naming quarrel is funny and the three names are exact. c1_m032_02_012 answers the gorilla mishearing of c1_m032_02_007.",
+  "issues": [
+   {
+    "line_id": "c1_m032_02_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Forte echoes Una's appeal to the animal; nobody is being told anything. Sugestão: Right, Pokotaro?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m032_02_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Rick is male once named. Sugestão: See! He says he likes Rick!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_08",
+  "approved": true,
+  "summary": "Mussor is polite and wordy. c1_m057_08_013 keeps the score in Leone's own hand as the school's treasure.",
+  "issues": [
+   {
+    "line_id": "c1_m057_08_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: はい answers Forte's question; 'Yes?' asks him to go on. Sugestão: That it is.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m032_03",
+  "approved": true,
+  "summary": "Memory of the unnamed musician gives nothing away. c1_m032_03_032 keeps McBain's vagueness about who it was.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m071_01",
+  "approved": true,
+  "summary": "Schubel is quick and cocky. c1_m071_01_020 turns the mocked polite pronoun into mocked polite manners, which English can carry.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m032_04",
+  "approved": true,
+  "summary": "Creed follows the fixed English. c1_m032_04_013 matches the Recurring lines wording for that part.",
+  "issues": [
+   {
+    "line_id": "c1_m032_04_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Repeating the name sounds translated. Sugestão: Leone must have come this way too. I wonder what he was thinking about as he walked.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m032_05",
+  "approved": true,
+  "summary": "Signposts follow the sign format. c1_m032_05_002 keeps all three directions and distances.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m071_02",
+  "approved": true,
+  "summary": "Etude scene is complete. c1_m071_02_005 keeps that Schubel knows it by heart and so gives the score away.",
+  "issues": [
+   {
+    "line_id": "c1_m071_02_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: It's called 'Leone's Etude.' All the students here learn it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_01",
+  "approved": true,
+  "summary": "Teachers keep separate voices. c1_m034_01_012 keeps that Schubel lives with his grandfather at the pass teahouse.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m057_02",
+  "approved": true,
+  "summary": "Principal's lesson lands without explaining itself early. c1_m057_02_027 keeps that understanding the piece ended the score's job.",
+  "issues": [
+   {
+    "line_id": "c1_m057_02_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Play 'Leone's Etude' on that piano.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_02",
+  "approved": true,
+  "summary": "Separate speakers are consistent. c1_m034_02_002 keeps Reisen as first principal and Mussor's teacher.",
+  "issues": [
+   {
+    "line_id": "c1_m034_02_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Over the three-line box; same content, tighter. Sugestão: Please go on ahead to the pass teahouse. Once I have spoken to Master, I am certain he will agree to be your guarantor.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_03",
+  "approved": true,
+  "summary": "Townspeople are faithful. c1_m034_03_007 keeps the husband's elder brother as the one who saved them.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m057_03",
+  "approved": true,
+  "summary": "Recital break-in is clear and the gang's absurd logic survives. c1_m057_03_035 keeps the boss agreeing that they are preposterous.",
+  "issues": [
+   {
+    "line_id": "c1_m057_03_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Besides, there's no saying for certain that we're the 'right people' Leone spoke of.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_04",
+  "approved": true,
+  "summary": "Students and the title joke work. c1_m034_04_010 lands on the nutcracker title.",
+  "issues": [
+   {
+    "line_id": "c1_m034_04_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Over the three-line box; same content, tighter. Sugestão: Rumor says the Swing Gang are thieves who put audiences to sleep and take their money, right? Sounds like they've turned vicious.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m034_04_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Once that Swing Gang fuss was over and I could relax, a great idea came to me. My new piece is going to be called 'The Little Walnut Doll'!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m034_04_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: 'Toy Soldier' won't do for the title of my recital piece. What about 'Nutcracking Toy Soldier'?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m034_04_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: What do you think of 'Toy Soldier' for the title of my new piece? Though it does sound kind of dull.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m034_06",
+  "approved": true,
+  "summary": "Townspeople and the granny hint are fine. c1_m034_06_004 keeps start from the beginning, jump in order, never backward.",
+  "issues": [
+   {
+    "line_id": "c1_m034_06_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'And him such a...' is British. Sugestão: Have you heard Schubel play the piano? Beautiful tone, too, for such a little prankster.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m034_06_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To bits' is British. Sugestão: I just love Schubel. He's good at the piano, and good at pranks too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_04",
+  "approved": true,
+  "summary": "Bluff bomb and score insult are complete. c1_m057_04_018 reveals the flash ball only after it goes off.",
+  "issues": [
+   {
+    "line_id": "c1_m057_04_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'There's no saying you'll live' is not idiomatic. Sugestão: Or else I can't promise you'll live.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m057_04_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: {C13}The boss flung down 'Leone's Score.'",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_05",
+  "approved": true,
+  "summary": "Reisen's age of eighty agrees with fifty years after thirty. c1_m057_05_015 keeps it.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m057_06",
+  "approved": true,
+  "summary": "Trust lesson is clear. c1_m057_06_014 keeps the dry reasoning that Schubel only ever plays pranks.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_03",
+  "approved": true,
+  "summary": "Two lines, faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_04",
+  "approved": true,
+  "summary": "Reisen's tale is a storyteller's pace with every step. c1_m035_04_027 keeps Leone asking to play before dying.",
+  "issues": [
+   {
+    "line_id": "c1_m035_04_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'A spot of' is British. Sugestão: A hardy foreign kind. A bit of bad weather doesn't trouble them in the least.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_04_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That there's a today' is translationese. Sugestão: I'm so glad... It's thanks to those beans that you're all here today.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m057_07",
+  "approved": true,
+  "summary": "Prize and farewells are complete. c1_m057_07_016 uses the plural because Reisen speaks of the troupe, as the bible asks.",
+  "issues": [
+   {
+    "line_id": "c1_m057_07_038",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'About earlier' is not in the line. Sugestão: Ah, hello there. All of you are...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m057_07_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Their piece is 'Leone's Etude.' Please!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m057_07_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: {C13}Old Reisen held out the 'Life' resonance stone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m057_07_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Because you are the 'right people.'",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_05",
+  "approved": true,
+  "summary": "School's origin is faithful. c1_m035_05_007 keeps that the school grew out of the companions' practice.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m035_06",
+  "approved": true,
+  "summary": "Stone refusal matches the variant scene. c1_m035_06_013 keeps that right means more than merely good.",
+  "issues": [
+   {
+    "line_id": "c1_m035_06_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'There's a stirring' does not say the map is reacting. Sugestão: Well, well. Just as I thought, the map's picking something up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_06_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Over the three-line box; same content, tighter. Sugestão: I'm not saying you aren't such people. I just can't believe all Leone meant by the right person was a good one.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_06_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: I understand. There must be a deep meaning packed into that word 'right.'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_06_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Leone told me it holds the 'Life' phrase.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_01",
+  "approved": true,
+  "summary": "Same lines as the variant get the same English. c1_m035_01_013 matches c1_m035_06_013.",
+  "issues": [
+   {
+    "line_id": "c1_m035_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Over the three-line box; same content, tighter. Sugestão: I'm not saying you aren't such people. I just can't believe all Leone meant by the right person was a good one.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_01_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: I understand. There must be a deep meaning packed into that word 'right.'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m035_01_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Titles and stone names take single quotes, as in the approved lots and lot 007. Sugestão: Leone told me it holds the 'Life' phrase.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m035_13",
+  "approved": true,
+  "summary": "Monument uses the fixed inscription and explains nothing. c1_m035_13_008 matches the Recurring lines.",
+  "issues": []
+ }
+]

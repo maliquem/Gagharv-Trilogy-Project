@@ -1,0 +1,366 @@
+[
+ {
+  "scene_id": "c2_029_ev02",
+  "approved": true,
+  "summary": "Aprovada. Golpe da roleta fiel; a mais arriscada é c2_029_ev02_026 (conta): aposta de 1000 dobrada e vezes 1000 = 2,000,000 pia, na mesma ordem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_029_ev03",
+  "approved": true,
+  "summary": "Aprovada. c2_029_ev03_022 é o risco (frieza do Roulet): frases secas, sem gracejo, como o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_029_np",
+  "approved": true,
+  "summary": "Aprovada. c2_029_np_005: 'Red' sem parentesco, como pede a Bíblia; 'stay on his good side' cobre 機嫌とって.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_074_ev",
+  "approved": true,
+  "summary": "Aprovada. Quatro falas; o posto de Alf não aparece.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_076_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_076_ev02_013: rei capaz ou rei dado ao oculto, a alternativa e a provocação ficam.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_076_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_076_ev01_021: brasão da casa de Amdera sem dizer quem é Alf.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_027_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_027_ev01_009: bola de ímã e 'wet behind the ears' para ケツが青い, sem perder a lição.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_027_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_027_ev02_005: a ameaça ao 'boss' e o primeiro-ministro seguem a Bíblia; o trecho 018-040 lê bem mesmo se for outra visita.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_027_ev03",
+  "approved": true,
+  "summary": "Aprovada. c2_027_ev03_002 agora usa o nome Red.",
+  "issues": [
+   {
+    "line_id": "c2_027_ev03_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 息子さん é dito de Red, neto de Roulet; 'your boy' cria um filho. Usar o nome, como em c2_029_np_005. Sugestão: Come, Red will be worrying. I'll see you out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_027_np",
+  "approved": true,
+  "summary": "Aprovada. c2_027_np_002: Kratan diz que também perdeu lá, sem acrescentar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_083_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_083_ev01_015 (revelação): 'Your Majesty' aparece exatamente nesta fala, não antes.",
+  "issues": [
+   {
+    "line_id": "c2_083_ev01_027",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'When he was too hungry to move, / and who...' fica quebrado entre as duas caixas. Sugestão: who do you think was kind enough to look after him?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_083_ev01_029",
+    "kind": "voice",
+    "detail": "CORRIGIDO: そうだよ、そうだよ é o eco animado do Julio; 'Yeah, yeah' em inglês soa de má vontade. Sugestão: Yeah, that's right!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_030_np",
+  "approved": true,
+  "summary": "Aprovada. c2_030_np_006: o 'ne, ne' servil vira 'eh, eh', o ritmo cômico fica.",
+  "issues": [
+   {
+    "line_id": "c2_030_np_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: それはそれ、これはこれ saiu calcado ('That was that, and this is this'). Sugestão: Now, Roulet. That's all very well, but quitting while you're ahead isn't fair, you know. Though I must say I'd rather be excused from playing against you any more.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_083_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_083_ev02_038 (たじ) como '...Urk.': Alf perde o duelo de olhares, que _039 confirma.",
+  "issues": [
+   {
+    "line_id": "c2_083_ev02_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Well, I am sorry' soa como réplica ofendida. Sugestão: Now, I do owe you an apology.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_083_ev02_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ガクッ aprovado no lote 007 como 'Oof...'; 'Ack!' soa como susto ou dor. Sugestão: Oof!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_083_ev02_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: うん respondendo 'Can you keep your word?'. Sugestão: We will.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_083_ev03",
+  "approved": true,
+  "summary": "Aprovada. c2_083_ev03_009: fórmula de loja com os códigos, repetida igual em c2_084_ev.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_083_np",
+  "approved": true,
+  "summary": "Aprovada. c2_083_np_014: as profecias da Gerd se cumpriram todas até agora, sem adiantar o resto.",
+  "issues": [
+   {
+    "line_id": "c2_083_np_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 閑古鳥: grilo para ouvir não é expressão inglesa. Sugestão: It's dead as can be. You could hear a pin drop in here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_031_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_031_ev01_017: fala infantil corrida, sem grafia de dialeto.",
+  "issues": [
+   {
+    "line_id": "c2_031_ev01_017",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Tempos misturados (came/glares/snuck) e 'round' britânico. Sugestão: Um, see, we... we only came to look at the great big house. But the soldier gave us a real scary look. So then, we snuck around the back of the house, and we were taking a good long look.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_031_ev01_018",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Mesmo problema de tempo na resposta. Sugestão: Well, that soldier looked at us like we were thieves. The nerve.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_084_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_084_ev_001: pedido do soldado; o menu repete c2_083_ev03.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_087_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_087_ev_008 mantém a fórmula sem lapica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_088_ev",
+  "approved": true,
+  "summary": "Aprovada. Idêntica a c2_087_ev (conferida c2_088_ev_005).",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_002_ev",
+  "approved": true,
+  "summary": "Aprovada. Idêntica a c2_087_ev (conferida c3_002_ev_005).",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_087_np",
+  "approved": true,
+  "summary": "Aprovada. c2_087_np_003: a negação do medo continua entregando o medo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_031_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_031_ev02_027: a queixa da Chris cita a mesma frase que Julio repete em _004 e _009.",
+  "issues": [
+   {
+    "line_id": "c2_031_ev02_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: そうだよ。そうだよ: 'Yeah. Yeah.' soa entediado. Sugestão: Yeah, that's right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_031_ev02_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesmo caso de _004. Sugestão: Yeah, that's right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_031_ev02_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: A citação tem de repetir a fala do Julio. Sugestão: Oh, please. All you ever said was \"Yeah, that's right.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_031_ev02_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Narração dura ('Having had it pointed out by Chris'). Sugestão: {x14}Set straight by Chris, the Chanom soldier felt so sorry that he burst into tears.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_031_ev02_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'if I'd piled on too, it'd be hard on him' não soa natural nem fecha os tempos. Sugestão: Well, it would've been too mean if I'd piled on too. That soldier's only keeping watch because it's his job.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_089_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_089_ev_008: frase fixa 'Make a road of lights, and show the way.'",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_089_np01",
+  "approved": true,
+  "summary": "Aprovada. c2_089_np01_034: distingue o que Gerd ensinou do mestre direto, Morrison.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_089_np02",
+  "approved": true,
+  "summary": "Aprovada. c2_089_np02_019: Morrison formal, sem contração, desculpa completa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_090_np",
+  "approved": true,
+  "summary": "Aprovada. c2_090_np_017: 'Am I scared?' retoma a pergunta que o japonês repete.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_031_ev03",
+  "approved": true,
+  "summary": "Aprovada. Duas falas sussurradas; お姉ちゃん vira o nome Chisel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_090_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_090_ev_005: plano em etapas com a frase fixa da profecia.",
+  "issues": [
+   {
+    "line_id": "c2_090_ev_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: こら antes de nomear os dois: 'You there!' é para estranhos. Sugestão: Not so fast!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_091_ev",
+  "approved": true,
+  "summary": "Aprovada. Três avisos de estrada, sentido correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_091_np",
+  "approved": true,
+  "summary": "Aprovada. c2_091_np_006: o professor fica enquanto os soldados ficarem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_093_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_093_ev_007: blefe da Chris, que _008 desmente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_108_np",
+  "approved": true,
+  "summary": "Aprovada. c2_108_np_003 (武者ぶるい): 'trembling with eagerness' mantém a desculpa do medroso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_032_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_032_ev01_017: política do cassino, a desigualdade e o orgulho ferido de Darts, todos presentes.",
+  "issues": [
+   {
+    "line_id": "c2_032_ev01_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Narração com 'what do you know', tom de conversa. Sugestão: {x14}To everyone's surprise, Roulet handed Baron every bit of the money he had won at the casino.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_032_ev01_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Roulet não deve nada: Baron diz que ele pode ficar com o que ganha; 'pay me back' inventa uma dívida. Sugestão: I've told him time and again that he can keep what he wins, but he won't hear of it. He insists on paying for the seed himself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_032_ev01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: よろしくお願いします do criado: 'I leave it in your hands' é decalque. Sugestão: I'll leave you to it, then.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_088_np",
+  "approved": true,
+  "summary": "Aprovada. c2_088_np_003: o rei fala sem contrações e promete deter Galga em Bolt.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_084_np",
+  "approved": true,
+  "summary": "Aprovada. c2_084_np_008: provérbio do velho em inglês corrente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_032_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_032_ev02_007: contagem de sacos certa em todas as variantes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_096_np",
+  "approved": true,
+  "summary": "Aprovada. c2_096_np_003: barcos no mar, depois tochas, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_109_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_109_ev01_037: 'Crybaby Julio', fórmula fixa.",
+  "issues": [
+   {
+    "line_id": "c2_109_ev01_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 駆けっこ é correr; 'good at racing' sugere corridas. Sugestão: Relax. To Galga, we're so tiny it won't even feel like eating us. And out at sea you might get swallowed, but on the beach you can get away if you run your hardest. You're a good runner, Julio.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_109_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_109_ev02_005: o 'só um pouco' hesitante fica.",
+  "issues": []
+ }
+]

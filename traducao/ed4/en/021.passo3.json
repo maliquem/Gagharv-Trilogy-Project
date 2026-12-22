@@ -1,0 +1,365 @@
+[
+ {
+  "scene_id": "2_300_TN27005_04",
+  "approved": true,
+  "summary": "Conversa de alunos fiel; o mais arriscado é 2_300_TN27005_04_029, em que o riso infantil de シツレイ vira \"how ru-u-ude\" e mantém a birra. Corrigidos o tratamento de Eleanor e o senpai.",
+  "issues": [
+   {
+    "line_id": "2_300_TN27005_04_004",
+    "kind": "address",
+    "detail": "CORRIGIDO: 先生 aqui é Eleanor, que é Miss Eleanor; Professor é para os outros. Sugestão: Miss Eleanor, the next time you go to survey the ruins, please take me along.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_300_TN27005_04_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"He was ahead of me here\" soa como nota explicativa colada. Sugestão: I'm going to follow in Marty's footsteps.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_05",
+  "approved": true,
+  "summary": "Comédia preservada; 2_300_TN27005_05_014 mantém o pensamento seco de Eleanor anotando a lição extra do Rael.",
+  "issues": [
+   {
+    "line_id": "2_300_TN27005_05_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Teacher said\" não é como se fala de uma professora a um colega. Sugestão: Miss Eleanor said she'd be all nervous without me, so I went along with her all the way to Corna.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_06",
+  "approved": true,
+  "summary": "Vozes distintas; 2_300_TN27005_06_018 conserva a ameaça polida das cem palmadas sem perder a cortesia de Eleanor.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_300_TN27005_07",
+  "approved": true,
+  "summary": "Max soa veterano e informal; 2_300_TN27005_07_007 acerta que é Lucias quem o reconhece pelo rosto de menino.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_05",
+  "approved": true,
+  "summary": "Humor de Magot mantido; 1_063_TN25000_05_001 agora tropeça de propósito no remédio, que volta em 04_027.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_05_001",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: A desculpa embolada soava como erro de tradução; precisa ser um tropeço visível. Sugestão: Exactly! I've got a cold, so it's -- best of all medicines, you know!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_063_TN25000_05_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"mistook you\" fala direto com Rael e quebra o fingimento. Sugestão: I seem to have mistaken the boy for someone else, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_112_TN17005_01",
+  "approved": true,
+  "summary": "Placas curtas e com as etiquetas na ordem original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_240_TN28005_01",
+  "approved": true,
+  "summary": "Aldeia acolhedora; 2_240_TN28005_01_032 mantém o choro infantil pelos dois rapazes sem explicar o motivo.",
+  "issues": [
+   {
+    "line_id": "2_240_TN28005_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A segunda frase não se entende em inglês. Sugestão: Take care now, and don't push yourself. Young or not, you can still catch a cold.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_240_TN28005_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala repetida. Sugestão: Take care now, and don't push yourself. Young or not, you can still catch a cold.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_113_TN17015_01",
+  "approved": true,
+  "summary": "Mensagens de baú e andares padronizadas; 2_113_TN17015_01_002 lê bem com qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_241_TN28015_01",
+  "approved": true,
+  "summary": "Falas de aldeia e loja no padrão; 2_241_TN28015_01_002 traz アタック como tentar a sorte, sem peso extra.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_114_TN17025_01",
+  "approved": true,
+  "summary": "Placas de andar corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_241_TN28015_02",
+  "approved": true,
+  "summary": "Misel maternal e Volkan franco; 2_241_TN28015_02_003 fala com Rael, confirmado pela resposta seguinte.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_115_TN18005_01",
+  "approved": true,
+  "summary": "Mensagens de baú padronizadas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_241_TN28015_03",
+  "approved": true,
+  "summary": "Fala de criança simples; 2_241_TN28015_03_007 explica bem por que ele pula o truque de esperar a comida.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_04",
+  "approved": true,
+  "summary": "Desculpas de Magot funcionam; 1_063_TN25000_04_027 usa o provérbio do remédio que liga com a cena do bar.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_04_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: なんだ é alívio (só isso?), não \"então era isso\". Sugestão: Oh, is that all...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_063_TN25000_04_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Fecho duro. Sugestão: Is that so. I understand perfectly.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_132_TN19005_01",
+  "approved": true,
+  "summary": "Placas do elevador corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_01",
+  "approved": true,
+  "summary": "A casamenteira fala sem parar e soa natural; 1_063_TN25000_01_033 resolve うちの人 como marido.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"set up a fellow named Douglas\" fica ambíguo. Sugestão: Save that match for a man named Douglas.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_118_RD14005_01",
+  "approved": true,
+  "summary": "Conversa de estrada limpa; 2_118_RD14005_01_003 mantém a secura de Lucias.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_243_TN31005_01",
+  "approved": true,
+  "summary": "Reencontro vivo; 2_243_TN31005_01_031 corta a frase sobre os Sacred Treasures sem explicar o desmaio.",
+  "issues": [
+   {
+    "line_id": "2_243_TN31005_01_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Fala cortada virou fragmento sem sentido. Sugestão: Yes, of course. There's the chapel in the village...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_338_TN32005_01",
+  "approved": true,
+  "summary": "Tom solene mantido; 2_338_TN32005_01_033 deixa a confissão de Buster inacabada e sem nome, como no original.",
+  "issues": [
+   {
+    "line_id": "2_338_TN32005_01_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"so feeble\" soa fraqueza física e traduzido; é culpa do High Mentor. Sugestão: {C3}...Through my own failings, the fair Cathedral fell into the hands of Belias.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_01_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"my pride, my pupil\" é decalque de 自慢の弟子. Sugestão: {C3}...There's no need to fret... ...You are... the pupil I'm so proud of...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_01_030",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Aqui なんだと é reação ao insulto a Lutice, não a algo que Buster fez. Sugestão: What did you say!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_01_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Condicional embolada. Sugestão: If Lutice dies... because of you... you'll pay for it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_01_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that girl, I...\" soa quebrado em vez de confissão interrompida. Sugestão: ...Truth is, I... I really... that girl...{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_01_035",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O original não diz o gênero de quem deve ser libertado. Sugestão: {C3}Please... free that soul...{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_338_TN32005_02",
+  "approved": true,
+  "summary": "Despedida sóbria; 2_338_TN32005_02_031 deixa o aviso cortado sem dizer quem são eles.",
+  "issues": [
+   {
+    "line_id": "2_338_TN32005_02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"So you really did... die\" não soa natural. Sugestão: You... So you really are... dead...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_338_TN32005_02_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Why are you... me...\" é ilegível. Sugestão: Why would you... to me...{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_243_TN31005_02",
+  "approved": true,
+  "summary": "Despertar confuso fiel; 2_243_TN31005_02_006 mantém a memória vaga sem nomear ninguém.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_02",
+  "approved": true,
+  "summary": "Taverna calorosa; 1_063_TN25000_02_008 acerta que por dentro Rael ainda é uma criança.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_02_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \", right\" no fim do provérbio não funciona. Sugestão: (As they say, a wise man steers clear of danger.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_03",
+  "approved": true,
+  "summary": "Conversa leve; 1_063_TN25000_03_006 mantém que Luca procura a irmã sem dizer o nome dela.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_03_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"stood him a drink\" é britânico e a frase não anda. Sugestão: Douglas is a good man, but buying him a drink got me into real trouble.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_119_TN20005_01",
+  "approved": true,
+  "summary": "Lapin formal e antiquado; 2_119_TN20005_01_022 explica o costume do asceta sem acrescentar nada.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"makes a short way\" não é inglês. Sugestão: If you would, take the stairs on the south side of this house. There is a device there that offers a shortcut to the road...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"How good of you to climb\" agradece um favor; o original se admira. Sugestão: Well, this is a rare sight. You have done well to climb all the way up to these heights.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_119_TN20005_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"How good of you to climb\" agradece um favor; o original se admira. Sugestão: Well, this is a rare sight. You have done well to climb all the way up to these heights.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_240_TN28005_02",
+  "approved": true,
+  "summary": "Entrada no grupo na forma fixa; 2_240_TN28005_02_006 conserva a razão da grande força mágica.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_119_TN20005_06",
+  "approved": true,
+  "summary": "Suspense intacto; 2_119_TN20005_06_017 descreve o jovem de cabelo prateado sem identificá-lo.",
+  "issues": [
+   {
+    "line_id": "2_119_TN20005_06_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Lotes aprovados usam \"You handed over\". Sugestão: {N}You handed over {C4}{ITEM274}{C3} to the elder.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_121_TN21005_01",
+  "approved": true,
+  "summary": "Comédia das irmãs funciona; 2_121_TN21005_01_032 mantém o sorriso travado de Leytol.",
+  "issues": [
+   {
+    "line_id": "2_121_TN21005_01_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Fancy X-ing\" é britanismo. Sugestão: Oh, what shall we do... Leytol went and forgot his boxed lunch.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_123_RD15005_01",
+  "approved": true,
+  "summary": "Alerta curto e claro; 2_123_RD15005_01_005 traz o cheiro doce de fruta podre.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_121_TN21005_02",
+  "approved": true,
+  "summary": "Recado alegre que vira ameaça; 2_121_TN21005_02_037 mantém a súplica da voz sem contrações e sem nomear Idun.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_121_TN21005_03",
+  "approved": true,
+  "summary": "Recuo abalado fiel; 2_121_TN21005_03_003 mantém o pó que não se dissipa.",
+  "issues": [
+   {
+    "line_id": "2_121_TN21005_03_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"doesn't look like clearing\" é britanismo. Sugestão: It's all very well that it flew off, but it doesn't look like this powder will clear any time soon.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_122_TN21015_01",
+  "approved": true,
+  "summary": "Tensão mantida; 2_122_TN21015_01_010 deixa claro que alguém arranca o poder de Leytol sem dizer quem.",
+  "issues": []
+ }
+]
