@@ -1,6 +1,7 @@
-"""Junta as fichas dos leitores e a tabela de nomes no rascunho da Bíblia.
-  python -X utf8 tools/monta.py <jogo>...   grava traducao/<jogo>/cenas.tsv e work/biblia/<jogo>_rascunho.json
-O rascunho traz glossário inteiro, vozes e ecos; tom geral, relações e falas-modelo são escritos por cima (docs/PEDIDO_BIBLIA.md, Tempo 2)."""
+"""Monta a Bíblia de um jogo: fichas dos leitores + tabela de nomes + parte editorial.
+  python -X utf8 tools/monta.py <jogo>...   grava cenas.tsv e biblia.json em traducao/<jogo>; avisos em work/biblia/<jogo>_avisos.txt
+Parte editorial (traducao/<jogo>/editorial.json, escrita à mão): bible, voices (troca campos por speaker_id), relations, callbacks (lista final),
+glossary (extra), duvidas. Nome em inglês só muda em traducao/serie/decisoes.tsv; refazer é rodar de novo."""
 import collections, json, re, sys
 import lote as L
 from nomes import R, SERIE, tabela
@@ -73,13 +74,27 @@ def monta(j):
         if k not in tudo: aviso.append(f"eco não está no roteiro: {r['japones']}"); continue
         if k in ecos and ecos[k]["canonical_en"] != r["ingles_sugerido"]: aviso.append(f"eco com dois ingleses: {r['japones']} | {ecos[k]['canonical_en']} | {r['ingles_sugerido']}"); continue
         ecos[k] = {"id": f"cb_{len(ecos) + 1:03}", "kind": r["tipo"], "trigger_phrases": [r["japones"]], "origin_scene_id": re.split(r"[,; ]+", r["ids"])[0].rsplit("_", 1)[0], "canonical_en": r["ingles_sugerido"], "notes": r["nota"] or ""}
-    b = {"bible": {}, "voices": vozes, "relations": [], "callbacks": list(ecos.values()), "glossary": gloss, "duvidas": []}
-    p = R / "work/biblia" / f"{j}_rascunho.json"
-    p.parent.mkdir(parents=True, exist_ok=True)
+    ed = L.le(q) if (q := R / "traducao" / j / "editorial.json").exists() else {}
+    por = {v["speaker_id"]: v for v in vozes}
+    for v in ed.get("voices", []):
+        s = v["speaker_id"]
+        if s not in nomes: aviso.append(f"voz editorial fora de nomes.tsv: {s}"); continue
+        if s not in por:
+            por[s] = {"speaker_id": s, "formality": "", "vocabulary": "", "cadence": "", "verbal_tics": [], "pronouns_cjk": "", "uses_en_contractions": True,
+                      "signature_lines_en": [], "notes": "", "grammatical_gender": "unknown"}
+            vozes.append(por[s])
+        por[s].update(v, display_name_en=nomes[s]["ingles"])
+    for c in ed.get("callbacks", []):
+        aviso += [f"eco editorial não está no roteiro: {t}" for t in c["trigger_phrases"] if plano(t) not in tudo]
+    b = {"bible": ed.get("bible", {}), "voices": vozes, "relations": ed.get("relations", []), "callbacks": ed.get("callbacks") or list(ecos.values()),
+         "glossary": gloss + ed.get("glossary", []), "duvidas": ed.get("duvidas", [])}
+    aviso_em = R / "work/biblia" / f"{j}_avisos.txt"
+    aviso_em.parent.mkdir(parents=True, exist_ok=True)
+    p = R / "traducao" / j / "biblia.json"
     p.write_text(json.dumps(b, ensure_ascii=False, indent=1), "utf-8")
     print(f"{j}: {len(linhas)} cenas, {len(vozes)} vozes, {len(ecos)} ecos, {len(gloss)} termos; {len(aviso)} avisos")
     for c, n in collections.Counter(a.split(":")[0].lstrip("0123456789 ") for a in aviso).items(): print("  ", n, c)
-    (p.with_suffix(".avisos.txt")).write_text("\n".join(aviso), "utf-8")
+    aviso_em.write_text("\n".join(aviso), "utf-8")
 
 
 if __name__ == "__main__":

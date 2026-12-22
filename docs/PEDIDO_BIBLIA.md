@@ -41,3 +41,15 @@ Formato de `biblia.json` e `cenas.tsv`: `C:\src\The War on Genesis Project\docs\
 - Só escrever em `docs/leitura/<jogo>*`, `traducao/<jogo>/biblia.json` e `cenas.tsv`. Sem commit.
 - Entrega: `python -X utf8 tools/biblia.py confere <jogo>` com 0 erros.
 - Relatório de até 15 linhas: contagens, dúvidas com `decisao_dela: true`, o que não foi conferido.
+
+## 7. Tempo 2: parte editorial (um agente Opus por jogo)
+- As fichas (`docs/PEDIDO_FICHAS.md`) e a tabela de nomes já dão cenas, vozes, ecos e glossário: `python -X utf8 tools/monta.py <jogo>` monta tudo em `traducao/<jogo>/biblia.json`. Não editar esse arquivo: ele é refeito.
+- Escrever só `traducao/<jogo>/editorial.json`, com `bible`, `voices`, `relations`, `callbacks`, `glossary` (extra, se faltar), `duvidas`, nos formatos da Saída 1.
+- Ler: `docs/leitura/<jogo>_p*.md` inteiros, `cenas.tsv` inteiro, `biblia.json` (vozes e ecos), avisos em `work/biblia/<jogo>_avisos.txt`, cronologia seção 1. Abrir no roteiro as cenas que definem relação, voz e segredo; não reler o jogo todo.
+- `bible`: todos os campos, concretos. `prose_guidelines` e `style_anchors` neutros por enquanto: o caminho de estilo é escolha da Jael e entra depois.
+- `voices`: os 25 a 40 principais, com `vocabulary`, `verbal_tics` e 2 a 3 `signature_lines_en` traduzidas de falas reais (id na `notes`); e os falantes que os avisos dizem estar sem ficha. Uma pessoa com vários rótulos de falante tem voz igual em todos. Campo não citado fica como na ficha.
+- `relations`: todo par que se trata de modo próprio (nome, apelido, título, mudança no meio da história, com a cena da mudança). Pelo menos 60.
+- `callbacks`: a lista final inteira, revista. Trecho que é parte de outro: uma entrada só, com a frase completa em `canonical_en` e todos os trechos em `trigger_phrases`. Dois ingleses para o mesmo japonês: escolher um. Verso com ritmo. Termo de glossário não é eco.
+- Eco que volta em outro jogo: `kind: cross_game_echo`, e a nota diz qual jogo.
+- `duvidas`: contradições, gênero sem prova, piada que muda, com `decisao_dela: true` só no que muda a obra para quem joga.
+- Entrega: `monta.py` sem aviso novo e `biblia.py confere <jogo>` com 0 erros.

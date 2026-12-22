@@ -1,0 +1,149 @@
+# 英雄伝説V 海の檻歌 (Falcom, Windows 2007): formatos
+
+## Estado
+- Extração e reinserção prontas: 33292 linhas, 1247 cenas, 37302 lugares.
+- Prova (a): texto original regravado dá todos os arquivos idênticos byte a byte (`insert.py --check`).
+- Prova (b): 28562 textos mais longos relidos iguais; 150008 endereços continuam no mesmo comando ou texto.
+- Prova (c): varredura feita, sobras na seção "Fora da extração".
+- Quem fala: segue o fluxo do roteiro; 4 falas incertas; 13665 de 22962 textos (opções na conta) executados com sorteio nos desvios, 0 divergência.
+- Imagens: 97 com texto japonês em `work/img/ed5`, lista em `ed5_imagens.tsv`. Só exportadas; falta quem as regrave.
+- Nada foi executado: tudo vem de leitura estática. O exe aumentado e a seção `.trad` nunca rodaram.
+- Próximo passo: traduzir e, na primeira cópia de teste, abrir um mapa com texto maior que o original e a tela de itens.
+
+## Como rodar
+- `python -X utf8 -I tools/ed5/extract.py`: cenas e manifesto (10 a 15 s).
+- `python -X utf8 -I tools/ed5/insert.py --check`: provas (a) e (b).
+- `python -X utf8 -I tools/ed5/insert.py TEXTOS.json PASTA`: grava só os arquivos mudados.
+- `python -X utf8 -I tools/ed5/speaker_check.py 40`: executa o roteiro e confere quem fala.
+- `python -X utf8 -I tools/ed5/images.py --texto`: PNG das imagens da lista. Sem argumento: todas (668), em `work/tmp/ed5/img`.
+- `python -X utf8 -I tools/ed5/sweep.py [PASTA]`: procura japonês fora do que foi extraído (3 min).
+
+## Cenas
+- `cN_mEEE_NN`: N = capítulo, EEE = entrada do ED5_DT00, NN = parte de até 40 linhas.
+- Capítulo: 0 = prólogo, 1 a 7, 8 = final, 9 = sem capítulo achado (147, 151, 161, 162, 167, 231).
+- Critério: menu de teste do mapa 152, que salta para cada capítulo; os outros mapas pegam o vizinho mais perto pelas ligações (14 e 5F).
+- O critério é aproximado: mapa visitado em vários capítulos fica no primeiro achado. A ordem fina vem de `V[..]` e `F[..]` na nota.
+- `a_` nomes e inimigos; `s_` lugares, lojas, itens, magias, livros, monstros; `x_exe_` e `x_cfg_` programas.
+- Nota de cada linha: arquivo/entrada@posição, categoria, limite, quem dispara, condição, página.
+- "sem uso achado" (327 linhas): o texto existe, nenhum caminho até ele foi achado.
+
+## Texto
+- Byte de meia largura (A1 a DF) = hiragana. `｢` (A2) liga katakana, `｣` (A3) volta. O resto é CP932.
+- O modo katakana atravessa linha e página da mesma mensagem e zera na mensagem seguinte. `game.py` cuida disso.
+- 01 `{N}` linha; 02 = página (vira outra linha da cena); 03 `{CLR}` limpa; 04 `{NEW}`; 0D `{WAIT}`.
+- 06 `{ITEM}`, 07 `{GENT}`, 08 `{RIL}`, 09 `{NUM}`: valor posto pelo motor.
+- 0A `{S20}`, 0B `{S28}`, 0C `{S36}`, 0E `{S16}`: altura da linha. 0F a 1F `{C0F}` a `{C1F}`: cor.
+- `@` troca para a letra 8 x 8: não usar na tradução. Byte 80 muda o modo; efeito não descoberto.
+- `insert.py` recusa: `{N}` em opção de escolha, página nova dentro de uma linha, nome de monstro acima de 12 bytes.
+
+## Quem fala
+- Janela 0x6B9820; bit 2 de 0x6B9898 = caixa com nome. Ligam: 12, 13, 15 (0x467B33).
+- Apagam: comando 10 (0x466B00), comando 2B (0x466B80) e o código 04 `{NEW}` (0x467548), que refaz a caixa. `{CLR}` mantém o nome.
+- 07, 0E, 21 e 5F rodam na hora, na mesma janela: a sub-rotina herda o nome e devolve o que deixou.
+- `{NEW}` é o equivalente do {x14} do ED3: dali em diante a fala fica sem falante.
+- Texto que começa em `{C13}` ou `{C14}` é narração, carta ou aviso: sem falante. Em 22 deles o original deixa um nome na caixa; a nota diz qual.
+- "falante incerto: A/B" (4): `c0_m336_02_022`, `c1_m004_13_011`, `c3_m222_05_025`, `c4_m245_05_018`.
+- 9 falas também podem sair com a caixa sem nome; ficou o nome.
+
+## Pacotes
+- `LB DAT` (`tools/lbdat.py`). Id do motor = pacote << 12 | entrada. Carregador 0x41D8E0, descompressor 0x499440.
+- DT00 roteiro (335 de 400 entradas), DT03 batalhas (108), DT09 menus e livros (43), DT05 efeitos WAV (250).
+- DT01 peças de mapa e montagem, DT02 personagens e letreiros, DT04 inimigos e magias, DT06 mapas de fundo (473).
+- DT07 abertura, DT08 final, DT10 logotipo: outro formato (seção Imagens).
+
+## Roteiro (DT00)
+- Mapa, cabeçalho u16: 00 e 02 peças e montagem (DT01), 06/0A/0C/0E código, 10 personagens (18 bytes), 12 quantidade.
+- 14 movimento e 16 conversa (u16 por personagem, 8000 = nada), 18 gatilhos (18 bytes, código em +10), 1A quantidade, 1C lugar, 1E nomes.
+- Depois do cabeçalho: ligações de 32 bytes. Nome 0 é interno; o comando `12 n` mostra o nome n+1.
+- Biblioteca: começa com `03 80`, ou é a entrada 147. Chamada pelo comando 5F.
+- Batalha (DT03): 02 e 04 código, 06 lista de nomes dos grupos, 08 e 0A posições. Comando 94 troca o nome do grupo.
+- Tamanho de cada comando 00 a 9A: tabela `OPS` em `tools/ed5/script.py`, lida do motor (despacho 0x4C0278).
+- Principais: 01 se/senão, 02 salto, 03 escolha por valor, 04 conta, 07 e 21 sub-rotina, 0F mensagem, 10 fecha, 11 espera.
+- 12, 13 e 15 nome na caixa; 14 troca de mapa; 30 e 5B batalha; 3B escolha; 85 lista grande; 6F letreiro (só na entrada 167).
+- Contas em pilha (0x47B2A0): C0+ constante, 80 a BF memória, 60 fim, 61 testa sinal, 72 a 7A guardam na memória.
+- 0B liga um sinal e devolve 1 só na primeira vez: é o "primeira vez (F[n])" das notas.
+- Endereços são u16 na entrada: cada uma tem de caber em 64 KB. O pior caso do teste coube.
+- Memória do roteiro: um bloco de 0x17000 (0x42ADAA): mapa até 0xF000, batalha em +0xF000, biblioteca em +0x13000.
+- Texto maior que isso: `insert.py` aumenta o bloco e move batalha e biblioteca (`ROOM`). No teste, 16 entradas pediram.
+
+## Tabelas
+- DT09/0 lugares (124); /7 falas de loja (0 a 49) e descrição de itens (50+n); /8 descrição de 200 magias.
+- DT09/15 livros: 人形の騎士 (22 volumes), 詐欺師フロード (12), 水底のメロディー, 闇の太陽, 泥湖の原生生物, キメラの研究.
+- DT09/30 caderno de monstros: 200 fichas de 29 bytes, nome fixo de 12 bytes em +9.
+- Exe: itens (56 bytes) perto de 0x4B3B0C; magias (16 bytes) perto de 0x4BAFxx; nomes fixos em 0x4B3610.
+- Exe: texto que cresce vai para a seção nova `.trad` e os ponteiros são trocados.
+- Exe 0x4C0170 (dados de save estragados): copiado sem ponteiro, limite 35 bytes. Símbolos de elemento: 2 bytes.
+- Ed5_cfg.exe: textos soltos e a janela 101 (com listas), todos regraváveis.
+
+## Letras
+- Japonês: Windows GDI, 16 x 16, peso 400 (CreateFontA em 0x427D00). ＭＳ ゴシック e ＭＳ 明朝 (0x4BF124 e 0x4BF118); qual tela usa cada uma: não descoberto.
+- Outros tamanhos criados na mesma rotina: 24, 32 e 12. O contorno é feito pelo motor a partir da letra de 1 bit.
+- ASCII: desenho 8 x 16 de 1 bit dentro do exe (0x4ACD2C), rotina 0x456810.
+- Largura fixa: avanço de 8 pontos em `add eax,8` (0x456B0E). Letra proporcional pede mudar aqui.
+- Letra 8 x 8: DT09/5. Mensagem: 0x467200, códigos 0x467898. Texto formatado de menu: 0x456B80.
+
+## Caixas
+- Fala: janela 448 x 104, texto a partir de x = 120, cerca de 50 letras ASCII por linha.
+- 4 linhas sem nome, 3 com nome. Quem quebra a linha é o roteiro; o motor só vira a página ao passar de y = 60.
+- Largura não é cortada nem quebrada pelo motor. O original tem linhas de até 60, comum até 48.
+- Nome na caixa: maior original com 28 letras, limite do espaço 45 bytes.
+- Escolha 3B: até 99 bytes por opção, maior original 56 letras. Lista 85: 8 linhas à vista, até 32 opções.
+- Descrição de item: até 4 linhas de 50. Magia: 3 de 46. Livro: 4 por página, 50. Medidas do original, não limite lido no código.
+- Entrada de nome: não existe tela achada. Os nomes são fixos (0x4B3610). A lista de kana de 0x4BED10 só adianta o desenho das letras (0x4283D0).
+
+## Imagens
+- DT07, 08, 10: índice de 28 bytes (nome 20, tamanho u32, posição u32). `.bmp` = bitmap de 8 bits.
+- `.mmv`: `MV`, largura u16, altura u16, 256 cores (B, G, R, 0), depois quadros `u32 tamanho, dados`. Leitor 0x472580.
+- Dados: FC n pula; FD cor n repete; FE copia de trás e FF da frente (3 bytes: distância 12 bits, tamanho 12 bits); resto = ponto.
+- DT09/10 a 42 (quase todas): 1º bloco 256 cores, 2º bloco u32 largura, u32 altura, pontos de 8 bits.
+- DT02 e DT04: células de 16 x 16, 16 por linha; entradas que começam com o u16 0x7FF são a montagem. Cores 96 a 255 vêm de DT09/16.
+- DT01: 80 cores (R, G, B, 1) soltas, cores 16 a 95, e depois 2048 células de 16 x 16. A entrada par do mapa é a montagem (24 u16 por peça).
+- Traduzir desenhando: títulos de capítulo, nomes de música, balões e ícones da batalha, resumos de capítulo, créditos, abertura e final.
+- Ícones de estado (眠 毒 乱 縛 凍) têm 16 x 16: não cabe palavra em inglês.
+- Placas de mapa: 釣 (várias), 具 (mapa 148), 武 具 宿 酒 (mapa 167).
+
+## Vídeos
+- Não há AVI no jogo, embora o exe importe AVIFIL32. Abertura, final e logotipo são `.mmv` e `.bmp`.
+- `.M` e `.W` (começam com `BI`): roteiro de tempo de abertura, final e logotipo. Só 2 bytes mudam entre os dois (nenhum no logotipo). Formato interno não descoberto.
+- 30 `.mmv` na abertura (até 640 x 480), 19 no final (até 640 x 200), 1 no logotipo (320 x 160). Há fundos mais altos que a tela (576 x 1400, 640 x 1263).
+- Fala gravada: não descoberto (os WAV não foram ouvidos).
+
+## Modernização (só descrição)
+- Vídeo: DirectDraw, 640 x 480, 8 bits com paleta, tela cheia exclusiva (0x42A467, tenta 60 Hz) ou janela.
+- Mapa: células de 16 x 16. Área desenhada (a caixa de texto tem 448 de largura) e número de camadas: não descoberto.
+- Tempo: `timeGetTime` em passos de 16 ms (0x498F80 marca, 0x498FA0 e 0x499020 esperam). Opção "描画速度固定" no menu.
+- Entrada: DirectInput, GetAsyncKeyState e joystick antigo (joyGetPosEx, 0x42C20E).
+- Música: 98 WAV de 44,1 kHz estéreo (WAVEDVD), 97 MIDI (MIDI_GM) por midiStream, CD por mciSendCommand. Efeitos: DirectSound.
+- Saves: `ED5_XP\ED5SDnnn.DAT` na pasta de dados do usuário (`\Application Data\FALCOM\`); lista de 20 x 10 = 200 vagas (0x47A6B0).
+- Configuração no registro: `SOFTWARE\FALCOM\ED5_XP`.
+- Leitura do disco ao abrir (0x42AF40 a 0x42B0BC): unidade de CD, nome do volume, tamanho de ED5_DT11.DAT (2,6 GB) e 1 byte dele. Nada foi removido.
+
+## Ligação com ed4 e ed3
+- アヴィン (181 falas) e マイル (90): prólogo (267), capítulo 2 (291), depois 6, 7 e final.
+- ミッシェル (490) e トーマス (290): prólogo (208, 267), 4 (193, 269), 5 (189), 6 (013, 219, 233, 270), 7 (138 a 143) e final. ルカ (15): 267, 013, 135, 223.
+- Navio: プラネトス (Ⅱ世号), 38 linhas. A grafia プラトネス não aparece.
+- ルーレ: mapa 161 (sala de bastidores): "daqui a 50 anos eu viro o velho ルーレ". O mesmo mapa cita o Ⅲ.
+- ジュリオ: nenhuma linha. ぢゅりお e くりす só como rabisco nas peças de DT01, sem uso.
+- ガガーブ 16 linhas (208, 146) e imagens; 大蛇の背骨 15 (109, 208, 087, 269); エル・フィルディン 20 (208; 15 são descrição de magia, `s_magias_03`).
+- ティラスイール 13 (140, 208, 138); ヴェルトルーナ 53 = este mundo. ラウアールの波: 270.
+- Data do jogo: ガガーブ暦943 (DT02/179). Fecho: 白き魔女は海を越える (306 e DT09/13, "49th years later").
+
+## Canções e poemas
+- 幻のメロディー, a inscrição central: `c6_m271_01_007` a `_009`. Os versos usam nomes que parecem os das 24 músicas de ressonância: traduzir junto com `s_magias` e itens.
+- 歌劇『水底の民』 (Leone Friedrich Richter): `c1_m004_19`, de 序曲 a 終曲; citações em `c1_m004_16`, `_18` e `c6_m133_10`.
+- 水底のメロディー, texto de Leone repetido igual: `c0_m007_07`, `c0_m056_01`, `c0_m331_07`, `s_livro_40`; letreiro em `c9_m167_01`.
+- Conto 魔法で起きた魔王: `c0_m056_02` e `c3_m081_13`. Inscrições: `c0_m088_01`, `c4_m266_01`, `c7_m143_09`.
+- Nomes de músicas tocadas e a letra de 野いちご摘み: só em imagem (DT02/565 a 585 e 587).
+- Títulos de capítulo repetem em DT02 (duas versões), DT09/32 a 39 e no texto do roteiro: usar uma tradução só.
+
+## Fora da extração
+- Só ASCII (2157): DUMMY, nomes internos `S_MPxxxx`, ON/OFF, `_`.
+- Nomes de letra do Windows no exe (0x4BF118, 0x4BF124). ITEM316 e outros 6 de DT09/7 e "説明。" no fim de DT09/8: sem ponteiro.
+- MIDI 064, 087 e 110: comentário interno do arquivo de música.
+- Rabiscos dos desenhistas em DT01, 02 e 04 (まだ未完成す, 未セイサク, 共歩, 長老, ビンゼル): sem uso nas montagens de DT01 (52 e 66 não conferidos); em DT02 e 04 é dedução.
+- Coincidências em som, imagem e código do exe: a varredura acusa, lidas por amostra, sem frase.
+- Instalador, só no disco: FSetup3.exe e SaveFolderUtility.exe têm japonês; não rodam com o jogo. ED5_DT11.DAT: sem estrutura nas 400 amostras.
+
+## Não descoberto
+- Efeito de vários comandos do roteiro (o tamanho de todos é conhecido). Formato de `.M`/`.W`. Camadas do mapa.
+- Como o jogo se comporta com texto maior: só dá para saber rodando.
