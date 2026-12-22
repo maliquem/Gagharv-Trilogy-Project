@@ -1,0 +1,54 @@
+# Pedido: tradução por lote, em três passos (japonês -> inglês)
+Leitor: subagente. Cada lote é `work/lotes/<jogo>/<NNN>/`. Um passo só começa com o anterior gravado. O passo 3 é sempre de outro agente.
+Ler INTEIROS antes: `contexto.md` (Bíblia do trecho) e `origem.tsv` (`## cena`, lugar, `KEY SCENE`, nota; depois `id<TAB>falante<TAB>japonês`; nos lotes U há uma coluna com o tipo e `[linhas x letras]`).
+Conferir: `python -X utf8 tools/lote.py confere <jogo> <NNN> <passo>` até 0 erros. Gravar: `envia` no lugar de `confere`. Recusado: devolver a mensagem, não insistir. Depois do passo 2, ler `lint.txt` e corrigir só o que for erro de verdade.
+Rascunho só em `work/tmp/lote_<jogo>_<lote>/`. Não criar subagentes, não commitar, não usar internet nem tradução existente.
+Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido ficam simples, sem nada sensual, e nada é acrescentado.
+
+## Códigos
+- `{N}` é quebra de linha do original: ignorar e escrever corrido; a reinserção quebra de novo. Exceção: poema, canção, lista e menu.
+- Outras etiquetas `{...}` e `%s`, `%d`: manter todas, na posição que faz sentido. `%s` recebe um nome: a frase tem de funcionar com qualquer nome.
+- Só ASCII: `...` e `--`, aspas retas. O falante é posto pelo jogo: não escrever o nome na fala.
+- Uma fala pode ocupar vários ids seguidos: traduzir inteira e repartir em pontos naturais. Todo id recebe texto.
+
+## Mundo comum
+- Nome e termo do glossário: exatamente o que `contexto.md` traz; ele é igual nos três jogos.
+- "Recurring lines": canção, lenda e profecia usam o inglês fixado, sem variar, mesmo que outra frase soe melhor.
+- Nada de fato de outro jogo que esta cena não diga. Se a cena parece contradizer outro jogo, traduzir o que ela diz e avisar no relatório.
+
+## Passo 1: fidelidade (`passo1.json`, em inglês, curto)
+`[{"scene_id":"","summary":"o que acontece e o que está por baixo","tone_profile":"","beats":[{"start_line_id":"","end_line_id":"","mood":"","pacing_hint":""}],"invariants":["fato, ironia, pista ou segredo que o inglês não pode perder nem revelar"],"cjk_notes":[{"line_id":"","resolved_subject":"","addressee":"","register_level":"","idiom_or_pun":"","subtext":"","source_stiffness":"wooden_telegraphic|intentional_terse"}]}]`
+- `cjk_notes` só para linhas que enganam. No japonês, quase sempre: sujeito oculto, gênero não dito, com quem fala, keigo ou quebra dele, ～てしまう, ～てくれる, ironia, palavra escrita em kana que pode ser duas.
+- Não traduzir as falas.
+
+## Passo 2: localização (`passo2.tsv`: `id<TAB>inglês`, todos os ids, na ordem)
+- Escrever como um bom roteirista de língua inglesa: o que essa pessoa diria nesse momento. Reler em voz alta; se soar traduzido, reescrever.
+- Sentido, intenção, piada, pista e segredo do passo 1 ficam. Nada acrescentado que mude fato.
+- Voz, glossário e frases que voltam são obrigatórios. Mesmo japonês na mesma situação, mesmo inglês.
+- O roteiro é cheio de `・・・`: reconstruir em frases vivas. `...` e `--` só quando a pessoa hesita ou é cortada.
+- Tamanho: não cortar conteúdo; frase enxuta com todo argumento, motivo e piada. Fala que virou bilhete é erro grave. Só campo de tamanho fixo (lotes U) obriga a encurtar.
+- Textos `exe_*`: o espaço do começo ou do fim cola ou alinha pedaços na tela; mantê-lo.
+- Decalques proibidos:
+  - 仕方がない, しょうがない = "Fine", "What else can we do?", "That's how it is", variando; nunca "It can't be helped".
+  - やはり, さすが: "I knew it", "Trust Thomas to...", ou nada; nunca "As expected of".
+  - まさか = "No...", "You don't mean--"; nunca "It can't be...!" toda vez.
+  - よろしくお願いします, 頼む, お世話になりました: o que se diz em inglês naquela hora ("I'm counting on you", "Thanks for everything").
+  - なるほど nunca sempre "I see". そうか, そうですか: variar com a voz.
+  - 許さない = "You'll pay for that", nunca "I won't forgive you".
+  - 気をつけて = "Take care", "Watch yourself", conforme a cena. 頑張って = "Good luck", "You can do it", "Hang in there".
+  - 大丈夫 conforme a cena: "Are you all right?", "I'm fine", "Don't worry".
+  - あの人, この子, あいつ: he, she ou o nome, nunca "that person" ou "this child".
+  - ～というのは, ～とは: refazer a frase, sem "To think that..." nem "What is known as".
+  - Assunto pendurado no começo da frase, como no は: refazer.
+  - 皆, みんな: "everyone" só quando faz falta. 一体 nunca sempre "on earth".
+  - どうも, ええと, まあ, ほら, ねえ: só quando fazem falta. Riso (ふふふ, ははは, ほっほっほ): riso natural ou o tom da frase, nunca "Fufufu" nem "Hohoho".
+- O `confere` lista "mania de tradução": reescrever cada uma, salvo quando for mesmo a frase certa.
+
+## Passo 3: auditoria (`passo3.json`)
+Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, seção "Passo 3: auditoria" (só leitura), trocando coreano por japonês. Também bloqueia: nome comum da trilogia diferente do glossário e fato de outro jogo revelado antes da hora.
+
+## Lotes U: itens, golpes, monstros, mapas, menus, sistema
+- `[2x18]` = no máximo 2 linhas de 18 letras; `confere` recusa o que passa. Encurtar sem abreviar.
+- Nome: iniciais maiúsculas, sem artigo, palavra que identifica no começo. Mesma coleção, mesmo molde. Nomes diferentes em japonês, nomes diferentes em inglês. O mesmo item nos três jogos, o mesmo inglês.
+- Descrição: frase curta e viva, sem repetir o nome. Menu: a palavra mais curta que um jogador entende.
+- Mensagem interna do motor: inglês técnico simples.
