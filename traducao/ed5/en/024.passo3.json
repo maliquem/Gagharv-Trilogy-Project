@@ -1,0 +1,226 @@
+[
+ {
+  "scene_id": "c3_m222_11",
+  "approved": true,
+  "summary": "Despedidas claras. Mais arriscada: c3_m222_11_020, \"I won't!\" responde certo ao pedido de nao dar trabalho.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m222_13",
+  "approved": true,
+  "summary": "Mercador e pescador com vozes proprias. Mais arriscada: c3_m222_13_023, Forte diz que vao mais longe que ali.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_05",
+  "approved": true,
+  "summary": "Pao e reconhecimento sem explicar. Mais arriscada: c0_m208_05_020, mesmo sabor da Matthew's Bakery, sem acrescentar motivo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_06",
+  "approved": true,
+  "summary": "Exposicao completa e formal. Mais arriscada: c0_m208_06_032, a frase de Oratorio continua em 033 e fecha correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_07",
+  "approved": true,
+  "summary": "Recusa e pedido claros. Mais arriscada: c0_m208_07_012, os descendentes dos autores da musica verdadeira.",
+  "issues": [
+   {
+    "line_id": "c0_m208_07_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Isn't it\" fica solto; ねっ aqui so chama McBain. Sugestão: Say, Old Mac.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m208_07_018",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 関わりを持ってくれるな e nao se meter com o assunto; \"their affairs\" desvia. Sugestão: After all, I expect the reason they invited us here was a sincere hope that we'd have nothing more to do with all this.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m208_07_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"full of admiration\" soa traduzido. Sugestão: I just have to admire you for that!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_08",
+  "approved": true,
+  "summary": "Perda da melodia e encargo completos. Mais arriscada: c0_m208_08_018, os 950 anos seguem o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_09",
+  "approved": true,
+  "summary": "Aviso e contagem certos. Mais arriscada: c0_m208_09_027, o desejo proprio que outros partilham com outro fim.",
+  "issues": [
+   {
+    "line_id": "c0_m208_09_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"carved in my heart\" e decalque de 肝に銘じる. Sugestão: From here on, this won't be like any journey we've made before. I'll not forget for a moment what sort of thing resonance magic is.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m208_09_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"eyes bloodshot\" e decalque de 血眼. Sugestão: Those Numeros soldiers are sure to be hunting high and low for you still.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_10",
+  "approved": true,
+  "summary": "Despedida sobria. Mais arriscada: c0_m208_10_003, historia que nao se pode contar porque a aldeia e secreta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m336_01",
+  "approved": true,
+  "summary": "Partida e 943 anos certos. Mais arriscada: c0_m336_01_017, \"Not once since\" responde a pergunta de quanto tempo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m336_02",
+  "approved": true,
+  "summary": "Descendentes e reacoes claras. Mais arriscada: c0_m336_02_022, fala de falante incerto em ingles neutro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m336_03",
+  "approved": true,
+  "summary": "Cronica em registro de narradora. Mais arriscada: c0_m336_03_013, o que sobreviveu indica que sera preciso.",
+  "issues": [
+   {
+    "line_id": "c0_m336_03_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: つまり: o que sobreviveu indica que o dia em que sera preciso vira. Sugestão: It's been 950 years now, and it has all survived this way. Which can only mean a time will come when it's needed.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m336_03_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"there's no help for it\" e o decalque de しかたあるまい. Sugestão: Is that so? Well, if there's nothing in it for you, there's no use my telling it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_04",
+  "approved": true,
+  "summary": "Povo Azul e Leone completos. Mais arriscada: c0_m336_04_009, o nome People of the Deep explicado pela imagem do mergulho.",
+  "issues": [
+   {
+    "line_id": "c0_m336_04_019",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"I hear ..., didn't he?\" nao concorda. Sugestão: I hear a very rich man named Riche staged a kidnapping for ransom lately.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_05",
+  "approved": true,
+  "summary": "Menina, padeiro e ancião com vozes distintas. Mais arriscada: c0_m336_05_031, \"Skill, Vessel, and Burden\" fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m336_06",
+  "approved": true,
+  "summary": "Passado de Aria sem sugerir quem e o irmao. Mais arriscada: c0_m336_06_004, so o avo e chefe ficou.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_01",
+  "approved": true,
+  "summary": "Chegada e boas-vindas formais. Mais arriscada: c0_m208_01_020, um dos motivos da descida de Aria.",
+  "issues": [
+   {
+    "line_id": "c0_m208_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: お初にお目にかかる saiu decalcado. Sugestão: I don't believe we've had the honor. We're the McBain Troupe, traveling performers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m094_01",
+  "approved": true,
+  "summary": "Placas no formato pedido, sem ambiguidade.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_02",
+  "approved": true,
+  "summary": "Explicacao de Oratorio completa. Mais arriscada: c0_m208_02_013, a excecao do herdeiro ligada a 012.",
+  "issues": [
+   {
+    "line_id": "c0_m208_02_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Gathering them we are\" soa torto. Sugestão: Indeed we are.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_02",
+  "approved": true,
+  "summary": "Identica a c0_m336_02. Mais arriscada: c0_m090_02_022, fala de falante incerto em ingles neutro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m090_03",
+  "approved": true,
+  "summary": "Identica a c0_m336_03. Mais arriscada: c0_m090_03_013, o que sobreviveu indica que sera preciso.",
+  "issues": [
+   {
+    "line_id": "c0_m090_03_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: つまり: o que sobreviveu indica que o dia em que sera preciso vira. Sugestão: It's been 950 years now, and it has all survived this way. Which can only mean a time will come when it's needed.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m090_03_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"there's no help for it\" e o decalque de しかたあるまい. Sugestão: Is that so? Well, if there's nothing in it for you, there's no use my telling it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_04",
+  "approved": true,
+  "summary": "Identica a c0_m336_04. Mais arriscada: c0_m090_04_009, a imagem do mergulho explica o nome.",
+  "issues": [
+   {
+    "line_id": "c0_m090_04_019",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"I hear ..., didn't he?\" nao concorda. Sugestão: I hear a very rich man named Riche staged a kidnapping for ransom lately.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_05",
+  "approved": true,
+  "summary": "Identica a c0_m336_05. Mais arriscada: c0_m090_05_031, \"Skill, Vessel, and Burden\" fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m090_06",
+  "approved": true,
+  "summary": "Identica a c0_m336_06. Mais arriscada: c0_m090_06_004, so o avo e chefe ficou.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m090_01",
+  "approved": true,
+  "summary": "Identica a c0_m336_01 onde o japones coincide. Mais arriscada: c0_m090_01_017, \"Not once since\" esta certo.",
+  "issues": []
+ }
+]

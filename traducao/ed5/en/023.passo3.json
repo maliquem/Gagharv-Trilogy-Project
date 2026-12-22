@@ -1,0 +1,247 @@
+[
+ {
+  "scene_id": "c3_m105_04",
+  "approved": true,
+  "summary": "Domestico e conto em tom de narracao. Linha mais arriscada: c3_m105_04_024, a revelacao do boneco so vem depois dos fios, como no japones.",
+  "issues": [
+   {
+    "line_id": "c3_m105_04_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japones do lote aprovado 022 (c3_m217_08_017) com ingles diferente. Sugestão: And don't worry about the Banban toy. I'll make one.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_05",
+  "approved": true,
+  "summary": "Fofoca de balcao fiel por estagio. Mais arriscada: c3_m087_05_012, \"turned that puppet loose\" mantem que e boato e que o culpado e o exercito.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_06",
+  "approved": true,
+  "summary": "Cancao no ingles fixado. Mais arriscada: c3_m087_06_019, branco e indigo dando water blue, ligado a tintura de Lacos Palma.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_07",
+  "approved": true,
+  "summary": "Cancao e estrofe gananciosa de Shao no ingles fixado. Mais arriscada: c3_m087_07_019, \"Shall I make that the second verse\" e pergunta da velha, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_08",
+  "approved": true,
+  "summary": "Sotaque rural coerente, piada do cinza preservada. Mais arriscada: c3_m087_08_019, \"white and black... blue\" mantem o erro de Sancho.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_09",
+  "approved": true,
+  "summary": "Fala de velho e de aldeao separadas. Mais arriscada: c3_m087_09_012, \"gold before swine\" corrigido para \"pearls before cats\" deixa os dois ditados trocados visiveis.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m087_10",
+  "approved": true,
+  "summary": "Guarda animado e mulher indignada. Mais arriscada: c3_m087_10_012, \"makes me sore in its own way\" guarda o orgulho ferido.",
+  "issues": [
+   {
+    "line_id": "c3_m087_10_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"put some willpower into it\" soa decalcado. Sugestão: I've got my family to protect, so it's time to muster some willpower.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_11",
+  "approved": true,
+  "summary": "Fala de menino viva. Mais arriscada: c3_m087_11_009, o sujeito da fuga sao os bonecos e o orgulho e do pai.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_10",
+  "approved": true,
+  "summary": "Deducao do Banban clara. Mais arriscada: c3_m217_10_016, a condicao \"unless the waterway runs straight to Giraffe\" esta certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m194_01",
+  "approved": true,
+  "summary": "Alarme e diario infantil fieis. Mais arriscada: c3_m194_01_010, portao da frente como isca e entrada pela agua.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m210_01",
+  "approved": true,
+  "summary": "Gag do chamariz mantida. Mais arriscada: c3_m210_01_017, \"essence of fair play\" preserva o sofisma de McBain.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m210_03",
+  "approved": true,
+  "summary": "Repeticao da gag, tres falas curtas e certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m194_02",
+  "approved": true,
+  "summary": "Elogio e promessa de Aida certos. Mais arriscada: c3_m194_02_004, \"That's really something\" refere-se ao trabalho.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m211_01",
+  "approved": true,
+  "summary": "Infiltracao e confronto naturais. Mais arriscada: c3_m211_01_009, os soldados ja ouviram falar da trupe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_01",
+  "approved": true,
+  "summary": "Placa no formato e rajadas certas. Mais arriscada: c3_m097_01_019, o mecanismo do vento e da porta esta completo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m214_01",
+  "approved": true,
+  "summary": "Luta e pista da chave claras. Mais arriscada: c3_m214_01_008, \"best guard there is\" liga o boneco ao bau com a chave.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_02",
+  "approved": true,
+  "summary": "Bloqueio e conversa dos viloes com vozes proprias. Mais arriscada: c3_m097_02_028, \"tomorrow it may be you\" segue a ficha de Breger.",
+  "issues": [
+   {
+    "line_id": "c3_m097_02_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ロゼットたち: Aida pode estar no grupo nesta cena; a linha 035 ja diz \"and the others\". Sugestão: I'm worried about Rozet and the others. Let's head back to Ecul for now.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m215_01",
+  "approved": true,
+  "summary": "Confronto com humor. Mais arriscada: c3_m215_01_034, o sujeito oculto e Rozet manipulando Capri contra eles.",
+  "issues": [
+   {
+    "line_id": "c3_m215_01_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"working Capri on us\" fica obscuro. Sugestão: Drop our guard and he'd have Capri fighting us, you see. So we're keeping him sitting quietly over there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m097_03",
+  "approved": true,
+  "summary": "Pescador e esposa caseiros. Mais arriscada: c3_m097_03_017, a autocorrecao para vender peixe funciona.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m215_02",
+  "approved": true,
+  "summary": "Derrota com peso. Mais arriscada: c3_m215_02_018, \"Leave a loose end\" mantem a ameaca educada de Necros.",
+  "issues": [
+   {
+    "line_id": "c3_m215_02_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japones do aprovado 022 (c3_m217_07_009). Sugestão: Eeee-hee-hee!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m097_04",
+  "approved": true,
+  "summary": "Crianca e casal idoso certos. Mais arriscada: c3_m097_04_021, o proverbio do farol foi mantido pelo sentido literal que a cena usa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m215_03",
+  "approved": true,
+  "summary": "Pedido grave em duas falas, certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_05",
+  "approved": true,
+  "summary": "Tedio, choque e raiva coerentes. Mais arriscada: c3_m097_05_018, vento e duas entradas completos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_06",
+  "approved": true,
+  "summary": "Barman lacônico e brinde. Mais arriscada: c3_m097_06_025, tudo servido e bebida, entao \"bottoms up\" repartido em duas vozes cabe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_07",
+  "approved": true,
+  "summary": "Tedio arrastado mantido. Mais arriscada: c3_m097_07_014, a conclusao de que os soldados sao cortesia da casa esta clara.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m097_08",
+  "approved": true,
+  "summary": "Gag do barril clara. Mais arriscada: c3_m097_08_009, \"gets to you\" permite a resposta de Forte em 010.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m210_02",
+  "approved": true,
+  "summary": "Resgate, noticia e narracao no passado. Mais arriscada: c3_m210_02_013, \"no stopping us\" resolve o proverbio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m088_01",
+  "approved": true,
+  "summary": "Verso fixado, Aria formal sem contracao forte, deducao completa. Mais arriscada: c0_m088_01_029, Leone copiando a magia do People of the Deep.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_03",
+  "approved": true,
+  "summary": "Assombro fiel, sem nomes que eles ainda nao sabem. Mais arriscada: c0_m208_03_005, lado oposto da cordilheira certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m101_01",
+  "approved": true,
+  "summary": "Achado, mensagem tecnica e perseguicao certos. Mais arriscada: c3_m101_01_022, pedras ja em maos de pessoas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_11",
+  "approved": true,
+  "summary": "Promessa e despedida com a voz de Shao. Mais arriscada: c3_m217_11_013, o sujeito e a trupe recuperando Capri antes do uso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m208_04",
+  "approved": true,
+  "summary": "Explicacao precisa, nome so em 037. Mais arriscada: c0_m208_04_031, a condicao antes do Gagharv e o pedido estao completos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_12",
+  "approved": true,
+  "summary": "Insistencia de Aida viva. Mais arriscada: c3_m217_12_010, a recusa de Rozet com o incomodo a Mac.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m217_13",
+  "approved": true,
+  "summary": "Aviso do retorno de dano claro. Mais arriscada: c3_m217_13_007, o sentido do golpe voltando ao manipulador esta explicito.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m088_02",
+  "approved": true,
+  "summary": "Quebra-cabeca no ingles fixado. Mais arriscada: c0_m088_02_003, a ordem leva ao local sagrado.",
+  "issues": []
+ }
+]

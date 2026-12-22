@@ -1,0 +1,1310 @@
+[
+ {
+  "scene_id": "c6_075_ev03",
+  "summary": "Urgit is dazzled by the Crimson Flame and is about to release Chris, when Kandata barges in and recognizes the veiled visitors.",
+  "tone_profile": "comic negotiation turning to alarm",
+  "beats": [
+   {
+    "start_line_id": "c6_075_ev03_001",
+    "end_line_id": "c6_075_ev03_029",
+    "mood": "comic negotiation turning to alarm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The gem is genuine and was a gift received in Menarth",
+   "Chris was brought to be made a dancer and is locked up for being stubborn",
+   "Kandata grows suspicious that they came after her"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Urgit agrees she does not suit dancing",
+    "addressee": "Julio",
+    "register_level": "merchant boss, candid",
+    "idiom_or_pun": "",
+    "subtext": "even he has given up on her",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_075_ev03_020"
+   },
+   {
+    "resolved_subject": "Kandata realizes the visitors are pursuing the girl",
+    "addressee": "to himself",
+    "register_level": "underling",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_075_ev03_027"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_038_ev",
+  "summary": "Julio and Badatt admire dragon statues, Badatt mentions an old link with the far side of Gagharv, and they open chests.",
+  "tone_profile": "curious, bantering",
+  "beats": [
+   {
+    "start_line_id": "c6_038_ev_001",
+    "end_line_id": "c6_038_ev_027",
+    "mood": "curious, bantering",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The ruins may be connected with the far side of Gagharv; no land beyond is named",
+   "Badatt says these treasures are not grave goods",
+   "Gagharv is a rift west of Ghidona running north to south"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "anything useful in the chest",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "バンバンザイ = all the better",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_038_ev_016"
+   },
+   {
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "かたいこと言うな = do not be so strict",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_038_ev_014"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_043_ev",
+  "summary": "Julio is terrified of the skeletons in the ruins and pretends not to be; Badatt teases him.",
+  "tone_profile": "comic fear",
+  "beats": [
+   {
+    "start_line_id": "c6_043_ev_001",
+    "end_line_id": "c6_043_ev_030",
+    "mood": "comic fear",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio denies being scared",
+   "He fears getting lost himself, so he cannot bury them",
+   "The aim is to reach Chris in Ghidonel"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the skeleton",
+    "addressee": "Badatt",
+    "register_level": "boy, stammering",
+    "idiom_or_pun": "にぇ = tongue tripping on ね",
+    "subtext": "terrified",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_043_ev_004"
+   },
+   {
+    "resolved_subject": "Julio might get lost",
+    "addressee": "Badatt",
+    "register_level": "boy",
+    "idiom_or_pun": "",
+    "subtext": "family sense of direction",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_043_ev_021"
+   },
+   {
+    "resolved_subject": "everyone else who passed by",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "nobody buried them for the same reason",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_043_ev_022"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_075_ev04",
+  "summary": "Their veils are removed, Kandata calls them the Black Panther's henchmen and Urgit has them locked up; a guard boasts about Chris's iron door.",
+  "tone_profile": "farcical arrest",
+  "beats": [
+   {
+    "start_line_id": "c6_075_ev04_001",
+    "end_line_id": "c6_075_ev04_024",
+    "mood": "farcical arrest",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kandata had arranged for them to fight in the arena",
+   "Chris is behind an iron door that a bomb cannot budge"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Kandata had set them up to fight in the arena",
+    "addressee": "Urgit",
+    "register_level": "underling",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_075_ev04_009"
+   },
+   {
+    "resolved_subject": "Urgit",
+    "addressee": "his men",
+    "register_level": "merchant boss, bombastic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_075_ev04_011"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_075_np",
+  "summary": "Pasha, Urgit's maid, tells them Chris is safe in the west room; Julio trusts her at once.",
+  "tone_profile": "quiet, friendly",
+  "beats": [
+   {
+    "start_line_id": "c6_075_np_001",
+    "end_line_id": "c6_075_np_021",
+    "mood": "quiet, friendly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris is held in a room to the west built like this one",
+   "Pasha promises to keep quiet"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Pasha",
+    "addressee": "Badatt",
+    "register_level": "boy",
+    "idiom_or_pun": "",
+    "subtext": "この人 = she",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_075_np_017"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_040_ev01",
+  "summary": "A crying man, Gonro, is lost in the ruins; shouting for his brother Renji he gets directions and runs off.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c6_040_ev01_001",
+    "end_line_id": "c6_040_ev01_033",
+    "mood": "slapstick",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gonro and his brothers came from Ghidonel looking for treasure",
+   "Renji is to the southeast of him"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Gonro calls his elder brother",
+    "addressee": "Renji",
+    "register_level": "comic wail",
+    "idiom_or_pun": "アニキ = Bro",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_040_ev01_016"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_076_ev",
+  "summary": "Locked in the barn, a woman's voice offers rescue and breaks the wall; in another branch they consider ramming the wooden wall past the iron door.",
+  "tone_profile": "tense with jokes",
+  "beats": [
+   {
+    "start_line_id": "c6_076_ev_001",
+    "end_line_id": "c6_076_ev_029",
+    "mood": "tense with jokes",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The rescuer is an unidentified woman",
+   "The door is iron and locked, the walls wood",
+   "One shoulder charge is not enough"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Julio and Badatt came as rescuers",
+    "addressee": "Badatt",
+    "register_level": "boy, wry",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_076_ev_004"
+   },
+   {
+    "resolved_subject": "the unseen woman",
+    "addressee": "the prisoners",
+    "register_level": "polite, urgent",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_076_ev_008"
+   },
+   {
+    "resolved_subject": "whoever rams",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_076_ev_028"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_040_ev02",
+  "summary": "Gonro and Renji are both lost and crying; they shout for the third brother Grill and run off again.",
+  "tone_profile": "slapstick escalating",
+  "beats": [
+   {
+    "start_line_id": "c6_040_ev02_001",
+    "end_line_id": "c6_040_ev02_038",
+    "mood": "slapstick escalating",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Renji is lost too",
+   "Grill is to the northeast",
+   "The chest business"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Renji is ashamed",
+    "addressee": "Julio",
+    "register_level": "comic country speech",
+    "idiom_or_pun": "めんもくねえっち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_040_ev02_010"
+   },
+   {
+    "resolved_subject": "Gonro notices that \"we\" means there is one more brother",
+    "addressee": "Renji",
+    "register_level": "comic",
+    "idiom_or_pun": "オレたち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_040_ev02_014"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_076_np",
+  "summary": "Badatt uses the proverb about mummy hunters becoming mummies; Julio takes it literally; they look for a way out.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c6_076_np_001",
+    "end_line_id": "c6_076_np_010",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio takes the idiom literally",
+   "Badatt gives up explaining"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the rescuers need rescue",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "ミイラとりがミイラになる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_076_np_002"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_040_ev03",
+  "summary": "Same skeleton routine as before.",
+  "tone_profile": "comic fear",
+  "beats": [
+   {
+    "start_line_id": "c6_040_ev03_001",
+    "end_line_id": "c6_040_ev03_028",
+    "mood": "comic fear",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same Japanese as the earlier skeleton scene, same English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_071_ev01",
+  "summary": "Hidden by Pasha, the Black Panther unmasks as Nadje, gives her real name Stella, explains her fight against the great merchants and plans the second rescue.",
+  "tone_profile": "reveal, warm, then planning",
+  "beats": [
+   {
+    "start_line_id": "c6_071_ev01_001",
+    "end_line_id": "c6_071_ev01_040",
+    "mood": "reveal, warm, then planning",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The Black Panther is Nadje, whose real name is Stella",
+   "Nadje was a false name to fool officials",
+   "Badatt melts as soon as he sees it is Nadje",
+   "Chris's room has an outer iron door and an inner wooden one"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Badatt takes back his harsh words",
+    "addressee": "Stella",
+    "register_level": "suddenly soft",
+    "idiom_or_pun": "",
+    "subtext": "smitten",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_071_ev01_018"
+   },
+   {
+    "resolved_subject": "Stella",
+    "addressee": "the three",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_071_ev01_029"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_042_ev",
+  "summary": "Chests and the skeleton routine again.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c6_042_ev_001",
+    "end_line_id": "c6_042_ev_032",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same Japanese, same English as the other ruins scenes"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_036_ev",
+  "summary": "Outside the ruins the three brothers are still lost, calling to each other within earshot; Julio and Badatt give up on them.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c6_036_ev_001",
+    "end_line_id": "c6_036_ev_025",
+    "mood": "slapstick",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The brothers are lost even above ground"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Badatt was afraid they would get lost like those three",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_036_ev_002"
+   },
+   {
+    "resolved_subject": "Renji",
+    "addressee": "to himself",
+    "register_level": "mock proverb",
+    "idiom_or_pun": "声はすれども姿は見えず",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_036_ev_008"
+   },
+   {
+    "resolved_subject": "younger brothers",
+    "addressee": "Gonro",
+    "register_level": "comic wail",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_036_ev_022"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_071_ev02",
+  "summary": "Stella will blow up the shed as a lure and gives Julio a bomb for the inner door.",
+  "tone_profile": "brisk, confident",
+  "beats": [
+   {
+    "start_line_id": "c6_071_ev02_001",
+    "end_line_id": "c6_071_ev02_016",
+    "mood": "brisk, confident",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The blast draws the soldiers away from the mansion",
+   "Julio gets a bomb for the inner door"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Urgit is on alert since the earlier building was broken open",
+    "addressee": "Julio and Badatt",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_071_ev02_006"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_036_np",
+  "summary": "The lost brothers wonder where the others went.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c6_036_np_001",
+    "end_line_id": "c6_036_np_003",
+    "mood": "gag",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Grill calls the others directionless although he is lost too"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Grill about his brothers",
+    "addressee": "to himself",
+    "register_level": "grumbling",
+    "idiom_or_pun": "方向オンチ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_036_np_003"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_072_ev",
+  "summary": "Soldiers reach the blown shed and search the area.",
+  "tone_profile": "tense, comic",
+  "beats": [
+   {
+    "start_line_id": "c6_072_ev_001",
+    "end_line_id": "c6_072_ev_004",
+    "mood": "tense, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Stella is waiting for the soldiers"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "another building was hit",
+    "addressee": "fellow soldiers",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_072_ev_002"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_010_ev",
+  "summary": "A road sign.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c6_010_ev_001",
+    "end_line_id": "c6_010_ev_001",
+    "mood": "plain",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ghidonel south, Dirt Checkpoint north"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_077_ev",
+  "summary": "Chris hears from her guard that rescuers were caught and saved by the Black Panther, realizes they came for her, grumbles about Julio and shuts the guard up; outside, Julio and Badatt creep close.",
+  "tone_profile": "comic, with worry under it",
+  "beats": [
+   {
+    "start_line_id": "c6_077_ev_001",
+    "end_line_id": "c6_077_ev_036",
+    "mood": "comic, with worry under it",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris is sure Julio can do nothing without her",
+   "The guard points out they were only caught because she was",
+   "Chris wants Julio to come soon"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the rescuer must be Julio",
+    "addressee": "to herself",
+    "register_level": "girl",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_077_ev_018"
+   },
+   {
+    "resolved_subject": "you would be unfair to blame them",
+    "addressee": "Chris",
+    "register_level": "meek soldier",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_077_ev_026"
+   },
+   {
+    "resolved_subject": "being called Urgit's flunky hurts",
+    "addressee": "to himself",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_077_ev_031"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_010_np",
+  "summary": "A desert merchant sells, buys, changes money and offers a sword for the nine Saphy volumes.",
+  "tone_profile": "hearty shopkeeper",
+  "beats": [
+   {
+    "start_line_id": "c6_010_np_001",
+    "end_line_id": "c6_010_np_030",
+    "mood": "hearty shopkeeper",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Trade is all nine volumes of Saphy for a sword",
+   "He asks whether one prefers Saphy or Brad"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the merchant remembers something",
+    "addressee": "customers",
+    "register_level": "hearty",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_010_np_016"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_078_ev01",
+  "summary": "The diversion works; Julio finds Chris, lights the fuse on the inner door and they flee.",
+  "tone_profile": "tense slapstick",
+  "beats": [
+   {
+    "start_line_id": "c6_078_ev01_001",
+    "end_line_id": "c6_078_ev01_039",
+    "mood": "tense slapstick",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The soldiers leave so as not to be scolded by Urgit later",
+   "Chris grumbles that he was late",
+   "Chris does not know who the man with Julio is"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Badatt",
+    "addressee": "Julio",
+    "register_level": "girl",
+    "idiom_or_pun": "",
+    "subtext": "she has not met him",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_078_ev01_038"
+   },
+   {
+    "resolved_subject": "Julio came to rescue yet apologizes",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_078_ev01_015"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_078_ev02",
+  "summary": "Urgit ambushes them, having made a pact with Levas that powers him up; Kandata closes in from behind.",
+  "tone_profile": "boss confrontation",
+  "beats": [
+   {
+    "start_line_id": "c6_078_ev02_001",
+    "end_line_id": "c6_078_ev02_024",
+    "mood": "boss confrontation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Urgit has a pact with Levas",
+   "The Crimson Flame was handed to Urgit",
+   "They are caught between two enemies"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the name Levas rings a bell",
+    "addressee": "Chris",
+    "register_level": "boy",
+    "idiom_or_pun": "",
+    "subtext": "do not explain yet",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_078_ev02_016"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_079_ev01",
+  "summary": "Stella arrives and throws a bomb to no effect; Levas is identified as the Pholthian astrologer and they fight.",
+  "tone_profile": "battle",
+  "beats": [
+   {
+    "start_line_id": "c6_079_ev01_001",
+    "end_line_id": "c6_079_ev01_021",
+    "mood": "battle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kandata is under Levas's spell and calls him Lord",
+   "Levas is the astrologer of Pholthia",
+   "The bomb does not hurt them"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Stella threw the bomb",
+    "addressee": "Stella",
+    "register_level": "rough underling",
+    "idiom_or_pun": "血も涙もない = heartless",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_079_ev01_009"
+   },
+   {
+    "resolved_subject": "one side of the fight",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_079_ev01_020"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_079_ev02",
+  "summary": "Urgit and Kandata come to their senses: they had been possessed by Levas's arts; they are carried to bed.",
+  "tone_profile": "relief, comic",
+  "beats": [
+   {
+    "start_line_id": "c6_079_ev02_001",
+    "end_line_id": "c6_079_ev02_038",
+    "mood": "relief, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Something evil had taken over their minds and is now gone",
+   "Urgit and Kandata remember little",
+   "Stella suspects astrology plus black magic"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Badatt thinks they are still fighting",
+    "addressee": "the party",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_079_ev02_010"
+   },
+   {
+    "resolved_subject": "a reviving jolt",
+    "addressee": "Chris",
+    "register_level": "blunt",
+    "idiom_or_pun": "カツを入れる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_079_ev02_018"
+   },
+   {
+    "resolved_subject": "Urgit",
+    "addressee": "to himself",
+    "register_level": "old-fashioned merchant",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_079_ev02_023"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_080_ev01",
+  "summary": "Urgit tells how Levas came as ambassador and drew him into a plan to invade the world; Pasha quotes her grandmother's memory of the White Witch's warning about red eyes.",
+  "tone_profile": "grave",
+  "beats": [
+   {
+    "start_line_id": "c6_080_ev01_001",
+    "end_line_id": "c6_080_ev01_040",
+    "mood": "grave",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Levas has evil shining red eyes",
+   "Pholthia plans to invade the world and offered Ghidona the trade afterward",
+   "The White Witch told only Pasha's grandmother twenty years ago and seemed to be in a great hurry, heading toward Pholthia",
+   "Those who carry the seed of greed; the one with red eyes"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Chris cannot believe her country would do it",
+    "addressee": "all",
+    "register_level": "girl",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev01_021"
+   },
+   {
+    "resolved_subject": "the White Witch confided",
+    "addressee": "Julio and Chris",
+    "register_level": "maid turning familiar",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev01_029"
+   },
+   {
+    "resolved_subject": "Julio and Chris",
+    "addressee": "-",
+    "register_level": "silence",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev01_038"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_080_ev02",
+  "summary": "Julio and Chris reveal the pilgrimage and the mirror vision; Urgit realizes the border is in Pholthian hands and wants to march.",
+  "tone_profile": "grave then panicky",
+  "beats": [
+   {
+    "start_line_id": "c6_080_ev02_001",
+    "end_line_id": "c6_080_ev02_035",
+    "mood": "grave then panicky",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The Oldos mirror showed Rood Castle preparing for war and a robed man",
+   "The White Witch seemed to know twenty years ago",
+   "The narration says they kept the Wave of Raual to themselves",
+   "Pholthian army alone guards the border"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "so that Ghidona will not join Levas again",
+    "addressee": "Julio",
+    "register_level": "girl",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev02_005"
+   },
+   {
+    "resolved_subject": "Urgit would have been made an accomplice",
+    "addressee": "all",
+    "register_level": "old-fashioned merchant",
+    "idiom_or_pun": "片棒を担ぐ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev02_027"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_080_ev03",
+  "summary": "Stella stops the march: only confronting the ringleader in Rood Castle will work. Badatt and Stella join; Urgit returns the gem and promises to reform.",
+  "tone_profile": "resolve, with comedy",
+  "beats": [
+   {
+    "start_line_id": "c6_080_ev03_001",
+    "end_line_id": "c6_080_ev03_038",
+    "mood": "resolve, with comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio calls it their duty because it is their own country's wrong",
+   "Urgit must not send troops or let Levas know he recovered",
+   "Urgit still thinks mostly of business",
+   "Too much merchant spirit let Levas in"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Urgit and Kandata are sane, so Ghidona is safe",
+    "addressee": "Julio",
+    "register_level": "Stella, familiar",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev03_014"
+   },
+   {
+    "resolved_subject": "Stella will not allow more misrule",
+    "addressee": "Urgit",
+    "register_level": "firm",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev03_021"
+   },
+   {
+    "resolved_subject": "no business without customers",
+    "addressee": "the party",
+    "register_level": "merchant",
+    "idiom_or_pun": "お客様あっての商売",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_ev03_023"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_080_np",
+  "summary": "Voices after the change: Pasha, Kandata, guards and two women.",
+  "tone_profile": "relieved, comic",
+  "beats": [
+   {
+    "start_line_id": "c6_080_np_001",
+    "end_line_id": "c6_080_np_022",
+    "mood": "relieved, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kandata will close the Baraka arena",
+   "Guards say they too were under the spell",
+   "Chris takes offense about dancing"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "handle the Pholthia side for us",
+    "addressee": "the party",
+    "register_level": "underling",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_np_007"
+   },
+   {
+    "resolved_subject": "Isolde likes desert men a little selfish",
+    "addressee": "Vivian",
+    "register_level": "woman",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_080_np_022"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_073_np",
+  "summary": "Townspeople are glad Urgit and Kandata reformed.",
+  "tone_profile": "relieved",
+  "beats": [
+   {
+    "start_line_id": "c6_073_np_001",
+    "end_line_id": "c6_073_np_007",
+    "mood": "relieved",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "They hope for honest business"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "if it is a dream",
+    "addressee": "passers-by",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_073_np_007"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_084_ev",
+  "summary": "A touchy checkpoint soldier refuses them until Stella flatters him.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c6_084_ev_001",
+    "end_line_id": "c6_084_ev_028",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The soldier does not know what the pilgrimage is",
+   "Julio shows the silver dagger",
+   "The drawbridge must come down first"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Julio confirms the soldiers are short-tempered as warned",
+    "addressee": "his companions",
+    "register_level": "boy",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_084_ev_025"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_084_np",
+  "summary": "Irritable Pholthian soldiers at the fort; they obey King Rudolf and have never heard of Levas.",
+  "tone_profile": "grumpy",
+  "beats": [
+   {
+    "start_line_id": "c6_084_np_001",
+    "end_line_id": "c6_084_np_034",
+    "mood": "grumpy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Orders come from King Rudolf; they do not know Levas",
+   "Pholthian troops alone guard this border"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "purely charity",
+    "addressee": "travelers",
+    "register_level": "official excuse",
+    "idiom_or_pun": "慈善事業",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_084_np_009"
+   },
+   {
+    "resolved_subject": "do not mock me",
+    "addressee": "Julio",
+    "register_level": "rough",
+    "idiom_or_pun": "べらぼうめ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_084_np_034"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_086_ev01",
+  "summary": "While waiting for the drawbridge they overhear Captain Ukos: an elite corps from Rood Castle is coming and war on the world is feared.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c6_086_ev01_001",
+    "end_line_id": "c6_086_ev01_034",
+    "mood": "uneasy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "An elite corps from Rood Castle will wait on the north side for orders",
+   "Ukos does not want to know the orders",
+   "They are caught listening"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "the corps need not come",
+    "addressee": "his man",
+    "register_level": "dry officer",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_086_ev01_022"
+   },
+   {
+    "resolved_subject": "Pholthia might start a war",
+    "addressee": "Ukos",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_086_ev01_027"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_086_np",
+  "summary": "Guards near the waiting room and cells warn travelers not to wander or heed prisoners.",
+  "tone_profile": "bored",
+  "beats": [
+   {
+    "start_line_id": "c6_086_np_001",
+    "end_line_id": "c6_086_np_011",
+    "mood": "bored",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not take the prisoners seriously"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "do not add to my work",
+    "addressee": "travelers",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_086_np_010"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_086_ev02",
+  "summary": "Arrested for eavesdropping, Chris blurts out what she heard; cellmates talk of noises under the floor.",
+  "tone_profile": "comic trouble",
+  "beats": [
+   {
+    "start_line_id": "c6_086_ev02_001",
+    "end_line_id": "c6_086_ev02_024",
+    "mood": "comic trouble",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris gives herself away",
+   "Stella has never been in a cell",
+   "Noises under the floor, maybe a giant mole; do not explain"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Chris always says one thing too many",
+    "addressee": "Chris",
+    "register_level": "boy",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_086_ev02_005"
+   },
+   {
+    "resolved_subject": "Ukos asks how far the corps has come",
+    "addressee": "his men",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_086_ev02_023"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_087_ev01",
+  "summary": "They are put in a shared cell with a mysterious cell boss snoring behind a barrel and discuss escaping.",
+  "tone_profile": "hushed comedy",
+  "beats": [
+   {
+    "start_line_id": "c6_087_ev01_001",
+    "end_line_id": "c6_087_ev01_040",
+    "mood": "hushed comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Only the cellmate's feet are visible behind the barrel; identity stays hidden",
+   "The bridge is lowered at fixed times"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "there is someone: an odd cell boss",
+    "addressee": "prisoners",
+    "register_level": "soldier, sly",
+    "idiom_or_pun": "牢名主",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev01_004"
+   },
+   {
+    "resolved_subject": "do not take it badly",
+    "addressee": "prisoners",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev01_007"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_087_ev02",
+  "summary": "Julio is sent to look out the window past the sleeper, who wakes and rustles about.",
+  "tone_profile": "suspense comedy",
+  "beats": [
+   {
+    "start_line_id": "c6_087_ev02_001",
+    "end_line_id": "c6_087_ev02_040",
+    "mood": "suspense comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The man is not identified",
+   "Whoever proposes it goes"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "whoever suggested it",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "言い出しっぺ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev02_014"
+   },
+   {
+    "resolved_subject": "Chris saw the feet",
+    "addressee": "Julio",
+    "register_level": "girl",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev02_036"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_087_ev03",
+  "summary": "An odd man and a barrel remind Chris and Julio of Uncle Huck; Julio is sent again and finds the man gone although the feet are there.",
+  "tone_profile": "comic, puzzled",
+  "beats": [
+   {
+    "start_line_id": "c6_087_ev03_001",
+    "end_line_id": "c6_087_ev03_029",
+    "mood": "comic, puzzled",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not reveal that the man is Huck",
+   "The feet are visible but the man is not there"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "calling him very odd goes too far",
+    "addressee": "Julio",
+    "register_level": "girl, defending family",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev03_011"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_087_ev04",
+  "summary": "The cellmate is Huck, without trousers, who left his feet as a decoy while digging a tunnel.",
+  "tone_profile": "grand comedy",
+  "beats": [
+   {
+    "start_line_id": "c6_087_ev04_001",
+    "end_line_id": "c6_087_ev04_039",
+    "mood": "grand comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck dug a tunnel while his trousers and shoes stood in for him",
+   "Huck is Chris's uncle",
+   "An unavoidable trick of fate"
+  ],
+  "cjk_notes": [
+   {
+    "resolved_subject": "Julio starts to say the name Huck",
+    "addressee": "Huck",
+    "register_level": "boy, stunned",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev04_006"
+   },
+   {
+    "resolved_subject": "Huck said hello as if nothing",
+    "addressee": "Huck",
+    "register_level": "boy",
+    "idiom_or_pun": "やあ、じゃないよ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev04_010"
+   },
+   {
+    "resolved_subject": "name of the plan",
+    "addressee": "all",
+    "register_level": "professor",
+    "idiom_or_pun": "",
+    "subtext": "the name just describes it",
+    "source_stiffness": "intentional_terse",
+    "line_id": "c6_087_ev04_029"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_087_ev05",
+  "summary": "Huck invites them to sit at the table.",
+  "tone_profile": "easy",
+  "beats": [
+   {
+    "start_line_id": "c6_087_ev05_001",
+    "end_line_id": "c6_087_ev05_002",
+    "mood": "easy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck moves the talk to the table"
+  ],
+  "cjk_notes": []
+ }
+]

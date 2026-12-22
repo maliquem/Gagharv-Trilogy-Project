@@ -10,6 +10,7 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
 - Outras etiquetas `{...}` e `%s`, `%d`: manter todas, na posição que faz sentido. `%s` recebe um nome: a frase tem de funcionar com qualquer nome.
 - Só ASCII: `...` e `--`, aspas retas. O falante é posto pelo jogo: não escrever o nome na fala.
 - Título, alcunha, nome de pedra e citação vão entre aspas duplas (`"Lullaby"`), nunca simples. Só no III o título 《》 fica `<<...>>`.
+- V, risada do Necros: ヒッヒッヒッ = `Hee-hee-hee`; イーッヒッヒッヒッ = `Eee-hee-hee-hee`; イィィィーッヒッヒッ = `Eeee-hee-hee!`; イッヒッヒッ (Lulu imitando) = `Ee-hee-hee`.
 - Conferir o alinhamento id a id antes do `envia`: uma fala pulada desloca as seguintes. Cena duplicada: copiar o inglês da gêmea.
 - 姉様 / 兄様 junto do nome de quem não é parente é carinho (`dear Dominique`), não parentesco.
 - Uma fala pode ocupar vários ids seguidos: traduzir inteira e repartir em pontos naturais. Todo id recebe texto.

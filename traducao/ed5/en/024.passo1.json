@@ -1,0 +1,1150 @@
+[
+ {
+  "scene_id": "c3_m222_11",
+  "summary": "Manon worries about Rozet, hears he and Capri were taken, and says goodbye to the troupe and to Aida, who has joined. A desert trader frets that Cavallo is still occupied.",
+  "tone_profile": "warm farewell with worry",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_11_001",
+    "end_line_id": "c3_m222_11_009",
+    "mood": "alarm",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m222_11_010",
+    "end_line_id": "c3_m222_11_021",
+    "mood": "farewell",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c3_m222_11_022",
+    "end_line_id": "c3_m222_11_027",
+    "mood": "trader grumbling",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Rozet and Capri were kidnapped; Aida was still unconscious",
+   "Aida has joined the McBain Troupe as its puppeteer star"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_11_011",
+    "resolved_subject": "McBain",
+    "addressee": "Manon",
+    "register_level": "old man, friendly",
+    "idiom_or_pun": "お姉さんや",
+    "subtext": "gallant",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_11_013",
+    "resolved_subject": "Forte",
+    "addressee": "Manon",
+    "register_level": "polite",
+    "idiom_or_pun": "よろしくお願いします",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_11_017",
+    "resolved_subject": "Aida",
+    "addressee": "Manon",
+    "register_level": "breezy",
+    "idiom_or_pun": "花形スター",
+    "subtext": "showy self-billing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m222_13",
+  "summary": "The trader gives up on Cavallo and heads home. Barkas cries his fish, talks of Jiraf and envies the troupe their travels.",
+  "tone_profile": "cheerful market chatter",
+  "beats": [
+   {
+    "start_line_id": "c3_m222_13_001",
+    "end_line_id": "c3_m222_13_005",
+    "mood": "caution",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c3_m222_13_006",
+    "end_line_id": "c3_m222_13_014",
+    "mood": "hawker cries",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c3_m222_13_015",
+    "end_line_id": "c3_m222_13_031",
+    "mood": "wistful talk",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c3_m222_13_032",
+    "end_line_id": "c3_m222_13_033",
+    "mood": "after the recital",
+    "pacing_hint": "content"
+   }
+  ],
+  "invariants": [
+   "Jiraf is a seaside village south with a big lighthouse",
+   "Una lists Austan, across the sea, Numeros and Brodain"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m222_13_018",
+    "resolved_subject": "Jiraf",
+    "addressee": "Barkas",
+    "register_level": "boyish",
+    "idiom_or_pun": "同じだね",
+    "subtext": "both are seaside villages with a lighthouse-like life",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m222_13_025",
+    "resolved_subject": "Forte",
+    "addressee": "himself",
+    "register_level": "plain",
+    "idiom_or_pun": "どこまでだろう",
+    "subtext": "he does not know how far",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_05",
+  "summary": "Michel vanishes. An old baker shares walnut bread, and the children silently recognize the taste of Matthews Bakery.",
+  "tone_profile": "light, then a small mystery",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_05_001",
+    "end_line_id": "c0_m208_05_004",
+    "mood": "vanishing",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m208_05_005",
+    "end_line_id": "c0_m208_05_024",
+    "mood": "bread",
+    "pacing_hint": "cozy"
+   }
+  ],
+  "invariants": [
+   "The bread tastes the same as Matthew's Bakery; do not explain why"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_05_001",
+    "resolved_subject": "Michel",
+    "addressee": "the troupe",
+    "register_level": "courteous",
+    "idiom_or_pun": "",
+    "subtext": "in a hurry",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_05_008",
+    "resolved_subject": "the elder himself",
+    "addressee": "troupe",
+    "register_level": "boastful",
+    "idiom_or_pun": "年期が入っとる",
+    "subtext": "long practice",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_05_020",
+    "resolved_subject": "the bread",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_06",
+  "summary": "Aria and Oratorio explain resonance magic, the People of the Deep, the evil that clouded hearts gave birth to, the sealing, and the harmful frequency.",
+  "tone_profile": "grave lore",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_06_001",
+    "end_line_id": "c0_m208_06_013",
+    "mood": "history",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m208_06_014",
+    "end_line_id": "c0_m208_06_022",
+    "mood": "the sin",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c0_m208_06_023",
+    "end_line_id": "c0_m208_06_039",
+    "mood": "the troupe's worry",
+    "pacing_hint": "softer"
+   }
+  ],
+  "invariants": [
+   "The stones mitigate the harm; the troupe's use is acceptable though not strictly good",
+   "Aria alone inherits all resonance magic because she emits almost no harmful frequency"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_06_032",
+    "resolved_subject": "we",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "と同じく",
+    "subtext": "continues into next line",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_06_034",
+    "resolved_subject": "the village",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_07",
+  "summary": "McBain gives up his dream of hearing the Melody of the Deep; Aria and Oratorio ask the troupe to collect all 24 stones before Numeros does.",
+  "tone_profile": "comic resignation turns into request",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_07_001",
+    "end_line_id": "c0_m208_07_018",
+    "mood": "giving up",
+    "pacing_hint": "wry"
+   },
+   {
+    "start_line_id": "c0_m208_07_019",
+    "end_line_id": "c0_m208_07_023",
+    "mood": "Una teases",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m208_07_024",
+    "end_line_id": "c0_m208_07_039",
+    "mood": "the request",
+    "pacing_hint": "earnest"
+   }
+  ],
+  "invariants": [
+   "The request is the will of all Schulf",
+   "Numeros tried to seize Aria"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_07_006",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "reminding him of his dream",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_07_014",
+    "resolved_subject": "McBain",
+    "addressee": "all",
+    "register_level": "plain",
+    "idiom_or_pun": "感動の盛り上がり",
+    "subtext": "wanted a dramatic climax",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_07_018",
+    "resolved_subject": "the villagers",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "McBain guesses they were invited to be asked to stay out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_07_022",
+    "resolved_subject": "Una",
+    "addressee": "McBain",
+    "register_level": "teasing",
+    "idiom_or_pun": "尊敬しちゃう",
+    "subtext": "ironic admiration",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_08",
+  "summary": "McBain accepts. Leone's Melody of the Deep is the only hope since the Phantom Melody was lost; the right order of phrases must be found.",
+  "tone_profile": "serious, hopeful",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_08_001",
+    "end_line_id": "c0_m208_08_013",
+    "mood": "danger explained",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c0_m208_08_014",
+    "end_line_id": "c0_m208_08_025",
+    "mood": "lost melody",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m208_08_026",
+    "end_line_id": "c0_m208_08_040",
+    "mood": "accepting",
+    "pacing_hint": "warming"
+   }
+  ],
+  "invariants": [
+   "Phantom Melody lost over 950 years; other clans of the People of the Deep may hold it",
+   "Playing the stones normally is safe only if the phrases are arranged correctly"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_08_002",
+    "resolved_subject": "McBain",
+    "addressee": "self",
+    "register_level": "old man",
+    "idiom_or_pun": "どうにもこうにもだ",
+    "subtext": "cannot refuse",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_08_019",
+    "resolved_subject": "it",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_08_037",
+    "resolved_subject": "McBain",
+    "addressee": "all",
+    "register_level": "old man",
+    "idiom_or_pun": "夢が散った",
+    "subtext": "dream thought lost, now he is asked",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_09",
+  "summary": "Warning: never use the stones near the ember of evil. The troupe has 13 of 24 stones, 11 to go; McBain tells Aria to stay in the village.",
+  "tone_profile": "grave then brisk",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_09_001",
+    "end_line_id": "c0_m208_09_009",
+    "mood": "doubts and reassurance",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m208_09_010",
+    "end_line_id": "c0_m208_09_018",
+    "mood": "explosion warning",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c0_m208_09_019",
+    "end_line_id": "c0_m208_09_034",
+    "mood": "stones counted",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Near a revived ember the stones must never be used",
+   "13 stones, 11 left, 24 phrases"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_09_026",
+    "resolved_subject": "McBain",
+    "addressee": "Oratorio",
+    "register_level": "old man",
+    "idiom_or_pun": "お互いさま",
+    "subtext": "we are both asking selfish things",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_09_028",
+    "resolved_subject": "it",
+    "addressee": "Oratorio",
+    "register_level": "old man",
+    "idiom_or_pun": "大義名分",
+    "subtext": "his whim now has a noble cause",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_10",
+  "summary": "Farewells in the flower garden. McBain asks about Michel; neither knows the name.",
+  "tone_profile": "gentle parting",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_10_001",
+    "end_line_id": "c0_m208_10_006",
+    "mood": "thanks",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c0_m208_10_007",
+    "end_line_id": "c0_m208_10_013",
+    "mood": "Michel",
+    "pacing_hint": "puzzled"
+   },
+   {
+    "start_line_id": "c0_m208_10_014",
+    "end_line_id": "c0_m208_10_023",
+    "mood": "departure",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Aria and Oratorio do not know the name Michel",
+   "Aria must stay in the village"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_10_003",
+    "resolved_subject": "McBain",
+    "addressee": "Oratorio",
+    "register_level": "old man",
+    "idiom_or_pun": "土産話にはできん",
+    "subtext": "cannot tell anyone, the village is secret",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_10_019",
+    "resolved_subject": "we will meet",
+    "addressee": "Aria",
+    "register_level": "boyish",
+    "idiom_or_pun": "きっとだよ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_01",
+  "summary": "Oratorio and Aria see the troupe off through the transfer gate; a villager notes no outsider has come in 943 years and Aria alone may not leave.",
+  "tone_profile": "courteous, reflective",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_01_001",
+    "end_line_id": "c0_m336_01_013",
+    "mood": "instructions",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c0_m336_01_014",
+    "end_line_id": "c0_m336_01_025",
+    "mood": "villager muses",
+    "pacing_hint": "thoughtful"
+   }
+  ],
+  "invariants": [
+   "943 years without outsiders",
+   "Aria, as heir, may not leave like others"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_01_005",
+    "resolved_subject": "we",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "放っておけませでした",
+    "subtext": "could not stand by",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_01_008",
+    "resolved_subject": "Aria",
+    "addressee": "herself",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_02",
+  "summary": "Villagers welcome the troupe; descendants of the People of the Deep recognise each other, and none of the troupe is one.",
+  "tone_profile": "friendly curiosity",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_02_001",
+    "end_line_id": "c0_m336_02_009",
+    "mood": "welcome",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "c0_m336_02_010",
+    "end_line_id": "c0_m336_02_021",
+    "mood": "are we descendants",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m336_02_022",
+    "end_line_id": "c0_m336_02_022",
+    "mood": "reflection",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "No one in the troupe is a descendant"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_02_012",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "こだわってる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_02_019",
+    "resolved_subject": "descendants",
+    "addressee": "Una",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_02_022",
+    "resolved_subject": "the ancestors",
+    "addressee": "troupe",
+    "register_level": "neutral",
+    "idiom_or_pun": "",
+    "subtext": "speaker differs between duplicate scenes; keep neutral",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_03",
+  "summary": "The calendar lorekeeper explains the lorekeepers and recites the history of the gods, the split land and resonance magic.",
+  "tone_profile": "solemn legend",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_03_001",
+    "end_line_id": "c0_m336_03_016",
+    "mood": "explanation",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m336_03_017",
+    "end_line_id": "c0_m336_03_031",
+    "mood": "recital",
+    "pacing_hint": "solemn"
+   },
+   {
+    "start_line_id": "c0_m336_03_032",
+    "end_line_id": "c0_m336_03_033",
+    "mood": "closing",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Aria alone can use what all the lorekeepers know",
+   "The evil could only be pushed elsewhere, not destroyed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_03_003",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "暦語り部",
+    "subtext": "lorekeeper of the calendar",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_03_013",
+    "resolved_subject": "it",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "whatever is needed remains",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_03_032",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "declined to hear",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_04",
+  "summary": "Villagers explain that People of the Deep was a later name for the Blue People, praise and envy Leone, and mention their secret news network.",
+  "tone_profile": "chatty lore",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_04_001",
+    "end_line_id": "c0_m336_04_013",
+    "mood": "names and Leone",
+    "pacing_hint": "friendly"
+   },
+   {
+    "start_line_id": "c0_m336_04_014",
+    "end_line_id": "c0_m336_04_028",
+    "mood": "gossip and parting",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Old name: Blue People",
+   "Leone rebuilt the Phantom Melody without knowing the principles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_04_003",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_04_021",
+    "resolved_subject": "we",
+    "addressee": "Forte",
+    "register_level": "playful",
+    "idiom_or_pun": "ひみつのネットワーク",
+    "subtext": "secret grapevine",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_05",
+  "summary": "A girl meets Jan; an old baker boasts of a hundred apprentices in a village of fewer than a hundred; an elder speaks of the Blue People's three legacies.",
+  "tone_profile": "comic then lore",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_05_001",
+    "end_line_id": "c0_m336_05_012",
+    "mood": "girl and dog",
+    "pacing_hint": "childish"
+   },
+   {
+    "start_line_id": "c0_m336_05_013",
+    "end_line_id": "c0_m336_05_020",
+    "mood": "boast",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_m336_05_021",
+    "end_line_id": "c0_m336_05_033",
+    "mood": "history",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Skill, Vessel, and Burden",
+   "Schulf holds the Skill"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_05_002",
+    "resolved_subject": "Aria",
+    "addressee": "herself",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "wants Aria to sing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_05_019",
+    "resolved_subject": "village",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "the boast cannot be true",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_05_031",
+    "resolved_subject": "",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "技、器、業",
+    "subtext": "fixed English",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m336_06",
+  "summary": "Villagers tell that Aria was made heir at four and separated from her parents and little brother; a boy dreams of opening a bakery below.",
+  "tone_profile": "wistful",
+  "beats": [
+   {
+    "start_line_id": "c0_m336_06_001",
+    "end_line_id": "c0_m336_06_012",
+    "mood": "Aria's past",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m336_06_013",
+    "end_line_id": "c0_m336_06_017",
+    "mood": "boy's dream",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Chosen at four; only her grandfather, the chief, stayed",
+   "Do not hint who the brother is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m336_06_002",
+    "resolved_subject": "grandfather",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "玉にキズ",
+    "subtext": "his one flaw",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m336_06_006",
+    "resolved_subject": "Aria",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "弟",
+    "subtext": "younger brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_01",
+  "summary": "First arrival at Schulf after Aria was saved in Cavallo. Chief Oratorio confirms they descend from the People of the Deep and watch the world.",
+  "tone_profile": "awe, formal welcome",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_01_001",
+    "end_line_id": "c0_m208_01_012",
+    "mood": "arrival",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c0_m208_01_013",
+    "end_line_id": "c0_m208_01_030",
+    "mood": "meeting the chief",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Aria announced their coming"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_01_010",
+    "resolved_subject": "Aria",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_01_020",
+    "resolved_subject": "Aria",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "knowing Numeros moves was why she went down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m094_01",
+  "summary": "Checkpoint road signs.",
+  "tone_profile": "signage",
+  "beats": [
+   {
+    "start_line_id": "c3_m094_01_001",
+    "end_line_id": "c3_m094_01_002",
+    "mood": "neutral",
+    "pacing_hint": "sign"
+   }
+  ],
+  "invariants": [
+   "439 milo east to Ecul"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m208_02",
+  "summary": "Oratorio explains that Leone made the stones 50 years ago, that Aria alone sings resonance magic, and the ancestors' sin; Una spots something.",
+  "tone_profile": "grave exposition",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_02_001",
+    "end_line_id": "c0_m208_02_015",
+    "mood": "Aria and heirs",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c0_m208_02_016",
+    "end_line_id": "c0_m208_02_025",
+    "mood": "the sin",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c0_m208_02_026",
+    "end_line_id": "c0_m208_02_029",
+    "mood": "Una spots something",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Only one person may stay and inherit",
+   "Do not say what Una saw"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m208_02_014",
+    "resolved_subject": "others besides Aria",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "trails into next line",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m208_02_018",
+    "resolved_subject": "the legend",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_02",
+  "summary": "Villagers welcome the troupe; descendants of the People of the Deep recognise each other, and none of the troupe is one.",
+  "tone_profile": "friendly curiosity",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_02_001",
+    "end_line_id": "c0_m090_02_009",
+    "mood": "welcome",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "c0_m090_02_010",
+    "end_line_id": "c0_m090_02_021",
+    "mood": "are we descendants",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m090_02_022",
+    "end_line_id": "c0_m090_02_022",
+    "mood": "reflection",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "No one in the troupe is a descendant"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_02_012",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "こだわってる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_02_019",
+    "resolved_subject": "descendants",
+    "addressee": "Una",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_02_022",
+    "resolved_subject": "the ancestors",
+    "addressee": "troupe",
+    "register_level": "neutral",
+    "idiom_or_pun": "",
+    "subtext": "speaker differs between duplicate scenes; keep neutral",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_03",
+  "summary": "The calendar lorekeeper explains the lorekeepers and recites the history of the gods, the split land and resonance magic.",
+  "tone_profile": "solemn legend",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_03_001",
+    "end_line_id": "c0_m090_03_016",
+    "mood": "explanation",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m090_03_017",
+    "end_line_id": "c0_m090_03_031",
+    "mood": "recital",
+    "pacing_hint": "solemn"
+   },
+   {
+    "start_line_id": "c0_m090_03_032",
+    "end_line_id": "c0_m090_03_033",
+    "mood": "closing",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Aria alone can use what all the lorekeepers know",
+   "The evil could only be pushed elsewhere, not destroyed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_03_003",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "暦語り部",
+    "subtext": "lorekeeper of the calendar",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_03_013",
+    "resolved_subject": "it",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "whatever is needed remains",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_03_032",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "",
+    "subtext": "declined to hear",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_04",
+  "summary": "Villagers explain that People of the Deep was a later name for the Blue People, praise and envy Leone, and mention their secret news network.",
+  "tone_profile": "chatty lore",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_04_001",
+    "end_line_id": "c0_m090_04_013",
+    "mood": "names and Leone",
+    "pacing_hint": "friendly"
+   },
+   {
+    "start_line_id": "c0_m090_04_014",
+    "end_line_id": "c0_m090_04_028",
+    "mood": "gossip and parting",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Old name: Blue People",
+   "Leone rebuilt the Phantom Melody without knowing the principles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_04_003",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_04_021",
+    "resolved_subject": "we",
+    "addressee": "Forte",
+    "register_level": "playful",
+    "idiom_or_pun": "ひみつのネットワーク",
+    "subtext": "secret grapevine",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_05",
+  "summary": "A girl meets Jan; an old baker boasts of a hundred apprentices in a village of fewer than a hundred; an elder speaks of the Blue People's three legacies.",
+  "tone_profile": "comic then lore",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_05_001",
+    "end_line_id": "c0_m090_05_012",
+    "mood": "girl and dog",
+    "pacing_hint": "childish"
+   },
+   {
+    "start_line_id": "c0_m090_05_013",
+    "end_line_id": "c0_m090_05_020",
+    "mood": "boast",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_m090_05_021",
+    "end_line_id": "c0_m090_05_033",
+    "mood": "history",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Skill, Vessel, and Burden",
+   "Schulf holds the Skill"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_05_002",
+    "resolved_subject": "Aria",
+    "addressee": "herself",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "wants Aria to sing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_05_019",
+    "resolved_subject": "village",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "the boast cannot be true",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_05_031",
+    "resolved_subject": "",
+    "addressee": "troupe",
+    "register_level": "elderly",
+    "idiom_or_pun": "技、器、業",
+    "subtext": "fixed English",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_06",
+  "summary": "Villagers tell that Aria was made heir at four and separated from her parents and little brother; a boy dreams of opening a bakery below.",
+  "tone_profile": "wistful",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_06_001",
+    "end_line_id": "c0_m090_06_012",
+    "mood": "Aria's past",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m090_06_013",
+    "end_line_id": "c0_m090_06_017",
+    "mood": "boy's dream",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Chosen at four; only her grandfather, the chief, stayed",
+   "Do not hint who the brother is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_06_002",
+    "resolved_subject": "grandfather",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "玉にキズ",
+    "subtext": "his one flaw",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_06_006",
+    "resolved_subject": "Aria",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "弟",
+    "subtext": "younger brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m090_01",
+  "summary": "Oratorio and Aria see the troupe off through the transfer gate; a villager notes no outsider has come in 943 years and Aria alone may not leave.",
+  "tone_profile": "courteous, reflective",
+  "beats": [
+   {
+    "start_line_id": "c0_m090_01_001",
+    "end_line_id": "c0_m090_01_013",
+    "mood": "instructions",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c0_m090_01_014",
+    "end_line_id": "c0_m090_01_025",
+    "mood": "villager muses",
+    "pacing_hint": "thoughtful"
+   }
+  ],
+  "invariants": [
+   "943 years without outsiders",
+   "Aria, as heir, may not leave like others"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m090_01_005",
+    "resolved_subject": "we",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "放っておけませでした",
+    "subtext": "could not stand by",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m090_01_008",
+    "resolved_subject": "Aria",
+    "addressee": "herself",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

@@ -1,0 +1,285 @@
+[
+ {
+  "scene_id": "c6_075_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_075_ev03_021: trancada por teimosia; o inglês mantém a causa e que ela segue presa.",
+  "issues": [
+   {
+    "line_id": "c6_075_ev03_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 似合わないよ é \"ser dançarina não combina com ela\", não \"não é do feitio dela\". Sugestão: That doesn't suit her one bit.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_038_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_038_ev_007: a fenda fica a oeste, dentro de Ghidona, e corta de norte a sul; correto, sem nomear terra além.",
+  "issues": [
+   {
+    "line_id": "c6_038_ev_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Don't be so stiff\" é decalque de かたいこと言うな. Sugestão: Don't be such a stickler.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_043_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_043_ev_021: senso de direção da família; \"liable to get lost in here myself\" diz que ele é quem se perderia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_075_ev04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_075_ev04_009: Kandata é quem armou a luta na arena; sujeito certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_075_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_075_np_017: この人 é a Pasha, \"She's a nice lady\" é o certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_040_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_040_ev01_026: direção sudeste dita do ponto de Gonro, mantida.",
+  "issues": [
+   {
+    "line_id": "c6_040_ev01_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Busy fellow\" é decalque de 忙しいヤツだ. Sugestão: He never stops, that one.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_076_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_076_ev_004: quem veio salvar foram eles; o inglês conserva a ironia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_040_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_040_ev02_014: \"We...?\" leva ao terceiro irmão; a sequência fecha.",
+  "issues": [
+   {
+    "line_id": "c6_040_ev02_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Honestly, busy fellows\" não é frase de gente. Sugestão: Honestly, those two never stop.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_076_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_076_np_002: solução do provérbio é a fixada na Bíblia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_040_ev03",
+  "approved": true,
+  "summary": "Aprovada. Repetição da cena dos esqueletos, igual palavra por palavra; risco em c6_040_ev03_014 (narração no passado), certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_071_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_071_ev01_018: Badatt se derrete ao saber que é Nadje; o inglês guarda o recuo atrapalhado.",
+  "issues": [
+   {
+    "line_id": "c6_071_ev01_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"This country does whatever Urgit pleases\" é torto em inglês. Sugestão: Urgit does just as he likes with this country. Everyone feels something has to be done. But feeling it solves nothing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_071_ev01_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"true name, with no disguise\" é calque. Sugestão: Please call me Stella from now on. Stella is my real name, with nothing false about it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_042_ev",
+  "approved": true,
+  "summary": "Aprovada. Mesmo japonês das outras ruínas, mesmo inglês; risco em c6_042_ev_006 (gagueira), legível.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_036_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_036_ev_022: os dois chamam os irmãos mais novos; \"Little brother(s)\" acerta o número.",
+  "issues": [
+   {
+    "line_id": "c6_036_ev_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"where's the body\" soa como procura de cadáver. Sugestão: I hear a voice, but there's nobody to go with it...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_071_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_071_ev02_001: 小屋 é o barracão onde estão, afastado da mansão (c6_071_ev02_005); \"this shed, the one we're in\" está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_036_np",
+  "approved": true,
+  "summary": "Aprovada. Os irmãos perdidos se chamam; c6_036_np_003 guarda o bordão \"sense of direction\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_072_ev",
+  "approved": true,
+  "summary": "Aprovada. Soldados chegam ao barracão explodido; inglês de guarda, sem perda em c6_072_ev_002.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_010_ev",
+  "approved": true,
+  "summary": "Aprovada. Placa de estrada, c6_010_ev_001 com os dois destinos e distâncias certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_077_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_077_ev_018: Chris fala consigo e deduz Julio; correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_010_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_010_np_011: câmbio de 15 pia por goa, direção correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_078_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_078_ev01_038: この人 é Badatt, que Chris não conhece; \"who's this\" sem gênero funciona.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_078_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_078_ev02_014: pacto com Levas e corpo que um homem comum não derruba; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_079_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_079_ev01_011: Kandata ainda sob feitiço diz Lord Levas, como a Bíblia pede.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_079_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_079_ev02_010: Badatt acha que ainda lutam; o inglês deixa Chris corrigir.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_080_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_080_ev01_023: profecia com o inglês fixado.",
+  "issues": [
+   {
+    "line_id": "c6_080_ev01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the inside of my head\" é calque de 頭の中. Sugestão: It's an odd thing to say about myself, but it seems my mind had gone numb.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_080_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_080_ev02_025: narração no passado, \"Wave of Raual\" entre aspas como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_080_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_080_ev03_021: Stella não admite mais desgoverno; sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_080_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_080_np_007: Kandata pede que o grupo cuide de Pholthia; correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_073_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_073_np_007: \"se é sonho, que não acorde\" dito na primeira pessoa; correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_084_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_084_ev_025: Julio confirma o aviso sobre soldados esquentados; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_084_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_084_np_009: ironia da \"caridade\" mantida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_086_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_086_ev01_027: medo de guerra contra o mundo dito como suposição; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_086_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_086_np_006: aviso para não se meter com presos; claro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_086_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_086_ev02_022: sudeste é do original (c6_086_ev01_004 diz leste); mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_087_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_087_ev01_015: Julio confirma que há alguém; \"It's true\" serve.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_087_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_087_ev02_014: 言い出しっぺ vira \"whoever brings it up is the one who goes\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_087_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_087_ev03_027: os pés ficam e o homem sumiu, sem revelar Huck.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_087_ev04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_087_ev04_006: ハ、ハ é Julio começando \"Huck\"; \"H-Hu...\" acerta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_087_ev05",
+  "approved": true,
+  "summary": "Aprovada. Huck chama para a mesa; c6_087_ev05_002 mantém o \"não vamos conversar em pé\".",
+  "issues": []
+ }
+]

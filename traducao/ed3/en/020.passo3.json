@@ -1,0 +1,313 @@
+[
+ {
+  "scene_id": "c6_088_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_088_ev01_029: o navio \"sem sangue nem lágrimas\" é a piada de Huck culpando o navio; \"utterly heartless\" mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_088_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_088_ev02_002: \"checked into this cell\" conserva a piada da cela como hotel e a causa (dívida).",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_088_ev03",
+  "approved": true,
+  "summary": "Aprovada. Narração. c6_088_ev03_002 diz quem ouve sobre a Onda (Huck, Stella, Badatt); certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_012_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_012_ev_029: Levas deu a Berat intelecto e força de combate; os dois ficaram.",
+  "issues": [
+   {
+    "line_id": "c6_012_ev_020",
+    "kind": "address",
+    "detail": "CORRIGIDO: Berat fala aos companheiros novos, não deles. Sugestão: My condolences, but you'll just have to accept that you fell in with bad company.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_089_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_089_ev01_025: profecia com o inglês fixado, palavra por palavra.",
+  "issues": [
+   {
+    "line_id": "c6_089_ev01_040",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: A frase é cortada entre cenas e neste pedaço \"Lord Durzel...\" fica sem verbo. Sugestão: Before he was taken and confined in Dolphes, Lord Durzel would say that if only there were someone who had carried a silver dagger, as of old, and made the pilgrimage to the five Sharines...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_014_ev",
+  "approved": true,
+  "summary": "Aprovada. Placa: c6_014_ev_001 com as duas direções e distâncias certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_089_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_089_ev02_010: o punhal é a chave que liga Sharines, Bruxa e Onda, repartido em três falas.",
+  "issues": [
+   {
+    "line_id": "c6_089_ev02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"key to\" aqui e \"The one key\" duas falas depois ficam redundantes. Sugestão: I cannot help feeling that the silver dagger is what links the five Sharines, the White Witch,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_089_ev02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Repetição de \"key\" no mesmo período. Sugestão: That it is the key that binds all three of them together.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_089_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_089_ev03_004: a ponte desce quando o guarda volta; sentido certo.",
+  "issues": [
+   {
+    "line_id": "c6_089_ev03_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Take your time\" não é despedida de quem foge da conversa (ごゆっくり). Sugestão: Enjoy yourselves.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_090_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_090_ev01_016: túneis sem saída cavados por diversão; sussurro em parênteses mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_090_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_090_ev02_013: comparação com Julio indo dormindo até a cama; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_090_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_090_ev03_003: confiança em Huck e Badatt; \"It's Uncle Huck and Badatt\" serve.",
+  "issues": [
+   {
+    "line_id": "c6_090_ev03_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Falta o ponto final. Sugestão: Julio, you're carrying too much. We'll have to leave something behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_092_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_092_ev01_027: profecia da avó de Pasha com o inglês fixado; 031 e 032 repetem a última profecia.",
+  "issues": [
+   {
+    "line_id": "c6_092_ev01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"find the footprints\" é calque de 足跡を確認. Sugestão: {x14}Even in Ghidona, the desert land, they had found traces of the White Witch.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_092_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_092_ev02_013: Stella diz que não parecem gente viva, sem explicar; certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_092_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_092_np_004: fronteira vazia até o corpo chegar; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_115_bt",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_115_bt_006: a magia inflou demais a força dele; causa mantida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_097_ev01",
+  "approved": true,
+  "summary": "Aprovada. Sala de piada. Risco em c6_097_ev01_023: trocadilho しあわせ/しわよせ refeito com happiness e mess to clean up.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_097_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_097_ev02_010: trocadilho 短剣/大変 virou dagger/cutting it close.",
+  "issues": [
+   {
+    "line_id": "c6_097_ev02_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Do your best\" é decalque de がんばってください. Sugestão: Good luck.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_097_ev03",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_097_ev03_002: 分別 mal lido precisa de piada em inglês; \"Sort of what?\" entrega.",
+  "issues": [
+   {
+    "line_id": "c6_097_ev03_001",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"waste segregation\" soa mal e não dá piada natural. Sugestão: Looks like they sort their trash properly around here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_097_ev03_002",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Julio não entende a palavra; o trocadilho precisa funcionar com \"sort\". Sugestão: Sort of what?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_097_ev04",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_097_ev04_007: trocadilho 例/霊 com a solução fixada na Bíblia (\"good spirits\").",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_097_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_097_np01_011: 常務 = Managing Director, do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_097_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c6_097_np02_008: trocadilho gelado de Nakano, ruim de propósito; \"Ice idea\" serve.",
+  "issues": [
+   {
+    "line_id": "c6_097_np02_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the very scenery of a journey\" é calque. Sugestão: The music of The Legend of Heroes III is meant to paint just that: a journey, woven by a boy and a girl.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_097_np03",
+  "approved": true,
+  "summary": "Aprovada. Três falas sobre o DVD; c6_097_np03_002 direto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_000_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_000_ev_013: sem resolver o castelo não adianta cuidar dos soldados; sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_125_ev",
+  "approved": true,
+  "summary": "Aprovada. Mesmas falas de c7_000_ev, mesmo inglês; risco em c7_125_ev_003 (voz grave de Durzel), certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_036_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_036_ev_028: Chris não quer partir sem ver Joanna; fiel.",
+  "issues": [
+   {
+    "line_id": "c7_036_ev_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"we have to do our best\" é decalque de 頑張らなくっちゃ. Sugestão: Come on, no slacking now. Let's go.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_036_ev_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: そうだね aceita a sugestão; \"That's right\" não. Sugestão: Yeah. Let's.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_036_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_036_np01_038: a alusão a vinte anos atrás fica sem explicação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_036_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_036_np02_020: punhal e ordem fixa dos cinco Sharines, ambos mantidos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_050_ev",
+  "approved": true,
+  "summary": "Aprovada. Nunca chamado de sonho; risco em c7_050_ev_005, a ausência de Old Lap, fiel.",
+  "issues": [
+   {
+    "line_id": "c7_050_ev_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 元気にしてるかな pergunta como ele está, não se está em casa. Sugestão: I wonder how Old Lap's been getting on.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_048_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_048_ev_009: caixa de música triste, narração no passado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_048_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_048_np_007: Log imóvel soa como morte sem dizê-la.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_004_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_004_ev_004: a cidade cresceu de um palácio destacado; Joanna formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_010_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_010_ev_026: oferta de magia Cando com condição de quem pode usar; fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_010_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_010_np_014: torre feita para a rainha virou prisão; sem revelar nada além.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_128_np",
+  "approved": true,
+  "summary": "Aprovada. Mesmas falas de c7_010_np, mesmo inglês; risco em c7_128_np_022, guarda \"por formalidade\", certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_012_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c7_012_ev_027: a menina pede outra coisa; o inglês mantém o equívoco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_129_ev",
+  "approved": true,
+  "summary": "Aprovada. Mesmas falas de c7_012_ev; risco em c7_129_ev_007, plano sussurrado de usar o nome de Joanna, certo.",
+  "issues": []
+ }
+]

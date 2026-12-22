@@ -1,0 +1,1084 @@
+[
+ {
+  "scene_id": "c3_m105_04",
+  "summary": "Rachel sews a Banban doll; Holst stays to watch over Aida; Aida's soft bed spring; the first volume of Puppet Knight, in which young Pedro is taken to the capital by master puppeteer Capri Oratorio; a full-bags item message.",
+  "tone_profile": "homely, then storybook",
+  "beats": [
+   {
+    "start_line_id": "c3_m105_04_001",
+    "end_line_id": "c3_m105_04_011",
+    "mood": "domestic, light",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m105_04_012",
+    "end_line_id": "c3_m105_04_030",
+    "mood": "storybook",
+    "pacing_hint": "gentle narration"
+   },
+   {
+    "start_line_id": "c3_m105_04_031",
+    "end_line_id": "c3_m105_04_035",
+    "mood": "system",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The big man in black is a puppet, revealed only after the threads are seen",
+   "The old man is Capri Oratorio, a puppeteer; the boy is Pedro",
+   "The book ends with 'to be continued'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m105_04_011",
+    "resolved_subject": "Aida",
+    "addressee": "Una",
+    "register_level": "childish",
+    "idiom_or_pun": "てへっ",
+    "subtext": "caught out, sheepish",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_05",
+  "summary": "The Marcia bartender passes on news by story progress: the puppets, the Numeros soldiers, rumors.",
+  "tone_profile": "bar gossip",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_05_001",
+    "end_line_id": "c3_m087_05_004",
+    "mood": "mild",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "c3_m087_05_005",
+    "end_line_id": "c3_m087_05_007",
+    "mood": "dismissive",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "c3_m087_05_008",
+    "end_line_id": "c3_m087_05_019",
+    "mood": "worried",
+    "pacing_hint": "casual"
+   }
+  ],
+  "invariants": [
+   "The singing from the north is put down to wind by the bartender",
+   "Rumor: the Numeros army in Cavallo let the puppet loose"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m087_06",
+  "summary": "Granny Clotho sells threads and sings her spinning song; Forte notes white and indigo make water blue; Aida finishes the song.",
+  "tone_profile": "lilting, warm",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_06_001",
+    "end_line_id": "c3_m087_06_006",
+    "mood": "shop talk",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m087_06_007",
+    "end_line_id": "c3_m087_06_018",
+    "mood": "song",
+    "pacing_hint": "verse"
+   },
+   {
+    "start_line_id": "c3_m087_06_019",
+    "end_line_id": "c3_m087_06_037",
+    "mood": "chat and song",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "The song uses the fixed English",
+   "White plus indigo gives water blue, like the Lacos Palma dye",
+   "Aida knows the song from hearing it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m087_07",
+  "summary": "Picking up Clotho's special thread; Shao adds a greedy second verse.",
+  "tone_profile": "warm, comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_07_001",
+    "end_line_id": "c3_m087_07_014",
+    "mood": "errand and song",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m087_07_015",
+    "end_line_id": "c3_m087_07_020",
+    "mood": "comic",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m087_07_021",
+    "end_line_id": "c3_m087_07_028",
+    "mood": "relief and song",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Clotho's thread hardly ever breaks",
+   "Shao's verse is about gold and coins"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_07_020",
+    "resolved_subject": "Rachel",
+    "addressee": "Clotho",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "asks the old woman to disregard her father",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_08",
+  "summary": "Jill and Sancho talk by progress; Sancho suspects Rozet, is caught by Aida and becomes her fan.",
+  "tone_profile": "village gossip, comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_08_001",
+    "end_line_id": "c3_m087_08_014",
+    "mood": "gossip",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c3_m087_08_015",
+    "end_line_id": "c3_m087_08_027",
+    "mood": "comic",
+    "pacing_hint": "rustic"
+   },
+   {
+    "start_line_id": "c3_m087_08_028",
+    "end_line_id": "c3_m087_08_036",
+    "mood": "apology and admiration",
+    "pacing_hint": "rustic"
+   }
+  ],
+  "invariants": [
+   "Sancho's joke: white and BLACK should make gray (he has the song wrong)",
+   "Aida overhears him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_08_019",
+    "resolved_subject": "the song",
+    "addressee": "anyone",
+    "register_level": "rustic",
+    "idiom_or_pun": "mishearing of 蒼 as blue and black",
+    "subtext": "keep white, black and gray for the joke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_09",
+  "summary": "Old Wayan on the mountains and the Empire; Garan on the soldiers' concert and the singing from the plain.",
+  "tone_profile": "village talk",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_09_001",
+    "end_line_id": "c3_m087_09_010",
+    "mood": "old man's worry",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c3_m087_09_011",
+    "end_line_id": "c3_m087_09_024",
+    "mood": "joking",
+    "pacing_hint": "rural"
+   }
+  ],
+  "invariants": [
+   "The north mountains are called the end of the world",
+   "The northern singing is real"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_09_012",
+    "resolved_subject": "Garan",
+    "addressee": "self",
+    "register_level": "rural",
+    "idiom_or_pun": "豚に小判 / 猫に真珠: two proverbs scrambled twice",
+    "subtext": "he garbles 'pearls before swine'",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_10",
+  "summary": "Kasek guards the village; Lun complains about soldiers and fears for her husband on guard.",
+  "tone_profile": "plain village",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_10_001",
+    "end_line_id": "c3_m087_10_014",
+    "mood": "guard chat",
+    "pacing_hint": "cheerful"
+   },
+   {
+    "start_line_id": "c3_m087_10_015",
+    "end_line_id": "c3_m087_10_024",
+    "mood": "indignant",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Marcia sits between Cavallo and Ecul",
+   "Lun's husband has hardly ever held a sword"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m087_10_012",
+    "resolved_subject": "Kasek",
+    "addressee": "self",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "being too small to invade would be insulting too",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m087_11",
+  "summary": "Boy Shen on the metal-like stone slab and his father on guard.",
+  "tone_profile": "kid talk",
+  "beats": [
+   {
+    "start_line_id": "c3_m087_11_001",
+    "end_line_id": "c3_m087_11_003",
+    "mood": "curious",
+    "pacing_hint": "excited"
+   },
+   {
+    "start_line_id": "c3_m087_11_004",
+    "end_line_id": "c3_m087_11_009",
+    "mood": "worried and proud",
+    "pacing_hint": "excited"
+   }
+  ],
+  "invariants": [
+   "The slab rings and keeps vibrating; it seems to be metal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m217_10",
+  "summary": "Rozet and Capri have been taken; the Banban found in the Wind Cave shows the waterway connects there, giving a route after the kidnappers.",
+  "tone_profile": "urgent, clever",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_10_001",
+    "end_line_id": "c3_m217_10_013",
+    "mood": "grim",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c3_m217_10_014",
+    "end_line_id": "c3_m217_10_029",
+    "mood": "insight and resolve",
+    "pacing_hint": "quickening"
+   }
+  ],
+  "invariants": [
+   "Banban fell into the waterway and turned up in the Wind Cave",
+   "The road to Giraffe is blocked",
+   "Holst stays with Aida"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_10_019",
+    "resolved_subject": "Forte and Una",
+    "addressee": "each other",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "both realize at once",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m194_01",
+  "summary": "The wooden soldiers were a decoy; Rozet and Capri are gone and Aida is out cold. Aida's childish diary.",
+  "tone_profile": "shock, then childish diary",
+  "beats": [
+   {
+    "start_line_id": "c3_m194_01_001",
+    "end_line_id": "c3_m194_01_014",
+    "mood": "alarm",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "c3_m194_01_015",
+    "end_line_id": "c3_m194_01_023",
+    "mood": "childlike",
+    "pacing_hint": "simple, repetitive"
+   }
+  ],
+  "invariants": [
+   "Entry came through the waterway",
+   "Diary stays childishly simple; she is a bit worried about Capri and a bit excited to travel"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m210_01",
+  "summary": "Jan 'loses' rock-paper-scissors and serves as decoy for a dog-loving Numeros soldier, again and again.",
+  "tone_profile": "slapstick stealth",
+  "beats": [
+   {
+    "start_line_id": "c3_m210_01_001",
+    "end_line_id": "c3_m210_01_020",
+    "mood": "comic bargaining",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m210_01_021",
+    "end_line_id": "c3_m210_01_040",
+    "mood": "running gag",
+    "pacing_hint": "repetitive"
+   }
+  ],
+  "invariants": [
+   "Jan can only play paper",
+   "The soldier is endearingly soft on dogs",
+   "Parentheses are whispers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m210_01_016",
+    "resolved_subject": "Jan",
+    "addressee": "Forte",
+    "register_level": "mock solemn",
+    "idiom_or_pun": "",
+    "subtext": "McBain's sophistry about fairness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m210_03",
+  "summary": "The decoy gag once more.",
+  "tone_profile": "stealth gag",
+  "beats": [
+   {
+    "start_line_id": "c3_m210_03_001",
+    "end_line_id": "c3_m210_03_003",
+    "mood": "comic",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Jan keeps the soldier busy while they leave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m194_02",
+  "summary": "A locked door in the workshop; praise for Rozet's work and Aida's handling; Aida vows to bring Capri back.",
+  "tone_profile": "quiet resolve",
+  "beats": [
+   {
+    "start_line_id": "c3_m194_02_001",
+    "end_line_id": "c3_m194_02_008",
+    "mood": "admiring",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c3_m194_02_009",
+    "end_line_id": "c3_m194_02_010",
+    "mood": "vow",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Aida vows to bring Capri home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m194_02_004",
+    "resolved_subject": "the workmanship",
+    "addressee": "McBain",
+    "register_level": "childlike",
+    "idiom_or_pun": "カッコイイ",
+    "subtext": "boyish admiration",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m211_01",
+  "summary": "At the lighthouse Jan returns from decoy duty; soldiers recognize the troupe.",
+  "tone_profile": "brisk action",
+  "beats": [
+   {
+    "start_line_id": "c3_m211_01_001",
+    "end_line_id": "c3_m211_01_007",
+    "mood": "sneaking",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m211_01_008",
+    "end_line_id": "c3_m211_01_010",
+    "mood": "confrontation",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "The soldiers have heard of the troupe"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m097_01",
+  "summary": "Giraffe: road sign; the fisherman moves the barrel; gusts in the Wind Cave throw them back until McBain works out the door trick.",
+  "tone_profile": "puzzle, comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_01_001",
+    "end_line_id": "c3_m097_01_008",
+    "mood": "errand",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c3_m097_01_009",
+    "end_line_id": "c3_m097_01_024",
+    "mood": "buffeted",
+    "pacing_hint": "short, repeated"
+   }
+  ],
+  "invariants": [
+   "Closing the door turns the wind back on them",
+   "That is why it is called the Wind Cave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m214_01",
+  "summary": "Lighthouse fight: guards, a wooden soldier guarding a chest that may hold a key.",
+  "tone_profile": "action",
+  "beats": [
+   {
+    "start_line_id": "c3_m214_01_001",
+    "end_line_id": "c3_m214_01_003",
+    "mood": "threat",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "c3_m214_01_004",
+    "end_line_id": "c3_m214_01_014",
+    "mood": "puzzle",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "The key to the door is in the guarded chest"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m097_02",
+  "summary": "Soldiers block the road; the troupe overhears Ambassador Breger and Necros, who has sent soldiers for the puppet maker.",
+  "tone_profile": "menace",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_02_001",
+    "end_line_id": "c3_m097_02_006",
+    "mood": "officious",
+    "pacing_hint": "curt"
+   },
+   {
+    "start_line_id": "c3_m097_02_007",
+    "end_line_id": "c3_m097_02_017",
+    "mood": "turned back",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m097_02_018",
+    "end_line_id": "c3_m097_02_035",
+    "mood": "overheard scheme",
+    "pacing_hint": "drawling"
+   }
+  ],
+  "invariants": [
+   "Breger was with Riche on Rytom Island",
+   "Necros has sent men to take Rozet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m097_02_032",
+    "resolved_subject": "Necros",
+    "addressee": "Breger",
+    "register_level": "false courtesy",
+    "idiom_or_pun": "迎え = sent to collect",
+    "subtext": "euphemism for abduction",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m215_01",
+  "summary": "At the lighthouse top they confront Necros and Breger; Necros shows the Wind stone and probes about resonance magic; Shao mimics his laugh.",
+  "tone_profile": "confrontation with comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_m215_01_001",
+    "end_line_id": "c3_m215_01_007",
+    "mood": "guards",
+    "pacing_hint": "curt"
+   },
+   {
+    "start_line_id": "c3_m215_01_008",
+    "end_line_id": "c3_m215_01_021",
+    "mood": "mocking",
+    "pacing_hint": "comic beat"
+   },
+   {
+    "start_line_id": "c3_m215_01_022",
+    "end_line_id": "c3_m215_01_031",
+    "mood": "probing",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "c3_m215_01_032",
+    "end_line_id": "c3_m215_01_039",
+    "mood": "standoff",
+    "pacing_hint": "hot"
+   }
+  ],
+  "invariants": [
+   "Necros took the stone from the Wind Cave",
+   "Rozet is held apart so he cannot work Capri"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m215_01_034",
+    "resolved_subject": "Rozet",
+    "addressee": "McBain",
+    "register_level": "formal pompous",
+    "idiom_or_pun": "",
+    "subtext": "if careless, Rozet would work Capri against them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m097_03",
+  "summary": "Barkas rewards the troupe and moves his barrel of salted shellfish; Marl talks about her husband.",
+  "tone_profile": "hearty village",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_03_001",
+    "end_line_id": "c3_m097_03_017",
+    "mood": "fisherman",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c3_m097_03_018",
+    "end_line_id": "c3_m097_03_031",
+    "mood": "wife",
+    "pacing_hint": "homely"
+   }
+  ],
+  "invariants": [
+   "The barrel of salted shellfish blocks the way",
+   "The wooden soldiers burned well"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m097_03_017",
+    "resolved_subject": "Barkas",
+    "addressee": "self",
+    "register_level": "hearty",
+    "idiom_or_pun": "",
+    "subtext": "corrects himself: going to sell fish, not to play",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m215_02",
+  "summary": "Rozet is freed but Capri is shipped off; Necros laughs from a warship.",
+  "tone_profile": "defeat",
+  "beats": [
+   {
+    "start_line_id": "c3_m215_02_001",
+    "end_line_id": "c3_m215_02_017",
+    "mood": "gloat and worry",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "c3_m215_02_018",
+    "end_line_id": "c3_m215_02_032",
+    "mood": "loss",
+    "pacing_hint": "slower"
+   }
+  ],
+  "invariants": [
+   "Numeros has taken Capri",
+   "Rozet fears his craft going into wooden soldiers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m215_02_018",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "mocking polite",
+    "idiom_or_pun": "つめが甘い",
+    "subtext": "leaving loose ends can kill you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m097_04",
+  "summary": "Misha, Old Till and Granny Rina by progress: the lighthouse 'ghosts' were Numeros soldiers.",
+  "tone_profile": "village comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_04_001",
+    "end_line_id": "c3_m097_04_013",
+    "mood": "child",
+    "pacing_hint": "excited"
+   },
+   {
+    "start_line_id": "c3_m097_04_014",
+    "end_line_id": "c3_m097_04_028",
+    "mood": "old couple",
+    "pacing_hint": "puns"
+   }
+  ],
+  "invariants": [
+   "Old Till's proverb: darkest right under the lighthouse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m097_04_021",
+    "resolved_subject": "Till",
+    "addressee": "Rina",
+    "register_level": "old-timer",
+    "idiom_or_pun": "灯台元暗し",
+    "subtext": "pun on the actual lighthouse",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m215_03",
+  "summary": "Rozet asks them to destroy the wooden soldiers before they get out.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c3_m215_03_001",
+    "end_line_id": "c3_m215_03_002",
+    "mood": "grave",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The soldiers must not get outside"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m097_05",
+  "summary": "Granny Rina and Tack by progress.",
+  "tone_profile": "village chat",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_05_001",
+    "end_line_id": "c3_m097_05_012",
+    "mood": "bored then shocked",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c3_m097_05_013",
+    "end_line_id": "c3_m097_05_024",
+    "mood": "casual then angry",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Wind Cave has two entrances and strong wind",
+   "Cavallo was fooled: Numeros controlled the puppets"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m097_06",
+  "summary": "The laconic bartender, a self-styled poet, secretly warns them, then treats them.",
+  "tone_profile": "laconic, comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_06_001",
+    "end_line_id": "c3_m097_06_016",
+    "mood": "terse",
+    "pacing_hint": "pauses"
+   },
+   {
+    "start_line_id": "c3_m097_06_017",
+    "end_line_id": "c3_m097_06_021",
+    "mood": "whisper",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m097_06_022",
+    "end_line_id": "c3_m097_06_029",
+    "mood": "toast",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The warning is whispered: Rozet was taken to the lighthouse, watch for lookouts",
+   "The thanks are split among four speakers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m097_06_025",
+    "resolved_subject": "all",
+    "addressee": "bartender",
+    "register_level": "polite",
+    "idiom_or_pun": "いただき/ます split between Aida and Una",
+    "subtext": "a split phrase",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m097_07",
+  "summary": "Bored vacationer Dagray.",
+  "tone_profile": "listless",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_07_001",
+    "end_line_id": "c3_m097_07_011",
+    "mood": "bored",
+    "pacing_hint": "drawl"
+   },
+   {
+    "start_line_id": "c3_m097_07_012",
+    "end_line_id": "c3_m097_07_021",
+    "mood": "nervous, then bored again",
+    "pacing_hint": "drawl"
+   }
+  ],
+  "invariants": [
+   "He decides the soldiers are entertainment to keep guests from boredom"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m097_08",
+  "summary": "A soldier eats salted shellfish; McBain sniffs the barrel; where the path leads.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m097_08_001",
+    "end_line_id": "c3_m097_08_005",
+    "mood": "soldier",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c3_m097_08_006",
+    "end_line_id": "c3_m097_08_015",
+    "mood": "barrel",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "The path beyond the barrel likely leads to the Wind Cave"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m097_08_010",
+    "resolved_subject": "Forte",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he was not asking what the smell was",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m210_02",
+  "summary": "Aida arrives with Pedro and fights; learns Capri was taken; closing narration.",
+  "tone_profile": "bold, then quiet",
+  "beats": [
+   {
+    "start_line_id": "c3_m210_02_001",
+    "end_line_id": "c3_m210_02_013",
+    "mood": "rescue",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c3_m210_02_014",
+    "end_line_id": "c3_m210_02_024",
+    "mood": "bad news",
+    "pacing_hint": "slow, few words"
+   },
+   {
+    "start_line_id": "c3_m210_02_025",
+    "end_line_id": "c3_m210_02_026",
+    "mood": "narration",
+    "pacing_hint": "past tense"
+   }
+  ],
+  "invariants": [
+   "Pedro is the puppet her grandfather had half made, finished by Aida",
+   "Rozet is safe, Capri is not"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m210_02_013",
+    "resolved_subject": "Aida",
+    "addressee": "troupe",
+    "register_level": "show talk",
+    "idiom_or_pun": "鬼に金棒",
+    "subtext": "unbeatable now",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m088_01",
+  "summary": "A stele bears a thread riddle; Aria appears, invites them to reach the holy place on their own and vanishes; Forte can play the melody.",
+  "tone_profile": "hushed, then thoughtful",
+  "beats": [
+   {
+    "start_line_id": "c0_m088_01_001",
+    "end_line_id": "c0_m088_01_009",
+    "mood": "study",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c0_m088_01_010",
+    "end_line_id": "c0_m088_01_017",
+    "mood": "mystery",
+    "pacing_hint": "formal, slow"
+   },
+   {
+    "start_line_id": "c0_m088_01_018",
+    "end_line_id": "c0_m088_01_033",
+    "mood": "deduction",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Verse is fixed",
+   "No Leone crest: the stele is older than Leone",
+   "'The truth is there' is taken as an invitation"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m088_01_017",
+    "resolved_subject": "Aria",
+    "addressee": "others",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she alone vanished",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_03",
+  "summary": "From above Schulf, Forte, Una and McBain see land beyond the Great Serpent's Backbone for the first time.",
+  "tone_profile": "awe",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_03_001",
+    "end_line_id": "c0_m208_03_013",
+    "mood": "awe",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "They do not know the names of the other lands"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m101_01",
+  "summary": "In the Wind Cave they find Banban and an emptied chest, then chase soldiers carrying Rozet.",
+  "tone_profile": "discovery, then chase",
+  "beats": [
+   {
+    "start_line_id": "c3_m101_01_001",
+    "end_line_id": "c3_m101_01_009",
+    "mood": "find",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c3_m101_01_010",
+    "end_line_id": "c3_m101_01_011",
+    "mood": "debug message",
+    "pacing_hint": "technical"
+   },
+   {
+    "start_line_id": "c3_m101_01_012",
+    "end_line_id": "c3_m101_01_024",
+    "mood": "empty chest",
+    "pacing_hint": "thoughtful"
+   },
+   {
+    "start_line_id": "c3_m101_01_025",
+    "end_line_id": "c3_m101_01_037",
+    "mood": "chase",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "The chest was opened only recently",
+   "The waterway connects with the Wind Cave",
+   "The soldiers may have the stone"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m217_11",
+  "summary": "After the rescue McBain promises to deal with Capri; Shao and Rachel stay in Melherose.",
+  "tone_profile": "warm farewell, comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_11_001",
+    "end_line_id": "c3_m217_11_017",
+    "mood": "grave promise",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c3_m217_11_018",
+    "end_line_id": "c3_m217_11_034",
+    "mood": "parting",
+    "pacing_hint": "comic then quiet"
+   }
+  ],
+  "invariants": [
+   "Rozet says Capri may be destroyed if need be",
+   "Shao quotes McBain's old saying",
+   "Aida is missing, shaken by Capri's loss"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m217_11_030",
+    "resolved_subject": "Rachel and Shao",
+    "addressee": "Rachel",
+    "register_level": "dry",
+    "idiom_or_pun": "うそ泣き",
+    "subtext": "fake tears",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m208_04",
+  "summary": "A robed man explains the Gagharv and the three worlds, then knows McBain's name and introduces himself as Michel de Lap Heaven.",
+  "tone_profile": "gentle mystery",
+  "beats": [
+   {
+    "start_line_id": "c0_m208_04_001",
+    "end_line_id": "c0_m208_04_011",
+    "mood": "shared wonder",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m208_04_012",
+    "end_line_id": "c0_m208_04_031",
+    "mood": "lecture",
+    "pacing_hint": "precise"
+   },
+   {
+    "start_line_id": "c0_m208_04_032",
+    "end_line_id": "c0_m208_04_040",
+    "mood": "reveal",
+    "pacing_hint": "slower"
+   }
+  ],
+  "invariants": [
+   "His name is not known before line 037",
+   "East is Tirasweel, west is El Phildin, this side Weltluna",
+   "A friend vouched for them, unnamed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m217_12",
+  "summary": "Aida insists on joining and shows her folding Pedro.",
+  "tone_profile": "bright",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_12_001",
+    "end_line_id": "c3_m217_12_014",
+    "mood": "argument",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m217_12_015",
+    "end_line_id": "c3_m217_12_029",
+    "mood": "demonstration and yes",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Pedro now folds up in an instant thanks to Clotho's thread"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m217_13",
+  "summary": "Rozet warns that blows to Pedro feed back into Aida; farewells; Aida joins.",
+  "tone_profile": "serious, then cheerful",
+  "beats": [
+   {
+    "start_line_id": "c3_m217_13_001",
+    "end_line_id": "c3_m217_13_015",
+    "mood": "warning and promise",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c3_m217_13_016",
+    "end_line_id": "c3_m217_13_025",
+    "mood": "departure",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Heavy damage to Pedro hurts Aida",
+   "Shao and Rachel take care of Cavallo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m088_02",
+  "summary": "The color-order puzzle at the stele; the Numeros soldiers must not notice.",
+  "tone_profile": "puzzle",
+  "beats": [
+   {
+    "start_line_id": "c0_m088_02_001",
+    "end_line_id": "c0_m088_02_006",
+    "mood": "puzzle",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m088_02_007",
+    "end_line_id": "c0_m088_02_012",
+    "mood": "caution",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Three colors in the right order"
+  ],
+  "cjk_notes": []
+ }
+]
