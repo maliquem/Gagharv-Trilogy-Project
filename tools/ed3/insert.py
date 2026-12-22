@@ -1,6 +1,7 @@
 """Grava traduções do ED3 numa pasta de saída; a cópia do jogo só é lida.
 Uso: python -X utf8 -I tools/ed3/insert.py TEXTOS SAÍDA   TEXTOS = .json {id: texto} ou pasta com vários
-     python -X utf8 -I tools/ed3/insert.py --check        provas: ida e volta igual, texto longo, quebra e página
+     python -X utf8 -I tools/ed3/insert.py --check        provas: ida e volta igual, texto longo, quebra, página e imagens
+Também grava os PNGs de traducao/ed3/imagens.
 O texto chega corrido: aqui ele é quebrado entre palavras, e o que passa da caixa continua em outra página.
 """
 import json
@@ -14,6 +15,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ed3fmt as F  # noqa: E402
 import extract as X  # noqa: E402
+import images  # noqa: E402
+import imagens  # noqa: E402
 
 COLS = 48   # colunas de 8 px da caixa de fala
 WIDE = {"ITEM": 16, "MAGIA": 16, "PRECO": 9, "MEIO_PRECO": 9, "NUM": 9}   # maior valor que o jogo põe no lugar da etiqueta
@@ -429,16 +432,19 @@ def check(parts):
         check_long(lines, manifest, base)
     if "c" in parts:
         check_wrap()
+    if "d" in parts:
+        imagens.confere(images, "ed3")
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--check"]:   # "--check a", "--check b" e "--check c" podem rodar ao mesmo tempo
-        check(sys.argv[2:] or "cab")
+    if sys.argv[1:2] == ["--check"]:   # "--check a", "--check b", "--check c" e "--check d" (imagens) podem rodar ao mesmo tempo
+        check(sys.argv[2:] or "cabd")
     elif len(sys.argv) == 3:
         src = Path(sys.argv[1])
         texts = {}
         for p in sorted(src.glob("*.json")) if src.is_dir() else [src]:
             texts.update(json.loads(p.read_text("utf-8")))
         insert(texts, sys.argv[2])
+        imagens.grava(images, "ed3", sys.argv[2], [*(f"ED3_DT{k:02}.DAT" for k in range(22)), "Ed3_win.exe"])
     else:
         sys.exit(__doc__)

@@ -142,6 +142,11 @@
 - Traduzir desenhando: títulos de capítulo, nomes de música, balões e ícones da batalha, resumos de capítulo, créditos, abertura e final.
 - Ícones de estado (眠 毒 乱 縛 凍) têm 16 x 16: não cabe palavra em inglês.
 - Placas de mapa: 釣 (várias), 具 (mapa 148), 武 具 宿 酒 (mapa 167).
+- Regravar: PNG com o nome de `work/img/ed5` em `traducao/ed5/imagens/`; `tools/junta.py ed5` grava junto do texto. Prova: `python -X utf8 -I tools/ed5/insert.py --check`.
+- Cores: só as que a imagem já usa (`.mmv`: as de qualquer quadro). Mesmo tamanho. A paleta não muda.
+- `.mmv`: o PNG tem 2 quadros empilhados; o trecho redesenhado vale para todos os quadros daquela metade (perde o borrão de entrada ali). Pintar as 2 metades.
+- `.mmv` quadro a quadro: `images.py --quadros` exporta `<nome>_qNNN.png`; o que for posto na pasta vale só para aquele quadro.
+- DT02 de cor emprestada: as cores do PNG são falsas; pintar com elas. Entrada comprimida: até 0x40000 bytes.
 
 ## Vídeos
 - Não há AVI no jogo, embora o exe importe AVIFIL32. Abertura, final e logotipo são `.mmv` e `.bmp`.

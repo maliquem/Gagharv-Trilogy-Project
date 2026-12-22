@@ -2,10 +2,11 @@
 
 py -3 tools/play.py ed3 PASTA_DAS_FOTOS passo passo ...
 Ambiente: GAG_GAME_DIR (outra cópia), GAG_OUT=1920x1080 (desenha a imagem final nesse tamanho), GAG_INTEGER=1 (jogo em escala inteira: acerta os cliques), GAG_WINDOW=1 (janela de verdade), GAG_DISC=pasta com os arquivos do DVD (sem ela, work/discs/<jogo>), GAG_SPEED, GAG_PAD
+GAG_LAYERS=1: cada quadro:nome deixa também nome.raw, .layers (dono de cada ponto em cores), .scenery e .plain (sem os filtros)
 Passos: 3.5 (esperar segundos), enter/esc/space/up/down/left/right/f1.. (tecla; down*2 segura 2 s), click:x,y, jogo:x,y (clique no ponto do quadro do jogo), dir:x,y (botão direito), leva:x,y (só o ponteiro), foto:nome, quadro:nome, semfoco, comfoco, fecha (o X da janela), pad:HEX,x,y (botões e analógico esquerdo do GAG_PAD)
 Nada aparece na tela dela nem recebe foco; ao sair, encerra só o processo aberto aqui.
 """
-import ctypes as C, os, sys, threading, time
+import ctypes as C, os, shutil, sys, tempfile, threading, time
 from ctypes import wintypes as W
 from pathlib import Path
 
@@ -15,7 +16,7 @@ from mute import mute
 
 ROOT = Path(__file__).resolve().parent.parent
 EXE = {"ed3": "Ed3_win.exe", "ed4": "ED4_XP.EXE", "ed5": "Ed5_xp.exe"}
-DESK = os.environ.get("GAG_DESK", "gag_teste")               # outra cópia do jogo ao mesmo tempo: outra área de trabalho
+DESK = os.environ.get("GAG_DESK", f"gag_{os.getpid()}")       # uma por jogo aberto, senão um fotografa o outro
 VK = dict({c: ord(c.upper()) for c in "abcdefghijklmnopqrstuvwxyz"}, enter=13, esc=27, space=32, left=37, up=38, right=39, down=40, tab=9, home=36, delete=46, ctrl=17, alt=18, **{f"f{i}": 111 + i for i in range(1, 13)})
 u, k, g = C.WinDLL("user32", use_last_error=True), C.WinDLL("kernel32", use_last_error=True), C.WinDLL("gdi32")
 u.CreateDesktopW.restype = u.GetWindowDC.restype = g.CreateCompatibleDC.restype = g.CreateCompatibleBitmap.restype = g.SelectObject.restype = C.c_void_p
@@ -68,10 +69,11 @@ def shot(h, w, hh, path):
 def main(slug, outdir, *steps):
     cwd, out = Path(os.environ.get("GAG_GAME_DIR", ROOT / "work/dev" / slug)), Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
+    shots = Path(tempfile.mkdtemp(prefix="gag_"))            # só deste jogo; depois a foto vai para outdir
     desk = u.CreateDesktopW(DESK, None, None, 0, 0x10000000, None)
     assert desk and u.SetThreadDesktop(C.c_void_p(desk)), C.get_last_error()
     os.environ.setdefault("GAG_DISC", str(ROOT / "work/discs" / slug))
-    os.environ.update(GAG_HEADLESS="1", GAG_SHOT_DIR=str(out.resolve()))
+    os.environ.update(GAG_HEADLESS="1", GAG_SHOT_DIR=str(shots))
     si, pi = SI(desk=DESK), PI()
     si.cb = C.sizeof(si)
     job = k.CreateJobObjectW(None, None)
@@ -131,14 +133,17 @@ def main(slug, outdir, *steps):
             elif not ws:
                 print(s, "sem janela")
             elif s.startswith("quadro:"):                # com a DLL de runtime/: o quadro do próprio jogo
-                for f in out.glob("frame_*.png"):
+                for f in shots.glob("frame_*.png"):
                     f.unlink()
                 for w in ws:
                     u.PostMessageW(w[1], 0x8077, 0, 0)
                 for _ in range(20):                      # em 4K a gravação demora mais
                     time.sleep(0.5)
                     try:
-                        print(s, next(out.glob("frame_*.png")).replace(out / (s[7:] + ".png")))
+                        print(s, shutil.move(next(shots.glob("frame_*.png")).rename(shots / "pronto.png"), out / (s[7:] + ".png")))   # rename falha enquanto a DLL grava; o move copiaria pela metade
+                        for f in ("raw", "layers", "scenery", "plain") if "GAG_LAYERS" in os.environ else ():
+                            if (shots / (f + ".png")).exists():
+                                shutil.move(shots / (f + ".png"), out / f"{s[7:]}.{f}.png")
                         break
                     except (StopIteration, PermissionError):
                         pass
@@ -188,6 +193,7 @@ def main(slug, outdir, *steps):
         done.set()
         k.TerminateProcess(pi.proc, 0)
         k.WaitForSingleObject(pi.proc, 5000)
+        shutil.rmtree(shots, ignore_errors=True)
 
 
 if __name__ == "__main__":

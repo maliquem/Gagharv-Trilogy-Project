@@ -1,6 +1,7 @@
 """Regrava os textos do ED4 numa pasta de saída, nunca em cima de work/game.
 Uso: python -X utf8 -I tools/ed4/insert.py TEXTOS.json SAIDA   TEXTOS = {id: texto com etiquetas}
-     python -X utf8 -I tools/ed4/insert.py --check             provas: volta idêntica e texto mais longo
+     python -X utf8 -I tools/ed4/insert.py --check             provas: volta idêntica, texto mais longo e imagens
+Também grava os PNGs de traducao/ed4/imagens.
 """
 import json
 import re
@@ -10,6 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools" / "ed4")]
+import imagens  # noqa: E402
+import images  # noqa: E402
 import lbdat  # noqa: E402
 import script  # noqa: E402
 from extract import (EXES, FIGHTER_NAME, GAME, OUT, PLACE_NAME, TABLES, cstr, dialog_texts, dialogs,  # noqa: E402
@@ -489,6 +492,7 @@ def check():
     texts = {i: longer(r, lim) for i, r in src.items()}
     bad, jumps, reads, fars, turns = read_back(build(texts), texts)
     print("b) texto maior:", f"FALHOU {len(bad)} {bad[:5]}" if bad else f"{reads} leituras iguais, todo comando na mesma posição, {fars} comandos 05, {turns} páginas a mais, {jumps} ponteiros de tabela")
+    imagens.confere(images, "ed4")
     return not diff and not bad
 
 
@@ -496,3 +500,4 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["--check"]:
         sys.exit(not check())
     insert(json.loads(Path(sys.argv[1]).read_text("utf-8")), sys.argv[2])
+    imagens.grava(images, "ed4", sys.argv[2], [*(f"LIB/{f}" for f in PACKS), *EXES])

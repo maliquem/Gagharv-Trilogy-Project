@@ -1,15 +1,18 @@
-"""Imagens do ED5 em PNG: python -X utf8 -I tools/ed5/images.py [PASTA]     (padrão: work/tmp/ed5/img, tudo)
-Só as que têm texto japonês, listadas em docs/formatos/ed5_imagens.tsv, vão para work/img/ed5: --texto
+"""Imagens do ED5 em PNG, e a volta (tools/imagens.py): python -X utf8 -I tools/ed5/images.py [PASTA]     (padrão: work/tmp/ed5/img, tudo)
+Só as que têm texto japonês, listadas em docs/formatos/ed5_imagens.tsv, vão para work/img/ed5: --texto     --quadros: cada quadro dos `.mmv` delas
 Formatos: bitmap do Windows; paleta de 256 cores + (u32 largura, u32 altura, 8 bits por ponto); células de 16 x 16; `.mmv` (animação).
 """
 import csv
 import io
 import struct
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from game import GAME, ROOT, lbdat  # noqa: E402
+import imagens  # noqa: E402
+import numpy as np  # noqa: E402
 from PIL import Image, ImageFilter, ImageStat  # noqa: E402
 
 TSV = ROOT / "docs" / "formatos" / "ed5_imagens.tsv"
@@ -33,47 +36,68 @@ def picture(w, h, px, pal):
     return im
 
 
-def mmv(b):
-    """`MV`, u16 largura, u16 altura, paleta 1024, quadros `u32 tamanho, dados`. Decodificador do exe: 0x472580. -> imagens"""
-    w, h = struct.unpack_from("<2H", b, 2)
-    px, p = bytearray(w * h), 0x406
+def frame(px, c):
+    """Um quadro por cima do anterior em px. Decodificador do exe: 0x472580."""
+    n, i, o, end = len(c), 0, 0, len(px)
+    while i < n and o < end:
+        k = c[i]
+        if k == 0xFC:  # pula: fica o quadro anterior
+            o += c[i + 1]
+            i += 2
+        elif k == 0xFD:
+            px[o:o + c[i + 1]] = c[i + 2:i + 3] * c[i + 1]
+            o += c[i + 1]
+            i += 3
+        elif k >= 0xFE:  # copia de trás (FE) ou da frente (FF)
+            d, m = c[i + 1] | (c[i + 2] & 0xF0) << 4, c[i + 3] | (c[i + 2] & 0x0F) << 8
+            s = o - d if k == 0xFE else o + d
+            for j in range(m):
+                px[o + j] = px[s + j]
+            o += m
+            i += 4
+        else:
+            px[o] = k
+            o += 1
+            i += 1
+    del px[end:]
+
+
+def chunks(b):
+    """-> [(posição, dados de um quadro)]"""
+    p = 0x406
     while p + 4 <= len(b):
         n = struct.unpack_from("<I", b, p)[0]
-        c, i, o = b[p + 4:p + 4 + n], 0, 0
-        while i < n and o < w * h:
-            k = c[i]
-            if k == 0xFC:  # pula: fica o quadro anterior
-                o += c[i + 1]
-                i += 2
-            elif k == 0xFD:
-                px[o:o + c[i + 1]] = c[i + 2:i + 3] * c[i + 1]
-                o += c[i + 1]
-                i += 3
-            elif k >= 0xFE:  # copia de trás (FE) ou da frente (FF)
-                d, m = c[i + 1] | (c[i + 2] & 0xF0) << 4, c[i + 3] | (c[i + 2] & 0x0F) << 8
-                s = o - d if k == 0xFE else o + d
-                for j in range(m):
-                    px[o + j] = px[s + j]
-                o += m
-                i += 4
-            else:
-                px[o] = k
-                o += 1
-                i += 1
-        yield picture(w, h, px[:w * h], b[6:0x406])
+        yield p, b[p + 4:p + 4 + n]
         p += 4 + n
 
 
-def sharpest(frames):
-    """Dois quadros empilhados: o mais nítido de cada metade (o texto entra e sai borrado, e um `.mmv` pode ter dois textos)."""
-    def edges(im):
-        return ImageStat.Stat(im.convert("L").filter(ImageFilter.FIND_EDGES)).mean[0]
+def mmv(b):
+    """`MV`, u16 largura, u16 altura, paleta 1024, quadros `u32 tamanho, dados`. -> imagens"""
+    w, h = struct.unpack_from("<2H", b, 2)
+    px = bytearray(w * h)
+    for _, c in chunks(b):
+        frame(px, c)
+        yield picture(w, h, px, b[6:0x406])
+
+
+def pick(frames):
+    """O quadro mais nítido de cada metade (o texto entra e sai borrado, e um `.mmv` pode ter dois textos)."""
+    def edges(i):
+        return ImageStat.Stat(frames[i].convert("L").filter(ImageFilter.FIND_EDGES)).mean[0]
     half = len(frames) // 2
-    a, b = max(frames[:half] or frames, key=edges), max(frames[half:], key=edges)
+    return max(range(half or len(frames)), key=edges), max(range(half, len(frames)), key=edges)
+
+
+def stack(a, b):
     out = Image.new("RGB", (a.width, a.height * 2 + 4), (255, 0, 255))
     out.paste(a.convert("RGB"), (0, 0))
     out.paste(b.convert("RGB"), (0, a.height + 4))
     return out
+
+
+def sharpest(frames):
+    """Os dois quadros escolhidos, empilhados."""
+    return stack(*(frames[i] for i in pick(frames)))
 
 
 def tiles(d, pal, cols=16):
@@ -124,7 +148,218 @@ def all_images(want=None):
             yield "ED5_DT01", t, im.crop((x * 16, y * 16, x * 16 + 32, y * 16 + 32))
 
 
+# ---- a volta. Chave: (tipo, item[, célula ou quadro])
+
+def encode(prev, cur):
+    """Quadro cur por cima de prev: pula (FC), repete (FD) e pontos soltos."""
+    out, n = bytearray(), len(cur)
+    a = np.frombuffer(cur, np.uint8)
+    same = a == np.frombuffer(prev, np.uint8)
+
+    def ends(x):
+        """Para cada ponto, onde acaba a corrida de valores iguais em x que começa nele."""
+        cut = np.append(np.flatnonzero(x[1:] != x[:-1]) + 1, n)
+        return np.repeat(cut, np.diff(cut, prepend=0)).tolist()
+    stay, rep, same, o = ends(same), ends(a), same.tolist(), 0
+    while o < n:
+        s, r = min(stay[o] - o, 255) if same[o] else 0, min(rep[o] - o, 255)
+        if s >= 3 and s >= r:
+            out += bytes((0xFC, s))
+            o += s
+        elif r >= 4 or cur[o] >= 0xFC:
+            out += bytes((0xFD, r, cur[o]))
+            o += r
+        else:
+            out.append(cur[o])
+            o += 1
+    return bytes(out)
+
+
+def movie(b):
+    """-> [pontos de cada quadro]"""
+    w, h = struct.unpack_from("<2H", b, 2)
+    px = bytearray(w * h)
+    for _, c in chunks(b):
+        frame(px, c)
+        yield bytes(px)
+
+
+def rebuild(b, frames, redo=False):
+    """`.mmv` com os quadros dados. O quadro que continua dando o mesmo resultado fica com os bytes de antes (redo: nenhum)."""
+    out, end = bytearray(b[:0x406]), 0x406
+    px = bytearray(len(frames[0]))
+    for (p, c), want in zip(chunks(b), frames):
+        got = bytearray(px)
+        frame(got, c)
+        if redo or got != want:
+            c = encode(px, want)
+        out += struct.pack("<I", len(c)) + c
+        px = bytearray(want)
+        end = p + 4 + struct.unpack_from("<I", b, p)[0]
+    return bytes(out + b[end:])
+
+
+def swap(data, name, b):
+    """Pacote de índice (DT07, 08, 10) com o item trocado; os de depois andam."""
+    first = struct.unpack_from("<I", data, 24)[0]
+    rows = sorted((struct.unpack_from("<I", data, p + 24)[0], p) for p in range(0, first, 28))
+    out = bytearray(data[:first])
+    for k, (pos, p) in enumerate(rows):
+        x = data[pos:rows[k + 1][0] if k + 1 < len(rows) else len(data)]
+        size = struct.unpack_from("<I", data, p + 20)[0]
+        if data[p:p + 20].split(b"\0")[0].decode() == name:
+            x, size = b + x[size:], len(b)
+        struct.pack_into("<2I", out, p + 20, size, len(out))
+        out += x
+    return bytes(out)
+
+
+def pack_entry(data, i, e):
+    """Troca a entrada i de um `LB DAT`. O motor lê até 0x40000 bytes por entrada."""
+    if len(e) > max(0x40000, len(imagens.entradas(data)[i])):
+        raise ValueError(f"entrada {i} com {len(e)} bytes comprimida, o motor lê até {0x40000}")
+    return imagens.troca(data, i, e)
+
+
+def rgb(pal):
+    """Paleta no formato da imagem do Pillow (768 bytes) -> matriz 256 x 3."""
+    return np.frombuffer(pal, np.uint8).reshape(256, 3)
+
+
+@lru_cache(None)
+def shared():
+    """As cores de DT09/16."""
+    return colors(lbdat.unpack(lbdat.read(GAME / "ED5_DT09.DAT")[16])[0])
+
+
+def abre(data, key):
+    """-> (bytes onde ficam os pontos, posição de cada ponto, paleta, função que devolve o arquivo com os bytes novos)."""
+    kind, item = key[:2]
+    if kind == "bmp":
+        b = dict(index(data))[item]
+        return (bytearray(b), *imagens.bmp(b), lambda x: swap(data, item, x))
+    i = int(item)
+    e = imagens.entradas(data)[i]
+    start = 0x140 if kind == "cell" else 0
+    d, end = lbdat.unpack(e[start:])
+    end += start
+    if kind == "menu":
+        px, k = lbdat.unpack(e[end:])
+        w, h = struct.unpack_from("<2I", px)
+        return (bytearray(px), 8 + np.arange(w * h).reshape(h, w), rgb(colors(d)),
+                lambda x: pack_entry(data, i, e[:end] + lbdat.squeeze(x) + e[end + k:]))
+    src = imagens.folha(len(d))
+    if kind == "cell":
+        y, x = divmod(int(key[2], 16), 16)
+        src, pal = src[y * 16:y * 16 + 32, x * 16:x * 16 + 32], (bytes(48) + b"".join(e[k:k + 3] for k in range(0, 0x140, 4))).ljust(768, b"\0")
+    else:
+        # cor emprestada do mapa não está no pacote: sai em tons vivos, só para ler
+        pal = shared() if kind == "sheet" or max(d) > 95 else bytes(v for k in range(256) for v in ((k * 37) % 256, (k * 91) % 256, (k * 151) % 256))
+    return bytearray(d), src, rgb(pal), lambda x: pack_entry(data, i, e[:start] + lbdat.squeeze(x) + e[end:])
+
+
+def ver(data, key):
+    if key[0] not in ("mmv", "frame"):
+        return imagens.cores(*abre(data, key)[:3])
+    b = dict(index(data))[key[1]]
+    frames = list(mmv(b))
+    return np.asarray(frames[key[2]].convert("RGB") if key[0] == "frame" else sharpest(frames))
+
+
+def poe(data, key, new, tudo):
+    name = f"{key[1]} {key[2:] or ''}".strip()
+    if key[0] not in ("mmv", "frame"):
+        buf, src, pal, close = abre(data, key)
+        old = bytes(buf)
+        imagens.pinta(buf, src, pal, new, name)
+        return close(bytes(buf)) if tudo or bytes(buf) != old else data
+    b = dict(index(data))[key[1]]
+    w, h = struct.unpack_from("<2H", b, 2)
+    pal, frames = rgb(colors(b[6:0x406])), list(movie(b))
+    src = np.arange(w * h).reshape(h, w)
+    used = np.frombuffer(b"".join(frames), np.uint8)
+    out = list(frames)
+
+    def paint(i, img):
+        buf = bytearray(frames[i])
+        imagens.pinta(buf, src, pal, img, f"{name} quadro {i}", used)
+        return bytes(buf)
+    if key[0] == "frame":
+        out[key[2]] = paint(key[2], new)
+    else:
+        if new.shape != (2 * h + 4, w, 3):
+            raise ValueError(f"{name}: o PNG tem de ter {w}x{2 * h + 4}")
+        half = len(frames) // 2
+        for i, rows, span in zip(pick(list(mmv(b))), (slice(0, h), slice(h + 4, None)), (range(half), range(half, len(frames)))):
+            part = new[rows]
+            m = (part != imagens.cores(frames[i], src, pal)).any(-1)
+            if not m.any():
+                continue
+            # o trecho redesenhado vale para todos os quadros da metade, com 4 pontos de folga para o borrão do original
+            area = np.asarray(Image.fromarray(m).convert("L").filter(ImageFilter.MaxFilter(9))).ravel() > 0
+            drawn = np.frombuffer(paint(i, part), np.uint8)
+            for j in span or [i]:
+                out[j] = np.where(area, drawn, np.frombuffer(out[j], np.uint8)).astype(np.uint8).tobytes()
+    if not tudo and out == frames:
+        return data
+    return swap(data, key[1], rebuild(b, out, tudo))
+
+
+def confere_marca(old, new, key, marked):
+    """Num `.mmv` o quadro mais nítido pode passar a ser outro: confere quadro a quadro."""
+    if key[0] != "mmv":
+        assert np.array_equal(ver(new, key), marked), key
+        return
+    a, b = (list(movie(dict(index(d))[key[1]])) for d in (old, new))
+    w, h = struct.unpack_from("<2H", dict(index(old))[key[1]], 2)
+    pal = rgb(colors(dict(index(old))[key[1]][6:0x406]))
+    assert len(a) == len(b)
+    far = np.ones((h, w), bool)
+    far[:14, :14] = False
+    for i, (x, y) in enumerate(zip(a, b)):
+        x, y = (np.frombuffer(v, np.uint8).reshape(h, w) for v in (x, y))
+        if i < (len(a) // 2 or 1):
+            assert np.array_equal(pal[y[2:10, 2:10]], marked[2:10, 2:10]), (key, i)
+            assert np.array_equal(x[far], y[far]), (key, i)
+        else:
+            assert np.array_equal(x, y), (key, i)
+
+
+def keys():
+    """{nome do PNG em work/img/ed5: (arquivo, chave)} e o mesmo para cada quadro dos `.mmv` dessa lista."""
+    out, extra = {}, {}
+    for r in csv.DictReader(TSV.open(encoding="utf-8"), delimiter="\t"):
+        pack, item = r["arquivo"], r["entrada"]
+        name, f = f"{pack}_{item.replace('.', '_').replace(':', '_')}", f"{pack}.DAT"
+        if item.endswith(".mmv"):
+            out[name] = f, ("mmv", item)
+            n = sum(1 for _ in chunks(dict(index((GAME / f).read_bytes()))[item]))
+            extra |= {f"{name}_q{i:03}": (f, ("frame", item, i)) for i in range(n)}
+        elif item.endswith(".bmp"):
+            out[name] = f, ("bmp", item)
+        elif pack == "ED5_DT01":
+            out[name] = f, ("cell", item[:4], item[5:])
+        else:
+            out[name] = f, ({"0002": "sheet"}.get(item, "menu") if pack == "ED5_DT09" else "tiles", item)
+    return out, extra
+
+
+LISTA, EXTRAS = keys()
+
+
 def main():
+    if "--quadros" in sys.argv:
+        args = [a for a in sys.argv[1:] if a not in ("--quadros", "--texto")]
+        out = Path(args[0]) if args else ROOT / "work" / "img" / "ed5"
+        out.mkdir(parents=True, exist_ok=True)
+        data = {f: (GAME / f).read_bytes() for f, _ in EXTRAS.values()}
+        movies = {}
+        for name, (f, (_, item, i)) in EXTRAS.items():
+            if (f, item) not in movies:
+                movies[f, item] = list(mmv(dict(index(data[f]))[item]))
+            movies[f, item][i].convert("RGB").save(out / f"{name}.png")
+        print(len(EXTRAS), "quadros em", out)
+        return
     if sys.argv[1:] == ["--texto"]:
         out = ROOT / "work" / "img" / "ed5"
         want = {(r["arquivo"], r["entrada"]) for r in csv.DictReader(TSV.open(encoding="utf-8"), delimiter="\t")}

@@ -1,6 +1,7 @@
 """Regrava o texto do ED5 numa pasta de saída, só os arquivos que mudaram.
 Uso: python -X utf8 -I tools/ed5/insert.py TEXTOS.json PASTA     {"id": "texto"}
-     python -X utf8 -I tools/ed5/insert.py --check               provas: volta igual, texto maior volta igual e saltos no lugar
+     python -X utf8 -I tools/ed5/insert.py --check               provas: volta igual, texto maior volta igual, saltos no lugar e imagens
+Também grava os PNGs de traducao/ed5/imagens.
 """
 import json
 import re
@@ -11,6 +12,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from game import GAME, PACKS, ROOT, XP, Exe, campo, join, largura, lbdat, load_all, load_entry, pages, raw, show  # noqa: E402
+import images  # noqa: E402
+import imagens  # noqa: E402
 
 MANIFEST = ROOT / "traducao" / "ed5" / "extracted" / "manifest.json"
 WORK = 0x40000  # memória de leitura do motor, entrada comprimida (exe 0x42AD69)
@@ -300,7 +303,8 @@ def check():
 
 def main():
     if sys.argv[1:] == ["--check"]:
-        return check()
+        check()
+        return imagens.confere(images, "ed5")
     texts, out = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]).resolve()
     if out == GAME.resolve() or GAME.resolve() in out.parents:
         raise SystemExit("a saída não pode ser a cópia do jogo")
@@ -317,6 +321,7 @@ def main():
     for name, d in files.items():
         (out / name).write_bytes(d)
         print(name, len(d))
+    imagens.grava(images, "ed5", out, list(files))
     if big:
         print("memória do roteiro aumentada no exe por causa de:", *(f"{p}/{i}" for p, i in big))
 

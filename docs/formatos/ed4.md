@@ -143,6 +143,10 @@
 - As narrações e títulos de parte (CHR 544, 645, 660, 808, 809, 810) não existem como texto.
 - Menus, título e mapa-múndi (SYSTEM 6) já são em letras latinas; o mapa usa grafias próprias (Phildin, Bornn, Guia, Valkd).
 - Não decodificado: EFFECT 21 a 32, 47, 64 e 70 (parecem coordenadas) e as tabelas de 256 a 1.024 bytes.
+- Regravar: PNG com o nome de `work/img/ed4` em `traducao/ed4/imagens/`; `tools/junta.py ed4` grava junto do texto. Prova: `python -X utf8 -I tools/ed4/insert.py --check`.
+- Cor de 15 bits (RGB555): o resto é arredondado, com aviso. Alfa: 0–32 nas imagens inteiras, 0–255 nas peças; imagem sem alfa fica opaca.
+- Mesmo tamanho do PNG exportado (CHR em duas metades lado a lado; EFFECT 17 é só o trecho 256x90).
+- Entrada volta comprimida (`lbdat.squeeze`), até 30% maior que a original; EFFECT 44 (créditos) com 1,2 MB não foi visto no jogo.
 
 ## Filmes
 - `LOGO.avi`, `ED4OP1.avi`, `ED4OP2.avi`: MPEG-1 com som MP2 44,1 kHz, 60 quadros/s, apesar da extensão.

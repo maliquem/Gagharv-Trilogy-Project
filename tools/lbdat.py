@@ -147,6 +147,58 @@ def pack(data):
     return bytes(out)
 
 
+def squeeze(data, chunk=0x8000):
+    """Como pack, mas comprimindo (modo 1): imagem só com literais não cabe na memória do jogo. Cada bloco se resolve sozinho."""
+    out = bytearray()
+    for i in range(0, len(data) or 1, chunk):
+        d, c, last, p, lit = bytes(data[i:i + chunk]), bytearray(), {}, 0, 0
+
+        def literal(end):
+            for j in range(lit, end, 0x1FFF):
+                x = d[j:min(j + 0x1FFF, end)]
+                c.extend(struct.pack(">H", 0x2000 | len(x)) + x)
+        while p < len(d):
+            r = 1
+            while r + 32 < 4099 and d.startswith(d[p:p + 1] * 32, p + r):
+                r += 32
+            while r < 4099 and p + r < len(d) and d[p + r] == d[p]:
+                r += 1
+            key, m, q = d[p:p + 4], 0, 0
+            for c2 in reversed(last.get(key, ())[-24:]):
+                if p - c2 > 0x1FFF:
+                    break
+                n = 4
+                while p + n + 32 <= len(d) and d[c2 + n:c2 + n + 32] == d[p + n:p + n + 32]:
+                    n += 32
+                while p + n < len(d) and d[c2 + n] == d[p + n]:
+                    n += 1
+                if n > m and len(key) == 4:
+                    m, q = n, c2
+                    if m > 258:
+                        break
+            last.setdefault(key, []).append(p)
+            if max(r, m) < 4:
+                p += 1
+                continue
+            literal(p)
+            if r >= m:
+                n = r - 4
+                c.extend((bytes([0x50 | n >> 8, n & 255]) if n > 15 else bytes([0x40 | n])) + d[p:p + 1])
+                p += r
+            else:
+                off, first = p - q, min(m, 7)
+                c.extend((0x80 | (first - 4) << 5 | off >> 8, off & 255))
+                for rest in range(m - first, 0, -31):
+                    c.append(0x60 | min(rest, 31))
+                for k in range(p + 1, p + min(m, 64)):
+                    last.setdefault(d[k:k + 4], []).append(k)
+                p += m
+            lit = p
+        literal(len(d))
+        out += struct.pack("<H", len(c) + 2) + c + bytes([i + chunk < len(data)])
+    return bytes(out)
+
+
 def _check(path):
     try:
         es = read(path)

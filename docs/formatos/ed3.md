@@ -137,7 +137,7 @@
 - Créditos (DT14/0317): nomes da equipe não transcritos.
 - Regravar: PNG com o nome de `work/img/ed3` em `traducao/ed3/imagens/`; `tools/junta.py ed3` grava junto do texto (`tools/imagens.py`). Prova: `python -X utf8 -I tools/ed3/insert.py --check d`.
 - Cores: só as que a própria imagem já usa (outra vai para a mais próxima, com aviso). Mesmo tamanho. A paleta não muda.
-- Abertura: `images.py --quadros` exporta os quadros 0202–0359 que aparecem e somem; cada um se regrava à parte, senão fica em japonês.
+- Abertura: `images.py --quadros` exporta os quadros 0202–0355 que aparecem e somem; cada um se regrava à parte, senão fica em japonês.
 - Mapas: só se pinta onde há peça. Peça repetida tem de ser pintada igual em todos os lugares; as reduções das peças não são refeitas.
 - DT21 e `falcom.bmp`: bitmap sem compressão. As demais entradas voltam comprimidas (`lbdat.squeeze`).
 
