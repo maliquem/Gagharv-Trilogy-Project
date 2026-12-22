@@ -215,9 +215,9 @@ itens_214	9th Prize Voucher
 itens_215	A voucher for 9th prize in a raffle
 itens_216	10th Prize Voucher
 itens_217	A voucher for 10th prize in a raffle
-itens_218	{C7}Attack {C0}100 {C7}Delay {C0}4   {C7}Ward {C0}10  {N}A rare metal blade forged in Gear,{N}harder than steel yet very light.
+itens_218	{C7}Attack {C0}100 {C7}Delay {C0}4   {C7}Resist {C0}10  {N}A rare metal blade forged in Gear,{N}harder than steel yet very light.
 itens_219	Elysion Sword
-itens_220	{C7}Attack {C0}170 {C7}Delay {C0}4   {C7}Ward {C0}70  {N}Scripture's divine sword that drives{N}back the dark, with Baldus's power.
+itens_220	{C7}Attack {C0}170 {C7}Delay {C0}4   {C7}Resist {C0}70  {N}Scripture's divine sword that drives{N}back the dark, with Baldus's power.
 itens_221	{C7}Attack {C0}142 {C7}Delay {C0}18 {C7}Range {C0}2 2-Handed{N}Sword Saint Castor's finest blade.{N}They say a thunder spirit is in it.
 itens_222	{C7}Attack {C0}90  {C7}Delay {C0}5   2-Handed
 itens_223	{C7}Attack {C0}62  {C7}Delay {C0}5   2-Handed
@@ -347,7 +347,7 @@ itens_346	{C7}Defense {C0}23  {N}Armor made lighter without losing{N}strength, w
 itens_347	Half Plate
 itens_348	{C7}Defense {C0}28  {N}Armor that wholly covers the torso{N}in steel plate for strong defense.
 itens_349	Marvel Mail
-itens_350	{C7}Defense {C0}30  {C7}Ward {C0}10  {N}Steel armor lined with charms, which{N}also guard against magic.
+itens_350	{C7}Defense {C0}30  {C7}Resist {C0}10  {N}Steel armor lined with charms, which{N}also guard against magic.
 itens_351	{C7}Defense {C0}33  {C7}Delay {C0}3   {N}Armor of overlapping iron scales,{N}a popular choice.
 itens_352	Arquebus Cuirass
 itens_353	{C7}Defense {C0}40  {C7}Delay {C0}2   {C7}Evade {C0}-12 {N}Thicker plating for better defense.{N}Its weight makes moving hard.
@@ -355,25 +355,25 @@ itens_354	Bandit Mail
 itens_355	{C7}Defense {C0}39  {N}Armor favored by mercenaries, light{N}on the arms to free the weapon.
 itens_356	{C7}Defense {C0}45  {C7}Delay {C0}3   {N}Fine armor of joined metal plates,{N}standard issue in the Royal Army.
 itens_357	Grave Armor
-itens_358	{C7}Defense {C0}50  {C7}Delay {C0}5   {C7}Ward {C0}30  {N}A sturdier make of plate mail, and{N}so all the heavier.
+itens_358	{C7}Defense {C0}50  {C7}Delay {C0}5   {C7}Resist {C0}30  {N}A sturdier make of plate mail, and{N}so all the heavier.
 itens_359	{C7}Defense {C0}52  {N}Armor studded with iron plates.{N}Heavy, but with defense to match.
 itens_360	Guardian
 itens_361	{C7}Defense {C0}80  {C7}Speed {C0}-20 {N}Heavy armor that bears the name of{N}"guardian." Its defense is superb.
 itens_362	Holy Armor Lumiere
-itens_363	{C7}Defense {C0}55  {C7}Ward {C0}40  {N}Legendary armor, barely a dozen in{N}all, that guards well against magic.
+itens_363	{C7}Defense {C0}55  {C7}Resist {C0}40  {N}Legendary armor, barely a dozen in{N}all, that guards well against magic.
 itens_364	{C7}Defense {C0}59  {N}Master smiths joined to design it,{N}pursuing defense above all.
 itens_365	Rostrum Armor
 itens_366	{C7}Defense {C0}67  {N}Said to house an old hero's spirit.{N}Its magic makes it fairly light.
 itens_367	Krypton Armor
-itens_368	{C7}Defense {C0}70  {C7}Ward {C0}40  {N}A legendary paladin's armor. Holy{N}light turns back blade and spell.
+itens_368	{C7}Defense {C0}70  {C7}Resist {C0}40  {N}A legendary paladin's armor. Holy{N}light turns back blade and spell.
 itens_369	Trident Armor
-itens_370	{C7}Defense {C0}30  {C7}Ward {C0}70  {N}A breastplate by sorcerer Tempest,{N}carved with eerie designs.
+itens_370	{C7}Defense {C0}30  {C7}Resist {C0}70  {N}A breastplate by sorcerer Tempest,{N}carved with eerie designs.
 itens_371	Wood Shield
 itens_372	{C7}Defense {C0}2   {N}A shield of wooden boards, light and{N}handy but not very protective.
 itens_373	{C7}Defense {C0}4   {N}A small round shield, made for free{N}movement in close combat.
 itens_374	{C7}Defense {C0}6   {N}Metal plate on leather. A mid-sized{N}shield, yet light and easy to use.
 itens_375	Defender
-itens_376	{C7}Defense {C0}6   {C7}Ward {C0}8   {N}A Light Shield made stronger with{N}spells to block magic too.
+itens_376	{C7}Defense {C0}6   {C7}Resist {C0}8   {N}A Light Shield made stronger with{N}spells to block magic too.
 itens_377	{C7}Defense {C0}8   {N}A standard one-plate steel shield,{N}a fine one for the price.
 itens_378	Targe
 itens_379	{C7}Defense {C0}9   {C7}Evade {C0}30  {N}A small round shield of the finest{N}wrought iron, good for parrying.
@@ -388,19 +388,19 @@ itens_387	{C7}Defense {C0}30  {N}An inverted triangle shield made in{N}Gear, pop
 itens_388	Couter
 itens_389	{C7}Defense {C0}32  {C7}Evade {C0}30  {N}An oval shield worn at the elbow,{N}excellent for evading attacks.
 itens_390	Holy Shield Eclair
-itens_391	{C7}Defense {C0}33  {C7}Ward {C0}30  {N}It grants the spirits' favor. Its{N}fine work makes it art as well.
+itens_391	{C7}Defense {C0}33  {C7}Resist {C0}30  {N}It grants the spirits' favor. Its{N}fine work makes it art as well.
 itens_392	{C7}Defense {C0}34  {N}A shield said to bring glory. Its{N}glow is a magical barrier.
 itens_393	Astarte Shield
-itens_394	{C7}Defense {C0}36  {C7}Ward {C0}20  {N}A legendary Valkyrie's silver shield{N}with great defense against magic.
+itens_394	{C7}Defense {C0}36  {C7}Resist {C0}20  {N}A legendary Valkyrie's silver shield{N}with great defense against magic.
 itens_395	{C7}Defense {C0}38  {N}Unsigned, yet hailed as the best.{N}No common sword can mar it.
 itens_396	Spirit Shield Iris
 itens_397	{C7}Defense {C0}43  {N}A potent shield the church's priests{N}carved with holy letters in prayer.
 itens_398	Altezza Shield
-itens_399	{C7}Defense {C0}48  {C7}Ward {C0}20  {N}Oval, and said to hold moonlight.{N}Its pale glow stops blade and spell.
+itens_399	{C7}Defense {C0}48  {C7}Resist {C0}20  {N}Oval, and said to hold moonlight.{N}Its pale glow stops blade and spell.
 itens_400	Demon Shield Walx
-itens_401	{C7}Defense {C0}15  {C7}Ward {C0}40  {N}A grim face juts out, said to seal a{N}mage's grudge at a cruel death.
+itens_401	{C7}Defense {C0}15  {C7}Resist {C0}40  {N}A grim face juts out, said to seal a{N}mage's grudge at a cruel death.
 itens_402	{C7}Attack {C0}5   {C7}Aim {C0}30  {N}A bracelet of "pearlstone," a pure{N}white ore and a classic ornament.
-itens_403	{C7}Magic {C0}5   {C7}Ward {C0}5   {N}A mystic crescent earring that lifts{N}magic and magic defense.
+itens_403	{C7}Magic {C0}5   {C7}Resist {C0}5   {N}A mystic crescent earring that lifts{N}magic and magic defense.
 itens_404	Cat Ears
 itens_405	{C7}Aim {C0}10  {C7}Magic {C0}10  {C7}Evade {C0}30  {N}Cute cat ears to wear. You will{N}surely feel just like a cat.
 itens_406	Leather Cloak
@@ -410,10 +410,10 @@ itens_409	{C7}Speed {C0}4   {N}Leather traveling boots. No good for{N}war, but v
 itens_410	Leather Helm
 itens_411	{C7}Defense {C0}4   {N}A helm of layered tanned leather,{N}an easy way to guard the head.
 itens_412	Silver Ankh
-itens_413	{C7}Ward {C0}4   {N}A charm of holy silver that guards{N}against magic.
+itens_413	{C7}Resist {C0}4   {N}A charm of holy silver that guards{N}against magic.
 itens_414	{C7}Attack {C0}5   {N}An emblem bearing a proud eagle.{N}Wearing it fills you with vigor.
 itens_415	Star Ring
-itens_416	{C7}Magic {C0}6   {C7}Ward {C0}4   {N}A magic ring holding the morning{N}star's light. Boosts magic overall.
+itens_416	{C7}Magic {C0}6   {C7}Resist {C0}4   {N}A magic ring holding the morning{N}star's light. Boosts magic overall.
 itens_417	Venom Hexstone
 itens_418	A stone sealed with antidote magic.{N}Fully blocks poison attacks.
 itens_419	Confusion Hexstone
@@ -425,7 +425,7 @@ itens_424	{C7}Defense {C0}4   {C7}Magic {C0}4   {N}An enchanted headpiece for wo
 itens_425	Wristband
 itens_426	{C7}Attack {C0}8   {C7}Delay {C0}2   {N}Sealed with magic that lifts attack,{N}a must for veteran adventurers.
 itens_427	Green Crystal
-itens_428	{C7}Ward {C0}5   {N}Wind power sealed in crystal. Boosts{N}resistance to wind attacks.
+itens_428	{C7}Resist {C0}5   {N}Wind power sealed in crystal. Boosts{N}resistance to wind attacks.
 itens_429	Blue Crystal
 itens_430	{C7}Magic {C0}5   {N}Water power sealed in crystal. Adds{N}resistance to water attacks.
 itens_431	Red Crystal
@@ -443,11 +443,11 @@ itens_442	{C7}Speed {C0}14  {N}Boots made by a forest hermit, built{N}for freedo
 itens_443	Moon Ring
 itens_444	{C7}Magic {C0}20  {C7}Attack {C0}-10 {N}A ring said to seal the mystic moon.{N}It heightens the wearer's magic.
 itens_445	Element Ankh
-itens_446	{C7}Ward {C0}20  {N}A charm that wins the spirits' favor{N}and softens enemy magic.
+itens_446	{C7}Resist {C0}20  {N}A charm that wins the spirits' favor{N}and softens enemy magic.
 itens_447	Red Gem
 itens_448	{C7}Attack {C0}18  {N}Fire power sealed in diamond. Boosts{N}resistance to fire attacks.
 itens_449	Green Gem
-itens_450	{C7}Ward {C0}18  {N}Wind power sealed in diamond. Boosts{N}resistance to wind attacks.
+itens_450	{C7}Resist {C0}18  {N}Wind power sealed in diamond. Boosts{N}resistance to wind attacks.
 itens_451	Yellow Gem
 itens_452	{C7}Defense {C0}18  {N}Earth power sealed in diamond. Adds{N}resistance to earth attacks.
 itens_453	Blue Gem
@@ -461,9 +461,9 @@ itens_460	{C7}Attack {C0}20  {N}A ruby formed in a Basiles Drake.{N}It grants fi
 itens_461	Rune Boots
 itens_462	{C7}Speed {C0}25  {N}Magic boots carved in Sacred Script{N}that draw out hidden agility.
 itens_463	Pearl Talisman
-itens_464	{C7}Ward {C0}22  {C7}Magic {C0}16  {N}A charm mixed with pearlstone powder{N}that raises all magical ability.
+itens_464	{C7}Resist {C0}22  {C7}Magic {C0}16  {N}A charm mixed with pearlstone powder{N}that raises all magical ability.
 itens_465	Gold Ankh
-itens_466	{C7}Ward {C0}30  {C7}Magic {C0}-10 {N}Gold leaf blessed by rite. It gives{N}up magic to blunt enemy spells.
+itens_466	{C7}Resist {C0}30  {C7}Magic {C0}-10 {N}Gold leaf blessed by rite. It gives{N}up magic to blunt enemy spells.
 itens_467	Light Hexstone
 itens_468	A stone sealed with healing spells.{N}Blocks poison, confusion, paralysis.
 itens_469	Moebius Ring
@@ -473,7 +473,7 @@ itens_472	{C7}Attack {C0}30  {C7}Delay {C0}1   {N}A wristband blessed by a war g
 itens_473	Grand Helm
 itens_474	{C7}Defense {C0}30  {C7}Aim {C0}-30 {N}A helm that fully guards the head.{N}Fine defense, but very heavy.
 itens_475	Holy Helm Mistral
-itens_476	{C7}Defense {C0}20  {C7}Ward {C0}20  {N}A holy helm of Mistral, a metal said{N}to be born of ancient magic.
+itens_476	{C7}Defense {C0}20  {C7}Resist {C0}20  {N}A holy helm of Mistral, a metal said{N}to be born of ancient magic.
 itens_477	Ring of Reason
 itens_478	An amethyst ring sealing new-moon{N}light. Widens the reach of magic.
 itens_479	A beryl ring brimming with a tree's{N}vigor. Slowly restores health.
@@ -488,7 +488,7 @@ itens_487	An orb with an azure flame inside.{N}Raises magic defense for a time.
 itens_488	A hair ornament that shortens spells{N}so magic is cast sooner.
 itens_489	White Gem
 itens_490	Several warding spells in diamond.{N}Boosts resistance to every element.
-itens_491	{C7}Magic {C0}40  {C7}Ward {C0}30  {N}A charm of the mystic moon's power{N}that draws out magic to the fullest.
+itens_491	{C7}Magic {C0}40  {C7}Resist {C0}30  {N}A charm of the mystic moon's power{N}that draws out magic to the fullest.
 itens_492	Zero Field
 itens_493	A talisman of the "Blue People." At{N}times raises a total magic barrier.
 itens_494	Earring of Bonds
@@ -496,12 +496,12 @@ itens_495	{C7}Speed {C0}10  {C7}Aim {C0}10  {C7}Evade {C0}10  {N}From a peddler 
 itens_496	For Octum
 itens_497	For the Octum battle
 itens_498	1
-itens_499	{C7}Ward {C0}15  {N}1
+itens_499	{C7}Resist {C0}15  {N}1
 itens_500	{C7}Delay {C0}-2  {C7}Attack {C0}-10 {N}1
 itens_501	{C7}Delay {C0}-5  {N}1
 itens_502	{C7}Defense {C0}10  {N}1
 itens_503	{C7}Evade {C0}10  {N}1
-itens_504	{C7}Atk {C0}20 {C7}Def {C0}-10 {C7}Magic {C0}-10 {C7}Ward {C0}-10 {N}1
+itens_504	{C7}Atk {C0}20 {C7}Def {C0}-10 {C7}Magic {C0}-10 {C7}Resist {C0}-10 {N}1
 itens_505	{C7}Delay {C0}-3  {N}1
 itens_506	{C7}Delay {C0}-1  {N}1
 itens_507	{C7}Speed {C0}15  {N}1
@@ -614,7 +614,7 @@ itens_importantes_106	Attack +97
 itens_importantes_107	Brionac Sword
 itens_importantes_108	Attack +110
 itens_importantes_109	Rare Metal Sword
-itens_importantes_110	Attack +115  Ward +10
+itens_importantes_110	Attack +115  Resist +10
 itens_importantes_111	Hand Axe
 itens_importantes_112	Attack +13
 itens_importantes_113	Tomahawk
@@ -684,7 +684,7 @@ itens_importantes_176	Attack +70
 itens_importantes_177	Cannon Strap
 itens_importantes_178	Attack +84  Magic +10
 itens_importantes_179	Esprit Whip
-itens_importantes_180	Attack +95  Magic +10{N}Ward +10
+itens_importantes_180	Attack +95  Magic +10{N}Resist +10
 itens_importantes_181	Boomerang
 itens_importantes_182	Long Boomerang
 itens_importantes_183	Attack +17
@@ -697,25 +697,25 @@ itens_importantes_189	Attack +102
 itens_importantes_190	Cloth Armor
 itens_importantes_191	Defense +5
 itens_importantes_192	Leather Armor
-itens_importantes_193	Defense +7  Ward +2
+itens_importantes_193	Defense +7  Resist +2
 itens_importantes_194	Bezant Armor
-itens_importantes_195	Defense +9  Ward +5
+itens_importantes_195	Defense +9  Resist +5
 itens_importantes_196	Chain Mail
-itens_importantes_197	Defense +12  Ward +10
+itens_importantes_197	Defense +12  Resist +10
 itens_importantes_198	Ring Mail
-itens_importantes_199	Defense +16  Ward +15
+itens_importantes_199	Defense +16  Resist +15
 itens_importantes_200	Metal Jacket
-itens_importantes_201	Defense +21  Ward +22
+itens_importantes_201	Defense +21  Resist +22
 itens_importantes_202	Cuir Bouilli
-itens_importantes_203	Defense +26  Ward +30
+itens_importantes_203	Defense +26  Resist +30
 itens_importantes_204	Scale Mail
-itens_importantes_205	Defense +32  Ward +38
+itens_importantes_205	Defense +32  Resist +38
 itens_importantes_206	Plate Mail
-itens_importantes_207	Defense +39  Ward +48
+itens_importantes_207	Defense +39  Resist +48
 itens_importantes_208	Brigandine
-itens_importantes_209	Defense +46  Ward +60
+itens_importantes_209	Defense +46  Resist +60
 itens_importantes_210	Pleiades Armor
-itens_importantes_211	Defense +52  Ward +70
+itens_importantes_211	Defense +52  Resist +70
 itens_importantes_212	Buckler
 itens_importantes_213	Defense +2
 itens_importantes_214	Light Shield
@@ -747,7 +747,7 @@ itens_importantes_239	Slightly raises attack damage.
 itens_importantes_240	Protect Boots
 itens_importantes_241	Slightly reduces physical damage.
 itens_importantes_242	Moon Earrings
-itens_importantes_243	Magic +5  Ward +5
+itens_importantes_243	Magic +5  Resist +5
 itens_importantes_244	Miracle Bandanna
 itens_importantes_245	Slightly raises the power of magic.
 itens_importantes_246	Strike Torc
@@ -764,7 +764,7 @@ itens_importantes_256	Liebe Leaf
 itens_importantes_257	Cures all status ailments.
 itens_importantes_258	Smelling Salts
 itens_importantes_259	Revives the fallen.
-itens_importantes_260	Tiara of Chanting
+itens_importantes_260	Chanting Tiara
 itens_importantes_261	Shortens spell casting time.
 itens_importantes_262	Crossus Feather
 itens_importantes_263	A flight feather of the Crossus. Stops{N}poison, confusion, sleep, paralysis.
@@ -774,7 +774,7 @@ itens_importantes_266	A tomato from Fam.{N}Fresh!
 itens_importantes_267	Pearl Bracelet
 itens_importantes_268	Attack +5
 itens_importantes_269	Spirit Talisman
-itens_importantes_270	Ward +15
+itens_importantes_270	Resist +15
 itens_importantes_271	Golden Liquor
 itens_importantes_272	Fruit Sandwich
 itens_importantes_273	Linde's Letter

@@ -337,7 +337,7 @@ exe_ed4_xp_047	      No data
 exe_ed4_xp_048	        Read error
 exe_ed4_xp_049	    Select a mode
 exe_ed4_xp_050	Quantity: 
-exe_ed4_xp_051	The game seems to have crashed.{N}Load?
+exe_ed4_xp_051	It seems the game crashed.{N}Load?
 exe_ed4_xp_052	Accessory
 exe_ed4_xp_053	Armor
 exe_ed4_xp_054	Weapon
@@ -349,7 +349,7 @@ exe_ed4_xp_059	Load from RAM?
 exe_ed4_xp_060	Not enough roze.
 exe_ed4_xp_061	You cannot carry any more.
 exe_ed4_xp_062	Speed
-exe_ed4_xp_063	Ward
+exe_ed4_xp_063	Resist
 exe_ed4_xp_064	Magic
 exe_ed4_xp_065	Delay
 exe_ed4_xp_066	Evade

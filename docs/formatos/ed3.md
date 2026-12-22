@@ -117,6 +117,7 @@
 - `ED3SD200.DAT` = outro automático, gravado no mapa e antes da batalha.
 - Campos: +0/+1 canto da tela, +6 a +0xD início do cabeçalho do mapa, +0xE número do mapa, +0x20 jogador, +0x40 NPC (32 bytes cada).
 - Campos: +0x820 personagens do mapa + 1 (número errado faz o motor ler a tabela de movimento além do fim e cair).
+- Personagem (32 bytes): +0 x, +1 y, +2 e +6 a +9 altura do chão (a mesma dos vizinhos; com outra o personagem some e não conversa), +5 desenho. Medido em jogo, 6 mapas.
 - Campos: +0x890 itens (1 byte cada), +0x900 Pia.
 - Leitor: `work/tmp/ed3/save.py`. Save de teste em outro mapa: `work/tmp/ed3/tele.py`.
 
@@ -134,6 +135,11 @@
 - Paleta das peças de mapa não descoberta: os 7 mapas em `work/img/ed3` saem em cinza.
 - Com texto japonês: 7 mapas de capítulo, abertura, título, final, 3 desenhos. Lista em `ed3_imagens.tsv`.
 - Créditos (DT14/0317): nomes da equipe não transcritos.
+- Regravar: PNG com o nome de `work/img/ed3` em `traducao/ed3/imagens/`; `tools/junta.py ed3` grava junto do texto (`tools/imagens.py`). Prova: `python -X utf8 -I tools/ed3/insert.py --check d`.
+- Cores: só as que a própria imagem já usa (outra vai para a mais próxima, com aviso). Mesmo tamanho. A paleta não muda.
+- Abertura: `images.py --quadros` exporta os quadros 0202–0359 que aparecem e somem; cada um se regrava à parte, senão fica em japonês.
+- Mapas: só se pinta onde há peça. Peça repetida tem de ser pintada igual em todos os lugares; as reduções das peças não são refeitas.
+- DT21 e `falcom.bmp`: bitmap sem compressão. As demais entradas voltam comprimidas (`lbdat.squeeze`).
 
 ## Vídeos e animações
 - Nenhum arquivo de vídeo na cópia do jogo. Abertura e final são quadros de imagem (DT13 e DT14).

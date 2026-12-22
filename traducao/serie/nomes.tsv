@@ -3977,7 +3977,7 @@ ed5:ジル	Jill	ed5; mulher; não é o Gil do III
 詐欺師フロードの華麗なる冒険・第７巻	Froude the Swindler's Splendid Adventures, Vol. 7	livro; ed5
 詐欺師フロードの華麗なる冒険・第８巻	Froude the Swindler's Splendid Adventures, Vol. 8	livro; ed5
 詐欺師フロードの華麗なる冒険・第９巻	Froude the Swindler's Splendid Adventures, Vol. 9	livro; ed5
-詠唱のティアラ	Tiara of Chanting	item; ed4,ed5
+詠唱のティアラ	Chanting Tiara	ed4,ed5; item; item; ed4,ed5
 詩人ロラン	Rolan the Poet	ed4; pessoa; gênero m; ed4
 誕生	Birth	item; ed5
 誕生の共鳴石	Birth Resonance Stone	item; ed5
@@ -4269,6 +4269,7 @@ ed5:ジル	Jill	ed5; mulher; não é o Gil do III
 魔道師	Mage	monstro; ed4
 魔道師の杖	Mage's Staff	item; ed3
 魔鎧トライデント	Demon Armor Trident	item; ed4
+魔防	Resist	ed3,ed4,ed5; atributo
 魔陣の呪符	Circle Ofuda	item; ed4
 鳳凰の槍	Phoenix Spear	item; ed5
 鳴き声	Cry	pessoa; ed4

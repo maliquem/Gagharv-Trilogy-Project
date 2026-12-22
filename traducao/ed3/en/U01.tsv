@@ -326,7 +326,7 @@ x_sistema_010	Frame rate = %d{F16}
 x_sistema_011	{x12}Bad data. Cannot load.{x17}
 x_sistema_012	{x12}Disk write failed.{x17}
 x_sistema_013	{x12}Not enough disk space.{x17}
-x_sistema_014	The game seems to have crashed.{N}Resume?
+x_sistema_014	It seems the game crashed.{N}Resume?
 x_status01_001	Magic Def
 x_status01_002	Magic
 x_status01_003	Wisdom
@@ -1323,61 +1323,61 @@ w_104_tx_001	{x18}<<{ITEM}>>
 w_104_tx_002	{x18}-- Two Swordsmen --{x1F}{N}Few know why she is called Saphy.
 w_104_tx_003	{LIMPA}Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.
 w_104_tx_004	{N}Her rapier was harder to catch than the wind, and more certain than the sun itself.
-w_104_tx_005	Even among men who lived by the sword, her skill did not pale. Far from it: it seemed to shine all the brighter.
-w_104_tx_006	There was only one whom Saphy the Swordswoman acknowledged as her worthy rival: Brad, swordsman of Valhalla.
-w_104_tx_007	The fame of these two reached even the ears of royalty, and their swords knew no fear. Until the day they met...
-w_104_tx_008	{x18}-- A Certain Duel --{x1F}{N}Saphy and Brad first met on a bitterly cold night beneath a thin new moon.
-w_104_tx_009	{LIMPA}Saphy had been hired by Viscount Tourmaline to take part in a certain duel. His opponent was Garnet, eldest son of the House of Baron Jade, a man known to everyone in society.
-w_104_tx_010	Garnet's conduct had passed all bounds, and Viscount Tourmaline could not swallow the insult that had fallen upon him.
-w_104_tx_011	In those days it was the custom for nobles who dueled to name champions to fight in their place. The House of Tourmaline chose Saphy, and the House of Jade chose Brad.
-w_104_tx_012	With their patrons standing behind them, the two fighters faced each other. Saphy and Brad needed no signal to begin.
-w_104_tx_013	{N}When the will to kill took hold in each other's eyes, the sharp ring of drawn swords echoed through the moonlit night.
-w_104_tx_014	{x18}-- Drifting Smoke --{x1F}{N}Saphy's rapier caught the moonlight and traced an arc. Brad's cutlass met it, moving in straight lines as though to master the curve.
-w_104_tx_015	{LIMPA}For the first time, Saphy felt awe for the man whose blade crossed hers. Indeed, Brad was the first who had ever stopped every one of her swift thrusts.
-w_104_tx_016	Brad, too, was more than a little surprised by her natural suppleness. And most of all, by the fact that her strength sprang from a hatred aimed at someone.
-w_104_tx_017	{N}Steel on steel made stars in the dark. The quick breaths of the two became clouds of the Milky Way.
-w_104_tx_018	Viscount Tourmaline forgot even his enmity toward Baron Garnet, spellbound by the swordplay of a slight young woman standing up to a sturdy swordsman in his prime.
-w_104_tx_019	Baron Garnet, for his part, calmly puffed on his pipe. Neither Saphy nor Brad could know what that smoke meant.
-w_105_tx_001	{x18}-- Wounded Arm --{x1F}{N}The struggle between the two, which seemed as if it would go on forever, came to an end no one had foreseen.
-w_105_tx_002	{N}It happened just as Saphy was about to loose her favorite stroke at Brad, the reversing cut.
-w_105_tx_003	A fierce pain shot through her left arm. Brad was not one to let such an opening pass. With an ear-splitting clang of metal, his cutlass sent Saphy's rapier flying.
-w_105_tx_004	Saphy stumbled, and Brad's final blow bore down on her. She shut her eyes tight and waited for the blade of death.
-w_105_tx_005	But Brad spun on his heel and hurled his cutlass into the thicket. A moment later, with a dull thud, a man holding a crossbow toppled to the ground.
-w_105_tx_006	Saphy drew out the bolt buried deep in her left arm and got to her feet, her eyes alight with rage at Garnet, who had brought a third party into the fight.
-w_105_tx_007	It was Brad who stopped Saphy, who was out for blood. Baron Garnet, who had had a man shoot from the cover of darkness, would be stripped of his title for breaking the code of the duel. The swordsmen's part was already over.
-w_105_tx_008	{x18}-- Graytown --{x1F}{N}Dawn was near. Nursing her wounded left arm, Saphy made her way through the narrow alleys of Graytown.
-w_105_tx_009	{LIMPA}The kingdom's refuse heap, the slum, the den of the lawless. Few call Graytown by its proper name. In that place she had lived ever since she took the name of Sapphire.
-w_105_tx_010	A crumbling old mansion came into view, a corner where people of no clear trade had settled as they pleased. The room Saphy shared with Amethys was there.
-w_105_tx_011	All that those who live here lack is a few gold coins and the barest kindness. A handful of nobles snatch the bread from them. And for bread, people sell their conscience...
-w_105_tx_012	"It suits me well enough, as I am now..." The thought, and the pain in her arm, drew a wry smile from Saphy. Just now she longed for her shabby bed with its stuffing spilling out.
-w_105_tx_013	Amethys, who had only just turned eight, came to welcome her. At the sight of that unsullied smile, Saphy felt her senses slipping away.
-w_105_tx_014	{x18}-- Nightmare --{x1F}{N}A shadow wavering in candlelight. The glint of a dagger with an eerie curve. A nightmare that had returned night after night.
-w_105_tx_015	{N}She knew it was a dream. She knew, too, that she could not look away from a sight she could not bear.
+w_104_tx_005	Even among the men who lived by the sword, her skill never paled. If anything, it seemed to shine all the brighter.
+w_104_tx_006	And there was but one whom Saphy the Swordswoman would own as her rival: Brad, the swordsman of Valhalla.
+w_104_tx_007	The fame of these two reached even the ears of royalty, and their swords knew no fear. That is, until the day they met...
+w_104_tx_008	{x18}-- A Certain Duel --{x1F}{N}Saphy and Brad first met on the night of a new moon, when the cold crept up into one's very bones.
+w_104_tx_009	{LIMPA}Saphy had been hired by Viscount Tourmaline to take part in a certain duel. The other party was a man known to all in high society: Garnet, eldest son of the House of Baron Jade.
+w_104_tx_010	The young man had behaved far above his station, and Viscount Tourmaline could not swallow the insult that had been laid upon him.
+w_104_tx_011	In those days it was the custom for nobles to name champions to fight their duels. House Tourmaline chose Saphy, and House Jade chose Brad.
+w_104_tx_012	Each with a patron at their back, the two swordsmen stood face to face. Saphy and Brad needed no signal to begin.
+w_104_tx_013	{N}When murder lit in both their eyes, the sharp ring of blades being drawn echoed through the moonlit night.
+w_104_tx_014	{x18}-- Drifting Smoke --{x1F}{N}Saphy's rapier caught the moonlight and traced an arc. Brad's cutlass met it, moving in straight lines, as though to master the curve.
+w_104_tx_015	{LIMPA}For the first time, Saphy felt awe for the one who crossed swords with her. And indeed, Brad was the first ever to stop every one of her swift thrusts.
+w_104_tx_016	Brad, for his part, was not a little surprised by her natural suppleness. And above all, by the fact that her strength came from hatred, aimed at someone unseen.
+w_104_tx_017	{N}Where steel met steel, stars were born in the darkness, and their heaving breath became the clouds of the Milky Way.
+w_104_tx_018	Viscount Tourmaline forgot even his enmity toward Baron Garnet, spellbound by the swordplay of the slight young girl as she stood against that sturdy swordsman in his prime.
+w_104_tx_019	Baron Garnet, meanwhile, drew on his pipe with perfect composure. What that smoke meant, neither Saphy nor Brad had any way of knowing.
+w_105_tx_001	{x18}-- Wounded Arm --{x1F}{N}The struggle between the two, which seemed as if it might go on forever, came to an end that no one had foreseen.
+w_105_tx_002	{N}It happened just as Saphy was about to loose her favorite stroke, the returning cut, upon Brad.
+w_105_tx_003	A fierce pain shot through her left arm. Brad was not one to let such an opening pass. With an ear-splitting clang, his cutlass sent Saphy's rapier flying.
+w_105_tx_004	As Saphy stumbled, Brad's final blow bore down on her. She shut her eyes tight and waited for the blade of death.
+w_105_tx_005	But Brad spun on his heel and hurled his cutlass into the thicket. A moment later there came a dull thud, and a man holding a crossbow toppled to the ground.
+w_105_tx_006	Saphy rose, drawing out the bolt that had sunk deep into her left arm. In her eyes burned anger at Garnet, who had brought a third party into the duel.
+w_105_tx_007	It was Brad who stopped Saphy, bristling as she was for blood. For having a man shoot from the cover of darkness, Baron Garnet had broken the code of dueling and would be stripped of his title. The swordsmen's work was already done.
+w_105_tx_008	{x18}-- Graytown --{x1F}{N}Dawn was near. Favoring her wounded left arm, Saphy made her way through the narrow alleys of Graytown.
+w_105_tx_009	{LIMPA}The kingdom's garbage heap, a den of paupers, a roost for loose women. Few called Graytown by its proper name. In that town she had lived ever since she took to calling herself Sapphire.
+w_105_tx_010	A crumbling old mansion came into view, a corner where people of uncertain trade had simply moved in. There, too, was the single room Saphy shared with Amethys.
+w_105_tx_011	All that those who lived here lacked was a few gold coins and a bare measure of kindness. A handful of nobles snatched the bread from their mouths, and for bread, people sold their consciences...
+w_105_tx_012	"It suits me well enough, as I am now..." The thought, and the ache in her arm, drew a bitter smile from Saphy. Even her shabby bed, with its stuffing poking out, seemed dear to her now.
+w_105_tx_013	Amethys, only just turned eight, was there to welcome her. As she gazed at that smile, unstained by the world, Saphy felt her senses slip away.
+w_105_tx_014	{x18}-- Nightmare --{x1F}{N}A shadow wavering in the candlelight. The eerie gleam of a curved dagger. The nightmare that had come to her night after night.
+w_105_tx_015	{N}She knew it was a dream. She knew, too, that she could not turn her eyes from the unbearable sight.
 w_105_tx_016	The shadow raised the blade of madness high. "Run!" Words repeated over and over.
-w_105_tx_017	Crimson spray across the wall. The life of someone dear draining away with the flow of blood. Herself as a little girl, standing dazed before the body.
+w_105_tx_017	Crimson spattered across the wall. A beloved life draining away with the flow of blood. And her own young self, standing dazed before the lifeless body.
 w_105_tx_018	Something Brad said after the duel came back to her: "The hatred you hide in your sword will eat you alive." The little girl turned into Saphy, holding a bloodstained sword.
 w_105_tx_019	Lips pressed tight, brunette hair tied back. And cold blue eyes that made all who saw them tremble. "No!" Saphy's own scream set her free of the nightmare.
-w_106_tx_001	{x18}-- Her Father's Sword --{x1F}{N}Cold sweat ran down her cheek. Amethys was gazing at her with worry. After the duel, she had slept for four whole days.
-w_106_tx_002	{LIMPA}Saphy gave Amethys a smile. The little boy had bravely nursed her without a wink of sleep.
-w_106_tx_003	Before he dropped off to sleep, relieved at last, Amethys handed Saphy a small leather pouch and a sealed scroll of parchment. They had been delivered, he said, while she slept.
-w_106_tx_004	In the pouch lay a splendidly polished sapphire: Viscount Tourmaline's tasteful reward. Then she carelessly opened the parchment.
-w_106_tx_005	As her eyes followed the carefully written letters, Saphy could barely still her quickening heart. A summons to a tournament before the throne. The moment she had waited and waited for had come at last.
-w_106_tx_006	She took out a sword she had kept hidden between the wall boards, and whispered to Amethys's peaceful sleeping face, "This sword will put an end to everything..."
-w_106_tx_007	{x18}-- Time for a Rematch --{x1F}{N}The pick of the swordsmen from all across the land were gathered for King Topaz's tournament.
-w_106_tx_008	{N}Brad and Saphy above all drew every eye. There was no one who had not heard of their recent duel.
-w_106_tx_009	Beneath the gaze of nobles hungry for blood and dazzling skill, neither Brad nor Saphy knew how to bend the knee, and at last the time came for their swords to cross once more.
-w_106_tx_010	The winner of this bout would be granted the title of Swordsman of the First Rank. But to Saphy, a title was worth nothing at all. With her eyes fixed on Brad, she steadied her breathing. Once she had beaten the man before her, her life with the sword would be over.
-w_106_tx_011	Saphy drew her well-worn saber and attacked like a gale, overwhelming Brad: two thrusts at the head, one sweep at the flank, as regular as could be, without a hair's difference.
-w_106_tx_012	Brad, pressed back at first, began to counter as Saphy kept up her swift but unvarying attack. All Saphy did was repeat the same moves whenever she saw an opening. The match seemed decided.
-w_106_tx_013	Saphy launched the same attack again, like a last desperate struggle. But on the final sweep, she twisted her wrist and cut back at his head. Even knowing it was a feint, Brad's body could not help answering as her stubborn attacks had taught it to.
-w_106_tx_014	With the saber at his brow, Brad flung down his cutlass without a word. A swordswoman had bested the swordsmen of the land.
-w_107_tx_001	{x18}-- Blade of Vengeance --{x1F}{N}Saphy did not move a muscle, waiting for King Topaz to come down from his throne.
-w_107_tx_002	{LIMPA}"Had you been a man, you might have been a court swordsman." The king drew near with a friendly air, but when he saw the sword at Saphy's side, he murmured weakly, "...Sylphing..."
-w_107_tx_003	There had once been a swordsman who wielded this famous blade at will. So able was he that he came to know the secrets of the royal house, and met the death that was bound to follow. The one who gave that order was King Topaz.
-w_107_tx_004	Swifter than the soldiers who saw something amiss with the king and came running, the point of her saber was pressed to the king's throat. Saphy's eyes were now jewels burning cold: sapphires that burned on, fed by hatred.
-w_107_tx_005	One step forward, and she could end the life of the man who had killed her father. But when she saw herself in the king's aged eyes, Saphy remembered Brad's words: "The hatred you hide in your sword will eat you alive."
-w_107_tx_006	Hatred calls up new hatred. What Saphy had been fighting all along was the hatred that went on burning blue within herself.
-w_107_tx_007	Quietly she slid Sylphing back into its sheath and slowly walked away. Not a soul tried to move, and little by little the fire in her eyes turned to the stillness of a lake.
+w_106_tx_001	{x18}-- Her Father's Sword --{x1F}{N}Cold sweat ran down her cheek. Amethys was watching her anxiously. After the duel, she had slept for four whole days.
+w_106_tx_002	{LIMPA}Saphy gave Amethys a smile. The little boy had bravely nursed her without sleeping a wink.
+w_106_tx_003	Reassured, Amethys handed Saphy a small leather pouch and a sealed roll of parchment before he fell asleep. They had been delivered, he said, while she slept on.
+w_106_tx_004	In the pouch lay a splendidly polished sapphire, Viscount Tourmaline's clever way of paying her. Then, without much thought, she opened the parchment.
+w_106_tx_005	As Saphy followed the carefully penned letters, she struggled to still her quickening heart. It was a summons to a tournament before the throne. The hour she had waited and waited for had come at last.
+w_106_tx_006	She took out the single sword she had hidden between the boards of the wall, and whispered to Amethys's peaceful sleeping face. "This sword will put an end to everything..."
+w_106_tx_007	{x18}-- Time for a Rematch --{x1F}{N}For the tournament before King Topaz, the finest swordsmen were gathered from all over the land.
+w_106_tx_008	{N}Brad and Saphy drew more eyes than any, for there was no one who had not heard of their duel.
+w_106_tx_009	As nobles hungry for blood and dazzling skill looked down on them, Brad and Saphy would bend the knee to no one, and at last the time came for them to cross swords once more.
+w_106_tx_010	The victor of this bout would be granted the title of Swordsman of the First Rank. But to Saphy, titles were worth nothing at all. With her eyes fixed on Brad, she steadied her breath. If she could bring down the man before her, her life by the sword would be over.
+w_106_tx_011	Saphy drew her well-worn saber and attacked like a gale, overwhelming Brad. Two thrusts to the head, one sweep at the flank, in strict order, without a hair of error.
+w_106_tx_012	Brad, hard pressed at first, began to strike back as Saphy went on with her quick but unvarying attack. She only watched for openings and repeated the same moves. The bout seemed decided.
+w_106_tx_013	Saphy launched the same attack again, in what looked like a last vain struggle. But on the final sweep she turned her wrist and cut back toward the head. Though Brad knew it for a feint, his body answered as her stubborn attacks had taught it to.
+w_106_tx_014	With the saber leveled at his brow, Brad threw down his cutlass without a word. A swordswoman had conquered every swordsman in the land.
+w_107_tx_001	{x18}-- Blade of Vengeance --{x1F}{N}Saphy did not move so much as a muscle, waiting for King Topaz to come down from his throne.
+w_107_tx_002	{LIMPA}"Had you been born a man, you might have been a Court Swordsman." The king, drawing near with a friendly air, saw the sword at Saphy's side and murmured weakly. "...Sylphing..."
+w_107_tx_003	Once there had been a swordsman who wielded that famous blade at will. Because he was so able, he came to know the secrets of the royal house, and met the death that was bound to follow. The one who gave the order was King Topaz.
+w_107_tx_004	Faster than the soldiers who saw something amiss and ran to the king, the point of her saber was pressed to his throat. Saphy's eyes were now jewels burning with a cold fire: sapphires that fed on hatred and went on burning.
+w_107_tx_005	One step forward, and she could end the life of the man who killed her father. But when she saw herself reflected in the king's aged eyes, Saphy remembered Brad's words. "The hatred you hide in your sword will eat you alive."
+w_107_tx_006	Hatred only awakens new hatred. What Saphy had been fighting all along was the hatred that burned on, blue, within herself.
+w_107_tx_007	Quietly she slid Sylphing back into its sheath and slowly walked away. As not a soul dared to move, the flame in her eyes gradually became as still as the surface of a lake.
 w_107_tx_008	{N}Saphy the Swordswoman -- The End
 w_108_tx_001	Menarth
 w_108_tx_002	Chanom

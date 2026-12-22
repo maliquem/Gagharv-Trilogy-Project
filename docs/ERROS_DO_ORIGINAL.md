@@ -32,3 +32,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c8_m314_06_008 | マクベイン | ミッシェル | fala do Michel (tradução do 035) |
 | ed5 | c8_m275_01_009 | cita a pedra 雷 | não está entre as 24 pedras | mantido como no original |
 | ed5 | ルザール | uma grafia do nome | ルザーク | em inglês sempre Luzark |
+| ed5 | c7_m146_02_005 | 元年 (ano 1) | B.G. 0 na cronologia do ed4 | mantido como no original |
