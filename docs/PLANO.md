@@ -1,6 +1,6 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): texto dos três jogos sai e volta conferido (nenhum jogo aberto ainda com texto trocado); três roteiros lidos inteiros; tabela única fechada (`traducao/serie/nomes.tsv`, 4.178 nomes, decisões em `decisoes.tsv`, `ed5:X` = só naquele jogo); Bíblia do ed3 com 0 erros. Em andamento: parte editorial do ed4 e do ed5 (`editorial.json`), base da modernização (`runtime/`).
-Próximo passo: cópia de teste de cada jogo com poucos textos (escondida e muda); depois escolha de estilo dela com amostras reais e custo; só então os lotes.
+Estado (2026-12-22): três Bíblias prontas (0 erros) e gravadas no gametrans; 101 lotes cortados em `work/lotes` (ed3 24, ed4 37, ed5 40), nenhum traduzido; base da modernização pronta (`runtime/`, `docs/modernizacao_ed?.md`): os três abrem sem DVD. Primeiro teste com texto trocado: inglês aparece nos três, com defeitos na gravação (ed3 trava na lista de gravar, ed5 no menu, ed4 com save antigo; falta quebra de linha). Em conserto: um agente por jogo em `tools/ed?/insert.py`.
+Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer só os lotes U afetados e começar os lotes; fontes: 3 opções por jogo em `docs/fotos_fonte/<jogo>/` para ela escolher; depois fase 2 da modernização por jogo.
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
