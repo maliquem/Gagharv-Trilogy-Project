@@ -67,5 +67,6 @@ Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer s
 - Depende do A12 (separar camadas). ed3 parece viável (0x42DF90); ed4 e ed5 sem a ordem dos sprites mapeada. Paleta das peças do ed3 não descoberta.
 - Hipótese: ampliar mapas montados, não peças soltas, para evitar emenda entre blocos.
 - Palavras dela, repassadas (2026-12-22): "acho que os legends of hero são todos de pixel art".
-- Leitura da coordenadora, que ela ainda vai confirmar: cenário, sprites e ícones ficam em pixel; sem pacote 2x de cenário e sem foto de teste. Ilustrações da abertura e do final (ed3 e ed5) seguem para o Gemini.
+- Decisão dela, repassada (2026-12-22), "Mandar pro Gemini": pinturas da abertura e do final do ed3 e do ed5 vão no Gemini. A coordenadora gera, ela aprova o antes e depois, e só então recolocamos no jogo.
+- Cenário, sprites e ícones dos três ficam em pixel, sem 2x. A coordenadora disse isso a ela na mesma pergunta, e ela não pediu mudança.
 - Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
