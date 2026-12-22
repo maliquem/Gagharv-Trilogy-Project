@@ -888,7 +888,7 @@
    "pronouns_cjk": "washi",
    "uses_en_contractions": true,
    "signature_lines_en": [],
-   "notes": "elderly; Calls Chris \"Miss Chris\". \"Cooking is love\".",
+   "notes": "elderly; Calls Chris \"little Miss Chris\". \"Cooking is love\".",
    "grammatical_gender": "masculine"
   },
   {
@@ -9516,9 +9516,9 @@
   {
    "source": "オネス",
    "aliases": [],
-   "en": "Ones",
+   "en": "Onnes",
    "category": "character",
-   "notes": "pessoa; gênero m; ed3"
+   "notes": "ed3; pessoa; gênero m; \"Ones\" lê-se como palavra; pessoa; gênero m; ed3"
   },
   {
    "source": "オリビア",
@@ -12132,6 +12132,13 @@
    "notes": "pessoa,pessoa (figurante); ed3"
   },
   {
+   "source": "トロッコ",
+   "aliases": [],
+   "en": "ore cart",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "トロバ",
    "aliases": [],
    "en": "Troba",
@@ -12904,9 +12911,9 @@
   {
    "source": "ビブル",
    "aliases": [],
-   "en": "Bible",
+   "en": "Bibul",
    "category": "character",
-   "notes": "pessoa; gênero m; ed3"
+   "notes": "ed3; pessoa; gênero m; \"Bible\" lê-se como a Bíblia; pessoa; gênero m; ed3"
   },
   {
    "source": "ビリエ",
@@ -16670,7 +16677,7 @@
   {
    "source": "漁師ビブル",
    "aliases": [],
-   "en": "Fisherman Bible",
+   "en": "Fisherman Bibul",
    "category": "character",
    "notes": "pessoa; ed3"
   },
