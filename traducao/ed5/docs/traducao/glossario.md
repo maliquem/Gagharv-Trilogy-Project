@@ -42,6 +42,7 @@
 | なめし革の鎧 | Tanned Leather Armor |  | item | jogo | - | item; ed5 |
 | ならず者 | Ruffian |  | creature | jogo | - | monstro; ed5 |
 | にせ木人兵 | Fake Soldier |  | creature | jogo | - | ed5; monstro, 12 letras; monstro; ed5 |
+| ぬいぐるみ捜索 | Stuffed Toy Search |  | concept | jogo | - | ed4; pedido da guilda |
 | ねずみ | Mouse |  | character | jogo | - | pessoa; ed5 |
 | べイン | Bain |  | character | jogo | - | pessoa; ed5 |
 | ゆかいな小鳥 | Merry Little Bird |  | item | jogo | - | item; ed5 |
@@ -1386,6 +1387,7 @@
 | 楽譜帳 | Music Book |  | item | jogo | - | item; ed5 |
 | 歌劇『水底の民』 | People of the Deep |  | title | jogo | - | obra; ed5 |
 | 歌声 | Singing Voice |  | concept | jogo | - | rótulo; ed4 |
+| 歌姫 | diva |  | concept | jogo | - | termo; ed4 e ed5 |
 | 歌姫ウェンディ | Wendy the Diva |  | character | jogo | - | pessoa; gênero f; ed5 |
 | 武器屋 | Weapon Seller |  | concept | jogo | - | rótulo; ed5 |
 | 武器屋のお姉さん | Weapon Shop Girl |  | concept | jogo | - | rótulo; gênero f; ed5 |
@@ -1457,6 +1459,7 @@
 | 火炎樹 | Flame Tree |  | creature | jogo | - | monstro; ed5 |
 | 火精　アリマージュ | Fire Spirit Alimage |  | skill | jogo | - | golpe; ed5 |
 | 火精アリマージュ | Fire Spirit Alimage |  | skill | jogo | - | magia; ed5 |
+| 火酒 | firewater |  | concept | jogo | - | termo |
 | 灯台の鍵 | Lighthouse Key |  | item | jogo | - | item; ed5 |
 | 炎 | Flame |  | item | jogo | - | item; ed5 |
 | 炎の共鳴石 | Flame Resonance Stone |  | item | jogo | - | item; ed5 |
@@ -1556,6 +1559,7 @@
 | 組立て室の報告書 | Assembly Room Report |  | item | jogo | - | item; ed5 |
 | 編集員 | Editor |  | character | jogo | - | pessoa; ed5 |
 | 老婆の声 | Old Woman's Voice |  | character | jogo | - | pessoa; ed5 |
+| 聖水 | holy water |  | concept | jogo | - | termo |
 | 聞き覚えのある声 | Familiar Voice |  | character | jogo | - | pessoa; ed5 |
 | 胞子玉 | Spore Ball |  | creature | jogo | - | monstro; ed5 |
 | 胸当て | Breastplate |  | item | jogo | - | item; ed5 |

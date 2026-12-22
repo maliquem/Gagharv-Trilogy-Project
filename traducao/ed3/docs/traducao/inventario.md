@@ -816,7 +816,7 @@
 | `x_menu01` | `x_menu01.json` | ui | - | 40 | 456 | pendente |
 | `x_menu02` | `x_menu02.json` | ui | - | 30 | 220 | pendente |
 | `x_nomes` | `x_nomes.json` | dialogo | - | 9 | 37 | pendente |
-| `x_paises` | `x_paises.json` | dialogo | - | 4 | 32 | pendente |
+| `x_paises` | `x_paises.json` | dialogo | - | 8 | 61 | pendente |
 | `x_sistema` | `x_sistema.json` | dialogo | - | 14 | 277 | pendente |
 | `x_status01` | `x_status01.json` | dialogo | - | 40 | 196 | pendente |
 | `x_status02` | `x_status02.json` | dialogo | - | 23 | 252 | pendente |

@@ -912,6 +912,7 @@
 | ワープ | Warp |  | skill | jogo | - | magia,magia/golpe; ed3,ed4 |
 | ヴァルチャー | Vulture |  | creature | jogo | - | monstro; ed3 |
 | 一同 | Everyone |  | character | jogo | - | pessoa; ed4 |
+| 一級剣士 | Swordsman of the First Rank |  | concept | jogo | - | ed4; termo |
 | 三都橋 | Three Capitals Bridge |  | location | jogo | - | ed3; lugar,ponte; ed3 |
 | 両替のマニー | Money Changer Manny |  | character | jogo | - | pessoa; ed3 |
 | 中野 | Nakano |  | item | jogo | - | equipe Falcom; ed3 |
@@ -1048,6 +1049,7 @@
 | 幻術使いカジム | Kazim the Illusionist |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 幻術使いカジムの声 | Voice of Kazim the Illusionist |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 役人 | Official |  | character | jogo | - | pessoa; ed5 |
+| 御前試合 | tournament before the throne |  | concept | jogo | - | ed4; termo |
 | 御者 | Coachman |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 復讐の刃 | Blade of Vengeance |  | title | jogo | - | obra; ed3 |
 | 忍耐 | Endurance |  | item | jogo | - | item; ed5 |

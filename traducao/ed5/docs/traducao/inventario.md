@@ -1244,8 +1244,8 @@
 | `x_exe_item_13` | `x_exe_item_13.json` | ui | - | 11 | 47 | pendente |
 | `x_exe_nome_01` | `x_exe_nome_01.json` | dialogo | - | 2 | 7 | pendente |
 | `x_exe_sistema_01` | `x_exe_sistema_01.json` | dialogo | - | 40 | 498 | pendente |
-| `x_exe_sistema_02` | `x_exe_sistema_02.json` | dialogo | - | 10 | 139 | pendente |
+| `x_exe_sistema_02` | `x_exe_sistema_02.json` | dialogo | - | 9 | 133 | pendente |
 | `x_exe_ui_01` | `x_exe_ui_01.json` | ui | - | 40 | 165 | pendente |
-| `x_exe_ui_02` | `x_exe_ui_02.json` | ui | - | 40 | 883 | pendente |
-| `x_exe_ui_03` | `x_exe_ui_03.json` | ui | - | 40 | 339 | pendente |
+| `x_exe_ui_02` | `x_exe_ui_02.json` | ui | - | 39 | 881 | pendente |
+| `x_exe_ui_03` | `x_exe_ui_03.json` | ui | - | 33 | 321 | pendente |
 | `x_exe_ui_04` | `x_exe_ui_04.json` | ui | - | 10 | 1787 | pendente |

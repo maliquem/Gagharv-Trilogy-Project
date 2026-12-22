@@ -1,6 +1,6 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): três Bíblias prontas (0 erros) e gravadas no gametrans; 101 lotes cortados em `work/lotes` (ed3 24, ed4 37, ed5 40), nenhum traduzido; base da modernização pronta (`runtime/`, `docs/modernizacao_ed?.md`): os três abrem sem DVD. Primeiro teste com texto trocado: inglês aparece nos três, com defeitos na gravação (ed3 trava na lista de gravar, ed5 no menu, ed4 com save antigo; falta quebra de linha). Em conserto: um agente por jogo em `tools/ed?/insert.py`.
-Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer só os lotes U afetados e começar os lotes; fontes: 3 opções por jogo em `docs/fotos_fonte/<jogo>/` para ela escolher; depois fase 2 da modernização por jogo.
+Estado (2026-12-22): gravação de texto consertada e vista em foto nos três (`work/teste/fotos/ed?_v2_*.png`); `insert.py --check` passa nos três. Tradução em curso, três jogos juntos, até 6 agentes: `python -X utf8 tools/lote.py estado` mostra os lotes. ed4: 001 a 010 aprovados, 011 traduzido. Base da modernização pronta (`runtime/`): os três abrem sem DVD.
+Próximo passo: seguir os lotes na ordem (tradutor Sonnet faz passos 1 e 2; outro audita dois lotes vizinhos; antes de abrir lote novo, `lote.py prepara <jogo>`; pedido padrão em `docs/PEDIDO_TRADUCAO.md`, seções Entrega); lotes U por último, com `rotulos.tsv`; fontes: 3 opções por jogo em `docs/fotos_fonte/<jogo>/`, falta ela liberar o download; depois fase 2 da modernização por jogo.
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
