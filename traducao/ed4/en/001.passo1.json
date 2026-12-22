@@ -1,0 +1,1370 @@
+[
+ {
+  "scene_id": "0_059_OP00000_01",
+  "summary": "At the Cathedral, little Avin brings milk for the kitten he and Aimel are hiding from Priestess Olesia. Aimel thanks him for indulging her; they linger before afternoon worship.",
+  "tone_profile": "warm, childlike, quiet before disaster",
+  "beats": [
+   {
+    "start_line_id": "0_059_OP00000_01_001",
+    "end_line_id": "0_059_OP00000_01_006",
+    "mood": "storybook opening",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "0_059_OP00000_01_007",
+    "end_line_id": "0_059_OP00000_01_023",
+    "mood": "secret glee",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "0_059_OP00000_01_024",
+    "end_line_id": "0_059_OP00000_01_039",
+    "mood": "worry and tenderness",
+    "pacing_hint": "slowing"
+   }
+  ],
+  "invariants": [
+   "Avin boasts 'Leave it to your brother!'",
+   "Aimel thanks him for granting her selfish wish: it was her idea to take the kitten in",
+   "Gawain would scold Avin if he did not do this"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "0_059_OP00000_01_001",
+    "resolved_subject": "dev label",
+    "addressee": "dev",
+    "register_level": "dev",
+    "idiom_or_pun": "",
+    "subtext": "debug text",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_01_017",
+    "resolved_subject": "Aimel to the hidden kitten",
+    "addressee": "the kitten Mimi",
+    "register_level": "childish polite",
+    "idiom_or_pun": "もういいですよう is the hide-and-seek call",
+    "subtext": "it's safe to come out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_01_030",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "child speaks of herself by name",
+    "idiom_or_pun": "わがまま",
+    "subtext": "use a small child's 'I'",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "0_059_OP00000_02",
+  "summary": "Olesia finds the children and is relieved; Aimel thinks she is being scolded for the kitten. Belias arrives for the Daughter of Durga; High Mentor Esperius, his old master, fights him to cover the flight. Belias declares Octum is good.",
+  "tone_profile": "sudden terror, grave confrontation",
+  "beats": [
+   {
+    "start_line_id": "0_059_OP00000_02_001",
+    "end_line_id": "0_059_OP00000_02_012",
+    "mood": "cozy then alarm",
+    "pacing_hint": "snap"
+   },
+   {
+    "start_line_id": "0_059_OP00000_02_013",
+    "end_line_id": "0_059_OP00000_02_021",
+    "mood": "menace",
+    "pacing_hint": "slow, cold"
+   },
+   {
+    "start_line_id": "0_059_OP00000_02_022",
+    "end_line_id": "0_059_OP00000_02_039",
+    "mood": "duel of creeds",
+    "pacing_hint": "grand"
+   }
+  ],
+  "invariants": [
+   "Olesia: their being out of their room was Baldus's protection",
+   "Aimel takes the blame for the kitten, not knowing what is happening",
+   "Belias was once an excellent priest; calls Baldus evil and Octum good",
+   "Nobody explains what the Daughter of Durga is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "0_059_OP00000_02_009",
+    "resolved_subject": "their absence from the room",
+    "addressee": "children",
+    "register_level": "polite",
+    "idiom_or_pun": "バルドゥスの加護",
+    "subtext": "it saved them",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_02_016",
+    "resolved_subject": "unnamed voice (Belias)",
+    "addressee": "Aimel/Olesia",
+    "register_level": "cold",
+    "idiom_or_pun": "",
+    "subtext": "do not name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_02_023",
+    "resolved_subject": "Belias",
+    "addressee": "Esperius",
+    "register_level": "mock-polite",
+    "idiom_or_pun": "老いぼれとお呼びすべき",
+    "subtext": "sarcastic courtesy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_02_029",
+    "resolved_subject": "Belias",
+    "addressee": "Esperius",
+    "register_level": "cold",
+    "idiom_or_pun": "お得意の話し合い",
+    "subtext": "your beloved talking things out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_059_OP00000_02_032",
+    "resolved_subject": "Esperius",
+    "addressee": "Belias",
+    "register_level": "old",
+    "idiom_or_pun": "今のを防ぐか",
+    "subtext": "surprise that his strike was blocked",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_052_RD00000_01",
+  "summary": "Urt, childhood: boy Myle stops the sullen new boy Avin from leaving, apologizes, tells him Nephthys grants one wish at the harvest festival. Avin snaps when Aimel comes up.",
+  "tone_profile": "hesitant, shy, then hopeful",
+  "beats": [
+   {
+    "start_line_id": "1_052_RD00000_01_001",
+    "end_line_id": "1_052_RD00000_01_013",
+    "mood": "awkward apology",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "1_052_RD00000_01_014",
+    "end_line_id": "1_052_RD00000_01_023",
+    "mood": "wound touched",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "1_052_RD00000_01_024",
+    "end_line_id": "1_052_RD00000_01_039",
+    "mood": "offering hope",
+    "pacing_hint": "earnest"
+   }
+  ],
+  "invariants": [
+   "Myle blames himself for getting carried away",
+   "Aimel is only revealed as Avin's little sister",
+   "Nephthys grants just one wish"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "0_385_OP00001_01",
+  "summary": "Esperius dies pitying Belias; Belias mocks Baldus, orders the Cathedral taken, and bids his master farewell.",
+  "tone_profile": "elegiac, cold",
+  "beats": [
+   {
+    "start_line_id": "0_385_OP00001_01_001",
+    "end_line_id": "0_385_OP00001_01_002",
+    "mood": "dying",
+    "pacing_hint": "broken"
+   },
+   {
+    "start_line_id": "0_385_OP00001_01_003",
+    "end_line_id": "0_385_OP00001_01_005",
+    "mood": "triumph and farewell",
+    "pacing_hint": "level"
+   }
+  ],
+  "invariants": [
+   "Belias calls Esperius 'my master' only at the very end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "0_385_OP00001_01_001",
+    "resolved_subject": "Belias has been bewitched/ensnared",
+    "addressee": "Belias",
+    "register_level": "old",
+    "idiom_or_pun": "魅入られたか",
+    "subtext": "by the dark power",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "0_062_OP00010_01",
+  "summary": "Olesia flees with the children; Belias reports Esperius dead; Sage Gawain blocks him, declaring the sages guard El Phildin's hope. Monks have a carriage ready.",
+  "tone_profile": "urgent, heroic",
+  "beats": [
+   {
+    "start_line_id": "0_062_OP00010_01_001",
+    "end_line_id": "0_062_OP00010_01_009",
+    "mood": "pursuit",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "0_062_OP00010_01_010",
+    "end_line_id": "0_062_OP00010_01_018",
+    "mood": "standoff",
+    "pacing_hint": "weighty"
+   },
+   {
+    "start_line_id": "0_062_OP00010_01_019",
+    "end_line_id": "0_062_OP00010_01_020",
+    "mood": "escape",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Aimel notices Esperius is not coming; Olesia reassures her falsely",
+   "Sages are said to have no tie to the church",
+   "The children are the bud of hope"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "0_062_OP00010_01_010",
+    "resolved_subject": "Belias dismisses a subordinate",
+    "addressee": "his men",
+    "register_level": "curt",
+    "idiom_or_pun": "構わん、行け",
+    "subtext": "never mind them, go",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "0_062_OP00010_01_020",
+    "resolved_subject": "a vehicle",
+    "addressee": "Olesia",
+    "register_level": "formal",
+    "idiom_or_pun": "車",
+    "subtext": "carriage, not a machine",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "0_060_OP01000_01",
+  "summary": "At the carriage Mimi jumps away; Avin goes after the kitten, the siblings are separated. Gawain sends the monks off with Aimel and drags Avin away.",
+  "tone_profile": "chaotic, heartbreaking",
+  "beats": [
+   {
+    "start_line_id": "0_060_OP01000_01_001",
+    "end_line_id": "0_060_OP01000_01_006",
+    "mood": "boarding",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "0_060_OP01000_01_007",
+    "end_line_id": "0_060_OP01000_01_024",
+    "mood": "separation",
+    "pacing_hint": "shouted"
+   }
+  ],
+  "invariants": [
+   "Avin leaves to fetch the kitten with his usual boast",
+   "Avin insists he is the one who protects Aimel"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_052_RD00000_02",
+  "summary": "Avin opens up: parents dead, he and Aimel were always together, and he failed to protect her. Myle tells him never to give up; a friendship starts.",
+  "tone_profile": "quiet confession, then warmth",
+  "beats": [
+   {
+    "start_line_id": "1_052_RD00000_02_001",
+    "end_line_id": "1_052_RD00000_02_018",
+    "mood": "grief",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_052_RD00000_02_019",
+    "end_line_id": "1_052_RD00000_02_027",
+    "mood": "comfort and thaw",
+    "pacing_hint": "lifting"
+   }
+  ],
+  "invariants": [
+   "Remulas does not know where Aimel is, or could not say",
+   "Avin admits Myle is a good guy, then will not repeat it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_052_RD00000_02_001",
+    "resolved_subject": "Avin brushes off Myle's question about his wish",
+    "addressee": "Myle",
+    "register_level": "sullen",
+    "idiom_or_pun": "",
+    "subtext": "it doesn't matter what",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_052_RD00000_02_002",
+    "resolved_subject": "is the wish about your sister",
+    "addressee": "Avin",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_052_RD00000_02_016",
+    "resolved_subject": "Remulas",
+    "addressee": "Avin",
+    "register_level": "reported speech",
+    "idiom_or_pun": "ってさ",
+    "subtext": "he says",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "0_059_OP00000_03",
+  "summary": "Flashback fragment: the grown Avin recalls the raid and learns the Cathedral is now the enemy's stronghold.",
+  "tone_profile": "somber",
+  "beats": [
+   {
+    "start_line_id": "0_059_OP00000_03_001",
+    "end_line_id": "0_059_OP00000_03_002",
+    "mood": "remembered voices",
+    "pacing_hint": "echo"
+   },
+   {
+    "start_line_id": "0_059_OP00000_03_003",
+    "end_line_id": "0_059_OP00000_03_004",
+    "mood": "realization",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Belias's line repeats scene 0_059_OP00000_02 exactly",
+   "Esperius here says Belias fell to the black arts"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_001_TN00000_01",
+  "summary": "At the Lookout Cabin Remulas sends the boys to the festival; then Avin, waking from a nightmare about saving Aimel, is greeted by Remulas. Opening lines are debug menu.",
+  "tone_profile": "gentle, grandfatherly",
+  "beats": [
+   {
+    "start_line_id": "1_001_TN00000_01_001",
+    "end_line_id": "1_001_TN00000_01_005",
+    "mood": "debug",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "1_001_TN00000_01_006",
+    "end_line_id": "1_001_TN00000_01_012",
+    "mood": "send-off",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_001_TN00000_01_013",
+    "end_line_id": "1_001_TN00000_01_027",
+    "mood": "nightmare and waking",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Avin hides the content of his dream",
+   "He calls Remulas 'Mr. Remulas' in these first days"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_001_TN00000_01_002",
+    "resolved_subject": "dev menu",
+    "addressee": "dev",
+    "register_level": "dev",
+    "idiom_or_pun": "プロログる",
+    "subtext": "debug",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_001_TN00000_01_016",
+    "resolved_subject": "Avin in sleep: your brother will save you",
+    "addressee": "Aimel",
+    "register_level": "child",
+    "idiom_or_pun": "兄ちゃんが",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_02",
+  "summary": "Breakfast jokes; Remulas asks Avin to take a letter to Urt's elder. Adult Avin remembers Myle's gift of memories; Remulas alone muses on the fallen Cathedral, the seal and the Daughter of Durga. Avin returns with the reply.",
+  "tone_profile": "cozy, then ominous",
+  "beats": [
+   {
+    "start_line_id": "1_001_TN00000_02_001",
+    "end_line_id": "1_001_TN00000_02_023",
+    "mood": "table talk and errand",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_001_TN00000_02_024",
+    "end_line_id": "1_001_TN00000_02_026",
+    "mood": "memory",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "1_001_TN00000_02_027",
+    "end_line_id": "1_001_TN00000_02_031",
+    "mood": "private worry",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "1_001_TN00000_02_032",
+    "end_line_id": "1_001_TN00000_02_036",
+    "mood": "return",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Remulas's joke: sage or cook",
+   "Secret plan: first stage over, second is undoing the underground seal, then recovering the Daughter of Durga; Avin does not hear",
+   "Remulas doubts he will live to see it settled"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_001_TN00000_02_029",
+    "resolved_subject": "Belias's operations",
+    "addressee": "himself",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "lull is not a pause",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_001_TN00000_02_030",
+    "resolved_subject": "the enemy",
+    "addressee": "himself",
+    "register_level": "formal",
+    "idiom_or_pun": "回収",
+    "subtext": "retrieval of the Daughter",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_07",
+  "summary": "Locked chest.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_001_TN00000_07_001",
+    "end_line_id": "1_001_TN00000_07_001",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "The chest is locked"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_000_TN04000_01",
+  "summary": "Late-game memory lines (Myle's wish, adult Avin's plea), then villagers on the festival and the boy Avin meeting Myle's parents, who ask him to befriend their lonely son. Shopkeeper found a slip.",
+  "tone_profile": "bustling village warmth",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_01_001",
+    "end_line_id": "1_000_TN04000_01_004",
+    "mood": "late memory",
+    "pacing_hint": "intense"
+   },
+   {
+    "start_line_id": "1_000_TN04000_01_005",
+    "end_line_id": "1_000_TN04000_01_013",
+    "mood": "elder's hints",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "1_000_TN04000_01_014",
+    "end_line_id": "1_000_TN04000_01_033",
+    "mood": "welcome",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Myle's wish wording is fixed",
+   "Riddle: a two-letter place starting with 'i' and ending with 'do' (ido = well) must still point to the well",
+   "Myle always plays alone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_01_006",
+    "resolved_subject": "riddle",
+    "addressee": "player",
+    "register_level": "old",
+    "idiom_or_pun": "い...ど = いど (well)",
+    "subtext": "pun must stay solvable: a four-letter word starting with W ending with L",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_01_014",
+    "resolved_subject": "Myle's father",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "おじさん = I",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_03",
+  "summary": "Child Avin: Fam talks wish slips and vegetables; Torino gives him a red marble, the color of Aimel's hair; he delivers Remulas's letter to Elder Roan.",
+  "tone_profile": "homely, one tender pause",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_03_001",
+    "end_line_id": "1_000_TN04000_03_019",
+    "mood": "farm chatter",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_000_TN04000_03_020",
+    "end_line_id": "1_000_TN04000_03_032",
+    "mood": "the marble",
+    "pacing_hint": "quiet inside the chatter"
+   },
+   {
+    "start_line_id": "1_000_TN04000_03_033",
+    "end_line_id": "1_000_TN04000_03_040",
+    "mood": "delivery",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "The red marble evokes Aimel's hair",
+   "Myle studies with Remulas once a week",
+   "Avin has no roze"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_03_005",
+    "resolved_subject": "this year it's the carrots",
+    "addressee": "himself",
+    "register_level": "rustic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_03_006",
+    "resolved_subject": "the elder outfoxes me",
+    "addressee": "",
+    "register_level": "rustic",
+    "idiom_or_pun": "ウラのウラ",
+    "subtext": "second-guessing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_03_023",
+    "resolved_subject": "I have no money",
+    "addressee": "Torino",
+    "register_level": "child",
+    "idiom_or_pun": "ロゼ",
+    "subtext": "currency",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_03_025",
+    "resolved_subject": "thought",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_02",
+  "summary": "Villagers chat during the slip hunt: Alsa, Myle, and Yuzu, who tickles the gloomy Avin until he talks.",
+  "tone_profile": "lively, teasing",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_02_001",
+    "end_line_id": "1_000_TN04000_02_010",
+    "mood": "shopwife chatter",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_000_TN04000_02_011",
+    "end_line_id": "1_000_TN04000_02_025",
+    "mood": "Yuzu and Myle",
+    "pacing_hint": "teasing"
+   },
+   {
+    "start_line_id": "1_000_TN04000_02_026",
+    "end_line_id": "1_000_TN04000_02_040",
+    "mood": "tickle and name",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Myle says they are best friends; Avin denies it",
+   "Yuzu wants something badly this year",
+   "Myle's wish came true (a friend) and Yuzu catches on"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_02_016",
+    "resolved_subject": "Yuzu quotes a motto",
+    "addressee": "boys",
+    "register_level": "mock-solemn",
+    "idiom_or_pun": "仲良き事は美しきかな",
+    "subtext": "proverb",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_02_020",
+    "resolved_subject": "Myle ran off",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_02_022",
+    "resolved_subject": "Yuzu",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "サラサラ",
+    "subtext": "silky",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_04",
+  "summary": "Elder Roan introduces Myle, who is overjoyed to have a friend and starts a game of tag without asking.",
+  "tone_profile": "comic, sweet",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_04_001",
+    "end_line_id": "1_000_TN04000_04_014",
+    "mood": "elder",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_000_TN04000_04_015",
+    "end_line_id": "1_000_TN04000_04_027",
+    "mood": "Myle's joy",
+    "pacing_hint": "bursting"
+   },
+   {
+    "start_line_id": "1_000_TN04000_04_028",
+    "end_line_id": "1_000_TN04000_04_040",
+    "mood": "tag",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "'My wish came true at last' is left unexplained here",
+   "Avin came only on an errand"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_04_010",
+    "resolved_subject": "Myle",
+    "addressee": "himself",
+    "register_level": "sullen",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_04_034",
+    "resolved_subject": "Myle",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "聞いちゃいない",
+    "subtext": "not listening at all",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_04_033",
+    "resolved_subject": "Avin is 'it'",
+    "addressee": "Avin",
+    "register_level": "child",
+    "idiom_or_pun": "鬼",
+    "subtext": "tag",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_08",
+  "summary": "Road signs.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_08_001",
+    "end_line_id": "1_000_TN04000_08_002",
+    "mood": "signs",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "North: Lookout Cabin; West: royal capital Phildin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_001_TN00000_03",
+  "summary": "Avin says he won't get along with Myle. Days later Avin hides on festival day; Remulas tells Myle a white lie so he will go find him.",
+  "tone_profile": "gentle, wise, a little sly",
+  "beats": [
+   {
+    "start_line_id": "1_001_TN00000_03_001",
+    "end_line_id": "1_001_TN00000_03_010",
+    "mood": "worry",
+    "pacing_hint": "reflective"
+   },
+   {
+    "start_line_id": "1_001_TN00000_03_011",
+    "end_line_id": "1_001_TN00000_03_034",
+    "mood": "the white lie",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_001_TN00000_03_035",
+    "end_line_id": "1_001_TN00000_03_036",
+    "mood": "Avin alone",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Only a friend can heal the wound",
+   "Remulas lies that Avin spoke happily of Myle",
+   "Avin whispers Aimel's name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_001_TN00000_03_007",
+    "resolved_subject": "Avin's wound",
+    "addressee": "himself",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_001_TN00000_03_017",
+    "resolved_subject": "speak of the devil",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "噂をすれば",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_04",
+  "summary": "Myle tickles Avin out to the festival; Avin admits he has a wish. Flavor text: books, recipe, scarecrow.",
+  "tone_profile": "playful then quiet",
+  "beats": [
+   {
+    "start_line_id": "1_001_TN00000_04_001",
+    "end_line_id": "1_001_TN00000_04_014",
+    "mood": "setting out",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_001_TN00000_04_015",
+    "end_line_id": "1_001_TN00000_04_024",
+    "mood": "books",
+    "pacing_hint": "neutral"
+   },
+   {
+    "start_line_id": "1_001_TN00000_04_025",
+    "end_line_id": "1_001_TN00000_04_032",
+    "mood": "scarecrow",
+    "pacing_hint": "child wonder"
+   }
+  ],
+  "invariants": [
+   "Avin does have a wish",
+   "Remulas made the scarecrow himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_001_TN00000_04_014",
+    "resolved_subject": "system",
+    "addressee": "player",
+    "register_level": "system",
+    "idiom_or_pun": "パーティに入った",
+    "subtext": "'party' is forbidden in dialogue; system text: joined you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_001_TN00000_04_024",
+    "resolved_subject": "recipe note",
+    "addressee": "reader",
+    "register_level": "plain",
+    "idiom_or_pun": "大根",
+    "subtext": "daikon -> radish",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_05",
+  "summary": "Harvest Festival opens, elder explains the slip hunt; villagers cheer, shopkeeper finds and floats one.",
+  "tone_profile": "festive",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_05_001",
+    "end_line_id": "1_000_TN04000_05_006",
+    "mood": "reply handed over",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "1_000_TN04000_05_007",
+    "end_line_id": "1_000_TN04000_05_022",
+    "mood": "opening",
+    "pacing_hint": "ceremonial, merry"
+   },
+   {
+    "start_line_id": "1_000_TN04000_05_023",
+    "end_line_id": "1_000_TN04000_05_038",
+    "mood": "hunt and floating",
+    "pacing_hint": "boisterous"
+   }
+  ],
+  "invariants": [
+   "Slip must float to Nephthys's Pool for the wish to come true",
+   "Finders may search inside anyone's house during the festival",
+   "Remulas made the slips"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_05_019",
+    "resolved_subject": "set phrase",
+    "addressee": "villagers",
+    "register_level": "old",
+    "idiom_or_pun": "例によって例のごとく",
+    "subtext": "same as ever",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_05_033",
+    "resolved_subject": "shopwife prayer",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "家内安全、商売繁盛",
+    "subtext": "safe home, booming business",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_06",
+  "summary": "At the pool Myle explains; Yuzu succeeds; Avin, coaxed, floats his slip wishing to see Aimel while all cheer.",
+  "tone_profile": "hopeful suspense",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_06_001",
+    "end_line_id": "1_000_TN04000_06_020",
+    "mood": "explanation and Yuzu",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "1_000_TN04000_06_021",
+    "end_line_id": "1_000_TN04000_06_037",
+    "mood": "Avin's slip",
+    "pacing_hint": "held breath"
+   }
+  ],
+  "invariants": [
+   "Avin finds it a bit of a fake",
+   "Myle's wish came true",
+   "Avin's wish: I want to see Aimel",
+   "The ending is ambiguous cries, resolved in next scene"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_000_TN04000_07",
+  "summary": "The slip fails; Myle cries out Avin's wish for him and it succeeds; Myle reveals his wish for a friend already came true. Then variant hunt lines and leave-attempt lines.",
+  "tone_profile": "tender peak",
+  "beats": [
+   {
+    "start_line_id": "1_000_TN04000_07_001",
+    "end_line_id": "1_000_TN04000_07_016",
+    "mood": "failure and rescue",
+    "pacing_hint": "slow to swelling"
+   },
+   {
+    "start_line_id": "1_000_TN04000_07_017",
+    "end_line_id": "1_000_TN04000_07_036",
+    "mood": "finding a slip",
+    "pacing_hint": "cheery"
+   },
+   {
+    "start_line_id": "1_000_TN04000_07_037",
+    "end_line_id": "1_000_TN04000_07_040",
+    "mood": "leaving attempts",
+    "pacing_hint": "muted"
+   }
+  ],
+  "invariants": [
+   "Myle's wish wording: May Avin get to see Aimel again!",
+   "Myle wished for a friend at last year's festival",
+   "Lines 017-036 are hunt variants: a slip nearly burned"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_000_TN04000_07_018",
+    "resolved_subject": "the slip",
+    "addressee": "",
+    "register_level": "child",
+    "idiom_or_pun": "燃えてなくてよかった",
+    "subtext": "it was found somewhere hot",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_000_TN04000_07_039",
+    "resolved_subject": "the elder is writing the reply",
+    "addressee": "himself",
+    "register_level": "child",
+    "idiom_or_pun": "出ない方がいい",
+    "subtext": "shouldn't leave the village",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_050_TN00001_01",
+  "summary": "Epitaph, then dying Remulas tells 17-year-old Avin he may now choose his road: find Aimel, but first see Sage Dinarken. Asks him to fetch something from the chest.",
+  "tone_profile": "deathbed, dry wit over grief",
+  "beats": [
+   {
+    "start_line_id": "1_050_TN00001_01_001",
+    "end_line_id": "1_050_TN00001_01_004",
+    "mood": "epitaph",
+    "pacing_hint": "still"
+   },
+   {
+    "start_line_id": "1_050_TN00001_01_005",
+    "end_line_id": "1_050_TN00001_01_021",
+    "mood": "denial",
+    "pacing_hint": "slow, broken"
+   },
+   {
+    "start_line_id": "1_050_TN00001_01_022",
+    "end_line_id": "1_050_TN00001_01_038",
+    "mood": "charge",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Aimel's whereabouts are secret even among the sages",
+   "Dark forces that raided the Cathedral hunt her",
+   "Strength, wisdom, kindness (yasashisa)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_050_TN00001_01_013",
+    "resolved_subject": "nature's law",
+    "addressee": "Avin",
+    "register_level": "old",
+    "idiom_or_pun": "ドゥルガーの理",
+    "subtext": "the way of Durga",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_050_TN00001_01_027",
+    "resolved_subject": "Avin",
+    "addressee": "Remulas",
+    "register_level": "rough",
+    "idiom_or_pun": "他ならぬ",
+    "subtext": "none other than your pupil",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_050_TN00001_02",
+  "summary": "Remulas entrusts the Cabeza, says Avin's kindness cannot be hidden, that he is proud, and dies. Avin vows at the grave. Lore book on gods and spirits.",
+  "tone_profile": "restrained grief",
+  "beats": [
+   {
+    "start_line_id": "1_050_TN00001_02_001",
+    "end_line_id": "1_050_TN00001_02_008",
+    "mood": "errand",
+    "pacing_hint": "gruff"
+   },
+   {
+    "start_line_id": "1_050_TN00001_02_009",
+    "end_line_id": "1_050_TN00001_02_020",
+    "mood": "death",
+    "pacing_hint": "very slow"
+   },
+   {
+    "start_line_id": "1_050_TN00001_02_021",
+    "end_line_id": "1_050_TN00001_02_027",
+    "mood": "graveside",
+    "pacing_hint": "simple"
+   },
+   {
+    "start_line_id": "1_050_TN00001_02_028",
+    "end_line_id": "1_050_TN00001_02_040",
+    "mood": "book",
+    "pacing_hint": "clean, elevated"
+   }
+  ],
+  "invariants": [
+   "Cabeza is called the Head of Baldus",
+   "Remulas's last words use the fixed wording",
+   "Avin calls him old man only; no elaboration",
+   "Book: Durga neutral, mother of humankind, asleep somewhere"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_050_TN00001_02_008",
+    "resolved_subject": "Avin would feel guilty",
+    "addressee": "Remulas",
+    "register_level": "rough",
+    "idiom_or_pun": "寝覚めが悪い",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_050_TN00001_02_019",
+    "resolved_subject": "Avin",
+    "addressee": "Remulas",
+    "register_level": "broken",
+    "idiom_or_pun": "レミュラス...じいさん",
+    "subtext": "name then 'old man'",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_010_RD02000_01",
+  "summary": "Signpost; teenage Avin and Myle find Marty getting thrashed by the Hamakages, refusing help until he must take it.",
+  "tone_profile": "broad comedy, then fight",
+  "beats": [
+   {
+    "start_line_id": "1_010_RD02000_01_001",
+    "end_line_id": "1_010_RD02000_01_008",
+    "mood": "signpost and cry",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "1_010_RD02000_01_009",
+    "end_line_id": "1_010_RD02000_01_030",
+    "mood": "Marty's bravado",
+    "pacing_hint": "farcical"
+   },
+   {
+    "start_line_id": "1_010_RD02000_01_031",
+    "end_line_id": "1_010_RD02000_01_039",
+    "mood": "joining in",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Marty's book is upside down",
+   "Marty is an adventurer sent to slay a bounty monster; boasts while failing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_010_RD02000_01_005",
+    "resolved_subject": "Marty",
+    "addressee": "monster",
+    "register_level": "theatrical",
+    "idiom_or_pun": "おのれ",
+    "subtext": "curse you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_010_RD02000_01_009",
+    "resolved_subject": "comic wail",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "あ～れ～",
+    "subtext": "being flung",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_010_RD02000_01_020",
+    "resolved_subject": "Marty",
+    "addressee": "Avin",
+    "register_level": "polite offended",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_050_TN00001_03",
+  "summary": "Readable book by Dinarken, the sage's notebook, recipe and scarecrow; Avin and Myle say goodbye to the cabin.",
+  "tone_profile": "bookish, then fond",
+  "beats": [
+   {
+    "start_line_id": "1_050_TN00001_03_001",
+    "end_line_id": "1_050_TN00001_03_008",
+    "mood": "treatise",
+    "pacing_hint": "elevated"
+   },
+   {
+    "start_line_id": "1_050_TN00001_03_009",
+    "end_line_id": "1_050_TN00001_03_015",
+    "mood": "notebook",
+    "pacing_hint": "fixed words"
+   },
+   {
+    "start_line_id": "1_050_TN00001_03_016",
+    "end_line_id": "1_050_TN00001_03_021",
+    "mood": "recipe",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_050_TN00001_03_022",
+    "end_line_id": "1_050_TN00001_03_032",
+    "mood": "scarecrow",
+    "pacing_hint": "fond"
+   }
+  ],
+  "invariants": [
+   "Notebook text is the fixed sage creed",
+   "Dinarken writes as advisor to the Church of Baldus",
+   "Remulas made the scarecrow before Avin came"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_010_RD02000_02",
+  "summary": "Fight ends; Marty thanks them, explains he is really a Minister's Exam student, explains the Adventurers' Guild, shares the proof and bounty.",
+  "tone_profile": "friendly, comic",
+  "beats": [
+   {
+    "start_line_id": "1_010_RD02000_02_001",
+    "end_line_id": "1_010_RD02000_02_010",
+    "mood": "fight",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_010_RD02000_02_011",
+    "end_line_id": "1_010_RD02000_02_028",
+    "mood": "talk",
+    "pacing_hint": "relaxed, informative"
+   },
+   {
+    "start_line_id": "1_010_RD02000_02_029",
+    "end_line_id": "1_010_RD02000_02_040",
+    "mood": "claws and bounty",
+    "pacing_hint": "practical"
+   }
+  ],
+  "invariants": [
+   "Adventuring is Marty's side job",
+   "Guild is a civilian body with royal approval: no pay, no rules",
+   "Proof is the Hamakages's pincer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_010_RD02000_02_013",
+    "resolved_subject": "Marty",
+    "addressee": "boys",
+    "register_level": "polite",
+    "idiom_or_pun": "しがない受験生",
+    "subtext": "humble exam student",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_010_RD02000_03",
+  "summary": "Bounty split and farewell, Myle's wrap-up, then alternate battle and signpost lines.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "1_010_RD02000_03_001",
+    "end_line_id": "1_010_RD02000_03_007",
+    "mood": "parting",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_010_RD02000_03_008",
+    "end_line_id": "1_010_RD02000_03_021",
+    "mood": "battle barks",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "1_010_RD02000_03_022",
+    "end_line_id": "1_010_RD02000_03_028",
+    "mood": "direction lines",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Marty needs roze for his studies",
+   "Elcargo is a weaker monster they know"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_010_RD02000_03_002",
+    "resolved_subject": "money",
+    "addressee": "Marty",
+    "register_level": "casual",
+    "idiom_or_pun": "ロゼ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_010_RD02000_03_021",
+    "resolved_subject": "Marty is lively",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "元気だなぁ",
+    "subtext": "sure has energy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_01",
+  "summary": "Urt, age 17: Elder Roan wants Avin to move in and forbids leaving until the monster is slain; Myle's parents fuss. Avin hides his travel plan.",
+  "tone_profile": "homely, comic evasion",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_01_001",
+    "end_line_id": "1_051_TN04001_01_020",
+    "mood": "elder",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "1_051_TN04001_01_021",
+    "end_line_id": "1_051_TN04001_01_028",
+    "mood": "after permission",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_051_TN04001_01_029",
+    "end_line_id": "1_051_TN04001_01_039",
+    "mood": "Myle's parents",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Avin must not leave until the bounty monster is slain",
+   "Lines 021-028 are a later state: elder knows about Dinarken"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_01_011",
+    "resolved_subject": "thought",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_01_038",
+    "resolved_subject": "Myle's father means his wife's stew",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "おばさん=my wife, おじさん=I",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_01_039",
+    "resolved_subject": "father",
+    "addressee": "boys",
+    "register_level": "",
+    "idiom_or_pun": "男になって",
+    "subtext": "come home grown men",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_223_CV05000_01",
+  "summary": "In the capital's sewers a haughty girl fleeing searchers bumps into Avin, quarrels, gives the name Muse and runs on. They return to their Guild job (a Banban).",
+  "tone_profile": "screwball meeting",
+  "beats": [
+   {
+    "start_line_id": "1_223_CV05000_01_001",
+    "end_line_id": "1_223_CV05000_01_013",
+    "mood": "the runaway",
+    "pacing_hint": "comic haughtiness"
+   },
+   {
+    "start_line_id": "1_223_CV05000_01_014",
+    "end_line_id": "1_223_CV05000_01_034",
+    "mood": "collision and quarrel",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "1_223_CV05000_01_035",
+    "end_line_id": "1_223_CV05000_01_040",
+    "mood": "aftermath",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Do not reveal she is the princess",
+   "Her laugh and haughtiness",
+   "Pursuers speak with old-fashioned deference (a hint, keep, do not explain)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_223_CV05000_01_001",
+    "resolved_subject": "pursuer",
+    "addressee": "the girl",
+    "register_level": "very formal",
+    "idiom_or_pun": "お待ちくだされ",
+    "subtext": "servant deference",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_223_CV05000_01_017",
+    "resolved_subject": "girl",
+    "addressee": "Avin",
+    "register_level": "haughty",
+    "idiom_or_pun": "どこに目を付けて",
+    "subtext": "watch where you're going",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_223_CV05000_01_034",
+    "resolved_subject": "girl",
+    "addressee": "boys",
+    "register_level": "haughty",
+    "idiom_or_pun": "許してあげる",
+    "subtext": "I shall overlook it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_223_CV05000_01_040",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "バンバン",
+    "subtext": "job target",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

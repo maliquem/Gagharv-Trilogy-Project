@@ -1,0 +1,271 @@
+[
+ {
+  "scene_id": "0_059_OP00000_01",
+  "approved": true,
+  "summary": "Abertura boa; narração alinhada à amostra aprovada. Linha mais arriscada 0_059_OP00000_01_030: a criança fala de si pelo nome e o inglês usa 'I', como a ficha pede.",
+  "issues": [
+   {
+    "line_id": "0_059_OP00000_01_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: A dona aprovou uma redação para esta narração (amostra da Bíblia); a atual é mais pesada e acrescenta 'alone in the world'. Sugestão: {N}Avin and Aimel... Brother and sister, orphaned when they were very small.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "0_059_OP00000_01_035",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 帰らないと é voltar antes de serem pegos; 'be there before the teachers catch on' embaralha o sentido. Sugestão: Afternoon worship's about to start. We've got to get back before the teachers catch us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "0_059_OP00000_02",
+  "approved": true,
+  "summary": "Invasão grave e sem contrações em Belias. Linha mais arriscada 0_059_OP00000_02_023: a falsa cortesia de 老いぼれとお呼びすべき está em 'perhaps I ought to call you an old wreck now'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_052_RD00000_01",
+  "approved": true,
+  "summary": "Vozes infantis naturais, amostra aprovada respeitada. Linha mais arriscada 1_052_RD00000_01_022: 関係ないだろ vira 'It's got nothing to do with you', que é o corte brusco do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_385_OP00001_01",
+  "approved": true,
+  "summary": "Elegíaco e frio. Linha mais arriscada 0_385_OP00001_01_001: 魅入られたか como 'So it has taken hold of you' mantém o poder sombrio sem nomeá-lo.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_062_OP00010_01",
+  "approved": true,
+  "summary": "Fuga urgente; Gawain sem contrações. Linha mais arriscada 0_062_OP00010_01_017: 希望の芽 e 摘み取る ficam em 'bud of that hope' e 'pluck', com a imagem intacta.",
+  "issues": [
+   {
+    "line_id": "0_062_OP00010_01_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Belias manda os homens ignorarem Olesia e avançarem; 'Never mind. Go.' soa como se desistisse ou a dispensasse. Sugestão: ...Pay her no heed. Go.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "0_060_OP01000_01",
+  "approved": true,
+  "summary": "Separação curta e gritada, sem acréscimos. Linha mais arriscada 0_060_OP01000_01_017: 'I'm the one who protects Aimel' guarda a insistência de アイメルは俺が守る.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_052_RD00000_02",
+  "approved": true,
+  "summary": "Confissão simples e calorosa. Linha mais arriscada 1_052_RD00000_02_006: o raciocínio de criança (não é culpa sua) está preservado em 'It's not like it's your fault'.",
+  "issues": []
+ },
+ {
+  "scene_id": "0_059_OP00000_03",
+  "approved": true,
+  "summary": "Fragmento fiel; a fala de Belias repete a cena 0_059_OP00000_02 palavra por palavra.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_001_TN00000_01",
+  "approved": true,
+  "summary": "Remulas lento e caloroso; menu de depuração curto. Linha mais arriscada 1_001_TN00000_01_016: 兄ちゃんが vira 'Your brother's going to save you', fala de sonho para Aimel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_001_TN00000_02",
+  "approved": true,
+  "summary": "Café da manhã leve e virada sombria. Linha mais arriscada 1_001_TN00000_02_030: a ordem selo primeiro, Filha de Durga depois, está clara em 'only after that'.",
+  "issues": [
+   {
+    "line_id": "1_001_TN00000_02_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the right way to read it is not as a pause' é decalque de 見るのが正しい. Sugestão: Lord Belias seems to have gone quiet, but this is no mere pause. Rightly read, he has moved on to his second stage.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_001_TN00000_07",
+  "approved": true,
+  "summary": "Mensagem de baú trancado, correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_000_TN04000_01",
+  "approved": true,
+  "summary": "Vila movimentada, vozes distintas. Linha mais arriscada 1_000_TN04000_01_006: a charada aponta para WELL (quatro letras, W a L) e 1_000_TN04000_05_028 confirma papeleta no poço.",
+  "issues": [
+   {
+    "line_id": "1_000_TN04000_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Um lugar não 'tem quatro letras' em inglês corrente; a charada precisa soar como charada. Sugestão: How about a four-letter spot that starts with W and ends with L, hmm?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_03",
+  "approved": true,
+  "summary": "Fam rústico, Torino gentil, a bola vermelha discreta. Linha mais arriscada 1_000_TN04000_03_006: ウラのウラ como 'the elder outfoxes me' mantém o jogo de adivinhação.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_000_TN04000_02",
+  "approved": true,
+  "summary": "Provocações de Yuzu vivas. Linha mais arriscada 1_000_TN04000_02_023: なるほど・・そういうことか fica em 'Oh, now I get it', sem explicar o desejo de Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_000_TN04000_04",
+  "approved": true,
+  "summary": "Cômico e doce. Linha mais arriscada 1_000_TN04000_04_034: 聞いちゃいない em 'He's not listening at all', resmungo seco certo para Avin.",
+  "issues": [
+   {
+    "line_id": "1_000_TN04000_04_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: やったね é grito de alegria; Myle não fez nada para dizer 'I did it'. Sugestão: ...Hooray!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_08",
+  "approved": true,
+  "summary": "Placas corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_001_TN00000_03",
+  "approved": true,
+  "summary": "Remulas com a mentirinha preservada. Linha mais arriscada 1_001_TN00000_03_025: a mentira diz que Avin falou feliz de Myle, e o inglês a mantém sem entregar antes de 034.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_001_TN00000_04",
+  "approved": true,
+  "summary": "Cócegas, livros e espantalho corretos. Linha mais arriscada 1_001_TN00000_04_014: texto de sistema 'Myle joined you' evita 'party'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_000_TN04000_05",
+  "approved": true,
+  "summary": "Festa animada. Linha mais arriscada 1_000_TN04000_05_019: o bordão 例によって例のごとく fica em 'same as ever'.",
+  "issues": [
+   {
+    "line_id": "1_000_TN04000_05_014",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 収穫の祭り é o Harvest Festival do glossário. Sugestão: Then without further ado. In thanks to Nephthys, spirit of the earth, let the Harvest Festival begin!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_000_TN04000_06",
+  "approved": true,
+  "summary": "Suspense bem levado. Linha mais arriscada 1_000_TN04000_06_008: a suspeita de que sempre dá certo fica em 'They pretty much always seem to go right'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_000_TN04000_07",
+  "approved": true,
+  "summary": "Ponto alto terno; desejo de Myle com a redação fixa. Linha mais arriscada 1_000_TN04000_07_039: 出ない serve para casa ou aldeia, e 'I'd better not leave' cobre os dois.",
+  "issues": [
+   {
+    "line_id": "1_000_TN04000_07_040",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'Let's do what I was asked' mistura as pessoas; é Avin falando consigo. Sugestão: ...........I should do what I was asked to do.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_050_TN00001_01",
+  "approved": true,
+  "summary": "Leito de morte contido. Linha mais arriscada 1_050_TN00001_01_013: ドゥルガーの理 usa 'the law of Durga' do glossário.",
+  "issues": [
+   {
+    "line_id": "1_050_TN00001_01_027",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 他ならぬ é 'sou justamente seu discípulo'; 'and nobody else's' muda para exclusividade. Sugestão: Who do you think I am? I'm your very own pupil, aren't I, old man?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_050_TN00001_02",
+  "approved": true,
+  "summary": "Despedida com a frase fixa de Remulas e os epítetos fixos. Linha mais arriscada 1_050_TN00001_02_027: 不肖の弟子 como 'a poor excuse for a pupil' mantém a modéstia carinhosa.",
+  "issues": [
+   {
+    "line_id": "1_050_TN00001_02_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 神宝 é Sacred Treasure no glossário. Sugestão: That is the Sacred Treasure called the Cabeza. It is also known as the Head of Baldus.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_050_TN00001_02_023",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 神宝 é Sacred Treasure no glossário. Sugestão: I'll get that Sacred Treasure to him, too, so you can rest easy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_050_TN00001_02_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'those people' é neutro e solto para 悪い連中. Sugestão: And I'll keep her safe from that rotten lot, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_010_RD02000_01",
+  "approved": true,
+  "summary": "Comédia larga de Marty. Linha mais arriscada 1_010_RD02000_01_023: 手配されている como 'has a bounty on' segue o termo fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_050_TN00001_03",
+  "approved": true,
+  "summary": "Livros em tom de página e despedida afetuosa; caderno com o texto fixo. Linha mais arriscada 1_050_TN00001_03_007: a imagem do pensamento que só dá voltas traduz 思案は巡るばかり sem enfeite.",
+  "issues": [
+   {
+    "line_id": "1_050_TN00001_03_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'What road can such a people be walking?' é torto; a pergunta é sobre o caminho que a humanidade seguirá. A linha mais arriscada da cena. Sugestão: {N}Born at the end of the strife of the gods, humankind now takes up those very gods and fights. What road will such a people travel? Though the years pile up, my thoughts only go round and round.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_010_RD02000_02",
+  "approved": true,
+  "summary": "Marty explica a Guilda com clareza e voz própria. Linha mais arriscada 1_010_RD02000_02_017: apelido 'Minister's Exam' e nome oficial seguem o glossário.",
+  "issues": [
+   {
+    "line_id": "1_010_RD02000_02_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 各地の自治を守る é proteger o autogoverno local, não só a ordem. Sugestão: The Adventurers' Guild is a civilian body, approved by the royal family, that protects the self-rule of towns all over.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_010_RD02000_03",
+  "approved": true,
+  "summary": "Partilha e falas alternativas corretas. Linha mais arriscada 1_010_RD02000_03_021: 元気だなぁ como 'plenty of pep' mantém a ironia leve.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_01",
+  "approved": true,
+  "summary": "Ancião e pais de Myle com vozes próprias. Linha mais arriscada 1_051_TN04001_01_038: おばさん/おじさん viram 'My wife' e 'I', sem tratar o falante na terceira pessoa.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_223_CV05000_01",
+  "approved": true,
+  "summary": "Muse altiva sem pista de realeza além do texto. Linha mais arriscada 1_223_CV05000_01_027: 呼びなさい como 'You may address me as Muse' conserva o tom de ordem sem revelar o nome real.",
+  "issues": []
+ }
+]
