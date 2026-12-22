@@ -1,0 +1,1582 @@
+[
+ {
+  "scene_id": "c4_m251_02",
+  "summary": "Katua and Argus apologize for the village's hostility: bandits have made Selbart wary. Froude proposes winning hearts with a concert; the troupe opens with Pedro as a warm-up.",
+  "tone_profile": "friendly, hopeful, comic",
+  "beats": [
+   {
+    "start_line_id": "c4_m251_02_001",
+    "end_line_id": "c4_m251_02_011",
+    "mood": "apology and plan",
+    "pacing_hint": "easy talk"
+   },
+   {
+    "start_line_id": "c4_m251_02_012",
+    "end_line_id": "c4_m251_02_028",
+    "mood": "banter before the show",
+    "pacing_hint": "quick jokes"
+   },
+   {
+    "start_line_id": "c4_m251_02_029",
+    "end_line_id": "c4_m251_02_037",
+    "mood": "show opens",
+    "pacing_hint": "showman patter"
+   }
+  ],
+  "invariants": [
+   "Selbart was raided repeatedly by treasure-hunting bandits, recently armed ones",
+   "Skill in music and dance earns great respect in Selbart",
+   "Froude cannot sing (karataru) and is put in charge of smiling",
+   "Pedro speaks in the puppet mark"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m251_02_023",
+    "resolved_subject": "Froude",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "karataru, tavern sing-along",
+    "subtext": "cheerful refusal"
+   },
+   {
+    "line_id": "c4_m251_02_024",
+    "resolved_subject": "Froude",
+    "addressee": "Froude",
+    "register_level": "playful",
+    "idiom_or_pun": "'in charge of smiles'",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_02_034",
+    "resolved_subject": "Pedro",
+    "addressee": "villagers",
+    "register_level": "puppet",
+    "idiom_or_pun": "breezy greeting",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_02_036",
+    "resolved_subject": "Pedro",
+    "addressee": "Pedro",
+    "register_level": "showman",
+    "idiom_or_pun": "'guruguru shite' = give us a spin",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_02_037",
+    "resolved_subject": "Pedro",
+    "addressee": "Aida",
+    "register_level": "puppet",
+    "idiom_or_pun": "'ussu', rough yes",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m251_03",
+  "summary": "The dance-ground concert wins the village. Chief Odessa welcomes them as guests; after the ruins Forte asks about the black flame and she calls it the proof of their ancestors' sin.",
+  "tone_profile": "festive then grave",
+  "beats": [
+   {
+    "start_line_id": "c4_m251_03_001",
+    "end_line_id": "c4_m251_03_013",
+    "mood": "performance",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "c4_m251_03_014",
+    "end_line_id": "c4_m251_03_023",
+    "mood": "welcome",
+    "pacing_hint": "dignified"
+   },
+   {
+    "start_line_id": "c4_m251_03_024",
+    "end_line_id": "c4_m251_03_037",
+    "mood": "after the ruins",
+    "pacing_hint": "subdued"
+   }
+  ],
+  "invariants": [
+   "No outsider has played this well since Leone",
+   "Odessa: it is the proof of our ancestors' sin ('the proof of our sin')",
+   "It is not yet decided that the Melody will be needed; it is their job to see it is not",
+   "The boss of the bazaar may be back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m251_03_001",
+    "resolved_subject": "Pedro",
+    "addressee": "Pedro",
+    "register_level": "scolding",
+    "idiom_or_pun": "Pedro made something else spin instead",
+    "subtext": "you're the one meant to spin"
+   },
+   {
+    "line_id": "c4_m251_03_022",
+    "resolved_subject": "ruins' interior",
+    "addressee": "party",
+    "register_level": "matriarch",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_03_023",
+    "resolved_subject": "Froude",
+    "addressee": "Odessa",
+    "register_level": "wry",
+    "idiom_or_pun": "desert feels cool by comparison",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_03_028",
+    "resolved_subject": "Forte",
+    "addressee": "Odessa",
+    "register_level": "hesitant",
+    "idiom_or_pun": "unfinished",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m251_03_033",
+    "resolved_subject": "Una",
+    "addressee": "",
+    "register_level": "quiet",
+    "idiom_or_pun": "things got serious before anyone noticed",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m252_01",
+  "summary": "At the chief's house Odessa recalls Leone's visit fifty years ago: he won the village with his violin and asked to hide the resonance stone below as a trial. She gives them the Rock Pillar Key.",
+  "tone_profile": "storytelling, solemn and warm",
+  "beats": [
+   {
+    "start_line_id": "c4_m252_01_001",
+    "end_line_id": "c4_m252_01_008",
+    "mood": "arrival",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "c4_m252_01_009",
+    "end_line_id": "c4_m252_01_015",
+    "mood": "memory of Leone",
+    "pacing_hint": "narrated"
+   },
+   {
+    "start_line_id": "c4_m252_01_016",
+    "end_line_id": "c4_m252_01_028",
+    "mood": "permission and key",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Leone came fifty years ago and asked to hide the stone as a trial for those who seek it",
+   "The trial has already begun; the key is a clue"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m252_01_004",
+    "resolved_subject": "the stone",
+    "addressee": "party",
+    "register_level": "old woman's speech",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m252_01_017",
+    "resolved_subject": "Sidol",
+    "addressee": "Odessa",
+    "register_level": "formal, no contractions",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m252_01_022",
+    "resolved_subject": "Leone called it a trial",
+    "addressee": "party",
+    "register_level": "matriarch",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m253_02",
+  "summary": "Selbart villagers after the concert: Argus on the Phantom Melody, Katua sorry to see them go, Carrion and Mariel impressed, Sharin explains the guarding of the ruins and warns them to touch nothing but the stone.",
+  "tone_profile": "warm village chatter",
+  "beats": [
+   {
+    "start_line_id": "c4_m253_02_001",
+    "end_line_id": "c4_m253_02_021",
+    "mood": "praise and farewells",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c4_m253_02_022",
+    "end_line_id": "c4_m253_02_036",
+    "mood": "Sharin's warning",
+    "pacing_hint": "refined, then grave"
+   }
+  ],
+  "invariants": [
+   "The Phantom Melody was made by the Shanoon's ancestors",
+   "Legend: an ancient demon god sleeps in the ruins and waking it destroys the world",
+   "Touch nothing but the resonance stone",
+   "Mariel recognizes them from the Rytom Island audition where they beat Argus and Katua"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m253_02_007",
+    "resolved_subject": "Katua",
+    "addressee": "party",
+    "register_level": "bouncy",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_02_017",
+    "resolved_subject": "the troupe",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_02_027",
+    "resolved_subject": "people who play music",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m253_03",
+  "summary": "Yugo was told not to talk to outsiders and Aida scolds him; Tam asks if they are any good; old Basil, asked about Leone, sends them to Odessa and later says Leone taught the Shanoon to enjoy music.",
+  "tone_profile": "comic with kids, tender with Basil",
+  "beats": [
+   {
+    "start_line_id": "c4_m253_03_001",
+    "end_line_id": "c4_m253_03_012",
+    "mood": "Yugo",
+    "pacing_hint": "bratty"
+   },
+   {
+    "start_line_id": "c4_m253_03_013",
+    "end_line_id": "c4_m253_03_021",
+    "mood": "Tam",
+    "pacing_hint": "frank"
+   },
+   {
+    "start_line_id": "c4_m253_03_022",
+    "end_line_id": "c4_m253_03_033",
+    "mood": "Basil asked",
+    "pacing_hint": "gruff"
+   },
+   {
+    "start_line_id": "c4_m253_03_034",
+    "end_line_id": "c4_m253_03_038",
+    "mood": "Basil moved",
+    "pacing_hint": "nostalgic"
+   }
+  ],
+  "invariants": [
+   "Sidol is very strong; Argus too but not his match",
+   "Before Leone the Shanoon treated music and dance as discipline, never fun",
+   "Basil will not say; the chief lives farthest back on the west cliff"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m253_03_002",
+    "resolved_subject": "Yugo",
+    "addressee": "Aida and Una",
+    "register_level": "kid",
+    "idiom_or_pun": "neechan is not kinship",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_03_006",
+    "resolved_subject": "Aida",
+    "addressee": "Aida",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_03_017",
+    "resolved_subject": "Forte",
+    "addressee": "Tam",
+    "register_level": "silence",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_03_018",
+    "resolved_subject": "Forte's troupe",
+    "addressee": "party",
+    "register_level": "kid",
+    "idiom_or_pun": "said after hearing them play",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_03_021",
+    "resolved_subject": "the old women",
+    "addressee": "",
+    "register_level": "kid",
+    "idiom_or_pun": "worry for the elders",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m253_04",
+  "summary": "Basil on the scattered descendants of the People of the Deep; gossiping wives ignore the party; young men go from suspicious to admiring.",
+  "tone_profile": "village colour",
+  "beats": [
+   {
+    "start_line_id": "c4_m253_04_001",
+    "end_line_id": "c4_m253_04_003",
+    "mood": "lore",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c4_m253_04_004",
+    "end_line_id": "c4_m253_04_013",
+    "mood": "gossip",
+    "pacing_hint": "stage whisper"
+   },
+   {
+    "start_line_id": "c4_m253_04_014",
+    "end_line_id": "c4_m253_04_031",
+    "mood": "young men",
+    "pacing_hint": "gruff to friendly"
+   }
+  ],
+  "invariants": [
+   "Some descendants know each other and keep pacts, others only know of each other",
+   "Outsiders are not let into the ruins",
+   "The bazaar has made Austan prosper; maybe the Shanoon should change"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m253_04_004",
+    "resolved_subject": "the other wife",
+    "addressee": "Nanai",
+    "register_level": "gossip",
+    "idiom_or_pun": "'you're a sly one'",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_04_005",
+    "resolved_subject": "the first wife",
+    "addressee": "Elma",
+    "register_level": "gossip",
+    "idiom_or_pun": "'look who's talking'",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_04_023",
+    "resolved_subject": "the party",
+    "addressee": "party",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m253_04_029",
+    "resolved_subject": "the party",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "deserving of being guests",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m192_01",
+  "summary": "In the lava caverns the party works out that each flame column sits under a rock pillar, and must find the red one above.",
+  "tone_profile": "tense puzzle",
+  "beats": [
+   {
+    "start_line_id": "c4_m192_01_001",
+    "end_line_id": "c4_m192_01_006",
+    "mood": "heat",
+    "pacing_hint": "reaction"
+   },
+   {
+    "start_line_id": "c4_m192_01_007",
+    "end_line_id": "c4_m192_01_014",
+    "mood": "deduction",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "A red rock pillar is directly above a flame column"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m192_01_006",
+    "resolved_subject": "Aida",
+    "addressee": "party",
+    "register_level": "breezy",
+    "idiom_or_pun": "even she won't say charge through",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m186_01",
+  "summary": "A locked door opens; a pillar over the blazing depths looks like a mechanism that a hard blow could drop.",
+  "tone_profile": "cautious",
+  "beats": [
+   {
+    "start_line_id": "c4_m186_01_001",
+    "end_line_id": "c4_m186_01_007",
+    "mood": "inspect",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "A strong blow might drop the pillar",
+   "The pillar is right above the flame column seen before"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_m187_01",
+  "summary": "They find the Flame stone and Leone's tablet, which warns of a menace left by the People of the Deep in the room beyond. Lines 009-010 are a debug joke.",
+  "tone_profile": "discovery turning solemn",
+  "beats": [
+   {
+    "start_line_id": "c4_m187_01_001",
+    "end_line_id": "c4_m187_01_008",
+    "mood": "found it",
+    "pacing_hint": "excited"
+   },
+   {
+    "start_line_id": "c4_m187_01_009",
+    "end_line_id": "c4_m187_01_010",
+    "mood": "debug",
+    "pacing_hint": "system"
+   },
+   {
+    "start_line_id": "c4_m187_01_011",
+    "end_line_id": "c4_m187_01_017",
+    "mood": "tablet",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c4_m187_01_018",
+    "end_line_id": "c4_m187_01_020",
+    "mood": "verse",
+    "pacing_hint": "ceremonial"
+   }
+  ],
+  "invariants": [
+   "The tablet verse uses the fixed English",
+   "The stone is Flame",
+   "McBain suspects something but does not say what"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m187_01_004",
+    "resolved_subject": "the slab",
+    "addressee": "party",
+    "register_level": "soft",
+    "idiom_or_pun": "slab keyed to the stone in the limestone cave",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m187_01_012",
+    "resolved_subject": "the chest",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "the real prize",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m187_01_015",
+    "resolved_subject": "McBain",
+    "addressee": "himself",
+    "register_level": "troubled",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m187_02",
+  "summary": "Beyond lies a black flame and a stele in old script. Froude reads it, to everyone's surprise: the Dark Sun, proof of the ancestors' sin.",
+  "tone_profile": "awe, dread, then a light beat",
+  "beats": [
+   {
+    "start_line_id": "c4_m187_02_001",
+    "end_line_id": "c4_m187_02_011",
+    "mood": "first sight",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c4_m187_02_012",
+    "end_line_id": "c4_m187_02_028",
+    "mood": "reading",
+    "pacing_hint": "halting, line by line"
+   },
+   {
+    "start_line_id": "c4_m187_02_029",
+    "end_line_id": "c4_m187_02_037",
+    "mood": "aftermath",
+    "pacing_hint": "steadier"
+   }
+  ],
+  "invariants": [
+   "Stele lines use the fixed English, one per message",
+   "No sea words or 'captain' for Froude; his thoughts stay vague",
+   "Forte heard at Schulf of the embers of an evil power",
+   "Froude: you must study to fool people"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m187_02_006",
+    "resolved_subject": "Froude",
+    "addressee": "",
+    "register_level": "gasp",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m187_02_007",
+    "resolved_subject": "Froude",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "knew where it might be"
+   },
+   {
+    "line_id": "c4_m187_02_012",
+    "resolved_subject": "Froude",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "ichihada nugu = lend a hand",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m187_02_034",
+    "resolved_subject": "Froude",
+    "addressee": "Una",
+    "register_level": "wry",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m187_03",
+  "summary": "The stele's epitaph shown in full.",
+  "tone_profile": "ceremonial",
+  "beats": [
+   {
+    "start_line_id": "c4_m187_03_001",
+    "end_line_id": "c4_m187_03_002",
+    "mood": "inscription",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Same words as the callbacks"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_m252_02",
+  "summary": "Odessa gives the lore: resonance magic alone could not seal the evil power; an unfinished amplifier was run with a part of that power's own harmful frequency, leaving behind the Dark Sun, a living egg that feeds on negative thought.",
+  "tone_profile": "grave exposition",
+  "beats": [
+   {
+    "start_line_id": "c4_m252_02_001",
+    "end_line_id": "c4_m252_02_009",
+    "mood": "origin and oral verse",
+    "pacing_hint": "solemn"
+   },
+   {
+    "start_line_id": "c4_m252_02_010",
+    "end_line_id": "c4_m252_02_025",
+    "mood": "the sealing",
+    "pacing_hint": "clear narrative"
+   },
+   {
+    "start_line_id": "c4_m252_02_026",
+    "end_line_id": "c4_m252_02_038",
+    "mood": "Leone and the danger",
+    "pacing_hint": "thoughtful"
+   }
+  ],
+  "invariants": [
+   "The Shanoon descend from the People of the Deep",
+   "Oral tradition uses the fixed English",
+   "The amplifier was unfinished",
+   "The Dark Sun is alive, only stopped growing; if freed it feeds on negative thought and ends in a great explosion",
+   "Selbart does not have the Phantom Melody",
+   "Froude thinks the amplifier is news and must be reported"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m252_02_014",
+    "resolved_subject": "Froude",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "secret mission; nothing more revealed"
+   },
+   {
+    "line_id": "c4_m252_02_022",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "proverb",
+    "idiom_or_pun": "fight poison with poison",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m252_02_037",
+    "resolved_subject": "Leone",
+    "addressee": "party",
+    "register_level": "reflective",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_02",
+  "summary": "Shop counter prompts.",
+  "tone_profile": "plain shop talk",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_02_001",
+    "end_line_id": "c4_m117_02_002",
+    "mood": "service",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Business is done at the counter"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_m117_07",
+  "summary": "Barmaid Yuni talks about the five-year-old market, an old empty house behind the tavern, and points them to bartender Froude who knows the boss.",
+  "tone_profile": "chatty",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_07_001",
+    "end_line_id": "c4_m117_07_012",
+    "mood": "welcome and house",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c4_m117_07_013",
+    "end_line_id": "c4_m117_07_018",
+    "mood": "boss",
+    "pacing_hint": "helpful"
+   },
+   {
+    "start_line_id": "c4_m117_07_019",
+    "end_line_id": "c4_m117_07_027",
+    "mood": "returns",
+    "pacing_hint": "teasing"
+   }
+  ],
+  "invariants": [
+   "Market opened five years ago; McBain came ten years ago",
+   "The old house is McBain's, lived in fifty years ago",
+   "McBain's silence at the house"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_07_019",
+    "resolved_subject": "Yuni",
+    "addressee": "Froude",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_07_022",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "polite",
+    "idiom_or_pun": "'sir' = customer",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_07_026",
+    "resolved_subject": "Froude",
+    "addressee": "Yuni",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_09",
+  "summary": "Separate remarks of Yuni and peddlers about Selbart dance, trade under the war, the stone, the halted ferry and Numeros troops in Austan.",
+  "tone_profile": "bazaar chatter",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_09_001",
+    "end_line_id": "c4_m117_09_011",
+    "mood": "market and stone",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c4_m117_09_012",
+    "end_line_id": "c4_m117_09_019",
+    "mood": "war",
+    "pacing_hint": "uneasy"
+   }
+  ],
+  "invariants": [
+   "Land and sea routes are blocked since Numeros began invading",
+   "The ferry from Ened to Gezalg is suspended",
+   "Numeros troops were driven from Melherose yet are in Austan"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_09_019",
+    "resolved_subject": "the soldiers",
+    "addressee": "",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_10",
+  "summary": "A northern merchant suffering from the heat shows a seal stamp instead of the stone, drinks coconut beer, and mentions the warship at Ened.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_10_001",
+    "end_line_id": "c4_m117_10_010",
+    "mood": "seal",
+    "pacing_hint": "patter"
+   },
+   {
+    "start_line_id": "c4_m117_10_011",
+    "end_line_id": "c4_m117_10_023",
+    "mood": "gossip and beer",
+    "pacing_hint": "comic gulps"
+   }
+  ],
+  "invariants": [
+   "He offers a marble name seal, not the stone",
+   "A Numeros warship is at Ened"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_10_007",
+    "resolved_subject": "merchant",
+    "addressee": "party",
+    "register_level": "salesman",
+    "idiom_or_pun": "will carve any name",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_10_008",
+    "resolved_subject": "seal",
+    "addressee": "party",
+    "register_level": "salesman",
+    "idiom_or_pun": "lucky seal",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_11",
+  "summary": "A young antique dealer, sweet on bartender Froude, shows Rozet puppets and tips them that the bazaar boss got a small stone.",
+  "tone_profile": "flirty, chatty",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_11_001",
+    "end_line_id": "c4_m117_11_004",
+    "mood": "passing troops",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "c4_m117_11_005",
+    "end_line_id": "c4_m117_11_026",
+    "mood": "wares and tip",
+    "pacing_hint": "friendly"
+   },
+   {
+    "start_line_id": "c4_m117_11_027",
+    "end_line_id": "c4_m117_11_038",
+    "mood": "Froude",
+    "pacing_hint": "coy"
+   }
+  ],
+  "invariants": [
+   "A puppet monster walked with soldiers toward Selbart; soldiers left for Ened",
+   "Rozet is Aida's grandfather",
+   "The boss recently got a small stone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_11_002",
+    "resolved_subject": "a monstrous puppet",
+    "addressee": "party",
+    "register_level": "gossip",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_11_030",
+    "resolved_subject": "McBain",
+    "addressee": "dealer",
+    "register_level": "boast",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_11_033",
+    "resolved_subject": "Froude",
+    "addressee": "Froude",
+    "register_level": "coy",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_12",
+  "summary": "The fruit seller's patter; McBain is tempted by figs.",
+  "tone_profile": "street cries",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_12_001",
+    "end_line_id": "c4_m117_12_021",
+    "mood": "sales",
+    "pacing_hint": "rhythmic"
+   },
+   {
+    "start_line_id": "c4_m117_12_022",
+    "end_line_id": "c4_m117_12_025",
+    "mood": "soldiers in armor",
+    "pacing_hint": "grumbling"
+   }
+  ],
+  "invariants": [
+   "They must hold out until the tavern",
+   "Armored men pass in the desert heat"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_12_019",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "sales",
+    "idiom_or_pun": "stretched juicy/delicious",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_13",
+  "summary": "Grocer and jeweler hawk their wares; a jeweler returns a book to Froude, who lends it to Forte.",
+  "tone_profile": "hearty, then warm",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_13_001",
+    "end_line_id": "c4_m117_13_015",
+    "mood": "food",
+    "pacing_hint": "hearty"
+   },
+   {
+    "start_line_id": "c4_m117_13_016",
+    "end_line_id": "c4_m117_13_031",
+    "mood": "gems",
+    "pacing_hint": "smooth"
+   },
+   {
+    "start_line_id": "c4_m117_13_032",
+    "end_line_id": "c4_m117_13_038",
+    "mood": "book",
+    "pacing_hint": "friendly"
+   }
+  ],
+  "invariants": [
+   "Austan is known for gems",
+   "A boy should read lots of books"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_13_013",
+    "resolved_subject": "the soldiers who passed",
+    "addressee": "",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_14",
+  "summary": "A cloth merchant praises Clanca weave, dyed with Lacos Palma shells; shoeshine boy Frio polishes Forte's shoes.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_14_001",
+    "end_line_id": "c4_m117_14_018",
+    "mood": "cloth",
+    "pacing_hint": "sales cries"
+   },
+   {
+    "start_line_id": "c4_m117_14_019",
+    "end_line_id": "c4_m117_14_032",
+    "mood": "shoeshine",
+    "pacing_hint": "kid patter"
+   }
+  ],
+  "invariants": [
+   "An old man in a black robe was among the soldiers",
+   "Clanca weave is dyed with shells from Lacos Palma, where Una works",
+   "Forte cannot afford it at line 030"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_14_014",
+    "resolved_subject": "",
+    "addressee": "Frio",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_14_020",
+    "resolved_subject": "Frio",
+    "addressee": "Forte",
+    "register_level": "kid",
+    "idiom_or_pun": "niichan = mister",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_14_030",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "kid",
+    "idiom_or_pun": "sympathy for not even having the fee",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_15",
+  "summary": "Frio shows his pumice, teases Froude about age, saves for his sister's hair ornament; the fortune teller beckons.",
+  "tone_profile": "sweet and comic",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_15_001",
+    "end_line_id": "c4_m117_15_009",
+    "mood": "pumice",
+    "pacing_hint": "simple"
+   },
+   {
+    "start_line_id": "c4_m117_15_010",
+    "end_line_id": "c4_m117_15_018",
+    "mood": "Froude and sister",
+    "pacing_hint": "teasing"
+   },
+   {
+    "start_line_id": "c4_m117_15_019",
+    "end_line_id": "c4_m117_15_019",
+    "mood": "fortune",
+    "pacing_hint": "ceremonial"
+   }
+  ],
+  "invariants": [
+   "His sister's birthday is near; he will close up and go home to Ened"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_15_010",
+    "resolved_subject": "Frio",
+    "addressee": "Froude",
+    "register_level": "kid",
+    "idiom_or_pun": "ojisan vs oniisan joke",
+    "subtext": "age teasing, not kinship"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_16",
+  "summary": "The fortune teller's riddling readings for each stage of the search.",
+  "tone_profile": "archaic, formulaic",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_16_001",
+    "end_line_id": "c4_m117_16_009",
+    "mood": "fatigue reading",
+    "pacing_hint": "formula"
+   },
+   {
+    "start_line_id": "c4_m117_16_010",
+    "end_line_id": "c4_m117_16_018",
+    "mood": "first thread",
+    "pacing_hint": "formula"
+   },
+   {
+    "start_line_id": "c4_m117_16_019",
+    "end_line_id": "c4_m117_16_027",
+    "mood": "wisdom of the ancients",
+    "pacing_hint": "formula"
+   },
+   {
+    "start_line_id": "c4_m117_16_028",
+    "end_line_id": "c4_m117_16_034",
+    "mood": "second thread",
+    "pacing_hint": "formula"
+   }
+  ],
+  "invariants": [
+   "Formula and oracle of the threads repeat identically",
+   "Riddles stay riddles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_16_022",
+    "resolved_subject": "the querents",
+    "addressee": "party",
+    "register_level": "archaic",
+    "idiom_or_pun": "keepers = guardians",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_16_030",
+    "resolved_subject": "the one awaited",
+    "addressee": "party",
+    "register_level": "archaic",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_19",
+  "summary": "Shoppers Carilla and Parena gush over the market and the bartender; Froude plugs the tavern.",
+  "tone_profile": "gossipy, light",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_19_001",
+    "end_line_id": "c4_m117_19_005",
+    "mood": "cloth and dance",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c4_m117_19_006",
+    "end_line_id": "c4_m117_19_019",
+    "mood": "the bartender",
+    "pacing_hint": "swooning"
+   }
+  ],
+  "invariants": [
+   "The market thrives thanks to the boss",
+   "Froude may be fired if he skips work"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_19_019",
+    "resolved_subject": "Froude",
+    "addressee": "Froude",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_03",
+  "summary": "The bartender chats; the boss returns with news that Zenon fled Cavallo, and turns out to be McBain's boyhood friend Garton.",
+  "tone_profile": "joyful reunion",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_03_001",
+    "end_line_id": "c4_m117_03_013",
+    "mood": "bar talk",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c4_m117_03_014",
+    "end_line_id": "c4_m117_03_019",
+    "mood": "news",
+    "pacing_hint": "excited"
+   },
+   {
+    "start_line_id": "c4_m117_03_020",
+    "end_line_id": "c4_m117_03_039",
+    "mood": "reunion",
+    "pacing_hint": "loud insults of love"
+   }
+  ],
+  "invariants": [
+   "Numeros withdrew from Melherose; citizens and resistance drove Commander Zenon out",
+   "They last met over ten years ago",
+   "Forte is McBain's only grandson there"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_03_020",
+    "resolved_subject": "McBain",
+    "addressee": "boss",
+    "register_level": "stage courtesy",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_03_025",
+    "resolved_subject": "Garton",
+    "addressee": "McBain",
+    "register_level": "insult",
+    "idiom_or_pun": "sanmon gakushi = two-bit fiddler",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_03_036",
+    "resolved_subject": "Forte",
+    "addressee": "Garton",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_04",
+  "summary": "Garton's rare stone is only a paperweight worked from lil. His talk of Leone's capture by a noble's spies stirs McBain, who takes them to the house he was born in.",
+  "tone_profile": "comic, then heavy",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_04_001",
+    "end_line_id": "c4_m117_04_019",
+    "mood": "paperweight",
+    "pacing_hint": "comic anticlimax"
+   },
+   {
+    "start_line_id": "c4_m117_04_020",
+    "end_line_id": "c4_m117_04_032",
+    "mood": "Leone's capture",
+    "pacing_hint": "sinking"
+   },
+   {
+    "start_line_id": "c4_m117_04_033",
+    "end_line_id": "c4_m117_04_040",
+    "mood": "resolve",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Leone was caught around here by some noble's spies and held to write a new piece",
+   "McBain was here at the time and feels he forgot something important"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_04_002",
+    "resolved_subject": "Forte",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_04_019",
+    "resolved_subject": "McBain",
+    "addressee": "Garton",
+    "register_level": "polite to a friend",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_04_034",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_05",
+  "summary": "On the way to the house Garton says he kept it standing; Froude tags along; Garton's politeness to his own bartender amuses the kids.",
+  "tone_profile": "warm, comic exit",
+  "beats": [
+   {
+    "start_line_id": "c4_m117_05_001",
+    "end_line_id": "c4_m117_05_010",
+    "mood": "house",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c4_m117_05_011",
+    "end_line_id": "c4_m117_05_020",
+    "mood": "farewell",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Garton did not tear the house down out of regard for McBain",
+   "Garton speaks oddly politely to his employee, then corrects himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m117_05_015",
+    "resolved_subject": "Froude",
+    "addressee": "Froude",
+    "register_level": "polite slip",
+    "idiom_or_pun": "onegai shimasu to an employee",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_05_016",
+    "resolved_subject": "Forte",
+    "addressee": "",
+    "register_level": "amused",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m117_05_020",
+    "resolved_subject": "Froude",
+    "addressee": "Garton",
+    "register_level": "comic servile",
+    "idiom_or_pun": "gatten",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m250_04",
+  "summary": "Froude joins out of interest in ruins; then in his rotting childhood home McBain begins to recall the moonlit night fifty years ago that made him a musician.",
+  "tone_profile": "light then hushed",
+  "beats": [
+   {
+    "start_line_id": "c4_m250_04_001",
+    "end_line_id": "c4_m250_04_013",
+    "mood": "Froude joins",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c4_m250_04_014",
+    "end_line_id": "c4_m250_04_022",
+    "mood": "ruin",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c4_m250_04_023",
+    "end_line_id": "c4_m250_04_029",
+    "mood": "memory",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Forte heard long ago that talking with one musician set McBain on the path, though McBain recalled nothing",
+   "The bed was McBain's as a child"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m250_04_013",
+    "resolved_subject": "Froude",
+    "addressee": "",
+    "register_level": "system",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m250_04_017",
+    "resolved_subject": "Una",
+    "addressee": "",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m250_04_029",
+    "resolved_subject": "that person",
+    "addressee": "McBain",
+    "register_level": "hesitant",
+    "idiom_or_pun": "",
+    "subtext": "Forte begins to guess"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_01",
+  "summary": "Fifty years ago a boy hears a caged young man whistling while soldiers escort him and rest.",
+  "tone_profile": "quiet, sunny",
+  "beats": [
+   {
+    "start_line_id": "c4_m249_01_001",
+    "end_line_id": "c4_m249_01_002",
+    "mood": "hearing",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c4_m249_01_003",
+    "end_line_id": "c4_m249_01_011",
+    "mood": "soldiers",
+    "pacing_hint": "grumbling"
+   },
+   {
+    "start_line_id": "c4_m249_01_012",
+    "end_line_id": "c4_m249_01_012",
+    "mood": "invitation",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Neither boy nor young man is named",
+   "The prisoner is a celebrated great musician; soldiers are told to leave him be"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m249_01_006",
+    "resolved_subject": "",
+    "addressee": "soldier",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "stop a comrade"
+   },
+   {
+    "line_id": "c4_m249_01_010",
+    "resolved_subject": "the prisoner",
+    "addressee": "",
+    "register_level": "grudging",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_02",
+  "summary": "The caged man tells the boy that wanting to play is where everything begins; the boy vows to be the best performer in the world; the man entrusts him with a shard of possibility.",
+  "tone_profile": "light, poetic, tender",
+  "beats": [
+   {
+    "start_line_id": "c4_m249_02_001",
+    "end_line_id": "c4_m249_02_014",
+    "mood": "meeting",
+    "pacing_hint": "amused"
+   },
+   {
+    "start_line_id": "c4_m249_02_015",
+    "end_line_id": "c4_m249_02_031",
+    "mood": "inspiration",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c4_m249_02_032",
+    "end_line_id": "c4_m249_02_040",
+    "mood": "request",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "The man wanted to meet the 'bigwig' himself",
+   "Humans have limitless possibility",
+   "The object holds a possibility that could bring ruin and must not reach the bigwig",
+   "No name or hint; the boy has none of old McBain's tics"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m249_02_001",
+    "resolved_subject": "Young Man",
+    "addressee": "boy",
+    "register_level": "kid",
+    "idiom_or_pun": "niichan = mister",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m249_02_011",
+    "resolved_subject": "the invitation",
+    "addressee": "",
+    "register_level": "idiom",
+    "idiom_or_pun": "watari ni fune = just the chance I wanted",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m249_02_036",
+    "resolved_subject": "the object",
+    "addressee": "",
+    "register_level": "poetic",
+    "idiom_or_pun": "kakera = shard",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_03",
+  "summary": "The soldiers return; the boy agrees to keep the object and hides it.",
+  "tone_profile": "hushed parting",
+  "beats": [
+   {
+    "start_line_id": "c4_m249_03_001",
+    "end_line_id": "c4_m249_03_010",
+    "mood": "promise",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c4_m249_03_011",
+    "end_line_id": "c4_m249_03_014",
+    "mood": "departure and hiding",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Someone may need it one day; he will not nip hope in the bud",
+   "The soldiers are taking him to His Majesty"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m249_03_012",
+    "resolved_subject": "soldiers",
+    "addressee": "",
+    "register_level": "rough",
+    "idiom_or_pun": "rukei = exile",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m250_05",
+  "summary": "McBain takes the Dark stone from under the floor and understands Leone's whistle was his beginning; all six fierce stones are gathered; the market has emptied.",
+  "tone_profile": "moved, then uneasy",
+  "beats": [
+   {
+    "start_line_id": "c4_m250_05_001",
+    "end_line_id": "c4_m250_05_011",
+    "mood": "recovery",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c4_m250_05_012",
+    "end_line_id": "c4_m250_05_019",
+    "mood": "resolve",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c4_m250_05_020",
+    "end_line_id": "c4_m250_05_022",
+    "mood": "empty market",
+    "pacing_hint": "uneasy"
+   }
+  ],
+  "invariants": [
+   "Leone's whistle was McBain's origin as a performer",
+   "Six elements: Earth Water Flame Wind Light Darkness",
+   "Who the bigwig was is not yet known"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m250_05_008",
+    "resolved_subject": "the stone",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m250_05_009",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "wry",
+    "idiom_or_pun": "it is called Darkness, after all",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m111_04",
+  "summary": "At the checkpoint McBain checks his good cheer in troubled times; the guide welcomes it; Froude teases him about women.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c4_m111_04_001",
+    "end_line_id": "c4_m111_04_013",
+    "mood": "good cheer",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "People worry about Numeros and Austan's fate",
+   "Both men are equally bad around women"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m111_04_008",
+    "resolved_subject": "Froude",
+    "addressee": "Froude",
+    "register_level": "retort",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c4_m111_04_011",
+    "resolved_subject": "guide",
+    "addressee": "",
+    "register_level": "self-aware",
+    "idiom_or_pun": "shinpaisho = worrier",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m243_01",
+  "summary": "At Grimm Bridge the party learns the door below the stairs leads to the limestone cave and needs the captain's permission; with all Austan stones they will soon cross to Numeros.",
+  "tone_profile": "practical, hopeful",
+  "beats": [
+   {
+    "start_line_id": "c4_m243_01_001",
+    "end_line_id": "c4_m243_01_011",
+    "mood": "planning",
+    "pacing_hint": "determined"
+   },
+   {
+    "start_line_id": "c4_m243_01_012",
+    "end_line_id": "c4_m243_01_026",
+    "mood": "guard",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c4_m243_01_027",
+    "end_line_id": "c4_m243_01_032",
+    "mood": "revisit",
+    "pacing_hint": "friendly"
+   }
+  ],
+  "invariants": [
+   "Captain at the east checkpoint grants permission",
+   "Ferry from Gezalg may not run",
+   "Aida is waiting to get Capri back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_m243_01_008",
+    "resolved_subject": "Aida",
+    "addressee": "Capri",
+    "register_level": "short",
+    "idiom_or_pun": "",
+    "subtext": "resolve about Capri"
+   },
+   {
+    "line_id": "c4_m243_01_029",
+    "resolved_subject": "McBain",
+    "addressee": "guard",
+    "register_level": "excuse",
+    "idiom_or_pun": "forgot something",
+    "subtext": ""
+   }
+  ]
+ }
+]

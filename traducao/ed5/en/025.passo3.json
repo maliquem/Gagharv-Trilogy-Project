@@ -1,0 +1,452 @@
+[
+ {
+  "scene_id": "c3_m241_01",
+  "approved": true,
+  "summary": "Veredito: vilões no tom certo, falsa cortesia do Necros e de Breger mantida, risada conforme o PEDIDO. Linha de risco c3_m241_01_008: o 'don't you go getting beaten' é deboche, não preocupação, e o inglês deixa claro que ele quer mais diversão.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m098_01",
+  "approved": true,
+  "summary": "Veredito: diálogo de fronteira natural. Linha de risco c4_m098_01_016: a ironia do guarda sobre a vida folgada dos artistas fica explícita depois do ajuste; 009/012 perdem o 'got to'.",
+  "issues": [
+   {
+    "line_id": "c4_m098_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'got to' evitado. Sugestão: You have to see it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m098_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'got to' evitado. Sugestão: You have to see it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m098_01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Ironia soa traduzida. Sugestão: With the Numeros army running wild all over, what a life of leisure you folks lead.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m098_02",
+  "approved": true,
+  "summary": "Veredito: fofoca e troca do capitão fiéis, sem informação a mais. Linha de risco c4_m098_02_008: 'gate guards from the town watch' mantém que são só vigias civis com farda de soldado.",
+  "issues": [
+   {
+    "line_id": "c4_m098_02_004",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Usar !?. Sugestão: What!? That Zenon was here in Cavallo?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m098_02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'keep a little breathing room' não soa inglês. Sugestão: It really is important to take a breather now and then, no matter what's going on.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m246_01",
+  "approved": true,
+  "summary": "Veredito: o medo de Aida não é revelado, só os suspiros. Linha de risco c4_m246_01_011: a negação atrapalhada com o convite apressado mantém a pressa suspeita sem dizer o motivo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m242_01",
+  "approved": true,
+  "summary": "Veredito: pânico cômico de Aida e negação preservados. Linha de risco c4_m242_01_022: 'squeeeezy' é a mesma palavra inventada de Mippi, como pede a ficha.",
+  "issues": [
+   {
+    "line_id": "c4_m242_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Negação com !? não se lê. Sugestão: N-No, I am most certainly not!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m244_01",
+  "approved": true,
+  "summary": "Veredito: igual à cena gêmea, inglês idêntico. Linha de risco c4_m244_01_007: mesma palavra de sensação de c4_m242_01_022, sem explicar o estômago além do que o original sugere.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m245_01",
+  "approved": true,
+  "summary": "Veredito: gag do velho e voz de guia boas. Linha de risco c4_m245_01_017: o anúncio pomposo mantém maior estrutura, hidrovia embutida e estilo Gobak numa frase de locutor.",
+  "issues": [
+   {
+    "line_id": "c4_m245_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase dura. Sugestão: Now that one really got under my skin.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m245_02",
+  "approved": true,
+  "summary": "Veredito: visita guiada fiel e agradecimento vivo. Linha de risco c4_m245_02_005: separa o que não se sabe (quem fez) do que se sabe (mesma época do aqueduto elevado).",
+  "issues": [
+   {
+    "line_id": "c4_m245_02_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'break up here on the spot' decalcado. Sugestão: The tour breaks up right here, so that brings my talk to an end.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m245_02_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Piada pouco fluida. Sugestão: Get a hand like that, and playing for free now and then doesn't seem so bad at all.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m245_03",
+  "approved": true,
+  "summary": "Veredito: pedido do aldeão e exagero cômico mantidos. Linha de risco c4_m245_03_018: a solenidade inflada do sonho é a piada, e os pensamentos seguintes seguem entre parênteses.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m245_04",
+  "approved": true,
+  "summary": "Veredito: turistas distintos, sem gíria. Linha de risco c4_m245_04_006: a cadeia absurda de vizinhos do primo foi mantida inteira, que é a graça.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m243_02",
+  "approved": true,
+  "summary": "Veredito: nostalgia do velho Owen. Linha de risco c4_m243_02_004: o original diz que casou com a mulher que hoje é sua velha e era guia; o inglês anterior dava a entender que ela já era idosa, corrigido.",
+  "issues": [
+   {
+    "line_id": "c4_m243_02_004",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Parece que casou com uma velha. Sugestão: Takes me back. The girl who used to be a guide here is my old woman now.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m245_05",
+  "approved": true,
+  "summary": "Veredito: calor entre artistas e fala infantil de Mariana. Linha de risco c4_m245_05_028: 'travelformer' é a mesma piada aprovada da Pina.",
+  "issues": [
+   {
+    "line_id": "c4_m245_05_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'household' para trupe. Sugestão: Why, hello there, fellow troupers. That's quite a big company you have.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m245_05_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: タビゲーニン = travelformer. Sugestão: Mariana's gonna be a travelformer too. I'm gonna sing songs.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m245_06",
+  "approved": true,
+  "summary": "Veredito: entusiasmo de viajantes natural. Linha de risco c4_m245_06_001: 'in charge of' mantém a divisão brincalhona de tarefas entre as amigas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m110_01",
+  "approved": true,
+  "summary": "Veredito: explicação de Austan e saudade de McBain contidas. Linha de risco c4_m110_01_016: 'my old girl' é a esposa sem dizer mais que o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m110_02",
+  "approved": true,
+  "summary": "Veredito: lua de mel doce, convite do grupo cortês. Linha de risco c4_m110_02_020: a cortesia florida de palco de McBain está na voz dele.",
+  "issues": [
+   {
+    "line_id": "c4_m110_02_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'great nature' decalcado. Sugestão: Before your beauty, all things seem to fade. Yes, even the majesty of nature that God himself created...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m110_03",
+  "approved": true,
+  "summary": "Veredito: primeiro discurso de Una hesitante e sincero. Linha de risco c4_m110_03_024: 'It was your idea' dá o sentido de iidashippe sem decalque.",
+  "issues": [
+   {
+    "line_id": "c4_m110_03_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'you've got it' não diz やるね. Sugestão: Mmm, not bad at all! I couldn't stop listening.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m110_04",
+  "approved": true,
+  "summary": "Veredito: agradecimentos e fã de Balthazar no tom. Linha de risco c4_m110_04_022: a afetação da fã é intencional, por isso 'hasten to your side' fica.",
+  "issues": [
+   {
+    "line_id": "c4_m110_04_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'good work from you' decalcado. Sugestão: You did well too, Una. That was a polite, lovely greeting.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m110_05",
+  "approved": true,
+  "summary": "Veredito: irmão entediado e turista. Linha de risco c4_m110_05_002: miihaa virou 'starstruck', que casa com ir a Cavallo ouvir músicos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m111_01",
+  "approved": true,
+  "summary": "Veredito: gag do passo bem armada. Linha de risco c4_m111_01_032: 'Whichever lady you may be' devolve a fórmula de guarda e a saída esperta para as duas.",
+  "issues": [
+   {
+    "line_id": "c4_m111_01_032",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: どちらさまも responde à dúvida de qual dama. Sugestão: Whichever lady you may be, please watch your step.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m111_02",
+  "approved": true,
+  "summary": "Veredito: duelo de McBain com o guarda e monólogo sonolento claros. Linha de risco c4_m111_02_010: as pausas reproduzem o cumprimento dito entre os dentes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m111_03",
+  "approved": true,
+  "summary": "Veredito: preocupação com a guerra sem exagero. Linha de risco c4_m111_03_004: distingue não dominada de Numeros mandando e desmandando.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m112_01",
+  "approved": true,
+  "summary": "Veredito: calor e provocação sobre o trapaceiro funcionam. Linha de risco c4_m112_01_010: o provérbio de dois pássaros mantém o argumento de emagrecer que convence Aida.",
+  "issues": [
+   {
+    "line_id": "c4_m112_01_008",
+    "kind": "addition",
+    "detail": "CORRIGIDO: Imagem de passa acrescentada. Sugestão: I'm gonna shrivel right up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m112_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Metáfora misturada. Sugestão: All the same... after trudging back and forth on a desert road, even I'm completely wrung out...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m112_02",
+  "approved": true,
+  "summary": "Placa no formato pedido, com direção e distância.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m113_01",
+  "approved": true,
+  "summary": "Placa com o nome do lugar conforme o glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m114_01",
+  "approved": true,
+  "summary": "Veredito: ocupação vista por adultos e crianças. Linha de risco c4_m114_01_018: 'Aida's grandpa' resolve kono onee-chan sem parentesco falso; risada imitada agora conforme o PEDIDO.",
+  "issues": [
+   {
+    "line_id": "c4_m114_01_006",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Risada imitada = Ee-hee-hee. Sugestão: A weird person went by just now. He went, \"Ee-hee-hee,\" like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m114_01_007",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Risada imitada = Ee-hee-hee. Sugestão: Ee-hee-hee... It makes me wanna copy it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m114_04",
+  "approved": true,
+  "summary": "Veredito: balsas paradas e caixa grande claras. Linha de risco c4_m114_04_021: mantém que os soldados voltaram do bazar com a caixa, sem dizer o que é.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m114_05",
+  "approved": true,
+  "summary": "Veredito: tensão e família; nome do engraxate fixado em Fulio. Linha de risco c4_m114_05_012: o pai meio orgulhoso hesita sem achar a palavra, como no original.",
+  "issues": [
+   {
+    "line_id": "c4_m114_05_009",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ = Fulio. Sugestão: Where's that Fulio gone off to? All he does is play. That boy's hopeless.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m114_05_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ = Fulio. Sugestão: My big brother Fulio's got a job at the bazaar.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m114_05_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ = Fulio. Sugestão: I wonder what Fulio went to the bazaar to buy?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m114_06",
+  "approved": true,
+  "summary": "Veredito: estrangeiros retidos, vozes distintas. Linha de risco c4_m114_06_004: a vergonha de Ricardo sai em 'shrink into the ground' e continua em 006.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m114_07",
+  "approved": true,
+  "summary": "Veredito: conversa de leitora gentil. Linha de risco c4_m114_07_008: o pensamento de McBain sobre ser tarde demais fica entre parênteses e seco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m116_01",
+  "approved": true,
+  "summary": "Veredito: solenidade de Sidol sem contrações e sem arcaísmo. Linha de risco c4_m116_01_007: a ordem de guardar o motivo de Leone vira pergunta, sem acrescentar resposta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m250_01",
+  "approved": true,
+  "summary": "Veredito: espanto de McBain e taverna sem pista extra do barman; ninguém diz McBain. Linha de risco c4_m250_01_023: a hesitação não entrega identidade.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m250_02",
+  "approved": true,
+  "summary": "Veredito: dedução justa e revelação; chefe do bazar agora 'the boss'. Linha de risco c4_m250_02_016: usa exatamente a frase recorrente que desmascara o barman.",
+  "issues": [
+   {
+    "line_id": "c4_m250_02_005",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss. Sugestão: Do you know where the boss of the bazaar is?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_02_006",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss. Sugestão: The boss has gone out. Off on business, and won't be back for a while.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_02_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'my boy' é cacoete de McBain. Sugestão: Come on, Forte. We hunted pirates together, didn't we?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m250_03",
+  "approved": true,
+  "summary": "Veredito: lábia de Froude sem vocabulário de mar. Linha de risco c4_m250_03_011: o título 'a swindler for justice' em aspas duplas casa com a divisão de 012-013.",
+  "issues": [
+   {
+    "line_id": "c4_m250_03_011",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Título em aspas duplas. Sugestão: I'll have you know I'm \"a swindler for justice.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_03_021",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss. Sugestão: The boss here has looked out for me for ages. I'm helping out to repay the kindness.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_03_022",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss; aspas duplas. Sugestão: By the way, I heard this boss of yours got hold of a \"rare find.\" Does that ring any bells?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_03_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss; aspas duplas. Sugestão: ...Come to think of it, the boss was polishing a \"stone\" before heading out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m250_03_027",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 元締め = boss. Sugestão: Well, there's no telling when the boss will be back, so you'll just have to wait.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m253_01",
+  "approved": true,
+  "summary": "Veredito: desconfiança e solenidade; Sidol sem contrações. Linha de risco c4_m253_01_032: o motivo da renúncia e o risco de romper o selo estão completos.",
+  "issues": [
+   {
+    "line_id": "c4_m253_01_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Aspas duplas. Sugestão: Complete the \"Melody of the Deep,\" before the menace of the \"Dark Sun\" becomes real.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m253_01_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'take up the inheritance' pesado. Sugestão: Unlike the village of Schulf, we did not carry on resonance magic.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m253_01_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Aspas duplas. Sugestão: That was for fear that the reckless use of resonance magic would stir the \"Dark Sun\" to life and break its seal.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m253_01_033",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Aspas duplas. Sugestão: That black flame is a \"warning\" against a civilization that went too far.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m251_01",
+  "approved": true,
+  "summary": "Veredito: reencontro alegre e marca de fantoche em Pedro. Linha de risco c4_m251_01_030: todas as palavras capitalizadas, sem artigo nem contração.",
+  "issues": [
+   {
+    "line_id": "c4_m251_01_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' vetado. Sugestão: I can't believe he called us all the way out there for a kidnapping plot... That rat Riche. I'd like to slug him just once.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m251_01_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase dura. Sugestão: He got what was coming to him, believe me.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

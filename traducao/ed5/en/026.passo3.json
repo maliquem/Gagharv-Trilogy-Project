@@ -1,0 +1,335 @@
+[
+ {
+  "scene_id": "c4_m251_02",
+  "approved": true,
+  "summary": "Veredito: acolhida e bis do fantoche claros. Linha de risco c4_m251_02_036: o pedido de Aida para Pedro dar um giro prepara a gag de 251_03_001.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m251_03",
+  "approved": true,
+  "summary": "Veredito: concerto, convite e volta das ruínas na voz certa. Linha de risco c4_m251_03_001: 'You're the one who's supposed to spin' responde ao giro pedido em 251_02_036.",
+  "issues": [
+   {
+    "line_id": "c4_m251_03_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Depois de voltar das ruínas: pergunta sobre o que viram. Sugestão: Was that...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m252_01",
+  "approved": true,
+  "summary": "Veredito: relato de Odessa com autoridade, Sidol formal sem contrações. Linha de risco c4_m252_01_014: mantém que o esconderijo seria uma provação para quem buscasse a pedra.",
+  "issues": [
+   {
+    "line_id": "c4_m252_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Hoh' e 'lying asleep' duros. Sugestão: Oh ho... So you've come looking for that stone, have you? Then it should be sleeping in the ruins underground, sure enough.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m253_02",
+  "approved": true,
+  "summary": "Veredito: vizinhos distintos e aviso de Sharin formal. Linha de risco c4_m253_02_027: a confiança em quem faz música e o motivo da cautela estão completos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m253_03",
+  "approved": true,
+  "summary": "Veredito: crianças soltas e velho Basil rústico. Linha de risco c4_m253_03_036: a ideia de que tocar era treino e nunca diversão está clara no falar rústico.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m253_04",
+  "approved": true,
+  "summary": "Veredito: fofoca e rapazes desconfiados que viram fãs. Linha de risco c4_m253_04_002: separa os que têm pactos dos que só sabem uns dos outros.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m192_01",
+  "approved": true,
+  "summary": "Veredito: enigma das colunas claro. Linha de risco c4_m192_01_008: situa o grupo exatamente sob um pilar, sem adiantar a solução.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m186_01",
+  "approved": true,
+  "summary": "Veredito: descrição do mecanismo fiel. Linha de risco c4_m186_01_004: o golpe que derrubaria o pilar segue como suposição.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m187_01",
+  "approved": true,
+  "summary": "Veredito: tábua de Leone com o texto fixado e suspeita de McBain sem dizer o quê. Linha de risco c4_m187_01_015: repete o verso e corta antes da conclusão.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m187_02",
+  "approved": true,
+  "summary": "Veredito: Froude lê sem pista de mar; versos da estela fixados, um por caixa. Linha de risco c4_m187_02_012: o pensamento fica vago como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m187_03",
+  "approved": true,
+  "summary": "Texto da estela igual ao fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m252_02",
+  "approved": true,
+  "summary": "Veredito: a história do selamento está completa e na ordem. Linha de risco c4_m252_02_021: foi uma parte da própria frequência nociva que auxiliou as obras, e o inglês diz isso.",
+  "issues": [
+   {
+    "line_id": "c4_m252_02_011",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Negativa pede either; さん de Oratorio = Chief Oratorio. Sugestão: Yeah, Chief Oratorio said they hadn't managed to seal all of it away, either.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_02",
+  "approved": true,
+  "summary": "Pedidos de balcão curtos e claros.",
+  "issues": [
+   {
+    "line_id": "c4_m117_02_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: テーブルの上で = negócio à mesa/balcão. Sugestão: Do your business across the table. That's rule one.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_07",
+  "approved": true,
+  "summary": "Veredito: Yuni alegre e azedinha, McBain reticente sobre a casa. Linha de risco c4_m117_07_022: 'sir' marca cliente e revela que ele morava ali.",
+  "issues": [
+   {
+    "line_id": "c4_m117_07_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: よろしくな decalcado. Sugestão: Be good to me next time I drop by.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_09",
+  "approved": true,
+  "summary": "Veredito: falas soltas de mercadores distintas. Linha de risco c4_m117_09_004: estradas e mar bloqueados desde a invasão e mesmo assim o comércio ferve.",
+  "issues": [
+   {
+    "line_id": "c4_m117_09_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase quebrada. Sugestão: A stone... That's not much to go on.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_09_013",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Grafia americana. Sugestão: Though it's been canceled ever since the invasion began.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_10",
+  "approved": true,
+  "summary": "Veredito: confusão do sinete e sede do mercador engraçadas. Linha de risco c4_m117_10_006: 'marble name seal' mostra que não é a pedra.",
+  "issues": [
+   {
+    "line_id": "c4_m117_10_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 椰子の実ビール = palm beer (025). Sugestão: {C13}The merchant tipped back his palm beer.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_11",
+  "approved": true,
+  "summary": "Veredito: antiquária coquete e pista do chefe. Linha de risco c4_m117_11_030: McBain disputa o charme maduro, e a resposta de Forte fecha a gag.",
+  "issues": [
+   {
+    "line_id": "c4_m117_11_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 掘出し物 do chefe = rare find (025). Sugestão: I hear the boss of this bazaar got hold of a \"rare find\" not long ago.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_12",
+  "approved": true,
+  "summary": "Veredito: pregão do vendedor com ritmo. Linha de risco c4_m117_12_016: a brincadeira da pedra dentro da melancia é retirada em 017, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_13",
+  "approved": true,
+  "summary": "Veredito: feirantes e livro emprestado naturais. Linha de risco c4_m117_13_031: manda à moça das antiguidades ao lado, sem parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_14",
+  "approved": true,
+  "summary": "Veredito: tecido de Clanca e engraxate com voz de garoto. Linha de risco c4_m117_14_030: a pena por ele não ter nem o preço ficou clara.",
+  "issues": [
+   {
+    "line_id": "c4_m117_14_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'haven't got' britânico. Sugestão: ...You don't even have {GENT}? You must be having a rough time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_15",
+  "approved": true,
+  "summary": "Veredito: Fulio brinca com Froude e conta do presente. Linha de risco c4_m117_15_011: a troca old man e young man reproduz a provocação de idade sem inventar parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_16",
+  "approved": true,
+  "summary": "Veredito: fórmulas do vidente idênticas e sem explicação. Linha de risco c4_m117_16_022: 'keepers' são os guardiões, sem adiantar quem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_19",
+  "approved": true,
+  "summary": "Veredito: fregueses suspiram e Froude faz propaganda. Linha de risco c4_m117_19_013: o 'plug' dá o chakkari sem gíria moderna.",
+  "issues": [
+   {
+    "line_id": "c4_m117_19_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a fine one' não dá o suspiro. Sugestão: The boss is wonderful, but that new bartender they've hired at the tavern is wonderful, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_03",
+  "approved": true,
+  "summary": "Veredito: notícia e reencontro de velhos amigos com insultos carinhosos. Linha de risco c4_m117_03_025: 'two-bit fiddler' é a forma fixada.",
+  "issues": [
+   {
+    "line_id": "c4_m117_03_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Reticências duplicadas. Sugestão: ...Garton?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_03_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Reticências duplicadas. Sugestão: ...McBain?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_03_030",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 貫禄 é ar de importância, não peso. Sugestão: I'd see you now and then on my tours, but it's been a while, and you've grown into quite the man of importance.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_03_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: And a how-do-you-do to you, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_04",
+  "approved": true,
+  "summary": "Veredito: prisão de Leone e memória de McBain sem revelar além. Linha de risco c4_m117_04_025: o boato de que o prenderam para compor segue como boato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_05",
+  "approved": true,
+  "summary": "Veredito: a graça da polidez do chefe aparece em 015-017. Linha de risco c4_m117_05_016: repete as palavras de 015 para que o estranhamento faça sentido.",
+  "issues": [
+   {
+    "line_id": "c4_m117_05_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 117_04_038. Sugestão: The house where I was born.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_05_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: Funny, when the boss is supposed to be the one in charge.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m250_04",
+  "approved": true,
+  "summary": "Veredito: entrada de Froude e lembrança contida. Linha de risco c4_m250_04_029: Forte começa a adivinhar e a frase fica em aberto.",
+  "issues": [
+   {
+    "line_id": "c4_m250_04_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a certain day... on a night' não fecha. Sugestão: Aye. It was fifty years ago, on a beautiful moonlit night.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_01",
+  "approved": true,
+  "summary": "Veredito: nem o menino nem o rapaz são nomeados e nada denuncia quem são. Linha de risco c4_m249_01_010: a fama do preso é dita sem nome.",
+  "issues": [
+   {
+    "line_id": "c4_m249_01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase dura. Sugestão: So that's the great musician of the hour for you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_02",
+  "approved": true,
+  "summary": "Veredito: conversa calorosa, menino sem cacoetes do velho. Linha de risco c4_m249_02_036: 'a shard of possibility' é a forma fixada.",
+  "issues": [
+   {
+    "line_id": "c4_m249_02_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Aye' é do velho McBain; o rapaz fala leve. Sugestão: Yes.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m249_03",
+  "approved": true,
+  "summary": "Veredito: despedida simples e ordem dos soldados clara. Linha de risco c4_m249_03_009: 'don't let that bigwig beat you' casa com a resposta de 010.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m250_05",
+  "approved": true,
+  "summary": "Veredito: McBain liga o assobio à própria origem sem floreio. Linha de risco c4_m250_05_011: diz que o assobio de Leone foi o começo dele como músico.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m111_04",
+  "approved": true,
+  "summary": "Veredito: alegria contida e provocação sobre moças. Linha de risco c4_m111_04_007: o excesso de cuidado com moças segue como implicância de Froude.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m243_01",
+  "approved": true,
+  "summary": "Veredito: permissão da caverna e próximos passos claros. Linha de risco c4_m243_01_008: a determinação de Aida por Capri fica curta.",
+  "issues": []
+ }
+]
