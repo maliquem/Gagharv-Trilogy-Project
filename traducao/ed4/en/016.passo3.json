@@ -1,0 +1,283 @@
+[
+ {
+  "scene_id": "1_042_TN45000_03",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_03_013, correta porque Davis quer um atalho e o inglês mantém a queixa. Joy continua sem saber de nada.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_03_036",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fala infantil com letras trocadas, difícil de ler; vira gramática de criança. Sugestão: The High Mentor's talk is all done, so we're gonna go stay at the inn in town now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_03_037",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fala infantil com letras trocadas, difícil de ler; vira gramática de criança. Sugestão: The 'venturer mister who guarded us, I wonder if he's still here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_03_038",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fala infantil com letras trocadas, difícil de ler; vira gramática de criança. Sugestão: Y'know, the 'venturer mister, y'know, he keeped Patty safe from the monsters.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_03_039",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Fala infantil com letras trocadas, difícil de ler; vira gramática de criança. Sugestão: Patty told him she'd be his bride for a thank-you, and he said sure, if she still 'members when she's all growed up.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_04",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_04_031, correta porque é Myle falando de si à criança e o inglês diz que ele está ocupado.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_04_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Falta o {N} e o padrão aprovado o mantém. Sugestão: {N}You received {C4}{ITEM586}{C3}.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_04_020",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: あなたがた não diz que são dois. Sugestão: Have you been outside the city? ...Were you all right?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_04_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Nita só tem o erro em \"charm\" e Baldus; r por w foge do padrão. Sugestão: Wow, a han'some mister! Just like a prince in a picture book!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_06",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_06_006, correta porque conserva a imagem da página de história.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_06_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"looks like hard enough work\" não é inglês natural. Sugestão: As if running the convent weren't work enough. Trust Sister Olesia.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_06_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Hauu\" é ruído japonês romanizado. Sugestão: Nnngh... I can't... I don't think I'll make it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_06_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Hauu\" é ruído japonês romanizado. Sugestão: Nnngh... My eyelids are so heavy...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_07",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_07_025, correta porque o gato continua familiar sem explicação.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_042_TN45000_08",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_08_004, correta porque diz que o que excede a própria força não está dentro de si.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_08_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Provérbio torto (\"for the other's sake\"). Sugestão: It is also said that a kindness done to another is never for their sake alone. Whatever form it takes, a good deed is always repaid.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_08_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"catch your feet\" decalca 足を取られる. Sugestão: Take care that you do not lose your footing in the darkness of your heart. No one can fathom how deep it goes.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_08_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"catch your feet\" decalca 足を取られる. Sugestão: Take care that you do not lose your footing in the darkness of your heart. No one can fathom how deep it goes.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_09",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_042_TN45000_09_031, correta porque o narrador diz que o truque é óbvio, como no japonês.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_09_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"To think\" é decalque proibido. Sugestão: I never dreamed there was a transfer gate even in the Sealed Land.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: がんばって antes de partir é boa sorte. Sugestão: Only the last Sacred Treasure to go now. Good luck.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_017",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 entre iguais é o nome puro; \"Master\" é 師匠. Sugestão: The High Priest is behaving himself. Madram must have frightened him very badly.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_024",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 entre iguais é o nome puro. Sugestão: It may not stop Madram.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Erro da Nita igual ao do lote 015. Sugestão: I wanna do the chagic marm!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"pwesto\" é letra trocada fora do padrão da Nita. Sugestão: Hocus pocus, presto!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_09_036",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 導師 é High Mentor (Croire), nunca Preceptor. Sugestão: High Mentor Croire has asked me to tell you that you may make free use of whatever is in the chests downstairs.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_04",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_04_029, correta porque Rone não usa o nome de Shannon.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_05",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_05_034, correta porque mantém o conselho de um dos dois ficar parado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_06",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_06_023, correta porque mantém que Renard era auditor e está implicado.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_06_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"juniors\" decalca 後輩. Sugestão: I hear the apostles of darkness attacked the convent, but the younger girls all came through safe.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_07",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_07_029, correta porque o segredo de Belias continua um talvez.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_08",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_08_019, correta porque El Phildin é separada como terra onde os deuses dormem, sem fato de outro jogo.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_08_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"forgive ... even less\" decalca 許せない. Sugestão: When I think of that, it makes me all the angrier at those Octum worshippers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_15",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_15_022, correta porque mantém o golpe quase fatal e a fraqueza do resto.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_16",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_16_023, correta porque o nome é Ovis, o mesmo de 016_020 e do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_17",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_043_TN46000_17_005, correta porque Baldus divide a própria alma e a confia a Durga.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_039_TN41000_01",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_039_TN41000_01_030, correta porque é o orgulho de quem foi treinado por Gawain.",
+  "issues": [
+   {
+    "line_id": "1_039_TN41000_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"NUOOOOOH\" é grito japonês romanizado. Sugestão: {G}GRAAAAAH!{P}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_02",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_039_TN41000_02_021, correta porque o comentário sobre o velho fica inteiro, com Gawain presente.",
+  "issues": [
+   {
+    "line_id": "1_039_TN41000_02_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"about to ... at last\" repetido. Sugestão: So the final battle is about to begin...!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_03",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_039_TN41000_03_023, correta porque mantém o contraste entre o sofrimento e o lucro do pai.",
+  "issues": [
+   {
+    "line_id": "1_039_TN41000_03_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"this child\" decalca この子. Sugestão: The warrior monks told us to stay indoors as much as we can, but he just can't keep still...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_04",
+  "approved": true,
+  "summary": "Vozes, nomes e fatos conferidos com o japonês. Linha mais arriscada: 1_039_TN41000_04_024, correta porque o caminho está na ordem: escada, rua de cima, oeste.",
+  "issues": [
+   {
+    "line_id": "1_039_TN41000_04_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I have it perfectly\" não é inglês. Sugestão: Leave it to me. I have it down perfectly!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_039_TN41000_04_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I have it perfectly\" não é inglês. Sugestão: Leave it to me. I have it down perfectly!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

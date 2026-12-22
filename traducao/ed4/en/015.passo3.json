@@ -1,0 +1,353 @@
+[
+ {
+  "scene_id": "1_043_TN46000_10",
+  "approved": true,
+  "summary": "Fiel; 1_043_TN46000_10_030 é a mais arriscada: \"he\" para o あの人 (Gawain) e \"safe\" mantém a falsa esperança; Carion não revela nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_068_TN28010_08",
+  "approved": true,
+  "summary": "Lição e voz da Eleanor sem contrações; 1_068_TN28010_08_019 é a mais arriscada e \"for it\" mantém que o arrependimento é a causa da bondade.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_08_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 育ててくれた人 sem gênero; aprovado (1_055) usa \"the person who raised me\". Sugestão: That's something the person who raised me used to say.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_01",
+  "approved": true,
+  "summary": "Vozes distintas por bloco; 2_086_TN37005_01_015 é a mais arriscada e \"never get up empty-handed\" conserva o provérbio do Garcia.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida do 013 com outro inglês. Sugestão: Hey now, you can't come back here. Go round to the front of the counter.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_02",
+  "approved": true,
+  "summary": "Recrutas formal e casual; 2_086_TN37005_02_010 é a mais arriscada e \"guessed wrong\" diz a expectativa frustrada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_11",
+  "approved": true,
+  "summary": "Tom amargo mantido; 1_043_TN46000_11_016 é a mais arriscada e a frase quebrada sobre Aimel e Myle fica inacabada como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_068_TN28010_09",
+  "approved": true,
+  "summary": "Entrada de Rael no padrão; 1_068_TN28010_09_010 é a mais arriscada e \"counting on you\" é o que se diz na hora.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_09_013",
+    "kind": "addition",
+    "detail": "CORRIGIDO: Okay proibido e \"Forward, march!\" não está no japonês. Sugestão: Then it's off to Gear! Let's go!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_03",
+  "approved": true,
+  "summary": "Jamaney espalhafatoso sem piada acrescentada; 2_086_TN37005_03_025 é a mais arriscada: \"pass him on to me\" diz que Avin recusa a bola.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_03_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"this person\" decalca o japonês. Sugestão: Lucias, do you know him?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_329_RD29205_01",
+  "approved": true,
+  "summary": "Borgade cortês até 2_329_RD29205_01_031; Lutice não é nomeada antes de Avin; 2_329_RD29205_01_018 é a mais arriscada e \"elder brother\" está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_12",
+  "approved": true,
+  "summary": "Lutice contida e Avin ríspido; 1_043_TN46000_12_028 é a mais arriscada e deixa a morte de Myle sem dizer.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_12_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"That boy\" decalca あの子 (é o irmão dela). Sugestão: Someone tried to kill him because of me. How could I possibly face him now?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_01",
+  "approved": true,
+  "summary": "Curta e correta. Linha conferida: 1_068_TN28010_01_002, correta porque segue o japonês e o padrão.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_01_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Okay proibido. Sugestão: All right...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_13",
+  "approved": true,
+  "summary": "Sem palavra de amor acrescentada; 1_043_TN46000_13_007 é a mais arriscada: devolver as palavras dele é o que 1_043_TN46000_13_008 explica.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_086_TN37005_04",
+  "approved": true,
+  "summary": "Chilique fiel; 2_086_TN37005_04_002 é a mais arriscada e \"old geezer\" é o ジジイ.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_329_RD29205_02",
+  "approved": true,
+  "summary": "Urgência e depois solenidade; 2_329_RD29205_02_003 é a mais arriscada e \"no title\" explica o 呼び捨て em inglês natural.",
+  "issues": [
+   {
+    "line_id": "2_329_RD29205_02_038",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ああ de assentimento; \"Ah...\" soa surpresa. Sugestão: Yeah...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_14",
+  "approved": true,
+  "summary": "Sussurros entre parênteses mantidos; 1_043_TN46000_14_036 é a mais arriscada: Avin desiste da visita para não culpar Lutice.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_14_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"even I can't\" troca a ênfase: ele quer acreditar e não consegue. Sugestão: I want to believe it, and I still can't...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_14_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"hopes betrayed\" tem cara de tradução. Sugestão: I'm scared... of having my hopes crushed.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_05",
+  "approved": true,
+  "summary": "Comédia igual à cópia 2_088; 2_086_TN37005_05_028 é a mais arriscada e \"your model\" diz a troca proposta.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_05_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: なんだ é \"então é isso\", não \"What the...\". Sugestão: So that's it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_05_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Anyway what?\" não se entende. Sugestão: Not you too. 'Anyway' what?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_05_034",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ガーン é choque, ninguém se machucou. Sugestão: {G}Gaaah!!!{P}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_06",
+  "approved": true,
+  "summary": "Frases fixas respeitadas; 2_086_TN37005_06_008 é a mais arriscada: \"don't blame me\" é o aviso de あたしは知らないよ.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_196_RD21005_01",
+  "approved": true,
+  "summary": "Placa no formato. Linha conferida: 2_196_RD21005_01_001, correta porque segue o japonês e o padrão.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_042_TN45000_13",
+  "approved": true,
+  "summary": "Nita com um só erro infantil, legível; 1_042_TN45000_13_004 é a mais arriscada e a correção em 1_042_TN45000_13_005 explica a palavra.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_13_004",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: Just a little bit. Show Mommy the chagic marm, too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_005",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: ...It's not a chagic marm, it's a magic charm...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_006",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: A chagic marm?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_007",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: A ma-gic charm.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_009",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: Do the chagic marm!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_013",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: {G}Waaah, no, the chagic marm!!{P}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_022",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"charn\" não se lê como erro de criança; a troca de sons (como おじまない) lê-se e tem graça. Sugestão: The chagic marm, the chagic marm!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_042_TN45000_13_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Frase cortada terminada em vírgula. Sugestão: And I have to keep watch over him, so I--",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_19",
+  "approved": true,
+  "summary": "Madram seco, nada revelado; 1_040_TN42000_19_029 é a mais arriscada e fica vago sobre o passado dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_088_TN37105_01",
+  "approved": true,
+  "summary": "Igual à outra cópia onde o japonês é igual; 2_088_TN37105_01_028 é a mais arriscada, pedido diferente mantido.",
+  "issues": [
+   {
+    "line_id": "2_088_TN37105_01_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: なんだ é \"então é isso\", não \"What the...\". Sugestão: So that's it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_088_TN37105_01_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Anyway what?\" não se entende. Sugestão: Not you too. 'Anyway' what?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_088_TN37105_01_034",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ガーン é choque, ninguém se machucou. Sugestão: {G}Gaaah!!!{P}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_088_TN37105_02",
+  "approved": true,
+  "summary": "Mesmo inglês da outra cópia; 2_088_TN37105_02_008 é a mais arriscada e é aviso, não ignorância.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_065_TN28000_04",
+  "approved": true,
+  "summary": "Fatima e o alerta sobre Gear batem com 1_068; 1_065_TN28000_04_029 é a mais arriscada: quem feriu o garoto fugiu.",
+  "issues": [
+   {
+    "line_id": "1_065_TN28000_04_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Teach\" é gíria; 先生 aqui é Miss Eleanor. Sugestão: Come on, Miss Eleanor, you're way too honest...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_085_TN36005_01",
+  "approved": true,
+  "summary": "Partida e alarme claros; 2_085_TN36005_01_019 é a mais arriscada e retoma o あったどころ com a repetição da pergunta.",
+  "issues": [
+   {
+    "line_id": "2_085_TN36005_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de ご配慮ね. Sugestão: That's High Mentor Croire's doing. How thoughtful of him.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_085_TN36005_01_026",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"those two\" confunde quem; Douglas está ouvindo. Sugestão: I'd like at least one of our two veterans to stay behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_042_TN45000_01",
+  "approved": true,
+  "summary": "Aeolia polida, moça sem nome; 1_042_TN45000_01_007 é a mais arriscada: \"they\" não revela quem o idoso procurava.",
+  "issues": [
+   {
+    "line_id": "1_042_TN45000_01_022",
+    "kind": "addition",
+    "detail": "CORRIGIDO: Reticências que o japonês não tem. Sugestão: My name is Sister Aeolia. I serve as a guide here at the Grand Basilica.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_085_TN36005_02",
+  "approved": true,
+  "summary": "Aposta na ordem certa (Douglas fica, Lucias vai); 2_085_TN36005_02_008 é a mais arriscada e está certa.",
+  "issues": [
+   {
+    "line_id": "2_085_TN36005_02_028",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida do 013 com outro inglês. Sugestão: Ngh... you've got me there.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_085_TN36005_02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"picked that bet\" não é inglês. Sugestão: Argh, blast it! I never should've sprung that bet on you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_294_RD26105_01",
+  "approved": true,
+  "summary": "Mensagens de sistema no padrão aprovado. Linha conferida: 2_294_RD26105_01_003, correta porque segue o japonês e o padrão.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_042_TN45000_02",
+  "approved": true,
+  "summary": "Ronald prolixo e Lao caseira; 1_042_TN45000_02_016 é a mais arriscada: segunda visita, a primeira na lua de mel.",
+  "issues": []
+ }
+]

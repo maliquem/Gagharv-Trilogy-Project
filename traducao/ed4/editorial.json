@@ -4571,6 +4571,16 @@
    "origin_scene_id": "3_307_EP00005_01",
    "canonical_en": "'Paradise of the Gods' / 'That which opens the way to hope.'",
    "notes": "Elysion is 'Paradise of the Gods' in the ancient tongue; the new name is Esperancer, whose meaning is asked in 3_307_EP00005_01_031 and answered only in the picture CHR 645: 『希望を拓くもの』という意味です, 'It means \"that which opens the way to hope.\"' ed3 (c8_107_ev_015) calls it 'a sword whose name means hope': keep the word 'hope' in both."
+  },
+  {
+   "id": "cb_ojimanai",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "おじまない"
+   ],
+   "origin_scene_id": "1_042_TN45000_13",
+   "canonical_en": "chagic marm",
+   "notes": "Little Nita swaps the sounds of おまじない (magic charm). Whoever corrects her says \"a magic charm\"."
   }
  ],
  "glossary": [
