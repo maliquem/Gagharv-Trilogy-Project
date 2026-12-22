@@ -10863,6 +10863,17 @@
    "origin_scene_id": "c1_m004_06",
    "canonical_en": "the opera 'The People of the Deep'",
    "notes": "Title of Leone's opera. Same words as the people themselves."
+  },
+  {
+   "id": "cb_hetappi",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "へたっぴ",
+    "ヘタっぴ"
+   ],
+   "origin_scene_id": "c0_m024_02",
+   "canonical_en": "Amateur",
+   "notes": "McBain's fond insult for Forte, about the trumpet and about fishing, thrown back and forth and later used by children about bad performers: \"Amateur.\", drawn out \"Amateuuur!\". The pier quarrel starts because Forte is practicing the trumpet and scares the fish. ヘタ / ヘタクソ nearby: \"I'm an amateur\", \"lousy\"."
   }
  ],
  "glossary": [
@@ -21206,6 +21217,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "独奏会",
+   "aliases": [],
+   "en": "recital",
+   "category": "concept",
+   "notes": "ed5; termo"
+  },
+  {
    "source": "狼爪グローブ",
    "aliases": [],
    "en": "Wolf Claw Gloves",
@@ -22387,6 +22405,13 @@
    "en": "Red Tribe",
    "category": "faction",
    "notes": "povo; ed4,ed5"
+  },
+  {
+   "source": "赤墨",
+   "aliases": [],
+   "en": "red ink",
+   "category": "concept",
+   "notes": "ed5; termo"
   },
   {
    "source": "跳ねりす",

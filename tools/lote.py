@@ -210,6 +210,18 @@ def carrega(j, lote):
     return J, d, cenas, {x["id"]: (c, x) for c in cenas for x in J.cenas[c]}
 
 
+def placa(ja, en):
+    """Placa de estrada: "West: Baloa, 603 milo" por linha. No original a direção vale para as linhas recuadas abaixo; o recuo se perde no inglês, então ela se repete."""
+    if not re.search(r"(^|[\]}\s])[東西南北][\s・:：]", ja) or not re.search(r"[\d０-９]\s*ミロ", ja): return en
+    out, dire = [], ""
+    for l in en.split("{N}"):
+        m = re.fullmatch(r"((?:\{\w+\})*)\s*(?:(North|South|East|West)\b[:\s]*)?(.*?)(?:[,\s]+([\d,]+) milo)?((?:\{\w+\})*)\s*", l)
+        tag, d, nome, n, fim = m.groups()
+        dire = d or dire
+        out.append(f"{tag}{dire}: {nome}{f', {n} milo' if n else ''}{fim}" if nome and dire and (d or n) else l)
+    return "{N}".join(out)
+
+
 def confere(j, lote, passo):
     J, d, cenas, ids = carrega(j, lote)
     if passo == "2":
@@ -221,6 +233,7 @@ def confere(j, lote, passo):
             er, av = confere_ingles(abre(x)[3], t[i], J.limite(x))
             if "{P}" not in x["source"] and re.search(r"[\w',]\{P\}", t[i]): avisos.append(f"{i}: balão trocado no meio da frase; enxugar para caber num só ou trocar em fim de frase: {t[i]}")
             if re.search(r"\{N\} +\S", t[i]) and not re.search(r"\{N\} +\S", x["source"]): e.append(f"{i}: espaço depois de {{N}} que o original não tem: {t[i]}")
+            if placa(x["source"], t[i]) != t[i]: e.append(f"{i}: placa de estrada, escrever assim: {placa(x['source'], t[i])}")
             r = J.rot.get(abre(x)[3].strip())
             if lote[0] == "U" and r and J.limite(x) and t[i].strip() != r: e.append(f"{i}: rótulo curto obrigatório: {r}")
             for m in av: (e if lote[0] == "U" and m.startswith("ocupa") else avisos).append(f"{i}: {m}")
@@ -390,6 +403,9 @@ def teste():
     lim = lambda n: J.limite({"notes": n})
     assert lim("cat=item | nome") == [20, 1] and lim("cat=item | descrição") == [39, 1] and lim("cat=nome | max_bytes=10") == [10, 1] and lim("cat=item | max_bytes=9") == [9, 1]
     assert abre({"source": "[ルカ]を追え", "speaker": "マイル"})[3] == "[ルカ]を追え"
+    z = "{C14}Clanca{N}{C13}East: Pinsel, 268 milo{N}East: Fagott, 580 milo"
+    assert placa("{C14}クランカ{N}{C13}東　ピンゼル　　268 ミロ{N}　　ファゴット　580 ミロ", "{C14}Clanca{N}{C13}East  Pinsel  268 milo{N}Fagott  580 milo") == z
+    assert placa("東　あ　1 ミロ", z) == z and placa("あと985ミロ。", "Another 985 milo.") == "Another 985 milo."
     print("ok")
 
 

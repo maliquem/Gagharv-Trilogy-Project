@@ -1,0 +1,916 @@
+[
+ {
+  "scene_id": "1_179_RD12200_01",
+  "summary": "The party meets Dr. Bandol gathering herbs; she treated Meefa. She declines an escort and, alone, regrets not finding one flower.",
+  "tone_profile": "warm, breezy reunion",
+  "beats": [
+   {
+    "start_line_id": "1_179_RD12200_01_001",
+    "end_line_id": "1_179_RD12200_01_040",
+    "mood": "warm, breezy reunion",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Bandol is a woman, modest and self-reliant",
+   "Her defense is pressing nerve points",
+   "The flower she wants is not explained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_179_RD12200_01_019",
+    "resolved_subject": "Meefa had the arrow wound; the doctor treated her",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "gratitude",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_179_RD12200_01_036",
+    "resolved_subject": "Bandol",
+    "addressee": "herself",
+    "register_level": "private",
+    "idiom_or_pun": "",
+    "subtext": "the unnamed flower matters deeply",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_18",
+  "summary": "After the Gear trouble Rael and Eleanor see the boys off, worried about Luca; Josie delivers a letter she says is from Aimel.",
+  "tone_profile": "gentle, then a jolt",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_18_001",
+    "end_line_id": "1_025_TN24000_18_032",
+    "mood": "gentle, then a jolt",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Rael wants both to stay with Luca and to go; Eleanor sends him to school",
+   "Josie says the letter is from a girl named Aimel; nothing says it is false"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_18_001",
+    "resolved_subject": "Luca should help",
+    "addressee": "Luca",
+    "register_level": "boyish",
+    "idiom_or_pun": "",
+    "subtext": "Luca is not responding",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_18_012",
+    "resolved_subject": "Rael",
+    "addressee": "Rael",
+    "register_level": "soft scolding",
+    "idiom_or_pun": "",
+    "subtext": "he is using the confusion to skip school",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_18_023",
+    "resolved_subject": "Avin and Myle",
+    "addressee": "the boys",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "onii-chan is not kinship",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_178_RD12100_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system",
+  "beats": [
+   {
+    "start_line_id": "1_178_RD12100_01_001",
+    "end_line_id": "1_178_RD12100_01_003",
+    "mood": "neutral system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Item codes stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_180_RD12300_01",
+  "summary": "Road sign to Golda Cave.",
+  "tone_profile": "neutral sign",
+  "beats": [
+   {
+    "start_line_id": "1_180_RD12300_01_001",
+    "end_line_id": "1_180_RD12300_01_001",
+    "mood": "neutral sign",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "East, 167 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_290_CV03100_01",
+  "summary": "In Golda Cave the party hears frightened Meefa cries and searches. Chest messages follow.",
+  "tone_profile": "hushed concern",
+  "beats": [
+   {
+    "start_line_id": "1_290_CV03100_01_001",
+    "end_line_id": "1_290_CV03100_01_010",
+    "mood": "hushed concern",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The cave is damp but smells fresh",
+   "The cries sound scared"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_291_CV03200_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system",
+  "beats": [
+   {
+    "start_line_id": "1_291_CV03200_01_001",
+    "end_line_id": "1_291_CV03200_01_008",
+    "mood": "neutral system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Item and number codes stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_027_RD17000_01",
+  "summary": "A leftover jump menu and a signpost; Avin asks Eleanor about the Daughter of Durga; she guesses it concerns Aimel. Rael wants to come, is told to finish his studies, and they part.",
+  "tone_profile": "serious question inside a warm farewell",
+  "beats": [
+   {
+    "start_line_id": "1_027_RD17000_01_001",
+    "end_line_id": "1_027_RD17000_01_038",
+    "mood": "serious question inside a warm farewell",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Avin never says Aimel is the Daughter; he only nods",
+   "Durga is mother of spirits and keeper of the netherworld; Baldus sealed Octum in its deepest layer",
+   "Rael's promise is man to man"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_027_RD17000_01_025",
+    "resolved_subject": "Aimel, who vanished from the Temple of Ice, may be the Daughter",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "unfinished guess",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_027_RD17000_01_031",
+    "resolved_subject": "Rael finishes school first",
+    "addressee": "Rael",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "kind refusal",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_203_CV03000_01",
+  "summary": "The party drives monsters off the Meefa; Alchem asks them home, but they choose to go to New Bornn and clean the air. Avin then recalls that at the convent they learned about Aimel.",
+  "tone_profile": "tension, then ticklish joy",
+  "beats": [
+   {
+    "start_line_id": "1_203_CV03000_01_001",
+    "end_line_id": "1_203_CV03000_01_034",
+    "mood": "tension, then ticklish joy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The Meefa insist on helping New Bornn",
+   "Lines 33-34 are Avin looking back in the past tense"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_203_CV03000_01_013",
+    "resolved_subject": "you are safe now",
+    "addressee": "Meefa",
+    "register_level": "tender",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_203_CV03000_01_033",
+    "resolved_subject": "Avin and the others",
+    "addressee": "listener",
+    "register_level": "retrospective",
+    "idiom_or_pun": "",
+    "subtext": "voice-over",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_01",
+  "summary": "The Gear gatekeeper's separate lines before and after the factory attack.",
+  "tone_profile": "easygoing guard talk",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_01_001",
+    "end_line_id": "1_025_TN24000_01_038",
+    "mood": "easygoing guard talk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The sailor's name is forgotten: Robert, Paul are wrong guesses",
+   "The masked men and the Granny Lao impostor stay unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_01_010",
+    "resolved_subject": "people",
+    "addressee": "the party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fixed saying",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_01_012",
+    "resolved_subject": "the culprit",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "half-remembered",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_027_RD17000_02",
+  "summary": "Narration closes the Gear chapter; Max, a baby-faced adventurer guarding the College, asks about the Shamshir raid. Signposts.",
+  "tone_profile": "storybook narration, then light banter",
+  "beats": [
+   {
+    "start_line_id": "1_027_RD17000_02_001",
+    "end_line_id": "1_027_RD17000_02_040",
+    "mood": "storybook narration, then light banter",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Max hates 'baby face' yet calls himself Baby-Face Max",
+   "The puzzle of Gear is still unsolved"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_027_RD17000_02_029",
+    "resolved_subject": "Max",
+    "addressee": "Eleanor",
+    "register_level": "boastful polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_027_RD17000_02_034",
+    "resolved_subject": "Max",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "guess about his age",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_02",
+  "summary": "Little Josie worries about Merle, a stuffed rabbit, asks the boys to play, praises Aimel, and complains of being lonely.",
+  "tone_profile": "childlike, sweet, lonely",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_02_001",
+    "end_line_id": "1_025_TN24000_02_025",
+    "mood": "childlike, sweet, lonely",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Merle is revealed to be a stuffed rabbit only at line 8",
+   "Josie saw a black-haired girl she calls Aimel",
+   "She is the only child she knows in Gear; Luca is too busy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_02_009",
+    "resolved_subject": "Josie",
+    "addressee": "Baldus",
+    "register_level": "toddler prayer",
+    "idiom_or_pun": "",
+    "subtext": "kana spelling of the god's name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_02_015",
+    "resolved_subject": "Avin met her",
+    "addressee": "Josie",
+    "register_level": "hesitant",
+    "idiom_or_pun": "",
+    "subtext": "he holds back what happened",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_027_RD17000_03",
+  "summary": "Wrong-way warnings from different companions.",
+  "tone_profile": "light nagging",
+  "beats": [
+   {
+    "start_line_id": "1_027_RD17000_03_001",
+    "end_line_id": "1_027_RD17000_03_009",
+    "mood": "light nagging",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Each line stands alone with its direction"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_204_RD32000_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system",
+  "beats": [
+   {
+    "start_line_id": "1_204_RD32000_01_001",
+    "end_line_id": "1_204_RD32000_01_002",
+    "mood": "neutral system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Codes stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_283_RD32100_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system",
+  "beats": [
+   {
+    "start_line_id": "1_283_RD32100_01_001",
+    "end_line_id": "1_283_RD32100_01_006",
+    "mood": "neutral system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Codes stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_025_TN24000_06",
+  "summary": "Engineer Dalton and Eleanor discuss the wrecked furnace, misuse of magic and machines, Luca's talent and teaching.",
+  "tone_profile": "thoughtful, with Rael's cheek",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_06_001",
+    "end_line_id": "1_025_TN24000_06_040",
+    "mood": "thoughtful, with Rael's cheek",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Eleanor's motto is repeated exactly by Dalton",
+   "Machines are new: Avin does not know the word",
+   "Fatima summoned the monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_06_017",
+    "resolved_subject": "Eleanor failed to teach Rael the spirit of magic",
+    "addressee": "Dalton",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "she blames herself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_06_032",
+    "resolved_subject": "the excellent researchers",
+    "addressee": "Dalton",
+    "register_level": "muttered",
+    "idiom_or_pun": "",
+    "subtext": "Rael doubts it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_028_CH16000_01",
+  "summary": "On the road a well-dressed man and a young sailor ask about Gear and hurry there. Separate wrong-way warnings follow.",
+  "tone_profile": "courteous first meeting",
+  "beats": [
+   {
+    "start_line_id": "1_028_CH16000_01_001",
+    "end_line_id": "1_028_CH16000_01_028",
+    "mood": "courteous first meeting",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Neither stranger is named in the meeting",
+   "The sailor wanted ship parts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_028_CH16000_01_010",
+    "resolved_subject": "the factory",
+    "addressee": "strangers",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_028_CH16000_01_024",
+    "resolved_subject": "Aimel would be left behind",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "warning",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_12",
+  "summary": "Townswomen chat with the Baron and Aimel; later Avin and Myle arrive in Baloa, search, and run to help Louie against monsters.",
+  "tone_profile": "seaside warmth, hope and worry",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_12_001",
+    "end_line_id": "1_030_TN33000_12_040",
+    "mood": "seaside warmth, hope and worry",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Avin has not yet found Aimel",
+   "The sea smell feels nostalgic to Myle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_12_005",
+    "resolved_subject": "Aimel",
+    "addressee": "Clone",
+    "register_level": "shy polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_12_027",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "cheering him up",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_01",
+  "summary": "Tavern states: raid and mine alarms, the Baron's rum, Aimel introducing her brother, sardines as thanks, rum pitch.",
+  "tone_profile": "hearty and comic",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_01_001",
+    "end_line_id": "1_030_TN33000_01_037",
+    "mood": "hearty and comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Rum makes the Baron roar",
+   "Sardines are a free gift of thanks"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_01_009",
+    "resolved_subject": "the Baron drinks",
+    "addressee": "-",
+    "register_level": "sound effect",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_01_029",
+    "resolved_subject": "barkeep",
+    "addressee": "Baron",
+    "register_level": "respectful",
+    "idiom_or_pun": "",
+    "subtext": "heaven would punish him for charging",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_01",
+  "summary": "Olesia asks them to tell High Priest Abaris what they saw; Shuna eavesdrops, rages, apologizes and praises Aimel's description of Avin.",
+  "tone_profile": "grave, then comic",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_01_001",
+    "end_line_id": "1_057_TN15010_01_035",
+    "mood": "grave, then comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Olesia has plans of her own if Abaris does not mend",
+   "Aimel left a month ago with no clue"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_01_011",
+    "resolved_subject": "Abaris",
+    "addressee": "Myle and Olesia",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "he doubts the man will listen",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_01_022",
+    "resolved_subject": "Shuna",
+    "addressee": "Avin",
+    "register_level": "whisper",
+    "idiom_or_pun": "",
+    "subtext": "secret offer",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_01_035",
+    "resolved_subject": "what Aimel told Shuna",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_02",
+  "summary": "Miners and Lytton talk about the silver mine, the Baron, and Gear.",
+  "tone_profile": "townsfolk talk",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_02_001",
+    "end_line_id": "1_030_TN33000_02_025",
+    "mood": "townsfolk talk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The mine funds the royal house with the gem quarry",
+   "Lytton praises the Baron"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_02_023",
+    "resolved_subject": "looks are irrelevant",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_03",
+  "summary": "Cornell admires Aimel and Avin bristles; youths ask for weapon training; Ose brings alarms and grumbles about marriage.",
+  "tone_profile": "light comedy amid alarm",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_03_001",
+    "end_line_id": "1_030_TN33000_03_029",
+    "mood": "light comedy amid alarm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Cornell wants to befriend Avin because of Aimel",
+   "The would-be poet is like that with all cute girls",
+   "Ose's parents push him to marry"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_03_008",
+    "resolved_subject": "Avin and Cornell",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_03_028",
+    "resolved_subject": "Ose's parents",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_04",
+  "summary": "Louie idolizes the Baron; Old Benea wants a bride for her son and Avin objects to Aimel marrying.",
+  "tone_profile": "cute and comic",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_04_001",
+    "end_line_id": "1_030_TN33000_04_035",
+    "mood": "cute and comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The Baron gives Louie the job of guarding mother and brother",
+   "Avin's protest is that it is too soon"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_04_028",
+    "resolved_subject": "the old woman is joking",
+    "addressee": "Avin",
+    "register_level": "sisterly",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_05",
+  "summary": "Old Yato longs for grandchildren; little Demish chatters about hide-and-seek with the Baron and Aimel.",
+  "tone_profile": "simple and gentle",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_05_001",
+    "end_line_id": "1_030_TN33000_05_029",
+    "mood": "simple and gentle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Demish's brother is Louie",
+   "Demish played hide-and-seek with Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_05_008",
+    "resolved_subject": "a frightening woman led bearded men",
+    "addressee": "the Baron",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_05_021",
+    "resolved_subject": "Demish and his brother",
+    "addressee": "Baron",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_06",
+  "summary": "Cherry and family; sibling banter; she urges the Baron to have children. Soldiers hold the line for a Highness.",
+  "tone_profile": "warm banter, then brisk",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_06_001",
+    "end_line_id": "1_030_TN33000_06_036",
+    "mood": "warm banter, then brisk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Aimel teases Avin about wanting brothers",
+   "Myle calls Avin the unruly little brother",
+   "Soldiers tell Your Highness to chase Fatima"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_06_010",
+    "resolved_subject": "Avin is the little brother",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_06_032",
+    "resolved_subject": "we take over here",
+    "addressee": "His or Her Highness",
+    "register_level": "military",
+    "idiom_or_pun": "",
+    "subtext": "gender unsaid",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_08",
+  "summary": "Guildmaster talks with the Baron and with Avin and Myle; spell message; shopkeeper refuses service behind the counter.",
+  "tone_profile": "businesslike and friendly",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_08_001",
+    "end_line_id": "1_030_TN33000_08_040",
+    "mood": "businesslike and friendly",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The boys are known as a promising rookie pair",
+   "The guildmaster drops the job because they are searching"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_08_004",
+    "resolved_subject": "Guildmaster",
+    "addressee": "Baron",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_030_TN33000_08_027",
+    "resolved_subject": "Avin's sister",
+    "addressee": "Guildmaster",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_15",
+  "summary": "Avin recalls reuniting with Aimel; then direction prompts and a sign.",
+  "tone_profile": "fond memory",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_15_001",
+    "end_line_id": "1_030_TN33000_15_015",
+    "mood": "fond memory",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Avin admits he was very happy under the sulking",
+   "Fatima threatens to take Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_15_004",
+    "resolved_subject": "Myle and Aimel",
+    "addressee": "listener",
+    "register_level": "retrospective",
+    "idiom_or_pun": "",
+    "subtext": "they joked about him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_09",
+  "summary": "Cornell guards the Baron's house; Conrod brings the boys home, introduces Teresa and names a young guest, Aimel. A girl's voice calls her brother.",
+  "tone_profile": "polite calm breaking into shock",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_09_001",
+    "end_line_id": "1_031_TN34000_09_038",
+    "mood": "polite calm breaking into shock",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Nothing before line 34 hints the guest is Aimel",
+   "The voice is not named",
+   "A suspicious man has been prowling"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_09_021",
+    "resolved_subject": "Teresa",
+    "addressee": "Conrod",
+    "register_level": "wifely",
+    "idiom_or_pun": "",
+    "subtext": "anata",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_031_TN34000_09_036",
+    "resolved_subject": "the girl",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "onii-chan rendered as his name per the Bible",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_031_TN34000_09_038",
+    "resolved_subject": "the Baron",
+    "addressee": "himself",
+    "register_level": "surprised",
+    "idiom_or_pun": "",
+    "subtext": "why she calls him so",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_10",
+  "summary": "Avin and Aimel reunite after eight years; narration; Avin introduces Myle, who teases; the Baron invites them to stay.",
+  "tone_profile": "restrained emotion, then teasing",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_10_001",
+    "end_line_id": "1_031_TN34000_10_036",
+    "mood": "restrained emotion, then teasing",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Over eight years since the Cathedral fell",
+   "Myle's compliment is a harmless tease: cute",
+   "Avin's final reply begins a refusal left unfinished"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_10_007",
+    "resolved_subject": "you",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "fear he forgot",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_031_TN34000_10_024",
+    "resolved_subject": "Avin's boasts",
+    "addressee": "Aimel",
+    "register_level": "quoting",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_031_TN34000_10_036",
+    "resolved_subject": "Avin",
+    "addressee": "Baron",
+    "register_level": "hesitant",
+    "idiom_or_pun": "",
+    "subtext": "about to explain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

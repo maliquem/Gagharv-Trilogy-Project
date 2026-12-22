@@ -1,0 +1,199 @@
+[
+ {
+  "scene_id": "1_031_TN34000_11",
+  "approved": true,
+  "summary": "Plano e passeio. A mais arriscada é 1_031_TN34000_11_026: \"wasted as Avin's little sister\" mantém a brincadeira de もったいない.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_12",
+  "approved": true,
+  "summary": "Confissão de Aimel. A mais arriscada é 1_031_TN34000_12_025: \"Body of Baldus\" forma par com \"Head of Baldus\" já usado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_13",
+  "approved": true,
+  "summary": "Promessa e manhã seguinte. A mais arriscada é 1_031_TN34000_13_004: não é favor, é vontade dele, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_032_TN35000_01",
+  "approved": true,
+  "summary": "Passeio no píer. A mais arriscada é 1_032_TN35000_01_033: a queda no mar fica só implícita na queixa de Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_07",
+  "approved": true,
+  "summary": "Relatório e brincadeiras. A mais arriscada é 1_030_TN33000_07_026: \"big brother's barging in\" é provocação sobre a irmã, sem romance entre irmãos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_09",
+  "approved": true,
+  "summary": "Lojas e mercador. A mais arriscada é 1_030_TN33000_09_025: a tautologia agora é legível e Avin a repete.",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_09_025",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: あるものなら何でもある é promessa vazia; \"If I've got it, I've got it all\" não se entende. Sugestão: Hey there, welcome! If it's in stock, I've got it! Come on, buy, buy!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_030_TN33000_09_026",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Eco da tautologia do mercador. Sugestão: If it's in stock, you've got it... Well, yeah. That's kind of obvious.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_10",
+  "approved": true,
+  "summary": "Itens-piada com os nomes aprovados. A mais arriscada é 1_030_TN33000_10_010: \"natural airhead\" casa com o nome do cajado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_11",
+  "approved": true,
+  "summary": "Brincos. A mais arriscada é 1_030_TN33000_11_011: usa a frase fixada \"We'll meet again. I know we will.\"",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_11_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"be hanged to you\" é arcaísmo britânico, fora do tom. Sugestão: ...All right, I'll knock the price down, way down. A hundred percent off! Take 'em, darn it all!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_13",
+  "approved": true,
+  "summary": "Capangas e canal. A mais arriscada é 1_030_TN33000_13_013: \"too late\" não explica o plano.",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_13_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Aqui なんだと responde a uma fala, não a um ato; a forma reaproveitada \"You did what!?\" erra o sentido. Sugestão: What did you say!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_02",
+  "approved": true,
+  "summary": "Freiras separadas. A mais arriscada é 1_057_TN15010_02_028: 業の深い vira \"deeply sinful\" sem termo de outra religião.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_14",
+  "approved": true,
+  "summary": "Shannon entreouve. A mais arriscada é 1_030_TN33000_14_013: \"Lord My--\" reproduz o nome cortado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_01",
+  "approved": true,
+  "summary": "Calamus. A mais arriscada é 1_031_TN34000_01_031: frase de inspiração idêntica à fixada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_02",
+  "approved": true,
+  "summary": "Jamaney e despedida. A mais arriscada é 1_031_TN34000_02_010: o desinteresse ao ouvir da esposa fica sem piada acrescentada.",
+  "issues": [
+   {
+    "line_id": "1_031_TN34000_02_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo slogan de Jamaney já aprovado em 1_025_TN24000_10_023. Sugestão: Be sure to give it a read. A guaranteed million-seller!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_031_TN34000_02_029",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo slogan de Jamaney já aprovado em 1_025_TN24000_10_023. Sugestão: Be sure to give it a read. A guaranteed million-seller!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_04",
+  "approved": true,
+  "summary": "Roland. A mais arriscada é 1_031_TN34000_04_024: \"Her name's Roland\" mantém a peça com o nome do poeta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_05",
+  "approved": true,
+  "summary": "Taverna. A mais arriscada é 1_031_TN34000_05_024: \"matches\" deixa o jogo de Thomas tão vago quanto 勝負事.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_06",
+  "approved": true,
+  "summary": "Sala de espera. A mais arriscada é 1_031_TN34000_06_003: おねーちゃん de criança vira \"miss\", sem parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_07",
+  "approved": true,
+  "summary": "Leya e ciúme. A mais arriscada é 1_031_TN34000_07_023: \"Not really... I-It's nothing\" não nomeia o ciúme.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_08",
+  "approved": true,
+  "summary": "Thomas na taverna. A mais arriscada é 1_031_TN34000_08_025: 兄ちゃん vira \"big brother\" porque é mesmo o irmão dela.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_14",
+  "approved": true,
+  "summary": "Sequestro. A mais arriscada é 1_031_TN34000_14_004: segue a frase da Bíblia para a missão da casa.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_057_TN15010_03",
+  "approved": true,
+  "summary": "Aisa e Sarai. A mais arriscada é 1_057_TN15010_03_035: クチ vira \"took him up on it\", sem afirmar quem atraiu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_15",
+  "approved": true,
+  "summary": "Pombo e avisos. A mais arriscada é 1_031_TN34000_15_001: \"Poppo\" é o pombo de Thomas, sem revelar o destino.",
+  "issues": [
+   {
+    "line_id": "1_031_TN34000_15_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do Barão em 1_030_TN33000_15_011 (lote 011); 船着き場 é o mesmo lugar. Sugestão: My house is just inside this quarter. Go this way and you will end up at the Landing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_031_TN34000_15_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do Barão em 1_030_TN33000_15_012 (lote 011). Sugestão: Would you mind turning back? I very much wish to welcome you both to my house.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_032_TN35000_02",
+  "approved": true,
+  "summary": "Partida do navio. A mais arriscada é 1_032_TN35000_02_027: retoma a promessa de protegê-la.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_03",
+  "approved": true,
+  "summary": "Despedida e Roland. A mais arriscada é 1_031_TN34000_03_035: Avin resume que o poeta só assistiu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_032_TN35000_03",
+  "approved": true,
+  "summary": "Encerramento em Baloa. A mais arriscada é 1_032_TN35000_03_037: o mal-entendido de Shannon fica sem explicação.",
+  "issues": []
+ }
+]

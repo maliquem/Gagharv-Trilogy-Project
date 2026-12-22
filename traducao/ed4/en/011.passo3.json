@@ -1,0 +1,297 @@
+[
+ {
+  "scene_id": "1_179_RD12200_01",
+  "approved": true,
+  "summary": "Reencontro leve com Bandol. A mais arriscada é 1_179_RD12200_01_031: \"art of pressure points\" é o termo fixado para 指圧術.",
+  "issues": [
+   {
+    "line_id": "1_179_RD12200_01_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 先生 sozinho para Bandol é \"Doctor\" na Bíblia, não \"Doc\". Sugestão: So, Doctor... what are you doing way out here?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_18",
+  "approved": true,
+  "summary": "Despedida e carta. A mais arriscada é 1_025_TN24000_18_023: お兄ちゃん de Josie vira \"mister\", sem parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_178_RD12100_01",
+  "approved": true,
+  "summary": "Baú da masmorra de campo (item 538): códigos intactos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_180_RD12300_01",
+  "approved": true,
+  "summary": "Placa correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_290_CV03100_01",
+  "approved": true,
+  "summary": "Busca na caverna. A mais arriscada é 1_290_CV03100_01_005: o contraste entre umidade e cheiro fresco fica inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_291_CV03200_01",
+  "approved": true,
+  "summary": "Mensagens de baú. A mais arriscada é 1_291_CV03200_01_007: {NUM} mantido como valor recebido.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_027_RD17000_01",
+  "approved": true,
+  "summary": "Despedida e pista sobre Durga. A mais arriscada é 1_027_RD17000_01_025: a frase inacabada não afirma que Aimel é a Filha.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_203_CV03000_01",
+  "approved": true,
+  "summary": "Resgate dos Meefa. A mais arriscada é 1_203_CV03000_01_034: o passado mantém a narração retrospectiva.",
+  "issues": [
+   {
+    "line_id": "1_203_CV03000_01_033",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Narração do grupo (俺たち na linha seguinte); \"I\" deixava só Avin e Alchem. Sugestão: We went looking for the Meefa with Alchem, and tangled with a great big brute of a monster in that cave...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_01",
+  "approved": true,
+  "summary": "Porteiro em vários estados. A mais arriscada é 1_025_TN24000_01_010: usa a frase fixada \"We all need a hand sometimes\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_027_RD17000_02",
+  "approved": true,
+  "summary": "Narração e Max. A mais arriscada é 1_027_RD17000_02_029: a bravata em terceira pessoa preserva o apelido que ele renega.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_02",
+  "approved": true,
+  "summary": "Fala infantil de Josie. A mais arriscada é 1_025_TN24000_02_009: \"pwease\" mantém a prece em fala de criança.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_027_RD17000_03",
+  "approved": true,
+  "summary": "Avisos de direção. A mais arriscada é 1_027_RD17000_03_007: a preocupação com Rael fica sem afirmar o que ele faz.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_204_RD32000_01",
+  "approved": true,
+  "summary": "Só ouro e baú vazio: {NUM} e cores mantidos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_283_RD32100_01",
+  "approved": true,
+  "summary": "Mensagens de baú. A mais arriscada é 1_283_RD32100_01_005: códigos de item preservados nas duas posições.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_06",
+  "approved": true,
+  "summary": "Dalton e Eleanor. A mais arriscada é 1_025_TN24000_06_018: repete o lema fixado palavra por palavra.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_028_CH16000_01",
+  "approved": true,
+  "summary": "Estranhos sem nome. A mais arriscada é 1_028_CH16000_01_015: o marinheiro fala dos operários sem revelar quem é.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_12",
+  "approved": true,
+  "summary": "Chegada a Baloa. A mais arriscada é 1_030_TN33000_12_028: a provocação de Myle continua sendo elogio torto.",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_12_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 言ってくれるじゃないか é revide brincalhão; \"That's some thing to say\" não é inglês corrente. Sugestão: Why, you... You've got some nerve.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_01",
+  "approved": true,
+  "summary": "Taverna. A mais arriscada é 1_030_TN33000_01_029: \"I'd be struck down\" rende 罰が当たる sem termo cristão.",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Uooooooh\" é romanização do grito japonês. Sugestão: {G}Raaaaaaargh...!!{P}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_01",
+  "approved": true,
+  "summary": "Convento; alinhada ao lote 009. A mais arriscada é 1_057_TN15010_01_034: お兄ちゃん子 vira apego ao irmão, sem acrescentar nada.",
+  "issues": [
+   {
+    "line_id": "1_057_TN15010_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: By all means, tell High Priest Abaris what you have seen.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: Why, Avin... You have not left New Bornn yet?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: No... there's been all sorts of trouble.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: {C3}{N}They told Olesia what had happened in New Bornn.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: Now that I have heard of the calamity in New Bornn, I can no longer let the matter rest.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: We're going to see the High Priest now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: We thought that if we told him what happened in New Bornn, it might open his eyes a little.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: No telling whether that old goat will actually listen, though.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: Still, I figure we'll try talking it over with him first.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: ... Yes, you're right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: By all means, tell High Priest Abaris what you have seen.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: And if he still does not mend his ways... I have an idea of my own.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_057_TN15010_01_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Repete 1_057_TN15010_06 (lote 009), mesma situação. Sugestão: By all means, tell High Priest Abaris what you have seen.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_02",
+  "approved": true,
+  "summary": "Mineiros e Lytton. A mais arriscada é 1_030_TN33000_02_016: 不幸中の幸い fica natural na voz do Barão.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_03",
+  "approved": true,
+  "summary": "Jovens e Aimel. A mais arriscada é 1_030_TN33000_03_029: 結婚ぐらい refeito sem decalque.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_04",
+  "approved": true,
+  "summary": "Crianças e a velha. A mais arriscada é 1_030_TN33000_04_030: a gagueira mantém o \"cedo demais\" de Avin.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_05",
+  "approved": true,
+  "summary": "Yato e Demish. A mais arriscada é 1_030_TN33000_05_021: にいちゃん é irmão de verdade, \"my big brother\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_06",
+  "approved": true,
+  "summary": "Cherry e soldados. A mais arriscada é 1_030_TN33000_06_032: 殿下 segue a forma fixada na Bíblia, sem gênero.",
+  "issues": [
+   {
+    "line_id": "1_030_TN33000_06_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O pensamento de Aimel é sobre o irmão (お兄ちゃん); \"him\" ficava sem referente. Sugestão: (Avin's getting brushed off so easily...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_08",
+  "approved": true,
+  "summary": "Mestre da guilda. A mais arriscada é 1_030_TN33000_08_029: a desistência do serviço fica com o motivo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_030_TN33000_15",
+  "approved": true,
+  "summary": "Lembrança e direções. A mais arriscada é 1_030_TN33000_15_004: 俺をサカナに vira \"at my expense\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_031_TN34000_09",
+  "approved": true,
+  "summary": "Casa do Barão; pista de irmão recuperada. A mais arriscada é 1_031_TN34000_09_036: \"Brother...\" não dá o nome da voz e faz o Barão estranhar.",
+  "issues": [
+   {
+    "line_id": "1_031_TN34000_09_036",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: O Barão só percebe o parentesco pela palavra お兄ちゃん; com \"Avin\" a pista some. Sugestão: Brother...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_031_TN34000_09_038",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Ele estranha o tratamento de irmão, não o nome que já conhece. Sugestão: Hm? Did she say \"Brother\"?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_10",
+  "approved": true,
+  "summary": "Reencontro. A mais arriscada é 1_031_TN34000_10_019: o elogio de Myle fica em \"cute\", provocação inofensiva.",
+  "issues": []
+ }
+]

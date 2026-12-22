@@ -1,0 +1,669 @@
+[
+ {
+  "scene_id": "1_031_TN34000_11",
+  "summary": "Avin explains he is going to Valkud; Aimel will go with him; the Baron offers the night; the siblings and Myle stroll Baloa; Myle offers to leave them alone but is pulled along; Aimel says there is something she must tell.",
+  "tone_profile": "warm, teasing",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_11_001",
+    "end_line_id": "1_031_TN34000_11_040",
+    "mood": "relief and banter, then a shadow",
+    "pacing_hint": "easy, slowing at the end"
+   }
+  ],
+  "invariants": [
+   "Aimel agrees at once",
+   "Today's ferry has already sailed",
+   "Aimel has something serious to tell"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_11_021",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "兄妹水入らず = just the two of you",
+    "subtext": "tact",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_12",
+  "summary": "Myle withdraws. Aimel says she is no ordinary girl, that a dreamlike experience left her holding the Cuerpo, and apologizes for coming back into Avin's life.",
+  "tone_profile": "hushed, sad",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_12_001",
+    "end_line_id": "1_031_TN34000_12_040",
+    "mood": "confession",
+    "pacing_hint": "slow, with pauses"
+   }
+  ],
+  "invariants": [
+   "Cuerpo is called the Body of Baldus",
+   "She had meant never to see him, fearing he would be drawn into her fate"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_12_029",
+    "resolved_subject": "narration",
+    "addressee": "player",
+    "register_level": "system",
+    "idiom_or_pun": "預かった = entrusted",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_13",
+  "summary": "Avin says he lived to find and protect her; she breaks down. Supper with Teresa. Next morning the silver mine is attacked.",
+  "tone_profile": "tender then urgent",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_13_001",
+    "end_line_id": "1_031_TN34000_13_025",
+    "mood": "vow, then alarm",
+    "pacing_hint": "quiet then fast"
+   }
+  ],
+  "invariants": [
+   "I'll protect you is the fixed promise",
+   "Avin says he does it because he wants to, not as a favor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_13_006",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "childlike",
+    "idiom_or_pun": "broken お兄ちゃん",
+    "subtext": "name, broken",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_032_TN35000_01",
+  "summary": "Harbor guide; a stroll on the pier: sea, a carrier pigeon, Avin bumps Myle into the sea.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "1_032_TN35000_01_001",
+    "end_line_id": "1_032_TN35000_01_033",
+    "mood": "holiday calm",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Someone is flying a carrier pigeon",
+   "Myle's fall is only implied by his complaint"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_032_TN35000_01_033",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "whine",
+    "idiom_or_pun": "drawn-out ひどいよ",
+    "subtext": "wet and put out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_07",
+  "summary": "Guildmaster reports to the Baron and meets Aimel; sibling and friend teasing.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_07_001",
+    "end_line_id": "1_030_TN33000_07_040",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Myle's flirting remark is a joke",
+   "Aimel says she loves her brother, family love"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_07_026",
+    "resolved_subject": "Guildmaster",
+    "addressee": "Avin",
+    "register_level": "gruff",
+    "idiom_or_pun": "デート = big brother barging in on a date",
+    "subtext": "teasing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_09",
+  "summary": "Town shop stock lines and the shady peddler with a menu of joke goods.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_09_001",
+    "end_line_id": "1_030_TN33000_09_039",
+    "mood": "shopping",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Stock shop lines identical across towns"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_09_025",
+    "resolved_subject": "merchant",
+    "addressee": "customer",
+    "register_level": "patter",
+    "idiom_or_pun": "あるものなら何でもある is an empty boast",
+    "subtext": "joke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_10",
+  "summary": "Peddler pitches each joke item; reactions.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_10_001",
+    "end_line_id": "1_030_TN33000_10_034",
+    "mood": "patter and deflation",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Puns live in item names",
+   "The robe is an emperor's-new-clothes con; Aimel plays along and turns it on him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_10_010",
+    "resolved_subject": "merchant",
+    "addressee": "Avin",
+    "register_level": "patter",
+    "idiom_or_pun": "天然ボケ = born airhead",
+    "subtext": "pun",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_11",
+  "summary": "Aimel asks for the paired earrings so they can find each other if parted; the peddler gives them free with a sincere word.",
+  "tone_profile": "tender under comedy",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_11_001",
+    "end_line_id": "1_030_TN33000_11_028",
+    "mood": "wish",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "We'll meet again is the fixed line",
+   "The fear of a second parting is left unfinished",
+   "The merchant says belief matters, not magic"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_11_015",
+    "resolved_subject": "merchant",
+    "addressee": "Avin",
+    "register_level": "rough kindness",
+    "idiom_or_pun": "１０割引き = one hundred percent off",
+    "subtext": "gift disguised as bargain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_13",
+  "summary": "Shamshir thugs admit it is too late; later at the canal rest spot Aimel and Myle share memories and gang up on Avin; he goes for drinks.",
+  "tone_profile": "tense then cosy",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_13_001",
+    "end_line_id": "1_030_TN33000_13_040",
+    "mood": "threat then nostalgia",
+    "pacing_hint": "fast then easy"
+   }
+  ],
+  "invariants": [
+   "Too late hints at a further plan, do not explain it",
+   "The canal recalls the one behind the Cathedral"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_13_035",
+    "resolved_subject": "Avin",
+    "addressee": "Aimel and Myle",
+    "register_level": "mock sulk",
+    "idiom_or_pun": "同盟 = ganging up",
+    "subtext": "feigned jealousy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_02",
+  "summary": "Separate nuns after Abaris's arrest, several about Aimel.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_02_001",
+    "end_line_id": "1_057_TN15010_02_028",
+    "mood": "worry and reflection",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Romy regrets Aimel told no one",
+   "An unnamed person attacked Abaris"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_02_001",
+    "resolved_subject": "Linde",
+    "addressee": "listener",
+    "register_level": "polite",
+    "idiom_or_pun": "祖母への手紙",
+    "subtext": "she will not write it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_030_TN33000_14",
+  "summary": "Myle and Aimel chat; Shannon overhears and takes Aimel for Myle's sweetheart; Avin teases Myle.",
+  "tone_profile": "romantic comedy",
+  "beats": [
+   {
+    "start_line_id": "1_030_TN33000_14_001",
+    "end_line_id": "1_030_TN33000_14_036",
+    "mood": "misunderstanding",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "Shannon never shows herself to the others",
+   "Myle hides who Shannon is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_030_TN33000_14_013",
+    "resolved_subject": "Shannon",
+    "addressee": "self",
+    "register_level": "squeal",
+    "idiom_or_pun": "マイ = half of マイル",
+    "subtext": "cut off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_01",
+  "summary": "Calamus, hiding from his editor, mines Myle for ideas.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_01_001",
+    "end_line_id": "1_031_TN34000_01_038",
+    "mood": "pomposity",
+    "pacing_hint": "rising to a shout"
+   }
+  ],
+  "invariants": [
+   "The two inspiration lines are fixed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_01_015",
+    "resolved_subject": "Avin",
+    "addressee": "Calamus",
+    "register_level": "blunt",
+    "idiom_or_pun": "マネージャー = his editor manager",
+    "subtext": "deflating him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_02",
+  "summary": "Jamaney hunts Calamus, hands over volume 3; Aimel and the Baron see off.",
+  "tone_profile": "comic, flamboyant",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_02_001",
+    "end_line_id": "1_031_TN34000_02_037",
+    "mood": "chase",
+    "pacing_hint": "breathless"
+   }
+  ],
+  "invariants": [
+   "Jamaney loses interest when he hears of a wife; no added joke"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_02_035",
+    "resolved_subject": "Aimel",
+    "addressee": "the three",
+    "register_level": "polite",
+    "idiom_or_pun": "無理をしないで",
+    "subtext": "concern",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_04",
+  "summary": "Poet Roland blurts where the girl was taken (early lines), then challenges the Baron over women and begs an introduction; name gag.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_04_001",
+    "end_line_id": "1_031_TN34000_04_040",
+    "mood": "purple and petty",
+    "pacing_hint": "florid"
+   }
+  ],
+  "invariants": [
+   "Avin gives the poet's own name as the girl's",
+   "The russet-haired girl is Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_04_024",
+    "resolved_subject": "Avin",
+    "addressee": "Roland",
+    "register_level": "dry",
+    "idiom_or_pun": "この子 = the girl, named Roland",
+    "subtext": "prank",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_05",
+  "summary": "Roland's lovesick verse about Teresa; sailors' tavern: barkeep, drunk deckhand, Thomas's games.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_05_001",
+    "end_line_id": "1_031_TN34000_05_040",
+    "mood": "boozy",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "What the barkeep lost in Thomas's game is never said"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_05_024",
+    "resolved_subject": "barkeep",
+    "addressee": "Baron",
+    "register_level": "rough",
+    "idiom_or_pun": "スッカラカン = cleaned out",
+    "subtext": "innuendo left unsaid",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_06",
+  "summary": "Waiting room: little Patty, grandfather Joy, escort Dick; the Baron asks Dick to guard them.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_06_001",
+    "end_line_id": "1_031_TN34000_06_033",
+    "mood": "chatter then alert",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Patty is a small child and names herself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_06_003",
+    "resolved_subject": "Patty",
+    "addressee": "Aimel",
+    "register_level": "baby talk",
+    "idiom_or_pun": "おねーちゃんたち = polite address, not kin",
+    "subtext": "curiosity",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_07",
+  "summary": "Leya teases Avin; Aimel sulks; some lines after the kidnapping try.",
+  "tone_profile": "flirty comedy",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_07_001",
+    "end_line_id": "1_031_TN34000_07_033",
+    "mood": "teasing",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Leya's scare was mostly a tease",
+   "Only the red-haired girl interested the gang"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_07_023",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "flustered",
+    "idiom_or_pun": "べつに",
+    "subtext": "jealousy, unspoken",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_08",
+  "summary": "Thomas in the tavern: greets, flirts lightly, offers a match; the Baron steps in.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_08_001",
+    "end_line_id": "1_031_TN34000_08_037",
+    "mood": "banter",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "The match is never explained",
+   "Planetos is a fast, not large, sailing ship"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_08_025",
+    "resolved_subject": "Thomas",
+    "addressee": "Avin",
+    "register_level": "cheeky",
+    "idiom_or_pun": "兄ちゃん = the girl's brother",
+    "subtext": "mock fear",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_14",
+  "summary": "The Baron heads to the mine, the boys join; Aimel stays; lookouts; Teresa says Fatima took Aimel.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_14_001",
+    "end_line_id": "1_031_TN34000_14_040",
+    "mood": "resolve then shock",
+    "pacing_hint": "driving"
+   }
+  ],
+  "invariants": [
+   "Aimel asks them not to be reckless",
+   "The ferry is in port"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_14_024",
+    "resolved_subject": "Teresa",
+    "addressee": "Baron",
+    "register_level": "alarm",
+    "idiom_or_pun": "あなた = dear",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_03",
+  "summary": "Aisa and Sarai in the bell tower chatter about the High Priest and each other.",
+  "tone_profile": "childlike comedy",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_03_001",
+    "end_line_id": "1_057_TN15010_03_040",
+    "mood": "gossip",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "Men are not allowed in the convent",
+   "The haze over New Bornn vanished"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_03_019",
+    "resolved_subject": "Sarai",
+    "addressee": "listener",
+    "register_level": "girl talk",
+    "idiom_or_pun": "先生 = the sister in charge",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_15",
+  "summary": "Thomas sends a pigeon; directions; injured Cornell apologizes.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_15_001",
+    "end_line_id": "1_031_TN34000_15_010",
+    "mood": "guilt",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Fatima seems to use magic"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_15_001",
+    "resolved_subject": "Thomas",
+    "addressee": "Poppo",
+    "register_level": "hearty",
+    "idiom_or_pun": "頼んだぞ to a pigeon",
+    "subtext": "he is the pigeon flyer",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_032_TN35000_02",
+  "summary": "Aimel makes Avin apologize to wet Myle; thugs block the way as the ferry leaves with her; Thomas reveals the Planetos.",
+  "tone_profile": "comedy to despair to hope",
+  "beats": [
+   {
+    "start_line_id": "1_032_TN35000_02_001",
+    "end_line_id": "1_032_TN35000_02_034",
+    "mood": "swing",
+    "pacing_hint": "fast at the end"
+   }
+  ],
+  "invariants": [
+   "I'd only just promised to protect her",
+   "White Eagle of the Sea"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_032_TN35000_02_012",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "mock stern",
+    "idiom_or_pun": "よろしい",
+    "subtext": "mothering him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_031_TN34000_03",
+  "summary": "Teresa sees them off; harbor hands; Roland watched the kidnapping and laments.",
+  "tone_profile": "mixed",
+  "beats": [
+   {
+    "start_line_id": "1_031_TN34000_03_001",
+    "end_line_id": "1_031_TN34000_03_036",
+    "mood": "farewell, then farce",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Roland did nothing but watch"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_031_TN34000_03_004",
+    "resolved_subject": "Teresa",
+    "addressee": "Avin, Myle, Baron",
+    "register_level": "gentle",
+    "idiom_or_pun": "あなた = dear",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_032_TN35000_03",
+  "summary": "Fatima arrested; farewell, letter for the Theta garrison; narration; Shannon arrives too late.",
+  "tone_profile": "warm close",
+  "beats": [
+   {
+    "start_line_id": "1_032_TN35000_03_001",
+    "end_line_id": "1_032_TN35000_03_040",
+    "mood": "farewell then comedy",
+    "pacing_hint": "settling"
+   }
+  ],
+  "invariants": [
+   "Fatima meant to take Aimel to someone",
+   "Shannon wants to believe the girlfriend matter was a mistake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_032_TN35000_03_037",
+    "resolved_subject": "Shannon",
+    "addressee": "absent Myle",
+    "register_level": "ladylike",
+    "idiom_or_pun": "この間の事 = seeing him with a girl",
+    "subtext": "hope",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

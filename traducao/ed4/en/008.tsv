@@ -195,7 +195,7 @@
 1_177_RD12000_03_033	No, there's no sign the forest has been disturbed, either...
 1_177_RD12000_03_034	I bet it has something to do with what's happened to the town.
 1_177_RD12000_03_035	Anyway, let's hurry to Alchem's place.
-1_019_RD09000_01_001	{N}{C7}West: New Bornn{N}East: Bornn     427 milo{C1}
+1_019_RD09000_01_001	{N}{C7}West: New Bornn{N}East: Bornn, 427 milo{C1}
 1_056_TN13010_01_001	Myuuuun!
 1_056_TN13010_01_002	It's a little easier up here than downstairs.
 1_056_TN13010_01_003	Though we can't very well stay up here forever...
@@ -312,9 +312,9 @@
 1_056_TN13010_04_019	Please come again.
 1_187_RD11200_01_001	{N}{C3}You got {NUM}.{C1}
 1_187_RD11200_01_002	{C3}{N}The chest is empty.
-1_186_RD11100_01_001	{C7}East    New Bornn    262 milo{N}South   Gear         367 milo{N}West    Garden Hill  1302 milo{C1}
+1_186_RD11100_01_001	{C7}East: New Bornn, 262 milo{N}South: Gear, 367 milo{N}West: Garden Hill, 1302 milo{C1}
 1_186_RD11100_01_002	This doesn't seem to be the way. Let's head south.
-1_188_RD11300_01_001	{N}{C7}West: Gear{N}East: New Bornn    629 milo{C1}
+1_188_RD11300_01_001	{N}{C7}West: Gear{N}East: New Bornn, 629 milo{C1}
 1_017_TN13000_13_001	So this is New Bornn.
 1_017_TN13000_13_002	There's a real nice breeze blowing...
 1_017_TN13000_13_003	You're right, it clears your whole chest... It seems to be coming from the north.

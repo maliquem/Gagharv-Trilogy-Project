@@ -46,6 +46,11 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
 - 交替, 代わる, 任せる: conferir quem rende quem e quem faz o quê; já saiu invertido.
 - お兄ちゃん, お姉ちゃん, 兄ちゃん dito por criança ou conhecido não é parentesco: usar o nome, "mister", "miss". Só é irmão se a Bíblia disser.
 - Fala repetida que está em "Already translated elsewhere": mesmo inglês, salvo se a situação mudou.
+- Placa de estrada: uma linha por destino, com a direção repetida e sem alinhar com espaços: "West: Baloa, 603 milo". O `confere` mostra como escrever.
+- "!?" e nunca "?!". Item citado em conversa comum, em minúsculas ("a boxed lunch"); maiúsculas só quando o jogo mostra o item.
+- "guys" não serve para adulto falando a adultos. やったね, やった: "We did it!", "Yes!", conforme quem fala; não "I did it" fixo.
+- Entrada no grupo: "X joined the party." nos três jogos.
+- Frase de loja, menu, baú, guilda, placa e bordão: procurar o inglês já aprovado em `traducao/<jogo>/en/*.tsv` antes de escrever outro.
 - O `confere` lista "mania de tradução": reescrever cada uma, salvo quando for mesmo a frase certa.
 
 ## Passo 3: auditoria (`passo3.json`)
