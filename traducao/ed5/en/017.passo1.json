@@ -1,0 +1,1511 @@
+[
+ {
+  "scene_id": "c3_m079_03",
+  "summary": "The plump man finishes eating and turns out to be the real Envoy Slade; the Slade the troupe knew was an impostor. He was delayed by a false message and mourns the banquet. A voice calls them.",
+  "tone_profile": "comic reveal",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_03_001",
+    "end_line_id": "c3_m079_03_008",
+    "mood": "gorging and dawning confusion",
+    "pacing_hint": "slow then quick"
+   },
+   {
+    "start_line_id": "c3_m079_03_009",
+    "end_line_id": "c3_m079_03_029",
+    "mood": "breathless chatter and food grief",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c3_m079_03_030",
+    "end_line_id": "c3_m079_03_037",
+    "mood": "the troupe weighs the impostor",
+    "pacing_hint": "warm, sober"
+   },
+   {
+    "start_line_id": "c3_m079_03_038",
+    "end_line_id": "c3_m079_03_040",
+    "mood": "hushed call",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The real Slade knows nothing of the impostor",
+   "Impostor's identity stays unknown",
+   "Impostor helped stop Riche, save Roland and call the Planetos II"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_03_012",
+    "resolved_subject": "Slade is late",
+    "addressee": "troupe",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "he has lost track of time",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_03_025",
+    "resolved_subject": "Slade",
+    "addressee": "McBain",
+    "register_level": "chatty",
+    "idiom_or_pun": "人づてに",
+    "subtext": "heard secondhand that his home country had sent word",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_03_035",
+    "resolved_subject": "the impostor's help",
+    "addressee": "troupe",
+    "register_level": "",
+    "idiom_or_pun": "白い帆船",
+    "subtext": "the white sailing ship is Planetos II",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_04",
+  "summary": "Slade hides from soldiers and asks the troupe to spy. Back, he identifies Numeros and Commander-in-Chief Zenon, then plans to leave after one more helping.",
+  "tone_profile": "comic turning uneasy",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_04_001",
+    "end_line_id": "c3_m079_04_018",
+    "mood": "cowering and asking",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m079_04_019",
+    "end_line_id": "c3_m079_04_037",
+    "mood": "briefing on Zenon",
+    "pacing_hint": "serious"
+   },
+   {
+    "start_line_id": "c3_m079_04_038",
+    "end_line_id": "c3_m079_04_039",
+    "mood": "back to food",
+    "pacing_hint": "punchline"
+   }
+  ],
+  "invariants": [
+   "Zenon is number two after Emperor Lausen",
+   "Slade's legs gave out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_04_014",
+    "resolved_subject": "Slade",
+    "addressee": "Forte",
+    "register_level": "chatty",
+    "idiom_or_pun": "コシ抜けて",
+    "subtext": "too scared to stand",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_04_023",
+    "resolved_subject": "Slade",
+    "addressee": "Una",
+    "register_level": "chatty",
+    "idiom_or_pun": "司令",
+    "subtext": "the title gave it away",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m106_02",
+  "summary": "At the harbor Zenon orders Palman to find a mysterious singer. Captain Gazelle sympathizes, Palman sends his squad out reluctantly; the troupe overhears.",
+  "tone_profile": "cold, then weary, then comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m106_02_001",
+    "end_line_id": "c3_m106_02_010",
+    "mood": "harsh orders",
+    "pacing_hint": "clipped"
+   },
+   {
+    "start_line_id": "c3_m106_02_011",
+    "end_line_id": "c3_m106_02_020",
+    "mood": "tired soldiers",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c3_m106_02_021",
+    "end_line_id": "c3_m106_02_027",
+    "mood": "comic suspicion",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Palman's squad is made of castoffs from the regular army",
+   "Palman dislikes the task",
+   "Do not hint that Palman is royal"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m106_02_011",
+    "resolved_subject": "Palman always gets the dirty work",
+    "addressee": "Palman",
+    "register_level": "comrade",
+    "idiom_or_pun": "汚れ役",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m106_02_014",
+    "resolved_subject": "the task suits me",
+    "addressee": "Gazelle",
+    "register_level": "dry",
+    "idiom_or_pun": "似合い",
+    "subtext": "self-mockery",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m106_02_025",
+    "resolved_subject": "troupe",
+    "addressee": "",
+    "register_level": "slang",
+    "idiom_or_pun": "あやしさ大爆発",
+    "subtext": "Forte's dry overstatement: off the charts",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_05",
+  "summary": "The troupe has forgotten Slade hiding; reassure him and move to the bar. Bartender chatter by progress.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_05_001",
+    "end_line_id": "c3_m079_05_011",
+    "mood": "forgetting and remembering",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m079_05_012",
+    "end_line_id": "c3_m079_05_022",
+    "mood": "separate bartender remarks",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Slade's neck is stiff from craning in his hiding place"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_05_005",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "chatty",
+    "idiom_or_pun": "殺生",
+    "subtext": "how heartless of you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_05_011",
+    "resolved_subject": "Slade",
+    "addressee": "troupe",
+    "register_level": "chatty",
+    "idiom_or_pun": "首がしんどい",
+    "subtext": "his neck aches from hiding",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_06",
+  "summary": "Receptionist and Commerce the Trader remarks at different story points.",
+  "tone_profile": "townsfolk chatter",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_06_001",
+    "end_line_id": "c3_m079_06_014",
+    "mood": "receptionist",
+    "pacing_hint": "polished"
+   },
+   {
+    "start_line_id": "c3_m079_06_015",
+    "end_line_id": "c3_m079_06_024",
+    "mood": "grumbling trader",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "Riche's dirty business; his party flopped"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_06_005",
+    "resolved_subject": "visitors",
+    "addressee": "traveler",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_06_018",
+    "resolved_subject": "Riche",
+    "addressee": "",
+    "register_level": "coarse",
+    "idiom_or_pun": "株を上げる",
+    "subtext": "his reputation will soar",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_06_021",
+    "resolved_subject": "Riche",
+    "addressee": "",
+    "register_level": "coarse",
+    "idiom_or_pun": "大罰",
+    "subtext": "serves him right",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_07",
+  "summary": "Biana and her son Rico chat; McBain explains steam with an angry father and is outwitted by the child.",
+  "tone_profile": "warm comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_07_001",
+    "end_line_id": "c3_m079_07_014",
+    "mood": "Biana",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c3_m079_07_015",
+    "end_line_id": "c3_m079_07_029",
+    "mood": "steam lesson backfires",
+    "pacing_hint": "punchy"
+   },
+   {
+    "start_line_id": "c3_m079_07_030",
+    "end_line_id": "c3_m079_07_037",
+    "mood": "Rico's sightings",
+    "pacing_hint": "childish"
+   }
+  ],
+  "invariants": [
+   "Steam/head joke: McBain says don't believe Forte... then child turns it on him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_07_025",
+    "resolved_subject": "McBain",
+    "addressee": "Rico",
+    "register_level": "old",
+    "idiom_or_pun": "信じるなよ",
+    "subtext": "surely you don't believe that",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_07_026",
+    "resolved_subject": "Rico",
+    "addressee": "McBain",
+    "register_level": "child",
+    "idiom_or_pun": "おじいちゃんこそ",
+    "subtext": "you're the one who shouldn't say silly things",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_07_012",
+    "resolved_subject": "something happened outside",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_07_029",
+    "resolved_subject": "child",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "やるのう",
+    "subtext": "you got me",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_08",
+  "summary": "Variants of Slade's goodbye: banquet grief, Prince Duor, and the gift of a spoon set he found on the beach.",
+  "tone_profile": "comic, informative",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_08_001",
+    "end_line_id": "c3_m079_08_004",
+    "mood": "grumbling",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c3_m079_08_005",
+    "end_line_id": "c3_m079_08_021",
+    "mood": "jumpy, then plans to report to Duor",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c3_m079_08_022",
+    "end_line_id": "c3_m079_08_030",
+    "mood": "lingering and the gift",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Brodain was spared thanks to Duor's diplomacy",
+   "The spoon set was found on the beach and may have an owner",
+   "Forty lost-item remark"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_08_027",
+    "resolved_subject": "someone said they lost a spoon set",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_08_005",
+    "resolved_subject": "Slade",
+    "addressee": "unknown visitor",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "thought, pleading not to be approached",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_09",
+  "summary": "Cyrano returns, set on debuting at Cavallo, then loses nerve over Numeros.",
+  "tone_profile": "comic vanity",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_09_001",
+    "end_line_id": "c3_m079_09_010",
+    "mood": "boasting",
+    "pacing_hint": "grand"
+   },
+   {
+    "start_line_id": "c3_m079_09_011",
+    "end_line_id": "c3_m079_09_019",
+    "mood": "separate remarks, cracking into whine",
+    "pacing_hint": "quicker"
+   }
+  ],
+  "invariants": [
+   "Cyrano lost to the troupe",
+   "He pretends he is not afraid"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_09_009",
+    "resolved_subject": "never mind",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "いいよ",
+    "subtext": "he waves off the explanation",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m079_09_013",
+    "resolved_subject": "Cyrano",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "don't ask me",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m079_10",
+  "summary": "Granny Sarina of Peninsola talks about the Duke's reform and the plump envoy.",
+  "tone_profile": "gentle drawl",
+  "beats": [
+   {
+    "start_line_id": "c3_m079_10_001",
+    "end_line_id": "c3_m079_10_004",
+    "mood": "homesick hope",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m079_10_005",
+    "end_line_id": "c3_m079_10_008",
+    "mood": "about the envoy",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The Duke reformed and cut ties with Riche"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m079_10_005",
+    "resolved_subject": "the envoy",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "福々しい",
+    "subtext": "plump and prosperous-looking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m080_01",
+  "summary": "A shriek for help makes McBain expect a lady; it is the plump man, robbed by ruffians. The troupe fights them off.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c3_m080_01_001",
+    "end_line_id": "c3_m080_01_010",
+    "mood": "false gallantry",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "c3_m080_01_011",
+    "end_line_id": "c3_m080_01_029",
+    "mood": "robbery and fight",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "McBain hoped to rescue a lady and feels cheated",
+   "The man speaks in a feminine shriek"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m080_01_007",
+    "resolved_subject": "narration",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m080_01_009",
+    "resolved_subject": "it's a middle-aged man",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "おじさんね",
+    "subtext": "deflated",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m080_01_010",
+    "resolved_subject": "McBain was swindled",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "サギじゃ",
+    "subtext": "that's fraud",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m080_01_021",
+    "resolved_subject": "troupe",
+    "addressee": "",
+    "register_level": "chatty",
+    "idiom_or_pun": "地獄に仏",
+    "subtext": "a godsend",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m080_02",
+  "summary": "The man is only starving. The troupe sees Palman arrest deserters who stole wooden soldiers.",
+  "tone_profile": "comic then stern",
+  "beats": [
+   {
+    "start_line_id": "c3_m080_02_001",
+    "end_line_id": "c3_m080_02_014",
+    "mood": "hunger joke",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c3_m080_02_015",
+    "end_line_id": "c3_m080_02_035",
+    "mood": "arrest",
+    "pacing_hint": "hard, clipped"
+   },
+   {
+    "start_line_id": "c3_m080_02_036",
+    "end_line_id": "c3_m080_02_038",
+    "mood": "wondering",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Palman and the ruffians are both unwanted at home",
+   "Looting carries death",
+   "Name Palman is heard here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m080_02_007",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "なんだ",
+    "subtext": "oh, is that all",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m080_02_019",
+    "resolved_subject": "you",
+    "addressee": "ruffians",
+    "register_level": "military formal",
+    "idiom_or_pun": "貴官ら",
+    "subtext": "cold formality",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m080_02_022",
+    "resolved_subject": "Palman",
+    "addressee": "Palman",
+    "register_level": "coarse",
+    "idiom_or_pun": "煙たがれモノ",
+    "subtext": "cast off, unwanted",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_01",
+  "summary": "Signpost; the troupe hears a beautiful singer by the lake who vanishes, then finds Leone's crest on a locked shrine.",
+  "tone_profile": "hushed wonder",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_01_001",
+    "end_line_id": "c0_m083_01_002",
+    "mood": "signpost",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "c0_m083_01_003",
+    "end_line_id": "c0_m083_01_012",
+    "mood": "song and vanishing",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m083_01_013",
+    "end_line_id": "c0_m083_01_021",
+    "mood": "Jan finds the crest",
+    "pacing_hint": "quicker"
+   }
+  ],
+  "invariants": [
+   "The singer is not named",
+   "A villager's lock; they will not break it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_01_011",
+    "resolved_subject": "a ghost might well appear",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m083_01_012",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "精霊",
+    "subtext": "spirit of the lake",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_01",
+  "summary": "Signpost; the troupe hears a beautiful singer by the lake who vanishes, then finds Leone's crest on a locked shrine. Duplicate of c0_m083_01.",
+  "tone_profile": "hushed wonder",
+  "beats": [
+   {
+    "start_line_id": "c0_m333_01_001",
+    "end_line_id": "c0_m333_01_002",
+    "mood": "signpost",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "c0_m333_01_003",
+    "end_line_id": "c0_m333_01_012",
+    "mood": "song and vanishing",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m333_01_013",
+    "end_line_id": "c0_m333_01_021",
+    "mood": "Jan finds the crest",
+    "pacing_hint": "quicker"
+   }
+  ],
+  "invariants": [
+   "The singer is not named",
+   "A villager's lock; they will not break it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m333_01_011",
+    "resolved_subject": "a ghost might well appear",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m333_01_012",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "精霊",
+    "subtext": "spirit of the lake",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_03",
+  "summary": "Innkeeper Wiley names the singer Aria, explains the lock, and lends the key when told of Leone.",
+  "tone_profile": "affable",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_03_001",
+    "end_line_id": "c0_m083_03_006",
+    "mood": "greeting",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c0_m083_03_007",
+    "end_line_id": "c0_m083_03_020",
+    "mood": "about Aria",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "c0_m083_03_021",
+    "end_line_id": "c0_m083_03_035",
+    "mood": "the key",
+    "pacing_hint": "businesslike"
+   },
+   {
+    "start_line_id": "c0_m083_03_036",
+    "end_line_id": "c0_m083_03_039",
+    "mood": "Leone's fame",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "McBain came this way about ten years ago",
+   "Aria spends all day watching the lake by the shrine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_03_001",
+    "resolved_subject": "the peddler himself",
+    "addressee": "player",
+    "register_level": "easygoing",
+    "idiom_or_pun": "おっちゃん",
+    "subtext": "he calls himself old me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m083_03_009",
+    "resolved_subject": "she is not one of our people",
+    "addressee": "Forte",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m083_03_031",
+    "resolved_subject": "Cavallo's doorstep",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "お膝元",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_02",
+  "summary": "Opening the shrine; Palman of Numeros half-remembers the troupe; they play innocent and head to Cavallo.",
+  "tone_profile": "light then guarded",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_02_001",
+    "end_line_id": "c0_m083_02_010",
+    "mood": "opening the shrine",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m083_02_011",
+    "end_line_id": "c0_m083_02_018",
+    "mood": "Palman",
+    "pacing_hint": "guarded"
+   },
+   {
+    "start_line_id": "c0_m083_02_019",
+    "end_line_id": "c0_m083_02_024",
+    "mood": "next step",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "They don't give their names",
+   "Leone hid a resonance stone here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_02_016",
+    "resolved_subject": "have we met",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_03",
+  "summary": "Innkeeper Wiley names the singer Aria, explains the lock, and lends the key when told of Leone. Near-duplicate of c0_m083_03.",
+  "tone_profile": "affable",
+  "beats": [
+   {
+    "start_line_id": "c0_m333_03_001",
+    "end_line_id": "c0_m333_03_006",
+    "mood": "greeting",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c0_m333_03_007",
+    "end_line_id": "c0_m333_03_020",
+    "mood": "about Aria",
+    "pacing_hint": "curious"
+   },
+   {
+    "start_line_id": "c0_m333_03_021",
+    "end_line_id": "c0_m333_03_035",
+    "mood": "the key",
+    "pacing_hint": "businesslike"
+   },
+   {
+    "start_line_id": "c0_m333_03_036",
+    "end_line_id": "c0_m333_03_039",
+    "mood": "Leone's fame",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "McBain came this way about ten years ago",
+   "Aria spends all day watching the lake by the shrine"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m333_03_001",
+    "resolved_subject": "the peddler himself",
+    "addressee": "player",
+    "register_level": "easygoing",
+    "idiom_or_pun": "おっちゃん",
+    "subtext": "he calls himself old me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m333_03_009",
+    "resolved_subject": "she is not one of our people",
+    "addressee": "Forte",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m333_03_031",
+    "resolved_subject": "Cavallo's doorstep",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "お膝元",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_01",
+  "summary": "Deserters rob Edel villagers; the troupe drives off each pair.",
+  "tone_profile": "alarm and scrap",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_01_001",
+    "end_line_id": "c3_m081_01_002",
+    "mood": "signs",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "c3_m081_01_003",
+    "end_line_id": "c3_m081_01_015",
+    "mood": "robbery of Mabel",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "c3_m081_01_016",
+    "end_line_id": "c3_m081_01_030",
+    "mood": "fights and Dino",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "The spoon set was a gift from Mabel's son and daughter-in-law"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_01_005",
+    "resolved_subject": "child crying",
+    "addressee": "Marin",
+    "register_level": "father",
+    "idiom_or_pun": "",
+    "subtext": "he assumes a dog barked",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_01_013",
+    "resolved_subject": "you",
+    "addressee": "ruffians",
+    "register_level": "child",
+    "idiom_or_pun": "おじさんたち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_01_016",
+    "resolved_subject": "McBain",
+    "addressee": "ruffians",
+    "register_level": "old",
+    "idiom_or_pun": "灸をすえる",
+    "subtext": "teach a lesson",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_05",
+  "summary": "Old Radd praises the song and catfish fishing; Muny cannot sleep and asks for a sleepy tune.",
+  "tone_profile": "drowsy comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_05_001",
+    "end_line_id": "c0_m083_05_011",
+    "mood": "angling talk",
+    "pacing_hint": "leisurely"
+   },
+   {
+    "start_line_id": "c0_m083_05_012",
+    "end_line_id": "c0_m083_05_025",
+    "mood": "insomnia and request",
+    "pacing_hint": "drowsy"
+   }
+  ],
+  "invariants": [
+   "Lightning strikes the marsh; a lightning rod would help",
+   "East side of the marsh is too dangerous"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_05_004",
+    "resolved_subject": "a big black catfish",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "釣り甲斐",
+    "subtext": "worth the fight",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_02",
+  "summary": "Deserters rob the bar; McBain and the children take them for trash; boy Jig defies them and a wooden soldier knocks him out.",
+  "tone_profile": "comic then grave",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_02_001",
+    "end_line_id": "c3_m081_02_018",
+    "mood": "bar and garbage joke",
+    "pacing_hint": "punchy"
+   },
+   {
+    "start_line_id": "c3_m081_02_019",
+    "end_line_id": "c3_m081_02_026",
+    "mood": "second alarm",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "c3_m081_02_027",
+    "end_line_id": "c3_m081_02_040",
+    "mood": "Jig's stand",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Trash pun: the two men are the trash"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_02_006",
+    "resolved_subject": "we're closed",
+    "addressee": "troupe",
+    "register_level": "coarse",
+    "idiom_or_pun": "開店休業・出直せ",
+    "subtext": "mock shopkeeping",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_02_012",
+    "resolved_subject": "the trash is you",
+    "addressee": "ruffians",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_02_035",
+    "resolved_subject": "order to puppet",
+    "addressee": "",
+    "register_level": "coarse",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_02_033",
+    "resolved_subject": "coward",
+    "addressee": "",
+    "register_level": "child",
+    "idiom_or_pun": "ひきょーもの",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_06",
+  "summary": "The music works; Muny pays with an item and sleeps in Radd's bed. McBain: there is music for one listener.",
+  "tone_profile": "tender, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_06_001",
+    "end_line_id": "c0_m083_06_009",
+    "mood": "sleepy thanks",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m083_06_010",
+    "end_line_id": "c0_m083_06_016",
+    "mood": "lesson and key",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "As many kinds of music as listeners"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_06_009",
+    "resolved_subject": "Muny is in Radd's bed",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "mild complaint",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_03",
+  "summary": "First battle with a wooden soldier; the ruffians flee; Trie's brother is unconscious.",
+  "tone_profile": "battle then worry",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_03_001",
+    "end_line_id": "c3_m081_03_018",
+    "mood": "fight",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c3_m081_03_019",
+    "end_line_id": "c3_m081_03_026",
+    "mood": "Trie's worry",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "The puppet is their trump card"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_03_006",
+    "resolved_subject": "you brats",
+    "addressee": "ruffians",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_03_009",
+    "resolved_subject": "go, wooden man",
+    "addressee": "puppet",
+    "register_level": "coarse",
+    "idiom_or_pun": "ゆけい",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_03_018",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "たわいもない",
+    "subtext": "nothing to it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m083_04",
+  "summary": "Returning the key; Wiley says Palman is looking for Aria and worries he told too much.",
+  "tone_profile": "mild unease",
+  "beats": [
+   {
+    "start_line_id": "c0_m083_04_001",
+    "end_line_id": "c0_m083_04_006",
+    "mood": "key returned",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "c0_m083_04_007",
+    "end_line_id": "c0_m083_04_020",
+    "mood": "Palman's search",
+    "pacing_hint": "curious"
+   }
+  ],
+  "invariants": [
+   "Aria checked out today"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m083_04_005",
+    "resolved_subject": "McBain",
+    "addressee": "Wiley",
+    "register_level": "old",
+    "idiom_or_pun": "大先輩の息吹",
+    "subtext": "felt the spirit of a great predecessor",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_05",
+  "summary": "Old Radd praises the song and catfish fishing; Muny cannot sleep and asks for a sleepy tune. Duplicate of c0_m083_05.",
+  "tone_profile": "drowsy comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m333_05_001",
+    "end_line_id": "c0_m333_05_011",
+    "mood": "angling talk",
+    "pacing_hint": "leisurely"
+   },
+   {
+    "start_line_id": "c0_m333_05_012",
+    "end_line_id": "c0_m333_05_025",
+    "mood": "insomnia and request",
+    "pacing_hint": "drowsy"
+   }
+  ],
+  "invariants": [
+   "Lightning strikes the marsh; a lightning rod would help",
+   "East side of the marsh is too dangerous"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m333_05_004",
+    "resolved_subject": "a big black catfish",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "釣り甲斐",
+    "subtext": "worth the fight",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_04",
+  "summary": "McBain sets Jig's broken leg with a great shout.",
+  "tone_profile": "tense slapstick",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_04_001",
+    "end_line_id": "c3_m081_04_013",
+    "mood": "examination and breathing",
+    "pacing_hint": "slow build"
+   },
+   {
+    "start_line_id": "c3_m081_04_014",
+    "end_line_id": "c3_m081_04_024",
+    "mood": "the wrench",
+    "pacing_hint": "sudden"
+   },
+   {
+    "start_line_id": "c3_m081_04_025",
+    "end_line_id": "c3_m081_04_032",
+    "mood": "praise and scolding",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "First aid only; bone not healed; needs a splint and rest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_04_014",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "shout",
+    "idiom_or_pun": "喝",
+    "subtext": "a shout of willpower",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_06",
+  "summary": "The music works; Muny pays with an item and sleeps in Radd's bed. McBain: there is music for one listener. Duplicate of c0_m083_06.",
+  "tone_profile": "tender, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m333_06_001",
+    "end_line_id": "c0_m333_06_009",
+    "mood": "sleepy thanks",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m333_06_010",
+    "end_line_id": "c0_m333_06_015",
+    "mood": "lesson and key",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "As many kinds of music as listeners"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m333_06_009",
+    "resolved_subject": "Muny is in Radd's bed",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "mild complaint",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_05",
+  "summary": "A young captain asks after the puppet carriers, then Jig appears running: the leg is already healed.",
+  "tone_profile": "puzzled then comic",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_05_001",
+    "end_line_id": "c3_m081_05_009",
+    "mood": "doubt and decision",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c3_m081_05_010",
+    "end_line_id": "c3_m081_05_022",
+    "mood": "young captain",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c3_m081_05_023",
+    "end_line_id": "c3_m081_05_038",
+    "mood": "Yo! and the healed leg",
+    "pacing_hint": "delayed punchline"
+   }
+  ],
+  "invariants": [
+   "Captain is not named",
+   "McBain misses it until prompted"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_05_020",
+    "resolved_subject": "the captain will make amends",
+    "addressee": "McBain",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_05_030",
+    "resolved_subject": "you two are no fun",
+    "addressee": "Forte, Una",
+    "register_level": "old",
+    "idiom_or_pun": "ノリが悪い",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_06",
+  "summary": "Trie and Jig tell of a black-haired girl whose song healed him; bartender and villagers.",
+  "tone_profile": "wonder",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_06_001",
+    "end_line_id": "c3_m081_06_018",
+    "mood": "the singer",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c3_m081_06_019",
+    "end_line_id": "c3_m081_06_030",
+    "mood": "bartender remarks",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Her name is unknown here",
+   "Trie speaks of her as dreamlike"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_06_006",
+    "resolved_subject": "McBain's eyes changed",
+    "addressee": "McBain",
+    "register_level": "dry",
+    "idiom_or_pun": "目の色変えて",
+    "subtext": "perking up",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_07",
+  "summary": "Jig chatter: scary sister, the black-haired woman, and a black-haired traveler with an instrument case.",
+  "tone_profile": "playful",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_07_001",
+    "end_line_id": "c3_m081_07_009",
+    "mood": "sister",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c3_m081_07_010",
+    "end_line_id": "c3_m081_07_019",
+    "mood": "remarks",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "The traveler is unnamed",
+   "Same hair color as the girl"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_07_005",
+    "resolved_subject": "sister",
+    "addressee": "",
+    "register_level": "child",
+    "idiom_or_pun": "オニババ",
+    "subtext": "ogre hag",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_07_018",
+    "resolved_subject": "a man from Polka",
+    "addressee": "",
+    "register_level": "child",
+    "idiom_or_pun": "兄ちゃん",
+    "subtext": "not Jig's brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_08",
+  "summary": "Trie: worry, the legend of the lake spirit, farewells and lightning rods.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_08_001",
+    "end_line_id": "c3_m081_08_007",
+    "mood": "worry and grounding",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "c3_m081_08_008",
+    "end_line_id": "c3_m081_08_020",
+    "mood": "legend, farewells, hint",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Spirit legend of Lake Wiolina",
+   "A poker would do as a lightning rod"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_08_020",
+    "resolved_subject": "Trie would lend a poker if she had one",
+    "addressee": "McBain",
+    "register_level": "polite",
+    "idiom_or_pun": "火掻き棒",
+    "subtext": "hint",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_09",
+  "summary": "Granny Mabel: lost spoon set, the singer, and its return with a reward.",
+  "tone_profile": "tart and lively",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_09_001",
+    "end_line_id": "c3_m081_09_013",
+    "mood": "loss and wonder",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c3_m081_09_014",
+    "end_line_id": "c3_m081_09_026",
+    "mood": "return",
+    "pacing_hint": "grateful"
+   }
+  ],
+  "invariants": [
+   "Spoon set from son and daughter-in-law"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_09_005",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "tart",
+    "idiom_or_pun": "ガツン",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_09_020",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "枕を高くして",
+    "subtext": "sleep easy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_02",
+  "summary": "Opening the shrine; Palman of Numeros half-remembers the troupe; they play innocent and head to Cavallo. Variant of c0_m083_02.",
+  "tone_profile": "light then guarded",
+  "beats": [
+   {
+    "start_line_id": "c0_m333_02_001",
+    "end_line_id": "c0_m333_02_010",
+    "mood": "opening the shrine",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m333_02_011",
+    "end_line_id": "c0_m333_02_018",
+    "mood": "Palman",
+    "pacing_hint": "guarded"
+   },
+   {
+    "start_line_id": "c0_m333_02_019",
+    "end_line_id": "c0_m333_02_024",
+    "mood": "next step",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "They don't give their names",
+   "Leone hid a resonance stone here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m333_02_016",
+    "resolved_subject": "have we met",
+    "addressee": "troupe",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m081_10",
+  "summary": "Dino and Lena thank the troupe and speak of the healing singer.",
+  "tone_profile": "humble, warm",
+  "beats": [
+   {
+    "start_line_id": "c3_m081_10_001",
+    "end_line_id": "c3_m081_10_017",
+    "mood": "Dino",
+    "pacing_hint": "humble"
+   },
+   {
+    "start_line_id": "c3_m081_10_018",
+    "end_line_id": "c3_m081_10_031",
+    "mood": "Lena",
+    "pacing_hint": "domestic"
+   }
+  ],
+  "invariants": [
+   "Singer heals wounds by voice",
+   "Vegetable chicken curry is husband's and daughter's favorite"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m081_10_013",
+    "resolved_subject": "the girl",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "天使",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m081_10_019",
+    "resolved_subject": "it's a scratch",
+    "addressee": "Lena",
+    "register_level": "brave",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

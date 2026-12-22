@@ -1,0 +1,286 @@
+[
+ {
+  "scene_id": "c3_m081_11",
+  "approved": true,
+  "summary": "Marin fala como criança e Bosco como velho bêbado. c3_m081_11_024 é a mais arriscada: 'stabbed in the back' dá o sentido de 煮え湯, ser traído por quem sorri na sua frente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m081_12",
+  "approved": true,
+  "summary": "Carbo e Milka com vozes claras. c3_m081_12_016 é a mais arriscada: a derrota de Wendy e Balthazar para artistas de estrada sai sem Carbo saber quem são.",
+  "issues": [
+   {
+    "line_id": "c3_m081_12_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'monster puppets ... wild monsters' repete. Sugestão: Those freaky puppets were man-made, but they moved just like wild monsters.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m333_04",
+  "approved": true,
+  "summary": "Cópia da devolução da chave, agora igual a c0_m083_04. c0_m333_04_013 é a mais arriscada e a frase inacabada continua em 014.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m081_13",
+  "approved": true,
+  "summary": "Livro idêntico ao inglês aprovado de c0_m056_02. c3_m081_13_003 é a mais arriscada fora do livro e mantém o beijinho inocente de Milka.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m082_01",
+  "approved": true,
+  "summary": "Placa com o nome da vila, no molde das outras.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_01",
+  "approved": true,
+  "summary": "Placas e avisos no molde aprovado. c0_m085_01_012 é a mais arriscada e a suspeita sobre Zenon não explica nada além.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m195_01",
+  "approved": true,
+  "summary": "Timidez de Una simples e pequena, Forte sem perceber. c3_m195_01_015 é a mais arriscada e a confissão continua sem sair.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_02",
+  "approved": true,
+  "summary": "Moradores distintos. c0_m085_02_036 é a mais arriscada: o rótulo é Una mas o tom é de Malva, e o inglês serve a qualquer um dos dois.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_03",
+  "approved": true,
+  "summary": "Metáforas de Holly claras e Wyatt com voz de velho. c0_m085_03_027 é a mais arriscada: 'I'm betting' rende 踏んでる.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_04",
+  "approved": true,
+  "summary": "Quatro passantes distintos, cantora sem nome. c0_m085_04_014 é a mais arriscada e Laurana não sabe que fala com a trupe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m100_06",
+  "approved": true,
+  "summary": "Mussor polido e professoral. c3_m100_06_007 é a mais arriscada e a gentileza do diretor está em 'took him up on his kindness'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_05",
+  "approved": true,
+  "summary": "Fala de bebê de Chel por grafia simples. c0_m085_05_005 é a mais arriscada e as duas padarias ficam com o pai e o amigo dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m085_06",
+  "approved": true,
+  "summary": "Stanley e Thomson corretos. c0_m085_06_004 é a mais arriscada e a ideia da voz agradável mesmo sem beleza está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m100_05",
+  "approved": true,
+  "summary": "Padaria e Mussor com o motivo de cada fala. c3_m100_05_028 era a mais arriscada: o japonês não diz de quem ouviu as histórias.",
+  "issues": [
+   {
+    "line_id": "c3_m100_05_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O japonês não diz que foi 'she' quem contou. Sugestão: I got to hear about the old days, people's experiences and such. It was a most valuable talk.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m103_01",
+  "approved": true,
+  "summary": "Chegada com a grandeza da cidade. c0_m103_01_012 era a mais arriscada e agora a mansão de Riche é o contraste, não a semelhança.",
+  "issues": [
+   {
+    "line_id": "c0_m103_01_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'nothing vulgar about it, like Riche's mansion' inverte o contraste. Sugestão: Extravagant it may be, but it isn't vulgar the way Riche's mansion was.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m104_04",
+  "approved": true,
+  "summary": "Rosalia em tom de folheto, muito polida. c0_m104_04_036 é a mais arriscada e o alvoroço da embaixada está ligado à chegada de Zenon.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m104_05",
+  "approved": true,
+  "summary": "Secretário atarefado e diplomata cauteloso. c0_m104_05_028 é a mais arriscada: a negativa sobre Breger sai como resposta oficial.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m104_06",
+  "approved": true,
+  "summary": "Do id 025 ao 034 o inglês estava deslocado uma linha; corrigido. c0_m104_06_034 era a mais arriscada, pois tinha sumido.",
+  "issues": [
+   {
+    "line_id": "c0_m104_06_025",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltava a segunda metade. Sugestão: You're welcome to look through the materials in the records room as you please. Taking them out is forbidden, though.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_026",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: That's one rule you must keep.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_027",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: Fwaaah... I can't go on...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: The sandman... the sandman's got me...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_029",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: Sorry...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_030",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: Zzzzzz...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_031",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: Huh!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_032",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: ...Not that I can get away with that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_033",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Inglês era o da linha anterior. Sugestão: The trouble to begin with is that hardly anyone ever comes here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_034",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Fala perdida. Sugestão: No wonder a fellow gets sleepy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m104_06_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'proper' é britanismo. Sugestão: It's so interesting it wakes you right up, that book. The books that put you to sleep are the real thing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m104_07",
+  "approved": true,
+  "summary": "Arquivista, fiscal e padeiro distintos. c0_m104_07_022 é a mais arriscada e a comparação com golems está certa.",
+  "issues": [
+   {
+    "line_id": "c0_m104_07_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase com cara de tradução. Sugestão: Even I could really use another pair of hands by now.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m103_02",
+  "approved": true,
+  "summary": "Demir expansivo e McBain galante. c0_m103_02_009 é a mais arriscada: Luca é o único que ele viu.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_04",
+  "approved": true,
+  "summary": "Pão de graça e romance que Forte não percebe. c0_m103_04_027 é a mais arriscada e o pensamento de Una fica tímido.",
+  "issues": [
+   {
+    "line_id": "c0_m103_04_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'way too' é gíria de hoje. Sugestão: Yeah. It's just too good.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m205_01",
+  "approved": true,
+  "summary": "Versão oficial dos soldados sem revelar a encenação. c3_m205_01_005 era a mais arriscada: 閣下 agora segue o glossário.",
+  "issues": [
+   {
+    "line_id": "c3_m205_01_005",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: ゼノン閣下 = His Excellency Zenon. Sugestão: His Excellency Zenon... what a thing to do...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m205_01_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 第７師団 = Seventh Division. Sugestão: Wooden puppets attacked the city of Cavallo, so we, the Seventh Division of the Imperial Army of Numeros, drove them off.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m103_05",
+  "approved": true,
+  "summary": "Guarda seco em todas as variantes. c0_m103_05_019 é a mais arriscada: 別命 são ordens separadas.",
+  "issues": [
+   {
+    "line_id": "c0_m103_05_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 遊撃隊長 = Captain of the Mobile Corps. Sugestão: Do you mean Palman, the Captain of the Mobile Corps?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m103_05_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: ゼノン司令長官 = Commander-in-Chief Zenon. Sugestão: At present Commander-in-Chief Zenon is staying at the Numeros embassy, so embassy business is suspended.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m205_02",
+  "approved": true,
+  "summary": "Relato de Altos sem ligá-lo a Aria; Zenon sem contrações. c3_m205_02_024 é a mais arriscada e o vocativo à cantora está mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m149_01",
+  "approved": true,
+  "summary": "Kisara infantil e regras claras. c0_m149_01_006 é a mais arriscada e todas as regras estão lá.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_03",
+  "approved": true,
+  "summary": "McBain galante e as crianças caçoando. c0_m103_03_029 é a mais arriscada: quem assava era Altos, e 'he' está certo pela pista do cheiro.",
+  "issues": []
+ }
+]

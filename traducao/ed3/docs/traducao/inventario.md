@@ -610,7 +610,7 @@
 | `c6_043_ev` | `c6_043_ev.json` | dialogo | - | 30 | 488 | pendente |
 | `c6_048_ev` | `c6_048_ev.json` | dialogo | - | 4 | 71 | pendente |
 | `c6_049_ev01` | `c6_049_ev01.json` | dialogo | - | 39 | 924 | pendente |
-| `c6_049_ev02` | `c6_049_ev02.json` | dialogo | - | 35 | 767 | pendente |
+| `c6_049_ev02` | `c6_049_ev02.json` | dialogo | - | 35 | 767 | passo1_ok |
 | `c6_049_np` | `c6_049_np.json` | dialogo | - | 34 | 940 | pendente |
 | `c6_053_ev01` | `c6_053_ev01.json` | dialogo | - | 40 | 581 | pendente |
 | `c6_053_ev02` | `c6_053_ev02.json` | dialogo | - | 40 | 881 | pendente |

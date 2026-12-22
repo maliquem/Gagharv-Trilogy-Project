@@ -2263,7 +2263,7 @@
    "pronouns_cjk": "オイラ/-",
    "uses_en_contractions": true,
    "signature_lines_en": [],
-   "notes": "about 10; Calls sister 'Sis'",
+   "notes": "about 10; Calls his sister Trie by name",
    "grammatical_gender": "masculine"
   },
   {
@@ -12320,6 +12320,13 @@
    "notes": "obra; ed5"
   },
   {
+   "source": "カヴァロ七不思議",
+   "aliases": [],
+   "en": "Seven Wonders of Cavallo",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "カヴァロ三重奏",
    "aliases": [],
    "en": "Cavallo Trio",
@@ -12332,6 +12339,13 @@
    "en": "Cavallo International Theater",
    "category": "faction",
    "notes": "organização; ed5"
+  },
+  {
+   "source": "カヴァロ市役所",
+   "aliases": [],
+   "en": "Cavallo City Hall",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "カーボ",
@@ -16541,6 +16555,13 @@
    "notes": "monstro; ed5"
   },
   {
+   "source": "ボルケット",
+   "aliases": [],
+   "en": "Borquet",
+   "category": "concept",
+   "notes": "ed5; ex-prefeito de Cavallo"
+  },
+  {
    "source": "ボーテ",
    "aliases": [],
    "en": "Bote",
@@ -20566,6 +20587,13 @@
    "notes": "pessoa; ed4"
   },
   {
+   "source": "村長",
+   "aliases": [],
+   "en": "mayor",
+   "category": "concept",
+   "notes": "ed3,ed4,ed5; mesma palavra nos três jogos"
+  },
+  {
    "source": "束縛",
    "aliases": [],
    "en": "Binding",
@@ -21819,6 +21847,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "第７師団",
+   "aliases": [],
+   "en": "Seventh Division",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "管理官",
    "aliases": [],
    "en": "Overseer",
@@ -22617,6 +22652,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "遊撃隊長",
+   "aliases": [],
+   "en": "Captain of the Mobile Corps",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "道具屋",
    "aliases": [],
    "en": "Item Seller",
@@ -22657,6 +22699,13 @@
    "en": "Parts Room Report",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "郷土の資料",
+   "aliases": [],
+   "en": "Local Studies",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "都市管理官",

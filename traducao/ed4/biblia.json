@@ -2061,7 +2061,7 @@
   },
   {
    "speaker_id": "プロクル神官長",
-   "display_name_en": "Head Priest Procul",
+   "display_name_en": "Chief Priest Procul",
    "formality": "preacher",
    "vocabulary": "",
    "cadence": "sermon cadence, balanced proverbs, no contractions",
@@ -3003,7 +3003,7 @@
    "pronouns_cjk": "I",
    "uses_en_contractions": true,
    "signature_lines_en": [],
-   "notes": "young-adult; Dominique's sister.",
+   "notes": "young-adult; Close to Dominique, whom she calls 姉様 out of affection; not related. Write 'dear Dominique'.",
    "grammatical_gender": "feminine"
   },
   {
@@ -7984,6 +7984,13 @@
    "notes": "pessoa; gênero f; ed4"
   },
   {
+   "source": "ご神体",
+   "aliases": [],
+   "en": "sacred statue",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "さうんどちゃん",
    "aliases": [],
    "en": "Soundy",
@@ -8052,6 +8059,13 @@
    "en": "Stuffed Toy Search",
    "category": "concept",
    "notes": "ed4; pedido da guilda"
+  },
+  {
+   "source": "ばるどす様",
+   "aliases": [],
+   "en": "Lord Baldoos",
+   "category": "concept",
+   "notes": "ed4; fala infantil da Nita"
   },
   {
    "source": "ひゃははは！　燃えろ！　砕けろ！",
@@ -9188,6 +9202,13 @@
    "notes": "ed4; ruína-sede dos Apóstolos; sempre \"the Cathedral\"; lugar; ed4"
   },
   {
+   "source": "カデッシュ平原",
+   "aliases": [],
+   "en": "Kadesh Plain",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "カトル",
    "aliases": [],
    "en": "Quatre",
@@ -10193,7 +10214,7 @@
    "aliases": [],
    "en": "Charo",
    "category": "character",
-   "notes": "pessoa; ed4"
+   "notes": "ed4; pessoa; gênero m (diz 僕); pessoa; ed4"
   },
   {
    "source": "シュゼット",
@@ -11358,6 +11379,13 @@
    "notes": "pessoa,pessoa (ficção); gênero m; ed3,ed4"
   },
   {
+   "source": "トロッコ",
+   "aliases": [],
+   "en": "ore cart",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "トンキー",
    "aliases": [],
    "en": "Tonkee",
@@ -12009,6 +12037,13 @@
    "notes": "pessoa; ed4"
   },
   {
+   "source": "バーラク",
+   "aliases": [],
+   "en": "Barak",
+   "category": "concept",
+   "notes": "ed4; nome"
+  },
+  {
    "source": "パイルウィップ",
    "aliases": [],
    "en": "Pile Whip",
@@ -12627,9 +12662,9 @@
   {
    "source": "プロクル神官長",
    "aliases": [],
-   "en": "Head Priest Procul",
+   "en": "Chief Priest Procul",
    "category": "concept",
-   "notes": "rótulo; ed4"
+   "notes": "ed4; rótulo; rótulo; ed4"
   },
   {
    "source": "プロテクション",
@@ -13101,6 +13136,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "ミゼル",
+   "aliases": [],
+   "en": "Misel",
+   "category": "character",
+   "notes": "ed4; pessoa"
+  },
+  {
    "source": "ミゼル夫人",
    "aliases": [],
    "en": "Mrs. Misel",
@@ -13288,6 +13330,13 @@
    "en": "milo",
    "category": "character",
    "notes": "comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5"
+  },
+  {
+   "source": "ミロポスト",
+   "aliases": [],
+   "en": "milepost",
+   "category": "concept",
+   "notes": "ed3,ed4; placa de estrada"
   },
   {
    "source": "ミーシャ",
@@ -15257,6 +15306,13 @@
    "notes": "lugar; ed4"
   },
   {
+   "source": "地脈",
+   "aliases": [],
+   "en": "ley line",
+   "category": "concept",
+   "notes": "ed4"
+  },
+  {
    "source": "地霊",
    "aliases": [],
    "en": "Earth Spirit",
@@ -15359,7 +15415,14 @@
    "aliases": [],
    "en": "Great Canyon",
    "category": "location",
-   "notes": "ed4; lugar; ed4"
+   "notes": "ed4; lugar; lugar; ed4"
+  },
+  {
+   "source": "大渓谷",
+   "aliases": [],
+   "en": "Great Canyon",
+   "category": "location",
+   "notes": "ed4; lugar"
   },
   {
    "source": "大激流",
@@ -15666,8 +15729,8 @@
    "source": "小川",
    "aliases": [],
    "en": "Ogawa",
-   "category": "concept",
-   "notes": "meta; ed5"
+   "category": "character",
+   "notes": "ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5"
   },
   {
    "source": "小柄な少年",
@@ -16237,6 +16300,13 @@
    "notes": "pessoa; ed4"
   },
   {
+   "source": "村長",
+   "aliases": [],
+   "en": "mayor",
+   "category": "concept",
+   "notes": "ed3,ed4,ed5; mesma palavra nos três jogos"
+  },
+  {
    "source": "村長夫人",
    "aliases": [],
    "en": "Mayor's Wife",
@@ -16309,9 +16379,9 @@
   {
    "source": "楽士",
    "aliases": [],
-   "en": "court musician",
+   "en": "minstrel",
    "category": "title",
-   "notes": "título; ed5"
+   "notes": "ed5; título; ed5"
   },
   {
    "source": "歌声",
@@ -17175,6 +17245,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "皇太后",
+   "aliases": [],
+   "en": "Queen Dowager",
+   "category": "concept",
+   "notes": "ed4"
+  },
+  {
    "source": "盗賊",
    "aliases": [],
    "en": "Thief",
@@ -17194,6 +17271,13 @@
    "en": "Target Will Be Crushed",
    "category": "skill",
    "notes": "magia/golpe; ed4"
+  },
+  {
+   "source": "直通エレベーター",
+   "aliases": [],
+   "en": "Direct Elevator",
+   "category": "concept",
+   "notes": "ed4"
   },
   {
    "source": "真実の島",
@@ -17313,6 +17397,13 @@
    "en": "Dagger",
    "category": "item",
    "notes": "item; ed3"
+  },
+  {
+   "source": "砂金",
+   "aliases": [],
+   "en": "gold dust",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "破魔の呪符",
@@ -17473,7 +17564,7 @@
    "aliases": [],
    "en": "Chief Priest",
    "category": "title",
-   "notes": "título; ed3"
+   "notes": "ed3,ed4; título; título; ed3"
   },
   {
    "source": "神宝",
@@ -17544,6 +17635,13 @@
    "en": "Raffle Ticket",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "秘薬",
+   "aliases": [],
+   "en": "secret remedy",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "究極魔法・インフィニティ",
@@ -18022,6 +18120,13 @@
    "notes": "rótulo; ed5"
   },
   {
+   "source": "船員酒場",
+   "aliases": [],
+   "en": "sailors' tavern",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "船着場",
    "aliases": [],
    "en": "Landing",
@@ -18365,6 +18470,13 @@
    "notes": "lugar,objeto,termo; ed4"
   },
   {
+   "source": "輝水",
+   "aliases": [],
+   "en": "radiant water",
+   "category": "concept",
+   "notes": "ed4"
+  },
+  {
    "source": "輪廻の呪符",
    "aliases": [],
    "en": "Samsara Ofuda",
@@ -18531,6 +18643,20 @@
    "en": "Mirror",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "鐘楼",
+   "aliases": [],
+   "en": "bell tower",
+   "category": "concept",
+   "notes": "ed4"
+  },
+  {
+   "source": "鐘突き堂",
+   "aliases": [],
+   "en": "bell tower",
+   "category": "concept",
+   "notes": "ed4"
   },
   {
    "source": "長老",
