@@ -1,0 +1,226 @@
+cena	ordem	arco	lugar	chave	nota
+w_004_tx01	0	cap_0	Menu	nao	Notebook index, equipment type labels and key item descriptions; terse UI.
+w_004_tx02	1	cap_0	Menu	nao	Item and spell descriptions; terse UI.
+x_batalha	2	cap_0	Menu	nao	Battle messages; %s codes are filled by the game.
+x_capitulos	3	cap_0	Menu	nao	Chapter titles.
+x_itens01	4	cap_0	Menu	nao	Item names.
+x_itens02	5	cap_0	Menu	nao	Equipment names.
+x_itens03	6	cap_0	Menu	nao	Weapon names.
+x_magias	7	cap_0	Menu	nao	Spell names.
+x_menu01	8	cap_0	Menu	nao	Menu labels and action help.
+x_menu02	9	cap_0	Menu	nao	Options and prompts.
+x_nomes	10	cap_0	Menu	nao	Party member names.
+x_paises	11	cap_0	Map	nao	Country labels.
+x_sistema	12	cap_0	System	nao	Windows error messages and game title.
+x_status01	13	cap_0	Menu	nao	Status screen labels.
+x_status02	14	cap_0	Menu	nao	Status and results labels.
+y_mapas01	21	cap_0	Map	nao	Place name labels; match the series name list.
+y_mapas02	22	cap_0	Map	nao	Place name labels; match the series name list.
+y_mapas03	23	cap_0	Map	nao	Place name labels; match the series name list.
+y_mapas04	24	cap_0	Map	nao	Place name labels; match the series name list.
+y_mapas05	25	cap_0	Map	nao	Place name labels; match the series name list.
+y_monstros01	31	cap_0	Menu	nao	Monster names.
+y_monstros02	32	cap_0	Menu	nao	Monster names.
+y_monstros03	33	cap_0	Menu	nao	Monster names.
+y_nomes01	41	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes02	42	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes03	43	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes04	44	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes05	45	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes06	46	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes07	47	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes08	48	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes09	49	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes10	50	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes11	51	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes12	52	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes13	53	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes14	54	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes15	55	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes16	56	cap_0	Menu	nao	Speaker name labels; use the series name list.
+y_nomes17	57	cap_0	Menu	nao	Speaker name labels; use the series name list.
+w_103_tx	1000	cap_1	Book	nao	Swordsman's Primer, three volumes by the self-important Bunkerhook IV; breezy manual voice. Read at various times.
+w_104_tx	1001	cap_1	Book	nao	Saphy the swordswoman: serialized romantic adventure; literary narration; gem names.
+w_105_tx	1002	cap_1	Book	nao	Saphy continued: wound, Graytown, nightmare. Amethys is a little boy.
+w_106_tx	1003	cap_1	Book	nao	Saphy continued: rematch before King Topaz.
+w_107_tx	1004	cap_1	Book	nao	Saphy finale: revenge forsworn; sword Sylphing.
+c6_049_ev02	6000	cap_6	Baraka	sim	Julio and Badatt try to leave; Chris was taken by Kandata. Nadje offers to get them past the guard. Never hint that Nadje is the Black Panther. Includes the Panther's warning sign.
+c6_049_np	6010	cap_6	Baraka	nao	Townspeople after Kandata's house is blown up; each block is a separate person. Mare is Kandata's wife. Do not reveal who the Panther is.
+c6_053_ev01	6030	cap_6	Baraka jail	nao	Julio and Chris wake up captured after the explosion. Kandata takes Chris away to give her to Urgit; Julio is held.
+c6_053_ev02	6040	cap_6	Baraka arena cells	nao	Julio meets Badatt, a stranger jailed with him. Badatt explains the Black Panther and warns about Chris.
+c6_053_ev03	6045	cap_6	Baraka arena cells	nao	Julio plans a fake quarrel so the guards match him with Badatt. The insults are acting. "Crybaby Julio" stings for real.
+c6_053_ev04	6048	cap_6	Baraka arena cells	nao	After the act; Julio is hurt by "crybaby", Badatt apologizes. They wait for the match.
+c6_054_ev	6060	cap_6	Baraka arena cells	nao	Guards announce the bracket: Julio must first beat the highway robber Gajo. Parentheses are thoughts.
+c6_055_ev	6070	cap_6	Baraka arena	nao	Referee announces Badatt vs. Gojo; sports-announcer voice.
+c6_056_ev	6080	cap_6	Baraka arena	nao	Julio's turn; narrator lines describe his nerves (first time fighting a criminal alone).
+c6_057_ev	6090	cap_6	Baraka arena	nao	Julio vs. Gajo; referee and narration.
+c6_058_ev01	6100	cap_6	Baraka arena	sim	Main event Julio vs. Badatt, staged so they can escape; whispered asides in parentheses. An unnamed woman (Nadje) calls them.
+c6_058_ev02	6110	cap_6	Baraka	nao	The woman leading them away is Nadje; her house. Two short lines.
+c6_059_ev	6120	cap_6	Baraka exit	nao	Nadje flirts a gullible soldier into letting them pass; variants for coming back or leaving alone.
+c6_059_np	6130	cap_6	Baraka	nao	Route directions to Ghidonel and a forgetful guard who half recognizes the arena escapees.
+c6_063_ev01	6200	cap_6	Ghidonel	sim	Arrival at the free-trade city. Gate guards per route; Urgit's mansion needs a tribute. Street vendors' rhyming sales patter (wordplay).
+c6_063_ev02	6210	cap_6	Ghidonel	nao	Wholesaler turns them away; innkeeper Salty lends a room; Chapel master.
+c6_063_ev03	6220	cap_6	Ghidonel shops	nao	Weapon and item shop lines; {ITEM}/{PRECO} are filled by the game.
+c6_063_np	6230	cap_6	Ghidonel	nao	Townspeople; figs are scarce this year. Barry's chair-spinning joke. Each block is a separate person.
+c6_064_ev01	6240	cap_6	Ghidonel inn	nao	Julio and Badatt ask the buyer Tonis what counts as a rare tribute: figs.
+c6_064_ev02	6250	cap_6	Ghidonel market	nao	Vendors have no figs; same voices as their sales patter, now deflated.
+c6_064_np	6260	cap_6	Ghidonel	nao	Barry answers: figs.
+c6_065_ev	6270	cap_6	Ghidonel well	sim	An unseen woman tosses Julio a fig he takes for a bomb; it is Nadje. Pun on her name and "why" in Julio's line; adapt it.
+c6_066_ev01	6280	cap_6	Ghidonel inn	nao	Nadje gives the fig and offers to come; Badatt refuses for her safety. One stray Stella line about the border belongs to a later state.
+c6_066_ev02	6290	cap_6	Ghidonel	nao	Fig in hand: guard and vendors react.
+c6_066_np	6295	cap_6	Ghidonel	nao	Townspeople, some after Urgit reforms; each block is a separate person.
+c6_070_ev	6300	cap_6	Ghidonel	nao	Julio wonders whether to hide their faces from Kandata.
+c6_070_np	6310	cap_6	Ghidonel, Urgit's mansion	nao	Staff and townspeople: Urgit got much worse half a year ago; Chris is locked in the northwest room.
+c6_075_ev01	6320	cap_6	Urgit's mansion	nao	Disguised audience with Urgit; he is eating a pile of the hoarded figs.
+c6_075_ev02	6330	cap_6	Urgit's mansion	nao	Julio bluffs that the fig makes you ten years younger; then offers the Crimson Flame.
+c6_075_ev03	6340	cap_6	Urgit's mansion	nao	Urgit takes the Crimson Flame and nearly frees Chris; Kandata bursts in.
+c6_075_ev04	6350	cap_6	Urgit's mansion	nao	Unmasked and arrested as the Panther's henchmen; guard at Chris's iron door.
+c6_075_np	6355	cap_6	Urgit's mansion	nao	Pasha, Urgit's maid, secretly friendly, says where Chris is held.
+c6_076_ev	6360	cap_6	Urgit's mansion barn	sim	Locked up; an unseen woman (the Black Panther) breaks the wall. Keep her voice unidentified.
+c6_076_np	6365	cap_6	Urgit's mansion barn	sim	Badatt and Julio look for a way out; pun on the hunter becoming the hunted (mummy-gatherer idiom) that Julio takes literally.
+c6_071_ev01	6370	cap_6	Ghidonel hideout	sim	Big reveal: the Black Panther is Nadje, whose real name is Stella. From here use Stella. Nadje is a cover name.
+c6_071_ev02	6380	cap_6	Ghidonel shed	nao	Stella's plan: blow up the shed as a diversion; Julio gets a bomb.
+c6_072_ev	6390	cap_6	Urgit's mansion	nao	Soldiers rush to the blown shed.
+c6_077_ev	6400	cap_6	Urgit's mansion, locked room	nao	Chris, alone with a guard, hears about the failed rescue and scolds Julio in absentia; then Julio and Badatt creep up.
+c6_078_ev01	6410	cap_6	Urgit's mansion	nao	Rescue: Julio blows the door; lit-fuse slapstick. Chris does not know Stella yet.
+c6_078_ev02	6420	cap_6	Urgit's mansion	sim	Urgit corners them: he has a pact with Levas and powers up; Kandata behind.
+c6_079_ev01	6430	cap_6	Urgit's mansion	sim	Boss fight setup; Levas identified as the Pholthian astrologer.
+c6_079_ev02	6440	cap_6	Urgit's mansion	sim	Both men return to normal: they had been possessed. Narration at the end.
+c6_080_ev01	6450	cap_6	Urgit's mansion	sim	Urgit tells of Levas's conquest plan; Pasha quotes the White Witch prophecy about red eyes; Julio tells of the mirror vision. The Wave is left unsaid to them.
+c6_080_ev02	6460	cap_6	Urgit's mansion	nao	Chris and Julio finish the story; Urgit panics about the border and wants to march.
+c6_080_ev03	6470	cap_6	Urgit's mansion	nao	Stella stops him; Badatt and Stella join. Urgit returns the gem and promises reform.
+c6_080_np	6480	cap_6	Ghidonel	nao	Aftermath voices: Pasha, Kandata, guards, townswomen; each block is a separate person.
+c6_073_np	6490	cap_6	Ghidonel	nao	Townspeople glad Urgit reformed.
+c6_084_ev	6500	cap_6	Pholthia-Ghidona border	nao	Touchy checkpoint soldier; Stella flatters him. Julio shows the silver dagger.
+c6_084_np	6510	cap_6	Border fort	nao	Short-tempered soldiers; they obey King Rudolf and have never heard of Levas.
+c6_086_ev01	6520	cap_6	Border fort	sim	Waiting for the drawbridge; they overhear Captain Ukos: an elite corps is coming from Rood.
+c6_086_np	6530	cap_6	Border fort	nao	Guards near the waiting room and cells.
+c6_086_ev02	6540	cap_6	Border fort	nao	Arrested for eavesdropping; prisoners talk of a giant mole (Huck's tunnel, not yet known).
+c6_087_ev01	6600	cap_6	Border fort cell	sim	Cellmate is only feet behind a barrel. Do not reveal that it is Huck.
+c6_087_ev02	6610	cap_6	Border fort cell	nao	Planning escape while the unseen man stirs; still unidentified.
+c6_087_ev03	6620	cap_6	Border fort cell	nao	Chris and Julio are reminded of Uncle Huck; the man has vanished.
+c6_087_ev04	6630	cap_6	Border fort cell	sim	The cellmate is Huck, Chris's uncle, without trousers; his tunnel gag. Verbose comic scholar.
+c6_087_ev05	6640	cap_6	Border fort cell	nao	Huck invites them to the table.
+c6_088_ev01	6650	cap_6	Border fort cell	nao	Huck explains how he got here (debt collector, last ship); he waited for Chris and Julio.
+c6_088_ev02	6660	cap_6	Border fort cell	sim	Huck has traced the White Witch to Aroza, where the court swordsman's granddaughter lives.
+c6_088_ev03	6670	cap_6	Border fort cell	nao	Narration: the children tell Huck everything, including the Wave.
+c6_089_ev01	6700	cap_6	Border fort cell	sim	Huck recites the White Witch's last prophecy. Keep its wording identical wherever it returns.
+c6_089_ev02	6710	cap_6	Border fort cell	sim	The silver dagger links the shrines, the Witch and the Wave; riddle of the Otherworld.
+c6_089_ev03	6720	cap_6	Border fort cell	nao	A guard complains Huck never stops talking; timing the drawbridge.
+c6_090_ev01	6730	cap_6	Escape tunnel	sim	Whispered crawl; Huck lost in his own tunnels. Julio takes a horse for a big dog (running gag).
+c6_090_ev02	6740	cap_6	Border bridge	sim	Huck and Badatt fall behind covering the escape; Huck throws Julio his notebook.
+c6_090_ev03	6750	cap_6	Border road	nao	Julio, Chris and Stella go on to Aroza.
+w_108_tx	6760	cap_6	Huck's Notebook	nao	Huck's private notes: Sharine, witch places, Crimson Flame, debt list with joke creditor names (wordplay). Scholarly but personal.
+w_109_tx	6761	cap_6	Huck's Notebook	sim	Witch prophecies by country (verse; keep wording identical across repeats). Huck's first-person comments.
+w_110_tx	6762	cap_6	Huck's Notebook	sim	More prophecies, ending with the last one (match the spoken version).
+c6_092_ev01	6800	cap_6	North border	sim	The expressionless corps arrives; chapter 6 closing narration recaps the prophecy. Gerd is the Witch's name.
+c6_092_ev02	6810	cap_6	North border	nao	Stella, Julio, Chris watch the soulless soldiers and worry about Huck and Badatt.
+c6_092_np	6820	cap_6	Border bridge	nao	Bridgekeeper Lang.
+c6_115_bt	6850	cap_6	Battle	nao	Berat, Levas's henchman, dies cursing; his power was inflated by magic. Placement within chapter 6 uncertain.
+c6_097_ev01	6990	cap_6	Falcom office (joke)	sim	Optional meta joke room: staff sing parody songs (enka, hula). Lyrics need adapting. Outside the story.
+c6_097_ev02	6991	cap_6	Falcom office (joke)	sim	Joke room: time-card puns built on "dagger"; phone gag.
+c6_097_ev03	6992	cap_6	Falcom office (joke)	sim	Joke room: server crash; Kansai-style programmer Tanaka; herb-smell joke; parody pickups.
+c6_097_ev04	6993	cap_6	Falcom office (joke)	sim	Joke room: typo gag with a pun on "that matter" vs "ghost".
+c6_097_np01	6994	cap_6	Falcom office (joke)	nao	Staff one-liners; each block is a separate person.
+c6_097_np02	6995	cap_6	Falcom office (joke)	sim	Staff one-liners; bad puns by Nakano.
+c6_097_np03	6996	cap_6	Falcom office (joke)	nao	Matsumura's DVD broke.
+c7_000_ev	7000	cap_7	Road to Aroza	nao	A second soulless corps; signposts. One line by Durzel urging them to Rood belongs to a later visit.
+c7_036_ev	7050	cap_7	Aroza	nao	Mixed states: arriving with or without Joanna, resting at the inn, Lagpic lying just beyond. Chris and Julio are alone for the homesick talk.
+c7_036_np01	7055	cap_7	Aroza	nao	Villagers; each block is a separate person. Rico speaks baby talk. Anon runs the inn.
+c7_036_np02	7060	cap_7	Aroza, Joanna's house	sim	Meeting Joanna, Durzel's granddaughter: only true pilgrims with the silver dagger can help.
+c7_050_ev	7080	cap_7	Lagpic (dream)	sim	Julio's dream at Aroza inn, revealed only in c8_120_ev01. Do not mark it as a dream. Old Lap is not home.
+c7_048_ev	7082	cap_7	Lagpic (dream)	sim	Same dream: the village is empty. Do not reveal it is a dream; this echoes at the ending.
+c7_048_np	7083	cap_7	Lagpic (dream)	sim	Same dream: Log lies motionless. Sounds like death; do not soften or explain.
+c7_004_ev	7100	cap_7	Road to Dolphes	nao	Joanna describes Dolphes and her grandfather. She speaks politely.
+c7_010_ev	7150	cap_7	Dolphes shops	nao	Shop and Cando master greetings.
+c7_010_np	7160	cap_7	Dolphes	nao	Townspeople and soldiers; heavier taxes; Queen Isabel rumored beautiful. Each block is a separate person.
+c7_012_ev	7200	cap_7	Dolphes	nao	Slipping past the guard to the tower with the help of little Alice's hide-and-seek. Includes a line by Durzel from the escape.
+c7_012_np01	7210	cap_7	Dolphes	sim	Townspeople; Delpo remembers Gerd came with Durzel. Alice lisps.
+c7_012_np02	7220	cap_7	Dolphes tavern	nao	Tavern regulars; Rudolf and Isabel first met in this town.
+c7_018_ev	7260	cap_7	Dolphes Tower	nao	No guard at the door.
+c7_021_ev	7300	cap_7	Dolphes Tower	nao	A terrified guard was threatened by a "suspicious pair" (Huck and Badatt; keep it hidden). Julio and Chris bluff past others.
+c7_019_ev	7310	cap_7	Coast near Dolphes	nao	Huck and Badatt wash ashore alive; Badatt calls him old man, Huck objects.
+c7_023_ev01	7400	cap_7	Dolphes Tower, top floor	sim	Reunion with Huck and Badatt; first sight of Durzel. Joanna brings the pilgrims he waited for.
+c7_023_np	7410	cap_7	Dolphes Tower	nao	Huck unlocks the way.
+c7_023_ev02	7420	cap_7	Dolphes Tower, top floor	sim	Durzel meets Julio and Chris; calls Gerd a quiet evening calm against the raging Wave. Terse old soldier.
+c7_023_ev03	7430	cap_7	Dolphes Tower	nao	Escape; Huck greets Durzel, Badatt and Joanna hold the rear.
+c7_016_ev	7450	cap_7	Escape from Dolphes	nao	Includes the approach talk (Durzel jailed 3 years ago) and the flight along the water gate; Durzel does not say where they go.
+c7_006_ev	7500	cap_7	Outside Dolphes	sim	Durzel says they are going to meet Gerd. Julio and Chris believe she may be alive: do not give away that it is a grave.
+c7_037_np	7520	cap_7	Aroza	nao	Villagers welcome Durzel back; each block is a separate person. Old Bene knows about 20 years ago.
+c7_044_ev	7580	cap_7	Secret path	nao	Durzel leads the way by a path only Joanna knows.
+c7_041_ev	7600	cap_7	Road to Gerd's Hill	sim	Durzel's flashback narration: Isabel washed ashore, Levas came, he was ordered to seize the White Witch. Sober, regretful.
+c7_054_ev	7610	cap_7	Flashback	nao	Durzel narrates chasing Gerd to Chanom.
+c7_056_ev	7620	cap_7	Flashback	sim	Durzel narrates meeting Gerd and her pilgrimage; Gerd's gentle prophetic speech. Keeps her age (18) and his guilt.
+c7_055_ev	7630	cap_7	Flashback	sim	Gerd's death: she froze Durzel so he could not fight Levas. Snowy road.
+c7_041_np01	7650	cap_7	Gerd's Hill	sim	Revelation: Gerd died 20 years ago. Huck, the comic one, is truly grieved.
+c7_041_np02	7660	cap_7	Gerd's Hill	sim	Rusted sword and gravestone inscription (year 972). Set the epitaph as an inscription.
+c7_042_ev01	7700	cap_7	Gerd's Hill	sim	Gerd came from the Otherworld to stop Isabel; the orrery draws the Wave; only a true pilgrim's dagger can break its ward.
+c7_042_ev02	7710	cap_7	Gerd's Hill	sim	Lap's staff becomes Gerd's Staff; the sword revives. Do not explain who sealed the staff here or link Lap to anyone.
+c7_042_ev03	7720	cap_7	Gerd's Hill	nao	Party splits: Huck, Badatt, Joanna to the Ghidona ruins; Durzel, Julio, Chris, Stella to Rood.
+c7_042_ev04	7730	cap_7	Gerd's Hill	sim	Farewells; chapter 7 closing narration.
+c8_000_ev	8000	cap_8	Gerd's Hill	sim	Final chapter title "The Gentle Witch"; the children pledge to Gerd's grave.
+c8_002_ev	8020	cap_8	Road to Rood	nao	Urgency on the way to the castle; short variant lines.
+c8_005_ev	8040	cap_8	Royal road	nao	Signposts and a remark on the lonely road.
+c8_009_ev	8100	cap_8	Rood	nao	Town arrival; shopkeepers; Durzel gives a password to innkeeper Sampe. Password must match later.
+c8_009_np01	8105	cap_8	Rood	nao	Townspeople: all the young men have gone into the castle. Each block is a separate person.
+c8_009_np02	8110	cap_8	Rood	nao	Old Elma recognizes Durzel; very formal.
+c8_011_ev	8120	cap_8	Rood inn	nao	Sampe arranges the meeting with Britt, Durzel's old protege.
+c8_011_np	8125	cap_8	Rood	nao	Old Vinci recognizes Durzel.
+c8_013_ev	8130	cap_8	Rood	nao	Captain Britt "arrests" them as an act; shops. Cando is banned but hidden upstairs.
+c8_013_np	8140	cap_8	Rood	nao	Townspeople; Moscos's house is the meeting place. Each block is a separate person.
+c8_014_ev01	8150	cap_8	Rood, Moscos's house	sim	Britt reveals the soldiers' souls were drawn into the orrery and the king cannot move. Formal, military.
+c8_014_ev02	8160	cap_8	Rood, Moscos's house	sim	Plan to enter; the password means the small ripples have ended and the great disaster is here.
+c8_014_np	8170	cap_8	Rood	nao	Old Miasa and Louis about Cando and Chapel.
+c8_018_ev	8200	cap_8	Rood Castle courtyard	nao	Entranced soldiers stand motionless; Britt stays behind.
+c8_018_np	8205	cap_8	Rood Castle	nao	Britt waits for the others.
+c8_021_ev01	8220	cap_8	Rood Castle	nao	Barred door; Goose's gang appears and hands over a key.
+c8_021_ev02	8230	cap_8	Rood Castle	nao	Goose and Shara relay Huck's message: strip the growth off the orrery before breaking it.
+c8_025_ev	8250	cap_8	Throne room	sim	Levas confronts them; King Rudolf is an empty shell. Villain's calm arrogance.
+c8_025_np	8255	cap_8	Throne room	nao	Entranced king; a frightened lady-in-waiting.
+c8_027_np	8300	cap_8	Rood Castle	nao	A maid and Gregory, among the few left unbrainwashed.
+c8_035_np	8320	cap_8	Castle underground	nao	A lost soldier; comic.
+c8_034_ev01	8350	cap_8	Castle underground	sim	Kazim the illusionist, revived; Lodi arrives: Kazim caused the sea disaster 15 years ago. Lodi does not know Durzel's face.
+c8_034_ev02	8360	cap_8	Castle underground	sim	Lodi stays to fight Kazim and meets his hero.
+c8_037_ev	8400	cap_8	Castle underground	sim	A hooded man saves them: it is Morrison (name shown once he is recognized). Hide it on his first lines.
+c8_040_np	8420	cap_8	Castle underground	nao	Lost soldier near Isabel's Tower.
+c8_051_ev	8440	cap_8	Castle underground	nao	Goose's gang lost and grumbling.
+c8_046_ev	8460	cap_8	Isabel's Tower	sim	A masked man is Alf (King Alfred); he and Durzel once traveled together. Do not name him before he speaks.
+c8_046_np	8465	cap_8	Isabel's Tower	nao	Alf holds the rear.
+c8_064_ev	8500	cap_8	Isabel's Tower library	sim	Forbidden book on summoning the black wave; archaic tome voice.
+c8_065_ev	8510	cap_8	Isabel's Tower	nao	Julio lifts a latch.
+c8_072_ev	8520	cap_8	Isabel's Tower	nao	Chest and lock system messages.
+c8_069_ev	8550	cap_8	Before the Orrery Chamber	sim	Goose's bandits, chased there, hold the stairs for the heroes.
+c8_069_np	8555	cap_8	Before the Orrery Chamber	nao	Bandits' banter; rough voices, a clipped verbal tic.
+c8_080_ev01	8600	cap_8	Orrery Chamber	sim	Levas reveals the truth: the Otherworld sends the Wave here to save itself. Calm, lucid, not ranting.
+c8_080_ev02	8610	cap_8	Orrery Chamber	sim	Levas says there was no other way; battle.
+c8_081_ev	8620	cap_8	Orrery Chamber	sim	Levas dies laughing.
+c8_082_ev01	8650	cap_8	Orrery Chamber	sim	Friends arrive; the Crimson Flame is enlarged by magic to break the ward.
+c8_082_ev02	8660	cap_8	Orrery Chamber	sim	Goose throws the gem.
+c8_083_ev	8670	cap_8	Orrery Chamber roof	sim	Julio stabs the orrery; souls freed; Huck arrives too late: it was needed to seal the Wave. Then search for the Queen.
+c8_083_np	8680	cap_8	Orrery Chamber roof	nao	Allies while searching for the Queen; each block is a separate person.
+c8_070_ev	8690	cap_8	Orrery Chamber entrance	nao	Rubble after the orrery fell; offstage voices of friends tell the heroes to go find the Queen first.
+c8_070_np	8692	cap_8	Orrery Chamber entrance	nao	Goose's gang digging; work chants.
+c8_089_ev01	8700	cap_8	Tower roof	sim	Queen Isabel: dignified, sorrowful antagonist. She accuses this world of a sin and does not name it.
+c8_089_ev02	8710	cap_8	Tower roof	sim	Between phases of the fight.
+c8_090_ev01	8750	cap_8	Tower roof	sim	Isabel falls without naming the sin; the Wave comes; Gerd's soul leaves the staff and merges with it.
+c8_090_ev02	8760	cap_8	Tower roof	sim	Durzel mourns Gerd's gentleness; Julio and Chris: the two worlds cannot be saved apart.
+c8_075_ev01	8800	cap_8	Orrery Chamber	sim	Gerd is gone, soul and all. Huck explains: 992 years ago this world cast the Wave into the other; Gagharv is its scar.
+c8_075_ev02	8810	cap_8	Orrery Chamber	sim	Huck's three ways against the Wave; Gerd took the only true one.
+c8_026_ev01	8850	cap_8	Throne room	sim	Freed King Rudolf thanks everyone and grieves for Isabel, whom he still loves.
+c8_026_ev02	8855	cap_8	Throne room	nao	Comic relief: lost soldier; Lodi and Durzel's whispered promise of a duel.
+c8_026_ev03	8860	cap_8	Throne room	sim	Good news from the border; narration lines; Julio and Chris must get home before snow.
+c8_026_ev04	8865	cap_8	Throne room	sim	Julio returns Durzel's sword.
+c8_019_ev01	8900	cap_8	Castle courtyard	nao	Waiting for the carriage: rock-paper-scissors (wordplay calls); Goose's gang says goodbye.
+c8_019_ev02	8910	cap_8	Castle courtyard	sim	Huck admits grief over Gerd under the dry fountain; hints of new mysteries beyond Gagharv. Mentions Goose flirting.
+c8_019_ev03	8920	cap_8	Castle courtyard	nao	Debt collector Gotch catches Huck; comic exit with his catchphrase.
+c8_010_ev01	8930	cap_8	Rood Castle gate	sim	Send-off; Julio and dog/horse gag; Durzel laughs and hands over a letter.
+c8_010_ev02	8935	cap_8	Rood Castle gate	nao	Alfred, Morrison, Badatt, Stella say goodbye.
+c8_010_ev03	8940	cap_8	Rood Castle gate	nao	Lodi's farewell: he will ask Durzel to teach him.
+c8_010_ev04	8945	cap_8	Rood Castle gate	sim	Final shouted goodbyes and narration.
+c8_103_ev	8950	cap_8	Carriage	sim	Durzel's letter: warm, plain, fatherly. He names Ortega who sealed the staff. Never link Ortega to Lap or Michel; the game only hints.
+c8_107_ev	8960	cap_8	Rood	sim	Durzel vs. Lodi; the sword Esperancer breaks; its name means hope (wordplay). Postscript to Julio.
+c8_122_ev	8970	cap_8	Lagpic	nao	Arrival home; Old Lap is not in. Mirrors the Aroza dream.
+c8_120_ev01	8975	cap_8	Lagpic	sim	Empty village and Log lying still, as in Julio's dream (first revealed as a dream here).
+c8_120_ev02	8980	cap_8	Lagpic	sim	Log was only asleep after building the welcome stage; comic relief.
+c8_126_ev	8985	cap_8	Lagpic, west field	sim	Welcome party; Lap's answer about Gerd. Keep the closing tone; do not state more about Lap than he says.
+c8_130_ev	8990	cap_8	Lagpic	sim	Final scene: Lap on the end of the age of legendary heroes; last words compare to Gerd's heart. Never call him Ortega or Michel here.

@@ -1,7 +1,7 @@
 """Fecha a tabela de nomes da trilogia: listas dos leitores + decisões -> traducao/serie/nomes.tsv.
   python -X utf8 tools/nomes.py          grava e lista o que ainda diverge sem decisão
 A decisão (traducao/serie/decisoes.tsv) vence. Sem ela: a grafia mais votada; no empate, a do leitor que viu o nome em cena."""
-import collections, csv, re, sys, unicodedata
+import collections, csv, difflib, re, sys, unicodedata
 from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
@@ -24,6 +24,26 @@ def tabela(p):
         return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
 
 
+def dentro(d, jp):
+    """O nome decidido aparece inteiro no composto (não como pedaço de outra palavra em katakana)?"""
+    k = r"[ァ-ヶー]"
+    return d != jp and len(d) > 1 and re.search((rf"(?<!{k})" if re.match(k, d) else "") + re.escape(d) + (rf"(?!{k})" if re.search(k + "$", d) else ""), jp)
+
+
+def compoe(jp, en, dec, votos):
+    """Leva as decisões para dentro do composto: 'Dorufes Tower' -> 'Dolphes Tower'."""
+    for d in sorted(dec, key=len, reverse=True):
+        certo = dec[d]["ingles"]
+        if not dentro(d, jp) or certo.lower() in en.lower(): continue
+        for v in sorted({e for e, _ in votos[d]} - {certo}, key=len, reverse=True):
+            if re.search(rf"\b{re.escape(v)}\b", en, re.I): en = re.sub(rf"\b{re.escape(v)}\b", certo, en, flags=re.I); break
+        else:
+            if " " in certo: continue
+            perto = difflib.get_close_matches(certo, [w for w in re.findall(r"[A-Za-z]+", en) if w[0].isupper()], 1, 0.6)
+            if perto: en = re.sub(rf"\b{perto[0]}\b", certo, en)
+    return en
+
+
 def junta():
     dec = {r["japones"]: r for r in tabela(SERIE / "decisoes.tsv")}
     votos, dados = collections.defaultdict(list), collections.defaultdict(lambda: [set(), set(), set()])
@@ -43,7 +63,7 @@ def junta():
             conta = collections.Counter(e for e, _ in votos[jp] if e)
             if not conta: continue
             cena = {e for e, lote in votos[jp] if not lote}
-            en, nota = max(conta, key=lambda e: (conta[e], e in cena)), ""
+            en, nota = compoe(jp, max(conta, key=lambda e: (conta[e], e in cena)), dec, votos), ""
             if len({re.sub(r"\W", "", e).lower() for e in conta}) > 1: aberto.append((jp, en, dict(conta)))
         genero = "/".join(sorted(gen))
         out.append((jp, en, "; ".join(x for x in (nota, ",".join(sorted(tipos - {""})), genero and f"gênero {genero}", ",".join(sorted(jogos))) if x)))
@@ -57,6 +77,10 @@ if __name__ == "__main__":
     with open(SERIE / "nomes.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("japones\tingles\tnota\n" + "".join("\t".join(x) + "\n" for x in out))
     print(len(out), "nomes;", len(aberto), "sem decisão")
+    dec = {r["japones"]: r["ingles"] for r in tabela(SERIE / "decisoes.tsv")}
+    for jp, en, _ in out:
+        falta = [f"{d} = {e}" for d, e in dec.items() if jp not in dec and dentro(d, jp) and e.lower() not in en.lower()]
+        if falta: print("composto contra a decisão:", jp, "|", en, "|", *falta)
     for x in aberto if "-v" in sys.argv else []: print(*x)
     mesmo = collections.defaultdict(list)
     for jp, en, n in out:

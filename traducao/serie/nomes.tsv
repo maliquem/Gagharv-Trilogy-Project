@@ -84,8 +84,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 アルグレス	Algres	criatura sagrada; ed3
 アルサ	Alsa	pessoa; gênero f; ed4
 アルチェム	Alchem	ed4; pessoa; gênero f; ed4
-アルチェムの声	Archem's Voice	pessoa; gênero f; ed4
-アルチェムんち	Archem's Place	lugar; ed4
+アルチェムの声	Alchem's Voice	pessoa; gênero f; ed4
+アルチェムんち	Alchem's Place	ed4; lugar; ed4
 アルテ街道	Arte Road	lugar; ed4
 アルデ	Arude	lugar; ed3
 アルト	Alto	pessoa; gênero m; ed3
@@ -133,8 +133,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 イオナ	Iona	pessoa; gênero f; ed4
 イカの照り焼き	Teriyaki Squid	item; ed4
 イグニス	Ignis	ed3; fogo em latim; o mapa diz Igunis; lugar,lugar/santuário; ed3
-イグニスのシャリネ～その成り立ち	Shrine of Igunis: Its Origins	obra; ed3
-イグニスの賢者	Sage of Igunis	pessoa; ed3
+イグニスのシャリネ～その成り立ち	The Sharine of Ignis: Its Origins	ed3; livro; obra; ed3
+イグニスの賢者	Sage of Ignis	pessoa; ed3
 イコーヌ街道	Icone Road	lugar; ed4
 イザック	Isaac	pessoa; gênero m; ed4
 イザベル	Isabel	pessoa; gênero f; ed3
@@ -330,18 +330,18 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カンダタ	Kandata	pessoa; gênero m; ed3
 カンダタの声	Kandata's Voice	pessoa; gênero m; ed3
 カンド	Cando	comum; magia de ataque; conceito,escola de magia/templo,organizacao; ed3
-カンドのエトフ	Kand Master Etoff	pessoa; ed3
-カンドのエポール	Kand Master Epaule	pessoa; ed3
-カンドのオウレム	Kand Master Orem	pessoa; ed3
-カンドのオステン	Kand Master Osten	pessoa; ed3
-カンドのオルク	Kand Master Olk	pessoa; ed3
-カンドのガラド	Kand Master Galad	pessoa; ed3
-カンドのコンシャ	Kand Master Concha	pessoa; ed3
-カンドのジャン	Kand Master Jean	pessoa; ed3
-カンドのヌルー	Kand Master Nulu	pessoa; ed3
-カンドのミサ	Kand Master Misa	pessoa; ed3
-カンドのメッケン	Kand Master Mecken	pessoa; ed3
-カンドのラルム	Kand Master Larme	pessoa; ed3
+カンドのエトフ	Cando Master Etoff	pessoa; ed3
+カンドのエポール	Cando Master Epaule	pessoa; ed3
+カンドのオウレム	Cando Master Orem	pessoa; ed3
+カンドのオステン	Cando Master Osten	pessoa; ed3
+カンドのオルク	Cando Master Olk	pessoa; ed3
+カンドのガラド	Cando Master Galad	pessoa; ed3
+カンドのコンシャ	Cando Master Concha	pessoa; ed3
+カンドのジャン	Cando Master Jean	pessoa; ed3
+カンドのヌルー	Cando Master Nulu	pessoa; ed3
+カンドのミサ	Cando Master Misa	pessoa; ed3
+カンドのメッケン	Cando Master Mecken	pessoa; ed3
+カンドのラルム	Cando Master Larme	pessoa; ed3
 カンドマスター	Cando Master	ed3; conceito,título; ed3
 カンナ夫人	Mrs. Canna	pessoa; gênero f; ed3
 カークシュタイン	Kirkstein	item; ed4
@@ -506,7 +506,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 コル	Kol	pessoa; gênero m; ed3
 コルテ	Corte	pessoa,pessoa (figurante); gênero m; ed3
 コルナ	Corna	ed4; aldeia,lugar; ed4
-コルナ山道	Colna Trail	lugar; ed4
+コルナ山道	Corna Trail	lugar; ed4
 コルナ犬	Corna dog	ed4; criatura; ed4
 コルバ老人	Old Korba	pessoa; gênero m; ed3
 コレス	Coles	pessoa,pessoa (figurante); gênero m; ed3
@@ -589,7 +589,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 シトラ	Citra	pessoa,pessoa (figurante); gênero m; ed3
 シノン	Shinon	pessoa; gênero m; ed3
 シフール	Sifur	ed3; vento; o mapa diz Shifool; cidade/santuário,lugar; ed3
-シフールの賢者	Sage of Shifool	pessoa; ed3
+シフールの賢者	Sage of Sifur	pessoa; ed3
 シメラ夫人	Mrs. Shimera	ed3; pessoa; gênero f; ed3
 シャインブレッド	Shine Bread	magia; ed4
 シャイン・ブレット	Shine Bullet	magia/golpe; ed4
@@ -641,7 +641,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジャック	Jack	pessoa; gênero m; ed3,ed4
 ジャックローズ	Jack Rose	item; ed3
 ジャマネー	Jamaney	ed4; pessoa; gênero m; ed4
-ジャマネー＆ラエル	Jamane & Rael	rótulo; ed4
+ジャマネー＆ラエル	Jamaney & Rael	rótulo; ed4
 ジャルテ	Jarte	pessoa; gênero m; ed3
 ジャン	Jean	pessoa (figurante); ed3
 ジャンケン	rock-paper-scissors	obra; ed3
@@ -656,8 +656,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジュリオの母	Julio's Mother	pessoa; gênero f; ed3
 ジュリオの父	Julio's Father	pessoa; gênero m; ed3
 ジュリオ＆クリス	Julio & Chris	pessoa; ed3
-ジュリオ＆クリス＆バダット	Julio, Chris & Badat	pessoa; ed3
-ジュリオ＆バダット	Julio & Badat	pessoa; ed3
+ジュリオ＆クリス＆バダット	Julio, Chris & Badatt	pessoa; ed3
+ジュリオ＆バダット	Julio & Badatt	pessoa; ed3
 ジュリクリ	JuliChris	titulo; ed3
 ジュープ	Jupe	pessoa; gênero f; ed3
 ジョアンナ	Joanna	pessoa; gênero f; ed3
@@ -796,8 +796,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 チゼル	Chisel	pessoa,pessoa (figurante); gênero f; ed3
 チッタ	Citta	ed3: cidade; ed4: pessoa; o mapa do ed3 diz Tituta; cidade,lugar,pessoa; gênero f; ed3,ed4
 チブリ	Tibri	ed4; grafia da Falcom; aldeia,lugar; ed4
-チブリ村	Chibri Village	lugar; ed4
-チブリ街道	Chibli Road	lugar; ed4
+チブリ村	Tibri	ed4; vila; lugar; ed4
+チブリ街道	Tibri Road	lugar; ed4
 チャイム	Chime	pessoa; gênero f; ed4
 チャクラム	Chakram	item; ed4
 チャッペル	Chapel	comum; magia de cura; conceito,escola de magia/templo,organizacao; ed3
@@ -833,7 +833,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 テオ	Theo	pessoa; gênero m; ed4
 テキスト	Text	rótulo; ed4
 テグラ	Tegra	ed3; terra; o mapa diz Tegura, romaji duro; lugar,lugar/santuário; ed3
-テグラの賢者	Sage of Tegura	pessoa; ed3
+テグラの賢者	Sage of Tegra	pessoa; ed3
 テス	Tess	pessoa; gênero f; ed3
 テスタ	Testa	pessoa,pessoa (figurante); gênero m; ed3
 テッサ	Tessa	pessoa; gênero f; ed4
@@ -860,7 +860,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ディオス参道	Dios Approach	lugar; ed4
 ディック	Dick	pessoa; gênero m; ed3,ed4
 ディナーケン	Dinarken	ed4; pessoa; gênero m; ed4
-ディナーケンの声	Dinerken's Voice	pessoa; gênero m; ed4
+ディナーケンの声	Dinarken's Voice	pessoa; gênero m; ed4
 ディバインロッド	Divine Rod	magia/golpe; ed4
 ディフェンダー	Defender	item; ed4
 ディベル	Dibel	pessoa; gênero m; ed3
@@ -949,7 +949,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ドルク	Dolk	pessoa; gênero m; ed4
 ドルシー	Dorsey	pessoa,pessoa (figurante); gênero f; ed3
 ドルフェス	Dolphes	ed3; o mapa diz Dorufes; lugar,lugar de prisão; ed3
-ドルフェスの塔	Dorufes Tower	lugar; ed3
+ドルフェスの塔	Dolphes Tower	lugar; ed3
 ドークス	Dawkes	ed4; cidade,lugar; ed4
 ドームトード	Dome Toad	monstro; ed3
 ナイトシールド	Knight Shield	item; ed4
@@ -994,7 +994,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ノックス	Knox	pessoa,pessoa (figurante); gênero m; ed3,ed4
 ノトス	Notos	ed4; sul; lugar,região; ed4
 ノトスの森	Notos Forest	lugar; ed4
-ノトス地方	Notus Region	lugar; ed4
+ノトス地方	Notos Region	lugar; ed4
 ノバ婆さん	Granny Nova	pessoa; gênero f; ed3
 ノルディック	Nordic	pessoa; gênero m; ed3
 ハイゼン	Haizen	cidade,lugar; ed3
@@ -1040,8 +1040,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 バゼラー	Bazeller	monstro; ed3
 バゼラード	Baselard	item; ed4
 バダット	Badatt	ed3; pessoa; gênero m; ed3
-バダットの声	Badat's Voice	pessoa; gênero m; ed3
-バダット＆ステラ	Badat & Stella	pessoa; ed3
+バダットの声	Badatt's Voice	pessoa; gênero m; ed3
+バダット＆ステラ	Badatt & Stella	pessoa; ed3
 バックラー	Buckler	item; ed4
 バッソ	Basso	pessoa; gênero m; ed4
 バッソ老人	Old Basso	pessoa; gênero m; ed4
@@ -1061,12 +1061,12 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 バルドゥスの剣	Sword of Baldus	item; ed4
 バルドゥスの声	Voice of Baldus	pessoa; gênero m; ed4
 バルドゥスの神宝	Sacred Treasures of Baldus	ed4; obra,outro; ed4
-バルドゥス僧兵団	Baldus Temple Guard	organização; ed4
+バルドゥス僧兵団	Warrior Monks of Baldus	ed4; organização; ed4
 バルドゥス教会	Church of Baldus	ed4; organização; ed4
 バルハラ	Valhalla	lugar,lugar de livro; ed3,ed4
 バルー	Balu	pessoa; gênero m; ed3
 バロア	Baloa	ed4; o mapa diz Balloa; cidade,lugar; ed4
-バロア銀鉱山	Valois Silver Mine	lugar; ed4
+バロア銀鉱山	Baloa Silver Mine	lugar; ed4
 バロン	Baron	pessoa; gênero m; ed3
 バンカーフックⅣ世	Bunkerhook IV	pessoa (ficção); gênero m; ed3
 バンデ	Bande	pessoa; gênero m; ed3
@@ -1187,7 +1187,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 フリッサ	Flyssa	item; ed4
 フリーズ	Freeze	magia; ed3
 フルル	Fururu	ed4; pessoa; gênero f; ed4
-フルルの母	Fleur's Mother	pessoa; gênero f; ed4
+フルルの母	Fururu's Mother	ed4; pessoa; gênero f; ed4
 フルーツサンド	Fruit Sandwich	item; ed4
 フレアレーザー	Flare Laser	magia/golpe; ed4
 フレア・ガイスト	Flare Geist	magia/golpe; ed4
@@ -1269,8 +1269,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ベヒモスの符	Behemoth Tag	item; ed4
 ベラート	Berat	ed3; pessoa; gênero m; ed3
 ベリアス	Belias	ed4; pessoa; gênero m; ed4
-ベリアスちょっぷ	Berias Chop	magia/golpe; ed4
-ベリアスの声	Berias's Voice	pessoa; gênero m; ed4
+ベリアスちょっぷ	Belias Chop	magia/golpe; ed4
+ベリアスの声	Belias's Voice	pessoa; gênero m; ed4
 ベリアス卿	Lord Belias	ed4; pessoa; gênero m; ed4
 ベルチ	Berch	ed3; pessoa,pessoa (figurante); gênero m; ed3
 ベルド	Berd	pessoa (figurante); gênero m; ed3
@@ -1298,9 +1298,9 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ホブライト	Hoplite Shield	item; ed4
 ホリー	Holly	pessoa; gênero f; ed3
 ホルク	Holk	ed3; o mapa diz Horuku; cidade,lugar; ed3
-ホルクの兵士	Horuku Soldier	pessoa; gênero m; ed3
-ホルクの兵士の声	Horuku Soldier's Voice	pessoa; gênero m; ed3
-ホルクの砦	Fort Horuku	lugar; ed3
+ホルクの兵士	Holk Soldier	pessoa; gênero m; ed3
+ホルクの兵士の声	Holk Soldier's Voice	pessoa; gênero m; ed3
+ホルクの砦	Fort Holk	lugar; ed3
 ホワイトストーン	White Stone	item; ed3
 ホーゼ	Hoze	ed3; pessoa; gênero m; ed3
 ホーリィ	Holly	pessoa; gênero f; ed4
@@ -1405,7 +1405,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ミリガン１６世	Milligan XVI	pessoa; gênero m; ed4
 ミリス	Milis	pessoa; gênero f; ed3
 ミルディーヌ	Mildine	ed4; é Muse; pessoa; gênero f; ed4
-ミルディーヌ・ウリエル・シルヴィアナ・エスメラス	Myrdine Uriel Sylviana Esmeras	pessoa; gênero f; ed4
+ミルディーヌ・ウリエル・シルヴィアナ・エスメラス	Mildine Uriel Sylviana Esmeras	ed4; as iniciais formam MUSE; pessoa; gênero f; ed4
 ミルディーヌ姫殿下　ご成長の記録	Princess Mildine: A Record of Her Growth	livro; ed4
 ミルト	Milt	pessoa; ed3
 ミルヒ	Milch	pessoa; gênero f; ed4
@@ -1415,9 +1415,9 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ミンケ	Minke	pessoa; gênero f; ed3
 ミーシャ	Misha	pessoa; gênero f; ed4
 ミーファ	Meefa	ed4; criatura,outro; ed4
-ミーファたち	Meephas	pessoa; ed4
-ミーファの声	Meepha's Voice	rótulo; ed4
-ミーファの毛皮	Meepha Pelt	item; ed4
+ミーファたち	Meefa	pessoa; ed4
+ミーファの声	Meefa's Voice	rótulo; ed4
+ミーファの毛皮	Meefa Pelt	item; ed4
 ムトン	Mouton	pessoa; gênero m; ed3
 ムーチェ	Mooche	pessoa; gênero m; ed4
 ムーンイヤリング	Moon Earrings	item; ed4
@@ -1627,7 +1627,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 レぺルト	Repert	pessoa; ed3
 レア	Rhea	ed4; magia de cura; magia,magia/golpe; ed4
 レアの秘薬	Rhea Elixir	ed4; item; ed4
-レアの護符	Rea Talisman	item; ed4
+レアの護符	Rhea Talisman	ed4; item; ed4
 レアノ	Leano	pessoa; ed3
 レアメタル	rare metal	material,outro; ed4
 レアメタルソード	Rare Metal Sword	item; ed4
@@ -1654,8 +1654,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 レフリー	Referee	pessoa; gênero m; ed3
 レミオ	Remio	pessoa; gênero m; ed3
 レミュラス	Remulas	ed4; pessoa; gênero m; ed4
-レミュラスの護符	Lemuras's Talisman	item; ed4
-レミュラスの霊	Lemuras's Spirit	pessoa; gênero m; ed4
+レミュラスの護符	Remulas's Talisman	item; ed4
+レミュラスの霊	Remulas's Spirit	pessoa; gênero m; ed4
 レルゴ	Lergo	pessoa; ed3
 レロ	Lero	pessoa; gênero m; ed3
 レンジ	Renji	pessoa; gênero m; ed3
@@ -1706,7 +1706,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ロンダー	Ronder	pessoa (figurante); gênero m; ed3
 ローア	Roa	pessoa (figurante); gênero m; ed3
 ローディ	Lodi	ed3; pessoa; gênero m; ed3
-ローディの声	Rody's Voice	pessoa; gênero m; ed3
+ローディの声	Lodi's Voice	pessoa; gênero m; ed3
 ローブ姿の男	Robed Man	pessoa; gênero m; ed4
 ワイリー	Wiley	pessoa; gênero m; ed4
 ワッシュ	Wash	pessoa; gênero m; ed4
@@ -1780,8 +1780,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 剛剣デ貫ク	Pierced by the Mighty Sword	magia/golpe; ed4
 剣士教本	Swordsman's Primer	obra; ed3
 剣士風の男	Swordsman	pessoa; gênero m; ed4
-剣帝ザムザ	Zamza the Sword Emperor	ed4; livro; livro,obra; ed4
-剣帝ザムザ１	Sword Emperor Zamza 1	item; ed4
+剣帝ザムザ	Sword Emperor Zamza	ed4; livro; livro,obra; ed4
+剣帝ザムザ１	Sword Emperor Zamza, Vol. 1	ed4; livro; item; ed4
 剣帝ザムザ１０	Sword Emperor Zamza, Vol. 10	item; ed4
 剣帝ザムザ１１	Sword Emperor Zamza, Vol. 11	item; ed4
 剣帝ザムザ１２	Sword Emperor Zamza, Vol. 12	item; ed4
@@ -1815,7 +1815,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 古代語	ancient tongue	termo; ed4
 古代魔法の系譜	Lineage of Ancient Magic	livro; ed4
 召喚の短刀	Summoning Knife	item; ed3
-右の僧兵	Right Temple Guard	rótulo; ed4
+右の僧兵	Right Warrior Monk	ed4; rótulo; ed4
 右の兵士	Right Soldier	rótulo; ed4
 右の衛兵	Right Guard	rótulo; ed4
 右腕－力ヲ統ベシモノ－封印解除	Right Arm, Ruler of Might: Seal Broken	magia/golpe; ed4
@@ -1824,7 +1824,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 司書	Librarian	pessoa; ed4
 司書ルイーズ	Louise the Librarian	pessoa; gênero f; ed4
 司書官のルトス	Librarian Lutos	pessoa; ed3
-各地のシャリネ	Shrines of the Lands	obra; ed3
+各地のシャリネ	Sharines of the Land	ed3; obra; ed3
 吉田	Yoshida	equipe Falcom; ed3
 名刀インパルス	Master Blade Impulse	item; ed4
 名剣シルフィング	Sylphing	item; ed3
@@ -1857,7 +1857,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 声	Voice	pessoa; ed4
 変化したイドゥン	Transformed Idunn	pessoa; gênero f; ed4
 変化したネフティス	Transformed Nephthys	pessoa; gênero f; ed4
-変化したベリアス	Transformed Berias	pessoa; gênero m; ed4
+変化したベリアス	Transformed Belias	pessoa; gênero m; ed4
 夢見の剣	Dream Sword	item; ed3
 夢見街道	Dreaming Road	lugar; ed3
 大ねずみ	Big Rat	monstro; ed3
@@ -1960,7 +1960,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 工場長	Manager	pessoa; ed4
 工場長の手紙	Manager's Letter	item; ed4
 工場長夫人	Manager's Wife	pessoa; gênero f; ed4
-左の僧兵	Left Temple Guard	rótulo; ed4
+左の僧兵	Left Warrior Monk	ed4; rótulo; ed4
 左の兵士	Left Soldier	rótulo; ed4
 左の衛兵	Left Guard	rótulo; ed4
 左腕－法ヲ統ベシモノ－封印解除	Left Arm, Ruler of Law: Seal Broken	magia/golpe; ed4
@@ -2039,8 +2039,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 時空停止	Time Stop	magia; ed3
 時空間迷宮	Space-Time Labyrinth	lugar; ed4
 最高導師	High Mentor	ed4; título de クロワール; cargo,outro,titulo; gênero m; ed4
-最高導師エスペリウス	Grand Master Esperius	pessoa; gênero m; ed4
-最高導師クロワール	Grand Master Croire	pessoa; gênero m; ed4
+最高導師エスペリウス	High Mentor Esperius	ed4; pessoa; gênero m; ed4
+最高導師クロワール	High Mentor Croire	ed4; pessoa; gênero m; ed4
 月影のローブ	Moonlight Robe	item; ed3
 月影の護符	Moonshadow Talisman	item; ed4
 望砂の関所	Sandview Checkpoint	lugar,posto; ed3
@@ -2146,7 +2146,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 浮遊魚	Floating Fish	monstro; ed3
 海の白鷲	White Eagle of the Sea	ed4; apelido do Planetos; epíteto,titulo; ed4
 海の英雄	Hero of the Seas	titulo; gênero m; ed4
-海獣ガルガ	Garga the sea beast	criatura; ed3
+海獣ガルガ	Galga the sea beast	criatura; ed3
 海賊王ラモン	Ramon the Pirate King	lenda; gênero m; ed3
 海賊王ラモンの隠し財宝	The Hidden Treasure of Ramon the Pirate King	comum; livro; obra; ed3
 深緑マイマイ	Deepgreen Snail	monstro; ed4
@@ -2183,19 +2183,19 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 牢屋の鍵	Jail Key	item; ed3
 特甲虫	Superarmor Bug	monstro; ed4
 犬	Dog	pessoa; ed4
-狼ラヴィン	Lavin the Wolf	livro; ed4
-狼ラヴィン最終巻	Lavin the Wolf, Final Vol.	item; ed4
-狼ラヴィン１巻	Lavin the Wolf, Vol. 1	item; ed4
-狼ラヴィン１０巻	Lavin the Wolf, Vol. 10	item; ed4
-狼ラヴィン１１巻	Lavin the Wolf, Vol. 11	item; ed4
-狼ラヴィン２巻	Lavin the Wolf, Vol. 2	item; ed4
-狼ラヴィン３巻	Lavin the Wolf, Vol. 3	item; ed4
-狼ラヴィン４巻	Lavin the Wolf, Vol. 4	item; ed4
-狼ラヴィン５巻	Lavin the Wolf, Vol. 5	item; ed4
-狼ラヴィン６巻	Lavin the Wolf, Vol. 6	item; ed4
-狼ラヴィン７巻	Lavin the Wolf, Vol. 7	item; ed4
-狼ラヴィン８巻	Lavin the Wolf, Vol. 8	item; ed4
-狼ラヴィン９巻	Lavin the Wolf, Vol. 9	item; ed4
+狼ラヴィン	Ravin the Wolf	livro; ed4
+狼ラヴィン最終巻	Ravin the Wolf, Final Vol.	item; ed4
+狼ラヴィン１巻	Ravin the Wolf, Vol. 1	item; ed4
+狼ラヴィン１０巻	Ravin the Wolf, Vol. 10	item; ed4
+狼ラヴィン１１巻	Ravin the Wolf, Vol. 11	item; ed4
+狼ラヴィン２巻	Ravin the Wolf, Vol. 2	item; ed4
+狼ラヴィン３巻	Ravin the Wolf, Vol. 3	item; ed4
+狼ラヴィン４巻	Ravin the Wolf, Vol. 4	item; ed4
+狼ラヴィン５巻	Ravin the Wolf, Vol. 5	item; ed4
+狼ラヴィン６巻	Ravin the Wolf, Vol. 6	item; ed4
+狼ラヴィン７巻	Ravin the Wolf, Vol. 7	item; ed4
+狼ラヴィン８巻	Ravin the Wolf, Vol. 8	item; ed4
+狼ラヴィン９巻	Ravin the Wolf, Vol. 9	item; ed4
 猛毒フグ	Venom Puffer	monstro; ed3
 猟師ロブ	Rob the Hunter	pessoa; gênero m; ed4
 王宮舞踊団	Royal Dance Troupe	organizacao; ed3
@@ -2228,15 +2228,15 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 男爵の手紙	Baron's Letter	item; ed4
 異界	Otherworld	comum; lugar; ed3
 疾風のラヴィン	Ravin the Gale	ed4; livro; livro,obra; gênero m; ed4
-疾風のラヴィン１	Gale Lavin 1	item; ed4
-疾風のラヴィン２	Gale Lavin, Vol. 2	item; ed4
-疾風のラヴィン３	Gale Lavin, Vol. 3	item; ed4
-疾風のラヴィン４	Gale Lavin, Vol. 4	item; ed4
-疾風のラヴィン５	Gale Lavin, Vol. 5	item; ed4
-疾風のラヴィン６	Gale Lavin, Vol. 6	item; ed4
-疾風のラヴィン７	Gale Lavin, Vol. 7	item; ed4
-疾風のラヴィン８	Gale Lavin, Vol. 8	item; ed4
-疾風のラヴィン９	Gale Lavin, Vol. 9	item; ed4
+疾風のラヴィン１	Ravin the Gale, Vol. 1	ed4; livro; item; ed4
+疾風のラヴィン２	Ravin the Gale, Vol. 2	ed4; livro; item; ed4
+疾風のラヴィン３	Ravin the Gale, Vol. 3	ed4; livro; item; ed4
+疾風のラヴィン４	Ravin the Gale, Vol. 4	ed4; livro; item; ed4
+疾風のラヴィン５	Ravin the Gale, Vol. 5	ed4; livro; item; ed4
+疾風のラヴィン６	Ravin the Gale, Vol. 6	ed4; livro; item; ed4
+疾風のラヴィン７	Ravin the Gale, Vol. 7	ed4; livro; item; ed4
+疾風のラヴィン８	Ravin the Gale, Vol. 8	ed4; livro; item; ed4
+疾風のラヴィン９	Ravin the Gale, Vol. 9	ed4; livro; item; ed4
 疾風の槍	Gale Spear	item; ed3
 癒しの光	Healing Light	magia/golpe; ed4
 白い花束	White Bouquet	item; ed4
@@ -2430,8 +2430,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 賢者の館	Sage's Manor	ed4; lugar; ed4
 賢者への手紙	Letter to the Sage	item; ed4
 賢者ガウェイン	Sage Gawain	pessoa; gênero m; ed4
-賢者ディナーケン	Sage Dinerken	pessoa; gênero m; ed4
-賢者レミュラス	Sage Lemuras	pessoa; gênero m; ed4
+賢者ディナーケン	Sage Dinarken	pessoa; gênero m; ed4
+賢者レミュラス	Sage Remulas	pessoa; gênero m; ed4
 赤い装丁の本	Red-Bound Book	item; ed4
 赤の晶石	Red Crystal	item; ed4
 赤の輝石	Red Gem	item; ed4
@@ -2475,7 +2475,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 邪焔連撃	Unholy Flame Barrage	magia/golpe; ed4
 邪眼	Evil Eye	magia/golpe; ed4
 邪神官	Dark Priest	monstro; ed4
-邪神官ボルゲイド	Dark Priest Borgeid	pessoa; gênero m; ed4
+邪神官ボルゲイド	Dark Priest Borgade	pessoa; gênero m; ed4
 酒場のシガロ	Barkeep Cigaro	pessoa; ed3
 酒場のネウロ	Barkeep Neuro	pessoa; ed3
 酒場のパルダ	Barkeep Parda	pessoa; ed3
