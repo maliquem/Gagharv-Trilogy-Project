@@ -9647,6 +9647,13 @@
    "notes": "ed4; \"crer\" em francês, é o líder da Igreja; pessoa; gênero m; ed4"
   },
   {
+   "source": "クロワール導師",
+   "aliases": [],
+   "en": "High Mentor Croire",
+   "category": "character",
+   "notes": "ed4; pessoa; gênero m"
+  },
+  {
    "source": "クロード",
    "aliases": [],
    "en": "Claude",
@@ -15627,9 +15634,9 @@
   {
    "source": "導師",
    "aliases": [],
-   "en": "Preceptor",
-   "category": "title",
-   "notes": "título; ed4"
+   "en": "High Mentor",
+   "category": "character",
+   "notes": "ed4; mesma pessoa que 最高導師; título; ed4"
   },
   {
    "source": "小川",

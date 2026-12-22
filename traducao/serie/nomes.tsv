@@ -713,6 +713,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 クロト婆さん	Granny Clotho	pessoa; ed5
 クロワばあさん	Granny Croix	pessoa; gênero f; ed3
 クロワール	Croire	ed4; "crer" em francês, é o líder da Igreja; pessoa; gênero m; ed4
+クロワール導師	High Mentor Croire	ed4; pessoa; gênero m
 クロード	Claude	pessoa; gênero m; ed4
 クローヌ	Clonne	ed4; pessoa; gênero f; pessoa; gênero f; ed4
 クローラー	Crawler	monstro; ed5
@@ -3102,7 +3103,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 射手座のマント	Sagittarius Cloak	item; ed3
 射的の弓	Target Bow	item; ed5
 将軍	General	pessoa; ed4
-導師	Preceptor	título; ed4
+導師	High Mentor	ed4; mesma pessoa que 最高導師; título; ed4
 小ねずみ	Little Rat	monstro; ed3
 小型の剣	Small Sword	item; ed3
 小型の盾	Small Shield	item; ed3,ed5
