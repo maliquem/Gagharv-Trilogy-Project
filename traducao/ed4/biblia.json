@@ -8030,6 +8030,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "ぬいぐるみ捜索",
+   "aliases": [],
+   "en": "Stuffed Toy Search",
+   "category": "concept",
+   "notes": "ed4; pedido da guilda"
+  },
+  {
    "source": "ひゃははは！　燃えろ！　砕けろ！",
    "aliases": [],
    "en": "Hyahaha! Burn! Shatter!",
@@ -15331,6 +15338,13 @@
    "notes": "pessoa; gênero m; ed4"
   },
   {
+   "source": "夫婦ゲンカの仲裁",
+   "aliases": [],
+   "en": "Settling a Marital Quarrel",
+   "category": "concept",
+   "notes": "ed4; pedido da guilda"
+  },
+  {
    "source": "奇剣ティアマト",
    "aliases": [],
    "en": "Strange Sword Tiamat",
@@ -15462,6 +15476,13 @@
    "en": "Gem Quarry",
    "category": "location",
    "notes": "lugar; ed4"
+  },
+  {
+   "source": "宝石採掘所の魔獣退治",
+   "aliases": [],
+   "en": "Gem Quarry Monster Extermination",
+   "category": "concept",
+   "notes": "ed4; pedido da guilda"
   },
   {
    "source": "宝箱",

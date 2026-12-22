@@ -1,0 +1,393 @@
+[
+ {
+  "scene_id": "1_009_TN07010_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_009_TN07010_01_029: \"they've turned you into\" guarda o sujeito oculto, são os boatos que inflam Avin.",
+  "issues": [
+   {
+    "line_id": "1_009_TN07010_01_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: これは aqui é o susto de reconhecer, não \"but... this is\". Sugestão: Y-Yes-- Why, it's... Mi... Mil...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_009_TN07010_01_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I have said it is all right\" soa traduzido. Sugestão: When I say that will do, it will do. Have you some complaint?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_009_TN07010_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_009_TN07010_02_008: \"...Hmph...!\" mostra que Muse ouviu o \"tomboy\" sem acrescentar fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_04_019: \"outlandish thing\" guarda とんでもない代物 na voz do velho.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_221_RD04100_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_221_RD04100_01_034: \"Mi... Mil...!\" corta antes do nome inteiro, como o original.",
+  "issues": [
+   {
+    "line_id": "1_221_RD04100_01_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 正攻法 é o ataque frontal, de praxe; não \"táticas honestas\". Sugestão: It's a great help to have adventurers like you here. Playing it by the book gets us nowhere with those Shamshir Gang curs.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_05_034: o japonês tem lapso em 見劣りするばかりか; \"never paled\" traz o sentido pretendido.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_01_030: \"through the royal family\" é o caminho das esmolas dos pesquisadores (王家を通して).",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_06_031: \"The swordsmen's work was already done\" mantém que o papel deles acabou.",
+  "issues": [
+   {
+    "line_id": "1_005_TN05210_06_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"rose in galaxies of cloud\" não se entende; 銀河の雲 são as nuvens da Via Láctea. Sugestão: {N}Where steel met steel, stars were born in the darkness, and their heaving breath became the clouds of the Milky Way.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_221_RD04100_02",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_221_RD04100_02_023: \"Muse is the one who tagged along\" mantém quem seguiu quem.",
+  "issues": [
+   {
+    "line_id": "1_221_RD04100_02_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Ele diz que ela não escuta o que lhe dizem, não que não consegue ouvir. Sugestão: No, Your Highness, you are not hearing me at all!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_07",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_07_019: \"Her childhood self turns into Saphy\" guarda a fusão do sonho sem dizer quem morreu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_08",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_08_011: a finta está na ordem certa, golpe no flanco que volta à cabeça.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_09",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_09_007: \"might be refined by human hands\" guarda que ainda não se consegue.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_10",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_10_010: \"common ground\" traduz 最大公約数 sem o calque matemático.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_11",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_11_015: segue o texto aprovado do 004; a mãe deixa bagunçar desde que arrume.",
+  "issues": [
+   {
+    "line_id": "1_005_TN05210_11_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}{C2}Mito was a lazybones. His toys, the clothes he took off, he would toss them down wherever he happened to be.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}Then he would put them away while his mother scolded him. 'If you leave everything strewn about, even your toys will get cross, you know.' But still Mito would not stop making a mess.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}One morning, when he woke up, his mother said to him,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'I'm going a long way, so I'll be home late.{N}You may make a mess of your room, but be sure to tidy it up.'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'Yes, Mother.' And off she went, leaving Mito all by himself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'Hooray! Mother's not here, so I don't have to tidy up till night!'",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}Straight away Mito got out heaps of toys and played. His pajamas lay right where he had dropped them.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}Balls and blocks, stuffed animals and picture books. He got out every toy he had and began to play.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}Mito pinned his favorite star badge to his chest and played until he forgot all about the time.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}When it was growing dim outside, and the evening sun came slanting in...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'Huh?' All at once he saw that the star badge was gone from his chest.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'It was there just a moment ago.' Was it when he was playing with the blocks? Mito looked under the blocks.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}'That's funny. Was it when I got out the stuffed animals?' He searched where the stuffed animals lay scattered, but there was no badge to be found.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_005_TN05210_11_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: {N}To be continued in Part Two",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_12",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_12_018: \"he had flung them\" deixa claro que foi Mito quem jogou o pijama.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_13",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_005_TN05210_13_027: \"met the death that was bound to follow\" mantém a morte certa ordenada pelo rei.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_012_TN09000_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_012_TN09000_04_019: \"because it isn't happening to you\" é o sentido de 他人事.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_221_RD04100_03",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_221_RD04100_03_009: \"playing nursemaid to me\" é お守り, Diren cuidando dela.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_012_TN09000_05",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_012_TN09000_05_008: \"poor loser\" é 往生際が悪い, ela não aceita que foi pega.",
+  "issues": [
+   {
+    "line_id": "1_012_TN09000_05_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: そいつはどうも é o agradecimento irônico de Avin; \"Don't mention it\" perde a alfinetada. Sugestão: Why, thanks a lot.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_06",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_012_TN09000_06_038: \"that pair\" não revela quem são os dois.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_221_RD04100_04",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_221_RD04100_04_006: a oferta de Muse é a ameaça que dobra Diren.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_054_TN09001_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_054_TN09001_01_017: parentesco conferido, Sylviana é mãe do rei e avó de Muse.",
+  "issues": [
+   {
+    "line_id": "1_054_TN09001_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: We humbly beg your help. Your Highness and your companions are all we have to rely on.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: ...By the by, you look very weary indeed.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Before you march in on the Shamshir Gang, would you not care to rest a little at our house?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: It is but our way of repaying you. Come by whenever you are tired.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Pray do not overtax yourselves.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Oh... whatever shall we do... Your Highness, please help us.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: I beg you, please, I'm begging you! I have to save my daughter!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Please don't worry. I shall save your daughter without fail.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: I swear it on the names of Uriel and Sylviana.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: (What was that name just now?)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: (Lady Uriel was the late queen. That makes her Muse's mother.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: (Lady Sylviana was the King's mother. Her grandmother, in other words.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: ...I put my trust in that vow. Please, save my daughter.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Oh, if only they haven't done something dreadful to her...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Please, all of you, my daughter... I beg you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: I had me a look deeper in the woods just now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Their tracks cut off toward the mountain path, so I reckon they're headed for Jijiki Cave.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: That woman chieftain, Fatima, is frightening, isn't she? Is she even a woman?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: Honestly, as a fellow woman I'm ashamed of her.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_029",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: And why, pray, has everyone gone quiet?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala já aprovada em outro lote (003/004) com outro inglês. Sugestão: I expect Shannon's feeling terribly frightened, being with a scary woman like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_054_TN09001_01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de 爪のアカを煎じて飲む; usar a forma aprovada no 004. Sugestão: She could stand to take a leaf out of my book and learn a little womanly grace.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_01",
+  "approved": true,
+  "summary": "Conferida contra o japonês; linha mais arriscada 1_013_TN10000_01_018: \"Remulas has passed away\" é a dedução de Dinarken, em tom grave.",
+  "issues": []
+ }
+]

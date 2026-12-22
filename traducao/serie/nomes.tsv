@@ -74,6 +74,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ならず者	Ruffian	monstro; ed5
 なわとびの縄	Jump Rope	item; ed4
 にせ木人兵	Fake Soldier	ed5; monstro, 12 letras; monstro; ed5
+ぬいぐるみ捜索	Stuffed Toy Search	ed4; pedido da guilda
 ねずみ	Mouse	pessoa; ed5
 ひつじ	Sheep	pessoa; ed3
 ひゃははは！　燃えろ！　砕けろ！	Hyahaha! Burn! Shatter!	magia/golpe; ed4
@@ -3024,6 +3025,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 太った男	Fat Man	monstro; ed5
 太った魔道師	Fat Mage	pessoa; gênero m; ed4
 太陽のよう☆	Like the Sun	item; ed5
+夫婦ゲンカの仲裁	Settling a Marital Quarrel	ed4; pedido da guilda
 奇剣ティアマト	Strange Sword Tiamat	item; ed4
 奇跡のフレーズ	Miracle Phrase	magia; ed5
 奇跡の鎧	Miracle Armor	item; ed5
@@ -3060,6 +3062,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 宝剣カシュナード	Treasured Sword Cashnard	item; ed4
 宝石商	Jeweler	pessoa; ed5
 宝石採掘所	Gem Quarry	lugar; ed4
+宝石採掘所の魔獣退治	Gem Quarry Monster Extermination	ed4; pedido da guilda
 宝箱	Chest	monstro; ed5
 宝鞭エスプリ	Treasured Whip Esprit	item; ed4
 宮廷剣士	Court Swordsman	conceito; ed3

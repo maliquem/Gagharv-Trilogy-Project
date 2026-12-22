@@ -1,0 +1,1084 @@
+[
+ {
+  "scene_id": "1_003_TN05100_14",
+  "summary": "A soldier bars the road to Tibri because of the Shamshir Gang; only Guild adventurers pass. The boys decide to become adventurers, also to fulfil Remulas's last wish and look into Aimel. Then Myle delivers alms to a distracted Zaria.",
+  "tone_profile": "light, practical, a little humbled",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_14_001",
+    "end_line_id": "1_003_TN05100_14_023",
+    "mood": "blocked and mocked as bumpkins",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_003_TN05100_14_024",
+    "end_line_id": "1_003_TN05100_14_032",
+    "mood": "idea dawns",
+    "pacing_hint": "quiet then eager"
+   },
+   {
+    "start_line_id": "1_003_TN05100_14_033",
+    "end_line_id": "1_003_TN05100_14_038",
+    "mood": "comic greed",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Adventurers may pass; the Guild has royal backing",
+   "Marty said enough combat skill earns certification",
+   "Zaria is counting out money for a duke and a count"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_14_001",
+    "resolved_subject": "soldier",
+    "addressee": "the boys",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "gatekeeper",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_14_033",
+    "resolved_subject": "Zaria",
+    "addressee": "himself",
+    "register_level": "muttering",
+    "idiom_or_pun": "ひい、ふう、み = counting",
+    "subtext": "he is splitting alms money with nobles",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_14_031",
+    "resolved_subject": "Avin and Myle",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Avin brags",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_11",
+  "summary": "The boys want to beat the wanted monster to prove themselves; Myle argues two are better than one, then plans to lure lookout Fam away with fried potatoes.",
+  "tone_profile": "warm banter",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_11_001",
+    "end_line_id": "1_051_TN04001_11_010",
+    "mood": "deflated",
+    "pacing_hint": "sighs"
+   },
+   {
+    "start_line_id": "1_051_TN04001_11_011",
+    "end_line_id": "1_051_TN04001_11_023",
+    "mood": "pep talk",
+    "pacing_hint": "rising"
+   },
+   {
+    "start_line_id": "1_051_TN04001_11_024",
+    "end_line_id": "1_051_TN04001_11_040",
+    "mood": "scheming",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Myle knows white magic (Rhea heals), Avin learned black magic from the old man",
+   "Fam's post is at the village exit",
+   "The cabbage is for Myle's mother to cook with"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_11_003",
+    "resolved_subject": "Avin",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "弱いんだよ = I'm helpless against it",
+    "subtext": "he can't argue with Myle's mother",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_11_032",
+    "resolved_subject": "Myle's family",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "tonight's menu is the lever",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_004_TN05200_07",
+  "summary": "Standalone redirect lines from companions when the player goes the wrong way; plus a signpost.",
+  "tone_profile": "short, in character",
+  "beats": [
+   {
+    "start_line_id": "1_004_TN05200_07_001",
+    "end_line_id": "1_004_TN05200_07_019",
+    "mood": "nudging",
+    "pacing_hint": "one beat each"
+   }
+  ],
+  "invariants": [
+   "Jobs named keep their names: settling a marital quarrel, stuffed toy, alms"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_004_TN05200_07_012",
+    "resolved_subject": "the little girl",
+    "addressee": "Avin",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "あの子 is Fururu, a girl",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_12",
+  "summary": "Myle tricks Fam into leaving his post; Fam gorges on fries; the boys leave, come back and are caught by Elder Roan and Myle's father.",
+  "tone_profile": "comic caper",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_12_001",
+    "end_line_id": "1_051_TN04001_12_020",
+    "mood": "ruse",
+    "pacing_hint": "smooth"
+   },
+   {
+    "start_line_id": "1_051_TN04001_12_021",
+    "end_line_id": "1_051_TN04001_12_029",
+    "mood": "gorging",
+    "pacing_hint": "mouth full"
+   },
+   {
+    "start_line_id": "1_051_TN04001_12_030",
+    "end_line_id": "1_051_TN04001_12_037",
+    "mood": "caught",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Myle is the smooth talker",
+   "They have already met the wanted monster"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_12_015",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "wry",
+    "idiom_or_pun": "恨みっこなし",
+    "subtext": "part of their dinner went to Fam",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_12_036",
+    "resolved_subject": "we",
+    "addressee": "Elder",
+    "register_level": "sheepish",
+    "idiom_or_pun": "",
+    "subtext": "already ran into it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_08",
+  "summary": "First visit to the Guild: the Guildmaster doubts two boys can be adventurers.",
+  "tone_profile": "gruff business",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_08_001",
+    "end_line_id": "1_003_TN05100_08_003",
+    "mood": "job reminders",
+    "pacing_hint": "curt"
+   },
+   {
+    "start_line_id": "1_003_TN05100_08_004",
+    "end_line_id": "1_003_TN05100_08_007",
+    "mood": "first meeting",
+    "pacing_hint": "dry"
+   }
+  ],
+  "invariants": [
+   "Guild job is for the Church of Baldus; work is done as the church's proxy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_08_007",
+    "resolved_subject": "the job",
+    "addressee": "boys",
+    "register_level": "condescending",
+    "idiom_or_pun": "坊や",
+    "subtext": "looks down on them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_369_RD02200_01",
+  "summary": "Signpost, then the boys on the road to Urt decide it would be embarrassing to return so soon and turn back.",
+  "tone_profile": "sheepish",
+  "beats": [
+   {
+    "start_line_id": "1_369_RD02200_01_001",
+    "end_line_id": "1_369_RD02200_01_003",
+    "mood": "second thoughts",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Do not hint at anything about Myle's fate"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_369_RD02200_01_003",
+    "resolved_subject": "we",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "引き返す = turn back toward the capital",
+    "subtext": "they give up going home",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_09",
+  "summary": "Avin bristles at being judged by looks; Myle explains they must get beyond Tibri; the Guildmaster offers a three-job qualifying exam, the first being alms collecting.",
+  "tone_profile": "spirited, comic",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_09_001",
+    "end_line_id": "1_003_TN05100_09_015",
+    "mood": "argument then respect",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "1_003_TN05100_09_016",
+    "end_line_id": "1_003_TN05100_09_033",
+    "mood": "exam set",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "1_003_TN05100_09_034",
+    "end_line_id": "1_003_TN05100_09_035",
+    "mood": "send-off",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "Avin says nothing about Aimel to the Guildmaster",
+   "Marty mentioned civilian helpers against the Hamakages",
+   "Three jobs; paid"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_09_001",
+    "resolved_subject": "the Guildmaster",
+    "addressee": "Guildmaster",
+    "register_level": "sarcastic",
+    "idiom_or_pun": "言ってくれる",
+    "subtext": "stung",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_09_014",
+    "resolved_subject": "the boys",
+    "addressee": "Guildmaster",
+    "register_level": "musing",
+    "idiom_or_pun": "",
+    "subtext": "Marty had told him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_13",
+  "summary": "Myle apologizes and shows the Hamakages claw; the Elder still refuses; Avin explodes; Myle's father steps in.",
+  "tone_profile": "earnest, tense",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_13_001",
+    "end_line_id": "1_051_TN04001_13_015",
+    "mood": "proof",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_051_TN04001_13_016",
+    "end_line_id": "1_051_TN04001_13_026",
+    "mood": "quarrel",
+    "pacing_hint": "heated"
+   },
+   {
+    "start_line_id": "1_051_TN04001_13_027",
+    "end_line_id": "1_051_TN04001_13_029",
+    "mood": "father",
+    "pacing_hint": "still"
+   }
+  ],
+  "invariants": [
+   "The claw matches the wanted notice from the capital",
+   "Elder calls it luck; breaking the rule is the real issue"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_13_026",
+    "resolved_subject": "I",
+    "addressee": "Elder",
+    "register_level": "angry",
+    "idiom_or_pun": "",
+    "subtext": "cut off by the father",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_13_029",
+    "resolved_subject": "Myle",
+    "addressee": "father",
+    "register_level": "quiet",
+    "idiom_or_pun": "",
+    "subtext": "yes, firmly",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_248_CV00000_01",
+  "summary": "At the Gem Quarry Muse faces thieves alone; the boys and Marty help; she names them the Shamshir Gang, warns Fatima, and forces herself into the group.",
+  "tone_profile": "action comedy",
+  "beats": [
+   {
+    "start_line_id": "1_248_CV00000_01_001",
+    "end_line_id": "1_248_CV00000_01_019",
+    "mood": "fight",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_248_CV00000_01_020",
+    "end_line_id": "1_248_CV00000_01_027",
+    "mood": "aftermath",
+    "pacing_hint": "explanatory"
+   },
+   {
+    "start_line_id": "1_248_CV00000_01_028",
+    "end_line_id": "1_248_CV00000_01_037",
+    "mood": "she joins",
+    "pacing_hint": "bossy comedy"
+   }
+  ],
+  "invariants": [
+   "Muse's identity stays secret; she calls the quarry the nation's source of revenue",
+   "They met her before at the sewers",
+   "Fatima is behind the gang"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_248_CV00000_01_019",
+    "resolved_subject": "I",
+    "addressee": "thieves",
+    "register_level": "haughty",
+    "idiom_or_pun": "成敗",
+    "subtext": "noble's sentence",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_248_CV00000_01_031",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "she pretends he's delighted",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_14",
+  "summary": "Myle pleads; his father reveals his own youthful journey and persuades the Elder, who admits he did the same. Narration of the departure.",
+  "tone_profile": "moving, restrained",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_14_001",
+    "end_line_id": "1_051_TN04001_14_007",
+    "mood": "plea",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "1_051_TN04001_14_008",
+    "end_line_id": "1_051_TN04001_14_019",
+    "mood": "confession",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_051_TN04001_14_020",
+    "end_line_id": "1_051_TN04001_14_029",
+    "mood": "permission",
+    "pacing_hint": "held breath then bright"
+   },
+   {
+    "start_line_id": "1_051_TN04001_14_030",
+    "end_line_id": "1_051_TN04001_14_032",
+    "mood": "narration",
+    "pacing_hint": "storybook"
+   }
+  ],
+  "invariants": [
+   "Father met Mother on that journey, almost twenty years ago",
+   "Permission depends on a promise to come home"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_14_013",
+    "resolved_subject": "I",
+    "addressee": "family",
+    "register_level": "warm",
+    "idiom_or_pun": "母さん = my wife",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_02",
+  "summary": "Zaria shoos the boys away, learns they are the Guild's adventurers, sneers at their age and hands them the alms box; Avin contrasts him with the church people who raised him.",
+  "tone_profile": "comic villain then quiet memory",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_02_001",
+    "end_line_id": "1_003_TN05100_02_024",
+    "mood": "snubbed",
+    "pacing_hint": "pompous"
+   },
+   {
+    "start_line_id": "1_003_TN05100_02_025",
+    "end_line_id": "1_003_TN05100_02_029",
+    "mood": "introductions",
+    "pacing_hint": "curt"
+   },
+   {
+    "start_line_id": "1_003_TN05100_02_030",
+    "end_line_id": "1_003_TN05100_02_037",
+    "mood": "memory",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Avin is 17, Myle 18",
+   "Avin and Aimel were orphans cared for at the Cathedral"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_02_019",
+    "resolved_subject": "anyone",
+    "addressee": "boys",
+    "register_level": "dismissive",
+    "idiom_or_pun": "子供でも猫でも = even a cat would do",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_01",
+  "summary": "Townsfolk chatter during the alms round: Claude on nobles and the new parish head, Zucca newly arrived from Valkud; the boys overhear Zaria's greed.",
+  "tone_profile": "small-town gossip",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_01_001",
+    "end_line_id": "1_003_TN05100_01_014",
+    "mood": "cynical gossip",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "1_003_TN05100_01_015",
+    "end_line_id": "1_003_TN05100_01_022",
+    "mood": "awkward collecting",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_003_TN05100_01_023",
+    "end_line_id": "1_003_TN05100_01_035",
+    "mood": "newcomer",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "1_003_TN05100_01_036",
+    "end_line_id": "1_003_TN05100_01_039",
+    "mood": "caught muttering",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "High Priest Abaris is coming to inspect Benequia Convent",
+   "Zaria suspects a new money scheme",
+   "Zucca only gave alms at the Grand Basilica before"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_01_023",
+    "resolved_subject": "a princess with a Mil- name",
+    "addressee": "boys",
+    "register_level": "casual",
+    "idiom_or_pun": "ミルなんたら = Mil-something",
+    "subtext": "rumor",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_01_004",
+    "resolved_subject": "Muse",
+    "addressee": "Claude",
+    "register_level": "haughty",
+    "idiom_or_pun": "痛い目",
+    "subtext": "she means to punish them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_15",
+  "summary": "Myle's mother fusses; his father gives the Warding Bell passed from grandfather, asking compassion; Yuzu and the Elder call them out.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_15_001",
+    "end_line_id": "1_051_TN04001_15_008",
+    "mood": "fussing",
+    "pacing_hint": "chatter"
+   },
+   {
+    "start_line_id": "1_051_TN04001_15_009",
+    "end_line_id": "1_051_TN04001_15_019",
+    "mood": "the bell",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_051_TN04001_15_020",
+    "end_line_id": "1_051_TN04001_15_027",
+    "mood": "off we go",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The bell came from Myle's grandfather and calls for compassion",
+   "Their 'real goal' is left unnamed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_15_003",
+    "resolved_subject": "you",
+    "addressee": "both",
+    "register_level": "motherly",
+    "idiom_or_pun": "タチの悪いの = shady types",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_15_019",
+    "resolved_subject": "Myle's dad",
+    "addressee": "him",
+    "register_level": "moved",
+    "idiom_or_pun": "おじさん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_248_CV00000_02",
+  "summary": "Muse takes charge of clearing the quarry; the boys explain the exam; she keeps her past to herself; Marty says to report the gang.",
+  "tone_profile": "bickering",
+  "beats": [
+   {
+    "start_line_id": "1_248_CV00000_02_001",
+    "end_line_id": "1_248_CV00000_02_010",
+    "mood": "bossing",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_248_CV00000_02_011",
+    "end_line_id": "1_248_CV00000_02_018",
+    "mood": "explanation",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "1_248_CV00000_02_019",
+    "end_line_id": "1_248_CV00000_02_026",
+    "mood": "spat",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Muse finds their goal convenient, reason unsaid",
+   "Her past stays unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_248_CV00000_02_018",
+    "resolved_subject": "this",
+    "addressee": "herself",
+    "register_level": "musing",
+    "idiom_or_pun": "ちょうどいい",
+    "subtext": "she has a plan",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_248_CV00000_02_021",
+    "resolved_subject": "a beauty",
+    "addressee": "Avin",
+    "register_level": "coy",
+    "idiom_or_pun": "",
+    "subtext": "deflection",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_03",
+  "summary": "Guard and townsfolk lines; Fururu and her mother plead about Banban; Pierna gossips about a pretty girl near the sewers.",
+  "tone_profile": "mixed town talk",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_03_001",
+    "end_line_id": "1_003_TN05100_03_013",
+    "mood": "guards",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "1_003_TN05100_03_014",
+    "end_line_id": "1_003_TN05100_03_015",
+    "mood": "plea",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_003_TN05100_03_016",
+    "end_line_id": "1_003_TN05100_03_033",
+    "mood": "neighbor gossip",
+    "pacing_hint": "motherly"
+   }
+  ],
+  "invariants": [
+   "The pretty girl by the sewers is Muse, never stated",
+   "Guards half recognize Muse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_03_001",
+    "resolved_subject": "soldier",
+    "addressee": "a superior person",
+    "register_level": "stiff honorific",
+    "idiom_or_pun": "ははあっ",
+    "subtext": "bowing to someone important",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_03_019",
+    "resolved_subject": "people",
+    "addressee": "herself",
+    "register_level": "annoyed",
+    "idiom_or_pun": "猛獣",
+    "subtext": "she is the one being hunted",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_03_026",
+    "resolved_subject": "a crying girl",
+    "addressee": "Pierna",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Avin can't ignore her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_04",
+  "summary": "Child Toa chats, mostly teasing her tutor Marty about exams and company; Muse introduces herself.",
+  "tone_profile": "childish, sly",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_04_001",
+    "end_line_id": "1_003_TN05100_04_016",
+    "mood": "town talk",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "1_003_TN05100_04_017",
+    "end_line_id": "1_003_TN05100_04_031",
+    "mood": "Marty teased",
+    "pacing_hint": "banter"
+   },
+   {
+    "start_line_id": "1_003_TN05100_04_032",
+    "end_line_id": "1_003_TN05100_04_040",
+    "mood": "directions",
+    "pacing_hint": "cheerful"
+   }
+  ],
+  "invariants": [
+   "Marty keeps failing or delaying an exam; he tutors Toa",
+   "Someone at the church laughs while jingling the alms box"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_04_022",
+    "resolved_subject": "you",
+    "addressee": "Marty",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "side jobs instead of study",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_04_028",
+    "resolved_subject": "you",
+    "addressee": "Toa",
+    "register_level": "wry",
+    "idiom_or_pun": "一本とられた",
+    "subtext": "she scored a point",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_16",
+  "summary": "Avin's farewell speech; Elder Roan's four-spirit blessing; goodbyes. Then test lines and pre-permission blockers.",
+  "tone_profile": "ceremonial, warm",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_16_001",
+    "end_line_id": "1_051_TN04001_16_006",
+    "mood": "speech",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "1_051_TN04001_16_007",
+    "end_line_id": "1_051_TN04001_16_015",
+    "mood": "blessing",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_051_TN04001_16_016",
+    "end_line_id": "1_051_TN04001_16_026",
+    "mood": "test and blocker lines",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The blessing keeps the fixed frame",
+   "Avin means to fulfil Remulas's last wish in the capital"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_16_001",
+    "resolved_subject": "I",
+    "addressee": "village",
+    "register_level": "awkward",
+    "idiom_or_pun": "",
+    "subtext": "stiff speech",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_05",
+  "summary": "Toa gives directions; Mock, a kid from Valkud, chats about alms and a dragon statue; Guildmaster lines before and after Tibri.",
+  "tone_profile": "mixed",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_05_001",
+    "end_line_id": "1_003_TN05100_05_027",
+    "mood": "children",
+    "pacing_hint": "slangy"
+   },
+   {
+    "start_line_id": "1_003_TN05100_05_028",
+    "end_line_id": "1_003_TN05100_05_036",
+    "mood": "guild news",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Albrecht is the royal guardian dragon, mount of Milligan I, said to have destroyed the Demon King",
+   "Fatima is still at large; a reward came from the King"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_05_019",
+    "resolved_subject": "Mock",
+    "addressee": "boys",
+    "register_level": "child",
+    "idiom_or_pun": "坊さんを食わせる = feed the clergy",
+    "subtext": "cynical kid",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_05_016",
+    "resolved_subject": "you",
+    "addressee": "boys",
+    "register_level": "rough",
+    "idiom_or_pun": "ハコ",
+    "subtext": "the alms box",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_10",
+  "summary": "The Guild report: Zaria's reputation; the job tested endurance; reward. Then Fururu arrives crying over her teddy Banban.",
+  "tone_profile": "wry then tender",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_10_001",
+    "end_line_id": "1_003_TN05100_10_010",
+    "mood": "first-time talk",
+    "pacing_hint": "explanatory"
+   },
+   {
+    "start_line_id": "1_003_TN05100_10_011",
+    "end_line_id": "1_003_TN05100_10_023",
+    "mood": "report",
+    "pacing_hint": "wry"
+   },
+   {
+    "start_line_id": "1_003_TN05100_10_024",
+    "end_line_id": "1_003_TN05100_10_034",
+    "mood": "crying child",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Zaria is rumored corrupt",
+   "The first job is passed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_10_034",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "dread",
+    "idiom_or_pun": "イヤな予感",
+    "subtext": "he knows he will take the job",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_11",
+  "summary": "Avin cannot stand the child's tears and promises to save Banban; the Guildmaster scolds, then makes it an official second exam job.",
+  "tone_profile": "comic, kind",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_11_001",
+    "end_line_id": "1_003_TN05100_11_021",
+    "mood": "crying child",
+    "pacing_hint": "frantic to bold"
+   },
+   {
+    "start_line_id": "1_003_TN05100_11_022",
+    "end_line_id": "1_003_TN05100_11_027",
+    "mood": "scolding",
+    "pacing_hint": "hard"
+   },
+   {
+    "start_line_id": "1_003_TN05100_11_028",
+    "end_line_id": "1_003_TN05100_11_040",
+    "mood": "contract",
+    "pacing_hint": "fair"
+   }
+  ],
+  "invariants": [
+   "Banban fell from a bridge into the canal and likely drifted to the sewers",
+   "Guild guarantees success in exchange for pay",
+   "Second of the exam jobs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_11_009",
+    "resolved_subject": "we",
+    "addressee": "Guildmaster",
+    "register_level": "matter-of-fact",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_11_021",
+    "resolved_subject": "me",
+    "addressee": "Fururu",
+    "register_level": "confident",
+    "idiom_or_pun": "任せとけ",
+    "subtext": "Avin's fixed line",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_15",
+  "summary": "Avin blows up at Zaria; Myle drags him off, reminds him of the exam and of Aimel, then admits he was angry too.",
+  "tone_profile": "heated to warm comedy",
+  "beats": [
+   {
+    "start_line_id": "1_003_TN05100_15_001",
+    "end_line_id": "1_003_TN05100_15_019",
+    "mood": "explosion",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_003_TN05100_15_020",
+    "end_line_id": "1_003_TN05100_15_037",
+    "mood": "cooling down",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Myle also disliked Zaria",
+   "Goal: find Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_003_TN05100_15_022",
+    "resolved_subject": "that guy",
+    "addressee": "Myle",
+    "register_level": "angry",
+    "idiom_or_pun": "",
+    "subtext": "cut off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_003_TN05100_15_035",
+    "resolved_subject": "you",
+    "addressee": "Myle",
+    "register_level": "teasing",
+    "idiom_or_pun": "いい性格",
+    "subtext": "Myle has nerve",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_249_CV00100_01",
+  "summary": "Chest messages, then the end of the quarry job: same talk with Muse about the exam and her past.",
+  "tone_profile": "bickering",
+  "beats": [
+   {
+    "start_line_id": "1_249_CV00100_01_001",
+    "end_line_id": "1_249_CV00100_01_005",
+    "mood": "system",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_249_CV00100_01_006",
+    "end_line_id": "1_249_CV00100_01_021",
+    "mood": "aftermath",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Muse's past stays unexplained",
+   "Shamshir Gang must be reported"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_249_CV00100_01_013",
+    "resolved_subject": "this",
+    "addressee": "herself",
+    "register_level": "musing",
+    "idiom_or_pun": "ちょうどいい",
+    "subtext": "a plan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_007_TN05400_01",
+  "summary": "Diana, an old-spoken songstress, sings of the capital, then a mock ballad about the boys, teases them and is asked for alms.",
+  "tone_profile": "playful grandeur",
+  "beats": [
+   {
+    "start_line_id": "1_007_TN05400_01_001",
+    "end_line_id": "1_007_TN05400_01_013",
+    "mood": "entrance and song",
+    "pacing_hint": "lyrical"
+   },
+   {
+    "start_line_id": "1_007_TN05400_01_014",
+    "end_line_id": "1_007_TN05400_01_025",
+    "mood": "mock ballad",
+    "pacing_hint": "overblown"
+   },
+   {
+    "start_line_id": "1_007_TN05400_01_026",
+    "end_line_id": "1_007_TN05400_01_040",
+    "mood": "teasing",
+    "pacing_hint": "leisurely"
+   }
+  ],
+  "invariants": [
+   "She prefers 'diva'",
+   "She knows of the hostage rescue from tavern gossip",
+   "Fixed song wording",
+   "Her age is a puzzle; explain nothing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_007_TN05400_01_005",
+    "resolved_subject": "I",
+    "addressee": "boys",
+    "register_level": "archaic",
+    "idiom_or_pun": "歌姫",
+    "subtext": "she wants to be called diva",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_007_TN05400_01_014",
+    "resolved_subject": "you",
+    "addressee": "boys",
+    "register_level": "archaic",
+    "idiom_or_pun": "",
+    "subtext": "hostage rescue credit",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_007_TN05400_02",
+  "summary": "Diana refuses alms since she does not believe in Baldus, reads in their eyes that they will leave, and says farewell; then repeated banter and ballad.",
+  "tone_profile": "wistful then playful",
+  "beats": [
+   {
+    "start_line_id": "1_007_TN05400_02_001",
+    "end_line_id": "1_007_TN05400_02_006",
+    "mood": "refusal",
+    "pacing_hint": "cool"
+   },
+   {
+    "start_line_id": "1_007_TN05400_02_007",
+    "end_line_id": "1_007_TN05400_02_018",
+    "mood": "farewell",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_007_TN05400_02_019",
+    "end_line_id": "1_007_TN05400_02_040",
+    "mood": "repeat banter",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "She does not believe in Baldus; reason unsaid",
+   "Boys head for Valkud across the sea while searching for someone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_007_TN05400_02_004",
+    "resolved_subject": "she",
+    "addressee": "Avin",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "there is a story behind it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

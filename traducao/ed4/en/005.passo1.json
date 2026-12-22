@@ -1,0 +1,1043 @@
+[
+ {
+  "scene_id": "1_009_TN07010_01",
+  "summary": "Castle gate guards in several states: turning strangers away, bowing to Mildine, gossiping that Avin is a great knight, warning about the Shamshir Gang.",
+  "tone_profile": "official gate talk with light comedy",
+  "beats": [
+   {
+    "start_line_id": "1_009_TN07010_01_001",
+    "end_line_id": "1_009_TN07010_01_012",
+    "mood": "formality and royal bearing",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_009_TN07010_01_013",
+    "end_line_id": "1_009_TN07010_01_023",
+    "mood": "alarm, Muse hiding",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_009_TN07010_01_024",
+    "end_line_id": "1_009_TN07010_01_037",
+    "mood": "rumor and comic deference",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Princess Mildine is out at a ducal house's party as the king's proxy",
+   "Muse hides behind someone's back to avoid being recognized (18-19)",
+   "The full name stops at 'Esmeras', which the guard garbles as 'Emerald'",
+   "Diren is the one who always uses the full name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_009_TN07010_01_006",
+    "resolved_subject": "the guard asks Muse",
+    "addressee": "Muse (Highness)",
+    "register_level": "highest court politeness",
+    "idiom_or_pun": "",
+    "subtext": "he recognizes her",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_009_TN07010_01_019",
+    "resolved_subject": "Muse",
+    "addressee": "Muse, in Avin's head",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she is hiding behind him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_009_TN07010_01_029",
+    "resolved_subject": "Avin",
+    "addressee": "Myle to Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "rumor has inflated him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_009_TN07010_02",
+  "summary": "Guards after Muse's identity is known: asking how the party knows her, grumbling that the beautiful princess is a tomboy, and Muse overhearing.",
+  "tone_profile": "comic grumbling",
+  "beats": [
+   {
+    "start_line_id": "1_009_TN07010_02_001",
+    "end_line_id": "1_009_TN07010_02_009",
+    "mood": "gossip overheard",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "The princess slips out without leave and causes uproar",
+   "Muse bristles silently at being called a tomboy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_005_TN05210_04",
+  "summary": "A girl dozes through the library; Avin is daunted by the books; Marty asks Professor Logos about the Book of Life, said to record Durga's secret art in ancient sacred script, probably lost with the Cathedral library.",
+  "tone_profile": "sleepy gag, then scholarly and warm",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_04_001",
+    "end_line_id": "1_005_TN05210_04_012",
+    "mood": "sleeping gag",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_005_TN05210_04_013",
+    "end_line_id": "1_005_TN05210_04_030",
+    "mood": "research",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Book of Life: Durga's secret art, ancient sacred script, long lost",
+   "It might have been in the lost Cathedral's great library",
+   "The Shamshir Gang is looking for it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_04_010",
+    "resolved_subject": "Avin thinking",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "leave her be",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_04_019",
+    "resolved_subject": "Logos",
+    "addressee": "Marty",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "it is an outlandish rarity",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_221_RD04100_01",
+  "summary": "Soldiers hold position outside occupied Tibri; Muse presses them, the gang demands the Book of Life; Avin offers to fetch it from the Royal Library. On return General Diren recognizes Princess Mildine.",
+  "tone_profile": "urgent with comic vanity, ending on a bombshell",
+  "beats": [
+   {
+    "start_line_id": "1_221_RD04100_01_001",
+    "end_line_id": "1_221_RD04100_01_012",
+    "mood": "stalemate and Muse's vanity",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_221_RD04100_01_013",
+    "end_line_id": "1_221_RD04100_01_030",
+    "mood": "demand and plan",
+    "pacing_hint": "serious"
+   },
+   {
+    "start_line_id": "1_221_RD04100_01_031",
+    "end_line_id": "1_221_RD04100_01_039",
+    "mood": "recognition",
+    "pacing_hint": "snap"
+   }
+  ],
+  "invariants": [
+   "Villagers are hostages",
+   "Avin assumed the gang wants money (roze)",
+   "Diren starts to say 'Mil-' before the full title",
+   "Myle catches the word 'princess'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_221_RD04100_01_002",
+    "resolved_subject": "soldier about Muse",
+    "addressee": "Muse",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_221_RD04100_01_003",
+    "resolved_subject": "Muse",
+    "addressee": "soldier",
+    "register_level": "haughty",
+    "idiom_or_pun": "",
+    "subtext": "deflects with vanity",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_221_RD04100_01_030",
+    "resolved_subject": "platoon leader",
+    "addressee": "the party",
+    "register_level": "military",
+    "idiom_or_pun": "",
+    "subtext": "repeat reminder if they come back",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_05",
+  "summary": "Logos learns of the demand; Myle proposes passing off a similar book in sacred script; Logos lends 'The Bond of Life', an ancient melodrama. Then volume 1 of the Saphy novel can be read.",
+  "tone_profile": "lively plotting, then literary narration",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_05_001",
+    "end_line_id": "1_005_TN05210_05_026",
+    "mood": "ruse hatched",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_005_TN05210_05_027",
+    "end_line_id": "1_005_TN05210_05_036",
+    "mood": "novel opening",
+    "pacing_hint": "storybook, measured"
+   }
+  ],
+  "invariants": [
+   "The decoy only buys time to free hostages",
+   "Bond of Life is an old melodrama with an old binding",
+   "Saphy's only acknowledged rival is Brad, swordsman of Valhalla",
+   "Their swords knew no fear until they met"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_05_008",
+    "resolved_subject": "Avin",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_05_032",
+    "resolved_subject": "the narrator on Saphy",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "sapphire eyes / heart cold as a jewel",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_05_033",
+    "resolved_subject": "her rapier",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "harder to catch than the wind, surer than the sun",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_01",
+  "summary": "Logos after the ruse: the book was left with 'Beard General' Diren; assorted standing lines about study, part-time work and alms.",
+  "tone_profile": "genial, absent-minded",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_01_001",
+    "end_line_id": "1_005_TN05210_01_017",
+    "mood": "apology and reassurance",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_005_TN05210_01_018",
+    "end_line_id": "1_005_TN05210_01_038",
+    "mood": "standing lines",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The book is still with General Diren",
+   "Fatima can read ancient script",
+   "Marty has failed the exam before and takes part-time jobs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_01_002",
+    "resolved_subject": "Logos heard the girl was saved",
+    "addressee": "Avin and Myle",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "the girl is Shannon",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_01_030",
+    "resolved_subject": "we researchers",
+    "addressee": "alms collector",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_06",
+  "summary": "Saphy volumes 2 to 4: the duel for Viscount Tourmaline against Baron Jade's son Garnet, the clash with Brad, the crossbow treachery and Brad's mercy.",
+  "tone_profile": "noir literary adventure",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_06_001",
+    "end_line_id": "1_005_TN05210_06_010",
+    "mood": "duel begins",
+    "pacing_hint": "slow build"
+   },
+   {
+    "start_line_id": "1_005_TN05210_06_011",
+    "end_line_id": "1_005_TN05210_06_020",
+    "mood": "clash",
+    "pacing_hint": "rhythmic"
+   },
+   {
+    "start_line_id": "1_005_TN05210_06_021",
+    "end_line_id": "1_005_TN05210_06_031",
+    "mood": "betrayal",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Saphy is hired by Tourmaline, Brad by House Jade",
+   "Saphy's power comes from hatred aimed at someone",
+   "Garnet's pipe smoke was a signal neither swordsman understood",
+   "Brad throws his cutlass at a crossbowman; Garnet loses his title",
+   "Jewel names are a naming game"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_06_017",
+    "resolved_subject": "Brad",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_06_020",
+    "resolved_subject": "the meaning of the smoke",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "hidden signal",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_06_031",
+    "resolved_subject": "Garnet, baron",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "the swordsmen's job was already over",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_221_RD04100_02",
+  "summary": "Diren proclaims the First Princess; Muse explains her alias; they argue over her running off; Avin intervenes and trades insults.",
+  "tone_profile": "comic bluster over real urgency",
+  "beats": [
+   {
+    "start_line_id": "1_221_RD04100_02_001",
+    "end_line_id": "1_221_RD04100_02_017",
+    "mood": "revelation and scolding",
+    "pacing_hint": "booming"
+   },
+   {
+    "start_line_id": "1_221_RD04100_02_018",
+    "end_line_id": "1_221_RD04100_02_023",
+    "mood": "quarrel",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Name: Mildine Uriel Sylviana Esmeras, initials spell Muse",
+   "Marty had suspected",
+   "It was Muse who tagged along with the boys",
+   "The king says royals should see the world"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_221_RD04100_02_007",
+    "resolved_subject": "the others",
+    "addressee": "the party",
+    "register_level": "haughty",
+    "idiom_or_pun": "",
+    "subtext": "stop staring",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_221_RD04100_02_022",
+    "resolved_subject": "Avin",
+    "addressee": "Diren",
+    "register_level": "rude",
+    "idiom_or_pun": "beard-face",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_07",
+  "summary": "Saphy volumes 5 to 7: wounded Saphy returns to Graytown and little Amethys, relives the murder of a loved one, receives a sapphire and a summons to a royal tournament.",
+  "tone_profile": "dark, lyrical noir",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_07_001",
+    "end_line_id": "1_005_TN05210_07_010",
+    "mood": "slum at dawn",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_005_TN05210_07_011",
+    "end_line_id": "1_005_TN05210_07_020",
+    "mood": "nightmare",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "1_005_TN05210_07_021",
+    "end_line_id": "1_005_TN05210_07_030",
+    "mood": "summons",
+    "pacing_hint": "quiet resolve"
+   }
+  ],
+  "invariants": [
+   "Sapphire is the name she took there",
+   "Amethys is a boy just turned eight",
+   "Brad's line: 'The hatred you hide in your sword will eat you alive.'",
+   "She hides a single sword between the wall boards",
+   "Do not reveal whose murder or by whom"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_07_009",
+    "resolved_subject": "Saphy",
+    "addressee": "herself",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "bitter fit",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_07_018",
+    "resolved_subject": "the young self",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_07_019",
+    "resolved_subject": "her child self turns into Saphy",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_07_025",
+    "resolved_subject": "Saphy slept four days",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_08",
+  "summary": "Saphy volume 8 (rematch at King Topaz's tournament, Saphy wins by feint), Wallace Meyer's history of El Phildin, and an old poem Avin reads.",
+  "tone_profile": "literary, then scholarly, then lyrical",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_08_001",
+    "end_line_id": "1_005_TN05210_08_012",
+    "mood": "rematch",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "1_005_TN05210_08_013",
+    "end_line_id": "1_005_TN05210_08_028",
+    "mood": "history",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_005_TN05210_08_029",
+    "end_line_id": "1_005_TN05210_08_038",
+    "mood": "poem and silence",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "If she defeats him her life as a swordswoman ends",
+   "Kingdom ruled from Gagharv Calendar 258",
+   "Three regions: Boreas, Notos, Dusis",
+   "Baldus faith predates the kingdom",
+   "The poem matches the fixed English"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_08_009",
+    "resolved_subject": "two thrusts to the head, one sweep at the flank",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "the pattern that sets up the feint",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_08_037",
+    "resolved_subject": "Avin",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he cannot say why",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_09",
+  "summary": "A book on rare metal mined in Gear.",
+  "tone_profile": "encyclopedic",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_09_001",
+    "end_line_id": "1_005_TN05210_09_008",
+    "mood": "reference",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Rare metal: light as a feather, stronger than steel, tiny natural yield, cannot yet be refined"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_005_TN05210_10",
+  "summary": "Aptitude test book: four questions with four answers each, then result texts for farmer, innkeeper, merchant, official.",
+  "tone_profile": "cheerful self-help book",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_10_001",
+    "end_line_id": "1_005_TN05210_10_027",
+    "mood": "questions",
+    "pacing_hint": "list"
+   },
+   {
+    "start_line_id": "1_005_TN05210_10_028",
+    "end_line_id": "1_005_TN05210_10_040",
+    "mood": "results",
+    "pacing_hint": "upbeat"
+   }
+  ],
+  "invariants": [
+   "Answer order runs from most altruistic/dutiful to least",
+   "Results keep their job names"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_10_010",
+    "resolved_subject": "you",
+    "addressee": "reader",
+    "register_level": "menu",
+    "idiom_or_pun": "最大公約数 = common ground",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_11",
+  "summary": "Results for adventurer and bandit, then part 1 of the children's book Mito's Star Badge: Mito leaves a mess and loses his badge.",
+  "tone_profile": "cheerful, then bedtime story",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_11_001",
+    "end_line_id": "1_005_TN05210_11_007",
+    "mood": "results",
+    "pacing_hint": "upbeat"
+   },
+   {
+    "start_line_id": "1_005_TN05210_11_008",
+    "end_line_id": "1_005_TN05210_11_025",
+    "mood": "story",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Mother asks him to tidy afterward even if he makes a mess",
+   "Mito decides he need not tidy until night",
+   "The badge is missing; to be continued"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_11_013",
+    "resolved_subject": "Mother scolds: toys get angry too",
+    "addressee": "Mito",
+    "register_level": "to a child",
+    "idiom_or_pun": "",
+    "subtext": "sets up 12_008",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_12",
+  "summary": "Part 2 of the children's book (mother helps him tidy, badge found snagged on pajamas), then Outline of the Spirit Goddess about Durga.",
+  "tone_profile": "bedtime story, then lore",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_12_001",
+    "end_line_id": "1_005_TN05210_12_023",
+    "mood": "search and resolution",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_005_TN05210_12_024",
+    "end_line_id": "1_005_TN05210_12_033",
+    "mood": "lore",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "He threw the pajamas aside to get the blocks out, snagging the badge",
+   "Durga: rules the Four Spirits, creator, gives life and death, gatekeeper of the netherworld",
+   "Said to sleep in a shrine in Corna, northern Boreas; unproven"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_12_009",
+    "resolved_subject": "Mito regrets not tidying the earlier toy",
+    "addressee": "Mito",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_13",
+  "summary": "A captain's castaway log on the expedition to the Gagharv, forced on him by Count Richard's scheming; then Saphy volume 9, where she spares King Topaz.",
+  "tone_profile": "sober log, then climax of a novel",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_13_001",
+    "end_line_id": "1_005_TN05210_13_020",
+    "mood": "voyage log",
+    "pacing_hint": "slow, grim"
+   },
+   {
+    "start_line_id": "1_005_TN05210_13_021",
+    "end_line_id": "1_005_TN05210_13_033",
+    "mood": "climax",
+    "pacing_hint": "tense then still"
+   }
+  ],
+  "invariants": [
+   "Brizack was the last port; three weeks to the waters",
+   "Gagharv found by Captain Vail; nobody has seen beyond",
+   "The writer is a commoner raised to nobility, not Vail",
+   "King Topaz ordered Saphy's father's death",
+   "Brad's words stop her; 'hatred you hide in your sword' is fixed English",
+   "Sylphing was her father's sword"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_13_013",
+    "resolved_subject": "Count Richard schemes to rein in me",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_13_026",
+    "resolved_subject": "the king laments she is not a man",
+    "addressee": "Saphy",
+    "register_level": "royal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_13_027",
+    "resolved_subject": "her father",
+    "addressee": "reader",
+    "register_level": "literary",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_04",
+  "summary": "Shop lines; Shannon's family thank the party; Shannon invites Myle home; Muse reports Fatima escaped but the henchmen are caught; Diren catches her.",
+  "tone_profile": "relief and teasing",
+  "beats": [
+   {
+    "start_line_id": "1_012_TN09000_04_001",
+    "end_line_id": "1_012_TN09000_04_010",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "1_012_TN09000_04_011",
+    "end_line_id": "1_012_TN09000_04_019",
+    "mood": "thanks and teasing",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_012_TN09000_04_020",
+    "end_line_id": "1_012_TN09000_04_026",
+    "mood": "wrap-up and interruption",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Fatima escaped",
+   "The gang will lie low a while",
+   "They can finally visit Sage Dinarken"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_012_TN09000_04_019",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "easy for you to say",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_221_RD04100_03",
+  "summary": "Muse ends the quarrel and reminds Diren of his duty; he reports the hostage situation; Avin offers the back-door plan; Myle offers the fake book.",
+  "tone_profile": "military briefing with sparks",
+  "beats": [
+   {
+    "start_line_id": "1_221_RD04100_03_001",
+    "end_line_id": "1_221_RD04100_03_015",
+    "mood": "duty",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "1_221_RD04100_03_016",
+    "end_line_id": "1_221_RD04100_03_032",
+    "mood": "briefing and plan",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "About 10 enemies; all villagers held in one house in the northwest",
+   "They will burn it if troops storm",
+   "Cliffs around the village",
+   "Fatima is sharp",
+   "The book is a fake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_221_RD04100_03_003",
+    "resolved_subject": "Avin and Diren",
+    "addressee": "Myle",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_221_RD04100_03_009",
+    "resolved_subject": "looking after me",
+    "addressee": "Diren",
+    "register_level": "commanding",
+    "idiom_or_pun": "お守り = nursemaiding",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_221_RD04100_03_014",
+    "resolved_subject": "you will face consequences",
+    "addressee": "Muse",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_05",
+  "summary": "Diren takes Muse home; she says a stiff, warm goodbye and leaves the party.",
+  "tone_profile": "bickering farewell with restraint",
+  "beats": [
+   {
+    "start_line_id": "1_012_TN09000_05_001",
+    "end_line_id": "1_012_TN09000_05_010",
+    "mood": "caught",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_012_TN09000_05_011",
+    "end_line_id": "1_012_TN09000_05_022",
+    "mood": "farewell",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "She left the castle without leave",
+   "Diren will intercede if the king is angry",
+   "The reward from the king waits at the Guild",
+   "'Let us meet again somewhere'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_012_TN09000_05_005",
+    "resolved_subject": "Diren is not senile yet",
+    "addressee": "Muse",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "sharp memory",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_05_017",
+    "resolved_subject": "you helped with our qualifying exam",
+    "addressee": "Muse",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_012_TN09000_06",
+  "summary": "Marty says goodbye with advice; then a later (actually earlier-state) block: Shannon gushes, Avin wakes in her house and they decide to hurry after a pair headed to the sage's manor.",
+  "tone_profile": "reflective, then comic with urgency",
+  "beats": [
+   {
+    "start_line_id": "1_012_TN09000_06_001",
+    "end_line_id": "1_012_TN09000_06_024",
+    "mood": "farewell and advice",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_012_TN09000_06_025",
+    "end_line_id": "1_012_TN09000_06_030",
+    "mood": "Shannon gag",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "1_012_TN09000_06_031",
+    "end_line_id": "1_012_TN09000_06_038",
+    "mood": "waking and leaving",
+    "pacing_hint": "urgent undertone"
+   }
+  ],
+  "invariants": [
+   "Muse will make a fine queen",
+   "Marty aimed at the Minister's Exam without a purpose",
+   "Symmetry of Shannon's saying",
+   "The duo (two people) headed to the Sage's Manor; staying could endanger this family"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_012_TN09000_06_002",
+    "resolved_subject": "Muse",
+    "addressee": "Avin",
+    "register_level": "warm",
+    "idiom_or_pun": "いい子 = good kid at heart",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_06_010",
+    "resolved_subject": "Muse's sharp tongue",
+    "addressee": "Marty",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_06_035",
+    "resolved_subject": "Myle being popular",
+    "addressee": "Myle, aside",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_012_TN09000_06_038",
+    "resolved_subject": "the pair",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "みだい typo for みたい",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_221_RD04100_04",
+  "summary": "Diren agrees to carry the fake book; Muse joins the hostage rescue; final check of the plan; then the signpost.",
+  "tone_profile": "brisk operation",
+  "beats": [
+   {
+    "start_line_id": "1_221_RD04100_04_001",
+    "end_line_id": "1_221_RD04100_04_008",
+    "mood": "Muse insists",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "1_221_RD04100_04_009",
+    "end_line_id": "1_221_RD04100_04_015",
+    "mood": "plan and go",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "Diren meets the leader; the party frees hostages; then the unit storms in",
+   "Royals lead in emergencies",
+   "Signpost: Tibri north, royal capital south 384 milo"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_221_RD04100_04_006",
+    "resolved_subject": "Muse offers to deliver the book instead",
+    "addressee": "Diren",
+    "register_level": "haughty",
+    "idiom_or_pun": "",
+    "subtext": "a threat that wins the argument",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_054_TN09001_01",
+  "summary": "Village chief and Shannon's family beg the princess; Muse swears on her mother's and grandmother's names; Marty explains; Victor and Tessa add news; Muse's vanity gag.",
+  "tone_profile": "anxious pleas with comedy",
+  "beats": [
+   {
+    "start_line_id": "1_054_TN09001_01_001",
+    "end_line_id": "1_054_TN09001_01_021",
+    "mood": "pleas and oath",
+    "pacing_hint": "earnest"
+   },
+   {
+    "start_line_id": "1_054_TN09001_01_022",
+    "end_line_id": "1_054_TN09001_01_031",
+    "mood": "leads and gag",
+    "pacing_hint": "lighter"
+   }
+  ],
+  "invariants": [
+   "Uriel is the late queen, Muse's mother; Sylviana is the king's mother",
+   "The gang likely went to Jijiki Cave",
+   "Shannon is reckless and may provoke them",
+   "Everyone falls silent at Muse's womanliness claim"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_054_TN09001_01_015",
+    "resolved_subject": "Muse's middle name",
+    "addressee": "Myle aside",
+    "register_level": "quiet",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_054_TN09001_01_027",
+    "resolved_subject": "Muse would have Fatima drink her nail dirt",
+    "addressee": "Tessa",
+    "register_level": "haughty",
+    "idiom_or_pun": "爪のアカを煎じて飲む = learn from a superior",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_013_TN10000_01",
+  "summary": "The party reaches the Sage's Manor; Dinarken learns of Remulas's death, saw it in an amber falling star, and accepts the Cabeza. Includes a hint to fetch Liebe leaves.",
+  "tone_profile": "grave, restrained",
+  "beats": [
+   {
+    "start_line_id": "1_013_TN10000_01_001",
+    "end_line_id": "1_013_TN10000_01_004",
+    "mood": "parting counsel",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_013_TN10000_01_005",
+    "end_line_id": "1_013_TN10000_01_007",
+    "mood": "need Liebe leaves",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_013_TN10000_01_008",
+    "end_line_id": "1_013_TN10000_01_020",
+    "mood": "meeting and news",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "1_013_TN10000_01_021",
+    "end_line_id": "1_013_TN10000_01_032",
+    "mood": "mourning and the Cabeza",
+    "pacing_hint": "solemn"
+   }
+  ],
+  "invariants": [
+   "Remulas died as if falling asleep",
+   "Amber star marks death of a kind-hearted person, seen on the full moon",
+   "Cabeza is the Head of Baldus, a sacred soul holding boundless wisdom",
+   "The girl uses binding magic"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_013_TN10000_01_006",
+    "resolved_subject": "that child's paralyzing magic",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "あの子 = a girl",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_01_013",
+    "resolved_subject": "Remulas told me",
+    "addressee": "Dinarken",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_013_TN10000_01_026",
+    "resolved_subject": "Remulas",
+    "addressee": "Dinarken",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

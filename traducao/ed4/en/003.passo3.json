@@ -1,0 +1,238 @@
+[
+ {
+  "scene_id": "1_003_TN05100_14",
+  "approved": true,
+  "summary": "The roadblock and the choice to become adventurers read as talk; Aimel, the last wish and Zaria's duke/count shares are all there. Riskiest line 1_003_TN05100_14_033: ひい、ふう、み is Zaria counting coins, so 'one, two, thr...' with the shares is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_11",
+  "approved": true,
+  "summary": "The argument and the cabbage ruse work. Riskiest line 1_051_TN04001_11_003: 弱いんだよ is being helpless when Myle's mother talks like that, so 'I just can't win' is right, not physical weakness. One calque fixed.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_11_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: どーするも、こーするも calcado. Sugestão: What do you think we can do...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_004_TN05200_07",
+  "approved": true,
+  "summary": "Redirect lines keep who is scolding and the job names. Riskiest line 1_004_TN05200_07_012: あの子 is Fururu, so 'That little girl's waiting' is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_12",
+  "approved": true,
+  "summary": "Fam's appetite and the boys being caught play well. Riskiest line 1_051_TN04001_12_015: part of supper went to Fam, so 'a bit short on supper, so no hard feelings' carries 恨みっこなし.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_08",
+  "approved": true,
+  "summary": "The doubtful Guildmaster is brisk and faithful. Riskiest line 1_003_TN05100_08_007: the belittling 坊や survives as 'you little boys'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_369_RD02200_01",
+  "approved": true,
+  "summary": "Seen whole: Myle says going back to the village now would be embarrassing, Avin agrees and turns around, away from Urt. Riskiest line 1_369_RD02200_01_003: 引き返す is turning back from the village, so 'let's turn back' is right and hints nothing about Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_09",
+  "approved": true,
+  "summary": "The three-job exam is clear and Aimel stays unmentioned. Riskiest line 1_003_TN05100_09_001: 言ってくれる is stung pride, so 'You've got some nerve' is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_13",
+  "approved": true,
+  "summary": "The confrontation keeps Myle's courtesy, Avin's outburst and the father cutting in. Riskiest line 1_051_TN04001_13_026: Avin is interrupted mid-sentence, so the trailing 'and--' is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_248_CV00000_01",
+  "approved": true,
+  "summary": "Muse stays grand and unidentified; Marty stays courteous. Riskiest line 1_248_CV00000_01_019: 成敗 is a noble's sentence of punishment, so 'I shall see her punished' is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_14",
+  "approved": true,
+  "summary": "The father's story and the Elder giving way read well. Riskiest line 1_051_TN04001_14_013: 母さん is his wife as Myle's mother, so 'that's when I met your mother', said to Myle, is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_02",
+  "approved": true,
+  "summary": "Zaria's pomposity and the ages are kept. Riskiest line 1_003_TN05100_02_019: 子供でも猫でも is 'anyone will do', and 'children or cats, it's all one to me' says so.",
+  "issues": [
+   {
+    "line_id": "1_003_TN05100_02_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think of him' é a construção proibida. Sugestão: That Guildmaster is a trial. Handing important work to the likes of these... what is he thinking?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_003_TN05100_02_031",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 聖地 não é a sede (que fica em Valkud); 001 usa 'holy ground'. Sugestão: That's right, you used to live on the holy ground of the Church of Baldus, didn't you?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_01",
+  "approved": true,
+  "summary": "Gossip, Zucca's move and Zaria's greed are all kept. Riskiest line 1_003_TN05100_01_023: ミルなんたら stays a half-remembered 'Mil-something' and reveals nothing more.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_15",
+  "approved": true,
+  "summary": "Partings are warm. Riskiest line 1_051_TN04001_15_018: the father leaves the real goal unnamed and the English does too.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_248_CV00000_02",
+  "approved": true,
+  "summary": "Muse takes charge without explaining herself. Riskiest line 1_248_CV00000_02_021: the deflection about a beautiful woman's past reveals nothing.",
+  "issues": [
+   {
+    "line_id": "1_248_CV00000_02_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'how things had come to this' soa traduzido. Sugestão: {N}{C3}You told Muse all that had happened.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_03",
+  "approved": true,
+  "summary": "Separate passers-by are distinct and nobody names Muse. Riskiest line 1_003_TN05100_03_014: Fururu is a toddler speaking of herself by name, so 'Mister' and 'Fururu's had him ever since Fururu was a baby' are right.",
+  "issues": [
+   {
+    "line_id": "1_003_TN05100_03_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: そのときはよろしく virou 'see me through'. Sugestão: Very well, thank you. I'll be coming back this way later, so I'll see you then.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_04",
+  "approved": true,
+  "summary": "Toa's teasing of Marty lands. Riskiest line 1_003_TN05100_04_028: １本とられた is conceding a point, so 'you've got me there' is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_16",
+  "approved": true,
+  "summary": "The farewell and the fixed blessing are intact. Riskiest line 1_051_TN04001_16_010: it follows the Bible's blessing frame for Zaal and Nephthys.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_16_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma situação de 002 (04_031). Sugestão: Fam. Where'd Myle get to?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_16_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 002 (04_032). Sugestão: It was about time to change shifts. Reckon he's gone on home.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_003_TN05100_05",
+  "approved": true,
+  "summary": "Mock sounds like a kid and Muse corrects him about Albrecht. Riskiest line 1_003_TN05100_05_019: キシャ is Mock's kana 'alms' and 坊さんを食わせる keeps its cynicism in 'so the priests get fed'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_10",
+  "approved": true,
+  "summary": "Report and Fururu's arrival read naturally. Riskiest line 1_003_TN05100_10_017: 忍耐力 was the hidden test, and 'testing your patience' says it.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_11",
+  "approved": true,
+  "summary": "Avin caves to the tears and the Guildmaster formalizes it. Riskiest line 1_003_TN05100_11_030: the joke that two half-fledged make one whole is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_003_TN05100_15",
+  "approved": true,
+  "summary": "Avin's blow-up and Myle's admission work as a character beat. Riskiest line 1_003_TN05100_15_035: いい根性してるな is amused at Myle's nerve, so 'you've got some nerve' is right.",
+  "issues": [
+   {
+    "line_id": "1_003_TN05100_15_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 002 (09_022); 'Avin, hey!' soa traduzido. Sugestão: Hey, Avin!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_249_CV00100_01",
+  "approved": true,
+  "summary": "Chest messages and the repeat of the quarry ending now match the other lines. Riskiest line 1_249_CV00100_01_013: ちょうどいい hints at Muse's plan without explaining it.",
+  "issues": [
+   {
+    "line_id": "1_249_CV00100_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 001. Sugestão: {C3}{N}The chest is empty.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_249_CV00100_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Padronizar com 004. Sugestão: {C3}{N}Avin and the others got {C4}{ITEM469}{C3}.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_249_CV00100_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Padronizar com 004. Sugestão: {C3}{N}The chest holds {C4}{ITEM469}{C3}.{N}Avin and the others are carrying too much,{N}so they left {C4}{ITEM469}{C3} behind.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_249_CV00100_01_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 001. Sugestão: {C3}{N}The chest is empty.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_249_CV00100_01_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'how things had come to this' soa traduzido. Sugestão: {N}{C3}You told Muse all that had happened.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_007_TN05400_01",
+  "approved": true,
+  "summary": "Diana is old-spoken without contractions and both songs match the fixed wording. Riskiest line 1_007_TN05400_01_026: まだまだ青いのう is teasing their youth, so 'How very green you still are' is right.",
+  "issues": [
+   {
+    "line_id": "1_007_TN05400_01_005",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'I play for myself' diz que toca só para si; 自分で演奏もする é tocar o próprio acompanhamento. Sugestão: It is true that I play my own accompaniment, but... I, for one, like to be called a diva.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_007_TN05400_02",
+  "approved": true,
+  "summary": "The refusal and farewell keep her unexplained disbelief. Riskiest line 1_007_TN05400_02_002: she only says she does not believe in Baldus; no reason is added.",
+  "issues": []
+ }
+]
