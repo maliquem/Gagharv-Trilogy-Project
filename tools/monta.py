@@ -86,6 +86,8 @@ def monta(j):
         por[s].update(v, display_name_en=nomes[s]["ingles"])
     for c in ed.get("callbacks", []):
         aviso += [f"eco editorial não está no roteiro: {t}" for t in c["trigger_phrases"] if plano(t) not in tudo]
+    estilo = L.le(R / "traducao/serie/estilo.json")  # escolha dela, igual nos três jogos
+    if ed.get("bible"): ed["bible"].update(prose_guidelines=estilo["prose"] + " " + ed["bible"]["prose_guidelines"], style_anchors=estilo["anchors"] + ed["bible"]["style_anchors"])
     b = {"bible": ed.get("bible", {}), "voices": vozes, "relations": ed.get("relations", []), "callbacks": ed.get("callbacks") or list(ecos.values()),
          "glossary": gloss + ed.get("glossary", []), "duvidas": ed.get("duvidas", [])}
     aviso_em = R / "work/biblia" / f"{j}_avisos.txt"

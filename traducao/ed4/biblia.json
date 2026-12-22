@@ -33,8 +33,13 @@
    "arc_05_epilogue": "cap_5. Quiet, sunny, a little shy. People go their own ways. Lutice leaves and comes home. Every joke that returns must be the same joke. The last narration is verse.",
    "arc_09_debug": "cap_9. Development leftovers, never shown in play. Lowest priority; plain literal English is enough."
   },
-  "prose_guidelines": "Neutral for now: the style path is still to be chosen by Jael. Until then: natural spoken English, one voice per character as in the voice sheets, no added images, no added jokes, no explanations of what the Japanese leaves unsaid.",
-  "style_anchors": [],
+  "prose_guidelines": "Style chosen by the owner: Natural, storybook narration. Dialogue: living people talking, in warm idiomatic English with contractions; each voice keeps its own register, and feeling is carried by what is held back. Recast stiff or telegraphic Japanese into fluent speech without losing any fact, joke, motive or argument. Narration, legends and book texts: the voice of someone telling a well-loved story aloud: past tense, plain words, gentle rhythm, no archaic grammar and no ornament the Japanese lacks. No modern slang. Translate the exchange, not the isolated line: read who answers whom. Never explain what the text leaves unsaid. No added images, no added jokes.",
+  "style_anchors": [
+   "Why not? It's not like it'll wear out.",
+   "Avin and Aimel... Brother and sister, orphaned when they were very small.",
+   "So make a wish! She'll grant it. I know she will!",
+   "This is no time to fuss over details! You hurry up too!"
+  ],
   "forbidden_anachronisms_en": [
    "guys as a general plural for adults or solemn scenes (Rael may say it)",
    "cool, awesome, epic",
@@ -19025,8 +19030,9 @@
     "as duas: １６歳になったばかりのあたしは ５歳年上の、あんたの背中を"
    ],
    "leitura_provavel": "Com Douglas aos 28 e cinco anos mais velho, Lucias tem 23; 16 anos foi há sete anos. A versão 7/5 (1_301) fecha a conta; a 5/3 (1_049) é erro do original.",
-   "instrucao": "Recomendo sete e cinco anos nas duas cenas. Se ela preferir fidelidade literal, manter cada cena como está.",
-   "decisao_dela": true
+   "instrucao": "Usar \"seven years ago\" e \"five years\" nas DUAS cenas (1_049 e 1_301).",
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Jamaney: homem de jeito exagerado, e Avin o chama de 気持ち悪いオッサン",
@@ -19035,8 +19041,9 @@
     "1_042_TN45000_10_035: アタシでよければなぐさめてあげるけど"
    ],
    "leitura_provavel": "O original ri do jeito de falar dele, como era comum em 1996.",
-   "instrucao": "Recomendo manter Jamaney exagerado e simpático e virar a frase de Avin para o susto ('You're a weird old guy, you know that? Can't you talk normally?'), sem insulto ao jeito dele. A alternativa é traduzir o insulto ao pé da letra.",
-   "decisao_dela": true
+   "instrucao": "Manter Jamaney exagerado e simpático e virar a frase de Avin para o susto ('You're a weird old guy, you know that? Can't you talk normally?'), sem insulto ao jeito dele.",
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Piadas do mercador suspeito: produtos que são trocadilho ou ficam sem graça ao pé da letra",
@@ -19048,7 +19055,8 @@
    ],
    "leitura_provavel": "天然ボケ (pessoa avoada por natureza) não existe em inglês; o resto funciona. Aimel está ao lado e é ela quem segura o irmão no último item.",
    "instrucao": "O bastão pode virar 'Natural Airhead Staff', 'made of one hundred percent natural airhead'. A bola de cristal é só um cochilo e funciona. せくしーぱんつ: 'Fancy Underpants', bobo e sem malícia. Os nomes do menu e as falas mudam juntos.",
-   "decisao_dela": true
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Pergunta de Thomas sobre Esperancer só é respondida por uma imagem",

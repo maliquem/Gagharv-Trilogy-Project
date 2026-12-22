@@ -29,6 +29,10 @@ Próximo passo: cópia de teste de cada jogo com poucos textos (escondida e muda
 - Salvamento e carregamento rápidos por botão, mais automático ao trocar de área, em arquivos separados (D3).
 - Acelerar batalhas e falas 2x ou 3x segurando um botão, sem mexer em história, vídeo e música (D4).
 - Jogar sem o DVD: os dados do disco são lidos de uma pasta no HD, tirada do ISO dela. O patch não leva dados do jogo.
+- Estilo dos três: natural, com narração de livro de histórias (`traducao/serie/estilo.json`).
+- Títulos: III "The White Witch", IV "A Tear of Vermilion", V "Cagesong of the Ocean".
+- Piadas e pontos de gosto das Bíblias do ed3 e do ed4: seguir a recomendação (campo `aprovado` em `duvidas`); mesmo critério no ed5: piada nova quando a literal perde a graça, sem insulto, conta errada do original corrigida.
+- Lotes: os três jogos juntos, no máximo 6 agentes por vez, cerca de 98 lotes (estimativa de 25 a 35 milhões de tokens); começam quando o teste nos jogos passar.
 - Testes: cópias abertas em janela escondida e muda, pela fila, mesmo com ela no PC. Medir desempenho ou abrir janela visível: perguntar antes.
 
 ## 5. Medido

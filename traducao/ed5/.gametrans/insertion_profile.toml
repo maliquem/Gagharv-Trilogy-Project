@@ -1,0 +1,141 @@
+schema_version = 1
+preset = "pc_utf8"
+
+[game]
+slug = "ed5"
+title = "The Legend of Heroes V: Cagesong of the Ocean"
+platform = "PC"
+source_lang = "ja"
+target_langs = [
+    "en",
+]
+base_rom_region = "jp"
+writing_direction = "horizontal_ltr"
+endianness = "little"
+
+[[game.quirks]]
+id = "ed5_tags"
+category = "tags"
+severity = "high"
+verified = true
+summary = "Codes in braces"
+rule = "{N} is a line break, redone by the inserter. Keep every other code in braces and every %s and %d."
+
+[encoding]
+kind = "utf8"
+bom = false
+unit_bytes = 1
+newline_token = """
+
+"""
+page_token = "{PAGE}"
+string_align = 1
+pad_byte = 0
+forbid_embedded_terminator = true
+allow_raw_escapes = true
+u16_escape_endian = "little"
+
+[normalization]
+line_endings = "lf"
+fold_smart_quotes = false
+fold_dashes = "none"
+fold_ellipsis = "none"
+fold_cjk_punctuation = true
+strip_invisible = true
+width_mode = "keep"
+diacritics = "keep"
+collapse_spaces = false
+trim_lines = false
+
+[font]
+mode = "system_ttf"
+default_glyph_px = 0
+space_px = 0
+halfwidth_px = 0
+fullwidth_px = 0
+tracking_px = 0
+line_height_px = 0
+cell_w = 0
+cell_h = 0
+bpp = 0
+has_diacritics_pt = true
+has_diacritics_es = true
+needs_vwf_hack = false
+
+[tags]
+ignored_tags = ["{N}"]
+default_var_px = 0
+default_var_chars = 0
+forbid_literal_escapes = true
+
+[wrap]
+mode = "preserve_manual"
+prefer_balanced = false
+hyphenate = false
+min_hyphen_left = 3
+min_hyphen_right = 3
+non_breaking_prefixes = [
+    "Mr.",
+    "Mrs.",
+    "Ms.",
+    "Dr.",
+    "St.",
+    "Sr.",
+    "Sra.",
+    "HP",
+    "MP",
+    "Lv.",
+    "No.",
+]
+allow_page_split = false
+max_pages_default = 1
+strip_trailing_space_per_line = true
+
+[boxes.default]
+can_add_pages = false
+padding_px = 0
+padding_v_px = 0
+speaker_line_cost = 0
+quote_indent_px = 0
+expansion_warn_ratio = 2.5
+preserve_edge_whitespace = false
+forbid_empty = true
+
+[boxes.dialogue]
+match_categories = [
+    "dialogue",
+    "cutscene",
+]
+can_add_pages = true
+padding_px = 16
+padding_v_px = 6
+speaker_line_cost = 1
+quote_indent_px = 0
+expansion_warn_ratio = 2.5
+preserve_edge_whitespace = false
+forbid_empty = true
+
+[boxes.menu]
+match_categories = [
+    "ui",
+    "system",
+]
+can_add_pages = false
+padding_px = 0
+padding_v_px = 0
+speaker_line_cost = 0
+quote_indent_px = 0
+expansion_warn_ratio = 2.0
+preserve_edge_whitespace = false
+forbid_empty = true
+
+[rules]
+block_on_unreviewed_scenes = true
+block_on_missing_glyph = true
+block_on_overflow = true
+block_on_byte_overflow = true
+block_on_tag_error = true
+block_on_residual_eastern = true
+block_on_roundtrip_mismatch = true
+block_on_unverified_critical_quirks = true
+require_approved_fmv_if_present = true

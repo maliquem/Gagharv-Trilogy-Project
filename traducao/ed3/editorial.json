@@ -32,7 +32,7 @@
    "cap_7": "Chapter 7, Path of the Pilgrims. Slow, winter, almost no jokes. Durzel tells how Gerd died. Long silences; keep them empty.",
    "cap_8": "Final chapter, The Gentle Witch. Everyone met on the road comes back for one line each. The castle is grave, Isabel's end is quiet, and the walk home is tender. The last scenes return to the small talk of the prologue."
   },
-  "prose_guidelines": "Neutral base until the style path is chosen. Translate the exchange, not the line: read who answers whom, then say it the way that person would in English. Keep the order of information and the joke; drop fillers such as 'you see' and 'after all' when they only copy a Japanese ending. One idea per sentence. Do not raise the register of plain lines and do not explain a feeling the text leaves unsaid: 'I am simply sad' is enough. Silence lines (dots only) stay dots. Narration ({x14}) is past tense, third person, calm and short; prophecies, blessings and inscriptions get rhythm and slightly formal words, but no archaisms. Identical Japanese gets identical English, above all shop, inn, save and Chapel formulas. Old people sound old through rhythm and opinions, not through spelling; country people through short frank sentences; the poor are never made stupid. Julio and Chris are 14 and 15: write their bond as childhood friends who bicker and worry about each other, and add nothing romantic that the line does not say. Hidden identities stay hidden in the English until the scene that opens them (list in technical_rules).",
+  "prose_guidelines": "Translate the exchange, not the line: read who answers whom, then say it the way that person would in English. Keep the order of information and the joke; drop fillers such as 'you see' and 'after all' when they only copy a Japanese ending. One idea per sentence. Do not raise the register of plain lines and do not explain a feeling the text leaves unsaid: 'I am simply sad' is enough. Silence lines (dots only) stay dots. Narration ({x14}) is past tense, third person, calm and short; prophecies, blessings and inscriptions get rhythm and slightly formal words, but no archaisms. Identical Japanese gets identical English, above all shop, inn, save and Chapel formulas. Old people sound old through rhythm and opinions, not through spelling; country people through short frank sentences; the poor are never made stupid. Julio and Chris are 14 and 15: write their bond as childhood friends who bicker and worry about each other, and add nothing romantic that the line does not say. Hidden identities stay hidden in the English until the scene that opens them (list in technical_rules).",
   "style_anchors": [
    "Don't you 'morning' me. Keep this up on the road and I'll leave you behind.",
    "You don't know tomorrow until it's tomorrow.",
@@ -3890,8 +3890,9 @@
     "Volta em c1_078, c1_096, c3_043, c4_008, c6_097"
    ],
    "leitura_provavel": "Piada de personagem que a Falcom repetiu de propósito, com três cenas que comentam o erro.",
-   "instrucao": "Usar 'smeel' por 'smell' em todas as falas do Julio com ニヨイ. Alternativa: corrigir para 'smell' e perder a piada nas cenas que a comentam (não recomendo).",
-   "decisao_dela": true
+   "instrucao": "Usar 'smeel' por 'smell' em todas as falas do Julio com ニヨイ.",
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "カラタル: trocadilho de karaokê com barril vazio",
@@ -3900,8 +3901,9 @@
     "c4_078_np01_033, c4_078_np02_025, c5_091_np, c6_097_ev01_005"
    ],
    "leitura_provavel": "Paródia de karaoke. A tabela de nomes fixa 'karataru', que sozinho não tem graça em inglês.",
-   "instrucao": "Manter 'karataru' e deixar o taberneiro explicar a palavra uma vez. Alternativa: criar uma palavra em inglês (kegaoke, barreloke) e mudar em decisoes.tsv.",
-   "decisao_dela": true
+   "instrucao": "Manter 'karataru' e deixar o taberneiro explicar a palavra uma vez.",
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Sala de piadas da Falcom (c6_097): nomes reais da equipe e músicas-paródia",
@@ -3911,8 +3913,9 @@
     "c6_097_ev04: 早川, 田中, 野田"
    ],
    "leitura_provavel": "Escritório da própria Falcom escondido no deserto, fora do cenário do jogo.",
-   "instrucao": "Traduzir tudo, com os nomes da equipe como estão na tabela e as canções adaptadas com ritmo. Alternativa: trocar por piadas novas ou nomes inventados (não recomendo).",
-   "decisao_dela": true
+   "instrucao": "Traduzir tudo, com os nomes da equipe como estão na tabela e as canções adaptadas com ritmo.",
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Wildcat: o livro e o bando têm adjetivos diferentes nas tabelas",
@@ -3923,7 +3926,8 @@
    ],
    "leitura_provavel": "A graça depende de o jogador reconhecer o nome do livro no do bando. 怪傑 é 'herói audacioso', não 'misterioso'.",
    "instrucao": "Usar 'Daring Wildcat' nos três e mudar o título do livro para \"The Daring Wildcat\" em decisoes.tsv. Até lá os dois nomes não combinam.",
-   "decisao_dela": true
+   "decisao_dela": false,
+   "aprovado": "2026-12-22"
   },
   {
    "assunto": "Old Lap é Michel (dito) e talvez Ortega (só insinuado)",
