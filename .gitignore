@@ -1,0 +1,7 @@
+Jogos/
+work/
+dist/
+**/extracted/
+**/*.redb
+__pycache__/
+**/build/

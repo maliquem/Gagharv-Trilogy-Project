@@ -1,0 +1,39 @@
+# Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
+Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração em andamento.
+Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de nomes `traducao/serie/nomes.tsv` e as três Bíblias.
+
+## 1. Pedido dela (literal, 2026-12-22)
+- "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
+
+## 2. Jogos
+| slug | jogo | ano no mundo | executável | texto sem repetição (medido, busca aproximada) |
+|---|---|---|---|---|
+| ed3 | 白き魔女 (2007, motor DirectDraw) | 992 | `Ed3_win.exe` | 539 mil letras |
+| ed4 | 朱紅い雫 (2007, DirectDraw em DLLs) | 936 | `ED4_XP.EXE` | 630 mil letras |
+| ed5 | 海の檻歌 (2007, motor DirectDraw) | 943 | `Ed5_xp.exe` | 607 mil letras |
+- `Jogos/` é original: só leitura.
+
+## 3. Cuidados do mundo comum
+- Ordem no mundo: ed4 (936), ed5 (943), ed3 (992). Ordem de lançamento: ed3, ed4, ed5. Fonte: `docs/leitura/cronologia.md`; conferir no texto dos jogos.
+- Nome, lugar, magia, deus, moeda, calendário e frase que aparecem em mais de um jogo têm um inglês só: `traducao/serie/nomes.tsv`. Só a sessão principal edita.
+- As três extrações terminam antes de fechar essa tabela. Nenhum lote começa antes dela.
+- Segredo revelado em um jogo não pode vazar em outro. Caso conhecido: ラップじいさん (ed3) e Michel (ed4, ed5); conferir em que cena o ed3 revela.
+- Frase, canção, poema ou lenda citada em outro jogo: `callbacks` com `cross_game_echo` na Bíblia, texto único.
+
+## 4. Decisões dela
+- (aguardando respostas de 2026-12-22)
+
+## 5. Medido
+- `LB DAT`: contêiner igual nos três. `tools/lbdat.py teste`: todas as entradas comprimidas de roteiro, mapa e imagem abrem.
+- ed3 e ed5: hiragana em meia largura, katakana entre `｢` e `｣` (`tools/falcom_text.py`). ed4: CP932 direto.
+- ed3 `0x438C90`: avaliador de expressões do roteiro (memória de 8 KB em `0x4C43AC`).
+- `ED3_DT22.DAT`, `PICTURE.DAT`, `ED5_DT11.DAT` (2,3 a 2,7 GB): lidos do DVD na abertura; o instalador não os copia. Função do ed3: `0x438840`.
+- ed5 `DT07`, `DT08`, `DT10`: abertura, final e logotipo em `.mmv` e bitmaps, com índice de nome, tamanho e posição.
+- ed4: vídeo e entrada em `DLLDV\*.DLL` (WIN565, FULL565...), carregadas pelo exe. Fontes em bitmap de 12, 14, 16, 24 e 32 pontos.
+
+## 6. Mapa
+- `tools/lbdat.py`: abre, confere e regrava pacotes. `tools/install.py`: monta `work/game/<slug>`.
+- `docs/leitura/nomes_oficiais.tsv`: grafias da Bandai (PSP) e outras, com fonte. Pista, não regra.
+- `work/discs/<slug>`: disco aberto. `work/game/<slug>`: cópia instalada. `work/raw/<slug>`: entradas já descomprimidas.
+- Base da modernização: `C:\src\The War on Genesis Project\runtime\common` (só leitura; copiar). Régua: `C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`.
+- Base da tradução por lotes: `C:\src\The War on Genesis Project\tools\lote.py` e `docs/PEDIDO_TRADUCAO.md`.
