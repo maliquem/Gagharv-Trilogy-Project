@@ -21,3 +21,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c0_m240_01_003 | placa: Dogana a 863 milo | 816 milo | c0_m062_01_003 (mesma placa) e c0_m058_01_001 (a volta) dizem 816; corrigido no inglês |
 | ed3 | c4_050_ev01_016 | ジュリオ | パド | convite feito a Julio (tradução do 015) |
 | ed5 | c2_m153_01_013 | roleta: 2～24, 3～36 | 13～24, 25～36 | aposta em dúzias; corrigido no inglês |
+| ed4 | 1_049_TN48100_06_003 e 022 | 5年前, ３年もたつ | 7年前, ５年もたつ | a cena gêmea 1_301_TN48200_02 e as idades (28 e 23) só fecham com 7 e 5; corrigido no inglês |
