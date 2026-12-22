@@ -1,0 +1,286 @@
+[
+ {
+  "scene_id": "2_252_CV11005_02",
+  "approved": true,
+  "summary": "Madram leva Borgade consigo. Arriscada: 2_252_CV11005_02_031, \"Master... thank you for everything\" sem acréscimo, como a Bíblia pede.",
+  "issues": [
+   {
+    "line_id": "2_252_CV11005_02_025",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"it will take you with me\" troca o sujeito: quem morre junto é Madram. Sugestão: S-Stop! If you use it like this, you will die along with me!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_252_CV11005_02_026",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 転位魔法 = transfer magic. Sugestão: Heh heh... If I don't go this far... you'll slip away from me with transfer magic.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_252_CV11005_03",
+  "approved": true,
+  "summary": "Luto de Gawain. Arriscada: 2_252_CV11005_03_005, a autoacusação sem contrações mantém o peso do 老いぼれ.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_06",
+  "approved": true,
+  "summary": "A morte provável de Myle. Arriscada: 1_272_TN45001_06_016, a frase cortada \"If I don't tell myself that...\" completa em 06_017.",
+  "issues": [
+   {
+    "line_id": "1_272_TN45001_06_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"No...t... that...\" não se lê como gagueira. Sugestão: ...N-No... not... that...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_272_TN45001_06_024",
+    "kind": "address",
+    "detail": "CORRIGIDO: Avin chama Croire de \"sir\" (Bíblia). Sugestão: I'm sorry... sir.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_07",
+  "approved": true,
+  "summary": "Barreira e almas de Baldus. Arriscada: 1_272_TN45001_07_007, \"another god\" resolve 同じ神の力 como poder divino contra divino.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_08",
+  "approved": true,
+  "summary": "Força, sabedoria e compaixão; Ilha da Verdade. Arriscada: 1_272_TN45001_08_005, a agulha no palheiro vira um roze no deserto, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_089_TN39000_01",
+  "approved": true,
+  "summary": "Ruínas e a porta. Arriscada: 1_089_TN39000_01_021, \"the sage\" e \"an old man\" devolvem a provocação de 01_020 sem tratamento fora da voz de Avin.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_170_TN59005_01",
+  "approved": true,
+  "summary": "Zaal e a forja de Elysion. Arriscada: 2_170_TN59005_01_008, o epíteto do pé esquerdo sai com as palavras fixas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_170_TN59005_02",
+  "approved": true,
+  "summary": "Avin credita Madram. Arriscada: 2_170_TN59005_02_005, \"his fifteen years\" não afirma mais que o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_090_TN40000_03",
+  "approved": true,
+  "summary": "Michel ajuda sem se nomear. Arriscada: 1_090_TN40000_03_011, o pensamento de Gawain separa \"não sabemos quem é\" de \"não parece mentir\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_090_TN40000_02",
+  "approved": true,
+  "summary": "Desconfiança e a porta fechada. Arriscada: 1_090_TN40000_02_007, a desculpa absurda de Michel continua absurda.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_258_TN4801Z_01",
+  "approved": true,
+  "summary": "Visão da casa no lago. Arriscada: 1_258_TN4801Z_01_004, mantém o \"most likely\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_259_TN5000Z_01",
+  "approved": true,
+  "summary": "Uma fala: o terceiro tesouro, fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_260_TN2101Z_01",
+  "approved": true,
+  "summary": "Visão do planalto, nomes conforme o glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_261_TN0000Z_01",
+  "approved": true,
+  "summary": "Visão da cabana de Remulas, fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_262_TN0100Z_01",
+  "approved": true,
+  "summary": "Uma fala de memória de Avin, sem acréscimo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_263_TN5600Z_01",
+  "approved": true,
+  "summary": "O silêncio de Gawain diante do cemitério se mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_090_TN40000_01",
+  "approved": true,
+  "summary": "O estranho se apresenta. Arriscada: 1_090_TN40000_01_035, o pensamento \"in this world\" continua um deslize sem explicação.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_09",
+  "approved": true,
+  "summary": "Dominique e Madram. Arriscada: 1_272_TN45001_09_024, \"He\" é Madram, que Croire acabou de ligar a Dominique.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_329_RD29205_03",
+  "approved": true,
+  "summary": "Quebra da barreira. Arriscada: 2_329_RD29205_03_008, 本番 vira \"the real fight\".",
+  "issues": [
+   {
+    "line_id": "2_329_RD29205_03_007",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Avin confirma o \"você conseguiu\"; \"Ah...!\" não responde. Sugestão: Yeah...!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_01",
+  "approved": true,
+  "summary": "Avin abatido e o retorno de Myle. Arriscada: 1_272_TN45001_01_014, きゃつら vira \"their\" sem perder a ressalva de que não se chega lá fácil.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_02",
+  "approved": true,
+  "summary": "Bênçãos e rotas de Croire. Arriscada: 1_272_TN45001_02_022, a bênção fixa com ponto de exclamação.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_03",
+  "approved": true,
+  "summary": "Shannon e Myle. Arriscada: 1_272_TN45001_03_004, o pedido é ao grupo e a resposta de Avin em 03_006 o confirma.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_10",
+  "approved": true,
+  "summary": "Escritura e metal raro. Arriscada: 1_272_TN45001_10_020, a citação corta em \"Whoever bears that sword...\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_11",
+  "approved": true,
+  "summary": "Gawain parte para Gear. Arriscada: 1_272_TN45001_11_011, Avin repete a tríade hesitando.",
+  "issues": [
+   {
+    "line_id": "1_272_TN45001_11_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"old guy his age\" é redundante. Sugestão: He's pretty lively for a guy his age.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_12",
+  "approved": true,
+  "summary": "Conversa de Croire com Lutice. Arriscada: 1_272_TN45001_12_024, \"take him by the hand\" mantém a imagem que 12_026 responde.",
+  "issues": [
+   {
+    "line_id": "1_272_TN45001_12_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"think things through with my own head\" é decalque. Sugestão: It's that until now, I had never really thought anything through for myself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_01",
+  "approved": true,
+  "summary": "Volta de Myle; o cabelo não é explicado. Arriscada: 1_043_TN46000_01_009, Bandol para no meio como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_301_TN48200_01",
+  "approved": true,
+  "summary": "Falas no navio Scotia. Arriscada: 1_301_TN48200_01_032, a ironia de Avin sobre o \"respeito\" de Lucias.",
+  "issues": [
+   {
+    "line_id": "1_301_TN48200_01_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Nota de equipe: o # fica, como em 1_049_TN48100_08_013. Sugestão: #Yap-yap.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_301_TN48200_01_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Nota de equipe: o # fica. Sugestão: #Yap-yap.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_301_TN48200_01_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase quebrada (\"clean up after...\"). Sugestão: After we bring the boat back, we gotta clean everything up...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_384_TN54100_01",
+  "approved": true,
+  "summary": "Thomas e o Planetos. Arriscada: 1_384_TN54100_01_012, \"underlings\" prepara a piada do chefe pirata.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_228_TN62005_01",
+  "approved": true,
+  "summary": "Volta à Catedral. Arriscada: 2_228_TN62005_01_008, a frase de Avin fica inacabada sobre a morte do mestre.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_02",
+  "approved": true,
+  "summary": "Presente de Bandol e a panaceia. Arriscada: 1_043_TN46000_02_029, \"not to search... but to make it bloom\" preserva o argumento de Gawain.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_02_016",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 é o nome puro (Bíblia). Sugestão: Carion, who was in charge of medical matters, has gone off along with the warrior monks.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_228_TN62005_02",
+  "approved": true,
+  "summary": "Espírito de Esperius. Arriscada: 2_228_TN62005_02_017, 異邦人 vira \"stranger from afar\" sem revelar a origem de Michel.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_228_TN62005_03",
+  "approved": true,
+  "summary": "Descida à Terra Selada. Arriscada: 2_228_TN62005_03_005, 先生 vira \"him\", claro pelo contexto.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_042_TN45000_05",
+  "approved": true,
+  "summary": "Mão fria de Myle e Nita. Arriscada: 1_042_TN45000_05_003, \"Mister\" para お兄ちゃん sem criar parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_301_TN48200_02",
+  "approved": true,
+  "summary": "Lucias cobra Douglas, mesmo texto de 1_049 salvo os anos. Arriscada: 1_301_TN48200_02_026, \"Five years\" segue o japonês desta cena e a Bíblia.",
+  "issues": [
+   {
+    "line_id": "1_301_TN48200_02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala e cena de 1_049_TN48100_06_007. Sugestão: Yeah... that's right.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

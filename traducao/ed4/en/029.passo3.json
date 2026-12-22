@@ -1,0 +1,285 @@
+[
+ {
+  "scene_id": "2_172_TN53015_03",
+  "approved": true,
+  "summary": "Paixonite de Socie e devolução da chave. Arriscada: 2_172_TN53015_03_014, o pensamento de Lutice fica entre parênteses e não nomeia a doença do amor, como no japonês.",
+  "issues": [
+   {
+    "line_id": "2_172_TN53015_03_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: O japonês não diz o sexo do médico (há médica itinerante no jogo); \"him\" inventa. Sugestão: I hear a celebrated doctor called here a short while ago. Perhaps I ought to be examined as well...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_02",
+  "approved": true,
+  "summary": "Aldeões sobre Dominique; o deslize de Gawain soa e Listel o pega. Arriscada: 2_131_TN55005_02_025, \"and the others\" entre aspas reproduz o \"たち\" sem revelar de quem é o outro túmulo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_03",
+  "approved": true,
+  "summary": "Winia, Marka e o mercador. Arriscada: 2_131_TN55005_03_026, a frase fixa entra inteira depois do \"se você acreditar\", como o mercador repete Olesia.",
+  "issues": [
+   {
+    "line_id": "2_131_TN55005_03_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ドミニク姉様 é tratamento de carinho: Listel diz que Dominique não tinha família; \"my sister\" cria parentesco. Sugestão: It's as though I can feel how dear Dominique longed for Madram.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_03_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ドミニク姉様 é tratamento de carinho: Listel diz que Dominique não tinha família; \"my sister\" cria parentesco. Sugestão: Later on, I'll go and clean her grave. I just feel like doing it, somehow.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_03_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ドミニク姉様 é tratamento de carinho: Listel diz que Dominique não tinha família; \"my sister\" cria parentesco. Sugestão: Dear Dominique loved white lilies.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_03_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ドミニク姉様 é tratamento de carinho: Listel diz que Dominique não tinha família; \"my sister\" cria parentesco. Sugestão: So delicate, yet they bloom even on barren ground. White lilies were so like Dominique, gentle and strong at heart.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_03_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの子 como \"That girl\" soa decalcado. Sugestão: And Dominique hadn't done a thing wrong... She protected us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_080_TN3101Z_01",
+  "approved": true,
+  "summary": "Profecia no texto fixado. Arriscada: 1_080_TN3101Z_01_004, \"longing and passion\" sai igual à fala recorrente, sem piscadela.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_05",
+  "approved": true,
+  "summary": "Pergunta do Keeper e saída de Winia. Arriscada: 2_131_TN55005_05_013, \"You might say so\" deixa claro que Gawain sabe e não conta quem é.",
+  "issues": [
+   {
+    "line_id": "2_131_TN55005_05_018",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 entre iguais é o nome puro (Bíblia). Sugestão: It has been a long time, Elder, Winia.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_05_032",
+    "kind": "address",
+    "detail": "CORRIGIDO: 殿 é o nome puro (Bíblia). Sugestão: I am sorry to trouble you, Winia.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_05_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの子 como \"That child\". Sugestão: The poor girl... Winia was very attached to Dominique and Madram, you see.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_04",
+  "approved": true,
+  "summary": "Recompensa de Lady Mirabeau. Arriscada: 2_172_TN53015_04_031, ご苦労 vira agradecimento com dispensa, natural da patroa ao mordomo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_06",
+  "approved": true,
+  "summary": "Relato da tragédia, solene e sem antecipar Madram. Arriscada: 2_131_TN55005_06_027, \"crushed\" preserva que o pedido foi abafado pelo chefe da paróquia, não apenas atrasado.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_07",
+  "approved": true,
+  "summary": "Lírios, Elysion completa e Thomas. Arriscada: 2_131_TN55005_07_013, Gawain desconversa sem explicar o abatimento.",
+  "issues": [
+   {
+    "line_id": "2_131_TN55005_07_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ドミニク姉様 é tratamento de carinho: Listel diz que Dominique não tinha família; \"my sister\" cria parentesco. Sugestão: ...Master Gawain. These are white lilies, the flowers dear Dominique loved.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_131_TN55005_07_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: よしきた do Thomas é \"You got it!\" nos aprovados (001-028) e no 030. Sugestão: You got it!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_08",
+  "approved": true,
+  "summary": "Mercador e o brinco. Arriscada: 2_131_TN55005_08_017, a regra do brinco fica condicional (\"They say\") e o \"crumbles\" é o do brinco deste portador.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_081_TN3100Y_01",
+  "approved": true,
+  "summary": "Fim da lembrança de Aimel, narrada em primeira pessoa. Fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_253_CV10005_01",
+  "approved": true,
+  "summary": "Baús iguais aos aprovados. Arriscada: 2_253_CV10005_01_002, mesma fórmula de \"carrying too much\" dos lotes anteriores.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_254_CV04005_01",
+  "approved": true,
+  "summary": "Baús iguais aos aprovados. Arriscada: 2_254_CV04005_01_002, mantém as etiquetas de item na ordem.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_255_CV01005_01",
+  "approved": true,
+  "summary": "Mensagens de baú iguais às aprovadas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_167_TN56005_01",
+  "approved": true,
+  "summary": "Túmulo, pensamentos de Gawain e pombo. Arriscada: 2_167_TN56005_01_027, o telegrama em maiúsculas faz o papel do katakana.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_335_RD21001_01",
+  "approved": true,
+  "summary": "Belias mata Buster. Arriscada: 1_335_RD21001_01_014, \"Something far better\" mantém a ameaça sem dizer morte; Belias não contrai.",
+  "issues": [
+   {
+    "line_id": "1_335_RD21001_01_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Buster chama Belias de \"my lord\" (Bíblia), nunca \"sir\". Sugestão: B-Buster, my lord!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_335_RD21001_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あいつ como \"that girl\". Sugestão: My direct superior was one Lutice, but she up and betrayed the Apostles of Octum!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_335_RD21001_01_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"my lord\", não \"sir\". Sugestão: It's an honor, my lord!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_167_TN56005_02",
+  "approved": true,
+  "summary": "Madram aparece no cemitério. Arriscada: 2_167_TN56005_02_022, \"too late for that\" responde à prece sobre ele mesmo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_167_TN56005_03",
+  "approved": true,
+  "summary": "Duelo anunciado. Arriscada: 2_167_TN56005_03_020, \"they\" fica tão aberto quanto o japonês sobre quem fugiu da Basílica.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_167_TN56005_04",
+  "approved": true,
+  "summary": "Duelo e desfecho, variantes iguais entre si. Arriscada: 2_167_TN56005_04_021, 峰打ち explicado como golpe com as costas da lâmina.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_167_TN56005_05",
+  "approved": true,
+  "summary": "Variantes de descanso idênticas às da cena 04. Arriscada: 2_167_TN56005_05_004, mesmo inglês de 04_032.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_335_RD21001_02",
+  "approved": true,
+  "summary": "Lutice se volta e Myle cai, sem indício de que sobrevive. Arriscada: 1_335_RD21001_02_005, a pergunta fica cortada antes de \"matar meu irmão\" e a resposta de Belias completa o sentido.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_168_TN57005_01",
+  "approved": true,
+  "summary": "Emboscada de Borgade, sem nomeá-lo antes. Arriscada: 2_168_TN57005_01_011, a aposta com Zaal está no sentido certo (Madram venceu).",
+  "issues": [
+   {
+    "line_id": "2_168_TN57005_01_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Fuhaha\" não é riso em inglês; o lote aprovado usa riso natural. Sugestão: Hahaha! You truly are the best!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_168_TN57005_02",
+  "approved": true,
+  "summary": "Borgade confessa. Arriscada: 2_168_TN57005_02_011, 道理で vira \"No wonder\", ele reconhecendo Madram.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_168_TN57005_03",
+  "approved": true,
+  "summary": "Baús enferrujados, texto idêntico. Arriscada: 2_168_TN57005_03_003, o vazio se distingue dos enferrujados.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_04",
+  "approved": true,
+  "summary": "Relatos a Croire e espada de metal raro. Arriscada: 1_272_TN45001_04_040, \"those poor children\" não revela quem fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_131_TN55005_04",
+  "approved": true,
+  "summary": "Falas de loja iguais às aprovadas e despedida de Thomas. Arriscada: 2_131_TN55005_04_029, \"her\" para o navio é o falar de marujo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_05",
+  "approved": true,
+  "summary": "O sino como lembrança de morto. Arriscada: 1_272_TN45001_05_039, \"what do you mean, a keepsake\" mostra Avin recusando a palavra que implica a morte.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_252_CV11005_01",
+  "approved": true,
+  "summary": "Borgade no selo de Zaal. Arriscada: 2_252_CV11005_01_032, 付け焼き刃 vira poder obtido por atalho que nunca é próprio.",
+  "issues": [
+   {
+    "line_id": "2_252_CV11005_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque proibido de さすが (\"Just what one would expect\"). Sugestão: So this is the shrine of Zaal, the \"Spirit of the Fierce Flame\"... It does not disappoint.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_252_CV11005_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesmo decalque de さすが, e \"Fuhaha\". Sugestão: Hahaha! You live up to your name, \"Sage of Strength\"! To see through this splendid power in an instant!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_252_CV11005_01_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"many tens of times over\" é decalque de 何十倍. Sugestão: Heh heh, ever since the gate to the netherworld was opened, my magical power has swelled dozens of times over.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_252_CV11005_01_030",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Fuhaha\" não é riso em inglês. Sugestão: Hahaha... ...Beaten...? I... have been beaten...?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

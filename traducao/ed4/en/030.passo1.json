@@ -1,0 +1,1350 @@
+[
+ {
+  "scene_id": "2_252_CV11005_02",
+  "summary": "Borgade draws endless power from Octum; Madram stands, unaffected thanks to a huge Crimson Flame grown on Borgade's own magic, seizes him and blows them both up.",
+  "tone_profile": "climax, grim, restrained at Madram's end",
+  "beats": [
+   {
+    "start_line_id": "2_252_CV11005_02_001",
+    "end_line_id": "2_252_CV11005_02_039",
+    "mood": "fury then sacrifice",
+    "pacing_hint": "rave long, die short"
+   }
+  ],
+  "invariants": [
+   "Stone was in the ring meant as Dominique's birthday present",
+   "Stone grew by absorbing Borgade's magic",
+   "It also stops Octum's power on Madram",
+   "Madram's last word to Gawain is polite thanks to his master"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_252_CV11005_02_008",
+    "resolved_subject": "Madram",
+    "addressee": "Madram",
+    "register_level": "mocking",
+    "idiom_or_pun": "",
+    "subtext": "half-dead fool",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_014",
+    "resolved_subject": "Madram",
+    "addressee": "himself",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "keeping the stone paid off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_022",
+    "resolved_subject": "Borgade told something",
+    "addressee": "Borgade",
+    "register_level": "dry irony",
+    "idiom_or_pun": "お返し = returning the favor",
+    "subtext": "repays Borgade's earlier story",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_024",
+    "resolved_subject": "the stone",
+    "addressee": "Borgade",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "too good for him, Dominique would forgive",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_029",
+    "resolved_subject": "Madram's longing",
+    "addressee": "Avin",
+    "register_level": "intimate",
+    "idiom_or_pun": "想い",
+    "subtext": "entrusts his wish",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_031",
+    "resolved_subject": "Madram",
+    "addressee": "Gawain",
+    "register_level": "polite, only time",
+    "idiom_or_pun": "世話になりました",
+    "subtext": "final farewell",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_02_039",
+    "resolved_subject": "Madram",
+    "addressee": "Avin",
+    "register_level": "raw",
+    "idiom_or_pun": "勝ち逃げ = quitting while ahead",
+    "subtext": "their match unfinished",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_252_CV11005_03",
+  "summary": "Gawain blames himself; Lutice and Michel comfort him; Avin urges them on to the last relic.",
+  "tone_profile": "grief, quiet",
+  "beats": [
+   {
+    "start_line_id": "2_252_CV11005_03_001",
+    "end_line_id": "2_252_CV11005_03_018",
+    "mood": "self-reproach to resolve",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Gawain: failed to save his own student",
+   "Michel: Madram died content, as Dominique likely did 15 years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_252_CV11005_03_005",
+    "resolved_subject": "Gawain",
+    "addressee": "himself",
+    "register_level": "bitter",
+    "idiom_or_pun": "老いぼれ",
+    "subtext": "self-contempt",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_03_009",
+    "resolved_subject": "Madram",
+    "addressee": "Gawain",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "he spent his life without regret",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_252_CV11005_03_015",
+    "resolved_subject": "Madram",
+    "addressee": "Gawain",
+    "register_level": "plain",
+    "idiom_or_pun": "託した",
+    "subtext": "left everything to us",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_06",
+  "summary": "Gawain says the bell was soaked in blood; Avin refuses to believe in the loss; Croire asks to let him grieve; Avin apologizes.",
+  "tone_profile": "raw grief then soft",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_06_001",
+    "end_line_id": "1_272_TN45001_06_028",
+    "mood": "denial to apology",
+    "pacing_hint": "pauses"
+   }
+  ],
+  "invariants": [
+   "The bell drenched in blood, likely death; Aimel is surely alive",
+   "Avin ran off on his own earlier"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_06_009",
+    "resolved_subject": "Myle and Aimel",
+    "addressee": "Gawain/Croire",
+    "register_level": "broken",
+    "idiom_or_pun": "あいつら",
+    "subtext": "'they' are gone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_06_012",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "stern",
+    "idiom_or_pun": "自分を偽る",
+    "subtext": "do not lie to yourself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_06_016",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "broken",
+    "idiom_or_pun": "そうでも思わないと",
+    "subtext": "unless I believe that, I break",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_06_020",
+    "resolved_subject": "Avin",
+    "addressee": "Gawain",
+    "register_level": "kind",
+    "idiom_or_pun": "あの子",
+    "subtext": "the boy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_06_021",
+    "resolved_subject": "",
+    "addressee": "Croire reacting to a report",
+    "register_level": "thoughtful",
+    "idiom_or_pun": "",
+    "subtext": "so that is what happened",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_06_028",
+    "resolved_subject": "",
+    "addressee": "Croire",
+    "register_level": "sheepish",
+    "idiom_or_pun": "",
+    "subtext": "it's not that I didn't trust you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_07",
+  "summary": "Gawain explains the black barrier Belias raised with Octum's power and the soul of Baldus split in six relics; Avin wants to rush off.",
+  "tone_profile": "lore, urgent Avin",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_07_001",
+    "end_line_id": "1_272_TN45001_07_032",
+    "mood": "exposition",
+    "pacing_hint": "clear"
+   }
+  ],
+  "invariants": [
+   "Barrier appeared half a year after the Cathedral was occupied",
+   "Six parts; Cabeza and Cuerpo are two; four hidden",
+   "Lutice was hurt because of Avin's rashness"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_07_016",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "邂逅",
+    "subtext": "had met Durga and been entrusted",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_272_TN45001_07_029",
+    "resolved_subject": "",
+    "addressee": "Gawain/Croire",
+    "register_level": "polite farewell",
+    "idiom_or_pun": "お世話になりました",
+    "subtext": "thanks for everything",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_08",
+  "summary": "Gawain teaches that strength is power, wisdom and compassion; Croire proposes the Isle of Truth for revelation; gives the two relics back.",
+  "tone_profile": "lesson, then hope",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_08_001",
+    "end_line_id": "1_272_TN45001_08_022",
+    "mood": "stern to eager",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Trio strength, wisdom, compassion",
+   "Desert search for one roze",
+   "Ruins of ancient civilization off Dokes north of Theta"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_08_004",
+    "resolved_subject": "Avin",
+    "addressee": "Gawain",
+    "register_level": "kind",
+    "idiom_or_pun": "酷",
+    "subtext": "too much to ask at his age",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_08_005",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "proverb",
+    "idiom_or_pun": "1 roze in the desert",
+    "subtext": "needle in haystack",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_08_020",
+    "resolved_subject": "Avin",
+    "addressee": "all",
+    "register_level": "restless",
+    "idiom_or_pun": "落ち着かない",
+    "subtext": "can't sit still",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_089_TN39000_01",
+  "summary": "Ancient ruins of the Blue People; Avin and Gawain race to push the heavy doors; comic rivalry; Lutice notes they are alike.",
+  "tone_profile": "banter in ruins",
+  "beats": [
+   {
+    "start_line_id": "1_089_TN39000_01_001",
+    "end_line_id": "1_089_TN39000_01_040",
+    "mood": "curious, comic",
+    "pacing_hint": "quick banter"
+   }
+  ],
+  "invariants": [
+   "Ruins about a thousand years old",
+   "Avin and Gawain react identically",
+   "Lutice offers help and is refused by both"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_089_TN39000_01_020",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "teasing",
+    "idiom_or_pun": "骨が折れる",
+    "subtext": "too much for a greenhorn",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_089_TN39000_01_021",
+    "resolved_subject": "Gawain",
+    "addressee": "Lutice",
+    "register_level": "cheeky",
+    "idiom_or_pun": "賢者さん",
+    "subtext": "give the old man a hand",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_089_TN39000_01_022",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "ほほう",
+    "subtext": "challenge accepted",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_089_TN39000_01_039",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "formal",
+    "idiom_or_pun": "導師 = High Mentor",
+    "subtext": "branch line: rush to the holy city",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_089_TN39000_01_040",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "no time to go back to Dokes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_170_TN59005_01",
+  "summary": "Spirit Zaal, with Keeper Madram's sight, grants Ispie and the power to call fire kin, then forges Elysion with everyone's help.",
+  "tone_profile": "solemn",
+  "beats": [
+   {
+    "start_line_id": "2_170_TN59005_01_001",
+    "end_line_id": "2_170_TN59005_01_039",
+    "mood": "reverent to awe",
+    "pacing_hint": "stately"
+   }
+  ],
+  "invariants": [
+   "Ispie: left foot of the god that makes no sound",
+   "Zaal saw through his Keeper's eyes",
+   "Elysion is heavy though rare metal was light"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_170_TN59005_01_013",
+    "resolved_subject": "kin",
+    "addressee": "Avin",
+    "register_level": "solemn",
+    "idiom_or_pun": "",
+    "subtext": "skilled at magic",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_170_TN59005_01_020",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "solemn",
+    "idiom_or_pun": "苦行",
+    "subtext": "ordeal for a mortal body",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_170_TN59005_01_024",
+    "resolved_subject": "Michel",
+    "addressee": "Zaal",
+    "register_level": "polite",
+    "idiom_or_pun": "もうひとつの世界",
+    "subtext": "represents another world",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_170_TN59005_01_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "solemn",
+    "idiom_or_pun": "その意気やよし",
+    "subtext": "well said",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_170_TN59005_02",
+  "summary": "Avin credits everyone and Madram; Gawain says those fifteen years were not wasted.",
+  "tone_profile": "quiet",
+  "beats": [
+   {
+    "start_line_id": "2_170_TN59005_02_001",
+    "end_line_id": "2_170_TN59005_02_006",
+    "mood": "gratitude",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Gawain: Madram's 15 years perhaps not in vain"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_090_TN40000_03",
+  "summary": "A robed stranger offers to help read the revelation, mentions Sharines in his homeland; Gawain accepts.",
+  "tone_profile": "curious, wary",
+  "beats": [
+   {
+    "start_line_id": "1_090_TN40000_03_001",
+    "end_line_id": "1_090_TN40000_03_019",
+    "mood": "cautious",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "He is Michel but unnamed to them",
+   "Only pure souls like priestesses or children get easy response"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_090_TN40000_03_010",
+    "resolved_subject": "the man",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "can we trust him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_03_011",
+    "resolved_subject": "the man",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "得体は知れぬ",
+    "subtext": "unknown but not lying",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_090_TN40000_02",
+  "summary": "Michel's excuse about closing the door; Avin and Lutice suspicious; Gawain trusts him; first attempt yields nothing and Michel speaks up.",
+  "tone_profile": "comic suspicion",
+  "beats": [
+   {
+    "start_line_id": "1_090_TN40000_02_001",
+    "end_line_id": "1_090_TN40000_02_032",
+    "mood": "awkward to anticipation",
+    "pacing_hint": "comic pauses"
+   }
+  ],
+  "invariants": [
+   "Michel claims he closed the door alone and got sore muscles",
+   "Lutice didn't see him among Belias's subordinates"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_090_TN40000_02_001",
+    "resolved_subject": "Michel",
+    "addressee": "asker",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "just thinking",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_02_007",
+    "resolved_subject": "Michel",
+    "addressee": "all",
+    "register_level": "lame excuse",
+    "idiom_or_pun": "頑張って閉めた",
+    "subtext": "shut it after himself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_02_021",
+    "resolved_subject": "the stranger",
+    "addressee": "Gawain",
+    "register_level": "casual",
+    "idiom_or_pun": "兄ちゃん",
+    "subtext": "that guy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_02_022",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "curious, but first things first",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_258_TN4801Z_01",
+  "summary": "Vision of a house on a lake, likely Kito.",
+  "tone_profile": "wonder",
+  "beats": [
+   {
+    "start_line_id": "1_258_TN4801Z_01_001",
+    "end_line_id": "1_258_TN4801Z_01_004",
+    "mood": "awe",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Probably Kito Village"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_259_TN5000Z_01",
+  "summary": "Vision of the third relic.",
+  "tone_profile": "wonder",
+  "beats": [
+   {
+    "start_line_id": "1_259_TN5000Z_01_001",
+    "end_line_id": "1_259_TN5000Z_01_001",
+    "mood": "surprise",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Third Sacred Treasure"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_260_TN2101Z_01",
+  "summary": "Vision of highlands: Garden of the Gods.",
+  "tone_profile": "wonder",
+  "beats": [
+   {
+    "start_line_id": "1_260_TN2101Z_01_001",
+    "end_line_id": "1_260_TN2101Z_01_002",
+    "mood": "calm",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Garden Hill, Garden of the Gods"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_261_TN0000Z_01",
+  "summary": "Vision of the Lookout Cabin, Avin's childhood home.",
+  "tone_profile": "nostalgia",
+  "beats": [
+   {
+    "start_line_id": "1_261_TN0000Z_01_001",
+    "end_line_id": "1_261_TN0000Z_01_002",
+    "mood": "shock",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Remulas lived there"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_262_TN0100Z_01",
+  "summary": "Vision of ruins where Avin and Myle played.",
+  "tone_profile": "grief",
+  "beats": [
+   {
+    "start_line_id": "1_262_TN0100Z_01_001",
+    "end_line_id": "1_262_TN0100Z_01_001",
+    "mood": "wistful",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "North of the cabin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_263_TN5600Z_01",
+  "summary": "Vision of a graveyard; Gawain silent.",
+  "tone_profile": "ominous",
+  "beats": [
+   {
+    "start_line_id": "1_263_TN5600Z_01_001",
+    "end_line_id": "1_263_TN5600Z_01_002",
+    "mood": "quiet",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Gawain's silence matters"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_090_TN40000_01",
+  "summary": "Revelation ends; stranger gone; Gawain's remarks; then the stranger's first meeting: dragon mural and his name Michel de Lap Heaven.",
+  "tone_profile": "mystery",
+  "beats": [
+   {
+    "start_line_id": "1_090_TN40000_01_001",
+    "end_line_id": "1_090_TN40000_01_037",
+    "mood": "reflective then polite",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Michel not born in El Phildin, only hinted",
+   "Mural: white and black dragons = Baldus and Octum",
+   "Michel's parenthesised thoughts about faith surviving"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_090_TN40000_01_010",
+    "resolved_subject": "the man",
+    "addressee": "Gawain",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "spoke as if not from here",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_01_021",
+    "resolved_subject": "Blue People",
+    "addressee": "Gawain",
+    "register_level": "thoughtful",
+    "idiom_or_pun": "彼ら",
+    "subtext": "to them both gods were only objects of awe",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_01_028",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "old-fashioned",
+    "idiom_or_pun": "寡聞にして",
+    "subtext": "never heard of",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_090_TN40000_01_035",
+    "resolved_subject": "Michel",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "こちらの世界",
+    "subtext": "in this world faith survives",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_09",
+  "summary": "Croire explains Durga's daughter and Dominique, Madram's past and Abaris's indirect role; Gawain warns Avin off carnage; departure, and return line.",
+  "tone_profile": "lore with grief",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_09_001",
+    "end_line_id": "1_272_TN45001_09_038",
+    "mood": "sober",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Daughter chosen by fate not blood",
+   "Dominique died; Abaris indirectly involved, only recently found",
+   "Dominique would grieve, not rejoice"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_09_011",
+    "resolved_subject": "Madram",
+    "addressee": "Avin",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "someone deeply tied to a daughter of Durga",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_09_015",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "お前 vs そなた",
+    "subtext": "Croire says your sister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_09_019",
+    "resolved_subject": "Dominique",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "同じように",
+    "subtext": "she too was targeted",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_09_028",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "stern",
+    "idiom_or_pun": "修羅に身を堕として",
+    "subtext": "give yourself to carnage",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_09_036",
+    "resolved_subject": "party",
+    "addressee": "",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "return",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_329_RD29205_03",
+  "summary": "Avin breaks the barrier with Elysion.",
+  "tone_profile": "triumph",
+  "beats": [
+   {
+    "start_line_id": "2_329_RD29205_03_001",
+    "end_line_id": "2_329_RD29205_03_009",
+    "mood": "determined",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Barrier of darkness gone; next the Cathedral"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_329_RD29205_03_008",
+    "resolved_subject": "",
+    "addressee": "all",
+    "register_level": "",
+    "idiom_or_pun": "本番",
+    "subtext": "now the real fight begins",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_01",
+  "summary": "Avin recovering, wants to storm the Apostles' base alone; Gawain refuses; apology; then branch where Myle arrives alive and Croire asks forgiveness.",
+  "tone_profile": "grief, then relief",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_01_001",
+    "end_line_id": "1_272_TN45001_01_028",
+    "mood": "tense to gentle",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Gawain will not yet tell the base location",
+   "Line 24-28 is Myle alive branch"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_01_018",
+    "resolved_subject": "Gawain",
+    "addressee": "Avin",
+    "register_level": "gruff",
+    "idiom_or_pun": "済まない",
+    "subtext": "if only I had arrived sooner",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_01_024",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "その青年",
+    "subtext": "Croire realizes who he is",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_01_025",
+    "resolved_subject": "Myle",
+    "addressee": "Croire",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "introduces himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_02",
+  "summary": "Croire bows to Myle; Myle insists on fighting; send-off blessings and travel directions for various destinations.",
+  "tone_profile": "warm, solemn",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_02_001",
+    "end_line_id": "1_272_TN45001_02_035",
+    "mood": "gratitude to resolve",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Myle was under Belias's curse",
+   "Octum's revival imminent",
+   "Directions: Canapia near the barrier at sea; Garden Hill north of New Bornn past misty Great Canyon; Moss Lake, Kito west of the holy city; Isle of Truth off Dokes"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_02_004",
+    "resolved_subject": "Myle",
+    "addressee": "Croire",
+    "register_level": "polite",
+    "idiom_or_pun": "辛くはありませんでした",
+    "subtext": "it wasn't hard",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_02_020",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "solemn",
+    "idiom_or_pun": "手向ける",
+    "subtext": "no farewell words left",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_02_035",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "formal",
+    "idiom_or_pun": "せめてもの償い",
+    "subtext": "least amends",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_03",
+  "summary": "Shannon sees Myle off, fears it is the last time; variants of welcome when he returns; report to Croire.",
+  "tone_profile": "shy romance",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_03_001",
+    "end_line_id": "1_272_TN45001_03_031",
+    "mood": "tender worry",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Shannon speaks of herself by name",
+   "Line 19 is a thought",
+   "Lines 9-18 reunion"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_03_004",
+    "resolved_subject": "",
+    "addressee": "Avin?",
+    "register_level": "polite",
+    "idiom_or_pun": "お願いします",
+    "subtext": "take care of Lord Myle",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_03_019",
+    "resolved_subject": "Shannon",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "まるで最後",
+    "subtext": "as if this were the last time",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_03_023",
+    "resolved_subject": "Myle",
+    "addressee": "Shannon",
+    "register_level": "gentle",
+    "idiom_or_pun": "行ってくるね",
+    "subtext": "I'm off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_03_028",
+    "resolved_subject": "",
+    "addressee": "Croire",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "we're back",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_10",
+  "summary": "Report of visions; four spirit shrines; scripture of the shards and Elysion; need for a blade of rare metal.",
+  "tone_profile": "lore",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_10_001",
+    "end_line_id": "1_272_TN45001_10_037",
+    "mood": "reverent then practical",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Scripture fixed wording; cut off at 'Whoever bears that sword...'",
+   "Lutice knows rare metal from Belias's order to Borgade at Gear factory",
+   "Hard to refine, not even a knife"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_10_005",
+    "resolved_subject": "spirits",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "連なる",
+    "subtext": "of Durga's line, govern four elements",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_10_033",
+    "resolved_subject": "manager",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "工場長さん",
+    "subtext": "the manager said",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_11",
+  "summary": "Gawain will ask the Gear manager and see Dinarken; wishes luck; Croire praises him.",
+  "tone_profile": "practical, warm",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_11_001",
+    "end_line_id": "1_272_TN45001_11_017",
+    "mood": "send-off",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Warrior monks trained by Gawain",
+   "Avin recalls Remulas's trio haltingly",
+   "Without Gawain the Church would have fallen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_11_014",
+    "resolved_subject": "Gawain",
+    "addressee": "self",
+    "register_level": "cheeky",
+    "idiom_or_pun": "オッサン",
+    "subtext": "spry for his age",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_272_TN45001_12",
+  "summary": "Croire sends them to Kito first; asks Lutice about faith; she admits she was a puppet; asks her to guide Avin.",
+  "tone_profile": "thoughtful",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_12_001",
+    "end_line_id": "1_272_TN45001_12_032",
+    "mood": "quiet honesty",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Lutice: never thought for herself",
+   "Croire asks her to lead Avin by the hand if he gets lost",
+   "Sick person branch line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_12_024",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "gentle",
+    "idiom_or_pun": "手を引いて",
+    "subtext": "take his hand and guide him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_12_025",
+    "resolved_subject": "Croire",
+    "addressee": "Croire",
+    "register_level": "modest",
+    "idiom_or_pun": "買いかぶり",
+    "subtext": "you overrate me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_12_031",
+    "resolved_subject": "sick person",
+    "addressee": "Croire",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "no need to worry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_01",
+  "summary": "Shannon prepares to welcome Myle; Myle meets Bandol; hair color changed.",
+  "tone_profile": "warm with unease",
+  "beats": [
+   {
+    "start_line_id": "1_043_TN46000_01_001",
+    "end_line_id": "1_043_TN46000_01_014",
+    "mood": "joy, pause",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Hair change never explained",
+   "Bandol notices something else and breaks off"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_043_TN46000_01_011",
+    "resolved_subject": "the hair",
+    "addressee": "Bandol",
+    "register_level": "polite",
+    "idiom_or_pun": "治る",
+    "subtext": "will go back",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_301_TN48200_01",
+  "summary": "Aboard the Scotia on the monster hunt; villagers chat; Douglas fetches Lucias.",
+  "tone_profile": "lively",
+  "beats": [
+   {
+    "start_line_id": "1_301_TN48200_01_001",
+    "end_line_id": "1_301_TN48200_01_040",
+    "mood": "adventure, banter",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Repeats of the earlier lot keep the same English",
+   "♯ lines are team notes"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_301_TN48200_01_012",
+    "resolved_subject": "Jimmy",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "ほえほえ",
+    "subtext": "placeholder cry",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_301_TN48200_01_030",
+    "resolved_subject": "Lucias",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "同じ師匠",
+    "subtext": "senior under same master",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_384_TN54100_01",
+  "summary": "Thomas and crew greet Gawain; Planetos ready; Crimson Flame must be fetched from closed Aiton Cave.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "1_384_TN54100_01_001",
+    "end_line_id": "1_384_TN54100_01_033",
+    "mood": "cheerful reunion",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Thomas calls Gawain boss",
+   "Marquis's house has no flame large enough to explode"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_384_TN54100_01_001",
+    "resolved_subject": "",
+    "addressee": "Gawain",
+    "register_level": "hearty",
+    "idiom_or_pun": "オヤジさん",
+    "subtext": "boss",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_384_TN54100_01_007",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "since the Shamshir trouble in Baloa",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_228_TN62005_01",
+  "summary": "Back in the ruined Cathedral after eight years; chapel; Esperius's voice.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "2_228_TN62005_01_001",
+    "end_line_id": "2_228_TN62005_01_010",
+    "mood": "nostalgia and wariness",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Exactly eight years",
+   "No welcoming party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_228_TN62005_01_005",
+    "resolved_subject": "enemy",
+    "addressee": "all",
+    "register_level": "dry",
+    "idiom_or_pun": "お出迎え",
+    "subtext": "expected a welcome",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_043_TN46000_02",
+  "summary": "Bandol gives a present; variant reunion; she covers for Carion; her father's wish, which Gawain says she has fulfilled; send-off.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "1_043_TN46000_02_001",
+    "end_line_id": "1_043_TN46000_02_040",
+    "mood": "gift, revelation, blessing",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Make the panacea flower bloom",
+   "It blooms in people's hearts; she is that flower",
+   "Gawain met the first Dr. Bandol"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_043_TN46000_02_017",
+    "resolved_subject": "Bandol",
+    "addressee": "",
+    "register_level": "refined",
+    "idiom_or_pun": "あたくし",
+    "subtext": "standing in",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_043_TN46000_02_029",
+    "resolved_subject": "her father",
+    "addressee": "Bandol",
+    "register_level": "formal",
+    "idiom_or_pun": "父君",
+    "subtext": "he asked to make it bloom, not find it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_043_TN46000_02_038",
+    "resolved_subject": "Bandol",
+    "addressee": "party",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "hates fighting",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_228_TN62005_02",
+  "summary": "Esperius's spirit tells of Belias, the revelation that changed him, Aimel as key to the Gate of the Netherworld; Avin thanks him.",
+  "tone_profile": "solemn, tender",
+  "beats": [
+   {
+    "start_line_id": "2_228_TN62005_02_001",
+    "end_line_id": "2_228_TN62005_02_039",
+    "mood": "revelation then farewell",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Belias was his prized pupil and expected successor",
+   "Content of revelation unknown",
+   "Aimel is the key; Sealed Land under the Cathedral",
+   "Michel called stranger/outlander"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_228_TN62005_02_017",
+    "resolved_subject": "",
+    "addressee": "Michel",
+    "register_level": "",
+    "idiom_or_pun": "異邦人",
+    "subtext": "outlander",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_228_TN62005_02_032",
+    "resolved_subject": "Esperius",
+    "addressee": "Avin",
+    "register_level": "humble",
+    "idiom_or_pun": "至らぬ",
+    "subtext": "my shortcomings",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_228_TN62005_02_036",
+    "resolved_subject": "",
+    "addressee": "Esperius",
+    "register_level": "",
+    "idiom_or_pun": "今の俺があります",
+    "subtext": "I'm who I am",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_228_TN62005_02_038",
+    "resolved_subject": "Avin",
+    "addressee": "",
+    "register_level": "tender",
+    "idiom_or_pun": "",
+    "subtext": "gentle child",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_228_TN62005_03",
+  "summary": "Esperius gone; go below.",
+  "tone_profile": "quiet resolve",
+  "beats": [
+   {
+    "start_line_id": "2_228_TN62005_03_001",
+    "end_line_id": "2_228_TN62005_03_006",
+    "mood": "grief to action",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Sealed Land underground"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_042_TN45000_05",
+  "summary": "Nita grabs Myle's cold hand; then assorted child chatter.",
+  "tone_profile": "childish with unease",
+  "beats": [
+   {
+    "start_line_id": "1_042_TN45000_05_001",
+    "end_line_id": "1_042_TN45000_05_012",
+    "mood": "startle then prattle",
+    "pacing_hint": ""
+   }
+  ],
+  "invariants": [
+   "Cold hand never explained",
+   "Child mispronunciations: chagic marm, Baldus"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_042_TN45000_05_003",
+    "resolved_subject": "Myle's hand",
+    "addressee": "Myle",
+    "register_level": "childish",
+    "idiom_or_pun": "おてて",
+    "subtext": "why so cold",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_042_TN45000_05_010",
+    "resolved_subject": "priest",
+    "addressee": "",
+    "register_level": "childish",
+    "idiom_or_pun": "",
+    "subtext": "priest's charm",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_301_TN48200_02",
+  "summary": "Lucias confronts Douglas over the unused Lightning Sword; he explains; Avin calls.",
+  "tone_profile": "quiet confrontation",
+  "beats": [
+   {
+    "start_line_id": "1_301_TN48200_02_001",
+    "end_line_id": "1_301_TN48200_02_039",
+    "mood": "old hurt",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Seven years ago; she was sixteen, he five years older",
+   "Five years later he still cannot use it",
+   "Same English as the earlier duplicate"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_301_TN48200_02_031",
+    "resolved_subject": "Douglas",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "掟",
+    "subtext": "rule he set himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

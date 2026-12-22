@@ -1,0 +1,1038 @@
+[
+ {
+  "scene_id": "2_172_TN53015_03",
+  "summary": "Socie sighs, lovesick over Thomas, who caught her in the quake and did a dove trick. Then the party returns the key to Lady Mirabeau after the quake.",
+  "tone_profile": "Light comedy, then polite relief.",
+  "beats": [
+   {
+    "start_line_id": "2_172_TN53015_03_001",
+    "end_line_id": "2_172_TN53015_03_020",
+    "mood": "lovesick comedy",
+    "pacing_hint": "dreamy"
+   },
+   {
+    "start_line_id": "2_172_TN53015_03_021",
+    "end_line_id": "2_172_TN53015_03_027",
+    "mood": "cheerful; dog noises",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_172_TN53015_03_028",
+    "end_line_id": "2_172_TN53015_03_033",
+    "mood": "relief, business",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Socie does not know she is in love; Lutice does.",
+   "The handkerchief turned into a dove and came back to her."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_172_TN53015_03_014",
+    "resolved_subject": "even a great doctor",
+    "addressee": "herself (thought)",
+    "register_level": "plain",
+    "idiom_or_pun": "lovesickness cannot be cured",
+    "subtext": "She knows what it is.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_172_TN53015_03_016",
+    "resolved_subject": "Thomas",
+    "addressee": "Socie's listener",
+    "register_level": "very proper",
+    "idiom_or_pun": "",
+    "subtext": "He asked to borrow her handkerchief.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_02",
+  "summary": "Canapia villagers mourn Dominique and hope Madram comes home; lodger and Listel chatter; Gawain lets slip a plural about the graves.",
+  "tone_profile": "Wistful, quiet.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_02_001",
+    "end_line_id": "2_131_TN55005_02_014",
+    "mood": "mourning",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_131_TN55005_02_015",
+    "end_line_id": "2_131_TN55005_02_022",
+    "mood": "easygoing lodger",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_131_TN55005_02_023",
+    "end_line_id": "2_131_TN55005_02_031",
+    "mood": "a slip and its acceptance",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "2_131_TN55005_02_032",
+    "end_line_id": "2_131_TN55005_02_039",
+    "mood": "memories of a friend",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Madram never came back since that day.",
+   "Attack fifteen years ago by a masked band.",
+   "Gawain's 'Dominique and the others' slip; Listel takes it as two."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_02_024",
+    "resolved_subject": "Gawain",
+    "addressee": "Listel",
+    "register_level": "plain",
+    "idiom_or_pun": "ドミニク“たち”",
+    "subtext": "He includes Madram's grave without meaning to.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_02_031",
+    "resolved_subject": "Listel",
+    "addressee": "Gawain",
+    "register_level": "polite farewell",
+    "idiom_or_pun": "ごくろうさま",
+    "subtext": "Thanks for coming.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_02_033",
+    "resolved_subject": "Madram",
+    "addressee": "-",
+    "register_level": "soft",
+    "idiom_or_pun": "お兄さんのような",
+    "subtext": "Like a big brother, not her brother.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_03",
+  "summary": "Winia says her unease has stopped and recalls the white lily's meaning; Marka remembers Dominique; the roving merchant keeps his shop.",
+  "tone_profile": "Gentle, then comic peddler.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_03_001",
+    "end_line_id": "2_131_TN55005_03_015",
+    "mood": "calm, flowers",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "2_131_TN55005_03_016",
+    "end_line_id": "2_131_TN55005_03_023",
+    "mood": "hearty, grief",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_131_TN55005_03_024",
+    "end_line_id": "2_131_TN55005_03_040",
+    "mood": "sales patter with one sincere line",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "White lily means a pure bride.",
+   "Merchant's wish line is the fixed callback."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_03_009",
+    "resolved_subject": "Dominique's feelings for Madram",
+    "addressee": "Gawain",
+    "register_level": "gentle formal",
+    "idiom_or_pun": "兄様/姉様",
+    "subtext": "Madram is not Winia's brother.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_03_026",
+    "resolved_subject": "listener",
+    "addressee": "Avin",
+    "register_level": "shouting, sincere",
+    "idiom_or_pun": "想いはきっと叶う",
+    "subtext": "Callback shared with Olesia.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_080_TN3101Z_01",
+  "summary": "Aimel retells Durga's prophecy and the crimson jewel.",
+  "tone_profile": "Solemn, verse.",
+  "beats": [
+   {
+    "start_line_id": "1_080_TN3101Z_01_001",
+    "end_line_id": "1_080_TN3101Z_01_006",
+    "mood": "prophecy",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Fixed prophecy wording.",
+   "The pair 'longing and passion' with no wink."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_131_TN55005_05",
+  "summary": "At the elder's house: a Keeper is needed for the shrine; Gawain says the Keeper is not here and takes it on himself; Winia is sent out before the story of the Daughter of Durga.",
+  "tone_profile": "Practical, turning grave.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_05_001",
+    "end_line_id": "2_131_TN55005_05_015",
+    "mood": "planning",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_131_TN55005_05_016",
+    "end_line_id": "2_131_TN55005_05_028",
+    "mood": "welcome, ominous news",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_131_TN55005_05_029",
+    "end_line_id": "2_131_TN55005_05_036",
+    "mood": "sparing Winia",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Do not reveal who the Keeper is.",
+   "Winia was very attached to Dominique and Madram."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_05_013",
+    "resolved_subject": "Gawain",
+    "addressee": "Avin",
+    "register_level": "guarded",
+    "idiom_or_pun": "",
+    "subtext": "He knows the Keeper is Madram but does not say.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_05_036",
+    "resolved_subject": "Winia",
+    "addressee": "party",
+    "register_level": "plain elder",
+    "idiom_or_pun": "あの子",
+    "subtext": "Name her.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_172_TN53015_04",
+  "summary": "Lady Mirabeau thanks the party: gives a gem and has Butler Ronald bring a family heirloom.",
+  "tone_profile": "Courteous.",
+  "beats": [
+   {
+    "start_line_id": "2_172_TN53015_04_001",
+    "end_line_id": "2_172_TN53015_04_016",
+    "mood": "gem reward",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_172_TN53015_04_017",
+    "end_line_id": "2_172_TN53015_04_032",
+    "mood": "heirloom",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "2_172_TN53015_04_033",
+    "end_line_id": "2_172_TN53015_04_038",
+    "mood": "why",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "The item is a marquis family heirloom.",
+   "She guards Brizack in her late husband's place."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_172_TN53015_04_031",
+    "resolved_subject": "Ronald",
+    "addressee": "Ronald",
+    "register_level": "gracious",
+    "idiom_or_pun": "ごくろうさま",
+    "subtext": "Thank you, Ronald.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_06",
+  "summary": "Gawain tells of Dominique and Madram: childhood friends, she heard Durga's voice, the masked attack, Abaris suppressing the call for help, her death shielding Madram.",
+  "tone_profile": "Solemn, restrained.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_06_001",
+    "end_line_id": "2_131_TN55005_06_015",
+    "mood": "past",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_131_TN55005_06_016",
+    "end_line_id": "2_131_TN55005_06_030",
+    "mood": "attack and betrayal",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_131_TN55005_06_031",
+    "end_line_id": "2_131_TN55005_06_040",
+    "mood": "aftermath",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Do not add Madram's fate.",
+   "Abaris, then parish head of Brizack, crushed the request.",
+   "Dominique shielded Madram."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_06_019",
+    "resolved_subject": "Dominique and Madram",
+    "addressee": "party",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "They had seldom come home.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_06_030",
+    "resolved_subject": "Avin",
+    "addressee": "-",
+    "register_level": "plain",
+    "idiom_or_pun": "あ・・・それで",
+    "subtext": "Something he saw earlier now makes sense.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_07",
+  "summary": "Winia gives the lilies; later Thomas, waiting, learns Elysion is complete; the merchant reappears.",
+  "tone_profile": "Quiet, then bright.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_07_001",
+    "end_line_id": "2_131_TN55005_07_007",
+    "mood": "flowers",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "2_131_TN55005_07_008",
+    "end_line_id": "2_131_TN55005_07_027",
+    "mood": "reunion with Thomas",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_131_TN55005_07_028",
+    "end_line_id": "2_131_TN55005_07_036",
+    "mood": "merchant surprise",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Gawain is subdued and does not say why.",
+   "Elysion can cut Octum's barrier; Avin means to rescue Myle and the others."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_07_013",
+    "resolved_subject": "Gawain",
+    "addressee": "Thomas",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "Brushes him off.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_131_TN55005_07_014",
+    "resolved_subject": "the results",
+    "addressee": "Thomas",
+    "register_level": "proud, subdued",
+    "idiom_or_pun": "",
+    "subtext": "Not just treasures: the sword is done.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_08",
+  "summary": "The merchant reassures Avin that Aimel is safe through the paired earring and stops selling joke goods.",
+  "tone_profile": "Comic man turns sincere.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_08_001",
+    "end_line_id": "2_131_TN55005_08_013",
+    "mood": "catching up",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "2_131_TN55005_08_014",
+    "end_line_id": "2_131_TN55005_08_028",
+    "mood": "reassurance",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "If the other holder is in danger the earring is said to crumble.",
+   "Credibility is his motto."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_131_TN55005_08_025",
+    "resolved_subject": "merchant",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "シャレの利いた商品",
+    "subtext": "He will drop the gag merchandise.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_081_TN3100Y_01",
+  "summary": "Aimel's memory ends; she woke in the Baron's house.",
+  "tone_profile": "Narration.",
+  "beats": [
+   {
+    "start_line_id": "1_081_TN3100Y_01_001",
+    "end_line_id": "1_081_TN3100Y_01_003",
+    "mood": "memory fading",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The Baron found her collapsed on the road."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_253_CV10005_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System.",
+  "beats": [
+   {
+    "start_line_id": "2_253_CV10005_01_001",
+    "end_line_id": "2_253_CV10005_01_006",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Same wording as approved."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_254_CV04005_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System.",
+  "beats": [
+   {
+    "start_line_id": "2_254_CV04005_01_001",
+    "end_line_id": "2_254_CV04005_01_006",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Same wording as approved."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_255_CV01005_01",
+  "summary": "Chest messages.",
+  "tone_profile": "System.",
+  "beats": [
+   {
+    "start_line_id": "2_255_CV01005_01_001",
+    "end_line_id": "2_255_CV01005_01_006",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Same wording as approved."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_167_TN56005_01",
+  "summary": "At the cemetery Avin asks to come back; Gawain resolves not to grieve; Thomas's pigeon calls them back.",
+  "tone_profile": "Tender, then light.",
+  "beats": [
+   {
+    "start_line_id": "2_167_TN56005_01_001",
+    "end_line_id": "2_167_TN56005_01_015",
+    "mood": "remembrance",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_167_TN56005_01_016",
+    "end_line_id": "2_167_TN56005_01_031",
+    "mood": "pigeon",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Lutice implies two flowers: Madram too.",
+   "Parenthesized lines are Gawain's thoughts."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_167_TN56005_01_027",
+    "resolved_subject": "Planetos",
+    "addressee": "Gawain",
+    "register_level": "telegram",
+    "idiom_or_pun": "katakana telegraphese",
+    "subtext": "Terse message.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_167_TN56005_01_029",
+    "resolved_subject": "Thomas",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "マメなんだか不精",
+    "subtext": "Sends a bird instead of coming.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_335_RD21001_01",
+  "summary": "Buster gloats over Aimel and the treasures; Belias kills him; Avin and Lutice arrive and Belias takes Aimel.",
+  "tone_profile": "Climax.",
+  "beats": [
+   {
+    "start_line_id": "1_335_RD21001_01_001",
+    "end_line_id": "1_335_RD21001_01_016",
+    "mood": "gloating then death",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "1_335_RD21001_01_017",
+    "end_line_id": "1_335_RD21001_01_028",
+    "mood": "cold judgment",
+    "pacing_hint": "level"
+   },
+   {
+    "start_line_id": "1_335_RD21001_01_029",
+    "end_line_id": "1_335_RD21001_01_040",
+    "mood": "confrontation",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Belias never contracts.",
+   "Fifteen years ago is repeated only as a hint.",
+   "Buster begs not to die."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_335_RD21001_01_014",
+    "resolved_subject": "reward",
+    "addressee": "Buster",
+    "register_level": "cold courtesy",
+    "idiom_or_pun": "もっと良いもの",
+    "subtext": "Death.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_335_RD21001_01_036",
+    "resolved_subject": "Belias",
+    "addressee": "Avin",
+    "register_level": "cold polite",
+    "idiom_or_pun": "妹御",
+    "subtext": "Formal 'your sister'.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_167_TN56005_02",
+  "summary": "Gawain lays the lilies and speaks to Dominique; Madram appears and questions Avin about restoring Baldus's power.",
+  "tone_profile": "Hushed, then tense.",
+  "beats": [
+   {
+    "start_line_id": "2_167_TN56005_02_001",
+    "end_line_id": "2_167_TN56005_02_015",
+    "mood": "visit",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_167_TN56005_02_016",
+    "end_line_id": "2_167_TN56005_02_021",
+    "mood": "prayer",
+    "pacing_hint": "tender"
+   },
+   {
+    "start_line_id": "2_167_TN56005_02_022",
+    "end_line_id": "2_167_TN56005_02_040",
+    "mood": "confrontation",
+    "pacing_hint": "taut"
+   }
+  ],
+  "invariants": [
+   "Madram speaks politely only to Gawain.",
+   "Bonds are fragile before the fate that is the gods."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_167_TN56005_02_022",
+    "resolved_subject": "it",
+    "addressee": "Gawain",
+    "register_level": "polite dry",
+    "idiom_or_pun": "手遅れ",
+    "subtext": "Answers the prayer about himself.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_167_TN56005_02_035",
+    "resolved_subject": "them",
+    "addressee": "Madram",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "The quest is his bond with Aimel and Myle.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_167_TN56005_03",
+  "summary": "Madram reveals he is Zaal's Keeper, sets the duel; recounts Dominique's death and his vow to cut the fate called god.",
+  "tone_profile": "Fierce.",
+  "beats": [
+   {
+    "start_line_id": "2_167_TN56005_03_001",
+    "end_line_id": "2_167_TN56005_03_022",
+    "mood": "challenge",
+    "pacing_hint": "taut"
+   },
+   {
+    "start_line_id": "2_167_TN56005_03_023",
+    "end_line_id": "2_167_TN56005_03_034",
+    "mood": "duel dialogue",
+    "pacing_hint": "hot"
+   }
+  ],
+  "invariants": [
+   "Stakes: the five treasures against opening the shrine.",
+   "'Beyond fate' is the callback."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_167_TN56005_03_020",
+    "resolved_subject": "Avin and Madram",
+    "addressee": "-",
+    "register_level": "gruff",
+    "idiom_or_pun": "大聖堂を抜け出した時",
+    "subtext": "They agree only at such moments.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_167_TN56005_03_031",
+    "resolved_subject": "Madram",
+    "addressee": "Avin",
+    "register_level": "grim",
+    "idiom_or_pun": "運命という神",
+    "subtext": "Gods as fate.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_167_TN56005_04",
+  "summary": "Avin fights for the people in the treasures; Madram wins but stumbles; variants about rest and where to go.",
+  "tone_profile": "Duel, then practical.",
+  "beats": [
+   {
+    "start_line_id": "2_167_TN56005_04_001",
+    "end_line_id": "2_167_TN56005_04_015",
+    "mood": "duel",
+    "pacing_hint": "hot"
+   },
+   {
+    "start_line_id": "2_167_TN56005_04_016",
+    "end_line_id": "2_167_TN56005_04_025",
+    "mood": "aftermath",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_167_TN56005_04_026",
+    "end_line_id": "2_167_TN56005_04_039",
+    "mood": "menu variants",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Madram used the back of the blade.",
+   "Madram hoped Avin could cut his carnage."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_167_TN56005_04_018",
+    "resolved_subject": "Madram",
+    "addressee": "himself",
+    "register_level": "dry",
+    "idiom_or_pun": "ヤキが回る",
+    "subtext": "Losing his edge.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_167_TN56005_04_021",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "calm",
+    "idiom_or_pun": "峰打ち",
+    "subtext": "Blunt side.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_167_TN56005_05",
+  "summary": "Rest prompts and variants.",
+  "tone_profile": "System-like.",
+  "beats": [
+   {
+    "start_line_id": "2_167_TN56005_05_001",
+    "end_line_id": "2_167_TN56005_05_011",
+    "mood": "menu",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Same wording as scene 04."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_335_RD21001_02",
+  "summary": "Lutice breaks with Belias over her brother; Myle falls; Gawain arrives too late; narration.",
+  "tone_profile": "Tragic climax.",
+  "beats": [
+   {
+    "start_line_id": "1_335_RD21001_02_001",
+    "end_line_id": "1_335_RD21001_02_020",
+    "mood": "Lutice turns",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "1_335_RD21001_02_021",
+    "end_line_id": "1_335_RD21001_02_029",
+    "mood": "Myle stands",
+    "pacing_hint": "strained"
+   },
+   {
+    "start_line_id": "1_335_RD21001_02_030",
+    "end_line_id": "1_335_RD21001_02_039",
+    "mood": "too late",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "Do not hint Myle survives.",
+   "Myle's promise to his father.",
+   "Belias repeats the regret of eight years ago."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_335_RD21001_02_005",
+    "resolved_subject": "Belias ordered",
+    "addressee": "Belias",
+    "register_level": "shaken formal",
+    "idiom_or_pun": "",
+    "subtext": "She cannot finish: did you order her brother killed.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_335_RD21001_02_025",
+    "resolved_subject": "Myle",
+    "addressee": "-",
+    "register_level": "broken",
+    "idiom_or_pun": "",
+    "subtext": "Promise to protect those he loves.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_168_TN57005_01",
+  "summary": "At the shrine door; Madram, wounded, opens it and is ambushed by a voice that turns out to be Borgade, wrapped in miasma.",
+  "tone_profile": "Ominous.",
+  "beats": [
+   {
+    "start_line_id": "2_168_TN57005_01_001",
+    "end_line_id": "2_168_TN57005_01_010",
+    "mood": "at the door and menu lines",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "2_168_TN57005_01_011",
+    "end_line_id": "2_168_TN57005_01_032",
+    "mood": "ambush",
+    "pacing_hint": "taut"
+   }
+  ],
+  "invariants": [
+   "Do not name the eerie voice before he appears.",
+   "Borgade is out of Belias's favor over the monastery."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_168_TN57005_01_008",
+    "resolved_subject": "Madram",
+    "addressee": "-",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_168_TN57005_01_018",
+    "resolved_subject": "Madram",
+    "addressee": "Madram",
+    "register_level": "oily",
+    "idiom_or_pun": "らしくもない",
+    "subtext": "Mocks him.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_168_TN57005_02",
+  "summary": "Borgade reveals he killed Dominique; Madram loses control, is felled, returns the treasures to Avin.",
+  "tone_profile": "Cruel, then grave.",
+  "beats": [
+   {
+    "start_line_id": "2_168_TN57005_02_001",
+    "end_line_id": "2_168_TN57005_02_023",
+    "mood": "taunt and fall",
+    "pacing_hint": "cruel"
+   },
+   {
+    "start_line_id": "2_168_TN57005_02_024",
+    "end_line_id": "2_168_TN57005_02_040",
+    "mood": "rescue, handover",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Borgade was a new, masked member fifteen years ago.",
+   "Madram will survive."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_168_TN57005_02_011",
+    "resolved_subject": "Borgade",
+    "addressee": "Madram",
+    "register_level": "oily",
+    "idiom_or_pun": "道理で",
+    "subtext": "That is why Madram seemed familiar.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_168_TN57005_02_028",
+    "resolved_subject": "Madram",
+    "addressee": "Madram",
+    "register_level": "mocking",
+    "idiom_or_pun": "死に損なう",
+    "subtext": "Cheated death again.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_168_TN57005_03",
+  "summary": "Rusted chest messages.",
+  "tone_profile": "System.",
+  "beats": [
+   {
+    "start_line_id": "2_168_TN57005_03_001",
+    "end_line_id": "2_168_TN57005_03_005",
+    "mood": "system",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Same wording for same text."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_272_TN45001_04",
+  "summary": "Report to Croire, the rare metal sword arrives, plan for Canapia, quakes; then an overheard exchange about witnesses and Belias.",
+  "tone_profile": "Business, then somber.",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_04_001",
+    "end_line_id": "1_272_TN45001_04_024",
+    "mood": "treasures and sword",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_272_TN45001_04_025",
+    "end_line_id": "1_272_TN45001_04_034",
+    "mood": "quake, omen",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_272_TN45001_04_035",
+    "end_line_id": "1_272_TN45001_04_040",
+    "mood": "low voices",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Sword is very light, long and broad.",
+   "Do not name voices before the labels allow."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_04_021",
+    "resolved_subject": "Luca and others",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_04_040",
+    "resolved_subject": "we",
+    "addressee": "-",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "They did a sorry thing to the children.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_131_TN55005_04",
+  "summary": "Shop prompts and Thomas staying aboard to repair the Planetos.",
+  "tone_profile": "Shop, then friendly.",
+  "beats": [
+   {
+    "start_line_id": "2_131_TN55005_04_001",
+    "end_line_id": "2_131_TN55005_04_024",
+    "mood": "shop",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "2_131_TN55005_04_025",
+    "end_line_id": "2_131_TN55005_04_033",
+    "mood": "send-off",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Stock shop lines identical."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_272_TN45001_05",
+  "summary": "Avin wakes, meets Gawain and Croire, learns Aimel and Myle were taken, receives Myle's bell as a keepsake.",
+  "tone_profile": "Grief, restraint.",
+  "beats": [
+   {
+    "start_line_id": "1_272_TN45001_05_001",
+    "end_line_id": "1_272_TN45001_05_014",
+    "mood": "reunion",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_272_TN45001_05_015",
+    "end_line_id": "1_272_TN45001_05_029",
+    "mood": "denial",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_272_TN45001_05_030",
+    "end_line_id": "1_272_TN45001_05_039",
+    "mood": "keepsake",
+    "pacing_hint": "breaking"
+   }
+  ],
+  "invariants": [
+   "Gawain calls the bell a keepsake, implying death.",
+   "Avin refuses the word."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_272_TN45001_05_034",
+    "resolved_subject": "the bell",
+    "addressee": "Avin",
+    "register_level": "gentle",
+    "idiom_or_pun": "形見",
+    "subtext": "Implies Myle is dead.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_272_TN45001_05_039",
+    "resolved_subject": "keepsake",
+    "addressee": "Gawain",
+    "register_level": "shout",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_252_CV11005_01",
+  "summary": "Chests; then Borgade breaks the seal, boasting the netherworld gate is open; he is beaten and strikes again.",
+  "tone_profile": "Climax.",
+  "beats": [
+   {
+    "start_line_id": "2_252_CV11005_01_001",
+    "end_line_id": "2_252_CV11005_01_006",
+    "mood": "system",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "2_252_CV11005_01_007",
+    "end_line_id": "2_252_CV11005_01_029",
+    "mood": "boasting",
+    "pacing_hint": "feverish"
+   },
+   {
+    "start_line_id": "2_252_CV11005_01_030",
+    "end_line_id": "2_252_CV11005_01_040",
+    "mood": "false defeat",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Netherworld gate opened; Belias began the ritual under the Cathedral.",
+   "Borgade's miasma is the same as Octum's barrier."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_252_CV11005_01_032",
+    "resolved_subject": "you",
+    "addressee": "Borgade",
+    "register_level": "old warrior",
+    "idiom_or_pun": "付け焼き刃",
+    "subtext": "Borrowed power never becomes yours.",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
