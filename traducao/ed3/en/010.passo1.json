@@ -1,0 +1,1240 @@
+[
+ {
+  "scene_id": "c2_109_np",
+  "summary": "At the gorge Magisa concentrates her will; Lodi vows to end Galga, which sank his father, then softens when the kids arrive.",
+  "tone_profile": "tense vigil",
+  "beats": [
+   {
+    "start_line_id": "c2_109_np_001",
+    "end_line_id": "c2_109_np_012",
+    "mood": "hushed, then hard, then warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Galga drowned Lodi's father and wrecked his village",
+   "Lodi tells the kids to stay safe and watch"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_097_ev",
+  "summary": "Julio is live bait on the beach while Chris, Lodi and Alf shout from off screen; Julio and Chris trade insults until Galga is on him.",
+  "tone_profile": "farce under danger",
+  "beats": [
+   {
+    "start_line_id": "c2_097_ev_001",
+    "end_line_id": "c2_097_ev_015",
+    "mood": "comic panic",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Chris calls him Galga's bait",
+   "Julio half invites Galga not to come"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_097_ev_010",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "childish",
+    "idiom_or_pun": "おたんこなす: silly childish insult",
+    "subtext": "hurt and fed up",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_097_ev_013",
+    "resolved_subject": "Julio",
+    "addressee": "Galga",
+    "register_level": "nervous",
+    "idiom_or_pun": "はろ～",
+    "subtext": "feeble friendliness to the monster",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_097_np",
+  "summary": "Soldiers work at luring Galga into the valley and afterwards praise Julio.",
+  "tone_profile": "military bustle",
+  "beats": [
+   {
+    "start_line_id": "c2_097_np_001",
+    "end_line_id": "c2_097_np_011",
+    "mood": "anxious, then grateful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the goal is to get Galga deep into the gorge"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_097_np_010",
+    "resolved_subject": "the soldier",
+    "addressee": "a superior who spoke to him, likely the king",
+    "register_level": "formal",
+    "idiom_or_pun": "一兵士",
+    "subtext": "awed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_032_np",
+  "summary": "In Baron's mansion at Dice, soldiers and staff greet visitors and Roulet with respect; Baron and Roulet settle the lentil seed plan.",
+  "tone_profile": "polite house chatter",
+  "beats": [
+   {
+    "start_line_id": "c2_032_np_001",
+    "end_line_id": "c2_032_np_033",
+    "mood": "warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Roulet is treated as someone important",
+   "the soldier is from Darts",
+   "Baron is on the third floor",
+   "never explain who Roulet is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_032_np_019",
+    "resolved_subject": "stairs",
+    "addressee": "visitor",
+    "register_level": "polite",
+    "idiom_or_pun": "東側",
+    "subtext": "plain direction",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_032_np_028",
+    "resolved_subject": "Roulet's sincerity",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "真心が通じる",
+    "subtext": "hope for Darts",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_118_ev",
+  "summary": "Julio's bait work succeeds; praise; he has had enough.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c2_118_ev_001",
+    "end_line_id": "c2_118_ev_003",
+    "mood": "proud and worn out",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "brave enough to be made a knight"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_112_ev",
+  "summary": "Alfred orders the second and third phases; Magisa thanks Gerd for lending her strength.",
+  "tone_profile": "command and quiet gratitude",
+  "beats": [
+   {
+    "start_line_id": "c2_112_ev_001",
+    "end_line_id": "c2_112_ev_006",
+    "mood": "urgent",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Magisa speaks to the absent Gerd"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_112_ev_003",
+    "resolved_subject": "Gerd",
+    "addressee": "Gerd",
+    "register_level": "soft polite",
+    "idiom_or_pun": "",
+    "subtext": "private thanks",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_115_np",
+  "summary": "Soldiers are tense after the barrier and send the children to safety.",
+  "tone_profile": "taut",
+  "beats": [
+   {
+    "start_line_id": "c2_115_np_001",
+    "end_line_id": "c2_115_np_007",
+    "mood": "wary",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "one mistake by one person could be fatal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_038_ev",
+  "summary": "A Poison Marsh signpost, then Lodi teaches pressing the attack on monsters that fall back; Julio asks not to be hit by Chris.",
+  "tone_profile": "light lesson",
+  "beats": [
+   {
+    "start_line_id": "c2_038_ev_001",
+    "end_line_id": "c2_038_ev_014",
+    "mood": "easy banter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "monsters that retreat may recover",
+   "Julio does not want Chris's follow-up to hit him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_038_ev_009",
+    "resolved_subject": "Chris's attack",
+    "addressee": "Lodi and Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "joke at Chris's aim",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_120_ev",
+  "summary": "Lodi hurls a huge Crimson Flame at Galga; the parasite beast that controlled it comes out; the four form a party.",
+  "tone_profile": "battle climax",
+  "beats": [
+   {
+    "start_line_id": "c2_120_ev_001",
+    "end_line_id": "c2_120_ev_016",
+    "mood": "fierce",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "the Flame is far bigger than the Negar Island one",
+   "the parasite beast was controlling Galga",
+   "four form a party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_120_ev_008",
+    "resolved_subject": "Lodi",
+    "addressee": "himself",
+    "register_level": "rough",
+    "idiom_or_pun": "甲斐があった",
+    "subtext": "it was worth the risk",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_119_ev",
+  "summary": "Lodi tells Julio he is no crybaby anymore and goes to finish it; Magisa senses something evil inside Galga; Julio and Chris join.",
+  "tone_profile": "turning point",
+  "beats": [
+   {
+    "start_line_id": "c2_119_ev_001",
+    "end_line_id": "c2_119_ev_014",
+    "mood": "resolute",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi's praise: no longer a crybaby",
+   "Galga is being controlled by something",
+   "Julio decides first, Chris follows"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_119_ev_014",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "私だって",
+    "subtext": "me too",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_119_np",
+  "summary": "Morrison and Magisa warn that the parasite must be beaten.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c2_119_np_001",
+    "end_line_id": "c2_119_np_003",
+    "mood": "alarm",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "killing the parasite restores Galga"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_039_ev",
+  "summary": "Julio and Chris meet the kithara player Troba, who dropped his instrument in the river; they recover it, and there are fragments of the search.",
+  "tone_profile": "gentle errand",
+  "beats": [
+   {
+    "start_line_id": "c2_039_ev_001",
+    "end_line_id": "c2_039_ev_037",
+    "mood": "cheerful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Darts is waiting for Troba",
+   "the wet strings are a small worry"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_039_ev_009",
+    "resolved_subject": "the man",
+    "addressee": "Troba",
+    "register_level": "polite child",
+    "idiom_or_pun": "オジサン",
+    "subtext": "mister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_039_ev_027",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Chris corrects his direction",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_039_ev_034",
+    "resolved_subject": "an unseen man (Troba searching)",
+    "addressee": "himself",
+    "register_level": "muttering",
+    "idiom_or_pun": "",
+    "subtext": "lost and flustered",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_039_np",
+  "summary": "Troba asks for help looking for the kithara.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c2_039_np_001",
+    "end_line_id": "c2_039_np_002",
+    "mood": "hopeful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "it may have drifted downstream"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_040_ev",
+  "summary": "The children fear every string is now fishing line; Pappy gives them the single string left.",
+  "tone_profile": "small worry",
+  "beats": [
+   {
+    "start_line_id": "c2_040_ev_001",
+    "end_line_id": "c2_040_ev_006",
+    "mood": "relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "only one string is left",
+   "Old Lap says bad thoughts call bad things"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_040_ev_004",
+    "resolved_subject": "Pappy",
+    "addressee": "children",
+    "register_level": "chatty child",
+    "idiom_or_pun": "",
+    "subtext": "sheepish",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_040_np01",
+  "summary": "Pappy, who looks forward to Troba every year, admits he used the kithara strings as fishing line.",
+  "tone_profile": "childlike comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_040_np01_001",
+    "end_line_id": "c2_040_np01_015",
+    "mood": "sheepish",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the fishing line is the kithara string",
+   "there may be more; he goes to look"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_040_np01_010",
+    "resolved_subject": "you",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "ばあちゃん",
+    "subtext": "the old woman, Granny Croix",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_040_np01_006",
+    "resolved_subject": "Pappy",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "disappointed he missed Troba",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_040_np02",
+  "summary": "Granny Croix tells of Gerd at 18, her foresight, her hesitation to warn people, and her prophecy that Dice would prosper and Darts be forgotten, the marsh born of the gap.",
+  "tone_profile": "hearthside telling",
+  "beats": [
+   {
+    "start_line_id": "c2_040_np02_001",
+    "end_line_id": "c2_040_np02_040",
+    "mood": "thoughtful",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Gerd was 18 and seemed an ordinary girl, silver hair tinged purple",
+   "the marsh did not exist 20 years ago and was made by the sunken hearts of Darts",
+   "the heart moves even the land, grass and trees",
+   "Troba left spare strings last year"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_040_np02_006",
+    "resolved_subject": "20 years",
+    "addressee": "Chris",
+    "register_level": "homely",
+    "idiom_or_pun": "",
+    "subtext": "teasing about youth",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_040_np02_012",
+    "resolved_subject": "Gerd",
+    "addressee": "children",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she saw the future",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_040_np02_036",
+    "resolved_subject": "Gerd",
+    "addressee": "children",
+    "register_level": "homely",
+    "idiom_or_pun": "",
+    "subtext": "it came true",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_040_np03",
+  "summary": "Croix repeats that Pappy has the strings.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "c2_040_np03_001",
+    "end_line_id": "c2_040_np03_002",
+    "mood": "mild huff",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Pappy has them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_040_np03_001",
+    "resolved_subject": "Croix",
+    "addressee": "child",
+    "register_level": "homely",
+    "idiom_or_pun": "モウロク",
+    "subtext": "I am not senile",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_047_ev",
+  "summary": "Roulet brings lentils to Mayor Nap; Nap waits for a spark, which may be Troba; children show Roulet their dance.",
+  "tone_profile": "gloom turning to comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_047_ev_001",
+    "end_line_id": "c2_047_ev_027",
+    "mood": "warming",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nap is called the napping mayor",
+   "Troba's visit is the chance",
+   "the children call Roulet an old geezer and he objects"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_047_ev_002",
+    "resolved_subject": "Roulet",
+    "addressee": "Nap",
+    "register_level": "old man",
+    "idiom_or_pun": "心ばかり",
+    "subtext": "small gift",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_047_ev_025",
+    "resolved_subject": "children",
+    "addressee": "Roulet",
+    "register_level": "child",
+    "idiom_or_pun": "じじい",
+    "subtext": "rude but affectionate",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_047_np",
+  "summary": "Darts villagers talk in defeat: no spirit, Dice outgrows them, a suspected witch's curse.",
+  "tone_profile": "resigned",
+  "beats": [
+   {
+    "start_line_id": "c2_047_np_001",
+    "end_line_id": "c2_047_np_022",
+    "mood": "gloomy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nap calls himself a dunce of a mayor",
+   "Rigret suspects the witch of twenty years ago; do not confirm"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_047_np_007",
+    "resolved_subject": "Nap",
+    "addressee": "travelers",
+    "register_level": "old man",
+    "idiom_or_pun": "昼寝・ボンクラ",
+    "subtext": "self-scorn",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_048_ev01",
+  "summary": "Troba arrives to delight; old Citra puns on kithara; everyone gathers.",
+  "tone_profile": "homecoming",
+  "beats": [
+   {
+    "start_line_id": "c2_048_ev01_001",
+    "end_line_id": "c2_048_ev01_038",
+    "mood": "joyful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Citra's pun on kithara/kita ra",
+   "Rigret's bad leg"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_048_ev01_012",
+    "resolved_subject": "the kithara player has come",
+    "addressee": "village",
+    "register_level": "old man",
+    "idiom_or_pun": "キタラ/来たら pun",
+    "subtext": "delight",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_048_ev01_026",
+    "resolved_subject": "leg",
+    "addressee": "Troba",
+    "register_level": "brusque affection",
+    "idiom_or_pun": "",
+    "subtext": "the music will cure it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_048_ev02",
+  "summary": "Nap makes a speech, villagers resolve to start over, the song begins and a string snaps; all collapse; Chris protests.",
+  "tone_profile": "hope then comic collapse",
+  "beats": [
+   {
+    "start_line_id": "c2_048_ev02_001",
+    "end_line_id": "c2_048_ev02_031",
+    "mood": "rousing, then flat",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "song title Behold My Vigor!",
+   "Basle bets his new life on the song going well",
+   "the string snaps and takes their spirit"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_048_ev02_024",
+    "resolved_subject": "Basle",
+    "addressee": "all",
+    "register_level": "plain",
+    "idiom_or_pun": "ダイスじゃないけど運だめし: Dice town / dice pun",
+    "subtext": "a wager",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_049_ev",
+  "summary": "Despair; Troba has no spare strings but left some at Granny Croix's a year ago.",
+  "tone_profile": "deflated",
+  "beats": [
+   {
+    "start_line_id": "c2_049_ev_001",
+    "end_line_id": "c2_049_ev_010",
+    "mood": "discouraged",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "strings left at Croix's last year"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_085_ev01",
+  "summary": "After victory Lodi and Magisa sleep from exhaustion; Morrison reports Galga is sane again; Alfred thanks the children; no one died.",
+  "tone_profile": "quiet aftermath",
+  "beats": [
+   {
+    "start_line_id": "c2_085_ev01_001",
+    "end_line_id": "c2_085_ev01_034",
+    "mood": "tender relief",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "hatred of Galga kept Lodi going",
+   "nobody died",
+   "sane Galga might have been unbeatable"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_085_ev01_021",
+    "resolved_subject": "Julio",
+    "addressee": "Alfred",
+    "register_level": "casual",
+    "idiom_or_pun": "偉くなっちゃう",
+    "subtext": "he feels grand being thanked, a child's phrasing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_085_ev01_030",
+    "resolved_subject": "Galga",
+    "addressee": "Alfred",
+    "register_level": "casual",
+    "idiom_or_pun": "自分の家",
+    "subtext": "the sea is its home",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_049_np",
+  "summary": "Villagers despair separately; Nap gives directions to Croix's house.",
+  "tone_profile": "despair",
+  "beats": [
+   {
+    "start_line_id": "c2_049_np_001",
+    "end_line_id": "c2_049_np_009",
+    "mood": "low",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "follow the river up to the fork, then right"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_050_ev",
+  "summary": "Troba refuses, Lodi's outburst about rebuilding, Chris reveals he is from Negar Island; Troba plays and Darts revives.",
+  "tone_profile": "climax",
+  "beats": [
+   {
+    "start_line_id": "c2_050_ev_001",
+    "end_line_id": "c2_050_ev_030",
+    "mood": "sharp then joyful",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "only one string",
+   "a place where people live is a fine village",
+   "Negar Island was wrecked by Galga, Darts was not"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_050_ev_010",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "Lodi wants no pity",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_016_ev",
+  "summary": "Angie waits for Troba; parting with Roulet, Baron calls him Thomas and he answers Ramon; signpost.",
+  "tone_profile": "farewell",
+  "beats": [
+   {
+    "start_line_id": "c2_016_ev_001",
+    "end_line_id": "c2_016_ev_028",
+    "mood": "warm, then a small mystery",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Thomas and Ramon are never explained",
+   "Roulet returns to Tyuyell and his noisy grandson"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_016_ev_020",
+    "resolved_subject": "you",
+    "addressee": "Roulet",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "send-off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_016_ev_026",
+    "resolved_subject": "it cannot be that Thomas",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "まさか",
+    "subtext": "half a thought, dropped",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_085_ev02",
+  "summary": "Alfred invites them to Amdera; narration closes chapter 2: Ignis next, the summoner unknown, everything branches from one trunk.",
+  "tone_profile": "storyteller close",
+  "beats": [
+   {
+    "start_line_id": "c2_085_ev02_001",
+    "end_line_id": "c2_085_ev02_016",
+    "mood": "calm",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "who summoned Bazeller is unknown",
+   "everything they live through is branches of one trunk"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_017_ev",
+  "summary": "Lodi reads the road and teaches guarding, retreat and teamwork.",
+  "tone_profile": "road lesson",
+  "beats": [
+   {
+    "start_line_id": "c2_017_ev_001",
+    "end_line_id": "c2_017_ev_024",
+    "mood": "friendly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Oldos can only be entered from the Udor side",
+   "know when to fall back"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_000_ev",
+  "summary": "Alfred explains the road to Ignis; Morrison passes on Magisa's gift; shop and Chapel; farewell to the sleepers; directions.",
+  "tone_profile": "morning departure",
+  "beats": [
+   {
+    "start_line_id": "c3_000_ev_001",
+    "end_line_id": "c3_000_ev_036",
+    "mood": "warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ignis is at the Serpent's Tongue",
+   "leave by the south side",
+   "Lodi stays to be nursed at Amdera"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_000_ev_008",
+    "resolved_subject": "Magisa",
+    "addressee": "children",
+    "register_level": "formal",
+    "idiom_or_pun": "せめてもの",
+    "subtext": "a modest token",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_000_np",
+  "summary": "Bolt folk and friends say goodbye and thank them.",
+  "tone_profile": "farewells",
+  "beats": [
+   {
+    "start_line_id": "c3_000_np_001",
+    "end_line_id": "c3_000_np_020",
+    "mood": "thankful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the king's party has left for Amdera"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_000_np_012",
+    "resolved_subject": "things",
+    "addressee": "himself",
+    "register_level": "old",
+    "idiom_or_pun": "成るようになった",
+    "subtext": "it worked out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_002_np",
+  "summary": "Townsfolk learn Galga has gone.",
+  "tone_profile": "good news",
+  "beats": [
+   {
+    "start_line_id": "c3_002_np_001",
+    "end_line_id": "c3_002_np_014",
+    "mood": "relieved",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Magisa said it was sane so they let it go"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_002_np_005",
+    "resolved_subject": "Morsa",
+    "addressee": "children",
+    "register_level": "rough",
+    "idiom_or_pun": "姉ちゃん",
+    "subtext": "hearty address",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_003_ev",
+  "summary": "Chris insists on getting Morrison's gift.",
+  "tone_profile": "small duty",
+  "beats": [
+   {
+    "start_line_id": "c3_003_ev_001",
+    "end_line_id": "c3_003_ev_002",
+    "mood": "brisk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "leaving now would be rude"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_003_np",
+  "summary": "Soldiers report Galga gone and see the children off.",
+  "tone_profile": "cordial",
+  "beats": [
+   {
+    "start_line_id": "c3_003_np_001",
+    "end_line_id": "c3_003_np_011",
+    "mood": "respectful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the beast inside made it savage",
+   "road goes straight to Ignis"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_005_ev",
+  "summary": "A soldier blocks an unsafe path.",
+  "tone_profile": "warning",
+  "beats": [
+   {
+    "start_line_id": "c3_005_ev_001",
+    "end_line_id": "c3_005_ev_003",
+    "mood": "polite",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the operation may have loosened the ground"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_005_np",
+  "summary": "A soldier is glad.",
+  "tone_profile": "chat",
+  "beats": [
+   {
+    "start_line_id": "c3_005_np_001",
+    "end_line_id": "c3_005_np_001",
+    "mood": "relieved",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the operation succeeded"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_011_ev",
+  "summary": "Signpost.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c3_011_ev_001",
+    "end_line_id": "c3_011_ev_001",
+    "mood": "neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "distances"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_015_ev",
+  "summary": "Climbing the steep Backbone.",
+  "tone_profile": "travel",
+  "beats": [
+   {
+    "start_line_id": "c3_015_ev_001",
+    "end_line_id": "c3_015_ev_002",
+    "mood": "weary",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the Sharine is high up"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_017_ev",
+  "summary": "A silly quarrel over the sound of a cough in the smoke.",
+  "tone_profile": "comic bickering",
+  "beats": [
+   {
+    "start_line_id": "c3_017_ev_001",
+    "end_line_id": "c3_017_ev_012",
+    "mood": "childish",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "three different cough sounds; Julio changes his claim and Chris catches it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_017_ev_006",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "ごほごほ",
+    "subtext": "catches him out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_022_ev01",
+  "summary": "The Sage of Ignis receives them; 8-year-old Bongo; Log's badly written guestbook note.",
+  "tone_profile": "shrine visit",
+  "beats": [
+   {
+    "start_line_id": "c3_022_ev01_001",
+    "end_line_id": "c3_022_ev01_036",
+    "mood": "kindly, then comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "this is their third Sharine, Oldos is last",
+   "mirror sights must be weighed in one's own heart",
+   "only 15 and over may look, says Bongo",
+   "Log's note stays childish"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_022_ev01_001",
+    "resolved_subject": "you",
+    "addressee": "children",
+    "register_level": "formal old",
+    "idiom_or_pun": "ご奇特",
+    "subtext": "admirable",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_022_ev01_020",
+    "resolved_subject": "mirror viewing",
+    "addressee": "children",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "house rule",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_022_ev02",
+  "summary": "Julio reads the origin book and the Ortega dragon tale.",
+  "tone_profile": "storytelling",
+  "beats": [
+   {
+    "start_line_id": "c3_022_ev02_001",
+    "end_line_id": "c3_022_ev02_012",
+    "mood": "wonder",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "five great Sharines",
+   "the giant and the serpent legend",
+   "Ortega turned into a dragon"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_022_np01",
+  "summary": "Visitors: old couple, Yugum who once lodged Log, peddler Quatre, a reader.",
+  "tone_profile": "friendly chat",
+  "beats": [
+   {
+    "start_line_id": "c3_022_np01_001",
+    "end_line_id": "c3_022_np01_040",
+    "mood": "warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Galga turned back to sea",
+   "the boy Yugum lodged was Log"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_022_np01_006",
+    "resolved_subject": "husband",
+    "addressee": "children",
+    "register_level": "polite",
+    "idiom_or_pun": "お爺さん",
+    "subtext": "her husband",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_022_np02",
+  "summary": "Children rave about the Ortega book.",
+  "tone_profile": "kid talk",
+  "beats": [
+   {
+    "start_line_id": "c3_022_np02_001",
+    "end_line_id": "c3_022_np02_006",
+    "mood": "excited",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "only five Sharines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_023_ev",
+  "summary": "The mirror shows stars and a suspicious figure; small spat.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c3_023_ev_001",
+    "end_line_id": "c3_023_ev_011",
+    "mood": "bickering then worried",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "stars, then a human shape"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_023_ev_003",
+    "resolved_subject": "mirror",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "だといいけど",
+    "subtext": "lukewarm hope which Chris resents",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_031_ev",
+  "summary": "Signpost to Amdera.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c3_031_ev_001",
+    "end_line_id": "c3_031_ev_001",
+    "mood": "neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "distances"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_041_ev01",
+  "summary": "Arrival in Amdera, a precocious boy, bedtime, cooking contest news, weapon shop.",
+  "tone_profile": "town arrival",
+  "beats": [
+   {
+    "start_line_id": "c3_041_ev01_001",
+    "end_line_id": "c3_041_ev01_024",
+    "mood": "relaxed",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "the king is waiting",
+   "cooking contest is tomorrow"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_041_ev01_005",
+    "resolved_subject": "I",
+    "addressee": "passersby",
+    "register_level": "cocky child",
+    "idiom_or_pun": "もてる男はつらい",
+    "subtext": "mock-grown-up boast",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_048_np",
+  "summary": "Castle greetings; Giorno's elaborate welcome flusters the children.",
+  "tone_profile": "ceremony comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_048_np_001",
+    "end_line_id": "c3_048_np_019",
+    "mood": "stiff",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "cooking contest tomorrow in thanks to Lodi and the two",
+   "children stammer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_048_np_018",
+    "resolved_subject": "Julio",
+    "addressee": "Giorno",
+    "register_level": "nervous",
+    "idiom_or_pun": "ゴチソウ slip: feast",
+    "subtext": "stammering politeness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_048_ev01",
+  "summary": "Julio walks arm with leg from nerves; a silent guard; directions to the king.",
+  "tone_profile": "castle comedy",
+  "beats": [
+   {
+    "start_line_id": "c3_048_ev01_001",
+    "end_line_id": "c3_048_ev01_023",
+    "mood": "playful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "arm and leg go out together",
+   "guard stays silent then jumps"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_048_ev01_023",
+    "resolved_subject": "the soldier",
+    "addressee": "himself",
+    "register_level": "startled",
+    "idiom_or_pun": "ぎくっ",
+    "subtext": "caught",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

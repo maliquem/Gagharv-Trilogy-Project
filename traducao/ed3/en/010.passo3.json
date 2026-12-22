@@ -1,0 +1,415 @@
+[
+ {
+  "scene_id": "c2_109_np",
+  "approved": true,
+  "summary": "Aprovada. c2_109_np_005: o pai afundado e a vila destruída, na voz seca do Lodi.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_097_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_097_ev_010: 'big turnip-head' mantém o insulto de criança.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_097_np",
+  "approved": true,
+  "summary": "Aprovada. c2_097_np_010: o soldado raso emocionado continua cômico.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_032_np",
+  "approved": true,
+  "summary": "Aprovada. c2_032_np_028: 真心 como 'sincerity gets through to them', sem explicar quem é Roulet.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_118_ev",
+  "approved": true,
+  "summary": "Aprovada. Três falas; c2_118_ev_001 com o título de cavaleiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_112_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_112_ev_003: agradecimento curto a Gerd; as partes dois e três seguem o plano do lote 009.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_115_np",
+  "approved": true,
+  "summary": "Aprovada. c2_115_np_002: o erro de uma só pessoa custa vidas, sentido correto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_038_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_038_ev_009: a piada da pontaria da Chris fica.",
+  "issues": [
+   {
+    "line_id": "c2_038_ev_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 回復されてしまう: 'getting healed' sugere que alguém os cura. Sugestão: If all they do is back off, fine, but sometimes it gives them a chance to heal.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_120_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_120_ev_006: a gema muito maior que a de Negar, glossário 'Crimson Flame'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_119_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_119_ev_001: 'You're no crybaby anymore', frase prevista na Bíblia.",
+  "issues": [
+   {
+    "line_id": "c2_119_ev_007",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 何者か aqui é o mal dentro do Galga; 'someone' adianta um mandante humano. Sugestão: I suspect... something is controlling Galga!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_119_ev_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'lend you my sword' atribui uma arma que a fala não diz (助太刀 = ajudar na luta). Sugestão: I will fight at your side!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_119_np",
+  "approved": true,
+  "summary": "Aprovada. Três falas, Morrison e Magisa sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_039_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_039_ev_009: a identificação educada do menino com 'Mister'.",
+  "issues": [
+   {
+    "line_id": "c2_039_ev_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: Julio fala com o próprio Troba; 'Troba's kithara' soa como falar de um terceiro. Sugestão: Everybody in Darts is just dying to hear your kithara.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_039_np",
+  "approved": true,
+  "summary": "Aprovada. O pedido de ajuda do Troba e a suspeita de que a kithara desceu o rio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_040_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_040_ev_002: o conselho de Old Lap inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_040_np01",
+  "approved": true,
+  "summary": "Aprovada. c2_040_np01_011: a confissão da linha de pesca na ordem certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_040_np02",
+  "approved": true,
+  "summary": "Aprovada. c2_040_np02_037: frase fixa do coração e da natureza, exata.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_040_np03",
+  "approved": true,
+  "summary": "Aprovada. Duas falas; モウロク como 'not that far gone'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_047_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_047_ev_025: 'Old Man Roulet' do glossário e a bronca em _026.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_047_np",
+  "approved": true,
+  "summary": "Aprovada. c2_047_np_020: a suspeita sobre a bruxa fica como suspeita.",
+  "issues": [
+   {
+    "line_id": "c2_047_np_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'so there you are' é expressão britânica e vaga. Sugestão: It's that cheering up we can't manage, so what's the use?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_047_np_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Julio repete o fim da fala do prefeito. Sugestão: What's the use...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_048_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_048_ev01_012: o viva 'kitha-RAH' soa lido em voz alta e _015 explica.",
+  "issues": [
+   {
+    "line_id": "c2_048_ev01_012",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Kithara se diz KITH-a-ra: 'kit-HERE-a' não soa como a palavra e a frase não se entende lida em voz alta. Sugestão: Hip, hip, kitha-RAH!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_048_ev01_015",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: A explicação tem de bater com a nova fala de _012. Sugestão: \"Kithara\" and \"hip, hip, hurrah.\" Get it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_048_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_048_ev02_024: o jogo com Dice e dados fica.",
+  "issues": [
+   {
+    "line_id": "c2_048_ev02_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: よろしくお願いします antes de tocar: 'I leave it in your hands' é decalque; continua a frase 'Troba,'. Sugestão: if you please.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_048_ev02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Resposta ao convite para tocar. Sugestão: Yes, of course.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_048_ev02_024",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: 'This isn't Dice, but I'm going to roll the dice' soa contraditório; o trocadilho é com a cidade. Sugestão: Great! We're not in Dice, but I'll roll the dice anyway! If this tune goes off without a hitch, from today I'm a new man and I'll work!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_048_ev02_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'had taken such pains to rise' não é inglês natural. Sugestão: {x14}The villagers froze as though time had suddenly stopped. The eagerness they had worked so hard to build vanished in the very instant the string snapped.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_049_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_049_ev_008: cordas esquecidas há um ano na casa da Croix.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_085_ev01",
+  "approved": true,
+  "summary": "Aprovada. c2_085_ev01_021: fala de criança (偉くなっちゃう) e a correção da Chris em _022.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_049_np",
+  "approved": true,
+  "summary": "Aprovada. c2_049_np_004: caminho do rio com a bifurcação à direita.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_050_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_050_ev_007: o desabafo do Lodi sobre reconstruir, sem revelar antes de _011.",
+  "issues": [
+   {
+    "line_id": "c2_050_ev_021",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'as if nothing else in the world existed' é enfeite que o japonês (夢中で) não tem. Sugestão: {x14}Troba plucked the string once or twice and then lost himself in playing his kithara.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_016_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_016_ev_022: Ramon sem glosa; Julio só estranha.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_085_ev02",
+  "approved": true,
+  "summary": "Aprovada. c2_085_ev02_015: ramos de um só tronco, sem adiantar o invocador.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_017_ev",
+  "approved": true,
+  "summary": "Aprovada. c2_017_ev_006: entrada de Oldos só pelo lado de Udor.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_000_ev",
+  "approved": true,
+  "summary": "Aprovada. c3_000_ev_002: Serpent's Tongue e Great Serpent's Backbone do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_000_np",
+  "approved": true,
+  "summary": "Aprovada. c3_000_np_012 agora retoma o ditado do velho Gimlet.",
+  "issues": [
+   {
+    "line_id": "c3_000_np_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Hospedaria: 'invite guests here' soa como convidar visitas. Sugestão: Now I can welcome guests again without a worry.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_000_np_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 成るようになった retoma o ditado do mesmo velho (c2_084_np_008: 'things turn out the way they're going to turn out'). Sugestão: Well, things turned out the way they were going to. I'm glad. So glad.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_002_np",
+  "approved": true,
+  "summary": "Aprovada. c3_002_np_013: a palavra de Magisa de que o Galga voltou ao juízo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_003_ev",
+  "approved": true,
+  "summary": "Aprovada. A Chris insiste em voltar pelo presente do Morrison, por educação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_003_np",
+  "approved": true,
+  "summary": "Aprovada. c3_003_np_003: o monstro dentro do Galga como causa.",
+  "issues": [
+   {
+    "line_id": "c3_003_np_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: お疲れさまでした: 'hard efforts' é decalque. Sugestão: You must be worn out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_003_np_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: さすが: 'Just what I'd expect from' é o decalque proibido. Sugestão: I've heard all about your great deeds. No wonder you're friends of the king.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_005_ev",
+  "approved": true,
+  "summary": "Aprovada. Três falas de bloqueio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_005_np",
+  "approved": true,
+  "summary": "Aprovada. Uma fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_011_ev",
+  "approved": true,
+  "summary": "Aprovada. Placa com direções e distâncias certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_015_ev",
+  "approved": true,
+  "summary": "Aprovada. Duas falas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_017_ev",
+  "approved": true,
+  "summary": "Aprovada. c3_017_ev_006: os três sons de tosse fixados na Bíblia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_022_ev01",
+  "approved": true,
+  "summary": "Aprovada. c3_022_ev01_027: a nota mal escrita do Log diz o que o japonês diz (só crianças veem o espelho).",
+  "issues": [
+   {
+    "line_id": "c3_022_ev01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Even though I say that' é decalque de そんなこと言っても. Sugestão: Not that I've actually seen it myself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_022_ev02",
+  "approved": true,
+  "summary": "Aprovada. c3_022_ev02_005: lenda do gigante e da serpente completa, sem arcaísmo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_022_np01",
+  "approved": true,
+  "summary": "Aprovada. c3_022_np01_019: 'It's Log!' em uníssono.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_022_np02",
+  "approved": true,
+  "summary": "Aprovada. c3_022_np02_006: empolgação do menino sem gíria.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_023_ev",
+  "approved": true,
+  "summary": "Aprovada. c3_023_ev_004: a Chris cita a frase morna do Julio palavra por palavra.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_031_ev",
+  "approved": true,
+  "summary": "Aprovada. Placa conferida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_041_ev01",
+  "approved": true,
+  "summary": "Aprovada. c3_041_ev01_005: a bravata adulta do garoto.",
+  "issues": [
+   {
+    "line_id": "c3_041_ev01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I knew it' não cabe: ela constata que se sente mais à vontade. Sugestão: This sort of place really is much more relaxing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_041_ev01_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Bocejo soletrado com hífens lê como gagueira. Sugestão: Goooood niiiight... hwaaah... Chris.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_048_np",
+  "approved": true,
+  "summary": "Aprovada. c3_048_np_018: o 'f-f-feast' mantém o tropeço.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_048_ev01",
+  "approved": true,
+  "summary": "Aprovada. c3_048_ev01_008: frase fixa do braço e da perna.",
+  "issues": []
+ }
+]

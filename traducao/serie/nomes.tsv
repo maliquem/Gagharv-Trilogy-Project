@@ -2160,6 +2160,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 マーレ	Mare	pessoa; ed3
 マーヴェルメイル	Marvel Mail	item; ed4
 ミアサ婆さん	Granny Miasa	pessoa; gênero f; ed3
+ミカゲ石	granite	ed5
 ミゲルじいさん	Old Miguel	pessoa; gênero m; ed3
 ミサ	Misa	pessoa; gênero f; ed3
 ミスター	Mister	pessoa; ed5
@@ -2794,6 +2795,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 仕事熱心な兵士	Zealous Soldier	pessoa; gênero m; ed3
 会場の人たち	Crowd	pessoa; ed3
 伝令	Messenger	pessoa; ed5
+伝声管	speaking tube	ed5
 伝票	Delivery Slip	item; ed5
 低い声	Low Voice	rótulo; ed4
 低い男性の声	Low Male Voice	pessoa; gênero m; ed4
@@ -3892,6 +3894,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 観客のみんな	Audience	pessoa; ed5
 観客の声	Crowd	pessoa; ed4
 角つき兜	Horned Helm	item; ed5
+討伐隊	posse	ed5
 討伐隊員	Posse Member	pessoa; ed5
 記念コイン	Commemorative Coin	item; ed5
 詐欺師フロード	Froude the Swindler	ed5; série de livros; item; ed5
@@ -3950,6 +3953,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 賢者ガウェイン	Sage Gawain	pessoa; gênero m; ed4
 賢者ディナーケン	Sage Dinarken	pessoa; gênero m; ed4
 賢者レミュラス	Sage Remulas	pessoa; gênero m; ed4
+賭けバトル	wager battle	ed5
 赤い装丁の本	Red-Bound Book	item; ed4
 赤の晶石	Red Crystal	item; ed4
 赤の輝石	Red Gem	item; ed4
