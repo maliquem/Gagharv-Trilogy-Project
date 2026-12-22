@@ -1,0 +1,344 @@
+[
+ {
+  "scene_id": "1_051_TN04001_02",
+  "approved": true,
+  "summary": "Maternal fuss and shop talk; facts (funeral, wholesale flowers, parting book) all there. Riskiest line 1_051_TN04001_02_016: 旅立ったからには is the send-off after departure, so 'Now that you've set out' is right. Three lines realigned with lot 001.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_02_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (1_051_TN04001_01_035), outro inglês. Sugestão: More to the point... where's Myle got to?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_02_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (01_029), outro inglês. Sugestão: Myle's at the way out of the village. He's keeping watch so no monsters get in.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_02_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (01_030), outro inglês. Sugestão: If you've a mind to, go and lend him a hand.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_03",
+  "approved": true,
+  "summary": "Yuzu's bossy teasing comes through. Riskiest line 1_051_TN04001_03_006: the polite threat about limping keeps both the sweetness and the menace of 足を引きずって.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_03_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"very bad boy\" dito por um rapaz de 17 a Yuzu soa a duplo sentido que o original não tem. Sugestão: I'm very sorry. It was all my fault.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_15",
+  "approved": true,
+  "summary": "Stock shop lines and arrival banter are sound. Riskiest line 1_002_TN05000_15_030: the library seat and ぐーすか are kept as 'snoring away', so Myle's jab lands.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_16",
+  "approved": true,
+  "summary": "Two lines, question and answer; Avin's 'not until the journey is done' is exact.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_04",
+  "approved": true,
+  "summary": "Fam's rustic zeal and the quiet 'family' beat both work. Riskiest line 1_051_TN04001_04_026: 三枚に下ろす is a fish-filleting image, kept as 'filleted with my hoe'.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_04_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"he looks to have gone home\" não é fala natural. Sugestão: If it's Myle you want, looks like he's gone home.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_04_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"he looks to have gone home\" não é fala natural. Sugestão: If it's Myle you want, looks like he's gone home.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_05",
+  "approved": true,
+  "summary": "Farewells and shop lines. Riskiest line 1_051_TN04001_05_023: さては村から出たろ means Torino deduced it from the pisca, which 'You've been outside the village' says correctly.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_05_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Myle é quem está de vigia: Fam vai rendê-lo, não o contrário. Sugestão: Fam'll be taking over from me soon, so once he has, let's go to my house together.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_05_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"what kind of face is he going to make\" é calque de どんな顔. Sugestão: And Myle most of all... But how's he going to take it when I tell him I'm leaving?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_01",
+  "approved": true,
+  "summary": "Separate townsfolk; Muse's rank stays hidden. Riskiest line 1_002_TN05000_01_004: なくってよ is rendered as haughty dismissal with no hint that the rumor is about her.",
+  "issues": [
+   {
+    "line_id": "1_002_TN05000_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A piada 家出/城出 não lê como piada: \"run away from castle\" parece erro. Sugestão: They say the princess has run away from home... or should that be run away from castle? What a to-do.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_002_TN05000_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"trained without an ounce of waste\" é calque. Sugestão: A great broad chest, they say, and nothing but hard muscle, not an ounce of fat! Ooh, I want to meet hiiim!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_06",
+  "approved": true,
+  "summary": "The misunderstanding and the turn to Aimel read well. Riskiest line 1_051_TN04001_06_025: Myle's 準備 meaning his own packing is spelled out, so the joke holds.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_06_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Glossário: Lookout Cabin. Sugestão: I know, how about you give up the Lookout Cabin and move in with us?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_06_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase calcada e sem referente claro. Sugestão: See, that's the kind of fuss I hate. That's why I was just quietly slipping off...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_06_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Acompanha a 06_022. Sugestão: What fuss?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_06_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 水くさい é \"não me trate à distância\"; \"Don't be a stranger\" quer dizer \"apareça\". Sugestão: You shouldn't shut me out like that, Avin. If you'd only told me beforehand, I'd have...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_223_CV05000_02",
+  "approved": true,
+  "summary": "Doll scene soft, escape curt. Riskiest line 1_223_CV05000_02_008: Madram's two orders become three blunt fragments with no extra explanation, in his voice.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_02",
+  "approved": true,
+  "summary": "Catfight and gushing are lively, Muse never states who she is. Riskiest line 1_002_TN05000_02_007: the over-polite なんだと思ってらっしゃって is kept as 'Just who do you imagine you're speaking to'.",
+  "issues": [
+   {
+    "line_id": "1_002_TN05000_02_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"What is this woman?\" é calque. Sugestão: What is wrong with this woman? How revolting.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_03",
+  "approved": true,
+  "summary": "Child chatter and bartender praise are plain and warm. Riskiest line 1_002_TN05000_03_008: Fururu is addressing the doll, and the English names Banban so that is clear.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_07",
+  "approved": true,
+  "summary": "Friendship decision keeps every argument of Myle's. Riskiest line 1_051_TN04001_07_010: 僕なんて18 is Myle being the elder, carried by 'I'm already 18'.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_07_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 反則 traduzido ao pé da letra. Sugestão: We've always been together, haven't we? Trying to sneak off without telling you wasn't playing fair.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_07_025",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Mesmo erro de 05_011: Fam rende Myle. Sugestão: Fam'll be taking over from me soon, so once he has, let's go to my house together.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_07_032",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (01_007); Lookout Cabin é do glossário. Sugestão: There've been more monsters about lately, haven't there? I don't like you being all alone up at the Lookout Cabin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_07_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (01_008). Sugestão: I'd meant to suggest you come and live here once you'd finished tidying up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_07_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês do lote 001 (01_009). Sugestão: But from the way you're dressed, I take it the tidying's all done?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_04",
+  "approved": true,
+  "summary": "Muse's cover and Marty's exam joke intact. Riskiest line 1_002_TN05000_04_008: 我が家の料理人 hints at a household cook without revealing the palace.",
+  "issues": [
+   {
+    "line_id": "1_002_TN05000_04_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: これだもんな é \"lá vem você\"; \"See what I mean?\" responde a algo que ninguém disse. Sugestão: There you go again. There's no getting the better of you, Muse.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_05",
+  "approved": true,
+  "summary": "Gossip irony works; Muse speaks of the princess in third person. Riskiest line 1_002_TN05000_05_019: the self-praise keeps all the formal compliments without giving her away.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_08",
+  "approved": true,
+  "summary": "Roan's rustic firmness and Avin's chafing are distinct. Riskiest line 1_051_TN04001_08_015: どこでも同じ means the destination makes no difference, as 'It's all one, wherever it is'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_06",
+  "approved": true,
+  "summary": "Muse squirming and Elsie's discretion are right. Riskiest line 1_002_TN05000_06_015: ウチの人 matches 06_003 as the husband, and もらう is her telling them to collect from him.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_08",
+  "approved": true,
+  "summary": "Comic irony around Avin being ignored holds. Riskiest line 1_002_TN05000_08_015: the adventurer Isaac travelled with is unnamed; the English adds no identity.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_09",
+  "approved": true,
+  "summary": "Jack's needling and apology read naturally. Riskiest line 1_002_TN05000_09_024: ヒヨッ子 is kept as a chick fresh out of the egg beside Douglas.",
+  "issues": [
+   {
+    "line_id": "1_002_TN05000_09_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Yo\" é gíria moderna. Sugestão: Well, well, kiddos, how's it going?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_002_TN05000_09_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Assunto pendurado no começo da frase. Sugestão: He could handle something like that Hamakages we took down the other day all by himself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_002_TN05000_09_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Assunto pendurado no começo da frase. Sugestão: He could handle something like that Hamakages we took down the other day all by himself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_10",
+  "approved": true,
+  "summary": "Short Jack states. Riskiest line 1_002_TN05000_10_006: 護衛の依頼 is Jack assuming they want to hire protection, which 'hire a bodyguard' says.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_11",
+  "approved": true,
+  "summary": "Calamus is pompous and the reveal plays. Riskiest line 1_002_TN05000_11_026: the quoted request matches Jamaney's own wording about somebody who looks like a writer.",
+  "issues": [
+   {
+    "line_id": "1_002_TN05000_11_022",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: A Bíblia manda evitar hell: usar netherworld. Sugestão: It is the netherworld itself!!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_12",
+  "approved": true,
+  "summary": "Fixed inspiration lines match the Bible. Riskiest line 1_002_TN05000_12_030: こっちの方がびっくり turns the startle back on Jamaney, as the English does.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_09",
+  "approved": true,
+  "summary": "Quarrel turns grave on the 'no family' line. Riskiest line 1_051_TN04001_09_024: it keeps Aimel, the grandfather and the absence of family, which sets up the mother's reaction.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_13",
+  "approved": true,
+  "summary": "Jamaney stays flamboyant and unmocked. Riskiest line 1_002_TN05000_13_023: ジャマネーさんとお呼び is a sassy imperative; 'That's Mister Jamaney to you' keeps it.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_002_TN05000_14",
+  "approved": true,
+  "summary": "Chase comedy is clear. Riskiest line 1_002_TN05000_14_020: Myle's guess (west, so Bornn if not in Phildin) keeps its reasoning and hedge.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_051_TN04001_10",
+  "approved": true,
+  "summary": "The mother's rebuke and welcome are intact. Riskiest line 1_051_TN04001_10_005: おじさん is the father referring to himself, so 'I think so too' is right.",
+  "issues": [
+   {
+    "line_id": "1_051_TN04001_10_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase quebrada; Avin está perguntando o que ela achou errado. Sugestão: Huh? You mean the part about going alone being right...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_10_011",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 手配魔獣 = bounty monster (termo fixado). Sugestão: He told me to put off leaving till that bounty monster out on the highway gets taken care of.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_051_TN04001_10_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo aviso do lote 001 (1_001_TN00000_04_014). Sugestão: {C3}Myle joined you.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_02",
+  "approved": true,
+  "summary": "Quiet library courtesy. Riskiest line 1_005_TN05210_02_010: alms from institutions go through the royal family, and the advice to try homes is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_005_TN05210_03",
+  "approved": true,
+  "summary": "Exam fretting and Marty's scolding work. Riskiest line 1_005_TN05210_03_029: ロゼには替えられない means study time cannot be bought, as rendered.",
+  "issues": []
+ }
+]

@@ -1,0 +1,1444 @@
+[
+ {
+  "scene_id": "1_051_TN04001_02",
+  "summary": "Avin drops by Myle's house after his grandfather's funeral. Myle's parents mother him; Torino and Alsa chat shop and send him off with a gift.",
+  "tone_profile": "warm, homely, grief held back",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_02_001",
+    "end_line_id": "1_051_TN04001_02_010",
+    "mood": "fussing kindness",
+    "pacing_hint": "unhurried"
+   },
+   {
+    "start_line_id": "1_051_TN04001_02_017",
+    "end_line_id": "1_051_TN04001_02_038",
+    "mood": "village goodbyes",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Remulas has died recently; Avin cooks because the old man drilled it into him",
+   "Alsa got the funeral flowers at wholesale from a capital item shop",
+   "Alsa's book is a parting present"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_02_016",
+    "resolved_subject": "you two",
+    "addressee": "Avin and Myle",
+    "register_level": "mother",
+    "idiom_or_pun": "",
+    "subtext": "she has stopped arguing and only asks them to come back safe",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_02_020",
+    "resolved_subject": "Myle",
+    "addressee": "to himself/Torino",
+    "register_level": "grumble",
+    "idiom_or_pun": "",
+    "subtext": "Myle left him the chore",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_02_021",
+    "resolved_subject": "Torino",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "当番",
+    "subtext": "lookout duty comes round to him too, shop or no shop",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_02_037",
+    "resolved_subject": "Alsa and her husband",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "おばさん",
+    "subtext": "Alsa calls herself by 'we older folk'",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_03",
+  "summary": "Yuzu, the bossy neighbor, sends the boys off with advice, teases about souvenirs, sees through their lies, and threatens them with her cooking.",
+  "tone_profile": "teasing sisterly comedy with real affection",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_03_001",
+    "end_line_id": "1_051_TN04001_03_014",
+    "mood": "send-off",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "1_051_TN04001_03_015",
+    "end_line_id": "1_051_TN04001_03_040",
+    "mood": "caught out",
+    "pacing_hint": "quick banter"
+   }
+  ],
+  "invariants": [
+   "Yuzu messed up by mistaking salt for sugar",
+   "Avin is carrying far too much luggage and invents 'strength training'",
+   "Fam just ran past"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_03_006",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "mock sweet",
+    "idiom_or_pun": "足を引きずって",
+    "subtext": "threat to hurt his leg",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_03_012",
+    "resolved_subject": "Yuzu",
+    "addressee": "both",
+    "register_level": "playful",
+    "idiom_or_pun": "",
+    "subtext": "a star mark: cheeky",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_03_037",
+    "resolved_subject": "Avin",
+    "addressee": "Yuzu",
+    "register_level": "stalling",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_15",
+  "summary": "Stock shop lines, then the boys reach the royal capital, rib each other about getting lost three years ago, and Torine waves the pretty boy goodbye.",
+  "tone_profile": "light, bantering",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_15_001",
+    "end_line_id": "1_002_TN05000_15_022",
+    "mood": "shop stock",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "1_002_TN05000_15_023",
+    "end_line_id": "1_002_TN05000_15_034",
+    "mood": "banter",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "1_002_TN05000_15_035",
+    "end_line_id": "1_002_TN05000_15_039",
+    "mood": "farewell flirt",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Myle's father took them to the capital about three years ago; Avin got lost first",
+   "Avin was found asleep at a library desk",
+   "Dinarken lives beyond Tibri village north of the capital",
+   "Torine flirts with Myle, not Avin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_15_038",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "sulk",
+    "idiom_or_pun": "",
+    "subtext": "jealous that Myle gets the attention",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_15_039",
+    "resolved_subject": "sign",
+    "addressee": "player",
+    "register_level": "label",
+    "idiom_or_pun": "南・ウルト",
+    "subtext": "map exit sign: south, Urt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_16",
+  "summary": "Myle asks if they are going back to Urt; Avin says not until the journey is done.",
+  "tone_profile": "quiet resolve",
+  "beats": [],
+  "invariants": [
+   "Avin will return only after the journey"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_051_TN04001_04",
+  "summary": "Yuzu tells Avin the whole village is his family. Farmer Fam gives food, loves fried potatoes and swears war on vegetable-eating monsters.",
+  "tone_profile": "warm then farcical",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_04_001",
+    "end_line_id": "1_051_TN04001_04_011",
+    "mood": "comfort",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_051_TN04001_04_012",
+    "end_line_id": "1_051_TN04001_04_036",
+    "mood": "farm zeal",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Avin goes quiet at the word family",
+   "Fam's threat: fillet them with a hoe and use them as fertilizer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_04_006",
+    "resolved_subject": "villagers",
+    "addressee": "Avin",
+    "register_level": "sisterly",
+    "idiom_or_pun": "他人行儀",
+    "subtext": "don't talk like a stranger",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_04_023",
+    "resolved_subject": "Fam",
+    "addressee": "Myle",
+    "register_level": "joke",
+    "idiom_or_pun": "シンプル・イズ・ベスト",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_04_027",
+    "resolved_subject": "Avin",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "熱血",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_05",
+  "summary": "Fam's fretful farewell, Myle arranging to go home together, Torino's shop lines, and Avin deciding to say goodbye around the village.",
+  "tone_profile": "tender, practical",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_05_001",
+    "end_line_id": "1_051_TN04001_05_010",
+    "mood": "worried send-off",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "1_051_TN04001_05_012",
+    "end_line_id": "1_051_TN04001_05_025",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "1_051_TN04001_05_026",
+    "end_line_id": "1_051_TN04001_05_028",
+    "mood": "resolve",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Vegetables cannot really prevent injuries (Myle's aside)",
+   "Torino guesses from the pisca that Avin left the village and will keep quiet",
+   "Avin dreads how Myle will take the news"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_05_022",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "praise",
+    "idiom_or_pun": "",
+    "subtext": "pisca saved after beating Hamakages",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_05_028",
+    "resolved_subject": "Myle",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "どんな顔",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_01",
+  "summary": "Scattered townsfolk: a shady merchant, the princess leaving the castle, Muse brushing off gossip, alms collecting, Torine swooning over Douglas and flirting with the pretty boy while Muse swats her.",
+  "tone_profile": "gossipy, comic",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_01_001",
+    "end_line_id": "1_002_TN05000_01_016",
+    "mood": "town chatter",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_002_TN05000_01_017",
+    "end_line_id": "1_002_TN05000_01_026",
+    "mood": "flirt and spat",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Paddy's slip: ran away from home, no, from the castle",
+   "Do not reveal that Muse is the princess",
+   "Torine calls the thunderbolt Douglas dreamy, then drops him for Myle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_01_003",
+    "resolved_subject": "the princess",
+    "addressee": "customers",
+    "register_level": "polite",
+    "idiom_or_pun": "家出/城出",
+    "subtext": "pun on running away from home vs from castle",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_01_004",
+    "resolved_subject": "Muse",
+    "addressee": "Paddy",
+    "register_level": "haughty",
+    "idiom_or_pun": "なくってよ",
+    "subtext": "it is about herself; she dismisses it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_01_016",
+    "resolved_subject": "customer",
+    "addressee": "player",
+    "register_level": "shopkeeper",
+    "idiom_or_pun": "",
+    "subtext": "asks them to come round the front of the counter",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_01_020",
+    "resolved_subject": "Torine",
+    "addressee": "Myle",
+    "register_level": "flirt",
+    "idiom_or_pun": "お姉さん",
+    "subtext": "she calls herself the older girl",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_06",
+  "summary": "Myle, on lookout, offers Avin a home; Avin reveals the journey; Myle assumes he comes too, then understands it is a search for Aimel.",
+  "tone_profile": "gentle, honest, turning serious",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_06_001",
+    "end_line_id": "1_051_TN04001_06_015",
+    "mood": "offer of home",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_051_TN04001_06_016",
+    "end_line_id": "1_051_TN04001_06_029",
+    "mood": "misunderstanding",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_051_TN04001_06_030",
+    "end_line_id": "1_051_TN04001_06_039",
+    "mood": "truth",
+    "pacing_hint": "slow, weighted"
+   }
+  ],
+  "invariants": [
+   "The errand is the grandfather's last wish: deliver something north of the capital",
+   "Avin meant to slip away quietly because goodbyes are hard",
+   "Myle names Aimel only at the very end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_06_013",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "kind",
+    "idiom_or_pun": "引き払って",
+    "subtext": "move out of the lookout cabin into Myle's house",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_06_022",
+    "resolved_subject": "Avin",
+    "addressee": "Myle",
+    "register_level": "",
+    "idiom_or_pun": "そういうのが困る",
+    "subtext": "a fuss is exactly what he wanted to avoid",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_06_028",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "hurt",
+    "idiom_or_pun": "水くさい",
+    "subtext": "why keep me at arm's length",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_06_039",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "quiet",
+    "idiom_or_pun": "",
+    "subtext": "Myle understands without being told",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_223_CV05000_02",
+  "summary": "Avin picks up the child's doll Banban, dirtied; Myle says getting it back matters most. Later, fleeing, Avin asks Madram where the path leads.",
+  "tone_profile": "soft, then urgent",
+  "beats": [
+   {
+    "start_line_id": "1_223_CV05000_02_001",
+    "end_line_id": "1_223_CV05000_02_006",
+    "mood": "gentle",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_223_CV05000_02_007",
+    "end_line_id": "1_223_CV05000_02_009",
+    "mood": "flight",
+    "pacing_hint": "clipped"
+   }
+  ],
+  "invariants": [
+   "The doll is a precious friend to her",
+   "Madram answers only: follow and run"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_223_CV05000_02_002",
+    "resolved_subject": "the girl",
+    "addressee": "Myle",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "hopes she won't be disappointed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_223_CV05000_02_008",
+    "resolved_subject": "Madram",
+    "addressee": "Avin",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_02",
+  "summary": "Torine and Muse trade insults over Myle; Torine gushes at him, snubs Avin, gives alms.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_02_001",
+    "end_line_id": "1_002_TN05000_02_009",
+    "mood": "catfight",
+    "pacing_hint": "escalating"
+   },
+   {
+    "start_line_id": "1_002_TN05000_02_010",
+    "end_line_id": "1_002_TN05000_02_038",
+    "mood": "flirting",
+    "pacing_hint": "gushing"
+   }
+  ],
+  "invariants": [
+   "Myle is the blond one",
+   "Torine gave Myle a flower earlier and it was useful",
+   "Muse stays haughty, no rank revealed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_02_004",
+    "resolved_subject": "Muse",
+    "addressee": "Torine",
+    "register_level": "indignant roar",
+    "idiom_or_pun": "なにをぅ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_02_007",
+    "resolved_subject": "Muse",
+    "addressee": "Torine",
+    "register_level": "haughty",
+    "idiom_or_pun": "",
+    "subtext": "nearly says who she is, stops at bluster",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_02_014",
+    "resolved_subject": "Myle",
+    "addressee": "Myle",
+    "register_level": "flirt",
+    "idiom_or_pun": "お姉さん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_02_038",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "unnerved by Torine",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_03",
+  "summary": "In the tavern a small child chats about Banban, the canal and the alms box; the bartender praises the boys and treats them to a chilled drink.",
+  "tone_profile": "cosy",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_03_001",
+    "end_line_id": "1_002_TN05000_03_009",
+    "mood": "child chatter",
+    "pacing_hint": "simple"
+   },
+   {
+    "start_line_id": "1_002_TN05000_03_010",
+    "end_line_id": "1_002_TN05000_03_015",
+    "mood": "barman",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Fururu thinks the alms box is a strange box",
+   "The drinks are creamy and cold, sweet-sour"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_03_002",
+    "resolved_subject": "you two",
+    "addressee": "Avin and Myle",
+    "register_level": "baby talk",
+    "idiom_or_pun": "お兄ちゃんたち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_03_008",
+    "resolved_subject": "Fururu",
+    "addressee": "to Banban",
+    "register_level": "childish polite",
+    "idiom_or_pun": "",
+    "subtext": "she tells the doll",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_07",
+  "summary": "Myle explains why he is coming: Aimel is always on Avin's mind, and he too wants to see the world. Avin accepts. Then Avin goes to tell the Elder.",
+  "tone_profile": "sincere friendship, then comedy",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_07_001",
+    "end_line_id": "1_051_TN04001_07_019",
+    "mood": "heart to heart",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_051_TN04001_07_020",
+    "end_line_id": "1_051_TN04001_07_026",
+    "mood": "plan",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_051_TN04001_07_027",
+    "end_line_id": "1_051_TN04001_07_035",
+    "mood": "elder",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Avin is 17, Myle 18",
+   "Myle wants to see the outside world as much as help",
+   "Avin admits leaving without telling him was against the rules",
+   "Elder Roan meant to ask Avin to move into the village"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_07_001",
+    "resolved_subject": "Avin's heart",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Aimel is never out of it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_07_003",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "なおさら",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_07_016",
+    "resolved_subject": "we",
+    "addressee": "Myle",
+    "register_level": "",
+    "idiom_or_pun": "反則",
+    "subtext": "against the rules",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_07_018",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "cheer",
+    "idiom_or_pun": "そうこなくっちゃ",
+    "subtext": "now you're talking",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_07_032",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "rustic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_07_034",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "rustic",
+    "idiom_or_pun": "いでたち",
+    "subtext": "travel clothes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_04",
+  "summary": "Tavern: the bartender's shake; Muse, incognito, praises the pasta and dodges where she lives; Marty forgets and is reminded of his exam; suspicious group on the south road; alms.",
+  "tone_profile": "lively tavern chatter",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_04_001",
+    "end_line_id": "1_002_TN05000_04_016",
+    "mood": "Muse incognito",
+    "pacing_hint": "playful"
+   },
+   {
+    "start_line_id": "1_002_TN05000_04_017",
+    "end_line_id": "1_002_TN05000_04_024",
+    "mood": "Marty",
+    "pacing_hint": "joking"
+   },
+   {
+    "start_line_id": "1_002_TN05000_04_025",
+    "end_line_id": "1_002_TN05000_04_030",
+    "mood": "alms",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Muse's home has its own cook: hint only",
+   "Marty is reminded of the Minister's Exam he was trying to forget",
+   "The quarry is the capital's backbone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_04_003",
+    "resolved_subject": "Muse",
+    "addressee": "bartender",
+    "register_level": "grand",
+    "idiom_or_pun": "バーテン殿",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_04_013",
+    "resolved_subject": "Muse",
+    "addressee": "bartender",
+    "register_level": "coy",
+    "idiom_or_pun": "ひ・み・つ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_04_015",
+    "resolved_subject": "Avin",
+    "addressee": "thought",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "doubts she is mysterious",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_04_016",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "かなわない",
+    "subtext": "I can't win against you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_05",
+  "summary": "Townsfolk talk of Princess Mildine and General Diren; Muse defends the princess in third person; alms and worries about taxes and bandits.",
+  "tone_profile": "gossip with dramatic irony",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_05_001",
+    "end_line_id": "1_002_TN05000_05_011",
+    "mood": "newcomers",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_002_TN05000_05_012",
+    "end_line_id": "1_002_TN05000_05_025",
+    "mood": "princess gossip",
+    "pacing_hint": "ironic"
+   },
+   {
+    "start_line_id": "1_002_TN05000_05_026",
+    "end_line_id": "1_002_TN05000_05_034",
+    "mood": "alms",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Muse speaks of the princess as someone else and stammers at the tomboy remark",
+   "Diren put down the rebellion twenty years ago",
+   "The princess is often confined as punishment"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_05_013",
+    "resolved_subject": "the princess",
+    "addressee": "townsfolk",
+    "register_level": "casual",
+    "idiom_or_pun": "姫将軍",
+    "subtext": "princess-general",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_05_019",
+    "resolved_subject": "the princess",
+    "addressee": "Yan",
+    "register_level": "grand",
+    "idiom_or_pun": "文武両道 才色兼備",
+    "subtext": "Muse flatters herself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_05_022",
+    "resolved_subject": "Diren",
+    "addressee": "Yan",
+    "register_level": "",
+    "idiom_or_pun": "姫様のおもり",
+    "subtext": "babysitting the princess",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_08",
+  "summary": "Elder Roan forbids Avin to leave until the wanted monster Hamakages is slain; Avin chafes and goes to consult Myle.",
+  "tone_profile": "rural bluster, frustration",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_08_001",
+    "end_line_id": "1_051_TN04001_08_015",
+    "mood": "announcement",
+    "pacing_hint": "comic shock"
+   },
+   {
+    "start_line_id": "1_051_TN04001_08_016",
+    "end_line_id": "1_051_TN04001_08_037",
+    "mood": "refusal",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "1_051_TN04001_08_038",
+    "end_line_id": "1_051_TN04001_08_040",
+    "mood": "sulk",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Avin grumbles that Myle stuck him with the chore of telling the Elder",
+   "Hamakages has a bounty from the capital and has killed several",
+   "Roan does not oppose the journey itself",
+   "Remulas had asked him to look after Avin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_08_014",
+    "resolved_subject": "",
+    "addressee": "Elder",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "nested directions, cut off",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_08_015",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "old man",
+    "idiom_or_pun": "どこでも同じ",
+    "subtext": "it makes no difference where",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_08_021",
+    "resolved_subject": "narration",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "summary of telling about the sacred treasure",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_08_019",
+    "resolved_subject": "Elder",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "言い訳",
+    "subtext": "how could I face Lord Remulas",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_06",
+  "summary": "Townsfolk: a housewife praises the princess while Muse squirms and takes notes on prices; alms; Elsie, after the reveal, asks them to keep Muse's secret.",
+  "tone_profile": "domestic comedy, then discretion",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_06_001",
+    "end_line_id": "1_002_TN05000_06_012",
+    "mood": "Muse squirms",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_002_TN05000_06_013",
+    "end_line_id": "1_002_TN05000_06_017",
+    "mood": "housewife",
+    "pacing_hint": "homely"
+   },
+   {
+    "start_line_id": "1_002_TN05000_06_018",
+    "end_line_id": "1_002_TN05000_06_024",
+    "mood": "secret",
+    "pacing_hint": "hushed"
+   }
+  ],
+  "invariants": [
+   "Muse notes commoners' money sense and promises things will improve",
+   "Elsie knows Muse is the princess and asks secrecy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_06_003",
+    "resolved_subject": "my husband",
+    "addressee": "Muse",
+    "register_level": "polite",
+    "idiom_or_pun": "ウチの人",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_06_005",
+    "resolved_subject": "Muse",
+    "addressee": "Maronia",
+    "register_level": "cornered",
+    "idiom_or_pun": "",
+    "subtext": "agrees to try harder, about herself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_06_015",
+    "resolved_subject": "husband",
+    "addressee": "player",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "ask my husband and take the alms from him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_06_018",
+    "resolved_subject": "you",
+    "addressee": "Avin and Myle",
+    "register_level": "refined",
+    "idiom_or_pun": "",
+    "subtext": "you're the ones who came with Her Highness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_08",
+  "summary": "Isaac gushes about the adventurers who solved Tibri without knowing they are before him, grumbles about the army, skips and pays alms.",
+  "tone_profile": "comic irony",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_08_001",
+    "end_line_id": "1_002_TN05000_08_007",
+    "mood": "praise",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_002_TN05000_08_008",
+    "end_line_id": "1_002_TN05000_08_016",
+    "mood": "chatter",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Avin is embarrassed and ignored",
+   "The Guild is royally funded so fees are low"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_08_006",
+    "resolved_subject": "Avin",
+    "addressee": "Isaac",
+    "register_level": "",
+    "idiom_or_pun": "あのぅ",
+    "subtext": "tries to say it was us",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_09",
+  "summary": "Jack, a veteran, teases the rookies, warns against overconfidence, and leaves on a job toward Bornn; Marty was their examiner.",
+  "tone_profile": "cocky but decent",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_09_001",
+    "end_line_id": "1_002_TN05000_09_010",
+    "mood": "advice",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_002_TN05000_09_011",
+    "end_line_id": "1_002_TN05000_09_024",
+    "mood": "ribbing",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "1_002_TN05000_09_025",
+    "end_line_id": "1_002_TN05000_09_040",
+    "mood": "departure",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Jack calls them kids to test their temper",
+   "Marty says Jack alone could beat a Hamakages they took down together",
+   "Jack says he is a fledgling next to Douglas"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_09_011",
+    "resolved_subject": "",
+    "addressee": "Avin, Myle",
+    "register_level": "slang",
+    "idiom_or_pun": "ボーズ",
+    "subtext": "kids",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_09_022",
+    "resolved_subject": "we",
+    "addressee": "Jack",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "we beat",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_10",
+  "summary": "Jack in states before and after registration: needles Marty as examiner, directs the boys to the Guild, relaxes with a drink.",
+  "tone_profile": "easy jabs",
+  "beats": [],
+  "invariants": [
+   "The Guild is north from here",
+   "Marty takes it with a laugh"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_10_001",
+    "resolved_subject": "Marty",
+    "addressee": "Jack",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "this time he is also the witness for the rookies' final test",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_10_007",
+    "resolved_subject": "Avin",
+    "addressee": "Jack",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "we're here to become adventurers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_11",
+  "summary": "Alms request to a grumpy old man who turns out to be novelist Calamus, hiding from his manager; out of ideas after finishing Saphy, he perks up on hearing they are adventurers.",
+  "tone_profile": "comic set piece",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_11_001",
+    "end_line_id": "1_002_TN05000_11_019",
+    "mood": "introductions",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "1_002_TN05000_11_020",
+    "end_line_id": "1_002_TN05000_11_033",
+    "mood": "writer's woe",
+    "pacing_hint": "dramatic"
+   },
+   {
+    "start_line_id": "1_002_TN05000_11_034",
+    "end_line_id": "1_002_TN05000_11_040",
+    "mood": "spark",
+    "pacing_hint": "building"
+   }
+  ],
+  "invariants": [
+   "Calamus wrote Saphy the Swordswoman",
+   "His full name is Calamulo Calamus",
+   "Someone nearby was asking to be told of anyone who looks like a writer",
+   "Avin does not read"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_11_004",
+    "resolved_subject": "",
+    "addressee": "Calamus",
+    "register_level": "",
+    "idiom_or_pun": "お前さんたちみたいの",
+    "subtext": "quotes him back",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_11_026",
+    "resolved_subject": "someone",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "ピンポイントで無茶",
+    "subtext": "absurdly specific ask",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_11_028",
+    "resolved_subject": "Jamaney",
+    "addressee": "",
+    "register_level": "shock",
+    "idiom_or_pun": "ジャマネー",
+    "subtext": "name pun on nuisance/manager; keep name",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_12",
+  "summary": "Calamus is inspired and will model his next book on the boys, runs off; Jamaney arrives hunting him, too late.",
+  "tone_profile": "manic comedy",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_12_001",
+    "end_line_id": "1_002_TN05000_12_014",
+    "mood": "inspiration",
+    "pacing_hint": "explosive"
+   },
+   {
+    "start_line_id": "1_002_TN05000_12_015",
+    "end_line_id": "1_002_TN05000_12_024",
+    "mood": "aftermath",
+    "pacing_hint": "deflating"
+   },
+   {
+    "start_line_id": "1_002_TN05000_12_025",
+    "end_line_id": "1_002_TN05000_12_038",
+    "mood": "Jamaney",
+    "pacing_hint": "breathless"
+   }
+  ],
+  "invariants": [
+   "The inspiration lines are fixed",
+   "Calamus will meet them on the road and wants to hear their adventures",
+   "His well of words dried up the day Saphy left"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_12_005",
+    "resolved_subject": "",
+    "addressee": "himself",
+    "register_level": "literary",
+    "idiom_or_pun": "なんとなれば",
+    "subtext": "bookish filler before writing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_12_014",
+    "resolved_subject": "you",
+    "addressee": "boys",
+    "register_level": "rustic",
+    "idiom_or_pun": "ぎょうさん",
+    "subtext": "rack up lots of good adventures",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_12_029",
+    "resolved_subject": "you two",
+    "addressee": "boys",
+    "register_level": "",
+    "idiom_or_pun": "コたち",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_09",
+  "summary": "At Myle's house father and son quarrel; Avin says he has no family to worry and should go alone; the mother stops cold.",
+  "tone_profile": "family quarrel turning grave",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_09_001",
+    "end_line_id": "1_051_TN04001_09_016",
+    "mood": "quarrel",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_051_TN04001_09_017",
+    "end_line_id": "1_051_TN04001_09_026",
+    "mood": "Avin's offer",
+    "pacing_hint": "quiet, heavy"
+   }
+  ],
+  "invariants": [
+   "Myle and Avin once brought down a boar together and mother remembers eating it",
+   "Avin's claim of having no family wounds her"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_09_005",
+    "resolved_subject": "Avin",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_09_011",
+    "resolved_subject": "you two",
+    "addressee": "husband and son",
+    "register_level": "mother",
+    "idiom_or_pun": "頭をお冷やし",
+    "subtext": "cool your heads",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_09_023",
+    "resolved_subject": "",
+    "addressee": "father",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_13",
+  "summary": "Jamaney loses the trail again, takes a cheery leave; Muse and Marty react; he complains at being startled, names himself and gives alms.",
+  "tone_profile": "loud comedy",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_13_001",
+    "end_line_id": "1_002_TN05000_13_018",
+    "mood": "whirlwind",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "1_002_TN05000_13_019",
+    "end_line_id": "1_002_TN05000_13_036",
+    "mood": "introductions",
+    "pacing_hint": "bickering"
+   }
+  ],
+  "invariants": [
+   "Jamaney is flamboyant and likeable, never mocked for it",
+   "He says he is devout though he doesn't look it",
+   "Myle only guesses Bornn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_13_009",
+    "resolved_subject": "you",
+    "addressee": "boys",
+    "register_level": "flamboyant",
+    "idiom_or_pun": "あァた",
+    "subtext": "drawn-out you",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_13_021",
+    "resolved_subject": "Jamaney",
+    "addressee": "",
+    "register_level": "rude kid",
+    "idiom_or_pun": "オッサン",
+    "subtext": "startled complaint about how he talks",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_13_023",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "とお呼び",
+    "subtext": "call me Mister Jamaney",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_002_TN05000_14",
+  "summary": "Jamaney asks them to report any writer-like person, is amazed they guess Calamus, rushes after him; shop lines.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_002_TN05000_14_001",
+    "end_line_id": "1_002_TN05000_14_012",
+    "mood": "request",
+    "pacing_hint": "secretive"
+   },
+   {
+    "start_line_id": "1_002_TN05000_14_013",
+    "end_line_id": "1_002_TN05000_14_031",
+    "mood": "chase",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "1_002_TN05000_14_032",
+    "end_line_id": "1_002_TN05000_14_033",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Calamus's disappearance is a secret scandal",
+   "Calamus was seen by the warehouses and ran west"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_002_TN05000_14_006",
+    "resolved_subject": "",
+    "addressee": "Jamaney",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "a vague way to describe someone to find",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_002_TN05000_14_012",
+    "resolved_subject": "Calamus",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "ジイサン",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_051_TN04001_10",
+  "summary": "Myle's mother tells Avin he is family too and never to say otherwise; the journey waits until the monster is gone; Myle joins the party.",
+  "tone_profile": "moving, then practical",
+  "beats": [
+   {
+    "start_line_id": "1_051_TN04001_10_001",
+    "end_line_id": "1_051_TN04001_10_008",
+    "mood": "rebuke and love",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_051_TN04001_10_009",
+    "end_line_id": "1_051_TN04001_10_020",
+    "mood": "decision",
+    "pacing_hint": "homely"
+   }
+  ],
+  "invariants": [
+   "The offense was 'no family', not going alone",
+   "Father agrees; 'your uncle' is how he refers to himself",
+   "Stew and fried potatoes tonight"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_051_TN04001_10_001",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_051_TN04001_10_005",
+    "resolved_subject": "Myle's father",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "おじさんも",
+    "subtext": "refers to himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_02",
+  "summary": "Library greetings: the librarian mentions twenty thousand books, Marty asks after the Book of Life, academics give alms through the crown, directions to the Guild.",
+  "tone_profile": "quiet courtesy",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_02_001",
+    "end_line_id": "1_005_TN05210_02_012",
+    "mood": "library desk",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "1_005_TN05210_02_013",
+    "end_line_id": "1_005_TN05210_02_019",
+    "mood": "directions",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "The Book of Life is an ancient manuscript; unsorted ones are in the back where Professor Logos works",
+   "The Guild is in the central district, west of here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_02_003",
+    "resolved_subject": "you",
+    "addressee": "Marty",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_02_010",
+    "resolved_subject": "institutions",
+    "addressee": "player",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_005_TN05210_03",
+  "summary": "Lapis crams for the Minister's Exam; Marty searches for the Book of Life; she scolds him for moonlighting, and grumbles about the parish head.",
+  "tone_profile": "studious comedy",
+  "beats": [
+   {
+    "start_line_id": "1_005_TN05210_03_001",
+    "end_line_id": "1_005_TN05210_03_017",
+    "mood": "cramming",
+    "pacing_hint": "fretful"
+   },
+   {
+    "start_line_id": "1_005_TN05210_03_018",
+    "end_line_id": "1_005_TN05210_03_038",
+    "mood": "scolding",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Marty is taking the exam too and is behind",
+   "The local parish head takes bribes",
+   "Lapis has no money on her for alms this time"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_005_TN05210_03_006",
+    "resolved_subject": "Myle",
+    "addressee": "thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_03_031",
+    "resolved_subject": "Marty",
+    "addressee": "Lapis",
+    "register_level": "formal",
+    "idiom_or_pun": "肝に銘じ",
+    "subtext": "mock solemn",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_03_029",
+    "resolved_subject": "you",
+    "addressee": "Marty",
+    "register_level": "",
+    "idiom_or_pun": "ロゼには替えられない",
+    "subtext": "study time cannot be bought",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_005_TN05210_03_037",
+    "resolved_subject": "Lapis",
+    "addressee": "player",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "will add this time's share next time",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

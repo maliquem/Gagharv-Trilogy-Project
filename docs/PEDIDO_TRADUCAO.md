@@ -42,6 +42,9 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
   - Assunto pendurado no começo da frase, como no は: refazer.
   - 皆, みんな: "everyone" só quando faz falta. 一体 nunca sempre "on earth".
   - どうも, ええと, まあ, ほら, ねえ: só quando fazem falta. Riso (ふふふ, ははは, ほっほっほ): riso natural ou o tom da frase, nunca "Fufufu" nem "Hohoho".
+  - 水くさい = "You shouldn't shut me out like that", nunca "Don't be a stranger". 反則, どんな顔して, これだもんな: o que se diz em inglês na hora ("There you go again").
+- 交替, 代わる, 任せる: conferir quem rende quem e quem faz o quê; já saiu invertido.
+- Fala repetida que está em "Already translated elsewhere": mesmo inglês, salvo se a situação mudou.
 - O `confere` lista "mania de tradução": reescrever cada uma, salvo quando for mesmo a frase certa.
 
 ## Passo 3: auditoria (`passo3.json`)
