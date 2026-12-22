@@ -1,0 +1,358 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+ジュリオ	Julio	pessoa	m	c0_000_ev01_001, c0_076_np01_006	protagonista, 14 anos (rito aos 14 c0_076_np01_006; 1 ano mais novo que Chris c0_003_np_014); filho de caçador de Ragpick. Bandai "Jurio"
+クリス	Chris	pessoa	f	c0_000_ev01_004, c0_044_ev01_012	protagonista, 15 anos (adiou 1 ano por doença); filha da capela de Ragpick
+クリスチーナ	Christina	pessoa	f	c0_000_ev01_023, c0_001_ev01_012	nome completo de Chris; usado por mayor e mãe (registro formal)
+ローディ	Lodi	pessoa	m	c1_009_np_002, c1_013_np02_028	espadachim de Negar, caça a Garga; alternativa "Roddy"; usa shorts (c1_088_ev02_007)
+アルフ	Alf	pessoa	m	c1_039_ev_010, c1_053_ev01_007	companheiro nobre incógnito de Ambisch; apelido de Alfred
+アルフレッド	Alfred	pessoa	m	c1_098_ev_005	nome real de Alf; SEGREDO até c1_098_ev_005 (Morrison); anel com brasão de Ambisch c1_099_ev01_018
+モリスン	Morrison	pessoa	m	c1_053_np02_001, c1_098_ev_005	criado idoso de Alfred
+ルーレ	Roulet	pessoa	m	c1_096_np_005, c2_032_ev01_010	velho jogador de Tyuyell; nome brinca com roleta (alternativa "Roule"); ex-marinheiro c1_096_np_006; chamado Thomas em c2_016_ev_019
+バロン	Baron	pessoa	m	c2_016_ev_019, c2_031_ev02_040	chefe de governo de Chanom (大統領 / 総理大臣); é nome, não título de barão; chamado Ramon em c2_016_ev_022
+ゲルド	Gerd	pessoa	f	c1_097_np02_008	comum; a Bruxa Branca; parte do nome verdadeiro (c1_097_np02_013). Bandai "Gueld"
+白き魔女	White Witch	lenda	f	c0_044_ev01_034	comum; visitou Deane em G.971; morta há ~20 anos (c0_057_np_006)
+魔女	witches	povo	f	c0_044_ev01_005	comum; vieram de além-mar (c1_064_np02_030); magia sem encantamento (c0_044_ev01_007)
+ラップ	Rapp	pessoa	m	c0_006_ev_007, c0_014_ev_011	ancião de Ragpick, "grande mago" (ラップじいさん); ~64 anos (peregrinou há 50, c0_005_np_001)
+ハック	Huck	pessoa	m	c0_003_ev_022	tio de Chris (irmão mais novo do pai), pesquisador da Bruxa Branca, em Raguna
+シャーラ	Shara	pessoa	f	c0_002_ev_027	ladra, finge ser menestrel (吟遊詩人)
+グース	Goose	pessoa	m	c0_006_ev_003	ladrão, parceiro de Shara
+ログ	Log	pessoa	m	c0_000_ev02_019, c0_000_ev02_003	carpinteiro de Ragpick; alternativa "Rog"
+トルタ村長	Mayor Torta	pessoa	m	c0_001_ev01_012	prefeito de Ragpick; aparece também como トリタ (c0_000_np_003), ver dúvida
+トリタ村長	Mayor Torta	pessoa	m	c0_000_np_003	variante/erro de トルタ
+ペルナ夫人	Mrs. Perna	pessoa	f	c0_000_np_010	esposa do prefeito de Ragpick
+テルノ	Terno	pessoa	m	c0_000_np_014	lojista de Ragpick
+スコル	Skoll	pessoa	m	c0_000_np_025	morador de Ragpick
+チアナ	Tiana	pessoa	f	c0_000_np_026	mãe de Pick
+ピック	Pick	pessoa	m	c0_000_ev02_016	criança pequena de Ragpick; fala toda em hiragana
+キリー	Killy	pessoa	m	c0_005_ev_001	vigia do portão de Ragpick
+シノン	Shinon	pessoa	m	c0_007_np_003, c0_007_np_009	viajante de Ambisch salvo por Rapp
+シアラ	Ciara	pessoa	f	c0_007_np_010	esposa de Shinon
+エルポ	Elpo	pessoa	m	c0_007_np_011	filho de Shinon
+イーリン	Eelin	pessoa	m	c0_029_ev_001	aprendiz do santuário de Deane; gênero não provado
+ルトス	Lutos	pessoa	m	c0_044_ev02_003, c0_044_np_006	bibliotecário de Deane
+コレット	Colette	pessoa	m	c0_044_np_011	mascate; gênero duvidoso
+バシカ	Bashka	pessoa	f	c0_044_np_022	cuida dos sábios de Deane
+ホーゼ	Hose	pessoa	m	c0_044_np_025	curioso de Raguna
+アルト	Alto	pessoa	m	c0_025_ev_002	candidato a soldado
+サンク	Sank	pessoa	m	c0_025_ev_001	candidato a soldado
+モガン隊長	Captain Mogan	pessoa	m	c0_025_ev_007	recrutador de Pholthia
+ファム	Fam	pessoa	m	c0_025_ev_008	recruta rústico (オラ)
+ブルー	Blue	pessoa	m	c0_025_ev_009	migrante de Menarth
+ルドルフ	Rudolf	pessoa	m	c0_025_ev_007	rei de Pholthia (国王ルドルフ)
+レバス	Levas	pessoa	m	c0_025_ev_007	conselheiro arrogante do rei
+デュルゼル	Durzel	pessoa	m	c0_058_np_018, c2_000_ev_011	comum (verificar em ed4/ed5); mestre de armas e conselheiro de Pholthia
+シェリル	Cheryl	pessoa	f	c0_057_ev_006	jovem de Raguna que achou Julio perdido
+グリジェ	Grige	pessoa	f	c0_057_ev_014	atendente do porto de Raguna
+ヌルー	Nuru	pessoa	m	c0_057_ev_019	mestre Cand de Raguna
+リーナ	Lina	pessoa	f	c0_057_ev_024	boticária de Raguna
+ジャルテ	Jarte	pessoa	m	c0_057_ev_026	taverneiro (canja de frango)
+ボロル隊長	Captain Borol	pessoa	m	c0_057_ev_029	oficial de guarda costeira
+テトー	Tetoh	pessoa	f	c0_057_np_002	moradora de Raguna
+ガボット	Gavotte	pessoa	f	c0_057_np_004	moradora de Raguna; gênero duvidoso
+ゴメリ	Gomeri	pessoa	m	c0_057_np_005	morador de Raguna
+レーゲン	Regen	pessoa	m	c0_057_np_006	velho que lembra a Bruxa Branca
+コルバ老人	Old Korba	pessoa	m	c0_057_np_011	velho de Raguna
+ジュープ	Jupe	pessoa	f	c0_057_np_014	vizinha de Huck
+クルム	Krum	pessoa	m	c0_057_np_015	amigo de Silva e Huck
+ロジャー	Roger	pessoa	m	c0_057_np_018	recém-casado
+テス	Tess	pessoa	f	c0_057_np_019	esposa de Roger
+パッド	Pad	pessoa	m	c0_060_ev01_007	desertor
+ジョイ	Joy	pessoa	m	c0_060_ev01_008	desertor doente, noivo de Miria
+ミリア	Miria	pessoa	f	c0_060_np_014	noiva de Joy
+ダロン	Daron	pessoa	m	c0_060_ev02_001	armeiro teimoso de Raguna
+ネラ夫人	Mrs. Nera	pessoa	f	c0_060_np_001	Raguna
+カリガ町長	Mayor Kariga	pessoa	m	c0_060_np_003	prefeito de Raguna
+アネット	Annette	pessoa	f	c0_060_np_011	esposa de recruta
+レロ	Lero	pessoa	m	c0_060_np_012	criança, filho de Annette
+テナー	Tenor	pessoa	f	c0_058_np_004	mulher da taverna
+タンブル	Tumble	pessoa	m	c0_058_np_010	passageiro idoso
+キリル	Kirill	pessoa	f	c0_058_np_011	menina
+ゴッチ	Gotch	pessoa	m	c0_061_ev01_027	cobrador de dívidas
+ボスレイ	Bosley	pessoa	m	c0_065_ev_002, c0_065_ev_010	marinheiro do Hawk's Talon
+ジルバ船長	Captain Silva	pessoa	m	c0_057_ev_015	capitão do Hawk's Talon; alternativa "Zilba"
+トンジャ	Tonja	pessoa	m	c0_065_ev_032	marinheiro
+ガートン	Garton	pessoa	m	c0_065_ev_033	marinheiro cantor
+ブルト	Bruto	pessoa	m	c0_066_np01_011, c0_067_ev01_006	marinheiro forte
+コック長	head cook	titulo	m	c0_065_np_002	cozinheiro do navio, sem nome
+ヘストン	Heston	pessoa	m	c0_070_ev01_022, c0_072_ev01_009	falso rico; ladrão A-14 (revelado c0_071_np01_038 / c0_072)
+サメ	shark	criatura	-	c0_065_ev_008	comum não; só em piada
+ジム	Jim	pessoa	m	c0_107_ev_009	marinheiro no porto
+トバイ	Tobai	pessoa	m	c0_089_ev_001	pescador de Arude, fala rústica
+ミゲルじいさん	Old Miguel	pessoa	m	c0_126_np01_024, c0_127_ev01_014	pai de Tobai
+ミラ	Mira	pessoa	f	c0_126_np01_022	esposa de Tobai
+マーシャ	Marsha	pessoa	f	c0_101_ev01_001	fiscal de imigração de Neeri
+ネウロ	Neuro	pessoa	m	c0_101_ev01_015	taverneiro de Neeri
+カリオ	Cario	pessoa	m	c0_101_ev01_023	armeiro de Neeri
+ナデル	Nadel	pessoa	m	c0_101_ev01_035	Neeri
+ガンチョ	Gancho	pessoa	m	c0_101_ev01_036	Neeri
+トレダ	Treda	pessoa	m	c0_101_ev01_037	mascate de carne seca
+カイ	Kai	pessoa	m	c0_101_ev02_001	menino de Neeri
+ダンテル	Dantel	pessoa	m	c0_101_np_002	Neeri
+ボレ	Bolet	pessoa	m	c0_101_np_004	Neeri
+ジーン	Jean	pessoa	m	c0_101_np_005	bêbado prestativo
+バルー	Balu	pessoa	m	c0_101_np_007	Neeri
+ラナ	Lana	pessoa	f	c0_101_np_008	Neeri
+スレッド	Thred	pessoa	m	c0_101_np_009	Neeri
+ラスパ町長	Mayor Raspa	pessoa	m	c0_101_np_011	prefeito de Neeri
+ピニカ夫人	Mrs. Pinika	pessoa	f	c0_101_np_016	Neeri
+ヘム	Hem	pessoa	m	c0_101_np_020	Neeri
+スミラ	Sumira	pessoa	f	c0_101_np_031	Neeri
+キルマ	Kilma	pessoa	f	c0_102_ev_002	Neeri
+イール	Eel	pessoa	m	c0_001_ev01_017, c0_102_np_004	pescador de Neeri
+ルーナ	Luna	pessoa	f	c0_102_np_007	mãe/vizinha de Kai
+カップ	Cup	pessoa	m	c0_103_ev_033	estalajadeiro
+サジ	Saji	pessoa	m	c0_103_np01_032	filho do estalajadeiro
+ソナ	Sona	pessoa	f	c0_103_np01_035	Neeri
+ベロネ	Verone	pessoa	m	c0_126_ev_001	armeiro de Arude
+ミサ	Misa	pessoa	f	c0_126_ev_012	mestra Cand de Arude
+ユッタ	Yutta	pessoa	m	c0_126_ev_017	pescador
+デンタ	Denta	pessoa	m	c0_126_ev_019	estalajadeiro
+ミンケ	Minke	pessoa	f	c0_126_np01_001	menina de Arude
+ロス	Ross	pessoa	m	c0_127_ev01_002	menino de Arude
+ライマ	Raima	pessoa	f	c0_126_np01_024	idosa de Arude
+ナダル村長	Mayor Nadal	pessoa	m	c0_126_np02_001	chefe de Arude
+ベル夫人	Mrs. Bell	pessoa	f	c0_126_np02_020	Arude
+パロ	Palo	pessoa	m	c0_126_np02_022	guarda do armazém
+ラバ	Raba	pessoa	m	c0_126_np02_026	pescador que plantou trigo
+サリナ	Sarina	pessoa	f	c0_126_np02_030	Arude
+ハボン	Havon	pessoa	m	c0_126_np02_033	viajante de Tituta
+リック	Rick	pessoa	m	c0_126_np02_037	pescador
+ポルベ	Polbe	pessoa	m	c0_127_np02_010	mascate/lojista
+ニック	Nick	pessoa	m	c1_009_np_002	Tegura
+インタ	Inta	pessoa	m	c1_001_ev_001	menino de Tegura; alternativa "Inter"
+エメナ	Emena	pessoa	f	c1_001_ev_006	mãe de Inta, sai da ilha
+リム	Rim	pessoa	m	c1_009_ev01_024, c1_001_ev_001	amigo de Inta
+ビアノ	Bianor	pessoa	m	c1_001_ev_004	guarda do armazém de Negar; alternativa "Viano"
+ジェシカ	Jessica	pessoa	f	c1_013_np01_001	estalajadeira de Tegura
+キテロ	Kitero	pessoa	m	c1_013_np01_004	Tegura
+ケビンじいさん	Old Kevin	pessoa	m	c1_013_np02_001	avô de Lodi, faz joias
+パイル	Pyle	pessoa	m	c1_013_np03_032	Tegura
+モール	Maul	pessoa	f	c1_013_np03_035	mestra da capela de Tegura
+ジャック	Jack	pessoa	m	c1_013_np04_001	armeiro
+コイル	Coil	pessoa	m	c1_013_np04_012	lojista
+エレック村長	Mayor Elek	pessoa	m	c1_015_np_019	chefe de Tegura
+スカラ夫人	Mrs. Scala	pessoa	f	c1_015_np_028	Tegura
+パステ	Paste	pessoa	m	c1_019_ev01_022	velho peregrino
+ホフカ	Hofka	pessoa	f	c1_019_np_004	fiel; gênero duvidoso
+ベン	Ben	pessoa	m	c1_023_np_001	mineiro (ベンおじさん, ベンちゃん)
+モック	Mock	pessoa	m	c1_023_np_019	mineiro
+ロブ	Rob	pessoa	m	c1_027_ev_001	mineiro brincalhão
+ザイル	Zeil	pessoa	m	c1_027_np_001	mineiro
+テッド	Ted	pessoa	m	c1_029_ev_001	mineiro
+アイル	Ail	pessoa	m	c1_029_ev_002	mineiro
+ボリー	Bolly	pessoa	m	c1_029_ev_003	mineiro
+シラフ	Siraf	pessoa	m	c1_029_np_001	mineiro
+ロベット	Lobet	pessoa	m	c1_041_np_001	mascate
+エッグ	Egg	pessoa	m	c1_045_ev01_001	refugiado guia
+ユウミ	Yumi	pessoa	f	c1_045_ev01_002	neta de Dorito
+グレド	Gredo	pessoa	m	c1_045_ev01_004	irmão de Yumi
+ジンガ	Jinga	pessoa	m	c1_045_ev01_003	idoso refugiado
+タロス	Talos	pessoa	m	c1_045_ev01_016	vigia
+マタリ	Matari	pessoa	m	c1_045_ev01_018	vigia
+パブル	Pablo	pessoa	m	c1_053_ev01_016, c1_053_ev01_012	taverneiro de Tituta
+モズク	Mozuk	pessoa	m	c1_053_ev01_027	armeiro de Tituta
+ゴロガ	Goroga	pessoa	m	c1_053_ev02_001	lojista
+ポゴリ村長	Mayor Pogoli	pessoa	m	c1_053_np01_001	chefe de Tituta
+カンナ夫人	Mrs. Canna	pessoa	f	c1_053_np01_011	esposa de Pogoli
+ドリム	Dorim	pessoa	f	c1_053_np02_021	Tituta; gênero duvidoso
+ヒバナ	Hibana	pessoa	m	c1_053_np02_025	Tituta
+トビー	Toby	pessoa	m	c1_053_np02_032	menino
+ナムル	Namul	pessoa	m	c1_060_ev_001	acompanhante de Dorito
+ドリト老人	Old Dorito	pessoa	m	c1_060_ev_003	refugiado de Nelva; alternativa "Dolit"
+アトレイ	Atley	pessoa	m	c1_064_ev_012	armeiro de Nelva
+ジュリア	Julia	pessoa	f	c1_064_ev_023	lojista de Nelva
+リント	Lint	pessoa	m	c1_064_ev_033	mestre da capela de Nelva
+バンデ	Bande	pessoa	m	c1_064_np01_003	Nelva
+スージー	Susie	pessoa	f	c1_064_np01_012	Nelva
+ジロル	Girol	pessoa	m	c1_064_np01_014	criança
+ラバド	Rabad	pessoa	m	c1_064_np01_017	Nelva
+リル夫人	Mrs. Lil	pessoa	f	c1_064_np01_019	Nelva
+ウラブ	Urab	pessoa	m	c1_064_np01_021	velho que ouviu a profecia
+オリビア	Olivia	pessoa	f	c1_064_np01_023	menina do encantamento
+サリバ夫人	Mrs. Saliba	pessoa	f	c1_064_np01_030	Nelva
+ゴダル	Godard	pessoa	m	c1_064_np01_032	Nelva
+モニト	Monit	pessoa	m	c1_064_np01_035	Nelva
+カッロ	Carlo	pessoa	m	c1_064_np01_037	criança
+メイビー	Maybe	pessoa	f	c1_064_np01_038	criança; alternativa "Mabie"
+テール	Tail	pessoa	m	c1_064_np02_001	Nelva
+ノバ婆さん	Granny Nova	pessoa	f	c1_064_np02_002	Nelva
+ネイプル	Naple	pessoa	f	c1_064_np02_005	Nelva
+カピ	Capi	pessoa	m	c1_064_np02_006	Nelva
+ガラド	Garad	pessoa	m	c1_066_ev_006	mestre Cand de Nelva
+ダンク隊長	Captain Dunk	pessoa	m	c1_066_ev_002	exército de Nelva
+ビル	Bill	pessoa	m	c1_066_np_001	Nelva
+マノン婆さん	Granny Manon	pessoa	f	c1_066_np_003	Nelva
+ペネ	Pene	pessoa	f	c1_066_np_021	filha do estalajadeiro
+バジル	Basil	pessoa	m	c1_066_np_027	estalajadeiro
+シメラ夫人	Mrs. Shimera	pessoa	f	c1_066_np_031	Nelva
+バド	Bud	pessoa	m	c1_066_np_032	Nelva
+コル	Kol	pessoa	m	c1_066_np_034	Nelva
+ウガナ老人	Old Ugana	pessoa	m	c1_068_np_001	guarda a profecia de Nelva
+ポルカ	Polka	pessoa	m	c1_078_np_001	mascate
+トルー	Torue	pessoa	m	c1_096_ev_005	armeiro idoso de Tyuyell
+エルサ	Elsa	pessoa	f	c1_096_ev_016	lojista de Tyuyell
+エポ	Epo	pessoa	m	c1_096_np_005	criança vizinha de Roulet
+レッド	Red	pessoa	m	c1_096_np_005	neto de Roulet, guarda da fronteira (ジュリオ chama de "息子" em c2_029_np_005: erro)
+パーシア	Persia	pessoa	f	c1_096_np_007	Tyuyell
+サントス	Santos	pessoa	m	c1_096_np_007	pescador que viu a Garga
+シオン	Shion	pessoa	f	c1_096_np_012	Tyuyell; gênero duvidoso
+カリス	Kalis	pessoa	m	c1_096_np_014	Tyuyell
+オネス	Ones	pessoa	m	c1_096_np_016	Tyuyell
+アポカ	Apoka	pessoa	m	c1_096_np_023	velho amigo de Jene
+ホリー	Holly	pessoa	f	c1_096_np_026	estalajadeira de Tyuyell
+ラトレ	Latre	pessoa	m	c1_097_ev01_004	capitão da guarda de Nordic
+ジェネ婆さん	Granny Gene	pessoa	f	c1_097_np01_016, c1_097_np02_001	hospedou Gerd em Bolt
+ノルディック	Nordic	pessoa	m	c0_101_np_014	rei de Menarth
+コーディック	Cordic	criatura	-	c1_088_ev01_006	monstro que rouba a bagagem de Lodi
+ビブル	Bible	pessoa	m	c1_110_np01_001	pescador; grafar "Vibble" (evitar "Bible")
+エルノ	Elno	pessoa	m	c1_110_np01_004	pescador
+ソティス	Sothis	pessoa	f	c1_110_np01_007	atendente do porto de Tyuyell
+ジョゼフ	Joseph	pessoa	m	c1_110_np02_001	cronista de viagens; promete livro sobre a Bruxa Branca
+ウッディ	Woody	pessoa	m	c2_002_ev01_003	lenhador, chá de ervas
+ムトン	Mouton	pessoa	m	c2_004_ev_001	pastor
+サチ	Sachi	criatura	f	c2_004_ev_005, c2_004_ev_009	ovelha
+アンジー	Angie	pessoa	f	c2_016_ev_003	criança de Dartu
+サニー	Sunny	pessoa	f	c2_024_np01_001	Dice
+ガスパ	Gaspa	pessoa	m	c2_024_np01_004	Dice
+ブルーメ	Blume	pessoa	m	c2_024_np01_008	apostador
+セレブ	Celeb	pessoa	m	c2_024_np01_012	Dice
+マイザー	Miser	pessoa	m	c2_024_np01_017	Dice
+バエット	Baet	pessoa	m	c2_024_np01_019	viajante de Udor
+モッレ	Molle	pessoa	f	c2_024_np01_021	Dice
+ミリス	Milis	pessoa	f	c2_024_np01_023	Dice
+グラーク	Glark	pessoa	m	c2_024_np01_025	apostador indeciso
+アーデル	Adel	pessoa	m	c2_024_np01_037	Dice
+カミル	Camil	pessoa	m	c2_024_np02_001	quer os manuais de esgrima
+トラン	Tran	pessoa	m	c2_024_ev01_020	lojista de Dice
+マルキ	Marquis	pessoa	m	c2_024_ev02_001	armeiro; "Marki" se confundir com título
+オステン	Osten	pessoa	m	c2_025_ev_001	mestre Cand de Dice
+グレイス	Grace	pessoa	f	c2_025_ev_006	capela de Dice
+マニー	Manny	pessoa	f	c2_025_ev_011	câmbio do cassino
+シャンス	Chance	pessoa	m	c2_025_ev_032	Dice
+レント	Lent	pessoa	m	c2_025_np01_001	Dice
+デューク	Duke	pessoa	m	c2_025_np01_003	Dice
+ジョゴル	Jogol	pessoa	m	c2_025_np01_004	Dice
+フガト	Fugato	pessoa	m	c2_025_np01_006	Dice
+リッチ	Rich	pessoa	m	c0_003_np_012, c2_025_np01_007	Dice
+ロテリー	Lottery	pessoa	f	c2_025_np01_010	Dice
+ティップ	Tip	pessoa	m	c2_025_np01_012	funcionário do cassino
+オヌール	Honneur	pessoa	f	c2_025_np01_017	Dice
+レミオ	Remio	pessoa	m	c2_025_np01_020	Dice
+クラタン	Kratan	pessoa	m	c2_025_np01_023	jogador "do país do oeste"
+ポラレ	Polare	pessoa	f	c2_025_np01_026	estalajadeira de Dice
+グレマ	Grema	pessoa	m	c2_025_np01_036	Dice
+キディ	Kitty	pessoa	f	c2_025_np01_038	crupiê; alternativa "Kiddy"
+ガゼナル	Gazenal	pessoa	m	c2_025_np01_039	Dice
+リバレ	Ribale	pessoa	m	c2_025_np01_014, c2_028_np_007	gerente do cassino
+マイアー	Meyer	pessoa	m	c2_028_np_028, c2_029_ev01_003	trapaceiro; escrito também マイヤー
+グランツ	Glanz	pessoa	m	c2_028_np_030	Dice
+チゼル	Chisel	pessoa	f	c2_031_ev01_005	menina de Dartu
+トニカ	Tonica	pessoa	m	c2_031_ev01_009	menino de Dartu
+トバック	Tobac	pessoa	m	c2_032_ev01_024	mordomo de Baron
+シューベル	Schubel	pessoa	m	c2_032_np_012	criado de Baron
+セラン	Seran	pessoa	f	c2_032_np_015	criada
+ミラー	Miller	pessoa	m	c2_032_np_019	criado
+ディベル	Dibel	pessoa	m	c2_032_np_030	criado
+トロバ	Troba	pessoa	m	c2_016_ev_005	menestrel da kithara (de "trovador")
+パピー	Pappy	pessoa	m	c2_040_ev_004	menino de Dartu, neto de Clova
+クロワばあさん	Granny Croix	pessoa	f	c2_040_np02_001, c2_027_ev01_036	conheceu Gerd
+ナップ村長	Mayor Nap	pessoa	m	c2_047_ev_001	"prefeito soneca" (昼寝村長) de Dartu
+シトラ	Citra	pessoa	m	c2_047_np_001	velho dos trocadilhos (じいさん)
+プレイン	Plain	pessoa	m	c2_047_np_003	Dartu
+リグレ	Rigret	pessoa	f	c2_047_np_020	velha de Dartu
+バスレ	Basle	pessoa	m	c2_047_np_022	Dartu
+ジェンヌ	Jeanne	pessoa	f	c2_048_ev02_014	Dartu
+ポリシェ	Polish	pessoa	f	c2_048_ev02_017	Dartu
+キャプテン・トーマス	Captain Thomas	lenda	m	c0_044_ev02_006	herói de livro infantil (ver c2_016_ev_019); também título
+海賊王ラモン	Ramon the Pirate King	lenda	m	c0_044_ev02_006	antagonista do livro; ver c2_016_ev_022
+女剣士サフィー	Saphy the Swordswoman	obra	f	c0_057_ev_031	romance em 9 volumes
+サフィー	Saphy	lenda	f	c0_057_ev_031	heroína do romance; nome de safira
+ブラッド	Brad	lenda	m	c0_057_ev_035	espadachim de Valhalla no romance
+バルハラ	Valhalla	lugar	-	c0_057_ev_035	no romance
+大魔道師オルテガ	Archmage Ortega	lenda	m	c1_110_np02_010	comum; ~50 anos atrás; 1o sumo sacerdote de Oldos; pode estar vivo
+妖術使いゲッペウス	Geppeus the Sorcerer	lenda	m	c1_110_np02_020	comum; "Goeppeus" possível
+大聖堂	Great Cathedral	lugar	-	c1_110_np02_020	em Oldos
+大神官	High Priest	titulo	-	c1_110_np02_026, c1_110_np02_027	
+セイレーン	Siren	lenda	f	c0_066_np01_017	superstição do mar
+海獣ガルガ	Garga the sea beast	criatura	-	c0_067_ev01_009	comum (verificar); alternativa "Galga"
+ガルガ	Garga	criatura	-	c0_067_ev01_009	
+魔獣	monsters	criatura	-	c0_000_np_025	comum; termo fixo (alternativa "beasts")
+大ネズミ	giant rat	criatura	-	c0_071_np02_018, c0_084_ev02_003	
+ガガーブ	Gagharv	lugar	-	c0_044_ev01_034	comum; no texto só no calendário
+ガガーブ暦	Gagharv calendar (G.C.)	titulo	-	c0_044_ev01_034	comum
+ティラスイール	Tirasweel	lugar	-	c0_001_ev01_017	comum; continente (ティラスイール地方)
+フォルティア	Pholthia	lugar	-	c0_001_ev01_024	reino; forma legível "Fortia"
+メナート	Menarth	lugar	-	c0_001_np_007	reino; "Menart"
+アンビッシュ	Ambisch	lugar	-	c0_014_ev_004	reino
+チャノム	Chanom	lugar	-	c0_075_np_021	país rico/cassino
+ウドル	Udor	lugar	-	c2_016_ev_028, c2_016_ev_024	país
+ラグピック	Ragpick	lugar	-	c0_001_ev01_018	vila natal; "Ragpick" soa trapeiro, considerar "Ragpic"
+ディーネ	Deane	lugar	-	c0_001_ev01_020	santuário da água
+テグラ	Tegura	lugar	-	c0_044_ev01_019	santuário da terra e vila em Negar; forma legível "Tegra"
+イグニス	Ignis	lugar	-	c0_044_ev01_038	santuário do fogo; mapa "Igunis" é romaji duro
+シフール	Shifool	lugar	-	c0_044_ev01_038	santuário do vento; "Shifool" soa "fool", sugerir "Sifur"
+オルドス	Oldos	lugar	-	c0_001_ev01_020	comum; santuário do céu, meta
+ラグーナ	Laguna	lugar	-	c0_000_ev01_006	porto; mapa "Raguna"
+ルデラ	Rudera	lugar	-	c0_014_ev_024	cidade do portão de fronteira (ルデラの境門)
+ルード	Ludo	lugar	-	c0_025_ev_007	capital de Pholthia; mapa "Roudo"; inglês "Rude" não serve
+ドルフェス	Dolphes	lugar	-	c0_230_ev_013	mapa "Dorufes"
+ニーリ	Neeri	lugar	-	c0_001_ev01_024	porto de Menarth
+アルデ	Arude	lugar	-	c0_101_np_016	porto de pesca; forma legível "Alde"
+ネガル島	Negar Island	lugar	-	c0_044_ev01_020	
+チッタ	Tituta	lugar	-	c0_103_np01_019, c0_101_np_019	"vila dos lírios-do-vale"; forma legível "Chitta"
+ネルバ	Nelva	lugar	-	c0_070_ev02_010, c0_101_np_010	capital de Menarth
+テュエール	Tyuyell	lugar	-	c1_053_np02_013	porto; forma legível "Tuel"
+ロップ島	Rotphe Island	lugar	-	c1_053_np01_026	forma legível "Ropp"
+ボルト	Bolt	lugar	-	c1_053_np01_026	porto de Ambisch
+アンデラ城	Amdera Castle	lugar	-	c1_019_ev01_012	forma "Andela"
+大蛇の舌	the Serpent's Tongue	lugar	-	c1_019_ev01_012	
+ダイス	Dice	lugar	-	c0_075_np_022	cidade-cassino
+ダーツ	Darts	lugar	-	c2_016_ev_007	favela vizinha; mapa "Dartu" (par com Dice: usar Darts)
+スラム	the slums	lugar	-	c2_024_np01_006, c2_025_ev_033	apelido de Darts
+水晶湖	Crystal Lake	lugar	-	c0_003_np_006	
+西の原	West Field	lugar	-	c0_000_ev01_012	
+緑の高原	Green Highlands	lugar	-	c0_005_np_003	
+王都街道	Royal Road	lugar	-	c0_014_ev_024	
+双竜谷の関所	Twin Dragon Valley Checkpoint	lugar	-	c1_080_ev_001	
+三都橋	Three Cities Bridge	lugar	-	c2_016_ev_028, c2_016_ev_024	
+潮さいの道	Surfsound Road	lugar	-	c0_109_np_023	
+エメラルド海	Emerald Sea	lugar	-	c0_044_ev02_006	do livro
+トパーズの海	Topaz Sea	lugar	-	c1_078_ev_014	
+グレイデス暗礁海域	Glades Reef	lugar	-	c0_068_ev_004	
+パナン海流	Panan Current	lugar	-	c0_068_ev_002	
+シャリネ	Shrine	titulo	-	c0_001_ev01_017	comum; termo próprio ("Sharine"/"Shrine"), decidir na série
+魔法の鏡	magic mirror	item	-	c0_000_np_012, c0_001_ev01_017	comum
+銀の短剣	silver dagger	item	-	c0_001_ev01_027	insígnia do peregrino
+巡礼の旅	pilgrimage	titulo	-	c0_000_ev01_001	rito de maioridade
+賢者	sage	titulo	-	c0_001_ev01_020, c0_044_ev01_002	
+チャッペル	Chappel	organizacao	-	c0_003_ev_020	comum; igreja e escola de magia de cura; decidir "Chapel"
+カンド	Cand	organizacao	-	c0_058_np_015, c0_057_ev_019	comum; escola de magia ofensiva; mesma origem da Chappel (c0_058_np_015)
+ピア	pia	moeda	-	c0_000_np_020	comum (verificar)
+ゴア	goa	moeda	-	c0_000_np_020	unidade de valor da lapica
+ラピカ	lapica	moeda	-	c0_003_np_011	minério deixado por monstros
+ミロ	milo	titulo	-	c0_016_ev_001	unidade de distância
+鷹の爪号	the Hawk's Talon	navio	-	c0_057_ev_015	comum (verificar)
+タラッタ号	the Thalatta	navio	-	c0_089_ev_007	barco de Tobai, "mar" no dialeto
+プラネトス号	the Planetes	navio	-	c0_091_ev_014	do livro; "pássaro migratório branco"
+キャプテン・トーマスの大航海	Captain Thomas's Great Voyage	obra	-	c0_091_ev_011	
+海賊王ラモンの隠し財宝	The Hidden Treasure of Pirate King Ramon	obra	-	c1_019_ev02_007	
+魔女の巡礼	The Witches' Pilgrimage	obra	-	c0_044_ev01_033	
+各地のシャリネ	Shrines of the Lands	obra	-	c0_044_ev01_037	
+マイ・ダイアリー	My Diary	obra	-	c0_044_ev02_002	
+航海日誌	ship's log	obra	-	c0_066_ev_009	
+剣士教本	Swordsman's Primer	obra	-	c2_024_np02_002	3 volumes
+それ見よ、我が元気！	Behold My Vigor!	obra	-	c2_048_ev02_023	canção de Troba
+キタラ	kithara	item	-	c2_039_ev_006	instrumento
+真紅の炎	Crimson Flame	item	-	c1_013_np02_003	gema de pérola/turfa; explode se grande demais
+泥炭	peat	item	-	c0_065_np_005	
+ホワイトストーン	White Stone	item	-	c0_103_np02_020	
+レンズ豆	lentils	item	-	c2_016_ev_027	
+樫の杖	oak staff	item	-	c0_007_ev_019	
+ハーブ茶	herbal tea	item	-	c2_002_ev01_004	
+プハーブ茶	Ahhh-bal tea	item	-	c2_002_ev02_006	trocadilho プハー+ハーブ; recriar
+ジャックローズ	Jack Rose	item	-	c2_024_ev01_014	vinho/bebida da festa de Ragpick
+ブリオッシュ	brioche	item	-	c2_024_ev01_013	doce da festa
+巻き卵	rolled omelet	item	-	c1_053_ev01_016, c1_053_ev01_012	doce, especialidade de Tituta
+感謝祭	Thanksgiving Festival	titulo	-	c2_024_ev01_012	festa anual de Ragpick
+王宮舞踊団	Royal Dance Troupe	organizacao	-	c2_047_ev_023	
+ジュリクリ	JuliChris	titulo	-	c0_109_np_002	apelido da dupla dado por Bosley
+精霊	spirits	povo	-	c1_064_np01_025	comum (verificar); invocados no encantamento ensinado por uma bruxa

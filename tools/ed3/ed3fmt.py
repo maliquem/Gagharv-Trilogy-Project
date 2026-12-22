@@ -442,8 +442,8 @@ def units(b, kind):
                 who = CAST[i.args[0][2]]
             elif i.op == 0x15:
                 who = to_text(i.args[0][2])[0]
-            elif i.op in (0x10, 0x1F, 0x20, 0x54):
-                who = ""
+            elif i.op in (0x10, 0x1F, 0x20, 0x54) or i.op == 0x0F and any(c == 0x14 for _, c, _ in split_codes(i.args[0][2])):
+                who = ""   # janela nova ou narração: ninguém fala, até o próximo comando de nome
             if i.op == 0x01:
                 c = show(i.args[0][2])
                 nexts = [(i.args[1][2], who, cond + (f"!{c}",)), (i.end, who, cond + (c,))]
@@ -462,10 +462,11 @@ def units(b, kind):
             if k == "t" and i.op == 0x0F:
                 kata = False
                 a = 0
+                tale = next((p for p, c, _ in split_codes(v) if c == 0x14), len(v) + 1)
                 for p, c, _ in [*split_codes(v), (len(v), 2, b"")]:
                     if c in WAIT:
                         t, kata = to_text(v[a:p], kata)
-                        add(s + a, s + p, "fala", i.op, who, name, cond, t)
+                        add(s + a, s + p, "fala", i.op, who if p < tale else "", name, cond, t)
                         a = p + 1
             elif k == "t":
                 add(s, s + len(v), "nome", i.op, "", name, cond)

@@ -7,6 +7,7 @@ import re
 import shutil
 import struct
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -149,10 +150,7 @@ def long_text(i, x, m):
     return "".join(keep) + body[:n]
 
 
-def check():
-    base = F.ROOT / "work" / "tmp" / "ed3"
-    scenes, manifest = X.extract()
-    lines = {x["id"]: x for s in scenes.values() for x in s}
+def check_same(lines, base):
     names = [*(f"ED3_DT{k:02}.DAT" for k in range(22)), "Ed3_win.exe"]
     # a) sem mudança: arquivos iguais; e o caminho que regrava também devolve os mesmos bytes
     insert({i: x["source"] for i, x in lines.items()}, base / "igual")
@@ -170,7 +168,11 @@ def check():
                 scripts += 1
                 assert F.rebuild(b, kind, {u.start: (u.end, u.raw) for u in F.units(b, kind)}) == b, (k, n)
     print(f"a) {len(names)} arquivos iguais byte a byte; {scripts} roteiros regravados iguais")
+
+
+def check_long(lines, manifest, base):
     # b) texto longo em tudo: relê igual, comandos e alvos iguais
+    read = lru_cache(None)(F.lbdat.read)
     new = {i: long_text(i, x, manifest[i]) for i, x in lines.items()}
     insert(new, base / "longo")
     got = {}
@@ -197,7 +199,7 @@ def check():
             continue
         assert sorted(t for _, t in ts) == sorted(got[file, n]), (file, n)
         k = int(file[6:8])
-        old, now = (F.lbdat.unpack(F.lbdat.read(p / file)[n])[0] for p in (F.GAME, base / "longo"))
+        old, now = (F.lbdat.unpack(read(p / file)[n])[0] for p in (F.GAME, base / "longo"))
         kind = F.kind_of(old, k << 12 | n)
         assert [t for _, t in sorted(ts)] == [u.text for u in F.units(now, kind)], (file, n)
         a, b = shape(old, kind), shape(now, kind)
@@ -207,9 +209,19 @@ def check():
     print(f"b) {len(new)} textos longos relidos iguais, {len(want) - 1} roteiros com os mesmos comandos e alvos; maior: {biggest} bytes")
 
 
+def check(parts):
+    base = F.ROOT / "work" / "tmp" / "ed3"
+    scenes, manifest = X.extract()
+    lines = {x["id"]: x for s in scenes.values() for x in s}
+    if "a" in parts:
+        check_same(lines, base)
+    if "b" in parts:
+        check_long(lines, manifest, base)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--check"]:
-        check()
+    if sys.argv[1:2] == ["--check"]:   # "--check a" e "--check b" podem rodar ao mesmo tempo
+        check(sys.argv[2:] or "ab")
     elif len(sys.argv) == 3:
         src = Path(sys.argv[1])
         texts = {}
