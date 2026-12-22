@@ -1,0 +1,35 @@
+arquivo	entrada	texto japonês	onde aparece
+ED3_DT00.DAT	0093+0099+0100	ラグーナ / ディーネ / ニーリ / アルデ / テグラ / ラグピック	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT01.DAT	0105+0108+0109	テグラ / チッタ / ネルバ島 / テュエール / ロップ島	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT02.DAT	0105+0106+0107	ダイス / ダーツ / ボルト	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT03.DAT	0100+0101+0102	ボルト / イグニス / アンデラ	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT04.DAT	0119+0120+0121	トネリコ / シフール / ハイゼン / リズの家 / オルドス	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT05.DAT	0113+0114+0115	ハイゼン / リズの家 / オルドス / ホルク	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT06.DAT	0102+0103+0104	ギドネル / バラカ	mapa em pergaminho do capítulo; nomes desenhados nas peças do mapa (entradas: mapa+peças+combinações)
+ED3_DT13.DAT	0212	この物語は、/ガガーブの先に世界はなく、/大蛇の背骨の果てにも世界はないと信じられていた時代の/最後の物語である。	abertura, narração que aparece e some (quadros 206–274, paleta 5); PNG do quadro mais nítido
+ED3_DT13.DAT	0224	その頃、/この地方はティラスイールと呼ばれ、/フォルティア、メナート、チャノム、アンビッシュ、ウドル、/オルドス、フュエンテ、ギドナという、/８つの国があった。	abertura, narração que aparece e some (quadros 206–274, paleta 5); PNG do quadro mais nítido
+ED3_DT13.DAT	0236	いくつかの国は/問題の種を抱えていたが、/人々は各々の地で、ささやかな繁栄を築き、/日々の生活に勤しんでいた。	abertura, narração que aparece e some (quadros 206–274, paleta 5); PNG do quadro mais nítido
+ED3_DT13.DAT	0248	神話、英雄伝、寓話……。/人々の暮らしがあれば、/時代の裏に霞みそうな伝承もいくつかある。	abertura, narração que aparece e some (quadros 206–274, paleta 5); PNG do quadro mais nítido
+ED3_DT13.DAT	0260	20年前に諸国を巡礼したと伝えられる/白き魔女の物語も、/そんな伝承のひとつだった。	abertura, narração que aparece e some (quadros 206–274, paleta 5); PNG do quadro mais nítido
+ED3_DT13.DAT	0276–0324	英雄伝説Ⅲ (0290: The Legend of Heroes Ⅲ, já em inglês)	abertura, logotipo que se transforma (paletas 7 e 8); PNG 0290 e 0310
+ED3_DT13.DAT	0325–0355	白き魔女	abertura, logotipo (paleta 8); PNG 0355
+ED3_DT13.DAT	0487	わずかに紫がかった銀色の髪は、/月夜でも、/朝日に映えるススキの穂のように/美しく輝き、青みを帯びた瞳は泉よりも/澄んでいたという。//雪の夜、月の夜、風の夜、/昼夜を問わずして/ともしびをつむぐような巡礼の旅は/人知れず続いた。//気がつくと町には彼女がいた。/見た目には/ただの娘にしか見えなかった……。//もの静かで、/いつも淋しげな表情をした娘は/町から町へと旅を続け、/通り過ぎた町に/さまざまな言葉を残した。//彼女は人々に明日への警鐘を説いた。/進むべき道。/心掛けるべき、いくつかの事柄。//災いの波が、さざ波のうちに。/危惧が脅威へと変わる前に……。//それが自分の使命であるかのように/彼女は巡礼の旅を続けた。	abertura, texto que rola, 256×960 (paleta 10)
+ED3_DT13.DAT	0564	娘は未来を知る力を持っていた。/彼女は生まれついての魔女だった。//良い予言が当たれば人々は彼女を賛美し/悪い予言が当たれば/魔女の呪いとののしった。//白き魔女。/いつの頃からか、/人々は彼女のことをそう呼んだ。//それは今から20年ほど昔……。/まだ世界にはカンドもチャッペルもなく/魔法があまり/知られていない時代のことだった。//魔女が畏怖と恐怖の存在であった頃の/ことである。//やがて、/白き魔女は人々の前から姿を消した。/今では消息を知る者もなく、/ただ、言い伝えのひとつとして/語られるに過ぎない。//昔、白き魔女と呼ばれる娘が/ティラスイールを旅した。//様々な言葉を残し、/白き魔女は姿を消した。	abertura, texto que rola, 268×960 (paleta 12)
+ED3_DT13.DAT	0641	白き魔女 / 新・英雄伝説Ⅲ 白き魔女	tela de título, 640×240 (paleta 14)
+ED3_DT13.DAT	1057–1093	白き魔女	logotipo sobre a floresta (paleta 37); PNG 1093
+ED3_DT13.DAT	1094	新・英雄伝説Ⅲ 白き魔女	linha de direitos, 304×16 (paleta 38)
+ED3_DT14.DAT	0015–0027	ゲルドの心のように……。	final, texto que aparece aos poucos sobre o céu (paleta 0)
+ED3_DT14.DAT	0028–0040	ふたつの旅があった。/昔、白き魔女と呼ばれる娘がティラスイールを旅した。/異界から来た魔女は孤独な巡礼を続け、/一筋の希望の道を残した。	final, texto que aparece aos poucos sobre o céu (paleta 0)
+ED3_DT14.DAT	0041–0064	ガガーブの先に世界はなく、/大蛇の背骨の果てにも/世界はないと信じられていた時代の終わりに、/ジュリオとクリスは巡礼の旅をした。	final, texto que aparece aos poucos sobre o céu (paleta 0; PNG 0052)
+ED3_DT14.DAT	0065–0101	pedaços do texto de 0028–0064 (ex.: 0081 ルを旅した。)	final, pássaros que passam por cima do texto: redesenhar junto (paleta 0); PNG 0081
+ED3_DT14.DAT	0106–0119	2人は白き魔女の残した希望の道を通ってきた。	final, texto que aparece aos poucos (paleta 2); PNG do penúltimo quadro
+ED3_DT14.DAT	0120–0133	道は20年の歳月を隔てた今もそこにあった。	final, texto que aparece aos poucos (paleta 2); PNG do penúltimo quadro
+ED3_DT14.DAT	0134–0147	最大の災いラウアールの波。	final, texto que aparece aos poucos (paleta 2); PNG do penúltimo quadro
+ED3_DT14.DAT	0148–0161	2つの巡礼の旅は多くの人々の力に支えられ/災いの波から2つの世界を救った。	final, texto que aparece aos poucos (paleta 2); PNG do penúltimo quadro
+ED3_DT14.DAT	0162–0175	ときにガガーブ歴992年。/ティラスイールに新世紀の足音が聞こえ始める、/冬のことだった。	final, texto que aparece aos poucos (paleta 2); PNG do penúltimo quadro
+ED3_DT14.DAT	0317	créditos da equipe (nomes em japonês, não transcritos) e prólogo já em inglês	final, créditos que rolam, 312×2146 (paleta 2)
+ED3_DT14.DAT	0558–0575	白き魔女と呼ばれる娘がティラスイールを旅した。	final, texto que aparece aos poucos (paleta 12); PNG 0575
+ED3_DT14.DAT	0576–0593	魔女の名はゲルドと言った。	final, texto que aparece aos poucos (paleta 12); PNG 0593
+ED3_DT21.DAT	0000	つかれちゃったー。	desenho da equipe, sala secreta Ｆａｌｃｏｍ 開発室 (BMP)
+ED3_DT21.DAT	0001	マップ作成中 / そのブロックあっちね / あっ	desenho da equipe, sala secreta Ｆａｌｃｏｍ 開発室 (BMP)
+ED3_DT21.DAT	0002	ふっくらねずみ	desenho da equipe, sala secreta Ｆａｌｃｏｍ 開発室 (BMP)
