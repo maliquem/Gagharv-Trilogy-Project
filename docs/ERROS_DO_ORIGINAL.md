@@ -7,3 +7,5 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c1_m035_10_015 a 018 | フォルト | マクベイン | わし; trecho sem uso achado |
 | ed4 | 1_222_CV13000_01, "アヴィン、挟まれたわ！" | アヴィン | ミューズ (provável) | chama アヴィン, fim de frase feminino |
 | ed3 | c0_000_np_003 | トリタ村長 | トルタ村長 | mesma pessoa, nome trocado |
+| ed4 | 1_012_TN09000_07_013 e 014 | マイル | シャノン | a fala diz シャノンは e chama マイル様; falta ver no jogo se o erro é dele ou da extração |
+| ed5 | c7_m145_01 (parte) | 女王宮の衛兵 | Levas XIV | visto na leitura; conferir os ids |

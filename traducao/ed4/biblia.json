@@ -14414,6 +14414,13 @@
    "notes": "magia/golpe; ed4"
   },
   {
+   "source": "一級剣士",
+   "aliases": [],
+   "en": "Swordsman of the First Rank",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "三賢者",
    "aliases": [],
    "en": "Three Sages",
@@ -15728,6 +15735,13 @@
    "en": "Official",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "御前試合",
+   "aliases": [],
+   "en": "tournament before the throne",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "御魂",
