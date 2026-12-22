@@ -26,7 +26,7 @@ def monta(j):
     cenas = {p.stem: L.le(p) for p in sorted((R / "traducao" / j / "extracted/scenes").glob("*.json"))}
     for x in (x for c in cenas.values() for x in c): x["speaker"] = (x.get("speaker") or "").strip()
     plano = lambda s: re.sub(r"\{N\}|\s", "", s)
-    tudo = plano("\n".join(x["source"] + "\n" + (x.get("speaker") or "") for c in cenas.values() for x in c))
+    tudo = "\n".join(plano(t) for c in cenas.values() for x in c for t in (x["source"], x["speaker"]))
     aviso = []
     # cenas.tsv: uma linha por cena, na ordem da história
     linhas, dono = {}, {}

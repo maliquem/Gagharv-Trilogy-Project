@@ -27,7 +27,7 @@ def confere(j):
     b, e, a = L.le(R / j / "biblia.json"), [], []
     cenas = {p.stem: L.le(p) for p in sorted((R / j / "extracted/scenes").glob("*.json"))}
     plano = lambda s: re.sub(r"\{N\}|\s", "", s)
-    tudo = plano("\n".join(x["source"] for c in cenas.values() for x in c))
+    tudo = "\n".join(plano(x["source"]) for c in cenas.values() for x in c)
     falas = collections.Counter(x["speaker"].strip() for c in cenas.values() for x in c if x.get("speaker"))
     vozes = [v["speaker_id"] for v in b["voices"]]
     fontes = [s for g in b["glossary"] for s in [g["source"], *g.get("aliases", [])]]
