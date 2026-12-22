@@ -2488,7 +2488,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 リフレッシュ	Refresh	magia/golpe; ed4
 リム	Rim	pessoa; gênero m; ed3
 リュトム	Rytom	ed5; de ritmo; lugar; ed5
-リュトムパイ	Lytom Pie	item; ed5
+リュトムパイ	Rytom Pie	ed5; item; item; ed5
 リュトム島	Rytom Island	ed5; lugar; ed5
 リュネル	Lunel	pessoa,pessoa (figurante); gênero m; ed3
 リュネルの声	Lunel's Voice	pessoa; ed3
@@ -4240,6 +4240,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 魂を削る	Soul Shave	magia/golpe; ed4
 魔剣士	Dark Swordsman	monstro; ed4
 魔力の指輪	Magic Ring	item; ed3
+魔力を司る左	Magic's Left Hand	ed4; golpe
 魔女	witches	povo; gênero f; ed3
 魔女の島	Witches' Isle	comum; ilha,lugar; ed3
 魔女の島現象	Witches' Isle phenomenon	lenda; ed5
