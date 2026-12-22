@@ -53,3 +53,18 @@ Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, s
 - Nome: iniciais maiúsculas, sem artigo, palavra que identifica no começo. Mesma coleção, mesmo molde. Nomes diferentes em japonês, nomes diferentes em inglês. O mesmo item nos três jogos, o mesmo inglês.
 - Descrição: frase curta e viva, sem repetir o nome. Menu: a palavra mais curta que um jogador entende.
 - Mensagem interna do motor: inglês técnico simples.
+
+## Entrega: quem traduz (passos 1 e 2)
+- Ler tudo até o fim, em partes. Traduzir por cena, na ordem, lendo a cena. Nenhum script gera tradução ou resumo.
+- `passo1.json`: `confere` até 0 erros, `envia`. Só então `passo2.tsv`: `confere` até 0 erros, `envia`, ler `lint.txt`.
+- "Database already open" no `envia`: outro lote está gravando; esperar 20 s e repetir.
+- Estilo aprovado pela dona: natural, narrado, como um bom conto de aventura em voz alta.
+- Escrever em partes, acrescentando. No fim, reler tudo uma vez como leitor de língua inglesa e reescrever o que soar traduzido.
+- Não editar `tools/`, `docs/`, `traducao/` à mão, nem outro lote.
+- Relatório de até 12 linhas: cenas e falas; resultado de `confere` e `envia`; nomes que faltam no glossário (japonês = sugestão); contradição com a Bíblia; as 3 falas de mais dúvida (id, japonês, inglês, por quê).
+
+## Entrega: quem audita (passo 3)
+- Agente diferente do que traduziu. Ler o japonês e o inglês de TODAS as linhas, com `contexto.md` e `passo1.json` ao lado.
+- Problema que bloqueia: consertar com `Sugestão: ...` no `passo3.json`, `aplica`, ler o antes e depois, `confere` e `envia` do passo 2, e só então marcar a cena como aprovada e fazer `confere` e `envia` do passo 3.
+- Não reescrever por gosto: só erro de sentido, voz errada, glossário, piada ou pista perdida, frase que soa traduzida.
+- Relatório de até 12 linhas: cenas aprovadas; quantas linhas mudaram, por tipo de problema; as 5 mudanças mais importantes (id, antes, depois); erro que se repete e que os próximos lotes devem evitar; nomes para o glossário.
