@@ -1,0 +1,5021 @@
+{
+ "bible": {
+  "tone_overview": "A road story told by people who talk plainly. An orphaned boy looks for the sister taken from him, and the search pulls him into a war between a god of light and a god of dark. The surface is warm and often funny: inns, festivals, bickering friends, vain writers. Under it runs grief that the characters carry without speeches. The comedy never mocks the pain and the pain never becomes solemn for long. Big scenes work by restraint: unfinished sentences, a name repeated, a small object given back. Gods and scripture speak in clean, elevated English; everyone else speaks like a living person. The ending is hopeful but costs something: the gods are gone and people must walk on their own feet.",
+  "era_setting": "El Phildin, one of the lands cut apart by the great chasm called the Gagharv. Gagharv calendar 929 (the fall of the Cathedral) to the end of autumn 937. A kingdom with a capital (Phildin), a church of Baldus with its seat in Valkud, an Adventurers' Guild with branches in every town, a College of Magic, sailing ships, and a young machine industry in Gear (rare metal, engines, factories) that people find new and exciting. Common folk also honor Durga and the four spirits of wind, water, earth and flame. The world is medieval in manners, early industrial in one city. People here know nothing of the lands beyond the Gagharv until Michel says so in 1_165_EV03000_06.",
+  "core_themes": [
+   "Bonds that are chosen: Avin and Aimel, Avin and Myle, Lutice and Luca, Madram and Dominique",
+   "Fate against human longing: can people get free of the gods who use them?",
+   "Leaving the nest: a child, a pupil and at last humankind learn to stand alone",
+   "Light is not simply good and dark is not simply evil: Baldus and Octum are halves of one being",
+   "Hatred eats the one who carries it (Madram, Lutice, the novel about Saphy)",
+   "Kindness hidden under rough talk"
+  ],
+  "leitmotifs": [
+   "The vermilion tear: longing and passion in the human heart. Hidden in the title, prepared by the prophecy and by Remulas's letter, named by Durga only in 1_371_EV05101_07",
+   "The Crimson Flame: a gem that explodes. A different thing from the vermilion tear: never let the two reds blur",
+   "The Warding Bell passed between Myle and Avin",
+   "The Earring of Bonds, one for each",
+   "Wish slips floated down the river to Nephthys",
+   "'I'd see Avin's journey through to the end'",
+   "The line a man has to hold / the sword that lets people live (Douglas, Castor)",
+   "The road of carnage (Madram, and Diana's first song)",
+   "Strings and puppets (Lutice)",
+   "Diana's songs, which seem to know more than she says",
+   "The novel 'Ravin the Gale', which copies Avin and Myle's journey, and whose heroes answer the story: 'Face the storm head-on'",
+   "Leaving the nest, from Croire's scripture to the last narration"
+  ],
+  "arc_tones": {
+   "arc_00_prologue": "cap_0. Bright childhood at the Cathedral, broken in one night. Then a silent boy and a patient old man; the friendship with Myle starts as pestering. Children speak like children. Belias is already perfectly polite.",
+   "arc_01_adventurer_in_the_capital": "cap_1, Part 1. Light and quick: two country boys, odd jobs for the Guild, a haughty girl who is hiding something. Comedy of manners. Deaths are far away until Remulas. Fun first, but Dinarken's words about Aimel leave a chill.",
+   "arc_02_a_distant_face": "cap_2, Part 2. The road widens: Bornn, the Meefa hunt, Gear, Baloa. Always one step behind Aimel. The girl with the black hair becomes Lutice. The reunion (1_031_TN34000) is the warmest hour of the game and must be allowed to be warm, because it is lost soon after.",
+   "arc_03_where_the_bonds_lead": "cap_3, Part 3. Loss. Aimel taken, Myle believed dead. Avin angrier, talk shorter. New companions bring dry humor back slowly. Myle returns wrong (2_145, 2_152): unease before the reveal. Madram's story and death. Nobody explains feelings; they act.",
+   "arc_04_vermilion_tear": "cap_4, Part 4. Down to the Sealed Land. Large ideas in clear short sentences: Belias's vision, Octum, Baldus, Durga. Myle's truth and farewell is the lowest point: almost no adjectives. The return from the netherworld is a chorus of friends, each in their own voice.",
+   "arc_05_epilogue": "cap_5. Quiet, sunny, a little shy. People go their own ways. Lutice leaves and comes home. Every joke that returns must be the same joke. The last narration is verse.",
+   "arc_09_debug": "cap_9. Development leftovers, never shown in play. Lowest priority; plain literal English is enough."
+  },
+  "prose_guidelines": "Neutral for now: the style path is still to be chosen by Jael. Until then: natural spoken English, one voice per character as in the voice sheets, no added images, no added jokes, no explanations of what the Japanese leaves unsaid.",
+  "style_anchors": [],
+  "forbidden_anachronisms_en": [
+   "guys as a general plural for adults or solemn scenes (Rael may say it)",
+   "cool, awesome, epic",
+   "no way, for real, seriously? as filler",
+   "sis, bro, dude",
+   "boss level, quest, party member, level up (inside dialogue)",
+   "robot, computer, program (Gear has engines and machines, not electronics)",
+   "phone, photo, video",
+   "Friday, January and other calendar names",
+   "Bible, Christ, cross, hell of a (use the netherworld, the Church of Baldus)",
+   "thee, thou, thy, 'tis, forsooth, verily",
+   "minutes and seconds in dramatic speech where the original says 'a moment'"
+  ],
+  "custom_slop_blacklist_en": [
+   "It can't be helped",
+   "As expected of",
+   "I won't forgive you",
+   "that person / that man (for someone known)",
+   "To think that...",
+   "Fufufu",
+   "Hohoho",
+   "Kukuku",
+   "Ara ara",
+   "What do you mean by that?! (as a reflex)",
+   "I see, I see",
+   "It seems that... (as a tic)",
+   "somehow or other",
+   "a testament to",
+   "shivers down my spine",
+   "a mix of X and Y (emotions)",
+   "let out a breath he didn't know he was holding",
+   "unwavering, ethereal, tapestry, dance of light and shadow",
+   "little did he know",
+   "crimson tear / scarlet tear / vermilion drop",
+   "our feelings (for 想い, when 'longing', 'heart' or 'wish' is meant)",
+   "Myself, the great X"
+  ],
+  "en_contractions_policy": "Contractions are the normal spoken form and each voice sheet says yes or no. None: Belias, Borgade while polite, Dinarken, Diren, Gawain, Croire, Diana, the king, all gods and spirits, scripture, inscriptions, songs, books in old style. Few: Olesia, Muse, Lutice while on guard. Losing or gaining contractions is a tool: Lutice gains them as she trusts Avin; 'Myle' loses them when Belias stops pretending; Abaris gains them when he breaks. Item and spell descriptions: no contractions.",
+  "cjk_honorifics_policy": "No Japanese suffixes and no translated sibling titles. お兄ちゃん from Aimel is 'Avin' to his face and 'my brother' to others; ユズ姉 is 'Yuzu'; 姉さん from Luca is 'Lutice' or 'my sister'; Rael's 兄ちゃん is the name. 様 with nobles and Belias is Lord/Lady; with the king 'Your Majesty', with Muse after 1_221 'Your Highness', with the High Priest 'Your Grace'. 殿 between equals is the bare name. 先生: Sister Olesia, Miss Eleanor, Master Calamus, Dr. Bandol (alone: 'Doctor'), Professor for the other teachers. 師匠 is 'Master'. じいさん from Avin to Remulas is 'old man'; Alchem's おじいちゃん is 'Grandpa'. オヤジさん from the sailors and 姐さん from the gang are both 'boss'. ダグラスおじさん is 'Mister Douglas'. あなた from Teresa is 'dear'. One form per pair: see relations.",
+  "technical_rules": "ASCII only: '...' for ・・・, '--' for the long dash, straight quotes. Codes such as {N}, {C1}, {C3}, {ITEM...}, {G}, {P}, {NUM} stay in place and in number. ☆ and ♪ become tone or punctuation. American spelling. Songs, inscriptions, prophecy and scripture come from the callbacks, never retranslated: '/' there is a line break. Duplicate scenes get identical English: 0_061_OP02000_01-02 = 3_313_EP00011_01-02; 1_049_TN48100_06-07 = 1_301_TN48200_02-03; 1_005_TN05210_08 = 2_147_TN05215_06; 1_050_TN00001_02-03 books = 2_158_TN00005_04; shop lines in every town. Hidden identities: the voice sheet of each label says from which scene the name is known; do not give it away in pronouns, titles or tone. Ages: Aimel is 15, Lutice 16, Avin 17. Affection between them stays exactly as small and as clear as in the text. Units: milo stays 'milo'."
+ },
+ "voices": [
+  {
+   "speaker_id": "アヴィン",
+   "display_name_en": "Avin",
+   "formality": "Blunt and casual with almost everyone; clumsy, stiff politeness only for Olesia, Croire and the king.",
+   "vocabulary": "Plain everyday words, action verbs, road and sword talk. No big words and no speeches: when he is moved he runs out of words.",
+   "cadence": "Short, punchy sentences. Blurts, grumbles, breaks off with '...'. Shouts when he is scared for someone.",
+   "verbal_tics": [
+    "Leave it to me!",
+    "Tch...",
+    "Quit it, will you?"
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Everything I've done, I did so I could see you again.",
+    "You finally made it through! Don't you dare throw it away talking about dying!",
+    "I'm not doing it for you. I'm doing it because I want to."
+   ],
+   "notes": "17 at departure (spring 936). Sources: 1_031_TN34000_13_002, 1_043_TN46000_12_022, 1_031_TN34000_13_004. Prologue child: same voice, smaller words, sullen after the Cathedral falls. Lines in full-width parentheses are thoughts. Soft and awkward with Aimel; plain and embarrassed with Lutice, never smooth. Grows steadier from part 3 on, but never eloquent.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マイル",
+   "display_name_en": "Myle",
+   "formality": "Easygoing with Avin; correct and courteous with adults and strangers.",
+   "vocabulary": "Clear, thoughtful words, light irony, a farm boy who reads. White-magic terms used matter-of-factly.",
+   "cadence": "Full, unhurried sentences. Teases with a straight face, then says the serious thing simply.",
+   "verbal_tics": [
+    "Well, you know Avin.",
+    "Shouldn't we get going?"
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Avin... don't start worrying that you're a burden on me.",
+    "But doesn't that strike you as a little backward?",
+    "I promised, didn't I? That I'd see Avin's journey through to the end..."
+   ],
+   "notes": "18. Sources: 1_051_TN04001_07_009, 1_017_TN13000_14_018, 1_371_EV05101_03_015. SECRET: he dies in 1_335_RD21001_02 and is moved by Belias. In 2_152_TN04005_04 to _07 the lines labeled Myle are BELIAS speaking through him: keep Myle's words at first, a little too smooth ('That's cold, Avin. You were going to leave without so much as a word?', 2_152_TN04005_05_002), and let the warmth go out scene by scene; no contractions once the mask drops. Freed in 1_257_CV14006 (his own voice again, tired, silver hair). That he was already dead is only said in 1_371_EV05101_02_031-037: before it, his evasions stay evasions. Comes back in 2_380_EV07005. The cold hand (1_042_TN45000_05) and the hair (1_043_TN46000_01) are never explained by the translation.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マイルの声",
+   "display_name_en": "Myle's Voice",
+   "formality": "Easygoing with Avin; correct and courteous with adults and strangers.",
+   "vocabulary": "Clear, thoughtful words, light irony, a farm boy who reads. White-magic terms used matter-of-factly.",
+   "cadence": "Full, unhurried sentences. Teases with a straight face, then says the serious thing simply.",
+   "verbal_tics": [
+    "Well, you know Avin.",
+    "Shouldn't we get going?"
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Avin... don't start worrying that you're a burden on me.",
+    "But doesn't that strike you as a little backward?",
+    "I promised, didn't I? That I'd see Avin's journey through to the end..."
+   ],
+   "notes": "Same voice as マイル. 18. Sources: 1_051_TN04001_07_009, 1_017_TN13000_14_018, 1_371_EV05101_03_015. SECRET: he dies in 1_335_RD21001_02 and is moved by Belias. In 2_152_TN04005_04 to _07 the lines labeled Myle are BELIAS speaking through him: keep Myle's words at first, a little too smooth ('That's cold, Avin. You were going to leave without so much as a word?', 2_152_TN04005_05_002), and let the warmth go out scene by scene; no contractions once the mask drops. Freed in 1_257_CV14006 (his own voice again, tired, silver hair). That he was already dead is only said in 1_371_EV05101_02_031-037: before it, his evasions stay evasions. Comes back in 2_380_EV07005. The cold hand (1_042_TN45000_05) and the hair (1_043_TN46000_01) are never explained by the translation.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "虚ろな表情のマイル",
+   "display_name_en": "Blank-Faced Myle",
+   "formality": "Blank.",
+   "vocabulary": "Almost no words.",
+   "cadence": "Flat, broken off, no life in it.",
+   "verbal_tics": [],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": false,
+   "signature_lines_en": [],
+   "notes": "Myle's body under Belias's control. Not one warm word. See the notes on Myle.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ルティス",
+   "display_name_en": "Lutice",
+   "formality": "Formal and guarded with elders and strangers; plain with Avin and Luca.",
+   "vocabulary": "Exact, educated words, magic terms used correctly. No slang. When she speaks of herself, hard words: thief, puppet, traitor.",
+   "cadence": "Measured complete sentences, few contractions while on guard; more contractions and shorter lines as she warms up (from 2_086_TN37005_08 on).",
+   "verbal_tics": [
+    "... I see.",
+    "That's all there is to it."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I have no right to call myself an apostle anymore.",
+    "Spoiling someone isn't the only way to be kind. Lucias knows that very well.",
+    "Please... don't say the rest..."
+   ],
+   "notes": "16. Sources: 1_043_TN46000_12_008, 1_046_TN48000_04_020, 3_304_EP00002_04_002. SECRET: the black-haired girl is nameless until Luca says her name in 1_025_TN24000_17_033; keep 'the girl', 'she', and nothing that ties her to Luca before that. She loves Avin and never says the word, and neither does he: do not add it.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "黒髪の少女",
+   "display_name_en": "Black-Haired Girl",
+   "formality": "Formal and guarded with elders and strangers; plain with Avin and Luca.",
+   "vocabulary": "Exact, educated words, magic terms used correctly. No slang. When she speaks of herself, hard words: thief, puppet, traitor.",
+   "cadence": "Measured complete sentences, few contractions while on guard; more contractions and shorter lines as she warms up (from 2_086_TN37005_08 on).",
+   "verbal_tics": [
+    "... I see.",
+    "That's all there is to it."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I have no right to call myself an apostle anymore.",
+    "Spoiling someone isn't the only way to be kind. Lucias knows that very well.",
+    "Please... don't say the rest..."
+   ],
+   "notes": "Lutice before her name is known (up to 1_025_TN24000_17): colder, commanding, no contractions. 16. Sources: 1_043_TN46000_12_008, 1_046_TN48000_04_020, 3_304_EP00002_04_002. SECRET: the black-haired girl is nameless until Luca says her name in 1_025_TN24000_17_033; keep 'the girl', 'she', and nothing that ties her to Luca before that. She loves Avin and never says the word, and neither does he: do not add it.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ルティスの声",
+   "display_name_en": "Lutice's Voice",
+   "formality": "Formal and guarded with elders and strangers; plain with Avin and Luca.",
+   "vocabulary": "Exact, educated words, magic terms used correctly. No slang. When she speaks of herself, hard words: thief, puppet, traitor.",
+   "cadence": "Measured complete sentences, few contractions while on guard; more contractions and shorter lines as she warms up (from 2_086_TN37005_08 on).",
+   "verbal_tics": [
+    "... I see.",
+    "That's all there is to it."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I have no right to call myself an apostle anymore.",
+    "Spoiling someone isn't the only way to be kind. Lucias knows that very well.",
+    "Please... don't say the rest..."
+   ],
+   "notes": "Lutice off screen. 16. Sources: 1_043_TN46000_12_008, 1_046_TN48000_04_020, 3_304_EP00002_04_002. SECRET: the black-haired girl is nameless until Luca says her name in 1_025_TN24000_17_033; keep 'the girl', 'she', and nothing that ties her to Luca before that. She loves Avin and never says the word, and neither does he: do not add it.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "少女の声",
+   "display_name_en": "Girl's Voice",
+   "formality": "Formal and guarded with elders and strangers; plain with Avin and Luca.",
+   "vocabulary": "Exact, educated words, magic terms used correctly. No slang. When she speaks of herself, hard words: thief, puppet, traitor.",
+   "cadence": "Measured complete sentences, few contractions while on guard; more contractions and shorter lines as she warms up (from 2_086_TN37005_08 on).",
+   "verbal_tics": [
+    "... I see.",
+    "That's all there is to it."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I have no right to call myself an apostle anymore.",
+    "Spoiling someone isn't the only way to be kind. Lucias knows that very well.",
+    "Please... don't say the rest..."
+   ],
+   "notes": "Lutice in most scenes; but 1_042_TN45000_11_025 is Shannon: judge per scene. 16. Sources: 1_043_TN46000_12_008, 1_046_TN48000_04_020, 3_304_EP00002_04_002. SECRET: the black-haired girl is nameless until Luca says her name in 1_025_TN24000_17_033; keep 'the girl', 'she', and nothing that ties her to Luca before that. She loves Avin and never says the word, and neither does he: do not add it.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "アイメル",
+   "display_name_en": "Aimel",
+   "formality": "Sweet and polite; childlike only with her brother.",
+   "vocabulary": "Simple, gentle words. Speaks plainly even about frightening things.",
+   "cadence": "Soft short sentences with trailing dots; firm and very clear when she has decided something.",
+   "verbal_tics": [
+    "Avin..."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I hope everyone stays happy, I guess.",
+    "When I heard your voice just now... I couldn't stop myself.",
+    "Promise me... won't you?"
+   ],
+   "notes": "7 or so in the prologue, 15 in the story. Sources: 0_061_OP02000_01_020, 1_031_TN34000_12_036, 1_371_EV05101_05_007. As a small child she uses her own name for 'I' (0_059_OP00000_01_030): in English a small child's 'I', not 'Aimel wants'. Calls Avin by name, or 'my brother' to others; never 'Big Brother'. Small stock lines of a cheerful girl hide that she expects to be taken.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "賢者ガウェイン",
+   "display_name_en": "Sage Gawain",
+   "formality": "Grave and courteous with equals; gruff and direct with the young.",
+   "vocabulary": "Soldier's words: duty, strength, road. Old-fashioned but not archaic. No jokes, though he can be teased.",
+   "cadence": "Few contractions. Weighty short statements; orders when there is danger; long pauses when it hurts.",
+   "verbal_tics": [
+    "Hm...",
+    "I see."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "We sages exist to protect the hope of El Phildin.",
+    "True strength is to have strength, wisdom, and compassion.",
+    "Why am I... always too late..."
+   ],
+   "notes": "Sage of Strength, 50s. Sources: 0_062_OP00010_01_016, 1_272_TN45001_08_002, 2_252_CV11005_03_002. Trained Madram; the guilt over Dominique colors every scene with him.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "力強い声",
+   "display_name_en": "Powerful Voice",
+   "formality": "Grave and courteous with equals; gruff and direct with the young.",
+   "vocabulary": "Soldier's words: duty, strength, road. Old-fashioned but not archaic. No jokes, though he can be teased.",
+   "cadence": "Few contractions. Weighty short statements; orders when there is danger; long pauses when it hurts.",
+   "verbal_tics": [
+    "Hm...",
+    "I see."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "We sages exist to protect the hope of El Phildin.",
+    "True strength is to have strength, wisdom, and compassion.",
+    "Why am I... always too late..."
+   ],
+   "notes": "Gawain off screen: do not name him before he appears. Sage of Strength, 50s. Sources: 0_062_OP00010_01_016, 1_272_TN45001_08_002, 2_252_CV11005_03_002. Trained Madram; the guilt over Dominique colors every scene with him.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ダグラス",
+   "display_name_en": "Douglas",
+   "formality": "Free and easy with everybody, clients included.",
+   "vocabulary": "Tavern talk, sayings about what a man has to do, sword talk when it counts. Mild teasing, never crude.",
+   "cadence": "Lazy drawl, contractions, a joke first and the point after. Goes quiet and plain when his master comes up.",
+   "verbal_tics": [
+    "Deee-licious.",
+    "Hey, hey...",
+    "Man, oh man."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Listen, Avin. A man has a line he's got to hold.",
+    "A sword isn't for hurting people. It's for letting them live. That's what my master taught me.",
+    "M-Mister?! I'm still only twenty-eight!"
+   ],
+   "notes": "28. Sources: 1_017_TN13000_13_027, 1_023_TN15000_06_018, 1_371_EV05101_08_029. Nickname: Douglas the Thunderbolt. Running joke: children call him 'Mister' and it stings.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ルキアス",
+   "display_name_en": "Lucias",
+   "formality": "Curt with strangers and with Douglas; respectful with Olesia and other elders.",
+   "vocabulary": "Lean, dry words. Talks about work, blades, facts. Hates being thanked.",
+   "cadence": "Clipped sentences, contractions, flat irony. Stammers only when praised.",
+   "verbal_tics": [
+    "Hmph.",
+    "None of your business."
+   ],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Drop the 'Miss'... What is it?",
+    "You trying to pick a fight with me, kid?",
+    "D-don't... You're embarrassing me."
+   ],
+   "notes": "Woman, 23 (Douglas is 28 and five years older; one duplicate scene gives other numbers, see doubts). Sources: 1_045_RD26000_02_023, 1_045_RD26000_03_003, 2_108_TN26015_03_010. Brisk, not coarse and not mannish. Fellow student of Douglas under Castor.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "凛とした声",
+   "display_name_en": "Crisp Voice",
+   "formality": "Curt with strangers and with Douglas; respectful with Olesia and other elders.",
+   "vocabulary": "Lean, dry words. Talks about work, blades, facts. Hates being thanked.",
+   "cadence": "Clipped sentences, contractions, flat irony. Stammers only when praised.",
+   "verbal_tics": [
+    "Hmph.",
+    "None of your business."
+   ],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Drop the 'Miss'... What is it?",
+    "You trying to pick a fight with me, kid?",
+    "D-don't... You're embarrassing me."
+   ],
+   "notes": "Lucias off screen. Woman, 23 (Douglas is 28 and five years older; one duplicate scene gives other numbers, see doubts). Sources: 1_045_RD26000_02_023, 1_045_RD26000_03_003, 2_108_TN26015_03_010. Brisk, not coarse and not mannish. Fellow student of Douglas under Castor.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ミューズ",
+   "display_name_en": "Muse",
+   "formality": "Haughty and well-bred with everyone, king excepted.",
+   "vocabulary": "Polished, slightly grand words; 'I will not permit', 'if you please', 'how tiresome'. Never slang.",
+   "cadence": "Complete, composed sentences that end like orders. Kindness arrives disguised as an instruction.",
+   "verbal_tics": [
+    "I will not permit it.",
+    "Listen well."
+   ],
+   "pronouns_cjk": "わたくし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "It was hardly what I'd call a comfortable journey, but one is never bored with you two.",
+    "Kindly spare me the questions. It's of no importance.",
+    "In the name of the next queen, I will not permit you to die like this!"
+   ],
+   "notes": "18. Sources: 1_012_TN09000_05_013, 1_200_RD03000_01_004, 2_380_EV07005_01_036. SECRET: she is Princess Mildine Uriel Sylviana Esmeras; Avin and Myle learn it only in 1_221_RD04100_01/_02. Before that, only what the text lets slip (1_002_TN05000_07_012 'Mildi...'). The initials M-U-S-E work in English: keep the four names in that order. わらわ appears only as a pose: 'We', once, as a joke.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "娘",
+   "display_name_en": "Young Woman",
+   "formality": "Haughty and well-bred with everyone, king excepted.",
+   "vocabulary": "Polished, slightly grand words; 'I will not permit', 'if you please', 'how tiresome'. Never slang.",
+   "cadence": "Complete, composed sentences that end like orders. Kindness arrives disguised as an instruction.",
+   "verbal_tics": [
+    "I will not permit it.",
+    "Listen well."
+   ],
+   "pronouns_cjk": "わたくし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "It was hardly what I'd call a comfortable journey, but one is never bored with you two.",
+    "Kindly spare me the questions. It's of no importance.",
+    "In the name of the next queen, I will not permit you to die like this!"
+   ],
+   "notes": "In 1_223_CV05000 this is Muse, not yet known to be the princess: same haughty voice, no hint. Other scenes: judge by context. 18. Sources: 1_012_TN09000_05_013, 1_200_RD03000_01_004, 2_380_EV07005_01_036. SECRET: she is Princess Mildine Uriel Sylviana Esmeras; Avin and Myle learn it only in 1_221_RD04100_01/_02. Before that, only what the text lets slip (1_002_TN05000_07_012 'Mildi...'). The initials M-U-S-E work in English: keep the four names in that order. わらわ appears only as a pose: 'We', once, as a joke.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "マーティ",
+   "display_name_en": "Marty",
+   "formality": "Polite, a little professorial; warm with Avin and Myle.",
+   "vocabulary": "Bookish words, study and research, modest jokes about himself.",
+   "cadence": "Tidy complete sentences, gentle corrections, 'my friends'. Flustered only by Muse.",
+   "verbal_tics": [
+    "Well, now...",
+    "Allow me."
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I hope you'll find your own road, and the thing you're meant to do. Not just charge ahead.",
+    "Living alone so long, cooking has somehow turned into a hobby...",
+    "So you are Aimel. Avin has told me all about you."
+   ],
+   "notes": "Young scholar and adventurer. Sources: 1_012_TN09000_06_018, 2_375_TN07105_04_009, 1_371_EV05101_05_019. Calls Muse by name until 1_221, then 'Your Highness'; she dislikes it.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "アルチェム",
+   "display_name_en": "Alchem",
+   "formality": "Soft and polite with everyone, animals included.",
+   "vocabulary": "Forest, herbs, creatures; tender words without gushing.",
+   "cadence": "Gentle full sentences, a hesitant start, quiet stubbornness at the end.",
+   "verbal_tics": [
+    "Um...",
+    "Please."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "But that's why I can't help loving them so much.",
+    "That doesn't mean I've given up. I'm going back to ask as many times as it takes.",
+    "Avin... would you take me with you?"
+   ],
+   "notes": "Sources: 1_017_TN13000_07_019, 1_023_TN15000_04_015, 1_058_TN16000_04_001. Raised by Caraba, whom she calls Grandpa.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "カラムス",
+   "display_name_en": "Calamus",
+   "formality": "Pompous with everyone; grovels to nobody but his deadline.",
+   "vocabulary": "Grand literary metaphors next to an old man's grumbling. Words of the trade: chapter, plot, inspiration.",
+   "cadence": "Blusters, builds to a shout, collapses. Two fixed lines when inspired: never vary them.",
+   "verbal_tics": [
+    "I've got it!!",
+    "Well, anyway, there you have it.",
+    "A guaranteed million-seller!"
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Mmm, how it seethes, it seethes! The flame of creation rises! From the wellspring of letters in my heart, the inexhaustible waters drip...",
+    "Sweaty men do not make drama.",
+    "Starting a novel, ah, that's a joy! But when the ideas run dry, what agony!"
+   ],
+   "notes": "Novelist of 'Ravin the Gale'. Sources: 1_002_TN05000_12_004, 2_088_TN37105_01_033, 1_002_TN05000_11_021. Avin and Myle call him Master Calamus. He models Ravin's story on Avin and Myle.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ジャマネー",
+   "display_name_en": "Jamaney",
+   "formality": "Familiar with everyone at once.",
+   "vocabulary": "Showy editor and manager: deadlines, sales, 'darling', 'honestly'. Affectionate names for all.",
+   "cadence": "Breathless, stretched vowels kept to one per line at most, sudden shrieks when startled.",
+   "verbal_tics": [
+    "Honestly!",
+    "Oh, Teacher, where have you gone now?",
+    "Darling"
+   ],
+   "pronouns_cjk": "アタシ",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "What do you mean, 'mister'? I do have a name, you know.",
+    "A 'Teacher' who vanishes every time he's out of ideas is just a rotten old man. A rotten old man!",
+    "Oh! And who's this handsome fellow?"
+   ],
+   "notes": "A man with a flamboyant manner. Sources: 1_002_TN05000_13_022, 1_047_TN53000_01_009, 1_055_TN12010_03_019. Funny because he is loud and overworked, never because of how he is; no added jokes about it. The name puns on 'manager': nothing to rebuild in English beyond Avin's 'What a weird name'.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ラエル",
+   "display_name_en": "Rael",
+   "formality": "Cheeky with everyone; sulky-polite with Eleanor.",
+   "vocabulary": "Kid's words, boasts about genius and black magic, food above all pudding.",
+   "cadence": "Bouncy, exclamation marks, cuts people off, whines when caught.",
+   "verbal_tics": [
+    "Nyahaha!",
+    "I'm a genius!"
+   ],
+   "pronouns_cjk": "おいら",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Nyahaha! That's 'cause I'm a genius!",
+    "Hold it, guys! We've gotta get our bearings here!",
+    "As if a pupil this good would ever give his teacher trouble."
+   ],
+   "notes": "About 10. Sources: 1_025_TN24000_12_026, 1_027_RD17000_01_005, 2_300_TN27005_03_007. Real talent: the boasting is true, which makes it funnier. Hates being called small.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "男の子",
+   "display_name_en": "Boy",
+   "formality": "Cheeky with everyone; sulky-polite with Eleanor.",
+   "vocabulary": "Kid's words, boasts about genius and black magic, food above all pudding.",
+   "cadence": "Bouncy, exclamation marks, cuts people off, whines when caught.",
+   "verbal_tics": [
+    "Nyahaha!",
+    "I'm a genius!"
+   ],
+   "pronouns_cjk": "おいら",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Nyahaha! That's 'cause I'm a genius!",
+    "Hold it, guys! We've gotta get our bearings here!",
+    "As if a pupil this good would ever give his teacher trouble."
+   ],
+   "notes": "In 1_025_TN24000_11-12 this is Rael before he gives his name. Other scenes: other boys, judge by context. About 10. Sources: 1_025_TN24000_12_026, 1_027_RD17000_01_005, 2_300_TN27005_03_007. Real talent: the boasting is true, which makes it funnier. Hates being called small.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "エレノア",
+   "display_name_en": "Eleanor",
+   "formality": "Courteous and correct, teacher to the bone.",
+   "vocabulary": "Clear classroom English, terms of spirit magic, patient explanations.",
+   "cadence": "Complete, well-formed sentences. Scolds softly and exactly.",
+   "verbal_tics": [
+    "Now then...",
+    "Rael."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Don't you 'yoo-hoo' me.",
+    "Only when knowledge and spirit come together does it become learning.",
+    "It's the least I could do. Avin and the others have done so much for me."
+   ],
+   "notes": "Teacher at the College of Magic. Sources: 1_065_TN28000_03_010, 1_025_TN24000_06_016, 2_240_TN28005_02_009.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "優しげな女性",
+   "display_name_en": "Gentle Woman",
+   "formality": "Courteous and correct, teacher to the bone.",
+   "vocabulary": "Clear classroom English, terms of spirit magic, patient explanations.",
+   "cadence": "Complete, well-formed sentences. Scolds softly and exactly.",
+   "verbal_tics": [
+    "Now then...",
+    "Rael."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Don't you 'yoo-hoo' me.",
+    "Only when knowledge and spirit come together does it become learning.",
+    "It's the least I could do. Avin and the others have done so much for me."
+   ],
+   "notes": "Eleanor before she is introduced. Teacher at the College of Magic. Sources: 1_065_TN28000_03_010, 1_025_TN24000_06_016, 2_240_TN28005_02_009.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "船乗りトーマス",
+   "display_name_en": "Sailor Thomas",
+   "formality": "Hearty with all; loyal and cheeky with Gawain, whom he calls boss.",
+   "vocabulary": "Ship and sea words, plain boasts, praise for his ship.",
+   "cadence": "Loud, quick, big laughs; orders in two or three words.",
+   "verbal_tics": [
+    "Aye aye, sir!",
+    "Right, then!"
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Leave it to Thomas! I'll fix it for you!",
+    "Right, then, get aboard! I'll show you what the Planetos can do at full speed!",
+    "Then why not give the sword a new name while you're at it?"
+   ],
+   "notes": "Young captain of the Planetos. Sources: 1_032_TN35000_02_030, 2_131_TN55005_07_027, 3_307_EP00005_01_024. In this game he is simply Gawain's captain who dreams of crossing the Gagharv: no wink at Captain Thomas of the other games beyond the text. His last question about Esperancer is answered only by a picture (CHR 645).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "船乗りの青年",
+   "display_name_en": "Young Sailor",
+   "formality": "Hearty with all; loyal and cheeky with Gawain, whom he calls boss.",
+   "vocabulary": "Ship and sea words, plain boasts, praise for his ship.",
+   "cadence": "Loud, quick, big laughs; orders in two or three words.",
+   "verbal_tics": [
+    "Aye aye, sir!",
+    "Right, then!"
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Leave it to Thomas! I'll fix it for you!",
+    "Right, then, get aboard! I'll show you what the Planetos can do at full speed!",
+    "Then why not give the sword a new name while you're at it?"
+   ],
+   "notes": "Thomas before he gives his name. Young captain of the Planetos. Sources: 1_032_TN35000_02_030, 2_131_TN55005_07_027, 3_307_EP00005_01_024. In this game he is simply Gawain's captain who dreams of crossing the Gagharv: no wink at Captain Thomas of the other games beyond the text. His last question about Esperancer is answered only by a picture (CHR 645).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "コンロッド男爵",
+   "display_name_en": "Baron Conrod",
+   "formality": "Courteous nobleman who treats everyone as an equal.",
+   "vocabulary": "Honorable, warm words: duty, my people, my friends. No slang.",
+   "cadence": "Rounded full sentences; booms like a general when there is a fight.",
+   "verbal_tics": [
+    "My friends",
+    "By all means!"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Protecting the port of Baloa and the silver mines is the charge the crown gave my house.",
+    "Come back! This world needs you!",
+    "If this saves Aimel, my Teresa can stop grieving too."
+   ],
+   "notes": "Sources: 1_031_TN34000_14_004, 2_380_EV07005_02_001, 1_227_CV13400_01_022. Fights with an axe. Adores his wife.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "コンロッド",
+   "display_name_en": "Conrod",
+   "formality": "Courteous nobleman who treats everyone as an equal.",
+   "vocabulary": "Honorable, warm words: duty, my people, my friends. No slang.",
+   "cadence": "Rounded full sentences; booms like a general when there is a fight.",
+   "verbal_tics": [
+    "My friends",
+    "By all means!"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Protecting the port of Baloa and the silver mines is the charge the crown gave my house.",
+    "Come back! This world needs you!",
+    "If this saves Aimel, my Teresa can stop grieving too."
+   ],
+   "notes": "Same voice as コンロッド男爵. Sources: 1_031_TN34000_14_004, 2_380_EV07005_02_001, 1_227_CV13400_01_022. Fights with an axe. Adores his wife.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "コンロド男爵",
+   "display_name_en": "Baron Conrod",
+   "formality": "Courteous nobleman who treats everyone as an equal.",
+   "vocabulary": "Honorable, warm words: duty, my people, my friends. No slang.",
+   "cadence": "Rounded full sentences; booms like a general when there is a fight.",
+   "verbal_tics": [
+    "My friends",
+    "By all means!"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Protecting the port of Baloa and the silver mines is the charge the crown gave my house.",
+    "Come back! This world needs you!",
+    "If this saves Aimel, my Teresa can stop grieving too."
+   ],
+   "notes": "Spelling variant in the script. Sources: 1_031_TN34000_14_004, 2_380_EV07005_02_001, 1_227_CV13400_01_022. Fights with an axe. Adores his wife.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "身なりの良い男性",
+   "display_name_en": "Well-Dressed Man",
+   "formality": "Courteous nobleman who treats everyone as an equal.",
+   "vocabulary": "Honorable, warm words: duty, my people, my friends. No slang.",
+   "cadence": "Rounded full sentences; booms like a general when there is a fight.",
+   "verbal_tics": [
+    "My friends",
+    "By all means!"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Protecting the port of Baloa and the silver mines is the charge the crown gave my house.",
+    "Come back! This world needs you!",
+    "If this saves Aimel, my Teresa can stop grieving too."
+   ],
+   "notes": "Conrod before he is introduced. Sources: 1_031_TN34000_14_004, 2_380_EV07005_02_001, 1_227_CV13400_01_022. Fights with an axe. Adores his wife.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "シャノン",
+   "display_name_en": "Shannon",
+   "formality": "Ladylike and gushing.",
+   "vocabulary": "Storybook words: fate, prince, rescue. Uses her own name for 'I'.",
+   "cadence": "Rises to a squeal, swoons, recovers. Speaks of herself by name often enough to be a habit, not in every line.",
+   "verbal_tics": [
+    "my destined prince",
+    "Shannon believed!"
+   ],
+   "pronouns_cjk": "シャノン",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "When Lord Myle is in trouble, Shannon appears; when Shannon is in trouble, Lord Myle appears.",
+    "But... but... Shannon and Lord Myle are bound by fate!",
+    "Shannon always believed! That Lord Myle would come back to her!"
+   ],
+   "notes": "Mayor's granddaughter from Tibri. Sources: 1_012_TN09000_06_026, 1_040_TN42000_21_011, 3_302_EP00000_01_011. A girl's crush played for laughs, always innocent. Her '☆' becomes tone, not a symbol. After 1_272 the worry under the comedy is real.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ミッシェル",
+   "display_name_en": "Michel",
+   "formality": "Light, scholarly courtesy with everyone.",
+   "vocabulary": "Curious and precise: ruins, phenomena, hypotheses. Modest about his own power.",
+   "cadence": "Calm complete sentences, a mild joke at the end. Never in a hurry, even in danger.",
+   "verbal_tics": [
+    "Dear me...",
+    "I see..."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "There are two reasons.",
+    "No, no, I happened to know a transfer spell, that's all.",
+    "I'd very much like to read it someday."
+   ],
+   "notes": "Traveler from beyond the Gagharv. Sources: 1_048_TN54000_06_010, 1_048_TN54000_06_003, 1_164_TN41100_08_016. Unnamed ('Man in a Robe') until 1_090_TN40000_01_030; his homeland Tirasweel only in 1_165_EV03000_06_012. Before that, his slips ('so in this world the faith still lives', 1_090_TN40000_01_035) stay slips. Nothing about who he is in the other games may enter here.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ローブ姿の男",
+   "display_name_en": "Robed Man",
+   "formality": "Light, scholarly courtesy with everyone.",
+   "vocabulary": "Curious and precise: ruins, phenomena, hypotheses. Modest about his own power.",
+   "cadence": "Calm complete sentences, a mild joke at the end. Never in a hurry, even in danger.",
+   "verbal_tics": [
+    "Dear me...",
+    "I see..."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "There are two reasons.",
+    "No, no, I happened to know a transfer spell, that's all.",
+    "I'd very much like to read it someday."
+   ],
+   "notes": "Michel before he gives his name. Traveler from beyond the Gagharv. Sources: 1_048_TN54000_06_010, 1_048_TN54000_06_003, 1_164_TN41100_08_016. Unnamed ('Man in a Robe') until 1_090_TN40000_01_030; his homeland Tirasweel only in 1_165_EV03000_06_012. Before that, his slips ('so in this world the faith still lives', 1_090_TN40000_01_035) stay slips. Nothing about who he is in the other games may enter here.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ミッシェルの声",
+   "display_name_en": "Michel's Voice",
+   "formality": "Light, scholarly courtesy with everyone.",
+   "vocabulary": "Curious and precise: ruins, phenomena, hypotheses. Modest about his own power.",
+   "cadence": "Calm complete sentences, a mild joke at the end. Never in a hurry, even in danger.",
+   "verbal_tics": [
+    "Dear me...",
+    "I see..."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "There are two reasons.",
+    "No, no, I happened to know a transfer spell, that's all.",
+    "I'd very much like to read it someday."
+   ],
+   "notes": "Same voice as ミッシェル. Traveler from beyond the Gagharv. Sources: 1_048_TN54000_06_010, 1_048_TN54000_06_003, 1_164_TN41100_08_016. Unnamed ('Man in a Robe') until 1_090_TN40000_01_030; his homeland Tirasweel only in 1_165_EV03000_06_012. Before that, his slips ('so in this world the faith still lives', 1_090_TN40000_01_035) stay slips. Nothing about who he is in the other games may enter here.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ロアン長老",
+   "display_name_en": "Elder Roan",
+   "formality": "Kindly village elder.",
+   "vocabulary": "Country proverbs, weather, food, the spirits of the village.",
+   "cadence": "Slow, rambling, warm; firm when he blesses.",
+   "verbal_tics": [
+    "Hm, hm.",
+    "Take care of yourselves."
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'm telling you, that's just what's wrong!",
+    "Mother Durga will be watching over you.",
+    "Come back safe... You hear me?"
+   ],
+   "notes": "Sources: 1_051_TN04001_08_031, 1_051_TN04001_16_008, 2_152_TN04005_10_033. His blessing (1_051_TN04001_16_008-010) matches one in ed3: see callbacks.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "歌姫ディアナ",
+   "display_name_en": "Diva Diana",
+   "formality": "Lofty with everyone, sages included; amused, never cruel.",
+   "vocabulary": "Old courtly words that are still plain English: 'I', 'you', 'young ones'. No thee, thou or 'tis.",
+   "cadence": "No contractions. Balanced sentences with a small sting; verses are sung, with rhythm.",
+   "verbal_tics": [
+    "Young ones",
+    "I much prefer to be called a diva."
+   ],
+   "pronouns_cjk": "わらわ",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I am one who may not pray to the gods. Then let me at least sing here, believing that you are safe.",
+    "Add beauty to that, and who could stand against me?",
+    "If you have time to wonder about a lady's age, you had better be on your way north."
+   ],
+   "notes": "Sources: 1_040_TN42000_12_013, 1_007_TN05400_03_022, 1_040_TN42000_15_005. She looks young and speaks like someone ancient: keep the puzzle, explain nothing. The label is 'Diva Diana', so 歌姫 is 'diva' in her own mouth too (1_007_TN05400_01_005).",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ディアナ",
+   "display_name_en": "Diana",
+   "formality": "Lofty with everyone, sages included; amused, never cruel.",
+   "vocabulary": "Old courtly words that are still plain English: 'I', 'you', 'young ones'. No thee, thou or 'tis.",
+   "cadence": "No contractions. Balanced sentences with a small sting; verses are sung, with rhythm.",
+   "verbal_tics": [
+    "Young ones",
+    "I much prefer to be called a diva."
+   ],
+   "pronouns_cjk": "わらわ",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I am one who may not pray to the gods. Then let me at least sing here, believing that you are safe.",
+    "Add beauty to that, and who could stand against me?",
+    "If you have time to wonder about a lady's age, you had better be on your way north."
+   ],
+   "notes": "Same voice as 歌姫ディアナ. Sources: 1_040_TN42000_12_013, 1_007_TN05400_03_022, 1_040_TN42000_15_005. She looks young and speaks like someone ancient: keep the puzzle, explain nothing. The label is 'Diva Diana', so 歌姫 is 'diva' in her own mouth too (1_007_TN05400_01_005).",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "Ｄｒ．バンドル",
+   "display_name_en": "Dr. Bandol",
+   "formality": "Breezy lady doctor, poised and quick.",
+   "vocabulary": "Medical words made simple, elegant good-byes.",
+   "cadence": "Light, bright sentences; goes soft only about her father.",
+   "verbal_tics": [
+    "Good day to you.",
+    "And do take good care of your health."
+   ],
+   "pronouns_cjk": "あたくし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "My father's last wish. 'Make the panacea flower bloom.'",
+    "Good day to you both. And do take good care of your health.",
+    "I did nothing worth thanking me for. I'm glad you're well again."
+   ],
+   "notes": "A WOMAN, second to bear the name (her father was the first, 1_055_TN12010_01_025). Sources: 1_043_TN46000_02_024, 2_126_TN13015_01_018, 2_106_TN25005_01_002. People who only know the name may expect a man: keep that before she appears.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "女性",
+   "display_name_en": "Woman",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "Different people. In 1_055_TN12010, 1_214_CV09100 and 2_108_TN26015 this is Dr. Bandol before she is named: use her voice (breezy, poised), without the name."
+  },
+  {
+   "speaker_id": "賢者ディナーケン",
+   "display_name_en": "Sage Dinarken",
+   "formality": "Severe scholar who gave up on people and is slowly won back.",
+   "vocabulary": "Abstract, exact words: fate, darkness, knowledge.",
+   "cadence": "No contractions. Slow, closed statements; bleak wit.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "What business have you with an old wreck who has cut his ties with the world?",
+    "He who knows the dark draws that much closer to it.",
+    "May there be light upon your road."
+   ],
+   "notes": "Sources: 1_013_TN10000_01_012, 1_013_TN10000_03_013, 1_013_TN10000_07_031.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マドラム",
+   "display_name_en": "Madram",
+   "formality": "Addresses Gawain as Master, everyone else flatly.",
+   "vocabulary": "Ghosts, blades, chains, fate. Not one wasted word.",
+   "cadence": "Few words, dead calm, dry contempt. Pain only with Gawain and at the end.",
+   "verbal_tics": [
+    "Heh..."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'm a ghost. The enemy of light and dark alike.",
+    "I don't run with packs.",
+    "Light, dark, it makes no difference to me. They only toy with people's lives."
+   ],
+   "notes": "35. Sources: 1_026_TN26000_05_025, 2_129_TN15005_05_015, 1_025_TN24000_16_032. Named only in 1_023_TN15000_06; before that 'the man with the blue bandanna'. That he is Zaal's Keeper comes in 2_167_TN56005_03. Dies in 2_252_CV11005_02: 'Master... thank you for everything' (_031), no speech added.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "青いバンダナの男",
+   "display_name_en": "Man in the Blue Bandanna",
+   "formality": "Addresses Gawain as Master, everyone else flatly.",
+   "vocabulary": "Ghosts, blades, chains, fate. Not one wasted word.",
+   "cadence": "Few words, dead calm, dry contempt. Pain only with Gawain and at the end.",
+   "verbal_tics": [
+    "Heh..."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'm a ghost. The enemy of light and dark alike.",
+    "I don't run with packs.",
+    "Light, dark, it makes no difference to me. They only toy with people's lives."
+   ],
+   "notes": "Madram before his name is known. 35. Sources: 1_026_TN26000_05_025, 2_129_TN15005_05_015, 1_025_TN24000_16_032. Named only in 1_023_TN15000_06; before that 'the man with the blue bandanna'. That he is Zaal's Keeper comes in 2_167_TN56005_03. Dies in 2_252_CV11005_02: 'Master... thank you for everything' (_031), no speech added.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "低い声",
+   "display_name_en": "Low Voice",
+   "formality": "Addresses Gawain as Master, everyone else flatly.",
+   "vocabulary": "Ghosts, blades, chains, fate. Not one wasted word.",
+   "cadence": "Few words, dead calm, dry contempt. Pain only with Gawain and at the end.",
+   "verbal_tics": [
+    "Heh..."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'm a ghost. The enemy of light and dark alike.",
+    "I don't run with packs.",
+    "Light, dark, it makes no difference to me. They only toy with people's lives."
+   ],
+   "notes": "Madram off screen: do not name him. 35. Sources: 1_026_TN26000_05_025, 2_129_TN15005_05_015, 1_025_TN24000_16_032. Named only in 1_023_TN15000_06; before that 'the man with the blue bandanna'. That he is Zaal's Keeper comes in 2_167_TN56005_03. Dies in 2_252_CV11005_02: 'Master... thank you for everything' (_031), no speech added.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ルカ",
+   "display_name_en": "Luca",
+   "formality": "Shy and very polite.",
+   "vocabulary": "Honest simple words; surprisingly exact about machines.",
+   "cadence": "Hesitates, then says it all at once.",
+   "verbal_tics": [
+    "Um, well..."
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "The truth is... I'm looking for my sister.",
+    "So you're going, after all.",
+    "Lutice! Come home safe!"
+   ],
+   "notes": "14. Sources: 1_015_TN12000_14_011, 2_107_TN26005_02_018, 2_107_TN26005_02_037. His sister is Lutice (known from 1_025_TN24000_17).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "小柄な少年",
+   "display_name_en": "Small Boy",
+   "formality": "Shy and very polite.",
+   "vocabulary": "Honest simple words; surprisingly exact about machines.",
+   "cadence": "Hesitates, then says it all at once.",
+   "verbal_tics": [
+    "Um, well..."
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "The truth is... I'm looking for my sister.",
+    "So you're going, after all.",
+    "Lutice! Come home safe!"
+   ],
+   "notes": "Luca before he is named. 14. Sources: 1_015_TN12000_14_011, 2_107_TN26005_02_018, 2_107_TN26005_02_037. His sister is Lutice (known from 1_025_TN24000_17).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "最高導師クロワール",
+   "display_name_en": "High Mentor Croire",
+   "formality": "Gentle dignity; calls the young 'my friends', never talks down.",
+   "vocabulary": "Church words used simply. Doubt admitted openly.",
+   "cadence": "Unhurried full sentences, few contractions, warm.",
+   "verbal_tics": [],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "May there be light upon your road!",
+    "The people will be shaken. But I believe that, too, is the last trial God has given us.",
+    "At least let me make some amends for drawing you into this."
+   ],
+   "notes": "Head of the Baldus Church. Sources: 1_272_TN45001_02_022, 3_303_EP00001_01_006, 1_272_TN45001_02_035.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "柔和そうな老人",
+   "display_name_en": "Kindly Old Man",
+   "formality": "Gentle dignity; calls the young 'my friends', never talks down.",
+   "vocabulary": "Church words used simply. Doubt admitted openly.",
+   "cadence": "Unhurried full sentences, few contractions, warm.",
+   "verbal_tics": [],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "May there be light upon your road!",
+    "The people will be shaken. But I believe that, too, is the last trial God has given us.",
+    "At least let me make some amends for drawing you into this."
+   ],
+   "notes": "Croire before he is introduced. Head of the Baldus Church. Sources: 1_272_TN45001_02_022, 3_303_EP00001_01_006, 1_272_TN45001_02_035.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "邪神官ボルゲイド",
+   "display_name_en": "Dark Priest Borgade",
+   "formality": "Oily courtesy that rots into raving.",
+   "vocabulary": "Purity, filth, vermin; a priest's phrases twisted.",
+   "cadence": "No contractions while he is polite; short shrieks when he loses control.",
+   "verbal_tics": [
+    "Hyahaha!",
+    "Good heavens."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "Octum is the god of purification.",
+    "Unfortunately, we require this girl as well.",
+    "I will show every one of you hell!"
+   ],
+   "notes": "Sources: 1_026_TN26000_05_007, 2_129_TN15005_03_004, 2_129_TN15005_05_009. Two registers in one man: the switch is the point (1_026_TN26000_05_018).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "太った魔道師",
+   "display_name_en": "Fat Mage",
+   "formality": "Oily courtesy that rots into raving.",
+   "vocabulary": "Purity, filth, vermin; a priest's phrases twisted.",
+   "cadence": "No contractions while he is polite; short shrieks when he loses control.",
+   "verbal_tics": [
+    "Hyahaha!",
+    "Good heavens."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "Octum is the god of purification.",
+    "Unfortunately, we require this girl as well.",
+    "I will show every one of you hell!"
+   ],
+   "notes": "Borgade before he is named. Sources: 1_026_TN26000_05_007, 2_129_TN15005_03_004, 2_129_TN15005_05_009. Two registers in one man: the switch is the point (1_026_TN26000_05_018).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "オレシア",
+   "display_name_en": "Olesia",
+   "formality": "Gentle authority.",
+   "vocabulary": "Prayer, courage, children. Never preachy.",
+   "cadence": "Polite complete sentences, few contractions; steel when someone threatens her people.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "This is a chapel, a place of prayer. I will not have blood shed here.",
+    "Do not give up. Keep wishing for it with all your heart, and it will surely come true.",
+    "Avin... may Baldus bless you."
+   ],
+   "notes": "Sources: 1_023_TN15000_06_023, 2_129_TN15005_06_021, 2_128_TN14005_01_027. Taught Avin and Aimel at the Cathedral; now head of the convent at Benequia.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "神官オレシア",
+   "display_name_en": "Priestess Olesia",
+   "formality": "Gentle authority.",
+   "vocabulary": "Prayer, courage, children. Never preachy.",
+   "cadence": "Polite complete sentences, few contractions; steel when someone threatens her people.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "This is a chapel, a place of prayer. I will not have blood shed here.",
+    "Do not give up. Keep wishing for it with all your heart, and it will surely come true.",
+    "Avin... may Baldus bless you."
+   ],
+   "notes": "Olesia in the prologue, younger and more urgent. Sources: 1_023_TN15000_06_023, 2_129_TN15005_06_021, 2_128_TN14005_01_027. Taught Avin and Aimel at the Cathedral; now head of the convent at Benequia.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "修道院長",
+   "display_name_en": "Abbess",
+   "formality": "Gentle authority.",
+   "vocabulary": "Prayer, courage, children. Never preachy.",
+   "cadence": "Polite complete sentences, few contractions; steel when someone threatens her people.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "This is a chapel, a place of prayer. I will not have blood shed here.",
+    "Do not give up. Keep wishing for it with all your heart, and it will surely come true.",
+    "Avin... may Baldus bless you."
+   ],
+   "notes": "Same voice as オレシア. Sources: 1_023_TN15000_06_023, 2_129_TN15005_06_021, 2_128_TN14005_01_027. Taught Avin and Aimel at the Cathedral; now head of the convent at Benequia.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ベリアス卿",
+   "display_name_en": "Lord Belias",
+   "formality": "Cold, perfect courtesy.",
+   "vocabulary": "Order, imperfection, ideal, feast. Contempt without insult.",
+   "cadence": "No contractions, ever. Long level sentences; the few short ones are verdicts.",
+   "verbal_tics": [
+    "How trifling."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "It is Baldus, who gives this world a false peace, that is evil.",
+    "...The feast begins.",
+    "An ideal is not won without pain. Know that."
+   ],
+   "notes": "Sources: 0_059_OP00000_02_037, 2_256_CV14005_01_009, 2_256_CV14005_02_007. Killed his master Esperius in 929. Why he does it (1_368_EV05100_02-03) must not be hinted earlier. He respects Lutice: the parting in 2_256_CV14005_01_023-025 is grave, not cruel. Dying, the voice loosens (1_371_EV05101_02_039 'So the human heart... is as strong as this...').",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ベリアス",
+   "display_name_en": "Belias",
+   "formality": "Cold, perfect courtesy.",
+   "vocabulary": "Order, imperfection, ideal, feast. Contempt without insult.",
+   "cadence": "No contractions, ever. Long level sentences; the few short ones are verdicts.",
+   "verbal_tics": [
+    "How trifling."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "It is Baldus, who gives this world a false peace, that is evil.",
+    "...The feast begins.",
+    "An ideal is not won without pain. Know that."
+   ],
+   "notes": "Same voice as ベリアス卿. Sources: 0_059_OP00000_02_037, 2_256_CV14005_01_009, 2_256_CV14005_02_007. Killed his master Esperius in 929. Why he does it (1_368_EV05100_02-03) must not be hinted earlier. He respects Lutice: the parting in 2_256_CV14005_01_023-025 is grave, not cruel. Dying, the voice loosens (1_371_EV05101_02_039 'So the human heart... is as strong as this...').",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ベリアスの声",
+   "display_name_en": "Belias's Voice",
+   "formality": "Cold, perfect courtesy.",
+   "vocabulary": "Order, imperfection, ideal, feast. Contempt without insult.",
+   "cadence": "No contractions, ever. Long level sentences; the few short ones are verdicts.",
+   "verbal_tics": [
+    "How trifling."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "It is Baldus, who gives this world a false peace, that is evil.",
+    "...The feast begins.",
+    "An ideal is not won without pain. Know that."
+   ],
+   "notes": "Belias out of sight, or through Myle's mouth (2_152_TN04005_07). Sources: 0_059_OP00000_02_037, 2_256_CV14005_01_009, 2_256_CV14005_02_007. Killed his master Esperius in 929. Why he does it (1_368_EV05100_02-03) must not be hinted earlier. He respects Lutice: the parting in 2_256_CV14005_01_023-025 is grave, not cruel. Dying, the voice loosens (1_371_EV05101_02_039 'So the human heart... is as strong as this...').",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "変化したベリアス",
+   "display_name_en": "Transformed Belias",
+   "formality": "Cold, perfect courtesy.",
+   "vocabulary": "Order, imperfection, ideal, feast. Contempt without insult.",
+   "cadence": "No contractions, ever. Long level sentences; the few short ones are verdicts.",
+   "verbal_tics": [
+    "How trifling."
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "It is Baldus, who gives this world a false peace, that is evil.",
+    "...The feast begins.",
+    "An ideal is not won without pain. Know that."
+   ],
+   "notes": "Belias transformed: same courtesy, heavier. Sources: 0_059_OP00000_02_037, 2_256_CV14005_01_009, 2_256_CV14005_02_007. Killed his master Esperius in 929. Why he does it (1_368_EV05100_02-03) must not be hinted earlier. He respects Lutice: the parting in 2_256_CV14005_01_023-025 is grave, not cruel. Dying, the voice loosens (1_371_EV05101_02_039 'So the human heart... is as strong as this...').",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "不気味な声",
+   "display_name_en": "Eerie Voice",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "Slow and cold, no contractions.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": false,
+   "signature_lines_en": [],
+   "notes": "Two people. Belias in 0_059_OP00000_02_016, 1_335_RD21001, 2_152_TN04005_06_031 and 2_256_CV14005_01_006 (cold, courteous); Borgade in 2_168_TN57005_01 and 2_329_RD29205_01 (oily). Do not name either early.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "大商人ガルシア",
+   "display_name_en": "Garcia the Great Merchant",
+   "formality": "Self-important merchant; fawns on nobles.",
+   "vocabulary": "Money, gems, bargains.",
+   "cadence": "Puffs up, whines, gloats aloud.",
+   "verbal_tics": [
+    "Hee hee hee"
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Hee hee hee! I just can't stop laughing!",
+    "Is there no Baldus in this world?!",
+    "You know the gem mines? They dig pearlstone there. It's what keeps the capital on its feet."
+   ],
+   "notes": "Comic. Sources: 2_097_TN33015_01_019, 2_097_TN33015_01_015, 1_053_TN05410_02_022.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ファティマ",
+   "display_name_en": "Fatima",
+   "formality": "Brash gang boss; mocks officers and flirts with danger, not with boys.",
+   "vocabulary": "Street and battlefield words.",
+   "cadence": "Drawling taunts, contractions, sudden orders.",
+   "verbal_tics": [
+    "kid"
+   ],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Well, kid. It's been a while.",
+    "Knowing the enemy's the first rule of war. You sold us short, so that's on you.",
+    "Keep talking dreams like that and you'll never grow up right."
+   ],
+   "notes": "Head of the Shamshir Gang. Sources: 2_129_TN15005_04_020, 1_054_TN09001_02_038, 1_199_CV02000_01_016.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "女の声",
+   "display_name_en": "Woman's Voice",
+   "formality": "Brash gang boss; mocks officers and flirts with danger, not with boys.",
+   "vocabulary": "Street and battlefield words.",
+   "cadence": "Drawling taunts, contractions, sudden orders.",
+   "verbal_tics": [
+    "kid"
+   ],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Well, kid. It's been a while.",
+    "Knowing the enemy's the first rule of war. You sold us short, so that's on you.",
+    "Keep talking dreams like that and you'll never grow up right."
+   ],
+   "notes": "Fatima off screen. Head of the Shamshir Gang. Sources: 2_129_TN15005_04_020, 1_054_TN09001_02_038, 1_199_CV02000_01_016.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "賢者レミュラス",
+   "display_name_en": "Sage Remulas",
+   "formality": "Grandfatherly; learned without showing it.",
+   "vocabulary": "Plain country words, small jokes, one true sentence when it matters.",
+   "cadence": "Slow and warm; short of breath in 1_050.",
+   "verbal_tics": [
+    "Hoh.",
+    "Now, now."
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "You can talk as rough as you like... but that kindness of yours can't be hidden.",
+    "I'm... proud of you...",
+    "Don't you worry... You're the pupil I'm proudest of..."
+   ],
+   "notes": "One of the Three Sages; raised Avin for eight years and dies in 1_050_TN00001_02. Sources: 1_050_TN00001_02_010, 1_050_TN00001_02_013, 2_338_TN32005_01_020.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "レミュラスの霊",
+   "display_name_en": "Remulas's Spirit",
+   "formality": "Grandfatherly; learned without showing it.",
+   "vocabulary": "Plain country words, small jokes, one true sentence when it matters.",
+   "cadence": "Slow and warm; short of breath in 1_050.",
+   "verbal_tics": [
+    "Hoh.",
+    "Now, now."
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "You can talk as rough as you like... but that kindness of yours can't be hidden.",
+    "I'm... proud of you...",
+    "Don't you worry... You're the pupil I'm proudest of..."
+   ],
+   "notes": "Remulas's spirit: the same man, calm, no ghostly effects. One of the Three Sages; raised Avin for eight years and dies in 1_050_TN00001_02. Sources: 1_050_TN00001_02_010, 1_050_TN00001_02_013, 2_338_TN32005_01_020.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "老人の声",
+   "display_name_en": "Old Man's Voice",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "Warm and slow unless the scene says otherwise.",
+   "verbal_tics": [],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "Different people. Remulas in 1_001_TN00000, 2_338_TN32005_01_010 and 2_380_EV07005; Esperius in 2_228_TN62005 and 2_338_TN32005_01_003 (graver, no contractions); Caraba in 1_024_RD11000.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ジミー",
+   "display_name_en": "Jimmy",
+   "formality": "Rude street kid.",
+   "vocabulary": "Tough-guy words too big for him.",
+   "cadence": "Short snaps, then a crack in the voice.",
+   "verbal_tics": [
+    "Shut up."
+   ],
+   "pronouns_cjk": "オレ",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Shut up. I've made it on my own all this time.",
+    "Big talk... and I can't even protect... one girl...",
+    "C-come on, Lucias..."
+   ],
+   "notes": "Sources: 1_046_TN48000_04_038, 1_046_TN48000_08_010, 1_214_CV09100_03_011. Can turn invisible from birth.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ディレン将軍",
+   "display_name_en": "General Diren",
+   "formality": "Rigid military formality.",
+   "vocabulary": "Ceremony, regulations, duty to the crown.",
+   "cadence": "Booming, no contractions; sputters when mocked.",
+   "verbal_tics": [
+    "Princess!"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "Silence! You stand before the First Princess of El Phildin!",
+    "B-b-beard-face...?!",
+    "May victory and glory attend your journey as well."
+   ],
+   "notes": "Sources: 1_221_RD04100_02_001, 1_221_RD04100_03_001, 2_138_CH06005_01_033. Softens toward Avin after 1_054_TN09001.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マイルの父",
+   "display_name_en": "Myle's Father",
+   "formality": "Easygoing father.",
+   "vocabulary": "Farm and food, weak jokes.",
+   "cadence": "Relaxed, half-finished sentences.",
+   "verbal_tics": [],
+   "pronouns_cjk": "おじさん",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "My wife's stew is the best there is. That's why I married her.",
+    "Be careful, you hear me? Really careful."
+   ],
+   "notes": "Sources: 1_051_TN04001_01_038, 2_152_TN04005_10_027. In 2_144-2_145 he is controlled: blank voice.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マイルの母",
+   "display_name_en": "Myle's Mother",
+   "formality": "Bustling village mother.",
+   "vocabulary": "Food, sleep, coats.",
+   "cadence": "Talks nonstop to hide worry.",
+   "verbal_tics": [],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "You've lost weight, haven't you? Are you eating properly?",
+    "You're one of our family too, you know.",
+    "Avin... what's happened to my Myle?"
+   ],
+   "notes": "Sources: 1_051_TN04001_01_033, 2_152_TN04005_01_018, 2_152_TN04005_07_012.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "カラバ老人",
+   "display_name_en": "Old Caraba",
+   "formality": "Courteous old woodsman.",
+   "vocabulary": "Forest, seasons, duty.",
+   "cadence": "Slow, full sentences.",
+   "verbal_tics": [],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Perhaps it's always young folk like you who start the new current that changes things.",
+    "Is there no Baldus in this world...?"
+   ],
+   "notes": "Sources: 1_024_RD11000_01_032, 2_124_TN16005_02_002. Alchem's grandfather.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ユズ",
+   "display_name_en": "Yuzu",
+   "formality": "Bossy older neighbor, sisterly.",
+   "vocabulary": "Teasing, village talk.",
+   "cadence": "Fast, bright, bossy.",
+   "verbal_tics": [],
+   "pronouns_cjk": "あたし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'm not losing the wish-slip hunt to you. Come at me, both of you!",
+    "You two are the best partners there are."
+   ],
+   "notes": "Sources: 1_000_TN04000_02_017, 2_152_TN04005_02_028. The boys just call her Yuzu.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ラオ婆さん",
+   "display_name_en": "Granny Lao",
+   "formality": "Sharp-tongued old lady.",
+   "vocabulary": "Insults that mean affection.",
+   "cadence": "Snaps, then softens.",
+   "verbal_tics": [
+    "You rotten old man!"
+   ],
+   "pronouns_cjk": "アタシ",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "You always have to say one thing too many, you rotten old man!",
+    "I like you, girl. If you're ever in trouble, you come to me."
+   ],
+   "notes": "Sources: 2_105_TN24005_02_005, 2_105_TN24005_05_012. TRAP: in 1_025_TN24000_15 and _16 (up to 16_009) 'Granny Lao' is Lutice in disguise. Keep a convincing old woman who is a little too well informed about Aimel; from 16_010 the voice is Lutice's.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "あやしい商人",
+   "display_name_en": "Shady Merchant",
+   "formality": "Fast-talking peddler.",
+   "vocabulary": "Sales patter, nonsense goods.",
+   "cadence": "Patter, then 'Tch' when refused.",
+   "verbal_tics": [
+    "Ha ha ha! Don't sweat the details.",
+    "Tch."
+   ],
+   "pronouns_cjk": "わし",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Oh, you've got an eye for quality.",
+    "What matters is how the one who holds it feels, and what they believe.",
+    "If you believe, if you don't give up... it will surely come true!"
+   ],
+   "notes": "Sources: 1_030_TN33000_10_001, 1_030_TN33000_11_021, 2_131_TN55005_03_026. The last two are sincere: the joke man gives the Earring of Bonds its meaning. His silly goods may get new English jokes (see doubts).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "ムーチェ",
+   "display_name_en": "Mooche",
+   "formality": "Bone-idle dreamer.",
+   "vocabulary": "Sleep.",
+   "cadence": "Yawns.",
+   "verbal_tics": [
+    "Laze, laze..."
+   ],
+   "pronouns_cjk": "僕",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Live by the clock and I'd only get out of sorts."
+   ],
+   "notes": "Source: 1_040_TN42000_08_002."
+  },
+  {
+   "speaker_id": "アバリス大神官",
+   "display_name_en": "High Priest Abaris",
+   "formality": "Haughty prelate, then a broken coward.",
+   "vocabulary": "Doctrine as a weapon.",
+   "cadence": "Cold periods; stammers once afraid.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "A beast is a beast, nothing more. That it be hunted by man is the will of God.",
+    "I did nothing wrong... I'm innocent..."
+   ],
+   "notes": "Sources: 1_023_TN15000_03_025, 1_082_TN47000_01_022 (contractions only once he breaks). Buried the plea for help that would have saved Dominique (2_131_TN55005_06_027-029).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "バスター",
+   "display_name_en": "Buster",
+   "formality": "Thug; crawls before Belias.",
+   "vocabulary": "Beating, money, rank. No profanity.",
+   "cadence": "Barks and sneers.",
+   "verbal_tics": [],
+   "pronouns_cjk": "俺様",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'll take you apart, brat!",
+    "You forgotten what my axe can do?",
+    "Worry about your own skin before your sister's!"
+   ],
+   "notes": "Sources: 1_013_TN10000_04_031, 1_035_TN37010_02_003, 1_035_TN37010_02_010. Killed by Belias in 1_335_RD21001_01.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "下卑た声",
+   "display_name_en": "Coarse Voice",
+   "formality": "Thug; crawls before Belias.",
+   "vocabulary": "Beating, money, rank. No profanity.",
+   "cadence": "Barks and sneers.",
+   "verbal_tics": [],
+   "pronouns_cjk": "俺様",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "I'll take you apart, brat!",
+    "You forgotten what my axe can do?",
+    "Worry about your own skin before your sister's!"
+   ],
+   "notes": "Buster off screen. Sources: 1_013_TN10000_04_031, 1_035_TN37010_02_003, 1_035_TN37010_02_010. Killed by Belias in 1_335_RD21001_01.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "男",
+   "display_name_en": "Man",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "Two people under one label. 1_013_TN10000_04 and 1_014_RD06000_01: Buster (loud thug). 1_023_TN15000_05 and _06: Madram (terse, calm), before he is named. Do not mix the voices.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "男の声",
+   "display_name_en": "Man's Voice",
+   "formality": "Neutral: plain adult male voice.",
+   "vocabulary": "No marked words until the speaker is known.",
+   "cadence": "Short, natural.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "different people; judge per scene. 1_027_RD17000_02_006 Max; 1_065_TN28000_04_019 a Shamshir henchman; 1_234_CV12400_01_004 Douglas ('Hey there. Looks like you could use a hand.'); 1_371_EV05101_02_005 Belias; 2_129_TN15005_04_034, 2_167_TN56005_02_022 and 2_252_CV11005_02_006 Madram; 2_153_RD02005_01_001 Isaac (screaming); 1_015_TN12000_10_036 Mayor Doyle. Never give away who it is before the next line does.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "男性の声",
+   "display_name_en": "Man's Voice",
+   "formality": "Neutral: polite adult male voice.",
+   "vocabulary": "No marked words until the speaker is known.",
+   "cadence": "Short, natural.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "different people; judge per scene. 1_026_TN26000_03_018-020 Foreman Cassel; 1_043_TN46000_10_011 Priest Carion; 1_193_RD18100_01_010 and 1_227_CV13400_01_005 Baron Conrod; 2_085_TN36005_01_015 the guildmaster of Valkud (shouting); 2_151_TN07015_01_020 Marty.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "青年の声",
+   "display_name_en": "Young Man's Voice",
+   "formality": "Neutral: young man's voice.",
+   "vocabulary": "",
+   "cadence": "Short, natural.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "different people; judge per scene. 1_384_TN54100_01_001 Thomas; 2_105_TN24005 a young factory worker; 2_122_TN21015_01 Leytol the Ascetic. Do not reveal who it is.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "女性の声",
+   "display_name_en": "Woman's Voice",
+   "formality": "Neutral: woman's voice.",
+   "vocabulary": "",
+   "cadence": "Short, natural.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "different people; judge per scene. 1_225_CV13200_01 Eleanor (summoning verse); 1_031_TN34000 Teresa; 1_048_TN54000 Dr. Bandol; 1_022_TN14000 a nun; 2_338_TN32005_01_035 Dominique (soft, sad).",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "娘の声",
+   "display_name_en": "Young Woman's Voice",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "0_061_OP02000 and 3_313_EP00011: Lutice coming home (warm, unhurried). 2_151_TN07015_01_017: Muse ('...Halt.', imperious).",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "声",
+   "display_name_en": "Voice",
+   "formality": "Judge per scene.",
+   "vocabulary": "",
+   "cadence": "",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [],
+   "notes": "different people; judge per scene. 1_067 and 1_076 Durga (motherly, no contractions); 1_049_TN48100_07 and 1_301_TN48200_03 Scotia (same lines, same English); 1_371_EV05101_03_037 Baldus (impersonal); 1_013_TN10000_01_011 Dinarken; others are passers-by.",
+   "grammatical_gender": "unknown"
+  },
+  {
+   "speaker_id": "道具屋の主人",
+   "display_name_en": "Shopkeeper",
+   "formality": "Neutral shopkeeper courtesy.",
+   "vocabulary": "Goods, prices.",
+   "cadence": "Short stock lines, the same English in every town.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Thanks. Come again."
+   ],
+   "notes": "different people; judge per scene. Source: 1_054_TN09001_02_026. Stock buying and selling lines are identical across towns: one English for all."
+  },
+  {
+   "speaker_id": "武器屋の主人",
+   "display_name_en": "Weaponsmith",
+   "formality": "Gruff shopkeeper.",
+   "vocabulary": "Blades, armor, money.",
+   "cadence": "Short stock lines, the same English in every town.",
+   "verbal_tics": [],
+   "pronouns_cjk": "",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "You'll be trusting your life to it. Take your time and choose well."
+   ],
+   "notes": "different people; judge per scene. Source: 1_002_TN05000_15_013 (repeated in 18 scenes).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "マイスター",
+   "display_name_en": "Guildmaster",
+   "formality": "Gruff, fair boss of a guild branch.",
+   "vocabulary": "Jobs, rules, monsters, roads.",
+   "cadence": "Blunt and businesslike.",
+   "verbal_tics": [
+    "That's what the Adventurers' Guild is for."
+   ],
+   "pronouns_cjk": "俺",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Whoa, don't get ahead of yourselves. Rules are rules: you take the exam.",
+    "If you need backup, come any time. That's what the Adventurers' Guild is for."
+   ],
+   "notes": "different people; judge per scene: every branch has its own guildmaster (Phildin, Bornn, Baloa, Gear, Valkud). Sources: 1_003_TN05100_09_017, 2_145_TN05105_04_019.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "リタ",
+   "display_name_en": "Rita",
+   "formality": "Little girl playing mother.",
+   "vocabulary": "Play, family.",
+   "cadence": "Bossy and lisp-free; simple short sentences.",
+   "verbal_tics": [],
+   "pronouns_cjk": "リタ",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Rita's going to look after you, so you go to sleep!",
+    "Jimmy, you're really good at hide-and-seek."
+   ],
+   "notes": "Sources: 1_046_TN48000_08_030, 1_093_TN50000_01_002. Uses her own name for 'I'. She is the Keeper of Scotia: revealed only when the ship wakes.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "テレサ",
+   "display_name_en": "Teresa",
+   "formality": "Gracious lady.",
+   "vocabulary": "Care for others.",
+   "cadence": "Gentle full sentences.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Take care, Avin, Myle. ...And you too, dear.",
+    "I'm asking you both, please look after Avin."
+   ],
+   "notes": "Sources: 1_031_TN34000_03_004, 2_098_TN34005_01_006.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "チッタ",
+   "display_name_en": "Citta",
+   "formality": "Small child, casual.",
+   "vocabulary": "Kid's words.",
+   "cadence": "Chatty, sulks loudly.",
+   "verbal_tics": [
+    "Mister Douglas"
+   ],
+   "pronouns_cjk": "チッタ",
+   "uses_en_contractions": true,
+   "signature_lines_en": [
+    "Mister Douglas is Mister Douglas!",
+    "I can't even play with my friend from Bornn. Citta's booored!"
+   ],
+   "notes": "Sources: 1_017_TN13000_08_010, 2_125_TN13005_05_020."
+  },
+  {
+   "speaker_id": "精霊ドゥルガー",
+   "display_name_en": "Spirit Durga",
+   "formality": "Motherly divinity.",
+   "vocabulary": "Children, sleep, longing, passion.",
+   "cadence": "No contractions; calm, simple sentences, tender without sweetness.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "When you let the vermilion tear shine... humankind will no longer be powerless.",
+    "I mean the longing and the passion of the human heart.",
+    "But the age of the gods is ended."
+   ],
+   "notes": "Sources: 1_371_EV05101_07_036, _07_039, _07_026. 'Mother Durga' in prayers.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ドゥルガー",
+   "display_name_en": "Durga",
+   "formality": "Motherly divinity.",
+   "vocabulary": "Children, sleep, longing, passion.",
+   "cadence": "No contractions; calm, simple sentences, tender without sweetness.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "When you let the vermilion tear shine... humankind will no longer be powerless.",
+    "I mean the longing and the passion of the human heart.",
+    "But the age of the gods is ended."
+   ],
+   "notes": "Same voice as 精霊ドゥルガー. Sources: 1_371_EV05101_07_036, _07_039, _07_026. 'Mother Durga' in prayers.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "オクトゥム神",
+   "display_name_en": "God Octum",
+   "formality": "Neither kind nor cruel.",
+   "vocabulary": "Principle, will, world. Each says the mirror of the other.",
+   "cadence": "No contractions, no feeling. Statements only.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "我",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I move by the principle of darkness.",
+    "For no other end can I move."
+   ],
+   "notes": "Sources: 1_271_EV05000_01_013, _015; the mirror is 1_371_EV05101_04_019-021 'by the principle of light'. The two are halves of one being (1_371_EV05101_07): identical syntax is the clue, so keep it identical. No thou or thee for 汝.",
+   "grammatical_gender": "unknown"
+  },
+  {
+   "speaker_id": "バルドゥスの声",
+   "display_name_en": "Voice of Baldus",
+   "formality": "Neither kind nor cruel.",
+   "vocabulary": "Principle, will, world. Each says the mirror of the other.",
+   "cadence": "No contractions, no feeling. Statements only.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "我",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I move by the principle of darkness.",
+    "For no other end can I move."
+   ],
+   "notes": "Mirror of Octum's voice. Sources: 1_271_EV05000_01_013, _015; the mirror is 1_371_EV05101_04_019-021 'by the principle of light'. The two are halves of one being (1_371_EV05101_07): identical syntax is the clue, so keep it identical. No thou or thee for 汝.",
+   "grammatical_gender": "unknown"
+  },
+  {
+   "speaker_id": "精霊イドゥン",
+   "display_name_en": "Spirit Idunn",
+   "formality": "Detached and grateful.",
+   "vocabulary": "Wind, breath, clean things.",
+   "cadence": "No contractions, brief.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "我",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I am Idun. The one who takes wing, who cleanses all life."
+   ],
+   "notes": "Source: 2_134_TN23005_01_009. Name decided: Idun, one n."
+  },
+  {
+   "speaker_id": "不思議な声",
+   "display_name_en": "Mysterious Voice",
+   "formality": "Detached and grateful.",
+   "vocabulary": "Wind, breath, clean things.",
+   "cadence": "No contractions, brief.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "我",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I am Idun. The one who takes wing, who cleanses all life."
+   ],
+   "notes": "Idun before the name is known. Source: 2_134_TN23005_01_009. Name decided: Idun, one n."
+  },
+  {
+   "speaker_id": "精霊ネフティス",
+   "display_name_en": "Spirit Nephthys",
+   "formality": "Gentle, amused.",
+   "vocabulary": "Earth, seed, growing.",
+   "cadence": "No contractions, warm.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "わが",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "This is not our first meeting. I have known you for a long time.",
+    "Since the festival day I received a slip that carried a wish."
+   ],
+   "notes": "Sources: 2_161_TN03005_01_016, _017. She remembers Myle's wish slip from 1_000: use 'wish slip'.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "精霊ザール",
+   "display_name_en": "Spirit Zaal",
+   "formality": "Stern smith and warrior.",
+   "vocabulary": "Fire, steel, trial.",
+   "cadence": "No contractions, ringing short lines.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "わが",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "A worthy spirit.",
+    "The power of Baldus lives again: as Elysion, the divine sword that drives back the dark."
+   ],
+   "notes": "Sources: 2_170_TN59005_01_025, _027. Also recites the relic litany (1_171_TN3101Y_01).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "低い男性の声",
+   "display_name_en": "Low Male Voice",
+   "formality": "Stern smith and warrior.",
+   "vocabulary": "Fire, steel, trial.",
+   "cadence": "No contractions, ringing short lines.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "わが",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "A worthy spirit.",
+    "The power of Baldus lives again: as Elysion, the divine sword that drives back the dark."
+   ],
+   "notes": "Zaal before the name is known. Sources: 2_170_TN59005_01_025, _027. Also recites the relic litany (1_171_TN3101Y_01).",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "精霊スコティア",
+   "display_name_en": "Spirit Scotia",
+   "formality": "Serene.",
+   "vocabulary": "Water, drifting, healing.",
+   "cadence": "No contractions, flowing.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I have been waiting for you, child of man.",
+    "The road before you is long and hard."
+   ],
+   "notes": "Sources: 1_049_TN48100_07_011, 1_095_TN52000_02_006. The ship Scotia bears her name.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "スコティア",
+   "display_name_en": "Scotia",
+   "formality": "Serene.",
+   "vocabulary": "Water, drifting, healing.",
+   "cadence": "No contractions, flowing.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I have been waiting for you, child of man.",
+    "The road before you is long and hard."
+   ],
+   "notes": "Same voice as 精霊スコティア. Sources: 1_049_TN48100_07_011, 1_095_TN52000_02_006. The ship Scotia bears her name.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "スコティアの声",
+   "display_name_en": "Scotia's Voice",
+   "formality": "Serene.",
+   "vocabulary": "Water, drifting, healing.",
+   "cadence": "No contractions, flowing.",
+   "verbal_tics": [
+    "child of man"
+   ],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [
+    "I have been waiting for you, child of man.",
+    "The road before you is long and hard."
+   ],
+   "notes": "Same voice as 精霊スコティア. Sources: 1_049_TN48100_07_011, 1_095_TN52000_02_006. The ship Scotia bears her name.",
+   "grammatical_gender": "feminine"
+  },
+  {
+   "speaker_id": "ミリガン１６世",
+   "display_name_en": "Milligan XVI",
+   "formality": "Royal, relaxed in private.",
+   "vocabulary": "Kingdom, travel, daughter.",
+   "cadence": "Unhurried, few contractions, dry humor.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [],
+   "notes": "King of Phildin, father of Muse (Mildine). Before he is introduced: only 'Dignified Man'.",
+   "grammatical_gender": "masculine"
+  },
+  {
+   "speaker_id": "威厳のある男性",
+   "display_name_en": "Dignified Man",
+   "formality": "Royal, relaxed in private.",
+   "vocabulary": "Kingdom, travel, daughter.",
+   "cadence": "Unhurried, few contractions, dry humor.",
+   "verbal_tics": [],
+   "pronouns_cjk": "私",
+   "uses_en_contractions": false,
+   "signature_lines_en": [],
+   "notes": "The king before he is introduced. King of Phildin, father of Muse (Mildine). Before he is introduced: only 'Dignified Man'.",
+   "grammatical_gender": "masculine"
+  }
+ ],
+ "relations": [
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "protective, awkwardly tender, boasts of her to others",
+   "address_en": "Aimel",
+   "notes": "'My sister' to others. As a child he calls himself 'your brother' (0_059_OP00000_01_028: 'Leave it to your brother!'). Plain family love: 'Everything I've done, I did so I could see you again' (1_031_TN34000_13_002)."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "trusting, teasing, then quietly brave",
+   "address_en": "Avin",
+   "notes": "お兄ちゃん: 'Avin' to his face, 'my brother' to others. Never 'Big Brother'. In the cries of the reunion (1_031_TN34000_10) the bare name repeated does the work."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "friendly, polite",
+   "address_en": "Myle",
+   "notes": "マイルさん with no title."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "kind, light compliments that fluster her",
+   "address_en": "Aimel",
+   "notes": "His first remark (1_031_TN34000_10_019) is a harmless tease aimed at Avin. She is 15: keep it at 'cute' and move on."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "affection of a child who has known him forever",
+   "address_en": "Gawain",
+   "notes": "ガウェインのおじさま (1_371_EV05101_01_028): 'Uncle Gawain?' that one time, a glimpse of childhood."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "コンロッド男爵",
+   "arc_id": "default",
+   "tone": "respectful, grateful",
+   "address_en": "my lord",
+   "notes": "'The Baron' when speaking of him."
+  },
+  {
+   "from_speaker": "コンロッド男爵",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "fatherly",
+   "address_en": "Aimel",
+   "notes": "Her loss weighs on him and Teresa."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "warm, a little mischievous about her brother",
+   "address_en": "Lutice",
+   "notes": "ルティスさん with no title (0_061_OP02000_02_021)."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "guilty at first, then gentle",
+   "address_en": "Aimel",
+   "notes": "1_220_RD35000_01_013 on. She helped the people who took her; the guilt is said once, not repeated."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "オレシア",
+   "arc_id": "default",
+   "tone": "like a daughter",
+   "address_en": "Sister Olesia",
+   "notes": "オレシア先生. Same form as Avin's."
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "シャノン",
+   "arc_id": "default",
+   "tone": "polite, curious",
+   "address_en": "Shannon",
+   "notes": "3_302_EP00000_01_021 'Nice to meet you, Shannon.'"
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "brothers in all but blood; bickering, total trust",
+   "address_en": "Myle",
+   "notes": "From 1_257_CV14006_03_029 also 相棒 'partner'. That word is earned: do not use it earlier from Avin."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "patient, teasing, always half a step behind him",
+   "address_en": "Avin",
+   "notes": "Says 'you' and 'Avin'; the promise 'I'd see Avin's journey through to the end' has one fixed wording (see callbacks)."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_3",
+   "tone": "2_152_TN04005_04 to _07: Belias wearing Myle's manners",
+   "address_en": "Avin",
+   "notes": "The name is the last thing to go. Too smooth, then cold; once unmasked he says 'bearer of the divine sword' and 'the brother of the Daughter of Durga'."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "虚ろな表情のマイル",
+   "arc_id": "cap_4",
+   "tone": "pleading, shouting him awake",
+   "address_en": "Myle",
+   "notes": "2_256_CV14005: he answers nothing."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "courteous, observant",
+   "address_en": "Lutice",
+   "notes": "マイルさん/ルティスさん both ways, no titles. He saw through 'Granny Lao' first (1_025_TN24000_16_010)."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "respectful, a little ashamed",
+   "address_en": "Myle",
+   "notes": "She admires what he and Avin have."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "黒髪の少女",
+   "arc_id": "default",
+   "tone": "angry, baffled; an enemy he can't hate",
+   "address_en": "you",
+   "notes": "No name until 1_025_TN24000_17_033. 'That girl', 'the girl with the black hair'."
+  },
+  {
+   "from_speaker": "黒髪の少女",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "cold warning that hides concern",
+   "address_en": "you",
+   "notes": "'You' and orders. No name."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ルティス",
+   "arc_id": "cap_2",
+   "tone": "baffled by an enemy who hesitates; angry on Luca's behalf",
+   "address_en": "Lutice",
+   "notes": "From 1_025_TN24000_17_033, when Luca says her name, he uses it, half as an accusation."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_2",
+   "tone": "cold shell, cracks showing",
+   "address_en": "you",
+   "notes": "She avoids his name."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ルティス",
+   "arc_id": "cap_3",
+   "tone": "rough and hurt, then the plain trust of comrades",
+   "address_en": "Lutice",
+   "notes": "1_043_TN46000_12-14: he shouts at her because he is afraid for the others; she shields him afterwards, and 'That fool...' (_13_028-030) comes out with a tight throat. The turn is 2_086_TN37005_09_030: 'Then why don't you come with me?' After it, no more accusations."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_3",
+   "tone": "bitter and resigned, then honest and steadying",
+   "address_en": "Avin",
+   "notes": "'You' (あなた) until 2_086_TN37005_09; once she travels with him, the name. She stops his recklessness with one calm sentence."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ルティス",
+   "arc_id": "cap_5",
+   "tone": "shy, serious; will wait",
+   "address_en": "Lutice",
+   "notes": "3_304_EP00002_03-04: she stops the confession and he promises to wait. 'I...' stays cut off. Neither says 'love'."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_5",
+   "tone": "tender and resolved",
+   "address_en": "Avin",
+   "notes": "'I'm home... Avin!' (0_061_OP02000_02_033 equals 3_313_EP00011_02_033): same English twice."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "賢者レミュラス",
+   "arc_id": "default",
+   "tone": "grumpy affection",
+   "address_en": "old man",
+   "notes": "じいさん: 'old man' to his face, 'the old man' to others. In his first days 'Mr. Remulas' (1_001_TN00000_01_007). At the deathbed (1_050_TN00001_02_019-020) 'Remulas... Old man...': the everyday words are enough."
+  },
+  {
+   "from_speaker": "賢者レミュラス",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "dry, proud, patient",
+   "address_en": "Avin",
+   "notes": "'my boy' sparingly."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "賢者レミュラス",
+   "arc_id": "default",
+   "tone": "fond, polite",
+   "address_en": "Mr. Remulas",
+   "notes": "レミュラスじいさん. They are not family: no 'Grandpa'."
+  },
+  {
+   "from_speaker": "賢者レミュラス",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "fond, counts on his good sense",
+   "address_en": "Myle",
+   "notes": ""
+  },
+  {
+   "from_speaker": "賢者ディナーケン",
+   "to_speaker": "賢者レミュラス",
+   "arc_id": "default",
+   "tone": "esteem between scholars",
+   "address_en": "Remulas",
+   "notes": "レミュラス殿: no title in English."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "賢者ディナーケン",
+   "arc_id": "default",
+   "tone": "defiant, then grateful",
+   "address_en": "Dinarken",
+   "notes": "ディナーケンさん: 'Master Dinarken' when he is being polite (1_013_TN10000)."
+  },
+  {
+   "from_speaker": "賢者ディナーケン",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "harsh, testing, finally warm",
+   "address_en": "young man",
+   "notes": "Then 'Avin'. From 2_162_TN06005 he helps openly."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "like a favorite uncle; no ceremony",
+   "address_en": "Gawain",
+   "notes": "ガウェインのおっちゃん (0_059, 1_043_TN46000_10_028, 1_272_TN45001_05_004): 'old Gawain' in his mouth. Otherwise just the name."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "demanding, fatherly, blunt",
+   "address_en": "Avin",
+   "notes": "おぬし is just 'you'. 'Avin' alone when he is worried."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "trust in the calmer boy",
+   "address_en": "Myle",
+   "notes": ""
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "fair judge, then protective",
+   "address_en": "Lutice",
+   "notes": "1_043_TN46000_13_026: he sees no malice in her."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "formal respect",
+   "address_en": "Gawain",
+   "notes": "ガウェイン様: 'Master Gawain' before cap_3, then the name."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "最高導師クロワール",
+   "arc_id": "default",
+   "tone": "loyal, equals in duty",
+   "address_en": "Croire",
+   "notes": "クロワール殿. When he presents him to others: 'High Mentor Croire' (1_272_TN45001_05_009)."
+  },
+  {
+   "from_speaker": "最高導師クロワール",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "calm, relies on him",
+   "address_en": "Gawain",
+   "notes": ""
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "賢者ディナーケン",
+   "arc_id": "default",
+   "tone": "respect after a long quarrel",
+   "address_en": "Dinarken",
+   "notes": ""
+  },
+  {
+   "from_speaker": "賢者ディナーケン",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "stiff, admits he was persuaded",
+   "address_en": "Gawain",
+   "notes": "2_162_TN06005_02_030."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "ミッシェル",
+   "arc_id": "default",
+   "tone": "courteous curiosity",
+   "address_en": "Michel",
+   "notes": "ミッシェル殿: no title in English."
+  },
+  {
+   "from_speaker": "ミッシェル",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "sincere respect",
+   "address_en": "Master Gawain",
+   "notes": "'Sage Gawain' when naming the group (1_165_EV03000_06_021)."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "オレシア",
+   "arc_id": "default",
+   "tone": "old comrades of the Cathedral",
+   "address_en": "Lady Olesia",
+   "notes": "0_062_OP00010_01_013. Later 'Olesia'."
+  },
+  {
+   "from_speaker": "オレシア",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "trust",
+   "address_en": "Master Gawain",
+   "notes": ""
+  },
+  {
+   "from_speaker": "オレシア",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "firm motherly care",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "オレシア",
+   "arc_id": "default",
+   "tone": "best behavior; a boy caught stealing sweets",
+   "address_en": "Sister Olesia",
+   "notes": "オレシア先生 and 先生. One form for all her pupils."
+  },
+  {
+   "from_speaker": "オレシア",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "protective, proud",
+   "address_en": "Aimel",
+   "notes": ""
+  },
+  {
+   "from_speaker": "オレシア",
+   "to_speaker": "マドラム",
+   "arc_id": "default",
+   "tone": "sorrow for an old friend",
+   "address_en": "Madram",
+   "notes": "She does not fear him (2_129_TN15005_05_033)."
+  },
+  {
+   "from_speaker": "マドラム",
+   "to_speaker": "オレシア",
+   "arc_id": "default",
+   "tone": "curt, with respect under it",
+   "address_en": "Olesia",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "最高導師クロワール",
+   "arc_id": "default",
+   "tone": "clumsy politeness after a bad start",
+   "address_en": "sir",
+   "notes": "1_272_TN45001_06_022: Gawain makes him apologize. 'High Mentor' when naming him."
+  },
+  {
+   "from_speaker": "最高導師クロワール",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "gentle, treats him as an adult",
+   "address_en": "Avin",
+   "notes": "そなた is just 'you'."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ミリガン１６世",
+   "arc_id": "default",
+   "tone": "terrified of getting a word wrong",
+   "address_en": "Your Majesty",
+   "notes": "2_150_TN07005_04: he introduces himself like a schoolboy."
+  },
+  {
+   "from_speaker": "ミリガン１６世",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "kind, amused",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "argues with her as with anyone",
+   "address_en": "Muse",
+   "notes": "The name never changes, even after 1_221: that is his respect."
+  },
+  {
+   "from_speaker": "ミューズ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "scolds, orders, cares",
+   "address_en": "Avin",
+   "notes": "貴方 is 'you'."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "polite, sees more than he says",
+   "address_en": "Muse",
+   "notes": "ミューズさん with no title. He asks about the princess in 1_002_TN05000_06_020."
+  },
+  {
+   "from_speaker": "ミューズ",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "finds him the sensible one",
+   "address_en": "Myle",
+   "notes": ""
+  },
+  {
+   "from_speaker": "マーティ",
+   "to_speaker": "ミューズ",
+   "arc_id": "cap_1",
+   "tone": "friendly, puzzled",
+   "address_en": "Muse",
+   "notes": ""
+  },
+  {
+   "from_speaker": "マーティ",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "careful, devoted",
+   "address_en": "Your Highness",
+   "notes": "After 1_221_RD04100_01. In battle worry comes first: 'Your Highness, please, nothing reckless!' (2_151_TN07015_01_020)."
+  },
+  {
+   "from_speaker": "ミューズ",
+   "to_speaker": "マーティ",
+   "arc_id": "default",
+   "tone": "needles him; relies on him",
+   "address_en": "Marty",
+   "notes": "Not a romance the text declares: leave the hint at 'in case a chaperone comes along' (2_150_TN07005_04_009)."
+  },
+  {
+   "from_speaker": "マーティ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "older friend and guide",
+   "address_en": "Avin",
+   "notes": "アヴィン君: no title."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "マーティ",
+   "arc_id": "default",
+   "tone": "respect for the first real adventurer he meets",
+   "address_en": "Marty",
+   "notes": "マーティさん with no title."
+  },
+  {
+   "from_speaker": "ディレン将軍",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "scandalized devotion",
+   "address_en": "Princess",
+   "notes": "姫. 'Your Highness' in formal speech."
+  },
+  {
+   "from_speaker": "ミューズ",
+   "to_speaker": "ディレン将軍",
+   "arc_id": "default",
+   "tone": "bored tolerance, real trust",
+   "address_en": "General",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ミューズ",
+   "to_speaker": "ミリガン１６世",
+   "arc_id": "default",
+   "tone": "daughterly, composed",
+   "address_en": "Father",
+   "notes": "父上."
+  },
+  {
+   "from_speaker": "ミリガン１６世",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "indulgent",
+   "address_en": "Mildine",
+   "notes": "Only the king uses her real name."
+  },
+  {
+   "from_speaker": "エルシー",
+   "to_speaker": "ミューズ",
+   "arc_id": "default",
+   "tone": "knows the secret and nearly says it",
+   "address_en": "Muse",
+   "notes": "1_002_TN05000_07_012 'Mildi... Muse': keep the slip."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ディレン将軍",
+   "arc_id": "default",
+   "tone": "insolent",
+   "address_en": "beard-face",
+   "notes": "髭オヤジ (1_221_RD04100_02_022). Later 'General'."
+  },
+  {
+   "from_speaker": "ディレン将軍",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_1",
+   "tone": "contempt",
+   "address_en": "boy",
+   "notes": "小僧."
+  },
+  {
+   "from_speaker": "ディレン将軍",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_3",
+   "tone": "gruff respect",
+   "address_en": "Avin",
+   "notes": "2_138_CH06005_01_007 recalls 'that insolent boy' fondly."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "default",
+   "tone": "reverence, then grief",
+   "address_en": "Lord Belias",
+   "notes": "ベリアス様 stays even after she breaks with him (2_256_CV14005_01_018-027). That she still says 'Lord' is the point."
+  },
+  {
+   "from_speaker": "ベリアス卿",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "a teacher's regard",
+   "address_en": "Lutice",
+   "notes": "The only person he speaks to without irony."
+  },
+  {
+   "from_speaker": "ベリアス卿",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "condescending interest",
+   "address_en": "bearer of the divine sword",
+   "notes": "'Young man' before the sword. 'Avin' only when dying (1_371_EV05101_02_009)."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "default",
+   "tone": "hatred, then something like pity",
+   "address_en": "Belias",
+   "notes": ""
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "default",
+   "tone": "tries to reason with a former brother of the faith",
+   "address_en": "Belias",
+   "notes": "ベリアス卿 is 'Lord Belias' in narration and from subordinates; Gawain drops the title when angry."
+  },
+  {
+   "from_speaker": "ベリアス卿",
+   "to_speaker": "最高導師エスペリウス",
+   "arc_id": "default",
+   "tone": "courteous to the end toward the man he kills",
+   "address_en": "my master",
+   "notes": "0_059_OP00000_02. 'Master' to his face."
+  },
+  {
+   "from_speaker": "最高導師エスペリウス",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "default",
+   "tone": "sorrow more than anger",
+   "address_en": "Belias",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "邪神官ボルゲイド",
+   "arc_id": "default",
+   "tone": "obedient, uneasy",
+   "address_en": "Master Borgade",
+   "notes": "Until 1_026_TN26000_05; after it the bare name, with disgust."
+  },
+  {
+   "from_speaker": "邪神官ボルゲイド",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "sugar, then spite and envy",
+   "address_en": "Lutice",
+   "notes": "'You little wretch!' when the mask drops (1_026_TN26000_05_018)."
+  },
+  {
+   "from_speaker": "邪神官ボルゲイド",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "default",
+   "tone": "servile, envious",
+   "address_en": "Lord Belias",
+   "notes": ""
+  },
+  {
+   "from_speaker": "邪神官ボルゲイド",
+   "to_speaker": "マドラム",
+   "arc_id": "default",
+   "tone": "mocking fear",
+   "address_en": "the red-haired assassin",
+   "notes": "2_168_TN57005_01_018. 'You' otherwise."
+  },
+  {
+   "from_speaker": "マドラム",
+   "to_speaker": "邪神官ボルゲイド",
+   "arc_id": "default",
+   "tone": "a sentence already passed",
+   "address_en": "Borgade",
+   "notes": ""
+  },
+  {
+   "from_speaker": "バスター",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "coarse, thinks he is owed",
+   "address_en": "girl",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "バスター",
+   "arc_id": "default",
+   "tone": "contempt",
+   "address_en": "Buster",
+   "notes": ""
+  },
+  {
+   "from_speaker": "バスター",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "bully",
+   "address_en": "brat",
+   "notes": "小僧."
+  },
+  {
+   "from_speaker": "バスター",
+   "to_speaker": "ベリアス卿",
+   "arc_id": "cap_3",
+   "tone": "groveling",
+   "address_en": "my lord",
+   "notes": "1_335_RD21001_01."
+  },
+  {
+   "from_speaker": "マドラム",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "respect he can't kill, spoken like a wound",
+   "address_en": "Master",
+   "notes": "師匠. Same word as Douglas's for Castor; polite sentences only for him."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "マドラム",
+   "arc_id": "default",
+   "tone": "guilt, stubborn hope",
+   "address_en": "Madram",
+   "notes": ""
+  },
+  {
+   "from_speaker": "マドラム",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "tests him like a blade",
+   "address_en": "Avin",
+   "notes": "'boy' (小僧) until 2_167_TN56005_03_001, where he says the name."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "マドラム",
+   "arc_id": "default",
+   "tone": "angry, wants to understand him",
+   "address_en": "Madram",
+   "notes": ""
+  },
+  {
+   "from_speaker": "哀しげな女性",
+   "to_speaker": "マドラム",
+   "arc_id": "cap_3",
+   "tone": "love without reproach",
+   "address_en": "Madram",
+   "notes": "2_338_TN32005_02: Dominique. Simple words."
+  },
+  {
+   "from_speaker": "ファティマ",
+   "to_speaker": "マドラム",
+   "arc_id": "default",
+   "tone": "flirting admiration, refused",
+   "address_en": "Mister Madram",
+   "notes": "2_129_TN15005_05_013: joking offer of her own seat."
+  },
+  {
+   "from_speaker": "ルカ",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "adoring, tries not to cry",
+   "address_en": "Lutice",
+   "notes": "姉さん / ルティス姉さん: her name, or 'my sister' to others. Before 1_025_TN24000_17 he says only 'my sister'."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "ルカ",
+   "arc_id": "default",
+   "tone": "strict tenderness",
+   "address_en": "Luca",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルカ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "looks up to him",
+   "address_en": "Avin",
+   "notes": "アヴィンさん: no title."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ルカ",
+   "arc_id": "default",
+   "tone": "looks after him",
+   "address_en": "Luca",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ダグラス",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "gallant teasing, easily deflected",
+   "address_en": "missy",
+   "notes": "嬢ちゃん; 'Lutice' when serious. She is 16: a joking older man, nothing more."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "ダグラス",
+   "arc_id": "default",
+   "tone": "formal, slowly unbending",
+   "address_en": "Douglas",
+   "notes": "ダグラスさん with no title."
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "ルキアス",
+   "arc_id": "default",
+   "tone": "mutual professional respect",
+   "address_en": "Lucias",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルキアス",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "sees herself in her",
+   "address_en": "Lutice",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アルチェム",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "soft, open",
+   "address_en": "Lutice",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "エレノア",
+   "arc_id": "default",
+   "tone": "respectful",
+   "address_en": "Miss Eleanor",
+   "notes": ""
+  },
+  {
+   "from_speaker": "エレノア",
+   "to_speaker": "ルティス",
+   "arc_id": "default",
+   "tone": "warm, no judgment about her past",
+   "address_en": "Lutice",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ルティス",
+   "to_speaker": "ミューズ",
+   "arc_id": "cap_3",
+   "tone": "very formal",
+   "address_en": "Your Highness",
+   "notes": "2_150_TN07005_03_009."
+  },
+  {
+   "from_speaker": "ダグラス",
+   "to_speaker": "ルキアス",
+   "arc_id": "default",
+   "tone": "joking to hide remorse",
+   "address_en": "Lucias",
+   "notes": "お前さん is 'you'."
+  },
+  {
+   "from_speaker": "ルキアス",
+   "to_speaker": "ダグラス",
+   "arc_id": "default",
+   "tone": "old grudge, then dry partnership",
+   "address_en": "Douglas",
+   "notes": "Cutting until the talk about the Lightning Sword (1_049_TN48100_06 equals 1_301_TN48200_02: same English in both, except the number of years, see doubts). After it, the edge is only habit."
+  },
+  {
+   "from_speaker": "ダグラス",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "an older friend who has walked the road before him",
+   "address_en": "Avin",
+   "notes": "'kid' at the start (1_017_TN13000_13)."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ダグラス",
+   "arc_id": "default",
+   "tone": "rival, then friend",
+   "address_en": "Douglas",
+   "notes": ""
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "ダグラス",
+   "arc_id": "default",
+   "tone": "polite and unexpectedly stern",
+   "address_en": "Douglas",
+   "notes": "1_017_TN13000_14: he lectures him about the line a man has to hold."
+  },
+  {
+   "from_speaker": "ルキアス",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "unimpressed at first, then trust in few words",
+   "address_en": "Avin",
+   "notes": "坊や: 'kid' until 1_045_RD26000_03_014, then the name."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ルキアス",
+   "arc_id": "default",
+   "tone": "casual at her request",
+   "address_en": "Lucias",
+   "notes": "'Miss Lucias' only until 1_045_RD26000_02_023."
+  },
+  {
+   "from_speaker": "ルキアス",
+   "to_speaker": "ジミー",
+   "arc_id": "default",
+   "tone": "stern guardian",
+   "address_en": "Jimmy",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ジミー",
+   "to_speaker": "ルキアス",
+   "arc_id": "default",
+   "tone": "rebels, can't bear to disappoint her",
+   "address_en": "Lucias",
+   "notes": ""
+  },
+  {
+   "from_speaker": "リタ",
+   "to_speaker": "ジミー",
+   "arc_id": "default",
+   "tone": "claims him as her playmate",
+   "address_en": "Jimmy",
+   "notes": "ジミーちゃん."
+  },
+  {
+   "from_speaker": "チッタ",
+   "to_speaker": "ダグラス",
+   "arc_id": "default",
+   "tone": "innocent, wounding",
+   "address_en": "Mister Douglas",
+   "notes": "ダグラスおじさん. Fixed form."
+  },
+  {
+   "from_speaker": "ラエル",
+   "to_speaker": "ダグラス",
+   "arc_id": "cap_4",
+   "tone": "cheeky",
+   "address_en": "mister",
+   "notes": "1_371_EV05101_08_028."
+  },
+  {
+   "from_speaker": "ダグラス",
+   "to_speaker": "ラエル",
+   "arc_id": "cap_4",
+   "tone": "offended",
+   "address_en": "squirt",
+   "notes": "1_371_EV05101_08_027."
+  },
+  {
+   "from_speaker": "ラエル",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "bosses him around, admires him",
+   "address_en": "Avin",
+   "notes": "アヴィン兄ちゃん: the name; 'you guys' for both."
+  },
+  {
+   "from_speaker": "ラエル",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "same, tries to charm him",
+   "address_en": "Myle",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ラエル",
+   "arc_id": "default",
+   "tone": "exasperated",
+   "address_en": "Rael",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ラエル",
+   "to_speaker": "ルティス",
+   "arc_id": "cap_3",
+   "tone": "friendly at once",
+   "address_en": "Lutice",
+   "notes": "姉ちゃん: the name, or 'miss' the first time (2_105_TN24005_06_007 'You're Luca's sister, right?')."
+  },
+  {
+   "from_speaker": "ラエル",
+   "to_speaker": "エレノア",
+   "arc_id": "default",
+   "tone": "flattery to escape punishment",
+   "address_en": "Miss Eleanor",
+   "notes": "エレノア先生."
+  },
+  {
+   "from_speaker": "エレノア",
+   "to_speaker": "ラエル",
+   "arc_id": "default",
+   "tone": "tired, fond severity",
+   "address_en": "Rael",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "エレノア",
+   "arc_id": "default",
+   "tone": "polite pupil who never was one",
+   "address_en": "Miss Eleanor",
+   "notes": ""
+  },
+  {
+   "from_speaker": "マゴット先生",
+   "to_speaker": "エレノア",
+   "arc_id": "default",
+   "tone": "caught drinking",
+   "address_en": "Miss Eleanor",
+   "notes": ""
+  },
+  {
+   "from_speaker": "船乗りトーマス",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "loyal sailor teasing his captain",
+   "address_en": "boss",
+   "notes": "オヤジさん. Fixed form, also from Hans and the crew."
+  },
+  {
+   "from_speaker": "賢者ガウェイン",
+   "to_speaker": "船乗りトーマス",
+   "arc_id": "default",
+   "tone": "proud, gruff",
+   "address_en": "Thomas",
+   "notes": ""
+  },
+  {
+   "from_speaker": "船乗りトーマス",
+   "to_speaker": "ミッシェル",
+   "arc_id": "default",
+   "tone": "suspicious, then won over",
+   "address_en": "Michel",
+   "notes": ""
+  },
+  {
+   "from_speaker": "船乗りトーマス",
+   "to_speaker": "ミッシェル",
+   "arc_id": "cap_5",
+   "tone": "friendly nickname",
+   "address_en": "Master Lap",
+   "notes": "ラップ先生 (3_307_EP00005_01_006). Nothing in the notes for players: just a nickname from his middle name."
+  },
+  {
+   "from_speaker": "ミッシェル",
+   "to_speaker": "船乗りトーマス",
+   "arc_id": "default",
+   "tone": "courteous, enjoys his energy",
+   "address_en": "Thomas",
+   "notes": "'Captain Thomas' once, as praise (3_307_EP00005_01_005)."
+  },
+  {
+   "from_speaker": "ミッシェル",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "encouraging",
+   "address_en": "Avin",
+   "notes": "アヴィン君: no title."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ミッシェル",
+   "arc_id": "default",
+   "tone": "finds him odd, likes him",
+   "address_en": "Michel",
+   "notes": ""
+  },
+  {
+   "from_speaker": "船乗りトーマス",
+   "to_speaker": "ルカ",
+   "arc_id": "cap_5",
+   "tone": "takes him under his wing",
+   "address_en": "Luca, lad",
+   "notes": "ルカ坊."
+  },
+  {
+   "from_speaker": "ソシエ",
+   "to_speaker": "船乗りトーマス",
+   "arc_id": "default",
+   "tone": "starry-eyed",
+   "address_en": "Thomas",
+   "notes": "Comic, light."
+  },
+  {
+   "from_speaker": "執事ロナルド",
+   "to_speaker": "ソシエ",
+   "arc_id": "default",
+   "tone": "worried devotion",
+   "address_en": "my lady",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ソシエ",
+   "to_speaker": "執事ロナルド",
+   "arc_id": "default",
+   "tone": "sunny, runs him ragged",
+   "address_en": "Ronald",
+   "notes": "じい."
+  },
+  {
+   "from_speaker": "コンロッド男爵",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "treats him as a fellow warrior",
+   "address_en": "Avin",
+   "notes": "アヴィン君. To both: 'my friends'."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "コンロッド男爵",
+   "arc_id": "default",
+   "tone": "at ease with a noble for once",
+   "address_en": "Baron",
+   "notes": "男爵さん."
+  },
+  {
+   "from_speaker": "コンロッド男爵",
+   "to_speaker": "テレサ",
+   "arc_id": "default",
+   "tone": "openly in love",
+   "address_en": "my dear",
+   "notes": ""
+  },
+  {
+   "from_speaker": "テレサ",
+   "to_speaker": "コンロッド男爵",
+   "arc_id": "default",
+   "tone": "openly in love",
+   "address_en": "dear",
+   "notes": "あなた."
+  },
+  {
+   "from_speaker": "シャノン",
+   "to_speaker": "マイル",
+   "arc_id": "default",
+   "tone": "worship",
+   "address_en": "Lord Myle",
+   "notes": "マイル様. Fixed form."
+  },
+  {
+   "from_speaker": "マイル",
+   "to_speaker": "シャノン",
+   "arc_id": "default",
+   "tone": "embarrassed, kind",
+   "address_en": "Shannon",
+   "notes": "In 3_302_EP00000 he is gentler with her."
+  },
+  {
+   "from_speaker": "シャノン",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "polite, sees him as Myle's friend",
+   "address_en": "Lord Avin",
+   "notes": "アヴィン様, keeps the comic grandeur."
+  },
+  {
+   "from_speaker": "アルチェム",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "soft trust",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "アルチェム",
+   "arc_id": "default",
+   "tone": "gentle for him",
+   "address_en": "Alchem",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アルチェム",
+   "to_speaker": "カラバ老人",
+   "arc_id": "default",
+   "tone": "loving, worried",
+   "address_en": "Grandpa",
+   "notes": ""
+  },
+  {
+   "from_speaker": "カラバ老人",
+   "to_speaker": "アルチェム",
+   "arc_id": "default",
+   "tone": "tender",
+   "address_en": "Alchem",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アルチェム",
+   "to_speaker": "アバリス大神官",
+   "arc_id": "default",
+   "tone": "polite and immovable",
+   "address_en": "Your Grace",
+   "notes": "大神官様."
+  },
+  {
+   "from_speaker": "ダグラス",
+   "to_speaker": "アルチェム",
+   "arc_id": "default",
+   "tone": "gallant",
+   "address_en": "missy",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ジャマネー",
+   "to_speaker": "カラムス",
+   "arc_id": "default",
+   "tone": "chasing him down",
+   "address_en": "Teacher",
+   "notes": "センセ. Fixed form."
+  },
+  {
+   "from_speaker": "カラムス",
+   "to_speaker": "ジャマネー",
+   "arc_id": "default",
+   "tone": "terror of the deadline",
+   "address_en": "Jamaney",
+   "notes": ""
+  },
+  {
+   "from_speaker": "ジャマネー",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "gushing",
+   "address_en": "Avin, darling",
+   "notes": "アヴィンちゃん. 'Darling' not in every line."
+  },
+  {
+   "from_speaker": "ジャマネー",
+   "to_speaker": "ルキアス",
+   "arc_id": "default",
+   "tone": "old acquaintance she denies",
+   "address_en": "Lucky",
+   "notes": "ルッキー (1_042_TN45000_11_020 equals 2_086_TN37005_03_026)."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "カラムス",
+   "arc_id": "default",
+   "tone": "humoring him",
+   "address_en": "Master Calamus",
+   "notes": "カラムス先生; 'the old man' behind his back."
+  },
+  {
+   "from_speaker": "カラムス",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "sees material, not a person",
+   "address_en": "my boy",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "Ｄｒ．バンドル",
+   "arc_id": "default",
+   "tone": "trusting patient",
+   "address_en": "Dr. Bandol",
+   "notes": "先生 alone is 'Doctor'."
+  },
+  {
+   "from_speaker": "Ｄｒ．バンドル",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "cheerful care",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "歌姫ディアナ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "amused grandeur",
+   "address_en": "young one",
+   "notes": "おぬし is 'you'."
+  },
+  {
+   "from_speaker": "歌姫ディアナ",
+   "to_speaker": "賢者ガウェイン",
+   "arc_id": "default",
+   "tone": "old acquaintance, equal",
+   "address_en": "Sir Sage",
+   "notes": "賢者殿. Half mocking."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "歌姫ディアナ",
+   "arc_id": "default",
+   "tone": "frank admirer",
+   "address_en": "Diana",
+   "notes": ""
+  },
+  {
+   "from_speaker": "手下",
+   "to_speaker": "ファティマ",
+   "arc_id": "default",
+   "tone": "loyal gang",
+   "address_en": "boss",
+   "notes": "姐さん."
+  },
+  {
+   "from_speaker": "ファティマ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "mocks him, rather likes him",
+   "address_en": "kid",
+   "notes": "坊や."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ユズ",
+   "arc_id": "default",
+   "tone": "like family",
+   "address_en": "Yuzu",
+   "notes": "ユズ姉: the name."
+  },
+  {
+   "from_speaker": "ユズ",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "bossy care",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "マイルの母",
+   "arc_id": "default",
+   "tone": "second mother",
+   "address_en": "ma'am",
+   "notes": "おばさん: usually left out; 'Myle's mom' to others."
+  },
+  {
+   "from_speaker": "マイルの母",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "another son",
+   "address_en": "Avin",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "マイルの父",
+   "arc_id": "cap_3",
+   "tone": "frightened for him",
+   "address_en": "sir",
+   "notes": "2_145_TN05105_05_027. おじさん mostly left out; 'Myle's dad' to others."
+  },
+  {
+   "from_speaker": "アヴィン",
+   "to_speaker": "ロアン長老",
+   "arc_id": "default",
+   "tone": "respectful enough",
+   "address_en": "Elder",
+   "notes": "長老."
+  },
+  {
+   "from_speaker": "精霊ドゥルガー",
+   "to_speaker": "アイメル",
+   "arc_id": "default",
+   "tone": "mother to daughter",
+   "address_en": "my child",
+   "notes": ""
+  },
+  {
+   "from_speaker": "アイメル",
+   "to_speaker": "精霊ドゥルガー",
+   "arc_id": "default",
+   "tone": "trust without fear",
+   "address_en": "Durga",
+   "notes": ""
+  },
+  {
+   "from_speaker": "オクトゥム神",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_4",
+   "tone": "indifferent",
+   "address_en": "child of man",
+   "notes": "人の子よ. 汝 is 'you'."
+  },
+  {
+   "from_speaker": "バルドゥスの声",
+   "to_speaker": "アヴィン",
+   "arc_id": "cap_4",
+   "tone": "indifferent, mirror of Octum",
+   "address_en": "child of man",
+   "notes": "Same English as Octum's."
+  },
+  {
+   "from_speaker": "精霊ザール",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "tests, then honors him",
+   "address_en": "child of man",
+   "notes": ""
+  },
+  {
+   "from_speaker": "精霊ネフティス",
+   "to_speaker": "アヴィン",
+   "arc_id": "default",
+   "tone": "fond",
+   "address_en": "child of man",
+   "notes": ""
+  }
+ ],
+ "callbacks": [
+  {
+   "id": "cb_ending_1",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "神々の時代の終わり",
+    "光と闇は、彼方へと旅立ち",
+    "母なる精霊も永き眠りについた"
+   ],
+   "origin_scene_id": "0_061_OP02000_02",
+   "canonical_en": "The age of the gods is ended. / Light and dark have journeyed far beyond, / and the mother of spirits has entered her long sleep.",
+   "notes": "Closing narration, repeated almost whole in 3_313_EP00011 and shortened in the picture CHR 645: one English in the three places. '/' is a line break."
+  },
+  {
+   "id": "cb_ending_2",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "巣立ちの季節を迎えた人々は",
+    "夜明け前の暗がりに怯え、迷っていた"
+   ],
+   "origin_scene_id": "0_061_OP02000_02",
+   "canonical_en": "And we who have come to the season of leaving the nest / wandered, afraid, in the dark before the dawn.",
+   "notes": "Narration. The nest image must be the same phrase as in the scripture (cb_scripture_4)."
+  },
+  {
+   "id": "cb_ending_3",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "道を照らすのはただひとつ",
+    "胸の奥でほのかに輝く、朱紅い雫"
+   ],
+   "origin_scene_id": "0_061_OP02000_03",
+   "canonical_en": "One thing alone can light the way: / the vermilion tear that glimmers deep within the heart.",
+   "notes": "Title of the game said aloud. Always 'vermilion tear': never crimson, scarlet, red, or 'drop'."
+  },
+  {
+   "id": "cb_ending_4",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "涙と血と、汗の結晶",
+    "心震わす、想いと情熱の証"
+   ],
+   "origin_scene_id": "0_061_OP02000_03",
+   "canonical_en": "Born of tears, and blood, and sweat, / proof of the longing and the passion that move the heart.",
+   "notes": "想い + 情熱 is always the pair 'longing and passion'."
+  },
+  {
+   "id": "cb_ending_5",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "ひとつひとつの雫は小さくとも",
+    "想いと想いを重ねれば、大きな流れになる"
+   ],
+   "origin_scene_id": "0_061_OP02000_03",
+   "canonical_en": "Each tear alone is but a little thing; / lay heart upon heart, and they become a mighty stream.",
+   "notes": "Myle says it again in his own words in 2_380_EV07005_02_008 (see cb_ripples)."
+  },
+  {
+   "id": "cb_ending_6",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "人と神々をめぐる最後の物語は",
+    "豊かな実りの中で、そっと幕を閉じた"
+   ],
+   "origin_scene_id": "0_061_OP02000_03",
+   "canonical_en": "And so the last tale of humankind and the gods / came softly to its close, amid a bountiful harvest.",
+   "notes": "Last line of the story."
+  },
+  {
+   "id": "cb_tear_shine",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "朱紅い雫を輝かせるとき",
+    "人はもはや、無力な存在ではないのだから",
+    "朱紅い雫・・・",
+    "きっとそれが『朱紅い雫』なのでしょうね"
+   ],
+   "origin_scene_id": "1_371_EV05101_07",
+   "canonical_en": "When you let the vermilion tear shine... humankind will no longer be powerless.",
+   "notes": "Durga names it for the first time. Aimel repeats 'The vermilion tear...', and Lutice in 3_304_EP00002_03_027 says 'That must be the vermilion tear.'"
+  },
+  {
+   "id": "cb_tear_meaning",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "人の情熱と想いのことです",
+    "情熱と想いを燃やしつづけている"
+   ],
+   "origin_scene_id": "1_371_EV05101_07",
+   "canonical_en": "I mean the longing and the passion of the human heart.",
+   "notes": "Same pair, order fixed in English even where the Japanese inverts it. 3_304_EP00002_03_026: 'You keep longing and passion burning in your heart.'"
+  },
+  {
+   "id": "cb_tear_small",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "最初は、ほんの小さな一滴に過ぎません"
+   ],
+   "origin_scene_id": "1_371_EV05101_07",
+   "canonical_en": "At first it is no more than one small tear.",
+   "notes": "一滴 is the same tear: not 'drop'."
+  },
+  {
+   "id": "cb_miracle",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "奇跡すら起こせるでしょう",
+    "人の想いを集めれば、奇跡すら起こせるって"
+   ],
+   "origin_scene_id": "1_371_EV05101_08",
+   "canonical_en": "Gather enough hearts together, and you can work even miracles.",
+   "notes": "Durga says it, Lutice quotes it back to Avin twenty lines later: the quote must be recognizable."
+  },
+  {
+   "id": "cb_ripples",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "ひとつひとつは小さくても",
+    "響き合えば、波紋は大きくなる",
+    "人が持つ、熱い想い・・・命の雫",
+    "紅くたぎる雫が・・・冥府を照らす時"
+   ],
+   "origin_scene_id": "2_380_EV07005_02",
+   "canonical_en": "Each one is small, alone... but let them ring together, and the ripples grow...",
+   "notes": "Avin calling Myle back; the two halves of the vermilion tear image. 命の雫 is 'the tears of life'; 紅くたぎる雫 is 'the tear that burns red' because the speaker does not have the name in mind yet."
+  },
+  {
+   "id": "cb_move_fate",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "心の奥で燃える、想いと情熱",
+    "それは、時として運命すら揺り動かすことがある"
+   ],
+   "origin_scene_id": "2_158_TN00005_03",
+   "canonical_en": "The longing and the passion that burn deep in the heart... at times they can move even fate itself.",
+   "notes": "Remulas's last letter; prepares cb_tear_meaning and answers cb_prophecy."
+  },
+  {
+   "id": "cb_beyond_fate",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "神々という運命を越えてまで",
+    "運命を越えて、絆を守れる力を示すか否か",
+    "避けられぬ運命を超えて、奇跡を起こすために"
+   ],
+   "origin_scene_id": "2_167_TN56005_03",
+   "canonical_en": "beyond fate",
+   "notes": "Madram asks whether Avin can protect his bonds 'beyond fate'; Gawain shouts it back in 2_380_EV07005_02: 'Believe in the strength of humankind, the strength no god has! Go beyond the fate none can escape, and work a miracle!'"
+  },
+  {
+   "id": "cb_wish_true",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "想い続けていれば、きっと願いはかなうでしょう",
+    "想いはきっと叶う"
+   ],
+   "origin_scene_id": "2_129_TN15005_06",
+   "canonical_en": "Keep wishing for it with all your heart, and it will surely come true.",
+   "notes": "Olesia says it solemnly; the shady merchant says the same thing shouting in 2_131_TN55005_03_026. Same words, two characters: that is the joke and the point."
+  },
+  {
+   "id": "cb_human_strength",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "人の強さを信じる",
+    "神にはない、人の強さを信じるのだ"
+   ],
+   "origin_scene_id": "1_368_EV05100_03",
+   "canonical_en": "I believe in the strength of humankind!",
+   "notes": "Myle's answer to Belias; Gawain's call in 2_380 uses the same 'strength of humankind'."
+  },
+  {
+   "id": "cb_scripture_1",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "砕けしバルドゥスの欠片",
+    "鋼よりも硬く、羽根より軽き刀身に宿りて",
+    "大いなる闇をうちはらう一条の光明とならん"
+   ],
+   "origin_scene_id": "1_272_TN45001_10",
+   "canonical_en": "The shattered shards of Baldus / shall dwell in a blade harder than steel and lighter than a feather, / and be the one shaft of light that drives back the great dark.",
+   "notes": "Scripture of Baldus, read twice by Croire. Solemn 'shall', no thee or thou."
+  },
+  {
+   "id": "cb_scripture_2",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "その名、神剣エリュシオンという"
+   ],
+   "origin_scene_id": "1_272_TN45001_10",
+   "canonical_en": "Its name is the Divine Sword Elysion.",
+   "notes": ""
+  },
+  {
+   "id": "cb_scripture_3",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "かの剣を手にする者",
+    "永きにわたる光と闇の相克に終止符を打てり",
+    "妙なる輝き"
+   ],
+   "origin_scene_id": "1_272_TN45001_10",
+   "canonical_en": "Whoever bears that sword shall, with wondrous radiance, / bring to its end the age-long strife of light and dark.",
+   "notes": "Croire breaks off after 'Whoever bears that sword...' in 1_272_TN45001_10_020: the English must be cuttable there. Finished in 1_272_TN45001_15 and quoted by Gawain in 1_371_EV05101_07."
+  },
+  {
+   "id": "cb_scripture_4",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "人、大いなる巣立ちの季節を迎えん",
+    "巣立ちの季節"
+   ],
+   "origin_scene_id": "1_272_TN45001_15",
+   "canonical_en": "And humankind shall greet the great season of leaving the nest.",
+   "notes": "巣立ち is always 'leaving the nest'. ed5 takes the image up in the opera of c1_m004_19 (巣立ちの時が来た): same words there."
+  },
+  {
+   "id": "cb_dark_driver",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "闇を払いし神剣"
+   ],
+   "origin_scene_id": "2_170_TN59005_01",
+   "canonical_en": "the divine sword that drives back the dark",
+   "notes": "Same verb as the scripture. Also in the item text (itens_220)."
+  },
+  {
+   "id": "cb_mirror_dark",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "我は闇の原理にて動くもの",
+    "破壊と再生を指向し、世界を創り替えるもの",
+    "それ以外の目的で動くことはできない"
+   ],
+   "origin_scene_id": "1_271_EV05000_01",
+   "canonical_en": "I move by the principle of darkness. / I tend toward destruction and rebirth, and make the world anew. / For no other end can I move.",
+   "notes": "Octum. Word for word the mirror of cb_mirror_light: the match is the clue that the two are one being."
+  },
+  {
+   "id": "cb_mirror_light",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "我は光の原理にて動くもの",
+    "秩序と維持を指向し、世界を保ち続けるもの"
+   ],
+   "origin_scene_id": "1_371_EV05101_04",
+   "canonical_en": "I move by the principle of light. / I tend toward order and preservation, and keep the world as it is. / For no other end can I move.",
+   "notes": "Baldus. See cb_mirror_dark."
+  },
+  {
+   "id": "cb_destruction_rebirth",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "破壊と再生"
+   ],
+   "origin_scene_id": "1_025_TN24000_17",
+   "canonical_en": "destruction and rebirth",
+   "notes": "Creed of the Apostles: said by Lutice, Scotia, Belias and Octum. Never 'renewal' or 'regeneration'."
+  },
+  {
+   "id": "cb_child_of_man",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "人の子よ"
+   ],
+   "origin_scene_id": "1_049_TN48100_07",
+   "canonical_en": "Child of man",
+   "notes": "How gods and spirits address Avin. Fixed form for all of them."
+  },
+  {
+   "id": "cb_ideal_pain",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "理想とは、痛みなくして実現できぬものと知れ",
+    "理想とは・・・痛みなくして耐えられぬものだ"
+   ],
+   "origin_scene_id": "2_256_CV14005_02",
+   "canonical_en": "An ideal is not won without pain. Know that.",
+   "notes": "Belias at the height of his power; dying, he says the other half: 'An ideal... is not borne without pain...' (1_371_EV05101_02_028)."
+  },
+  {
+   "id": "cb_trial",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "あなたの与える試練は正当なるもの",
+    "これが・・・あなたの与える試練なのか",
+    "これは貴方の与える試練なのでしょうか"
+   ],
+   "origin_scene_id": "1_371_EV05101_03",
+   "canonical_en": "The trials you give are just...",
+   "notes": "Gawain to Baldus over Myle; a nun asks the same thing in 2_128_TN14005_02_010: 'Is this a trial you have given us?' Use 'trial you give' in all."
+  },
+  {
+   "id": "cb_insc_scotia",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "たゆたうもの、命を癒せしもの",
+    "麗しき水のスコティア、この地に眠る"
+   ],
+   "origin_scene_id": "1_093_TN50000_02",
+   "canonical_en": "The one who drifts, who heals all life: / Scotia of the fair water lies sleeping here.",
+   "notes": "One mold for the four shrines: 'The one who X, who Y: / NAME of the ... lies sleeping here.' The spirit introduces herself with the first line (1_049_TN48100_07_012 equals 1_301_TN48200_03_016)."
+  },
+  {
+   "id": "cb_insc_idun",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "羽ばたくもの、命を清めしもの",
+    "優しき風のイドゥン、この地に眠る"
+   ],
+   "origin_scene_id": "2_122_TN21015_02",
+   "canonical_en": "The one who takes wing, who cleanses all life: / Idun of the gentle wind lies sleeping here.",
+   "notes": "Same mold. Spelled Idun."
+  },
+  {
+   "id": "cb_insc_nephthys",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "根を張るもの、命を育みしもの",
+    "豊穣たる地のネフティス、この地に眠る",
+    "根を張るもの、人を育みしもの"
+   ],
+   "origin_scene_id": "2_159_TN01005_01",
+   "canonical_en": "The one who takes root, who nurtures all life: / Nephthys of the bountiful earth lies sleeping here.",
+   "notes": "Same mold. In her own mouth (2_161_TN03005_01_014) it is 人を: 'who nurtures humankind'."
+  },
+  {
+   "id": "cb_insc_zaal",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "揺らめくもの、人を鍛えしもの"
+   ],
+   "origin_scene_id": "2_170_TN59005_01",
+   "canonical_en": "The one who flickers, who tempers humankind.",
+   "notes": "Same mold. No second line in the script; if one appears in a picture: 'Zaal of the fierce flame lies sleeping here.'"
+  },
+  {
+   "id": "cb_insc_keeper",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "護人が名のもとに",
+    "祠を築き、約束の日までこれを守らん"
+   ],
+   "origin_scene_id": "1_093_TN50000_02",
+   "canonical_en": "In the Keeper's name we raise this shrine, / and guard it till the promised day.",
+   "notes": "Second half of the inscriptions, identical in every shrine. 'Keeper' matches the glossary."
+  },
+  {
+   "id": "cb_four_epithets",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "優しき風のイドゥン",
+    "麗しき水のスコティア",
+    "豊穣たる地のネフティス",
+    "猛き炎のザール"
+   ],
+   "origin_scene_id": "1_272_TN45001_10",
+   "canonical_en": "Idun of the gentle wind, Scotia of the fair water, / Nephthys of the bountiful earth, Zaal of the fierce flame",
+   "notes": "The four epithets, in scripture, books and Croire's list. Same words as the inscriptions."
+  },
+  {
+   "id": "cb_litany",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "無限なる叡智を秘めたる神の頭",
+    "逞しき神の胴",
+    "雄々しき神の右腕",
+    "大地を耕し、人を育みし",
+    "俊敏なる神の右足",
+    "音立てぬ神の左足",
+    "人の手によりし白銀の剣"
+   ],
+   "origin_scene_id": "1_171_TN3101Y_01",
+   "canonical_en": "Cabeza, head of the god, that holds wisdom without end. / Cuerpo, trunk of the god, sturdy and strong. / Derebra, right arm of the god, valiant and bold. / Isbra, left arm of the god, that tilled the earth and nurtured man. / Derepie, right foot of the god, fleet and sure. / Ispie, left foot of the god, that makes no sound. / And last, a silver sword, wrought by the hand of man.",
+   "notes": "The spirits repeat their line when they hand over the relic (2_134_TN23005_01_013, 2_161_TN03005_01_020, 2_170_TN59005_01_008): keep the same adjectives, e.g. 'the left foot of the god, that makes no sound'."
+  },
+  {
+   "id": "cb_litany_end",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "そなたたちの想いを捧げよ",
+    "されば、大いなるバルドゥスの魂は蘇らん"
+   ],
+   "origin_scene_id": "1_171_TN3101Y_01",
+   "canonical_en": "Offer up the longing of your hearts, / and the great soul of Baldus shall rise again!",
+   "notes": ""
+  },
+  {
+   "id": "cb_prophecy",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "いずれ世界は破滅の危機を迎えます",
+    "その時、あなたは運命の中心にいるでしょう",
+    "しかし案ずることはありません",
+    "胸の奥に眠っている、想いと情熱を信じなさい",
+    "それが、あなたを運命から解き放つのだから"
+   ],
+   "origin_scene_id": "1_080_TN3101Z_01",
+   "canonical_en": "In time the world will stand at the edge of ruin. / And you, on that day, will stand at the heart of fate. / But do not be afraid. / Trust in the longing and the passion that sleep within your heart, / for they will set you free from fate.",
+   "notes": "Durga to Aimel, told in Aimel's voice. Uses the pair 'longing and passion' long before the vermilion tear is named: no wink."
+  },
+  {
+   "id": "cb_spell_water",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "たゆとうもの、命を育むものたちよ",
+    "わが招きに応じて、水鏡より姿を現せ"
+   ],
+   "origin_scene_id": "1_026_TN26000_03",
+   "canonical_en": "You who drift, you who nurture life, / heed my call, and rise from the mirror of the water!",
+   "notes": "Eleanor's summoning, twice identical. It is close to Scotia's inscription but not the same text: keep 'drift' in both and nothing more."
+  },
+  {
+   "id": "cb_spell_bind",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "忍び寄る混沌の影よ",
+    "見えざる鎖となって、彼の者共の動きを封ぜよ"
+   ],
+   "origin_scene_id": "1_014_RD06000_01",
+   "canonical_en": "Creeping shadows of chaos, / become chains unseen, and hold them fast!",
+   "notes": "Lutice's spell. Verse with a beat, plain words."
+  },
+  {
+   "id": "cb_spell_fire",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "猛き真紅の炎よ",
+    "浄化の力となって、わが掌に集え"
+   ],
+   "origin_scene_id": "2_329_RD29205_01",
+   "canonical_en": "Fierce crimson flame, / become the power that burns all clean, and gather in my palm!",
+   "notes": "真紅の炎 here is the spell's fire, not the gem: lower case."
+  },
+  {
+   "id": "cb_spell_veil",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "光まとう大気のヴェールよ",
+    "軽やかに舞いて、あるべき姿を包み隠せ"
+   ],
+   "origin_scene_id": "2_370_RD02205_02",
+   "canonical_en": "Veil of air, arrayed in light, / dance softly, and hide what stands within!",
+   "notes": "The Hide spell."
+  },
+  {
+   "id": "cb_song1",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "闇夜に踊るは　紅蓮の火影",
+    "途切れぬ　幼き　誓いがために",
+    "娘は紡ぐ　虚ろな日々を",
+    "琥珀の城に　その身を沈めて",
+    "戦士は歩む　修羅の旅路を",
+    "忘れじの調べ　心に抱きて"
+   ],
+   "origin_scene_id": "1_040_TN42000_12",
+   "canonical_en": "Red in the black of night, the firelight dances... / For a vow made young, a vow unbroken... / The maiden spins her thread of hollow days... / Sunk in a castle all of amber... / The warrior walks the road of carnage on... / A song he can't forget held to his heart...",
+   "notes": "Diana's first song: two childhood friends. It fits Madram and Dominique; the game does not say so, and neither do we. One line of verse per message; the ellipsis stays. 修羅 is 'carnage' here and in cb_carnage."
+  },
+  {
+   "id": "cb_song2",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "砕けた大地に　乙女はさすらう",
+    "あがなうために　祈るために",
+    "凍てつく夜空に　星たちは唄う",
+    "導くために　ゆるすために"
+   ],
+   "origin_scene_id": "1_040_TN42000_14",
+   "canonical_en": "Across the broken land a maiden wanders... / To make amends, to offer up her prayer... / In frozen skies of night the stars are singing... / To guide her on, to grant her their forgiveness...",
+   "notes": "Diana's second song. ed5: the diva Wendy sings these same four lines in c0_m169_02_024-027. Same English in both games."
+  },
+  {
+   "id": "cb_song2_end",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "ああ　うたかたに消えゆく　我らの想いよ",
+    "唄となり　言葉となりて　乙女に届きたまえ"
+   ],
+   "origin_scene_id": "1_040_TN42000_14",
+   "canonical_en": "Ah, all our longing, fading like the foam... / Become a song, become a word, and reach her...",
+   "notes": "Only in ed4."
+  },
+  {
+   "id": "cb_song3",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "聖なる殿堂から　灯火は消え失せ",
+    "麗しの聖地は　巨いなる闇へと沈む",
+    "精霊たちの息吹も　もはや届かない"
+   ],
+   "origin_scene_id": "1_040_TN42000_15",
+   "canonical_en": "Out of the holy hall the lamps have vanished... / The fair and sacred land sinks into mighty dark... / And now no spirit's breath can reach it more...",
+   "notes": "Third song: the Cathedral."
+  },
+  {
+   "id": "cb_song_phildin",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "遙かなり　王都フィルディン",
+    "あまたの夢　集いて　果てる都よ",
+    "ある者は　富と名声を欲して",
+    "ある者は　まだ見ぬ恋を探して",
+    "そしてある者は　冒険の日々を求めて"
+   ],
+   "origin_scene_id": "1_007_TN05400_01",
+   "canonical_en": "Far, far away lies royal Phildin... / the city where a host of dreams must gather, and must end... / One comes there hungry for riches and a name... / One comes there seeking a love not yet met... / And one comes longing for days of adventure...",
+   "notes": "Diana's opening song about the capital."
+  },
+  {
+   "id": "cb_song_hawks",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "青雲の志を秘めたるは",
+    "かくも雄々しき　二羽の若鷹",
+    "囚われの乙女を　解き放つために",
+    "麗しき姫の　期待に応えるために",
+    "獣どもの巣窟へと　足を踏み入れん"
+   ],
+   "origin_scene_id": "1_007_TN05400_01",
+   "canonical_en": "With hearts set high as the clouds in the sky, / behold two hawks, so young and so bold... / To set the captive maiden free... / To prove them worthy of a princess fair... / Into the den of beasts they stride...",
+   "notes": "Diana's mock ballad about Avin and Myle: overblown on purpose, Avin begs her to stop. Repeated in 1_007_TN05400_02."
+  },
+  {
+   "id": "cb_poem",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "風に頷く　ひとふりの枝",
+    "日ざしは淡く　空に躍る",
+    "実り豊かに　息づく大地",
+    "全てがみんな　歌を唄う",
+    "細く微かに　織られてゆく",
+    "あたたかな音は",
+    "水底すべる命のメロディ",
+    "ひとつきりの　癒しの歌"
+   ],
+   "origin_scene_id": "1_005_TN05210_08",
+   "canonical_en": "A single bough nods to the wind, / pale sunlight dances through the sky, / the earth breathes deep and bears her fruit, / and all things living join in song. / Woven fine and woven faint, / a sound of warmth, / life's melody gliding over the water's floor, / the one and only song of healing.",
+   "notes": "Old poem in the library, twice identical (2_147_TN05215_06). It sounds like the world of ed5 (music that heals, 水底), but no line of ed5 or ed3 repeats it: a likeness, not a quote."
+  },
+  {
+   "id": "cb_rondo",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "まわれ、くるくる、春風のロンド",
+    "花びらまとって、輪になって踊ろ",
+    "小鳥たちと、一緒に歌お"
+   ],
+   "origin_scene_id": "1_015_TN12000_07",
+   "canonical_en": "Round and round, the Spring Breeze Rondo! / Dressed in petals, dance in a ring! / Come with the little birds and sing!",
+   "notes": "Children's song at the festival; in 1_015_TN12000_10 the lines rotate, so each must stand alone. The musical note becomes tone."
+  },
+  {
+   "id": "cb_creed",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "賢者とは世界を見守る者にして",
+    "希望の擁護者たる者なり",
+    "人を慈しみ、その歩むべき道を模索するべく",
+    "知恵と力を追求することを怠らず",
+    "また、希望となるべき灯火を見守り",
+    "未来へ紡ぐことこそ賢者の役目と知るべし"
+   ],
+   "origin_scene_id": "1_050_TN00001_03",
+   "canonical_en": "A sage is one who watches over the world / and stands as the defender of hope. / He cares for humankind, and, seeking the road they ought to walk, / never rests in his pursuit of wisdom and strength. / Know, too, that a sage's part is to tend the flame that will be hope, / and hand it on to the future.",
+   "notes": "Remulas's notebook, twice identical (2_158_TN00005_04)."
+  },
+  {
+   "id": "cb_roan_blessing",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "母なるドゥルガーも見守ってくださるじゃろう",
+    "風のイドゥンが、清らかな息吹を届け",
+    "水のスコティアが、疲れを癒してくれるように",
+    "炎のザールが、冷えた身体を暖め",
+    "大地のネフティスが、日々の糧をくれるように"
+   ],
+   "origin_scene_id": "1_051_TN04001_16",
+   "canonical_en": "Mother Durga will be watching over you. / May Idun of the wind bring you clear breath, / and Scotia of the water ease your weariness. / May Zaal of the flame keep you warm, / and Nephthys of the earth give you your daily bread.",
+   "notes": "Same blessing as ed3's c0_003_ev_005 (there without the spirits' names): keep the frame 'May ... bring you breath / keep you warm / your daily bread / ease your weariness' in both games."
+  },
+  {
+   "id": "cb_baldus_watch",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "バルドゥス様のご加護がありますように",
+    "バルドゥスのご加護がありますように",
+    "バルドゥスの加護がありますように"
+   ],
+   "origin_scene_id": "1_002_TN05000_06",
+   "canonical_en": "May Baldus watch over you.",
+   "notes": "Everyday church farewell, with or without 様."
+  },
+  {
+   "id": "cb_baldus_keep",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "バルドゥスの加護を。",
+    "バルドゥスの加護を！"
+   ],
+   "origin_scene_id": "1_022_TN14000_01",
+   "canonical_en": "Baldus keep you.",
+   "notes": "Short form of cb_baldus_watch."
+  },
+  {
+   "id": "cb_baldus_bless",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "バルドゥスの祝福があらんことを",
+    "バルドゥスの祝福がありますよう"
+   ],
+   "origin_scene_id": "1_022_TN14000_03",
+   "canonical_en": "May the blessing of Baldus go with you.",
+   "notes": "The nuns' and priests' formal farewell. Olesia's short form: 'Avin... may Baldus bless you.' (2_128_TN14005_01_027)."
+  },
+  {
+   "id": "cb_nephthys_watch",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "ネフティス様のご加護がありますように"
+   ],
+   "origin_scene_id": "1_000_TN04000_05",
+   "canonical_en": "May Nephthys watch over you!",
+   "notes": "Same frame as Baldus's, village version."
+  },
+  {
+   "id": "cb_light_road",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "お前たちの旅路に光あらんことを",
+    "そなたたちの行く手に、光があらんことを"
+   ],
+   "origin_scene_id": "1_013_TN10000_07",
+   "canonical_en": "May there be light upon your road.",
+   "notes": "Dinarken, then Croire twice."
+  },
+  {
+   "id": "cb_no_baldus",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "この世にバルドゥスはおらんというのか",
+    "この世にバルドゥスはおらぬというのか"
+   ],
+   "origin_scene_id": "2_097_TN33015_01",
+   "canonical_en": "Is there no Baldus in this world?!",
+   "notes": "Garcia over lost money (comic), Caraba over the forest (in earnest): same sentence, two weights."
+  },
+  {
+   "id": "cb_knows_dark",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "闇を知る者は、それだけ闇に近づく",
+    "闇を知ることの危険を説くつもりはない"
+   ],
+   "origin_scene_id": "1_013_TN10000_03",
+   "canonical_en": "He who knows the dark draws that much closer to it.",
+   "notes": "Dinarken quotes himself in 1_013_TN10000_07_002; Diana mocks the idea in 1_040_TN42000_15_027: 'I will not lecture you on the dangers of knowing the dark.'"
+  },
+  {
+   "id": "cb_strength_wisdom",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "力と、知恵と、優しさを備えなくてはならん",
+    "力と、知恵と、思いやりを備えることなのだ",
+    "真の強さとは、力と、知恵と"
+   ],
+   "origin_scene_id": "1_050_TN00001_01",
+   "canonical_en": "strength, wisdom, and compassion",
+   "notes": "Remulas says 優しさ, Gawain 思いやり: the same trio in English so the lesson is recognized. Avin repeats it haltingly in 1_272_TN45001_11_011."
+  },
+  {
+   "id": "cb_kindness_hidden",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "お前の優しさは・・・隠しきれるものではない"
+   ],
+   "origin_scene_id": "1_050_TN00001_02",
+   "canonical_en": "You can talk as rough as you like... but that kindness of yours can't be hidden.",
+   "notes": "Remulas's farewell."
+  },
+  {
+   "id": "cb_meet_aimel",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "アヴィンが、アイメルに会えますように"
+   ],
+   "origin_scene_id": "1_000_TN04000_01",
+   "canonical_en": "May Avin get to see Aimel again!",
+   "notes": "Myle's wish slip: read at the start, spoken at the river. Nephthys remembers it in 2_161_TN03005_01_017."
+  },
+  {
+   "id": "cb_wish_slips",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "お札流し"
+   ],
+   "origin_scene_id": "0_061_OP02000_01",
+   "canonical_en": "wish-slip floating",
+   "notes": "The village game, back in the epilogue. Item name differs in the table (see report): use this wording in dialogue."
+  },
+  {
+   "id": "cb_journey_end",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "最後まで、アヴィンの旅に付き合うってさ",
+    "最後まで・・・アヴィンの旅に付き合うって"
+   ],
+   "origin_scene_id": "1_257_CV14006_03",
+   "canonical_en": "that I'd see Avin's journey through to the end",
+   "notes": "Myle's vow, and the same words when he fades (1_371_EV05101_03_015: 'I promised, didn't I...? That I'd see Avin's journey through to the end...')."
+  },
+  {
+   "id": "cb_partner",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "頼りにしてるからな、相棒",
+    "最高の相棒でしょう"
+   ],
+   "origin_scene_id": "1_257_CV14006_03",
+   "canonical_en": "I'm counting on you, partner!",
+   "notes": "Avin's word for Myle from here on. Yuzu uses it first (2_152_TN04005_02_028 'the best partners there are')."
+  },
+  {
+   "id": "cb_bell",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "父さんがくれた鈴",
+    "マイルが親父さんからもらった鈴さ",
+    "マイルが、おじさんからもらったものだ"
+   ],
+   "origin_scene_id": "1_055_TN12010_07",
+   "canonical_en": "the bell my father gave me",
+   "notes": "The Warding Bell: lost, found on the road, kept by Avin, given back. Avin says 'the bell his dad gave him' / 'the one your dad gave you'."
+  },
+  {
+   "id": "cb_line_to_hold",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "男には守らなきゃならない一線がある",
+    "守るべき一線があるっていうのは判ります",
+    "ダグラスさんの、本当に守るべき一線だと思うんです",
+    "お前の守るべき一線はなんだ？",
+    "お前が守るべき一線はなんだ？",
+    "守るべき一線は、ちっぽけなプライドなのか"
+   ],
+   "origin_scene_id": "1_017_TN13000_13",
+   "canonical_en": "a line you've got to hold",
+   "notes": "Douglas's boast, thrown back at him by Myle, then handed on to Avin: 'What's the line you've got to hold?' Same words in the three scenes."
+  },
+  {
+   "id": "cb_sword_life",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "剣は人を傷つけるものじゃない",
+    "人を活かすものだと、俺は師匠に教わった"
+   ],
+   "origin_scene_id": "1_023_TN15000_06",
+   "canonical_en": "A sword isn't for hurting people. It's for letting them live.",
+   "notes": "Castor's teaching, quoted by Douglas."
+  },
+  {
+   "id": "cb_learning",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "知識と精神が合わさって、初めて学問になります"
+   ],
+   "origin_scene_id": "1_025_TN24000_06",
+   "canonical_en": "Only when knowledge and spirit come together does it become learning.",
+   "notes": "Eleanor's motto."
+  },
+  {
+   "id": "cb_carnage",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "修羅の道を歩いているようだな",
+    "修羅の道を歩んでいるようだった",
+    "血塗られた修羅の道から",
+    "マドラムの剣は、修羅の剣"
+   ],
+   "origin_scene_id": "1_082_TN47000_03",
+   "canonical_en": "the road of carnage",
+   "notes": "Gawain about Madram; same word as in cb_song1. 修羅の剣: 'Madram's is a sword of carnage.'"
+  },
+  {
+   "id": "cb_carry_wish",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "きっとまた会えるって、信じていられると思うの"
+   ],
+   "origin_scene_id": "1_030_TN33000_11",
+   "canonical_en": "We'll meet again. I know we will.",
+   "notes": "Aimel about the Earring of Bonds, just before she is taken."
+  },
+  {
+   "id": "cb_protect_you",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "守ってやるよ",
+    "守ってやるって約束したばかりなのに"
+   ],
+   "origin_scene_id": "1_031_TN34000_13",
+   "canonical_en": "I'll protect you.",
+   "notes": "Avin's promise to Aimel; in 1_032_TN35000_02_027 he throws it at himself: 'I'd only just promised I'd protect her!'"
+  },
+  {
+   "id": "cb_promise_me",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "約束して・・・ね？",
+    "お兄ちゃんが約束を守ってくれるって"
+   ],
+   "origin_scene_id": "1_371_EV05101_05",
+   "canonical_en": "Promise me... won't you?",
+   "notes": "Aimel; answered in 2_380_EV07005_02_003 'that you'll keep your promise'."
+  },
+  {
+   "id": "cb_come_back",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "だからお願い・・・帰ってきて",
+    "さあ、戻って来たまえ"
+   ],
+   "origin_scene_id": "2_380_EV07005_02",
+   "canonical_en": "Come back.",
+   "notes": "The friends calling Avin from the netherworld: Conrod 'Come back! This world needs you!', Lutice 'So please... come back...'."
+  },
+  {
+   "id": "cb_not_rest",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "その先は言わないで"
+   ],
+   "origin_scene_id": "3_304_EP00002_04",
+   "canonical_en": "Please... don't say the rest...",
+   "notes": "Lutice stops the confession. The missing word is never supplied, here or later."
+  },
+  {
+   "id": "cb_welcome_home",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "おかえり、ルティス",
+    "ただいま・・・アヴィン"
+   ],
+   "origin_scene_id": "0_061_OP02000_02",
+   "canonical_en": "Welcome home, Lutice. / I'm home... Avin!",
+   "notes": "Last exchange. 0_061_OP02000_02 and 3_313_EP00011_02 are the same scene: same English line by line."
+  },
+  {
+   "id": "cb_panacea",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "パナケアの花を咲かせなさい"
+   ],
+   "origin_scene_id": "1_043_TN46000_02",
+   "canonical_en": "Make the panacea flower bloom.",
+   "notes": "Last wish of the first Dr. Bandol."
+  },
+  {
+   "id": "cb_fragrant_beast",
+   "kind": "foreshadowing",
+   "trigger_phrases": [
+    "芳しき獣に仇なす者に災いあれ"
+   ],
+   "origin_scene_id": "1_017_TN13000_06",
+   "canonical_en": "Woe to those who harm the fragrant beast.",
+   "notes": "Old saying about the Meefa."
+  },
+  {
+   "id": "cb_puppet",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "見えざる糸に操られるのは、人形でもできる",
+    "糸の切れた操り人形みたい",
+    "操り人形でしかなかった"
+   ],
+   "origin_scene_id": "1_025_TN24000_17",
+   "canonical_en": "a puppet",
+   "notes": "Madram tells her a puppet can be moved by unseen strings; she accepts it, then says it of herself broken (1_043_TN46000_12_016 'a puppet with its strings cut') and at last as a judgment (2_086_TN37005_09_011)."
+  },
+  {
+   "id": "cb_ravin_storm",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "嵐にはあえて立ち向かう"
+   ],
+   "origin_scene_id": "livros_03",
+   "canonical_en": "Face the storm head-on.",
+   "notes": "Marl's saying in 'Ravin the Gale', remembered by Ravin in the last volume. Books 3 and 5 must match exactly."
+  },
+  {
+   "id": "cb_ravin_treasure",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "宝は難所に隠されてるからね",
+    "宝は難所に隠されているからね"
+   ],
+   "origin_scene_id": "livros_03",
+   "canonical_en": "Treasure hides in hard places.",
+   "notes": ""
+  },
+  {
+   "id": "cb_ravin_hope",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "希望は嵐の中にひそんでいる"
+   ],
+   "origin_scene_id": "livros_05",
+   "canonical_en": "Hope lies hidden in the storm.",
+   "notes": "Answer to the two sayings above."
+  },
+  {
+   "id": "cb_sword_hatred",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "剣に秘めた憎悪は、自分を食い潰すぞ"
+   ],
+   "origin_scene_id": "2_147_TN05215_04",
+   "canonical_en": "The hatred you hide in your sword will eat you alive.",
+   "notes": "Brad to Saphy in the novel about Saphy; it decides the ending of the last volume."
+  },
+  {
+   "id": "cb_play_star",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "ぬばたまの夜より",
+    "星をば掠め、汝がまなこへ宿した"
+   ],
+   "origin_scene_id": "livros_05",
+   "canonical_en": "From the pitch-black night / he stole a star, and set it in your eyes. / Your father is a thief indeed.",
+   "notes": "Stage play 'The Bond of Life'. The father is the thief: subject 'he'."
+  },
+  {
+   "id": "cb_destined_prince",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "運命の王子様"
+   ],
+   "origin_scene_id": "1_199_CV02000_01",
+   "canonical_en": "my destined prince",
+   "notes": "Shannon."
+  },
+  {
+   "id": "cb_shannon_formula",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "マイル様のピンチのときにはシャノンが現れ",
+    "シャノンがピンチのときにはマイル様が現れる"
+   ],
+   "origin_scene_id": "1_012_TN09000_06",
+   "canonical_en": "When Lord Myle is in trouble, Shannon appears; when Shannon is in trouble, Lord Myle appears!",
+   "notes": "Keep the perfect symmetry."
+  },
+  {
+   "id": "cb_got_it",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ひらめいたッ！！"
+   ],
+   "origin_scene_id": "1_002_TN05000_12",
+   "canonical_en": "I've got it!!",
+   "notes": "Calamus, nine scenes, identical."
+  },
+  {
+   "id": "cb_creation_flame",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ううむ、フツフツと、創作の炎がわきおこる",
+    "我が心の文芸の泉から、つきせぬ水のしたたる"
+   ],
+   "origin_scene_id": "1_002_TN05000_12",
+   "canonical_en": "Mmm, how it seethes, it seethes! The flame of creation rises! / From the wellspring of letters in my heart, the inexhaustible waters drip...",
+   "notes": "Calamus, eleven scenes, identical every time. The grand image that ends in a drip is the joke."
+  },
+  {
+   "id": "cb_million",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ミリオンセラー間違い無し",
+    "ミリオンセラー間違いなし"
+   ],
+   "origin_scene_id": "1_017_TN13000_11",
+   "canonical_en": "A guaranteed million-seller!",
+   "notes": "Calamus and Jamaney, same slogan."
+  },
+  {
+   "id": "cb_where_teacher",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "センセったら、どこ行っちゃったのかしら"
+   ],
+   "origin_scene_id": "1_002_TN05000_12",
+   "canonical_en": "Oh, Teacher, where have you gone now?",
+   "notes": "Jamaney."
+  },
+  {
+   "id": "cb_anyway",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "まあ、ともかくじゃよ"
+   ],
+   "origin_scene_id": "1_055_TN12010_02",
+   "canonical_en": "Well, anyway, there you have it.",
+   "notes": "Calamus dodging a question; Douglas mimics him in 2_086_TN37005_05_022."
+  },
+  {
+   "id": "cb_comfort",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "アタシでよければなぐさめてあげるけど"
+   ],
+   "origin_scene_id": "1_042_TN45000_10",
+   "canonical_en": "If you'd like, I could always cheer you up...",
+   "notes": "Jamaney to a downcast Avin; he runs. Kept as an offer of comfort, nothing suggestive."
+  },
+  {
+   "id": "cb_good_health",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "健康には、十分気をつけてね",
+    "健康には充分気をつけてね",
+    "健康には十分気をつけてね",
+    "怪我には、十分気をつけてね"
+   ],
+   "origin_scene_id": "1_055_TN12010_01",
+   "canonical_en": "And do take good care of your health.",
+   "notes": "Dr. Bandol's good-bye. 怪我には: 'And do take good care not to get hurt.'"
+  },
+  {
+   "id": "cb_good_day",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ごきげんよう"
+   ],
+   "origin_scene_id": "1_055_TN12010_01",
+   "canonical_en": "Good day to you.",
+   "notes": "Dr. Bandol's greeting and good-bye."
+  },
+  {
+   "id": "cb_nyahaha",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "にゃはは"
+   ],
+   "origin_scene_id": "1_025_TN24000_11",
+   "canonical_en": "Nyahaha!",
+   "notes": "Rael's laugh. The only spelled-out laugh kept as a signature besides Borgade's 'Hyahaha'."
+  },
+  {
+   "id": "cb_genius",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "おいら天才だからね",
+    "おいらって天才",
+    "魔法大学校きっての天才だからね",
+    "未来の大魔法使い"
+   ],
+   "origin_scene_id": "1_025_TN24000_12",
+   "canonical_en": "I'm a genius!",
+   "notes": "Rael. 2nd half of the boast: 'the great wizard of the future' (未来の大魔法使い)."
+  },
+  {
+   "id": "cb_mister_douglas",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ダグラスおじさん",
+    "俺はまだ２８歳だぜ？",
+    "俺はまだ２８だぞ"
+   ],
+   "origin_scene_id": "1_017_TN13000_08",
+   "canonical_en": "Mister Douglas / I'm still only twenty-eight!",
+   "notes": "Citta, then Rael at the most solemn moment (1_371_EV05101_08_028). The English 'mister' must sting: he answers with his age each time."
+  },
+  {
+   "id": "cb_delicious",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "デリィ～シャス"
+   ],
+   "origin_scene_id": "1_017_TN13000_19",
+   "canonical_en": "Deee-licious.",
+   "notes": "Douglas."
+  },
+  {
+   "id": "cb_leave_it",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "任せとけって",
+    "兄ちゃんに任せとけ",
+    "おう、任せとけ"
+   ],
+   "origin_scene_id": "0_059_OP00000_01",
+   "canonical_en": "Leave it to me!",
+   "notes": "Avin since childhood. As a boy to Aimel: 'Leave it to your brother!'"
+  },
+  {
+   "id": "cb_need_a_hand",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "困ったときはお互いさまだ",
+    "困った時はお互いさま"
+   ],
+   "origin_scene_id": "1_015_TN12000_07",
+   "canonical_en": "We all need a hand sometimes.",
+   "notes": "Everyday saying of kind people here (Avin, a gatekeeper, an innkeeper); in ed3 it is the motto of Kilma's group (c0_102_ev_008, c0_103_ev_030): same English in both."
+  },
+  {
+   "id": "cb_aye_aye",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "アイアイサー"
+   ],
+   "origin_scene_id": "1_384_TN54100_01",
+   "canonical_en": "Aye aye, sir!",
+   "notes": "Thomas, and Fatima's men aboard ship."
+  },
+  {
+   "id": "cb_not_permit",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "抜け駆けするのは許さなくってよ",
+    "このまま死ぬなど、許さなくってよ"
+   ],
+   "origin_scene_id": "2_370_RD02205_03",
+   "canonical_en": "I will not permit it.",
+   "notes": "Muse. The gag of the raid ('I will not permit anyone to steal a march on me') returns in earnest in 2_380_EV07005_01_036: 'I will not permit you to die like this!'"
+  },
+  {
+   "id": "cb_beard_face",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "この髭オヤジ",
+    "髭オヤジだと"
+   ],
+   "origin_scene_id": "1_221_RD04100_02",
+   "canonical_en": "beard-face",
+   "notes": "Avin to General Diren; the general can only splutter it back."
+  },
+  {
+   "id": "cb_guild_for",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "そのための冒険者ギルドだ"
+   ],
+   "origin_scene_id": "1_040_TN42000_17",
+   "canonical_en": "That's what the Adventurers' Guild is for.",
+   "notes": "Several guildmasters, one motto."
+  },
+  {
+   "id": "cb_weapon_life",
+   "kind": "leitmotif",
+   "trigger_phrases": [
+    "自分の命を預ける物だ。",
+    "じっくり選んだ方がいい。"
+   ],
+   "origin_scene_id": "1_002_TN05000_15",
+   "canonical_en": "You'll be trusting your life to it. Take your time and choose well.",
+   "notes": "Stock line of every weaponsmith (18 scenes): one English."
+  },
+  {
+   "id": "cb_laze",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ゴロゴロ・・・"
+   ],
+   "origin_scene_id": "1_040_TN42000_07",
+   "canonical_en": "Laze, laze...",
+   "notes": "Mooche."
+  },
+  {
+   "id": "cb_cannonball",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "全く鉄砲玉のような娘でして",
+    "鉄砲玉っていうよりは、大砲の弾だよな"
+   ],
+   "origin_scene_id": "2_345_TN09005_01",
+   "canonical_en": "She's like a bullet: once she's off, she never comes back... / (More like a cannonball, if you ask me...)",
+   "notes": "The mayor about Shannon, and Avin's thought: bullet, then cannonball. The second must top the first."
+  },
+  {
+   "id": "cb_happiness_walk",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "幸せは歩いてこない"
+   ],
+   "origin_scene_id": "2_345_TN09005_02",
+   "canonical_en": "Happiness won't come walking to you.",
+   "notes": "Shannon's words, quoted by her father. A song title in Japan; in English a plain saying is enough."
+  },
+  {
+   "id": "cb_hall_knowledge",
+   "kind": "running_gag",
+   "trigger_phrases": [
+    "ようこそ、深淵なる知の殿堂へ"
+   ],
+   "origin_scene_id": "2_300_TN27005_02",
+   "canonical_en": "Welcome to the deep and hallowed halls of knowledge.",
+   "notes": "President Sion, grand every time."
+  },
+  {
+   "id": "cb_cross_gagharv",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "ガガーブを越え"
+   ],
+   "origin_scene_id": "1_036_TN38000_02",
+   "canonical_en": "to cross the Gagharv",
+   "notes": "Dream of Gawain and Thomas; the voyage itself belongs to the other games. Always 'the Gagharv', with the article."
+  },
+  {
+   "id": "cb_calamity",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "近い未来に、世界を揺るがす災いが起こる"
+   ],
+   "origin_scene_id": "1_371_EV05101_08",
+   "canonical_en": "In the near future, a calamity will come that shakes the world.",
+   "notes": "Belias's vision (1_368_EV05100_02), remembered by Avin. It is ed5's story: no detail beyond the text."
+  },
+  {
+   "id": "cb_other_land",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "もうひとつの大地で起こっている",
+    "第３の大地に辿り着くためには"
+   ],
+   "origin_scene_id": "1_371_EV05101_08",
+   "canonical_en": "one more land / the third land",
+   "notes": "Michel's guess, then in the epilogue. The land of ed5: here it has no name, and none is given."
+  },
+  {
+   "id": "cb_sword_given",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "この剣は、エル・フィルディンには必要ない",
+    "別の大地で、必要としている人間に渡してくれ"
+   ],
+   "origin_scene_id": "3_307_EP00005_01",
+   "canonical_en": "'El Phildin has no more need of this sword. / Give it to someone who needs it, in another land.'",
+   "notes": "Avin's words, quoted by Michel. ed3 shows who gets it: nothing about that here."
+  },
+  {
+   "id": "cb_esperancer",
+   "kind": "cross_game_echo",
+   "trigger_phrases": [
+    "古代語で『神々の楽園』という意味です",
+    "『エスペランサー』というのはどうでしょう？",
+    "なかなか良い響きだが、どんな意味なんだい？"
+   ],
+   "origin_scene_id": "3_307_EP00005_01",
+   "canonical_en": "'Paradise of the Gods' / 'That which opens the way to hope.'",
+   "notes": "Elysion is 'Paradise of the Gods' in the ancient tongue; the new name is Esperancer, whose meaning is asked in 3_307_EP00005_01_031 and answered only in the picture CHR 645: 『希望を拓くもの』という意味です, 'It means \"that which opens the way to hope.\"' ed3 (c8_107_ev_015) calls it 'a sword whose name means hope': keep the word 'hope' in both."
+  }
+ ],
+ "glossary": [
+  {
+   "source": "お札",
+   "aliases": [],
+   "en": "wish slip",
+   "category": "item",
+   "notes": "The slips hidden and floated at the Harvest Festival. Not the magical 護符."
+  },
+  {
+   "source": "護符",
+   "aliases": [],
+   "en": "charm",
+   "category": "item",
+   "notes": "Magic charm, e.g. the one that unseals the shrine."
+  },
+  {
+   "source": "結界",
+   "aliases": [],
+   "en": "barrier",
+   "category": "concept",
+   "notes": "Matches 'barrier of darkness'."
+  },
+  {
+   "source": "教典",
+   "aliases": [],
+   "en": "scripture",
+   "category": "title",
+   "notes": "'the scripture of Baldus'."
+  },
+  {
+   "source": "巫女",
+   "aliases": [],
+   "en": "priestess",
+   "category": "title",
+   "notes": "The Daughter of Durga hears the god's voice. Not 'shrine maiden'."
+  },
+  {
+   "source": "修羅",
+   "aliases": [],
+   "en": "carnage",
+   "category": "concept",
+   "notes": "'the road of carnage', 'a sword of carnage'. See callbacks."
+  },
+  {
+   "source": "啓示",
+   "aliases": [],
+   "en": "revelation",
+   "category": "concept",
+   "notes": "What the altar on the Isle of Truth gives."
+  },
+  {
+   "source": "喜捨",
+   "aliases": [],
+   "en": "alms",
+   "category": "item",
+   "notes": "Matches 'Alms Box'."
+  },
+  {
+   "source": "獣車",
+   "aliases": [],
+   "en": "beast cart",
+   "category": "item",
+   "notes": "Cart pulled by a beast. Not 'horse carriage'."
+  },
+  {
+   "source": "闇の使徒",
+   "aliases": [],
+   "en": "apostles of darkness",
+   "category": "faction",
+   "notes": "Loose name for the Apostles of Octum."
+  },
+  {
+   "source": "転位魔法",
+   "aliases": [],
+   "en": "transfer magic",
+   "category": "skill",
+   "notes": "Matches 'transfer gate'. One spell: 'a transfer spell'."
+  },
+  {
+   "source": "認定試験",
+   "aliases": [],
+   "en": "qualifying exam",
+   "category": "concept",
+   "notes": "The Guild's test for new adventurers."
+  },
+  {
+   "source": "冒険者",
+   "aliases": [],
+   "en": "adventurer",
+   "category": "title",
+   "notes": ""
+  },
+  {
+   "source": "古文書",
+   "aliases": [],
+   "en": "ancient manuscript",
+   "category": "item",
+   "notes": "The Book of Life and the like."
+  },
+  {
+   "source": "眷族",
+   "aliases": [],
+   "en": "kin",
+   "category": "concept",
+   "notes": "Spirits under Durga or under one of the four: 'Scotia, kin of Durga'."
+  },
+  {
+   "source": "神剣",
+   "aliases": [],
+   "en": "divine sword",
+   "category": "item",
+   "notes": "Elysion. Capitalized only in 'Divine Sword Elysion'."
+  },
+  {
+   "source": "昇降装置",
+   "aliases": [],
+   "en": "lift",
+   "category": "item",
+   "notes": "Built by the Apostles over the Sealed Land."
+  },
+  {
+   "source": "赤毛の暗殺者",
+   "aliases": [],
+   "en": "the red-haired assassin",
+   "category": "title",
+   "notes": "Madram, among the Apostles."
+  },
+  {
+   "source": "墓守",
+   "aliases": [],
+   "en": "gravekeeper",
+   "category": "title",
+   "notes": "Not 'Keeper' (護人)."
+  },
+  {
+   "source": "約束の日",
+   "aliases": [],
+   "en": "the promised day",
+   "category": "concept",
+   "notes": "In the inscriptions."
+  },
+  {
+   "source": "瘴気",
+   "aliases": [],
+   "en": "miasma",
+   "category": "concept",
+   "notes": ""
+  },
+  {
+   "source": "必殺技",
+   "aliases": [],
+   "en": "special technique",
+   "category": "skill",
+   "notes": ""
+  },
+  {
+   "source": "魔力",
+   "aliases": [],
+   "en": "magical power",
+   "category": "concept",
+   "notes": ""
+  },
+  {
+   "source": "破門",
+   "aliases": [],
+   "en": "excommunication",
+   "category": "concept",
+   "notes": "Verb: to cast out. Belias to Lutice: 'I cast you out of the Apostles of Octum.'"
+  },
+  {
+   "source": "半身",
+   "aliases": [],
+   "en": "other half",
+   "category": "concept",
+   "notes": "What Octum and Baldus call each other."
+  },
+  {
+   "source": "カテドラール陥落",
+   "aliases": [],
+   "en": "the fall of the Cathedral",
+   "category": "concept",
+   "notes": "Year 929."
+  },
+  {
+   "source": "もうひとつの大地",
+   "aliases": [],
+   "en": "one more land",
+   "category": "location",
+   "notes": "See callbacks; no proper name in this game."
+  },
+  {
+   "source": "第３の大地",
+   "aliases": [],
+   "en": "the third land",
+   "category": "location",
+   "notes": "See callbacks; no proper name in this game."
+  },
+  {
+   "source": "操り人形",
+   "aliases": [],
+   "en": "puppet",
+   "category": "concept",
+   "notes": "Lutice's image for herself."
+  }
+ ],
+ "duvidas": [
+  {
+   "assunto": "Idade de Lucias e tempo da briga com Douglas: duas cenas quase iguais dão números diferentes",
+   "provas": [
+    "1_049_TN48100_06: ちょうど５年前 ... あれから３年もたつのに",
+    "1_301_TN48200_02: ちょうど７年前 ... あれから５年もたつのに",
+    "1_017_TN13000_08: 俺はまだ２８歳だぜ",
+    "as duas: １６歳になったばかりのあたしは ５歳年上の、あんたの背中を"
+   ],
+   "leitura_provavel": "Com Douglas aos 28 e cinco anos mais velho, Lucias tem 23; 16 anos foi há sete anos. A versão 7/5 (1_301) fecha a conta; a 5/3 (1_049) é erro do original.",
+   "instrucao": "Recomendo sete e cinco anos nas duas cenas. Se ela preferir fidelidade literal, manter cada cena como está.",
+   "decisao_dela": true
+  },
+  {
+   "assunto": "Jamaney: homem de jeito exagerado, e Avin o chama de 気持ち悪いオッサン",
+   "provas": [
+    "1_002_TN05000_13_021: 気持ち悪いオッサンだな。普通にしゃべれないのかよ。",
+    "1_042_TN45000_10_035: アタシでよければなぐさめてあげるけど"
+   ],
+   "leitura_provavel": "O original ri do jeito de falar dele, como era comum em 1996.",
+   "instrucao": "Recomendo manter Jamaney exagerado e simpático e virar a frase de Avin para o susto ('You're a weird old guy, you know that? Can't you talk normally?'), sem insulto ao jeito dele. A alternativa é traduzir o insulto ao pé da letra.",
+   "decisao_dela": true
+  },
+  {
+   "assunto": "Piadas do mercador suspeito: produtos que são trocadilho ou ficam sem graça ao pé da letra",
+   "provas": [
+    "1_030_TN33000_09_029: ほえほえ鳥の羽",
+    "1_030_TN33000_09_030: 天然ボケの杖",
+    "1_030_TN33000_10_010: 天然ボケ素材で作られた杖だ",
+    "1_030_TN33000_09_033: せくしーぱんつ"
+   ],
+   "leitura_provavel": "天然ボケ (pessoa avoada por natureza) não existe em inglês; o resto funciona. Aimel está ao lado e é ela quem segura o irmão no último item.",
+   "instrucao": "O bastão pode virar 'Natural Airhead Staff', 'made of one hundred percent natural airhead'. A bola de cristal é só um cochilo e funciona. せくしーぱんつ: 'Fancy Underpants', bobo e sem malícia. Os nomes do menu e as falas mudam juntos.",
+   "decisao_dela": true
+  },
+  {
+   "assunto": "Pergunta de Thomas sobre Esperancer só é respondida por uma imagem",
+   "provas": [
+    "3_307_EP00005_01_031: どんな意味なんだい？",
+    "ed4_imagens.tsv, CHR.DAT 645: 『希望を拓くもの』という意味です。"
+   ],
+   "leitura_provavel": "A resposta de Michel está desenhada na imagem do final. Se a imagem ficar em japonês, a cena termina sem resposta.",
+   "instrucao": "Redesenhar a CHR 645 com 'It means \"that which opens the way to hope.\"' e o texto dos ecos cb_ending. A imagem precisa entrar no lote de texturas obrigatórias.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Linhas com o nome Myle que são de Belias",
+   "provas": [
+    "2_152_TN04005_04_034-037",
+    "2_152_TN04005_05_002-039",
+    "2_152_TN04005_06_005-028",
+    "1_371_EV05101_02_031-037: a verdade completa"
+   ],
+   "leitura_provavel": "Belias fala pela boca de Myle; o rótulo não avisa.",
+   "instrucao": "Seguir a ficha de Myle: começa quase igual a ele, esfria aos poucos, sem contrações quando a máscara cai. Nada de aspas ou pista extra.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Rótulo 男 cobre duas pessoas",
+   "provas": [
+    "1_013_TN10000_04_018: 男 = Buster",
+    "1_014_RD06000_01: 男 = Buster",
+    "1_023_TN15000_05_007 e _06_004: 男 = Madram"
+   ],
+   "leitura_provavel": "A nota da ficha dizia só Madram.",
+   "instrucao": "Usar a voz de Buster nas duas primeiras cenas e a de Madram nas de Benequia.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Rótulos de voz fora de cena cobrem várias pessoas",
+   "provas": [
+    "男の声, 男性の声, 青年の声, 女性の声, 老人の声, 声, 不気味な声"
+   ],
+   "leitura_provavel": "São pessoas diferentes por cena.",
+   "instrucao": "Voz neutra; a lista de quem é quem está nas notas de cada ficha. Não entregar o nome antes da fala seguinte.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Falas de figurantes com o nome trocado nos blocos de moradores",
+   "provas": [
+    "1_025_TN24000_16: rótulo ラオ婆さん em falas de Lutice disfarçada",
+    "2_144_TN05005: rótulos de guardas e moradores alternam"
+   ],
+   "leitura_provavel": "O script junta variações da mesma pessoa em momentos diferentes da história, uma depois da outra.",
+   "instrucao": "Traduzir pelo texto da fala, não pelo rótulo, quando os dois brigarem.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Soldado chama alguém de 殿下 em Baloa",
+   "provas": [
+    "1_030_TN33000_06_032: 殿下はファティマを追いかけてください。"
+   ],
+   "leitura_provavel": "Fala para Muse durante a caça a Fatima; é bloco de outro momento da história dentro da cena da feira.",
+   "instrucao": "'We'll hold them here! Your Highness, go after Fatima!'",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Anos desde a queda do Cathedral",
+   "provas": [
+    "1_013_TN10000_06_028: ８年前 (936)",
+    "1_031_TN34000_10_012: ８年あまり",
+    "2_375_TN07105_07_034: ９２９年 カテドラールが..."
+   ],
+   "leitura_provavel": "929 a 936 dá sete anos e pouco; o jogo arredonda para oito em todas as falas.",
+   "instrucao": "Manter 'eight years'.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Fundação da Guilda dos Aventureiros",
+   "provas": [
+    "2_375_TN07105_07_033: ９１５年",
+    "2_375_TN07105_08: a carta da Guilda traz outro ano"
+   ],
+   "leitura_provavel": "Pequena divergência entre dois livros da mesma biblioteca.",
+   "instrucao": "Manter cada número como está; não corrigir.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Destruição de Canapia contada de dois jeitos",
+   "provas": [
+    "2_375_TN07105_07_034: ９２１年 カナピア島が災害により壊滅",
+    "2_131_TN55005_06: ataque dos apóstolos, 15 anos antes"
+   ],
+   "leitura_provavel": "O livro traz a versão pública; a verdade foi abafada.",
+   "instrucao": "Manter 'disaster' no livro. Não é erro.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Relíquia Cuerpo: tronco ou coração",
+   "provas": [
+    "1_171_TN3101Y_01_002: 逞しき神の胴、クエルポ",
+    "itens_importantes_044: 別名「バルドゥスの心臓」"
+   ],
+   "leitura_provavel": "O nome espanhol e a ladainha dizem tronco; a descrição do item diz coração.",
+   "instrucao": "Manter cada texto como está.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Clã de Diana e a segunda canção",
+   "provas": [
+    "1_040_TN42000_12_013: わらわは、神に祈ることのできぬ身なれど",
+    "ed5 c0_m169_02_024: 砕けた大地に　乙女はさすらう"
+   ],
+   "leitura_provavel": "A canção volta no ed5 na voz de outra diva. O ed4 não explica quem é Diana nem por que não pode rezar.",
+   "instrucao": "Mesmo inglês nos dois jogos; não explicar nada aqui.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Michel e os outros jogos",
+   "provas": [
+    "1_090_TN40000_01_030: ミッシェル・ド・ラップ・ヘブン",
+    "1_090_TN40000_01_035: こちらの世界では、まだ信仰が残っているのか",
+    "3_307_EP00005_01_006: ラップ先生"
+   ],
+   "leitura_provavel": "O jogador do ed3 reconhece o nome; quem começa pelo ed4 não.",
+   "instrucao": "Só o que o texto diz. Sem piscadela, sem nota.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Gênero sem prova no texto",
+   "provas": [
+    "神官クリステル (13 falas)",
+    "受付係 (65 falas, vários balcões)",
+    "ジャンプさん (23 falas)",
+    "ケド, ルル",
+    "精霊イドゥン (我, fala neutra)"
+   ],
+   "leitura_provavel": "A tabela de nomes trata Christel e Idun como mulheres; os outros não têm prova.",
+   "instrucao": "Evitar he/she onde der; Idun: 'she' só se for inevitável. Conferir o retrato antes de fechar.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "A Dra. Bandol é mulher e herdou o nome do pai",
+   "provas": [
+    "1_055_TN12010_01_025"
+   ],
+   "leitura_provavel": "Quem ouve só o nome espera um homem.",
+   "instrucao": "Antes de ela aparecer, 'Dr. Bandol' sem he nem she.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Tratamento de Olesia (オレシア先生)",
+   "provas": [
+    "0_059_OP00000_01_010: オレシア先生",
+    "2_131_TN55005_06_009: 立派な修道女として"
+   ],
+   "leitura_provavel": "Foi professora e freira na infância deles; hoje dirige o convento.",
+   "instrucao": "'Sister Olesia' para Avin, Aimel e as freiras; rótulos ficam como na tabela de nomes.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Iniciais de Muse",
+   "provas": [
+    "1_221_RD04100_02_003-008: ミルディーヌ・ウリエル・シルヴィアナ・エスメラス ... 頭文字を並べると『ミューズ』よ"
+   ],
+   "leitura_provavel": "Funciona em inglês: Mildine Uriel Sylviana Esmeras = M-U-S-E.",
+   "instrucao": "Não mudar a ordem nem a primeira letra desses quatro nomes na tabela.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Fala da prefeitura sobre Shannon: 鉄砲玉",
+   "provas": [
+    "2_345_TN09005_01_012-013"
+   ],
+   "leitura_provavel": "Trocadilho: quem sai e não volta, bala de espingarda; Avin pensa em bala de canhão.",
+   "instrucao": "Usar o eco cb_cannonball.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Fala confusa de Isaac",
+   "provas": [
+    "2_153_RD02005_01_005: 村人たちが、ウルト村なんだ！"
+   ],
+   "leitura_provavel": "De propósito: ele está em pânico e troca as palavras.",
+   "instrucao": "Manter a frase trocada: 'The villagers are Urt!'",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Conteúdo de desenvolvimento (cap_9)",
+   "provas": [
+    "9_101_TS00002_01-02, 9_173_TS10000_01, 9_246_TS00004_01, 9_367_TS00009_01, 9_menu_teste_*"
+   ],
+   "leitura_provavel": "Mapas e menus de teste que não aparecem no jogo; há paródias de anime.",
+   "instrucao": "Deixar por último e em inglês simples; nada depende deles.",
+   "decisao_dela": false
+  },
+  {
+   "assunto": "Nomes da tabela que não combinam entre si",
+   "provas": [
+    "精霊イドゥン 'Spirit Idunn' x イドゥン 'Idun'",
+    "神官エオリア 'Priest Aeolia' x mulher",
+    "工場長 'Manager' x カッセル工場長 'Foreman Cassel' x 親方 'Foreman'",
+    "ネフティスのお札 'Wish Slip' x 御札 'Charm Slip'",
+    "ルド村長 'Mayor Rudd' x 村長夫人 'Chief's Wife'"
+   ],
+   "leitura_provavel": "Sobraram da junção automática.",
+   "instrucao": "Corrigir em decisoes.tsv (lista no relatório da sessão). Os ecos desta Bíblia já usam as formas certas: Idun, wish slip.",
+   "decisao_dela": false
+  }
+ ]
+}

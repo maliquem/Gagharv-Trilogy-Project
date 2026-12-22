@@ -241,9 +241,9 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 イチジクの実	Fig	item; ed3
 イテル	Iter	pessoa,pessoa (figurante); gênero f; ed3
 イドゥン	Idun	ed4; vento; deus,espirito,espírito,monstro; gênero f; ed4
-イドゥンの祠	Shrine of Idunn	lugar; ed4
+イドゥンの祠	Shrine of Idun	ed4; lugar; ed4
 イドゥン祭り	Idun Festival	evento,festa,outro; ed4
-イドゥン祭り実行委員	Idunn Festival Committee	rótulo; ed4
+イドゥン祭り実行委員	Idun Festival Committee	ed4; rótulo; ed4
 イノシシ	Boar	monstro; ed3
 イベール	Iver	pessoa,pessoa (figurante); gênero f; ed3
 イボン	Yvonne	pessoa; gênero f; ed5
@@ -472,7 +472,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 カチューシャ	Hairband	item; ed3,ed4
 カッシュ	Cash	pessoa; gênero m; ed4
 カッセル	Cassel	pessoa; gênero m; ed4
-カッセル工場長	Foreman Cassel	ed4; pessoa; gênero m; ed4
+カッセル工場長	Manager Cassel	ed4; pessoa; gênero m; ed4
 カップ	Cup	pessoa; gênero m; ed3
 カッロ	Carlo	pessoa; gênero m; ed3
 カテドラール	Cathedral	ed4; ruína-sede dos Apóstolos; sempre "the Cathedral"; lugar; ed4
@@ -664,7 +664,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 クモの糸	Spider Web	magia; ed3
 クラゲラー	Jellyfishra	monstro; ed5
 クラスタ蜂	Cluster Bee	monstro; ed4
-クラソン	Corazon	pessoa; ed4
+クラソン	Clason	ed4; pessoa; ed4
 クラタン	Kratan	pessoa; gênero m; ed3
 クラビィ	Clabby	monstro; ed5
 クラフ	Kraft	ed3 e ed4; pessoa (figurante); gênero m; ed3
@@ -1509,7 +1509,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ネコミミ	Cat Ears	item; ed4
 ネフティス	Nephthys	ed4; terra; deus,espirito,espírito,monstro; gênero f; ed4
 ネフティスのお札	Nephthys Wish Slip	item; ed4
-ネフティスの御札	Nephthys Charm Slip	item; ed4
+ネフティスの御札	Nephthys Wish Slip	ed4; item; ed4
 ネフティスの淵	Nephthys's Pool	lugar; ed4
 ネフティスの祠	Shrine of Nephthys	lugar; ed4
 ネモ	Nemo	pessoa; gênero m; ed5
@@ -2971,7 +2971,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 塩カルゴ焼き	Salt-Grilled Cargot	item; ed4
 墓地	Graveyard	lugar; ed4
 声	Voice	pessoa; ed4
-変化したイドゥン	Transformed Idunn	pessoa; gênero f; ed4
+変化したイドゥン	Transformed Idun	ed4; pessoa; gênero f; ed4
 変化したネフティス	Transformed Nephthys	pessoa; gênero f; ed4
 変化したベリアス	Transformed Belias	pessoa; gênero m; ed4
 外交官	Diplomat	rótulo; ed5
@@ -3274,7 +3274,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 村のみんな	Villagers	pessoa; ed4
 村の青年たち	Village Youths	rótulo; ed4
 村人たち	Villagers	pessoa; ed4
-村長夫人	Chief's Wife	pessoa; gênero f; ed4
+村長夫人	Mayor's Wife	ed4; pessoa; gênero f; ed4
 束縛	Binding	item; ed5
 束縛　バインド	Binding: Bind	golpe; ed5
 束縛の共鳴石	Binding Resonance Stone	item; ed5
@@ -3645,10 +3645,10 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 神の庭	Garden of the Gods	epíteto; ed4
 神剣エリュシオン	Divine Sword Elysion	ed4; depois vira Esperancer; artefato,item; ed4
 神剣エリュシオン発動　－光 臨－	Elysion Awakens - Advent of Light	magia/golpe; ed4
-神官アザリィ	Priest Azary	rótulo; ed4
+神官アザリィ	Priestess Azary	ed4; rótulo; ed4
 神官アンテリ	Priest Anteri	pessoa; ed3
 神官イクシオン	Priest Ixion	rótulo; ed4
-神官エオリア	Priest Aeolia	rótulo; ed4
+神官エオリア	Priestess Aeolia	ed4; rótulo; ed4
 神官オレシア	Priestess Olesia	pessoa; gênero f; ed4
 神官カドフェル	Priest Cadfael	pessoa; gênero m; ed4
 神官カリオン	Priest Carion	"Carrion" é carniça; rótulo; ed4
@@ -3699,7 +3699,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 精霊の祠	spirit shrine	termo; ed4
 精霊の護符	Spirit Talisman	item; ed4
 精霊アラクネ	Spirit Arachne	magia/golpe; ed4
-精霊イドゥン	Spirit Idunn	pessoa; gênero f; ed4
+精霊イドゥン	Spirit Idun	ed4; pessoa; gênero f; ed4
 精霊ウラエウス	Spirit Uraeus	magia/golpe; ed4
 精霊ウロボロス	Spirit Ouroboros	magia/golpe; ed4
 精霊ウンディーネ	Spirit Undine	magia/golpe; ed4
