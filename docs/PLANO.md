@@ -49,3 +49,13 @@ Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer s
 - `work/discs/<slug>`: disco aberto. `work/game/<slug>`: cópia instalada. `work/raw/<slug>`: entradas já descomprimidas.
 - Base da modernização: `C:\src\The War on Genesis Project\runtime\common` (só leitura; copiar). Régua: `C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`.
 - Base da tradução por lotes: `C:\src\The War on Genesis Project\tools\lote.py` e `docs/PEDIDO_TRADUCAO.md`.
+
+## Arte 2D ampliada (Nano Banana 3)
+- Pedido dela, repassado pela sessão coordenadora `local_249e1350-6b1b-4c9d-90b8-005e449d4fb8` (2026-12-22): juntar a arte 2D para ela ampliar.
+- Entregue: `C:\src\Arte 2D para upscale\Legend of Heroes III|IV|V` (130, 113 e 223 imagens, com `indice.tsv`). Grades, envio e aprovação ficam com a coordenadora.
+- Fora do primeiro lote: imagens com `texto=original` (163), `DT14_0014_p02` do ed3 (paleta duvidosa), ícones 16x16 e 24x24, rostinhos 32x32 do ed4.
+- Cena 16:9 volta com a arte original no centro, na mesma escala.
+- Só ampliar, sem laterais: ed3 `DT13_0876` e `DT13_0275`. Esperando o logo em inglês: ed5 `DT07_sc03_bg2`.
+- Falta decisão dela (a coordenadora pergunta): cena 16:9 no lugar das laterais pretas nessas telas. Até lá valem as laterais pretas.
+- Falta: com o inglês das imagens pronto, exportar a arte sem letras em `originais_sem_texto\<categoria>\` e redesenhar o texto depois do upscale.
+- Falta: achar a paleta certa de `DT14_0014_p02` vendo a cena no jogo.
