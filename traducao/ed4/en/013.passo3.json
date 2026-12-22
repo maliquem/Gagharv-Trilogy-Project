@@ -1,0 +1,237 @@
+[
+ {
+  "scene_id": "1_032_TN35000_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_032_TN35000_04_010: a risada de Teresa virou 'Well...' e o sentido (os dois não parecem íntimos) está inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_026_TN26000_06",
+  "approved": true,
+  "summary": "Aprovada: quatro falas de redirecionamento fiéis.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_026_TN26000_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_026_TN26000_01_020: 見習わなくちゃ virou 'I ought to learn from you', certo porque o alvo é Avin.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_033_TN36000_01",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_033_TN36000_01_005: fala de Avin consigo sobre Muse, 'her' correto sem revelar que é a princesa.",
+  "issues": [
+   {
+    "line_id": "1_033_TN36000_01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'whatever it looks like' soa traduzido. Sugestão: You wouldn't think it to look at him, but the captain has it hard.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_033_TN36000_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala de _002. Sugestão: You wouldn't think it to look at him, but the captain has it hard.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_033_TN36000_01_037",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'hurrah' é viva, não grito de esforço. Sugestão: Hiyah! Hyah! Hah!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_06_026: a piada de 'baby face' fica cortada no ponto certo e o apelido segue o glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_026_TN26000_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_026_TN26000_02_018: relação temperatura/cor conferida (quente esbranquiçado, frio vermelho escuro).",
+  "issues": []
+ },
+ {
+  "scene_id": "1_033_TN36000_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_033_TN36000_02_019: o flerte de brincadeira de Thomas fica inocente, sem acréscimo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_034_TN37000_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_034_TN37000_01_006: sujeito oculto de 断られた é o aventureiro que recusa Garcia, e o inglês diz isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_035_TN37010_01",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_035_TN37010_01_037: あの子 é Luca e 'him' está certo.",
+  "issues": [
+   {
+    "line_id": "1_035_TN37010_01_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Such innocent fun' é fala de adulto, não de Avin. Sugestão: Not a care in the world, huh.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_035_TN37010_01_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesma fala de _020. Sugestão: Not a care in the world, huh.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_035_TN37010_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_035_TN37010_02_038: Lutice manda em Buster e o inglês mantém a ordem fria, sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_034_TN37000_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_034_TN37000_02_022: Avin chama a si mesmo de 兄ちゃん; 'your own brother' guarda isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_035_TN37010_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_035_TN37010_03_013: あの方 'him' (Belias) sem nomear, com a reverência no tom formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_026_TN26000_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_026_TN26000_03_028: invocação idêntica à frase fixada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_07_035: a pergunta de Luca sobre a casa e Corna está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_034_TN37000_03",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_034_TN37000_03_005: 黒髪の人 como 'black-haired girl', sem ligar a Luca.",
+  "issues": [
+   {
+    "line_id": "1_034_TN37000_03_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa alinhada com espaços; lotes aprovados usam 'Direção: Destino'. Sugestão: {C7}South: Valkud{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_034_TN37000_03_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma regra de placa. Sugestão: {C7}West: Dawkes{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_04",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_026_TN26000_04_026: あの娘 'That girl' sem nome, como a cena pede.",
+  "issues": [
+   {
+    "line_id": "1_026_TN26000_04_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque 'to think'. Sugestão: Oho, so you are able to stop my magic...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_08",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_08_027: 水臭い virou 'don't get all polite on me', na voz de Rael.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_026_TN26000_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_026_TN26000_05_019: 寵 e a inveja de Borgade mantidos, já sem cortesia.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_09",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_09_013: sujeito de 変だった é Luca e 'He got all weird' está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_064_TN26010_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_064_TN26010_01_012: quem estava errada era a pista da menina ruiva, e Luca pede desculpa por ela.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_064_TN26010_02",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_064_TN26010_02_023: 'Daughter of Durga' conforme glossário.",
+  "issues": [
+   {
+    "line_id": "1_064_TN26010_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'You've got an idea!?' não é o que se diz. Sugestão: You know something!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_064_TN26010_03",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_064_TN26010_03_007: あの子 é Luca, 'the boy' certo.",
+  "issues": [
+   {
+    "line_id": "1_064_TN26010_03_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque 'to think'. Sugestão: I never imagined it would end like this...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_064_TN26010_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_064_TN26010_04_001: あの子 é Luca ('he's safe'), que ela protege; a revelação não é antecipada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_10",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_063_TN25000_10_024: ますますフクザツ repete o 'mixed feelings' de 1_063_TN25000_10_021.",
+  "issues": [
+   {
+    "line_id": "1_063_TN25000_10_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: São duas pessoas, uma de bandana vermelha e outra loira; o inglês dava o loiro como par. Sugestão: A red bandanna and a head of blond hair, traveling as a pair...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_063_TN25000_10_027",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: おまえなぁ é reclamação contra o 'deixa pra lá' de Myle, não acusação de hipocrisia. Sugestão: Easy for you to say...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_11",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_11_033: a receita mantém numeração e o prato frio que faz o suflê murchar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_063_TN25000_12",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_063_TN25000_12_009: ordem certa, primeiro o pedido na guilda e depois a fábrica.",
+  "issues": []
+ }
+]

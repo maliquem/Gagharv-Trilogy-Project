@@ -1,0 +1,297 @@
+[
+ {
+  "scene_id": "1_044_RD21000_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_044_RD21000_01_023: a brincadeira sobre nunca mais se verem fica casual, sem antecipar a morte de Myle.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_211_RD34100_01",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_211_RD34100_01_001: distâncias 444, 597 e 835 milo conferidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_086_TN37005_07",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 2_086_TN37005_07_021: その節は vira agradecimento e desculpa, no registro formal de Lutice.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_07_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Your training falls short' soa duro e traduzido; 'someone' enfraquece o fato de Gawain saber quem era. Sugestão: You could use more training. I sensed you behind us about halfway along the highway.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_044_RD21000_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_044_RD21000_02_029: あの方 como 'his' não nomeia Belias.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_044_RD21000_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_044_RD21000_03_008: três contra um, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_065_TN28000_05",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_065_TN28000_05_002: 帰るのは早いよ é cedo demais para voltar.",
+  "issues": [
+   {
+    "line_id": "1_065_TN28000_05_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa alinhada com espaços. Sugestão: {C7}South: Gear{N}South: Baloa{N}South: College of Magic{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_08",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 2_086_TN37005_08_029: 人のふところを狙う é bater carteiras, dito sem suavizar.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_08_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'screaming a scream' é decalque. Sugestão: With Luca unconscious in my arms, I went on screaming, though no sound would come out...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_01",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_065_TN28000_01_017: 一柱 vira um dos Four Spirits.",
+  "issues": [
+   {
+    "line_id": "1_065_TN28000_01_011",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'You three' inventa um número. Sugestão: You'd better stay in here too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_09",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 2_086_TN37005_09_011: 'puppet' repete a imagem fixada de Lutice.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_09_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that child' para o irmão conhecido. Sugestão: I can't drag him into it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_02",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_065_TN28000_02_035: a frase cortada de Rael não revela o que ele quer.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_086_TN37005_10",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 2_086_TN37005_10_007: Avin afirma a morte de Myle como acredita, sem adiantar nada.",
+  "issues": [
+   {
+    "line_id": "2_086_TN37005_10_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'I'm glad to be with you' acrescenta um afeto que o japonês não diz. Sugestão: I'll be counting on you, Avin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_10_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Evita repetir 'counting on you' depois de _016. Sugestão: Yeah, same goes for me!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_10_018",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Entrada no grupo: 'joined the party'. Sugestão: {N}{C3}Lutice joined the party.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_10_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 殿 entre iguais é só o nome, não 'Sir'. Sugestão: Why, if it isn't Avin!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_10_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa alinhada com espaços. Sugestão: {C7}South: Valkud{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_086_TN37005_10_036",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa alinhada com espaços. Sugestão: {C7}West: Dawkes{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_01",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_071_TN27000_01_018: a idade instável é mágica e mental, ambas mantidas.",
+  "issues": [
+   {
+    "line_id": "1_071_TN27000_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'don't be so stiff with yourself' não é inglês corrente. Sugestão: Now, there is no need to be so hard on yourself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_087_TN37015_01",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 2_087_TN37015_01_025: 照らしがい: não vale iluminar o caminho de quem não olha o chão.",
+  "issues": [
+   {
+    "line_id": "2_087_TN37015_01_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'Gawain, boss' é fala quebrada. Sugestão: Well, this is a surprise, Gawain, sir.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_087_TN37015_01_037",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Entrada no grupo: 'joined the party'. Sugestão: {C3}{N}Gawain joined the party.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_02",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_071_TN27000_02_013: 本番に弱い vira desmoronar na hora decisiva.",
+  "issues": [
+   {
+    "line_id": "1_071_TN27000_02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase truncada e torta. Sugestão: There's a graduate named Marty who was a few years ahead of us.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_071_TN27000_02_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque 'To think'. Sugestão: An intruder, of all things...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_05",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_071_TN27000_05_017: 禁呪 como 'forbidden arts', coerente com 'arts' do resto do livro.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_071_TN27000_06",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_071_TN27000_06_008: a magia de fogo é da casa real de Phildin, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_071_TN27000_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_071_TN27000_03_020: ここで会ったが百年目 vira 'Your luck's run out'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_071_TN27000_04",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_071_TN27000_04_005: a condição é o próprio Rael entender o valor de aprender.",
+  "issues": [
+   {
+    "line_id": "1_071_TN27000_04_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 力 aqui é poder (mágico), não força física. Sugestão: Power only does people any good when there's wisdom and the right heart behind it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_071_TN27000_04_022",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Entrada no grupo: 'joined the party'. Sugestão: {N}{C3}Eleanor joined the party.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_065_TN28000_03_019: o feitiço controla animais que não sejam gente.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_068_TN28010_02",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_068_TN28010_02_035: Watts acha que ela saiu antes do tremor, sem dizer que sumiu.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_02_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Haa...' não é interjeição inglesa. Sugestão: Oh... So I was too late...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_07",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_068_TN28010_07_006: o grito sem sentido do lanche e do pudim mantém a piada e a voz de Rael.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_068_TN28010_06",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_068_TN28010_06_019: お姉ちゃん é moça mais velha, não parente.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_06_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ケチ aqui é estraga-prazeres, não avarento. Sugestão: Grown-ups are such spoilsports, aren't they.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_05",
+  "approved": true,
+  "summary": "Aprovada após correção. Risco em 1_068_TN28010_05_020: a onomatopeia da comida vira ação, sem perder o apetite.",
+  "issues": [
+   {
+    "line_id": "1_068_TN28010_05_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Haff' não se lê como sopro em inglês. Sugestão: Yeah... hah, hah...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_068_TN28010_05_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesmo caso de _004. Sugestão: Hot, hot, hot... hah, hah...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_04",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_068_TN28010_04_013: a fala é de Mrs. Misel apesar do rótulo Rael; o inglês segue a fala e o rótulo não muda.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_068_TN28010_03",
+  "approved": true,
+  "summary": "Aprovada. Risco em 1_068_TN28010_03_011: a gratidão é a toda vida, não só aos cães.",
+  "issues": []
+ }
+]

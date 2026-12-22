@@ -10,3 +10,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed4 | 1_012_TN09000_07_013 e 014 | マイル | シャノン | a fala diz シャノンは e chama マイル様; falta ver no jogo se o erro é dele ou da extração |
 | ed5 | c7_m145_01_029 a 031 e 033 a 035 | 女王宮の衛兵 | Levas XIV | visto na leitura |
 | ed4 | 1_068_TN28010_04_013 | ラエル | Mrs. Misel (provável) | visto na tradução; falta ver no jogo se o erro é dele ou da extração |
+| ed3 | c0_076_np01_034 | ジュリオ | テス (provável) | "あら、すれ違いだったのね", jeito de falar de mulher |

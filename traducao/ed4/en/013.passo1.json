@@ -1,0 +1,1112 @@
+[
+ {
+  "scene_id": "1_032_TN35000_04",
+  "summary": "Teresa tells Shannon the red-haired girl with Myle is Avin's sister; Shannon is relieved and overjoyed.",
+  "tone_profile": "sweet comedy",
+  "beats": [
+   {
+    "start_line_id": "1_032_TN35000_04_001",
+    "end_line_id": "1_032_TN35000_04_007",
+    "mood": "anxious",
+    "pacing_hint": "hesitant"
+   },
+   {
+    "start_line_id": "1_032_TN35000_04_008",
+    "end_line_id": "1_032_TN35000_04_015",
+    "mood": "relief, rapture",
+    "pacing_hint": "rising squeal"
+   }
+  ],
+  "invariants": [
+   "The red-haired woman is Aimel, Avin's sister",
+   "Teresa only says Myle and Aimel do not seem especially close yet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_032_TN35000_04_011",
+    "resolved_subject": "Myle and Aimel",
+    "addressee": "Shannon",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "teasing reassurance",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_06",
+  "summary": "Short redirect lines while asking around the Gear factory about Aimel.",
+  "tone_profile": "practical",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_06_001",
+    "end_line_id": "1_026_TN26000_06_004",
+    "mood": "searching",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The manager allowed them to walk around freely"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_026_TN26000_01",
+  "summary": "Luca meets Eleanor, hears the Corna news, admires Avin, then broods by the furnace; furnace workers chat.",
+  "tone_profile": "friendly with a shadow under it",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_01_001",
+    "end_line_id": "1_026_TN26000_01_021",
+    "mood": "warm, polite",
+    "pacing_hint": "conversational"
+   },
+   {
+    "start_line_id": "1_026_TN26000_01_022",
+    "end_line_id": "1_026_TN26000_01_031",
+    "mood": "brooding, forced cheer",
+    "pacing_hint": "trailing"
+   },
+   {
+    "start_line_id": "1_026_TN26000_01_032",
+    "end_line_id": "1_026_TN26000_01_039",
+    "mood": "working talk",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Luca hides something while looking at the furnace; he does not say what",
+   "Aimel already left Corna",
+   "A strange book found at Durga's shrine may concern Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_026_TN26000_01_019",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "shy polite",
+    "idiom_or_pun": "",
+    "subtext": "he thinks about his own search",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_01_028",
+    "resolved_subject": "Luca",
+    "addressee": "Rael",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "forced laugh",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_033_TN36000_01",
+  "summary": "Theta harbor: Laceria defends the overworked captain; deckhands unload; drill-mad Captain Marion gets the letter and goes to repair a spare beast cart himself.",
+  "tone_profile": "comic military zeal",
+  "beats": [
+   {
+    "start_line_id": "1_033_TN36000_01_001",
+    "end_line_id": "1_033_TN36000_01_014",
+    "mood": "town talk",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "1_033_TN36000_01_015",
+    "end_line_id": "1_033_TN36000_01_024",
+    "mood": "bluster",
+    "pacing_hint": "shouted"
+   },
+   {
+    "start_line_id": "1_033_TN36000_01_025",
+    "end_line_id": "1_033_TN36000_01_040",
+    "mood": "efficient, then exhausted recruits",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The letter is from Baron Conrod",
+   "Avin casually says he will ask Muse to raise the budget",
+   "The recruits are hungry and worn out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_033_TN36000_01_005",
+    "resolved_subject": "Avin himself",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he knows Muse is the princess",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_033_TN36000_01_021",
+    "resolved_subject": "monsters",
+    "addressee": "Avin",
+    "register_level": "pompous",
+    "idiom_or_pun": "切磋琢磨 / 卑怯千万",
+    "subtext": "absurd indignation at monsters' timing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_06",
+  "summary": "Gear townsfolk and shops; adventurer Max, sensitive about his baby face; Luca greets Avin and Myle.",
+  "tone_profile": "lively town, comedy",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_06_001",
+    "end_line_id": "1_063_TN25000_06_022",
+    "mood": "town talk",
+    "pacing_hint": "varied"
+   },
+   {
+    "start_line_id": "1_063_TN25000_06_023",
+    "end_line_id": "1_063_TN25000_06_035",
+    "mood": "teasing comedy",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_063_TN25000_06_036",
+    "end_line_id": "1_063_TN25000_06_037",
+    "mood": "reunion",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Max looks about their age but is older; hates being told",
+   "Meefa helped settle New Bornn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_06_025",
+    "resolved_subject": "Max",
+    "addressee": "Max",
+    "register_level": "hesitant polite",
+    "idiom_or_pun": "",
+    "subtext": "Douglas is older, so Max should be too",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_06_026",
+    "resolved_subject": "ベビーフェイス",
+    "addressee": "Max",
+    "register_level": "polite",
+    "idiom_or_pun": "baby face",
+    "subtext": "he realizes the nickname means his looks",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_06_011",
+    "resolved_subject": "Rael",
+    "addressee": "Aina",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "he is skipping school",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_02",
+  "summary": "Workers at furnaces 1 to 4 report all clear; talk of iron mine running thin.",
+  "tone_profile": "workmanlike, warm",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_02_001",
+    "end_line_id": "1_026_TN26000_02_039",
+    "mood": "shop floor",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Molten metal color shows temperature; vermilion is right",
+   "The mine's veins are getting thin"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_033_TN36000_02",
+  "summary": "Deckhands' rumors (a girl nearly abducted; a voice in the hold that froze a sailor); Thomas says goodbye and teases Avin about Aimel.",
+  "tone_profile": "farewell banter",
+  "beats": [
+   {
+    "start_line_id": "1_033_TN36000_02_001",
+    "end_line_id": "1_033_TN36000_02_008",
+    "mood": "puzzled rumor",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "1_033_TN36000_02_009",
+    "end_line_id": "1_033_TN36000_02_023",
+    "mood": "hearty farewell",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_033_TN36000_02_024",
+    "end_line_id": "1_033_TN36000_02_031",
+    "mood": "teasing, hungry",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The sailor was paralyzed and put to sleep by someone hidden in the hold",
+   "Thomas was only teasing; nothing romantic beyond a harmless invitation"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_033_TN36000_02_001",
+    "resolved_subject": "Shamshir Gang",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "this was Aimel",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_033_TN36000_02_019",
+    "resolved_subject": "Thomas",
+    "addressee": "Aimel",
+    "register_level": "playful",
+    "idiom_or_pun": "",
+    "subtext": "mock flirting to provoke Avin, keep innocent",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_033_TN36000_02_022",
+    "resolved_subject": "Thomas",
+    "addressee": "all",
+    "register_level": "playful",
+    "idiom_or_pun": "くわばら",
+    "subtext": "mock fear",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_034_TN37000_01",
+  "summary": "Theta shops and people: Garcia cannot hire help, undermanned garrison, a bitter-spicy-sweet set menu, warnings about monsters.",
+  "tone_profile": "comic town color",
+  "beats": [
+   {
+    "start_line_id": "1_034_TN37000_01_001",
+    "end_line_id": "1_034_TN37000_01_010",
+    "mood": "grumbling",
+    "pacing_hint": "self-important"
+   },
+   {
+    "start_line_id": "1_034_TN37000_01_011",
+    "end_line_id": "1_034_TN37000_01_025",
+    "mood": "town talk",
+    "pacing_hint": "varied"
+   },
+   {
+    "start_line_id": "1_034_TN37000_01_026",
+    "end_line_id": "1_034_TN37000_01_039",
+    "mood": "shop stock",
+    "pacing_hint": "formula"
+   }
+  ],
+  "invariants": [
+   "The old man with a grandchild who hired the adventurer is what Garcia heard",
+   "The menu's foods seem a bad combination"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_034_TN37000_01_007",
+    "resolved_subject": "the adventurer",
+    "addressee": "himself",
+    "register_level": "old merchant",
+    "idiom_or_pun": "",
+    "subtext": "he was turned down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_035_TN37010_01",
+  "summary": "Sailors' tavern and children's hide-and-seek; Lutice confronts Avin over the treasures and Buster appears.",
+  "tone_profile": "play turning to threat",
+  "beats": [
+   {
+    "start_line_id": "1_035_TN37010_01_001",
+    "end_line_id": "1_035_TN37010_01_012",
+    "mood": "harbor talk",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_035_TN37010_01_013",
+    "end_line_id": "1_035_TN37010_01_028",
+    "mood": "children's game",
+    "pacing_hint": "sing-song"
+   },
+   {
+    "start_line_id": "1_035_TN37010_01_029",
+    "end_line_id": "1_035_TN37010_01_040",
+    "mood": "confrontation",
+    "pacing_hint": "tense"
+   }
+  ],
+  "invariants": [
+   "Lutice is after the Sacred Treasures",
+   "Do not mention Luca: she snaps",
+   "Buster calls himself Buster"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_035_TN37010_01_039",
+    "resolved_subject": "Lutice and others",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "echoes her 'we'",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_035_TN37010_01_032",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "guarded",
+    "idiom_or_pun": "",
+    "subtext": "sarcasm: he is too relaxed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_035_TN37010_02",
+  "summary": "Avin fights Buster; Buster takes a child hostage; Avin sheathes his sword; Lutice turns on Buster.",
+  "tone_profile": "fight, moral turn",
+  "beats": [
+   {
+    "start_line_id": "1_035_TN37010_02_001",
+    "end_line_id": "1_035_TN37010_02_019",
+    "mood": "taunting fight",
+    "pacing_hint": "punchy"
+   },
+   {
+    "start_line_id": "1_035_TN37010_02_020",
+    "end_line_id": "1_035_TN37010_02_032",
+    "mood": "hostage, restraint",
+    "pacing_hint": "slower"
+   },
+   {
+    "start_line_id": "1_035_TN37010_02_033",
+    "end_line_id": "1_035_TN37010_02_040",
+    "mood": "rage and break",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Avin values a child's life over the Sacred Treasure",
+   "Lutice stops Buster out of her own sense of honor",
+   "A girl calls someone this way at the end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_035_TN37010_02_027",
+    "resolved_subject": "Buster",
+    "addressee": "Lutice/Avin",
+    "register_level": "thug",
+    "idiom_or_pun": "",
+    "subtext": "he gives the order to Avin",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_035_TN37010_02_038",
+    "resolved_subject": "Lutice",
+    "addressee": "Buster",
+    "register_level": "cold command",
+    "idiom_or_pun": "",
+    "subtext": "she is his superior",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_035_TN37010_02_040",
+    "resolved_subject": "a girl",
+    "addressee": "someone",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "leading help to the spot",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_034_TN37000_02",
+  "summary": "Weaponsmith stock lines; teased about overprotecting Aimel, Avin goes alone with the letter and wakes wounded in a room by the inn.",
+  "tone_profile": "comedy into aftermath",
+  "beats": [
+   {
+    "start_line_id": "1_034_TN37000_02_011",
+    "end_line_id": "1_034_TN37000_02_028",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_034_TN37000_02_029",
+    "end_line_id": "1_034_TN37000_02_037",
+    "mood": "waking, shock",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Aimel does not dislike him",
+   "The spiky-haired man and the others went for Cabeza and Cuerpo"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_034_TN37000_02_022",
+    "resolved_subject": "Aimel",
+    "addressee": "Aimel",
+    "register_level": "childlike",
+    "idiom_or_pun": "兄ちゃん as self",
+    "subtext": "he panics",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_034_TN37000_02_036",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "urgent",
+    "idiom_or_pun": "",
+    "subtext": "remembers the treasures",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_035_TN37010_03",
+  "summary": "Buster brands Lutice a traitor and leaves; she says where Avin is and that she has nowhere to go; direction lines as Avin wanders.",
+  "tone_profile": "quiet, broken",
+  "beats": [
+   {
+    "start_line_id": "1_035_TN37010_03_001",
+    "end_line_id": "1_035_TN37010_03_003",
+    "mood": "spite",
+    "pacing_hint": "harsh"
+   },
+   {
+    "start_line_id": "1_035_TN37010_03_004",
+    "end_line_id": "1_035_TN37010_03_016",
+    "mood": "despair",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "1_035_TN37010_03_017",
+    "end_line_id": "1_035_TN37010_03_018",
+    "mood": "wry aside",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Lutice can go back neither to Luca nor to 'that person' (Belias, not named)",
+   "Avin lies in the warehouse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_035_TN37010_03_013",
+    "resolved_subject": "Lutice",
+    "addressee": "Myle",
+    "register_level": "low",
+    "idiom_or_pun": "あの方",
+    "subtext": "reverent reference, gender male: him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_035_TN37010_03_017",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "game nudge: go back",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_03",
+  "summary": "Fire in the factory: HF-I furnace talk, Cassel turns away a masked visitor, Eleanor summons Undine.",
+  "tone_profile": "work, then alarm",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_03_001",
+    "end_line_id": "1_026_TN26000_03_016",
+    "mood": "shop talk",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_026_TN26000_03_017",
+    "end_line_id": "1_026_TN26000_03_024",
+    "mood": "menace",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "1_026_TN26000_03_025",
+    "end_line_id": "1_026_TN26000_03_033",
+    "mood": "firefight",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Do not name the man behind the door (it is Cassel) or the masked man",
+   "Summoning words are fixed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_026_TN26000_03_008",
+    "resolved_subject": "Luca",
+    "addressee": "Workers",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "proud of him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_03_018",
+    "resolved_subject": "Cassel",
+    "addressee": "visitor",
+    "register_level": "stern",
+    "idiom_or_pun": "くどい",
+    "subtext": "you keep asking, enough",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_07",
+  "summary": "Luca welcomes them; Avin tells of Aimel; waking in the inn cellar with Rael.",
+  "tone_profile": "reunion, then grogginess",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_07_001",
+    "end_line_id": "1_063_TN25000_07_023",
+    "mood": "warm",
+    "pacing_hint": "conversational"
+   },
+   {
+    "start_line_id": "1_063_TN25000_07_024",
+    "end_line_id": "1_063_TN25000_07_037",
+    "mood": "waking, teasing",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Luca has not found his sister",
+   "Aimel is 15, red hair, emerald eyes",
+   "Rael rescued them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_07_004",
+    "resolved_subject": "Luca's sister",
+    "addressee": "Luca",
+    "register_level": "casual",
+    "idiom_or_pun": "姉さん",
+    "subtext": "your sister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_07_031",
+    "resolved_subject": "Luca",
+    "addressee": "Rael",
+    "register_level": "hesitant",
+    "idiom_or_pun": "",
+    "subtext": "Luca is uneasy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_034_TN37000_03",
+  "summary": "Both treasures are safe; they suspect Lutice; Avin leaves at once despite his wounds; signposts.",
+  "tone_profile": "tender resolve",
+  "beats": [
+   {
+    "start_line_id": "1_034_TN37000_03_001",
+    "end_line_id": "1_034_TN37000_03_012",
+    "mood": "relief, care",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_034_TN37000_03_013",
+    "end_line_id": "1_034_TN37000_03_021",
+    "mood": "decision",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "1_034_TN37000_03_022",
+    "end_line_id": "1_034_TN37000_03_023",
+    "mood": "sign",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Lutice apparently stopped the attack",
+   "Aimel saw sad eyes",
+   "Aimel feels uneasy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_034_TN37000_03_003",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "ツンツン頭",
+    "subtext": "spiky-haired man = Buster",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_034_TN37000_03_005",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_04",
+  "summary": "Borgade, oily and polite, demands rare-metal weapons and orders the furnace wrecked; Luca snaps and Avin blocks the spell.",
+  "tone_profile": "menace",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_04_001",
+    "end_line_id": "1_026_TN26000_04_019",
+    "mood": "silken threat",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_026_TN26000_04_020",
+    "end_line_id": "1_026_TN26000_04_027",
+    "mood": "Luca breaks",
+    "pacing_hint": "broken"
+   },
+   {
+    "start_line_id": "1_026_TN26000_04_028",
+    "end_line_id": "1_026_TN26000_04_034",
+    "mood": "Avin intervenes",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Borgade has the Book of Life",
+   "He knows the boy is 'that girl's' little brother; no name",
+   "The last voice is a girl, not named"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_026_TN26000_04_014",
+    "resolved_subject": "the manager",
+    "addressee": "Cassel",
+    "register_level": "mock courteous",
+    "idiom_or_pun": "心中",
+    "subtext": "die together with the factory",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_04_026",
+    "resolved_subject": "Luca",
+    "addressee": "himself",
+    "register_level": "cold",
+    "idiom_or_pun": "あの娘",
+    "subtext": "Lutice unnamed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_08",
+  "summary": "Cassel says the letter is fake: the house is Granny Lao's; Cabeza recovered; Rael invites himself along.",
+  "tone_profile": "mystery then comedy",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_08_001",
+    "end_line_id": "1_063_TN25000_08_026",
+    "mood": "deduction, anger",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_063_TN25000_08_027",
+    "end_line_id": "1_063_TN25000_08_037",
+    "mood": "comic bargaining",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Lao is away on pilgrimage",
+   "Black-haired girl and man with blue bandanna fought over Cabeza",
+   "Myle notices black hair matters and keeps it to himself"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_08_018",
+    "resolved_subject": "Myle",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "black hair reminds him of Luca's sister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_08_027",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "kid",
+    "idiom_or_pun": "水臭い",
+    "subtext": "no need to thank me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_08_037",
+    "resolved_subject": "Rael",
+    "addressee": "Rael",
+    "register_level": "casual",
+    "idiom_or_pun": "痛いところ",
+    "subtext": "he has a point",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_026_TN26000_05",
+  "summary": "Borgade reveals Belias allows Luca's death; Lutice rebels; Madram arrives; Borgade attacks with fire and the furnace gives.",
+  "tone_profile": "climax",
+  "beats": [
+   {
+    "start_line_id": "1_026_TN26000_05_001",
+    "end_line_id": "1_026_TN26000_05_020",
+    "mood": "betrayal",
+    "pacing_hint": "rising"
+   },
+   {
+    "start_line_id": "1_026_TN26000_05_021",
+    "end_line_id": "1_026_TN26000_05_029",
+    "mood": "intrusion",
+    "pacing_hint": "cold vs raving"
+   },
+   {
+    "start_line_id": "1_026_TN26000_05_030",
+    "end_line_id": "1_026_TN26000_05_038",
+    "mood": "collapse",
+    "pacing_hint": "fragmented"
+   }
+  ],
+  "invariants": [
+   "Borgade drops courtesy at 018",
+   "Madram is a ghost against light and dark",
+   "Luca is Lutice's brother"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_026_TN26000_05_002",
+    "resolved_subject": "the plan",
+    "addressee": "Lutice",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_05_019",
+    "resolved_subject": "Lutice",
+    "addressee": "Lutice",
+    "register_level": "crude",
+    "idiom_or_pun": "寵",
+    "subtext": "envy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_05_021",
+    "resolved_subject": "the Apostles",
+    "addressee": "Borgade",
+    "register_level": "cold",
+    "idiom_or_pun": "",
+    "subtext": "mocking their unity",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_026_TN26000_05_033",
+    "resolved_subject": "furnace shell",
+    "addressee": "all",
+    "register_level": "weak",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_09",
+  "summary": "They agree to take Rael to Corna; Luca sends them off; Guildmaster passes on a reward.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_09_001",
+    "end_line_id": "1_063_TN25000_09_018",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_063_TN25000_09_019",
+    "end_line_id": "1_063_TN25000_09_025",
+    "mood": "send-off",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Luca seemed low after tending them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_09_012",
+    "resolved_subject": "Luca",
+    "addressee": "Avin",
+    "register_level": "kid",
+    "idiom_or_pun": "拾い食い",
+    "subtext": "ate something off the ground",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_064_TN26010_01",
+  "summary": "Luca broods by the furnace; learns of Aimel; Cassel talks of masked men and chores.",
+  "tone_profile": "worry under routine",
+  "beats": [
+   {
+    "start_line_id": "1_064_TN26010_01_001",
+    "end_line_id": "1_064_TN26010_01_017",
+    "mood": "forced cheer",
+    "pacing_hint": "trailing"
+   },
+   {
+    "start_line_id": "1_064_TN26010_01_018",
+    "end_line_id": "1_064_TN26010_01_040",
+    "mood": "manager talk",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Luca's secret is not named",
+   "Lines are alternatives by state"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_064_TN26010_01_012",
+    "resolved_subject": "the report about the girl",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "he apologizes for wrong information",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_064_TN26010_01_016",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_064_TN26010_02",
+  "summary": "Luca congratulates Avin on the water match; rumor of a red-haired girl heading to Corna; Durga chapel.",
+  "tone_profile": "hope rising",
+  "beats": [
+   {
+    "start_line_id": "1_064_TN26010_02_001",
+    "end_line_id": "1_064_TN26010_02_011",
+    "mood": "catching up",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_064_TN26010_02_012",
+    "end_line_id": "1_064_TN26010_02_031",
+    "mood": "lead",
+    "pacing_hint": "quickening"
+   },
+   {
+    "start_line_id": "1_064_TN26010_02_032",
+    "end_line_id": "1_064_TN26010_02_035",
+    "mood": "Cassel rebuffs visitors",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Avin says the win was a fluke",
+   "Aimel is called the Daughter of Durga",
+   "The girl may or may not be Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_064_TN26010_02_033",
+    "resolved_subject": "Cassel",
+    "addressee": "unseen visitors",
+    "register_level": "stern",
+    "idiom_or_pun": "",
+    "subtext": "mistakes Avin's arrival",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_064_TN26010_03",
+  "summary": "Cassel apologizes, welcomes them and asks them to check the furnaces; after the attack, Eleanor defends his refusal.",
+  "tone_profile": "warm, then sober",
+  "beats": [
+   {
+    "start_line_id": "1_064_TN26010_03_001",
+    "end_line_id": "1_064_TN26010_03_026",
+    "mood": "hospitality",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "1_064_TN26010_03_027",
+    "end_line_id": "1_064_TN26010_03_036",
+    "mood": "aftermath",
+    "pacing_hint": "grave"
+   }
+  ],
+  "invariants": [
+   "The visitors wanted rare-metal weapons",
+   "Refinement is hard and the purpose was evil"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_064_TN26010_04",
+  "summary": "Lutice, shown to be Luca's sister, explains her cause, spares Cabeza for Luca's sake, gives news of a red-haired girl and leaves; Luca is happy she lives.",
+  "tone_profile": "revelation, restrained",
+  "beats": [
+   {
+    "start_line_id": "1_064_TN26010_04_001",
+    "end_line_id": "1_064_TN26010_04_015",
+    "mood": "guarded confession",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_064_TN26010_04_016",
+    "end_line_id": "1_064_TN26010_04_030",
+    "mood": "comfort",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Lutice leaves Cabeza as thanks for shielding Luca",
+   "Avin knows the joy of a sibling being alive"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_064_TN26010_04_001",
+    "resolved_subject": "Luca",
+    "addressee": "herself",
+    "register_level": "quiet",
+    "idiom_or_pun": "あの子",
+    "subtext": "he is safe",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_064_TN26010_04_010",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "guarded",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_064_TN26010_04_021",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "don't make that face",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_10",
+  "summary": "Avin would return the reward; guildmasters talk, praise and compare Avin & Myle to Ramona & Blade.",
+  "tone_profile": "guild warmth, comedy",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_10_001",
+    "end_line_id": "1_063_TN25000_10_008",
+    "mood": "reward",
+    "pacing_hint": "gruff"
+   },
+   {
+    "start_line_id": "1_063_TN25000_10_009",
+    "end_line_id": "1_063_TN25000_10_036",
+    "mood": "reputation",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Avin thinks the water-match win was a fluke",
+   "Ramona & Blade are a pair from Dusis"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_063_TN25000_10_008",
+    "resolved_subject": "Max",
+    "addressee": "Avin",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "looks young but first rate",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_063_TN25000_10_024",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "複雑",
+    "subtext": "mixed feelings",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_063_TN25000_11",
+  "summary": "Shop stock lines, inn, egg souffle recipe book.",
+  "tone_profile": "formula, homely",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_11_001",
+    "end_line_id": "1_063_TN25000_11_039",
+    "mood": "shops and recipe",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Recipe steps and numbering stay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_063_TN25000_12",
+  "summary": "Cheese omelet recipe; Myle suggests filing the request about Aimel first.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "1_063_TN25000_12_001",
+    "end_line_id": "1_063_TN25000_12_009",
+    "mood": "recipe, plan",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Put in the request before going to the factory"
+  ],
+  "cjk_notes": []
+ }
+]

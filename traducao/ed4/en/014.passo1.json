@@ -1,0 +1,983 @@
+[
+ {
+  "scene_id": "1_044_RD21000_01",
+  "summary": "On the beast cart to Valkud, Avin formally thanks Myle for everything; Myle deflects and mentions the Warding Bell. Calm before the ambush.",
+  "tone_profile": "warm, shy, gentle humor",
+  "beats": [
+   {
+    "start_line_id": "1_044_RD21000_01_001",
+    "end_line_id": "1_044_RD21000_01_006",
+    "mood": "light",
+    "pacing_hint": "easy chat"
+   },
+   {
+    "start_line_id": "1_044_RD21000_01_007",
+    "end_line_id": "1_044_RD21000_01_014",
+    "mood": "tender",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_044_RD21000_01_015",
+    "end_line_id": "1_044_RD21000_01_026",
+    "mood": "earnest and embarrassed",
+    "pacing_hint": "let it breathe"
+   }
+  ],
+  "invariants": [
+   "Aimel is reminded of the day she was separated from Avin; Avin could not ride a cart then",
+   "Myle's 'as if we'll never meet again' foreshadows his death: keep it casual",
+   "The bell is what Myle credits for helping Avin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_044_RD21000_01_006",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "dropping to mock-formal ちがいます",
+    "subtext": "she is mildly offended",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_044_RD21000_01_023",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "２度と会えないような言い方",
+    "subtext": "joke that is unwitting foreshadowing",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_211_RD34100_01",
+  "summary": "Road sign near Corna with distances.",
+  "tone_profile": "neutral sign",
+  "beats": [
+   {
+    "start_line_id": "1_211_RD34100_01_001",
+    "end_line_id": "1_211_RD34100_01_001",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Distances 444, 597, 835 milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_086_TN37005_07",
+  "summary": "In Brizack (weapon shop stock lines first), Gawain calls out Lutice who has been following; she has come to see Avin, and Gawain leaves them alone.",
+  "tone_profile": "quiet, a little awkward",
+  "beats": [
+   {
+    "start_line_id": "2_086_TN37005_07_001",
+    "end_line_id": "2_086_TN37005_07_010",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "2_086_TN37005_07_011",
+    "end_line_id": "2_086_TN37005_07_025",
+    "mood": "reveal",
+    "pacing_hint": "pauses"
+   },
+   {
+    "start_line_id": "2_086_TN37005_07_026",
+    "end_line_id": "2_086_TN37005_07_032",
+    "mood": "awkward gratitude",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "Borgade would have killed Avin if Lutice had not come",
+   "Lutice has recovered and apologizes for the trouble"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_086_TN37005_07_021",
+    "resolved_subject": "Lutice",
+    "addressee": "Gawain",
+    "register_level": "humble formal",
+    "idiom_or_pun": "その節は",
+    "subtext": "thanks and apology for being looked after",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "2_086_TN37005_07_022",
+    "resolved_subject": "Gawain",
+    "addressee": "Lutice",
+    "register_level": "old soldier",
+    "idiom_or_pun": "おらぬ",
+    "subtext": "modest",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_044_RD21000_02",
+  "summary": "Myle shows his father's Warding Bell, banter about Shannon; Lutice leaps in front of the cart to warn of an ambush; Buster's cart appears and Avin thinks she set them up.",
+  "tone_profile": "warm, then sudden alarm",
+  "beats": [
+   {
+    "start_line_id": "1_044_RD21000_02_001",
+    "end_line_id": "1_044_RD21000_02_019",
+    "mood": "banter",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "1_044_RD21000_02_020",
+    "end_line_id": "1_044_RD21000_02_032",
+    "mood": "urgent warning",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_044_RD21000_02_033",
+    "end_line_id": "1_044_RD21000_02_038",
+    "mood": "betrayal",
+    "pacing_hint": "shouted"
+   }
+  ],
+  "invariants": [
+   "The bell protects those you care about",
+   "'That man' (Belias) is unnamed",
+   "Avin wrongly accuses Lutice of a pincer trap"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_044_RD21000_02_004",
+    "resolved_subject": "Myle's parents",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "おばさん",
+    "subtext": "his mother",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_044_RD21000_02_022",
+    "resolved_subject": "Avin",
+    "addressee": "the beasts",
+    "register_level": "shout",
+    "idiom_or_pun": "どうどう",
+    "subtext": "Whoa to the draft animals",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_044_RD21000_02_029",
+    "resolved_subject": "you",
+    "addressee": "party",
+    "register_level": "urgent",
+    "idiom_or_pun": "あの方",
+    "subtext": "honorific for an unnamed master",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_044_RD21000_03",
+  "summary": "Cart chase with Buster, who wants the Sacred Treasure and the girl; the cart is wrecked.",
+  "tone_profile": "fast, shouted",
+  "beats": [
+   {
+    "start_line_id": "1_044_RD21000_03_001",
+    "end_line_id": "1_044_RD21000_03_016",
+    "mood": "chase",
+    "pacing_hint": "short lines"
+   }
+  ],
+  "invariants": [
+   "Lutice tells them to abandon the cart and run to Theta",
+   "Buster's cart carries one, theirs three"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_044_RD21000_03_002",
+    "resolved_subject": "Buster",
+    "addressee": "himself",
+    "register_level": "coarse",
+    "idiom_or_pun": "神宝と娘",
+    "subtext": "the girl is Aimel",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_05",
+  "summary": "Short hints in Corna while chasing Rael, a statue and a road sign.",
+  "tone_profile": "light hints",
+  "beats": [
+   {
+    "start_line_id": "1_065_TN28000_05_001",
+    "end_line_id": "1_065_TN28000_05_007",
+    "mood": "neutral",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Key borrowed from the temple must go back to the chapel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_065_TN28000_05_002",
+    "resolved_subject": "you",
+    "addressee": "Avin",
+    "register_level": "cheeky kid",
+    "idiom_or_pun": "帰るのは早いよ",
+    "subtext": "too soon to leave",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_08",
+  "summary": "Lutice tells Avin her past: a frontier village, good devout parents, monsters killed them shielding the children; she and Luca wandered hungry, she stole and felt it was revenge on Baldus.",
+  "tone_profile": "private, restrained",
+  "beats": [
+   {
+    "start_line_id": "2_086_TN37005_08_001",
+    "end_line_id": "2_086_TN37005_08_010",
+    "mood": "hesitant",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "2_086_TN37005_08_011",
+    "end_line_id": "2_086_TN37005_08_017",
+    "mood": "happy memory",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_086_TN37005_08_018",
+    "end_line_id": "2_086_TN37005_08_030",
+    "mood": "grief and shame",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Five years ago, she was 11 and Luca 9",
+   "Her father was a smith, her mother grew herbs",
+   "Stealing was her revenge on Baldus, who did not save them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_086_TN37005_08_001",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "guarded",
+    "idiom_or_pun": "自己満足",
+    "subtext": "deflects his thanks: she did it for herself",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "2_086_TN37005_08_029",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "hard words",
+    "idiom_or_pun": "ふところを狙う",
+    "subtext": "picking pockets",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_01",
+  "summary": "In Corna, villagers talk about the dogs and Durga; Rael admits and apologizes (several branches); Nosap the dog handler is relieved.",
+  "tone_profile": "cosy village",
+  "beats": [
+   {
+    "start_line_id": "1_065_TN28000_01_001",
+    "end_line_id": "1_065_TN28000_01_009",
+    "mood": "apology",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_065_TN28000_01_010",
+    "end_line_id": "1_065_TN28000_01_019",
+    "mood": "village talk about Durga",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_065_TN28000_01_020",
+    "end_line_id": "1_065_TN28000_01_040",
+    "mood": "Nosap and his dogs",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Durga rules the Four Spirits; Lady Nephthys is one of them",
+   "An ice-covered temple lies deeper in the village",
+   "Dogs barked a week ago just before an earthquake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_065_TN28000_01_017",
+    "resolved_subject": "Lady Nephthys",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "一柱",
+    "subtext": "counter for gods",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_065_TN28000_01_027",
+    "resolved_subject": "Nosap",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "取り越し苦労",
+    "subtext": "worried for nothing",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_09",
+  "summary": "Lutice finishes: stealing made her miserable, Belias's teaching drew her to the apostles; she was only a puppet and meant to die shielding Avin. She leaves to find her path; Avin asks her to come with him.",
+  "tone_profile": "confession turning to hope",
+  "beats": [
+   {
+    "start_line_id": "2_086_TN37005_09_001",
+    "end_line_id": "2_086_TN37005_09_012",
+    "mood": "confession",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_086_TN37005_09_013",
+    "end_line_id": "2_086_TN37005_09_027",
+    "mood": "farewell",
+    "pacing_hint": "restrained"
+   },
+   {
+    "start_line_id": "2_086_TN37005_09_028",
+    "end_line_id": "2_086_TN37005_09_038",
+    "mood": "the offer",
+    "pacing_hint": "awkward, direct"
+   }
+  ],
+  "invariants": [
+   "'puppet' callback: she was only a puppet dancing to Octum's teaching",
+   "She meant to die at the barrier for him",
+   "She will be hunted as a traitor and will not drag Luca into it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_086_TN37005_09_017",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "wry",
+    "idiom_or_pun": "死に損なう",
+    "subtext": "she failed to die",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "2_086_TN37005_09_025",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "ありがと",
+    "subtext": "warmer, first softening",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_02",
+  "summary": "Rael stays in Corna to decipher a book and sends the others to fetch Eleanor from the College of Magic; brass key taken and returned.",
+  "tone_profile": "comic, bustling",
+  "beats": [
+   {
+    "start_line_id": "1_065_TN28000_02_001",
+    "end_line_id": "1_065_TN28000_02_015",
+    "mood": "arrival and key",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_065_TN28000_02_016",
+    "end_line_id": "1_065_TN28000_02_032",
+    "mood": "the find",
+    "pacing_hint": "excited"
+   },
+   {
+    "start_line_id": "1_065_TN28000_02_033",
+    "end_line_id": "1_065_TN28000_02_040",
+    "mood": "send-off",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The book was hidden in the sacred image",
+   "Rael hopes for something for himself if it goes well, and won't say",
+   "Eleanor was chasing Rael earlier"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_065_TN28000_02_022",
+    "resolved_subject": "the book",
+    "addressee": "Rael",
+    "register_level": "kid",
+    "idiom_or_pun": "ご神体",
+    "subtext": "the sacred statue of the deity",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_065_TN28000_02_025",
+    "resolved_subject": "the book",
+    "addressee": "Avin and Myle",
+    "register_level": "kid",
+    "idiom_or_pun": "みたいん (typo)",
+    "subtext": "bigger deal than he thought",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_086_TN37005_10",
+  "summary": "Lutice accepts and joins; Captain Marion sees them off; signposts.",
+  "tone_profile": "hopeful, then comic",
+  "beats": [
+   {
+    "start_line_id": "2_086_TN37005_10_001",
+    "end_line_id": "2_086_TN37005_10_018",
+    "mood": "acceptance",
+    "pacing_hint": "quiet, warm"
+   },
+   {
+    "start_line_id": "2_086_TN37005_10_019",
+    "end_line_id": "2_086_TN37005_10_032",
+    "mood": "Marion",
+    "pacing_hint": "formal comedy"
+   },
+   {
+    "start_line_id": "2_086_TN37005_10_033",
+    "end_line_id": "2_086_TN37005_10_036",
+    "mood": "directions",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Avin speaks of Myle's death and Aimel's abduction as facts he believes",
+   "Bottomless swamp image and 'then we'll struggle'",
+   "Marion's soldiers all look alike"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_086_TN37005_10_011",
+    "resolved_subject": "we",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "足掻く",
+    "subtext": "thrash to get out of the swamp",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "2_086_TN37005_10_016",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "warm",
+    "idiom_or_pun": "よろしくね",
+    "subtext": "first use of his name as partner",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_01",
+  "summary": "At the College of Magic the receptionist and President Sion deal with the break-in; Eleanor asks leave to fetch Rael; Professor Sakuya vows revenge on Fatima.",
+  "tone_profile": "academic, warm, lively",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_01_001",
+    "end_line_id": "1_071_TN27000_01_011",
+    "mood": "reception",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "1_071_TN27000_01_012",
+    "end_line_id": "1_071_TN27000_01_029",
+    "mood": "Sion and Eleanor",
+    "pacing_hint": "dignified"
+   },
+   {
+    "start_line_id": "1_071_TN27000_01_030",
+    "end_line_id": "1_071_TN27000_01_036",
+    "mood": "Sakuya",
+    "pacing_hint": "breezy"
+   }
+  ],
+  "invariants": [
+   "Rael is at a magically and mentally unstable age",
+   "The Adventurers' Guild sent one young guard",
+   "Shamshir Gang intrusion reported to the guild"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_071_TN27000_01_002",
+    "resolved_subject": "the new arrival",
+    "addressee": "himself or the guard",
+    "register_level": "casual",
+    "idiom_or_pun": "１人だけ",
+    "subtext": "doubts one person is enough",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_087_TN37015_01",
+  "summary": "Children and locals in Brizack; Gawain takes Avin and Lutice by small boat toward Dawkes and the island; Lutice smiles for the first time.",
+  "tone_profile": "relaxed, then tender and teasing",
+  "beats": [
+   {
+    "start_line_id": "2_087_TN37015_01_001",
+    "end_line_id": "2_087_TN37015_01_013",
+    "mood": "locals",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "2_087_TN37015_01_014",
+    "end_line_id": "2_087_TN37015_01_026",
+    "mood": "setting out",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "2_087_TN37015_01_027",
+    "end_line_id": "2_087_TN37015_01_037",
+    "mood": "first smile",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Gawain drank over ten bottles",
+   "Sages light the way for the lost",
+   "Gawain joins the party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_087_TN37015_01_010",
+    "resolved_subject": "Gawain",
+    "addressee": "Barkeep",
+    "register_level": "rough",
+    "idiom_or_pun": "ウワバミ",
+    "subtext": "a bottomless drinker",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "2_087_TN37015_01_025",
+    "resolved_subject": "Avin",
+    "addressee": "Gawain",
+    "register_level": "teasing",
+    "idiom_or_pun": "照らしがい",
+    "subtext": "no point lighting the way for one who never looks down",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_02",
+  "summary": "Teachers, students, gardener and the guard Max at the college; separate speakers.",
+  "tone_profile": "school-life comedy",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_02_001",
+    "end_line_id": "1_071_TN27000_02_021",
+    "mood": "teachers and students",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "1_071_TN27000_02_022",
+    "end_line_id": "1_071_TN27000_02_033",
+    "mood": "gardener and Max",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_071_TN27000_02_034",
+    "end_line_id": "1_071_TN27000_02_037",
+    "mood": "being turned away",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Magot is absent with a claimed cold",
+   "Marty is sitting the Minister's Exam in the capital and chokes under pressure",
+   "Rael put a frog in the soup"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_071_TN27000_02_013",
+    "resolved_subject": "Marty",
+    "addressee": "Charo",
+    "register_level": "casual",
+    "idiom_or_pun": "本番に弱い",
+    "subtext": "chokes under pressure",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_071_TN27000_02_006",
+    "resolved_subject": "Magot and Rael",
+    "addressee": "Gaston",
+    "register_level": "sour",
+    "idiom_or_pun": "問題児２人",
+    "subtext": "two problem children",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_05",
+  "summary": "Readable books: Magic Systems of El Phildin, Lineage of Ancient Magic, Outline of White Magic, Outline of Black Magic.",
+  "tone_profile": "storyteller exposition",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_05_001",
+    "end_line_id": "1_071_TN27000_05_038",
+    "mood": "information",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Three systems: white, black, spirit",
+   "Ancient arts are called forbidden",
+   "White magic may also have passed to followers of Octum",
+   "Black magic can use all four elements unlike spirit magic; Shine Bread manipulates pure energy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_071_TN27000_05_017",
+    "resolved_subject": "ancient magics",
+    "addressee": "reader",
+    "register_level": "written",
+    "idiom_or_pun": "禁呪",
+    "subtext": "forbidden spells",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_06",
+  "summary": "Readable book: Outline of Spirit Magic.",
+  "tone_profile": "storyteller exposition",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_06_001",
+    "end_line_id": "1_071_TN27000_06_010",
+    "mood": "information",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Usually one element per caster, passed down family lines",
+   "Fire spirit magic is handed down in the Phildin royal house"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_071_TN27000_03",
+  "summary": "Eleanor, pressed about the Book of Life, is threatened with abduction by Fatima; Avin and Myle drive her off.",
+  "tone_profile": "tense, courteous steel",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_03_001",
+    "end_line_id": "1_071_TN27000_03_005",
+    "mood": "reception",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "1_071_TN27000_03_006",
+    "end_line_id": "1_071_TN27000_03_015",
+    "mood": "threat",
+    "pacing_hint": "taut"
+   },
+   {
+    "start_line_id": "1_071_TN27000_03_016",
+    "end_line_id": "1_071_TN27000_03_029",
+    "mood": "rescue",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Fatima wants the Book of Life",
+   "Eleanor calls herself a novice scholar and says it is lost",
+   "They met Fatima at Tibri"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_071_TN27000_03_020",
+    "resolved_subject": "Fatima",
+    "addressee": "Avin",
+    "register_level": "stock phrase",
+    "idiom_or_pun": "ここで会ったが百年目",
+    "subtext": "your luck has run out",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_071_TN27000_04",
+  "summary": "Eleanor learns Rael sent for her, explains his untrained power is dangerous, and joins them.",
+  "tone_profile": "earnest",
+  "beats": [
+   {
+    "start_line_id": "1_071_TN27000_04_001",
+    "end_line_id": "1_071_TN27000_04_022",
+    "mood": "explanation",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_071_TN27000_04_023",
+    "end_line_id": "1_071_TN27000_04_033",
+    "mood": "reception repeats",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "Power without discipline is a weapon that will hurt Rael too",
+   "Remulas said power needs wisdom and the right heart",
+   "The guild will send a guard"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_071_TN27000_04_017",
+    "resolved_subject": "you",
+    "addressee": "Eleanor",
+    "register_level": "casual",
+    "idiom_or_pun": "放っておいて",
+    "subtext": "leave the gang be",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_065_TN28000_03",
+  "summary": "Back in Corna, dogs run wild: Rael has used a spell from the Book of Life; Eleanor tells him to give it up; he refuses.",
+  "tone_profile": "alarm and comedy",
+  "beats": [
+   {
+    "start_line_id": "1_065_TN28000_03_001",
+    "end_line_id": "1_065_TN28000_03_007",
+    "mood": "commotion",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_065_TN28000_03_008",
+    "end_line_id": "1_065_TN28000_03_024",
+    "mood": "confrontation",
+    "pacing_hint": "rising"
+   },
+   {
+    "start_line_id": "1_065_TN28000_03_025",
+    "end_line_id": "1_065_TN28000_03_031",
+    "mood": "resolve",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "The book is Durga's Sacrament of Life, known as the Book of Life",
+   "The spell controls animals other than humans",
+   "Rael resents being treated as a child"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_065_TN28000_03_029",
+    "resolved_subject": "Eleanor",
+    "addressee": "Eleanor",
+    "register_level": "blunt",
+    "idiom_or_pun": "弱気になって",
+    "subtext": "Avin rallies her",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_02",
+  "summary": "After the dog uproar Watts grumbles, gives key directions, and tells of the red-haired girl who visited the ice temple a week ago and seemed to vanish.",
+  "tone_profile": "comic turning wistful",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_02_001",
+    "end_line_id": "1_068_TN28010_02_015",
+    "mood": "grumbling and key",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "1_068_TN28010_02_016",
+    "end_line_id": "1_068_TN28010_02_040",
+    "mood": "news of Aimel",
+    "pacing_hint": "hushed hope"
+   }
+  ],
+  "invariants": [
+   "The girl visited about a week ago; an earthquake broke Durga's sacred image",
+   "She is no longer in the village",
+   "Avin does not want to tell Watts her name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_068_TN28010_02_008",
+    "resolved_subject": "Avin",
+    "addressee": "thought",
+    "register_level": "casual",
+    "idiom_or_pun": "教えたくない",
+    "subtext": "brotherly jealousy",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_07",
+  "summary": "Rael's spell has run the dogs wild; the party chases him, he casts a silly spinning spell; afterwards he wakes and blames Eleanor's strictness.",
+  "tone_profile": "slapstick then hurt",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_07_001",
+    "end_line_id": "1_068_TN28010_07_011",
+    "mood": "chase and spell",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_068_TN28010_07_012",
+    "end_line_id": "1_068_TN28010_07_027",
+    "mood": "aftermath",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Incantation ends in a silly pudding line",
+   "Rael says Eleanor forbade strong magic"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_068_TN28010_07_006",
+    "resolved_subject": "snack",
+    "addressee": "himself",
+    "register_level": "kid",
+    "idiom_or_pun": "おやつはプディング",
+    "subtext": "nonsense trigger phrase",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_06",
+  "summary": "Pado and villagers after the uproar; the party unlocks the gate to the temple after an earthquake.",
+  "tone_profile": "village chatter",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_06_001",
+    "end_line_id": "1_068_TN28010_06_027",
+    "mood": "Pado and others",
+    "pacing_hint": "simple"
+   },
+   {
+    "start_line_id": "1_068_TN28010_06_028",
+    "end_line_id": "1_068_TN28010_06_040",
+    "mood": "quake and gate",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Without the book even Rael cannot control animals",
+   "Watts saw a pretty older girl a week ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_068_TN28010_06_019",
+    "resolved_subject": "Avin",
+    "addressee": "Pado",
+    "register_level": "kind",
+    "idiom_or_pun": "お姉ちゃん",
+    "subtext": "an older girl, not kin",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_05",
+  "summary": "Volkan shares grilled river fish and praises Corna's three famous things.",
+  "tone_profile": "hearty, appetizing",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_05_001",
+    "end_line_id": "1_068_TN28010_05_021",
+    "mood": "fish",
+    "pacing_hint": "hearty"
+   },
+   {
+    "start_line_id": "1_068_TN28010_05_022",
+    "end_line_id": "1_068_TN28010_05_026",
+    "mood": "asking about Aimel",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Three specialties: Durga's chapel, Corna dogs, fresh river fish",
+   "Watts mentioned a pretty girl"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_068_TN28010_04",
+  "summary": "Mrs. Misel mothers Rael and offers tea; Volkan forgives Rael over fish; clue: the ice temple.",
+  "tone_profile": "gentle, comic",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_04_001",
+    "end_line_id": "1_068_TN28010_04_025",
+    "mood": "Mrs. Misel",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_068_TN28010_04_026",
+    "end_line_id": "1_068_TN28010_04_037",
+    "mood": "Volkan",
+    "pacing_hint": "rough, forgiving"
+   }
+  ],
+  "invariants": [
+   "Pale faces show they visited the ice temple",
+   "Rael promises only not to prank with dogs: a loophole"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_068_TN28010_04_013",
+    "resolved_subject": "Mrs. Misel",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "label says Rael",
+    "subtext": "the line is plainly Misel's deduction",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "1_068_TN28010_04_035",
+    "resolved_subject": "Rael",
+    "addressee": "Volkan",
+    "register_level": "kid",
+    "idiom_or_pun": "犬を操ったイタズラは",
+    "subtext": "narrow promise",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_068_TN28010_03",
+  "summary": "Villagers and the item shop after the uproar.",
+  "tone_profile": "calm village",
+  "beats": [
+   {
+    "start_line_id": "1_068_TN28010_03_001",
+    "end_line_id": "1_068_TN28010_03_019",
+    "mood": "Noelle",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "1_068_TN28010_03_020",
+    "end_line_id": "1_068_TN28010_03_035",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   }
+  ],
+  "invariants": [
+   "Half the catch is sold in Gear",
+   "Rumbles come from the temple at times",
+   "The goddess's blessing provides fish and greens"
+  ],
+  "cjk_notes": []
+ }
+]
