@@ -626,6 +626,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 キャプテン・トーマス	Captain Thomas	lenda,pessoa; gênero m; ed3,ed5
 キャプテン・トーマスの大航海	Captain Thomas's Great Voyage	obra; ed3
 キャプテン・Ｒ・トーマス	Captain R. Thomas	pessoa/lenda; gênero m; ed3
+キャラ	Woman	ed5; moradora de c5_m119; o original ficou com o nome provisório da equipe
 キャラックの親書	Carrack's Letter	item; ed3
 キャラック王	King Carrack	pessoa,pessoa (figurante); gênero m; ed3
 キャリバー	Caliber	pessoa; ed5
@@ -2873,6 +2874,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 共鳴木人兵	Echo Soldier	ed5; monstro, 12 letras; monstro; ed5
 共鳴法	resonance arts	conceito; ed5
 共鳴石	resonance stone	conceito,item,objeto; ed5
+共鳴石探索本部	Resonance Stone Search Headquarters	ed5; lugar
 共鳴魔法	resonance magic	conceito,magia; ed5
 兵団長	Troop Commander	pessoa; gênero m; ed3
 兵士	Soldier	pessoa; gênero m; ed3,ed4
@@ -3028,6 +3030,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 執事ロナルド	Butler Ronald	pessoa; gênero m; ed4
 塩カルゴ焼き	Salt-Grilled Cargot	item; ed4
 墓地	Graveyard	lugar; ed4
+士官詰め所	officers' room	ed5; lugar
 声	Voice	pessoa; ed4
 変化したイドゥン	Transformed Idun	ed4; pessoa; gênero f; ed4
 変化したネフティス	Transformed Nephthys	pessoa; gênero f; ed4
@@ -3117,6 +3120,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 宝石採掘所の魔獣退治	Gem Quarry Monster Extermination	ed4; pedido da guilda
 宝箱	Chest	monstro; ed5
 宝鞭エスプリ	Treasured Whip Esprit	item; ed4
+実験施設	experiment facility	ed5; lugar
 宮廷剣士	Court Swordsman	conceito; ed3
 宮廷料理百選	Hundred Court Dishes	livro; ed4
 害周波	harmful frequency	magia; ed5
