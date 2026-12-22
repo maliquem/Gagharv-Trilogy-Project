@@ -1085,7 +1085,7 @@
 | `c7_m143_05` | `c7_m143_05.json` | dialogo | - | 35 | 783 | revisado |
 | `c7_m143_06` | `c7_m143_06.json` | dialogo | - | 16 | 277 | revisado |
 | `c7_m143_07` | `c7_m143_07.json` | dialogo | - | 40 | 1377 | revisado |
-| `c7_m143_08` | `c7_m143_08.json` | dialogo | - | 40 | 1106 | lint_ok |
+| `c7_m143_08` | `c7_m143_08.json` | dialogo | - | 40 | 1106 | revisado |
 | `c7_m143_09` | `c7_m143_09.json` | dialogo | - | 26 | 709 | lint_ok |
 | `c7_m145_01` | `c7_m145_01.json` | dialogo | - | 35 | 789 | revisado |
 | `c7_m146_01` | `c7_m146_01.json` | dialogo | - | 32 | 1472 | revisado |

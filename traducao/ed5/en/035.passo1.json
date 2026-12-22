@@ -1,0 +1,671 @@
+[
+ {
+  "scene_id": "c7_m143_08",
+  "summary": "The party and the assassins hear Leone out: the Dark Sun and the Otherworld Moon resonate with each other, and ending the Dark Sun only buys the Otherworld some years. Bringing everyone home could start new strife, and returning to the Queen's Palace is unsafe because Levas may sway the queen.",
+  "tone_profile": "grave, frank",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_08_001",
+    "end_line_id": "c7_m143_08_040",
+    "mood": "grave, frank",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The reprieve is not a cure",
+   "Zwell, a former assassin, warns against going back to the palace"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m143_08_027",
+    "resolved_subject": "the move back home",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Mm-style risk",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m143_09",
+  "summary": "Leone stays behind with the child to see the Otherworld through; Zwell asks to stay too; Leone explains the inscription before the Violarium.",
+  "tone_profile": "quiet resolve",
+  "beats": [
+   {
+    "start_line_id": "c7_m143_09_001",
+    "end_line_id": "c7_m143_09_026",
+    "mood": "quiet resolve",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Leone does not mean to stay forever",
+   "Forte notes the sound is the barrier"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m141_04",
+  "summary": "Farewells at the hut; Leone asks Michel to seal the resonance stones afterwards; Nove swears to guard Leone and the girl.",
+  "tone_profile": "tender farewell",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_04_001",
+    "end_line_id": "c7_m141_04_022",
+    "mood": "tender farewell",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The stones' power is dangerous and incomplete"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_23",
+  "summary": "Report to Queen Melvir: the candidate child chose to live hidden in the Land of Endless Night; the queen accepts and offers friendship.",
+  "tone_profile": "courtly, subdued",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_23_001",
+    "end_line_id": "c7_m140_23_035",
+    "mood": "courtly, subdued",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Levas XIII is in an oracle rite; the son has gone out",
+   "Michel does not reveal why they asked after Levas"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_24",
+  "summary": "Flashback: Leone entrusts the Birth stone to Levas XIII. Back in the present the party prepares to leave as Levas senses a wave.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_24_001",
+    "end_line_id": "c7_m140_24_018",
+    "mood": "hushed",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "It isn't prophecy. It's possibility."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_24_012",
+    "resolved_subject": "Michel, present day, suggests a rest then corrects toward leaving",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m141_05",
+  "summary": "Riconne: an old man on Leone's youthfulness; Thomas stays with the ship and gives advice about the men in black and the transfer trap.",
+  "tone_profile": "light, practical",
+  "beats": [
+   {
+    "start_line_id": "c7_m141_05_001",
+    "end_line_id": "c7_m141_05_026",
+    "mood": "light, practical",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Thomas calls Michel 'Lap'",
+   "The trap may be Leone's own barrier"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_15",
+  "summary": "Stigma gives the cellar key; McBain worries privately, then tells Aria why he stayed: if this world falls, the children are safe over there.",
+  "tone_profile": "uneasy, intimate",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_15_001",
+    "end_line_id": "c6_m133_15_039",
+    "mood": "uneasy, intimate",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stigma's betrayal is not revealed",
+   "McBain does not say what bothers him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_15_002",
+    "resolved_subject": "deliberate joke error message",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_16",
+  "summary": "Duor plays the Blue Dirge; Palman and Aida arrive, Aida with the new puppet Pebble made from Pedro and parts of Capri.",
+  "tone_profile": "warm reunion",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_16_001",
+    "end_line_id": "c6_m133_16_034",
+    "mood": "warm reunion",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Duor's courtesy stays sincere"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_17",
+  "summary": "The group gets ready to go down; Aria says she is well; Stigma is to wait at the locked door.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_17_001",
+    "end_line_id": "c6_m133_17_030",
+    "mood": "brisk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Nothing declared between Palman and Aria"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m234_01",
+  "summary": "At the sealed door: Blue Dirge inscription; Stigma, still the loyal servant, asks after the prince and opens the door.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c6_m234_01_001",
+    "end_line_id": "c6_m234_01_019",
+    "mood": "tense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "No hint of betrayal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m234_02",
+  "summary": "Books by Luzark I, with gaps, tell of the royal house as keepers of the Calendar Room, the Violarium and the Dark Sun.",
+  "tone_profile": "old records",
+  "beats": [
+   {
+    "start_line_id": "c6_m234_02_001",
+    "end_line_id": "c6_m234_02_027",
+    "mood": "old records",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Gaps stay as gaps; Luzark I writes in a royal first person"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m234_03",
+  "summary": "Aria reacts to the Violarium; the door to the old underground district opens to the Blue Dirge.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c6_m234_03_001",
+    "end_line_id": "c6_m234_03_027",
+    "mood": "tense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stigma remains courteous"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m236_01",
+  "summary": "A shaft that regulates air pressure to drain seawater from the cellars.",
+  "tone_profile": "explanatory",
+  "beats": [
+   {
+    "start_line_id": "c8_m236_01_001",
+    "end_line_id": "c8_m236_01_007",
+    "mood": "explanatory",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Sea water pressure and leakage"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m237_01",
+  "summary": "The water has been pushed out; forcing the door would flood the cellar; a hidden door leads to the pressure control room.",
+  "tone_profile": "practical",
+  "beats": [
+   {
+    "start_line_id": "c8_m237_01_001",
+    "end_line_id": "c8_m237_01_017",
+    "mood": "practical",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Forcing the door collapses the seabed cave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m273_01",
+  "summary": "Riddle inscriptions and the Love stone.",
+  "tone_profile": "puzzle",
+  "beats": [
+   {
+    "start_line_id": "c8_m273_01_001",
+    "end_line_id": "c8_m273_01_004",
+    "mood": "puzzle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stone names capitalized"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m274_01",
+  "summary": "Inscription about Ablution.",
+  "tone_profile": "puzzle",
+  "beats": [
+   {
+    "start_line_id": "c8_m274_01_001",
+    "end_line_id": "c8_m274_01_001",
+    "mood": "puzzle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Neglect not Ablution"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m278_01",
+  "summary": "A clear spring restores strength.",
+  "tone_profile": "calm narration",
+  "beats": [
+   {
+    "start_line_id": "c8_m278_01_001",
+    "end_line_id": "c8_m278_01_002",
+    "mood": "calm narration",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Past tense"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m290_01",
+  "summary": "Shao and Rachel reach Brodain and meet the real, plump Envoy Slade, who says McBain is at the castle.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m290_01_001",
+    "end_line_id": "c2_m290_01_018",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "This Slade is the real one, soft and fussy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m275_01",
+  "summary": "Beyond the seabed cave, the Life phrase and a riddle; a fight; Forte returns from the Otherworld having found the Birth stone and met Leone.",
+  "tone_profile": "action, warm",
+  "beats": [
+   {
+    "start_line_id": "c8_m275_01_001",
+    "end_line_id": "c8_m275_01_032",
+    "mood": "action, warm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "McBain holds back his feeling about Leone remembering him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m275_02",
+  "summary": "Aida backs them up; Michel has rushed off; the party reforms; Avin and Myle cover the rear.",
+  "tone_profile": "rallying",
+  "beats": [
+   {
+    "start_line_id": "c8_m275_02_001",
+    "end_line_id": "c8_m275_02_020",
+    "mood": "rallying",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Palman entrusts Aria to them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m271_02",
+  "summary": "The Violarium rises, the inscription again; Palman urges them to destroy the Dark Sun.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c6_m271_02_001",
+    "end_line_id": "c6_m271_02_008",
+    "mood": "urgent",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Fixed verse"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m291_01",
+  "summary": "Aftermath: Duor doubts himself and is told to rule well as the hero who saved the world, though Stigma's guilt is framed as the Dark Sun's doing; Altos and Aria are siblings; teasing about Palman.",
+  "tone_profile": "healing, comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m291_01_001",
+    "end_line_id": "c2_m291_01_032",
+    "mood": "healing, comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Aria is free of the heir's duty",
+   "The romance is only hinted"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_01",
+  "summary": "Betrayal: Duor takes the Violarium; he leaked the stone information to Numeros and others.",
+  "tone_profile": "lofty, cold shock",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_01_001",
+    "end_line_id": "c8_m314_01_030",
+    "mood": "lofty, cold shock",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Duor is formal and sincere in his belief"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_02",
+  "summary": "Duor wants to send the Dark Sun to the Otherworld; the party argues for the Otherworld's people.",
+  "tone_profile": "fierce argument",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_02_001",
+    "end_line_id": "c8_m314_02_040",
+    "mood": "fierce argument",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Duor means it for Brodain's peace"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_03",
+  "summary": "Stigma reveals himself as the mastermind seeking revenge on the House of Levas and strikes Duor.",
+  "tone_profile": "mask off",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_03_001",
+    "end_line_id": "c8_m314_03_038",
+    "mood": "mask off",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stigma has no contractions, colder, shorter"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_04",
+  "summary": "Stigma steals Aria's voice; Palman shields her; the party is paralyzed.",
+  "tone_profile": "desperate",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_04_001",
+    "end_line_id": "c8_m314_04_038",
+    "mood": "desperate",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Palman's cries stay broken"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_05",
+  "summary": "Shao and Rachel appear; McBain breaks the paralysis by willpower; Michel arrives on cue.",
+  "tone_profile": "comic in danger",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_05_001",
+    "end_line_id": "c8_m314_05_035",
+    "mood": "comic in danger",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Forte's dry reply on willpower"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m314_06",
+  "summary": "Michel explains Stigma's family shares the astrologers' line; the Lullaby of the Deep is the way. One McBain-labeled line is spoken to McBain by Michel.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c8_m314_06_001",
+    "end_line_id": "c8_m314_06_016",
+    "mood": "brisk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Line 008 is Michel speaking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m314_06_008",
+    "resolved_subject": "Michel is the speaker despite the McBain label",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m317_01",
+  "summary": "Stigma screams.",
+  "tone_profile": "horror",
+  "beats": [
+   {
+    "start_line_id": "c8_m317_01_001",
+    "end_line_id": "c8_m317_01_001",
+    "mood": "horror",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Just a scream"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m292_01",
+  "summary": "Farewells at departure; Aida ships Palman and Aria.",
+  "tone_profile": "happy farewell",
+  "beats": [
+   {
+    "start_line_id": "c2_m292_01_001",
+    "end_line_id": "c2_m292_01_036",
+    "mood": "happy farewell",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Altos calls Aria sister to her face only as 'Aria'"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m309_01",
+  "summary": "At the top: Aida stays with Aria and Palman; the Lullaby of the Deep; Stigma explains resonance needs only sound.",
+  "tone_profile": "finale",
+  "beats": [
+   {
+    "start_line_id": "c8_m309_01_001",
+    "end_line_id": "c8_m309_01_040",
+    "mood": "finale",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Aria's voice is gone at line 011; 018-020 are hers as labeled"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m292_02",
+  "summary": "Last goodbyes at Brodain.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c2_m292_02_001",
+    "end_line_id": "c2_m292_02_009",
+    "mood": "cheerful",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "See you in Cavallo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m309_02",
+  "summary": "Stigma loses control as the Dark Sun flows into him.",
+  "tone_profile": "climax",
+  "beats": [
+   {
+    "start_line_id": "c8_m309_02_001",
+    "end_line_id": "c8_m309_02_027",
+    "mood": "climax",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Levas XIV was possessed the same way"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m309_03",
+  "summary": "The last run through the barrier on sheer willpower.",
+  "tone_profile": "short shouts",
+  "beats": [
+   {
+    "start_line_id": "c8_m309_03_001",
+    "end_line_id": "c8_m309_03_018",
+    "mood": "short shouts",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Single word Willpower!",
+   "Trailing debug labels"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m309_03_011",
+    "resolved_subject": "Forte: McBain's willpower failed just now",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m309_04",
+  "summary": "The full inscription.",
+  "tone_profile": "solemn verse",
+  "beats": [
+   {
+    "start_line_id": "c8_m309_04_001",
+    "end_line_id": "c8_m309_04_003",
+    "mood": "solemn verse",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Fixed verse"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m311_01",
+  "summary": "Shao and Rachel find Duor fallen; Shao treats him; Rachel greets Forte and 'Envoy Slade' (Thomas).",
+  "tone_profile": "light amid crisis",
+  "beats": [
+   {
+    "start_line_id": "c8_m311_01_001",
+    "end_line_id": "c8_m311_01_021",
+    "mood": "light amid crisis",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Rachel still knows Thomas as Slade"
+  ],
+  "cjk_notes": []
+ }
+]
