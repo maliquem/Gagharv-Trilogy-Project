@@ -1,8 +1,11 @@
-// Checks without a game: colors of an 8-bit picture, transparent copies, the disc in a folder and the settings file.
+// Checks without a game: colors of an 8-bit picture, transparent copies, the disc in a folder, the settings file
+// and the filters of the layers.
 #include "config.h"
 #include "ddraw_com.h"
 #include "disc.h"
+#include "presenter.h"
 
+#include <cmath>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -11,8 +14,65 @@
 
 #define CHECK(x) do { if (!(x)) { std::printf("FAILED line %d: %s\n", __LINE__, #x); std::exit(1); } } while (0)
 
+using namespace gag;
+
+// A made-up frame: scenery only with green, figures only with red and windows only with blue. A color out of its place is a leak.
+void check_filters() {
+    constexpr int kW = 640, kH = 480;
+    std::vector<uint32_t> frame(kW * kH), scenery(kW * kH);
+    std::vector<uint8_t> owner(kW * kH);
+    for (int y = 0; y < kH; ++y) for (int x = 0; x < kW; ++x) {
+        const int i = y * kW + x;
+        const uint32_t light = 64 + (x * 37 + y * 91 + x * y * 7) % 160;
+        owner[i] = x > 400 && y > 300 ? Presenter::Window : (x / 5 + y / 3) % 7 == 0 || (x * 31 + y * 17) % 53 == 0 ? Presenter::Figure : Presenter::Scenery;
+        scenery[i] = 0xFF000000u | light << 8;
+        frame[i] = 0xFF000000u | light << (owner[i] == Presenter::Window ? 0 : owner[i] == Presenter::Figure ? 16 : 8);
+    }
+    for (const auto& [outW, outH] : {std::pair{1920, 1080}, std::pair{2560, 1440}, std::pair{3840, 2160}, std::pair{1001, 777}}) for (const Filter grow : {Filter::Sharp, Filter::Nearest, Filter::Integer}) {
+        Config c;
+        c.filter = grow;
+        Presenter p(c);
+        CHECK(p.init(nullptr, outW, outH));
+        const auto draw = [&](bool alone) {
+            std::vector<uint8_t> out;
+            int w = 0, h = 0;
+            p.set_owners(owner.data(), kW, alone ? scenery.data() : nullptr);
+            p.submit(frame.data(), kW);
+            CHECK(p.capture(out, w, h) && w == outW && h == outH);
+            return out;
+        };
+        const std::vector<uint8_t> plain = draw(true);
+        const Placement at = p.placement();
+        for (int t = 0; t <= static_cast<int>(LayerFilter::Bilinear); ++t) for (int i = 0; i < static_cast<int>(LayerFilter::Bilinear); ++i) for (const bool alone : {true, false}) {
+            if (t && i && t != i) continue;              // each one by itself, and both
+            c.textures = static_cast<LayerFilter>(t);
+            c.interfaceFilter = static_cast<LayerFilter>(i);
+            const std::vector<uint8_t> out = draw(alone);
+            if (!t && !i) { CHECK(out == plain); continue; }
+            size_t changed = 0;
+            for (int y = 0; y < outH; ++y) for (int x = 0; x < outW; ++x) {
+                const uint8_t* const now = &out[(static_cast<size_t>(y) * outW + x) * 4], * const before = &plain[(static_cast<size_t>(y) * outW + x) * 4];
+                const float fx = (x + 0.5f - at.x) / at.w * at.srcW, fy = (y + 0.5f - at.y) / at.h * kH;
+                const bool out_of = fx < 0 || fy < 0 || fx >= kW || fy >= kH;
+                if (!out_of && (std::abs(fx - std::round(fx)) < 0.01f || std::abs(fy - std::round(fy)) < 0.01f)) continue; // right between two points
+                const int who = out_of ? Presenter::Figure : owner[static_cast<int>(fy) * kW + static_cast<int>(fx)];
+                const bool filtered = (who == Presenter::Scenery && t) || (who == Presenter::Window && i);
+                CHECK(now[3] == 255);
+                if (!filtered) CHECK(std::memcmp(now, before, 4) == 0);
+                else if (who == Presenter::Scenery) CHECK(now[0] == 0 && now[2] == 0 && now[1] > 0);
+                else CHECK(now[1] == 0 && now[2] == 0 && now[0] > 0);
+                changed += filtered && std::memcmp(now, before, 4) != 0;
+            }
+            CHECK(changed > 1000 || (t <= 2 && i <= 2) || at.h == kH); // the filter does something; at the size of the game there is nothing to do
+        }
+        c.crt = Crt::Aperture;                           // the old TV draws the whole picture: no filter of a layer with it
+        const std::vector<uint8_t> tube = draw(true);
+        c.textures = c.interfaceFilter = LayerFilter::Same;
+        CHECK(draw(true) == tube);
+    }
+}
+
 int main() {
-    using namespace gag;
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
@@ -87,5 +147,10 @@ int main() {
     Config c;
     c.discFolder = "D:\\Discs\\ED3";
     CHECK(parse_config(config_text(c)).discFolder == c.discFolder && parse_config("").discFolder.empty());
+    c.textures = LayerFilter::Bilinear;
+    c.interfaceFilter = LayerFilter::Fsr;
+    CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);
+    CHECK(parse_config("interface_filter=bilinear").interfaceFilter == LayerFilter::Same && parse_config("").textures == LayerFilter::Same);
+    check_filters();
     std::puts("ok");
 }

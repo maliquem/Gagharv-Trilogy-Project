@@ -28,7 +28,9 @@ struct Constants {
     int crt, nearest;
     float pitchX, pitchY;             // of the color dots, in points of the window
     float light, contrast, saturation, gamma;
-    float warmth, pad[3];
+    float warmth;
+    int textures, window;             // LayerFilter; textures + 8: the scenery has a picture of its own
+    int sharpen;
 };
 
 // The CRT code follows Timothy Lottes' public-domain CRT shader.
@@ -40,6 +42,7 @@ cbuffer C : register(b0) {
     float2 uPitch;
     float uLight, uContrast, uSaturation, uGamma;
     float uWarmth;
+    int uTextures, uWindow, uSharpen;
 };
 Texture2D uImage : register(t0);
 Texture2D uWords : register(t1);
@@ -144,6 +147,95 @@ float4 PSColor(V i) : SV_Target {
     c = lerp(dot(c, eye), c, uSaturation);
     return float4(pow(saturate(c), 1.0 / uGamma), 1.0);
 }
+
+// Everything below is only compiled when a filter of a layer is turned on: without one, the picture is drawn by the code above, as always.
+#ifdef LAYERS
+Texture2D<uint> uOwner : register(t2);
+Texture2D uScenery : register(t3);
+
+float4 Cubic(float x) { // Catmull-Rom: the weights of the four points around
+    float x2 = x * x, x3 = x2 * x;
+    return float4(-0.5 * x3 + x2 - 0.5 * x, 1.5 * x3 - 2.5 * x2 + 1.0, -1.5 * x3 + 2.0 * x2 + 0.5 * x, 0.5 * x3 - 0.5 * x2);
+}
+
+// AMD FidelityFX Super Resolution 1.0 (EASU here, RCAS in PSSharpen). Copyright (c) 2021 Advanced Micro Devices, Inc. MIT: see LICENSE-FSR1.txt.
+void EasuTap(inout float3 sum, inout float total, float2 off, float2 dir, float2 len, float lob, float clp, float3 c) {
+    float2 v = float2(dot(off, dir), dot(off, float2(-dir.y, dir.x))) * len;
+    float d2 = min(dot(v, v), clp), b = 0.4 * d2 - 1.0, a = lob * d2 - 1.0, w = (1.5625 * b * b - 0.5625) * a * a;
+    sum += c * w;
+    total += w;
+}
+void EasuSet(inout float2 dir, inout float len, float w, float a, float b, float c, float d, float e) {
+    float2 diff = float2(d - b, e - a), most = float2(max(abs(d - c), abs(c - b)), max(abs(e - c), abs(c - a))), l = saturate(abs(diff) / max(most, 1e-6));
+    dir += diff * w;
+    len += dot(l, l) * w;
+}
+float Luma(float3 c) { return c.b * 0.5 + c.r * 0.5 + c.g; }
+
+// c: the 4x4 points around, from (-1, -1); the corners are not used.
+float3 Easu(float3 c[16], float2 p) {
+    float2 dir = 0.0;
+    float len = 0.0;
+    EasuSet(dir, len, (1.0 - p.x) * (1.0 - p.y), Luma(c[1]), Luma(c[4]), Luma(c[5]), Luma(c[6]), Luma(c[9]));
+    EasuSet(dir, len, p.x * (1.0 - p.y), Luma(c[2]), Luma(c[5]), Luma(c[6]), Luma(c[7]), Luma(c[10]));
+    EasuSet(dir, len, (1.0 - p.x) * p.y, Luma(c[5]), Luma(c[8]), Luma(c[9]), Luma(c[10]), Luma(c[13]));
+    EasuSet(dir, len, p.x * p.y, Luma(c[6]), Luma(c[9]), Luma(c[10]), Luma(c[11]), Luma(c[14]));
+    float square = dot(dir, dir);
+    dir = square < 1.0 / 32768.0 ? float2(1.0, 0.0) : dir / sqrt(square);
+    len *= 0.5;
+    len *= len;
+    float stretch = 1.0 / max(abs(dir.x), abs(dir.y)), lob = 0.5 - 0.29 * len, total = 0.0;
+    float2 size = float2(1.0 + (stretch - 1.0) * len, 1.0 - 0.5 * len);
+    float3 sum = 0.0;
+    [unroll] for (int i = 0; i < 16; i++)
+        if (i != 0 && i != 3 && i != 12 && i != 15) EasuTap(sum, total, float2(i % 4 - 1, i / 4 - 1) - p, dir, size, lob, 1.0 / lob, c[i]);
+    return sum / total;
+}
+
+// One layer, enlarged its own way. how: LayerFilter. only: in the place of a point of another owner, the one that is there.
+float3 Enlarge(Texture2D from, float2 texel, float2 fw, int how, uint only) {
+    int2 lo = int2(round(uOrigin * uTex)), hi = int2(round((uOrigin + uSize) * uTex)) - 1;
+    float3 here = from.Load(int3(clamp(int2(floor(texel)), lo, hi), 0)).rgb;
+    if (how == 1) return here;
+    float2 t = texel - 0.5, f = frac(t);
+    int2 at = int2(floor(t));
+    if (how == 2) f = saturate((f - 0.5) / fw + 0.5);
+    float4 wx = how == 3 ? Cubic(f.x) : float4(0.0, 1.0 - f.x, f.x, 0.0), wy = how == 3 ? Cubic(f.y) : float4(0.0, 1.0 - f.y, f.y, 0.0);
+    float3 c[16], sum = 0.0;
+    [unroll] for (int i = 0; i < 16; i++) {
+        int3 p = int3(clamp(at + int2(i % 4 - 1, i / 4 - 1), lo, hi), 0);
+        c[i] = only != 0 && uOwner.Load(p) != only ? here : from.Load(p).rgb;
+        sum += c[i] * wx[i % 4] * wy[i / 4];
+    }
+    [branch] if (how == 4) sum = Easu(c, f);
+    return clamp(sum, min(min(c[5], c[6]), min(c[9], c[10])), max(max(c[5], c[6]), max(c[9], c[10]))); // no halos
+}
+
+float4 PSLayers(V i) : SV_Target { // alpha: what PSSharpen has to sharpen, and with whom. 1 scenery, 0.5 windows
+    float2 at = (uOrigin + uSize * i.uv) * uTex, fw = max(fwidth(at), 1e-4); // before any branch, and so is the plain picture: the
+    float4 c = float4(PSPicture(i).rgb, 0.0);                                // difference between neighbors is lost in one
+    uint owner = uOwner.Load(int3(floor(at), 0));
+    [branch] if (owner == 1 && uTextures > 0) {
+        int how = uTextures & 7;
+        [branch] if (uTextures > 8) c.rgb = Enlarge(uScenery, at, fw, how, 0); // nothing over it: no other owner in it
+        else c.rgb = Enlarge(uImage, at, fw, how, 1);
+        c.a = how == 4 ? 1.0 : 0.0;
+    } else [branch] if (owner == 2 && uWindow > 0) c = float4(Enlarge(uImage, at, fw, uWindow, 2), uWindow == 4 ? 0.5 : 0.0);
+    return uSharpen ? c : float4(c.rgb, 1.0);
+}
+
+float3 Near(int2 p, float4 own) { float4 c = uImage.Load(int3(p, 0)); return abs(c.a - own.a) < 0.2 ? c.rgb : own.rgb; }
+float4 PSSharpen(V i) : SV_Target { // RCAS
+    int2 p = int2(i.pos.xy);
+    float4 own = uImage.Load(int3(p, 0));
+    if (own.a < 0.2) return float4(own.rgb, 1.0);
+    float3 e = own.rgb, b = Near(p - int2(0, 1), own), d = Near(p - int2(1, 0), own), f = Near(p + int2(1, 0), own), h = Near(p + int2(0, 1), own);
+    float3 least = min(min(b, d), min(f, h)), most = max(max(b, d), max(f, h));
+    float3 lobes = max(-min(least, e) / max(4.0 * most, 1e-5), (1.0 - max(most, e)) / min(4.0 * least - 4.0, -1e-5));
+    float lobe = max(-0.1875, min(max(lobes.r, max(lobes.g, lobes.b)), 0.0)) * 0.8705506; // 0.2 stops
+    return float4(saturate((lobe * (b + d + f + h) + e) / (4.0 * lobe + 1.0)), 1.0);
+}
+#endif
 )HLSL";
 
 } // namespace
@@ -165,15 +257,15 @@ struct Canvas { // somewhere to draw that is drawn again later
 };
 
 struct Presenter::Gpu {
-    Canvas words, scene;              // the sharp letters for the old TV; the picture before the color correction
+    Canvas words, scene, layers;      // the sharp letters for the old TV; the picture before the color correction; what FSR 1 enlarged, before PSSharpen
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> ctx;
     ComPtr<IDXGISwapChain1> swap;
-    ComPtr<ID3D11Texture2D> target, image, menu, layer;
+    ComPtr<ID3D11Texture2D> target, image, menu, layer, owner, scenery;
     ComPtr<ID3D11RenderTargetView> targetView;
-    ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView;
+    ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView, ownerView, sceneryView;
     ComPtr<ID3D11VertexShader> vs;
-    ComPtr<ID3D11PixelShader> picture, sides, menuPs, layerPs, color;
+    ComPtr<ID3D11PixelShader> picture, sides, menuPs, layerPs, color, layersPs, sharpen;
     ComPtr<ID3D11Buffer> constants;
     ComPtr<ID3D11SamplerState> linear, point;
     ComPtr<ID3D11BlendState> alpha;
@@ -331,6 +423,7 @@ void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> tex
     if (w > kTexW || !ready()) return;
     m_gpu->texts = std::move(texts);
     m_layerOn = std::exchange(m_layerNew, false);
+    m_ownersOn = std::exchange(m_ownersNew, false) && m_ownersW == w;
     m_frameW = w;
     m_bgra.resize(kTexW * kTexH);
     for (int y = 0; y < kTexH; ++y) std::copy_n(bgra + y * w, w, m_bgra.data() + y * kTexW);
@@ -354,6 +447,30 @@ void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty)
     m_layerH = h;
     const D3D11_BOX box{static_cast<UINT>(part.left), static_cast<UINT>(part.top), 0, static_cast<UINT>(part.right), static_cast<UINT>(part.bottom), 1};
     g.ctx->UpdateSubresource(g.layer.Get(), 0, &box, bgra + static_cast<size_t>(part.top) * w + part.left, static_cast<UINT>(w * 4), 0);
+}
+
+void Presenter::set_owners(const uint8_t* owner, int w, const uint32_t* scenery) {
+    if (!m_gpu || w > kTexW || !wants_owners()) return;
+    auto& g = *m_gpu;
+    if (!g.sharpen) {
+        ComPtr<ID3DBlob> code[2];
+        const D3D_SHADER_MACRO on[] = {{"LAYERS", "1"}, {}};
+        if (FAILED(D3DCompile(kShader, sizeof(kShader) - 1, "gag", on, nullptr, "PSLayers", "ps_4_0", D3DCOMPILE_OPTIMIZATION_LEVEL3, 0, &code[0], nullptr)) ||
+            FAILED(D3DCompile(kShader, sizeof(kShader) - 1, "gag", on, nullptr, "PSSharpen", "ps_4_0", D3DCOMPILE_OPTIMIZATION_LEVEL3, 0, &code[1], nullptr)) ||
+            FAILED(g.device->CreatePixelShader(code[0]->GetBufferPointer(), code[0]->GetBufferSize(), nullptr, &g.layersPs)) ||
+            FAILED(g.device->CreatePixelShader(code[1]->GetBufferPointer(), code[1]->GetBufferSize(), nullptr, &g.sharpen))) return;
+    }
+    if (!g.sceneryView) {
+        const CD3D11_TEXTURE2D_DESC who(DXGI_FORMAT_R8_UINT, kTexW, kTexH, 1, 1), what(DXGI_FORMAT_B8G8R8A8_UNORM, kTexW, kTexH, 1, 1);
+        if (FAILED(g.device->CreateTexture2D(&who, nullptr, &g.owner)) || FAILED(g.device->CreateShaderResourceView(g.owner.Get(), nullptr, &g.ownerView)) ||
+            FAILED(g.device->CreateTexture2D(&what, nullptr, &g.scenery)) || FAILED(g.device->CreateShaderResourceView(g.scenery.Get(), nullptr, &g.sceneryView))) return;
+    }
+    const D3D11_BOX box{0, 0, 0, static_cast<UINT>(w), kTexH, 1};
+    g.ctx->UpdateSubresource(g.owner.Get(), 0, &box, owner, w, 0);
+    if (scenery) g.ctx->UpdateSubresource(g.scenery.Get(), 0, &box, scenery, w * 4, 0);
+    m_hasScenery = scenery != nullptr;
+    m_ownersW = w;
+    m_ownersNew = true;
 }
 
 void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h) {
@@ -462,8 +579,30 @@ void Presenter::draw(bool show) {
         ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
         ctx->PSSetShaderResources(1, 1, g.words.view.GetAddressOf());
     }
-    source(p.srcX, 0, p.srcW, 480);
-    pass(g.picture.Get(), p.x, p.y, p.w, p.h);
+    if (m_ownersOn && g.ownerView && wants_owners()) {
+        c.textures = static_cast<int>(m_cfg.textures) + (m_hasScenery && m_cfg.textures != LayerFilter::Same ? 8 : 0);
+        c.window = static_cast<int>(m_cfg.interfaceFilter);
+        const bool sharpen = (m_cfg.textures == LayerFilter::Fsr || m_cfg.interfaceFilter == LayerFilter::Fsr) && g.layers.fit(g.device.Get(), m_outW, m_outH);
+        c.sharpen = sharpen;
+        source(p.srcX, 0, p.srcW, 480);
+        ID3D11ShaderResourceView* const who[] = {g.ownerView.Get(), g.sceneryView.Get()};
+        ctx->PSSetShaderResources(2, 2, who);
+        if (sharpen) {
+            constexpr float clear[4] = {};
+            ctx->OMSetRenderTargets(1, g.layers.target.GetAddressOf(), nullptr);
+            ctx->ClearRenderTargetView(g.layers.target.Get(), clear);
+        }
+        pass(g.layersPs.Get(), p.x, p.y, p.w, p.h);
+        if (sharpen) {
+            ctx->OMSetRenderTargets(1, &canvas, nullptr);
+            ctx->PSSetShaderResources(0, 1, g.layers.view.GetAddressOf());
+            pass(g.sharpen.Get(), p.x, p.y, p.w, p.h);
+        }
+        ctx->PSSetShaderResources(2, 2, none);
+    } else {
+        source(p.srcX, 0, p.srcW, 480);
+        pass(g.picture.Get(), p.x, p.y, p.w, p.h);
+    }
     ctx->PSSetShaderResources(0, 2, none);
     if (!tube) letters(p.x, p.y);
     if (graded) {

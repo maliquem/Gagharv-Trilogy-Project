@@ -34,6 +34,12 @@ inline int full_blt_width(int width) { return g_fullBlt.shown && width == g_full
 // Bits per point of the screen mode the game chose; before that, of a common Windows.
 inline int g_displayBits = 32;
 
+// For the owners of the points (host.h). The colors of the frame being shown, when it has a palette, and the points of a surface. Neither takes
+// a lock: they are for the thread of the game, from inside onPresentFrame or from its own code.
+inline uint32_t g_frameColors[256];
+struct SurfacePoints { const uint8_t* at = nullptr; int pitch = 0, width = 0, height = 0; };
+SurfacePoints surface_points(void* surface);
+
 // Without a palette, the only pixel format the game sees: RGB565.
 void fill_ddpixelformat(DDPIXELFORMAT& outPf);
 

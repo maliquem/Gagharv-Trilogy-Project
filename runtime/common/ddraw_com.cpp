@@ -64,7 +64,7 @@ struct DeviceState {
         if (!pixels || width <= 0 || height <= 0 || !callbacks.onPresentFrame) return;
         std::lock_guard<std::mutex> lk(mutex);
         frame.resize(static_cast<size_t>(width) * height);
-        uint32_t look[256];
+        uint32_t* const look = g_frameColors;
         for (int i = 0; i < 256; ++i) look[i] = 0xFF000000u | colors[i].peRed << 16 | colors[i].peGreen << 8 | colors[i].peBlue;
         for (int y = 0; y < height; ++y) {
             const uint8_t* in = pixels + static_cast<size_t>(y) * pitchBytes;
@@ -1378,6 +1378,11 @@ HRESULT STDMETHODCALLTYPE DirectDraw4Impl::QueryInterface(REFIID riid, LPVOID* p
 }
 
 } // namespace
+
+SurfacePoints surface_points(void* surface) {
+    const SurfaceState* s = unwrap_surface(static_cast<IUnknown*>(surface));
+    return s ? SurfacePoints{s->dib->data(), s->pitch, s->width, s->height} : SurfacePoints{};
+}
 
 void fill_ddpixelformat(DDPIXELFORMAT& outPf) {
     std::memset(&outPf, 0, sizeof(DDPIXELFORMAT));

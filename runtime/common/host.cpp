@@ -25,6 +25,8 @@
 #include <cstring>
 #include <mutex>
 #include <string>
+#include <tuple>
+#include <utility>
 #include <vector>
 
 namespace gag {
@@ -348,10 +350,33 @@ UINT WINAPI Hook_GetSystemPaletteEntries(HDC, UINT first, UINT n, LPPALETTEENTRY
 
 // ---------------------------------------------------------------- window messages
 
+// GAG_LAYERS=1: each photo also leaves layers.png (scenery green, windows blue, figures and the unknown red), scenery.png and
+// plain.png, the same final picture without the filters of the layers.
+const bool g_showLayers = g_headless && GetEnvironmentVariableA("GAG_LAYERS", nullptr, 0) != 0;
+std::vector<uint32_t> g_layerShot[2];
+
+void paint_layers(const uint32_t* bgra, const uint8_t* owner, const uint32_t* scenery) {
+    constexpr int kShift[] = {16, 8, 0};
+    auto& [layers, alone] = g_layerShot;
+    layers.assign(bgra, bgra + kW * kH);
+    for (int i = 0; i < kW * kH; ++i) layers[i] = 0xFF000000u | (bgra[i] >> 1 & 0x7F7F7F) | 0x80u << kShift[owner ? owner[i] : 0];
+    alone.assign(scenery, scenery + kW * kH);
+    if (!owner) alone.clear();
+}
+
 void save_shot() {
     const std::string dir = wide_to_utf8(env_text(L"GAG_SHOT_DIR"));
     if (g_lastFrame.empty() || dir.empty()) return;
     write_bgra8_png(dir + "\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
+    if (!g_layerShot[0].empty()) write_bgra8_png(dir + "\\layers.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[0].data()));
+    if (!g_layerShot[1].empty()) write_bgra8_png(dir + "\\scenery.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[1].data()));
+    if (g_showLayers && g_presenting) {
+        std::vector<uint8_t> plain;
+        int w = 0, h = 0;
+        const auto on = std::pair{std::exchange(g_cfg.textures, LayerFilter::Same), std::exchange(g_cfg.interfaceFilter, LayerFilter::Same)};
+        if (g_presenter.capture(plain, w, h)) write_bgra8_png(dir + "\\plain.png", w, h, plain.data());
+        std::tie(g_cfg.textures, g_cfg.interfaceFilter) = on;
+    }
     std::vector<uint8_t> bgra(reinterpret_cast<const uint8_t*>(g_lastFrame.data()), reinterpret_cast<const uint8_t*>(g_lastFrame.data() + g_lastFrame.size()));
     int w = kW, h = kH;
     if (g_presenting) g_presenter.capture(bgra, w, h);
@@ -709,6 +734,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
+    g_menu.set_features(kGame.owners != nullptr);
     hook_imports(g_code);
 }
 
@@ -719,6 +745,13 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
         if (g_headless) g_lastFrame.assign(bgra, bgra + kW * kH);
+        if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
+            static uint8_t owner[kW * kH];
+            static uint32_t scenery[kW * kH];
+            const bool known = kGame.owners(owner, scenery);
+            if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
+            if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
+        }
         if (g_presenting) g_presenter.submit(bgra, kW);
     };
     return cb;

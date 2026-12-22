@@ -24,7 +24,11 @@ constexpr const wchar_t* kGeneral[] = {
     L"Sides of the 4:3 picture",
     L"Gamepad: pointer speed",
     L"Gamepad: dead zone of the sticks",
+    L"Scenery filter",
+    L"Interface filter",
 };
+constexpr int kLayerRow = 6;
+constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
     L"Brightness",
@@ -119,7 +123,7 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 } // namespace
 
 int Menu::row_count() const {
-    return m_tab == General ? static_cast<int>(std::size(kGeneral)) : m_tab == Color ? static_cast<int>(std::size(kColor)) : m_tab == OldTv ? static_cast<int>(std::size(kOldTv)) : kActionCount + 1;
+    return m_tab == General ? (m_layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow) : m_tab == Color ? static_cast<int>(std::size(kColor)) : m_tab == OldTv ? static_cast<int>(std::size(kOldTv)) : kActionCount + 1;
 }
 
 void Menu::toggle() {
@@ -196,6 +200,7 @@ std::wstring Menu::label(int row) const {
 std::wstring Menu::value(int row) const {
     const auto on = [&](bool v) { return v ? L"On" : L"Off"; };
     if (m_tab == General) {
+        if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with the old TV" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
         switch (row) {
             case 0: return on(m_cfg.fullscreen);
             case 1: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
@@ -229,6 +234,13 @@ bool Menu::step(int row, int dir) {
         return row == 0;
     }
     if (m_tab != General) return false;
+    if (row >= kLayerRow) {
+        if (m_cfg.crt != Crt::Off) return false;
+        LayerFilter& f = row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter;
+        const int n = row == kLayerRow ? 6 : 5;      // letters and frames of windows turn to mist with Bilinear
+        f = static_cast<LayerFilter>((static_cast<int>(f) + dir + n) % n);
+        return true;
+    }
     switch (row) {
         case 0: m_cfg.fullscreen = !m_cfg.fullscreen; break;
         case 1: {

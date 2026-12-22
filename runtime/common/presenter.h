@@ -36,6 +36,12 @@ public:
     // A sharper copy of parts of the 640x480 picture, drawn over it; on an old TV the lines and color dots go over it too. bgra stays the caller's
     // and must live as long as this; only the points inside dirty are read again. Call it before each submit() that wants the layer.
     void set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty);
+    // Who each point of the next submit() belongs to, one byte each, w points wide (as the picture) and 480 high: only then do the filters of
+    // each layer work, and only on their own points, without a color of another owner in them. It is good for one submit(). scenery: the
+    // scenery with nothing over it, if the game has it; it then stays smooth right up to the figures. With both filters at Same nothing is made.
+    enum Owner : uint8_t { Figure, Scenery, Window }; // Figure: also whatever is not known for sure. It is never filtered
+    bool wants_owners() const { return m_cfg.crt == Crt::Off && (m_cfg.textures != LayerFilter::Same || m_cfg.interfaceFilter != LayerFilter::Same); }
+    void set_owners(const uint8_t* owner, int w, const uint32_t* scenery = nullptr);
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
     void draw(bool show = true);
     void lose_device_for_tests() { m_lost = true; }
@@ -64,6 +70,8 @@ private:
     const std::vector<uint32_t>* m_menu = nullptr;
     const uint32_t* m_layer = nullptr;
     int m_layerW = 0, m_layerH = 0;
+    bool m_ownersNew = false, m_ownersOn = false, m_hasScenery = false;
+    int m_ownersW = 0;
     bool m_layerNew = false, m_layerOn = false;
 };
 

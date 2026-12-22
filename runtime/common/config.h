@@ -9,10 +9,14 @@ namespace gag {
 enum class Crt : int { Off, ShadowMask, Aperture };
 enum class Filter : int { Sharp, Nearest, Integer, Pixels = Sharp }; // how the picture grows; Integer: whole times, black around
 
+// How one layer of the picture grows, when not like the rest. The sprites never get one of these.
+enum class LayerFilter : int { Same, Nearest, Sharp, Bicubic, Fsr, Bilinear };
+
 struct Config {
     bool fullscreen = true;      // borderless, on the monitor the window is on
     int windowW = 1280, windowH = 720;
     Filter filter = Filter::Sharp;
+    LayerFilter textures = LayerFilter::Same, interfaceFilter = LayerFilter::Same; // the scenery; windows, frame and text (never Bilinear)
     bool blurSides = false;      // what fills the sides of a 4:3 picture; false = black
 
     Crt crt = Crt::Off;

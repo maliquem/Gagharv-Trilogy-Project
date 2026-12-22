@@ -28,6 +28,8 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
+    void set_features(bool layers) { m_layers = layers; layout(); } // what this game can do; the rest is not shown
+
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift);
     bool on_nav(gag_common::PadNavEvent ev);
@@ -53,7 +55,7 @@ private:
     float* slider(int row, float& lo, float& hi) const;
 
     Config& m_cfg;
-    bool m_open = false, m_gamepad = false, m_sony = false;
+    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false;
     int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
     int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
     float m_scale = 1;

@@ -36,6 +36,7 @@ template <size_t N> int choice(const std::string& v, int fallback, const char* c
 constexpr const char* kCrts[] = {"off", "shadow", "aperture"};
 constexpr const char* kSides[] = {"black", "blur"};
 constexpr const char* kFilters[] = {"sharp", "nearest", "integer"}; // "smooth" and "pixels" of older versions: sharp
+constexpr const char* kLayerFilters[] = {"same", "nearest", "sharp", "bicubic", "fsr1", "bilinear"};
 
 } // namespace
 
@@ -52,6 +53,8 @@ Config parse_config(const std::string& text) {
         else if (key == "window_height") c.windowH = number(v, c.windowH, 480, 4320);
         else if (key == "screen_sides") c.blurSides = choice(v, c.blurSides, kSides);
         else if (key == "screen_filter") c.filter = static_cast<Filter>(choice(v, static_cast<int>(c.filter), kFilters));
+        else if (key == "textures_filter") c.textures = static_cast<LayerFilter>(choice(v, static_cast<int>(c.textures), kLayerFilters));
+        else if (key == "interface_filter") { if (const auto f = static_cast<LayerFilter>(choice(v, static_cast<int>(c.interfaceFilter), kLayerFilters)); f != LayerFilter::Bilinear) c.interfaceFilter = f; }
         else if (key == "disc_folder") c.discFolder = v;
         else if (key == "stick_deadzone") c.stickDeadzone = number(v, c.stickDeadzone, 0.04f, 0.44f);
         else if (key == "pointer_speed") c.pointerSpeed = number(v, c.pointerSpeed, 0.2f, 2.2f);
@@ -78,7 +81,8 @@ std::string config_text(const Config& c) {
     o << "; " << kGameTitle << ". Everything here is in the settings menu of the game (Home" << (gag_common::g_secondMenuKey ? " or F1" : "") << ").\n\n"
       << "[screen]\n"
       << "fullscreen=" << c.fullscreen << "\nwindow_width=" << c.windowW << "\nwindow_height=" << c.windowH
-      << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\n\n"
+      << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
+      << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\n\n"
       << "[old_tv]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
       << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
       << "\ncrt_brightness=" << c.brightness << "\n\n[color]\ncolor_correction=" << c.color << "\ncolor_brightness=" << c.light

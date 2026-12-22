@@ -18,6 +18,6 @@ target_link_options(runtime PRIVATE -static -static-libgcc -static-libstdc++)
 set_target_properties(runtime PROPERTIES OUTPUT_NAME ${OUTPUT} PREFIX "")
 
 # checks without the game: build/self_test.exe
-add_executable(self_test ${COMMON}/tests/self_test.cpp ${COMMON}/ddraw_com.cpp ${COMMON}/disc.cpp ${COMMON}/config.cpp ${COMMON}/input_mapper.cpp)
-target_link_libraries(self_test PRIVATE user32 gdi32)
+add_executable(self_test ${COMMON}/tests/self_test.cpp ${COMMON}/ddraw_com.cpp ${COMMON}/disc.cpp ${COMMON}/config.cpp ${COMMON}/input_mapper.cpp ${COMMON}/presenter.cpp)
+target_link_libraries(self_test PRIVATE d3d11 dxgi d3dcompiler user32 gdi32)
 target_link_options(self_test PRIVATE -static)

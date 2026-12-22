@@ -32,3 +32,14 @@ Ler antes: `docs/PLANO.md` inteiro.
 - Temporários só em `work/tmp/runtime/`, com caminho completo.
 - Código mínimo, no estilo da base. Sem dependência nova. Comentário só do porquê. Não commitar.
 - Medir antes de afirmar. Dizer o que foi visto em foto e o que não foi testado. Fotos não entram no relatório.
+
+## 5. Fase 2: camadas
+Estado (2026-12-22): prontas no ed3 (`runtime/ed3/src/layers.cpp`, `docs/modernizacao_ed3.md` seção 2.1). Próximo passo: ed4 e ed5.
+- O jogo preenche `Game.owners` (`runtime/common/host.h`): `owner` = 1 byte por ponto (0 sprite ou desconhecido, 1 cenário, 2 interface); `scenery` = BGRA 640x480 do mapa sem personagens. Devolver `false` quando não souber: sai a imagem de fábrica.
+- Sem `owners`, o menu não mostra os filtros. Ele só é chamado com algum filtro ligado e o CRT desligado.
+- A base já tem menu, configuração, filtros e autoteste. `surface_points()` lê uma imagem do jogo sem travar; só chamar na linha de execução do jogo.
+- Cada jogo precisa achar: a lista do mapa antes dos personagens, a rotina de janela e a imagem da moldura. Conferir os bytes de cada endereço em `recognize`.
+- ed5 (8 bits): cores por `g_frameColors`, como no ed3. O método do ed3 (refazer o mapa e comparar com a tela) deve servir; não medido.
+- ed4 (16 bits, DLLs): sem paleta, então converter o ponto direto para BGRA; os endereços são relativos à base de cada DLL. Não medido.
+- Prova: `GAG_LAYERS=1` no `play.py` e comparar `nome.png` com `nome.plain.png`: ponto de sprite não pode mudar.
+- Distribuição: incluir `runtime/common/LICENSE-FSR1.txt`.
