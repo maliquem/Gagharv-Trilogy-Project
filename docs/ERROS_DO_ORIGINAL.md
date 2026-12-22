@@ -17,3 +17,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed3 | c1_039_ev_006 e 008 | クリス | ジュリオ (talvez) | visto na tradução |
 | ed4 | 2_144_TN05005_01_007 e 008 | アヴィン | ジャマネー | voz e conteúdo de Jamaney (tradução do 025) |
 | ed5 | c1_m043_02_007 e 008 | マクベイン | フォルト (provável; pode ser ウーナ) | もんね, だよね: fala de criança |
+| ed4 | 2_345_TN09005_01_030 | アヴィン | o ancião da cena (falante da 029) | despedida formal, variante da fala anterior |

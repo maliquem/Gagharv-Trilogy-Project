@@ -3,7 +3,7 @@ import re, sys
 from pathlib import Path
 
 R = [(re.compile(a), b) for a, b in [
-    (r"\b([Cc]ome|[Gg]o|[Cc]oming|[Gg]oing|[Aa]ll|[Ww]ay|[Tt]urn|[Ll]ook) round\b(?! and round)", r"\1 around"),
+    (r"\b([Cc]ome|[Gg]o|[Cc]oming|[Gg]oing|[Aa]ll|[Ww]ay|[Tt]urn|[Ll]ook|[Ss]tep|[Ww]alk|[Gg]ather|[Ss]how) round\b(?! and round)", r"\1 around"),
     (r"play with you lot", "play with you kids"),
     (r"([!.]|right there|Come on|[Mm]ove on)(,?) you lot([!,])", r"\1\2 all of you\3"),
     (r"Hey, you lot!", "Hey, you there!"),
