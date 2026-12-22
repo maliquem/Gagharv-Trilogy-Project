@@ -1,9 +1,40 @@
-# Cronologia Gagharv (estado e proximo passo)
+# Cronologia da trilogia Gagharv
+Estado (2026-12-22): a cronologia oficial está nos créditos do ed4 (`EFFECT.DAT` entrada 44, imagem `work/img/ed4/EFFECT_0044.png`) e manda sobre qualquer outra fonte.
+Próximo passo: conferir cada data dita no roteiro dos três jogos contra a seção 1.
 
-Estado (2026-12-22): fontes abertas lidas: ja.wikipedia (III, IV, V, Gagharv trilogia) e en.wikipedia (II/III/IV Bandai). Fandom (gagharv.fandom.com) e falcom.co.jp retornaram 402, nao lidos.
-Proximo passo: conferir a linha do tempo do fandom (quando acessivel) e a identidade de Michel antes de traduzir os dialogos de revelacao.
-Decisao dela: nenhuma ate agora. Traducao de nomes depende de confirmar a grafia Bandai onde esta marcado "nao confirmado".
+## 1. Oficial, transcrita da imagem do ed4
+- B.G.以前：バルドゥス神とオクトゥム神が戦い、オクトゥム神が封印の地に封じられる。{N}この頃は、ティラスイール、エル・フィルディン、ヴェルトルーナという３世界の区分けは存在しなかった。{N}神々が眠りについた後、『青の民』の魔法文明が、後のヴェルトルーナに出現。{N}エル・フィルディンやティラスイールにも、転位門を建造するなどして影響を与える。
+- B.G.０年：『青の民』の魔法文明の崩壊が原因で、大断層『ガガーブ』が生まれる。{N}大地がティラスイール、エル・フィルディン、ヴェルトルーナの３世界に分断される。{N}同時期、エル・フィルディン東部の騎馬民族『赤の部族』がティラスイール襲来を試みるが、ガガーブの出現によって未遂に終わる。
+- 52年：ガガーブ出現で混乱の極みにあったエル・フィルディンに、バルドゥス教会誕生。{N}総本山は、オクトゥムが封じられた封印の地に定められ、カテドラールが建立される。
+- 117年：デュシス地方南部の不毛の荒野にて『オクトゥムの使徒』が結成。
+- 200年：この頃、妖術師テンペストの陰謀によって、赤の部族内の対立が激化。{N}エル・フィルディン全土が戦乱の渦に巻き込まれる。
+- 251年：戦士ミリガンと、騎竜アルブレヒトによって、テンペストが倒される。
+- 258年：戦士ミリガン、抗争を続ける赤の部族を統合して連合王国を創建。{N}教会の支持を受け、初代国王として即位し、後に『火焔王』と呼ばれる。{N}この時から、ガガーブの西側が、エル・フィルディンと呼ばれるようになる。
+- 417年：ボレアス地方北部にて、氷漬けのドゥルガー神殿が発見される。
+- 502年：ヴァルクドの大聖堂が落成し、以後、バルドゥス教会の総本山となる。{N}カテドラールは、神官が修行するための聖地として扱われるようになる。
+- 703年：ベイル船長によって南方航路が発見され、ガガーブが発見される。{N}以後、数多の船乗りがガガーブに挑戦するが、ことごとく失敗に終わる。
+- 802年：王家の援助を受けて、魔法大学校が創立される。{N}以降、エル・フィルディンにおける魔法体系が急速に発展する。
+- 898年：賢者レミュラス、教会の顧問役をディナーケンに引き継ぐ。{N}同年、ノトス連峰中腹に見晴らし小屋を建てて隠棲する。
+- 908年：ティラスイールの地でミッシェル誕生。
+- 909年：デュシス地方東部でトーマス誕生。
+- 913年：７年間の遊歴の旅を経て、ミリガン１６世が即位する。
+- 915年：海の英雄ガウェイン、王家と教会から賢者の称号を贈られる。{N}同年、ディナーケンに代わって教会の顧問に就任する。
+- 916年：神官ベリアス、真実の島で啓示を受け、バルドゥス教会を脱退する。
+- 918年：ノトス地方南部でマイル誕生。{N}王家の援助を受けて、冒険者ギルドが設立される。
+- 919年：デュシス地方西部でアヴィン誕生。
+- 920年：デュシス地方南部の開拓村でルティス誕生。
+- 921年：カナピア島が、オクトゥムの使徒によって襲撃される。{N}デュシス地方西部でアイメル誕生。
+- 924年：アヴィンとアイメル、両親を亡くして孤児となる。{N}最高導師エスペリウスに拾われ、カテドラールでの生活を始める。
+- 929年：カテドラールがオクトゥムの使徒によって襲撃される。{N}同年、闇の結界がカテドラールを覆い、聖地は禁断の地と化す。
+- 937年：アヴィンとその仲間たち、約１年の旅の果てに人類の巣立ちを見る。
+- 940年：エメラルド海にてキャプテン・トーマスと海賊王ラモンが大海戦を行う。
+- 943年：新生マクベイン一座によるヴェルトルーナ巡業の旅。（英雄伝説Ⅴ「海の檻歌」）
+- 958年：ミッシェルがティラスイールで賢者の都オルドスを開く。
+- 964年：デュルゼルがフォルティアの宮廷剣士となる。
+- 971年：白き魔女が予言を残しながらティラスイールを旅する。
+- 992年：ラグピック村の少年少女によるティラスイール巡礼の旅。（英雄伝説Ⅲ「白き魔女」）
 
+## 2. Fontes abertas (Wikipédia; pista, não prova)
 - Ano Gagharv (G.) de IV: 936 (ja.wiki IV e Gagharv trilogia). Fonte: https://ja.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%ACIV_%E6%9C%B1%E7%B4%85%E3%81%84%E9%9B%AB
 - Ano Gagharv de V: 943 (ja.wiki V e Gagharv trilogia). Fonte: https://ja.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%ACV_%E6%B5%B7%E3%81%AE%E6%AA%BB%E6%AD%8C
 - Ano Gagharv de III: 992 (ja.wiki III: "ガガーブ歴992"). Fonte: https://ja.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%ACIII_%E7%99%BD%E3%81%8D%E9%AD%94%E5%A5%B3

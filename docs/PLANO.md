@@ -1,5 +1,5 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração e base da modernização em andamento.
+Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração do ed3 e do ed4 pronta e conferida, a do ed5 em andamento; leitura do ed3 e do ed4 e base da modernização em andamento.
 Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de nomes `traducao/serie/nomes.tsv` e as três Bíblias.
 
 ## 1. Pedido dela (literal, 2026-12-22)
@@ -14,10 +14,11 @@ Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de
 - `Jogos/` é original: só leitura.
 
 ## 3. Cuidados do mundo comum
-- Ordem no mundo: ed4 (936), ed5 (943), ed3 (992). Ordem de lançamento: ed3, ed4, ed5. Fonte: `docs/leitura/cronologia.md`; conferir no texto dos jogos.
+- Ordem no mundo: ed4 (936), ed5 (943), ed3 (992). Ordem de lançamento: ed3, ed4, ed5. Cronologia oficial da Falcom: créditos do ed4, copiada em `docs/leitura/cronologia.md`, seção 1.
 - Nome, lugar, magia, deus, moeda, calendário e frase que aparecem em mais de um jogo têm um inglês só: `traducao/serie/nomes.tsv`. Só a sessão principal edita.
 - As três extrações terminam antes de fechar essa tabela. Nenhum lote começa antes dela.
-- Segredo revelado em um jogo não pode vazar em outro. Caso conhecido: ラップじいさん (ed3) e Michel (ed4, ed5); conferir em que cena o ed3 revela.
+- Segredo revelado em um jogo não pode vazar em outro. Caso conhecido: ラップじいさん (ed3) e Michel (ed4, ed5); o ed3 revela em `c3_086_ev01_027`.
+- Grafias latinas da própria Falcom: mapas `work/img/ed3/DT15_0009.png` e ed4 `SYSTEM` 6. São a primeira referência de lugares.
 - Frase, canção, poema ou lenda citada em outro jogo: `callbacks` com `cross_game_echo` na Bíblia, texto único.
 
 ## 4. Decisões dela
