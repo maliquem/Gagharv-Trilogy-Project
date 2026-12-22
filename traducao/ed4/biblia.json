@@ -7988,6 +7988,13 @@
    "notes": "magia/golpe; ed4"
   },
   {
+   "source": "せくしーぱんつ",
+   "aliases": [],
+   "en": "Fancy Underpants",
+   "category": "item",
+   "notes": "item; ed4; aprovado por ela"
+  },
+  {
    "source": "ちびコンペファイア",
    "aliases": [],
    "en": "Mini Compe Fire",
@@ -8049,6 +8056,13 @@
    "en": "Hyaha! Rot away!",
    "category": "skill",
    "notes": "magia/golpe; ed4"
+  },
+  {
+   "source": "ほえほえ鳥の羽",
+   "aliases": [],
+   "en": "Yap-Yap Bird Feather",
+   "category": "item",
+   "notes": "item; ed4"
   },
   {
    "source": "もぎたてトマト",
@@ -11887,6 +11901,20 @@
    "notes": "ed4; obra,outro; ed4"
   },
   {
+   "source": "バルドゥスの胴",
+   "aliases": [],
+   "en": "Body of Baldus",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
+   "source": "バルドゥスの頭",
+   "aliases": [],
+   "en": "Head of Baldus",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "バルドゥス僧兵団",
    "aliases": [],
    "en": "Warrior Monks of Baldus",
@@ -12711,6 +12739,13 @@
    "en": "Behemoth Tag",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "ベビーフェイス・マックス",
+   "aliases": [],
+   "en": "Baby-Face Max",
+   "category": "character",
+   "notes": "ed4; pessoa; gênero m"
   },
   {
    "source": "ベリアス",
@@ -15345,6 +15380,13 @@
    "notes": "outro; ed4"
   },
   {
+   "source": "天然ボケの杖",
+   "aliases": [],
+   "en": "Natural Airhead Staff",
+   "category": "item",
+   "notes": "item; ed4; aprovado por ela"
+  },
+  {
    "source": "太い声",
    "aliases": [],
    "en": "Deep Voice",
@@ -16057,6 +16099,13 @@
    "en": "Spring Breeze Rondo",
    "category": "title",
    "notes": "obra; ed4"
+  },
+  {
+   "source": "時を越える水晶玉",
+   "aliases": [],
+   "en": "Time-Leaping Crystal Ball",
+   "category": "item",
+   "notes": "item; ed4"
   },
   {
    "source": "時空間迷宮",
@@ -18143,6 +18192,13 @@
    "en": "sage",
    "category": "title",
    "notes": "titulo; ed3"
+  },
+  {
+   "source": "賢者のローブ",
+   "aliases": [],
+   "en": "Sage's Robe",
+   "category": "item",
+   "notes": "item; ed4"
   },
   {
    "source": "賢者の館",
