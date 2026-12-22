@@ -66,4 +66,6 @@ Próximo passo: provar os consertos (`work/teste/fotos/ed?_v2_*.png`), refazer s
 - Cenário (tiles) em 2x: hoje não, nos três. A DLL recebe o quadro de 640x480 com cenário, sprites e interface misturados.
 - Depende do A12 (separar camadas). ed3 parece viável (0x42DF90); ed4 e ed5 sem a ordem dos sprites mapeada. Paleta das peças do ed3 não descoberta.
 - Hipótese: ampliar mapas montados, não peças soltas, para evitar emenda entre blocos.
-- Quando o A12 estiver provado em um jogo: foto de teste para ela, avisar a coordenadora e só então montar o pacote.
+- Palavras dela, repassadas (2026-12-22): "acho que os legends of hero são todos de pixel art".
+- Leitura da coordenadora, que ela ainda vai confirmar: cenário, sprites e ícones ficam em pixel; sem pacote 2x de cenário e sem foto de teste. Ilustrações da abertura e do final (ed3 e ed5) seguem para o Gemini.
+- Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
