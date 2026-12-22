@@ -1,0 +1,941 @@
+[
+ {
+  "scene_id": "c6_m219_06",
+  "summary": "Leone left a message in his cell instead of a grave: the Phantom Melody both destroys and saves; he went to the Otherworld to test that; playing Life opens a chest holding Hermit, which moves the Calendar Room.",
+  "tone_profile": "solemn letter, then quiet relief",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_06_001",
+    "end_line_id": "c6_m219_06_014",
+    "mood": "solemn",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c6_m219_06_015",
+    "end_line_id": "c6_m219_06_034",
+    "mood": "hope held back",
+    "pacing_hint": "short lines"
+   }
+  ],
+  "invariants": [
+   "Leone did not die in prison",
+   "the announcement of his death came from Luzark II",
+   "McBain refuses to celebrate early",
+   "only one stone left after Hermit"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m219_06_007",
+    "resolved_subject": "those who seek it with a wicked heart",
+    "idiom_or_pun": "formal warning"
+   },
+   {
+    "line_id": "c6_m219_06_011",
+    "resolved_subject": "humanity",
+    "idiom_or_pun": "'net zero' argument: greater power to add or subtract means greater danger"
+   },
+   {
+    "line_id": "c6_m219_06_019",
+    "resolved_subject": "Luzark II",
+    "idiom_or_pun": "発表 means officially announced"
+   },
+   {
+    "line_id": "c6_m219_06_023",
+    "resolved_subject": "McBain",
+    "idiom_or_pun": "ぬか喜び: not getting hopes up"
+   },
+   {
+    "line_id": "c6_m219_06_033",
+    "resolved_subject": "narration",
+    "idiom_or_pun": "past tense; old sheaf of papers"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m219_07",
+  "summary": "Same discovery, variant: they search the cell, McBain reads the message on the desk.",
+  "tone_profile": "searching, then solemn",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_07_001",
+    "end_line_id": "c6_m219_07_008",
+    "mood": "searching",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c6_m219_07_009",
+    "end_line_id": "c6_m219_07_018",
+    "mood": "solemn",
+    "pacing_hint": "twin of c6_m219_06_005-014"
+   }
+  ],
+  "invariants": [
+   "message text identical to c6_m219_06"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m220_01",
+  "summary": "A switch and two riddle signs on Lect Island.",
+  "tone_profile": "plain notices",
+  "beats": [
+   {
+    "start_line_id": "c6_m220_01_001",
+    "end_line_id": "c6_m220_01_005",
+    "mood": "neutral",
+    "pacing_hint": "signs"
+   }
+  ],
+  "invariants": [
+   "recurring riddle lines fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m132_01",
+  "summary": "Road sign and the gatekeeper's many lines as the situation worsens: guarding the capital while Duor and the party are away.",
+  "tone_profile": "earnest soldier talk",
+  "beats": [
+   {
+    "start_line_id": "c6_m132_01_001",
+    "end_line_id": "c6_m132_01_002",
+    "mood": "sign",
+    "pacing_hint": "fixed"
+   },
+   {
+    "start_line_id": "c6_m132_01_003",
+    "end_line_id": "c6_m132_01_026",
+    "mood": "earnest, later frightened",
+    "pacing_hint": "separate barks"
+   }
+  ],
+  "invariants": [
+   "Violarium's surfacing is secret",
+   "two gatekeepers: one scared, one determined"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m132_01_004",
+    "resolved_subject": "gatekeeper to McBain",
+    "idiom_or_pun": "ご苦労さま: thanks for your trouble"
+   },
+   {
+    "line_id": "c6_m132_01_022",
+    "resolved_subject": "gatekeeper asking",
+    "idiom_or_pun": "question"
+   },
+   {
+    "line_id": "c6_m132_01_026",
+    "resolved_subject": "gatekeeper about his partner",
+    "idiom_or_pun": "相棒 is the other gatekeeper"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_11",
+  "summary": "Duor has gone alone into the wooden soldiers' nest; McBain offers help; Aria's trance word 'history' sends them to the books.",
+  "tone_profile": "urgent, then puzzled",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_11_001",
+    "end_line_id": "c6_m133_11_020",
+    "mood": "alarm",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c6_m133_11_021",
+    "end_line_id": "c6_m133_11_025",
+    "mood": "mystery",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Duor's recklessness is sincere",
+   "Stigma plays the perfect servant"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_11_001",
+    "resolved_subject": "Aria, who collapsed",
+    "idiom_or_pun": "倒れてばっかり is about her, said by Avin; 'ここの空気は合わない'"
+   },
+   {
+    "line_id": "c6_m133_11_010",
+    "resolved_subject": "wooden men building their own kind",
+    "idiom_or_pun": ""
+   },
+   {
+    "line_id": "c6_m133_11_020",
+    "resolved_subject": "Aria speaking",
+    "idiom_or_pun": "It's Aria"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_12",
+  "summary": "Una suggests checking the books.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_12_001",
+    "end_line_id": "c6_m133_12_001",
+    "mood": "plain",
+    "pacing_hint": "one line"
+   }
+  ],
+  "invariants": [
+   "same English as c6_m133_11_024"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_13",
+  "summary": "The Calendar Room's cycle matches the Witches' Isle phenomenon, which is the moment the worlds cross; the last stone and Leone are in the Otherworld.",
+  "tone_profile": "explanation with excitement",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_13_001",
+    "end_line_id": "c6_m133_13_009",
+    "mood": "working out oracle",
+    "pacing_hint": "quotes reuse oracle wording"
+   },
+   {
+    "start_line_id": "c6_m133_13_010",
+    "end_line_id": "c6_m133_13_037",
+    "mood": "revelation",
+    "pacing_hint": "clear long explanations"
+   },
+   {
+    "start_line_id": "c6_m133_13_038",
+    "end_line_id": "c6_m133_13_040",
+    "mood": "Avin eager",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "oracle words identical",
+   "Burden is the duty of watching the sealed power",
+   "Dark Sun ironically makes entry easier",
+   "Lap/Michel has felt distortions on Lect Island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_13_009",
+    "resolved_subject": "that part",
+    "idiom_or_pun": "月の巡り"
+   },
+   {
+    "line_id": "c6_m133_13_040",
+    "resolved_subject": "Thomas teasing Avin",
+    "idiom_or_pun": "根に持つ: you are still sore"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_14",
+  "summary": "Duor and McBain stay behind to clear the underground road to the Violarium; McBain gives up seeing Leone himself; chapter ends on his smile.",
+  "tone_profile": "tender, restrained",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_14_001",
+    "end_line_id": "c6_m133_14_011",
+    "mood": "planning",
+    "pacing_hint": "practical"
+   },
+   {
+    "start_line_id": "c6_m133_14_012",
+    "end_line_id": "c6_m133_14_029",
+    "mood": "McBain steps aside",
+    "pacing_hint": "slow, weighty"
+   },
+   {
+    "start_line_id": "c6_m133_14_030",
+    "end_line_id": "c6_m133_14_040",
+    "mood": "roster and farewell",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "McBain does not say what he fears",
+   "Avin was left behind before",
+   "Forte does not understand why"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_14_019",
+    "resolved_subject": "McBain",
+    "idiom_or_pun": "役割: each has a part"
+   },
+   {
+    "line_id": "c6_m133_14_025",
+    "resolved_subject": "McBain",
+    "idiom_or_pun": "端くれ: humble musician"
+   },
+   {
+    "line_id": "c6_m133_14_032",
+    "resolved_subject": "Rick",
+    "idiom_or_pun": "squeak"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m013_01",
+  "summary": "Aboard Planetos II heading for the Otherworld: sailor chatter, Una and Forte on why McBain stayed, Avin tells Forte never to give up.",
+  "tone_profile": "breezy then heartfelt",
+  "beats": [
+   {
+    "start_line_id": "c6_m013_01_001",
+    "end_line_id": "c6_m013_01_014",
+    "mood": "crew chatter",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c6_m013_01_015",
+    "end_line_id": "c6_m013_01_022",
+    "mood": "quiet talk",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "c6_m013_01_023",
+    "end_line_id": "c6_m013_01_037",
+    "mood": "resolve",
+    "pacing_hint": "firm"
+   }
+  ],
+  "invariants": [
+   "equipment costs money",
+   "McBain wants to meet Leone at leisure over a drink",
+   "twin scene c0_m267_01"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m013_01_001",
+    "resolved_subject": "Thomas",
+    "idiom_or_pun": "そうだ = 'oh, that reminds me'"
+   },
+   {
+    "line_id": "c6_m013_01_003",
+    "resolved_subject": "sailor lookout",
+    "idiom_or_pun": "drawn out call"
+   },
+   {
+    "line_id": "c6_m013_01_019",
+    "resolved_subject": "Forte",
+    "idiom_or_pun": "人それぞれの役割 echoes McBain"
+   },
+   {
+    "line_id": "c6_m013_01_027",
+    "resolved_subject": "Avin",
+    "idiom_or_pun": "so there's a sea there"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m013_02",
+  "summary": "Ramon chases them as the warp window opens; Luca pushes the engine; 022-035 are a flashback to the end of chapter 5: Myle and an unnamed youth see the Dark Sun fly toward Brodain, Numeros destroyed itself.",
+  "tone_profile": "urgent action; then ominous flashback",
+  "beats": [
+   {
+    "start_line_id": "c6_m013_02_001",
+    "end_line_id": "c6_m013_02_021",
+    "mood": "chase",
+    "pacing_hint": "short orders"
+   },
+   {
+    "start_line_id": "c6_m013_02_022",
+    "end_line_id": "c6_m013_02_035",
+    "mood": "flashback",
+    "pacing_hint": "quiet, worried"
+   },
+   {
+    "start_line_id": "c6_m013_02_036",
+    "end_line_id": "c6_m013_02_037",
+    "mood": "plunge",
+    "pacing_hint": "decisive"
+   }
+  ],
+  "invariants": [
+   "man in bandanna and blond man stay unnamed",
+   "Numeros destroyed itself through the Dark Sun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m013_02_012",
+    "resolved_subject": "Luca",
+    "idiom_or_pun": "hold on to something"
+   },
+   {
+    "line_id": "c6_m013_02_019",
+    "resolved_subject": "Thomas",
+    "idiom_or_pun": "いっちょ頼むぜ: give it all you've got"
+   },
+   {
+    "line_id": "c6_m013_02_028",
+    "resolved_subject": "sailor",
+    "idiom_or_pun": "arriving at Numeros"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m223_02",
+  "summary": "Farewells at the port; Jan and Rick stay with the others.",
+  "tone_profile": "warm send-off",
+  "beats": [
+   {
+    "start_line_id": "c6_m223_02_001",
+    "end_line_id": "c6_m223_02_020",
+    "mood": "farewell",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Stigma's concern sounds sincere"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m223_02_020",
+    "resolved_subject": "Luca reporting to someone",
+    "idiom_or_pun": "キャプテンたち: the captain and the others left; hurry after them"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m223_04",
+  "summary": "Departure; alone, Stigma murmurs that the day of the People of the Deep has come; Shao and Rachel notice and follow.",
+  "tone_profile": "farewell, then ominous and comic",
+  "beats": [
+   {
+    "start_line_id": "c6_m223_04_001",
+    "end_line_id": "c6_m223_04_007",
+    "mood": "farewell",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c6_m223_04_008",
+    "end_line_id": "c6_m223_04_009",
+    "mood": "ominous",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c6_m223_04_010",
+    "end_line_id": "c6_m223_04_012",
+    "mood": "comic suspicion",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "008 reads as an old servant's relief",
+   "do not reveal Stigma's plan"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m223_04_012",
+    "resolved_subject": "Shao",
+    "idiom_or_pun": "sing-song stretched vowel"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m233_01",
+  "summary": "Ramon and Riche attack; Thomas jumps aboard alone, points at the Dark Sun, convinces them that a destroyed world means no loot and no profit, and asks a favor in whispers.",
+  "tone_profile": "comic confrontation",
+  "beats": [
+   {
+    "start_line_id": "c6_m233_01_001",
+    "end_line_id": "c6_m233_01_013",
+    "mood": "attack",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c6_m233_01_014",
+    "end_line_id": "c6_m233_01_019",
+    "mood": "old joke",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "c6_m233_01_020",
+    "end_line_id": "c6_m233_01_039",
+    "mood": "persuasion",
+    "pacing_hint": "rhythmic"
+   }
+  ],
+  "invariants": [
+   "pun lines fixed",
+   "the favor is not revealed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m233_01_012",
+    "resolved_subject": "Ramon",
+    "idiom_or_pun": "pirate etiquette"
+   },
+   {
+    "line_id": "c6_m233_01_035",
+    "resolved_subject": "whispering",
+    "idiom_or_pun": "psst psst"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m233_02",
+  "summary": "Thomas explains he asked Ramon to find another person with Aria's gift; time is running out.",
+  "tone_profile": "quick, secretive",
+  "beats": [
+   {
+    "start_line_id": "c6_m233_02_001",
+    "end_line_id": "c6_m233_02_009",
+    "mood": "explanation",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "the other person is not named",
+   "gender of that person not given"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m233_02_005",
+    "resolved_subject": "someone in Schulf until a bit over ten years ago",
+    "idiom_or_pun": "use they"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m223_03",
+  "summary": "Arrival at the staging point; Avin reports Aria is up; a recruit points out the isle phenomenon; McBain hands over all the stones; launch briefing.",
+  "tone_profile": "brisk, then tender",
+  "beats": [
+   {
+    "start_line_id": "c6_m223_03_001",
+    "end_line_id": "c6_m223_03_011",
+    "mood": "reunion",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c6_m223_03_012",
+    "end_line_id": "c6_m223_03_017",
+    "mood": "recruit excitement",
+    "pacing_hint": "childish"
+   },
+   {
+    "start_line_id": "c6_m223_03_018",
+    "end_line_id": "c6_m223_03_030",
+    "mood": "McBain's farewell",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c6_m223_03_031",
+    "end_line_id": "c6_m223_03_035",
+    "mood": "orders",
+    "pacing_hint": "rousing"
+   }
+  ],
+  "invariants": [
+   "McBain keeps no stones",
+   "12-second entry window"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m223_03_013",
+    "resolved_subject": "recruit",
+    "idiom_or_pun": "phenomenon started just as they spoke"
+   },
+   {
+    "line_id": "c6_m223_03_032",
+    "resolved_subject": "Thomas",
+    "idiom_or_pun": "arrive on station ten minutes early"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m225_01",
+  "summary": "Arrival under a huge Otherworld Dark Sun, near its final stage; no attack magic; village sighted; chapter-end narration.",
+  "tone_profile": "awe, dread, then practical",
+  "beats": [
+   {
+    "start_line_id": "c6_m225_01_001",
+    "end_line_id": "c6_m225_01_020",
+    "mood": "dread",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "c6_m225_01_021",
+    "end_line_id": "c6_m225_01_038",
+    "mood": "plans",
+    "pacing_hint": "clear"
+   },
+   {
+    "start_line_id": "c6_m225_01_039",
+    "end_line_id": "c6_m225_01_039",
+    "mood": "narration",
+    "pacing_hint": "past"
+   }
+  ],
+  "invariants": [
+   "sent 950 years ago",
+   "attack resonance magic could provoke it",
+   "39: they got the last stone yet their hearts stayed clouded"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m225_01_011",
+    "resolved_subject": "Forte",
+    "idiom_or_pun": "sentence ends with けど: it looks different"
+   },
+   {
+    "line_id": "c6_m225_01_015",
+    "resolved_subject": "Una",
+    "idiom_or_pun": "it has been growing"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m267_01",
+  "summary": "Backstage-room copy of the voyage scene, two lines as narration, one world description differs.",
+  "tone_profile": "same as c6_m013_01",
+  "beats": [
+   {
+    "start_line_id": "c0_m267_01_001",
+    "end_line_id": "c0_m267_01_039",
+    "mood": "same",
+    "pacing_hint": "same"
+   }
+  ],
+  "invariants": [
+   "identical Japanese gets identical English",
+   "031 differs: closed world born of human thought inside a spirit world",
+   "033 has a typo, same meaning"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m268_01",
+  "summary": "Sailors muse; Luca boasts of the HF-6 engine; Forte learns Luca is Avin's brother-in-law, so Avin is married.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c0_m268_01_001",
+    "end_line_id": "c0_m268_01_006",
+    "mood": "sailor chatter",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m268_01_007",
+    "end_line_id": "c0_m268_01_019",
+    "mood": "engine talk",
+    "pacing_hint": "enthusiastic"
+   },
+   {
+    "start_line_id": "c0_m268_01_020",
+    "end_line_id": "c0_m268_01_023",
+    "mood": "surprise",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Levas may not hand over the stone easily",
+   "兄さん: use the name Avin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m268_01_019",
+    "resolved_subject": "Luca to Avin",
+    "idiom_or_pun": "name"
+   },
+   {
+    "line_id": "c0_m268_01_021",
+    "resolved_subject": "Myle",
+    "idiom_or_pun": "義理の弟 = brother-in-law"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_01",
+  "summary": "Aprote port: sign, crew, an Otherworld boy admiring the ship, mistaking it for Queen Melvir's.",
+  "tone_profile": "curious, friendly",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_01_001",
+    "end_line_id": "c7_m138_01_009",
+    "mood": "crew",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c7_m138_01_010",
+    "end_line_id": "c7_m138_01_031",
+    "mood": "boy",
+    "pacing_hint": "childlike chatter"
+   }
+  ],
+  "invariants": [
+   "Land of Endless Night introduced",
+   "old man once met a castaway"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m138_02",
+  "summary": "Old fisherman: a boat vanished two years ago during the heir's birthday festival; fifty years ago he rescued a castaway and sent him to the Queen's Palace.",
+  "tone_profile": "storytelling old man",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_02_001",
+    "end_line_id": "c7_m138_02_014",
+    "mood": "gossip",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "c7_m138_02_015",
+    "end_line_id": "c7_m138_02_037",
+    "mood": "memory and clue",
+    "pacing_hint": "boastful then useful"
+   }
+  ],
+  "invariants": [
+   "he has forgotten the name",
+   "Leone was at the palace until two years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_02_001",
+    "resolved_subject": "old man",
+    "idiom_or_pun": "トコヨ is a pun on 常夜; render as a night pun"
+   },
+   {
+    "line_id": "c7_m138_02_018",
+    "resolved_subject": "old man",
+    "idiom_or_pun": "fisherman's brag"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m268_02",
+  "summary": "Shop greetings and McBain offering a rest.",
+  "tone_profile": "cheery",
+  "beats": [
+   {
+    "start_line_id": "c0_m268_02_001",
+    "end_line_id": "c0_m268_02_003",
+    "mood": "greeting",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "shop formulas"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m138_03",
+  "summary": "Townspeople: origins, florlets vanishing, travel hard, the queen's laugh, Melvir is both world and queen.",
+  "tone_profile": "gossip, comic",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_03_001",
+    "end_line_id": "c7_m138_03_009",
+    "mood": "old man baffled",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c7_m138_03_010",
+    "end_line_id": "c7_m138_03_019",
+    "mood": "townswoman",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c7_m138_03_020",
+    "end_line_id": "c7_m138_03_027",
+    "mood": "laugh gag",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c7_m138_03_028",
+    "end_line_id": "c7_m138_03_038",
+    "mood": "name confusion",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "every queen takes the name Melvir",
+   "Isabel is three"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_03_009",
+    "resolved_subject": "old man",
+    "idiom_or_pun": "once a year"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_04",
+  "summary": "Clairvoyant girl and old woman point to Riconne and the palace.",
+  "tone_profile": "mysterious child, kindly granny",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_04_001",
+    "end_line_id": "c7_m138_04_019",
+    "mood": "girl",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c7_m138_04_020",
+    "end_line_id": "c7_m138_04_033",
+    "mood": "granny",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "her power is allowed to be used",
+   "granny's husband is the fisherman"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_04_004",
+    "resolved_subject": "Forte",
+    "idiom_or_pun": "startled sound"
+   },
+   {
+    "line_id": "c7_m138_04_028",
+    "resolved_subject": "granny",
+    "idiom_or_pun": "sorry you had to sit through his bragging"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_05",
+  "summary": "Villagers fear the growing Otherworld Moon and spreading Endless Night.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_05_001",
+    "end_line_id": "c7_m138_05_013",
+    "mood": "granny",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "c7_m138_05_014",
+    "end_line_id": "c7_m138_05_027",
+    "mood": "villagers",
+    "pacing_hint": "worried"
+   }
+  ],
+  "invariants": [
+   "moon grows yearly",
+   "poisoned land under its orbit"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_05_013",
+    "resolved_subject": "granny",
+    "idiom_or_pun": "ask grandpa at the landing"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_06",
+  "summary": "Michel links the Otherworld Moon to the Dark Sun; party plans; children duel with fire magic and are scolded; attack magic is forbidden by royal decree.",
+  "tone_profile": "deduction then comic scolding",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_06_001",
+    "end_line_id": "c7_m138_06_015",
+    "mood": "deduction",
+    "pacing_hint": "clear"
+   },
+   {
+    "start_line_id": "c7_m138_06_016",
+    "end_line_id": "c7_m138_06_034",
+    "mood": "kids",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "attack magic fined or worse",
+   "children are born with magic"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m138_07",
+  "summary": "Magic is inborn here; report to the queen; later Thomas hears Leone hides in Endless Night with a baby, now nearly four.",
+  "tone_profile": "explanation and plans",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_07_001",
+    "end_line_id": "c7_m138_07_013",
+    "mood": "wondering",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c7_m138_07_014",
+    "end_line_id": "c7_m138_07_032",
+    "mood": "report and prep",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Leone took a baby",
+   "Thomas stays with the ship"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_07_012",
+    "resolved_subject": "Thomas",
+    "idiom_or_pun": "report to the queen, then hurry back to Weltluna"
+   },
+   {
+    "line_id": "c7_m138_07_013",
+    "resolved_subject": "Thomas",
+    "idiom_or_pun": "variant line"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_08",
+  "summary": "Landing; then later scene: Levas XIII and Michel on the assassins, ten years left, and a promise to leave Leone alone.",
+  "tone_profile": "cautious, then grave",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_08_001",
+    "end_line_id": "c7_m138_08_012",
+    "mood": "landing",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c7_m138_08_013",
+    "end_line_id": "c7_m138_08_039",
+    "mood": "grave talk",
+    "pacing_hint": "formal, weighty"
+   }
+  ],
+  "invariants": [
+   "Levas sent the assassins and did not get exposed to the queen",
+   "Dark Sun gone means the moon stands alone, not solved",
+   "his son may choose differently",
+   "he will not touch them while they stay in Endless Night"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_08_013",
+    "resolved_subject": "Levas to Michel",
+    "idiom_or_pun": "his assassins"
+   },
+   {
+    "line_id": "c7_m138_08_017",
+    "resolved_subject": "Levas is needed",
+    "idiom_or_pun": "Leone said so"
+   },
+   {
+    "line_id": "c7_m138_08_023",
+    "resolved_subject": "Levas",
+    "idiom_or_pun": "resonance across worlds ends"
+   },
+   {
+    "line_id": "c7_m138_08_035",
+    "resolved_subject": "Levas",
+    "idiom_or_pun": "彼ら: Leone and the child"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1080 @@
+[
+{
+"scene_id": "c6_m257_05",
+"summary": "Thomas and Michel arrive with the bandanna man and the blond man from Cavallo, introduced as Avin and Myle, who freed Cavallo. McBain says things are no joke: the Dark Sun flew to Brodain. Someone shouts 'Lord Ector'.",
+"tone_profile": "warm reunion turning serious",
+"beats": [
+{
+"start_line_id": "c6_m257_05_001",
+"end_line_id": "c6_m257_05_026",
+"mood": "reunion banter",
+"pacing_hint": "quick"
+},
+{
+"start_line_id": "c6_m257_05_027",
+"end_line_id": "c6_m257_05_031",
+"mood": "serious, then surprise",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"Avin and Myle are unnamed until 012",
+"the boomerang saved them",
+"Palman is surprised someone knows his name"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m257_05_016",
+"resolved_subject": "Myle got the glory in Cavallo",
+"addressee": "Forte",
+"register_level": "casual",
+"idiom_or_pun": "いいとことられた = stole the best moment",
+"subtext": ""
+},
+{
+"line_id": "c6_m257_05_027",
+"resolved_subject": "situation",
+"addressee": "all",
+"register_level": "old man speech",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m257_06",
+"summary": "Naresa reveals he served Ector's father and knew Palman all along. He gives back the Mire stone taken from a wooden soldier and the Love stone Leone gave Ector's father, meant for one who shows love. Palman passes it to McBain and refuses to lead the country.",
+"tone_profile": "solemn, loyal",
+"beats": [
+{
+"start_line_id": "c6_m257_06_001",
+"end_line_id": "c6_m257_06_013",
+"mood": "revelation",
+"pacing_hint": "measured"
+},
+{
+"start_line_id": "c6_m257_06_014",
+"end_line_id": "c6_m257_06_028",
+"mood": "entrusting",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c6_m257_06_029",
+"end_line_id": "c6_m257_06_034",
+"mood": "refusal",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"Naresa protected Palman by feigning ignorance",
+"Numeros has walked a muddy path since the father died",
+"stone inscription is fixed text",
+"father was Leone's friend; wanted it given to one who shows love"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m257_06_012",
+"resolved_subject": "Mire stone",
+"addressee": "Naresa",
+"register_level": "",
+"idiom_or_pun": "泥濘 read ぬかるみ; path pun in 013",
+"subtext": ""
+},
+{
+"line_id": "c6_m257_06_016",
+"resolved_subject": "Naresa",
+"addressee": "all",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "the Love stone's resonance was masked because Naresa stood where the Mire stone was"
+},
+{
+"line_id": "c6_m257_06_024",
+"resolved_subject": "Palman",
+"addressee": "player",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m257_07",
+"summary": "Palman says the country belongs to its people, not royalty; Ector no longer exists. Michel says Numeros is being reborn by having collapsed.",
+"tone_profile": "earnest",
+"beats": [
+{
+"start_line_id": "c6_m257_07_001",
+"end_line_id": "c6_m257_07_006",
+"mood": "resolve",
+"pacing_hint": "measured"
+}
+],
+"invariants": [
+"he is just a man who cares for country and world"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_m257_08",
+"summary": "The Dark Sun is active; they need the Melody of the Deep, 3 stones short, in Brodain. Thomas will bring the Planetos II, Michel leaves alone (he teleports), Avin and Myle go overland with the troupe, Palman stays to rebuild.",
+"tone_profile": "planning",
+"beats": [
+{
+"start_line_id": "c6_m257_08_001",
+"end_line_id": "c6_m257_08_021",
+"mood": "explanation",
+"pacing_hint": "clear"
+},
+{
+"start_line_id": "c6_m257_08_022",
+"end_line_id": "c6_m257_08_031",
+"mood": "parting plans, light",
+"pacing_hint": "quick"
+},
+{
+"start_line_id": "c6_m257_08_032",
+"end_line_id": "c6_m257_08_040",
+"mood": "Palman stays",
+"pacing_hint": "warm"
+}
+],
+"invariants": [
+"24 stones total, 3 missing",
+"Schulf holds Skill, Brodain the Vessel",
+"a Numeros force in Brodain could look like invasion"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m257_08_019",
+"resolved_subject": "thing handed down in Schulf",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "技 = Skill"
+},
+{
+"line_id": "c6_m257_08_027",
+"resolved_subject": "Michel",
+"addressee": "Forte",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "he can go anywhere when alone"
+},
+{
+"line_id": "c6_m257_08_040",
+"resolved_subject": "McBain turns to Aida",
+"addressee": "Aida",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m257_09",
+"summary": "McBain lets Aida go to Gezalg to repair Capri and Pedro. Aria says she is ready; Palman half-confesses she is irreplaceable to him; the party splits.",
+"tone_profile": "tender farewells",
+"beats": [
+{
+"start_line_id": "c6_m257_09_001",
+"end_line_id": "c6_m257_09_026",
+"mood": "Aida's farewell",
+"pacing_hint": "warm"
+},
+{
+"start_line_id": "c6_m257_09_027",
+"end_line_id": "c6_m257_09_037",
+"mood": "Palman and Aria",
+"pacing_hint": "slow, restrained"
+},
+{
+"start_line_id": "c6_m257_09_038",
+"end_line_id": "c6_m257_09_039",
+"mood": "departure",
+"pacing_hint": "light"
+}
+],
+"invariants": [
+"nothing declared beyond the text",
+"Aida leaves to repair, not to quit",
+"Aria's duty is to quiet the Dark Sun"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m257_09_005",
+"resolved_subject": "Aida",
+"addressee": "McBain",
+"register_level": "",
+"idiom_or_pun": "can't hide anything from you",
+"subtext": ""
+},
+{
+"line_id": "c6_m257_09_012",
+"resolved_subject": "Aida",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Una thinks she wanted to stay in Gezalg anyway; cut off"
+},
+{
+"line_id": "c6_m257_09_031",
+"resolved_subject": "Aria",
+"addressee": "Aria",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "'and probably to me too', trailing"
+},
+{
+"line_id": "c6_m257_09_033",
+"resolved_subject": "Aria's duty as priestess",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_08",
+"summary": "Townswomen fear the Dark Sun. Aria collapses sensing its negative thoughts; the real Slade takes her home. Duor is out fighting wooden men; a scream says they are in town.",
+"tone_profile": "worry, then warmth, then alarm",
+"beats": [
+{
+"start_line_id": "c6_m132_08_001",
+"end_line_id": "c6_m132_08_010",
+"mood": "townsfolk fear",
+"pacing_hint": "each separate"
+},
+{
+"start_line_id": "c6_m132_08_011",
+"end_line_id": "c6_m132_08_015",
+"mood": "Aria collapses",
+"pacing_hint": "broken speech"
+},
+{
+"start_line_id": "c6_m132_08_016",
+"end_line_id": "c6_m132_08_037",
+"mood": "Slade helps",
+"pacing_hint": "fast chatter"
+},
+{
+"start_line_id": "c6_m132_08_038",
+"end_line_id": "c6_m132_08_040",
+"mood": "attack",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"Aria is anemic and needs rest",
+"Slade owes them for Polka"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_08_016",
+"resolved_subject": "unknown voice",
+"addressee": "",
+"register_level": "Kansai = warm and fast",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_08_029",
+"resolved_subject": "Slade",
+"addressee": "McBain",
+"register_level": "",
+"idiom_or_pun": "水臭い = don't shut me out",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_08_030",
+"resolved_subject": "Slade",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m257_10",
+"summary": "Jan and Rick decide to travel by ship; McBain sets out.",
+"tone_profile": "light",
+"beats": [
+{
+"start_line_id": "c6_m257_10_001",
+"end_line_id": "c6_m257_10_010",
+"mood": "comic",
+"pacing_hint": "quick"
+}
+],
+"invariants": [
+"animals stay with the Planetos II"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m257_10_003",
+"resolved_subject": "Jan and Rick",
+"addressee": "animals",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_09",
+"summary": "Wooden men seize children; Avin and Myle and Forte save them. Townsfolk rely on Duor; they return to check on Aria.",
+"tone_profile": "action then relief",
+"beats": [
+{
+"start_line_id": "c6_m132_09_001",
+"end_line_id": "c6_m132_09_008",
+"mood": "danger",
+"pacing_hint": "short"
+},
+{
+"start_line_id": "c6_m132_09_009",
+"end_line_id": "c6_m132_09_019",
+"mood": "thanks",
+"pacing_hint": "warm"
+},
+{
+"start_line_id": "c6_m132_09_020",
+"end_line_id": "c6_m132_09_030",
+"mood": "planning",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"people depend wholly on Duor"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_09_005",
+"resolved_subject": "the dolls",
+"addressee": "",
+"register_level": "rough",
+"idiom_or_pun": "シャレた = cute trick",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_09_011",
+"resolved_subject": "kid",
+"addressee": "mother",
+"register_level": "",
+"idiom_or_pun": "お兄ちゃん = the men",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_09_030",
+"resolved_subject": "Aria",
+"addressee": "",
+"register_level": "narration",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m258_01",
+"summary": "A cook learns Palman was Lord Ector and worries he talked big to him; then noise upstairs.",
+"tone_profile": "comic",
+"beats": [
+{
+"start_line_id": "c6_m258_01_001",
+"end_line_id": "c6_m258_01_006",
+"mood": "gossip",
+"pacing_hint": "chatty"
+}
+],
+"invariants": [
+"cook never noticed"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m258_01_005",
+"resolved_subject": "upstairs noise",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "ドンドン = banging",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_10",
+"summary": "Aria recovers; Slade brings Regent Stigma's invitation; Duor has not taken the throne fearing to become a tyrant like his father. Duor returns, having destroyed the wooden men's nest; a white ship approaches.",
+"tone_profile": "lively then stately",
+"beats": [
+{
+"start_line_id": "c6_m132_10_001",
+"end_line_id": "c6_m132_10_021",
+"mood": "summons",
+"pacing_hint": "chatter"
+},
+{
+"start_line_id": "c6_m132_10_022",
+"end_line_id": "c6_m132_10_029",
+"mood": "prince returns",
+"pacing_hint": "formal"
+},
+{
+"start_line_id": "c6_m132_10_030",
+"end_line_id": "c6_m132_10_035",
+"mood": "white ship",
+"pacing_hint": "urgent"
+}
+],
+"invariants": [
+"Duor is sincerely admirable",
+"Stigma sounds like a perfect servant",
+"the ship is friendly"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_10_009",
+"resolved_subject": "Stigma",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "regent = king's adviser"
+},
+{
+"line_id": "c6_m132_10_015",
+"resolved_subject": "Regent/prince",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "律義 = scrupulous",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_10_023",
+"resolved_subject": "Duor",
+"addressee": "soldier",
+"register_level": "ご苦労 = acknowledgement",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_02",
+"summary": "Soldiers thank the troupe, mention the Violarium (kept from citizens); Acil trades a Puppet Knight item for all books.",
+"tone_profile": "plain, child's eagerness",
+"beats": [
+{
+"start_line_id": "c6_m132_02_001",
+"end_line_id": "c6_m132_02_015",
+"mood": "soldiers",
+"pacing_hint": "separate"
+},
+{
+"start_line_id": "c6_m132_02_016",
+"end_line_id": "c6_m132_02_037",
+"mood": "Acil",
+"pacing_hint": "eager"
+}
+],
+"invariants": [
+"Violarium surfacing is secret from citizens",
+"Acil wants to be a puppeteer"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_02_014",
+"resolved_subject": "soldier",
+"addressee": "fallen senior comrade",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_02_022",
+"resolved_subject": "you",
+"addressee": "player",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_02_018",
+"resolved_subject": "menu item label",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_03",
+"summary": "Townsfolk fret about the Dark Sun; lisping Mirya cheers McBain.",
+"tone_profile": "worried, childlike",
+"beats": [
+{
+"start_line_id": "c6_m132_03_001",
+"end_line_id": "c6_m132_03_009",
+"mood": "townsfolk",
+"pacing_hint": "separate"
+},
+{
+"start_line_id": "c6_m132_03_010",
+"end_line_id": "c6_m132_03_026",
+"mood": "Mirya",
+"pacing_hint": "lisp"
+}
+],
+"invariants": [
+"Mirya's child lisp, she plays Duor make-believe"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_03_010",
+"resolved_subject": "we",
+"addressee": "troupe",
+"register_level": "child",
+"idiom_or_pun": "あたち lisp",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_03_013",
+"resolved_subject": "Mirya",
+"addressee": "McBain",
+"register_level": "",
+"idiom_or_pun": "ガンバ/グー cheers",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_03_019",
+"resolved_subject": "McBain",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "says grandpa looks a bit lonely",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_04",
+"summary": "Sony plays; old Eins stays cheerful in endless dusk.",
+"tone_profile": "gentle",
+"beats": [
+{
+"start_line_id": "c6_m132_04_001",
+"end_line_id": "c6_m132_04_018",
+"mood": "Sony",
+"pacing_hint": "child"
+},
+{
+"start_line_id": "c6_m132_04_019",
+"end_line_id": "c6_m132_04_040",
+"mood": "Eins",
+"pacing_hint": "old man"
+}
+],
+"invariants": [
+"Eins: all in how you look at it"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_04_019",
+"resolved_subject": "sky",
+"addressee": "",
+"register_level": "old man washi",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_04_033",
+"resolved_subject": "you",
+"addressee": "McBain or Duor",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "not much younger than me yet lively"
+},
+{
+"line_id": "c6_m132_04_040",
+"resolved_subject": "castle petition window",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_05",
+"summary": "Old Eins praises Duor; Acht tells of his grandfather exiled by Luzark II and the Witches' Isle phenomenon on Lect Island.",
+"tone_profile": "gossip with lore",
+"beats": [
+{
+"start_line_id": "c6_m132_05_001",
+"end_line_id": "c6_m132_05_015",
+"mood": "praise and fears",
+"pacing_hint": "separate"
+},
+{
+"start_line_id": "c6_m132_05_016",
+"end_line_id": "c6_m132_05_026",
+"mood": "Lect Island lore",
+"pacing_hint": "explaining"
+}
+],
+"invariants": [
+"Lect Island is a penal island north of the city",
+"grandfather was innocent"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_05_012",
+"resolved_subject": "Duor",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "fear wooden men got him; bad-luck thought"
+},
+{
+"line_id": "c6_m132_05_015",
+"resolved_subject": "someone hurt is breathing",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "children in danger"
+}
+]
+},
+{
+"scene_id": "c6_m132_06",
+"summary": "Real Slade and his wife at home.",
+"tone_profile": "chatty",
+"beats": [
+{
+"start_line_id": "c6_m132_06_001",
+"end_line_id": "c6_m132_06_006",
+"mood": "Slade",
+"pacing_hint": "fast, warm"
+},
+{
+"start_line_id": "c6_m132_06_007",
+"end_line_id": "c6_m132_06_027",
+"mood": "wife",
+"pacing_hint": "genteel"
+}
+],
+"invariants": [
+"Slade is a diplomat just back from Melherose",
+"he stayed at the office"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_06_007",
+"resolved_subject": "Slade",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "油を売る = idling (011)",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_07",
+"summary": "Townsfolk are sickly under the Dark Sun; Aria says a Vessel is here, so Duor's line descends from the People of the Deep; Neu's family.",
+"tone_profile": "gloomy",
+"beats": [
+{
+"start_line_id": "c6_m132_07_001",
+"end_line_id": "c6_m132_07_014",
+"mood": "Dayo",
+"pacing_hint": "separate"
+},
+{
+"start_line_id": "c6_m132_07_015",
+"end_line_id": "c6_m132_07_019",
+"mood": "party deduction",
+"pacing_hint": "serious"
+},
+{
+"start_line_id": "c6_m132_07_020",
+"end_line_id": "c6_m132_07_032",
+"mood": "Neu",
+"pacing_hint": "worried"
+}
+],
+"invariants": [
+"Aria only nods"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_07_018",
+"resolved_subject": "Aria",
+"addressee": "",
+"register_level": "narration",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_11",
+"summary": "Bartender's bad business; granny North tells how Stigma raised Duor, Luzark's only son.",
+"tone_profile": "tavern talk",
+"beats": [
+{
+"start_line_id": "c6_m132_11_001",
+"end_line_id": "c6_m132_11_013",
+"mood": "bartender",
+"pacing_hint": "casual"
+},
+{
+"start_line_id": "c6_m132_11_014",
+"end_line_id": "c6_m132_11_032",
+"mood": "North",
+"pacing_hint": "old lady"
+}
+],
+"invariants": [
+"Duor is Luzark's only son raised by Stigma, leans a bit on him"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_11_008",
+"resolved_subject": "two young men",
+"addressee": "player",
+"register_level": "",
+"idiom_or_pun": "兄ちゃん = fellas",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_11_009",
+"resolved_subject": "bartender",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "サービスデイ = specials",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m132_12",
+"summary": "Little Ruby wants sunshine; slangy Kayla grumbles.",
+"tone_profile": "childish and breezy",
+"beats": [
+{
+"start_line_id": "c6_m132_12_001",
+"end_line_id": "c6_m132_12_017",
+"mood": "Ruby",
+"pacing_hint": "polite child"
+},
+{
+"start_line_id": "c6_m132_12_018",
+"end_line_id": "c6_m132_12_025",
+"mood": "Kayla",
+"pacing_hint": "casual young woman"
+}
+],
+"invariants": [
+"Ruby very polite"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_12_009",
+"resolved_subject": "the sun",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "even if it set it would just be night"
+}
+]
+},
+{
+"scene_id": "c6_m132_13",
+"summary": "Granny Erim, philosopher Lasker, soldiers.",
+"tone_profile": "varied",
+"beats": [
+{
+"start_line_id": "c6_m132_13_001",
+"end_line_id": "c6_m132_13_010",
+"mood": "Erim",
+"pacing_hint": "old woman"
+},
+{
+"start_line_id": "c6_m132_13_011",
+"end_line_id": "c6_m132_13_019",
+"mood": "Lasker",
+"pacing_hint": "lofty aphorisms"
+},
+{
+"start_line_id": "c6_m132_13_020",
+"end_line_id": "c6_m132_13_033",
+"mood": "soldiers",
+"pacing_hint": "plain"
+}
+],
+"invariants": [
+"wooden soldiers were built by Luzark II, little known",
+"Duor's flute sounded troubled"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_13_023",
+"resolved_subject": "Duor",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "flute melancholy"
+},
+{
+"line_id": "c6_m132_13_033",
+"resolved_subject": "soldiers",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "they will ask the prince"
+}
+]
+},
+{
+"scene_id": "c6_m132_14",
+"summary": "Granny Juan chats; boy Loca misses Cavallo bread.",
+"tone_profile": "chatty",
+"beats": [
+{
+"start_line_id": "c6_m132_14_001",
+"end_line_id": "c6_m132_14_015",
+"mood": "Juan",
+"pacing_hint": "granny"
+},
+{
+"start_line_id": "c6_m132_14_016",
+"end_line_id": "c6_m132_14_022",
+"mood": "Loca",
+"pacing_hint": "boy"
+}
+],
+"invariants": [
+"the big ship is Captain Thomas's"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m132_14_003",
+"resolved_subject": "ship at north wall of castle",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m132_14_016",
+"resolved_subject": "Loca",
+"addressee": "",
+"register_level": "child",
+"idiom_or_pun": "",
+"subtext": "ate bread at his uncle's in Cavallo"
+}
+]
+},
+{
+"scene_id": "c6_m132_15",
+"summary": "Dorner the drinker.",
+"tone_profile": "wry",
+"beats": [
+{
+"start_line_id": "c6_m132_15_001",
+"end_line_id": "c6_m132_15_010",
+"mood": "drinker",
+"pacing_hint": "musing"
+}
+],
+"invariants": [
+"people lean too much on the prince"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_m270_05",
+"summary": "Regent Stigma welcomes McBain, grants the library; says much history was lost in a great fire; he knows of the Melody of the Deep. Aria wanders off murmuring 'Viola... ri...'.",
+"tone_profile": "courtly",
+"beats": [
+{
+"start_line_id": "c6_m270_05_001",
+"end_line_id": "c6_m270_05_012",
+"mood": "welcome",
+"pacing_hint": "formal"
+},
+{
+"start_line_id": "c6_m270_05_013",
+"end_line_id": "c6_m270_05_033",
+"mood": "history",
+"pacing_hint": "long smooth"
+},
+{
+"start_line_id": "c6_m270_05_034",
+"end_line_id": "c6_m270_05_036",
+"mood": "Aria",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"Stigma's villainy is secret",
+"Luzark I is Duor's grandfather",
+"fire about 70 years ago... compilation 70 years ago, then burned"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m270_05_022",
+"resolved_subject": "Luzark I",
+"addressee": "",
+"register_level": "courtly",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m270_05_036",
+"resolved_subject": "Aria",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "fragment of 'Violarium'"
+}
+]
+},
+{
+"scene_id": "c6_m270_06",
+"summary": "Forte explains Aria's descent; Stigma sounds delighted; they follow.",
+"tone_profile": "urgent",
+"beats": [
+{
+"start_line_id": "c6_m270_06_001",
+"end_line_id": "c6_m270_06_008",
+"mood": "follow",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"Stigma's delight reads as courtesy"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m270_06_004",
+"resolved_subject": "Aria's light",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m270_06_005",
+"resolved_subject": "Aria",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "sensing something lingering in the castle"
+}
+]
+},
+{
+"scene_id": "c6_m271_01",
+"summary": "The Violarium: inscription gives the order of phrases of the Melody of the Deep; they play it to raise the Violarium near the Dark Sun.",
+"tone_profile": "solemn",
+"beats": [
+{
+"start_line_id": "c6_m271_01_001",
+"end_line_id": "c6_m271_01_009",
+"mood": "wonder and verse",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c6_m271_01_010",
+"end_line_id": "c6_m271_01_020",
+"mood": "preparation",
+"pacing_hint": "brisk"
+},
+{
+"start_line_id": "c6_m271_01_021",
+"end_line_id": "c6_m271_01_025",
+"mood": "raising",
+"pacing_hint": "awed"
+}
+],
+"invariants": [
+"verses use fixed English",
+"the Violarium acts as resonance stone",
+"without a barrier no resonance magic near the Dark Sun"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m271_01_012",
+"resolved_subject": "something huge slept here",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m271_01_022",
+"resolved_subject": "barrier",
+"addressee": "all",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+}
+]
+},
+{
+"scene_id": "c6_m133_03",
+"summary": "Castle soldiers thank the troupe and worry about Duor; variants by story stage.",
+"tone_profile": "plain and friendly",
+"beats": [
+{
+"start_line_id": "c6_m133_03_001",
+"end_line_id": "c6_m133_03_013",
+"mood": "thanks, duty",
+"pacing_hint": "separate"
+},
+{
+"start_line_id": "c6_m133_03_014",
+"end_line_id": "c6_m133_03_040",
+"mood": "variants",
+"pacing_hint": "separate"
+}
+],
+"invariants": [
+"some lines come after the Violarium surfaced at Lect Island"
+],
+"cjk_notes": [
+{
+"line_id": "c6_m133_03_004",
+"resolved_subject": "you think",
+"addressee": "soldier",
+"register_level": "old man",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m133_03_018",
+"resolved_subject": "Forte and others went to the Otherworld",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m133_03_030",
+"resolved_subject": "meeting in Calendar Room",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": ""
+},
+{
+"line_id": "c6_m133_03_039",
+"resolved_subject": "Thomas",
+"addressee": "soldier",
+"register_level": "",
+"idiom_or_pun": "気持ちだけ = the thought's enough",
+"subtext": ""
+}
+]
+}
+]

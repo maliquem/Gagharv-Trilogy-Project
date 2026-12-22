@@ -29,3 +29,6 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed4 | 1_222_CV13000_01_002 | アヴィン | ルティス | fala da Lutice; a Muse ainda não chegou (auditoria do 032) |
 | ed3 | c7_021_ev_027 | クリス | soldado | fala de soldado (tradução do 021; a auditoria confirma) |
 | ed5 | c5_m119_01_007 e 008 | キャラ (nome provisório da equipe) | moradora ("Woman") | fala de mulher na feira (tradução do 028) |
+| ed5 | c8_m314_06_008 | マクベイン | ミッシェル | fala do Michel (tradução do 035) |
+| ed5 | c8_m275_01_009 | cita a pedra 雷 | não está entre as 24 pedras | mantido como no original |
+| ed5 | ルザール | uma grafia do nome | ルザーク | em inglês sempre Luzark |

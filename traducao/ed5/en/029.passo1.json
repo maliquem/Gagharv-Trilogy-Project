@@ -1,0 +1,973 @@
+[
+ {
+  "scene_id": "c5_m125_07",
+  "summary": "Riche grumbles about his losses; in the castle salon the bartender and a soldier envy the new recruit who got the jailer's post. Forte finds one uniform and puts it on, then the troupe stages a rampaging wooden soldier at the gate so that Captain Naresa sees them beat it.",
+  "tone_profile": "comic barracks",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_07_001",
+    "end_line_id": "c5_m125_07_033",
+    "mood": "scheming comedy",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Only one uniform, Forte wears it",
+   "The golem rampage is staged by the troupe; guard and Naresa do not know"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_07_017",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "rough",
+    "idiom_or_pun": "馬子にも衣装",
+    "subtext": "backhanded compliment",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_07_021",
+    "resolved_subject": "the wooden soldier",
+    "addressee": "Forte",
+    "register_level": "old man",
+    "idiom_or_pun": "やっとる",
+    "subtext": "his own set-up is working",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_08",
+  "summary": "Naresa questions why civilians are out; McBain performs a weeping farmer who left his fields to help, and Naresa, short of men, tells them to report to the officers' room.",
+  "tone_profile": "farce over tension",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_08_001",
+    "end_line_id": "c5_m125_08_025",
+    "mood": "sharp questioning, then crocodile tears",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "The troupe is infiltrating; McBain suspects Naresa noticed something"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_08_012",
+    "resolved_subject": "Naresa",
+    "addressee": "Naresa",
+    "register_level": "old farmer",
+    "idiom_or_pun": "追い返す気じゃな",
+    "subtext": "guilt trip",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_08_019",
+    "resolved_subject": "the troupe",
+    "addressee": "Naresa",
+    "register_level": "polite recruit",
+    "idiom_or_pun": "",
+    "subtext": "cover story",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_03",
+  "summary": "Naresa enlists them: Forte, the only one in uniform, delivers meals and the rest plate food in the basement kitchen. Una mishears the military word for rations.",
+  "tone_profile": "barracks comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_03_001",
+    "end_line_id": "c5_m125_03_021",
+    "mood": "officious orders",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Victuals gag: fixed callback wording",
+   "Only Forte has a uniform"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_03_004",
+    "resolved_subject": "the others",
+    "addressee": "the party",
+    "register_level": "military",
+    "idiom_or_pun": "兵糧の配膳",
+    "subtext": "Naresa's heavy words",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_03_009",
+    "resolved_subject": "the army",
+    "addressee": "Forte",
+    "register_level": "officer",
+    "idiom_or_pun": "重々しい言葉",
+    "subtext": "joke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m185_01",
+  "summary": "The party reaches the Mire stone under Pukasas. Its verse says it slows pursuers. Palman plans to hand it to the enemy and take it back later.",
+  "tone_profile": "dungeon relief",
+  "beats": [
+   {
+    "start_line_id": "c5_m185_01_001",
+    "end_line_id": "c5_m185_01_017",
+    "mood": "relief and caution",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "The stone is Mire and only slows foes",
+   "It will be handed to Numeros on purpose",
+   "Verse uses fixed wording"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m185_01_012",
+    "resolved_subject": "we",
+    "addressee": "the party",
+    "register_level": "old man",
+    "idiom_or_pun": "間抜け",
+    "subtext": "we would look like fools if hit with it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m185_02",
+  "summary": "No soldiers here, so Forte prefers his own clothes; a developer NPC under construction turns him back.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c5_m185_02_001",
+    "end_line_id": "c5_m185_02_004",
+    "mood": "aside",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Dev joke: a man doing construction work"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m185_02_004",
+    "resolved_subject": "the NPC",
+    "addressee": "Forte",
+    "register_level": "hayseed",
+    "idiom_or_pun": "工事中",
+    "subtext": "developer joke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_02",
+  "summary": "Forte explores the castle as a new recruit; senior soldiers and Naresa direct him about the uniform, the stone and the jailer's post; Naresa hints at a reward for anyone who fetches a stone.",
+  "tone_profile": "barracks",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_02_001",
+    "end_line_id": "c5_m125_02_030",
+    "mood": "orders and ribbing",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Leone set the traps that stall the stone search",
+   "Naresa offers a reward"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_02_009",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "ribbing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_04",
+  "summary": "Townspeople are frightened of anyone in uniform; gate guards and soldiers comment on the new recruit who fetched a stone.",
+  "tone_profile": "street chatter",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_04_001",
+    "end_line_id": "c5_m125_04_024",
+    "mood": "fear and banter",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Capital lives under fear",
+   "Stone hole is dangerous"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_04_001",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "timid civilian",
+    "idiom_or_pun": "ご苦労様です",
+    "subtext": "deference out of fear",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_04_017",
+    "resolved_subject": "Naresa",
+    "addressee": "Forte",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "Naresa is liked",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_05",
+  "summary": "Guards shoo civilians during the special experiment; soldiers explain the stone cave with mud flows and monsters and talk of the dark-haired prisoner.",
+  "tone_profile": "street chatter",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_05_001",
+    "end_line_id": "c5_m125_05_033",
+    "mood": "warnings and gossip",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Curfew lasts until the lake experiment ends",
+   "A dark-haired woman was brought in by Commander Zenon"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_05_021",
+    "resolved_subject": "the cave",
+    "addressee": "Forte",
+    "register_level": "soldier",
+    "idiom_or_pun": "泥流のトラップ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m256_02",
+  "summary": "In the kitchen the cook hands out meal duty; Naresa's stomach and another injury in the stone cave give Palman the idea to fetch the stone and win trust. They then reach Aria's cell.",
+  "tone_profile": "plan over comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_m256_02_001",
+    "end_line_id": "c5_m256_02_039",
+    "mood": "duty, opportunity, then quiet reunion",
+    "pacing_hint": "slowing at the cell"
+   }
+  ],
+  "invariants": [
+   "The stone is handed over only to get near Aria",
+   "Developer joke about carrying too many items",
+   "Someone is coming at the end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m256_02_012",
+    "resolved_subject": "system",
+    "addressee": "player",
+    "register_level": "baby talk",
+    "idiom_or_pun": "もてましぇーん、でぶでぶ",
+    "subtext": "developer joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m256_02_033",
+    "resolved_subject": "we",
+    "addressee": "the party",
+    "register_level": "old man",
+    "idiom_or_pun": "本領発揮",
+    "subtext": "performers beat traps",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_09",
+  "summary": "Delivering meals: Zenon frets that Aria will not use her power and hates green peppers; Necros mentions Kulda fell to civilians; Naresa again hints at a reward.",
+  "tone_profile": "tense comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_09_001",
+    "end_line_id": "c5_m125_09_036",
+    "mood": "eavesdropping and nerves",
+    "pacing_hint": "stop-start"
+   }
+  ],
+  "invariants": [
+   "Zenon wants Aria's People of the Deep power",
+   "Zenon hates green peppers, played straight",
+   "Forte is terrified but not found out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_09_007",
+    "resolved_subject": "Zenon",
+    "addressee": "soldier",
+    "register_level": "cold",
+    "idiom_or_pun": "宝の持ち腐れ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_09_028",
+    "resolved_subject": "Kulda",
+    "addressee": "Forte",
+    "register_level": "sorcerer",
+    "idiom_or_pun": "やられた",
+    "subtext": "the troupe did it; he does not know",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m256_01",
+  "summary": "Party members whisper what they have learned about Zenon, Necros and the lake facility; the cook repeats the delivery orders and sends the recruit back with a book errand.",
+  "tone_profile": "quiet intel amid chores",
+  "beats": [
+   {
+    "start_line_id": "c5_m256_01_001",
+    "end_line_id": "c5_m256_01_038",
+    "mood": "whispers, then chores",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Parentheses lines are whispers",
+   "Necros assisted Breger's Wooden Soldier Plan",
+   "Zenon runs the Dark Sun experiment"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m256_01_005",
+    "resolved_subject": "Jan",
+    "addressee": "Forte",
+    "register_level": "dog",
+    "idiom_or_pun": "ホワ～ン",
+    "subtext": "a dog noise",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m126_01",
+  "summary": "Researchers at the lake facility wait for meals and send the recruit for three books, nearly letting the experiment slip.",
+  "tone_profile": "workplace",
+  "beats": [
+   {
+    "start_line_id": "c5_m126_01_001",
+    "end_line_id": "c5_m126_01_024",
+    "mood": "tired chatter",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Three books: Dark Sun, Native Life of the Mud Lake, Study of Chimeras",
+   "A researcher nearly reveals the experiment"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m126_01_021",
+    "resolved_subject": "they",
+    "addressee": "Forte",
+    "register_level": "researcher",
+    "idiom_or_pun": "",
+    "subtext": "catches himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_10",
+  "summary": "Riche is thrown out by Emperor Lausen without pay. In the archive Forte reads about the Dark Sun, the Psemata carnicos and chimera synthesis.",
+  "tone_profile": "comic dismissal, then ominous reading",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_10_001",
+    "end_line_id": "c5_m125_10_035",
+    "mood": "whine then study",
+    "pacing_hint": "measured for texts"
+   }
+  ],
+  "invariants": [
+   "Riche supplied information and is discarded",
+   "Dark Sun is a sealed relic of the People of the Deep; text has gaps",
+   "Magic shock waves can fuse many creatures into one"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_10_008",
+    "resolved_subject": "Riche",
+    "addressee": "soldiers",
+    "register_level": "vulgar when cornered",
+    "idiom_or_pun": "用済み",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_10_019",
+    "resolved_subject": "the Dark Sun",
+    "addressee": "reader",
+    "register_level": "damaged text",
+    "idiom_or_pun": "セ・バー・の地",
+    "subtext": "a half-legible place name, do not fill in",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_11",
+  "summary": "Forte reads reports proposing to capture and brainwash Aria as a weapon and to fuse the Dark Sun with lake creatures.",
+  "tone_profile": "cold written style",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_11_001",
+    "end_line_id": "c5_m125_11_019",
+    "mood": "horror dawning",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Aria is thought able to destroy about twenty warships at once",
+   "Zenon and Necros signed the first report, Necros the second"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_11_006",
+    "resolved_subject": "authors",
+    "addressee": "Emperor",
+    "register_level": "memorial",
+    "idiom_or_pun": "上奏す",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_12",
+  "summary": "Palman, as a recruit, gets Naresa to promise a reward for fetching the stone, then asks to be jailer; McBain covers by leering about the beauty; a messenger summons Forte.",
+  "tone_profile": "suspense with comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_12_001",
+    "end_line_id": "c5_m125_12_029",
+    "mood": "bargain, then held breath",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Palman wants to reach Aria; he and McBain hold back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_12_006",
+    "resolved_subject": "we",
+    "addressee": "Naresa",
+    "register_level": "polite",
+    "idiom_or_pun": "失態",
+    "subtext": "a failure would be only ours",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m125_12_019",
+    "resolved_subject": "McBain",
+    "addressee": "Naresa",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "cover story",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_06",
+  "summary": "Soldiers gossip about the beautiful prisoner and the lucky new jailer; the archive guard lets Forte in.",
+  "tone_profile": "barracks gossip",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_06_001",
+    "end_line_id": "c5_m125_06_036",
+    "mood": "teasing envy",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Aria is Zenon's trump card, ordinary soldiers cannot see her"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_06_007",
+    "resolved_subject": "Naresa",
+    "addressee": "Forte",
+    "register_level": "drill correction",
+    "idiom_or_pun": "担当なの",
+    "subtext": "correcting childish speech",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_13",
+  "summary": "Forte resolves to gather information; signs and labels.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_13_001",
+    "end_line_id": "c5_m125_13_006",
+    "mood": "note",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Road distances"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_m256_03",
+  "summary": "Zenon taunts Aria with the lake experiment and orders her moved; a quake lets the party break out.",
+  "tone_profile": "menace then action",
+  "beats": [
+   {
+    "start_line_id": "c5_m256_03_001",
+    "end_line_id": "c5_m256_03_031",
+    "mood": "gloating, then break",
+    "pacing_hint": "fast at the end"
+   }
+  ],
+  "invariants": [
+   "Zenon means to scare Aria into releasing her power",
+   "McBain holds Palman back until the quake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m256_03_011",
+    "resolved_subject": "the creature",
+    "addressee": "Aria",
+    "register_level": "cold",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m256_03_031",
+    "resolved_subject": "Forte",
+    "addressee": "player",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "chest formula",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m126_02",
+  "summary": "Emperor Lausen watches the fusion of the Dark Sun with lake creatures; it goes wrong and Forte, hidden, decides to regroup.",
+  "tone_profile": "ominous",
+  "beats": [
+   {
+    "start_line_id": "c5_m126_02_001",
+    "end_line_id": "c5_m126_02_025",
+    "mood": "ceremony then chaos",
+    "pacing_hint": "fast after the failure"
+   }
+  ],
+  "invariants": [
+   "A second power is mentioned (Aria)",
+   "Forte is hidden and alone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m126_02_013",
+    "resolved_subject": "researcher",
+    "addressee": "Emperor",
+    "register_level": "formal",
+    "idiom_or_pun": "もうひとつの力",
+    "subtext": "Aria",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m127_01",
+  "summary": "Zenon orders Aria crucified; the party attacks, Necros's Mire stone slows them and their speech; then something huge appears and panics everyone. A developer quiz asks what they saw.",
+  "tone_profile": "action, villainy, joke",
+  "beats": [
+   {
+    "start_line_id": "c5_m127_01_001",
+    "end_line_id": "c5_m127_01_038",
+    "mood": "charge, slowdown, panic",
+    "pacing_hint": "stretched speech"
+   }
+  ],
+  "invariants": [
+   "The Mire stone slows limbs and voices",
+   "Necros begs for his life",
+   "Quiz is a developer joke"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m127_01_011",
+    "resolved_subject": "Aida",
+    "addressee": "party",
+    "register_level": "slowed",
+    "idiom_or_pun": "",
+    "subtext": "drawn-out words",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_m127_01_028",
+    "resolved_subject": "Necros",
+    "addressee": "anyone",
+    "register_level": "panic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m308_01",
+  "summary": "Necros dies as the Dark Sun runs wild; the party must fight the monster; Palman shields Aria.",
+  "tone_profile": "battle",
+  "beats": [
+   {
+    "start_line_id": "c5_m308_01_001",
+    "end_line_id": "c5_m308_01_018",
+    "mood": "death, fight, care",
+    "pacing_hint": "short gasps"
+   }
+  ],
+  "invariants": [
+   "Necros's end is his own doing",
+   "No joke about the dead"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m308_01_004",
+    "resolved_subject": "the Dark Sun",
+    "addressee": "party",
+    "register_level": "dying",
+    "idiom_or_pun": "暴走を",
+    "subtext": "gone out of control",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m119_02",
+  "summary": "In Gezalg the party looks for a way out; villagers ask after the capital and put their hope in Lord Ector and McBain.",
+  "tone_profile": "warm village",
+  "beats": [
+   {
+    "start_line_id": "c5_m119_02_001",
+    "end_line_id": "c5_m119_02_024",
+    "mood": "worry and gratitude",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Palman is Prince Ector, openly known here",
+   "McBain says he only wants to save Aria"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m119_02_016",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "old man",
+    "idiom_or_pun": "おこがましい",
+    "subtext": "he will not boast of saving the world",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m119_03",
+  "summary": "Reunited families in Gezalg and Kulda give thanks, worry about Pukasas and plan rebuilding.",
+  "tone_profile": "relief with unease",
+  "beats": [
+   {
+    "start_line_id": "c5_m119_03_001",
+    "end_line_id": "c5_m119_03_020",
+    "mood": "gratitude and plans",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Soldiers have vanished because of something big in the capital"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m119_03_011",
+    "resolved_subject": "Mena's father",
+    "addressee": "Forte",
+    "register_level": "plain",
+    "idiom_or_pun": "へんなクセ",
+    "subtext": "joke: he misses the guards' tension",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m124_01",
+  "summary": "Palman rushes to save Aria and the party follows; Forte changes back into or out of uniform.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "c5_m124_01_001",
+    "end_line_id": "c5_m124_01_008",
+    "mood": "resolve",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Stop the lake experiment"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_m125_01",
+  "summary": "After the climax the gate guard explains the blockade against Brodain; Forte and McBain plan to leave; recruit errand reminders.",
+  "tone_profile": "aftermath and errands",
+  "beats": [
+   {
+    "start_line_id": "c5_m125_01_001",
+    "end_line_id": "c5_m125_01_019",
+    "mood": "lecturing, then plans",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Numeros blockades trade with Brodain",
+   "The Dark Sun has gone toward Brodain"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_m125_01_006",
+    "resolved_subject": "himself",
+    "addressee": "Forte",
+    "register_level": "guard",
+    "idiom_or_pun": "そうかな",
+    "subtext": "fishing for agreement",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m129_04",
+  "summary": "Entry formalities into Brodain.",
+  "tone_profile": "formal",
+  "beats": [
+   {
+    "start_line_id": "c6_m129_04_001",
+    "end_line_id": "c6_m129_04_005",
+    "mood": "service courtesy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Public order is bad"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m129_02",
+  "summary": "Wooden soldiers attack the border checkpoint; Naresa now leads volunteers and meets Prince Duor; Avin, Myle and the troupe defend.",
+  "tone_profile": "battle and aftermath",
+  "beats": [
+   {
+    "start_line_id": "c6_m129_02_001",
+    "end_line_id": "c6_m129_02_036",
+    "mood": "apology, alarm, rescue",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Numeros has no monarchy or army any more",
+   "Duor is sincere and likable"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m129_02_031",
+    "resolved_subject": "himself",
+    "addressee": "monsters",
+    "register_level": "proud guard",
+    "idiom_or_pun": "守衛魂",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_01",
+  "summary": "The party hurries to the lake; Palman will follow; Aida stays behind without her puppets and says goodbye.",
+  "tone_profile": "parting",
+  "beats": [
+   {
+    "start_line_id": "c6_m257_01_001",
+    "end_line_id": "c6_m257_01_021",
+    "mood": "urgency then farewell",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Aida has no puppets and goes home to Rozet"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m129_03",
+  "summary": "After the fight Brodain soldiers explain that Prince Duor knows about the Dark Sun; Naresa arrives with news of a grounded warship full of wooden men.",
+  "tone_profile": "report",
+  "beats": [
+   {
+    "start_line_id": "c6_m129_03_001",
+    "end_line_id": "c6_m129_03_032",
+    "mood": "thanks and news",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Duor knows of the Dark Sun (nothing suspicious added)",
+   "Naresa feels guilt for his country"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m129_03_003",
+    "resolved_subject": "the two soldiers",
+    "addressee": "soldier",
+    "register_level": "Avin blunt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_02",
+  "summary": "After Numeros falls, soldiers learn the new recruit fooled them; townsfolk rejoice in Ector and curse the lightning; Captain Gazelle grumbles that Palman told him nothing.",
+  "tone_profile": "comic relief in a storm",
+  "beats": [
+   {
+    "start_line_id": "c6_m257_02_001",
+    "end_line_id": "c6_m257_02_020",
+    "mood": "awe, panic, resolve",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Lightning storm is raging",
+   "Lausen is dead"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m257_02_014",
+    "resolved_subject": "Palman",
+    "addressee": "anyone",
+    "register_level": "friend",
+    "idiom_or_pun": "水臭い",
+    "subtext": "hurt at being left out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_03",
+  "summary": "Naresa and Numeros soldiers promise to rebuild and ask the party to go on to Brodain.",
+  "tone_profile": "hopeful aftermath",
+  "beats": [
+   {
+    "start_line_id": "c6_m257_03_001",
+    "end_line_id": "c6_m257_03_023",
+    "mood": "reports and reassurance",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "The navy helps rebuild",
+   "Dark Sun flew to Brodain as if it had a will"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m257_03_016",
+    "resolved_subject": "Palman",
+    "addressee": "party",
+    "register_level": "soldier",
+    "idiom_or_pun": "",
+    "subtext": "nearly says Lord Ector",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_04",
+  "summary": "The failed experiment rains lightning on Numeros; Riche whines and flees; chapter 6 begins; Aria explains the Dark Sun drew in people with strong negative thought.",
+  "tone_profile": "catastrophe, comedy, explanation",
+  "beats": [
+   {
+    "start_line_id": "c6_m257_04_001",
+    "end_line_id": "c6_m257_04_025",
+    "mood": "shock then clear talk",
+    "pacing_hint": "slower at Aria"
+   }
+  ],
+  "invariants": [
+   "Almost no one died, but Necros and Lausen did",
+   "Lightning struck those with ill intent",
+   "Aria fears nothing is her doing; Palman denies it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m257_04_014",
+    "resolved_subject": "one",
+    "addressee": "Riche",
+    "register_level": "merchant",
+    "idiom_or_pun": "命あっての物種",
+    "subtext": "while there's life there's hope",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m129_01",
+  "summary": "Checkpoint soldiers on later visits, signs, and Duor visiting the wounded guards.",
+  "tone_profile": "steady",
+  "beats": [
+   {
+    "start_line_id": "c6_m129_01_001",
+    "end_line_id": "c6_m129_01_022",
+    "mood": "reassurance",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Ector almost slips out as a name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m129_01_011",
+    "resolved_subject": "the soldier",
+    "addressee": "soldier",
+    "register_level": "prince",
+    "idiom_or_pun": "早く治せよ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

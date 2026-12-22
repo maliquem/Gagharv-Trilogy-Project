@@ -1,0 +1,263 @@
+[
+ {
+  "scene_id": "c6_m219_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_06_011, o argumento de somar e subtrair de Leone; o inglês mantém a conta que liga com o 差し引きゼロ da fala anterior.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_07_016, a partida para o Otherworld; o texto é idêntico ao da cena gêmea.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m220_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m220_01_004, o enigma dos interruptores, igual ao fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m132_01_026, o porteiro falando do colega assustado; 相棒 entendido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_11",
+  "approved": true,
+  "summary": "Castelo. Mais arriscada: c6_m133_11_001, quem desmaiou é Aria, e 'she' casa com a resposta de Avin. Ajustes em 010 e 015.",
+  "issues": [
+   {
+    "line_id": "c6_m133_11_010",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: からくり人形 são puppets na Bíblia. Sugestão: That those puppet-soldiers should have grown so clever... Can this, too, be the effect of the \"Dark Sun\" stirring to life?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_11_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: McBain concorda com o chamado de Forte; \"Yes, that's right\" não encaixa. Sugestão: Aye, you're right.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_12",
+  "approved": true,
+  "summary": "Aprovada: repete a fala de Una da cena anterior com o mesmo inglês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_13",
+  "approved": true,
+  "summary": "Calendar Room. Mais arriscada: c6_m133_13_022, a projeção de Michel sobre as distorções, clara e completa. O 'It' de 003 é Aria.",
+  "issues": [
+   {
+    "line_id": "c6_m133_13_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Quem disse foi Aria, não \"It\". Sugestão: She also spoke of a warning hidden in the moon, of those who left, and of those who stayed.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_14",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_14_028, McBain explica por que fica; o motivo está inteiro e ele não diz o que teme.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m013_01",
+  "approved": true,
+  "summary": "Travessia. Mais arriscada: c6_m013_01_022, Forte sobre o que McBain pensa; certo. A réplica de Michel em 028 soava britânica.",
+  "issues": [
+   {
+    "line_id": "c6_m013_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Oh, they have' é britânico. Sugestão: There is. A sea, and mountains too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m013_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m013_02_015, o motor aguentar além do Otherworld; o sentido está certo e o flashback não nomeia ninguém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m223_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m223_02_020, Luca avisando que o grupo já saiu; destinatário não dito, inglês neutro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m223_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m223_04_008, a frase de Stigma, igual à fixada, que passa por alívio de velho servo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m233_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m233_01_016, o trocadilho antigo do olho, na forma fixada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m233_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m233_02_006, a pessoa de Schulf sem gênero, com 'them'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m223_03",
+  "approved": true,
+  "summary": "Partida. Mais arriscada: c6_m223_03_033, a janela de doze segundos, certa. O provérbio de McBain em 018 foi ajustado.",
+  "issues": [
+   {
+    "line_id": "c6_m223_03_018",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 備えあれば憂いなし é estar preparado, não ser avisado. Sugestão: There's no telling what sort of place the Otherworld is, but be ready for anything and you've nothing to fear.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m225_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m225_01_039, a narração de fim de capítulo, no passado e com a imagem da lua do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m267_01",
+  "approved": true,
+  "summary": "Cópia de c6_m013_01. Mais arriscada: c0_m267_01_031, o mundo fechado dentro de um mundo espiritual, diferença bem mantida. Mesmo ajuste em 030.",
+  "issues": [
+   {
+    "line_id": "c0_m267_01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Oh, they have' é britânico. Sugestão: There is. A sea, and mountains too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m268_01",
+  "approved": true,
+  "summary": "Motor de Luca. Mais arriscada: c0_m268_01_020, a surpresa de Forte: como 兄さん virou o nome, a pergunta precisa apontar o parentesco.",
+  "issues": [
+   {
+    "line_id": "c0_m268_01_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Luca disse o nome, então \"Did he just call you...?\" não tem sentido. Sugestão: Are you two... related?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c7_m138_01_021, o avô e o náufrago, pista mantida sem nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_02",
+  "approved": true,
+  "summary": "Velho pescador. Mais arriscada: c7_m138_02_001, o trocadilho 常夜/トコヨ, resolvido com 'making a night of it'. Aplicado o termo Birth Festival.",
+  "issues": [
+   {
+    "line_id": "c7_m138_02_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Termo fixado: 誕生祭 = Birth Festival. Sugestão: Everyone had their heads in the clouds during the Birth Festival. We went off to Esfin to celebrate, and when we got back, one of the boats in the harbor was gone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m138_02_010",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Termo fixado: 誕生祭 = Birth Festival. Sugestão: Two years ago, now... That'd be the year of the next queen's Birth Festival.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m138_02_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Termo fixado: 誕生祭 = Birth Festival. Sugestão: Everyone had their heads in the clouds during the Birth Festival. We went off to Esfin to celebrate, and when we got back, one of the boats in the harbor was gone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m138_02_035",
+    "kind": "address",
+    "detail": "CORRIGIDO: お爺さん a um estranho; \"Grandpa\" é como Forte chama McBain. Sugestão: Thank you so much, sir.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m268_02",
+  "approved": true,
+  "summary": "Aprovada: saudações de loja e a fala recorrente de McBain.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_03",
+  "approved": true,
+  "summary": "Aldeões. Mais arriscada: c7_m138_03_033, a confusão entre Melvir mundo e rainha, com a graça mantida. Dois ajustes.",
+  "issues": [
+   {
+    "line_id": "c7_m138_03_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'El Phildin, me' é britânico. Sugestão: Me, I'm from El Phildin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m138_03_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'this one will make' sugere que ela vai gerar Melvirs. Sugestão: I wonder how many Lady Melvirs that'll make...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m138_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c7_m138_04_014, a vidência permitida, em contraste com a magia de ataque proibida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c7_m138_05_022, a terra sob a órbita da lua; causa e efeito certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c7_m138_06_032, o aldeão sobre o decreto real, que justifica o pedido de desculpa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c7_m138_07_018, a idade da criança que era bebê; a conta está certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_m138_08",
+  "approved": true,
+  "summary": "Conversa com Levas. Mais arriscada: c7_m138_08_024, o original é torto e a leitura literal contradiz 025. Ajustes em 008 e 024.",
+  "issues": [
+   {
+    "line_id": "c7_m138_08_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: うん aceitando uma proibição é \"I won't\". Sugestão: I won't.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c7_m138_08_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Voltar ao estado \"antes de perder a ressonância\" é o estado atual e contradiz 025. Sugestão: Yet that merely puts it back as it was before ever it resonated with the \"Dark Sun.\"",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

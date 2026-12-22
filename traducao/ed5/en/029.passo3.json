@@ -1,0 +1,371 @@
+[
+ {
+  "scene_id": "c5_m125_07",
+  "approved": true,
+  "summary": "Comédia do quartel e golpe do guardião bem contados. Risco em c5_m125_07_017 (馬子にも衣装): o elogio às avessas fica em \"Dress anyone up and he looks the part\".",
+  "issues": [
+   {
+    "line_id": "c5_m125_07_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"what kind of beauty she is\" soa traduzido. Sugestão: Lucky you. I wish I could've seen Aria. Tell me later just how pretty she is!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_08",
+  "approved": true,
+  "summary": "Farsa do lavrador mantida. Risco em c5_m125_08_012: a chantagem de McBain (mandar embora com conversa mole) e a tosse estão no inglês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_03",
+  "approved": true,
+  "summary": "Piada dos víveres fixada. Risco em c5_m125_03_005: \"Vick... choo-alls?\" segue a frase fixada da Bíblia.",
+  "issues": [
+   {
+    "line_id": "c5_m125_03_011",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: I'll be at Resonance Stone Search Headquarters. Bring a meal to me there later.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m185_01",
+  "approved": true,
+  "summary": "Inscrição igual à fixada. Risco em c5_m185_01_012: o sujeito oculto é o grupo, \"we'd look like prize fools\" está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m185_02",
+  "approved": true,
+  "summary": "Aparte leve; a piada do homem em obras fica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_02",
+  "approved": true,
+  "summary": "Ordens e zombaria com vozes certas. Risco em c5_m125_02_018: \"where you really stand\" dá o sentido de 実力の程.",
+  "issues": [
+   {
+    "line_id": "c5_m125_02_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: I'll be at Resonance Stone Search Headquarters. Bring a meal to me there later.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_04",
+  "approved": true,
+  "summary": "Rua com medo e guardas tagarelas. Risco em c5_m125_04_001: a deferência de medo sai em \"Hard at work, I see\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_05",
+  "approved": true,
+  "summary": "Falas curtas e distintas. Risco em c5_m125_05_021: o motivo (pedras escondidas, logo armadilhas) está em \"so naturally\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m256_02",
+  "approved": true,
+  "summary": "Cozinha e cela em ordem. Risco em c5_m256_02_012: a fala de bebê e a piada DebuDebu ficam em \"Can't cawwy\".",
+  "issues": [
+   {
+    "line_id": "c5_m256_02_004",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: When you're done with that, take one each to Captain Naresa at Resonance Stone Search Headquarters and to the experiment facility on the lake.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m256_02_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: So we go to Resonance Stone Search Headquarters.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_09",
+  "approved": true,
+  "summary": "Zenon frio e a piada do pimentão jogada a sério. Risco em c5_m125_09_007: 宝の持ち腐れ vira \"a treasure going to waste\" sem perder o \"captured\".",
+  "issues": [
+   {
+    "line_id": "c5_m125_09_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Kulda é a fábrica/lugar (027), não uma pessoa derrotada. Sugestão: Just the other day, civilians got the better of us at Kulda.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m256_01",
+  "approved": true,
+  "summary": "Cochichos entre parênteses e recados claros. Risco em c5_m256_01_019: うん responde a \"cuidado\", e \"I will\" está certo.",
+  "issues": [
+   {
+    "line_id": "c5_m256_01_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: (Forty. Did you take one to Resonance Stone Search Headquarters?)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m256_01_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: One for Resonance Stone Search Headquarters on the south side. One for the experiment facility across the plank walkway on the lake. Got it?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m256_01_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: One for Resonance Stone Search Headquarters on the south side. One for the experiment facility across the plank walkway on the lake. Got it?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m256_01_033",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Nome fixado: \"Resonance Stone Search Headquarters\". Sugestão: Resonance Stone Search Headquarters is south of the castle. The experiment facility is across the plank walkway on the mud lake.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m126_01",
+  "approved": true,
+  "summary": "Pesquisadores cansados; o quase vazamento fica. Risco em c5_m126_01_021: a frase corta antes de 融合, sem revelar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_10",
+  "approved": true,
+  "summary": "Despedida de Riche e textos danificados. Risco em c5_m125_10_020: \"It ... must ... not ... be taken ... out\" continua decifrável como a proibição.",
+  "issues": [
+   {
+    "line_id": "c5_m125_10_019",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Selbart com as letras que faltam: um ponto por letra. Sugestão: {NEW}The \"Dark Sun\" is a residue of ... used ... when ... was transported ...{N}...rk Sun\" was sealed ... in the land of Se.bar. ...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m125_11",
+  "approved": true,
+  "summary": "Relatórios em estilo escrito, sem contrações. Risco em c5_m125_11_005: sujeito oculto é quem assina, \"We therefore propose\" está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_12",
+  "approved": true,
+  "summary": "Barganha e tensão preservadas. Risco em c5_m125_12_006: o fracasso cairia só nos recrutas, como diz o inglês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_06",
+  "approved": true,
+  "summary": "Fofoca de quartel viva. Risco em c5_m125_06_007: a correção de fala infantil foi recriada com \"sir?\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_13",
+  "approved": true,
+  "summary": "Nota e placas. Risco em c5_m125_13_005: placa com uma linha por destino e a direção repetida, no formato pedido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m256_03",
+  "approved": true,
+  "summary": "Zenon sem contrações, ameaça inteira. Risco em c5_m256_03_011: \"It may well attack you\" mantém a criatura como sujeito.",
+  "issues": [
+   {
+    "line_id": "c5_m256_03_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Uwa-ha-ha\" é romanização. Sugestão: Ha ha ha ha ha ha ha!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m126_02",
+  "approved": true,
+  "summary": "Cerimônia e desastre em ritmo certo. Risco em c5_m126_02_013: \"the other power\" não nomeia Aria.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m127_01",
+  "approved": true,
+  "summary": "Fala arrastada legível e quiz de desenvolvedor mantido. Risco em c5_m127_01_012: \"I caaan't... mooove\" corresponde a うごかな.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m308_01",
+  "approved": true,
+  "summary": "Frases curtas, sem piada sobre o morto. Risco em c5_m308_01_004: \"Running wild\" é o 暴走 do sol, sujeito certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m119_02",
+  "approved": true,
+  "summary": "Calor de aldeia. Risco em c5_m119_02_016: おこがましい como \"presumptuous\" combina com a recusa de se gabar.",
+  "issues": [
+   {
+    "line_id": "c5_m119_02_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês e situação de c5_m189_05_007 (027, aprovado). Sugestão: Hold on there, Forte. The way out isn't over here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m119_02_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês e situação de c5_m189_05_007 (027, aprovado). Sugestão: Hold on there, Forte. The way out isn't over here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m119_03",
+  "approved": true,
+  "summary": "Famílias reunidas, vozes distintas. Risco em c5_m119_03_011: a piada da falta de tensão está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m124_01",
+  "approved": true,
+  "summary": "Falas urgentes e curtas. Risco em c5_m124_01_007: 兵装 é o uniforme, \"soldier gear\" serve.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m125_01",
+  "approved": true,
+  "summary": "Sermão do porteiro e recados. Risco em c5_m125_01_006: falante ambíguo, a frase serve aos dois guardas.",
+  "issues": [
+   {
+    "line_id": "c5_m125_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Think so?\" não responde a \"aren't I?\"; dois guardas com o mesmo rótulo, a frase serve aos dois. Sugestão: I wonder about that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m125_01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Pukasas, too\" é calque de も. Sugestão: With Palman staying behind, Pukasas ought to be all right for now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m125_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I'm in the archive as it is\" soa traduzido. Sugestão: ...Hang on. Since I'm here in the archive anyway, I'll look into things a bit more before I go.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m129_04",
+  "approved": true,
+  "summary": "Formalidade de entrada em ordem. Risco em c6_m129_04_002: igual à fórmula aprovada do passaporte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m129_02",
+  "approved": true,
+  "summary": "Batalha no posto com vozes certas. Risco em c6_m129_02_011: \"Numeros no longer has either a monarchy or a military\" é o sentido exato.",
+  "issues": [
+   {
+    "line_id": "c6_m129_02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"lost their controls\" não é inglês. Sugestão: It seems wooden soldiers that are out of control are roaming the highway. Please be on your guard.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_01",
+  "approved": true,
+  "summary": "Despedida suave. Risco em c6_m257_01_018: a pergunta de Aida com esperança fica em \"won't we?\".",
+  "issues": [
+   {
+    "line_id": "c6_m257_01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Pukasas, too\" é calque de も. Sugestão: With Palman staying behind, Pukasas ought to be all right for now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"as soon as there's a prospect of repairing it\" soa traduzido. Sugestão: I'll survey the damage around here, and as soon as the repairs are in hand, I'll follow right after you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m129_03",
+  "approved": true,
+  "summary": "Relatório dos soldados sem frieza acrescentada sobre Duor. Risco em c6_m129_03_010: \"wooden men\" e a hipótese do príncipe preservadas.",
+  "issues": [
+   {
+    "line_id": "c6_m129_03_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase dura. Sugestão: This is one of the places that hasn't been hit yet.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_02",
+  "approved": true,
+  "summary": "Alívio cômico na tempestade. Risco em c6_m257_02_014: 水臭い virou mágoa de ficar de fora.",
+  "issues": [
+   {
+    "line_id": "c6_m257_02_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"it's you, sirs\" não é inglês; a graça é trocar o tratamento rude pelo polido. Sugestão: Ah, it's you brats... I mean, it's you fine people.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_02_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Awawawa\" é romanização. Sugestão: Yi-yi-yikes...!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_02_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Repetição calcada e \"あの、エクトル様\" (o tal) perdido. Sugestão: Everyone keeps calling him Palman, but they say he's really the Lord Ector?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_02_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: くわばら é esconjuro (contra raio/castigo), não \"bater na madeira\". Sugestão: Heaven spare me, heaven spare me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_03",
+  "approved": true,
+  "summary": "Promessas de reconstrução claras. Risco em c6_m257_03_016: o quase \"Lord Ector\" está no corte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m257_04",
+  "approved": true,
+  "summary": "Catástrofe e explicação de Aria limpas. Risco em c6_m257_04_014: o provérbio truncado continua truncado.",
+  "issues": [
+   {
+    "line_id": "c6_m257_04_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"It can't be anything of the sort\" soa traduzido. Sugestão: Nonsense! It's nothing of the kind!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m129_01",
+  "approved": true,
+  "summary": "Posto depois da crise. Risco em c6_m129_01_006: o nome quase escapado, \"Lord Ect--\", fica.",
+  "issues": []
+ }
+]

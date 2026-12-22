@@ -1,0 +1,574 @@
+[
+ {
+  "scene_id": "c6_m133_04",
+  "summary": "Castle soldiers report the Witches' Isle roar, urge care underground and ask McBain to stay as military instructor; he declines. Later variants are ambient soldier chatter.",
+  "tone_profile": "friendly, worried soldiers",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_04_001",
+    "end_line_id": "c6_m133_04_024",
+    "mood": "small talk",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "McBain prefers life as a traveling musician",
+   "Do not name the long-haired woman (Aria)"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_05",
+  "summary": "Gatekeepers ask after Duor and the Dark Sun; McBain says the prince is still below.",
+  "tone_profile": "loyal, anxious",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_05_001",
+    "end_line_id": "c6_m133_05_037",
+    "mood": "reassurance",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "McBain hides that Duor is missing",
+   "Brodain people descend from the People of the Deep"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_06",
+  "summary": "Gatekeepers and officials: Duor, petitions piling up, the secret of the Violarium.",
+  "tone_profile": "polite bureaucratic, fretful",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_06_001",
+    "end_line_id": "c6_m133_06_033",
+    "mood": "ambient",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Officials keep the Violarium secret from the public",
+   "Duor reads every petition himself"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_07",
+  "summary": "Petitioners queue and a maid cleans, all leaning on Duor.",
+  "tone_profile": "folksy, comic",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_07_001",
+    "end_line_id": "c6_m133_07_025",
+    "mood": "ambient comedy",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The man in the bandanna is not named",
+   "Maid nurses Aria"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_08",
+  "summary": "Librarian gives McBain a book or item, suggests he write his adventures.",
+  "tone_profile": "polite, gentle",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_08_001",
+    "end_line_id": "c6_m133_08_034",
+    "mood": "ambient",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "Swindler Froude is a book series; one stray volume"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_09",
+  "summary": "Stigma, perfectly courteous, asks after Duor and Aria and fetches the key.",
+  "tone_profile": "formal, smooth",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_09_001",
+    "end_line_id": "c6_m133_09_016",
+    "mood": "concern",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "No hint of Stigma's treachery",
+   "Sealed chamber with a second door only royalty may open"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_09_009",
+    "resolved_subject": "Stigma",
+    "addressee": "Forte/McBain",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "concern that sounds sincere",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_10",
+  "summary": "Library books: Lect prison island, Calendar Room, Grabadol fire, Leone's Melody of the Deep, the vanished People of the Deep, chords and obbligatos.",
+  "tone_profile": "storybook narration",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_10_001",
+    "end_line_id": "c6_m133_10_036",
+    "mood": "lore",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Luzark II exiled Leone and many innocents",
+   "Duor publishes his father's wrongs",
+   "24 themes use fixed names",
+   "Stele verse is fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m223_01",
+  "summary": "A giddy recruit saw Planetos II vanish into Lect and waits for the next phenomenon; Michel arrives and meets Duor.",
+  "tone_profile": "comic then courteous",
+  "beats": [
+   {
+    "start_line_id": "c6_m223_01_001",
+    "end_line_id": "c6_m223_01_029",
+    "mood": "arrival",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Michel is a stranger to Duor",
+   "Vessel is in this castle"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m270_01",
+  "summary": "Michel explains the People of the Deep splitting into Skill, Vessel and Burden, and the Violarium as a huge tuning fork.",
+  "tone_profile": "clear lecture",
+  "beats": [
+   {
+    "start_line_id": "c6_m270_01_001",
+    "end_line_id": "c6_m270_01_040",
+    "mood": "explanation",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "Skill=Schulf, Vessel=Brodain, Burden unknown"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m270_01_032",
+    "resolved_subject": "Avin",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "業 = karma, rendered Burden",
+    "subtext": "explains the word",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m270_02",
+  "summary": "Phantom Melody raises the Vessel; three stones missing; Duor hands over the Time stone his father forced Leone to carve.",
+  "tone_profile": "grave, then quiet shame",
+  "beats": [
+   {
+    "start_line_id": "c6_m270_02_001",
+    "end_line_id": "c6_m270_02_019",
+    "mood": "revelation",
+    "pacing_hint": "slow at the end"
+   }
+  ],
+  "invariants": [
+   "Luzark II imprisoned Leone to get the melody",
+   "DebuDebu is a debug storage joke"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m270_03",
+  "summary": "Duor faces more of his father's sins; Michel explains harmful frequency, the Dark Sun and the Wave of Raual.",
+  "tone_profile": "grave exposition",
+  "beats": [
+   {
+    "start_line_id": "c6_m270_03_001",
+    "end_line_id": "c6_m270_03_040",
+    "mood": "stakes",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Dark Sun is part of the same harmful frequency as the Demon King",
+   "Michel's country names it Wave of Raual"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m270_04",
+  "summary": "About seven days left; list of 24 stones; only Lect shows on the map; Michel and Thomas join while Avin and Myle stay.",
+  "tone_profile": "urgent with comic relief",
+  "beats": [
+   {
+    "start_line_id": "c6_m270_04_001",
+    "end_line_id": "c6_m270_04_038",
+    "mood": "planning",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Thomas mocks Michel's calm phrase",
+   "Myle plays dumb"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m270_04_009",
+    "resolved_subject": "Thomas",
+    "addressee": "Michel",
+    "register_level": "casual",
+    "idiom_or_pun": "mocks 妥当ですね",
+    "subtext": "gallows humor",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c6_m270_04_036",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "なんだ = oh, is that all",
+    "subtext": "deadpan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m238_01",
+  "summary": "In the Calendar Room Aria, in trance, speaks an oracle and says Leone holds a moon resonance stone.",
+  "tone_profile": "solemn verse then puzzled",
+  "beats": [
+   {
+    "start_line_id": "c6_m238_01_001",
+    "end_line_id": "c6_m238_01_037",
+    "mood": "oracle",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Oracle verse fixed",
+   "No moon stone is known to exist"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_01",
+  "summary": "Castle: Stigma waits, Aria rests, real Slade works on petitions, party heads underground.",
+  "tone_profile": "quiet, warm",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_01_001",
+    "end_line_id": "c6_m133_01_022",
+    "mood": "ambient",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Real Slade speaks fast and warm, no dialect spelling"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m133_01_018",
+    "resolved_subject": "Slade",
+    "addressee": "Duor",
+    "register_level": "dialect",
+    "idiom_or_pun": "Kansai",
+    "subtext": "stretched, fond",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m260_01",
+  "summary": "Sailors on Lect tease Thomas about ghosts; Luca studies odd currents.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c6_m260_01_001",
+    "end_line_id": "c6_m260_01_024",
+    "mood": "gag",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Thomas fears only ghosts",
+   "Odd terrain is a clue"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m133_02",
+  "summary": "Soldiers in several phases about Aria, the Calendar Room, the Dark Sun.",
+  "tone_profile": "plain soldier talk",
+  "beats": [
+   {
+    "start_line_id": "c6_m133_02_001",
+    "end_line_id": "c6_m133_02_036",
+    "mood": "ambient",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Hope is slim but real"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m260_02",
+  "summary": "Item seller calls out; McBain suggests a rest.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c6_m260_02_001",
+    "end_line_id": "c6_m260_02_002",
+    "mood": "shop",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "none"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m135_01",
+  "summary": "Sailors greet Thomas; the abandoned prison island is eerie.",
+  "tone_profile": "sailor banter",
+  "beats": [
+   {
+    "start_line_id": "c6_m135_01_001",
+    "end_line_id": "c6_m135_01_015",
+    "mood": "ambient",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Items aboard cost money"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m135_02",
+  "summary": "Landing at the cliff; Duor warns of old wooden soldiers, Michel forbids attack resonance magic near the Dark Sun and senses something odd.",
+  "tone_profile": "alert, informative",
+  "beats": [
+   {
+    "start_line_id": "c6_m135_02_001",
+    "end_line_id": "c6_m135_02_034",
+    "mood": "approach",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "No attack resonance magic near the Dark Sun",
+   "Brodain had wooden soldiers in the grandfather's day"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m135_02_016",
+    "resolved_subject": "the resonance stone pull",
+    "addressee": "Duor",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "マクベインさんたち = the troupe carries 22",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m137_01",
+  "summary": "Endless wooden soldiers in a cave; party finds Duor fighting alone and he charges on.",
+  "tone_profile": "battle banter",
+  "beats": [
+   {
+    "start_line_id": "c6_m137_01_001",
+    "end_line_id": "c6_m137_01_038",
+    "mood": "action",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "A wooden soldier deeper in builds the others"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m137_01_036",
+    "resolved_subject": "wooden soldier",
+    "addressee": "all",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "one wooden soldier builds the others",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m137_02",
+  "summary": "Duor destroys the maker with the party, confesses his people inherited nothing, and joins.",
+  "tone_profile": "reckless then humble",
+  "beats": [
+   {
+    "start_line_id": "c6_m137_02_001",
+    "end_line_id": "c6_m137_02_031",
+    "mood": "resolve",
+    "pacing_hint": "settles"
+   }
+  ],
+  "invariants": [
+   "Duor is sincerely likable",
+   "Brodain descends from the People of the Deep"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c6_m137_02_019",
+    "resolved_subject": "Duor",
+    "addressee": "self",
+    "register_level": "lofty",
+    "idiom_or_pun": "我が身が呪わしい",
+    "subtext": "self-reproach",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m235_01",
+  "summary": "Duor risks himself to work an air-pressure device, is cut off and sends the others on.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c0_m235_01_001",
+    "end_line_id": "c0_m235_01_024",
+    "mood": "sacrifice",
+    "pacing_hint": "short lines"
+   }
+  ],
+  "invariants": [
+   "Whether Duor survives is not said"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m219_01",
+  "summary": "Prisoner register: all dead but Leone, life sentence, no interference, meals by gull.",
+  "tone_profile": "dry record then puzzled",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_01_001",
+    "end_line_id": "c6_m219_01_023",
+    "mood": "clue",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Gull line fixed and taken at face value"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m235_02",
+  "summary": "Debug joke character shoos intruders.",
+  "tone_profile": "mock grand",
+  "beats": [
+   {
+    "start_line_id": "c0_m235_02_001",
+    "end_line_id": "c0_m235_02_001",
+    "mood": "joke",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "none"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m219_02",
+  "summary": "Prisoners' diaries: comic beatings, a goddess carving, Leone's violin, hidden wedges.",
+  "tone_profile": "comic over sad",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_02_001",
+    "end_line_id": "c6_m219_02_013",
+    "mood": "clue",
+    "pacing_hint": "storytelling"
+   }
+  ],
+  "invariants": [
+   "Wedges hidden with the goddess",
+   "Deaths are not joked about"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m219_03",
+  "summary": "The party deduces the cell is atop the cliff and finds a pouch of wedges.",
+  "tone_profile": "puzzle solving",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_03_001",
+    "end_line_id": "c6_m219_03_026",
+    "mood": "find",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Wedges are needed to climb"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m219_04",
+  "summary": "Desolate ruins and wedge scars on the cliff; Michel senses unstable space.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_04_001",
+    "end_line_id": "c6_m219_04_024",
+    "mood": "exploration",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Michel's thoughts: unstable space"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c6_m219_05",
+  "summary": "They climb to Leone's cell; McBain greets Leone; the desk is covered in writing.",
+  "tone_profile": "reverent",
+  "beats": [
+   {
+    "start_line_id": "c6_m219_05_001",
+    "end_line_id": "c6_m219_05_017",
+    "mood": "arrival",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "McBain has followed Leone's message a long way"
+  ],
+  "cjk_notes": []
+ }
+]

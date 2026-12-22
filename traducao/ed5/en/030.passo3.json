@@ -1,0 +1,333 @@
+[
+ {
+  "scene_id": "c6_m257_05",
+  "approved": true,
+  "summary": "Apresentação de Avin e Myle sem vazar nomes antes de 012. Risco em c6_m257_05_015: 一応はじめまして vira o primeiro encontro \"de verdade\", sentido certo.",
+  "issues": [
+   {
+    "line_id": "c6_m257_05_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"lent a little hand\" não é inglês; 021 cita \"a little\". Sugestão: All we did was help out a little.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_05_026",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"owns up\" é confessar; McBain só aceita o elogio. Sugestão: See? He just goes right ahead and agrees.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_06",
+  "approved": true,
+  "summary": "Revelação de Naresa com reverência e sem antecipar nada. Risco em c6_m257_06_013: o trocadilho da lama segue \"road of mire\".",
+  "issues": [
+   {
+    "line_id": "c6_m257_06_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: A pedra estava com Naresa, no mesmo ponto da pedra Mire, e por isso passou despercebida. Sugestão: I see now... It was right on Captain Naresa, in the same spot as the Mire Resonance Stone, so we never noticed it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m257_06_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: É entregar a quem mostrar a forma do amor, não a quem já a mostrou ao pai. Sugestão: Your late father, too, entrusted it to this humble servant, bidding me give it to whoever showed the shape of love.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_07",
+  "approved": true,
+  "summary": "Recusa de Palman clara. Risco em c6_m257_07_004: \"no man named Ector anywhere anymore\" diz o sentido exato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m257_08",
+  "approved": true,
+  "summary": "Plano explicado com vozes distintas. Risco em c6_m257_08_019: 技 é \"Skill\" do glossário e a explicação fica inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m257_09",
+  "approved": true,
+  "summary": "Despedida e romance contido. Risco em c6_m257_09_031: \"probably someone I can't do without\" não declara mais que o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_08",
+  "approved": true,
+  "summary": "Slade caloroso sem sotaque escrito. Risco em c6_m132_08_029: 水臭い virou \"don't go standing on ceremony\".",
+  "issues": [
+   {
+    "line_id": "c6_m132_08_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"With your house\" soa traduzido. Sugestão: I can rest easy with her at your house. I'm sorry to ask, but would you do that for us?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_08_037",
+    "kind": "voice",
+    "detail": "CORRIGIDO: そうだな aqui é concordar com o plano, não \"Let's see\". Sugestão: Good idea.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m257_10",
+  "approved": true,
+  "summary": "Latidos e guincho fixos. Risco em c6_m257_10_008: McBain fala com os bichos, \"them\" é a tripulação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_09",
+  "approved": true,
+  "summary": "Resgate das crianças. Risco em c6_m132_09_005: シャレた irônico vira \"Pretty slick\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m258_01",
+  "approved": true,
+  "summary": "Fofoca do cozinheiro. Risco em c6_m258_01_002: \"of all things\" mantém o espanto com o nome trocado.",
+  "issues": [
+   {
+    "line_id": "c6_m258_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Did I talk big to him\" é calque de 偉そうなこと. Sugestão: I didn't go talking down to him, did I...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_10",
+  "approved": true,
+  "summary": "Stigma servil sem pista do segredo. Risco em c6_m132_10_012: おくゆかしい vira \"modest\", sem ironia sobre Duor.",
+  "issues": [
+   {
+    "line_id": "c6_m132_10_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"In the north sea\" soa traduzido. Sugestão: Out on the northern sea... a white ship!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_02",
+  "approved": true,
+  "summary": "Soldados e Acil em ordem. Risco em c6_m132_02_018: rótulo de lista usa a forma curta \"Azure Sword\" do glossário.",
+  "issues": [
+   {
+    "line_id": "c6_m132_02_002",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O soldado diz 大使 (Ambassador nos aprovados), não 外交官. Sugestão: We've had orders from Ambassador Slade not to tell the townspeople that the Violarium has surfaced, to avoid a panic.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_03",
+  "approved": true,
+  "summary": "Moradores e Mirya com língua presa leve. Risco em c6_m132_03_010: \"wooting\" é a única troca, legível.",
+  "issues": [
+   {
+    "line_id": "c6_m132_03_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: I dunno, but we're wooting for you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: I dunno, but we're wooting for you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: I dunno, but we're wooting for you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: Gwampa, you're the best!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: We're wooting for you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: You look a widdle lonely.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: Thank you, misters. You're stwong, just like Pwince Duor.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_03_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Língua presa pesada demais; fica uma ou duas palavras trocadas. Sugestão: We're playing Pwince Duor. I'm the pwincess and the wooden men caught me, and Sonny's Pwince Duor and comes to save me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_04",
+  "approved": true,
+  "summary": "Crianças e o velho Eins. Risco em c6_m132_04_033: o sujeito de そう歳も変わらん é McBain, \"not so much younger than me\".",
+  "issues": [
+   {
+    "line_id": "c6_m132_04_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"The window\" sozinho se lê como janela; é o guichê de petições. Sugestão: The petition window at the castle is always open.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_05",
+  "approved": true,
+  "summary": "História de Lect Island clara. Risco em c6_m132_05_020: nome e fenômeno conforme o glossário.",
+  "issues": [
+   {
+    "line_id": "c6_m132_05_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the window at the castle\" se lê como janela. Sugestão: If you folks have any requests, go and try the petition window at the castle. He listens to common folk, too, you know.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_06",
+  "approved": true,
+  "summary": "Slade e a esposa com vozes próprias. Risco em c6_m132_06_011: 油を売る vira \"idling away\", sem perder a suposição.",
+  "issues": [
+   {
+    "line_id": "c6_m132_06_004",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"got to\" é britânico; americano \"gotten to\". Sugestão: Why, where's Aria gotten to? Don't tell me she's feeling sick again?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_07",
+  "approved": true,
+  "summary": "Mal-estar na cidade e o Vaso. Risco em c6_m132_07_017: \"royal family ... descendants\" é o que McBain deduz, nada além.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_11",
+  "approved": true,
+  "summary": "Bar e criação de Duor. Risco em c6_m132_11_031: o leve excesso de apoio no regente fica sem pista extra.",
+  "issues": [
+   {
+    "line_id": "c6_m132_11_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"dead as a doornail\" diz-se de morto, não de loja vazia. Sugestão: Ahh, it's deader than dead in here, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_12",
+  "approved": true,
+  "summary": "Ruby polida e Kayla jovem. Risco em c6_m132_12_009: a ressalva de que anoiteceria de qualquer jeito está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_13",
+  "approved": true,
+  "summary": "Vozes separadas. Risco em c6_m132_13_015: o bordão de Lasker sobre o amanhã mantém o tom solene.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m132_14",
+  "approved": true,
+  "summary": "Juan tagarela e o menino Roca. Risco em c6_m132_14_005: 年甲斐も無く fica em \"at my age\".",
+  "issues": [
+   {
+    "line_id": "c6_m132_14_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"futons\" destoa do mundo do jogo. Sugestão: I can't even air out the bedding properly while it stays dark like this. I wish something could be done soon.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m132_14_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"crazy good\" é gíria de hoje. Sugestão: You know, the other day I went to see my uncle in Cavallo, and the bread there was really, really good.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m132_15",
+  "approved": true,
+  "summary": "Dorner bebendo, fala direta. Risco em c6_m132_15_004: \"human, same as the rest of us\" é o argumento certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m270_05",
+  "approved": true,
+  "summary": "Stigma sem contrações e sem pista. Risco em c6_m270_05_028: はい responde a negativa, \"No\" está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m270_06",
+  "approved": true,
+  "summary": "Deleite de Stigma lido como cortesia. Risco em c6_m270_06_005: o sujeito oculto é Aria.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m271_01",
+  "approved": true,
+  "summary": "Os três versos idênticos aos fixados. Risco em c6_m271_01_022: a condição da barreira está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_03",
+  "approved": true,
+  "summary": "Soldados variados. Risco em c6_m133_03_014: a ligação submarina até Lect Island está completa.",
+  "issues": [
+   {
+    "line_id": "c6_m133_03_017",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Salute to\" não é voz de comando; alinhar com c6_m133_02 (031). Sugestão: Salute His Highness Prince Duor.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_03_028",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Salute to\" não é voz de comando; alinhar com c6_m133_02 (031). Sugestão: Salute His Highness Prince Duor.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_03_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase dura. Sugestão: Wasn't it about enlisting that Lord Stigma wanted to talk to you? We'd feel a lot stronger with you as soldiers.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_03_023",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Stigma the regent\" soa traduzido. Sugestão: Regent Stigma doesn't come over here. His office is in the east wing of the castle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_03_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"we'll just take the thought\" não é inglês. Sugestão: Thanks, but the thought's enough.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,274 @@
+[
+ {
+  "scene_id": "c6_m133_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_04_013, a recusa de McBain; o inglês mantém o motivo (a vida de músico itinerante) e o pedido de que desistam.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_05_014-016, McBain escondendo o sumiço de Duor; 'still down below, working out the mechanisms' repete só a versão dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_06_027, 'This is no time to be taking in petitions' dá o sentido de 受付どころじゃない.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_07_012, a velha que perde o interesse na própria petição; a piada de alívio repetido continua.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_08",
+  "approved": true,
+  "summary": "Mensagem de item sem sujeito no japonês (c6_m133_08_003 e 010): não afirmar quem recebe, como no lote 030. Mais arriscada depois disso: c6_m133_08_031, o volume solto da série, dito certo.",
+  "issues": [
+   {
+    "line_id": "c6_m133_08_003",
+    "kind": "addition",
+    "detail": "CORRIGIDO: O japonês não diz quem recebe. Sugestão: {C13}Received {ITEM}.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_08_010",
+    "kind": "addition",
+    "detail": "CORRIGIDO: O japonês não diz quem recebe. Sugestão: {C13}Received {ITEM}.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_09",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_09_011, as duas salas seladas e a porta atrás da porta; a cortesia de Stigma não deixa pista da traição.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_10",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m133_10_032, o verso da estela, igual ao texto fixado; os trechos de Leone repetem o inglês aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m223_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m223_01_011, a troca entre 'this world' e 'the next one', que guarda a lenda das bruxas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m270_01",
+  "approved": true,
+  "summary": "Explicação clara. Mais arriscada: c6_m270_01_029, a separação dos três papéis; o inglês mantém que cada grupo ficou com sua parte. Um decalque em 017.",
+  "issues": [
+   {
+    "line_id": "c6_m270_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'it is Aria's very existence' é decalque. Sugestão: \"Skill\" is the resonance magic of Schulf. In other words, it is Aria herself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m270_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m270_02_015, mensagem de depuração com DebuDebu, mantida como está no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m270_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m270_03_028, a extração da frequência nociva para completar o Violarium; a causa e o efeito estão certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m270_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m270_04_036, o なんだ seco de Myle, com a fala fixada e a réplica de Avin casando com ela.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m238_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m238_01_026, Avin só conhece a palavra moderna; o inglês mostra isso na explicação simples. Oráculo igual ao fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m133_01",
+  "approved": true,
+  "summary": "Slade verdadeiro, com o tom caloroso do Envoy Slade. Mais arriscada: c6_m133_01_018, o alongamento afetuoso, sem sotaque. Ajustes em 009 e 012/014.",
+  "issues": [
+   {
+    "line_id": "c6_m133_01_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 間に合います é chegar a tempo, não que sobra tempo. Sugestão: They will make it in time.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_01_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Slade verdadeiro é falante e caloroso; \"Oh my\" não é a voz. Sugestão: Ahh, not a blessed thing to do, not one blessed thing...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_01_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesma fala de 012. Sugestão: Ahh, not a blessed thing to do, not one blessed thing...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m260_01",
+  "approved": true,
+  "summary": "Gag do fantasma. Mais arriscada: c6_m260_01_011, a gagueira de Thomas, que precisava soar como adulto enrolando a língua.",
+  "issues": [
+   {
+    "line_id": "c6_m260_01_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'sca-scareded' é fala de criança pequena. Sugestão: C-Course I ain't s-s-scareda nothin'!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m133_02",
+  "approved": true,
+  "summary": "Conversa de soldados. Mais arriscada: c6_m133_02_008, McBain sobre o treino de Aria. Corrigidos dois decalques.",
+  "issues": [
+   {
+    "line_id": "c6_m133_02_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの子 vira 'That girl'. Sugestão: She's had special training, you know. It may be she senses a power the rest of us can't.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m133_02_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That person' é decalque proibido. Sugestão: Um... that long-haired lady, is she all right? She was swaying on her feet.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m260_02",
+  "approved": true,
+  "summary": "Aprovada: o grito do vendedor e o descanso, igual à fala recorrente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m135_01",
+  "approved": true,
+  "summary": "Marinheiros. Mais arriscada: c6_m135_01_011, o preço cobrado no porão, com a graça mantida. Um britanismo em 010.",
+  "issues": [
+   {
+    "line_id": "c6_m135_01_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'the lot' é britanismo. Sugestão: If you're worried about your gear, head down to the hold. We've got weapons, supplies, you name it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m135_02",
+  "approved": true,
+  "summary": "Chegada ao penhasco. Mais arriscada: c6_m135_02_020, o aviso de Michel sobre atacar com magia, certo. Fala deslocada em 030/031 e o うん de 024.",
+  "issues": [
+   {
+    "line_id": "c6_m135_02_016",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'McBain's head' seguido de 'They're carrying' não concorda. Sugestão: If that were so, it would stop right over McBain and his friends. They're carrying twenty-two of them, after all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m135_02_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: A lembrança do caminho foi empurrada para a fala 031. Sugestão: There should be a cave opening somewhere in the cliff face. I seem to recall passing from it through a limestone cave and coming out on the cliff above.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m135_02_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 行ってみよう é só o convite. Sugestão: Let us go and see.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m135_02_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: うん aceitando uma proibição é \"I won't\". Sugestão: I won't.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_m137_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m137_01_036, o soldado de madeira que fabrica os outros; sentido claro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m137_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m137_02_019, a autocensura de Duor, dita no registro alto sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m235_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c0_m235_01_016, o 'não se preocupem' de Duor, que não diz se ele sobrevive.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_01",
+  "approved": true,
+  "summary": "Registro de presos. Mais arriscada: c6_m219_01_018, a linha das gaivotas, igual à fixada. A pena perpétua estava solta demais.",
+  "issues": [
+   {
+    "line_id": "c6_m219_01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Life...' solto não se entende como pena. Sugestão: {N}Special Cell: Prisoner Leone... Life sentence...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_m219_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Life...' solto não se entende como pena. Sugestão: Special Cell, Prisoner Leone... Life sentence...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m235_02",
+  "approved": true,
+  "summary": "Aprovada: piada de depuração em tom pomposo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_02_002, a repetição cômica dos dias de pancada, que mantém o ritmo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_03_004, o plano do preso de confiar as cunhas à deusa, que é a pista.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_04_006, o pensamento de Michel sobre o espaço instável, entre parênteses.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_m219_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: c6_m219_05_010, McBain falando com Leone, contido e sem enfeite.",
+  "issues": []
+ }
+]
