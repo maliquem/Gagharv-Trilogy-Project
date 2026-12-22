@@ -1,0 +1,453 @@
+[
+ {
+  "scene_id": "c1_m042_09",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco c1_m042_09_005: 下っ端 e o capanga e a nota do dev esta inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m152_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco c2_m152_01_006: mantem a ordem dos fatos do rotulo de depuracao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m152_02",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco c2_m152_02_005: 任せた = deixar Gezalg a cargo de Kishka.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m152_03",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco c2_m152_03_017: ふぉーりんラブ fica como nota literal de dev.",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m161_07",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco c9_m161_07_003: 弾かれ e ser repelido pelo golpe.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_itens_00_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 2 correcoes. Linha de maior risco s_itens_00_01_026: a piada do veneno proibido ao artista continua.",
+  "issues": [
+   {
+    "line_id": "s_itens_00_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"swung down ... than sliced\" nao para em pe. Sugestão: {C14}Warrior's Sword{N}{C15}A two-edged long sword with a long hilt and guard. Made to crash down with its own weight rather than slice.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_00_01_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"diamond-shaped section\" nao diz que e o corte da lamina. Sugestão: {C14}Knight's Sword{N}{C15}A long sword, diamond-shaped in cross section. A master can pierce steel armor with it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_01_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 1 correcoes. Linha de maior risco s_itens_01_01_007: mesma piada do veneno, mesmo molde.",
+  "issues": [
+   {
+    "line_id": "s_itens_01_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Calque de 地をはうように. Sugestão: {C14}Eagle Dagger{N}{C15}A dagger with wind-cutting blades. It closes on the foe, skimming the ground.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_02_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 1 correcoes. Linha de maior risco s_itens_02_01_037: o nome curto e o do rotulo e a troca pelo livro esta certa.",
+  "issues": [
+   {
+    "line_id": "s_itens_02_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Hurts to tears\" nao e ingles. Sugestão: {C14}Thorn Hammer{N}{C15}A hammer covered in spikes. Getting hit hurts enough to make you cry, so take care.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_03_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 2 correcoes. Linha de maior risco s_itens_03_01_036: frase inocente sobre a saia, sem insinuacao.",
+  "issues": [
+   {
+    "line_id": "s_itens_03_01_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"hooked cross\" em ingles e a suastica nazista. Sugestão: {C14}High Gayla{N}{C15}A boomerang with four hooked arms. It wounds no matter what angle it hits.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_03_01_036",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Insinuacao sobre roupa de personagem menor; descricao inocente por regra da dona. Sugestão: {C14}Miniskirt{N}{C15}A very short skirt. Not much use for climbing rocks!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_04_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 16 correcoes. Linha de maior risco s_itens_04_01_034: Leone confiou a pedra a McBain menino, sujeito certo.",
+  "issues": [
+   {
+    "line_id": "s_itens_04_01_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Dizia que o escudo E uma espada. Sugestão: {C14}Fencer's Shield{N}{C15}Shaped like a sword bristling with countless blades. Designed to snap or snag an enemy's sword.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_021",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Descricao corrida usa o nome inteiro do lugar, nao o rotulo. Sugestão: {C14}Ablution Resonance Stone{N}{C15}Hidden in the Old Underground Canal at Clanca. Playing its carved phrase cures status ailments.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_022",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Mind's Eye Resonance Stone{N}{C15}Hidden in a cave between Trim and Viento. Playing its carved phrase reveals monsters that have turned invisible.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_023",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Water Resonance Stone{N}{C15}Hidden in the Water Harp Cave. Playing its carved phrase casts water attack magic.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_027",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Endurance Resonance Stone{N}{C15}Entrusted by Viscount Egul of Dogana. Playing its carved phrase raises allies' defense.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_028",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Skill Resonance Stone{N}{C15}Entrusted by Edgar of Embolin. Playing its carved phrase raises allies' evasion.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_029",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Binding Resonance Stone{N}{C15}Hidden on Rytom Island. Playing its carved phrase holds enemies fast.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_030",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Mark Resonance Stone{N}{C15}Hidden in a lakeside cave. Playing its carved phrase makes critical hits come more easily.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_031",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Light Resonance Stone{N}{C15}Hidden in the Thunder Shrine. Playing its carved phrase casts light attack magic.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_032",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}March Resonance Stone{N}{C15}Hidden in a cave between Marcia and Schulf. Playing its carved phrase raises allies' movement.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_033",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Power Resonance Stone{N}{C15}Entrusted by Oratorio of Schulf. Playing its carved phrase raises allies' attack.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_034",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Fato de 幼少のマクベイン e a frase gravada. Sugestão: {C14}Darkness Resonance Stone{N}{C15}Leone entrusted it to McBain when he was a boy. Playing its carved phrase casts darkness attack magic.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_035",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Wind Resonance Stone{N}{C15}Breger and his men carried it off from the Wind Cave. Playing its carved phrase casts wind attack magic.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_036",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Spirit Resonance Stone{N}{C15}Hidden in the Lakebed Cave. Playing its carved phrase calls spirits of earth, water, fire, wind, light and dark.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_038",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Doubt Resonance Stone{N}{C15}Breger and his men fitted it to the wooden men. Playing its carved phrase throws enemies into confusion.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_04_01_039",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Mire Resonance Stone{N}{C15}Hidden in the Mire Cave. Playing its carved phrase lowers enemies' movement.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_05_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 7 correcoes. Linha de maior risco s_itens_05_01_016: o avo de Dorso recebeu a partitura por hospedar Leone.",
+  "issues": [
+   {
+    "line_id": "s_itens_05_01_001",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Mesmo japones em toda a colecao: \"tocar a frase gravada\" tinha caido e o molde variava. Sugestão: {C14}Love Resonance Stone{N}{C15}Entrusted by Captain Naresa. Playing its carved phrase revives knocked-out allies.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Telegrafico e com cara de traducao. Sugestão: {C14}Dappled Sunlight{N}{C15}McBain's solo. Masterly lyre playing to savor. Amid its delicacy shines a bold touch only a veteran has, and all are enchanted.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_015",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdia 旅立つ人 e \"peca basica\". Sugestão: {C14}Travel Prelude{N}{C15}The McBain Troupe's staple piece, played by McBain, Forte and Una. It cheers on the hopes and dreams of those setting out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_016",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltava 聴いているだけで楽しくなる曲. Sugestão: {C14}Merry Traveler{N}{C15}Leone's own score, from Dorso, Clanca's sluice keeper. Just hearing it cheers you. His grandfather got it for lodging Leone.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"A forgotten item Pinsel's inn...\" nao se entende. Sugestão: {C14}Dance With Me{N}{C15}Leone's own score, a merry tune that makes players and listeners want to dance. A Pinsel inn nearly threw it out of storage.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Aspas partindo o nome da pedra e frase truncada. Sugestão: {C14}Open Your Heart{N}{C15}A beautiful melody that touches the heart. Bruce of the Melitos Group arranged it from Leone's Mind's Eye Resonance Stone phrase.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_05_01_019",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltava 自分たちの編成に合うよう. Sugestão: {C14}Etude{N}{C15}Leone's \"Etude for Piano,\" handed down at the Cantos music school, arranged by the McBain Troupe for their own instruments.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_06_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 1 correcoes. Linha de maior risco s_itens_06_01_039: revive uma vez e quebra.",
+  "issues": [
+   {
+    "line_id": "s_itens_06_01_039",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Em texto corrido vale o nome inteiro, nao o rotulo \"Revive Medicine\". Sugestão: {C14}Resurrect Ring{N}{C15}A ring soaked in Resurrect Medicine. While worn, it revives you once on its own, then breaks.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_07_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco s_itens_07_01_003: その恩恵か e suposicao e o ingles diz Perhaps.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_itens_08_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 1 correcoes. Linha de maior risco s_itens_08_01_030: Black Porgy / Porgyne repete o trocadilho de sufixo.",
+  "issues": [
+   {
+    "line_id": "s_itens_08_01_039",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: A segunda linha repete o nome em japones; \"Cirrus\" nao e nome de peixe e nao liga com a primeira. Sugestão: {C14}Glass Eel{N}{C15}Glass Eel{N}??",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_09_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 4 correcoes. Linha de maior risco s_itens_09_01_006: quem paga e quem recebe conferem: Capero paga, Shera recebe.",
+  "issues": [
+   {
+    "line_id": "s_itens_09_01_010",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltava アルバイト. Sugestão: {C14}Bucket{N}{C15}For the part-time job at the quarry. A new stonemason fills it with water and pours it over the pieces of wood.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_09_01_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"McBain's big gift\" diz que McBain deu; ele recebeu. Sugestão: {C14}Red Pepper{N}{C15}The pepper that caused such misery when someone was tricked into biting it. Left over from the heap McBain was given.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_09_01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"all else are unknown\". Sugestão: {C14}Singing Stone{N}{C15}Leone apparently used it to raise a barrier? What it is made of, and everything else about it, is a mystery.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_09_01_022",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Perdia a entrega (届けよう). Sugestão: {C14}Bug Cage{N}{C15}A bug cage borrowed from a kind person. Put an orange florlet in it and take it to the Queen's Palace.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_10_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco s_itens_10_01_027: Shao enviou o livro de Leone.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_itens_11_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 9 correcoes. Linha de maior risco s_itens_11_01_033: titulo igual ao de traducao/serie/nomes.tsv.",
+  "issues": [
+   {
+    "line_id": "s_itens_11_01_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 6{N}{C15}\"The Princess's Melancholy\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_019",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 8{N}{C15}\"That Which Shakes the Dark\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_020",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 9{N}{C15}\"Afternoon at the Lesser Palace\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 13{N}{C15}\"A Parting Farewell\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_025",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 14{N}{C15}\"The Price of Deceit\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 19{N}{C15}\"The Scorching Roar\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 20{N}{C15}\"Outcome of the Death Match\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 21{N}{C15}\"The Puppet Masters' Designs\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_11_01_033",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Mesma serie, mesmo titulo: vale traducao/serie/nomes.tsv (o U02 ja usa). Sugestão: {C14}Puppet Knight Vol. 22{N}{C15}\"Finale: A Moment of Peace\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_itens_12_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 2 correcoes. Linha de maior risco s_itens_12_01_003: a pergunta do titulo se mantem.",
+  "issues": [
+   {
+    "line_id": "s_itens_12_01_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Chased by Crossbow\" nao e ingles corrente. Sugestão: {C14}Froude the Swindler Vol. 5{N}{C15}\"Hounded by a Crossbow\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_itens_12_01_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 死闘 com soldados (varios) nao e duelo. Sugestão: {C14}Froude the Swindler Vol. 10{N}{C15}\"A Desperate Fight with Bairodyne's Men\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_01_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco s_livro_01_01_006: versao curta do trecho aprovado, pois o texto inteiro ocupa 6 linhas.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_02_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco s_livro_02_01_008: o nome ficou por falta de outro, como diz o japones.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_03_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 2 correcoes. Linha de maior risco s_livro_03_01_001: cabe em 2 linhas sem perder a cidade em festa e os olhares.",
+  "issues": [
+   {
+    "line_id": "s_livro_03_01_001",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdia os olhares curiosos e as aspas de 《蒼騎士》. Sugestão: {C14}[Puppet Knight 3:{N}On the Road Home from the Capital]{C15}{N}Pedro took the \"Azure Knight\" to the capital, abuzz for the coronation. Curious eyes followed.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_03_01_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 華奢な肢体 de uma menina: sem tom sensual. Sugestão: {N}Slight and delicate in her pure white dress, she struggled desperately to break free of their hold.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_04_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 0 correcoes. Linha de maior risco s_livro_04_01_015: o proverbio e o da tabela do romance e do titulo.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_05_01",
+  "approved": true,
+  "summary": "Lida linha a linha contra o japones; 2 correcoes. Linha de maior risco s_livro_05_01_010: o boneco se apresenta como Pedro e chama o menino de escudeiro.",
+  "issues": [
+   {
+    "line_id": "s_livro_05_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Calque de 何倍も何十倍も. Sugestão: But then... Pedro was every bit as startled. No, he must have been ten times, twenty times more startled than she.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_05_01_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 王女殿下 falado = \"Your Highness\" (tabela do romance e Biblia). Sugestão: {N}\"Y-Your Highness?\"",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

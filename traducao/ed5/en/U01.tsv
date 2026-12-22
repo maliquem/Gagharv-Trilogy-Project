@@ -1,0 +1,616 @@
+c1_m042_09_001	Delivered the slip; first time here
+c1_m042_09_002	To the event after the Swing Gang puts them to sleep
+c1_m042_09_003	After rescuing the posse (Lupusha's house)
+c1_m042_09_004	Teahouse after the 2nd recital ends (helping the principal?)
+c1_m042_09_005	After the underling is caught (forgot what comes next)
+c1_m042_09_006	Let's get Rick to join us
+c1_m042_09_007	Let's rescue little Una
+c1_m042_09_008	v
+c1_m042_09_009	Teahouse after the 3rd recital
+c1_m042_09_010	Leaving Bozar (after Chapter 1 ends)
+c2_m152_01_001	Prologue
+c2_m152_01_002	Chapter 3
+c2_m152_01_003	Chapter 8
+c2_m152_01_004	Arrive in Trim
+c2_m152_01_005	Arrive in Viento
+c2_m152_01_006	3rd recital over, at the quarry, after Swing Gang sleep
+c2_m152_02_001	Arrive in Gezalg
+c2_m152_02_002	The great escape from Gezalg
+c2_m152_02_003	Gezalg was attacked
+c2_m152_02_004	Arrive in Kulda
+c2_m152_02_005	After leaving Gezalg to Kishka
+c2_m152_02_006	Got the "Mirror" Resonance Stone
+c2_m152_02_007	After wrecking the Kulda power control device
+c2_m152_02_008	Arrive in Pukasas
+c2_m152_02_009	Pukasas experiment begins
+c2_m152_03_001	Saw the Witches' Isle phenomenon
+c2_m152_03_002	Calendar Room event over
+c2_m152_03_003	Warp
+c2_m152_03_004	First time here
+c2_m152_03_005	Day 2, talked with the Queen: flag on
+c2_m152_03_006	Arrive in Riconne
+c2_m152_03_007	Before the boss
+c2_m152_03_008	Last
+c2_m152_03_009	Duor starts playing, to the relay
+c2_m152_03_010	The Violarium rises
+c2_m152_03_011	Won the Dogma battle
+c2_m152_03_012	Altos appears
+c2_m152_03_013	Aria singing
+c2_m152_03_014	After the Dark Sun is calmed
+c2_m152_03_015	Viola activates
+c2_m152_03_016	Lect Island after the collapse
+c2_m152_03_017	Last scene (fall in love)
+c9_m161_07_001	Normal walk
+c9_m161_07_002	Armed walk
+c9_m161_07_003	Knocked back
+c9_m161_07_004	Knocked out
+c9_m161_07_005	Weapon swing
+c9_m161_07_006	Weapon swing 2
+c9_m161_07_007	Playing music
+c9_m161_07_008	Magic
+s_itens_00_01_001	{C14}Stage Sword{N}{C15}A small sword with a bamboo blade. Easy to handle, but weak.
+s_itens_00_01_002	{C14}Guard Knife{N}{C15}A small sword with an iron blade. Easy to handle, but not very sharp.
+s_itens_00_01_003	{C14}Bandit Blade{N}{C15}A small sword bent like an elbow. Easy to carry and reasonably sharp.
+s_itens_00_01_004	{C14}Steel Sword{N}{C15}A leaf-shaped steel sword. Good for slashing, thrusting, sweeping and more.
+s_itens_00_01_005	{C14}Sailor's Cutlass{N}{C15}A sailor's long sword with a thick blade. The weight sits at the tip, so it hits hard.
+s_itens_00_01_006	{C14}Officer's Saber{N}{C15}A handsomely decorated long sword. Keen enough to be used in duels.
+s_itens_00_01_007	{C14}Warrior's Sword{N}{C15}A two-edged long sword with a long hilt and guard. Made to crash down with its own weight rather than slice.
+s_itens_00_01_008	{C14}Ripper Sword{N}{C15}A long sword with a blade that ripples like flame. Very sharp in skilled hands.
+s_itens_00_01_009	{C14}Slim Sword{N}{C15}A long sword with a slim, supple blade. It shows its worth in thrusts, not swings.
+s_itens_00_01_010	{C14}Fencer's Sword{N}{C15}A sleek single-edged long sword. Master it and you are a true swordsman.
+s_itens_00_01_011	{C14}Serpentine Blade{N}{C15}A long sword patterned like flickering flame. Very keen and easy to handle.
+s_itens_00_01_012	{C14}Broadsword{N}{C15}A great sword with a thin double edge. Superbly sharp, but hard to handle.
+s_itens_00_01_013	{C14}Knight's Sword{N}{C15}A long sword, diamond-shaped in cross section. A master can pierce steel armor with it.
+s_itens_00_01_014	{C14}New Moon Blade{N}{C15}A long sword curved like a new moon, true to its name. Superbly sharp and handy.
+s_itens_00_01_015	{C14}Veteran's Sword{N}{C15}A long sword joined to a gauntlet. Very hard to handle, but devastating. The finest sword commonly known.
+s_itens_00_01_016	{C14}Stardust Sword{N}{C15}A sword refined from a fragment of a fallen star. A rare and hard-won treasure.
+s_itens_00_01_017	{C14}Resona Blade{N}{C15}An ancient sword of Resona Stone. Turns the wielder's magic power into physical attack.
+s_itens_00_01_018	{C14}Wooden Sword{N}{C15}A souvenir from Rytom Island. Steals MP from whoever you hit!
+s_itens_00_01_019	{C14}Azure Sword{N}{C15}A sword received in exchange for "Puppet Knight."
+s_itens_00_01_020	{C14}Thin Gloves{N}{C15}Gloves of tanned sheepskin, meant more to protect the fists than to add power.
+s_itens_00_01_021	{C14}Leather Gloves{N}{C15}Gloves of cowhide. A bit stiff, but that gives them some punch.
+s_itens_00_01_022	{C14}Thick Gloves{N}{C15}Three layers of cowhide stitched together. They guard the fists and hit fairly hard.
+s_itens_00_01_023	{C14}Studded Gloves{N}{C15}Gloves with iron studs. A common pair, cheap but with real power.
+s_itens_00_01_024	{C14}Iron Gloves{N}{C15}Gloves with iron plates over the backs. They guard the fists surely and hit hard.
+s_itens_00_01_025	{C14}Wolf Claw Gloves{N}{C15}Gloves with sharp knives set in the knuckles. Frightfully keen in skilled hands.
+s_itens_00_01_026	{C14}Shadow Gloves{N}{C15}Gloves of those who work in the dark. Meant to be smeared with poison, but minstrels must not!
+s_itens_00_01_027	{C14}Fighter's Gloves{N}{C15}Delicate silk gloves. Their beauty belies their tremendous destructive power.
+s_itens_00_01_028	{C14}Tiger Gloves{N}{C15}Gloves with steel claws set in the knuckles. Sure damage in skilled hands.
+s_itens_00_01_029	{C14}Roaring Gloves{N}{C15}Gloves of monster hide. Easy on the fists and astonishingly damaging.
+s_itens_00_01_030	{C14}Victor's Gloves{N}{C15}Gloves said to lead their owner to victory. Lead in the palms adds striking power.
+s_itens_00_01_031	{C14}Bear Claw Gloves{N}{C15}Gloves set with curved claws. Besides the blow, their tearing force is amazing.
+s_itens_00_01_032	{C14}Iron Will Gloves{N}{C15}Gloves woven of wire. Plain to look at, but they deal steady damage.
+s_itens_00_01_033	{C14}Champion Gloves{N}{C15}Gloves fixed at the wrists with metal. Fit for one who floors a foe with a single blow.
+s_itens_00_01_034	{C14}Dragon Gloves{N}{C15}Gloves set with metal like dragon claws. Great blows and tears. The finest gloves commonly known.
+s_itens_00_01_035	{C14}Conquest Gloves{N}{C15}Steel gloves forged in the heat of lava. A rare and hard-won treasure.
+s_itens_00_01_036	{C14}Black Gauntlets{N}{C15}Gauntlets received in exchange for "Puppet Knight."
+s_itens_00_01_037	{C14}Baseball Glove{N}{C15}A leather glove. It can catch a ball?
+s_itens_00_01_038	{C14}ITEM038{N}{C15}??{N}ITEM038
+s_itens_00_01_039	{C14}ITEM039{N}{C15}??{N}ITEM039
+s_itens_01_01_001	{C14}Throwing Dagger{N}{C15}The most popular dagger. Handy to use and easy on the purse.
+s_itens_01_01_002	{C14}Needle Dagger{N}{C15}A dagger with a needle-thin blade. Weak, but wonderfully easy to handle.
+s_itens_01_01_003	{C14}Lark Dagger{N}{C15}A dagger with wind-cutting blades. It cleaves the air like a skylark to wound.
+s_itens_01_01_004	{C14}Shot Dagger{N}{C15}A dagger whirled by a cord on its hilt before the throw. Faster than by hand alone.
+s_itens_01_01_005	{C14}Swallow Dagger{N}{C15}A dagger with wind-cutting blades. It traces sharp angles like a swallow.
+s_itens_01_01_006	{C14}Flash Dagger{N}{C15}A dagger polished until it flashes. Powerful and fairly easy to throw.
+s_itens_01_01_007	{C14}Shadow Dagger{N}{C15}A jet-black dagger that melts into the dark. Meant for poison, but minstrels must not!
+s_itens_01_01_008	{C14}Condor Dagger{N}{C15}A dagger with wind-cutting blades. It hounds its prey like a condor.
+s_itens_01_01_009	{C14}Hurricane Dagger{N}{C15}A dagger with a twisted blade. It spins like a gale, and a mere graze cuts the foe.
+s_itens_01_01_010	{C14}Crescent Dagger{N}{C15}A dagger curved like a new moon. Superbly sharp, but hard to master.
+s_itens_01_01_011	{C14}Chase Dagger{N}{C15}A dagger bristling with tiny barbs. Doggedly chases a foe, dealing steady damage.
+s_itens_01_01_012	{C14}Eagle Dagger{N}{C15}A dagger with wind-cutting blades. It closes on the foe, skimming the ground.
+s_itens_01_01_013	{C14}Blast Dagger{N}{C15}A dagger shaped like a flaming maple leaf. Powerful, and first-rate to handle.
+s_itens_01_01_014	{C14}Beat Dagger{N}{C15}A tiny dagger that fits in the palm. Easy to use, as named, and made for rapid fire.
+s_itens_01_01_015	{C14}Shout Dagger{N}{C15}A dagger with a hole in the blade to lighten it. Wind through it sounds like a shout.
+s_itens_01_01_016	{C14}Full Moon Dagger{N}{C15}A dagger with a blade round as a full moon. The finest dagger commonly known.
+s_itens_01_01_017	{C14}ITEM056{N}{C15}??{N}??
+s_itens_01_01_018	{C14}ITEM057{N}{C15}??{N}??
+s_itens_01_01_019	{C14}ITEM058{N}{C15}??{N}??
+s_itens_01_01_020	{C14}ITEM059{N}{C15}??{N}??
+s_itens_01_01_021	{C14}Short Spear{N}{C15}A spear with a short shaft and small head. Not very strong, but easy to handle.
+s_itens_01_01_022	{C14}Bident{N}{C15}A spear with a split, two-pronged head. As handy as a short spear, with fair power.
+s_itens_01_01_023	{C14}Long Spear{N}{C15}A spear as long as a grown man's outspread arms. Stronger for it, but hard to handle.
+s_itens_01_01_024	{C14}Soldier's Spear{N}{C15}A spear with a sharp steel head. Commonly used by soldiers of every land.
+s_itens_01_01_025	{C14}Serpent Spear{N}{C15}A spear with a head that waves like a snake. More potent slashing than thrusting.
+s_itens_01_01_026	{C14}Cavalry Lance{N}{C15}A spear of heavily armored cavalry. A reinforced striking end gives it real power.
+s_itens_01_01_027	{C14}Trident{N}{C15}A spear with a three-pronged head. Steady attack power and easy handling.
+s_itens_01_01_028	{C14}Flash Spear{N}{C15}A spear with a keen, polished head. It flashes as it unfailingly finds the foe.
+s_itens_01_01_029	{C14}Intercept Spear{N}{C15}Steel shaft, thin awl-like head. Strong and deadly, but best left to experts.
+s_itens_01_01_030	{C14}Bluedragon Spear{N}{C15}A spear with a curved single-edged head. More potent sweeping than thrusting.
+s_itens_01_01_031	{C14}Piercing Spear{N}{C15}A spear with a four-sided head. They say a master can run through armor and all.
+s_itens_01_01_032	{C14}Charger's Lance{N}{C15}A blade for thrusting and slashing both. Shorter than most spears, but powerful.
+s_itens_01_01_033	{C14}Phoenix Spear{N}{C15}A spear with a crescent blade on each wing. Easy to handle and amazingly destructive.
+s_itens_01_01_034	{C14}Thunder Spear{N}{C15}A spear with a head like lightning. Its force on a stab is a sight to behold.
+s_itens_01_01_035	{C14}Valkyrie Spear{N}{C15}A polished platinum head. Master it and castle guards are no match. The finest spear commonly known.
+s_itens_01_01_036	{C14}Dragoon Lance{N}{C15}A spear with a head longer than its shaft. A rare and hard-won treasure.
+s_itens_01_01_037	{C14}ITEM076{N}{C15}??{N}??
+s_itens_01_01_038	{C14}ITEM077{N}{C15}??{N}??
+s_itens_01_01_039	{C14}ITEM078{N}{C15}??{N}??
+s_itens_01_01_040	{C14}ITEM079{N}{C15}??{N}??
+s_itens_02_01_001	{C14}Take Hammer{N}{C15}A wooden mallet carpenters use too. Cheap, but not much of a weapon.
+s_itens_02_01_002	{C14}Light Hammer{N}{C15}An iron hammer every household has. Affordable, with power to match.
+s_itens_02_01_003	{C14}Thorn Hammer{N}{C15}A hammer covered in spikes. Getting hit hurts enough to make you cry, so take care.
+s_itens_02_01_004	{C14}Beetle Hammer{N}{C15}A hammer with horns like a beetle's. Fair power and fairly handy.
+s_itens_02_01_005	{C14}Long Hammer{N}{C15}An iron ball on a long handle. Swinging gives great power, but it is a bit unwieldy.
+s_itens_02_01_006	{C14}Nail Hammer{N}{C15}A hammer studded with countless steel rivets. As vicious as it looks.
+s_itens_02_01_007	{C14}Middle Hammer{N}{C15}A hammer with a largish head. Made for driving stakes, but it makes a fine weapon.
+s_itens_02_01_008	{C14}Shark Hammer{N}{C15}A hammer with a pointed head. Skilled hands can dent armor with it.
+s_itens_02_01_009	{C14}Flail Hammer{N}{C15}A lump of iron on a chain. Its head strikes in ways no one expects.
+s_itens_02_01_010	{C14}Heavy Hammer{N}{C15}A hammer with a very large head. Made to break walls, and a superb weapon too.
+s_itens_02_01_011	{C14}Break Hammer{N}{C15}A hammer with long heads to both sides. It strikes by swing more than by weight.
+s_itens_02_01_012	{C14}Orca Hammer{N}{C15}A hammer with a spiral, twisted head. Tremendous force when it lands squarely.
+s_itens_02_01_013	{C14}War Hammer{N}{C15}A sharp head paired with a battle-ax. Made for melees, with great destructive power.
+s_itens_02_01_014	{C14}Hyper Hammer{N}{C15}A supple handle and small head. The whip of the handle hits harder than expected.
+s_itens_02_01_015	{C14}Whale Hammer{N}{C15}Short iron rods linked by a chain. Astonishingly destructive in expert hands.
+s_itens_02_01_016	{C14}Burst Hammer{N}{C15}A hammer with a sharp diamond-shaped head. The finest hammer commonly known.
+s_itens_02_01_017	{C14}ITEM096{N}{C15}??{N}??
+s_itens_02_01_018	{C14}ITEM097{N}{C15}??{N}??
+s_itens_02_01_019	{C14}ITEM098{N}{C15}??{N}??
+s_itens_02_01_020	{C14}ITEM099{N}{C15}??{N}??
+s_itens_02_01_021	{C14}Target Bow{N}{C15}A bow from festival shooting games. A bit like a toy, but perfect for beginners.
+s_itens_02_01_022	{C14}Yuzu Bow{N}{C15}A bow made of yuzu wood. So soft that drawing the string is a breeze.
+s_itens_02_01_023	{C14}Herdsman's Bow{N}{C15}A very small bow, handy to carry. Easy to aim, but on the weak side.
+s_itens_02_01_024	{C14}Whirlwind Bow{N}{C15}A bow toughened with glue. Takes some strength to draw, but hits to match.
+s_itens_02_01_025	{C14}Maple Bow{N}{C15}A maple bow hunters practice with. Master it and you pass the test.
+s_itens_02_01_026	{C14}Hunter's Bow{N}{C15}The bow of a hunter by trade. Fair power, and first-rate to use.
+s_itens_02_01_027	{C14}Blizzard Bow{N}{C15}A longbow as tall as a child. Its deep curve gives it great power.
+s_itens_02_01_028	{C14}Yew Bow{N}{C15}A bow made of yew. Bent like an elbow, which makes aiming easy.
+s_itens_02_01_029	{C14}Sniper's Bow{N}{C15}A bow strengthened with layered woods. Accurate enough to pierce a coin.
+s_itens_02_01_030	{C14}Thunderclap Bow{N}{C15}A bow strung with very thick hemp. Loosing an arrow sounds like a thunderclap.
+s_itens_02_01_031	{C14}Holly Bow{N}{C15}A holly bow. Two layers of thin wood are glued together for more power.
+s_itens_02_01_032	{C14}Helmsplit Bow{N}{C15}A bow reinforced with steel inside. Drawing it takes real strength and knack.
+s_itens_02_01_033	{C14}Cross Bow{N}{C15}A bow mounted crosswise on a stock. Easy to aim, and powerful.
+s_itens_02_01_034	{C14}Fairy Bow{N}{C15}A bow made of animal horn. Very small, but superbly powerful.
+s_itens_02_01_035	{C14}Ashwood Bow{N}{C15}An ashwood bow of three glued layers for more power. The finest bow commonly known.
+s_itens_02_01_036	{C14}Earth Bow{N}{C15}A bow made from a petrified tree. A rare and hard-won treasure.
+s_itens_02_01_037	{C14}Magnolia Arblast{N}{C15}A crossbow received in exchange for "Froude the Swindler."
+s_itens_02_01_038	{C14}ITEM117{N}{C15}??{N}??
+s_itens_02_01_039	{C14}ITEM118{N}{C15}??{N}??
+s_itens_02_01_040	{C14}ITEM119{N}{C15}??{N}??
+s_itens_03_01_001	{C14}Boomerang{N}{C15}A plain wooden boomerang. Easy to handle and reasonably priced.
+s_itens_03_01_002	{C14}High Boomerang{N}{C15}A boomerang wound with wire. It spins harder and moves in surprising ways.
+s_itens_03_01_003	{C14}Chakram{N}{C15}A boomerang with a bladed outer edge. A bit unwieldy, but powerful for it.
+s_itens_03_01_004	{C14}High Chakram{N}{C15}A boomerang with two blades, made to sharpen the chakram's cutting effect.
+s_itens_03_01_005	{C14}High Gayla{N}{C15}A boomerang with four hooked arms. It wounds no matter what angle it hits.
+s_itens_03_01_006	{C14}Spin Saucer{N}{C15}A curved triangle that spins so fast it looks like a plate. The finest boomerang commonly known.
+s_itens_03_01_007	{C14}Jaeger{N}{C15}A boomerang made from a petrified tree. Steals MP from whatever it hits.
+s_itens_03_01_008	{C14}Whale Wind{N}{C15}A huge boomerang as tall as a child. A rare and hard-won treasure.
+s_itens_03_01_009	{C14}Hazel Rod{N}{C15}A rod of hazel wood. The cheapest and easiest to come by.
+s_itens_03_01_010	{C14}Mulberry Rod{N}{C15}A rod of mulberry wood. Sits well in the hand and lasts a long time.
+s_itens_03_01_011	{C14}Rosebay Rod{N}{C15}A rod of oleander wood. Sturdy enough to stand up to rough use.
+s_itens_03_01_012	{C14}Fair Rod{N}{C15}A rod of fir wood. Handy to use, and the most widespread.
+s_itens_03_01_013	{C14}Elm Rod{N}{C15}A rod of elm wood. Very light and sturdy, so travelers often carry one.
+s_itens_03_01_014	{C14}Ashwood Rod{N}{C15}An ashwood rod. The wood is naturally magical, so mages love it. The finest rod commonly known.
+s_itens_03_01_015	{C14}Rankle Cane{N}{C15}A staff made from a petrified tree. Steals MP from whoever you hit.
+s_itens_03_01_016	{C14}Oak Rod{N}{C15}A rod of oak wood. A rare and hard-won treasure.
+s_itens_03_01_017	{C14}ITEM138{N}{C15}??{N}??
+s_itens_03_01_018	{C14}ITEM139{N}{C15}??{N}??
+s_itens_03_01_019	{C14}Minstrel's Garb{N}{C15}Easy to move in and quick to dry after sweating. Next to no defense, so no rash stunts!
+s_itens_03_01_020	{C14}Fur Pelt{N}{C15}A fluffy, comfy garment. Warm, but low in defense.
+s_itens_03_01_021	{C14}Leather Armor{N}{C15}Armor of worked leather. Light and easy to move in, but low in defense.
+s_itens_03_01_022	{C14}Tanned Armor{N}{C15}Armor of tanned leather. Soft, comfortable and easy to move in.
+s_itens_03_01_023	{C14}Hardened Leather{N}{C15}Armor of boiled tanned leather. A bit stiff, but with fair defense.
+s_itens_03_01_024	{C14}Studded Armor{N}{C15}Armor studded at shoulders and back. A favorite of adventurers and bandits.
+s_itens_03_01_025	{C14}Warrior's Armor{N}{C15}Leather armor partly reinforced with metal. Easy to move in, with reliable defense.
+s_itens_03_01_026	{C14}Breastplate{N}{C15}Steel armor covering the chest. Strong defense, but it leaves the belly bare.
+s_itens_03_01_027	{C14}Ring Mail{N}{C15}Steel rings sewn onto leather. Widely used as affordable metal armor.
+s_itens_03_01_028	{C14}Fencer's Armor{N}{C15}Cotton lining partly backed with metal. Stylish, as it looks just like plain clothes.
+s_itens_03_01_029	{C14}Chain Mail{N}{C15}Armor woven of wire. Reliable defense, but it does jingle and jangle.
+s_itens_03_01_030	{C14}Plate Armor{N}{C15}Armor of linked metal strips. Very heavy, but the defense is high to match.
+s_itens_03_01_031	{C14}Knight's Armor{N}{C15}Armor cast to fit the body. Clever joints make it quite easy to move in.
+s_itens_03_01_032	{C14}Berserker Pelt{N}{C15}Bearskin stitched three layers thick. It breathes well and defends strongly.
+s_itens_03_01_033	{C14}Trooper Mail{N}{C15}Thick iron plates. Top defense, but very heavy. The finest armor commonly known.
+s_itens_03_01_034	{C14}Miracle Armor{N}{C15}Leather coated in iron powder and hardened with special drugs. A rare and hard-won treasure.
+s_itens_03_01_035	{C14}Heavy Armor{N}{C15}Very heavy, hard armor of unknown material. So heavy that walking wears you out.
+s_itens_03_01_036	{C14}Miniskirt{N}{C15}A very short skirt. Not much use for climbing rocks!
+s_itens_03_01_037	{C14}ITEM158{N}{C15}??{N}??
+s_itens_03_01_038	{C14}ITEM159{N}{C15}??{N}??
+s_itens_04_01_001	{C14}Minstrel Shield{N}{C15}A small wooden shield. When it rains, it can sit on your head as an umbrella.
+s_itens_04_01_002	{C14}Canvas Shield{N}{C15}Canvas stretched on a frame. Used to deflect attacks, not to stop them.
+s_itens_04_01_003	{C14}Small Shield{N}{C15}Oak set in a steel frame. Quite sturdy and easy to handle.
+s_itens_04_01_004	{C14}Rattan Shield{N}{C15}A shield woven of dried rattan. Very light, and tougher than it looks.
+s_itens_04_01_005	{C14}Round Shield{N}{C15}A round wooden shield braced with iron. Easy to handle and fairly strong.
+s_itens_04_01_006	{C14}Pirate Shield{N}{C15}A shield with a sharp spike in the middle. Pirates usually line them along the rails.
+s_itens_04_01_007	{C14}Warrior's Shield{N}{C15}A steel shield with straps. It stays put, so even beginners can handle it.
+s_itens_04_01_008	{C14}Medium Shield{N}{C15}Big enough to cover the upper body. Blocks attacks well, but very heavy.
+s_itens_04_01_009	{C14}Kite Shield{N}{C15}A diamond shield shaped like a kite. An ideal shape for deflecting attacks.
+s_itens_04_01_010	{C14}Fencer's Shield{N}{C15}Shaped like a sword bristling with countless blades. Designed to snap or snag an enemy's sword.
+s_itens_04_01_011	{C14}Large Shield{N}{C15}A very large egg-shaped shield. Slung from the shoulder, so it is not nimble.
+s_itens_04_01_012	{C14}Iron Shield{N}{C15}Iron fitted to the shape of an arm. The whole arm becomes a shield, for high defense.
+s_itens_04_01_013	{C14}Knight's Shield{N}{C15}A half-cylinder of steel. Reaching to the feet, it renders attacks useless.
+s_itens_04_01_014	{C14}Assault Shield{N}{C15}A shield with a blade in the middle. Ideal for charging while guarding yourself.
+s_itens_04_01_015	{C14}Ironwall Shield{N}{C15}Shaped like a maple leaf, its notches can catch attacks. The finest shield commonly known.
+s_itens_04_01_016	{C14}Guardian Shield{N}{C15}A shield of pottery fired hard at high heat. A rare and hard-won treasure.
+s_itens_04_01_017	{C14}Paper Fan{N}{C15}A tool that fans up a breeze. Cool and pleasant.
+s_itens_04_01_018	{C14}ITEM177{N}{C15}??{N}??
+s_itens_04_01_019	{C14}ITEM178{N}{C15}??{N}??
+s_itens_04_01_020	{C14}ITEM179{N}{C15}??{N}??
+s_itens_04_01_021	{C14}Ablution Resonance Stone{N}{C15}Hidden in the Old Underground Canal at Clanca. Playing its carved phrase cures status ailments.
+s_itens_04_01_022	{C14}Mind's Eye Resonance Stone{N}{C15}Hidden in a cave between Trim and Viento. Playing its carved phrase reveals monsters that have turned invisible.
+s_itens_04_01_023	{C14}Water Resonance Stone{N}{C15}Hidden in the Water Harp Cave. Playing its carved phrase casts water attack magic.
+s_itens_04_01_024	{C14}Life Resonance Stone{N}{C15}Entrusted to you by Old Reisen. Playing its carved phrase casts healing magic.
+s_itens_04_01_025	{C14}Earth Resonance Stone{N}{C15}Hidden beneath the quarry. Playing its carved phrase casts earth attack magic.
+s_itens_04_01_026	{C14}Lullaby Resonance Stone{N}{C15}The Swing Gang had it. Playing its carved phrase puts others to sleep.
+s_itens_04_01_027	{C14}Endurance Resonance Stone{N}{C15}Entrusted by Viscount Egul of Dogana. Playing its carved phrase raises allies' defense.
+s_itens_04_01_028	{C14}Skill Resonance Stone{N}{C15}Entrusted by Edgar of Embolin. Playing its carved phrase raises allies' evasion.
+s_itens_04_01_029	{C14}Binding Resonance Stone{N}{C15}Hidden on Rytom Island. Playing its carved phrase holds enemies fast.
+s_itens_04_01_030	{C14}Mark Resonance Stone{N}{C15}Hidden in a lakeside cave. Playing its carved phrase makes critical hits come more easily.
+s_itens_04_01_031	{C14}Light Resonance Stone{N}{C15}Hidden in the Thunder Shrine. Playing its carved phrase casts light attack magic.
+s_itens_04_01_032	{C14}March Resonance Stone{N}{C15}Hidden in a cave between Marcia and Schulf. Playing its carved phrase raises allies' movement.
+s_itens_04_01_033	{C14}Power Resonance Stone{N}{C15}Entrusted by Oratorio of Schulf. Playing its carved phrase raises allies' attack.
+s_itens_04_01_034	{C14}Darkness Resonance Stone{N}{C15}Leone entrusted it to McBain when he was a boy. Playing its carved phrase casts darkness attack magic.
+s_itens_04_01_035	{C14}Wind Resonance Stone{N}{C15}Breger and his men carried it off from the Wind Cave. Playing its carved phrase casts wind attack magic.
+s_itens_04_01_036	{C14}Spirit Resonance Stone{N}{C15}Hidden in the Lakebed Cave. Playing its carved phrase calls spirits of earth, water, fire, wind, light and dark.
+s_itens_04_01_037	{C14}Flame Resonance Stone{N}{C15}Hidden beneath Selbart. Playing its carved phrase casts flame attack magic.
+s_itens_04_01_038	{C14}Doubt Resonance Stone{N}{C15}Breger and his men fitted it to the wooden men. Playing its carved phrase throws enemies into confusion.
+s_itens_04_01_039	{C14}Mire Resonance Stone{N}{C15}Hidden in the Mire Cave. Playing its carved phrase lowers enemies' movement.
+s_itens_04_01_040	{C14}Mirror Resonance Stone{N}{C15}Hidden in the Mirror Cave. Playing its carved phrase reflects magic.
+s_itens_05_01_001	{C14}Love Resonance Stone{N}{C15}Entrusted by Captain Naresa. Playing its carved phrase revives knocked-out allies.
+s_itens_05_01_002	{C14}Time Resonance Stone{N}{C15}Entrusted by Prince Duor. Playing its carved phrase stops time.
+s_itens_05_01_003	{C14}Hermit Resonance Stone{N}{C15}Hidden on Lect Island. Playing its carved phrase makes you vanish.
+s_itens_05_01_004	{C14}Birth Resonance Stone{N}{C15}Entrusted by Levas of the Otherworld. No magic alone, but it fuses all the stones' phrases.
+s_itens_05_01_005	{C14}ITEM204{N}{C15}??{N}??{N}??
+s_itens_05_01_006	{C14}ITEM205{N}{C15}??{N}??{N}??
+s_itens_05_01_007	{C14}ITEM206{N}{C15}??{N}??{N}??
+s_itens_05_01_008	{C14}ITEM207{N}{C15}??{N}??{N}??
+s_itens_05_01_009	{C14}ITEM208{N}{C15}??{N}??{N}??
+s_itens_05_01_010	{C14}ITEM209{N}{C15}??{N}??{N}??
+s_itens_05_01_011	{C14}ITEM210{N}{C15}??{N}??{N}??
+s_itens_05_01_012	{C14}Behold My Vigor!{N}{C15}Forte's solo. An old kithara piece from Retlad. Its light, bright rhythm lifts the spirits.
+s_itens_05_01_013	{C14}Dappled Sunlight{N}{C15}McBain's solo. Masterly lyre playing to savor. Amid its delicacy shines a bold touch only a veteran has, and all are enchanted.
+s_itens_05_01_014	{C14}Merry Birdie{N}{C15}Una's solo. A sweet piccolo melody, like little birds chattering in the trees.
+s_itens_05_01_015	{C14}Travel Prelude{N}{C15}The McBain Troupe's staple piece, played by McBain, Forte and Una. It cheers on the hopes and dreams of those setting out.
+s_itens_05_01_016	{C14}Merry Traveler{N}{C15}Leone's own score, from Dorso, Clanca's sluice keeper. Just hearing it cheers you. His grandfather got it for lodging Leone.
+s_itens_05_01_017	{C14}Dance With Me{N}{C15}Leone's own score, a merry tune that makes players and listeners want to dance. A Pinsel inn nearly threw it out of storage.
+s_itens_05_01_018	{C14}Open Your Heart{N}{C15}A beautiful melody that touches the heart. Bruce of the Melitos Group arranged it from Leone's Mind's Eye Resonance Stone phrase.
+s_itens_05_01_019	{C14}Etude{N}{C15}Leone's "Etude for Piano," handed down at the Cantos music school, arranged by the McBain Troupe for their own instruments.
+s_itens_05_01_020	{C14}Forest & Sea{N}{C15}Leone wrote it on Rytom Island to praise the beauty of its sea and green. A gift from Duke Peninsola.
+s_itens_05_01_021	{C14}Freeze Sword{N}{C15}A sword sheathed in thin ice. It may freeze whoever it cuts.
+s_itens_05_01_022	{C14}Flame Sword{N}{C15}A sword whose drawn blade blazes. It may wrap whoever it cuts in flame.
+s_itens_05_01_023	{C14}Cure Sword{N}{C15}A sword with a clear blade. It steals HP from whoever it cuts.
+s_itens_05_01_024	{C14}Knock Sword{N}{C15}A sword carved from a monster's horn. Knocks foes farther than ordinary swords.
+s_itens_05_01_025	{C14}Two-Edged Sword{N}{C15}A sword with a very keen edge. Sometimes you cut yourself with it.
+s_itens_05_01_026	{C14}Confuse Knuckle{N}{C15}Gloves with lead stitched in waves. They may confuse whoever you punch.
+s_itens_05_01_027	{C14}Thunder Knuckle{N}{C15}Gloves set with scorched metal plates. They may drop lightning on whoever you punch.
+s_itens_05_01_028	{C14}Resh Knuckle{N}{C15}Gloves reinforced with layers of silk. They steal MP from whoever you punch.
+s_itens_05_01_029	{C14}Knock Knuckle{N}{C15}Gloves set with monster horn. They knock foes farther than ordinary gloves.
+s_itens_05_01_030	{C14}ITEM229{N}{C15}??{N}??{N}??
+s_itens_05_01_031	{C14}Sleep Bow{N}{C15}A composite bow of willow and ash. It may put whoever it pierces to sleep.
+s_itens_05_01_032	{C14}Knock Bow{N}{C15}A bow of monster horn. Knocks back whoever it pierces and disrupts spellcasting.
+s_itens_05_01_033	{C14}Air Bow{N}{C15}A bow carved from crystal. A wind sickle may strike whoever it pierces.
+s_itens_05_01_034	{C14}ITEM233{N}{C15}??{N}??{N}??
+s_itens_05_01_035	{C14}ITEM234{N}{C15}??{N}??{N}??
+s_itens_05_01_036	{C14}Telepo Armor{N}{C15}Pesky armor that teleports you on its own. A curse or magic, which is it?
+s_itens_05_01_037	{C14}Earth Armor{N}{C15}Armor blessed by the earth. It boasts superb defense against earth magic.
+s_itens_05_01_038	{C14}Water Armor{N}{C15}Armor blessed by water. It boasts superb defense against water magic.
+s_itens_05_01_039	{C14}Fire Armor{N}{C15}Armor blessed by fire. It boasts superb defense against fire magic.
+s_itens_05_01_040	{C14}Air Armor{N}{C15}Armor blessed by the wind. It boasts superb defense against wind magic.
+s_itens_06_01_001	{C14}ITEM240{N}{C15}??{N}??{N}??
+s_itens_06_01_002	{C14}ITEM241{N}{C15}??{N}??{N}??
+s_itens_06_01_003	{C14}ITEM242{N}{C15}??{N}??{N}??
+s_itens_06_01_004	{C14}ITEM243{N}{C15}??{N}??{N}??
+s_itens_06_01_005	{C14}ITEM244{N}{C15}??{N}??{N}??
+s_itens_06_01_006	{C14}ITEM245{N}{C15}??{N}??{N}??
+s_itens_06_01_007	{C14}ITEM246{N}{C15}??{N}??{N}??
+s_itens_06_01_008	{C14}ITEM247{N}{C15}??{N}??{N}??
+s_itens_06_01_009	{C14}ITEM248{N}{C15}??{N}??{N}??
+s_itens_06_01_010	{C14}ITEM249{N}{C15}??{N}??{N}??
+s_itens_06_01_011	{C14}ITEM250{N}{C15}??{N}??{N}??
+s_itens_06_01_012	{C14}ITEM251{N}{C15}??{N}??{N}??
+s_itens_06_01_013	{C14}ITEM252{N}{C15}??{N}??{N}??
+s_itens_06_01_014	{C14}ITEM253{N}{C15}??{N}??{N}??
+s_itens_06_01_015	{C14}ITEM254{N}{C15}??{N}??{N}??
+s_itens_06_01_016	{C14}ITEM255{N}{C15}??{N}??{N}??
+s_itens_06_01_017	{C14}ITEM256{N}{C15}??{N}??{N}??
+s_itens_06_01_018	{C14}ITEM257{N}{C15}??{N}??{N}??
+s_itens_06_01_019	{C14}ITEM258{N}{C15}??{N}??{N}??
+s_itens_06_01_020	{C14}ITEM259{N}{C15}??{N}??{N}??
+s_itens_06_01_021	{C14}Spirit Headband{N}{C15}A headband that looks rather tough. Tie it tight and your attack goes up.
+s_itens_06_01_022	{C14}Crimson Bandana{N}{C15}A vivid crimson bandana. It braces the spirit and raises attack.
+s_itens_06_01_023	{C14}Horned Helm{N}{C15}A dashing helm with horns. The mood helps, and attack goes up.
+s_itens_06_01_024	{C14}Block Coat{N}{C15}A cozy coat stuffed with cotton. Puffy and uncool, but defense goes up.
+s_itens_06_01_025	{C14}Flip Cloak{N}{C15}A stylish cloak of tanned leather. Swats attacks aside to raise defense.
+s_itens_06_01_026	{C14}Guard Jacket{N}{C15}A sleeveless jacket with lead sewn in. A bit heavy, but defense goes up.
+s_itens_06_01_027	{C14}Cobalt Ring{N}{C15}A pretty sky-blue ring. It glints and raises magic defense.
+s_itens_06_01_028	{C14}White Ring{N}{C15}A pretty snow-white ring. It flashes and raises magic defense.
+s_itens_06_01_029	{C14}Silver Ring{N}{C15}A pretty moon-colored ring. It sparkles and raises magic defense.
+s_itens_06_01_030	{C14}Polka-Dot Ribbon{N}{C15}A ribbon with cute red dots. Feel fashionable and magic power goes up.
+s_itens_06_01_031	{C14}Shell Hairpin{N}{C15}A hairpin with a stylish swirl. It gets you in the mood and magic power goes up.
+s_itens_06_01_032	{C14}Pointed Hat{N}{C15}A smart striped hat. Feel like a witch and magic power goes up.
+s_itens_06_01_033	{C14}Jolly Holder{N}{C15}A pom-pom key holder made of yarn. Makes you vaguely happy and raises luck.
+s_itens_06_01_034	{C14}Happy Holder{N}{C15}A lovely amethyst key holder. Makes you a bit happy and raises luck.
+s_itens_06_01_035	{C14}Lucky Holder{N}{C15}A key holder of braided silver chain. Makes you very happy and raises luck.
+s_itens_06_01_036	{C14}Magnet Necklace{N}{C15}A string of magnets. HP slowly recovers, and it even cures stiff shoulders!
+s_itens_06_01_037	{C14}Call Bell{N}{C15}A bell that goes ting-a-ling. Even monsters are charmed, so encounters rise.
+s_itens_06_01_038	{C14}Noise Bell{N}{C15}A bell with a nasty clanging din. Monsters want none of it, so encounters drop.
+s_itens_06_01_039	{C14}Resurrect Ring{N}{C15}A ring soaked in Resurrect Medicine. While worn, it revives you once on its own, then breaks.
+s_itens_06_01_040	{C14}Economy Ring{N}{C15}A ring with a sweet osmanthus scent. It calms you and even saves MP.
+s_itens_07_01_001	{C14}Energy Ring{N}{C15}A ring with a sweet lavender scent. It soothes you and even saves MP.
+s_itens_07_01_002	{C14}Chanting Tiara{N}{C15}A tiara that presses just the right spots and makes you talk fast. Spells roll right off!
+s_itens_07_01_003	{C14}Bless Ring{N}{C15}A ring said to be made by a great priest. Perhaps that is why healing magic and items work better.
+s_itens_07_01_004	{C14}Riche Doll{N}{C15}A not very cute Riche doll. Attack goes up and defense goes down.
+s_itens_07_01_005	{C14}Memorial Coin{N}{C15}A Rytom Island souvenir. With Riche's blessing, monsters may drop items.
+s_itens_07_01_006	{C14}Crimson Claw{N}{C15}An ornament traded for "Puppet Knight." It grants resistance to flame attacks.
+s_itens_07_01_007	{C14}Bunny Ears{N}{C15}A hairband with cute bunny ears. So cute that everyone adores you.
+s_itens_07_01_008	{C14}Purifying Charm{N}{C15}A charm purified with holy water. It nullifies the effects of poison.
+s_itens_07_01_009	{C14}Reviving Charm{N}{C15}A charm scented with pungent herbs. Clears your head, so no confusion or sleep.
+s_itens_07_01_010	{C14}ITEM289{N}{C15}??{N}??
+s_itens_07_01_011	{C14}ITEM290{N}{C15}??{N}??
+s_itens_07_01_012	{C14}ITEM291{N}{C15}??{N}??
+s_itens_07_01_013	{C14}ITEM292{N}{C15}??{N}??
+s_itens_07_01_014	{C14}ITEM293{N}{C15}??{N}??
+s_itens_07_01_015	{C14}ITEM294{N}{C15}??{N}??
+s_itens_07_01_016	{C14}ITEM295{N}{C15}??{N}??
+s_itens_07_01_017	{C14}ITEM296{N}{C15}??{N}??
+s_itens_07_01_018	{C14}ITEM297{N}{C15}??{N}??
+s_itens_07_01_019	{C14}ITEM298{N}{C15}??{N}??
+s_itens_07_01_020	{C14}ITEM299{N}{C15}??{N}??
+s_itens_07_01_021	{C14}Small Cure Vial{N}{C15}A drink that restores a little HP. In a handy, cute small vial.
+s_itens_07_01_022	{C14}Medium Cure Vial{N}{C15}A drink that restores quite a bit of HP. In a regular-size medium vial.
+s_itens_07_01_023	{C14}Large Cure Vial{N}{C15}A drink that restores HP fully. In a large vial, good value and very filling.
+s_itens_07_01_024	{C14}Small Resh Vial{N}{C15}A drink that restores a little MP. In a small vial that clears your head.
+s_itens_07_01_025	{C14}Medium Resh Vial{N}{C15}A drink that restores quite a bit of MP. In a medium vial that really clears your head.
+s_itens_07_01_026	{C14}Large Resh Vial{N}{C15}A drink that restores MP fully. In a large vial that leaves your head wonderfully clear.
+s_itens_07_01_027	{C14}Marble{N}{C15}A pretty glass ball. Only throw it at monsters!
+s_itens_07_01_028	{C14}Fishing Rod{N}{C15}An ordinary bamboo fishing rod. Those who know seem to find it valuable.
+s_itens_07_01_029	{C14}Mint Candy{N}{C15}A tasty mint candy. Suck on it and no drowsiness can get you.
+s_itens_07_01_030	{C14}Fresh Bread{N}{C15}Bread fresh from the oven, golden and fluffy. Stuff your mouth and HP recovers!
+s_itens_07_01_031	{C14}Purify Medicine{N}{C15}A drink that cures poison. A bit bitter, but you must bear it.
+s_itens_07_01_032	{C14}Rakity Medicine{N}{C15}An ointment that cures paralysis and freezing. Its cozy warmth gets the blood going.
+s_itens_07_01_033	{C14}Restore Medicine{N}{C15}Smelling salts. The powerful stink wakes even those who have passed out.
+s_itens_07_01_034	{C14}Tranqui Medicine{N}{C15}Smelling salts that cure confusion. A soothing scent brings you right to your senses.
+s_itens_07_01_035	{C14}Panacea Medicine{N}{C15}A cure-all drink for every status ailment. A dreamy taste that leaves you refreshed.
+s_itens_07_01_036	{C14}Revive Medicine{N}{C15}A reviving powder to sprinkle on. Restores all HP and MP too, a dream of a medicine.
+s_itens_07_01_037	{C14}Pig Sable Cookie{N}{C15}Sable cookies by Roland, head cook of Rytom Island. So good that HP and MP recover.
+s_itens_07_01_038	{C14}Rytom Pie{N}{C15}A pie by Roland, head cook of Rytom Island. So tasty it cures all ailments but sleep.
+s_itens_08_01_001	{C14}Singing Shard{N}{C15}Lets you use attack resonance magic even under the Dark Sun's influence.
+s_itens_08_01_002	{C14}Tarp{N}{C15}Fully restores everyone's HP and MP, and cures status ailments. A dream of a tent.
+s_itens_08_01_003	{C14}Fire Bomb{N}{C15}A throwing ball packed with flame magic. Only throw it at monsters!
+s_itens_08_01_004	{C14}Water Bomb{N}{C15}A throwing ball packed with water magic. Only throw it at monsters!
+s_itens_08_01_005	{C14}ITEM325{N}{C15}??{N}??
+s_itens_08_01_006	{C14}ITEM326{N}{C15}??{N}??
+s_itens_08_01_007	{C14}ITEM327{N}{C15}??{N}??
+s_itens_08_01_008	{C14}ITEM328{N}{C15}??{N}??
+s_itens_08_01_009	{C14}ITEM329{N}{C15}??{N}??
+s_itens_08_01_010	{C14}ITEM330{N}{C15}??{N}??
+s_itens_08_01_011	{C14}ITEM331{N}{C15}??{N}??
+s_itens_08_01_012	{C14}ITEM332{N}{C15}??{N}??
+s_itens_08_01_013	{C14}ITEM333{N}{C15}??{N}??
+s_itens_08_01_014	{C14}ITEM334{N}{C15}??{N}??
+s_itens_08_01_015	{C14}ITEM335{N}{C15}??{N}??
+s_itens_08_01_016	{C14}ITEM336{N}{C15}??{N}??
+s_itens_08_01_017	{C14}ITEM337{N}{C15}??{N}??
+s_itens_08_01_018	{C14}ITEM338{N}{C15}??{N}??
+s_itens_08_01_019	{C14}ITEM339{N}{C15}??{N}??
+s_itens_08_01_020	{C14}Amethyst{N}{C15}One of the gems that shops will buy. A purple quartz, pricey as crystals go.
+s_itens_08_01_021	{C14}Pearl{N}{C15}One of the gems that shops will buy. A pure white pearl grown by a shellfish.
+s_itens_08_01_022	{C14}Lapis Lazuli{N}{C15}One of the gems that shops will buy. A deep blue stone flecked with metallic glints.
+s_itens_08_01_023	{C14}Emerald{N}{C15}One of the gems that shops will buy. A clear gem the color of new leaves.
+s_itens_08_01_024	{C14}Cat's Eye{N}{C15}One of the gems that shops will buy. Known for a streak of light like a cat's eye.
+s_itens_08_01_025	{C14}Ruby{N}{C15}One of the gems that shops will buy. A gem filled with a blood-like crimson.
+s_itens_08_01_026	{C14}Star Sapphire{N}{C15}One of the gems that shops will buy. A rare sapphire with a star of light.
+s_itens_08_01_027	{C14}Blue Diamond{N}{C15}One of the gems that shops will buy. A faintly blue diamond, said to be the finest.
+s_itens_08_01_028	{C14}348{N}{C15}??{N}??
+s_itens_08_01_029	{C14}349{N}{C15}??{N}??
+s_itens_08_01_030	{C14}Black Porgy{N}{C15}Porgyne{N}??
+s_itens_08_01_031	{C14}Salamander{N}{C15}Fishamander{N}??
+s_itens_08_01_032	{C14}Opaleye{N}{C15}Big Eye{N}??
+s_itens_08_01_033	{C14}Black Bass{N}{C15}Taurine{N}??
+s_itens_08_01_034	{C14}Rainbow Trout{N}{C15}Rainbow{N}??
+s_itens_08_01_035	{C14}Sweetfish{N}{C15}Smelt{N}??
+s_itens_08_01_036	{C14}Golden Carp{N}{C15}Goldscale{N}??
+s_itens_08_01_037	{C14}Cherry Trout{N}{C15}Fairy{N}??
+s_itens_08_01_038	{C14}Char{N}{C15}Spriggan{N}??
+s_itens_08_01_039	{C14}Glass Eel{N}{C15}Glass Eel{N}??
+s_itens_09_01_001	{C14}Sack of Dye{N}{C15}A sack of dye to be delivered to Grandma Capero in Clanca.
+s_itens_09_01_002	{C14}Passport Booklet{N}{C15}A must for traveling minstrels. Without it, you cannot go to other countries.
+s_itens_09_01_003	{C14}Boarding Ticket{N}{C15}A ticket to board the regular boat. Children and dogs ride free.
+s_itens_09_01_004	{C14}Music Book{N}{C15}Forte's music book. Collect lots of scores and your repertoire grows.
+s_itens_09_01_005	{C14}Spare Key{N}{C15}A master key for common locks. Do not use it for mischief.
+s_itens_09_01_006	{C14}Dye Payment{N}{C15}Paid by Grandma Capero in Clanca. Get it to Grandma Shera or be called a thief.
+s_itens_09_01_007	{C14}Magic Map{N}{C15}A map of Weltluna. A magic map that reacts to Resonance Stones to show where they are.
+s_itens_09_01_008	{C14}Delivery Slip{N}{C15}A slip entrusted by Altos's father. Deliver it to Lupusha's house.
+s_itens_09_01_009	{C14}Old Key{N}{C15}A rusting iron key. It was hidden at the bottom of the well in Lacos Palma.
+s_itens_09_01_010	{C14}Bucket{N}{C15}For the part-time job at the quarry. A new stonemason fills it with water and pours it over the pieces of wood.
+s_itens_09_01_011	{C14}Viscount Letter{N}{C15}A letter of introduction from Viscount Egul. With it you should get to see Duke Peninsola.
+s_itens_09_01_012	{C14}To the Duke{N}{C15}A letter written by Viscount Egul. It must get to Duke Peninsola.
+s_itens_09_01_013	{C14}Velvet Pouch{N}{C15}A pouch packed with ordinary marbles. A keepsake of Viscount Egul and the Duke, it seems...?
+s_itens_09_01_014	{C14}Big Bag of Bread{N}{C15}Bread to advertise Edgar's Bakery. It is for customers, so do not eat it yourselves.
+s_itens_09_01_015	{C14}Red Pepper{N}{C15}The pepper that caused such misery when someone was tricked into biting it. Left over from the heap McBain was given.
+s_itens_09_01_016	{C14}Singing Stone{N}{C15}Leone apparently used it to raise a barrier? What it is made of, and everything else about it, is a mystery.
+s_itens_09_01_017	{C14}Sweets{N}{C15}Sweets Rachel always keeps in her pocket. A hit with animals as well as children.
+s_itens_09_01_018	{C14}Shrine Key{N}{C15}The key to the lakeside shrine. Promised back to Wiley the Innkeeper after use.
+s_itens_09_01_019	{C14}Memo{N}{C15}A memo Roland asked you to give Elise. An order for ingredients running short.
+s_itens_09_01_020	{C14}Clotho's Thread{N}{C15}Strong thread, Granny Clotho's specialty. Indispensable for marionettes.
+s_itens_09_01_021	{C14}Poster{N}{C15}A slightly embarrassing McBain Troupe poster. Hopefully it brings a big audience.
+s_itens_09_01_022	{C14}Bug Cage{N}{C15}A bug cage borrowed from a kind person. Put an orange florlet in it and take it to the Queen's Palace.
+s_itens_09_01_023	{C14}Bug Cage{N}{C15}A bug cage holding a florlet. A present to celebrate the Queen's birthday.
+s_itens_09_01_024	{C14}Iron Key{N}{C15}The key to a chest Leone found in the ruins, holding a lump of Resona Stone.
+s_itens_09_01_025	{C14}Resona Stone{N}{C15}A secret stone making a barrier that cuts off harmful frequencies, so resonance magic works.
+s_itens_09_01_026	{C14}Invitation{N}{C15}A ticket to the "Stardust Cantata," featuring the finest musicians Cavallo can boast.
+s_itens_09_01_027	{C14}Spoon Set{N}{C15}Granny Mabel's treasure from Edel. Precious, a gift from her son and his wife.
+s_itens_09_01_028	{C14}Iron Fire Poker{N}{C15}Serves as a lightning rod. A must for dodging lightning in the Marshland.
+s_itens_09_01_029	{C14}Royal Herb{N}{C15}Grandpa Lunald's special health drink. Nothing beats it for fatigue!
+s_itens_09_01_030	{C14}Assembly Report{N}{C15}Progress report of the assembly room at the Kulda wooden-man factory.
+s_itens_09_01_031	{C14}Fuel Room Report{N}{C15}Progress report of the fuel room at the Kulda wooden-man factory.
+s_itens_09_01_032	{C14}Parts Report{N}{C15}Progress report of the parts room at the Kulda wooden-man factory.
+s_itens_09_01_033	{C14}1F Report{N}{C15}Progress report for the whole first floor of the Kulda wooden-man factory.
+s_itens_09_01_034	{C14}Invitations{N}{C15}A bundle of "Stardust Cantata" tickets. To be handed out to the Numeros soldiers.
+s_itens_09_01_035	{C14}Warehouse Key{N}{C15}Key to the warehouse leading to the sewers. Give it back to the mayor after use.
+s_itens_09_01_036	{C14}Thread Payment{N}{C15}Money for an errand for Rozet. Use it to pick up Clotho's Thread.
+s_itens_09_01_037	{C14}Teddy Bear{N}{C15}The stuffed toy Tabby was looking for. So soft to hug that little ones love it.
+s_itens_09_01_038	{C14}Lighthouse Key{N}{C15}Key to the door to the top of Giraffe Lighthouse. A wooden soldier was guarding it.
+s_itens_09_01_039	{C14}Puppet Knight{N}{C15}Author unknown. A swashbuckling adventure novel for boys and girls.
+s_itens_09_01_040	{C14}Froude the Swindler{N}{C15}Author unknown. A popular novel that grown-ups can enjoy too.
+s_itens_10_01_001	{C14}Rock Pillar Key{N}{C15}A key handed over by Chief Odessa. Needed in the underground ruins.
+s_itens_10_01_002	{C14}Wedge{N}{C15}It was hidden in a statue of a goddess. Drive it into a wall to use as a foothold.
+s_itens_10_01_003	{C14}Cellar Key{N}{C15}A key handed over by Stigma. Needed beneath Grabadol Castle.
+s_itens_10_01_004	{C14}Meal{N}{C15}An official Numeros army meal. Apparently it is quite tasty.
+s_itens_10_01_005	{C14}Dark Sun{N}{C15}A book a researcher at the experiment facility asked you to bring.
+s_itens_10_01_006	{C14}Mud Lake Life{N}{C15}A book a researcher at the experiment facility asked you to bring.
+s_itens_10_01_007	{C14}Chimera Study{N}{C15}A book a researcher at the experiment facility asked you to bring.
+s_itens_10_01_008	{C14}Beast Log{N}{C15}A notebook recording monsters' traits. Keep on adding to it.
+s_itens_10_01_009	{C14}ITEM408{N}{C15}??{N}??
+s_itens_10_01_010	{C14}ITEM409{N}{C15}??{N}??
+s_itens_10_01_011	{C14}ITEM410{N}{C15}??{N}??
+s_itens_10_01_012	{C14}ITEM411{N}{C15}??{N}??
+s_itens_10_01_013	{C14}ITEM412{N}{C15}??{N}??
+s_itens_10_01_014	{C14}ITEM413{N}{C15}??{N}??
+s_itens_10_01_015	{C14}ITEM414{N}{C15}??{N}??
+s_itens_10_01_016	{C14}ITEM415{N}{C15}??{N}??
+s_itens_10_01_017	{C14}ITEM416{N}{C15}??{N}??
+s_itens_10_01_018	{C14}ITEM417{N}{C15}??{N}??
+s_itens_10_01_019	{C14}ITEM418{N}{C15}??{N}??
+s_itens_10_01_020	{C14}ITEM419{N}{C15}??{N}??
+s_itens_10_01_021	{C14}ITEM420{N}{C15}??{N}??
+s_itens_10_01_022	{C14}ITEM421{N}{C15}??{N}??
+s_itens_10_01_023	{C14}ITEM422{N}{C15}??{N}??
+s_itens_10_01_024	{C14}ITEM423{N}{C15}??{N}??
+s_itens_10_01_025	{C14}ITEM424{N}{C15}??{N}??
+s_itens_10_01_026	{C14}ITEM425{N}{C15}??{N}??
+s_itens_10_01_027	{C14}Deep Melody{N}{C15}Leone's book, sent by Shao. It explains the "Melody of the Deep."
+s_itens_10_01_028	{C14}Colbrand{N}{C15}A great sword glowing crimson. It may wrap whoever it cuts in flame.
+s_itens_10_01_029	{C14}Euphoria{N}{C15}A slim sword with a milky glow. It steals HP from whoever it cuts.
+s_itens_10_01_030	{C14}Angelic Bow{N}{C15}A bow made from a petrified tree. It may put whoever it pierces to sleep.
+s_itens_10_01_031	{C14}Melusine Bow{N}{C15}A bow with two strings. A wind sickle may strike whoever it pierces.
+s_itens_10_01_032	{C14}ITEM434{N}{C15}??{N}??
+s_itens_10_01_033	{C14}Leap Armor{N}{C15}Armor under a mischievous fairy's spell. It teleports whether the wearer likes it or not.
+s_itens_10_01_034	{C14}Gnome Armor{N}{C15}Armor blessed by the earth. It boasts superb defense against earth magic.
+s_itens_10_01_035	{C14}Cyana Armor{N}{C15}Armor blessed by water. It boasts superb defense against water magic.
+s_itens_10_01_036	{C14}Pyra Armor{N}{C15}Armor blessed by fire. It boasts superb defense against fire magic.
+s_itens_10_01_037	{C14}Genie Armor{N}{C15}Armor blessed by the wind. It boasts superb defense against wind magic.
+s_itens_11_01_001	{C14}ITEM440{N}{C15}??{N}??
+s_itens_11_01_002	{C14}ITEM441{N}{C15}??{N}??
+s_itens_11_01_003	{C14}ITEM442{N}{C15}??{N}??
+s_itens_11_01_004	{C14}ITEM443{N}{C15}??{N}??
+s_itens_11_01_005	{C14}ITEM444{N}{C15}??{N}??
+s_itens_11_01_006	{C14}ITEM445{N}{C15}??{N}??
+s_itens_11_01_007	{C14}ITEM446{N}{C15}??{N}??
+s_itens_11_01_008	{C14}ITEM447{N}{C15}??{N}??
+s_itens_11_01_009	{C14}ITEM448{N}{C15}??{N}??
+s_itens_11_01_010	{C14}ITEM449{N}{C15}??{N}??
+s_itens_11_01_011	{C14}ITEM450{N}{C15}??{N}??
+s_itens_11_01_012	{C14}Puppet Knight Vol. 1{N}{C15}"The Puppeteer's Apprentice"
+s_itens_11_01_013	{C14}Puppet Knight Vol. 2{N}{C15}"The Azure Knight"
+s_itens_11_01_014	{C14}Puppet Knight Vol. 3{N}{C15}"On the Road Home from the Capital"
+s_itens_11_01_015	{C14}Puppet Knight Vol. 4{N}{C15}"To See What Is Right"
+s_itens_11_01_016	{C14}Puppet Knight Vol. 5{N}{C15}"The Girl with Sky-Blue Eyes"
+s_itens_11_01_017	{C14}Puppet Knight Vol. 6{N}{C15}"The Princess's Melancholy"
+s_itens_11_01_018	{C14}Puppet Knight Vol. 7{N}{C15}"Uneasy Days"
+s_itens_11_01_019	{C14}Puppet Knight Vol. 8{N}{C15}"That Which Shakes the Dark"
+s_itens_11_01_020	{C14}Puppet Knight Vol. 9{N}{C15}"Afternoon at the Lesser Palace"
+s_itens_11_01_021	{C14}Puppet Knight Vol. 10{N}{C15}"A Faint Ache"
+s_itens_11_01_022	{C14}Puppet Knight Vol. 11{N}{C15}"The Fiend Attacks"
+s_itens_11_01_023	{C14}Puppet Knight Vol. 12{N}{C15}"The Crimson Devil"
+s_itens_11_01_024	{C14}Puppet Knight Vol. 13{N}{C15}"Words of Farewell"
+s_itens_11_01_025	{C14}Puppet Knight Vol. 14{N}{C15}"The Price of Deceit"
+s_itens_11_01_026	{C14}Puppet Knight Vol. 15{N}{C15}"A Small Resolve"
+s_itens_11_01_027	{C14}Puppet Knight Vol. 16{N}{C15}"The Duke's Villa"
+s_itens_11_01_028	{C14}Puppet Knight Vol. 17{N}{C15}"And the Boy Becomes a Man"
+s_itens_11_01_029	{C14}Puppet Knight Vol. 18{N}{C15}"Red Against Blue"
+s_itens_11_01_030	{C14}Puppet Knight Vol. 19{N}{C15}"The Scorching Roar"
+s_itens_11_01_031	{C14}Puppet Knight Vol. 20{N}{C15}"The Fight to the Finish"
+s_itens_11_01_032	{C14}Puppet Knight Vol. 21{N}{C15}"The Puppet Masters' Designs"
+s_itens_11_01_033	{C14}Puppet Knight Vol. 22{N}{C15}"Finale: A Moment of Peace"
+s_itens_11_01_034	{C14}ITEM473{N}{C15}??{N}??
+s_itens_11_01_035	{C14}ITEM474{N}{C15}??{N}??
+s_itens_11_01_036	{C14}ITEM475{N}{C15}??{N}??
+s_itens_11_01_037	{C14}Froude the Swindler Vol. 1{N}{C15}"A Dazzling Spiel"
+s_itens_11_01_038	{C14}Froude the Swindler Vol. 2{N}{C15}"Drunk on Sailors' Liquor"
+s_itens_11_01_039	{C14}Froude the Swindler Vol. 3{N}{C15}"Out Come Doves and Roses"
+s_itens_11_01_040	{C14}Froude the Swindler Vol. 4{N}{C15}"A Great Show of Wits"
+s_itens_12_01_001	{C14}Froude the Swindler Vol. 5{N}{C15}"Hounded by a Crossbow"
+s_itens_12_01_002	{C14}Froude the Swindler Vol. 6{N}{C15}"Musings on a Rooftop"
+s_itens_12_01_003	{C14}Froude the Swindler Vol. 7{N}{C15}"And So Ends the Tale?"
+s_itens_12_01_004	{C14}Froude the Swindler Vol. 8{N}{C15}"To Live and See Magnolia"
+s_itens_12_01_005	{C14}Froude the Swindler Vol. 9{N}{C15}"Solving the Riddle of the Harp"
+s_itens_12_01_006	{C14}Froude the Swindler Vol. 10{N}{C15}"A Desperate Fight with Bairodyne's Men"
+s_itens_12_01_007	{C14}Froude the Swindler Vol. 11{N}{C15}"But Alas, How Cruel!"
+s_itens_12_01_008	{C14}Froude the Swindler Vol. 12{N}{C15}"A Camellia on the Blue Sea"
+s_itens_12_01_009	{C14}ITEM488{N}{C15}??{N}??
+s_itens_12_01_010	{C14}ITEM489{N}{C15}??{N}??
+s_itens_12_01_011	{C14}ITEM490{N}{C15}??{N}??
+s_itens_12_01_012	{C14}ITEM491{N}{C15}??{N}??
+s_itens_12_01_013	{C14}ITEM492{N}{C15}??{N}??
+s_itens_12_01_014	{C14}ITEM494{N}{C15}??{N}??
+s_itens_12_01_015	{C14}ITEM495{N}{C15}??{N}??
+s_itens_12_01_016	{C14}ITEM496{N}{C15}??{N}??
+s_itens_12_01_017	{C14}ITEM497{N}{C15}??{N}??
+s_itens_12_01_018	{C14}ITEM499{N}{C15}??{N}??
+s_livro_01_01_001	{C14}[Puppet Knight 1: The Puppeteer's Apprentice]{C15}{N}Once upon a time, a long, long time ago, there lived a boy in a little village. He was about thirteen years old, and his name was Pedro.
+s_livro_01_01_002	{N}Pedro was small, and he wasn't very strong, but he was so clever with his hands that it left everyone speechless.
+s_livro_01_01_003	He had only to move his well-worn little chisel, as if by magic, and in no time there sat a little bird carved from wood... By such handiwork the boy earned his daily bread.
+s_livro_01_01_004	{N}One day some strange travelers came to the village: an old man with a piercing gaze, and a big man dressed all in black.
+s_livro_01_01_005	They happened into the village shop, and there they found a little wooden bird just like a real one. You could almost hear it flap its wings. It was Pedro's newest work.
+s_livro_01_01_006	The shopkeeper told them where to go, and the old man and the big man called at Pedro's hut.{N}{N}And the moment the old man opened his mouth...
+s_livro_01_01_007	{N}"Get yourself ready. We're leaving for the capital!"
+s_livro_01_01_008	{N}It was no wonder Pedro's eyes went round. A man he had never met before was ordering him about, out of the blue.
+s_livro_01_01_009	{N}"Wait a minute. You can't just come out with that. Who in the world are you two..."
+s_livro_01_01_010	Pedro's words failed him. The moment he turned his eyes to the big man waiting behind, he even forgot to breathe.
+s_livro_01_01_011	{N}"Hmm. So you did notice."
+s_livro_01_01_012	Clear threads ran from the old man's fingertips. He set them dancing, and the big man in black made an elegant bow. The big man was really a puppet, worked by clever machinery.
+s_livro_01_01_013	{N}"He is called the 'Black Priest.' My greatest masterpiece."
+s_livro_01_01_014	The old man grinned like a mischievous child. He was none other than the great craftsman Capri Oratorio, a puppeteer whose name rang throughout Weltluna.
+s_livro_01_01_015	{N}"You should be able to build something even finer than this. Well? Getting excited, aren't you?"
+s_livro_01_01_016	No more words were needed. Once he had put his well-worn chisel in his knapsack and set his favorite cap on his head, he was ready for the road.
+s_livro_01_01_017	{N}And so Pedro set out from his home with the great craftsman.
+s_livro_01_01_018	{N}To be continued
+s_livro_02_01_001	{C14}[Puppet Knight 2: The Azure Knight]{C15}{N}Once Pedro had gone to work at a puppet workshop on the edge of the royal capital, three years slipped by in the blink of an eye.
+s_livro_02_01_002	Under the puppet master Capri, Pedro learned to build mechanical puppets and to work them, and as the fruit of his training, he put together a puppet of his own.
+s_livro_02_01_003	{N}It was a puppet clad in armor with a sheen of blue.
+s_livro_02_01_004	If Capri's masterpiece, the "Black Priest," was a brawler built for speed, the blue puppet was a swordsman, balanced in every way.
+s_livro_02_01_005	{N}It turned aside the Black Priest's thrusts and kicks and struck back, every inch a splendid knight.
+s_livro_02_01_006	{N}"And what do you mean to call it?"
+s_livro_02_01_007	{N}"Well, the thing is, I haven't thought of anything."
+s_livro_02_01_008	{N}In the end, while he was still hunting for a fitting name, he came to call it simply the "Azure Knight."
+s_livro_02_01_009	It was some while after Pedro had put the "Azure Knight" together that the king who ruled from the capital passed away.
+s_livro_02_01_010	{N}The king had long been confined to his sickbed, so there was no unrest, and the mourning passed quietly.
+s_livro_02_01_011	{N}And so, as custom decreed, it was settled that his only daughter, Princess Tia, would take the throne as queen.
+s_livro_03_01_001	{C14}[Puppet Knight 3:{N}On the Road Home from the Capital]{C15}{N}Pedro took the "Azure Knight" to the capital, abuzz for the coronation. Curious eyes followed.
+s_livro_03_01_002	{N}"My, what a fine, grand knight that is!"
+s_livro_03_01_003	{N}"He must surely be some hero of great renown."
+s_livro_03_01_004	{N}"Do you suppose he's here for the coronation?"
+s_livro_03_01_005	{N}Walking behind the Azure Knight with a perfectly straight face, Pedro could hardly keep from dancing for joy.
+s_livro_03_01_006	{N}He felt he had come one step closer to Capri, who worked the "Black Priest" just as if it were a living man.
+s_livro_03_01_007	{N}Though, to be sure, it was a trifle galling to be taken for the "squire."
+s_livro_03_01_008	{N}Pedro was humming on his way back to the puppet workshop outside the city when it happened.
+s_livro_03_01_009	{N}"No... Please, stop it!"
+s_livro_03_01_010	{N}A scream came to him from among the trees.
+s_livro_03_01_011	{N}"Heh-heh, like anybody's coming to help you!"
+s_livro_03_01_012	{N}"Give it up and hold still!"
+s_livro_03_01_013	{N}And what should he see but a pack of roughnecks pinning down a girl!
+s_livro_03_01_014	{N}Slight and delicate in her pure white dress, she struggled desperately to break free of their hold.
+s_livro_03_01_015	{N}Pedro pulled his cap down low, set his fingers dancing, and sent the "Azure Knight" running.
+s_livro_04_01_001	{C14}[Puppet Knight 4: To See What Is Right]{C15}{N}When the Azure Knight loomed like a shadow out of the depths of the woods, the men attacking the girl stared wide-eyed.
+s_livro_04_01_002	{N}"Leave the maiden and begone."
+s_livro_04_01_003	So the Azure Knight warned from within his helm. This was ventriloquism, one of the puppeteer's secret arts, drummed into Pedro by his old master.
+s_livro_04_01_004	{N}"Whaaat... Who the devil are you?"
+s_livro_04_01_005	{N}"Clear off, quick, before you get hurt!"
+s_livro_04_01_006	{N}"Foolish men..."
+s_livro_04_01_007	In a single stride the Azure Knight closed the gap. A straight punch laid out the man holding the girl, and wheeling round, he kicked two more off their feet.
+s_livro_04_01_008	{N}"I trust you are not hurt, young lady?"
+s_livro_04_01_009	{N}"N-No, sir. I am quite all right."
+s_livro_04_01_010	{N}"Good. You had best stand well back."
+s_livro_04_01_011	{N}Only now did the Azure Knight draw his sword. A man in black garb, who seemed to be their leader, came toward him.
+s_livro_04_01_012	{N}"A drifter, eh? You seem to know your business..."
+s_livro_04_01_013	The black-clad man's own stance was no sham. It showed that he had been properly schooled in the art of the sword.
+s_livro_04_01_014	{N}"But playtime ends here. I'll toss you a few coins, so hand over the girl."
+s_livro_04_01_015	{N}"To see what is right and not do it is want of courage. I am afraid that is out of the question."
+s_livro_04_01_016	{N}"Then... die!!"
+s_livro_04_01_017	{N}With a piercing battle cry, the black-clad man came at him.
+s_livro_05_01_001	{C14}[Puppet Knight 5: The Girl with Sky-Blue Eyes]{C15}{N}The black-clad man came at him. He made as if to slash down from high on the right, then flicked his wrist and swept for the ribs.
+s_livro_05_01_002	Reading the feint, Pedro pulled a thread. The Azure Knight drew back half a step, slipped the level cut, and struck down the overreaching blade.
+s_livro_05_01_003	{N}"I-Impossible..."
+s_livro_05_01_004	The black-clad man paled and clutched his numbed arm. As if that were their signal, the roughnecks scattered and fled in every direction.
+s_livro_05_01_005	{N}"Thank you so very much..."
+s_livro_05_01_006	{N}With a sigh of relief, the girl curtsied. She had all the air of a well-bred young lady of good family.
+s_livro_05_01_007	{N}"It is no more than a knight's duty. Pray think nothing of it."
+s_livro_05_01_008	{N}"Forgive me, but are you from a foreign land?"
+s_livro_05_01_009	{N}Just then, a mischievous notion took hold of Pedro.
+s_livro_05_01_010	{N}"I am Pedro, a knight errant. The lad over there, by the by, is my squire."
+s_livro_05_01_011	{N}"What...?"
+s_livro_05_01_012	{N}The girl seemed to notice Pedro for the first time, and she turned to him looking utterly taken aback.
+s_livro_05_01_013	But then... Pedro was every bit as startled. No, he must have been ten times, twenty times more startled than she.
+s_livro_05_01_014	Cool turquoise eyes. Seen face to face, that lovely figure was the very one he had seen on the palace balcony on feast days.
+s_livro_05_01_015	{N}"Y-Your Highness?"
+s_livro_05_01_016	The girl in spotless white was none other than Her Highness Princess Tia, who had lost the king, her father, and was soon to be crowned.

@@ -1,0 +1,443 @@
+[
+ {
+  "scene_id": "c1_m042_09",
+  "summary": "Developer jump list for Chapter 1 events at the quarry and after.",
+  "tone_profile": "Terse developer labels, plain English.",
+  "beats": [],
+  "invariants": [
+   "Each option names a story event; the up/down marker line is kept as is."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m042_09_005",
+    "resolved_subject": "the underling (a Swing Gang member)",
+    "addressee": "developer",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "Developer note: forgot what comes next.",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m042_09_010",
+    "resolved_subject": "leaving Bozar",
+    "addressee": "developer",
+    "register_level": "plain",
+    "idiom_or_pun": "さてん in line 9 is 茶店, the teahouse",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m152_01",
+  "summary": "Developer chapter-skip menu.",
+  "tone_profile": "Terse developer labels.",
+  "beats": [],
+  "invariants": [
+   "Chapter numbers and town names as in the glossary."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m152_02",
+  "summary": "Developer chapter-skip menu (Gezalg, Kulda, Pukasas).",
+  "tone_profile": "Terse developer labels.",
+  "beats": [],
+  "invariants": [
+   "Mirror is the Resonance Stone name."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m152_03",
+  "summary": "Developer scene-skip menu for the late story.",
+  "tone_profile": "Terse developer labels.",
+  "beats": [],
+  "invariants": [
+   "Only the developer sees these; keep them literal."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m152_03_016",
+    "resolved_subject": "last scene, note 'falling in love'",
+    "addressee": "developer",
+    "register_level": "casual",
+    "idiom_or_pun": "ふぉーりんラブ = 'fall in love' in katakana",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_07",
+  "summary": "Developer animation-name menu.",
+  "tone_profile": "Animation labels.",
+  "beats": [],
+  "invariants": [
+   "弾かれ = knocked back."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_00_01",
+  "summary": "Item names and descriptions: swords, gloves and gauntlets.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders.",
+   "Minstrels must not use poison: the joke on the Shadow Gloves stays."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_01_01",
+  "summary": "Item names and descriptions: daggers and spears.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_02_01",
+  "summary": "Item names and descriptions: hammers and bows.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_03_01",
+  "summary": "Item names and descriptions: boomerangs, rods and body armor.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders.",
+   "The miniskirt line censors 'panties' with a circle: keep it coy and simple."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_04_01",
+  "summary": "Item names and descriptions: shields and Resonance Stones.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_05_01",
+  "summary": "Item names and descriptions: last Resonance Stones, the troupe's music scores and magic weapons and armor.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_06_01",
+  "summary": "Item names and descriptions: unused slots, accessories and rings.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_07_01",
+  "summary": "Item names and descriptions: rings, charms, medicines and food.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_08_01",
+  "summary": "Item names and descriptions: battle items, gems and fish.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_09_01",
+  "summary": "Item names and descriptions: key items and story errands.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders.",
+   "Story facts in key-item descriptions (who gave what, who it goes to) are exact."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_10_01",
+  "summary": "Item names and descriptions: keys, books, magic weapons and armor.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_11_01",
+  "summary": "Item names and descriptions: unused slots and the titles of the Puppet Knight and Froude volumes.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_itens_12_01",
+  "summary": "Item names and descriptions: Froude volume titles and unused slots.",
+  "tone_profile": "Short, lively catalog copy; no contractions; effect of each item preserved.",
+  "beats": [],
+  "invariants": [
+   "Item names follow the glossary and the short labels.",
+   "Unused placeholders (ITEMnnn, question marks) stay as placeholders."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_01_01",
+  "summary": "Vol. 1 of the in-world serial: thirteen-year-old Pedro, a gifted carver, is found by the puppet master Capri, whose huge black-clad companion turns out to be a puppet, and leaves for the capital.",
+  "tone_profile": "Storybook narration, past tense; the old man speaks bluffly.",
+  "beats": [
+   {
+    "start_line_id": "s_livro_01_01_001",
+    "end_line_id": "s_livro_01_01_010",
+    "mood": "wonder and surprise",
+    "pacing_hint": "unhurried"
+   },
+   {
+    "start_line_id": "s_livro_01_01_011",
+    "end_line_id": "s_livro_01_01_018",
+    "mood": "reveal and departure",
+    "pacing_hint": "lift at the end"
+   }
+  ],
+  "invariants": [
+   "Pedro is small, not strong, but marvelously skilled.",
+   "The big man is revealed as a puppet only after Pedro notices.",
+   "Same wording as the approved in-game reading of Volume 1."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_01_01_011",
+    "resolved_subject": "Pedro (noticed the man does not breathe / the strings)",
+    "addressee": "Pedro",
+    "register_level": "bluff old man",
+    "idiom_or_pun": "",
+    "subtext": "やはり: the old man expected it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_02_01",
+  "summary": "Vol. 2: three years later Pedro builds his first puppet, the Azure Knight; the king dies and Princess Tia is to become queen.",
+  "tone_profile": "Storybook narration.",
+  "beats": [
+   {
+    "start_line_id": "s_livro_02_01_001",
+    "end_line_id": "s_livro_02_01_008",
+    "mood": "craft and pride",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "s_livro_02_01_009",
+    "end_line_id": "s_livro_02_01_011",
+    "mood": "quiet turn",
+    "pacing_hint": "slower"
+   }
+  ],
+  "invariants": [
+   "Black Priest is a brawler type, the Azure Knight a balanced swordsman.",
+   "The name Azure Knight is what it ended up being called for lack of a better one.",
+   "The king's death was quiet after a long illness; Tia is his only daughter."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_02_01_006",
+    "resolved_subject": "the puppet",
+    "addressee": "Pedro, asked by Capri",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "s_livro_02_01_007",
+    "resolved_subject": "Pedro",
+    "addressee": "Capri",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_03_01",
+  "summary": "Vol. 3: Pedro parades the Azure Knight through the capital, is taken for its attendant, and on the way home hears a girl attacked by ruffians.",
+  "tone_profile": "Storybook narration turning to action.",
+  "beats": [
+   {
+    "start_line_id": "s_livro_03_01_001",
+    "end_line_id": "s_livro_03_01_008",
+    "mood": "giddy pride",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "s_livro_03_01_009",
+    "end_line_id": "s_livro_03_01_015",
+    "mood": "alarm",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Passersby think the puppet is a real knight and Pedro its squire.",
+   "The girl wears a pure white dress; Pedro pulls his cap low before acting."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_03_01_006",
+    "resolved_subject": "Pedro felt one step closer to Capri, who works Black Priest like a living man",
+    "addressee": "narration",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "s_livro_03_01_009",
+    "resolved_subject": "the girl",
+    "addressee": "the ruffians",
+    "register_level": "polite even in fear",
+    "idiom_or_pun": "",
+    "subtext": "her manners hint at high birth",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_04_01",
+  "summary": "Vol. 4: the Azure Knight (voiced by Pedro's ventriloquism) fells the ruffians and faces their black-clad leader, a trained swordsman.",
+  "tone_profile": "Swashbuckling storybook narration; the knight speaks with old-fashioned courtesy.",
+  "beats": [
+   {
+    "start_line_id": "s_livro_04_01_001",
+    "end_line_id": "s_livro_04_01_010",
+    "mood": "rescue",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "s_livro_04_01_011",
+    "end_line_id": "s_livro_04_01_017",
+    "mood": "duel",
+    "pacing_hint": "tense"
+   }
+  ],
+  "invariants": [
+   "The knight's voice is Pedro's ventriloquism, drilled into him by his master.",
+   "義を見てせざるは勇なきなり is the volume title's proverb: to see what is right and not do it is want of courage.",
+   "The leader has formal fencing training."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_04_01_002",
+    "resolved_subject": "the Azure Knight (Pedro)",
+    "addressee": "ruffians",
+    "register_level": "lofty",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "s_livro_04_01_015",
+    "resolved_subject": "the Azure Knight",
+    "addressee": "the leader",
+    "register_level": "lofty",
+    "idiom_or_pun": "proverb from the Analects, echoed by the title",
+    "subtext": "refusal",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_05_01",
+  "summary": "Vol. 5: Pedro parries the leader, the ruffians flee; Pedro playfully poses as a knight errant with a squire, then recognizes the girl as Princess Tia.",
+  "tone_profile": "Swordplay, mischief, then astonishment.",
+  "beats": [
+   {
+    "start_line_id": "s_livro_05_01_001",
+    "end_line_id": "s_livro_05_01_004",
+    "mood": "duel",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "s_livro_05_01_005",
+    "end_line_id": "s_livro_05_01_012",
+    "mood": "courtesy and mischief",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "s_livro_05_01_013",
+    "end_line_id": "s_livro_05_01_016",
+    "mood": "recognition",
+    "pacing_hint": "slow, ending on the name"
+   }
+  ],
+  "invariants": [
+   "The knight introduces himself as 'Pedro' and calls the real Pedro his attendant.",
+   "Tia is recognized only after she looks straight at Pedro; turquoise, sky-blue eyes.",
+   "Her father has died and the coronation is near."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_05_01_010",
+    "resolved_subject": "the Azure Knight introduces himself with Pedro's own name",
+    "addressee": "the girl",
+    "register_level": "lofty",
+    "idiom_or_pun": "",
+    "subtext": "mischief: swaps master and servant",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "s_livro_05_01_013",
+    "resolved_subject": "Pedro",
+    "addressee": "narration",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "Pedro is far more startled than she is",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ }
+]
