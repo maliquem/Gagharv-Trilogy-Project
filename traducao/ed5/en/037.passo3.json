@@ -1,0 +1,201 @@
+[
+ {
+  "scene_id": "c9_m231_07",
+  "approved": true,
+  "summary": "Fusoes continuam legiveis com nomes de personagem; c9_m231_07_019 mantem a cantada do sobrenome.",
+  "issues": [
+   {
+    "line_id": "c9_m231_07_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma vinheta do 036, sem a marca real. Sugestão: The Saturday Waiting Baaar... Avanti.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_07_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Empresa real vira generico (Biblia). Sugestão: Yes, they're the characters from a children's show on British television.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_08",
+  "approved": true,
+  "summary": "Piada do ロ/口 entendivel; c9_m231_08_033 faz \"Haguchi\" sobre \"Hello\".",
+  "issues": [
+   {
+    "line_id": "c9_m231_08_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japones do 036 (06_028). Sugestão: Yet he did not lose heart. Yes, he had one more wonderful idea.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_08_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: キティ e \"Miss Kitten\" no 036. Sugestão: Hello Miss Kitten, My Melody, Kero Kero Keroppi...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_08_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Empresa real vira generico. Sugestão: Well, it won't work. Those are all names of popular characters from one company.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_08_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo nome do 036; o ロ continua em \"Hello\". Sugestão: Right. So really, it's not \"Hello Miss Kitten,\" it's \"Haguchi Miss Kitten.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_08_037",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Ufufufu\" romanizado. Sugestão: How about it, how about it? A stroke of genius, huh? Heh heh heh.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_09",
+  "approved": true,
+  "summary": "Entrevista do relogio coerente; c9_m231_09_028 guarda o espanto com meninas comprando revista de 1o ano.",
+  "issues": [
+   {
+    "line_id": "c9_m231_09_003",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Empresa real vira generico. Sugestão: Well, well. Now that Aoki's party has moved to the restaurant in back, Sawabe from the publisher's publicity department has taken their seats,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_09_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: OL e \"office girl\" no 036. Sugestão: That's right. Even office girls end up buying it because they want the watch.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_09_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo termo. Sugestão: Heh, subscribing to a first-grade magazine? Office girls!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_10",
+  "approved": true,
+  "summary": "Fecho com \"Eh-oh\" claro; c9_m231_10_012 e o momento da saudacao.",
+  "issues": [
+   {
+    "line_id": "c9_m231_10_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japones do 036 (05_009). Sugestão: Have a good evening.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_10_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma vinheta do 036, sem a marca real. Sugestão: The Saturday Waiting Baaar... Avantiii.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_01",
+  "approved": true,
+  "summary": "Piadas de parodia sobrevivem; c2_m148_01_005 fecha o \"Pan... panda\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m148_02",
+  "approved": true,
+  "summary": "Bordao unificado; c2_m148_02_015 faz \"Eggboy\" para o brinquedo falso.",
+  "issues": [
+   {
+    "line_id": "c2_m148_02_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo bordao de 01_021. Sugestão: {S36}are you stupid or something?!!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_03",
+  "approved": true,
+  "summary": "Loja e game over claros; c2_m148_03_011 marca o produto \"genuine Danbai\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m148_04",
+  "approved": true,
+  "summary": "Parodia do gato-robo legivel; c2_m148_04_024 faz o nome do aparelho inutil.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m148_05",
+  "approved": true,
+  "summary": "Sequencia clara; c2_m148_05_011 mantem o anti-climax do curriculo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m148_06",
+  "approved": true,
+  "summary": "Eco no mar encolhe bem em c2_m148_06_001 a 005; minijogos curtos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m148_07",
+  "approved": true,
+  "summary": "Mensagens de minijogo; c2_m148_07_004 virou uma cauda fofa que se le sozinha.",
+  "issues": [
+   {
+    "line_id": "c2_m148_07_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"...it is!\" nao quer dizer nada como cauda fofa. Sugestão: ...teehee!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_lojas_01",
+  "approved": true,
+  "summary": "Formulas de loja com formatos na ordem; s_lojas_01_021 mantem a velha falando de si como \"Granny\".",
+  "issues": [
+   {
+    "line_id": "s_lojas_01_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ヒヒヒ aprovado como \"Hee-hee-hee\". Sugestão: {C14}Trader{N}{C15}How nice of you to come and see old Granny.{N}{C15}Hee-hee-hee. What'll you have?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_lojas_01_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ヒヒヒ aprovado como \"Hee-hee-hee\". Sugestão: {C14}Trader{N}{C15}Hee-hee-hee. That's a fine trade.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_lojas_01_023",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ヒヒヒ aprovado como \"Hee-hee-hee\". Sugestão: {C14}Trader{N}{C15}Is that what you want?{N}{C15}Hee-hee-hee. You've thought it through, have you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_lojas_01_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ヒヒヒ aprovado como \"Hee-hee-hee\". Sugestão: {C14}Trader{N}{C15}How much will you exchange?{N}{C15}Hee-hee-hee. Any amount suits Granny.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_lojas_01_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ヒヒヒ aprovado como \"Hee-hee-hee\". Sugestão: {C14}Trader{N}{C15}Exchanging %4d R gets you %5d G in all.{N}{C15}Hee-hee-hee. Is that what you want?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_lojas_02",
+  "approved": true,
+  "summary": "Mesmas formulas do vendedor de itens; s_lojas_02_008 guarda %4d e %5d na ordem.",
+  "issues": []
+ }
+]

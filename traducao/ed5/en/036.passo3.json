@@ -1,0 +1,446 @@
+[
+ {
+  "scene_id": "c8_m311_02",
+  "approved": true,
+  "summary": "Contracanto e revezamento claros; o risco era c8_m311_02_028 (繋げる), bem dito como passar a musica de um a outro ate o Forte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m311_03",
+  "approved": true,
+  "summary": "Michel formal e firme; c8_m311_03_009 guarda o paradoxo de nao morrer, renascer e trabalhar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m329_01",
+  "approved": true,
+  "summary": "Igual a gemea 311_03; c8_m329_01_009 conferida contra o japones e identica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m318_02",
+  "approved": true,
+  "summary": "Revelacao consertada: c8_m318_02_023 agora diz \"My sister\", que o japones entrega nesta hora; o resto bate.",
+  "issues": [
+   {
+    "line_id": "c8_m318_02_023",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Aqui 姉さん e a revelacao de que sao irmaos; so o nome perde a informacao. Sugestão: (My sister...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m318_01",
+  "approved": true,
+  "summary": "Final forte e bordoes fixos; c8_m318_01_039 repete \"That's my grandson!\" da Biblia.",
+  "issues": [
+   {
+    "line_id": "c8_m318_01_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 倒した e sobre o Stigma (ele). Sugestão: ...We beat him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m328_01",
+  "approved": true,
+  "summary": "Variante alinhada com a 318_01; c8_m328_01_032 perdeu a gagueira que o japones nao tem.",
+  "issues": [
+   {
+    "line_id": "c8_m328_01_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 倒した e sobre o Stigma (ele). Sugestão: ...We beat him.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_m328_01_032",
+    "kind": "addition",
+    "detail": "CORRIGIDO: Gagueira copiada da fala gemea; aqui o japones nao gagueja. Sugestão: So I just play the \"Lullaby of the Deep\" here...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m328_02",
+  "approved": true,
+  "summary": "Variante igual a 318_02/03; c8_m328_02_033 e a Aria pelo nome depois da revelacao, certo pela regra dos irmaos.",
+  "issues": [
+   {
+    "line_id": "c8_m328_02_014",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Aqui 姉さん e a revelacao de que sao irmaos; so o nome perde a informacao. Sugestão: (My sister...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m318_03",
+  "approved": true,
+  "summary": "Fuga bem distribuida; c8_m318_03_003 conferida: Avin lidera os outros, Thomas fica com o grupo do Forte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m321_01",
+  "approved": true,
+  "summary": "Shao e Rachel com voz propria; c8_m321_01_005 mantem o pedido cantado e \"yours truly\" do Shao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m320_01",
+  "approved": true,
+  "summary": "Contagem curta e natural; c8_m320_01_003 usa \"Aye\", permitido ao McBain.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m313_01",
+  "approved": true,
+  "summary": "Pombo, parentesco e escolha claros; c8_m313_01_024 agora casa com a escolha da rainha do jogo.",
+  "issues": [
+   {
+    "line_id": "c8_m313_01_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 選帝 e a escolha da rainha (fixado). Sugestão: Of the two, Aria, the woman, was the one finally chosen as successor, maybe for much the same reason as when the queen is chosen in the Otherworld.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m293_01",
+  "approved": true,
+  "summary": "Tese da Una sobre oracao bem dita; c8_m293_01_009 traduz 共鳴させる como fazer o coracao soar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m293_02",
+  "approved": true,
+  "summary": "Conversa sobre Leone natural; c8_m293_02_013 liga a \"willpower\" do bordao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m293_03",
+  "approved": true,
+  "summary": "Havia troca de boca em c8_m293_03_009/010, consertada; c8_m293_03_037 fica sem genero porque o japones nao diz.",
+  "issues": [
+   {
+    "line_id": "c8_m293_03_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Falas deslocadas: a segunda metade (do Forte) estava na boca do McBain (_010). Sugestão: Una said she felt that resonance magic might be \"prayer.\" Well, I felt something like that too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_m293_03_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: McBain so diz ほう. Sugestão: Oho.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_m293_03_037",
+    "kind": "address",
+    "detail": "CORRIGIDO: \"that girl\" proibido e o genero nao e dito. Sugestão: We never did get the little one's name, did we?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_m293_03_038",
+    "kind": "address",
+    "detail": "CORRIGIDO: Eco da anterior. Sugestão: The little one?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m296_01",
+  "approved": true,
+  "summary": "Licao do McBain fiel; c8_m296_01_022 (モテない) mantem a alfinetada do Forte.",
+  "issues": [
+   {
+    "line_id": "c8_m296_01_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうじゃな responde a \"tomara que chegue\": \"That we can\" nao faz sentido. Sugestão: So do I.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m295_01",
+  "approved": true,
+  "summary": "Rascunho do jogo, com o Jan falando; c8_m295_01_001 mantem o \"Stab!\" da facada comica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m338_01",
+  "approved": true,
+  "summary": "Confissao segue incompleta e nada foi acrescentado; c8_m338_01_023 para no mesmo ponto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m297_01",
+  "approved": true,
+  "summary": "Anuncios de mestre de cerimonias naturais; c8_m297_01_001 usa o titulo fixado da peca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m298_01",
+  "approved": true,
+  "summary": "Frase fixada da Biblia, exata.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_m306_01",
+  "approved": true,
+  "summary": "Cartoes finais conforme a Biblia; a ponte com o III usa o titulo aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_01",
+  "approved": true,
+  "summary": "Nomes na forma de lista do glossario; c9_m147_01_002 explica o 竹光 como espada de palco de bambu.",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_02",
+  "approved": true,
+  "summary": "Nomes curtos e coerentes; c9_m147_02_026 usa a forma de lista \"Bluedragon Spear\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_03",
+  "approved": true,
+  "summary": "Lista coerente; c9_m147_03_028 usa a forma obrigatoria \"Helmsplit Bow\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_04",
+  "approved": true,
+  "summary": "Lista coerente; c9_m147_04_015 usa a forma obrigatoria \"Trooper Mail\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_05",
+  "approved": true,
+  "summary": "Acessorios curtos; c9_m147_05_008 usa a forma obrigatoria \"Magnet Necklace\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m147_06",
+  "approved": true,
+  "summary": "Itens-chave iguais ao glossario; c9_m147_06_005 e \"Boxed Lunch\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m151_01",
+  "approved": true,
+  "summary": "Ajuda do golfe clara; c9_m151_01_015 passou a dizer que a bola caiu no green.",
+  "issues": [
+   {
+    "line_id": "c9_m151_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Nice on!\" e ingles japones de golfe. Sugestão: Nice! On the green!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_01",
+  "approved": true,
+  "summary": "Fala quebrada do sargento vira polidez trocada; c9_m161_01_018 e a mais carregada e continua legivel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m161_02",
+  "approved": true,
+  "summary": "Piadas de elenco iguais nas cinco copias; c9_m161_02_019 mantem a marca dos bonecos.",
+  "issues": [
+   {
+    "line_id": "c9_m161_02_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"good/old hand at being alone\" da cancao parodiada; \"old hand at being\" soa traduzido. Sugestão: Don't caaall me good at being aloooone...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_03",
+  "approved": true,
+  "summary": "Piadas de elenco iguais nas cinco copias; c9_m161_03_019 mantem a marca dos bonecos.",
+  "issues": [
+   {
+    "line_id": "c9_m161_03_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"good/old hand at being alone\" da cancao parodiada; \"old hand at being\" soa traduzido. Sugestão: Don't caaall me good at being aloooone...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_04",
+  "approved": true,
+  "summary": "Piadas de elenco iguais nas cinco copias; c9_m161_04_019 mantem a marca dos bonecos.",
+  "issues": [
+   {
+    "line_id": "c9_m161_04_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"good/old hand at being alone\" da cancao parodiada; \"old hand at being\" soa traduzido. Sugestão: Don't caaall me good at being aloooone...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_05",
+  "approved": true,
+  "summary": "Piadas de elenco iguais nas cinco copias; c9_m161_05_019 mantem a marca dos bonecos.",
+  "issues": [
+   {
+    "line_id": "c9_m161_05_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"good/old hand at being alone\" da cancao parodiada; \"old hand at being\" soa traduzido. Sugestão: Don't caaall me good at being aloooone...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_06",
+  "approved": true,
+  "summary": "Piadas de elenco iguais nas cinco copias; c9_m161_06_019 mantem a marca dos bonecos.",
+  "issues": [
+   {
+    "line_id": "c9_m161_06_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"good/old hand at being alone\" da cancao parodiada; \"old hand at being\" soa traduzido. Sugestão: Don't caaall me good at being aloooone...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m162_01",
+  "approved": true,
+  "summary": "Ordens iguais as da 161_01; c9_m162_01_005 repete \"About face means about face!\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m167_01",
+  "approved": true,
+  "summary": "Placa lida como um texto so; c9_m167_01_007 perdeu a redundancia.",
+  "issues": [
+   {
+    "line_id": "c9_m167_01_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Titulo sem artigo, como no resto do jogo. Sugestão: \"Melody of the Deep\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m167_01_007",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"According to the record, it is told that\" e redundante. Sugestão: the \"Melody of the Deep\" was made up",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_01",
+  "approved": true,
+  "summary": "Esquete com pessoas genericas; c9_m231_01_010 troca Elvis por \"the King of Rock\" sem perder a manchete.",
+  "issues": [
+   {
+    "line_id": "c9_m231_01_035",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Resposta a \"they don't have\": nao \"they haven't\". Sugestão: No, they don't.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_02",
+  "approved": true,
+  "summary": "Cartoes de manchete funcionam; c9_m231_02_039 entrega a manchete absurda.",
+  "issues": [
+   {
+    "line_id": "c9_m231_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: O eco do chefe parecia repeticao solta. Sugestão: I call them the Fully Automatic Headline Cards. \"Fully automatic headline cards,\" you ask?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_03",
+  "approved": true,
+  "summary": "Trocadilhos de manchete vivos; c9_m231_03_035 guarda o jogo sumico/corrida com \"Mystery Dash\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m231_04",
+  "approved": true,
+  "summary": "Jornais genericos agora com nomes que voltam no fim: c9_m231_04_039 paga a piada.",
+  "issues": [
+   {
+    "line_id": "c9_m231_04_012",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Sem nome generico, o \"National Snoop\" do fim nao paga a piada. Sugestão: In America too, the \"National Snoop\" puts out over five million copies a week, and apart from the television listings, that's the largest circulation in the whole country.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_04_014",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Idem para o \"Daily Glare\". Sugestão: Mm, and as for Britain's \"Daily Glare,\" which became famous here in Japan with its run of stories about a certain princess,",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_04_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: Why, just a handful of owners hold all those hundreds of tabloids around the world that sell like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_04_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo nome generico do jornal. Sugestão: That Australian alone runs over a hundred papers, including \"The Daily Glare\" and another big British one.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_04_039",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ザ・ズター e um terceiro jornal gaguejado (The Star); \"Daily Scoo\" nao era. Sugestão: The \"National Snoop\"? The \"Sta...\" \"The Daily Glare\"!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_05",
+  "approved": true,
+  "summary": "Vergonha do Mister bem dita; c9_m231_05_022 usa \"Miss Kitten\", agora igual no 037.",
+  "issues": []
+ },
+ {
+  "scene_id": "c9_m231_06",
+  "approved": true,
+  "summary": "Apelido e Sazae-Bon unificados com o 037; c9_m231_06_038 era a linha de risco.",
+  "issues": [
+   {
+    "line_id": "c9_m231_06_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 不死身: mesmo apelido do lote 037. Sugestão: Call me Toride the Immortal.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_06_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo apelido. Sugestão: So what have you dreamed up this time, Toride the Immortal?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_06_038",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: サザエぼん volta no lote 037 (07_001) como Sazae-Bon; tem de ser o mesmo nome. Sugestão: Here's a hint: Sazae-Bon.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c9_m231_06_039",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo nome. Sugestão: Sazae-Bon?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,1155 @@
+[
+ {
+  "scene_id": "c8_m311_02",
+  "summary": "Fallen Duor gives the counter-line that undoes the Blue Dirge; the others set up a relay of music to reach Forte on top of the tower.",
+  "tone_profile": "urgent, then quiet",
+  "beats": [
+   {
+    "start_line_id": "c8_m311_02_001",
+    "end_line_id": "c8_m311_02_036",
+    "mood": "urgent",
+    "pacing_hint": "short lines"
+   }
+  ],
+  "invariants": [
+   "The Blue Dirge was built by Stigma from the obbligato of the Lullaby of the Deep; the two share an obbligato that cancels the effect.",
+   "Aria and Palman go up to carry the music; Aida goes as their guard."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m311_02_032",
+    "resolved_subject": "Aida",
+    "addressee": "Rachel",
+    "register_level": "casual",
+    "idiom_or_pun": "こっち＝this post here",
+    "subtext": "you take over here",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m311_02_007",
+    "resolved_subject": "Shao relaying",
+    "addressee": "Duor",
+    "register_level": "casual",
+    "idiom_or_pun": "だってさ＝they say",
+    "subtext": "wheedling",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m311_03",
+  "summary": "Michel refuses to let Duor die with the Violarium.",
+  "tone_profile": "quiet, firm",
+  "beats": [
+   {
+    "start_line_id": "c8_m311_03_001",
+    "end_line_id": "c8_m311_03_009",
+    "mood": "solemn",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Duor wants to stay and die; Michel: not death, rebirth and work."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m329_01",
+  "summary": "Twin of c8_m311_03.",
+  "tone_profile": "quiet, firm",
+  "beats": [
+   {
+    "start_line_id": "c8_m329_01_001",
+    "end_line_id": "c8_m329_01_009",
+    "mood": "solemn",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Same English as the twin."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m318_02",
+  "summary": "Forte plays the Lullaby of the Deep; first nothing answers because Duor's melody locked the controls; Aria's relayed melody undoes it; Altos arrives to add strength; the Dark Sun stops, then the ground gives way.",
+  "tone_profile": "tense, then joy, then alarm",
+  "beats": [
+   {
+    "start_line_id": "c8_m318_02_001",
+    "end_line_id": "c8_m318_02_037",
+    "mood": "climax",
+    "pacing_hint": "short thoughts"
+   }
+  ],
+  "invariants": [
+   "Forte is slow to grasp; McBain explains the lock.",
+   "Altos calls Aria sister only in thought.",
+   "Violarium holds but the ground does not."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m318_02_005",
+    "resolved_subject": "McBain realizing",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "そうか",
+    "subtext": "realization",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m318_02_023",
+    "resolved_subject": "Altos",
+    "addressee": "thinking of Aria",
+    "register_level": "casual",
+    "idiom_or_pun": "姉さん",
+    "subtext": "brother and sister never call each other sis: use the name",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m318_01",
+  "summary": "Stigma's thoughts are drawn into the Dark Sun; Forte must break through the Violarium's defense by willpower and does.",
+  "tone_profile": "finale",
+  "beats": [
+   {
+    "start_line_id": "c8_m318_01_001",
+    "end_line_id": "c8_m318_01_040",
+    "mood": "climax",
+    "pacing_hint": "shouts"
+   }
+  ],
+  "invariants": [
+   "McBain: if even one of us gets there, there's hope.",
+   "Willpower! / That's my grandson!"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m318_01_017",
+    "resolved_subject": "Una",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "平気",
+    "subtext": "she insists she is fine",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m318_01_026",
+    "resolved_subject": "Forte is the only one who can",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "頑張れる",
+    "subtext": "encouragement",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m328_01",
+  "summary": "Variant of the finale, continuing into the Lullaby.",
+  "tone_profile": "finale",
+  "beats": [
+   {
+    "start_line_id": "c8_m328_01_001",
+    "end_line_id": "c8_m328_01_040",
+    "mood": "climax",
+    "pacing_hint": "shouts"
+   }
+  ],
+  "invariants": [
+   "Lines identical to c8_m318_01/02 keep the same English."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m328_02",
+  "summary": "Variant of Altos and the Lullaby plus escape.",
+  "tone_profile": "tense, then alarm",
+  "beats": [
+   {
+    "start_line_id": "c8_m328_02_001",
+    "end_line_id": "c8_m328_02_037",
+    "mood": "climax",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Same English as c8_m318_02 and _03."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m318_03",
+  "summary": "Escape arrangements.",
+  "tone_profile": "hurried",
+  "beats": [
+   {
+    "start_line_id": "c8_m318_03_001",
+    "end_line_id": "c8_m318_03_009",
+    "mood": "urgent",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Michel takes care of Duor; Avin leads the others; Thomas keeps Forte's group; Planetos II will come."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m318_03_001",
+    "resolved_subject": "question about Duor",
+    "addressee": "Michel",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m321_01",
+  "summary": "The bridge collapses; Shao panics, Rachel scolds, all jump for the Black Dragon.",
+  "tone_profile": "comic panic",
+  "beats": [
+   {
+    "start_line_id": "c8_m321_01_001",
+    "end_line_id": "c8_m321_01_010",
+    "mood": "comic",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Ramon's Black Dragon picks them up."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m321_01_005",
+    "resolved_subject": "Shao",
+    "addressee": "anyone",
+    "register_level": "casual",
+    "idiom_or_pun": "助けておくれでないかい",
+    "subtext": "sing-song plea",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m320_01",
+  "summary": "Countdown to jump into the sea.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c8_m320_01_001",
+    "end_line_id": "c8_m320_01_006",
+    "mood": "resolute",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Everyone ready."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m313_01",
+  "summary": "At sea: Michel tends Duor, explains Ramon and Riche brought Altos; Altos is Aria's brother; pigeon sent; days later.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c8_m313_01_001",
+    "end_line_id": "c8_m313_01_029",
+    "mood": "warm, light",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Thomas forgot to send the pigeon.",
+   "The other person fit to inherit Schulf's skills alongside Aria was Altos; he is Aria's younger brother; Aria was chosen perhaps for the same reason the Otherworld chooses its sovereign.",
+   "The piece Altos played as a memory was the Lullaby of the Deep."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m313_01_001",
+    "resolved_subject": "Duor",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "息がある＝still breathing",
+    "subtext": "survivor",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m313_01_019",
+    "resolved_subject": "Thomas",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "脅かして＝put a scare",
+    "subtext": "he bullied Ramon into it",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m293_01",
+  "summary": "Una says resonance magic is prayer; Michel will found a school for mages and takes the stones to dispose of them.",
+  "tone_profile": "thoughtful",
+  "beats": [
+   {
+    "start_line_id": "c8_m293_01_001",
+    "end_line_id": "c8_m293_01_027",
+    "mood": "reflective",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The fault lies with those who misuse the magic.",
+   "The Otherworld Moon shrank a little; time bought; they may not interfere until the Otherworld answers."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m293_01_001",
+    "resolved_subject": "Una",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "opening, sentence continues",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m293_02",
+  "summary": "Forte and McBain talk about Leone.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c8_m293_02_001",
+    "end_line_id": "c8_m293_02_017",
+    "mood": "warm",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Fishbone stuck for decades.",
+   "Leone is stubborn and alike McBain; he does not say more than that."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m293_03",
+  "summary": "Arrival at Retlad; Forte on bonds as his own prayer; Michel never asked a girl's name.",
+  "tone_profile": "farewell",
+  "beats": [
+   {
+    "start_line_id": "c8_m293_03_001",
+    "end_line_id": "c8_m293_03_038",
+    "mood": "warm, then grave",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "Sentences split across ids.",
+   "History keeps only the provisional outcome; the Otherworld threat remains.",
+   "The girl whose name was never asked."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m293_03_037",
+    "resolved_subject": "the girl",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "あの子",
+    "subtext": "a girl; keep vague",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m293_03_032",
+    "resolved_subject": "we",
+    "addressee": "Thomas",
+    "register_level": "casual",
+    "idiom_or_pun": "見ている＝we witnessed",
+    "subtext": "we know why he did it",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m296_01",
+  "summary": "McBain on seeds of hope in each world; he will train Forte for Cavallo and then travel alone.",
+  "tone_profile": "wise, then comic",
+  "beats": [
+   {
+    "start_line_id": "c8_m296_01_001",
+    "end_line_id": "c8_m296_01_025",
+    "mood": "reflective, then light",
+    "pacing_hint": "slow then quick"
+   }
+  ],
+  "invariants": [
+   "Neither world may answer alone.",
+   "Grandpa can't charm ladies with them along.",
+   "Watch him on recital day."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m295_01",
+  "summary": "Unused draft: Forte announces a journey, Una shows a droopy panda plush, Jan talks, then confession begins.",
+  "tone_profile": "silly draft",
+  "beats": [
+   {
+    "start_line_id": "c8_m295_01_001",
+    "end_line_id": "c8_m295_01_025",
+    "mood": "comic and shy",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Jan talks only here.",
+   "Confession unfinished."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m295_01_001",
+    "resolved_subject": "Forte",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "ぐさ＝stab sound",
+    "subtext": "the thanks hit her like a knife",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c8_m295_01_008",
+    "resolved_subject": "Forte",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "たれパンダ＝1998 droopy panda",
+    "subtext": "product, keep generic",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m338_01",
+  "summary": "Forte wants to travel on his own and asks Una along; her confession stays unfinished.",
+  "tone_profile": "shy romance",
+  "beats": [
+   {
+    "start_line_id": "c8_m338_01_001",
+    "end_line_id": "c8_m338_01_023",
+    "mood": "tender",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "Confession is not completed.",
+   "There's something I've wanted to tell you."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_m338_01_010",
+    "resolved_subject": "Forte going alone",
+    "addressee": "Una thought",
+    "register_level": "casual",
+    "idiom_or_pun": "１人で",
+    "subtext": "she fears never seeing him",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_m297_01",
+  "summary": "Recital: Forte plays Melody of the Deep -- Birth; McBain flees; Forte wins and is absent.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c8_m297_01_001",
+    "end_line_id": "c8_m297_01_008",
+    "mood": "comic",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "McBain runs away; winner Forte."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m298_01",
+  "summary": "McBain shouts to travel alone.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c8_m298_01_001",
+    "end_line_id": "c8_m298_01_001",
+    "mood": "comic",
+    "pacing_hint": "one shout"
+   }
+  ],
+  "invariants": [
+   "Fixed line."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_m306_01",
+  "summary": "Closing cards: 49 years later, the White Witch crosses the sea, Fin.",
+  "tone_profile": "legend",
+  "beats": [
+   {
+    "start_line_id": "c8_m306_01_001",
+    "end_line_id": "c8_m306_01_004",
+    "mood": "solemn",
+    "pacing_hint": "cards"
+   }
+  ],
+  "invariants": [
+   "Links to III."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m147_01",
+  "summary": "Debug list viewer of weapons.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_01_001",
+    "end_line_id": "c9_m147_01_034",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Official item names."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m147_01_018",
+    "resolved_subject": "slot",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "アキ＝empty slot",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m147_02",
+  "summary": "Daggers and spears list.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_02_001",
+    "end_line_id": "c9_m147_02_032",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Official item names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m147_03",
+  "summary": "Hammers and bows list.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_03_001",
+    "end_line_id": "c9_m147_03_032",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Official item names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m147_04",
+  "summary": "Armor and shields list.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_04_001",
+    "end_line_id": "c9_m147_04_032",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Official item names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m147_05",
+  "summary": "Accessories list.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_05_001",
+    "end_line_id": "c9_m147_05_011",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "New names, punny."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m147_06",
+  "summary": "Key items list.",
+  "tone_profile": "dry",
+  "beats": [
+   {
+    "start_line_id": "c9_m147_06_001",
+    "end_line_id": "c9_m147_06_005",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "New names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m151_01",
+  "summary": "Golf minigame help and score remarks.",
+  "tone_profile": "playful UI",
+  "beats": [
+   {
+    "start_line_id": "c9_m151_01_001",
+    "end_line_id": "c9_m151_01_016",
+    "mood": "neutral",
+    "pacing_hint": "instructions"
+   }
+  ],
+  "invariants": [
+   "Amateuuur is the running jeer."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m151_01_013",
+    "resolved_subject": "the player",
+    "addressee": "player",
+    "register_level": "casual",
+    "idiom_or_pun": "ヘッタぁ＝you're bad at this",
+    "subtext": "jeer",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_01",
+  "summary": "Debug drill sergeant with mangled keigo.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_01_001",
+    "end_line_id": "c9_m161_01_026",
+    "mood": "comic",
+    "pacing_hint": "barked"
+   }
+  ],
+  "invariants": [
+   "Doubled honorifics become doubled sirs."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_01_019",
+    "resolved_subject": "the captain",
+    "addressee": "captain",
+    "register_level": "casual",
+    "idiom_or_pun": "デバック",
+    "subtext": "debug menu",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_02",
+  "summary": "Backstage cast jokes (fourth wall).",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_02_001",
+    "end_line_id": "c9_m161_02_020",
+    "mood": "comic",
+    "pacing_hint": "one-liners"
+   }
+  ],
+  "invariants": [
+   "Five identical copies.",
+   "Real brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_02_001",
+    "resolved_subject": "Forte",
+    "addressee": "cast",
+    "register_level": "casual",
+    "idiom_or_pun": "III＝The White Witch",
+    "subtext": "he appears there",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_02_008",
+    "resolved_subject": "Aria singing",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "parody of a 1980s pop song",
+    "subtext": "generic lyric",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_02_019",
+    "resolved_subject": "Pedro",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "katakana puppet speech",
+    "subtext": "he claims to work Aida",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_02_020",
+    "resolved_subject": "Pebble",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぺぷり/かどろ portmanteaus",
+    "subtext": "child of Pedro and Capri",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_03",
+  "summary": "Backstage cast jokes (fourth wall).",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_03_001",
+    "end_line_id": "c9_m161_03_020",
+    "mood": "comic",
+    "pacing_hint": "one-liners"
+   }
+  ],
+  "invariants": [
+   "Five identical copies.",
+   "Real brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_03_001",
+    "resolved_subject": "Forte",
+    "addressee": "cast",
+    "register_level": "casual",
+    "idiom_or_pun": "III＝The White Witch",
+    "subtext": "he appears there",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_03_008",
+    "resolved_subject": "Aria singing",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "parody of a 1980s pop song",
+    "subtext": "generic lyric",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_03_019",
+    "resolved_subject": "Pedro",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "katakana puppet speech",
+    "subtext": "he claims to work Aida",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_03_020",
+    "resolved_subject": "Pebble",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぺぷり/かどろ portmanteaus",
+    "subtext": "child of Pedro and Capri",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_04",
+  "summary": "Backstage cast jokes (fourth wall).",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_04_001",
+    "end_line_id": "c9_m161_04_020",
+    "mood": "comic",
+    "pacing_hint": "one-liners"
+   }
+  ],
+  "invariants": [
+   "Five identical copies.",
+   "Real brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_04_001",
+    "resolved_subject": "Forte",
+    "addressee": "cast",
+    "register_level": "casual",
+    "idiom_or_pun": "III＝The White Witch",
+    "subtext": "he appears there",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_04_008",
+    "resolved_subject": "Aria singing",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "parody of a 1980s pop song",
+    "subtext": "generic lyric",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_04_019",
+    "resolved_subject": "Pedro",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "katakana puppet speech",
+    "subtext": "he claims to work Aida",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_04_020",
+    "resolved_subject": "Pebble",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぺぷり/かどろ portmanteaus",
+    "subtext": "child of Pedro and Capri",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_05",
+  "summary": "Backstage cast jokes (fourth wall).",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_05_001",
+    "end_line_id": "c9_m161_05_020",
+    "mood": "comic",
+    "pacing_hint": "one-liners"
+   }
+  ],
+  "invariants": [
+   "Five identical copies.",
+   "Real brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_05_001",
+    "resolved_subject": "Forte",
+    "addressee": "cast",
+    "register_level": "casual",
+    "idiom_or_pun": "III＝The White Witch",
+    "subtext": "he appears there",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_05_008",
+    "resolved_subject": "Aria singing",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "parody of a 1980s pop song",
+    "subtext": "generic lyric",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_05_019",
+    "resolved_subject": "Pedro",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "katakana puppet speech",
+    "subtext": "he claims to work Aida",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_05_020",
+    "resolved_subject": "Pebble",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぺぷり/かどろ portmanteaus",
+    "subtext": "child of Pedro and Capri",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m161_06",
+  "summary": "Backstage cast jokes (fourth wall).",
+  "tone_profile": "silly",
+  "beats": [
+   {
+    "start_line_id": "c9_m161_06_001",
+    "end_line_id": "c9_m161_06_020",
+    "mood": "comic",
+    "pacing_hint": "one-liners"
+   }
+  ],
+  "invariants": [
+   "Five identical copies.",
+   "Real brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m161_06_001",
+    "resolved_subject": "Forte",
+    "addressee": "cast",
+    "register_level": "casual",
+    "idiom_or_pun": "III＝The White Witch",
+    "subtext": "he appears there",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_06_008",
+    "resolved_subject": "Aria singing",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "parody of a 1980s pop song",
+    "subtext": "generic lyric",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_06_019",
+    "resolved_subject": "Pedro",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "katakana puppet speech",
+    "subtext": "he claims to work Aida",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m161_06_020",
+    "resolved_subject": "Pebble",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ぺぷり/かどろ portmanteaus",
+    "subtext": "child of Pedro and Capri",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m162_01",
+  "summary": "Debug sergeant drill commands.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m162_01_001",
+    "end_line_id": "c9_m162_01_006",
+    "mood": "comic",
+    "pacing_hint": "barked"
+   }
+  ],
+  "invariants": [
+   "Same English as c9_m161_01."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m167_01",
+  "summary": "Sign telling the legend of the Melody of the Deep.",
+  "tone_profile": "storybook",
+  "beats": [
+   {
+    "start_line_id": "c9_m167_01_001",
+    "end_line_id": "c9_m167_01_008",
+    "mood": "solemn",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Twenty-four phrase themes."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m231_01",
+  "summary": "Radio-drama parody: Mister is caught with tabloids.",
+  "tone_profile": "bonus comedy",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_01_001",
+    "end_line_id": "c9_m231_01_040",
+    "mood": "comic",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Real people and brands become generic."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_01_026",
+    "resolved_subject": "Maekawa",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she realizes the Martians were made up",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m231_01_028",
+    "resolved_subject": "label says Mister but the voice is the flustered Maekawa",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m231_01_015",
+    "resolved_subject": "Mister teaches French",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "pretends the paper is highbrow",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_02",
+  "summary": "Tabloid talk, then an editor's automatic headline cards.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_02_001",
+    "end_line_id": "c9_m231_02_040",
+    "mood": "comic",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Headline gag: space agency / certain intern / Yeti."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_02_033",
+    "resolved_subject": "Desk misreads",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "typo of intern",
+    "subtext": "misread",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_03",
+  "summary": "Origin of the word tabloid; a reporter turns his date into headlines.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_03_001",
+    "end_line_id": "c9_m231_03_040",
+    "mood": "comic",
+    "pacing_hint": "typewriter gags"
+   }
+  ],
+  "invariants": [
+   "Clacking and ding.",
+   "Vanish/dash pun."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_03_021",
+    "resolved_subject": "Man",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "お待たせ repeats into a headline",
+    "subtext": "",
+    "source_stiffness": "wooden_telegraphic"
+   },
+   {
+    "line_id": "c9_m231_03_035",
+    "resolved_subject": "Man",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "疾走 for 失踪 pun",
+    "subtext": "runs off again",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_04",
+  "summary": "Tabloid circulation; Mister spills his own tabloids.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_04_001",
+    "end_line_id": "c9_m231_04_040",
+    "mood": "comic",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "He denies interest in gossip, then the papers fall out."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m231_05",
+  "summary": "Mister is shocked by kitten stationery.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_05_001",
+    "end_line_id": "c9_m231_05_039",
+    "mood": "comic",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Cartoon brands become generic."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c9_m231_06",
+  "summary": "Maekawa's kitten lore; Toride's new mascot scheme.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_06_001",
+    "end_line_id": "c9_m231_06_040",
+    "mood": "comic",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Toride the unkillable."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_06_038",
+    "resolved_subject": "Toride",
+    "addressee": "Minami",
+    "register_level": "casual",
+    "idiom_or_pun": "サザエぼん mash-up toy",
+    "subtext": "generic",
+    "source_stiffness": "wooden_telegraphic"
+   }
+  ]
+ }
+]

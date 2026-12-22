@@ -1,0 +1,444 @@
+[
+ {
+  "scene_id": "c9_m231_07",
+  "summary": "Bonus radio-drama bar skit: Toride pitches mashed-up mascot characters to Minami and ends with a married name for her; then Maekawa shows Mister the Teletubbies.",
+  "tone_profile": "light parody, puns",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_07_001",
+    "end_line_id": "c9_m231_07_018",
+    "mood": "goofy pitch",
+    "pacing_hint": "quick volleys"
+   },
+   {
+    "start_line_id": "c9_m231_07_019",
+    "end_line_id": "c9_m231_07_027",
+    "mood": "botched proposal",
+    "pacing_hint": "punchline, jingle"
+   },
+   {
+    "start_line_id": "c9_m231_07_028",
+    "end_line_id": "c9_m231_07_040",
+    "mood": "trivia chat",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "Character mash-ups must stay readable as blends",
+   "Toride mistook Minami for a first name; it is her surname, her given name is Yuriko",
+   "Teletubbies: BBC, Po is red and her favourite, tubby means chubby"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_07_019",
+    "resolved_subject": "Toride",
+    "addressee": "Minami",
+    "register_level": "playful",
+    "idiom_or_pun": "Minami Toride reads as her taking his name",
+    "subtext": "proposal joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c9_m231_07_015",
+    "resolved_subject": "Minami label",
+    "addressee": "Toride",
+    "register_level": "casual",
+    "idiom_or_pun": "Golgomon",
+    "subtext": "speaker label kept as is",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_08",
+  "summary": "Teletubbies talk ends with Mister feeling left out; Toride's second idea reads the katakana ro as the kanji for mouth to pass off Sanrio names as new ones.",
+  "tone_profile": "light parody",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_08_001",
+    "end_line_id": "c9_m231_08_015",
+    "mood": "cozy gossip",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "c9_m231_08_016",
+    "end_line_id": "c9_m231_08_039",
+    "mood": "sales pitch and takedown",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c9_m231_08_040",
+    "end_line_id": "c9_m231_08_040",
+    "mood": "service",
+    "pacing_hint": "brief"
+   }
+  ],
+  "invariants": [
+   "The katakana ro looks exactly like the kanji kuchi (mouth)",
+   "The trick aims to make buyers misread and buy by mistake",
+   "Minami calls him a hair away from genius, an insult"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_08_016",
+    "resolved_subject": "Toride about himself",
+    "addressee": "audience",
+    "register_level": "mock narrator",
+    "idiom_or_pun": "",
+    "subtext": "third person past",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c9_m231_08_038",
+    "resolved_subject": "Minami",
+    "addressee": "Toride",
+    "register_level": "dry",
+    "idiom_or_pun": "genius and madness paper thin",
+    "subtext": "backhanded",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_09",
+  "summary": "A publisher's publicity man talks about the Doraemon watch given with First Grader subscriptions; Jake offers Mister a phrase to please Maekawa.",
+  "tone_profile": "chatty interview",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_09_001",
+    "end_line_id": "c9_m231_09_007",
+    "mood": "seating",
+    "pacing_hint": "brief"
+   },
+   {
+    "start_line_id": "c9_m231_09_008",
+    "end_line_id": "c9_m231_09_035",
+    "mood": "shop talk",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "c9_m231_09_036",
+    "end_line_id": "c9_m231_09_040",
+    "mood": "leave-taking",
+    "pacing_hint": "setup"
+   }
+  ],
+  "invariants": [
+   "Fewer children yet the first-grade magazine sells more",
+   "Older girls and office women subscribe for the watch",
+   "Sawabe wants children to remember it as adults"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_09_012",
+    "resolved_subject": "Sawabe at the factory",
+    "addressee": "factory staff",
+    "register_level": "rough quote",
+    "idiom_or_pun": "",
+    "subtext": "color must match",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c9_m231_09_033",
+    "resolved_subject": "Sawabe's point",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "labelled Man but continues the argument",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c9_m231_10",
+  "summary": "Jake teaches Mister the Teletubbies greeting; he uses it on Maekawa; show closes with the radio jingle.",
+  "tone_profile": "warm closing",
+  "beats": [
+   {
+    "start_line_id": "c9_m231_10_001",
+    "end_line_id": "c9_m231_10_009",
+    "mood": "secret lesson",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c9_m231_10_010",
+    "end_line_id": "c9_m231_10_018",
+    "mood": "payoff and sign-off",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Eh-oh is the Teletubbies greeting"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c9_m231_10_016",
+    "resolved_subject": "Maekawa",
+    "addressee": "Mister",
+    "register_level": "staff keigo",
+    "idiom_or_pun": "",
+    "subtext": "seeing a patron out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_01",
+  "summary": "Developer joke room: Forte finds a droopy panda doll, watches a school-morning skit with Nasca, a parody of Asuka.",
+  "tone_profile": "gag parody",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_01_001",
+    "end_line_id": "c2_m148_01_006",
+    "mood": "stammering reveal",
+    "pacing_hint": "slow build"
+   },
+   {
+    "start_line_id": "c2_m148_01_007",
+    "end_line_id": "c2_m148_01_017",
+    "mood": "schoolyard skit",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c2_m148_01_018",
+    "end_line_id": "c2_m148_01_024",
+    "mood": "insult and echo",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "'Are you stupid?' is the parody catchphrase",
+   "The narrator says Asuka, not Nasca"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m148_01_014",
+    "resolved_subject": "a boy narrator",
+    "addressee": "himself",
+    "register_level": "childish",
+    "idiom_or_pun": "name slip is the joke",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_02",
+  "summary": "Nasca rejects a fake Tamagotchi; Riey refuses it too.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_02_001",
+    "end_line_id": "c2_m148_02_010",
+    "mood": "tantrum",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c2_m148_02_011",
+    "end_line_id": "c2_m148_02_018",
+    "mood": "quiet refusal",
+    "pacing_hint": "deadpan"
+   }
+  ],
+  "invariants": [
+   "The toy is a knockoff"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m148_02_015",
+    "resolved_subject": "Forte",
+    "addressee": "Riey",
+    "register_level": "casual",
+    "idiom_or_pun": "tamago yarou: a knockoff name",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_03",
+  "summary": "Shop gags: shady vendor catches Forte stealing and sells knockoffs.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_03_001",
+    "end_line_id": "c2_m148_03_008",
+    "mood": "caught",
+    "pacing_hint": "sudden game over"
+   },
+   {
+    "start_line_id": "c2_m148_03_009",
+    "end_line_id": "c2_m148_03_019",
+    "mood": "pitch and repeat",
+    "pacing_hint": "sales patter"
+   }
+  ],
+  "invariants": [
+   "Genuine Danbai is a parody brand",
+   "Game over screen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m148_03_001",
+    "resolved_subject": "Rerere girl",
+    "addressee": "passerby",
+    "register_level": "sing-song",
+    "idiom_or_pun": "comic street-sweeper catchphrase",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m148_04",
+  "summary": "Doraemon parody: Forte asks the robot cat Noraemon for help after stealing; bribes him with cakes; gets a gadget.",
+  "tone_profile": "gag parody",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_04_001",
+    "end_line_id": "c2_m148_04_007",
+    "mood": "shop menu",
+    "pacing_hint": "menu"
+   },
+   {
+    "start_line_id": "c2_m148_04_008",
+    "end_line_id": "c2_m148_04_026",
+    "mood": "gadget parody",
+    "pacing_hint": "cartoon rhythm"
+   }
+  ],
+  "invariants": [
+   "Nora-yaki parodies dorayaki",
+   "Gadget lets you walk anywhere, a useless gift"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m148_05",
+  "summary": "Same parody: Forte wails about Nasca and the fake; gets a resume to find work; tries to swipe a Tamagotchi.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_05_001",
+    "end_line_id": "c2_m148_05_009",
+    "mood": "crying",
+    "pacing_hint": "breathless"
+   },
+   {
+    "start_line_id": "c2_m148_05_010",
+    "end_line_id": "c2_m148_05_021",
+    "mood": "gadget and temptation",
+    "pacing_hint": "menu"
+   }
+  ],
+  "invariants": [
+   "Gadget is just a resume to get a job"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m148_06",
+  "summary": "Minigames: yelling at the sea, a transformation, dog race calls, babysitting instructions.",
+  "tone_profile": "game text",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_06_001",
+    "end_line_id": "c2_m148_06_013",
+    "mood": "sea shout gag",
+    "pacing_hint": "echoes"
+   },
+   {
+    "start_line_id": "c2_m148_06_014",
+    "end_line_id": "c2_m148_06_027",
+    "mood": "race",
+    "pacing_hint": "announcer"
+   },
+   {
+    "start_line_id": "c2_m148_06_028",
+    "end_line_id": "c2_m148_06_037",
+    "mood": "babysitting rules",
+    "pacing_hint": "instructions"
+   }
+  ],
+  "invariants": [
+   "Echoes shrink",
+   "Race announcer says horses though dogs run",
+   "Crying baby faces you and moves; milk request is spinning"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m148_07",
+  "summary": "Minigame messages.",
+  "tone_profile": "game text",
+  "beats": [
+   {
+    "start_line_id": "c2_m148_07_001",
+    "end_line_id": "c2_m148_07_006",
+    "mood": "scolding and pickups",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "datcha parodies an anime alien girl's speech"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_lojas_01",
+  "summary": "Standard shop lines for item seller, weapon seller, exchange granny and inn, with placeholder debug strings.",
+  "tone_profile": "shop formulas",
+  "beats": [
+   {
+    "start_line_id": "s_lojas_01_001",
+    "end_line_id": "s_lojas_01_020",
+    "mood": "shopkeepers",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "s_lojas_01_021",
+    "end_line_id": "s_lojas_01_030",
+    "mood": "cackling exchange granny",
+    "pacing_hint": "sly"
+   },
+   {
+    "start_line_id": "s_lojas_01_031",
+    "end_line_id": "s_lojas_01_040",
+    "mood": "innkeeper",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "Format codes %4d and %5d keep their order",
+   "Huh? NN strings are placeholders"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_lojas_01_021",
+    "resolved_subject": "exchange hag about herself",
+    "addressee": "customer",
+    "register_level": "folksy",
+    "idiom_or_pun": "baba = herself",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_lojas_02",
+  "summary": "Standard general-store lines.",
+  "tone_profile": "shop formulas",
+  "beats": [
+   {
+    "start_line_id": "s_lojas_02_001",
+    "end_line_id": "s_lojas_02_010",
+    "mood": "shopkeeper",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Same formulas as the item seller"
+  ],
+  "cjk_notes": []
+ }
+]
