@@ -19,3 +19,4 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed5 | c1_m043_02_007 e 008 | マクベイン | フォルト (provável; pode ser ウーナ) | もんね, だよね: fala de criança |
 | ed4 | 2_345_TN09005_01_030 | アヴィン | o ancião da cena (falante da 029) | despedida formal, variante da fala anterior |
 | ed5 | c0_m240_01_003 | placa: Dogana a 863 milo | 816 milo | c0_m062_01_003 (mesma placa) e c0_m058_01_001 (a volta) dizem 816; corrigido no inglês |
+| ed3 | c4_050_ev01_016 | ジュリオ | パド | convite feito a Julio (tradução do 015) |
