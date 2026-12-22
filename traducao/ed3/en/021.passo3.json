@@ -1,0 +1,286 @@
+[
+ {
+  "scene_id": "c7_012_np01",
+  "approved": true,
+  "summary": "Townspeople of Dolphes keep their voices; Alice's lisp stays readable (\"sojer\", \"fin'\"), used only for the small child. Riskiest line c7_012_np01_030: the onee-chan-tachi is rightly \"we\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_129_np01",
+  "approved": true,
+  "summary": "Twin of c7_012_np01, identical English. Riskiest line c7_129_np01_025: \"sojer\" matches the child's slip in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_012_np02",
+  "approved": true,
+  "summary": "Tavern talk natural, Leano ends on the romance. Riskiest line c7_012_np02_010: \"women who like that romantic stuff\" keeps the sneer.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_129_np02",
+  "approved": true,
+  "summary": "Twin of c7_012_np02, identical English. Riskiest line c7_129_np02_014: the first meeting of Rudolf and Isabel is stated exactly.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_018_ev",
+  "approved": true,
+  "summary": "The tower door is unguarded and Julio expects monsters; both English lines say so.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_021_ev",
+  "approved": true,
+  "summary": "The pair stays unnamed. Riskiest line c7_021_ev_027: tagged Chris but it is a soldier reporting to his comrade, and \"Hey, she says...\" reads so.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_019_ev",
+  "approved": true,
+  "summary": "Comic exchange works. Riskiest line c7_019_ev_006: a grown man asking to be called \"uncle\" does not read in English; \"mister\" follows the Bible.",
+  "issues": [
+   {
+    "line_id": "c7_019_ev_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Em inglês um adulto não pede a outro que o chame de \"uncle\"; a Bíblia dá mister. Sugestão: At the very least, kindly make it \"mister.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_023_ev01",
+  "approved": true,
+  "summary": "Huck's long sentences and Joanna's courtesy hold. Riskiest line c7_023_ev01_018: it is Huck, not Badatt, who did the scaring, and the English says so.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_023_np",
+  "approved": true,
+  "summary": "Huck unlocks the way and sends the pilgrims ahead; imperative and offer both faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_023_ev02",
+  "approved": true,
+  "summary": "Durzel terse and Gerd's image intact. Riskiest line c7_023_ev02_022: \"quiet evening calm\" against the raging wave.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_023_ev03",
+  "approved": true,
+  "summary": "Escape reads well. Riskiest line c7_023_ev03_008: \"There's no point to any of it unless you do\" keeps the motive.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_016_ev",
+  "approved": true,
+  "summary": "Destination stays hidden. Riskiest line c7_016_ev_014: Joanna is sent ahead with the two, as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_006_ev",
+  "approved": true,
+  "summary": "The grave is not given away. Riskiest line c7_006_ev_007: \"meet Gerd\" keeps the ambiguity.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_127_ev",
+  "approved": true,
+  "summary": "Twin of c7_006_ev, identical English. Riskiest line c7_127_ev_007: same ambiguity kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_037_np",
+  "approved": true,
+  "summary": "Each villager distinct; Rico's baby talk readable. Riskiest line c7_037_np_021: \"settle what was left unfinished\" renders the keri without saying more.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_044_ev",
+  "approved": true,
+  "summary": "Faithful. Riskiest line c7_044_ev_001: only Joanna had been told.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_041_ev",
+  "approved": true,
+  "summary": "Sober narration with the causes in order. Riskiest line c7_041_ev_002: the question about the light of hope was stiff and is recast.",
+  "issues": [
+   {
+    "line_id": "c7_041_ev_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: A segunda pergunta segue a ordem japonesa. Sugestão: Why did the White Witch die...? And what's this light of hope Gerd left behind...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_054_ev",
+  "approved": true,
+  "summary": "Faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_056_ev",
+  "approved": true,
+  "summary": "Gerd's three lines are calm and plain. Riskiest line c7_056_ev_005: the sorrow is for neither herself nor Durzel, kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_055_ev",
+  "approved": true,
+  "summary": "Faithful, \"road of hope\" fixed. Riskiest line c7_055_ev_003: the binding is attributed to Gerd only tentatively.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_041_np01",
+  "approved": true,
+  "summary": "Huck drops the comedy. Riskiest line c7_041_np01_009: Badatt's line sounded flippant at the grave and is recast.",
+  "issues": [
+   {
+    "line_id": "c7_041_np01_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"She up and died\" soa piada caipira diante do túmulo. Sugestão: So it was the last prophecy because she died, huh?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_041_np02",
+  "approved": true,
+  "summary": "Epitaph uses the fixed wording. Riskiest line c7_041_np02_019: \"light of hope\" as fixed.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_042_ev01",
+  "approved": true,
+  "summary": "Exposition clear. Riskiest line c7_042_ev01_002: Gerd herself chose to fall, not turned into Levas's choice.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_042_ev02",
+  "approved": true,
+  "summary": "No link to Lap is explained. Riskiest line c7_042_ev02_038: both thoughts in one parenthesis, what to leave stays unnamed.",
+  "issues": []
+ },
+ {
+  "scene_id": "c7_042_ev03",
+  "approved": true,
+  "summary": "Party split and roles correct. Riskiest line c7_042_ev03_031: Huck asks them to stall, and the English asks exactly that.",
+  "issues": [
+   {
+    "line_id": "c7_042_ev03_014",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"we'd just got\" é britânico. Sugestão: Uncle Huck, we'd just gotten all fired up, and you have to go and throw cold water on it...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_042_ev04",
+  "approved": true,
+  "summary": "Farewells and past-tense closing narration. Riskiest line c7_042_ev04_019: the plot is laid by Levas and Isabel together.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_000_ev",
+  "approved": true,
+  "summary": "Pledge and epitaph match. Riskiest line c8_000_ev_001: 『』 is a quoted title, not 《》, so it takes double quotes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_002_ev",
+  "approved": true,
+  "summary": "Short prompts natural. Riskiest line c8_002_ev_003: Chris trusts Huck to get out and bring the information.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_005_ev",
+  "approved": true,
+  "summary": "Signpost figures checked. Riskiest line c8_005_ev_003: both south distances match.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_009_ev",
+  "approved": true,
+  "summary": "Shop formulas and password consistent. Riskiest line c8_009_ev_024: \"The ripples have ended.\" matches the fixed password.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_009_np01",
+  "approved": true,
+  "summary": "Townspeople distinct. Riskiest line c8_009_np01_031: Old Lake's inverted sentence and Raku's modern \"Man,\" are fixed.",
+  "issues": [
+   {
+    "line_id": "c8_009_np01_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Dull, it is.\" soa a fala invertida. Sugestão: Without any young ones about, I've got nobody to lecture. It's no fun at all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_009_np01_037",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Man,\" é gíria de hoje. Sugestão: Boy, is it ever boring around here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_009_np02",
+  "approved": true,
+  "summary": "Elma very formal. Riskiest line c8_009_np02_001: she recognizes him with deference.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_011_ev",
+  "approved": true,
+  "summary": "Faithful. Riskiest line c8_011_ev_011: Sampe is an innkeeper, so \"shop\" was wrong.",
+  "issues": [
+   {
+    "line_id": "c8_011_ev_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Sampe é hospedeiro; 店 aqui é a estalagem, não uma loja. Sugestão: Well, I'm heading back to the inn.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_011_np",
+  "approved": true,
+  "summary": "Old Vinci warm. Riskiest line c8_011_np_003: only old folks remember him, kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_013_ev",
+  "approved": true,
+  "summary": "The arrest is not shown to be an act. Riskiest line c8_013_ev_012: the public banishment is a front and Cando hides upstairs.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_013_np",
+  "approved": true,
+  "summary": "Each voice holds. Riskiest line c8_013_np_008: the thousand-autumns calque is recast.",
+  "issues": [
+   {
+    "line_id": "c8_013_np_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de 千秋の思い. Sugestão: Every day has seemed a year to me while I waited for you to come out of Dolphes.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_014_ev01",
+  "approved": true,
+  "summary": "Formal military report, king's state intact. Riskiest line c8_014_ev01_033: the souls also become a force that calls the Wave.",
+  "issues": [
+   {
+    "line_id": "c8_014_ev01_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"With me there, too...\" não se entende como 私がいながら. Sugestão: I am deeply sorry. That this should happen while I was there...",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

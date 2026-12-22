@@ -1,0 +1,1058 @@
+[
+{
+"scene_id": "c7_012_np01",
+"summary": "Dolphes townsfolk: old Delpo recalls the gifted young magic user Gerd who came with Durzel twenty years ago; little Alice wants a soldier to play hide-and-seek, and Chris asks her to get them past the guard to the tower; a soldier warns monsters are loose around it.",
+"tone_profile": "small talk, warm, one old man's quiet memory",
+"beats": [
+{
+"start_line_id": "c7_012_np01_001",
+"end_line_id": "c7_012_np01_015",
+"mood": "reminiscing",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_012_np01_016",
+"end_line_id": "c7_012_np01_034",
+"mood": "light, childlike",
+"pacing_hint": "quick"
+},
+{
+"start_line_id": "c7_012_np01_035",
+"end_line_id": "c7_012_np01_040",
+"mood": "casual warning",
+"pacing_hint": "easy"
+}
+],
+"invariants": [
+"Delpo does not know what became of Gerd; her death is not hinted",
+"Durzel has said nothing about it"
+],
+"cjk_notes": [
+{
+"line_id": "c7_012_np01_030",
+"resolved_subject": "Chris and Julio",
+"addressee": "Alice",
+"register_level": "big-sisterly",
+"idiom_or_pun": "onee-chan-tachi = we",
+"subtext": "asking a child for help",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c7_012_np01_034",
+"resolved_subject": "the others won't find her",
+"addressee": "Chris",
+"register_level": "small child, lisping",
+"idiom_or_pun": "hide-and-seek taunt",
+"subtext": "she is playing",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_129_np01",
+"summary": "Repeat of c7_012_np01.",
+"tone_profile": "same",
+"beats": [
+{
+"start_line_id": "c7_129_np01_001",
+"end_line_id": "c7_129_np01_040",
+"mood": "small talk",
+"pacing_hint": "easy"
+}
+],
+"invariants": [
+"identical English to c7_012_np01"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_012_np02",
+"summary": "Tavern regulars: a woman admires armored soldiers, the barkeep welcomes the children, a lookout calls Dolphes dull, and Leano says it was built as a detached palace of Rood Castle and is where King Rudolf and Queen Isabel met.",
+"tone_profile": "relaxed gossip",
+"beats": [
+{
+"start_line_id": "c7_012_np02_001",
+"end_line_id": "c7_012_np02_015",
+"mood": "easy",
+"pacing_hint": "leisurely"
+}
+],
+"invariants": [
+"Leano only knows the romantic side of the meeting"
+],
+"cjk_notes": [
+{
+"line_id": "c7_012_np02_010",
+"resolved_subject": "boasting about the palace",
+"addressee": "the room",
+"register_level": "scornful man",
+"idiom_or_pun": "",
+"subtext": "only romantic women care",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_129_np02",
+"summary": "Repeat of c7_012_np02.",
+"tone_profile": "same",
+"beats": [
+{
+"start_line_id": "c7_129_np02_001",
+"end_line_id": "c7_129_np02_015",
+"mood": "easy",
+"pacing_hint": "leisurely"
+}
+],
+"invariants": [
+"identical English to c7_012_np02"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_018_ev",
+"summary": "No guard at the tower door; watch for monsters.",
+"tone_profile": "wary",
+"beats": [
+{
+"start_line_id": "c7_018_ev_001",
+"end_line_id": "c7_018_ev_002",
+"mood": "suspicious",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"monsters may replace the missing guard"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_021_ev",
+"summary": "A soldier threatened by a suspicious pair mistakes the children for them; Chris bluffs that the door was unguarded and Stella sends the soldiers downstairs while the party slips up.",
+"tone_profile": "comic tension",
+"beats": [
+{
+"start_line_id": "c7_021_ev_001",
+"end_line_id": "c7_021_ev_017",
+"mood": "cowering soldier",
+"pacing_hint": "quick"
+},
+{
+"start_line_id": "c7_021_ev_018",
+"end_line_id": "c7_021_ev_039",
+"mood": "bluff",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"the suspicious pair is not identified (Huck and Badatt)"
+],
+"cjk_notes": [
+{
+"line_id": "c7_021_ev_005",
+"resolved_subject": "the children are not the earlier pair",
+"addressee": "self",
+"register_level": "casual",
+"idiom_or_pun": "",
+"subtext": "relief",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c7_021_ev_027",
+"resolved_subject": "the content is a soldier relaying to his comrade although the line is tagged Chris",
+"addressee": "the other soldier",
+"register_level": "rough",
+"idiom_or_pun": "",
+"subtext": "speaker label looks wrong in the original",
+"source_stiffness": "wooden_telegraphic"
+}
+]
+},
+{
+"scene_id": "c7_019_ev",
+"summary": "Huck and Badatt wash ashore near Dolphes; Huck takes credit and objects to being called old man.",
+"tone_profile": "comic",
+"beats": [
+{
+"start_line_id": "c7_019_ev_001",
+"end_line_id": "c7_019_ev_010",
+"mood": "cheerful",
+"pacing_hint": "snappy"
+}
+],
+"invariants": [
+"Huck's calculation was mostly luck"
+],
+"cjk_notes": [
+{
+"line_id": "c7_019_ev_006",
+"resolved_subject": "Huck",
+"addressee": "Badatt",
+"register_level": "mock dignity",
+"idiom_or_pun": "ossan vs ojisan",
+"subtext": "wants the politer word",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_023_ev01",
+"summary": "Reunion at the top floor: Huck and Badatt explain how they got here and took the key; Huck senses Durzel is waiting for something bigger; they fend off guards and Joanna presents the pilgrims to her grandfather.",
+"tone_profile": "cheerful reunion turning grave",
+"beats": [
+{
+"start_line_id": "c7_023_ev01_001",
+"end_line_id": "c7_023_ev01_021",
+"mood": "reunion",
+"pacing_hint": "brisk"
+},
+{
+"start_line_id": "c7_023_ev01_022",
+"end_line_id": "c7_023_ev01_037",
+"mood": "action then first meeting",
+"pacing_hint": "slowing"
+}
+],
+"invariants": [
+"Durzel has been waiting for pilgrims with silver daggers",
+"Huck was not the one who glared; see 018"
+],
+"cjk_notes": [
+{
+"line_id": "c7_023_ev01_018",
+"resolved_subject": "Huck did the threatening, not Badatt",
+"addressee": "the children",
+"register_level": "protest",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_023_np",
+"summary": "Huck unlocks the way and tells them to go ahead.",
+"tone_profile": "brisk",
+"beats": [
+{
+"start_line_id": "c7_023_np_001",
+"end_line_id": "c7_023_np_002",
+"mood": "helpful",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"the others stay behind so the pilgrims can go on"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_023_ev02",
+"summary": "Durzel meets the pilgrims, learns they visited all five Sharines and saw the mirror's vision; he remembers Gerd as a quiet evening calm against the raging Wave, equips what Joanna brings and leads them out by a secret stone.",
+"tone_profile": "terse, heavy",
+"beats": [
+{
+"start_line_id": "c7_023_ev02_001",
+"end_line_id": "c7_023_ev02_012",
+"mood": "introductions",
+"pacing_hint": "measured"
+},
+{
+"start_line_id": "c7_023_ev02_013",
+"end_line_id": "c7_023_ev02_025",
+"mood": "memory and weight",
+"pacing_hint": "long pauses"
+},
+{
+"start_line_id": "c7_023_ev02_026",
+"end_line_id": "c7_023_ev02_039",
+"mood": "resolve, escape",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"Durzel does not say Gerd is dead",
+"he designed the tower and could have left any time"
+],
+"cjk_notes": [
+{
+"line_id": "c7_023_ev02_022",
+"resolved_subject": "Gerd versus the Wave",
+"addressee": "the children",
+"register_level": "grave",
+"idiom_or_pun": "yuunagi: evening calm",
+"subtext": "love and grief",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c7_023_ev02_039",
+"resolved_subject": "kicking guards without injuring them",
+"addressee": "companions",
+"register_level": "rough",
+"idiom_or_pun": "",
+"subtext": "boast",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_023_ev03",
+"summary": "Huck greets Durzel formally in mid-escape; Badatt and Joanna hold the rear; Durzel joins.",
+"tone_profile": "comic urgency",
+"beats": [
+{
+"start_line_id": "c7_023_ev03_001",
+"end_line_id": "c7_023_ev03_015",
+"mood": "escape",
+"pacing_hint": "quick"
+}
+],
+"invariants": [
+"the pilgrims must go on or it has no meaning"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_016_ev",
+"summary": "Why Durzel was jailed is unexplained; flight from Dolphes by the water gate; Durzel splits the party and will not say where he is taking them.",
+"tone_profile": "urgent, reticent",
+"beats": [
+{
+"start_line_id": "c7_016_ev_001",
+"end_line_id": "c7_016_ev_006",
+"mood": "question",
+"pacing_hint": "calm"
+},
+{
+"start_line_id": "c7_016_ev_007",
+"end_line_id": "c7_016_ev_034",
+"mood": "flight",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"Durzel does not say the destination is a grave"
+],
+"cjk_notes": [
+{
+"line_id": "c7_016_ev_014",
+"resolved_subject": "Joanna goes ahead with two companions",
+"addressee": "Joanna",
+"register_level": "command",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_006_ev",
+"summary": "Stella guesses where they go; Durzel says they will meet Gerd; the children think she is alive.",
+"tone_profile": "hushed surprise",
+"beats": [
+{
+"start_line_id": "c7_006_ev_001",
+"end_line_id": "c7_006_ev_011",
+"mood": "revelation withheld",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"do not give away that it is a grave"
+],
+"cjk_notes": [
+{
+"line_id": "c7_006_ev_007",
+"resolved_subject": "we",
+"addressee": "children",
+"register_level": "grave",
+"idiom_or_pun": "au: meet, also visit a grave",
+"subtext": "ambiguous on purpose",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_127_ev",
+"summary": "Repeat of c7_006_ev.",
+"tone_profile": "same",
+"beats": [
+{
+"start_line_id": "c7_127_ev_001",
+"end_line_id": "c7_127_ev_011",
+"mood": "same",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"identical English to c7_006_ev"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_037_np",
+"summary": "Aroza villagers welcome Durzel after three years; soldiers without expressions march to the checkpoint; Durzel tells old Bene he must settle what started twenty years ago.",
+"tone_profile": "homecoming, anxious, tender",
+"beats": [
+{
+"start_line_id": "c7_037_np_001",
+"end_line_id": "c7_037_np_017",
+"mood": "welcome",
+"pacing_hint": "gentle"
+},
+{
+"start_line_id": "c7_037_np_018",
+"end_line_id": "c7_037_np_024",
+"mood": "farewell between old friends",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"Durzel may not come back; he asks Bene to look after Aroza"
+],
+"cjk_notes": [
+{
+"line_id": "c7_037_np_016",
+"resolved_subject": "Joanna usually plays with the toddler",
+"addressee": "the children",
+"register_level": "baby talk",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_044_ev",
+"summary": "Durzel leads by a secret path only Joanna knows.",
+"tone_profile": "quiet",
+"beats": [
+{
+"start_line_id": "c7_044_ev_001",
+"end_line_id": "c7_044_ev_007",
+"mood": "curious",
+"pacing_hint": "calm"
+}
+],
+"invariants": [
+"only Joanna had been told of this place"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_041_ev",
+"summary": "Durzel tells how Isabel washed ashore, won King Rudolf, had an Orrery Chamber built and brought Levas, and how Durzel was secretly ordered to seize the White Witch; Stella's field line about not getting separated closes.",
+"tone_profile": "sober regret",
+"beats": [
+{
+"start_line_id": "c7_041_ev_001",
+"end_line_id": "c7_041_ev_015",
+"mood": "beginning of the tale",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_041_ev_016",
+"end_line_id": "c7_041_ev_035",
+"mood": "suspicion and order",
+"pacing_hint": "measured"
+},
+{
+"start_line_id": "c7_041_ev_036",
+"end_line_id": "c7_041_ev_036",
+"mood": "field prompt",
+"pacing_hint": "short"
+}
+],
+"invariants": [
+"two years before Gerd appeared",
+"Durzel blames himself for not getting through to the king",
+"the king was wise before this"
+],
+"cjk_notes": [
+{
+"line_id": "c7_041_ev_018",
+"resolved_subject": "Isabel/king argument: astronomy is a human science",
+"addressee": "",
+"register_level": "report",
+"idiom_or_pun": "",
+"subtext": "the king accepted the pretext",
+"source_stiffness": "wooden_telegraphic"
+}
+]
+},
+{
+"scene_id": "c7_054_ev",
+"summary": "Durzel chased Gerd across the sea to a nameless village in Chanom.",
+"tone_profile": "sober",
+"beats": [
+{
+"start_line_id": "c7_054_ev_001",
+"end_line_id": "c7_054_ev_003",
+"mood": "pursuit",
+"pacing_hint": "steady"
+}
+],
+"invariants": [
+"he had doubts"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_056_ev",
+"summary": "Durzel recalls meeting silver-haired Gerd, her words by a stream, her hard pilgrimage, her foreknowledge of her death, and the snowy day.",
+"tone_profile": "elegiac, plain",
+"beats": [
+{
+"start_line_id": "c7_056_ev_001",
+"end_line_id": "c7_056_ev_014",
+"mood": "first meeting",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_056_ev_015",
+"end_line_id": "c7_056_ev_027",
+"mood": "her suffering",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_056_ev_028",
+"end_line_id": "c7_056_ev_036",
+"mood": "foreknowledge and doom",
+"pacing_hint": "heavier"
+}
+],
+"invariants": [
+"she was 18",
+"her sorrow at seeing him was not for herself or for him",
+"before Cando and Chapel",
+"she knew she would die"
+],
+"cjk_notes": [
+{
+"line_id": "c7_056_ev_008",
+"resolved_subject": "Gerd's prophecy",
+"addressee": "Durzel",
+"register_level": "gentle, slightly formal",
+"idiom_or_pun": "seseragi: murmur of the brook",
+"subtext": "nature reflects hearts",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c7_056_ev_011",
+"resolved_subject": "the order he had been given",
+"addressee": "Durzel",
+"register_level": "military order",
+"idiom_or_pun": "",
+"subtext": "recalled words",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c7_056_ev_035",
+"resolved_subject": "Durzel wanted to hear her once more before that",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "never got to",
+"source_stiffness": "wooden_telegraphic"
+}
+]
+},
+{
+"scene_id": "c7_055_ev",
+"summary": "Gerd froze Durzel so he would not draw on Levas, and gave her life to leave the road of hope.",
+"tone_profile": "grief held in",
+"beats": [
+{
+"start_line_id": "c7_055_ev_001",
+"end_line_id": "c7_055_ev_006",
+"mood": "her death",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"he only now thinks the binding was Gerd's",
+"road of hope"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_041_np01",
+"summary": "At Gerd's Hill the children learn she died twenty years ago; Badatt understands the trail ends here; Huck drops the comedy and grieves; Joanna has briefed them.",
+"tone_profile": "quiet shock, sincere",
+"beats": [
+{
+"start_line_id": "c7_041_np01_001",
+"end_line_id": "c7_041_np01_010",
+"mood": "shock",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_041_np01_011",
+"end_line_id": "c7_041_np01_023",
+"mood": "mourning",
+"pacing_hint": "very slow"
+}
+],
+"invariants": [
+"Huck speaks plainly",
+"the last prophecy was last because she died"
+],
+"cjk_notes": [
+{
+"line_id": "c7_041_np01_009",
+"resolved_subject": "that is why it was her last prophecy",
+"addressee": "all",
+"register_level": "rough",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_041_np02",
+"summary": "Durzel's rusted sword marks the grave; the stone calls her the goddess called the White Witch, 972; Durzel says her soul lives and will help.",
+"tone_profile": "solemn",
+"beats": [
+{
+"start_line_id": "c7_041_np02_001",
+"end_line_id": "c7_041_np02_009",
+"mood": "the sword",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_041_np02_010",
+"end_line_id": "c7_041_np02_019",
+"mood": "epitaph and hope",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"fixed epitaph wording",
+"light of hope"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c7_042_ev01",
+"summary": "Gerd came from the Otherworld to stop Isabel, also of her kind; the orrery draws the Wave; a silver dagger used by a true pilgrim breaks the ward; Julio wonders why war if the Wave suffices.",
+"tone_profile": "grave exposition",
+"beats": [
+{
+"start_line_id": "c7_042_ev01_001",
+"end_line_id": "c7_042_ev01_024",
+"mood": "revelation",
+"pacing_hint": "slow"
+},
+{
+"start_line_id": "c7_042_ev01_025",
+"end_line_id": "c7_042_ev01_040",
+"mood": "plan and doubt",
+"pacing_hint": "quickening"
+}
+],
+"invariants": [
+"only a true pilgrim can use the dagger",
+"Gerd chose to fall",
+"Julio's question stays open"
+],
+"cjk_notes": [
+{
+"line_id": "c7_042_ev01_015",
+"resolved_subject": "warnings are useless unless the world heeds them",
+"addressee": "",
+"register_level": "grave",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "wooden_telegraphic"
+}
+]
+},
+{
+"scene_id": "c7_042_ev02",
+"summary": "Sorrow draws the Wave, so war is bait; at the grave Chris's staff from Old Lap becomes Gerd's Staff and Durzel's sword revives; Durzel gives it to Julio, who feels he must leave something in return.",
+"tone_profile": "awe, quiet",
+"beats": [
+{
+"start_line_id": "c7_042_ev02_001",
+"end_line_id": "c7_042_ev02_007",
+"mood": "answer to the doubt",
+"pacing_hint": "measured"
+},
+{
+"start_line_id": "c7_042_ev02_008",
+"end_line_id": "c7_042_ev02_039",
+"mood": "gift",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"no link between Lap and the seal is explained",
+"Julio takes the sword and means to leave something"
+],
+"cjk_notes": [
+{
+"line_id": "c7_042_ev02_038",
+"resolved_subject": "I must take the sword; I should leave something in its place",
+"addressee": "self",
+"register_level": "thought",
+"idiom_or_pun": "",
+"subtext": "sets up the dagger left behind or a keepsake; do not specify",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_042_ev03",
+"summary": "The party splits: Huck, Badatt, Joanna to the Ghidona ruins; Julio, Chris, Durzel, Stella to Rood.",
+"tone_profile": "resolve with comedy",
+"beats": [
+{
+"start_line_id": "c7_042_ev03_001",
+"end_line_id": "c7_042_ev03_014",
+"mood": "resolve and cold water",
+"pacing_hint": "brisk"
+},
+{
+"start_line_id": "c7_042_ev03_015",
+"end_line_id": "c7_042_ev03_040",
+"mood": "planning, gallows humor",
+"pacing_hint": "lively"
+}
+],
+"invariants": [
+"Huck asks them to stall for his report",
+"apologize to Gerd in the next world"
+],
+"cjk_notes": [
+{
+"line_id": "c7_042_ev03_013",
+"resolved_subject": "if that sufficed the White Witch could have kept the orrery from being made",
+"addressee": "all",
+"register_level": "scholarly",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c7_042_ev04",
+"summary": "Farewells, Huck leaves the notebook with Julio, chapter closing narration.",
+"tone_profile": "warm resolve, narration",
+"beats": [
+{
+"start_line_id": "c7_042_ev04_001",
+"end_line_id": "c7_042_ev04_017",
+"mood": "parting",
+"pacing_hint": "easy"
+},
+{
+"start_line_id": "c7_042_ev04_018",
+"end_line_id": "c7_042_ev04_021",
+"mood": "chapter end",
+"pacing_hint": "measured"
+}
+],
+"invariants": [
+"narration in past tense"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_000_ev",
+"summary": "Final chapter title; at the grave the children promise to stop the Wave.",
+"tone_profile": "solemn vow",
+"beats": [
+{
+"start_line_id": "c8_000_ev_001",
+"end_line_id": "c8_000_ev_009",
+"mood": "vow",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"same epitaph as c7_041_np02"
+],
+"cjk_notes": [
+{
+"line_id": "c8_000_ev_009",
+"resolved_subject": "we will not waste what you did",
+"addressee": "Gerd",
+"register_level": "sincere",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c8_002_ev",
+"summary": "Road to the castle: trust in Huck, need to buy time; short variant prompts.",
+"tone_profile": "urgent",
+"beats": [
+{
+"start_line_id": "c8_002_ev_001",
+"end_line_id": "c8_002_ev_010",
+"mood": "hurrying",
+"pacing_hint": "quick"
+}
+],
+"invariants": [
+"time before the Wave arrives is short"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_005_ev",
+"summary": "Signposts and remarks on the lonely army road.",
+"tone_profile": "quiet",
+"beats": [
+{
+"start_line_id": "c8_005_ev_001",
+"end_line_id": "c8_005_ev_006",
+"mood": "hurry, loneliness",
+"pacing_hint": "calm"
+}
+],
+"invariants": [
+"distances as written"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_009_ev",
+"summary": "Arrival in Rood; weapon shop; innkeeper Sampe refuses until Durzel gives the password, then arranges a meeting with Britt at Moscos's house.",
+"tone_profile": "cautious, shop talk",
+"beats": [
+{
+"start_line_id": "c8_009_ev_001",
+"end_line_id": "c8_009_ev_018",
+"mood": "arrival and shop",
+"pacing_hint": "easy"
+},
+{
+"start_line_id": "c8_009_ev_019",
+"end_line_id": "c8_009_ev_037",
+"mood": "password",
+"pacing_hint": "tense then warm"
+}
+],
+"invariants": [
+"password: The ripples have ended.",
+"meeting on the second floor of Moscos's house"
+],
+"cjk_notes": [
+{
+"line_id": "c8_009_ev_021",
+"resolved_subject": "an old soldier has come",
+"addressee": "Sampe",
+"register_level": "curt",
+"idiom_or_pun": "",
+"subtext": "code",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c8_009_np01",
+"summary": "Townsfolk: all the young have gone into the castle, soldiers look soulless, arms orders pour in.",
+"tone_profile": "uneasy small talk",
+"beats": [
+{
+"start_line_id": "c8_009_np01_001",
+"end_line_id": "c8_009_np01_009",
+"mood": "gruff guards",
+"pacing_hint": "quick"
+},
+{
+"start_line_id": "c8_009_np01_010",
+"end_line_id": "c8_009_np01_037",
+"mood": "worry and boredom",
+"pacing_hint": "easy"
+}
+],
+"invariants": [
+"none of the young come out of the castle"
+],
+"cjk_notes": [
+{
+"line_id": "c8_009_np01_013",
+"resolved_subject": "",
+"addressee": "",
+"register_level": "old woman",
+"idiom_or_pun": "kuwabara: warding charm",
+"subtext": "knock on wood",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c8_009_np02",
+"summary": "Old Elma recognizes Durzel and asks him to look into the castle.",
+"tone_profile": "deferential",
+"beats": [
+{
+"start_line_id": "c8_009_np02_001",
+"end_line_id": "c8_009_np02_005",
+"mood": "reverent",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"Elma recognizes Durzel and speaks very formally"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_011_ev",
+"summary": "Durzel explains Britt; Sampe reports the meeting at Moscos's house.",
+"tone_profile": "plain planning",
+"beats": [
+{
+"start_line_id": "c8_011_ev_001",
+"end_line_id": "c8_011_ev_013",
+"mood": "arrangements",
+"pacing_hint": "brisk"
+}
+],
+"invariants": [
+"Britt was forewarned long ago"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_011_np",
+"summary": "Old Vinci recognizes Durzel and assures him the old folk know he is innocent.",
+"tone_profile": "knowing, kindly",
+"beats": [
+{
+"start_line_id": "c8_011_np_001",
+"end_line_id": "c8_011_np_007",
+"mood": "welcome",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"only the old still remember Durzel in town"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c8_013_ev",
+"summary": "Britt stages an arrest at the castle gate; barkeep, chapel master and item seller serve the party; Cando is banned but hidden upstairs; gate guards turn them away.",
+"tone_profile": "tense act, shop talk",
+"beats": [
+{
+"start_line_id": "c8_013_ev_001",
+"end_line_id": "c8_013_ev_006",
+"mood": "staged arrest",
+"pacing_hint": "sharp"
+},
+{
+"start_line_id": "c8_013_ev_007",
+"end_line_id": "c8_013_ev_031",
+"mood": "shops",
+"pacing_hint": "easy"
+},
+{
+"start_line_id": "c8_013_ev_032",
+"end_line_id": "c8_013_ev_040",
+"mood": "guards",
+"pacing_hint": "curt"
+}
+],
+"invariants": [
+"the arrest is an act; do not show it",
+"Cando upstairs is a secret"
+],
+"cjk_notes": [
+{
+"line_id": "c8_013_ev_008",
+"resolved_subject": "Durzel walks openly",
+"addressee": "Durzel",
+"register_level": "friendly old-timer",
+"idiom_or_pun": "sasuga",
+"subtext": "admiration",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c8_013_np",
+"summary": "Townsfolk worry about sons and brothers in the castle and the banishing of Cando; Old Lahr greets Durzel; Moscos hosts the meeting.",
+"tone_profile": "worry, loyalty",
+"beats": [
+{
+"start_line_id": "c8_013_np_001",
+"end_line_id": "c8_013_np_012",
+"mood": "complaints and welcome",
+"pacing_hint": "easy"
+},
+{
+"start_line_id": "c8_013_np_013",
+"end_line_id": "c8_013_np_028",
+"mood": "meeting place and gossip",
+"pacing_hint": "easy"
+}
+],
+"invariants": [
+"Britt has not arrived yet"
+],
+"cjk_notes": [
+{
+"line_id": "c8_013_np_005",
+"resolved_subject": "Cando and Chapel were originally one",
+"addressee": "",
+"register_level": "cleric",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c8_014_ev01",
+"summary": "Britt reveals that the border soldiers had their souls drawn out by Levas, probably into the orrery, and that King Rudolf sits unable to move; the road is now clear.",
+"tone_profile": "military report, grave",
+"beats": [
+{
+"start_line_id": "c8_014_ev01_001",
+"end_line_id": "c8_014_ev01_019",
+"mood": "reunion and trust",
+"pacing_hint": "formal"
+},
+{
+"start_line_id": "c8_014_ev01_020",
+"end_line_id": "c8_014_ev01_040",
+"mood": "report",
+"pacing_hint": "slow"
+}
+],
+"invariants": [
+"Britt is not certain about the orrery",
+"the king's state is not public",
+"Britt, not Brid (typo in 008)"
+],
+"cjk_notes": [
+{
+"line_id": "c8_014_ev01_026",
+"resolved_subject": "once Levas gives the order it is all over",
+"addressee": "Britt",
+"register_level": "grim",
+"idiom_or_pun": "",
+"subtext": "soulless soldiers obey anything",
+"source_stiffness": "wooden_telegraphic"
+},
+{
+"line_id": "c8_014_ev01_035",
+"resolved_subject": "is there no way but to destroy the orrery, fast",
+"addressee": "self",
+"register_level": "grim",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "wooden_telegraphic"
+}
+]
+}
+]

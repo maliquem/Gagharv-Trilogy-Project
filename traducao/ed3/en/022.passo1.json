@@ -1,0 +1,1052 @@
+[
+ {
+  "scene_id": "c8_014_ev02",
+  "summary": "At Moscos's house Britt confirms the password; Durzel explains the two pilgrims prove the disaster is real and they plan how to slip into the castle. A Cando master offers magic.",
+  "tone_profile": "grave planning",
+  "beats": [
+   {
+    "start_line_id": "c8_014_ev02_001",
+    "end_line_id": "c8_014_ev02_032",
+    "mood": "resolve",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The password means the small ripples are over and the great calamity is here",
+   "Friends are following behind",
+   "Plan: Britt pretends to question them as suspects"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_014_ev02_001",
+    "resolved_subject": "Britt has received the password from Sampe",
+    "addressee": "Durzel",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_014_ev02_005",
+    "resolved_subject": "the two children's presence proves the opposite of ripples, the great calamity, is also real",
+    "addressee": "Britt",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "Durzel's deduction",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_014_np",
+  "summary": "Old Miasa grumbles that banishing Cando while keeping Chapel is wrong; Louis welcomes guests.",
+  "tone_profile": "cranky village talk",
+  "beats": [
+   {
+    "start_line_id": "c8_014_np_001",
+    "end_line_id": "c8_014_np_007",
+    "mood": "indignation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Cando and Chapel are only useful together"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_018_ev",
+  "summary": "In the courtyard the soldiers stand mind-sealed and do not move; Britt stays behind to wait for friends.",
+  "tone_profile": "hushed infiltration",
+  "beats": [
+   {
+    "start_line_id": "c8_018_ev_001",
+    "end_line_id": "c8_018_ev_013",
+    "mood": "tension",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Soldiers will not move until Levas orders",
+   "Leaders are enchanted last and sent to the border"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_018_ev_001",
+    "resolved_subject": "Britt apologizes for the rough arrest act at the gate",
+    "addressee": "Durzel",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "the pretended arrest",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_018_np",
+  "summary": "Britt waits for the others.",
+  "tone_profile": "calm",
+  "beats": [
+   {
+    "start_line_id": "c8_018_np_001",
+    "end_line_id": "c8_018_np_002",
+    "mood": "waiting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Britt stays to meet the friends"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_021_ev01",
+  "summary": "The door is barred from inside; Goose and Shara turn up, find a copper key and hand it over, too bored to keep it.",
+  "tone_profile": "adventure with comic relief",
+  "beats": [
+   {
+    "start_line_id": "c8_021_ev01_001",
+    "end_line_id": "c8_021_ev01_027",
+    "mood": "surprise",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The key was held by a monster soldier and will be useful later"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_021_ev01_010",
+    "resolved_subject": "Goose boasts he hit the target or guessed right",
+    "addressee": "everyone",
+    "register_level": "slang",
+    "idiom_or_pun": "当ったりぃー",
+    "subtext": "cocky entrance",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_021_ev01_024",
+    "resolved_subject": "their packs are full",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "system style",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_021_ev02",
+  "summary": "Goose denies coming to help and Shara relays Huck's message about the orrery before the gang leaves.",
+  "tone_profile": "gruff comedy",
+  "beats": [
+   {
+    "start_line_id": "c8_021_ev02_001",
+    "end_line_id": "c8_021_ev02_017",
+    "mood": "bluster",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The growth on the orrery must all be stripped before it can be destroyed",
+   "Huck will catch up",
+   "Goose insists they came for treasure"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_025_ev",
+  "summary": "King Rudolf is a limp shell; Levas calmly says the ceremony will soon call Raual and dares them to stop him; he goes to the Orrery Chamber.",
+  "tone_profile": "quiet menace",
+  "beats": [
+   {
+    "start_line_id": "c8_025_ev_001",
+    "end_line_id": "c8_025_ev_031",
+    "mood": "confrontation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The king is no longer needed as a signboard",
+   "Destroying the orrery is the only way to restore him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_025_ev_012",
+    "resolved_subject": "the king as a front for Levas's rule",
+    "addressee": "Durzel",
+    "register_level": "cold",
+    "idiom_or_pun": "看板",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_025_np",
+  "summary": "The king stares blankly and a frightened lady-in-waiting insists she knows nothing.",
+  "tone_profile": "fright",
+  "beats": [
+   {
+    "start_line_id": "c8_025_np_001",
+    "end_line_id": "c8_025_np_007",
+    "mood": "fear",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "She knows nothing and is terrified"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_027_np",
+  "summary": "A maid speaks of a maze that appeared under the castle; Gregory says only he and Britt remain sound among the men.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c8_027_np_001",
+    "end_line_id": "c8_027_np_010",
+    "mood": "relief and dread",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Some were left unbrainwashed for diplomacy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_035_np",
+  "summary": "A soldier who fled underground begs to be taken out; they tell him to stay where he is.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c8_035_np_001",
+    "end_line_id": "c8_035_np_012",
+    "mood": "lost",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "It is safer underground until Levas is stopped"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_034_ev01",
+  "summary": "Kazim, revived by Levas, admits experimenting with Galga fifteen years ago; Lodi arrives, overhears, and takes him on, not for revenge; he learns Durzel is Durzel.",
+  "tone_profile": "villain then rally",
+  "beats": [
+   {
+    "start_line_id": "c8_034_ev01_001",
+    "end_line_id": "c8_034_ev01_040",
+    "mood": "anger to hope",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kazim caused the sea disaster that killed Lodi's father",
+   "Lodi came to help, not for revenge",
+   "Lodi does not know Durzel's face"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_034_ev01_007",
+    "resolved_subject": "Levas can revive him, so dying is safe",
+    "addressee": "Durzel",
+    "register_level": "oily",
+    "idiom_or_pun": "安心して死ねる",
+    "subtext": "smug joke",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_034_ev02",
+  "summary": "Lodi, thrilled to meet his hero, holds Kazim off so the others can go on; afterwards both are gone.",
+  "tone_profile": "heroic",
+  "beats": [
+   {
+    "start_line_id": "c8_034_ev02_001",
+    "end_line_id": "c8_034_ev02_019",
+    "mood": "resolve",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi has idolized Durzel",
+   "Durzel trusts Lodi will win",
+   "Narrator says neither Lodi nor Kazim is seen"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_037_ev",
+  "summary": "A hooded man, Morrison, blocks the pursuers; he came without telling King Alfred and holds the way to Isabel's Tower.",
+  "tone_profile": "courteous rescue",
+  "beats": [
+   {
+    "start_line_id": "c8_037_ev_001",
+    "end_line_id": "c8_037_ev_024",
+    "mood": "relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Do not name Morrison before Chris does",
+   "He came without the king knowing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_037_ev_010",
+    "resolved_subject": "the two children acted suspiciously innocent when parting at Oldos",
+    "addressee": "Julio and Chris",
+    "register_level": "very formal",
+    "idiom_or_pun": "白々しい",
+    "subtext": "he saw through them",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_040_np",
+  "summary": "A soldier lost near Isabel's Tower confirms the passage links to the tower; Durzel reasons the Orrery Chamber is reached from the roof.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c8_040_np_001",
+    "end_line_id": "c8_040_np_016",
+    "mood": "lost",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The passage leads to Isabel's Tower"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_051_ev",
+  "summary": "Goose's gang wants to go home but cannot find the way.",
+  "tone_profile": "grumbling comedy",
+  "beats": [
+   {
+    "start_line_id": "c8_051_ev_001",
+    "end_line_id": "c8_051_ev_008",
+    "mood": "lost",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "There is no treasure",
+   "They are lost"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_046_ev",
+  "summary": "A masked fighter clears the ambush and is Alf; he and Durzel once traveled together; he stays to guard their rear.",
+  "tone_profile": "ambush to banter",
+  "beats": [
+   {
+    "start_line_id": "c8_046_ev_001",
+    "end_line_id": "c8_046_ev_034",
+    "mood": "surprise",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Not named before he speaks",
+   "Morrison must not know he came"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_046_ev_011",
+    "resolved_subject": "so he had got ahead of them",
+    "addressee": "the children",
+    "register_level": "light",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_046_ev_017",
+    "resolved_subject": "it is unfair they left him out",
+    "addressee": "the children",
+    "register_level": "casual",
+    "idiom_or_pun": "ずるい",
+    "subtext": "sulking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_046_np",
+  "summary": "Alf holds the rear.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c8_046_np_001",
+    "end_line_id": "c8_046_np_002",
+    "mood": "resolve",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "He will hold back pursuers"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_064_ev",
+  "summary": "Durzel finds the forbidden book on calling the black wave; a chest holds a ring.",
+  "tone_profile": "ominous",
+  "beats": [
+   {
+    "start_line_id": "c8_064_ev_001",
+    "end_line_id": "c8_064_ev_011",
+    "mood": "discovery",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Grief-thoughts gather on a core object and draw the Wave",
+   "Astrology and magic strengthen the pull"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_065_ev",
+  "summary": "Julio lifts a latch.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c8_065_ev_001",
+    "end_line_id": "c8_065_ev_002",
+    "mood": "neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "A bar was down"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_072_ev",
+  "summary": "Lock and chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c8_072_ev_001",
+    "end_line_id": "c8_072_ev_016",
+    "mood": "neutral",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Messages are short and consistent"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_069_ev",
+  "summary": "Goose and Shara's gang, chased up by monster soldiers, hold the stairs so the heroes can reach the Orrery Chamber.",
+  "tone_profile": "rowdy loyalty",
+  "beats": [
+   {
+    "start_line_id": "c8_069_ev_001",
+    "end_line_id": "c8_069_ev_034",
+    "mood": "battle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shara calls them the road of hope the White Witch left, as Huck said",
+   "Goose complains but stays"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_069_ev_005",
+    "resolved_subject": "they did not come to help, they fled here",
+    "addressee": "Chris",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "denies kindness",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_069_ev_010",
+    "resolved_subject": "now that they are aboard they cannot back out",
+    "addressee": "heroes",
+    "register_level": "slang",
+    "idiom_or_pun": "乗り掛かった船",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_069_np",
+  "summary": "The bandits guard the stairs, grumbling about unpaid work.",
+  "tone_profile": "bandit banter",
+  "beats": [
+   {
+    "start_line_id": "c8_069_np_001",
+    "end_line_id": "c8_069_np_010",
+    "mood": "bravado",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nula and Conta end lines with a chirpy tic"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_080_ev01",
+  "summary": "Levas shows the living orrery and explains the Otherworld sends its own Wave here to save itself; some, like Gerd, walked this world and left advice.",
+  "tone_profile": "lucid calm",
+  "beats": [
+   {
+    "start_line_id": "c8_080_ev01_001",
+    "end_line_id": "c8_080_ev01_040",
+    "mood": "revelation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Calm, never ranting",
+   "The witches' isle is really a warp in space",
+   "Chris asks if both worlds could be saved"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_080_ev01_010",
+    "resolved_subject": "vanishing with the doomed world without knowing why would also be amusing",
+    "addressee": "heroes",
+    "register_level": "cold, educated",
+    "idiom_or_pun": "一興",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_080_ev01_020",
+    "resolved_subject": "that gift became their undoing",
+    "addressee": "heroes",
+    "register_level": "plain",
+    "idiom_or_pun": "アダになった",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_080_ev02",
+  "summary": "Levas says there was no other way that he could find, admits time ran out, and attacks.",
+  "tone_profile": "regretful menace",
+  "beats": [
+   {
+    "start_line_id": "c8_080_ev02_001",
+    "end_line_id": "c8_080_ev02_016",
+    "mood": "battle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "He leaves a possibility open: only as far as he searched"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_081_ev",
+  "summary": "Levas is beaten and dies laughing: the Wave is already called.",
+  "tone_profile": "dying mockery",
+  "beats": [
+   {
+    "start_line_id": "c8_081_ev_001",
+    "end_line_id": "c8_081_ev_007",
+    "mood": "end",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The victory is their last struggle"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_082_ev01",
+  "summary": "Friends arrive; bombs fail on the ward; Julio has Kevin's Crimson Flame and Morrison, Chris and Stella enlarge it.",
+  "tone_profile": "teamwork",
+  "beats": [
+   {
+    "start_line_id": "c8_082_ev01_001",
+    "end_line_id": "c8_082_ev01_037",
+    "mood": "urgency",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Kevin is Lodi's grandfather",
+   "The Crimson Flame purifies spiritually"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_082_ev02",
+  "summary": "Goose insists on throwing the one gem himself.",
+  "tone_profile": "tense swagger",
+  "beats": [
+   {
+    "start_line_id": "c8_082_ev02_001",
+    "end_line_id": "c8_082_ev02_016",
+    "mood": "suspense",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "There is only one shot"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_083_ev",
+  "summary": "Julio stabs the orrery and frees souls; Huck arrives too late, since the orrery could have served another method; Isabel must still be found.",
+  "tone_profile": "release then alarm",
+  "beats": [
+   {
+    "start_line_id": "c8_083_ev_001",
+    "end_line_id": "c8_083_ev_039",
+    "mood": "shock",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck had learned something at the Ghidona ruins",
+   "Isabel is still calling the Wave nearby"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_083_ev_018",
+    "resolved_subject": "Huck pushes past to look",
+    "addressee": "others",
+    "register_level": "polite",
+    "idiom_or_pun": "失礼",
+    "subtext": "excuse me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c8_083_ev_019",
+    "resolved_subject": "the orrery is already empty",
+    "addressee": "others",
+    "register_level": "calm",
+    "idiom_or_pun": "",
+    "subtext": "the souls are gone",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_083_np",
+  "summary": "Allies speak while searching: Lodi asks a favor if he survives, Goose wants a reward.",
+  "tone_profile": "pre-battle banter",
+  "beats": [
+   {
+    "start_line_id": "c8_083_np_001",
+    "end_line_id": "c8_083_np_015",
+    "mood": "urgency",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi's request is made to Durzel",
+   "Durzel grants it only if Lodi lives"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_070_ev",
+  "summary": "Friends trapped behind rubble tell the heroes to go find the Queen first; Shara's gang starts digging.",
+  "tone_profile": "rubble and voices",
+  "beats": [
+   {
+    "start_line_id": "c8_070_ev_001",
+    "end_line_id": "c8_070_ev_022",
+    "mood": "urgency",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Everyone inside is safe"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_070_np",
+  "summary": "The gang digs with work chants.",
+  "tone_profile": "work chants",
+  "beats": [
+   {
+    "start_line_id": "c8_070_np_001",
+    "end_line_id": "c8_070_np_007",
+    "mood": "bustle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Conta calls Shara or Goose boss with rustic speech"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_089_ev01",
+  "summary": "The Wave fills the sky; Isabel offers that beating her will break the pull, though it may not save the world; she will not name the sin.",
+  "tone_profile": "solemn",
+  "beats": [
+   {
+    "start_line_id": "c8_089_ev01_001",
+    "end_line_id": "c8_089_ev01_038",
+    "mood": "confrontation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The sin of this world is not named",
+   "Winning stops the pull, not certainly the Wave"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_089_ev01_012",
+    "resolved_subject": "perhaps you just do not know this world is not innocent",
+    "addressee": "heroes",
+    "register_level": "regal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_089_ev02",
+  "summary": "Isabel warns the longer they fight the less chance remains.",
+  "tone_profile": "regal warning",
+  "beats": [
+   {
+    "start_line_id": "c8_089_ev02_001",
+    "end_line_id": "c8_089_ev02_007",
+    "mood": "battle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Time works against this world"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_090_ev01",
+  "summary": "Isabel falls without naming the sin; the Wave still comes; Gerd's soul leaves the staff to merge with it.",
+  "tone_profile": "elegiac",
+  "beats": [
+   {
+    "start_line_id": "c8_090_ev01_001",
+    "end_line_id": "c8_090_ev01_038",
+    "mood": "loss and wonder",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Sin belongs to everyone",
+   "Gerd must destroy her own soul to return the monster to nothing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_090_ev01_038",
+    "resolved_subject": "Gerd, binding with her own soul, must herself extinguish it",
+    "addressee": "all",
+    "register_level": "very formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_090_ev02",
+  "summary": "Durzel asks why Gerd can be so kind; Julio and Chris say the two worlds must not be thought of apart.",
+  "tone_profile": "quiet mourning",
+  "beats": [
+   {
+    "start_line_id": "c8_090_ev02_001",
+    "end_line_id": "c8_090_ev02_011",
+    "mood": "grief and insight",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "A solution saving only one side is false"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_090_ev02_001",
+    "resolved_subject": "Gerd",
+    "addressee": "Gerd",
+    "register_level": "intimate お前",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_075_ev01",
+  "summary": "Gerd is gone; Huck reveals that 992 years ago this world pushed the Wave into the other; Gagharv is its scar.",
+  "tone_profile": "sober explanation",
+  "beats": [
+   {
+    "start_line_id": "c8_075_ev01_001",
+    "end_line_id": "c8_075_ev01_040",
+    "mood": "grief then truth",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The calendar begins with the crime",
+   "This is the sin Isabel meant"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_075_ev02",
+  "summary": "Huck lists three ways: banish, seal, purify; Gerd's way was the only true one.",
+  "tone_profile": "explanation",
+  "beats": [
+   {
+    "start_line_id": "c8_075_ev02_001",
+    "end_line_id": "c8_075_ev02_034",
+    "mood": "reflection",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Sealing would have left the Wave's power and soulless people",
+   "Destroying the orrery left no other way"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_026_ev01",
+  "summary": "The freed king thanks everyone and still loves Isabel; Huck weeps for Gerd; Goose's gang has slipped away.",
+  "tone_profile": "warm formal",
+  "beats": [
+   {
+    "start_line_id": "c8_026_ev01_001",
+    "end_line_id": "c8_026_ev01_040",
+    "mood": "gratitude and grief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The king can only remember a gentle Isabel",
+   "Goose's gang never once managed to steal"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_026_ev02",
+  "summary": "Julio jokes about fate; Lodi brings back a lost soldier and whispers with Durzel about the promise.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c8_026_ev02_001",
+    "end_line_id": "c8_026_ev02_024",
+    "mood": "relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The whisper refers to Durzel hearing Lodi's request if he lived"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_026_ev02_020",
+    "resolved_subject": "Lodi says he is still alive as agreed",
+    "addressee": "Durzel",
+    "register_level": "whisper",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_026_ev03",
+  "summary": "Soldiers regain their senses; narration sums up the road of hope; the children want home before snow and get a carriage.",
+  "tone_profile": "celebration",
+  "beats": [
+   {
+    "start_line_id": "c8_026_ev03_001",
+    "end_line_id": "c8_026_ev03_034",
+    "mood": "joy and longing",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "First happy laughter at Rood in twenty years",
+   "Narration is past tense"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_026_ev04",
+  "summary": "Julio returns Durzel's sword and Durzel accepts it.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c8_026_ev04_001",
+    "end_line_id": "c8_026_ev04_014",
+    "mood": "respect",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Durzel had said he had no right to it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_019_ev01",
+  "summary": "Julio and Chris play rock-paper-scissors; Goose's gang grumbles and says goodbye.",
+  "tone_profile": "playful farewell",
+  "beats": [
+   {
+    "start_line_id": "c8_019_ev01_001",
+    "end_line_id": "c8_019_ev01_037",
+    "mood": "games and goodbyes",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Shara says Goose cries easily"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_019_ev01_030",
+    "resolved_subject": "Goose is secretly a softy",
+    "addressee": "the children",
+    "register_level": "teasing",
+    "idiom_or_pun": "涙もろい",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_019_ev02",
+  "summary": "Chris exposes Goose's flirting; Huck by the dry fountain admits sadness over Gerd and hints at a new mystery beyond Gagharv.",
+  "tone_profile": "wistful",
+  "beats": [
+   {
+    "start_line_id": "c8_019_ev02_001",
+    "end_line_id": "c8_019_ev02_040",
+    "mood": "grief under cheer",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Huck saw Gerd as a ghost",
+   "Name no land beyond Gagharv"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_019_ev02_003",
+    "resolved_subject": "Chris teases that she has not told, so Shara now knows",
+    "addressee": "Goose",
+    "register_level": "sly",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_019_ev03",
+  "summary": "Gotch catches Huck for 5000 pia; Huck is delighted and flees.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c8_019_ev03_001",
+    "end_line_id": "c8_019_ev03_014",
+    "mood": "comic exit",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio quotes Huck's catchphrase"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_010_ev01",
+  "summary": "The king sends them off; Badatt jokes about a big dog; Durzel laughs and hands over a letter.",
+  "tone_profile": "tender send-off",
+  "beats": [
+   {
+    "start_line_id": "c8_010_ev01_001",
+    "end_line_id": "c8_010_ev01_029",
+    "mood": "farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Dog gag payoff: it is a horse"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_010_ev02",
+  "summary": "Alfred, Morrison, Badatt and Stella say goodbye.",
+  "tone_profile": "warm farewell",
+  "beats": [
+   {
+    "start_line_id": "c8_010_ev02_001",
+    "end_line_id": "c8_010_ev02_027",
+    "mood": "farewell",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Badatt does not know Huck has fled"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_010_ev03",
+  "summary": "Lodi praises them and will ask Durzel to teach him; the carriage leaves.",
+  "tone_profile": "warm send-off",
+  "beats": [
+   {
+    "start_line_id": "c8_010_ev03_001",
+    "end_line_id": "c8_010_ev03_028",
+    "mood": "departure",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Lodi gave up hatred and ended with revenge anyway"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c8_010_ev03_015",
+    "resolved_subject": "Lodi wants Durzel to take him on",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "胸を借りる",
+    "subtext": "ask a stronger man to train against",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

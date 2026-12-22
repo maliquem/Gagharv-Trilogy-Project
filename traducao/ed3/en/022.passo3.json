@@ -1,0 +1,397 @@
+[
+ {
+  "scene_id": "c8_014_ev02",
+  "approved": true,
+  "summary": "Military register holds and the deduction about the great calamity is clear. Riskiest line c8_014_ev02_005: \"the other thing, the great calamity that follows the ripples\" keeps the logic.",
+  "issues": [
+   {
+    "line_id": "c8_014_ev02_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: A adaga do rito é uma só, como no lote 021. Sugestão: Julio and Chris here have carried the silver dagger on a pilgrimage to all five Sharines.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_014_ev02_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Resposta de capitão a ordem; \"Yes, understood.\" soa traduzido. Sugestão: Understood, sir.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_014_np",
+  "approved": true,
+  "summary": "Miasa scolds in character. Riskiest line c8_014_np_001: Cando and Chapel are useful only together.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_018_ev",
+  "approved": true,
+  "summary": "Courtyard report clear. Riskiest line c8_018_ev_005: the leader is enchanted last, kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_018_np",
+  "approved": true,
+  "summary": "Britt waits behind; both lines faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_021_ev01",
+  "approved": true,
+  "summary": "Goose's entrance works. Riskiest line c8_021_ev01_010: \"Bull's-eeeye!\" for the cocky atari.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_021_ev02",
+  "approved": true,
+  "summary": "The message about the skin on the orrery is complete. Riskiest line c8_021_ev02_009: every bit must come off before breaking it.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_025_ev",
+  "approved": true,
+  "summary": "Levas calm and correct. Riskiest line c8_025_ev_012: the signboard calque is recast as \"figurehead\".",
+  "issues": [
+   {
+    "line_id": "c8_025_ev_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"hang out as my signboard\" é decalque de 看板. Sugestão: The time had come when I no longer had much need of a king for my figurehead.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_025_np",
+  "approved": true,
+  "summary": "Frightened maid reads naturally. Riskiest line c8_025_np_003: she insists she knows nothing.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_027_np",
+  "approved": true,
+  "summary": "Maze and unbrainwashed retainers clear. Riskiest line c8_027_np_007: some were spared for diplomacy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_035_np",
+  "approved": true,
+  "summary": "Lost soldier stays comic. Riskiest line c8_035_np_007: safer underground until Levas is stopped.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_034_ev01",
+  "approved": true,
+  "summary": "Kazim oily, Lodi blunt; no revenge motive. Riskiest line c8_034_ev01_007: the smug joke about dying with an easy mind.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_034_ev02",
+  "approved": true,
+  "summary": "Lodi's hero worship and Durzel's trust hold. Riskiest line c8_034_ev02_014: \"Lodi can beat him.\"",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_037_ev",
+  "approved": true,
+  "summary": "Morrison is not named before Chris says it; perfect courtesy. Riskiest line c8_037_ev_010: \"rather too innocent\" keeps what he saw through.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_040_np",
+  "approved": true,
+  "summary": "Route to the tower clear. Riskiest line c8_040_np_012: the Orrery Chamber is reached from the roof.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_051_ev",
+  "approved": true,
+  "summary": "Bandits grumble in voice. Riskiest line c8_051_ev_007: thieves scared of a passage.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_046_ev",
+  "approved": true,
+  "summary": "Alf is not named before he speaks. Riskiest line c8_046_ev_017: a British phrase is replaced; the sulk at being left out stays.",
+  "issues": [
+   {
+    "line_id": "c8_046_ev_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"too bad of you\" é britânico. Sugestão: But never mind that. It really isn't fair, you know. Ever since Morrison came back to Ambisch, I could not stop wondering about you two.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_046_ev_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"puts me off my stride\" soa britânico; o aprovado do Alf usa \"throws me off\". Sugestão: It quite throws me off to have you calling me King.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_046_np",
+  "approved": true,
+  "summary": "Alf holds the rear; both lines faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_064_ev",
+  "approved": true,
+  "summary": "Tome voice formal. Riskiest line c8_064_ev_007: grief condensed on a core object draws the wave.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_065_ev",
+  "approved": true,
+  "summary": "Both narration lines faithful.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_072_ev",
+  "approved": true,
+  "summary": "Chest and lock messages consistent. Riskiest line c8_072_ev_014: lock metals iron, steel, copper are correct.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_069_ev",
+  "approved": true,
+  "summary": "Gang holds the stairs; \"road of hope\" fixed. Riskiest line c8_069_ev_005: Shara denies they came to help.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_069_np",
+  "approved": true,
+  "summary": "Voices rough. Riskiest line c8_069_np_007: the cchi tic is now a light repetition, as approved in c5_104.",
+  "issues": [
+   {
+    "line_id": "c8_069_np_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"nosiree\" soa caipira; repetição, como no c5_104 aprovado. Sugestão: Relax, relax.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_069_np_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"yessiree\" soa caipira; mesma solução. Sugestão: Our defense here is perfect, perfect!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_069_np_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"yessiree\" soa caipira; mesma solução. Sugestão: If a monster climbs up here, I'll kick it right back down, right back down!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_080_ev01",
+  "approved": true,
+  "summary": "Levas lucid, no ranting. Riskiest line c8_080_ev01_031: the grief trapped to recreate the birth of the Wave.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_080_ev02",
+  "approved": true,
+  "summary": "No other way found, then battle. Riskiest line c8_080_ev02_002: \"as far as I was able to search\" leaves the door open.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_081_ev",
+  "approved": true,
+  "summary": "Dying laugh and warning faithful. Riskiest line c8_081_ev_004: the victory is their last struggle.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_082_ev01",
+  "approved": true,
+  "summary": "Crimson Flame explanation clear. Riskiest line c8_082_ev01_023: purifying effect on the spirit, kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_082_ev02",
+  "approved": true,
+  "summary": "Goose's one shot reads well. Riskiest line c8_082_ev02_011: the boast of never missing.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_083_ev",
+  "approved": true,
+  "summary": "Huck's late arrival and the search are clear. Riskiest line c8_083_ev_035: party formation now matches the approved formula.",
+  "issues": [
+   {
+    "line_id": "c8_083_ev_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ジュリオたち é o grupo; a fórmula aprovada no lote 020 é esta. Sugestão: {x14}{LIMPA}{N}Julio and the others formed a party.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_083_np",
+  "approved": true,
+  "summary": "Each block has its own voice. Riskiest line c8_083_np_003: Durzel grants the favor only if Lodi lives.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_070_ev",
+  "approved": true,
+  "summary": "Offstage friends urge the heroes on. Riskiest line c8_070_ev_005: Julio calls in to ask if they are all right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_070_np",
+  "approved": true,
+  "summary": "Work chants natural. Riskiest line c8_070_np_007: same tic solution as c8_069_np.",
+  "issues": [
+   {
+    "line_id": "c8_070_np_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesma solução da cena c8_069_np. Sugestão: Diggin', diggin', diggin'!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_089_ev01",
+  "approved": true,
+  "summary": "Isabel regal, the sin unnamed. Riskiest line c8_089_ev01_012: the English now says what they may not know.",
+  "issues": [
+   {
+    "line_id": "c8_089_ev01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"it is merely that you do not know\" fica sem objeto. Sugestão: Perhaps... you simply do not know any better.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_089_ev02",
+  "approved": true,
+  "summary": "Isabel's warning clear. Riskiest line c8_089_ev02_005: less chance the longer it takes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_090_ev01",
+  "approved": true,
+  "summary": "Isabel's end quiet, sin not explained. Riskiest line c8_090_ev01_038: Morrison's explanation is recast to read in one pass without losing the soul, the own hand or the last remnant.",
+  "issues": [
+   {
+    "line_id": "c8_090_ev01_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Não se entende numa leitura só. Sugestão: Nothing is left to her now but to bind herself to it, soul and all, and with her own hand destroy that soul, the last of her that remains.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_090_ev02",
+  "approved": true,
+  "summary": "Durzel's grief and the children's answer hold. Riskiest line c8_090_ev02_010: saving only one side is a false answer.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_075_ev01",
+  "approved": true,
+  "summary": "The crime of this world is told plainly. Riskiest line c8_075_ev01_033: the thoughts were born here and pushed into the Otherworld.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_075_ev02",
+  "approved": true,
+  "summary": "The three ways are distinct. Riskiest line c8_075_ev02_012: the orrery could also have been the trump card.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_026_ev01",
+  "approved": true,
+  "summary": "King humble, Huck's grief kept. Riskiest line c8_026_ev01_017: now follows the Bible's wording for how he remembers Isabel.",
+  "issues": [
+   {
+    "line_id": "c8_026_ev01_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 今も é \"ainda hoje só consigo lembrar\"; redação da Bíblia. Sugestão: Even now, I can only remember Isabel as she was, beautiful and kind...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_026_ev02",
+  "approved": true,
+  "summary": "Comic relief and the whispered promise work. Riskiest line c8_026_ev02_020: \"See? I'm still alive.\" answers the condition Durzel set.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_026_ev03",
+  "approved": true,
+  "summary": "Past-tense narration and farewell plans. Riskiest line c8_026_ev03_010: nothing could have been missing.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_026_ev04",
+  "approved": true,
+  "summary": "The sword is returned and accepted. Riskiest line c8_026_ev04_006: Durzel's earlier claim of no right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_019_ev01",
+  "approved": true,
+  "summary": "Game calls and gang farewell natural. Riskiest line c8_019_ev01_030: Shara says Goose cries easily.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_019_ev02",
+  "approved": true,
+  "summary": "Huck's sadness and the hint beyond Gagharv, with no land named. Riskiest line c8_019_ev02_011: Conta's mispronounced farewell is made readable.",
+  "issues": [
+   {
+    "line_id": "c8_019_ev02_011",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"So lang\" parece erro de digitação. Sugestão: S'long.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_019_ev02_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Quem foi embora é o bando inteiro. Sugestão: There they go.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_019_ev03",
+  "approved": true,
+  "summary": "Gotch's mock politeness and the catchphrase work. Riskiest line c8_019_ev03_013: the fixed \"unavoidable trick of fate\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_010_ev01",
+  "approved": true,
+  "summary": "Send-off and dog gag pay off. Riskiest line c8_010_ev01_013: \"What a big dog!\" matches the running frame.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_010_ev02",
+  "approved": true,
+  "summary": "Four distinct farewells. Riskiest line c8_010_ev02_024: the ganbaru pair no longer says \"do your best\".",
+  "issues": [
+   {
+    "line_id": "c8_010_ev02_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"keep doing our best\" é o decalque de 頑張る. Sugestão: Let's make good use of everything we've been through, all of us, and keep at it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c8_010_ev02_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"do your best\" para 頑張る. Sugestão: I'll keep at it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c8_010_ev03",
+  "approved": true,
+  "summary": "Lodi's farewell blunt and warm. Riskiest line c8_010_ev03_015: \"ask him to take me on\" for borrowing his chest.",
+  "issues": []
+ }
+]
