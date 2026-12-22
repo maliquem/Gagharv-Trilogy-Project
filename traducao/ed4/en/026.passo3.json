@@ -1,0 +1,237 @@
+[
+ {
+  "scene_id": "2_146_TN05205_02",
+  "approved": true,
+  "summary": "Gratidão da avó, culpa de Avin e comédia do casal com vozes claras. Mais arriscada 2_146_TN05205_02_016: 'the ground sets firm after rain' mantém o provérbio que 017 desmonta.",
+  "issues": [
+   {
+    "line_id": "2_146_TN05205_02_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: それより com 'Never mind that' soa como dispensar a velhinha. Sugestão: But still, I don't know how I can make it up to you...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: あの子 não é 'that child'. Sugestão: It's quite all right, don't give it another thought. Just knowing she's safe makes me happy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_02_024",
+    "kind": "addition",
+    "detail": "CORRIGIDO: O japonês é só um agradecimento pelo trabalho de sempre; a versão enfeitava. Sugestão: Thanks for going to all that trouble, every single time.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_146_TN05205_02_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'And so have... Marty's screams' não engata na fala anterior. Sugestão: Oh, and... so have Marty's screams.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_01",
+  "approved": true,
+  "summary": "Logos cortês e bibliotecária afável, sem dizer o que é a máquina. Mais arriscada 2_147_TN05215_01_002: 'that thing' guarda o アレ sem revelar.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_02",
+  "approved": true,
+  "summary": "Lapis viva, posição de Muse só insinuada até Logos entrar. Mais arriscada 2_147_TN05215_02_011: 'I shall be looking forward to it' dá a deixa que Lapis estranha em 013.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_373_RD05105_01",
+  "approved": true,
+  "summary": "Mensagens de baú iguais às aprovadas. Mais arriscada 2_373_RD05105_01_002: as quatro linhas do baú cheio mantêm os códigos e a ideia de deixar o item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_03",
+  "approved": true,
+  "summary": "Narração de romance fluente, títulos e nomes do glossário. Mais arriscada 2_147_TN05215_03_030: a fumaça de Garnet continua sem explicação.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_04",
+  "approved": true,
+  "summary": "Duelo, Graytown e pesadelo com a fala de Brad fixa. Mais arriscada 2_147_TN05215_04_011: quem mandou atirar e perde o título é Garnet, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_05",
+  "approved": true,
+  "summary": "Romance e história do país em registro formal. Mais arriscada 2_147_TN05215_05_021: a finta pelo pulso e o reflexo condicionado de Brad estão claros.",
+  "issues": [
+   {
+    "line_id": "2_147_TN05215_05_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Sintaxe quebrada no meio da frase. Sugestão: {N}As nobles hungry for blood and dazzling skill looked down on them, the time came at last for Brad and Saphy, who would bend the knee to no one, to cross swords once more.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_06",
+  "approved": true,
+  "summary": "Poema no texto fixo, repartido em quatro caixas, e tratado sóbrio. Mais arriscada 2_147_TN05215_06_005: fecha o poema exatamente como o callback.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_144_TN05005_06",
+  "approved": true,
+  "summary": "Inquietação sem explicar o estado do pai de Myle; rotas claras. Mais arriscada 2_144_TN05005_06_005: 'S-Sir?' segue o tratamento da Bíblia para おじさん e 006 diz quem é.",
+  "issues": [
+   {
+    "line_id": "2_144_TN05005_06_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Faltou o {N} do começo da placa. Sugestão: {N}{C7}South: Urt{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_144_TN05005_06_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 館 do sábio é 'manor' (Sage's Manor). Sugestão: It's on my mind too, but let's go to Sage Dinarken's manor first.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_07",
+  "approved": true,
+  "summary": "Teste de vocação com respostas curtas e paralelas. Mais arriscada 2_147_TN05215_07_010: 'common ground' dá o 最大公約数 sem matemática.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_08",
+  "approved": true,
+  "summary": "Resultados e história infantil simples. Mais arriscada 2_147_TN05215_08_015: 'You may make a mess... but be sure to tidy it up' mantém a permissão com condição.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_09",
+  "approved": true,
+  "summary": "História infantil e ensaio sobre Durga com registros separados. Mais arriscada 2_147_TN05215_09_031: a ambiguidade de quem dorme no santuário fica resolvida por Durga, assunto do ensaio.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_147_TN05215_10",
+  "approved": true,
+  "summary": "Diário do capitão solene e fim de Saphy contido. Mais arriscada 2_147_TN05215_10_027: 'met the death that was bound to follow' não diz mais que o japonês sobre a ordem do rei, dada em seguida.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_274_EV06000_01",
+  "approved": true,
+  "summary": "Alívio com comédia; marinheiros com tiques próprios. Mais arriscada 1_274_EV06000_01_012: a bravata do bêbado com 'a handicap like this is about right' mantém a piada.",
+  "issues": [
+   {
+    "line_id": "1_274_EV06000_01_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'submit to the rope' é calque. Sugestão: I'll ask you to come quietly.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_274_EV06000_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It'll hurt your wound' é calque de 傷にさわる. Sugestão: Never mind that, you'd better not talk so much. You'll aggravate your wound.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_148_TN05405_01",
+  "approved": true,
+  "summary": "Falas de estalagem iguais às aprovadas. Mais arriscada 2_148_TN05405_01_003: opção de seguir viagem curta, igual à aprovada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_149_TN05415_01",
+  "approved": true,
+  "summary": "Mãe de Fururu polida e consistente. Mais arriscada 2_149_TN05415_01_004: 'my little girl' evita repetir o nome e é claramente Fururu.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_149_TN05415_02",
+  "approved": true,
+  "summary": "Ironia da fofoqueira que não reconhece a princesa. Mais arriscada 2_149_TN05415_02_010: 'It is only a hunch' esconde que Muse vai escolher a cor.",
+  "issues": [
+   {
+    "line_id": "2_149_TN05415_02_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'there is nothing to be done' é o calque de しょうがない. Sugestão: Well, now that I have been found out, I suppose there is no hiding it. Yes, I am none other than...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_149_TN05415_02_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Objeto deslocado soa traduzido. Sugestão: I think she gets those cool eyes from her grandmother, Queen Dowager Sylviana.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_149_TN05415_03",
+  "approved": true,
+  "summary": "Velho contador com sabor e Muse ouvindo. Mais arriscada 2_149_TN05415_03_004: 'You can say that again' é a alfinetada de Marty em Muse, respondida em 005.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_149_TN05415_04",
+  "approved": true,
+  "summary": "Garcia falastrão e Fururu infantil sem exagero. Mais arriscada 2_149_TN05415_04_008: a dúvida de Avin responde à pena de Lutice em 007.",
+  "issues": [
+   {
+    "line_id": "2_149_TN05415_04_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'you see' sobrando. Sugestão: People can always start over... That's what I believe...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_149_TN05415_05",
+  "approved": true,
+  "summary": "Livro infantil e receitas iguais às cópias anteriores. Mais arriscada 2_149_TN05415_05_036: os dois pontos da batata ficam distintos.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_151_TN07015_02",
+  "approved": true,
+  "summary": "Portão tenso sem explicar o estado dele. Mais arriscada 2_151_TN07015_02_016: a recusa polida do guarda está em 'I'll thank you not to'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_048_TN54000_05",
+  "approved": true,
+  "summary": "Revelação do navio calorosa. Mais arriscada 1_048_TN54000_05_008: 'underlings' prepara a piada do chefe pirata em 009.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_274_EV06000_02",
+  "approved": true,
+  "summary": "Abordagem rápida, gíria do bando sem excesso. Mais arriscada 1_274_EV06000_02_005: 'Not so fast!' dá o そうは問屋がおろさない.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_151_TN07015_01",
+  "approved": true,
+  "summary": "Guardas, Muse teatral e reconhecimento urgente. Mais arriscada 2_151_TN07015_01_017: '...Halt.' dito por voz ainda sem rosto, imperioso como pede a Bíblia.",
+  "issues": [
+   {
+    "line_id": "2_151_TN07015_01_031",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Wait, what?' é gíria de hoje. Sugestão: How nice to see you looking so well... Hey!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_151_TN07015_01_032",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'It's me' não está no japonês e a frase repetia 'Sir'. Sugestão: Sir! Sir! Myle's dad!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

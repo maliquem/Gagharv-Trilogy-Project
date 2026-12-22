@@ -1,0 +1,755 @@
+[
+ {
+  "scene_id": "2_146_TN05205_02",
+  "summary": "Mrs. Ziel rewards Avin and worries about her granddaughter Linde; Avin admits he lost Linde's letter. Edda and Marty on the couple next door, who fight and make up; Lance and Hannah coo.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "2_146_TN05205_02_001",
+    "end_line_id": "2_146_TN05205_02_015",
+    "mood": "reward and apology",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_146_TN05205_02_016",
+    "end_line_id": "2_146_TN05205_02_038",
+    "mood": "neighbor comedy",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Avin lost the letter Linde entrusted to him",
+   "Linde is safe, at the convent",
+   "Marty is sent from the castle to settle the couple's fights"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_146_TN05205_02_003",
+    "resolved_subject": "Mrs. Ziel",
+    "addressee": "Avin",
+    "register_level": "genteel",
+    "idiom_or_pun": "",
+    "subtext": "money she had meant to pay the Guild",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_146_TN05205_02_016",
+    "resolved_subject": "Edda",
+    "addressee": "player",
+    "register_level": "casual",
+    "idiom_or_pun": "雨降って地固まる: after rain the ground hardens",
+    "subtext": "then the ground 'melts' from their heat",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_146_TN05205_02_026",
+    "resolved_subject": "the Guildmaster",
+    "addressee": "Edda",
+    "register_level": "wry",
+    "idiom_or_pun": "火消し: firefighter/troubleshooter",
+    "subtext": "Marty's resigned boast",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_01",
+  "summary": "Royal library: Professor Logos sends the party to the sages, who are about to start 'that thing'; librarian chats with Marty and gives a book.",
+  "tone_profile": "courteous, hint of wonder",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_01_001",
+    "end_line_id": "2_147_TN05215_01_013",
+    "mood": "sages waiting",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_147_TN05215_01_014",
+    "end_line_id": "2_147_TN05215_01_031",
+    "mood": "library small talk",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The thing has never once worked before; do not say what it is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_147_TN05215_01_002",
+    "resolved_subject": "someone (the sages)",
+    "addressee": "self",
+    "register_level": "old scholar",
+    "idiom_or_pun": "アレ",
+    "subtext": "an unnamed device",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_147_TN05215_01_005",
+    "resolved_subject": "Marty",
+    "addressee": "Logos",
+    "register_level": "polite",
+    "idiom_or_pun": "おかげさまで",
+    "subtext": "busy but fine",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_02",
+  "summary": "Lapis, who failed the Minister's Exam, chats with Marty; Muse says she will be waiting for her to pass, without revealing her rank. A girl dozes. Logos ushers the party in, addressing Muse as Highness.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_02_001",
+    "end_line_id": "2_147_TN05215_02_017",
+    "mood": "Lapis",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "2_147_TN05215_02_018",
+    "end_line_id": "2_147_TN05215_02_029",
+    "mood": "sleeper",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_147_TN05215_02_030",
+    "end_line_id": "2_147_TN05215_02_035",
+    "mood": "to the sages",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Lapis does not know Muse is the princess",
+   "Logos calls her Princess Mildine only after Lapis's part"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_147_TN05215_02_005",
+    "resolved_subject": "Marty",
+    "addressee": "Marty",
+    "register_level": "teasing",
+    "idiom_or_pun": "私の分まで: also on my behalf",
+    "subtext": "she failed the exam",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_147_TN05215_02_011",
+    "resolved_subject": "Muse",
+    "addressee": "Lapis",
+    "register_level": "gracious",
+    "idiom_or_pun": "",
+    "subtext": "as sovereign she will await her as a minister",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_373_RD05105_01",
+  "summary": "Chest messages.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "2_373_RD05105_01_001",
+    "end_line_id": "2_373_RD05105_01_006",
+    "mood": "chest",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Item codes unchanged"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_03",
+  "summary": "Saphy the Swordswoman, volumes 1-3: Saphy and Brad meet as champions in a duel.",
+  "tone_profile": "pulp adventure narration",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_03_001",
+    "end_line_id": "2_147_TN05215_03_030",
+    "mood": "book",
+    "pacing_hint": "storytelling"
+   }
+  ],
+  "invariants": [
+   "Baron Garnet's smoke means something neither swordsman knows"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_04",
+  "summary": "Saphy volumes 4-6: the duel is broken by a hidden crossbowman; Graytown; her recurring nightmare.",
+  "tone_profile": "pulp, darker",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_04_001",
+    "end_line_id": "2_147_TN05215_04_031",
+    "mood": "book",
+    "pacing_hint": "storytelling"
+   }
+  ],
+  "invariants": [
+   "Brad's line on hatred is fixed",
+   "Amethys is a boy of eight"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_05",
+  "summary": "Saphy volumes 7-8 (summons, rematch won by a feint) and the Unofficial History of El Phildin.",
+  "tone_profile": "pulp, then formal history",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_05_001",
+    "end_line_id": "2_147_TN05215_05_022",
+    "mood": "novel",
+    "pacing_hint": "storytelling"
+   },
+   {
+    "start_line_id": "2_147_TN05215_05_023",
+    "end_line_id": "2_147_TN05215_05_040",
+    "mood": "history and poetry shelf",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Saphy wins the title",
+   "The faith of Baldus may still rule the nation"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_06",
+  "summary": "An old poem about the song of healing; Myle asks since when Avin likes poetry; a treatise on rare metal.",
+  "tone_profile": "quiet, then factual",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_06_001",
+    "end_line_id": "2_147_TN05215_06_008",
+    "mood": "poem",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_147_TN05215_06_009",
+    "end_line_id": "2_147_TN05215_06_016",
+    "mood": "treatise",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Poem wording is fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_144_TN05005_06",
+  "summary": "Avin sees Myle's father walking as if asleep and wants to go after him; companions give direction reminders.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "2_144_TN05005_06_001",
+    "end_line_id": "2_144_TN05005_06_011",
+    "mood": "sighting",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "2_144_TN05005_06_012",
+    "end_line_id": "2_144_TN05005_06_019",
+    "mood": "reminders",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Myle's father is not himself; do not say why"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_144_TN05005_06_005",
+    "resolved_subject": "Avin",
+    "addressee": "Myle's father",
+    "register_level": "startled",
+    "idiom_or_pun": "おじさん = friend's dad",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_147_TN05215_07",
+  "summary": "Job aptitude quiz.",
+  "tone_profile": "cheerful manual",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_07_001",
+    "end_line_id": "2_147_TN05215_07_040",
+    "mood": "quiz",
+    "pacing_hint": "crisp"
+   }
+  ],
+  "invariants": [
+   "Answers stay short"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_08",
+  "summary": "Quiz results and Mito's Star Badge part 1.",
+  "tone_profile": "simple, child's book",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_08_001",
+    "end_line_id": "2_147_TN05215_08_025",
+    "mood": "results and story",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Story ends on 'to be continued'"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_09",
+  "summary": "Mito part 2 and an essay on Durga.",
+  "tone_profile": "gentle, then academic",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_09_001",
+    "end_line_id": "2_147_TN05215_09_023",
+    "mood": "story",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "2_147_TN05215_09_024",
+    "end_line_id": "2_147_TN05215_09_033",
+    "mood": "essay",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Durga brings both life and death; said to sleep in the Corna shrine"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_147_TN05215_10",
+  "summary": "An expedition captain's log about the Gagharv, then Saphy volume 9: she spares the king who had her father killed.",
+  "tone_profile": "solemn, then climactic",
+  "beats": [
+   {
+    "start_line_id": "2_147_TN05215_10_001",
+    "end_line_id": "2_147_TN05215_10_020",
+    "mood": "log",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "2_147_TN05215_10_021",
+    "end_line_id": "2_147_TN05215_10_033",
+    "mood": "finale",
+    "pacing_hint": "rising then still"
+   }
+  ],
+  "invariants": [
+   "The log ends unfinished",
+   "Saphy lets go of hatred"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_274_EV06000_01",
+  "summary": "Fatima's gang is beaten; Thomas and crew tend the party; Avin and Aimel reunite; Baron Conrod arrests Fatima and Aimel binds her wound.",
+  "tone_profile": "relief with comedy",
+  "beats": [
+   {
+    "start_line_id": "1_274_EV06000_01_001",
+    "end_line_id": "1_274_EV06000_01_012",
+    "mood": "sailors",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_274_EV06000_01_013",
+    "end_line_id": "1_274_EV06000_01_020",
+    "mood": "reunion",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_274_EV06000_01_021",
+    "end_line_id": "1_274_EV06000_01_035",
+    "mood": "arrest",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Avin's promise to protect Aimel",
+   "Fatima concedes to Aimel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_274_EV06000_01_001",
+    "resolved_subject": "Thomas",
+    "addressee": "Avin's party",
+    "register_level": "hearty",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_274_EV06000_01_009",
+    "resolved_subject": "Poppo",
+    "addressee": "Hans",
+    "register_level": "sailor slang",
+    "idiom_or_pun": "ポッポ: a creature's name",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_274_EV06000_01_028",
+    "resolved_subject": "Fatima",
+    "addressee": "Fatima",
+    "register_level": "gentle",
+    "idiom_or_pun": "傷にさわる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_148_TN05405_01",
+  "summary": "Inn prompts.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "2_148_TN05405_01_001",
+    "end_line_id": "2_148_TN05405_01_005",
+    "mood": "inn",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Fixed shop lines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_149_TN05415_01",
+  "summary": "Fururu's mother thanks Avin again and reports news, stage by stage.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "2_149_TN05415_01_001",
+    "end_line_id": "2_149_TN05415_01_013",
+    "mood": "mother",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Fururu dislikes vegetables"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_149_TN05415_02",
+  "summary": "Fana gossips about Princess Mildine, takes Muse for an impersonator, praises the late Queen Uriel.",
+  "tone_profile": "comic irony",
+  "beats": [
+   {
+    "start_line_id": "2_149_TN05415_02_001",
+    "end_line_id": "2_149_TN05415_02_013",
+    "mood": "gossip",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "2_149_TN05415_02_014",
+    "end_line_id": "2_149_TN05415_02_030",
+    "mood": "mistaken identity",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Fana does not realize Muse is the princess",
+   "Queen Uriel is dead; Sylviana is the princess's grandmother"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_149_TN05415_02_010",
+    "resolved_subject": "Muse",
+    "addressee": "Fana",
+    "register_level": "haughty",
+    "idiom_or_pun": "カン: hunch",
+    "subtext": "she is choosing the color herself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_149_TN05415_02_018",
+    "resolved_subject": "Muse",
+    "addressee": "Fana",
+    "register_level": "grand",
+    "idiom_or_pun": "バレてしまっては",
+    "subtext": "stock unmasking speech",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_149_TN05415_02_028",
+    "resolved_subject": "Mildine",
+    "addressee": "Fana",
+    "register_level": "chatty",
+    "idiom_or_pun": "ゆずり: takes after",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_149_TN05415_03",
+  "summary": "Old Robels recounts Milligan I and how the current king crushed the nobles; guesses the castle attacker is no commoner.",
+  "tone_profile": "old storyteller, comic",
+  "beats": [
+   {
+    "start_line_id": "2_149_TN05415_03_001",
+    "end_line_id": "2_149_TN05415_03_013",
+    "mood": "history",
+    "pacing_hint": "rolling"
+   },
+   {
+    "start_line_id": "2_149_TN05415_03_014",
+    "end_line_id": "2_149_TN05415_03_031",
+    "mood": "the princess and the attacker",
+    "pacing_hint": "wry"
+   }
+  ],
+  "invariants": [
+   "Marty knows Myle's father had no motive",
+   "Robels does not know Muse is listening"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_149_TN05415_03_004",
+    "resolved_subject": "Marty",
+    "addressee": "Muse",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "the royal temper is Muse's",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_149_TN05415_03_015",
+    "resolved_subject": "Muse",
+    "addressee": "listeners",
+    "register_level": "old man",
+    "idiom_or_pun": "タマではない: not the type",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_149_TN05415_04",
+  "summary": "Garcia is ruined, vows honest trade, then at once schemes to corner goods; Fururu thanks Avin for Banban.",
+  "tone_profile": "comic, then childlike",
+  "beats": [
+   {
+    "start_line_id": "2_149_TN05415_04_001",
+    "end_line_id": "2_149_TN05415_04_022",
+    "mood": "merchant",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "2_149_TN05415_04_023",
+    "end_line_id": "2_149_TN05415_04_036",
+    "mood": "Fururu",
+    "pacing_hint": "small and sweet"
+   }
+  ],
+  "invariants": [
+   "Rare metal has reportedly been refined",
+   "Crimson Flame is scarce because of monsters",
+   "Fururu's affection is childish and innocent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_149_TN05415_04_008",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "skeptic",
+    "idiom_or_pun": "",
+    "subtext": "he doubts Garcia",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_149_TN05415_04_017",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "dry",
+    "idiom_or_pun": "ほらな",
+    "subtext": "told you so",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_149_TN05415_04_026",
+    "resolved_subject": "Toa",
+    "addressee": "Banban",
+    "register_level": "toddler",
+    "idiom_or_pun": "おませさん: precocious",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_149_TN05415_05",
+  "summary": "Mito part 2 again and vegetable recipes.",
+  "tone_profile": "gentle, practical",
+  "beats": [
+   {
+    "start_line_id": "2_149_TN05415_05_001",
+    "end_line_id": "2_149_TN05415_05_037",
+    "mood": "books",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "Same text as earlier copies"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_151_TN07015_02",
+  "summary": "Guards stop Myle's father at Phildin Castle gate; a spell paralyzes them.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "2_151_TN07015_02_001",
+    "end_line_id": "2_151_TN07015_02_016",
+    "mood": "spell",
+    "pacing_hint": "rising"
+   }
+  ],
+  "invariants": [
+   "He never speaks",
+   "Do not explain his state"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_048_TN54000_05",
+  "summary": "Gawain's ship is the Planetos and Thomas its captain.",
+  "tone_profile": "hearty reveal",
+  "beats": [
+   {
+    "start_line_id": "1_048_TN54000_05_001",
+    "end_line_id": "1_048_TN54000_05_016",
+    "mood": "boarding",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Planetos is the White Eagle of the Sea, fastest ship in El Phildin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_048_TN54000_05_001",
+    "resolved_subject": "sailor",
+    "addressee": "Gawain",
+    "register_level": "sailor",
+    "idiom_or_pun": "オヤジさん = boss",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_274_EV06000_02",
+  "summary": "Aimel is safe aboard Fatima's ship; Thomas brings the Planetos alongside and the party boards.",
+  "tone_profile": "battle banter",
+  "beats": [
+   {
+    "start_line_id": "1_274_EV06000_02_001",
+    "end_line_id": "1_274_EV06000_02_016",
+    "mood": "boarding",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Aimel is Fatima's hostage here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_274_EV06000_02_005",
+    "resolved_subject": "Fatima",
+    "addressee": "Avin",
+    "register_level": "gang slang",
+    "idiom_or_pun": "そうは問屋がおろさない: not so fast",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_151_TN07015_01",
+  "summary": "Later guard lines; Muse, voice first, faces Myle's father with her whip, Marty frets; Avin recognizes him.",
+  "tone_profile": "mixed: comedy and alarm",
+  "beats": [
+   {
+    "start_line_id": "2_151_TN07015_01_001",
+    "end_line_id": "2_151_TN07015_01_016",
+    "mood": "guard reports",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "2_151_TN07015_01_017",
+    "end_line_id": "2_151_TN07015_01_027",
+    "mood": "Muse fights",
+    "pacing_hint": "theatrical"
+   },
+   {
+    "start_line_id": "2_151_TN07015_01_028",
+    "end_line_id": "2_151_TN07015_01_039",
+    "mood": "recognition",
+    "pacing_hint": "urgent then awkward"
+   }
+  ],
+  "invariants": [
+   "Muse opens as an unseen young woman",
+   "Avin cries out for Myle's dad"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_151_TN07015_01_001",
+    "resolved_subject": "an old man",
+    "addressee": "player",
+    "register_level": "soldier",
+    "idiom_or_pun": "爺さん",
+    "subtext": "visitor who greeted the king",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_151_TN07015_01_028",
+    "resolved_subject": "Avin",
+    "addressee": "Myle's father",
+    "register_level": "alarmed",
+    "idiom_or_pun": "おじさん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_151_TN07015_01_031",
+    "resolved_subject": "Muse",
+    "addressee": "Avin",
+    "register_level": "haughty",
+    "idiom_or_pun": "",
+    "subtext": "cut off as Avin ignores her",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_151_TN07015_01_036",
+    "resolved_subject": "Muse",
+    "addressee": "Avin",
+    "register_level": "haughty, backpedaling",
+    "idiom_or_pun": "不幸中の幸い",
+    "subtext": "she whipped him too hard",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
