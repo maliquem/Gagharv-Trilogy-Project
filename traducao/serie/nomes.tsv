@@ -21,7 +21,7 @@ M 闇玉爆風	M Dark Orb Blast	golpe; ed5
 M 風法	M Wind Art	golpe; ed5
 RESERVE28	RESERVE28	magia/golpe; ed4
 ed5:ジャン	Jan	cão do grupo; no ed3 ジャン é gente (Jean)
-ed5:ジル	Jill	mulher; no ed3 ジル é Gil
+ed5:ジル	Jill	ed5; mulher; não é o Gil do III
 {MAGIA}{MAGIA}{MAGIA}	{MAGIA}{MAGIA}{MAGIA}	rótulo; ed4
 《ルピナス湖のほとりで》	"On the Shores of Lake Lupinus"	ed3; livro
 《怪傑ワイルドキャット》	"The Daring Wildcat"	ed3; livro
@@ -947,7 +947,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 シフール	Sifur	ed3; vento; o mapa diz Shifool; cidade/santuário,lugar; ed3
 シフールの賢者	Sage of Sifur	pessoa; ed3
 シメラ夫人	Mrs. Shimera	ed3; pessoa; gênero f; ed3
-シャインブレッド	Shine Bread	magia; ed4,ed5
+シャインブレッド	Shine Bullet	ed4,ed5; magia (弾丸 na descrição); magia; ed4,ed5
 シャイン・ブレット	Shine Bullet	magia/golpe; ed4
 シャウトダガー	Shout Dagger	item; ed5
 シャオ	Shao	ed5; pessoa; gênero m; ed5
@@ -3473,7 +3473,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 水晶のロッド	Crystal Rod	item; ed3
 水晶の衣	Crystal Raiment	magia/golpe; ed4
 水晶湖	Crystal Lake	lugar; ed3
-水法　スパッシュ	Water: Spash	magia; ed5
+水法　スパッシュ	Water: Splash	ed5; magia; magia; ed5
 水法　レイレイン	Water: Rayrain	magia; ed5
 水泡の呪符	Bubble Ofuda	item; ed4
 水激衝	Torrent Strike	magia/golpe; ed4

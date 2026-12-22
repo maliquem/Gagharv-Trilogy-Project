@@ -42,7 +42,7 @@ s_magias_03_001	{C14}Stone Blast{N}{C15}A magic of El Phildin.{N}Hurls rocks to 
 s_magias_03_002	{C14}Aqua Rip{N}{C15}A magic of El Phildin.{N}Hurls a water sphere to damage one enemy.
 s_magias_03_003	{C14}Fireball{N}{C15}A magic of El Phildin.{N}Hurls a ball of flame to damage one enemy.
 s_magias_03_004	{C14}Airgulate{N}{C15}A magic of El Phildin.{N}A ground-scouring tornado hits one enemy.
-s_magias_03_005	{C14}Shine Bread{N}{C15}A magic of El Phildin.{N}Shining bullets rain down, damaging one enemy.
+s_magias_03_005	{C14}Shine Bullet{N}{C15}A magic of El Phildin.{N}Shining bullets rain down, damaging one enemy.
 s_magias_03_006	{C14}Oxide Ring{N}{C15}A magic of El Phildin.{N}Traps one enemy in another space to damage it.
 s_magias_03_007	{C14}Rhea{N}{C15}A magic of El Phildin.{N}Restores a little health to one ally.
 s_magias_03_008	{C14}Prea{N}{C15}A magic of El Phildin.{N}Fully restores one ally's health.
@@ -257,7 +257,7 @@ x_exe_habilidade_02_001	Preala
 x_exe_habilidade_02_002	Prea
 x_exe_habilidade_02_003	Rhea
 x_exe_habilidade_02_004	Oxide Ring
-x_exe_habilidade_02_005	Shine Bread
+x_exe_habilidade_02_005	Shine Bullet
 x_exe_habilidade_02_006	Airgulate
 x_exe_habilidade_02_007	Fireball
 x_exe_habilidade_02_008	Aqua Rip
@@ -309,7 +309,7 @@ x_exe_habilidade_03_013	Fire: Fire
 x_exe_habilidade_03_014	M Water Orb
 x_exe_habilidade_03_015	M Blizzard
 x_exe_habilidade_03_016	Water: Rayrain
-x_exe_habilidade_03_017	Water: Spash
+x_exe_habilidade_03_017	Water: Splash
 x_exe_habilidade_03_018	M Rockfall
 x_exe_habilidade_03_019	M Earth Art
 x_exe_habilidade_03_020	Earth: Grandol
@@ -1528,7 +1528,7 @@ a_nomes_11_013	Chel
 a_nomes_11_014	Stanley
 a_nomes_11_015	Thomson
 a_nomes_11_016	Granny Clotho
-a_nomes_11_017	Gil
+a_nomes_11_017	Jill
 a_nomes_11_018	Sancho
 a_nomes_11_019	Old Wayan
 a_nomes_11_020	Garan
