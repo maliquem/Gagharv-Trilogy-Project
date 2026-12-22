@@ -1,0 +1,229 @@
+[
+ {
+  "scene_id": "c0_m019_02",
+  "approved": true,
+  "summary": "Fiel e vivo. Linha de risco c0_m019_02_025: 根に持つ virou 'knows how to hold a grudge', resposta certa ao 'we fell down it' de 024.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m007_07",
+  "approved": true,
+  "summary": "Lenda, carta e livro conferidos. Linha de risco c0_m007_07_029: os 24 temas estão na ordem e com os nomes fixados.",
+  "issues": [
+   {
+    "line_id": "c0_m007_07_018",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'his hands' inventa o gênero de quem deu o livro; 'I said' não cabe numa carta. Sugestão: {NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_03",
+  "approved": true,
+  "summary": "Prólogo em ordem. Linha de risco c0_m331_03_006: o jogo com 心配 (preocupar-se com a preocupação) se mantém em 'the sort to worry about my family worrying'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m007_08",
+  "approved": true,
+  "summary": "Duas linhas curtas, corretas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_04",
+  "approved": true,
+  "summary": "Pai-neto bem dosado. Linha de risco c0_m331_04_009: McBain devolve exatamente o 'Even an old grandpa' de 008.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_05",
+  "approved": true,
+  "summary": "Vozes certas. Linha de risco c0_m331_05_013: a citação repetida do avô fica entre aspas e soa decorada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_06",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_06_016: sujeito do aterro é impessoal e o inglês usa 'they', sem inventar culpado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_06",
+  "approved": true,
+  "summary": "Charada do poço funciona. Linha de risco c0_m331_06_016: o balde sem fundo de 016 volta igual em 019.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_07",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_07_030: só a parte das fundações foi aterrada, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_13",
+  "approved": true,
+  "summary": "Voz da velha ranzinza boa. Linha de risco c0_m002_13_009: a piada de lavar x estender a roupa sobrevive.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_08",
+  "approved": true,
+  "summary": "Repetição da abertura do baú no farol, igual e correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_05",
+  "approved": true,
+  "summary": "Agradecimentos e despedidas naturais. Linha de risco c0_m002_05_009: 'That's Mr. McBain's grandson for you' dá o さすが sem decalque.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_08",
+  "approved": true,
+  "summary": "Fã-clube no tom. Linha de risco c0_m002_08_023: うん responde a uma proibição, e 'I won't' é o certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_09",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_09_015: o sujeito é o marido de Fren, explicitado corretamente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_10",
+  "approved": true,
+  "summary": "Cômico preservado. Linha de risco c0_m002_10_015: おかしい volta como 'funny', respondendo a 014.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_07",
+  "approved": true,
+  "summary": "Cópia da lenda e da carta, igual à cena m007_07. Linha de risco c0_m331_07_030: lista fixada intacta.",
+  "issues": [
+   {
+    "line_id": "c0_m331_07_019",
+    "kind": "addition",
+    "detail": "CORRIGIDO: 'his hands' inventa o gênero de quem deu o livro; 'I said' não cabe numa carta. Sugestão: {NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_03",
+  "approved": true,
+  "summary": "Dorso casual. Linha de risco c0_m018_03_008: reparos e monstros são parte do trabalho dele, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_11",
+  "approved": true,
+  "summary": "Fala de bebê boa. Linha de risco c0_m002_11_008: McBain recusa o 'Gramps' que Gena usa.",
+  "issues": [
+   {
+    "line_id": "c0_m002_11_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Mac Gramps' inverte a ordem natural do inglês. Sugestão: Oh, it's Gramps Mac, and Forty, and Una.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_11_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Mac Gramps' inverte a ordem natural do inglês. Sugestão: Oh, it's Gramps Mac and Forty and Una.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_01",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m018_01_015: 素人 é o amador em comportas, não o bordão 'Amateur'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_04",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m018_04_016: só o trecho do canal foi aterrado e dá para entrar pelo lado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m017_01",
+  "approved": true,
+  "summary": "Piada da porta funciona. Linha de risco c0_m017_01_009: o 'That's you' devolve a bronca ao avô.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_06",
+  "approved": true,
+  "summary": "Livros e menu de debug. Linha de risco c0_m018_06_010: máxima do livro com o contraste quantidade x peixe grande.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_04",
+  "approved": true,
+  "summary": "Rótulo McBain em 009 é fala de Okul; o inglês segue a fala. Linha de risco c0_m002_04_009: pergunta ao McBain, respondida em 010.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_02",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m018_02_003: sobem só por ora, o veneno talvez tenha parado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m021_01",
+  "approved": true,
+  "summary": "Inscrição igual ao verso fixado. Linha de risco c0_m021_01_014: 'break it and pass through' ecoa a inscrição.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m020_01",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m020_01_009: condição do teste e economia de antídoto mantidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_14",
+  "approved": true,
+  "summary": "Despedida e debug corretos. Linha de risco c0_m330_14_003: ヤボ用 como 'a little errand'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_14",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_14_026: 目が回る vira olhos que giram junto com a roda, o trocadilho se lê.",
+  "issues": [
+   {
+    "line_id": "c0_m002_14_005",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'him' inventa o gênero do ladrão. Sugestão: If you're in a hurry to travel, it's quicker to hunt down the culprit yourselves. If anybody can, it's you lot.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_02",
+  "approved": true,
+  "summary": "Placas e conversa em ordem. Linha de risco c0_m325_02_002: direção repetida nas duas linhas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_04",
+  "approved": true,
+  "summary": "Igual à m002_04. Linha de risco c0_m325_04_009: rótulo McBain, fala de Okul, traduzida pela fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_03",
+  "approved": true,
+  "summary": "Cena de lição calorosa. Linha de risco c0_m000_03_007: 箸にも棒にも como 'got nowhere at all', sem perder o orgulho disfarçado.",
+  "issues": [
+   {
+    "line_id": "c0_m000_03_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'nothing could give me more heart' soa traduzido. Sugestão: You really mean it!? If you're going to coach me, Grandpa, I couldn't ask for anything better!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

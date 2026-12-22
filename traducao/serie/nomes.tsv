@@ -53,6 +53,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 きつい女の声	Shrill Woman	pessoa; gênero f; ed4
 くまのぬいぐるみ	Teddy Bear	item; ed5
 この場のみんな	Everyone	pessoa; ed3
+ご神体	sacred statue	ed4; termo
 さうんどちゃん	Soundy	rótulo; ed4
 さざなみは終わった	ripples have ended.	conceito; ed3
 さざなみヵ浜	Ripple Beach	lugar; ed3
@@ -1422,6 +1423,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 トレダ	Treda	pessoa; gênero m; ed3
 トレッケ	Trekke	pessoa,pessoa (figurante); ed3
 トロイ	Troy	pessoa; gênero f; ed5
+トロッコ	ore cart	ed4; termo
 トロバ	Troba	ed3; de trovador; pessoa,pessoa (figurante); gênero m; ed3
 トンキー	Tonkee	item; ed4
 トンジャ	Tonja	pessoa; gênero m; ed3
@@ -1667,6 +1669,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 バーテン	Bartender	pessoa; ed4
 バーニィ	Barney	pessoa,pessoa (figurante); gênero m; ed3
 バーニナー	Burniner	monstro; ed3
+バーラク	Barak	ed4; nome
 パイル	Pyle	pessoa; gênero m; ed3
 パイルウィップ	Pile Whip	item; ed4
 パオ	Pao	pessoa; gênero m; ed5
@@ -2119,6 +2122,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 マタリ	Matari	pessoa; gênero m; ed3
 マチア	Matia	ed5; pessoa; gênero f; ed5
 マック	Mac	apelido; gênero m; ed5
+マックじい	Gramps Mac	ed5; como a menina Gena o chama
 マックじいさん	Old Mac	apelido,tratamento; gênero m; ed5
 マックス	Max	pessoa; gênero m; ed4
 マッドアイ	Mad Eye	monstro; ed5
@@ -3673,6 +3677,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 砂漠の舞い	Desert Dance	música; ed5
 砂漠の黒豹	Black Panther of the Desert	ed3; alcunha,pessoa; gênero f; ed3
 砂漠猫	Desert Cat	monstro; ed5
+砂金	gold dust	ed4; termo
 研究員	Researcher	pessoa; ed5
 研究員たち	Researchers	pessoa; ed5
 破魔の呪符	Spellbreak Ofuda	item; ed4

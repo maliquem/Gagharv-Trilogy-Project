@@ -13,3 +13,5 @@ Uso: a fala é traduzida pelo sentido, e o nome mostrado na caixa é corrigido n
 | ed3 | c0_076_np01_034 | ジュリオ | テス (provável) | "あら、すれ違いだったのね", jeito de falar de mulher |
 | ed3 | c0_103_np01_023 a 025 | クリス | prefeito Raspa (provável) | visto na tradução |
 | ed5 | c0_m002_04_009 e c0_m325_04_009 | マクベイン | オクル | visto na tradução; ver se já está entre os 4 consertados no insert |
+| ed3 | c1_053_np01_030 | グレド | ユミ (provável) | visto na tradução |
+| ed3 | c1_039_ev_006 e 008 | クリス | ジュリオ (talvez) | visto na tradução |

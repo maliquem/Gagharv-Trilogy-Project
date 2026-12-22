@@ -1,0 +1,302 @@
+[
+ {
+  "scene_id": "c0_m325_05",
+  "approved": true,
+  "summary": "Fiel e igual à cena irmã do lote 003. Linha de risco c0_m325_05_009: 'That's Mr. McBain's grandson for you' dá o さすが sem decalque.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_06",
+  "approved": true,
+  "summary": "Igualada à irmã m002_06. Linha de risco c0_m325_06_002: Brepa pergunta se terá de parar a água dos canais, sem afirmar.",
+  "issues": [
+   {
+    "line_id": "c0_m325_06_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 'channels' difere da fala igual do lote 003. Sugestão: Then don't ask a girl like me. Besides, when they built Clanca's waterways and watermill and such, I hear they filled in the underground one too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_07",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m325_07_022: それじゃ repetido vira 'That's it, that's the very thing!', entusiasmo de velho.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_08",
+  "approved": true,
+  "summary": "Fã-clube no tom. Linha de risco c0_m325_08_023: うん responde a uma proibição e precisa de 'I won't'.",
+  "issues": [
+   {
+    "line_id": "c0_m325_08_023",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'Yeah' responde ao contrário a 'you mustn't skip practice'. Sugestão: I won't.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_09",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m325_09_015: o sujeito é o marido de Fren, explicitado corretamente.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_13",
+  "approved": true,
+  "summary": "Velha ranzinza bem mantida. Linha de risco c0_m325_13_040: o japonês aqui diz amarelar (黄ばむ), e o inglês acompanha.",
+  "issues": [
+   {
+    "line_id": "c0_m325_13_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: McBain repete aos gritos a mesma frase de 022. Sugestão: {S36}Long time no see, granny!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_13_032",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do lote 003. Sugestão: I heard you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_14",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m325_14_001: o nome solto no começo do original é resíduo e saiu com razão.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m024_06",
+  "approved": true,
+  "summary": "Família e discurso empolado no ponto. Linha de risco c0_m024_06_032: a formalidade de palco contrasta com o corte de Forte em 034.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_15",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m325_15_003: 水臭い como 'You shouldn't shut me out like that'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_10",
+  "approved": true,
+  "summary": "Cômico preservado. Linha de risco c0_m325_10_026: rótulo Forte, fala de Secha, traduzida pela fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_11",
+  "approved": true,
+  "summary": "Fala de bebê boa. Linha de risco c0_m325_11_008: McBain recusa o 'Gramps' que Gena usa em 003 e 006.",
+  "issues": [
+   {
+    "line_id": "c0_m325_11_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 'Mac Gramps' soa invertido; igualar ao lote 003. Sugestão: Oh, it's Gramps Mac, and Forty, and Una.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_11_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 'Mac Gramps' soa invertido; igualar ao lote 003. Sugestão: Oh, it's Gramps Mac and Forty and Una.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_11_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma resposta do lote 003. Sugestão: I will.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_05",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m024_05_035: 愛嬌 como 'part of my charm' segura a cara de pau.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_12",
+  "approved": true,
+  "summary": "Mund e Gena com voz própria. Linha de risco c0_m325_12_014: rótulo errado, é a resposta de Una.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_15",
+  "approved": true,
+  "summary": "Despedida e debug corretos. Linha de risco c0_m000_15_017: オッケー sem 'Okay', como fixado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m018_05",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m018_05_016: 形 é o desenho de um peixe e 'shape' se entende com 017.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_15",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_15_029: a explicação do caminho até a casa continua clara.",
+  "issues": [
+   {
+    "line_id": "c0_m002_15_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I'll try' sem objeto não se entende. Sugestão: (I'll bring it up on the way home...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_12",
+  "approved": true,
+  "summary": "Mesmo bloco de Gena e Mund da m325_12, inglês igual. Linha de risco c0_m002_12_007: erro infantil recriado em 'welcummy'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_16",
+  "approved": true,
+  "summary": "Primeiro show com calor. Linha de risco c0_m002_16_032: a repetição de 'seen off' é a piada.",
+  "issues": [
+   {
+    "line_id": "c0_m002_16_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'go round everybody up' está torto. Sugestão: Hold on, while you're here, I'll round everybody up. Wait right there.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_16_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Mind how you go' é britânico. Sugestão: You take care, now.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_17",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m002_17_003: ゲン é sorte (験), não corda de instrumento; 'your luck's looking up' está certo.",
+  "issues": [
+   {
+    "line_id": "c0_m002_17_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'splashed out' é britânico. Sugestão: Heh-heh, so I splurged.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m003_01",
+  "approved": true,
+  "summary": "Caminho e grito corretos. Linha de risco c0_m003_01_007: a máxima dos passos pequenos fica simples.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m003_02",
+  "approved": true,
+  "summary": "Gênero da armeira revelado na hora certa. Linha de risco c0_m003_02_008: o neutro 'them' segura a dúvida até 015.",
+  "issues": [
+   {
+    "line_id": "c0_m003_02_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'getting the comeback' não é inglês. Sugestão: She got you there, Grandpa.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m003_02_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'walking into it from this side' é decalque. Sugestão: Then we don't... have to go walking right into them ourselves.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m003_03",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m003_03_005: a réplica ao 'Uh-oh' preserva a piada de あっ.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m001_07",
+  "approved": true,
+  "summary": "Linha única, convite ao treino, correta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_03",
+  "approved": true,
+  "summary": "Cópia da lição de kithara, alinhada ao lote 003. Linha de risco c0_m330_03_007: 箸にも棒にも como 'got nowhere at all'.",
+  "issues": [
+   {
+    "line_id": "c0_m330_03_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Igualar à fala igual do lote 003; a atual soa traduzida. Sugestão: You really mean it!? If you're going to coach me, Grandpa, I couldn't ask for anything better!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m312_01",
+  "approved": true,
+  "summary": "Noite e briga de casal no tom. Linha de risco c0_m312_01_024: o provérbio virou frase natural sem perder o sentido.",
+  "issues": [
+   {
+    "line_id": "c0_m312_01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'You're noisy' é decalque. Sugestão: You're making a racket. Pipe down and go to sleep.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_01",
+  "approved": true,
+  "summary": "Trocadilho do pato igual ao fixado. Linha de risco c0_m006_01_015: 'sitting duck' e 'might be' juntos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m326_01",
+  "approved": true,
+  "summary": "Recital formal e família vaidosa. Linha de risco c0_m326_01_030: a crítica poética difere da m332 como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m332_01",
+  "approved": true,
+  "summary": "Igual à m326 salvo a crítica final. Linha de risco c0_m332_01_030: brisa conversando com as flores, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m006_02",
+  "approved": true,
+  "summary": "Declaração interrompida funciona. Linha de risco c0_m006_02_007: みがまえる como 'braces himself'.",
+  "issues": [
+   {
+    "line_id": "c0_m006_02_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'mind' no fim é britânico. Sugestão: It's got a bit of a bite, though. Now, where did I put it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_08",
+  "approved": true,
+  "summary": "Vozes de rua naturais. Linha de risco c0_m006_08_008: o mecanismo do golpe está inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m006_09",
+  "approved": true,
+  "summary": "Fiel. Linha de risco c0_m006_09_011: o trocadilho karataru precisa ser ligado ao barril em 010.",
+  "issues": [
+   {
+    "line_id": "c0_m006_09_010",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Forte repete 'karataru' sem que ninguém o tenha dito. Sugestão: This tavern's got a fine stage. I don't suppose they'd let me on it with my karataru, though. It's just an empty barrel.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

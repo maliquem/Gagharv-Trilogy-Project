@@ -1,0 +1,827 @@
+c0_m019_02_001	Whiiine...
+c0_m019_02_002	Sorry to have worried you. If you hadn't barked, I'd never have noticed.
+c0_m019_02_003	Woof!
+c0_m019_02_004	Thanks to Jan we found where the wall looked thin, but I can't believe you actually smashed right through it.
+c0_m019_02_005	Grandpa, you're unbelievable.
+c0_m019_02_006	Well, that's about the size of it.
+c0_m019_02_007	Can you knock down any wall?
+c0_m019_02_008	No, I wouldn't say any wall.
+c0_m019_02_009	Only the suspicious ones.
+c0_m019_02_010	Suspicious walls, you say... That kind of explanation doesn't tell me anything.
+c0_m019_02_011	That's what experience is. Pile up enough of it, and you'll naturally tell what can be brought down from what can't.
+c0_m019_02_012	I'd like to look up to you, but it's your fault we got stuck at the bottom of that well, too...
+c0_m019_02_013	Did you say something?
+c0_m019_02_014	Hey, Forty, let's hurry and try that chest in the lighthouse.
+c0_m019_02_015	Yes, just what I thought. This has to be the key to that chest.
+c0_m019_02_016	Yeah, I can't wait to try it.
+c0_m019_02_017	Come now, there's no call to rush. A chest won't run away.
+c0_m019_02_018	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-1727.SRC)
+c0_m019_02_019	{C15}If you see this message, please report it to Ogawa or post it as a bug on DebuDebu. Thank you for your help.
+c0_m019_02_020	Who would hide a thing like this...
+c0_m019_02_021	I'll bet it was a treasure to whoever hid it.
+c0_m019_02_022	Ohh, if that isn't {ITEM}! Fetches a pretty price, that.
+c0_m019_02_023	We came out ahead. Going down that well was worth it...
+c0_m019_02_024	We didn't go down the well. We fell down it.
+c0_m019_02_025	My, you're a lad who knows how to hold a grudge.
+c0_m019_02_026	A book?
+c0_m019_02_027	If it says Volume One, there's more of it, right?
+c0_m019_02_028	It might be fun to collect the whole set.
+c0_m007_07_001	They say thieves and pirates fought bitterly over that map.
+c0_m007_07_002	In the end, nobody ever learned who got hold of the 'magic map,' and it faded right out of people's talk...
+c0_m007_07_003	If this is the 'magic map,' maybe the pirate or thief who took it hid it here for now, got done in by his pursuers, and here it stayed.
+c0_m007_07_004	That's a grisly story.
+c0_m007_07_005	Maybe that wrecked ship where Forty's family lives is the very one those pirates sailed in on.
+c0_m007_07_006	I'd rather not picture that.
+c0_m007_07_007	But we still don't know for sure that this is the 'magic map.'
+c0_m007_07_008	Right, let's find out without delay.
+c0_m007_07_009	Find out how...? Oh, I get it. All we have to do is go to Clanca.
+c0_m007_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the 'magic map.'
+c0_m007_07_011	Who wants to go to Clanca?
+c0_m007_07_012	{S36}Hands up!
+c0_m007_07_013	{S36}Me!
+c0_m007_07_014	{S36}Me too-o!
+c0_m007_07_015	Woof!
+c0_m007_07_016	Right, that settles it. To Clanca we go.
+c0_m007_07_017	{C13}Loooong time no see!{N}Master, well, knock me over with a salamander! Do a little dance for joy, won't you?
+c0_m007_07_018	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.
+c0_m007_07_019	{NEW}It was real all along! Gave me quite a turn! So I'm rushing it off to you. Ten years now since you retired, huh? This might just get your old touring blood stirring.
+c0_m007_07_020	{NEW}As for me, I'm fixing to breeze on through the Graysur parts next. If fate's willing, we might run into each other.{N}Shao
+c0_m007_07_021	He writes exactly the way he does his comic patter.
+c0_m007_07_022	{C13}McBain opened the parcel and took out a book.
+c0_m007_07_023	The cover read: Melody of the Deep.
+c0_m007_07_024	Well, isn't this something...
+c0_m007_07_025	There are precious few copies of this book. Just turning one up is a miracle.
+c0_m007_07_026	{C13}McBain opened Melody of the Deep.
+c0_m007_07_027	{NEW}{C14}Melody of the Deep{N}{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.
+c0_m007_07_028	{NEW}According to the writings on the People of the Deep, the powerful music they used was built from twenty-four basic phrases.
+c0_m007_07_029	{NEW}Their themes are: Mark, Skill, Endurance, Power, March, Hermit, Mirror, Life, Love, Ablution, Flame, Light, Earth, Water, Wind, Darkness, Spirit, Lullaby, Binding, Mind's Eye, Mire, Time, Doubt, Birth.
+c0_m007_07_030	{NEW}Each phrase works even on its own, but the Phantom Melody, weaving all twenty-four together, is even said to be a pure song that will save the world from its final end.
+c0_m007_07_031	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing to begin with. Joy, anger, sorrow: it conveys every feeling, exactly, to those who hear it.
+c0_m007_07_032	{NEW}If the ancients understood the effects a melody brings about, and could wield them at will, then this legend was no mere fable. I longed to hear the Phantom Melody.
+c0_m007_07_033	{NEW}Relying on what few clues survive today, I completed the twenty-four phrases of power.
+c0_m007_07_034	{NEW}I named the music I had thus recreated the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
+c0_m007_07_035	{NEW}So I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and resolved to hide them across the world, with people I trust or deep in dark caves.
+c0_m007_07_036	{NEW}I have made just one magic map that responds to the resonance stones. I pray that it never falls into wicked hands.{N}Leone Frederick Richter
+c0_m331_03_001	Hey, don't interrupt my practice.
+c0_m331_03_002	Grandpa, do you really mean to go traveling all by yourself?
+c0_m331_03_003	Not by myself. With Jan.
+c0_m331_03_004	Why? Everybody's worried about you...
+c0_m331_03_005	Forte, let me teach you one thing.
+c0_m331_03_006	If I were the sort to worry about my family worrying, I'd never have been a traveling performer.
+c0_m331_03_007	Grandpa...
+c0_m331_03_008	You see, there's something I've been searching for a long, long time.
+c0_m331_03_009	Something you're searching for?
+c0_m331_03_010	A piece of music said to have been made by the People of the Deep. I want to find it, and play it once before I die.
+c0_m331_03_011	What's that?
+c0_m331_03_012	Bah, you're hopeless.
+c0_m331_03_013	There's a book at home, so you read it properly.
+c0_m331_03_014	Now, you're interrupting my practice.
+c0_m331_03_015	Off with you, off you go.
+c0_m331_03_016	Forty.
+c0_m331_03_017	This really isn't the mood for talking to him.
+c0_m331_03_018	I don't want to get yelled at for bothering him, so shall we come back later?
+c0_m331_03_019	But... what romantic playing...
+c0_m331_03_020	Grandpa's playing really is amazing.
+c0_m331_03_021	Hm!?
+c0_m331_03_022	Uh-oh. He's noticed us!
+c0_m331_03_023	Forte! Una! Look out!
+c0_m331_03_024	Huh...!?
+c0_m331_03_025	Eek!?
+c0_m331_03_026	Oh, honestly... another monster!?
+c0_m331_03_027	It's me you're fighting! Come and get it!
+c0_m331_03_028	Grandpa!
+c0_m331_03_029	Amazing!
+c0_m331_03_030	What was that just now? Grandpa, you were magnificent!
+c0_m331_03_031	That was one of the special moves I came up with myself!
+c0_m007_08_001	The magic map, eh.
+c0_m007_08_002	{C13}Forte and Una unlocked the chest.
+c0_m331_04_001	'Rock Rush,' it's called.
+c0_m331_04_002	That's amazing!
+c0_m331_04_003	I never imagined a special move could be anything that amazing.
+c0_m331_04_004	When you're on the road, you can run into dangerous situations.
+c0_m331_04_005	Plenty of the people I know have learned how to fight, as a means of self-defense no traveler can do without.
+c0_m331_04_006	To guard yourself and others, and at times to cut down evil for justice's sake! That's a traveling performer's other face.
+c0_m331_04_007	There you go again... Flatter him a little and he runs away with it.
+c0_m331_04_008	But if you're this strong, there's no need to worry even if you do go traveling. Even an old grandpa will be fine.
+c0_m331_04_009	"Even an old grandpa"... did you say?
+c0_m331_04_010	Forte, would you like to go over the edge too?
+c0_m331_04_011	Threatening your own grandson. How childish can you get?
+c0_m331_04_012	Sheesh.
+c0_m331_04_013	I-I thought I was going to fall.
+c0_m331_04_014	You're the one who said you'd throw me over, Grandpa.
+c0_m331_04_015	It was a joke, obviously!
+c0_m331_04_016	Hey.
+c0_m331_04_017	I think that bump just now put a hole in the roof of the room below.
+c0_m331_04_018	Huh... a hole in the roof?
+c0_m331_04_019	It's true. The monster fell and made a hole.
+c0_m331_04_020	That spot...
+c0_m331_04_021	That's the room with the broken door that wouldn't open, isn't it?
+c0_m331_04_022	If we climbed down through that hole, we could get in, couldn't we?
+c0_m331_04_023	Oh, so it is.
+c0_m331_04_024	I've been wondering about the inside of that locked room for ages.
+c0_m331_04_025	So have I.
+c0_m331_04_026	Right, shall we go and see?
+c0_m331_05_001	This is the first time I've been in here, too.
+c0_m331_05_002	You've never been in either, Grandpa?
+c0_m331_05_003	This lighthouse had already been closed up by the time I moved to Lacos Palma.
+c0_m331_05_004	How many years ago was that?
+c0_m331_05_005	Let's see.
+c0_m331_05_006	I left Austan, where I was born... and I started living here, oh, some forty years ago, give or take.
+c0_m331_05_007	Come to think of it, the wrecked ship Forty lives in washed ashore around the same time, didn't it?
+c0_m331_05_008	You know a lot about it, Una.
+c0_m331_05_009	Because you told me before, Old Mac.
+c0_m331_05_010	...Did I?
+c0_m331_05_011	Grandpa, you've been doing that a lot lately. You get that faraway look and tell the same story all over again.
+c0_m331_05_012	I've heard that one over and over.
+c0_m331_05_013	'I was just thinking of building a house, when I found a wreck that looked nice and cozy, so I moved right in,' right?
+c0_m331_05_014	Yes, yes, that's what you said.
+c0_m331_05_015	Well, anyhow.
+c0_m331_05_016	Ah, he's running away.
+c0_m331_05_017	I can't imagine there's any fabulous treasure inside a closed-up lighthouse, but I suppose we might have a little look around.
+c0_m331_05_018	Wow! A treasure hunt! Isn't it exciting, Forty!
+c0_m331_05_019	Yeah! Let's go!
+c0_m331_05_020	{C13}McBain joined the party.
+c0_m002_06_001	Forte, Mr. McBain, I hear there's poison spreading through the waterway?
+c0_m002_06_002	What a nuisance. I'll have to stop the watermill...
+c0_m002_06_003	Why, hello, Mr. McBain.
+c0_m002_06_004	Well, hello there.
+c0_m002_06_005	While Dad and the others are washing cloth down on the riverbank, I run the machines all by myself.
+c0_m002_06_006	I was just getting bored with nobody to talk to.
+c0_m002_06_007	Listen, there's something I wanted to ask you.
+c0_m002_06_008	Sure, what? Ask me anything.
+c0_m002_06_009	Well, have you heard any rumors around these parts? Something about a little stone with music carved on it?
+c0_m002_06_010	Hmm...
+c0_m002_06_011	No, I haven't.
+c0_m002_06_012	Ah, well.
+c0_m002_06_013	When would this have been?
+c0_m002_06_014	Was it recently?
+c0_m002_06_015	Let's see. It might be as much as fifty years back.
+c0_m002_06_016	Then don't ask a girl like me. Besides, when they built Clanca's waterways and watermill and such, I hear they filled in the underground one too.
+c0_m002_06_017	So it might be somewhere in the underground waterway.
+c0_m002_06_018	Grandpa, that's a good lead.
+c0_m002_06_019	Oh, so it is.
+c0_m002_06_020	Then is there anyone likely to know all about that work?
+c0_m002_06_021	I did hear that Hester's father was in charge of the works back then.
+c0_m002_06_022	He's passed on now, but if anyone heard about it from him, it'd be Hester.
+c0_m002_06_023	Thank you, Brepa.
+c0_m002_06_024	You're very welcome.
+c0_m002_06_025	Oh, Forte, Una. Hello.
+c0_m002_06_026	Hello.
+c0_m002_06_027	It's been a while.
+c0_m002_06_028	You're looking well too, Una.
+c0_m002_06_029	You must have met my dad and the others on the riverbank on your way here.
+c0_m002_06_030	The dye from Lacos Palma is such good quality that they're all fired up to make cloth worthy of it.
+c0_m002_06_031	It looks like we'll have lots of fine cloth again this year.
+c0_m331_06_001	G-Grandpa. What do we do... it's a chest.
+c0_m331_06_002	D-Don't get all worked up... It might be empty, and then we'd have got our hopes up for nothing. D-D-Don't get worked up, now...
+c0_m331_06_003	You're the one getting worked up, Grandpa.
+c0_m331_06_004	Does it look like it'll open?
+c0_m331_06_005	I wonder...
+c0_m331_06_006	{C13}The chest is locked.
+c0_m331_06_007	No good. It's locked.
+c0_m331_06_008	...If somebody went to the trouble of locking it, this may well be a real treasure chest.
+c0_m331_06_009	But, but, how are we going to open it?
+c0_m331_06_010	That's the question.
+c0_m331_06_011	{C13}There are words scratched into the wall with something.
+c0_m331_06_012	It says, 'The bottom of the hole where water is drawn.'
+c0_m331_06_013	Hey, maybe that's telling us where the key to this chest is?
+c0_m331_06_014	Ho, a little riddle.
+c0_m331_06_015	'The bottom of the hole where water is drawn,' now that would be...
+c0_m331_06_016	The bottom of a water pail with no bottom, maybe?
+c0_m331_06_017	No, no. It says 'the bottom of the hole where water is drawn,' so it must mean the bottom of a water jar.
+c0_m331_06_018	Was there ever a water jar around here?
+c0_m331_06_019	Come to that, was there ever a pail with no bottom?
+c0_m331_06_020	Um, you know what I think? Doesn't it mean the bottom of a well?
+c0_m331_06_021	Oh, that's it!
+c0_m331_06_022	Aye. There's one well that comes to mind.
+c0_m331_06_023	That's a really old-looking map.
+c0_m331_06_024	It looks like a map of the whole of Weltluna.
+c0_m331_06_025	Hey, look, look, Forty. There's some sort of mark blinking where Clanca is.
+c0_m331_06_026	Oh, you're right. I wonder what it is. Maybe it's where a treasure's hidden...
+c0_m331_06_027	I've never seen anything like it. Grandpa, haven't you ever heard any talk about a map like this?
+c0_m331_06_028	I have.
+c0_m331_06_029	Huh...?
+c0_m331_06_030	This map might just be...
+c0_m331_06_031	...the 'magic map.' They say Leone made just the one, to show where the resonance stones are.
+c0_m331_06_032	The magic map?
+c0_m331_06_033	It was written in Leone's book, the one an old companion of mine sent me.
+c0_m331_06_034	He scattered the resonance stones across the world, it said, but made a 'magic map' that answers to them, in case they ever had to be gathered...
+c0_m331_06_035	What's a resonance stone?
+c0_m331_06_036	{C13}McBain explained resonance stones to Una.
+c0_m331_06_037	Hmmm, I se-e.
+c0_m331_06_038	So a composer named Leone wrote a piece called the 'Melody of the Deep,' and these are stones with the score carved on them in pieces.
+c0_m331_06_039	If I remember... from a rumor I heard back when I was on the road...
+c0_m002_07_001	Huh, I thought you'd gone off on your travels...
+c0_m002_07_002	So Forte and Una are going to follow old McBain around and train as traveling musicians, eh? That'll make for an interesting troupe.
+c0_m002_07_003	Forte, old McBain.
+c0_m002_07_004	Thanks for getting rid of those monsters.
+c0_m002_07_005	So, did you find what you were looking for?
+c0_m002_07_006	Yeah.
+c0_m002_07_007	Treasure hunting's all very well, but don't you neglect your practice for that recital.
+c0_m002_07_008	Neris pesters me about it every day, and I can't take it.
+c0_m002_07_009	No more kisses, thanks. Just throw yourself into checking that underground waterway.
+c0_m002_07_010	Stop the watermill?
+c0_m002_07_011	Aye. And so, while we're down in the underground waterway, we're to look into the cause.
+c0_m002_07_012	Grandpa, it's not a 'while we're at it.' Finding where the poison comes from is what comes first.
+c0_m002_07_013	Ahem.
+c0_m002_07_014	Well, if that's how it is.
+c0_m002_07_015	Poison's running into the waterway? That's terrible.
+c0_m002_07_016	Ah, old McBain.
+c0_m002_07_017	There's something I'd like to ask you.
+c0_m002_07_018	What is it? This is right out of the blue.
+c0_m002_07_019	Well, have you heard any rumors around these parts? Something about a little stone with music carved on it?
+c0_m002_07_020	I'm thinking of the time the waterway went into Clanca. If there was any talk like that and you know of it, I'd be obliged if you'd tell me.
+c0_m002_07_021	Oh, you mean from when they did away with the underground waterway. I heard about it from my late old man.
+c0_m002_07_022	Oh, that could be it!
+c0_m002_07_023	Don't know about a little stone. But I recall there was a slab with some sort of crest, way back in the underground waterway.
+c0_m002_07_024	Ho, ho... and then?
+c0_m002_07_025	Dad couldn't make out why such a thing was there, but he said he left it just the way it was.
+c0_m002_07_026	So it's still there now?
+c0_m002_07_027	Yeah, I expect it's just as it was.
+c0_m002_07_028	But, but, didn't they fill in the underground waterway?
+c0_m002_07_029	Grandpa, you're not thinking of digging it up, are you?
+c0_m002_07_030	Filled in, sure, but only the part they needed for the foundations. Most of the underground waterway should be just as it was.
+c0_m002_07_031	So long as you can get inside, you ought to be able to make it that far. Ask Dorso for the details.
+c0_m002_07_032	Dorso, who minds the sluice, was the young foreman on the works. He'll have heard all about that from my old man.
+c0_m002_07_033	Ohh, I'm grateful to you, Hester!
+c0_m002_07_034	Mwah!
+c0_m002_07_035	{C13}McBain planted a kiss on Hester's cheek.
+c0_m002_07_036	Ugh...!?
+c0_m002_07_037	A kiss from old McBain doesn't make me one bit happy.
+c0_m002_07_038	Ask Dorso at the sluice about the rest.
+c0_m002_07_039	Much obliged.
+c0_m002_13_001	Told you so.
+c0_m002_13_002	Still dawdling around here, are you?
+c0_m002_13_003	Well, pardon me.
+c0_m002_13_004	Hadn't you better think it over once more? Going round the world at your age is just plain reckless.
+c0_m002_13_005	Oh, it's you lot.
+c0_m002_13_006	You're always doing your washing here, granny.
+c0_m002_13_007	By the time you all get back, I might not be doing any more washing.
+c0_m002_13_008	Don't go saying sad things like that.
+c0_m002_13_009	What are you thinking? What I meant was, I might be hanging it out to dry.
+c0_m002_13_010	Then don't put it so a fellow takes it wrong.
+c0_m002_13_011	Oh, hush your noise. Off with you, quick!
+c0_m002_13_012	Forte, Una. You take care on the road.
+c0_m002_13_013	And you too, old man, while I'm at it.
+c0_m002_13_014	So you lot went down underground.
+c0_m002_13_015	Once you're old, nothing scares you, does it?
+c0_m002_13_016	Same goes for you.
+c0_m002_13_017	Ah, I can't even be bothered to move the washing anymore.
+c0_m002_13_018	Oh, the poison's soaked right into my washing. What a thing to happen.
+c0_m002_13_019	What in the world is this?
+c0_m002_13_020	The poison's taking its time settling down today. It'll get my washing all dirty.
+c0_m002_13_021	Oof, up we go.
+c0_m002_13_022	Long time no see, granny.
+c0_m002_13_023	Eh...?
+c0_m002_13_024	{S28}Long time no see, granny!
+c0_m002_13_025	I heard you the first time!
+c0_m002_13_026	Sorry, sorry.
+c0_m002_13_027	Is it true there's poison getting into the waterway?
+c0_m002_13_028	Aye.
+c0_m002_13_029	So there's something under Clanca, is there?
+c0_m002_13_030	Eh...?
+c0_m002_13_031	{S36}I said, is there something underground!
+c0_m002_13_032	I heard you!
+c0_m002_13_033	There used to be a natural waterway running under here, but they filled it in long ago.
+c0_m002_13_034	Seems monsters with poison in them moved in. The underground waterway was ruined, so they ran a waterway above ground instead.
+c0_m002_13_035	Ho... So there's an underground waterway.
+c0_m002_13_036	A body can't even do her washing in peace.
+c0_m002_13_037	Fancy the poison leaking out now, after all this time.
+c0_m002_13_038	Building this waterway, they couldn't be bothered and just buried the poison monsters' hole. Maybe it's come back to punish us.
+c0_m002_13_039	Seems monsters with poison in them have settled in under Clanca. Every so often poison gets into the water in the waterway.
+c0_m002_13_040	If you're washing and don't notice, all your good clean laundry gets dirtied. It's a real nuisance.
+c0_m331_08_001	The magic map, eh.
+c0_m331_08_002	{C13}Forte and Una unlocked the chest.
+c0_m002_05_001	You look ever so relieved.
+c0_m002_05_002	You've got the face of someone who's just got back something precious.
+c0_m002_05_003	W-Well, something like that.
+c0_m002_05_004	Why the long face?
+c0_m002_05_005	You look like a thief's made off with something precious of yours.
+c0_m002_05_006	Urk...
+c0_m002_05_007	Oh, Forte. I hear you're going to train as a traveling performer. Good luck!
+c0_m002_05_008	You came in second at the Pinsel recital, after all. I'm sure you'll make a wonderful musician.
+c0_m002_05_009	I hear you all got rid of the monster for us? That's Mr. McBain's grandson for you.
+c0_m002_05_010	The underground waterway? Do be careful down there.
+c0_m002_05_011	What, poison? How awful...
+c0_m002_05_012	So Mr. McBain's with you today.
+c0_m002_05_013	How nice for you.
+c0_m002_05_014	That dye must have been heavy. Thanks for your trouble.
+c0_m002_05_015	The children of Lacos Palma are all such hard workers. Such good kids, every one.
+c0_m002_05_016	If my little Gena were just a bit bigger, she could help me with the work, too.
+c0_m002_05_017	Oh, what's the matter? I thought you'd set off on your travels...
+c0_m002_05_018	I hear you're going traveling with Mr. McBain.
+c0_m002_05_019	By the time you come home, Forte and Una, you might both be great musicians.
+c0_m002_05_020	Take care, and have a safe trip.
+c0_m002_05_021	Forte, Mr. McBain, thank you so much for getting rid of the monster.
+c0_m002_05_022	By the way, did what I told you about the thing you were looking for help at all?
+c0_m002_05_023	Yes, thank you.
+c0_m002_05_024	We found it, thanks to you.
+c0_m002_05_025	This is what we were looking for.
+c0_m002_05_026	Ooh, so that's it.
+c0_m002_05_027	It's called a resonance stone. A sort of charm for musicians.
+c0_m002_05_028	So it is. There's a music staff carved on it.
+c0_m002_05_029	I'm glad you found what you were after.
+c0_m002_05_030	Aye, we owe it to you.
+c0_m002_05_031	Dorso's going to close the sluice for you? Do be careful down there.
+c0_m002_05_032	What am I to do? I can't get any work done like this.
+c0_m002_05_033	I've just this minute been talking it over with Skuld.
+c0_m002_05_034	We're going to drain the water and check the underground waterway.
+c0_m002_05_035	We'll have to stop the watermill while we do. Would you mind if we stopped it for a little while?
+c0_m002_05_036	Yes, of course. I was going to ask you to myself.
+c0_m002_05_037	But be careful. They say there are poisonous monsters in the underground waterway.
+c0_m002_08_001	Well, old-timer, long time no see. Out for a stroll with the grandchildren? How very stylish.
+c0_m002_08_002	And you're looking well, which is good to see.
+c0_m002_08_003	My daughter Neris is a fan of Forte's. Now she's talking about starting a fan club. Drop by and see her now and then.
+c0_m002_08_004	Wasn't there something you came about?
+c0_m002_08_005	Oh, no, it's all right. Excuse us.
+c0_m002_08_006	Why, if it isn't Forte from Lacos Palma. Is your grandpa keeping well?
+c0_m002_08_007	Yeah.
+c0_m002_08_008	You take good care of that grandpa of yours.
+c0_m002_08_009	And tell him to show his face once in a while, will you?
+c0_m002_08_010	Your fan club president, reporting!
+c0_m002_08_011	(Grandpa, I'm no good at this sort of thing.)
+c0_m002_08_012	You've got to treasure your fans... that's the rule.
+c0_m002_08_013	Wasn't there something you came about?
+c0_m002_08_014	Oh, no, it's all right. Excuse us.
+c0_m002_08_015	Forte, in four years you're going to win. You do know that?
+c0_m002_08_016	Yes, I'll give it a good try.
+c0_m002_08_017	Treasure your fans, now...
+c0_m002_08_018	I know, I know...
+c0_m002_08_019	Forte, second place! That's amazing.
+c0_m002_08_020	As someone who knows you personally, I'm ever so proud.
+c0_m002_08_021	Forte, are you practicing properly?
+c0_m002_08_022	No matter how sure of yourself you are, you mustn't skip practice.
+c0_m002_08_023	I won't.
+c0_m002_08_024	Thank you for the encouragement.
+c0_m002_08_025	I'll see that he practices.
+c0_m002_08_026	Forte, how's it going with the underground waterway? Don't go doing anything too reckless.
+c0_m002_08_027	What, you're going down into the underground waterway? Of course you can stop the watermill.
+c0_m002_08_028	But Forte, you be careful down there.
+c0_m002_08_029	There's poison leaking out? Oh, dear, and the next delivery's due soon.
+c0_m002_08_030	It's been a long time, Mr. McBain.
+c0_m002_08_031	You're the one teaching Forte to play, aren't you, Mr. McBain?
+c0_m002_08_032	Aye. I'm teaching him bit by bit. He's still rough around the edges, but he shows promise.
+c0_m002_08_033	With you for a teacher, Mr. McBain, there's nothing to worry about.
+c0_m002_08_034	Forte, I'm expecting big things at the recital.
+c0_m002_08_035	Good luck.
+c0_m002_08_036	I'm your fan, Forte. I'll be rooting for you.
+c0_m002_08_037	Yeah, I'll give it my best shot.
+c0_m002_08_038	(I-I'm rooting for him too, you know.)
+c0_m002_09_001	Why, it's been ages, Forte.
+c0_m002_09_002	Hello.
+c0_m002_09_003	Forte, I hear you're going to play in the coming recital.
+c0_m002_09_004	Good luck.
+c0_m002_09_005	Are you playing in the recital too, Una?
+c0_m002_09_006	Me, playing... Oh, I'm nowhere near ready to play in front of people.
+c0_m002_09_007	Everyone says your piccolo playing is just lovely, Una.
+c0_m002_09_008	Let me hear it someday.
+c0_m002_09_009	Oh, did you forget something?
+c0_m002_09_010	I thought you'd be on board a ship or something long before now.
+c0_m002_09_011	Mr. McBain, you've got yourself a fine successor.
+c0_m002_09_012	Aye. I only hope he grows enough that I can truly think so.
+c0_m002_09_013	Forte, Hester's girl Neris was all fired up about starting a fan club.
+c0_m002_09_014	The Pinsel recital's almost here. You're finally making your debut on the big stage, Forte.
+c0_m002_09_015	My husband grumbles, but maybe since minding a sluice is such humdrum work, he really catches fire when someone counts on him.
+c0_m002_09_016	I hear the poison's spreading and spreading.
+c0_m002_09_017	Of course you can stop the watermill. At this rate we won't be able to work at all.
+c0_m002_09_018	If there's anything my husband can do, you just say the word. Times like this are what a sluice keeper's for.
+c0_m002_09_019	Is that much poison leaking out? What is that husband of mine doing?
+c0_m002_09_020	Why, Mr. McBain, it's been a long time.
+c0_m002_09_021	Hello there.
+c0_m002_09_022	Three of you today. How nice and lively.
+c0_m002_09_023	Now that you've come all the way to Clanca, do stop in on my husband at the Sluice Gate Hut up north. He was wanting to talk fishing.
+c0_m002_09_024	My, just the two of you from Lacos Palma today. You do get along well.
+c0_m002_09_025	You've brought the dye for us. Thanks for your trouble.
+c0_m002_09_026	This is dye Forte and Una carried all this way, after all.
+c0_m002_09_027	We'll dye the cloth beautifully, so you look forward to it.
+c0_m002_10_001	What's wrong? Did you give up and come back after all?
+c0_m002_10_002	No, it's not that, exactly.
+c0_m002_10_003	Right, it's not that, exactly.
+c0_m002_10_004	It's not that, exactly, you see.
+c0_m002_10_005	I hear you're taking Forte and Una off on your travels. Just you look after your health.
+c0_m002_10_006	You bet!
+c0_m002_10_007	Is he really going to be all right, setting out round the world at this stage...
+c0_m002_10_008	Whew... I'm glad the poison's settled down.
+c0_m002_10_009	That was McBain and the rest of you, wasn't it?
+c0_m002_10_010	Mm-heh-heh-heh...
+c0_m002_10_011	Wh-What's got into you...?
+c0_m002_10_012	Ha ha ha... D-Don't mind him, don't mind him.
+c0_m002_10_013	Something nice happened, that's all.
+c0_m002_10_014	Yes, yes, it's not that he's gone funny in the head.
+c0_m002_10_015	He's funny, all right... plenty funny...
+c0_m002_10_016	Mm-heh-heh-heh...
+c0_m002_10_017	And I'd had my hopes up... The poison's still leaking.
+c0_m002_10_018	We'll have to cut it off at the source.
+c0_m002_10_019	This could be real trouble.
+c0_m002_10_020	I've never seen the poison spread this far.
+c0_m002_10_021	At this rate the poison'll carry down the waterway and spread farther and farther.
+c0_m002_10_022	Afternoon, Mr. McBain!
+c0_m002_10_023	Well now, it's been a while.
+c0_m002_10_024	You look full of beans every time I see you, Mr. McBain.
+c0_m002_10_025	In vim or in muscle, I'm not about to be beaten by you youngsters yet.
+c0_m002_10_026	By the way, Forte, I hear you're playing in the Pinsel recital. I'm rooting for you.
+c0_m002_10_027	Thank you.
+c0_m002_10_028	You never know when the poison'll leak into the waterway, so I'm on pins and needles.
+c0_m002_10_029	Yo! Forte, Una, Jan.
+c0_m002_10_030	Yo!
+c0_m002_10_031	Yo!
+c0_m002_10_032	Woo-oof!
+c0_m002_10_033	It's been ages since you two came to Clanca together, hasn't it?
+c0_m002_10_034	Show your faces more often. Cooped up in Lacos Palma, even you two must get bored.
+c0_m002_10_035	Forte, I hear you're playing in the recital. I'm rooting for you.
+c0_m331_07_001	They say thieves and pirates fought bitterly over that map.
+c0_m331_07_002	In the end, nobody ever learned who got hold of the 'magic map,' and it faded right out of people's talk...
+c0_m331_07_003	If this is the 'magic map,' maybe the pirate or thief who took it hid it here for now, got done in by his pursuers, and here it stayed.
+c0_m331_07_004	That's a grisly story.
+c0_m331_07_005	Maybe that wrecked ship where Forty's family lives is the very one those pirates sailed in on.
+c0_m331_07_006	I'd rather not picture that.
+c0_m331_07_007	But we still don't know for sure that this is the 'magic map.'
+c0_m331_07_008	Right, let's find out without delay.
+c0_m331_07_009	Find out how...? Oh, I get it. All we have to do is go to Clanca.
+c0_m331_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the 'magic map.'
+c0_m331_07_011	Who wants to go to Clanca?
+c0_m331_07_012	{S36}Hands up!
+c0_m331_07_013	{S36}Me!
+c0_m331_07_014	{S36}Me too-o!
+c0_m331_07_015	Woof!
+c0_m331_07_016	Right, that settles it. To Clanca we go.
+c0_m331_07_017	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-2205.SRC)
+c0_m331_07_018	Loooong time no see!{N}Master, well, knock me over with a salamander! Do a little dance for joy, won't you?
+c0_m331_07_019	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.
+c0_m331_07_020	{NEW}It was real all along! Gave me quite a turn! So I'm rushing it off to you. Ten years now since you retired, huh? This might just get your old touring blood stirring.
+c0_m331_07_021	{NEW}As for me, I'm fixing to breeze on through the Graysur parts next. If fate's willing, we might run into each other.{N}Shao
+c0_m331_07_022	He writes exactly the way he does his comic patter.
+c0_m331_07_023	{C13}McBain opened the parcel and took out a book.
+c0_m331_07_024	The cover read: Melody of the Deep.
+c0_m331_07_025	Well, isn't this something...
+c0_m331_07_026	There are precious few copies of this book. Just turning one up is a miracle.
+c0_m331_07_027	{C13}McBain opened Melody of the Deep.
+c0_m331_07_028	{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.
+c0_m331_07_029	{NEW}According to the writings on the People of the Deep, the powerful music they used was built from twenty-four basic phrases.
+c0_m331_07_030	{NEW}Their themes are: Mark, Skill, Endurance, Power, March, Hermit, Mirror, Life, Love, Ablution, Flame, Light, Earth, Water, Wind, Darkness, Spirit, Lullaby, Binding, Mind's Eye, Mire, Time, Doubt, Birth.
+c0_m331_07_031	{NEW}Each phrase works even on its own, but the Phantom Melody, weaving all twenty-four together, is even said to be a pure song that will save the world from its final end.
+c0_m331_07_032	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing to begin with. Joy, anger, sorrow: it conveys every feeling, exactly, to those who hear it.
+c0_m331_07_033	{NEW}If the ancients understood the effects a melody brings about, and could wield them at will, then this legend was no mere fable. I longed to hear the Phantom Melody.
+c0_m331_07_034	{NEW}Relying on what few clues survive today, I completed the twenty-four phrases of power.
+c0_m331_07_035	{NEW}I named the music I had thus recreated the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
+c0_m331_07_036	{NEW}So I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and resolved to hide them across the world, with people I trust or deep in dark caves.
+c0_m331_07_037	{NEW}I have made just one magic map that responds to the resonance stones. I pray that it never falls into wicked hands.{N}Leone Frederick Richter
+c0_m018_03_001	McBain, you're not as young as you were, so don't push yourself too hard.
+c0_m018_03_002	You two have your work cut out. If things get dicey, you drag McBain back, even if you have to haul him.
+c0_m018_03_003	Hey, hey, what're you coming over here for?
+c0_m018_03_004	Well, well, you kids came all the way out here by yourselves?
+c0_m018_03_005	Running an errand? Good for you.
+c0_m018_03_006	Mister, are you always in the sluice hut? Don't you get bored all by yourself?
+c0_m018_03_007	It's my job.
+c0_m018_03_008	Unless someone watches the sluice, the water won't run right. And there's repairs, keeping monsters off... It's no small job.
+c0_m018_03_009	Take care on your way home.
+c0_m018_03_010	Yo, McBain. Still doing any fishing?
+c0_m018_03_011	Now and then. Looks like it's nothing but fishing with you, eh?
+c0_m018_03_012	Heh heh. You could say that.
+c0_m018_03_013	There's something I'd like to ask you.
+c0_m018_03_014	What's that?
+c0_m018_03_015	Have you heard any talk around these parts of anyone seeing a little stone with music carved on it?
+c0_m018_03_016	A little stone, huh... Dunno. Never heard any talk like that.
+c0_m018_03_017	I see. No leads here either, then.
+c0_m018_03_018	Aw, too bad.
+c0_m018_03_019	A little stone, right? Hmm... Sorry, after you came all the way out here. Nothing comes to mind.
+c0_m018_03_020	What, you're telling me the poison's spreading and spreading?
+c0_m018_03_021	That's bad... Come to that, one way or another, we might have to close the sluice.
+c0_m002_11_001	The water! Why, why is it like that?
+c0_m002_11_002	Oh, it's Forty and Una.
+c0_m002_11_003	Oh, it's Gramps Mac, and Forty, and Una.
+c0_m002_11_004	Hi there, Gena.
+c0_m002_11_005	How come I'm the only one who doesn't get a pet name?
+c0_m002_11_006	Oh, it's Gramps Mac and Forty and Una.
+c0_m002_11_007	Hi there, Gena.
+c0_m002_11_008	Anything but 'Gramps,' I'm begging you.
+c0_m002_11_009	How come I'm the only one who doesn't get a pet name?
+c0_m002_11_010	Forty, you get good at trumpet? You practicing? Blow it for me.
+c0_m002_11_011	Sure, no problem.
+c0_m002_11_012	I'm still practicing it, though.
+c0_m002_11_013	Forty, you practice your trumpet real good, now.
+c0_m002_11_014	I will.
+c0_m002_11_015	Forty, you get good at trumpet? You practicing? Blow it for me.
+c0_m002_11_016	Sure, no problem.
+c0_m002_11_017	Hmm, what should I do? The trumpet's not really my strong point.
+c0_m002_11_018	How about letting her hear the kithara?
+c0_m002_11_019	Yes. Forty's good at the kithara.
+c0_m002_11_020	Right. Gena, I'll play the kithara for you.
+c0_m018_01_001	{C13}Forte and Una got {ITEM}.
+c0_m018_01_002	{C13}There was {ITEM} in the chest.{N}Forte and Una's bags were full, so they had to leave the {ITEM} behind.
+c0_m018_01_003	{C13}The chest was empty.
+c0_m018_01_004	Dorso, we got Skuld's permission.
+c0_m018_01_005	If we don't close off the sluice and drain the water fast, the poison will pool up in the waterway.
+c0_m018_01_006	Dorso, something awful's happened, awful!
+c0_m018_01_007	The poison seeping into the waterway keeps spreading, and it's turned into a real mess.
+c0_m018_01_008	What's that? That's terrible.
+c0_m018_01_009	If it's Elder Skuld's permission you want, I've got it.
+c0_m018_01_010	If we don't close off the sluice and drain the water fast, the poison will pool up in the waterway.
+c0_m018_01_011	All we do is turn that handle beside the sluice, is that right?
+c0_m018_01_012	I'll give it a turn this very minute.
+c0_m018_01_013	H-Hold on a second.
+c0_m018_01_014	Working a sluice is a tricky business.
+c0_m018_01_015	Amateurs stand back and leave it to me.
+c0_m018_01_016	Oh ho. If you put it that strongly, I'll leave it to you.
+c0_m018_01_017	I'm counting on you. And watch out for monsters.
+c0_m018_01_018	Who do you take me for? The monsters around here are child's play.
+c0_m018_01_019	I'm getting a little nervous.
+c0_m018_01_020	Don't push too hard. If it looks bad, drag the old man out of there and run for it.
+c0_m018_01_021	I will.
+c0_m018_01_022	Ready?
+c0_m018_01_023	Go ahead.
+c0_m018_01_024	Right, there we go.
+c0_m018_01_025	The monsters in the underground waterway are poisonous, so you'd better take some {ITEM} along.
+c0_m018_01_026	If you want a breather, come on back. You can always rest up here in the hut.
+c0_m018_01_027	All right.
+c0_m018_01_028	All righty. There are stairs on the south side, so go down that way.
+c0_m018_01_029	Right.
+c0_m018_04_001	Yo, McBain. What's up?
+c0_m018_04_002	I heard from Hester. Tell me about the underground waterway in Clanca, would you?
+c0_m018_04_003	Well, now, that's going way back.
+c0_m018_04_004	We heard you got the whole story about that time from Hester's father, Dorso.
+c0_m018_04_005	Heh heh, ask me anything.
+c0_m018_04_006	I hear there was a stone slab carved with some sort of crest, way back in the underground waterway. Did you see it too?
+c0_m018_04_007	Yeah, I saw it. Saw it all right.
+c0_m018_04_008	As I recall, it was scratched into the wall at the very far end.
+c0_m018_04_009	Do you remember what it looked like?
+c0_m018_04_010	It was all squiggly-wiggly, sort of like this.
+c0_m018_04_011	{C13}Dorso traced it in the air with his fingertip.
+c0_m018_04_012	That's Leone's crest.
+c0_m018_04_013	Huh, so that's what that was.
+c0_m018_04_014	I heard the underground waterway was filled in when they built the one above ground, but is the part around there still left?
+c0_m018_04_015	Sure, I'd say it's just the way it was.
+c0_m018_04_016	They only filled in where the waterway went in up top. If you wanted down, you could still slip right in from its side.
+c0_m018_04_017	I-Is that so? Truly?
+c0_m018_04_018	H-Hey.
+c0_m018_04_019	I don't know what kind of treasure hunt this is, but... you're not planning on going into the underground waterway, are you?
+c0_m018_04_020	That place has most likely turned into a nest of poisonous monsters.
+c0_m018_04_021	Besides, to get in there you've got to block the sluice and stop the watermill. You'd need the elder's permission.
+c0_m018_04_022	So once we've got Elder Skuld's permission, you'll shut the sluice and drain the water for us. Right you are! Wait here!
+c0_m018_04_023	Pushy old man, isn't he... I can't keep up.
+c0_m018_04_024	You going down into the waterway?
+c0_m018_04_025	All right, let's get that sluice closed.
+c0_m018_04_026	I see. When you want the sluice closed again, just give me a shout.
+c0_m018_04_027	Next time you come, let me hear you play.
+c0_m018_04_028	Oh, leave it to me. You shall have a performance second to none.
+c0_m018_04_029	You and your smooth talk. There's no beating you, McBain.
+c0_m018_04_030	Yo, another fine day. On a day like this, I'd sure love to hear a tune.
+c0_m018_04_031	Forty, playing by the water sounds fun. Come on, let's play.
+c0_m018_04_032	Yeah, good idea. Let's play a tune.
+c0_m018_04_033	I'm not really in the mood right now.
+c0_m018_04_034	That so? Let me hear one when the fancy takes you.
+c0_m018_04_035	I'm looking forward to the day McBain's prize pupils turn into first-rate musicians.
+c0_m017_01_001	This is the door, I'm sure of it.
+c0_m017_01_002	Will it open?
+c0_m017_01_003	Never you fear. If it won't, we'll just punch it down.
+c0_m017_01_004	No, Grandpa! If you do that, it won't hold water anymore, and the people of Clanca will be in a fix.
+c0_m017_01_005	It opened.
+c0_m017_01_006	Oh, is that all...
+c0_m017_01_007	That's right. Before you go saying all sorts of things, you just try opening it the ordinary way first.
+c0_m017_01_008	Have you got that, Forte?
+c0_m017_01_009	That's you, Grandpa, not me.
+c0_m017_01_010	So you lot went down underground.
+c0_m017_01_011	Once you're old, nothing scares you, does it?
+c0_m017_01_012	Same goes for you.
+c0_m017_01_013	Ah, I can't even be bothered to move the washing anymore.
+c0_m017_01_014	Oh, the poison's soaked right into my washing. What a thing to happen.
+c0_m018_06_001	{N}{C13}There are two books.{N}Which will you read?
+c0_m018_06_002	Fishing Journal
+c0_m018_06_003	Casting Dreams for a Lunker
+c0_m018_06_004	Don't read
+c0_m018_06_005	{N}{C13}Forte opened the Fishing Journal.
+c0_m018_06_006	{NEW}{C14}Fishing Journal of Dorso, the Eternal Angler{N}{C15}Month O, Day X{N}A fine breeze on the water, and they bit nonstop. Seventeen in a day, a new record.
+c0_m018_06_007	Month O, Day Y{N}A strike the moment I changed spots. A barbel over a meter long. I'll make an ink print of it.
+c0_m018_06_008	Month O, Day O{N}Not much in the way of size, but I hauled in three carp. Maybe this pond and I get along.
+c0_m018_06_009	{N}{C13}Forte opened Casting Dreams for a Lunker.
+c0_m018_06_010	{NEW}{C14}Casting Dreams for a Lunker{N}{C15}They say the short-tempered fish best, but that's a maxim for those who count their catch. To meet a great fish takes stubborn patience.
+c0_m018_06_011	Don't give up just because two or three tries caught nothing. The great fish you have yet to see may be waiting in the very next moment.
+c0_m018_06_012	{N}Dedicated to all anglers{N}Lord Underbranch
+c0_m018_06_013	What, are you that worn out? Then take a nap or something. Sleep tight.
+c0_m018_06_014	Shall we borrow Dorso's bed and rest a while?
+c0_m018_06_015	Shall we have a little nap in Dorso's bed?
+c0_m018_06_016	Maybe I'll loll around for a bit.
+c0_m018_06_017	Fwaah. Now that was a good sleep.
+c0_m018_06_018	Mmm, I feel fresh as a daisy!
+c0_m018_06_019	Why do I always end up sleeping on my face? I've been that way ever since I was little.
+c0_m018_06_020	If you jump too far, mutter 'Oh my' and press the F6 key. That might just sort it out.
+c0_m018_06_021	Party Setup
+c0_m018_06_022	Events
+c0_m018_06_023	Events 2
+c0_m018_06_024	Hidden Event Check
+c0_m018_06_025	Jump
+c0_m018_06_026	{CLR}See you later.
+c0_m018_06_027	McBain
+c0_m018_06_028	Una
+c0_m018_06_029	Jan
+c0_m018_06_030	Altos
+c0_m018_06_031	Aida
+c0_m018_06_032	Clear
+c0_m018_06_033	{CLR}Back to the previous menu.
+c0_m018_06_034	Prologue A
+c0_m018_06_035	Prologue B
+c0_m018_06_036	Chapter 2
+c0_m018_06_037	Chapter 3 A
+c0_m018_06_038	Chapter 3 B
+c0_m018_06_039	Chapter 4
+c0_m018_06_040	Final Chapter
+c0_m002_04_001	Weren't you off to go round the world?
+c0_m002_04_002	Just dropped by for a bit.
+c0_m002_04_003	Mac, are you really and truly setting out on the road?
+c0_m002_04_004	I'm always in earnest.
+c0_m002_04_005	There's plenty left in me yet. I'm off round the world!
+c0_m002_04_006	I give up. You win.
+c0_m002_04_007	I hear you beat those poison monsters for us. That's Mac for you.
+c0_m002_04_008	Mm-heh-heh-heh...
+c0_m002_04_009	You look mighty pleased about something. Had a bit of good luck?
+c0_m002_04_010	Mm-heh-heh-heh... Not telling.
+c0_m002_04_011	Please don't mind him. Grandpa's being weird just now.
+c0_m002_04_012	Mac, I hear you're going to check the underground waterway for us.
+c0_m002_04_013	At this rate Clanca's trade is sunk. Please.
+c0_m002_04_014	So the poison got out after all... People always said it would someday.
+c0_m002_04_015	You're looking hale yourself, Mac.
+c0_m002_04_016	You haven't changed either.
+c0_m002_04_017	Why, if it isn't Forte. It's been a long while.
+c0_m002_04_018	Una's with you too. It's nice to see you two getting along.
+c0_m002_04_019	Give my best to Old Mac, will you?
+c0_m002_04_020	I will.
+c0_m018_02_001	Yo! Coming up already?
+c0_m018_02_002	All right to open the sluice?
+c0_m018_02_003	Sorry about this. We're only coming up for now, but the poison may have stopped.
+c0_m018_02_004	Try letting the water through and see.
+c0_m018_02_005	Then get over here. Stay where you are and you'll get drenched.
+c0_m018_02_006	All right. Watch yourselves, then.
+c0_m018_02_007	We beat the poison monsters that were underground.
+c0_m018_02_008	There shouldn't be any more poison seeping out.
+c0_m018_02_009	Well, that's something.
+c0_m018_02_010	You did a fine job. And how did you make out with what you were looking for?
+c0_m018_02_011	Aye, we found it. Thanks to you.
+c0_m018_02_012	That's good to hear.
+c0_m018_02_013	Good work. Come on up. I'll open the sluice.
+c0_m018_02_014	All righty. Opening the sluice.
+c0_m018_02_015	That does it.
+c0_m018_02_016	{N}When you want the sluice closed again, just give me a shout.
+c0_m018_02_017	So what sort of thing was it you were after? Show me, if you don't mind.
+c0_m018_02_018	{C13}McBain took out the resonance stone and showed it to him.
+c0_m018_02_019	This is what we were looking for.
+c0_m018_02_020	Huh. So that's the thing, eh.
+c0_m018_02_021	It's called a resonance stone. A sort of charm for musicians.
+c0_m018_02_022	Well, the poison's stopped, and best of all, you came back alive. If anything had happened to you, I'd have felt responsible.
+c0_m018_02_023	Let the elder know the poison's stopped, too. He's bound to be worrying.
+c0_m021_01_001	Whoa. There's no way we're getting through that, Grandpa.
+c0_m021_01_002	That's what this is for. Have you forgotten my special move already?
+c0_m021_01_003	Grandpa, there it is!
+c0_m021_01_004	It's just like Dorso said.
+c0_m021_01_005	The pattern looks like a violin and a harp put together.
+c0_m021_01_006	Ohh, this is it. There's something carved here in ancient writing.
+c0_m021_01_007	Grandpa, can you read it?
+c0_m021_01_008	Aye, this much even I should be able to make out.
+c0_m021_01_009	'This melody... purifies poison,{N}or restores... one's condition.{N}Break it... and pass through.'
+c0_m021_01_010	That's what it says.
+c0_m021_01_011	Break it and go through?
+c0_m021_01_012	Grandpa, punch it! Punch it!
+c0_m021_01_013	This is your chance to show off that move.
+c0_m021_01_014	I see. So the slab with the crest is a lid. Right, then: break it and pass through!
+c0_m021_01_015	Eek! Wh-What is it?
+c0_m021_01_016	Grandpa.
+c0_m021_01_017	It looks as if these are the culprits leaking poison into the waterway.
+c0_m021_01_018	Hester did say that when they built the waterway, they just filled in underground with everything still there.
+c0_m021_01_019	Most likely the monsters buried along with it bred down here, until there were enough of them to seep poison into the waterway.
+c0_m021_01_020	So if we beat these things, the poison will stop flowing out.
+c0_m021_01_021	Aye. As luck would have it, we've got the 'Ablution' resonance stone. Let's finish them off right here!
+c0_m021_01_022	Phew... We managed to beat them.
+c0_m021_01_023	We've taken down the poison monsters at the root of it all. There'll be no more poison seeping into the waterway.
+c0_m021_01_024	Isn't that wonderful, Forty.
+c0_m021_01_025	Yeah. We've done what we came to do, so let's head back up.
+c0_m020_01_001	So this is a resonance stone...
+c0_m020_01_002	It really was here...
+c0_m020_01_003	So the magic map was genuine...
+c0_m020_01_004	{C13}Carved on the resonance stone were a short phrase of notes on a staff and some ancient writing.
+c0_m020_01_005	It says 'Ablution.'
+c0_m020_01_006	According to the writings Leone left behind, even a single resonance stone can call forth the magic of its phrase.
+c0_m020_01_007	This one is most likely good for curing poison, or for setting you right when you've fallen into some strange condition.
+c0_m020_01_008	How do you use it?
+c0_m020_01_009	Whoever wears it need only play the melody on the staff. Next time we're poisoned, we'll try it. If it works, it saves us buying antidotes.
+c0_m020_01_010	Well, shall we head back?
+c0_m020_01_011	But we still don't know what's causing the poison.
+c0_m020_01_012	That's right. Let's look around this underground waterway a little more.
+c0_m330_14_001	Forte's mom and dad asked me not to let you out of the village.
+c0_m330_14_002	I'm the one who'll get told off. Please, just stay put in Lacos Palma.
+c0_m330_14_003	You poor fellow. But a little errand's come up, so I'm afraid I'll be taking myself to Clanca.
+c0_m330_14_004	Are you taking Forte and Una along too?
+c0_m330_14_005	Don't you fret, we'll be back before sundown.
+c0_m330_14_006	Oh, this is the worst...
+c0_m330_14_007	Attaboy!
+c0_m330_14_008	Bravo!
+c0_m330_14_009	Well, we're off.
+c0_m330_14_010	Have a good trip!
+c0_m330_14_011	I'll be looking forward to your tales from the road.
+c0_m330_14_012	Yeah. See you later.
+c0_m330_14_013	We're off!
+c0_m330_14_014	Forte, Una, Jan.
+c0_m330_14_015	Forward march!
+c0_m330_14_016	Jump has been sealed away.
+c0_m330_14_017	If you simply must use him, I'll settle for an extra-large beef bowl (^^
+c0_m330_14_018	A
+c0_m330_14_019	I
+c0_m330_14_020	U
+c0_m330_14_021	E
+c0_m330_14_022	O
+c0_m330_14_023	I shall go to zero-five-zero-zero, and the way shall be opened.
+c0_m330_14_024	What's that supposed to mean?
+c0_m002_14_001	Seems monsters with poison in them have settled in under Clanca. Every so often poison gets into the water in the waterway.
+c0_m002_14_002	If you're washing and don't notice, all your good clean laundry gets dirtied. It's a real nuisance.
+c0_m002_14_003	Oh, got your passport booklet back, did you? Not for nothing did you make short work of that monster.
+c0_m002_14_004	Your passport booklet got stolen? Now that's a bit of a pickle.
+c0_m002_14_005	If you're in a hurry to travel, it's quicker to hunt down the culprit yourselves. If anybody can, it's you lot.
+c0_m002_14_006	I like watching the waterwheel like this.
+c0_m002_14_007	Hey, thanks for earlier.
+c0_m002_14_008	I delivered the weapons all right, so if you want to buy, go to the weapon shop.
+c0_m002_14_009	Man, that waterwheel sure does spin, round and round, full of pep.
+c0_m002_14_010	I like watching the waterwheel like this.
+c0_m002_14_011	The waterwheel's as good as family to us. Look in on it now and then like this, and it turns in fine humor.
+c0_m002_14_012	Whatever else, you have my thanks.
+c0_m002_14_013	That the wheel can turn so merrily like this is truly all thanks to you.
+c0_m002_14_014	I'm mighty glad we could head it off before it grew into something serious.
+c0_m002_14_015	Mac, you've saved us yet again.
+c0_m002_14_016	What do you mean, again?
+c0_m002_14_017	Did I? Don't remember.
+c0_m002_14_018	Say, Forty, is Old Mac being modest for once?
+c0_m002_14_019	I don't think so.
+c0_m002_14_020	Grandpa does help people. He's just usually after something of his own too, so it never registers that he's helped anyone.
+c0_m002_14_021	Now that one stings, right in the chest.
+c0_m002_14_022	See?
+c0_m002_14_023	But there won't be any more poison flowing out, and we found the resonance stone, so all's well that ends well.
+c0_m002_14_024	Aye. Well then, let's head back to Lacos Palma.
+c0_m002_14_025	The waterwheel's as good as family to us. Look in on it now and then like this, and it turns in fine humor.
+c0_m002_14_026	And while it's spinning, my eyes get to spinning right along with it.
+c0_m325_02_001	{C14}Clanca{N}{C13}West: Lacos Palma, 334 milo
+c0_m325_02_002	{C14}Clanca{N}{C13}East: Pinsel, 268 milo{N}East: Fagott, 580 milo
+c0_m325_02_003	{C13}North: Sluice Gate Hut
+c0_m325_02_004	Well, aren't you taking your time. Oh, that's all right. A journey's meant to be savored.
+c0_m325_02_005	What's this... haven't you set off yet?
+c0_m325_02_006	Well... something sort of came up...
+c0_m325_02_007	While Forte and Una are away on their travels, I'll have Bote or Kel carry the dye. Don't you worry.
+c0_m325_02_008	Mr. McBain, I hear Forte's playing in the recital at Pinsel. How's he coming along?
+c0_m325_02_009	Well, I'll have to put him through a bit more training.
+c0_m325_02_010	It's a hard world, the world of competition.
+c0_m325_02_011	We'll be rooting for you at the Pinsel recital. Give it everything you've got, Forte.
+c0_m325_02_012	Yeah.
+c0_m325_02_013	You're going down underground, I hear? At this rate, Clanca won't be able to use its water.
+c0_m325_02_014	We'll all help however we can, so please, give it everything you've got.
+c0_m325_02_015	Did you find what you were looking for?
+c0_m325_02_016	What, there's poison flowing into the waterway? That's terrible.
+c0_m325_02_017	Why, Mr. McBain. It's been a long time.
+c0_m325_02_018	Still a beauty, I see.
+c0_m325_02_019	And what brings you today? This is a rare treat.
+c0_m325_02_020	Well, have you heard any rumors around these parts? Something about a little stone with music carved on it?
+c0_m325_02_021	Oh, you're hunting for something.
+c0_m325_02_022	A little stone, is it... I've never heard anything of the sort.
+c0_m325_02_023	Have you ever heard of it?
+c0_m325_02_024	Never heard any such thing.
+c0_m325_02_025	I'm sorry, it doesn't ring the faintest bell.
+c0_m325_02_026	Sorry I can't be of any help.
+c0_m325_02_027	No, not at all.
+c0_m325_02_028	Please don't trouble yourself.
+c0_m325_04_001	Weren't you off to go round the world?
+c0_m325_04_002	Just dropped by for a bit.
+c0_m325_04_003	Mac, are you really and truly setting out on the road?
+c0_m325_04_004	I'm always in earnest.
+c0_m325_04_005	There's plenty left in me yet. I'm off round the world!
+c0_m325_04_006	I give up. You win.
+c0_m325_04_007	I hear you beat those poison monsters for us. That's Mac for you.
+c0_m325_04_008	Mm-heh-heh-heh...
+c0_m325_04_009	You look mighty pleased about something. Had a bit of good luck?
+c0_m325_04_010	Mm-heh-heh-heh... Not telling.
+c0_m325_04_011	Mac, I hear you're going to check the underground waterway for us.
+c0_m325_04_012	At this rate Clanca's trade is sunk. Please.
+c0_m325_04_013	So the poison got out after all... I always thought it would someday.
+c0_m325_04_014	You're looking hale yourself, Mac.
+c0_m325_04_015	You haven't changed either.
+c0_m325_04_016	Why, if it isn't Forte. It's been a long while.
+c0_m325_04_017	Una's with you too. It's nice to see you two getting along.
+c0_m325_04_018	Give my best to Old Mac, will you?
+c0_m325_04_019	I will.
+c0_m000_03_001	We came by that resonance stone in Clanca very nicely.
+c0_m000_03_002	Now then, Forte. What say I give you a bit of a lesson on the kithara?
+c0_m000_03_003	Really!?
+c0_m000_03_004	You really mean it!? If you're going to coach me, Grandpa, I couldn't ask for anything better!
+c0_m000_03_005	Say what you like, you're kind after all, Grandpa.
+c0_m000_03_006	Ah, ahem.
+c0_m000_03_007	It's only that it'd be a disgrace if the grandson of McBain here got nowhere at all at the recital.
+c0_m000_03_008	He's embarrassed, he's embarrassed.
+c0_m000_03_009	...Ahem! Well then, shall we go and practice over at the lighthouse?
+c0_m000_03_010	Yes!
+c0_m000_03_011	Music isn't just tracing the notes on the page. You're to carry the feeling of the piece across. More now, put your whole body into showing it.
+c0_m000_03_012	Yes!
+c0_m000_03_013	You've a long way to go yet, but that was far better than before.
+c0_m000_03_014	Thank you, Grandpa.
+c0_m000_03_015	Well? Practicing over and over by yourself matters too, but it's different when somebody teaches you, isn't it?
+c0_m000_03_016	Yeah.
+c0_m000_03_017	Say, Grandpa. Now that we know for sure the map's the real 'magic map,' are you going on a journey after all?
+c0_m000_03_018	Aye, my mind's made up.
+c0_m000_03_019	I'll see you through the Pinsel recital, and then I'll set out.
+c0_m000_03_020	This next journey is my last chance.
+c0_m000_03_021	Now, play it once more.
+c0_m000_03_022	Yes!
+c0_m000_03_023	{NEW}{C13}With McBain's advice, Forte's playing improved by leaps and bounds. That day, McBain stayed with him through his kithara practice until late.

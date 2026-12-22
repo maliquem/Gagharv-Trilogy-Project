@@ -1,0 +1,1617 @@
+[
+ {
+  "scene_id": "c0_m325_05",
+  "summary": "Separate greetings from Poupla and Brepa in Clanca as the errand moves on: the stone is found, the troupe is leaving, poison has leaked and been dealt with.",
+  "tone_profile": "Warm village small talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_05_001",
+    "end_line_id": "c0_m325_05_016",
+    "mood": "friendly",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c0_m325_05_017",
+    "end_line_id": "c0_m325_05_038",
+    "mood": "friendly then worried",
+    "pacing_hint": "separate blocks"
+   }
+  ],
+  "invariants": [
+   "McBain has found the resonance stone, a musician's charm with a staff carved on it",
+   "Pupra's and Brepa's lines are independent states",
+   "Sewers are rumored to hold poisonous monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_05_006",
+    "resolved_subject": "Forte",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "gikku = caught out",
+    "subtext": "Poupla's joke that something was stolen hits close",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_05_014",
+    "resolved_subject": "Poupla",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "gokurousama = thanks for the trouble",
+    "subtext": "praise for carrying the dye",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_05_031",
+    "resolved_subject": "Dorso closes the floodgate",
+    "addressee": "the party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she is checking what she heard",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_06",
+  "summary": "Brepa at the watermill learns of the poison; McBain asks about a little stone carved with music. The old sewers were filled in when the canals and watermill were built; Hester may know more because his late father ran that work.",
+  "tone_profile": "Chatty, then a lead",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_06_001",
+    "end_line_id": "c0_m325_06_002",
+    "mood": "worried",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c0_m325_06_003",
+    "end_line_id": "c0_m325_06_031",
+    "mood": "cheerful, clue",
+    "pacing_hint": "relaxed"
+   }
+  ],
+  "invariants": [
+   "About fifty years ago",
+   "The sewers may still hold the stone",
+   "Hester's father was in charge of the work and is dead",
+   "Lacos Palma dye is good, so Clanca works hard at its cloth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_06_005",
+    "resolved_subject": "Brepa",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she runs the machines alone while her father and the others rinse cloth at the river",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_06_029",
+    "resolved_subject": "Brepa's father and the men",
+    "addressee": "Forte and Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "they met them by the river",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_07",
+  "summary": "Hester tells what his late father said: the sewers were only filled where the foundations needed it, and an emblem-like stone slab is deep inside. McBain kisses his cheek. Dorso, the floodgate keeper, was foreman and knows more.",
+  "tone_profile": "Comic clue scene",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_07_001",
+    "end_line_id": "c0_m325_07_016",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m325_07_017",
+    "end_line_id": "c0_m325_07_032",
+    "mood": "clue",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m325_07_033",
+    "end_line_id": "c0_m325_07_039",
+    "mood": "gag",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "The slab is deep in the sewers, left as it was",
+   "Most of the sewers are intact",
+   "Ask Dorso",
+   "Neris nags about the recital practice"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_07_008",
+    "resolved_subject": "Neris",
+    "addressee": "Hester's daughter",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she pesters him daily about Forte",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_07_009",
+    "resolved_subject": "McBain kissing",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Hester brushes off more kisses",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_07_013",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "kohon = awkward cough",
+    "subtext": "he was corrected by Forte",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_07_018",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "polite",
+    "idiom_or_pun": "yabu kara bou = out of the blue",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_08",
+  "summary": "Hester and his daughter Neris, self-appointed president of Forte's fan club, greet and cheer the troupe.",
+  "tone_profile": "Light teasing",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_08_001",
+    "end_line_id": "c0_m325_08_016",
+    "mood": "friendly",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m325_08_017",
+    "end_line_id": "c0_m325_08_037",
+    "mood": "cheering",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Forte dislikes this kind of attention",
+   "McBain says take care of your fans",
+   "Neris is Forte's fan and says there is a next recital four years on"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_08_011",
+    "resolved_subject": "Forte",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "(thought)",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_08_012",
+    "resolved_subject": "Forte should",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "fan wa taisetsu ni",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_08_027",
+    "resolved_subject": "the troupe going down",
+    "addressee": "Neris",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "she lets them stop the waterwheel",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_09",
+  "summary": "Neris and Fren, Dorso's wife, greet Forte and Una, praise them and point to the sluice hut.",
+  "tone_profile": "Homely and warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_09_001",
+    "end_line_id": "c0_m325_09_008",
+    "mood": "cheering",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c0_m325_09_009",
+    "end_line_id": "c0_m325_09_027",
+    "mood": "homely",
+    "pacing_hint": "separate states"
+   }
+  ],
+  "invariants": [
+   "Fren's husband is the floodgate keeper in the north sluice hut and wants to talk fishing",
+   "He fires up when relied on",
+   "Una is shy about playing in public"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_09_014",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "dai-butai = big stage",
+    "subtext": "debut",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_09_015",
+    "resolved_subject": "Dorso",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "uchi no hito = my husband",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_09_024",
+    "resolved_subject": "Forte and Una",
+    "addressee": "the two",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "two of you came from Lacos Palma",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_13",
+  "summary": "Zira, hard-of-hearing old laundress, trades barbs with McBain and tells how natural underground water channels were buried after poisonous monsters settled there.",
+  "tone_profile": "Crabby deadpan comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_13_001",
+    "end_line_id": "c0_m325_13_021",
+    "mood": "barbs",
+    "pacing_hint": "separate states"
+   },
+   {
+    "start_line_id": "c0_m325_13_022",
+    "end_line_id": "c0_m325_13_032",
+    "mood": "shouting gag",
+    "pacing_hint": "punchy"
+   },
+   {
+    "start_line_id": "c0_m325_13_033",
+    "end_line_id": "c0_m325_13_040",
+    "mood": "lore and grumbling",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "McBain must shout twice and she snaps that she heard",
+   "Above-ground canals replaced the underground ones",
+   "She wonders if the leaks are punishment for burying the monsters' hole out of laziness"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_13_001",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "blunt",
+    "idiom_or_pun": "itta koccha nai = told you so",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_13_007",
+    "resolved_subject": "she",
+    "addressee": "McBain",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "sounds like she will be dead: she may not be washing anymore",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_13_009",
+    "resolved_subject": "she",
+    "addressee": "McBain",
+    "register_level": "old",
+    "idiom_or_pun": "shitoran / hoshite iru",
+    "subtext": "she meant she might be hanging the laundry out instead of washing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_13_015",
+    "resolved_subject": "people of your age",
+    "addressee": "McBain",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "the old fear nothing",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_13_017",
+    "resolved_subject": "she",
+    "addressee": "herself",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "too fed up to move the washing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_14",
+  "summary": "Skuld explains the buried sewers let poisonous monsters breed; Mund gives tips for performing; dirty water sends McBain back to Skuld.",
+  "tone_profile": "Mixed: concern and stage banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_14_001",
+    "end_line_id": "c0_m325_14_008",
+    "mood": "concern",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c0_m325_14_009",
+    "end_line_id": "c0_m325_14_031",
+    "mood": "stage prompts and pay",
+    "pacing_hint": "menu-like"
+   },
+   {
+    "start_line_id": "c0_m325_14_032",
+    "end_line_id": "c0_m325_14_038",
+    "mood": "alarm",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Take antidotes, the item shop stocks them",
+   "{GENT} tip",
+   "Poison seeping is usually occasional but now is bad"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_14_001",
+    "resolved_subject": "we",
+    "addressee": "party",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "the line opens with a stray name, Skuld, left by the original; drop it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_14_013",
+    "resolved_subject": "we",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "get used to the kithara",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_14_025",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "goshuugi = congratulatory tip",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_14_037",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "dokoro janai = no time for stones",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_06",
+  "summary": "Forte's parents decide he should go with McBain; Forte asks to decide after the recital. Days pass; on recital day McBain makes a stiff grand farewell speech that gets cut short; Grandma Shera calls Forte over.",
+  "tone_profile": "Family comedy then mock-grand ceremony",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_06_001",
+    "end_line_id": "c0_m024_06_024",
+    "mood": "family discussion, night",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m024_06_025",
+    "end_line_id": "c0_m024_06_028",
+    "mood": "time skip",
+    "pacing_hint": "storybook"
+   },
+   {
+    "start_line_id": "c0_m024_06_029",
+    "end_line_id": "c0_m024_06_037",
+    "mood": "speech gag",
+    "pacing_hint": "rising then cut"
+   },
+   {
+    "start_line_id": "c0_m024_06_038",
+    "end_line_id": "c0_m024_06_040",
+    "mood": "close",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "McBain restarts after ten years of silence",
+   "Forte has not yet agreed",
+   "Speech is formal and flowery",
+   "Una and Forte split one sentence"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_06_008",
+    "resolved_subject": "we",
+    "addressee": "husband",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "ask Forte to go along",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_06_030",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "daitouryou = cheer shouted at a performer",
+    "subtext": "praise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_06_031",
+    "resolved_subject": "McBain",
+    "addressee": "villagers",
+    "register_level": "ceremonial",
+    "idiom_or_pun": "ikuseisou = many long years",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_06_036",
+    "resolved_subject": "a short one",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "sentence continues in next id",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_15",
+  "summary": "McBain talks Elder Skuld into shutting the floodgate so he can explore underground.",
+  "tone_profile": "Old friends haggling",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_15_001",
+    "end_line_id": "c0_m325_15_013",
+    "mood": "business with banter",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Skuld grants permission but feels he is being steered",
+   "Tell Dorso the floodgate may be closed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_15_003",
+    "resolved_subject": "you",
+    "addressee": "Skuld",
+    "register_level": "casual",
+    "idiom_or_pun": "mizukusai",
+    "subtext": "he should have told me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_15_009",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "old",
+    "idiom_or_pun": "pace ni noserareru",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_10",
+  "summary": "Seha, a young man, chats with the troupe about leaving, the poison and the recital.",
+  "tone_profile": "Casual, easygoing",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_10_001",
+    "end_line_id": "c0_m325_10_016",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m325_10_017",
+    "end_line_id": "c0_m325_10_035",
+    "mood": "poison and greetings",
+    "pacing_hint": "separate states"
+   }
+  ],
+  "invariants": [
+   "McBain grins to himself over good news",
+   "Line 026 is Seha speaking though labelled Forte",
+   "Oss greeting is Yo!"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_10_002",
+    "resolved_subject": "we",
+    "addressee": "Seha",
+    "register_level": "",
+    "idiom_or_pun": "sou iu wake ja nai",
+    "subtext": "three echo each other",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_10_026",
+    "resolved_subject": "Seha speaking",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "label says Forte; voice it as Seha",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_10_030",
+    "resolved_subject": "Forte",
+    "addressee": "Seha",
+    "register_level": "casual",
+    "idiom_or_pun": "uossu = Yo",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_10_034",
+    "resolved_subject": "you two",
+    "addressee": "Forte and Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_11",
+  "summary": "Little Gena calls for Forte to play the trumpet; Una pouts about being called without a pet name, McBain about being called old.",
+  "tone_profile": "Toddler comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_11_001",
+    "end_line_id": "c0_m325_11_009",
+    "mood": "greeting gag",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m325_11_010",
+    "end_line_id": "c0_m325_11_020",
+    "mood": "trumpet request",
+    "pacing_hint": "separate branches"
+   }
+  ],
+  "invariants": [
+   "Gena uses pet name Forty for Forte and plain Una",
+   "McBain begs her to drop the old-man word",
+   "Forte is weak on trumpet and offers kithara"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_11_005",
+    "resolved_subject": "Una",
+    "addressee": "Gena",
+    "register_level": "",
+    "idiom_or_pun": "yobisute = no pet name",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_11_008",
+    "resolved_subject": "the jii suffix",
+    "addressee": "Gena",
+    "register_level": "",
+    "idiom_or_pun": "jii = gramps",
+    "subtext": "rendered as the Old in Old Mac",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_05",
+  "summary": "At the lighthouse Forte's father makes him sound out Grandpa; after practice McBain sets to leave but took the fishing book instead of Melody of the Deep, and Forte brings the real one.",
+  "tone_profile": "Family comedy, then departure",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_05_001",
+    "end_line_id": "c0_m024_05_014",
+    "mood": "errand pushed onto Forte",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m024_05_015",
+    "end_line_id": "c0_m024_05_021",
+    "mood": "practice done",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c0_m024_05_022",
+    "end_line_id": "c0_m024_05_038",
+    "mood": "wrong book gag",
+    "pacing_hint": "punchy"
+   }
+  ],
+  "invariants": [
+   "Travelers' Prelude is the first piece all three can play",
+   "Melody of the Deep and the magic map must not be forgotten",
+   "McBain carries In Search of the Phantom Fishing Spot by mistake"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_05_011",
+    "resolved_subject": "monsters",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_05_014",
+    "resolved_subject": "Jan too",
+    "addressee": "Jan",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_05_016",
+    "resolved_subject": "the playing",
+    "addressee": "Forte and Una",
+    "register_level": "old",
+    "idiom_or_pun": "sama ni naru = starting to look the part",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_05_035",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "old",
+    "idiom_or_pun": "aikyou = it's just part of my charm",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_12",
+  "summary": "Gena judges the playing and gives a treasure; Mund cheers the troupe, sends them off, comments on monsters and poison, and reminisces.",
+  "tone_profile": "Cheery send-off",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_12_001",
+    "end_line_id": "c0_m325_12_008",
+    "mood": "toddler gag",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c0_m325_12_009",
+    "end_line_id": "c0_m325_12_034",
+    "mood": "Mund's states",
+    "pacing_hint": "separate blocks"
+   }
+  ],
+  "invariants": [
+   "Gena says Amateur or good",
+   "Mund says music makes people feel they have gained something, and that could bring peace",
+   "Mund recalls McBain playing before every journey when he was a child"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m325_12_001",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "baby",
+    "idiom_or_pun": "hetappii = Amateur",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_12_007",
+    "resolved_subject": "Gena",
+    "addressee": "Forte",
+    "register_level": "baby",
+    "idiom_or_pun": "dou itamashita = garbled you're welcome",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m325_12_014",
+    "resolved_subject": "Una speaking",
+    "addressee": "Mund",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "stray name Una in the original line; it is her reply",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_15",
+  "summary": "Send-off at the Lacos Palma exit; Kyle fails to keep McBain in, villagers wave. Then unused debug lines about the Jump mascot.",
+  "tone_profile": "Cheerful send-off, then dev joke",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_15_001",
+    "end_line_id": "c0_m000_15_006",
+    "mood": "Kyle frets",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m000_15_007",
+    "end_line_id": "c0_m000_15_017",
+    "mood": "send-off",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "c0_m000_15_018",
+    "end_line_id": "c0_m000_15_026",
+    "mood": "debug junk",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Kyle was asked to keep Old Mac in",
+   "They are only going to Clanca and back by dusk",
+   "Debug lines stay as debug"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_15_003",
+    "resolved_subject": "I",
+    "addressee": "Kyle",
+    "register_level": "old",
+    "idiom_or_pun": "yabo-you = little errand",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m000_15_019",
+    "resolved_subject": "we",
+    "addressee": "player",
+    "register_level": "joke",
+    "idiom_or_pun": "Yoshigyu = beef bowl",
+    "subtext": "bribe joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m000_15_025",
+    "resolved_subject": "I",
+    "addressee": "",
+    "register_level": "mock solemn",
+    "idiom_or_pun": "zero go zero zero",
+    "subtext": "mock oracle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_05",
+  "summary": "At the sluice hut Dorso gives McBain a score in Leone's own hand, left by a traveler his late grandfather lodged. Then fishing banter about a huge fish.",
+  "tone_profile": "Delight, then fishing talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_05_001",
+    "end_line_id": "c0_m018_05_015",
+    "mood": "gift",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c0_m018_05_016",
+    "end_line_id": "c0_m018_05_025",
+    "mood": "fish talk",
+    "pacing_hint": "laid back"
+   }
+  ],
+  "invariants": [
+   "The score is signed by Leone Frederick Richter",
+   "A traveler left it as thanks",
+   "Resonance stone hidden in Clanca makes a Leone score plausible",
+   "Dorso alone rivals McBain at fishing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m018_05_003",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he guessed they were leaving",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m018_05_016",
+    "resolved_subject": "the fish",
+    "addressee": "Dorso",
+    "register_level": "old",
+    "idiom_or_pun": "katachi = size and shape of a catch",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m018_05_017",
+    "resolved_subject": "the fish",
+    "addressee": "Dorso",
+    "register_level": "old",
+    "idiom_or_pun": "hiki = the pull on the line",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m018_05_019",
+    "resolved_subject": "you",
+    "addressee": "Dorso",
+    "register_level": "old",
+    "idiom_or_pun": "iu nou = big talk",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_15",
+  "summary": "Performance prompts and Mund's tips on the Clanca stage; lines from the first arrival on the errand, with Una wanting to say something; poison leaks from the canal wall.",
+  "tone_profile": "Mixed menu lines and arrival",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_15_001",
+    "end_line_id": "c0_m002_15_024",
+    "mood": "stage prompts",
+    "pacing_hint": "separate states"
+   },
+   {
+    "start_line_id": "c0_m002_15_025",
+    "end_line_id": "c0_m002_15_031",
+    "mood": "first arrival",
+    "pacing_hint": "shy"
+   },
+   {
+    "start_line_id": "c0_m002_15_032",
+    "end_line_id": "c0_m002_15_040",
+    "mood": "poison",
+    "pacing_hint": "worried"
+   }
+  ],
+  "invariants": [
+   "Grandma Capero's is the house west of the stage",
+   "Una did not manage to say what she wanted and will try on the way home",
+   "No big trouble yet from the poison"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_15_027",
+    "resolved_subject": "Una",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "a confession she did not get to",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m002_15_031",
+    "resolved_subject": "Una",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "kakete miyou",
+    "subtext": "try again on the way home",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_12",
+  "summary": "Same Gena and Mund block seen on the Clanca stage.",
+  "tone_profile": "Cheery",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_12_001",
+    "end_line_id": "c0_m002_12_008",
+    "mood": "toddler gag",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c0_m002_12_009",
+    "end_line_id": "c0_m002_12_034",
+    "mood": "Mund states",
+    "pacing_hint": "separate blocks"
+   }
+  ],
+  "invariants": [
+   "Same English as the identical lines of c0_m325_12"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_16",
+  "summary": "Arrival, the magic map is too rough, then the troupe's first public show after leaving: crowd cheers, McBain tells them to remember this warmth, and refuses a second send-off.",
+  "tone_profile": "Exciting and warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_16_001",
+    "end_line_id": "c0_m002_16_007",
+    "mood": "search",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "c0_m002_16_008",
+    "end_line_id": "c0_m002_16_025",
+    "mood": "crowd",
+    "pacing_hint": "rising"
+   },
+   {
+    "start_line_id": "c0_m002_16_026",
+    "end_line_id": "c0_m002_16_034",
+    "mood": "farewell",
+    "pacing_hint": "comic close"
+   }
+  ],
+  "invariants": [
+   "Remembering this cheering will make them good musicians",
+   "The piece is Travelers' Prelude",
+   "They have been seen off once already"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_16_012",
+    "resolved_subject": "Una",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m002_16_032",
+    "resolved_subject": "we",
+    "addressee": "villagers",
+    "register_level": "old",
+    "idiom_or_pun": "miokurareppanashi",
+    "subtext": "being seen off forever",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_17",
+  "summary": "Mund pays McBain generously after the show.",
+  "tone_profile": "Relaxed",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_17_001",
+    "end_line_id": "c0_m002_17_011",
+    "mood": "pay",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "McBain loves this stage",
+   "Today marks the McBain Troupe's revival"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_17_003",
+    "resolved_subject": "your luck",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "gen = omen, luck",
+    "subtext": "a performance to get off on the right foot",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m002_17_006",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m002_17_008",
+    "resolved_subject": "",
+    "addressee": "Mund",
+    "register_level": "old",
+    "idiom_or_pun": "hazumu = generous",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m003_01",
+  "summary": "On the Chichena Road Forte feels the journey has begun; McBain's small steps saying; a woman screams at a dead end.",
+  "tone_profile": "Hopeful, then alarm",
+  "beats": [
+   {
+    "start_line_id": "c0_m003_01_001",
+    "end_line_id": "c0_m003_01_009",
+    "mood": "hopeful",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "c0_m003_01_010",
+    "end_line_id": "c0_m003_01_012",
+    "mood": "alarm",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "A big journey is small steps piled up"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m003_02",
+  "summary": "The rescued traveler talks like a man: a woman of a female-line weapon dealer family. She teases McBain about his long hair, sells weapons on the road. Then McBain leads them into an isolated monster area toward a chest.",
+  "tone_profile": "Comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m003_02_001",
+    "end_line_id": "c0_m003_02_018",
+    "mood": "mistaken gender gag",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m003_02_019",
+    "end_line_id": "c0_m003_02_030",
+    "mood": "trade",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c0_m003_02_031",
+    "end_line_id": "c0_m003_02_040",
+    "mood": "risk and chest",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "She is a woman; the family is female-line and talks tough so customers do not look down on them",
+   "McBain saved her because he thought she was a woman",
+   "Forte was told not to be taken to dangerous places"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m003_02_007",
+    "resolved_subject": "I thought",
+    "addressee": "party",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "long hair made McBain think woman before he heard the voice",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m003_02_009",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "old",
+    "idiom_or_pun": "warui ka = so what",
+    "subtext": "he owns up, then denies",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m003_02_015",
+    "resolved_subject": "I",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "ore",
+    "subtext": "she is a woman",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m003_02_018",
+    "resolved_subject": "Grandpa",
+    "addressee": "Una",
+    "register_level": "",
+    "idiom_or_pun": "tsukkomu = get a comeback",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m003_03",
+  "summary": "A trapped chest throws a fire-magic charge; McBain explains such thrown orbs and that the trap is old, maybe linked to whoever left the magic map in the lighthouse.",
+  "tone_profile": "Slapstick then explanation",
+  "beats": [
+   {
+    "start_line_id": "c0_m003_03_001",
+    "end_line_id": "c0_m003_03_009",
+    "mood": "explosion gag",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c0_m003_03_010",
+    "end_line_id": "c0_m003_03_025",
+    "mood": "explanation",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "One use only, anyone can use it, strong against opposite-element monsters",
+   "McBain cannot say for sure about the link"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m003_03_013",
+    "resolved_subject": "it",
+    "addressee": "Una",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "like a marble given a magic effect",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m003_03_022",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "cannot tell that far",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_07",
+  "summary": "McBain offers a warm-up.",
+  "tone_profile": "Casual",
+  "beats": [
+   {
+    "start_line_id": "c0_m001_07_001",
+    "end_line_id": "c0_m001_07_001",
+    "mood": "offer",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "A practice round is offered"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m330_03",
+  "summary": "McBain offers a kithara lesson, hides his kindness behind pride, teaches feeling over notes, and says he leaves after watching the recital: his last chance.",
+  "tone_profile": "Tender under gruffness",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_03_001",
+    "end_line_id": "c0_m330_03_011",
+    "mood": "offer",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c0_m330_03_012",
+    "end_line_id": "c0_m330_03_023",
+    "mood": "lesson and decision",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m330_03_024",
+    "end_line_id": "c0_m330_03_024",
+    "mood": "time skip",
+    "pacing_hint": "storybook"
+   }
+  ],
+  "invariants": [
+   "This trip is McBain's last chance",
+   "The map is proven real",
+   "Music must carry the feeling of the piece"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_03_008",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "",
+    "idiom_or_pun": "tereru = bashful",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m330_03_007",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "old",
+    "idiom_or_pun": "hashi nimo bou nimo = utterly hopeless",
+    "subtext": "excuse for kindness",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m312_01",
+  "summary": "Night before the recital: McBain dreams of touring, Forte frets about which instrument, Una sounds out her parents, who squabble over who is stubborn.",
+  "tone_profile": "Cosy comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m312_01_001",
+    "end_line_id": "c0_m312_01_011",
+    "mood": "restless night",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c0_m312_01_012",
+    "end_line_id": "c0_m312_01_025",
+    "mood": "Una asks",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "c0_m312_01_026",
+    "end_line_id": "c0_m312_01_037",
+    "mood": "squabble",
+    "pacing_hint": "ping-pong"
+   }
+  ],
+  "invariants": [
+   "Una has not decided",
+   "Her mother guesses it is Forte",
+   "Mother approves"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m312_01_019",
+    "resolved_subject": "my",
+    "addressee": "parents",
+    "register_level": "",
+    "idiom_or_pun": "onna no ko no kan = a girl's intuition",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m312_01_024",
+    "resolved_subject": "",
+    "addressee": "Una",
+    "register_level": "",
+    "idiom_or_pun": "proverb: send a beloved child on a journey",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m312_01_034",
+    "resolved_subject": "both",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_01",
+  "summary": "At the Fagott landing a thief eyes them; Una tries to start a confession while Forte worries about seasickness. Also an error message and a signpost.",
+  "tone_profile": "Comedy of crossed wires",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_01_001",
+    "end_line_id": "c0_m006_01_003",
+    "mood": "system and sign",
+    "pacing_hint": "flat"
+   },
+   {
+    "start_line_id": "c0_m006_01_004",
+    "end_line_id": "c0_m006_01_018",
+    "mood": "thief",
+    "pacing_hint": "sly"
+   },
+   {
+    "start_line_id": "c0_m006_01_019",
+    "end_line_id": "c0_m006_01_031",
+    "mood": "Una and Forte talk past each other",
+    "pacing_hint": "alternating"
+   }
+  ],
+  "invariants": [
+   "Jiri's pun: sitting duck and might be",
+   "The chili is pinched and enough for him",
+   "Una's confession never starts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_01_015",
+    "resolved_subject": "I",
+    "addressee": "himself",
+    "register_level": "oily",
+    "idiom_or_pun": "kamo / kamo = sucker / maybe",
+    "subtext": "sitting duck",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_01_017",
+    "resolved_subject": "I",
+    "addressee": "himself",
+    "register_level": "oily",
+    "idiom_or_pun": "",
+    "subtext": "swiped from the inn tavern, enough for his scheme",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_01_020",
+    "resolved_subject": "we",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "alone together for the first time in a while",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m326_01",
+  "summary": "Pinsel recital: Forte plays Behold My Vigor! to strong applause; family quarrels over credit; Altos from Graysur plays Serenade of the Wind last; judges deliberate.",
+  "tone_profile": "Emcee formality and family pride",
+  "beats": [
+   {
+    "start_line_id": "c0_m326_01_001",
+    "end_line_id": "c0_m326_01_012",
+    "mood": "Forte plays",
+    "pacing_hint": "nervous then bright"
+   },
+   {
+    "start_line_id": "c0_m326_01_013",
+    "end_line_id": "c0_m326_01_023",
+    "mood": "credit squabble",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_m326_01_024",
+    "end_line_id": "c0_m326_01_027",
+    "mood": "Altos plays",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c0_m326_01_028",
+    "end_line_id": "c0_m326_01_029",
+    "mood": "review and judging",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Altos is a stranger to Forte here",
+   "Ambassador Bios of Graysur and Ambassador Galenno of Brodain judge with Grand Elder Lang",
+   "Review: a calm night wind whispering to the meadow flowers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m326_01_016",
+    "resolved_subject": "one contestant",
+    "addressee": "family",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m326_01_021",
+    "resolved_subject": "McBain and Father",
+    "addressee": "themselves",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "they usually blame each other for Forte's faults, now both claim him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m332_01",
+  "summary": "Pinsel recital: Forte plays Behold My Vigor! to strong applause; family quarrels over credit; Altos from Graysur plays Serenade of the Wind last; judges deliberate.",
+  "tone_profile": "Emcee formality and family pride",
+  "beats": [
+   {
+    "start_line_id": "c0_m332_01_001",
+    "end_line_id": "c0_m332_01_012",
+    "mood": "Forte plays",
+    "pacing_hint": "nervous then bright"
+   },
+   {
+    "start_line_id": "c0_m332_01_013",
+    "end_line_id": "c0_m332_01_023",
+    "mood": "credit squabble",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_m332_01_024",
+    "end_line_id": "c0_m332_01_027",
+    "mood": "Altos plays",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c0_m332_01_028",
+    "end_line_id": "c0_m332_01_034",
+    "mood": "review and judging",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Altos is a stranger to Forte here",
+   "Ambassador Bios of Graysur and Ambassador Galenno of Brodain judge with Grand Elder Lang",
+   "Review: a fresh breeze crossing the meadow, chatting with the blooming flowers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m332_01_016",
+    "resolved_subject": "one contestant",
+    "addressee": "family",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m332_01_021",
+    "resolved_subject": "McBain and Father",
+    "addressee": "themselves",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "they usually blame each other for Forte's faults, now both claim him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_02",
+  "summary": "Jiri, acting friendly, offers chili pepper as a seasickness cure from his home village, cutting off Una.",
+  "tone_profile": "Sly interruption",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_02_001",
+    "end_line_id": "c0_m006_02_012",
+    "mood": "Una tries",
+    "pacing_hint": "shy"
+   },
+   {
+    "start_line_id": "c0_m006_02_013",
+    "end_line_id": "c0_m006_02_023",
+    "mood": "Jiri's pitch",
+    "pacing_hint": "smooth"
+   }
+  ],
+  "invariants": [
+   "Jiri is a thief but poses as helpful",
+   "Una is interrupted"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_02_007",
+    "resolved_subject": "Forte",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "migamaeru = braced",
+    "subtext": "he is now too attentive",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_02_017",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "oily",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_08",
+  "summary": "Fagott townsfolk Marthe, Gorge and Arlene react to the theft of the passport booklet and to the catch of the thief.",
+  "tone_profile": "Gossip",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_08_001",
+    "end_line_id": "c0_m006_08_006",
+    "mood": "Marthe",
+    "pacing_hint": "separate"
+   },
+   {
+    "start_line_id": "c0_m006_08_007",
+    "end_line_id": "c0_m006_08_012",
+    "mood": "Gorge",
+    "pacing_hint": "separate"
+   },
+   {
+    "start_line_id": "c0_m006_08_013",
+    "end_line_id": "c0_m006_08_018",
+    "mood": "Arlene",
+    "pacing_hint": "separate"
+   }
+  ],
+  "invariants": [
+   "Criminals steal travelers' passport booklets to forge them",
+   "Pinsel recital is a gateway for musicians"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_08_001",
+    "resolved_subject": "I",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "yare yare = relief",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_08_009",
+    "resolved_subject": "many travelers",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "nakasareru = get burned",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_09",
+  "summary": "Old Rochka talks of trade and shady men near the warehouses; Adam, who sings to a beaten empty barrel, waits a month for a reissued passport.",
+  "tone_profile": "Homely and wistful",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_09_001",
+    "end_line_id": "c0_m006_09_009",
+    "mood": "Rochka",
+    "pacing_hint": "separate"
+   },
+   {
+    "start_line_id": "c0_m006_09_010",
+    "end_line_id": "c0_m006_09_020",
+    "mood": "Adam",
+    "pacing_hint": "separate"
+   }
+  ],
+  "invariants": [
+   "Dye and cloth are exported to Trim in Graysur",
+   "Warehouse keepers Ian and Zuban may not have noticed",
+   "Forte mishears karataru"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_09_011",
+    "resolved_subject": "",
+    "addressee": "Adam",
+    "register_level": "",
+    "idiom_or_pun": "karataru (tavern pun) / kara-taru = empty barrel",
+    "subtext": "Forte repeats it as one word",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_09_016",
+    "resolved_subject": "I",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "waiting for reissue",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

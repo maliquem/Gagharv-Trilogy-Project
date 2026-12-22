@@ -54,6 +54,7 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
 - 頑張る nem sempre é "do your best"; さん entre vizinhos não é "Mr."; sem gíria de hoje ("cool", "weirdo", "just saying", "big leagues"); ご苦労 não é "Thank you for your hard work".
 - Rei e nobre em fala formal não contraem ("cannot", "will not"); os demais contraem.
 - Título entre 《》: manter como está no inglês já aprovado do mesmo jogo.
+- うん respondendo a proibição ou pergunta negativa é "I won't", "No". Inglês americano sem britanismo ("Mind how you go", "splashed out", "go off someone").
 - O `confere` lista "mania de tradução": reescrever cada uma, salvo quando for mesmo a frase certa.
 
 ## Passo 3: auditoria (`passo3.json`)
@@ -80,3 +81,4 @@ Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, s
 - Problema que bloqueia: consertar com `Sugestão: ...` no `passo3.json`, `aplica`, ler o antes e depois, `confere` e `envia` do passo 2, e só então marcar a cena como aprovada e fazer `confere` e `envia` do passo 3.
 - Não reescrever por gosto: só erro de sentido, voz errada, glossário, piada ou pista perdida, frase que soa traduzida.
 - Relatório de até 12 linhas: cenas aprovadas; quantas linhas mudaram, por tipo de problema; as 5 mudanças mais importantes (id, antes, depois); erro que se repete e que os próximos lotes devem evitar; nomes para o glossário.
+- Frase dura que já está num lote aprovado: não mudar; pôr no relatório o id, o texto atual e a sugestão pronta. A sessão principal troca em todos os lotes.

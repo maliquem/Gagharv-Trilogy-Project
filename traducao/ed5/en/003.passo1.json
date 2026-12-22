@@ -1,0 +1,814 @@
+[
+ {
+  "scene_id": "c0_m019_02",
+  "summary": "McBain has smashed a cave wall after Jan's barking gave away the thin spot; he brags, then they head back to the chest with the key. Also item-find and book lines.",
+  "tone_profile": "slapstick, teasing",
+  "beats": [
+   {
+    "start_line_id": "c0_m019_02_001",
+    "end_line_id": "c0_m019_02_014",
+    "mood": "boasting",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m019_02_015",
+    "end_line_id": "c0_m019_02_029",
+    "mood": "eager",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Only suspicious walls can be broken",
+   "Forte still blames McBain for the fall down the well"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m019_02_002",
+    "resolved_subject": "Jan",
+    "addressee": "Jan",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "McBain thanks the dog",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m019_02_025",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "根に持つ",
+    "subtext": "You really hold a grudge",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_07",
+  "summary": "McBain tells the magic map legend and the group decides to go to Clanca. Shao's parcel brings Leone's book, whose text lists the twenty-four phrases.",
+  "tone_profile": "cheerful legend, clownish letter, formal book",
+  "beats": [
+   {
+    "start_line_id": "c0_m007_07_001",
+    "end_line_id": "c0_m007_07_016",
+    "mood": "excited",
+    "pacing_hint": "playful show of hands"
+   },
+   {
+    "start_line_id": "c0_m007_07_017",
+    "end_line_id": "c0_m007_07_026",
+    "mood": "comic",
+    "pacing_hint": "patter"
+   },
+   {
+    "start_line_id": "c0_m007_07_027",
+    "end_line_id": "c0_m007_07_036",
+    "mood": "solemn",
+    "pacing_hint": "storybook"
+   }
+  ],
+  "invariants": [
+   "The map may be real only if a stone is found in Clanca",
+   "The twenty-four themes keep order and names",
+   "Only one magic map exists"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m007_07_018",
+    "resolved_subject": "Shao",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "例と霊 pun",
+    "subtext": "that book, not a ghost",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_03",
+  "summary": "McBain practices; Forte asks why he would travel alone; McBain names his dream; a monster attacks and McBain fights it off.",
+  "tone_profile": "quiet, then action",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_03_001",
+    "end_line_id": "c0_m331_03_020",
+    "mood": "serious",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m331_03_021",
+    "end_line_id": "c0_m331_03_031",
+    "mood": "battle",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "McBain wants to play the People of the Deep's music once before he dies"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m007_08",
+  "summary": "McBain names the magic map and the chest is unlocked.",
+  "tone_profile": "brief",
+  "beats": [
+   {
+    "start_line_id": "c0_m007_08_001",
+    "end_line_id": "c0_m007_08_002",
+    "mood": "wonder",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "It is the magic map"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m331_04",
+  "summary": "Rock Rush; Forte's 'old grandpa' remark; the impact holed the roof of the locked room.",
+  "tone_profile": "banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_04_001",
+    "end_line_id": "c0_m331_04_015",
+    "mood": "teasing",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m331_04_016",
+    "end_line_id": "c0_m331_04_026",
+    "mood": "curious",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "McBain resents being called old",
+   "The hole gives a way into the locked room"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m331_05",
+  "summary": "Inside the sealed room McBain recalls coming from Austan forty years ago; Forte mocks his repeated stories.",
+  "tone_profile": "banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_05_001",
+    "end_line_id": "c0_m331_05_014",
+    "mood": "teasing",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "c0_m331_05_015",
+    "end_line_id": "c0_m331_05_020",
+    "mood": "adventure",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "The wreck Forte lives in washed ashore about when McBain arrived",
+   "'faraway look' wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_06",
+  "summary": "Brepa at the waterwheel: she knows nothing of the stone but points to Hester, whose late father ran the old works.",
+  "tone_profile": "friendly village talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_06_001",
+    "end_line_id": "c0_m002_06_031",
+    "mood": "homely",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The underground waterway was buried when the canals and watermill were built"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m331_06",
+  "summary": "The chest, the riddle 'bottom of the hole where water is drawn' (a well), and the map that blinks over Clanca.",
+  "tone_profile": "comic excitement then wonder",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_06_001",
+    "end_line_id": "c0_m331_06_022",
+    "mood": "riddle",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m331_06_023",
+    "end_line_id": "c0_m331_06_039",
+    "mood": "wonder",
+    "pacing_hint": "slower"
+   }
+  ],
+  "invariants": [
+   "The answer is the well",
+   "Leone made only one map"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_07",
+  "summary": "Hester tells of a crested slab in the buried waterway; McBain kisses his cheek; Dorso knows more.",
+  "tone_profile": "village gossip and gag",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_07_001",
+    "end_line_id": "c0_m002_07_022",
+    "mood": "chat",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m002_07_023",
+    "end_line_id": "c0_m002_07_039",
+    "mood": "clue then gag",
+    "pacing_hint": "snap"
+   }
+  ],
+  "invariants": [
+   "The slab is still there",
+   "Dorso the sluice keeper heard the details from Hester's father"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_07_032",
+    "resolved_subject": "Dorso",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "若頭",
+    "subtext": "Dorso was a young foreman on the works",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_13",
+  "summary": "Granny Zira, at her washing, deaf and snappish, explains the buried waterway and poison monsters.",
+  "tone_profile": "cranky comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_13_001",
+    "end_line_id": "c0_m002_13_021",
+    "mood": "sniping",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "c0_m002_13_022",
+    "end_line_id": "c0_m002_13_040",
+    "mood": "shouting",
+    "pacing_hint": "loud"
+   }
+  ],
+  "invariants": [
+   "McBain has to shout",
+   "Monsters were buried along with the waterway"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_13_007",
+    "resolved_subject": "Zira",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sounds as if she may be dead by then",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m002_13_009",
+    "resolved_subject": "Zira",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "干す/洗濯",
+    "subtext": "she meant she may be hanging the wash",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_08",
+  "summary": "The chest is unlocked.",
+  "tone_profile": "brief",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_08_001",
+    "end_line_id": "c0_m331_08_002",
+    "mood": "wonder",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "It is the magic map"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_05",
+  "summary": "Poupla and Brepa chat with the troupe at various story points: lost passport, recital, the stone, the sluice.",
+  "tone_profile": "warm village talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_05_001",
+    "end_line_id": "c0_m002_05_022",
+    "mood": "friendly",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m002_05_023",
+    "end_line_id": "c0_m002_05_043",
+    "mood": "news of the stone and waterway",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Forte was runner-up at the Pinsel recital",
+   "A resonance stone is like a musician's charm"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_05_006",
+    "resolved_subject": "Forte",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "ぎくっ",
+    "subtext": "startled that she guessed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_08",
+  "summary": "Hester and his daughter Neris, Forte's self-appointed fan club president; Una bristles quietly.",
+  "tone_profile": "light comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_08_001",
+    "end_line_id": "c0_m002_08_018",
+    "mood": "fan fuss",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m002_08_019",
+    "end_line_id": "c0_m002_08_038",
+    "mood": "encouragement",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Una's jealousy stays small",
+   "Neris expects a win in four years"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_09",
+  "summary": "Neris and Dorso's wife Fren on separate visits.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_09_001",
+    "end_line_id": "c0_m002_09_014",
+    "mood": "good wishes",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m002_09_015",
+    "end_line_id": "c0_m002_09_027",
+    "mood": "waterway and visits",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Dorso fires up when relied on"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_10",
+  "summary": "Secha watches the poison; the troupe's odd glee after winning.",
+  "tone_profile": "mild worry and silliness",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_10_001",
+    "end_line_id": "c0_m002_10_016",
+    "mood": "comic",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m002_10_017",
+    "end_line_id": "c0_m002_10_035",
+    "mood": "worry and greetings",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The three-way echo of 'it's not that'"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m331_07",
+  "summary": "Same as m007_07: map legend, Shao's letter, Leone's book.",
+  "tone_profile": "cheerful legend, clownish letter, formal book",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_07_001",
+    "end_line_id": "c0_m331_07_016",
+    "mood": "excited",
+    "pacing_hint": "playful"
+   },
+   {
+    "start_line_id": "c0_m331_07_017",
+    "end_line_id": "c0_m331_07_037",
+    "mood": "comic then solemn",
+    "pacing_hint": "patter then storybook"
+   }
+  ],
+  "invariants": [
+   "Same English as c0_m007_07"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m018_03",
+  "summary": "Dorso's small talk, fishing, and no lead on the stone.",
+  "tone_profile": "laid-back",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_03_001",
+    "end_line_id": "c0_m018_03_009",
+    "mood": "caution",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m018_03_010",
+    "end_line_id": "c0_m018_03_021",
+    "mood": "chat",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Dorso loves fishing and has heard nothing of the stone"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_11",
+  "summary": "Little Gena and her pet names; McBain dislikes 'gramps'.",
+  "tone_profile": "toddler cute",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_11_001",
+    "end_line_id": "c0_m002_11_009",
+    "mood": "greeting",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "c0_m002_11_010",
+    "end_line_id": "c0_m002_11_020",
+    "mood": "trumpet and kithara",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Una gets no pet name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_11_005",
+    "resolved_subject": "Una",
+    "addressee": "Gena",
+    "register_level": "casual",
+    "idiom_or_pun": "呼び捨て",
+    "subtext": "Forte and McBain get pet names, she does not",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_01",
+  "summary": "Dorso closes the sluice with Elder Skuld's permission; chest system lines.",
+  "tone_profile": "bustle",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_01_001",
+    "end_line_id": "c0_m018_01_003",
+    "mood": "system",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m018_01_004",
+    "end_line_id": "c0_m018_01_029",
+    "mood": "urgent but jokey",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Skuld's permission is needed",
+   "Sluice work is not for amateurs"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m018_04",
+  "summary": "McBain gets the slab story out of Dorso and barrels ahead; later idle lines and music requests.",
+  "tone_profile": "pushy comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_04_001",
+    "end_line_id": "c0_m018_04_023",
+    "mood": "questioning",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c0_m018_04_024",
+    "end_line_id": "c0_m018_04_035",
+    "mood": "idle",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The slab bears Leone's crest",
+   "Elder's permission needed to shut the sluice"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m017_01",
+  "summary": "The door to the drained waterway opens normally; Zira comments.",
+  "tone_profile": "gag",
+  "beats": [
+   {
+    "start_line_id": "c0_m017_01_001",
+    "end_line_id": "c0_m017_01_009",
+    "mood": "slapstick",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m017_01_010",
+    "end_line_id": "c0_m017_01_014",
+    "mood": "griping",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "McBain was ready to punch it down"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m018_06",
+  "summary": "Two fishing books, resting in Dorso's bed, debug menu.",
+  "tone_profile": "quiet, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_06_001",
+    "end_line_id": "c0_m018_06_012",
+    "mood": "reading",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m018_06_013",
+    "end_line_id": "c0_m018_06_041",
+    "mood": "rest and menu",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Dorso's diary and Lord Underbranch's essay"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m002_04",
+  "summary": "Okul, McBain's old friend, on the departure and the poison.",
+  "tone_profile": "old friends",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_04_001",
+    "end_line_id": "c0_m002_04_020",
+    "mood": "warm",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "McBain insists he can still go round the world"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_04_009",
+    "resolved_subject": "Okul",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "source labels McBain but it is Okul speaking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m018_02",
+  "summary": "Dorso runs the sluice as they come back; the stone is shown.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c0_m018_02_001",
+    "end_line_id": "c0_m018_02_023",
+    "mood": "relief",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The poison has stopped"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m021_01",
+  "summary": "Leone's crest slab with an ancient verse; McBain reads it, smashes it and beats the poison monsters.",
+  "tone_profile": "discovery then battle",
+  "beats": [
+   {
+    "start_line_id": "c0_m021_01_001",
+    "end_line_id": "c0_m021_01_014",
+    "mood": "solemn and jokey",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_m021_01_015",
+    "end_line_id": "c0_m021_01_025",
+    "mood": "battle",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Verse wording is fixed",
+   "McBain quotes 'break it and pass through'",
+   "Ablution stone already in hand"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m020_01",
+  "summary": "The first resonance stone, Ablution; McBain explains its use.",
+  "tone_profile": "awe",
+  "beats": [
+   {
+    "start_line_id": "c0_m020_01_001",
+    "end_line_id": "c0_m020_01_012",
+    "mood": "wonder",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "The map is genuine",
+   "The stone cures poison and ailments"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m330_14",
+  "summary": "Kyle tries to keep McBain in the village, then the send-off; debug text after.",
+  "tone_profile": "comic send-off",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_14_001",
+    "end_line_id": "c0_m330_14_006",
+    "mood": "pleading",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m330_14_007",
+    "end_line_id": "c0_m330_14_024",
+    "mood": "cheers",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "Forte's parents told Kyle not to let McBain out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_14_003",
+    "resolved_subject": "McBain",
+    "addressee": "Kyle",
+    "register_level": "casual",
+    "idiom_or_pun": "ヤボ用",
+    "subtext": "a little errand",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_14",
+  "summary": "Zira, the gruff weapon-shop woman and Old Skuld give thanks after the poison stops.",
+  "tone_profile": "gratitude and gags",
+  "beats": [
+   {
+    "start_line_id": "c0_m002_14_001",
+    "end_line_id": "c0_m002_14_010",
+    "mood": "gruff",
+    "pacing_hint": "terse"
+   },
+   {
+    "start_line_id": "c0_m002_14_011",
+    "end_line_id": "c0_m002_14_026",
+    "mood": "thanks and teasing",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "McBain saved Skuld before and forgot",
+   "McBain helps others while chasing his own aim"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_14_026",
+    "resolved_subject": "Skuld",
+    "addressee": "-",
+    "register_level": "casual",
+    "idiom_or_pun": "回る",
+    "subtext": "the wheel turns and his eyes spin",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_02",
+  "summary": "Signpost, Old Capero and Okul: questions about a little stone, the recital and the poison.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_02_001",
+    "end_line_id": "c0_m325_02_003",
+    "mood": "sign",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m325_02_004",
+    "end_line_id": "c0_m325_02_028",
+    "mood": "chat",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Capero knows nothing of the stone"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m325_04",
+  "summary": "Okul's separate conversations by story state.",
+  "tone_profile": "old friends",
+  "beats": [
+   {
+    "start_line_id": "c0_m325_04_001",
+    "end_line_id": "c0_m325_04_019",
+    "mood": "warm",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Same lines as c0_m002_04"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_03",
+  "summary": "Stone in hand, McBain coaches Forte on kithara and decides on his last journey after the Pinsel recital.",
+  "tone_profile": "tender",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_03_001",
+    "end_line_id": "c0_m000_03_010",
+    "mood": "gruff affection",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "c0_m000_03_011",
+    "end_line_id": "c0_m000_03_023",
+    "mood": "lesson and decision",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "McBain hides his affection behind pride",
+   "This journey is his last chance"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_03_007",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "箸にも棒にも",
+    "subtext": "if he gets nowhere at all",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
