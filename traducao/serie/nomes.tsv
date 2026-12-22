@@ -2542,7 +2542,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ルド村長	Mayor Rudd	pessoa; gênero m; ed4
 ルド長老	Elder Rudd	pessoa; gênero m; ed4
 ルナブレード	Luna Blade	item; ed4
-ルナルド	Renard	pessoa; gênero m; ed5
+ルナルド	Lunald	ed5; pessoa; gênero m; ed5
 ルナルドじいさん	Grandpa Lunald	pessoa; ed5
 ルナルドの息子	Lunald's Son	pessoa; ed5
 ルネ	Rene	pessoa,pessoa (figurante); gênero f; ed3,ed4
@@ -2879,6 +2879,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 兵士たち	Soldiers	pessoa; ed5
 兵士の声	Soldier's Voice	pessoa; ed5
 兵士の槍	Soldier's Spear	item; ed5
+兵士駐屯所	Garrison Post	ed5; lugar
 内海	inland sea	ed4; termo
 円形の盾	Round Shield	item; ed5
 再戦の時	Rematch	obra; ed3
@@ -3471,6 +3472,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 水精	Water Spirit	monstro; ed4
 水精　ネライディア	Water Spirit Neraidia	golpe; ed5
 水精ネランディア	Water Spirit Neraidia	magia; ed5
+水路管制室	waterway control room	ed5; lugar
 水連激衝	Chain Torrent Strike	magia/golpe; ed4
 水門小屋	Sluice Gate Hut	lugar; ed5
 水門番	sluice keeper	ed5; termo
@@ -3819,7 +3821,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 精霊メビウス	Spirit Moebius	magia/golpe; ed4
 精霊レヴィヤタン	Spirit Leviathan	magia/golpe; ed4
 精霊神	Spirit Goddess	deus,outro; gênero f; ed4,ed5
-精霊神の巫女	priestess of the spirit goddess	título; gênero f; ed4
+精霊神の巫女	priestess of the Spirit Goddess	ed4; título; gênero f; ed4
 精霊神概説	Outline of the Spirit Goddess	obra; ed4
 精霊魔法	spirit magic	ed4; termo
 精霊魔法概論	Outline of Spirit Magic	livro; ed4
