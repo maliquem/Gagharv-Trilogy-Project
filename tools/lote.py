@@ -12,6 +12,7 @@ Passo 1: passo1.json  [{scene_id, summary, tone_profile, beats, invariants, cjk_
 Passo 2: passo2.tsv   id<TAB>inglês
 Passo 3: passo3.json  [{scene_id, approved, summary, issues:[{line_id, kind, detail, blocks_approval}]}]"""
 import collections, csv, json, os, pathlib, re, shutil, subprocess, sys, tempfile, textwrap, time
+from americano import americano
 
 sys.stdout.reconfigure(encoding="utf-8")
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
@@ -196,6 +197,7 @@ def confere_ingles(fonte, s, limite=None):
     if codigos(fonte) != codigos(s) and codigos(fonte) != codigos(s.replace("{P}", "")): e.append(f"códigos diferentes {codigos(fonte)} x {codigos(s)}")
     for r, motivo in PROIBIDO:
         if m := re.search(r, s): e.append(f"{motivo}: '{m[0]}' em: {s}")
+    if (am := americano(s)) != s: a.append(f"britanismo; em inglês americano: {am}")
     if m := MANIA.search(s): a.append(f"mania de tradução '{m[0]}': {s}")
     if limite:
         larg, lin = limite

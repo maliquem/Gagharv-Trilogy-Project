@@ -1,0 +1,404 @@
+[
+ {
+  "scene_id": "2_105_TN24005_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_01_023, fala infantil da Josie em terceira pessoa; o inglês mantém o 'weally' e o desejo de que Rael volte a brincar com ela.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase decalcada. Sugestão: Seems like every adventurer I meet is busy. Sounds like a pretty full life, too. I'm jealous.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_01_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Britanismo/formal demais para o porteiro. Sugestão: Be sure and drop in on them.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_194_RD17105_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_194_RD17105_01_002; repete a fórmula de baú já aprovada, com as mesmas etiquetas.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_195_RD18105_01",
+  "approved": true,
+  "summary": "Aprovada: placas com direções e distâncias iguais ao original e conselho seco da Lucias.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_045_RD26000_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_045_RD26000_02_005, ditado sobre a natureza humana; o inglês diz que ouvir 'não é da sua conta' dá vontade de se meter.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_045_RD26000_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_045_RD26000_03_016, o descaso da Lucias com o Douglas; agora 'Who cares?' e não uma ignorância.",
+  "issues": [
+   {
+    "line_id": "1_045_RD26000_03_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 知らないよ aqui é descaso, não 'não sei'. Sugestão: Who cares? If you want to tag along, suit yourself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_045_RD26000_03_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'What sweet words' soa traduzido. Sugestão: My, what a warm invitation...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_02_009, ironia sobre a surdez da Lao; o inglês deixa claro que Basso duvida dela, e 010 completa.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_02_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: Our iron ore output's been slipping, little by little.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_03_027, Lao contando que soube pelo Luca que Lutice é irmã dele; a nova frase não deixa dúvida de quem falou.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_03_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: I know it's his work and all... but I do get lonely.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_03_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that boy's sister, he says' confunde quem fala. Sugestão: Young Luca told me you're his big sister.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_03_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'served me right' significa outra coisa em inglês. Sugestão: They say there's magic on it that drives monsters off. It came in mighty handy on my pilgrimage, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_01_012, a risada elegante da Bandol vira o tom 'Why, so we may', sem risada soletrada.",
+  "issues": [
+   {
+    "line_id": "2_106_TN25005_01_010",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'all round' é britânico. Sugestão: Let me see. I've been all around the western continent, so I thought I'd take a leisurely stroll over this side again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_106_TN25005_01_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'all round' é britânico. Sugestão: I've been all around the western continent, so next I thought I'd take a leisurely stroll through the east.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_106_TN25005_01_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase decalcada. Sugestão: A-Avin. Are you... done at the factory?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_06_026, Lutice se entrega sobre o Luca; a correção troca 'that boy' e mantém a quebra antes do nome.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_06_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that boy' para pessoa conhecida. Sugestão: I-Is he safe!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_06_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That boy...' decalcado. Sugestão: I have to... I have to save Luca!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_06_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'save even the ones who can be saved' soa traduzido. Sugestão: Besides, fall to pieces like this and you won't save anybody, even if you could have!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_107_TN26005_03_005; 'round, spiky monsters' descreve os bichos como o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_108_TN26015_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_108_TN26015_01_017, a mulher se identifica sem o nome antes do Avin dizê-lo em 019; o inglês preserva o segredo.",
+  "issues": [
+   {
+    "line_id": "2_108_TN26015_01_001",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Sumiu a irmã (姉さんたち). Sugestão: Take care out there. I'll be praying that my sister and all of you stay safe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_108_TN26015_01_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'go on with you' é britânico. Sugestão: Oh, really, it's me, Avin.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_108_TN26015_01_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'go round' britânico e ordem torta. Sugestão: You and the others had better visit the shrines of the Four Spirits, Avin, and gather the Sacred Treasures.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_03_016, Lutice começa a adivinhar o que é o Scotia sem dizer; a frase corta no ponto certo.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_03_032",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'you lot' é britânico. Sugestão: Yo! We meet again, huh?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_108_TN26015_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_108_TN26015_02_022, Avin contendo o luto; o inglês é contido e não insinua que Myle vive.",
+  "issues": [
+   {
+    "line_id": "2_108_TN26015_02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'killing air' é calque de 殺気. Sugestão: No... a young man with silver hair. He had a murderous chill about him, cold as ice.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_04_001, desculpa exagerada do Douglas depois da ameaça ao cabelo; o tom de falsa humildade se mantém.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_04_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 018 (1_070_TN31001_02_008). Sugestão: Yeah, yeah, I know, I know.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_04_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the junior student I'm proud of' soa traduzido. Sugestão: Well, she's my junior under the same master, and I'm proud of her.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_04_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'it's the misters' não é inglês natural. Sugestão: Oh! Hi, misters!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_04_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: Rita's never seen your face before, mister.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_09",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_09_004; 'Missy' é o tratamento da Bíblia para 嬢ちゃん.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_046_TN48000_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_01_022, a explicação do mergulho; remo, fôlego e lama do fundo estão todos no inglês.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_01_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'ever so' britânico. Sugestão: On the bottom there's gold dust they call Lady Scotia's tears, heaps and heaps of it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_02_021, três gerações sem poder de Keeper; o sujeito de cada frase está certo.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_02_025",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'come round' é britânico. Sugestão: This is the private part of the house. Would you mind coming around to the shop?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_02_038",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'come round' é britânico. Sugestão: Whoops, sorry, but would you come around to the front of the counter?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_05_026, あの子 é o Jimmy (acabou de topar brincar; Avin e Douglas falam dele); o inglês agora diz 'the real him'.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_05_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Say what he likes' britânico e truncado. Sugestão: Ha ha... For all his talk, he's still just a kid at heart.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_05_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'who that boy really is' para pessoa conhecida. Sugestão: I think that's the real him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_06_002, クサれ縁 dita do Douglas; o inglês diz que ela não se livra dele e que treinaram juntos.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_06_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a tie I can't shake off' decalcado. Sugestão: More like I can't shake this one off. Much as it pains me, we trained under the same master.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_108_TN26015_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_108_TN26015_03_028, Avin quase se entrega; 'you don't have to worry about that' soa sabido demais, como deve.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_106_TN25005_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_04_005, 甘える; 'I can't lean on you that much' dá o sentido.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_049_TN48100_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_01_026, o 'ソウチ' infantil da Rita; agora uma palavra infantil legível.",
+  "issues": [
+   {
+    "line_id": "1_049_TN48100_01_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'you lot' é britânico. Sugestão: Oh... it's you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'engrave it on my heart' é calque de 肝に銘じて. Sugestão: Understood. I'll be sure to take that to heart.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'soochie' é ilegível. Sugestão: Oscar says he's gotta check the 'quipment or something, and he won't play with Rita at all...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Misses, hurry up' se lê como verbo. Sugestão: Hurry up, everybody, come play with Rita!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_107_TN26005_01_035, queixa sobre equipamento velho; a correção evita confundir 'gear' com a cidade Gear.",
+  "issues": [
+   {
+    "line_id": "2_107_TN26005_01_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Not that the control gear isn't as old as ever' é torto e confunde com Gear. Sugestão: Mind you, the control equipment's as old as ever, and there's a furnace that's gotten even shakier...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_250_CV18005_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_250_CV18005_01_006, diagnóstico da Eleanor; sem perigo de vida e desmaio por magia.",
+  "issues": [
+   {
+    "line_id": "2_250_CV18005_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 命に別状 decalcado. Sugestão: ...She doesn't appear to be in any danger. She must have been knocked unconscious by the shock of a spell.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_250_CV18005_01_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Waaaah' se lê como choro. Sugestão: Aaaah! Avin!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_02_019, 'of course it does' responde à idade do santuário e emenda em 020.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_049_TN48100_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_03_030, o troco do Henri na massagem; agora a lombar, como 腰.",
+  "issues": [
+   {
+    "line_id": "1_049_TN48100_03_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'good and proper' britânico. Sugestão: Somebody's gotta set him straight on that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_03_030",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 腰 é a lombar. Sugestão: But my shoulders have had plenty of kneading already, so how about doing my lower back this time?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

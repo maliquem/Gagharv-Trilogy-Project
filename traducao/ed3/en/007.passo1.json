@@ -1,0 +1,923 @@
+[
+ {
+  "scene_id": "c1_080_ev",
+  "summary": "At the Twin Dragon Valley signpost Lodi is eager to push on to Chanom, then stops and decides they still lack clues; they turn back toward Tyuyell.",
+  "tone_profile": "Brisk road talk",
+  "beats": [
+   {
+    "start_line_id": "c1_080_ev_001",
+    "end_line_id": "c1_080_ev_017",
+    "mood": "eager, then second thoughts",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Alf is racing them in Lodi's mind: a contest with the old man",
+   "Chanom was not hit by Garga, so little news there"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_080_ev_012",
+    "resolved_subject": "Alf is the one who came this far",
+    "addressee": "Alf",
+    "register_level": "blunt",
+    "idiom_or_pun": "ここまで来たのはおっさんだろ",
+    "subtext": "teasing: you are the one who dragged us here / you chose this",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_080_ev_016",
+    "resolved_subject": "Lodi",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "いけね",
+    "subtext": "he nearly went the wrong way",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_084_ev",
+  "summary": "Lodi coaches Julio on defense and Chris on spell timing; both answer too readily.",
+  "tone_profile": "Gruff teacher, comic echo",
+  "beats": [
+   {
+    "start_line_id": "c1_084_ev_001",
+    "end_line_id": "c1_084_ev_016",
+    "mood": "instruction with a joke",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Same words for 'quick to say yes' (006, 010, 015)",
+   "Magic is not unlimited"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_084_ev_010",
+    "resolved_subject": "Julio throws Chris's line back",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "返事だけはいいんだから",
+    "subtext": "mimicry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_088_ev01",
+  "summary": "On the Topaz Coast Lodi beats the monster Cordic that stole his pack; the children greet him as an old acquaintance, Alf offers himself, and Lodi explains he means to meet Garga at Bolt.",
+  "tone_profile": "Comic meeting turning serious",
+  "beats": [
+   {
+    "start_line_id": "c1_088_ev01_001",
+    "end_line_id": "c1_088_ev01_040",
+    "mood": "surprise, admiration, then purpose",
+    "pacing_hint": "lively then grave"
+   }
+  ],
+  "invariants": [
+   "Lodi never noticed them on the ship",
+   "Alf has not met Old Kevin",
+   "Prophecy wording is fixed",
+   "Alf's identity is not shown beyond lofty speech"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_088_ev01_007",
+    "resolved_subject": "Alf",
+    "addressee": "Lodi",
+    "register_level": "lofty",
+    "idiom_or_pun": "ローディとやら",
+    "subtext": "You there, Lodi, was it?",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_088_ev01_018",
+    "resolved_subject": "Lodi",
+    "addressee": "Lodi",
+    "register_level": "child",
+    "idiom_or_pun": "さすがに...だけのことはある",
+    "subtext": "praise: no wonder, you hunt Garga",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_088_ev02",
+  "summary": "Lodi gives the second prophecy, refuses company, and is worn down by Chris (short pants), Julio and Alf; he joins. Beach play follows.",
+  "tone_profile": "Banter",
+  "beats": [
+   {
+    "start_line_id": "c1_088_ev02_001",
+    "end_line_id": "c1_088_ev02_038",
+    "mood": "stubbornness melting into comedy",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Prophecy wording fixed: mountain of woe",
+   "Lodi refuses to take dead weight and warns he will leave them",
+   "Short pants every time"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_088_ev02_010",
+    "resolved_subject": "Chris",
+    "addressee": "Lodi",
+    "register_level": "sweet, sly",
+    "idiom_or_pun": "",
+    "subtext": "flattery to get her way",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_088_ev02_017",
+    "resolved_subject": "Alf",
+    "addressee": "Lodi",
+    "register_level": "lofty",
+    "idiom_or_pun": "そなた / せい",
+    "subtext": "grand order",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_088_ev02_037",
+    "resolved_subject": "unnamed man's battle yell (inside label)",
+    "addressee": "none",
+    "register_level": "narration",
+    "idiom_or_pun": "男の気合い",
+    "subtext": "a shout from off screen; Julio asks Huh?",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_088_np",
+  "summary": "Chris and Julio recognize the battered little boat; Lodi admits it barely held. Chris's joke that nobody would steal such a wreck stings him.",
+  "tone_profile": "Small comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_088_np_001",
+    "end_line_id": "c1_088_np_012",
+    "mood": "wonder then deflation",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The boat came all the way from Negar Island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_088_np_012",
+    "resolved_subject": "Chris",
+    "addressee": "himself",
+    "register_level": "dry",
+    "idiom_or_pun": "ハッキリした、いい性格だ",
+    "subtext": "sarcasm: what a frank, lovely girl",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_090_ev",
+  "summary": "Driftwood: Chris finds it romantic, Lodi sees the wreckage Garga leaves.",
+  "tone_profile": "Quiet, one dark turn",
+  "beats": [
+   {
+    "start_line_id": "c1_090_ev_001",
+    "end_line_id": "c1_090_ev_007",
+    "mood": "light then sober",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Lop Island lies east"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_090_ev_007",
+    "resolved_subject": "Lodi",
+    "addressee": "party",
+    "register_level": "blunt",
+    "idiom_or_pun": "油を売る",
+    "subtext": "no time to dawdle",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_096_ev",
+  "summary": "Tyuyell: Lodi wants Granny Gene's prophecy; shop talk from Torue and Elsa; guarded mansion; smell of roasted sweet potatoes.",
+  "tone_profile": "Cozy town bustle",
+  "beats": [
+   {
+    "start_line_id": "c1_096_ev_001",
+    "end_line_id": "c1_096_ev_037",
+    "mood": "purpose, shop chatter, treat",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Julio says smeel",
+   "Torue is vague about the rate",
+   "Elsa's motto: with preparation everyone smiles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_096_ev_031",
+    "resolved_subject": "Elsa",
+    "addressee": "children",
+    "register_level": "playful",
+    "idiom_or_pun": "見たわね... なんてね",
+    "subtext": "mock caught-red-handed joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_096_ev_037",
+    "resolved_subject": "Alf",
+    "addressee": "children and Elsa",
+    "register_level": "mild",
+    "idiom_or_pun": "これこれ",
+    "subtext": "now, now",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_096_np",
+  "summary": "Guards explain King Nordic is staying here; townsfolk gossip about Roulet and Red; Santos saw Garga; innkeeper sizes up the guests.",
+  "tone_profile": "Town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_096_np_001",
+    "end_line_id": "c1_096_np_031",
+    "mood": "gossip and worry",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Red is Roulet's grandson working at the checkpoint",
+   "The innkeeper senses Alf is no ordinary man; do not say more",
+   "Apoka says Gene is a tea friend"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_096_np_019",
+    "resolved_subject": "Torue",
+    "addressee": "Lodi",
+    "register_level": "old",
+    "idiom_or_pun": "青年 / おぬし",
+    "subtext": "young man, you look capable",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_096_np_029",
+    "resolved_subject": "your companion",
+    "addressee": "children",
+    "register_level": "folksy",
+    "idiom_or_pun": "タダモノじゃない",
+    "subtext": "hint about Alf",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_110_np02",
+  "summary": "Travel writer Joseph, stuck with no ferry, tells the legend of Archmage Ortega.",
+  "tone_profile": "Chatty lecture",
+  "beats": [
+   {
+    "start_line_id": "c1_110_np02_001",
+    "end_line_id": "c1_110_np02_032",
+    "mood": "curious, pleased",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "Never tie Ortega to anyone alive",
+   "He might be walking the roads nearby: said as a joke",
+   "Sharine of Sky in Oldos, Grand Basilica, first High Priest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_110_np02_015",
+    "resolved_subject": "Ortega's era",
+    "addressee": "children",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "only about 50 years ago",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_111_np",
+  "summary": "Santos reports Garga asleep on Lop Island; the party plans; Chris proposes kicking it; after Alf sails, Santos grumbles about the galley.",
+  "tone_profile": "Planning with comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_111_np_001",
+    "end_line_id": "c1_111_np_025",
+    "mood": "excitement, caution, then annoyance",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Garga sleeps for days once asleep",
+   "A Chapel child proposes violence",
+   "The big ship took their companion"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_111_np_006",
+    "resolved_subject": "Chris",
+    "addressee": "party",
+    "register_level": "girlish bravado",
+    "idiom_or_pun": "私のキックは強烈よ",
+    "subtext": "joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_111_np_024",
+    "resolved_subject": "Santos was fixing a leak",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "あのおじさん",
+    "subtext": "meaning Alf",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_097_ev01",
+  "summary": "Alf has Guard Captain Latre recognize him, sees King Nordic and obtains torches and ships; Chris asks to rest.",
+  "tone_profile": "Mystery then logistics",
+  "beats": [
+   {
+    "start_line_id": "c1_097_ev01_001",
+    "end_line_id": "c1_097_ev01_031",
+    "mood": "surprise, then practical, then comic",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Never state Alf's rank; captain only says 'you are...'",
+   "Torches in 3 days, ship 4, sea 2: about 6 days",
+   "Julio sides with Chris, not Lodi"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_097_ev01_005",
+    "resolved_subject": "soldier",
+    "addressee": "Alf",
+    "register_level": "stiff",
+    "idiom_or_pun": "",
+    "subtext": "you insult my captain by using his bare name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_097_ev01_021",
+    "resolved_subject": "King Nordic",
+    "addressee": "party",
+    "register_level": "formal",
+    "idiom_or_pun": "名誉に賭けて",
+    "subtext": "he pledges his honor",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_097_ev02",
+  "summary": "Shop lines again; Alf tells them to leave the audience to him.",
+  "tone_profile": "Routine",
+  "beats": [
+   {
+    "start_line_id": "c1_097_ev02_001",
+    "end_line_id": "c1_097_ev02_025",
+    "mood": "calm",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Same shop lines as before"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_097_np01",
+  "summary": "Town blocks around the audience; Apoka points out Gene.",
+  "tone_profile": "Town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_097_np01_001",
+    "end_line_id": "c1_097_np01_017",
+    "mood": "plain",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Guards refuse audience"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_097_np02",
+  "summary": "Granny Gene recalls Gerd: true name unpronounceable, mountain of woe unstoppable, only a road of lights can show the way; Alf reads it as fire to steer Garga and goes to King Nordic.",
+  "tone_profile": "Quiet fireside gravity, then hope",
+  "beats": [
+   {
+    "start_line_id": "c1_097_np02_001",
+    "end_line_id": "c1_097_np02_033",
+    "mood": "grave to hopeful",
+    "pacing_hint": "slow then quick"
+   }
+  ],
+  "invariants": [
+   "Fixed prophecy and road of lights wording",
+   "She always looked lonely, as if every calamity were her sin",
+   "Alf insists, unusually firm"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_097_np02_015",
+    "resolved_subject": "Gene reporting Gerd",
+    "addressee": "Lodi",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "first despair",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_097_np02_030",
+    "resolved_subject": "Lodi",
+    "addressee": "Alf and Gene",
+    "register_level": "blunt",
+    "idiom_or_pun": "お高くとまる / 救いの神",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_098_ev",
+  "summary": "While the three nap, Morrison finds Alf; whispered report; Alf leaves his ring and sails alone to spare them.",
+  "tone_profile": "Hushed, tender",
+  "beats": [
+   {
+    "start_line_id": "c1_098_ev_001",
+    "end_line_id": "c1_098_ev_031",
+    "mood": "formal service, then a sad farewell",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "First time 'Alfred' is spoken, by Morrison only",
+   "No royal title",
+   "Parentheses are whispers",
+   "Alf thinks Lodi would fight to the death"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_098_ev_005",
+    "resolved_subject": "Morrison",
+    "addressee": "Alf",
+    "register_level": "formal",
+    "idiom_or_pun": "アルフレッド様",
+    "subtext": "Lord Alfred",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_098_ev_011",
+    "resolved_subject": "Alf",
+    "addressee": "Morrison",
+    "register_level": "sheepish",
+    "idiom_or_pun": "",
+    "subtext": "he went the wrong way to Citta",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_098_ev_031",
+    "resolved_subject": "Alf",
+    "addressee": "innkeeper",
+    "register_level": "formal",
+    "idiom_or_pun": "ごめん",
+    "subtext": "polite leave-taking, not an apology",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_099_ev01",
+  "summary": "Waking, they find Alf gone and his ring with the crest of Ambisch; Lodi decides to go on foot. Then small room remarks.",
+  "tone_profile": "Alarm then resolve",
+  "beats": [
+   {
+    "start_line_id": "c1_099_ev01_001",
+    "end_line_id": "c1_099_ev01_033",
+    "mood": "comic waking, confusion, resolve",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Chris's 'Don't you morning me' pattern",
+   "The crest is Ambisch's; do not say what that means",
+   "Hawk's Talon crew liked rum"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_099_ev01_022",
+    "resolved_subject": "Lodi",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "",
+    "subtext": "inventory full: drop something",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_099_ev01_030",
+    "resolved_subject": "we",
+    "addressee": "Julio",
+    "register_level": "scolding",
+    "idiom_or_pun": "",
+    "subtext": "someone's empty house",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_099_ev02",
+  "summary": "Shop lines and guards barring the way to the king.",
+  "tone_profile": "Routine",
+  "beats": [
+   {
+    "start_line_id": "c1_099_ev02_001",
+    "end_line_id": "c1_099_ev02_027",
+    "mood": "idle curiosity",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Nobody passes without leave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_099_np",
+  "summary": "Town after Alf left: people wonder who he was; Holly speaks of him with great respect; Menarth's hardship.",
+  "tone_profile": "Town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_099_np_001",
+    "end_line_id": "c1_099_np_020",
+    "mood": "worry, respect",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Holly asks them not to resent him",
+   "Chanom gives no aid"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_099_np_018",
+    "resolved_subject": "Alf",
+    "addressee": "children",
+    "register_level": "very respectful",
+    "idiom_or_pun": "あの方",
+    "subtext": "he, spoken with deference",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_099_np_017",
+    "resolved_subject": "Gene",
+    "addressee": "party",
+    "register_level": "old",
+    "idiom_or_pun": "生かすも殺すも",
+    "subtext": "use it or waste it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_110_np01",
+  "summary": "Waiting room: fishermen and guide report the big Ambisch ship took their companion, with a well-dressed old man.",
+  "tone_profile": "Idle grumbling",
+  "beats": [
+   {
+    "start_line_id": "c1_110_np01_001",
+    "end_line_id": "c1_110_np01_010",
+    "mood": "bored, surprised",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "The ship is Ambisch's, maybe navy",
+   "A well-dressed old man was with him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_111_ev",
+  "summary": "Aboard: Alfred and Morrison; he regrets not arranging defense sooner as Gerd's prophecy comes true.",
+  "tone_profile": "Calm, regretful",
+  "beats": [
+   {
+    "start_line_id": "c1_111_ev_001",
+    "end_line_id": "c1_111_ev_006",
+    "mood": "reflective",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "No royal title spoken; 'public duties' stays",
+   "Nerva proves troops alone cannot win"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_111_ev_006",
+    "resolved_subject": "I (Alf)",
+    "addressee": "Morrison",
+    "register_level": "formal",
+    "idiom_or_pun": "べきであった",
+    "subtext": "self reproach",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_103_ev01",
+  "summary": "Roulet argues with his grandson Red, who will not let him pass to gamble; Roulet drags the party in.",
+  "tone_profile": "Comic quarrel",
+  "beats": [
+   {
+    "start_line_id": "c1_103_ev01_001",
+    "end_line_id": "c1_103_ev01_040",
+    "mood": "stubborn, wheedling",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Red is his real grandson",
+   "Roulet's sulk is a manipulation"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_103_ev01_021",
+    "resolved_subject": "Roulet",
+    "addressee": "Red",
+    "register_level": "old",
+    "idiom_or_pun": "育てた覚えはない",
+    "subtext": "I did not raise you to be this",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_103_ev01_038",
+    "resolved_subject": "the party",
+    "addressee": "party",
+    "register_level": "wheedling",
+    "idiom_or_pun": "まさか",
+    "subtext": "guilt trip",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_103_np",
+  "summary": "Checkpoint soldiers tease Roulet.",
+  "tone_profile": "Teasing",
+  "beats": [
+   {
+    "start_line_id": "c1_103_np_001",
+    "end_line_id": "c1_103_np_007",
+    "mood": "light",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Red cried in the corner of the watchtower"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_103_ev02",
+  "summary": "Roulet joins; soldiers see him off; narration closes Chapter 1.",
+  "tone_profile": "Send-off and narration",
+  "beats": [
+   {
+    "start_line_id": "c1_103_ev02_001",
+    "end_line_id": "c1_103_ev02_032",
+    "mood": "comic, then storybook",
+    "pacing_hint": "lively then calm"
+   }
+  ],
+  "invariants": [
+   "Narration past tense",
+   "Do not say who Alf was",
+   "Chapter 1 title The Gems of Tegra"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_103_ev02_024",
+    "resolved_subject": "Roulet",
+    "addressee": "party",
+    "register_level": "old",
+    "idiom_or_pun": "腕がなる",
+    "subtext": "itching to gamble",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_103_ev02_013",
+    "resolved_subject": "Roulet",
+    "addressee": "Roulet",
+    "register_level": "rough",
+    "idiom_or_pun": "すられる",
+    "subtext": "he'll get cleaned out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_000_ev",
+  "summary": "On Torz Road Lodi praises Roulet and the children, asks Julio to drop 'Mr.', names Lord Durzel as the only true master.",
+  "tone_profile": "Road talk",
+  "beats": [
+   {
+    "start_line_id": "c2_000_ev_001",
+    "end_line_id": "c2_000_ev_019",
+    "mood": "praise, modesty, comedy",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Durzel is Pholthia's instructor-at-arms",
+   "Chris blames Julio's sense of direction"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_000_ev_008",
+    "resolved_subject": "Lodi",
+    "addressee": "Julio",
+    "register_level": "blunt",
+    "idiom_or_pun": "サン付け",
+    "subtext": "English: stop calling me Mr. Lodi",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_000_ev_016",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "カチン",
+    "subtext": "stung",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_002_ev01",
+  "summary": "Woodcutter Woody, lonely, invites them for herbal tea; introductions; Roulet forgot to ask their names.",
+  "tone_profile": "Cozy, comic",
+  "beats": [
+   {
+    "start_line_id": "c2_002_ev01_001",
+    "end_line_id": "c2_002_ev01_040",
+    "mood": "warm",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "033-036 assemble with either 034 or 035",
+   "Lodi's goal differs from the children's"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_002_ev01_016",
+    "resolved_subject": "the three",
+    "addressee": "Roulet",
+    "register_level": "comic",
+    "idiom_or_pun": "ガクッ",
+    "subtext": "collective slump",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_002_ev02",
+  "summary": "Naming the tea: Julio's Ahhh-bal pun and Roulet's gambling name; farewell and Roulet's parting boast.",
+  "tone_profile": "Comic naming game",
+  "beats": [
+   {
+    "start_line_id": "c2_002_ev02_001",
+    "end_line_id": "c2_002_ev02_030",
+    "mood": "playful",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Pun must work: tea goes ahhh",
+   "Roulet knows his names are silly"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_002_ev02_003",
+    "resolved_subject": "someone",
+    "addressee": "guest",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "001/002 are alternative openings for 003",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_002_ev02_004",
+    "resolved_subject": "Chris",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "プハーッ",
+    "subtext": "sigh of comfort",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_052_np",
+  "summary": "Darts before revival: despair, hungry child, hostile children who warm up, Gil the smith who opens shop only to them.",
+  "tone_profile": "Bleak but plain",
+  "beats": [
+   {
+    "start_line_id": "c2_052_np_001",
+    "end_line_id": "c2_052_np_036",
+    "mood": "resigned, defensive, kind",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Toddler speech only for the one-pwease line",
+   "Slums is an insult here; the village is Darts",
+   "Gil wants his whereabouts kept quiet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_052_np_005",
+    "resolved_subject": "Roulet",
+    "addressee": "child",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "ask the village chief",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_052_np_010",
+    "resolved_subject": "child",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "しょうちしないぞ",
+    "subtext": "threat",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_004_ev",
+  "summary": "Shepherd Mouton counts sheep, gets sleepy, misses slow Sachi; the party has seen her.",
+  "tone_profile": "Small rustic comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_004_ev_001",
+    "end_line_id": "c2_004_ev_025",
+    "mood": "fretful, relieved",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Counting sheep makes him sleepy",
+   "Sachi is female and slow"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_004_ev_018",
+    "resolved_subject": "I (Mouton)",
+    "addressee": "party",
+    "register_level": "rustic",
+    "idiom_or_pun": "おいら",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_004_np",
+  "summary": "Sheep bleating.",
+  "tone_profile": "Sound effects",
+  "beats": [
+   {
+    "start_line_id": "c2_004_np_001",
+    "end_line_id": "c2_004_np_004",
+    "mood": "none",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Only bleats"
+  ],
+  "cjk_notes": []
+ }
+]

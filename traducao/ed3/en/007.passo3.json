@@ -1,0 +1,256 @@
+[
+ {
+  "scene_id": "c1_080_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_080_ev_002: as falas 002-004 são a variante sem Alf, por isso 'us or old man Alf' está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_084_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_084_ev_010: Julio imita a frase de Chris e o inglês repete as mesmas palavras de 006 e 015.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_088_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_088_ev01_040: a profecia segue a forma fixada palavra por palavra.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_088_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_088_ev02_002: profecia fixada; 'short pants' mantido em 007, 009 e 020.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_088_np",
+  "approved": true,
+  "summary": "Risco em c1_088_np_012: ironia de Lodi sobre a franqueza de Chris; a nova linha mantém o sarcasmo.",
+  "issues": [
+   {
+    "line_id": "c1_088_np_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Sarcasmo (ハッキリした、いい性格だ) saiu como inglês solto. Sugestão: ...Doesn't pull any punches, does she? Charming.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_090_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_090_ev_007: 油を売る virou 'stand around', sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_096_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_096_ev_029: 'smeel' mantido; 031-032 preservam o susto fingido de Elsa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_096_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_096_np_029: a estalajadeira sugere que Alf não é comum sem dizer quem é.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_110_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_110_np02_027: a piada de Ortega andando por ali não o liga a ninguém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_111_np",
+  "approved": true,
+  "summary": "Risco em c1_111_np_016: Julio pergunta se não podem deixar para lá; 'We can't?' responde a 015.",
+  "issues": [
+   {
+    "line_id": "c1_111_np_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Come to that\" é britanismo. Sugestão: Blast it! I almost had that leak stopped, and that big ship went and spoiled it all! Navy ships come barging into harbor, that's why I can't stand them. Oh, and your friend got on board. Who was he, anyway, that fellow?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_097_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_097_ev01_008: o capitão só diz 'You are...', sem revelar o posto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_097_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_097_ev02_006: taxa e hesitação de Torue iguais às da cena 096.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_097_np01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_097_np01_009: オネス diz que ele mesmo jamais aguentaria; 'I never could' serve.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_097_np02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_097_np02_017: 'road of lights' e 'show the way' conforme a forma fixada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_098_ev",
+  "approved": true,
+  "summary": "Risco em c1_098_ev_005: só Morrison diz o nome, sem título real.",
+  "issues": [
+   {
+    "line_id": "c1_098_ev_009",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"had got to\" é britânico. Sugestão: (By the way, where had you gotten to?)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_099_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_099_ev01_004: padrão fixado Don't you 'morning' me.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_099_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_099_ev02_024: ordem do rei relatada por soldado, clara.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_099_np",
+  "approved": true,
+  "summary": "Risco em c1_099_np_018: あの方 virou 'The gentleman', respeito sem revelar.",
+  "issues": [
+   {
+    "line_id": "c1_099_np_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"calm as you like\" é britanismo. Sugestão: Oh, it's you. Who was that companion of yours? To walk into an audience with the king without batting an eye!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_110_np01",
+  "approved": true,
+  "summary": "Risco em c1_110_np01_003: o acompanhante é Alf, 'him' está certo.",
+  "issues": [
+   {
+    "line_id": "c1_110_np01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ヒマでヒマで virou \"sitting and sitting\". Sugestão: With all the Galga uproar, every sailing's been canceled. So I've got nothing, and I mean nothing, to do at work.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_111_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_111_ev_002: 'your public duties' não revela o trono.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_103_ev01",
+  "approved": true,
+  "summary": "Risco em c1_103_ev01_038: まさか virou 'You don't mean', chantagem de Roulet preservada.",
+  "issues": [
+   {
+    "line_id": "c1_103_ev01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"there's a good lad\" é britanismo. Sugestão: Come now, can't you manage it somehow? Be a good boy and let me through.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_103_ev01_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ガンコはお互いさま soa decalcado. Sugestão: Look who's calling who pigheaded, Grandpa!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_103_np",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_103_np_004: quem chorava era Red, e o inglês diz 'your grandson'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_103_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c1_103_ev02_018: narração pergunta quem era Alf sem responder.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_000_ev",
+  "approved": true,
+  "summary": "Risco em c2_000_ev_008: a recusa do さん agora casa com 'Plain Lodi' em 012.",
+  "issues": [
+   {
+    "line_id": "c2_000_ev_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: A monster attack like that is just their way of saying hello to me.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_000_ev_007",
+    "kind": "address",
+    "detail": "CORRIGIDO: A piada é o さん no nome; \"sir\" não aparece em nenhum outro lugar. Sugestão: It's all thanks to your advice, Mister Lodi.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_000_ev_008",
+    "kind": "address",
+    "detail": "CORRIGIDO: Ele reclama do ローディさん. Sugestão: That's another thing. Quit calling me \"Mister Lodi,\" will you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_000_ev_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 呼び捨て (chamar só pelo nome) se perdeu. Sugestão: But I can't call my own sword master plain Lodi.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_002_ev01",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_002_ev01_033-036: 034 e 035 são alternativas e as duas montagens formam frase.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_002_ev02",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_002_ev02_006: trocadilho Ahhh-bal conforme a Bíblia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_052_np",
+  "approved": true,
+  "summary": "Risco em c2_052_np_004: fala de bebê só em 'pwease/wittle', como fixado.",
+  "issues": [
+   {
+    "line_id": "c2_052_np_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Final da fala com cara de tradução. Sugestão: The people here watch Dice next door prospering more and more, and it's made them gloomy. I know it does no good to compare and feel low, but we just can't help it. We're so fed up we don't even want to work, and now even the will to keep going is about to give out.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_004_ev",
+  "approved": true,
+  "summary": "Aprovada. Risco em c2_004_ev_004: a ovelha é fêmea, 'she' coerente com 013.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_004_np",
+  "approved": true,
+  "summary": "Aprovada. Só balidos.",
+  "issues": []
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "scene_id": "1_049_TN48100_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_04_033; Rene corta o próprio bordão; o inglês interrompe 'What a bo--' e mantém que não é hora disso.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_049_TN48100_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_05_010; そうかい aqui só acusa o aviso; 'Good for you' foi trocado por 'Is that right.'",
+  "issues": [
+   {
+    "line_id": "1_049_TN48100_05_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうかい aqui é só 'ah, é'; 'Good for you' soa sarcasmo. Sugestão: Is that right.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_107_TN26005_02_019; Lutice explica ao Luca por que parte; o inglês diz que ainda há coisas por fazer, sem acrescentar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_049_TN48100_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_06_003; o original diz cinco anos, mas a Bíblia manda 'seven years ago' nesta cena e na 1_301, coerente com 16 anos e Lucias com 23.",
+  "issues": [
+   {
+    "line_id": "1_049_TN48100_06_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Tempo verbal decalcado. Sugestão: ...I've forgotten.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_06_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Something that old' soa traduzido. Sugestão: That's all ancient history.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_06_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'chasing after your back' é calque. Sugestão: I'd only just turned sixteen, and I was forever trying to catch up with you. You were five years older.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_06_026",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'a small man like I was' é torto. Sugestão: The master put his whole heart into that Lightning Sword. For the small man I was back then, it was far too heavy a thing to carry.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_07_016; Durga recebe a onda daquele ser e por isso Scotia também muda; o inglês mantém a causa e quem sofre o quê.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_049_TN48100_08",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_049_TN48100_08_034; Lutice aceita brincar; a correção tira 'we misses' e mantém a condição de terminar a investigação.",
+  "issues": [
+   {
+    "line_id": "1_049_TN48100_08_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: バチ当たり decalcado. Sugestão: So that was Lady Scotia... Hollering \"monster\" at her like that... what a wicked thing to do.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_08_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'you misters are people from outside' soa traduzido. Sugestão: Ohh... you're from outside, aren't you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_08_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'we misses' não é inglês. Sugestão: Yes, of course. Once we're done looking into things.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_049_TN48100_08_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Then you promised!' é torto. Sugestão: Then it's a promise!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_04",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_04_024; a mentira de Lao sobre a surdez; o inglês deixa a desculpa e 026 vira para os olhos.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_04_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'show me your cheerful face' decalcado. Sugestão: When all this fuss is over, you come on by with young Luca and let me see you're both doing well.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_105_TN24005_04_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Igual a 008. Sugestão: When all this fuss is over, you come on by with young Luca and let me see you're both doing well.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_251_CV18105_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_251_CV18105_01_029; narração sobre a menina presa ao passado; três anos e a única família estão no inglês.",
+  "issues": [
+   {
+    "line_id": "2_251_CV18105_01_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: やれやれ é alívio cansado, não 'Give me a break'. Sugestão: Phew... what a business.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_251_CV18105_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Ordem torta. Sugestão: ...Me too... I've wanted to see you all this time...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_105_TN24005_05_025; Lutice diz que esse sentimento é o que ela pode crer verdadeiro; sem palavra de amor.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_046_TN48000_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_07_028; tomada alternativa do Douglas; o pivete é o Jimmy e o conselho é não contar ao prefeito.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_07_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de 1_046_TN48000_06_002 (lote 019). Sugestão: More like I can't shake this one off. Much as it pains me, we trained under the same master.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_07_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de 1_046_TN48000_06_012. Sugestão: Yeah...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_046_TN48000_07_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that child' para pessoa conhecida. Sugestão: So Rita was Scotia's Keeper...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_02_024; a casamenteira lê o ciúme sem nomear; o inglês diz que o encontro não era preciso.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_239_RD34105_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_239_RD34105_01_001; placa igual à aprovada.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_106_TN25005_05",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_05_016; o mestre da guilda não insiste sobre Myle e o inglês não revela nada.",
+  "issues": [
+   {
+    "line_id": "2_106_TN25005_05_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'To think' é construção proibida. Sugestão: Well, this is a surprise. Lucias the Sapphire Eye, right here in town.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_08",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_08_035; a fala sobre o Jimmy, comparado a um ouriço; agora usa o nome em vez de 'that boy'.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_08_035",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that boy' para pessoa conhecida. Sugestão: All this time, Jimmy's used his vanishing power to keep people off, like a hedgehog, but...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_03_014; monólogo do Magot sobre beber matando aula; o inglês mantém a graça.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_106_TN25005_06",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_06_033; receita em passos; prato frio faz murchar, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_106_TN25005_07",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_106_TN25005_07_005; receita; fogo alto queima depressa e é preciso ajustar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_046_TN48000_09",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_09_030; Jimmy diz que Lucias parece fria mas é mole e precisa ser vigiada; o inglês mantém os dois lados.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_300_TN27005_01",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_300_TN27005_01_008; comentário inocente da Eleanor sobre tirar a roupa no calor; fica inocente e a reação é só do recepcionista.",
+  "issues": [
+   {
+    "line_id": "2_300_TN27005_01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'cope with heat far worse' é torto. Sugestão: But you know, I'm much worse with heat than I am with cold.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_300_TN27005_01_009",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltou o 'não, não' e a frase ficou truncada. Sugestão: Everything off... No, no-- ahem.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_10",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 1_046_TN48000_10_007; Lutice fala do passado entre aspas; o inglês mantém as aspas e o sentido de encerrar o assunto.",
+  "issues": [
+   {
+    "line_id": "1_046_TN48000_10_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'settle accounts with' é calque de 清算. Sugestão: Perhaps... they mean to lay the \"past\" to rest.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_02",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_300_TN27005_02_021; Sion justifica o romance com a busca da verdade; o tom grave torna a confissão seguinte cômica.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_300_TN27005_08",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_300_TN27005_08_009; repete a fala da Eleanor da cena 01 com o mesmo inglês.",
+  "issues": [
+   {
+    "line_id": "2_300_TN27005_08_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Igual a 2_300_TN27005_01_007. Sugestão: But you know, I'm much worse with heat than I am with cold.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_300_TN27005_08_010",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Igual a 2_300_TN27005_01_009. Sugestão: Everything off... No, no-- ahem.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_09",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_300_TN27005_09_027; comparação entre magia negra e espiritual; só o próprio elemento contra os quatro está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_300_TN27005_03",
+  "approved": true,
+  "summary": "Aprovada. Mais arriscada: 2_300_TN27005_03_031; Gaston entende 'mau exemplo' e Eleanor nega em 032; o mal-entendido está intacto.",
+  "issues": [
+   {
+    "line_id": "2_300_TN27005_03_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'talk me into... the talk' repete e trava. Sugestão: That time I let him talk me into a drink, and we never did get to the point.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

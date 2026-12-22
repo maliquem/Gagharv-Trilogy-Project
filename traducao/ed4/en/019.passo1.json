@@ -1,0 +1,1058 @@
+[
+ {
+  "scene_id": "2_105_TN24005_01",
+  "summary": "Gear gate guard and little Josie in several game states: monster warnings, guard hiring troubles, Josie wanting Rael to play.",
+  "tone_profile": "warm small-town chatter",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_01_001",
+    "end_line_id": "2_105_TN24005_01_029",
+    "mood": "friendly",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Adventurers are in demand everywhere",
+   "Josie is a lonely small child; Merle is her other playmate"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_01_005",
+    "resolved_subject": "adventurers in general",
+    "addressee": "Avin's party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "envies how full their lives seem",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_01_028",
+    "resolved_subject": "the factory people",
+    "addressee": "Rael",
+    "register_level": "childish",
+    "idiom_or_pun": "",
+    "subtext": "Luca hardly plays with her lately",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_194_RD17105_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system text",
+  "beats": [
+   {
+    "start_line_id": "2_194_RD17105_01_001",
+    "end_line_id": "2_194_RD17105_01_006",
+    "mood": "chest",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Fixed chest wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_195_RD18105_01",
+  "summary": "Road signs; Lucias advises against a detour to the silver mine.",
+  "tone_profile": "signposts and dry advice",
+  "beats": [
+   {
+    "start_line_id": "2_195_RD18105_01_001",
+    "end_line_id": "2_195_RD18105_01_003",
+    "mood": "travel",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Distances and directions exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_045_RD26000_02",
+  "summary": "Lucias reluctantly explains Jimmy was born able to use Hide and steals with it; Avin offers help.",
+  "tone_profile": "guarded, then open",
+  "beats": [
+   {
+    "start_line_id": "1_045_RD26000_02_001",
+    "end_line_id": "1_045_RD26000_02_025",
+    "mood": "explanation",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Jimmy was born with the invisibility power",
+   "Hide bends light",
+   "Lutice reacts silently to the word theft (her own past)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_045_RD26000_02_005",
+    "resolved_subject": "Douglas",
+    "addressee": "Lucias",
+    "register_level": "casual",
+    "idiom_or_pun": "人情 = human nature: tell me it is none of my business and I want in",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_045_RD26000_02_012",
+    "resolved_subject": "Lucias",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she does not know why either",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_045_RD26000_02_015",
+    "resolved_subject": "Lutice",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "silent guilt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_045_RD26000_03",
+  "summary": "Lucias accepts Avin's help after Douglas quotes their master; she snubs Douglas. Signposts; Lutice reminds them the Derepie must be delivered to High Mentor Croire.",
+  "tone_profile": "banter with an old grudge",
+  "beats": [
+   {
+    "start_line_id": "1_045_RD26000_03_001",
+    "end_line_id": "1_045_RD26000_03_025",
+    "mood": "negotiation",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Castor taught that a true swordsman secures the best conditions before fighting",
+   "Lucias resents Douglas speaking of the master's teaching",
+   "Delivering the Derepie can wait behind or compete with the chase"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_045_RD26000_03_003",
+    "resolved_subject": "boy",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "ケンカを売る = picking a fight",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_045_RD26000_03_017",
+    "resolved_subject": "Lucias",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "mock-polite ですこと",
+    "subtext": "sarcasm",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_045_RD26000_03_025",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "High Mentor is waiting",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_02",
+  "summary": "Old Basso needles Granny Lao who is back safe; workers talk mine monsters, dwindling ore; Theo pitches the inn; Engineer Dalton on the rare metal furnace.",
+  "tone_profile": "comic neighbors, uneasy town",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_02_001",
+    "end_line_id": "2_105_TN24005_02_038",
+    "mood": "gossip",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Basso was best friend of Lao's late husband, a craftsman engineer",
+   "Granny Lao has famously sharp ears",
+   "HF-I furnace is needed for rare metal; data incomplete"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_02_003",
+    "resolved_subject": "her late husband",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_02_009",
+    "resolved_subject": "Basso",
+    "addressee": "",
+    "register_level": "old man",
+    "idiom_or_pun": "耳が遠い (hard of hearing) used ironically: whoever said she is hard of hearing",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_02_012",
+    "resolved_subject": "Basso",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "told you so",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_02_013",
+    "resolved_subject": "Lao",
+    "addressee": "",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "shy at her age (teasing)",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_03",
+  "summary": "Townswomen worry after the mine accident; Faye and Cecile talk of their men; Granny Lao gives a charm to Lutice (Luca's sister).",
+  "tone_profile": "domestic worry, kindness",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_03_001",
+    "end_line_id": "2_105_TN24005_03_032",
+    "mood": "worry",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "The charm was a present from Lao's late husband and wards off monsters",
+   "It worked on her pilgrimage",
+   "Lao learned from Luca that this is his sister"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_03_001",
+    "resolved_subject": "my father",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he is next door at Lao's",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_03_027",
+    "resolved_subject": "you = Lutice",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_01",
+  "summary": "Dr. Bandol says Lucias is recovered and takes her leave; Lutice broods alone and apologizes for asking to wait behind.",
+  "tone_profile": "light farewell, then quiet",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_01_001",
+    "end_line_id": "2_106_TN25005_01_023",
+    "mood": "farewell to brooding",
+    "pacing_hint": "slow at end"
+   }
+  ],
+  "invariants": [
+   "Bandol toured the western continent and will walk this one (the east) again",
+   "Lutice is waiting at the inn instead of facing people at the factory"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_106_TN25005_01_012",
+    "resolved_subject": "Bandol",
+    "addressee": "all",
+    "register_level": "elegant",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_01_023",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sorry for being selfish",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_06",
+  "summary": "Lutice asks Rael and Eleanor to hide her presence from Luca; news of a mine accident breaks her composure; she declares she is Luca's sister; all go.",
+  "tone_profile": "tense, KEY",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_06_001",
+    "end_line_id": "2_105_TN24005_06_040",
+    "mood": "crisis",
+    "pacing_hint": "accelerating"
+   }
+  ],
+  "invariants": [
+   "Lutice does not want Luca to know she is here",
+   "Lucias (Sapphire Eye) is in the mine and out of contact",
+   "Avin steadies her: he is with her"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_06_005",
+    "resolved_subject": "Lutice",
+    "addressee": "Rael and Eleanor",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_06_027",
+    "resolved_subject": "Lucias",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "滅多なこと = nothing bad will happen easily",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_06_033",
+    "resolved_subject": "not only Avin",
+    "addressee": "Lutice",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_03",
+  "summary": "At the mine entrance a worker reports round spiky monsters.",
+  "tone_profile": "urgent",
+  "beats": [
+   {
+    "start_line_id": "2_107_TN26005_03_001",
+    "end_line_id": "2_107_TN26005_03_006",
+    "mood": "entry",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Monsters are round and spiny"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_108_TN26015_01",
+  "summary": "Send-off; Lucias lies unconscious from a magic shock; a breezy woman turns out to be Dr. Bandol; Eleanor says the sword takes time and they should gather the Sacred Treasures; Lucias wakes unseen.",
+  "tone_profile": "warm relief and next step",
+  "beats": [
+   {
+    "start_line_id": "2_108_TN26015_01_001",
+    "end_line_id": "2_108_TN26015_01_034",
+    "mood": "care",
+    "pacing_hint": "calm"
+   }
+  ],
+  "invariants": [
+   "Lucias's sleep is not magical and she has no injuries",
+   "The woman is not named until 019",
+   "The voice on line 034 is Lucias, unnamed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_108_TN26015_01_010",
+    "resolved_subject": "Lucias",
+    "addressee": "Avin",
+    "register_level": "elegant",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_01_017",
+    "resolved_subject": "Bandol",
+    "addressee": "Avin",
+    "register_level": "feminine breezy",
+    "idiom_or_pun": "",
+    "subtext": "it is me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_01_034",
+    "resolved_subject": "I",
+    "addressee": "all",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_03",
+  "summary": "Kito: shop lines; Oscar says the Scotia is ready, which the party cannot see (the village is the ship); they arrive looking for the shrine; Lucias and Jimmy show up; hairstyle threat.",
+  "tone_profile": "curious then comic",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_03_001",
+    "end_line_id": "1_046_TN48000_03_037",
+    "mood": "arrival",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Do not reveal the village is the ship before line 017",
+   "Kito is famous for gold dust from Moss Lake",
+   "Lucias threatens to trim Douglas's slicked-back hair like a bonsai"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_03_016",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "starting to guess",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_03_033",
+    "resolved_subject": "Lucias",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "ついてないったらありゃしない = just my luck",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_03_034",
+    "resolved_subject": "Lucias",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "teasing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_108_TN26015_02",
+  "summary": "Lucias wakes: a silver-haired young man put her to sleep; Luca and Cassel offer condolences for Myle and Aimel; letter to President Sion about working the rare metal.",
+  "tone_profile": "grave, restrained, KEY",
+  "beats": [
+   {
+    "start_line_id": "2_108_TN26015_02_001",
+    "end_line_id": "2_108_TN26015_02_033",
+    "mood": "recovery to grief",
+    "pacing_hint": "slow in the middle"
+   }
+  ],
+  "invariants": [
+   "Attacker: young silver-haired man, icy killing intent, maybe stronger than the fat mage Borgade",
+   "Avin has not shaken off the loss",
+   "Sword with the power of Baldus is needed to save Aimel",
+   "Do not hint Myle is alive"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_108_TN26015_02_017",
+    "resolved_subject": "Myle and Aimel",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Luca cannot say what happened",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_02_022",
+    "resolved_subject": "Avin",
+    "addressee": "Luca, Cassel",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "not over it, but carries on",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_02_004",
+    "resolved_subject": "Lucias",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "面目ない = ashamed",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_04",
+  "summary": "Lucias is hired to kill a lake monster; Jimmy plays innocent with Douglas; Lutice defends Lucias; Rita asks Jimmy to play and he refuses.",
+  "tone_profile": "banter, one soft moment",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_04_001",
+    "end_line_id": "1_046_TN48000_04_040",
+    "mood": "small talk",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Gold panning stopped by the monster",
+   "Lucias keeps Jimmy in sight",
+   "Jimmy has lived alone and thinks himself grown-up",
+   "Lutice: kindness is not only spoiling"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_04_001",
+    "resolved_subject": "Douglas",
+    "addressee": "Lucias",
+    "register_level": "mock polite",
+    "idiom_or_pun": "",
+    "subtext": "apologizing after the hair threat",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_04_020",
+    "resolved_subject": "Lucias",
+    "addressee": "Jimmy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_04_022",
+    "resolved_subject": "I",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "妹弟子 = junior fellow student",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_09",
+  "summary": "Lutice and Douglas tell Avin to rest and play after finding the treasure.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_09_001",
+    "end_line_id": "1_049_TN48100_09_007",
+    "mood": "advice",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Break comes after the Sacred Treasure is found",
+   "Avin is worried about his sister"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_046_TN48000_01",
+  "summary": "Mayor Godal, several states: rewards the party, asks them to see to Rita, explains Scotia's gold dust and the lake monster; Rita waits to play; Celine gives a book.",
+  "tone_profile": "rambling hospitality",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_01_001",
+    "end_line_id": "1_046_TN48000_01_037",
+    "mood": "village talk",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "Gold dust is called the tears of Scotia and lies on the lake bed",
+   "They row out and free-dive for it",
+   "The lake monster turned out a misunderstanding",
+   "Guild request is filed in the holy city"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_01_002",
+    "resolved_subject": "Jimmy",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "lies unconscious",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_01_008",
+    "resolved_subject": "Godal",
+    "addressee": "Lucias",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_01_011",
+    "resolved_subject": "Godal or Oscar entrusts Rita",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "a plea",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_01_033",
+    "resolved_subject": "Rita",
+    "addressee": "Lutice",
+    "register_level": "childish",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_02",
+  "summary": "Celine, Rita's sister, of the line of Keepers, cannot open the shrine; weapon and item shop lines.",
+  "tone_profile": "polite, a little sad",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_02_001",
+    "end_line_id": "1_046_TN48000_02_040",
+    "mood": "inquiry",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "Family guarded the shrine over a hundred years ago; no power since her grandfather or before",
+   "Rita is her only family"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_02_003",
+    "resolved_subject": "Celine",
+    "addressee": "Lucias",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_02_017",
+    "resolved_subject": "Avin",
+    "addressee": "Celine",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_05",
+  "summary": "Rita cries until Jimmy plays hide-and-seek; Godal will launch the Scotia to hunt the monster; Lucias catches eavesdroppers.",
+  "tone_profile": "comic, then business",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_05_001",
+    "end_line_id": "1_046_TN48000_05_036",
+    "mood": "play to plan",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Rita once hid all day from her sister and was not found",
+   "Scotia stays unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_05_015",
+    "resolved_subject": "Rita",
+    "addressee": "Jimmy",
+    "register_level": "casual",
+    "idiom_or_pun": "現金 = quick to change mood",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_05_026",
+    "resolved_subject": "Rita",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the child she really is is Jimmy (あの子)",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_05_035",
+    "resolved_subject": "Lucias",
+    "addressee": "Douglas",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_06",
+  "summary": "Godal asks Avin's party to help Lucias; Avin accepts; the Scotia stays a surprise.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_06_001",
+    "end_line_id": "1_046_TN48000_06_035",
+    "mood": "agreement",
+    "pacing_hint": "steady"
+   }
+  ],
+  "invariants": [
+   "Lucias and Douglas trained under Sword Saint Castor",
+   "Avin is the party leader",
+   "Do not reveal what the Scotia is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_06_002",
+    "resolved_subject": "Lucias",
+    "addressee": "Godal",
+    "register_level": "casual",
+    "idiom_or_pun": "クサれ縁 = a tie I cannot shake",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_06_018",
+    "resolved_subject": "Godal",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "looking forward to their surprise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_06_010",
+    "resolved_subject": "Douglas",
+    "addressee": "Godal",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "leader is the young one",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_108_TN26015_03",
+  "summary": "Lucias stays to clear the mine; Luca asks whether Avin saw his sister; Avin lies and nearly gives himself away.",
+  "tone_profile": "businesslike, then tender",
+  "beats": [
+   {
+    "start_line_id": "2_108_TN26015_03_001",
+    "end_line_id": "2_108_TN26015_03_035",
+    "mood": "errand to lie",
+    "pacing_hint": "slow at end"
+   }
+  ],
+  "invariants": [
+   "Avin says he has not seen her though she is at the inn",
+   "Avin believes she sees the Apostles are wrong",
+   "Luca fears she is forced into bad deeds"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_108_TN26015_03_004",
+    "resolved_subject": "Guild",
+    "addressee": "Lucias",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_03_025",
+    "resolved_subject": "I",
+    "addressee": "Luca",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "lie",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_108_TN26015_03_028",
+    "resolved_subject": "you need not worry",
+    "addressee": "Luca",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "knows more than he says",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_04",
+  "summary": "Lutice rejoins to go to the College, refuses to see Luca but asks after him; Guildmaster thanks and pays.",
+  "tone_profile": "quiet",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_04_001",
+    "end_line_id": "2_106_TN25005_04_018",
+    "mood": "reunion withheld",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Lutice keeps her decision not to see Luca",
+   "Max will return soon",
+   "Manager Cassel sends a reward"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_106_TN25005_04_005",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "cannot keep leaning on him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_04_012",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "enough to know he is well",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_01",
+  "summary": "Aboard the moving Scotia: waiting for the monster; Jimmy recovering after an illness or injury with Rita as nurse; Rita wants to play.",
+  "tone_profile": "calm watch and child chatter",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_01_001",
+    "end_line_id": "1_049_TN48100_01_027",
+    "mood": "voyage",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Monster said to be several times normal size",
+   "Jimmy has not yet seen the Scotia from outside",
+   "Do not contradict: Lutice wonders about the Apostles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_01_013",
+    "resolved_subject": "they said",
+    "addressee": "Jimmy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_01_016",
+    "resolved_subject": "Rita followed him even to the toilet",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_01_026",
+    "resolved_subject": "Oscar is checking the machinery",
+    "addressee": "party",
+    "register_level": "childish",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_01",
+  "summary": "Gear factory workers after the mine rescue, across states: thanks, worry, Luca's efforts, the furnace and magic cooperation.",
+  "tone_profile": "plain workmen",
+  "beats": [
+   {
+    "start_line_id": "2_107_TN26005_01_001",
+    "end_line_id": "2_107_TN26005_01_036",
+    "mood": "relief and work",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Luca worked hardest after the factory was wrecked",
+   "Old control devices and a worn furnace remain"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_107_TN26005_01_010",
+    "resolved_subject": "Luca",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "Luca坊 = young Luca",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_107_TN26005_01_025",
+    "resolved_subject": "Luca",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "redid basic design with the engineer",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_250_CV18005_01",
+  "summary": "Finding Lucias knocked out; miners describe a silver-haired man and hooded mage; party presses on.",
+  "tone_profile": "urgent, KEY",
+  "beats": [
+   {
+    "start_line_id": "2_250_CV18005_01_001",
+    "end_line_id": "2_250_CV18005_01_023",
+    "mood": "rescue",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "Lucias was ambushed by magic from men who came with a light",
+   "Life not in danger",
+   "Lutice recognizes the Apostles of Octum"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_250_CV18005_01_021",
+    "resolved_subject": "Rael",
+    "addressee": "monsters",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "boast",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_250_CV18005_01_018",
+    "resolved_subject": "they (Apostles)",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_02",
+  "summary": "Granny Ulma on the Scotia, Lady Scotia's shrine under the ruin and the Keeper bloodline; offers rest.",
+  "tone_profile": "storytelling old woman",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_02_001",
+    "end_line_id": "1_049_TN48100_02_036",
+    "mood": "lore",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Shrine entrance is the square marked area under the stone ruin",
+   "Only the Keeper bloodline that made a pact with Scotia can open it",
+   "Shrine predates the Church of Baldus",
+   "Celine's house is that line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_02_001",
+    "resolved_subject": "a boy (Jimmy)",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_02_003",
+    "resolved_subject": "the boy",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he is already aboard",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_02_019",
+    "resolved_subject": "of course",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "answer to it being weathered",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_03",
+  "summary": "Oscar readies the ship; card players Robert and Henri before and after the monster turns out to be a spirit.",
+  "tone_profile": "working banter",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_03_001",
+    "end_line_id": "1_049_TN48100_03_038",
+    "mood": "downtime",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "The supposed monster was a spirit, Lady Scotia, who was suffering",
+   "Gold/roze comes from Scotia's bounty"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_03_017",
+    "resolved_subject": "Henri",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "運が向く = luck turns",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_03_026",
+    "resolved_subject": "one says",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "poker face",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_03_030",
+    "resolved_subject": "Henri",
+    "addressee": "Robert",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "winner gets massages; asks for lower back next",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

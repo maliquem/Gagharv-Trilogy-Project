@@ -1,0 +1,784 @@
+[
+ {
+  "scene_id": "1_049_TN48100_04",
+  "summary": "Villagers aboard the Scotia: Gerard thanks the party for saving Rita, frets that monsters stopped the boat, points them to Granny Ulma and the shrine; Rene finds everything a bother but offers help for Rita.",
+  "tone_profile": "folksy, lazy, warm",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_04_001",
+    "end_line_id": "1_049_TN48100_04_040",
+    "mood": "idle village talk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "shrine is at the edge of the village, to the north",
+   "Ulma lives in the house at the back here",
+   "Rene repeats the same tag"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_04_003",
+    "resolved_subject": "Gerard",
+    "addressee": "party",
+    "register_level": "slang",
+    "idiom_or_pun": "",
+    "subtext": "he means he can't forgive the Apostles",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_04_023",
+    "resolved_subject": "the listeners",
+    "addressee": "party",
+    "register_level": "slang",
+    "idiom_or_pun": "",
+    "subtext": "he guesses they are tourists, not gold-dust buyers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_05",
+  "summary": "Near the monster's waters Oscar asks to stop the ship; Douglas fetches Lucias alone, and she asks why he never uses the Lightning Sword.",
+  "tone_profile": "banter turning serious",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_05_001",
+    "end_line_id": "1_049_TN48100_05_018",
+    "mood": "tension before a hunt, then an old wound",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Lutice thinks Lucias is forcing herself to dislike Douglas",
+   "the question of the Lightning Sword ends the scene"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_05_005",
+    "resolved_subject": "Lucias",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the respected senior is Douglas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_05_011",
+    "resolved_subject": "those two = Avin and Lutice",
+    "addressee": "Douglas",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "she expected them to come too",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_107_TN26005_02",
+  "summary": "Gear factory farewell: workers talk of monsters and the new HF-I furnace; Luca, Rael and Eleanor see Avin, Lutice and Lucias off.",
+  "tone_profile": "busy workshop, tender goodbye",
+  "beats": [
+   {
+    "start_line_id": "2_107_TN26005_02_001",
+    "end_line_id": "2_107_TN26005_02_037",
+    "mood": "send-off",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Lutice promises to come back when done",
+   "Rael, Eleanor and Luca will help forge the rare metal sword",
+   "the workers are different people"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_107_TN26005_02_012",
+    "resolved_subject": "young Luca",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "the worker has taken over the HF-I while Luca refines",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_107_TN26005_02_019",
+    "resolved_subject": "Lutice",
+    "addressee": "Luca",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "she still has things to do",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_06",
+  "summary": "Lucias lays out the past: seven years ago Douglas left Master Castor for the Guild, came back as the master lay dying and received the Lightning Sword, which he still has not used; Douglas explains his self-imposed rule. Then the monster stops the ship.",
+  "tone_profile": "raw, quiet, then alarm",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_06_001",
+    "end_line_id": "1_049_TN48100_06_039",
+    "mood": "confession, then shock",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "seven years ago, she was 16, he five years older",
+   "two years without a word",
+   "three years since the master's death",
+   "Douglas has not yet seen when the time will come"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_06_006",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "betrayed trust",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_06_022",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "he still cannot bring himself to use the sword",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_07",
+  "summary": "The monster is the Spirit Scotia, warped by darkness. She asks them to fetch the fragment of light from the shrine, then senses the Keeper in danger.",
+  "tone_profile": "solemn, archaic, urgent",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_07_001",
+    "end_line_id": "1_049_TN48100_07_028",
+    "mood": "awe turning to alarm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "netherworld gate is open",
+   "the Keeper exists but has not awakened; do not reveal who",
+   "Scotia speaks without contractions and says child of man"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_07_016",
+    "resolved_subject": "Scotia herself was changed because Durga received that being's waves",
+    "addressee": "Avin",
+    "register_level": "solemn",
+    "idiom_or_pun": "",
+    "subtext": "the darkness reaches spirits through Durga",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_07_021",
+    "resolved_subject": "the Keeper",
+    "addressee": "party",
+    "register_level": "solemn",
+    "idiom_or_pun": "",
+    "subtext": "gender and identity unsaid",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_049_TN48100_08",
+  "summary": "The party rushes back toward Kito; then the departure scene: the village itself is a ship; on board they meet little Rita.",
+  "tone_profile": "urgency, then wonder and child's chatter",
+  "beats": [
+   {
+    "start_line_id": "1_049_TN48100_08_001",
+    "end_line_id": "1_049_TN48100_08_036",
+    "mood": "rush, surprise, sweetness",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Scotia's warning worries Lutice",
+   "Rita speaks of herself as Rita and wants to play",
+   "line 013 is a developer scene label"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_049_TN48100_08_012",
+    "resolved_subject": "village youths",
+    "addressee": "Oscar",
+    "register_level": "nautical",
+    "idiom_or_pun": "",
+    "subtext": "acknowledging the order",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_049_TN48100_08_034",
+    "resolved_subject": "Lutice",
+    "addressee": "Rita",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "Lutice accepts for the party",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_04",
+  "summary": "Granny Lao gives Lutice the charm and grumbles about a burglar; Lutice confesses; Lao pretends to be hard of hearing and forgives her for her clear eyes.",
+  "tone_profile": "warm, humble",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_04_001",
+    "end_line_id": "2_105_TN24005_04_039",
+    "mood": "gift, confession, mercy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Lao does not know Lutice's past until the confession",
+   "she pretends not to have heard",
+   "Lao feels Lutice is no stranger"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_04_024",
+    "resolved_subject": "Lao",
+    "addressee": "Lutice",
+    "register_level": "old woman",
+    "idiom_or_pun": "",
+    "subtext": "a deliberate fib",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_04_019",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "quiet",
+    "idiom_or_pun": "",
+    "subtext": "making amends her own way",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_251_CV18105_01",
+  "summary": "Graham shields Luca and the Manager from a hooded dark mage; the party drives him off and Luca and Lutice are reunited after three years.",
+  "tone_profile": "action then tears",
+  "beats": [
+   {
+    "start_line_id": "2_251_CV18105_01_001",
+    "end_line_id": "2_251_CV18105_01_032",
+    "mood": "fight, reunion",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Luca at first cannot believe it is his sister",
+   "Avin taps Lutice's shoulder",
+   "three years, her only family"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_251_CV18105_01_029",
+    "resolved_subject": "the girl = Lutice",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "trapped by her past",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_105_TN24005_05",
+  "summary": "After the pardon Lutice chooses to travel with Avin rather than stay with Luca, to protect a world full of precious things; Lucias cheers her and names Garden Hill next.",
+  "tone_profile": "quiet resolve, light teasing",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_05_001",
+    "end_line_id": "2_105_TN24005_05_037",
+    "mood": "resolution, planning",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "her wish to protect is the one thing she is sure is real",
+   "route: Arte Road east to the Great Canyon",
+   "no love words"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_05_023",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "she joins his journey",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_105_TN24005_05_031",
+    "resolved_subject": "Lucias",
+    "addressee": "herself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she will not be outdone",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_07",
+  "summary": "Kito: the mayor asks them to help with the monster (repeat of the earlier hiring talk); later Celine says masked men took Rita to the shrine and Jimmy is badly hurt. Rita is the Keeper.",
+  "tone_profile": "business, then crisis",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_07_001",
+    "end_line_id": "1_046_TN48000_07_038",
+    "mood": "hire, alarm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "repeated lines match the earlier scene",
+   "Lutice realizes Rita is the Keeper"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_07_027",
+    "resolved_subject": "Douglas",
+    "addressee": "party",
+    "register_level": "very rough",
+    "idiom_or_pun": "",
+    "subtext": "alternate take: explaining to the mayor would be a tangle",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_07_028",
+    "resolved_subject": "the brat",
+    "addressee": "Avin",
+    "register_level": "very rough",
+    "idiom_or_pun": "",
+    "subtext": "alternate take",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_02",
+  "summary": "The factory manager's wife tries to matchmake Lucias, Eleanor and Avin; Lutice's reaction makes her drop it. Then bartender, diner hostess and Beck talk about supplies and monsters.",
+  "tone_profile": "comedy, then shop talk",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_02_001",
+    "end_line_id": "2_106_TN25005_02_039",
+    "mood": "farce, town gossip",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Lucias and Avin whisper in parentheses",
+   "Lutice sounds put out but says no more",
+   "rum from Baloa, firewater and beer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_106_TN25005_02_001",
+    "resolved_subject": "you = Lucias",
+    "addressee": "Lucias",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "she sizes her up as a match",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_02_024",
+    "resolved_subject": "the wife",
+    "addressee": "Avin",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "she reads Lutice's jealousy without naming it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_02_022",
+    "resolved_subject": "Lutice",
+    "addressee": "Avin",
+    "register_level": "cool",
+    "idiom_or_pun": "",
+    "subtext": "miffed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_239_RD34105_01",
+  "summary": "Signpost near Corna.",
+  "tone_profile": "signage",
+  "beats": [
+   {
+    "start_line_id": "2_239_RD34105_01_001",
+    "end_line_id": "2_239_RD34105_01_001",
+    "mood": "neutral",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "same text as the approved sign"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_106_TN25005_05",
+  "summary": "Gear guildmaster at several stages: praising Lucias, worrying about the mine, greeting Avin, offering work; then spell teaching and shop greeting.",
+  "tone_profile": "blunt, businesslike",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_05_001",
+    "end_line_id": "2_106_TN25005_05_033",
+    "mood": "guild talk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Myle's absence is left unexplained",
+   "Sapphire Eye is Lucias"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_106_TN25005_05_001",
+    "resolved_subject": "player",
+    "addressee": "player",
+    "register_level": "system",
+    "idiom_or_pun": "",
+    "subtext": "reward",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_05_016",
+    "resolved_subject": "there is a story",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he does not pry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_08",
+  "summary": "Injured Jimmy is ashamed he could not protect Rita from Borgade; the party goes to the shrine; later Rita nurses him and Lucias sees he has learned to protect someone.",
+  "tone_profile": "grave, then tender and funny",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_08_001",
+    "end_line_id": "1_046_TN48000_08_039",
+    "mood": "shame, resolve, relief",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Jimmy used invisibility and was seen through",
+   "the shrine was opened by Rita and masked men guard it",
+   "Jimmy calls Borgade a meat bun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_08_017",
+    "resolved_subject": "Jimmy's courage",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "must not go to waste",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_08_028",
+    "resolved_subject": "that dumpling = Borgade",
+    "addressee": "Rita",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "bravado",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_03",
+  "summary": "Gear townsfolk: Magot drinks and Eleanor catches him; shop counter lines; the shop wife complains; Lutice broods over Luca and Avin startles her.",
+  "tone_profile": "comedy and everyday chat, one quiet beat",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_03_001",
+    "end_line_id": "2_106_TN25005_03_034",
+    "mood": "farce, gossip, worry",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Magot lies about lesson planning",
+   "Lutice is thinking of Luca"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_106_TN25005_03_014",
+    "resolved_subject": "Magot",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "drink tastes better when skipping class",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_106_TN25005_03_033",
+    "resolved_subject": "Lucias",
+    "addressee": "Avin",
+    "register_level": "surprised",
+    "idiom_or_pun": "",
+    "subtext": "Lutice asks where Lucias is",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_106_TN25005_06",
+  "summary": "Gear shop, weapon and inn lines and the souffle recipe.",
+  "tone_profile": "stock service",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_06_001",
+    "end_line_id": "2_106_TN25005_06_034",
+    "mood": "shop",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "reuse approved stock lines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_106_TN25005_07",
+  "summary": "Cheese omelet recipe.",
+  "tone_profile": "recipe",
+  "beats": [
+   {
+    "start_line_id": "2_106_TN25005_07_001",
+    "end_line_id": "2_106_TN25005_07_008",
+    "mood": "neutral",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "reuse approved lines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_046_TN48000_09",
+  "summary": "The mayor thanks them; Lucias, having lost a bet to Douglas, asks to join as an escort; Jimmy says goodbye and vows to become a greater man.",
+  "tone_profile": "warm, teasing farewell",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_09_001",
+    "end_line_id": "1_046_TN48000_09_039",
+    "mood": "joining and parting",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "the bet is mentioned, not detailed",
+   "Lucias admits her training is not enough",
+   "Jimmy stays until healed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_046_TN48000_09_007",
+    "resolved_subject": "none",
+    "addressee": "Douglas",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "do not order me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_046_TN48000_09_030",
+    "resolved_subject": "Lucias",
+    "addressee": "Lucias",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "she looks aloof but is soft-hearted",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_01",
+  "summary": "College reception and President Sion: Garden Hill, Eleanor's return, the letter from the Gear manager, rare metal refining.",
+  "tone_profile": "polite, comic beat",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_01_001",
+    "end_line_id": "2_300_TN27005_01_037",
+    "mood": "front desk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Eleanor's remark about heat is innocent; the receptionist coughs it off",
+   "Eleanor and Rael went to the Temple of Ice in Corna"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_01_008",
+    "resolved_subject": "people in general",
+    "addressee": "receptionist",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "innocent remark",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_300_TN27005_01_013",
+    "resolved_subject": "Eleanor",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "source typo: should be has gone",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_046_TN48000_10",
+  "summary": "Narration closes the Kito episode; Avin waits for Douglas and Lucias; Lutice guesses they are settling the past; sign to Valkud.",
+  "tone_profile": "storybook",
+  "beats": [
+   {
+    "start_line_id": "1_046_TN48000_10_001",
+    "end_line_id": "1_046_TN48000_10_008",
+    "mood": "closing",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "the treasure was received from Scotia",
+   "the quest for the treasures has only begun"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_300_TN27005_02",
+  "summary": "Sion reads the letter, agrees to help with magic fields and suggests Eleanor; Avin offers to fetch her from Corna; a novel drops from Sion's robe and he gives it away.",
+  "tone_profile": "grave academic, comic reveal",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_02_001",
+    "end_line_id": "2_300_TN27005_02_027",
+    "mood": "planning, comedy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "novels are Sion's hobby",
+   "Sion says he also gives the book to them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_02_018",
+    "resolved_subject": "President Sion",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "source says principal; same man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_300_TN27005_08",
+  "summary": "Receptionist repeats and the book on the three magic systems.",
+  "tone_profile": "polite, book voice",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_08_001",
+    "end_line_id": "2_300_TN27005_08_031",
+    "mood": "lookup",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "reuse approved book lines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_300_TN27005_09",
+  "summary": "Library books on ancient, white, black and spirit magic.",
+  "tone_profile": "dry encyclopedic",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_09_001",
+    "end_line_id": "2_300_TN27005_09_039",
+    "mood": "reference",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "reuse approved book lines"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_300_TN27005_03",
+  "summary": "Teachers and students: Sakuya daydreams and teases Rael, Gaston frets over lazy Magot, Eleanor defends him a little.",
+  "tone_profile": "light school comedy",
+  "beats": [
+   {
+    "start_line_id": "2_300_TN27005_03_001",
+    "end_line_id": "2_300_TN27005_03_039",
+    "mood": "gossip",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "each block is a different speaker",
+   "Rael claims every virtue fits him",
+   "Gaston takes Eleanor to mean Magot is a bad example"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_300_TN27005_03_018",
+    "resolved_subject": "Gaston",
+    "addressee": "player",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "like a stubborn father scolding a lazy son",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_300_TN27005_03_031",
+    "resolved_subject": "Magot",
+    "addressee": "Eleanor",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "cautionary example, which she did not mean",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_300_TN27005_03_021",
+    "resolved_subject": "class in session",
+    "addressee": "player",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "short notice",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

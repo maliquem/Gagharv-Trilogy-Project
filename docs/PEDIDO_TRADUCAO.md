@@ -82,3 +82,5 @@ Regras e formato: `C:\src\The War on Genesis Project\docs\PEDIDO_TRADUCAO.md`, s
 - Não reescrever por gosto: só erro de sentido, voz errada, glossário, piada ou pista perdida, frase que soa traduzida.
 - Relatório de até 12 linhas: cenas aprovadas; quantas linhas mudaram, por tipo de problema; as 5 mudanças mais importantes (id, antes, depois); erro que se repete e que os próximos lotes devem evitar; nomes para o glossário.
 - Frase dura que já está num lote aprovado: não mudar; pôr no relatório o id, o texto atual e a sugestão pronta. A sessão principal troca em todos os lotes.
+- あの子, お姉ちゃんたち: o nome da pessoa ou "him/her/us", nunca "that child", "we misses". お姉ちゃん e おじさん falando de si mesmo é "I".
+- Aviso "britanismo" do `confere`: usar a forma que ele sugere, ou outra americana. No fim, `tools/americano.py` troca o que sobrou.
