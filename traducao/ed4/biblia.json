@@ -9304,6 +9304,20 @@
    "notes": "comum; pessoa; gênero m; ed4"
   },
   {
+   "source": "ガウェイン卿",
+   "aliases": [],
+   "en": "Sir Gawain",
+   "category": "concept",
+   "notes": "ed4; tratamento"
+  },
+  {
+   "source": "ガウェイン様",
+   "aliases": [],
+   "en": "Master Gawain",
+   "category": "concept",
+   "notes": "ed4; tratamento"
+  },
+  {
    "source": "ガガーブ",
    "aliases": [],
    "en": "Gagharv",
@@ -16262,6 +16276,13 @@
    "notes": "item; ed4"
   },
   {
+   "source": "毒トカゲ",
+   "aliases": [],
+   "en": "poison lizards",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "毒消し草",
    "aliases": [],
    "en": "Antidote Herb",
@@ -16575,6 +16596,13 @@
    "en": "Fire Dragon Fang",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "火酒",
+   "aliases": [],
+   "en": "firewater",
+   "category": "concept",
+   "notes": "termo"
   },
   {
    "source": "灰色街",
@@ -17380,6 +17408,13 @@
    "en": "Shrine Key",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "福引き",
+   "aliases": [],
+   "en": "raffle",
+   "category": "concept",
+   "notes": "ed4; termo"
   },
   {
    "source": "福引き券",

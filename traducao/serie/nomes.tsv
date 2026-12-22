@@ -553,6 +553,8 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ガイド	Guide	pessoa; ed5
 ガイドのエクス	Guide Ex	pessoa; ed3
 ガウェイン	Gawain	comum; pessoa; gênero m; ed4
+ガウェイン卿	Sir Gawain	ed4; tratamento
+ガウェイン様	Master Gawain	ed4; tratamento
 ガガーブ	Gagharv	comum; grafia da Falcom e da Bandai; fenda,lugar,mundo; ed3,ed4,ed5
 ガガーブ暦	Gagharv Calendar	comum; em data: "Year 937 of the Gagharv Calendar" por extenso, "G.C. 937" em lápide e tabela; calendário,outro,titulo; ed3,ed4,ed5
 ガガーブ歴	Gagharv Calendar	conceito; ed3
@@ -3359,6 +3361,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 毒	Poison	magia/golpe; ed4
 毒の呪石	Venom Hexstone	item; ed4
 毒ツムリ	Venom Snail	monstro; ed5
+毒トカゲ	poison lizards	ed4; termo
 毒トゲネズミ	Thorn Rat	monstro; ed5
 毒沼地帯	Poison Marsh	lugar; ed3
 毒消し草	Antidote Herb	item; ed4
@@ -3480,6 +3483,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 火竜の牙	Fire Dragon Fang	item; ed4
 火精　アリマージュ	Fire Spirit Alimage	golpe; ed5
 火精アリマージュ	Fire Spirit Alimage	magia; ed5
+火酒	firewater	termo
 灯台の鍵	Lighthouse Key	item; ed5
 灰色街	Graytown	obra; ed3
 灼熱の魂	Blazing Soul	item; ed4
@@ -3692,6 +3696,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 禊の共鳴石	Ablution Resonance Stone	item; ed5
 禊の歌　コンテレクト	Ablution Song: Contelect	magia; ed5
 禊の歌　リカバリー	Ablution Song: Recovery	magia; ed5
+福引き	raffle	ed4; termo
 福引き券	Raffle Ticket	item; ed4
 秘書官	Secretary	rótulo; ed5
 究極魔法・インフィニティ	Ultimate Magic: Infinity	magia/golpe; ed4
