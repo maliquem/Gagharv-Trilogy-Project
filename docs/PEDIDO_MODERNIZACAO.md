@@ -1,0 +1,34 @@
+# Pedido: modernização da trilogia (ed3, ed4, ed5)
+Estado (2026-12-22): fase 1 (base comum) em andamento.
+Próximo passo: fase 1; depois um agente por jogo na fase 2.
+Ler antes: `docs/PLANO.md` inteiro.
+
+## 1. Régua
+- `C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`, itens A1 a G3, vale inteira (só leitura). Os três jogos são 2D.
+- A5, D3 e D4: decididos também para a trilogia (`docs/PLANO.md`, seção 4).
+- Tabela em `docs/modernizacao_<slug>.md`: `item | sim, não, não provado, não se aplica | prova`. "Sim" só com foto, medida ou teste. "Não se aplica" só com motivo medido. Ninguém corta item por conta própria.
+- B1 a B4 e B6 (desempenho) e janela visível: não medir; deixar "não provado, aguarda OK dela".
+
+## 2. Base
+- `C:\src\The War on Genesis Project\runtime\common` (DirectDraw para D3D11, menu, controle, CRT, cor, texto em HD) e `runtime\wog3p1`: copiar para cá o que servir, nunca alterar lá. Ler `docs/modernizacao_wog3p2.md` de lá.
+- `tools\play.py`, `mute.py`, `live.sh`, `sheet.py` de lá: abrem o jogo em área de trabalho invisível e muda, mandam teclas e fotografam.
+- `runtime/common/` daqui serve aos três jogos: o que é comum entra uma vez só. `runtime/<slug>/` só tem o que é do jogo.
+
+## 3. Fase 1: base comum (um agente)
+1. `runtime/common/` e `runtime/ed3`, `ed4`, `ed5`: cada jogo compila a sua DLL. O executável original não muda no disco.
+2. `tools/play.py`: abre os três escondidos e mudos, manda teclas, fotografa.
+3. Disco: a DLL responde ao jogo que o DVD está na unidade e aponta para `work/discs/<slug>` (no jogo instalado, uma pasta escolhida). O código de conferência do jogo continua inteiro e lê o arquivo verdadeiro.
+4. Os três jogos chegam ao título, começam um jogo novo e mostram a primeira fala, com foto em 1920x1080, 2560x1440 e 3840x2160 simuladas.
+5. Saves e registro: o jogo de teste não grava nas pastas nem no registro dela; a DLL responde.
+6. `docs/modernizacao_<slug>.md` dos três: o que foi medido (resolução, bits, laço, trava de velocidade, camadas, área de mapa desenhada) e o plano da fase 2, com a dificuldade de cada item da régua.
+
+## 4. Regras
+- Escrever só em `runtime/`, `tools/play.py`, `tools/mute.py`, `tools/live.sh`, `tools/sheet.py`, `docs/modernizacao_*`, `work/dev/<slug>/` (cópia própria de `work/game/<slug>/`) e `work/tmp/runtime/`. Nunca em `Jogos/`, `work/discs/`, `work/game/`, `traducao/`, `tools/<slug>/`, `docs/formatos/`.
+- Jogo e compilação só pela fila: `node C:/src/agy-toolkit/modules/recomp-lab/bin/fila-exec.mjs --peso 1 --nome <slug> --tipo Teste|Build -- <comando>`. Nunca fila dentro de fila, nunca `--prioridade`. Compilar com `-j 2`. Não editar fonte durante a compilação.
+- Jogo sempre em área de trabalho invisível e mudo (autorizado por ela, 2026-12-22). Sem tomar foco, mouse nem teclado. Encerrar só pelo PID que você abriu.
+- Compilador: `C:/Users/Jael/.local/share/retcomm/toolchains/cmake-clang-v1/latest/bin` (mingw clang, 32 bits). Não baixar nem instalar nada.
+- Não mudar resolução, DPI, som, energia nem outra configuração do Windows dela.
+- Endereço de código: conferir os bytes esperados antes de escrever; se não baterem, a DLL não mexe em nada e o jogo abre normal.
+- Temporários só em `work/tmp/runtime/`, com caminho completo.
+- Código mínimo, no estilo da base. Sem dependência nova. Comentário só do porquê. Não commitar.
+- Medir antes de afirmar. Dizer o que foi visto em foto e o que não foi testado. Fotos não entram no relatório.

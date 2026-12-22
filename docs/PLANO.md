@@ -1,5 +1,5 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração em andamento.
+Estado (2026-12-22): discos abertos, contêiner e compressão decifrados nos três jogos, extração e base da modernização em andamento.
 Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de nomes `traducao/serie/nomes.tsv` e as três Bíblias.
 
 ## 1. Pedido dela (literal, 2026-12-22)
@@ -21,7 +21,14 @@ Próximo passo: extração (`docs/PEDIDO_EXTRACAO.md`), depois a tabela comum de
 - Frase, canção, poema ou lenda citada em outro jogo: `callbacks` com `cross_game_echo` na Bíblia, texto único.
 
 ## 4. Decisões dela
-- (aguardando respostas de 2026-12-22)
+- Todas de 2026-12-22.
+- Idioma: só inglês, direto do japonês.
+- Nomes: grafia própria e fiel ao japonês, uma tabela única para a trilogia; forma correta do nome real quando reconhecível. O da Bandai só fica quando já é o certo (Avin, Michel, Thomas, Gagharv).
+- Laterais: preto liso de fábrica; imagem desfocada como opção (A5).
+- Salvamento e carregamento rápidos por botão, mais automático ao trocar de área, em arquivos separados (D3).
+- Acelerar batalhas e falas 2x ou 3x segurando um botão, sem mexer em história, vídeo e música (D4).
+- Jogar sem o DVD: os dados do disco são lidos de uma pasta no HD, tirada do ISO dela. O patch não leva dados do jogo.
+- Testes: cópias abertas em janela escondida e muda, pela fila, mesmo com ela no PC. Medir desempenho ou abrir janela visível: perguntar antes.
 
 ## 5. Medido
 - `LB DAT`: contêiner igual nos três. `tools/lbdat.py teste`: todas as entradas comprimidas de roteiro, mapa e imagem abrem.
