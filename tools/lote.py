@@ -123,7 +123,7 @@ def prepara(j, teto=16000):
                 r = J.tsv.get(c, collections.defaultdict(str))
                 out.append(f"## {c}\t{r['lugar']}\t{'KEY SCENE' if r['chave'] == 'sim' else ''}\t{r['nota']}")
                 for x in J.cenas[c]:
-                    f, k = x.get("speaker") or "", J.cat(x)
+                    f, k = (x.get("speaker") or "").strip(), J.cat(x)
                     if f and f not in J.voz and f not in J.en: sem_nome[f] += 1
                     fal[f] += 1; txt.append(abre(x)[3])
                     for r in re.findall(r"\[([^\]]+)\]", abre(x)[3]):
