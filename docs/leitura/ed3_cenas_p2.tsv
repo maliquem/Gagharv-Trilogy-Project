@@ -1,0 +1,334 @@
+cena	ordem	arco	lugar	chave	nota
+c2_051_ev01	2100	cap_2	Darts	sim	Festival in Darts ends: Troba leaves; mayor and villagers regain hope. Julio and Chris take leave. Lodi present in party but silent here.
+c2_051_ev02	2105	cap_2	Darts	nao	Little Angie teases Roulet, whom she calls old man, as Troba leaves; childish speech.
+c2_051_np	2120	cap_2	Darts	nao	Darts villagers after revival; each block is a separate person.
+c2_052_ev	2110	cap_2	Darts	nao	Disappointment at Darts: Julio, Chris and Lodi react to a sudden letdown.
+c2_052_np	2060	cap_2	Darts	nao	Darts before revival: despairing villagers, hostile children, Blacksmith Gil's shop. Separate speakers.
+c2_053_np	2090	cap_2	Darts	nao	Darts after the song was cut short: villagers give up again. Separate speakers.
+c2_054_np	2130	cap_2	Darts	nao	Darts after Troba's concert: grateful and hopeful villagers. Separate speakers.
+c2_059_ev01	2200	cap_2	Casino	nao	Blackjack minigame with dealer Kiddy; lines are taunts and rules, order is random.
+c2_059_ev02	2201	cap_2	Casino	nao	Casino: player bets more coins than held.
+c2_063_ev	2250	cap_2	Three Capitals Bridge	nao	Party reaches Three Capitals Bridge with Lodi; Julio is absent-minded, Chris corrects him.
+c2_063_np	2251	cap_2	Three Capitals Bridge	nao	Bridge: keepers, tourists. Iter warns of soldiers and Galga at Bolt. Lodi wants to get there first.
+c2_064_ev	2260	cap_2	Three Capitals Bridge	nao	Tour guide Ex lectures; witch legend of the islet; 10,000th crosser gag. Lodi is in a hurry.
+c2_064_np	2261	cap_2	Three Capitals Bridge	nao	Bridge tourists and keepers; soap prize gag around Passin. Separate speakers.
+c2_069_ev01	2300	cap_2	Fort Dotta	nao	Fort Dotta blocks the road because of Galga. Kids bait the gatekeeper and climb the lookout.
+c2_069_ev02	2310	cap_2	Fort Dotta	sim	Slip past the guard; panty peek gag (Julio whispers to Lodi). Arrival greeting from soldier; sign.
+c2_069_np01	2305	cap_2	Fort Dotta	nao	Fort Dotta: travelers stuck; Passin suggests provoking the guard. Comel is a peddler.
+c2_069_np02	2306	cap_2	Fort Dotta	nao	Fort Dotta: stranded woman traveler.
+c2_074_ev	2400	cap_2	Elsa Coast	nao	Road to Bolt along the coast. Speaker of line 1 uncertain; do not expose Alf as king here.
+c2_076_ev01	2410	cap_2	Elsa Coast	sim	Soldier sees the ring Alf left: royal crest of Amdera; kids are arrested as thieves. Alf's rank not yet explicit.
+c2_076_ev02	2405	cap_2	Elsa Coast	nao	Empty road; Julio wonders how Ambisch knew of the prophecy. Lodi has a secret plan.
+c2_083_ev01	2500	cap_2	Bolt	sim	REVEAL: Alf is King Alfred of Ambisch. Morrison and soldiers present; Chris stays irreverent.
+c2_083_ev02	2510	cap_2	Bolt	sim	Alfred explains; gives back the ring. Lodi turns formal, Chris keeps calling him Alf. Kids insist on helping.
+c2_083_ev03	2515	cap_2	Bolt	nao	Morrison questions, Alfred gives up; Bolt shops.
+c2_083_np	2520	cap_2	Bolt	nao	Bolt before the battle: townsfolk, minshuku owners, fishermen, Morrison, Alfred.
+c2_084_ev	2530	cap_2	Bolt	nao	Soldier keeps kids in town; shop menus.
+c2_084_np	2600	cap_2	Bolt	nao	Bolt as the battle starts: townsfolk address King Alfred, who reassures them.
+c2_085_ev01	2900	cap_2	Bolt	sim	Victory: Lodi collapsed, Magisa asleep; parasite beast killed, Galga sane. Alfred thanks the kids.
+c2_085_ev02	2950	cap_2	Bolt	sim	Chapter 2 closing narration: who summoned Bazeller remains unknown. Invitation to Amdera; next goal Ignis.
+c2_087_ev	2540	cap_2	Bolt	nao	Bolt item shop menu.
+c2_087_np	2541	cap_2	Bolt	nao	Bolt fishermen barred from sea, grumbling about the king's order.
+c2_088_np	2590	cap_2	Bolt	nao	Bolt as Galga appears: townsfolk and Alfred.
+c2_089_ev	2550	cap_2	Bolt	nao	Recap of Gerd's prophecy of a road of lights; decoy fires plan.
+c2_089_np01	2551	cap_2	Bolt	sim	Meeting Magisa, Cando Master, who knew Gerd at five. Soldiers gossip; Lodi present.
+c2_089_np02	2555	cap_2	Bolt	nao	Cando teacher from Amdera; Alfred and Morrison greet the kids before battle.
+c2_090_ev	2570	cap_2	Bolt	sim	Alfred's formal three-part battle speech; soldiers shout; kids told to stay, Chris refuses.
+c2_090_np	2565	cap_2	Bolt	nao	Just before the speech: line up to listen. Morrison and soldiers.
+c2_091_ev	2575	cap_2	Bolt	nao	Blocking prompt: dangerous road ahead.
+c2_091_np	2576	cap_2	Bolt	nao	Bolt during operation: short soldier line.
+c2_093_ev	2580	cap_2	Bolt	nao	Lookout: no sign of Galga yet.
+c2_096_np	2610	cap_2	Bolt	nao	Soldiers explain the fire road into the valley.
+c2_097_ev	2620	cap_2	Bolt	sim	Julio as live bait on the beach; others shout from off screen (voice-only speaker names).
+c2_097_np	2625	cap_2	Bolt	nao	Soldiers during the lure; some lines after Julio succeeds.
+c2_108_np	2585	cap_2	Bolt	nao	Soldiers with the big net at the gorge; whale joke.
+c2_109_ev01	2615	cap_2	Bolt	sim	Chris proposes Julio as bait; comedy argument with Alfred present.
+c2_109_ev02	2617	cap_2	Bolt	nao	Julio agrees; Morrison asks not to disturb Magisa.
+c2_109_np	2618	cap_2	Bolt	sim	At the gorge: Magisa concentrating; Lodi vows revenge for his father drowned by Galga.
+c2_112_ev	2640	cap_2	Bolt	sim	Alfred orders phases two and three; Magisa thanks Gerd.
+c2_115_np	2645	cap_2	Bolt	nao	Soldiers tense after the barrier; urge kids to safety.
+c2_118_ev	2630	cap_2	Bolt	nao	Julio succeeds as bait; praised.
+c2_119_ev	2660	cap_2	Bolt	sim	Lodi goes to finish Galga; Magisa senses something evil inside it; kids join the fight.
+c2_119_np	2665	cap_2	Bolt	nao	During the boss fight: Morrison and Magisa warn about the parasite.
+c2_120_ev	2655	cap_2	Bolt	sim	Lodi throws the Crimson Flame; the parasite beast emerges; four form a party.
+c3_000_ev	3010	cap_3	Bolt	nao	Bolt, morning after: Alfred explains road to Ignis; Morrison gives Magisa's gift; farewell to sleeping Lodi and Magisa.
+c3_000_np	3015	cap_3	Bolt	nao	Bolt after victory: farewells and thanks.
+c3_002_np	3030	cap_3	Bolt	nao	Bolt townsfolk hear the Galga crisis is over. Separate speakers.
+c3_003_ev	3035	cap_3	Bolt	nao	Chris insists on going back for Morrison's gift.
+c3_003_np	3040	cap_3	Bolt	nao	Bolt soldiers after Galga left.
+c3_005_ev	3045	cap_3	Bolt	nao	Blocked path after the operation.
+c3_005_np	3046	cap_3	Bolt	nao	Soldier in Bolt.
+c3_011_ev	3100	cap_3	Great Serpent's Backbone	nao	Road sign.
+c3_015_ev	3110	cap_3	Great Serpent's Backbone	nao	Climbing the Serpent's Backbone.
+c3_017_ev	3120	cap_3	Great Serpent's Backbone	sim	Silly quarrel over the sound of coughing near the volcano. Onomatopoeia gag.
+c3_022_ev01	3150	cap_3	Sharine of Ignis	sim	Sharine of Ignis: sage, boy Bongo, Rogue's childish note in the guestbook (keep it badly written).
+c3_022_ev02	3160	cap_3	Sharine of Ignis	nao	Julio reads books in the shrine library: origin legend and Ortega.
+c3_022_np01	3161	cap_3	Sharine of Ignis	nao	Shrine visitors: old couple, Yugum who once lodged Log, peddler.
+c3_022_np02	3162	cap_3	Sharine of Ignis	nao	Shrine: children talk about the Ortega book.
+c3_023_ev	3170	cap_3	Sharine of Ignis	sim	Ignis mirror: stars and a suspicious figure; Chris and Julio bicker.
+c3_031_ev	3200	cap_3	Serpent's Foothills	nao	Road sign to royal capital Amdera.
+c3_037_ev01	3250	cap_3	Amdera Town	sim	Romance comedy: stammering Knox and shopkeeper Anne; Chris drags Julio away.
+c3_037_ev02	3255	cap_3	Amdera Town	nao	Knox and Anne at tea; Chris explains; item shop and Chapel menus.
+c3_037_np01	3245	cap_3	Amdera Town	nao	Amdera townsfolk before the cooking contest; separate speakers.
+c3_037_np02	3248	cap_3	Amdera Town	sim	Chris pushes shy Knox toward Anne; Granny Trina, Rio.
+c3_038_ev01	3505	cap_3	Amdera Town	nao	Julio collects cooking ingredients door to door (during the contest).
+c3_038_ev02	3506	cap_3	Amdera Town	nao	Spices at Anne's shop.
+c3_038_np01	3507	cap_3	Amdera Town	nao	Townsfolk hand out ingredients; recipe hints.
+c3_038_np02	3508	cap_3	Amdera Town	nao	Granny Trina explains who in the family likes beef or fish.
+c3_039_ev	3650	cap_3	Amdera Town	nao	After contest: shops and gate soldier send-off.
+c3_039_np	3655	cap_3	Amdera Town	nao	Amdera after contest: Knox and Anne get engaged (stammer), Knox then eyes Iver.
+c3_041_ev01	3220	cap_3	Amdera Town	nao	Arrival in Amdera; Rio's precocious line; weapon shop.
+c3_041_ev02	3285	cap_3	Amdera Town	nao	Tavern keeper Domingo offers beds and cold soda to the famous pair.
+c3_041_np01	3286	cap_3	Amdera Town	sim	Townsfolk on the eve of the contest; old Ethos keeps getting Lodi's name wrong (running gag).
+c3_041_np02	3287	cap_3	Amdera Town	nao	Sabbat, soldiers, Rene looking for Rio, marbles; Julio brags about marbles.
+c3_041_np03	3288	cap_3	Amdera Town	nao	Townsman relieved by peace.
+c3_042_ev	3400	cap_3	Amdera Town	sim	Contest morning: Giorno fetches them; Ethos gives bitter medicine for Lodi, name gag again.
+c3_042_np	3401	cap_3	Amdera Town	nao	Ethos after giving medicine.
+c3_043_ev	3420	cap_3	Amdera Town	nao	Contest day: wine for cooking from Domingo; Julio's accent slip for smell.
+c3_043_np01	3502	cap_3	Amdera Town	sim	Ingredient hunt; Karan's carrot joke; Ethos asks after Lodi.
+c3_043_np02	3503	cap_3	Amdera Town	sim	Ingredient hunt: Sabbat's potatoes and Julio's smell slip; Coles's celery buddy.
+c3_044_ev	3640	cap_3	Amdera Town	nao	Leaving: gate advice, Domingo.
+c3_044_np	3645	cap_3	Amdera Town	nao	Townsfolk after contest; Marthe's family is Shinon's, who visited Lap in Ragpick.
+c3_048_ev01	3230	cap_3	Amdera Castle 1F	nao	Inside Amdera Castle: Julio walks stiffly when nervous.
+c3_048_ev02	3232	cap_3	Amdera Castle 1F	sim	Lodi recovering: gives up revenge on Alfred's advice; new dream as Menarth court swordsman. Calm, sincere.
+c3_048_ev03	3234	cap_3	Amdera Castle 1F	nao	Lodi ends the talk and sleeps.
+c3_048_np	3225	cap_3	Amdera Castle 1F	nao	Castle: soldiers and chef Giorno's very formal greeting that makes kids nervous.
+c3_049_np	3290	cap_3	Amdera Castle 1F	nao	Castle at night.
+c3_051_ev01	3450	cap_3	Amdera Castle 1F	sim	Flirting maid and Lodi; he takes Ethos's awful medicine; hints Chris should cook. Short trousers gag later.
+c3_051_ev02	3460	cap_3	Amdera Castle 1F	nao	Lodi goads Chris into entering the contest; navigation prompts.
+c3_051_np	3465	cap_3	Amdera Castle 1F	nao	Kitchen: Chris pesters Giorno.
+c3_052_ev01	3500	cap_3	Amdera Castle 1F	sim	Chris enters the contest; rules; dish menu list.
+c3_052_ev02	3540	cap_3	Amdera Castle 1F	nao	Chris cooks surprisingly well; her disaster aboard the Hawk's Talon is recalled.
+c3_052_np01	3501	cap_3	Amdera Castle 1F	nao	Soldiers and Giorno cheer the entry.
+c3_052_np02	3504	cap_3	Amdera Castle 1F	nao	Recipe system messages and ingredient list; menu text.
+c3_052_np03	3509	cap_3	Amdera Castle 1F	nao	Ingredient list, continued.
+c3_053_ev01	3550	cap_3	Amdera Castle 1F	sim	A lazy guard (actually thief Goose, not yet revealed) tastes Chris's pot and finds it awful.
+c3_053_ev02	3555	cap_3	Amdera Castle 1F	sim	He secretly fixes the dish; a maid (Shara) scolds him. Do not name them before the reveal.
+c3_053_ev03	3560	cap_3	Amdera Castle 1F	nao	Giorno tastes and is amazed; contest begins (narration).
+c3_054_ev01	3570	cap_3	Amdera Castle 1F	sim	Formal contest opening by Alfred; Queen Jolina; Julio surprised Chris's dish is good.
+c3_054_ev02	3575	cap_3	Amdera Castle 1F	sim	Results; Goose eavesdrops, secretly proud of his cooking. Winner lines are variants.
+c3_054_ev03	3580	cap_3	Amdera Castle 1F	sim	Goose celebrates; Julio goes for the prize and recognizes him.
+c3_054_ev04	3585	cap_3	Amdera Castle 1F	sim	Thieves exposed: Goose and Shara.
+c3_055_ev01	3590	cap_3	Amdera Castle 1F	nao	Chase through the castle; Julio wakes Lodi by pinching his nose.
+c3_055_ev02	3595	cap_3	Amdera Castle 1F	sim	Thieves cornered; loot turns out to be junk; Shara ends the partnership, insults in a row.
+c3_055_ev03	3597	cap_3	Amdera Castle 1F	nao	Goose flees; search messages (narration may be tagged to Julio).
+c3_055_np	3592	cap_3	Amdera Castle 1F	nao	Soldiers and Alfred during the manhunt.
+c3_056_ev	3660	cap_3	Amdera Castle 1F	nao	Farewell to Lodi, Jorina; Alfred sends Morrison.
+c3_056_np	3661	cap_3	Amdera Castle 1F	nao	Castle farewells.
+c3_060_ev01	3260	cap_3	Amdera Castle 2F	nao	Audience with Alfred; Magisa is badly drained.
+c3_060_ev02	3262	cap_3	Amdera Castle 2F	sim	Chris heals Magisa with a globe of light under Morrison's guidance.
+c3_060_ev03	3264	cap_3	Amdera Castle 2F	nao	Magisa wakes and thanks Chris.
+c3_060_np	3258	cap_3	Amdera Castle 2F	nao	Second floor soldiers and maid (maid swoons over Lodi).
+c3_061_ev01	3270	cap_3	Amdera Castle 2F	sim	Castle books: creation legend, Words of the White Witch with two prophecies; rich beds feel uncomfortable.
+c3_061_ev02	3272	cap_3	Amdera Castle 2F	nao	Library book about Geppeus and Ortega.
+c3_061_np01	3266	cap_3	Amdera Castle 2F	nao	Castle chatter; short-trousers joke about Lodi.
+c3_061_np02	3268	cap_3	Amdera Castle 2F	sim	Meeting Queen Jolina: Julio stammers, Chris is polite; Old Slav the librarian.
+c3_062_ev	3280	cap_3	Amdera Castle 2F	nao	Kids ask for plain beds; Alfred sends them to Domingo.
+c3_062_np	3281	cap_3	Amdera Castle 2F	nao	Castle at night.
+c3_063_ev01	3520	cap_3	Amdera Castle 2F	nao	Recipe book from Old Slav; Magisa gives coconut milk.
+c3_063_np01	3410	cap_3	Amdera Castle 2F	nao	Contest morning in the castle; soldier's self-aware joke.
+c3_063_np02	3510	cap_3	Amdera Castle 2F	nao	Queen offers spice; Julio asks for a cookbook.
+c3_064_ev01	3620	cap_3	Amdera Castle 2F	nao	After the thieves: Morrison hands out prizes (variants by rank); Captain R. Thomas medal.
+c3_064_ev02	3670	cap_3	Amdera Castle 2F	nao	Kids announce departure; Morrison will escort them.
+c3_064_ev03	3675	cap_3	Amdera Castle 2F	nao	Magisa calls Morrison master; farewell.
+c3_065_ev	3690	cap_3	Amdera Castle 2F	nao	Cookbook pages reread.
+c3_065_np01	3685	cap_3	Amdera Castle 2F	nao	Return visits to the castle before reaching Oldos; separate speakers.
+c3_065_np02	3686	cap_3	Amdera Castle 2F	nao	Old Slav praises books.
+c3_067_np	3440	cap_3	Amdera Castle B1	nao	Basement treasury guard; no jail in Ambisch.
+c3_068_ev	3300	cap_3	Amdera Castle B1	sim	Night: maid and guard are the thieves in disguise planning the heist. First clue of Goose and Shara.
+c3_072_ev	3700	cap_3	Amdera Road	nao	Road sign.
+c3_074_ev	3705	cap_3	Amdera Road	sim	Acorns on the road; homesick talk; Ragpick saying.
+c3_078_ev	3710	cap_3	Amdera Road	nao	Morrison guides them back west.
+c3_080_ev	3720	cap_3	Dreaming Road	nao	Direction prompts.
+c3_086_ev01	3750	cap_3	Fort Dotta	sim	REVEAL: Shinon's family and Morrison identify Ragpick's Old Lap as archmage Michel de Lap Heaven; Chris's staff was his.
+c3_086_ev02	3755	cap_3	Fort Dotta	sim	Morrison declines to explain the staff; Shinon reports troops massing on the Pholthia border.
+c3_086_np	3756	cap_3	Fort Dotta	nao	Fort Dotta: soldiers, peddler, Passin, Shinon's relatives.
+c3_088_ev01	3800	cap_3	Windvale Checkpoint	sim	Goose hits on Gana at Windvale Checkpoint; kids and Morrison whisper, he gets dumped.
+c3_088_ev02	3810	cap_3	Windvale Checkpoint	nao	Goose, stranded without papers, attaches himself to the party.
+c3_088_ev03	3850	cap_3	Windvale Checkpoint	sim	Flight from Gana's fiance; chapter 3 closing narration.
+c3_088_np01	3805	cap_3	Windvale Checkpoint	nao	Checkpoint paperwork: clerks, travelers, Gana.
+c3_088_np02	3806	cap_3	Windvale Checkpoint	sim	Traveler with an absurdly long name (gag).
+c3_093_ev	3770	cap_3	Three Capitals Bridge	nao	Eerily empty bridge; Morrison warns Chris.
+c3_093_np	3771	cap_3	Three Capitals Bridge	nao	Bridge keepers.
+c3_094_ev	3775	cap_3	Three Capitals Bridge	sim	An old man vanishes; keeper says nobody crossed; Kazim muses alone. Do not identify him to the kids.
+c3_094_np	3776	cap_3	Three Capitals Bridge	nao	Keepers deny any old man; ghost scare.
+c4_000_ev	4010	cap_4	Silent Forest	nao	Escaped the checkpoint; Morrison scolds Goose.
+c4_008_ev	4030	cap_4	Silent Forest	nao	Forest of Udor; Julio asks Goose to teach lasso; smell slip.
+c4_012_ev	4600	cap_4	Lost Woods	sim	Lost Woods with Shara and Philly: butterfly and ox-like beast seen earlier in the mirror.
+c4_014_np	4601	cap_4	Lost Woods	sim	Riddle stele: forest has a front and a back.
+c4_016_np	4602	cap_4	Lost Woods	sim	Riddle stele states, variants.
+c4_018_ev	4610	cap_4	Lost Woods	sim	Algres, sacred beast, lets them shave a bit of horn. Philly speaks gently to it.
+c4_020_ev01	4100	cap_4	Sharine of Sifur	sim	Sharine of Sifur maze; Kazim's voice; boss fight with Goose and Morrison; did the last spell fail?
+c4_020_ev02	4105	cap_4	Sharine of Sifur	sim	REVEAL: the sage is Kazim; assassination order; the Galga Plan.
+c4_020_np	4106	cap_4	Sharine of Sifur	nao	Real sage after rescue.
+c4_021_ev	4200	cap_4	Sharine of Sifur	sim	Sifur mirror: forest, ox-like beast; Goose evades what he saw.
+c4_026_ev	4250	cap_4	Angora Road	nao	Road to Oldos: Goose and Chris weaken; later variant with Shara and Philly.
+c4_028_ev01	4350	cap_4	North Heats Road	sim	Julio alone meets Shara; she joins for Goose's sake. Coarse, then softening.
+c4_028_ev02	4355	cap_4	North Heats Road	nao	Four inept bandits; Shara names herself the borderless woman thief.
+c4_032_ev	4360	cap_4	North Heats Road	nao	Holk soldiers close the North-South Road.
+c4_032_np	4361	cap_4	North Heats Road	nao	Holk soldiers at the closed road.
+c4_037_ev	4365	cap_4	Trif Checkpoint	nao	Direction prompts with Shara.
+c4_037_np	4366	cap_4	Trif Checkpoint	nao	Trif Checkpoint: soldiers, Cando teacher, Ulba smitten by Shara.
+c4_041_ev	4170	cap_4	Sifur Castle	nao	Goose sniffs out the imprisoned real sage.
+c4_041_np01	4172	cap_4	Sifur Castle	nao	Sifur Castle: soldiers and the sleepy real sage.
+c4_041_np02	4175	cap_4	Sifur Castle	nao	Sifur Castle: King Stock, cook, Queen Ateri; some lines before the impostor is exposed.
+c4_045_ev01	4050	cap_4	Sifur	nao	Pilgrim inn in Sifur; Goose poses as attendant; fake sage leads them (not revealed yet).
+c4_045_ev02	4052	cap_4	Sifur	nao	Sifur shops; Goose eyes the innkeeper girl.
+c4_045_ev03	4054	cap_4	Sifur	nao	Pebra guards the shrine entrance.
+c4_045_np	4051	cap_4	Sifur	sim	Sifur townsfolk; Lupad's bad puns.
+c4_046_ev01	4150	cap_4	Sifur	nao	Waking a day later; Morrison explains who Kazim is.
+c4_046_ev02	4152	cap_4	Sifur	nao	Shops and Pebra while the real sage is missing.
+c4_046_np	4153	cap_4	Sifur	sim	Sifur townsfolk; puns.
+c4_047_ev01	4220	cap_4	Sifur	nao	Sage sends them off; shops.
+c4_047_ev02	4500	cap_4	Sifur	nao	Julio back in Sifur asking for the Lost Woods.
+c4_047_np01	4225	cap_4	Sifur	sim	Sifur after the fake is exposed; Lupad's sage pun.
+c4_047_np02	4510	cap_4	Sifur	sim	Sage quotes Gerd's poem about the Lost Woods.
+c4_049_ev	4550	cap_4	Ashwood	nao	Ashwood shops and inn.
+c4_049_np01	4551	cap_4	Ashwood	nao	Ashwood: Joy, villagers; village founded at Gerd's call 20 years ago.
+c4_049_np02	4552	cap_4	Ashwood	nao	Ashwood: Pad, child Barney, Chapel teacher.
+c4_050_ev01	4560	cap_4	Ashwood	nao	Pad takes Julio to the mayor.
+c4_050_np01	4561	cap_4	Ashwood	nao	Joy and Miria reunited, villagers.
+c4_050_np02	4565	cap_4	Ashwood	nao	Mayor Raber agrees to open the way; warns of the Lost Woods.
+c4_051_ev	4620	cap_4	Ashwood	sim	Mayor reveals Gerd made the barrier to protect forest and beasts; closing narration.
+c4_055_ev	4260	cap_4	Grace Highlands	nao	Chris looks pale on the road.
+c4_057_ev	4480	cap_4	Grace Highlands	nao	Shara, Philly, Julio on the way back to Udor.
+c4_059_ev	4270	cap_4	Grace Highlands	sim	Curse strikes: worse the nearer to Oldos; Goose insists on going on.
+c4_070_ev	4395	cap_4	North Heats Road	nao	Sign of Liz's house.
+c4_071_ev	4400	cap_4	Liz's House	nao	Arrival; bear Banban; Philly introduced and joins.
+c4_071_np01	4401	cap_4	Liz's House	sim	Liz explains the thousand-year curse and the need for an Algres horn.
+c4_071_np02	4402	cap_4	Liz's House	nao	Julio decides to seek the Lost Woods; Banban the bear.
+c4_073_ev	4410	cap_4	North Heats Road	nao	Road sign.
+c4_078_ev	4420	cap_4	Haizen Town	nao	Haizen town: bandit report, shops.
+c4_078_np01	4421	cap_4	Haizen Town	sim	Haizen townsfolk adore Philly; karataru, a barrel-karaoke pun.
+c4_078_np02	4422	cap_4	Haizen Town	nao	Haizen townsfolk and Philly's patients.
+c4_082_np	4430	cap_4	Haizen Castle 1F	nao	Haizen Castle 1F: soldiers, maids.
+c4_086_ev	4440	cap_4	Haizen Castle 2F	nao	Books: history of the twin kings, the Daring Wildcat tale; Shara reacts.
+c4_086_np01	4441	cap_4	Haizen Castle 2F	nao	King Eneton worrying, Queen Pilia, old Kalis.
+c4_086_np02	4442	cap_4	Haizen Castle 2F	nao	Maids chat.
+c4_090_ev	4315	cap_4	Oldos Town	nao	Palen lends the book; Ubi fakes illness.
+c4_090_np01	4316	cap_4	Oldos Town	nao	Oldos townsfolk, Dr. Philo, nurse; some lines after the cure.
+c4_090_np02	4317	cap_4	Oldos Town	nao	Oldos pilgrims and residents.
+c4_092_ev	4310	cap_4	Oldos Town	nao	Oldos item shop.
+c4_092_np	4311	cap_4	Oldos Town	nao	Oldos townsfolk; Julio finds Dr. Philo.
+c4_094_ev01	4300	cap_4	Oldos Town	nao	Oldos: Lunel lets the sick in; Dr. Philo's spell bounces off.
+c4_094_ev02	4320	cap_4	Oldos Town	sim	Cure needs Liz in Phenthe; Julio sets out alone.
+c4_094_np	4321	cap_4	Oldos Town	nao	Oldos townsfolk while party is sick.
+c4_095_ev01	4700	cap_4	Oldos Town	sim	Philly brews the medicine; Goose and Chris healed.
+c4_095_ev02	4710	cap_4	Oldos Town	sim	Goose and Shara leave; warm banter with Morrison and Dr. Philo.
+c4_095_ev03	4750	cap_4	Oldos Town	nao	After the Grand Basilica visit (narration refers back); Morrison parting plans. Raual kept from Morrison.
+c4_095_np	4760	cap_4	Oldos Town	nao	Before the last mirror.
+c4_097_ev	4860	cap_4	Oldos Town	sim	Chris and Julio agree to hide Raual from Morrison; Chapel teacher.
+c4_097_np01	4770	cap_4	Oldos Town	nao	Oldos residents; two High Priest maxims.
+c4_097_np02	4775	cap_4	Oldos Town	sim	Five-question riddle test before the Basilica; wrong-answer retries.
+c4_099_ev	4785	cap_4	Oldos Priests Quarter	nao	Warrior monk: one visit only.
+c4_099_np	4786	cap_4	Oldos Priests Quarter	nao	Basilica district worshippers.
+c4_103_ev	4790	cap_4	Grand Basilica	nao	Head Priest Raison's sermon on the origin of Chapel and Cando.
+c4_103_np	4791	cap_4	Grand Basilica	nao	Basilica: scholars quote the four element verses.
+c4_107_ev	4800	cap_4	Grand Basilica	sim	Priest Pneuma, Hymn for the Honored Guest.
+c4_107_np	4801	cap_4	Grand Basilica	nao	Organist Forte and visitors.
+c4_109_ev01	4810	cap_4	Sharine of Oldos	sim	Meeting High Priest Denken; kids nervous.
+c4_109_ev02	4815	cap_4	Sharine of Oldos	sim	Denken reveals omens: darkness, Galga, a man in black.
+c4_109_ev03	4820	cap_4	Sharine of Oldos	sim	Sky mirror: word Raual heard; Pholthian crest and Rood Castle.
+c4_110_ev01	4830	cap_4	Sharine of Oldos	sim	REVEAL: Wave of Raual means world's end; Julio argues mirrors only warn.
+c4_110_ev02	4840	cap_4	Sharine of Oldos	sim	Resolve to go to Rood Castle; Gerd knew and kept silent in an age that stoned witches.
+c4_110_ev03	4845	cap_4	Sharine of Oldos	sim	Grief for Gerd; fate unknown.
+c4_110_np	4846	cap_4	Sharine of Oldos	nao	Denken's send-off.
+c4_114_ev01	4950	cap_4	Oldos Great Gate	sim	Arrival lines, farewell to Morrison, chapter 4 closing narration.
+c4_114_ev02	4325	cap_4	Oldos Great Gate	nao	Gatekeeper Lunel: variants as Julio comes and goes.
+c4_114_np01	4326	cap_4	Oldos Great Gate	nao	Weapon stalls outside Oldos.
+c4_114_np02	4327	cap_4	Oldos Great Gate	nao	Gate folk; Julio's sense of direction.
+c4_122_bt	4110	cap_4	Sharine of Sifur	nao	Boss battle taunts, Kazim.
+c4_123_bt	4111	cap_4	Sharine of Sifur	sim	Kazim defeated; casts his curse.
+c5_004_ev	5020	cap_5	Oldos Town	nao	Cando shop menu in Oldos.
+c5_008_np	5021	cap_5	Oldos Town	nao	Oldos townsfolk after the visit.
+c5_010_np	5022	cap_5	Oldos Town	nao	Oldos residents.
+c5_016_ev	5100	cap_5	Angora Road	nao	Direction prompts with Philly.
+c5_018_ev	5140	cap_5	South Heats Road	nao	Road sign.
+c5_022_ev	5141	cap_5	South Heats Road	nao	Road sign.
+c5_024_ev	5142	cap_5	Heads Road	nao	Road sign.
+c5_026_ev01	5200	cap_5	Heads Road	sim	Lunel relays Denken: seek Durzel, imprisoned at Dolphes, who knew Gerd.
+c5_026_ev02	5205	cap_5	Heads Road	nao	Lunel parts; voice-over variants.
+c5_028_ev01	5250	cap_5	Heads Road	sim	Romance: Philly's shortcut confession, farewell; Chris jealous.
+c5_028_ev02	5260	cap_5	Heads Road	sim	Farewell ends; Julio says Chris is talking like Shara. Later direction prompts.
+c5_032_ev	5690	cap_5	North Heats Road	nao	Road signs.
+c5_036_ev01	5692	cap_5	North Heats Road	nao	Kids shout bandits to lure Holk guards off the North-South Road.
+c5_036_ev02	5693	cap_5	North Heats Road	nao	Retry variants at the roadblock.
+c5_036_np	5694	cap_5	North Heats Road	nao	Holk soldiers at the roadblock.
+c5_038_ev	5695	cap_5	North-South Road	nao	Do not go back.
+c5_043_ev	5300	cap_5	Trif Checkpoint	sim	Trif Checkpoint: Philly offers to guide on to Holk; Chris jealous.
+c5_043_np	5301	cap_5	Trif Checkpoint	nao	Trif Checkpoint staff.
+c5_045_ev	5320	cap_5	Luiz Checkpoint	nao	Luiz Checkpoint: border shut over a north-south dispute.
+c5_045_np	5321	cap_5	Luiz Checkpoint	nao	Luiz Checkpoint staff; Adlay mangles a word.
+c5_047_ev01	5980	cap_5	Sandview Checkpoint	sim	Sandview Checkpoint; rumor King Rudolf plans war; chapter 5 closing narration.
+c5_047_ev02	5981	cap_5	Sandview Checkpoint	nao	On to Ghidona.
+c5_047_np01	5982	cap_5	Sandview Checkpoint	nao	Ghidona border: soldiers, peddler, officers.
+c5_047_np02	5983	cap_5	Sandview Checkpoint	nao	Family moving to Udor.
+c5_053_ev	5310	cap_5	South Heats Road	nao	Road sign.
+c5_057_ev	5311	cap_5	South Heats Road	sim	Philly whispers how hard Julio fought for Chris; Chris deflects.
+c5_061_ev01	5400	cap_5	Holk	nao	Holk: roads sealed by King Carrack.
+c5_061_ev02	5401	cap_5	Holk	nao	Holk weapon shop.
+c5_061_np01	5402	cap_5	Holk	nao	Holk townsfolk worried; Queen Carly unseen; a suspicious traveler.
+c5_061_np02	5403	cap_5	Holk	nao	Holk: traveler leaves with soldiers.
+c5_062_ev	5920	cap_5	Holk	nao	Holk after the reconciliation.
+c5_062_np	5921	cap_5	Holk	nao	Holk townsfolk after reconciliation.
+c5_063_ev	5404	cap_5	Holk	nao	Cando shop; road works excuse.
+c5_063_np	5405	cap_5	Holk	sim	Elder Magio quotes Gerd's saying about the mother dividing blood.
+c5_064_ev	5925	cap_5	Holk	nao	Leaving Holk; Chris hurries Julio.
+c5_064_np	5926	cap_5	Holk	nao	Holk after Berat fled.
+c5_069_ev01	5500	cap_5	King Carrack's Mansion, Holk	sim	Plan to pose as Ambisch envoys with Alf's ring; describing Alf in contrasting pairs.
+c5_069_ev02	5510	cap_5	King Carrack's Mansion, Holk	nao	Guard disbelieves; suspects the ring.
+c5_069_ev03	5520	cap_5	King Carrack's Mansion, Holk	sim	Quiz to prove they are envoys.
+c5_069_ev04	5530	cap_5	King Carrack's Mansion, Holk	nao	Guard softens on recognizing Philly; asks them to see the king.
+c5_069_ev05	5535	cap_5	King Carrack's Mansion, Holk	nao	Waiting for the audience.
+c5_069_np	5505	cap_5	King Carrack's Mansion, Holk	nao	Carrack's mansion guards; one bets a handstand spin.
+c5_070_ev01	5550	cap_5	King Carrack's Mansion, Holk	sim	King Carrack: Berat stirred war fear and holds Queen Carly at the lake fort.
+c5_070_ev02	5560	cap_5	King Carrack's Mansion, Holk	nao	Plan and royal letter; handstand bet recalled.
+c5_070_np	5570	cap_5	King Carrack's Mansion, Holk	sim	Mansion: handstand gag; butler and maid on Berat.
+c5_071_ev	5900	cap_5	King Carrack's Mansion, Holk	nao	Thanks at Carrack's mansion.
+c5_071_np	5905	cap_5	King Carrack's Mansion, Holk	nao	Mansion farewells.
+c5_076_ev	5700	cap_5	Liz's House	nao	Philly splits off to alert Carrack; signal plan.
+c5_076_np	5590	cap_5	Liz's House	nao	Liz's house on the way to Haizen; bear Banban.
+c5_083_np	5600	cap_5	Haizen Castle 1F	nao	Haizen Castle: Eneton's worries.
+c5_087_ev01	5640	cap_5	Haizen Castle 2F	sim	Delivering the letter; Chris's reckless infiltration plan.
+c5_087_ev02	5650	cap_5	Haizen Castle 2F	sim	Plan detail; Queen Pilia scolds her indecisive husband.
+c5_087_ev03	5655	cap_5	Haizen Castle 2F	nao	Eneton finally decides; books.
+c5_087_np	5660	cap_5	Haizen Castle 2F	nao	Haizen Castle after the decision.
+c5_091_ev	5665	cap_5	Haizen Town	nao	Haizen town prompts and menus.
+c5_091_np	5666	cap_5	Haizen Town	nao	Haizen townsfolk.
+c5_103_ev01	5710	cap_5	Holk Fort	sim	Fort: bandit ruse; Chris tries to light a fire with Chapel magic.
+c5_103_ev02	5715	cap_5	Holk Fort	sim	Chris's fire works; armory burns.
+c5_103_ev03	5720	cap_5	Holk Fort	sim	Queen Carly does not know she is a hostage; Berat catches them.
+c5_103_ev04	5760	cap_5	Holk Fort	nao	Search for the key.
+c5_103_np	5725	cap_5	Holk Fort	nao	Fort soldiers after the fire.
+c5_104_ev01	5730	cap_5	Holk Fort	sim	Locked up; Goose, Shara and four bandits infiltrate clumsily.
+c5_104_ev02	5740	cap_5	Holk Fort	nao	Conta becomes a decoy.
+c5_105_ev01	5750	cap_5	Holk Fort	sim	Bandits find the armory burnt; ransack the fort.
+c5_105_ev02	5770	cap_5	Holk Fort	sim	Berat threatens the queen from the tower; kids ignore his orders.
+c5_105_ev03	5765	cap_5	Holk Fort	nao	Guards tied up.
+c5_105_np	5766	cap_5	Holk Fort	nao	Fort: tied soldiers.
+c5_106_ev01	5780	cap_5	Holk Fort	sim	Gang names itself the Daring Wildcat Gang before Berat.
+c5_106_ev02	5790	cap_5	Holk Fort	sim	Banter; Berat ignored; silent eye signal between Shara and Goose (parenthesized thoughts).
+c5_106_ev03	5800	cap_5	Holk Fort	sim	Goose's fastball knocks out Berat.
+c5_107_ev01	5810	cap_5	Holk Fort	nao	Berat admits a hidden boss and escapes.
+c5_107_ev02	5850	cap_5	Holk Fort	sim	Signal to both kings; bandits panic; Carly pays Goose, echoing his own words.
+c5_108_ev	5880	cap_5	Holk Fort	sim	Twin kings reconcile; chapter narration (some lines are narration).
+c6_000_ev	6020	cap_6	Sandview Checkpoint	nao	Chris urges hurrying to Pholthia.
+c6_000_np	6021	cap_6	Sandview Checkpoint	nao	Sandview border: peddler, officers; war rumors.
+c6_004_ev	6050	cap_6	Desert of Thirst	nao	Road sign.
+c6_008_ev	6100	cap_6	Desert of Thirst	sim	Road sign with a pun destination.
+c6_010_ev	6400	cap_6	Guile Road	nao	Road sign.
+c6_010_np	6401	cap_6	Guile Road	nao	Desert merchant; trades a sword for the nine Saphy volumes; Julio alone.
+c6_012_ev	6700	cap_6	Guile Road	sim	Berat returns, powered by Levas; party with Badatt and Stella defeats him.
+c6_014_ev	6710	cap_6	Guile Road	nao	Road sign.
+c6_021_ev	6300	cap_6	Desert of Thirst	nao	Julio puts on or removes a veil; variants.
+c6_027_ev	6320	cap_6	Desert of Thirst	nao	Julio and Badatt head to Ghidonel after Chris.
+c6_029_ev	6340	cap_6	Desert of Thirst	nao	Julio and Badatt test strength; man-to-man bonding.
+c6_036_ev	6380	cap_6	Ruins	sim	Lost brothers calling each other outside the ruins (gag).
+c6_036_np	6381	cap_6	Ruins	nao	The lost brothers.
+c6_038_ev	6350	cap_6	Ruins B1	sim	Ruins with dragon statues; link to the far side of Gagharv; treasure.
+c6_040_ev01	6360	cap_6	Ruins B1	sim	Crying Gonro lost in ruins calls brother Renji (gag).
+c6_040_ev02	6365	cap_6	Ruins B1	sim	Same gag with Renji and Grill; chest.
+c6_040_ev03	6370	cap_6	Ruins B1	nao	Julio afraid of skeletons; Badatt teases.
+c6_042_ev	6375	cap_6	Ruins B1	nao	Treasure chests; repeated prompts.
+c6_048_ev	6200	cap_6	Baraka	nao	Arrival in Baraka with Chris.
+c6_049_ev01	6250	cap_6	Baraka	sim	Julio and Badatt escape the arena; Nadje shelters them; Chris taken by Kandata.

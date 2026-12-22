@@ -1,0 +1,195 @@
+cena	ordem	arco	lugar	chave	nota
+0_059_OP00000_01	0	cap_0	Cathedral	sim	Game opening. Young Avin and little sister Aimel hide a kitten from Priestess Olesia; Aimel speaks of herself by name. Lines 001-002 are dev labels.
+0_059_OP00000_02	10	cap_0	Cathedral	sim	Night of the 929 raid. Belias (once Esperius's pupil) comes for Aimel; adults do not explain to the children what the Daughter of Durga is.
+0_385_OP00001_01	12	cap_0	Cathedral	sim	Esperius dies; Belias calls him his master in farewell.
+0_062_OP00010_01	15	cap_0	Cathedral	sim	Flight continues: Olesia with the children, Belias reports Esperius dead, Sage Gawain blocks him.
+0_060_OP01000_01	20	cap_0	Outside the Cathedral	sim	Escape: Gawain takes Avin, monks take Aimel; the siblings are torn apart. Kitten Mimi.
+0_059_OP00000_03	30	cap_0	Cathedral	sim	Later flashback: Avin, grown, recalls the raid and has just learned the Cathedral is now the enemy's base. Exact point in the story unknown.
+1_001_TN00000_01	90	cap_0	Lookout Cabin	sim	Child Avin wakes from a nightmare about Aimel; guardian is Sage Remulas. Lines 001-005 are debug menu text (dev).
+1_001_TN00000_02	91	cap_0	Lookout Cabin	sim	Remulas sends Avin to Urt. Lines 024-031: late memory of Myle, then Remulas alone on the fall of the Cathedral (Avin must not hear).
+1_001_TN00000_07	92	cap_0	Lookout Cabin	nao	Locked chest message.
+1_000_TN04000_01	100	cap_0	Urt	sim	Childhood, soon after the raid: Avin's first errand to the village. Lines 001-004 are a late-game memory (Myle and adult Avin), not this day.
+1_000_TN04000_03	101	cap_0	Urt	sim	Child Avin delivers Remulas's letter to Elder Roan; the red marble reminds him of Aimel's hair.
+1_000_TN04000_02	102	cap_0	Urt	nao	Harvest charm hunt, villagers talk to child Avin; he has no friends yet. Yuzu is the Elder's granddaughter.
+1_000_TN04000_04	103	cap_0	Urt	sim	First meeting of Avin and Myle: Myle is overjoyed to have a friend, Avin is sullen.
+1_000_TN04000_08	104	cap_0	Urt road	nao	Road signs only.
+1_001_TN00000_03	110	cap_0	Lookout Cabin	nao	A few days after the errand; Avin hides, Myle comes for him; Remulas tells a white lie to push them together.
+1_001_TN00000_04	111	cap_0	Lookout Cabin	nao	Myle tickles Avin out to the festival; also bookshelf and scarecrow flavor text (child Avin).
+1_000_TN04000_05	120	cap_0	Urt	nao	Harvest Festival begins; Avin and Myle are children. Villagers float charms to the spirit Nephthys.
+1_000_TN04000_06	121	cap_0	Nephthys's Pool	sim	Avin's wish to see Aimel again as his charm floats; the crowd cheers him on.
+1_000_TN04000_07	122	cap_0	Nephthys's Pool	sim	The charm catches fire or sinks; Myle wishes it for him. Start of the friendship.
+1_010_RD02000_01	1010	cap_1	Sheep Road	sim	Teenage Avin and Myle save a bungling adventurer, Marty, from the monster Hamakages.
+1_010_RD02000_02	1011	cap_1	Sheep Road	nao	Fight and aftermath; Marty, exam student and part-time adventurer.
+1_010_RD02000_03	1012	cap_1	Sheep Road	nao	Split the bounty; also battle and road-sign lines (024-028 speaker uncertain, likely Myle).
+1_002_TN05000_15	1025	cap_1	Phildin	nao	Arrival at the royal capital (Avin and Myle now 17 and 18), plus generic shop menus.
+1_002_TN05000_16	1026	cap_1	Phildin	nao	Myle asks whether to go back to Urt.
+1_002_TN05000_01	1030	cap_1	Phildin	nao	Townsfolk; some blocks are during the alms test, some much later (Douglas rumor). Torine and Muse flirt or clash; each block is separate.
+1_002_TN05000_02	1031	cap_1	Phildin	nao	Shop women fuss over the 'pretty boy' Myle; Muse/Torine spat. Mixed states.
+1_002_TN05000_03	1032	cap_1	Phildin tavern	nao	Fururu and bartender chatter; separate people.
+1_002_TN05000_04	1033	cap_1	Phildin tavern	nao	Muse (secretly the princess) eats incognito; Marty's exam jokes. Do not reveal Muse's rank.
+1_002_TN05000_05	1034	cap_1	Phildin	nao	Townsfolk about General Diren and Princess Mildine; Muse reacts to talk about herself without giving it away.
+1_002_TN05000_06	1035	cap_1	Phildin	nao	Townsfolk; one block (Elsie) is after Avin knows Muse is Mildine and asks him to keep it secret.
+1_002_TN05000_08	1036	cap_1	Phildin	nao	Townsmen about adventurers and alms; each block a separate person.
+1_002_TN05000_09	1037	cap_1	Phildin Guild	nao	Adventurer Jack teases the rookies; Marty as their examiner. Mixed states.
+1_002_TN05000_10	1038	cap_1	Phildin	nao	Jack, various states before and after Avin becomes an adventurer.
+1_002_TN05000_11	1039	cap_1	Phildin	sim	Avin and Myle meet novelist Calamus, hiding from his manager; wordplay in names.
+1_002_TN05000_12	1040	cap_1	Phildin	sim	Calamus decides to model a novel on them, then Jamaney (flamboyant manager, pun on 'manager') hunts him.
+1_002_TN05000_13	1041	cap_1	Phildin	nao	Jamaney, a man who talks in an affected feminine way, asks for alms or for news of Calamus.
+1_002_TN05000_14	1042	cap_1	Phildin	nao	Jamaney continued; shop lines.
+1_005_TN05210_02	1043	cap_1	Royal Library	nao	Librarian greetings, several states.
+1_005_TN05210_03	1044	cap_1	Royal Library	nao	Exam candidate Lapis and Marty.
+1_003_TN05100_14	1045	cap_1	Phildin	nao	Guards block the road before the boys are adventurers; then Myle delivers alms to Zaria.
+1_004_TN05200_07	1046	cap_1	Phildin streets	nao	Redirection lines from companions, many different moments.
+1_003_TN05100_08	1050	cap_1	Phildin Guild	nao	First visit: the Guildmaster doubts the two boys.
+1_003_TN05100_09	1051	cap_1	Phildin Guild	sim	Adventurer entrance test: three jobs. Avin reveals nothing about Aimel to the Guildmaster.
+1_003_TN05100_02	1065	cap_1	Phildin church	nao	Parish Head Zaria, greedy and condescending, hands out the alms box. Avin says the ages: 17 and 18.
+1_003_TN05100_01	1070	cap_1	Phildin	nao	Townsfolk during the alms test (Zucca came from Valkud); ends with Parish Head Zaria muttering about money, overheard.
+1_003_TN05100_03	1071	cap_1	Phildin	nao	Guards and townsfolk; Fururu's mother begging; blocks from different moments. Muse irritated at being talked about.
+1_003_TN05100_04	1072	cap_1	Phildin	nao	Child Toa and others, mostly about tutor Marty.
+1_003_TN05100_05	1073	cap_1	Phildin	nao	Mock the kid, then Guildmaster lines from before and after Tibri. Each block separate.
+1_003_TN05100_10	1075	cap_1	Phildin Guild	nao	Alms report, then little Fururu cries over her lost teddy bear Banban.
+1_003_TN05100_11	1076	cap_1	Phildin Guild	nao	The teddy job: Avin cannot stand a crying child; Guildmaster scolds him.
+1_003_TN05100_15	1078	cap_1	Phildin church	sim	Avin loses his temper with Zaria; Myle smooths it over. Character beat for both.
+1_007_TN05400_01	1090	cap_1	Phildin tavern	sim	Meet songstress Diana, archaic speech; she sings about Phildin and about the two boys. Verses.
+1_007_TN05400_02	1092	cap_1	Phildin tavern	sim	Diana will not give alms: she does not believe in Baldus. Repeats her mock ballad.
+1_007_TN05400_03	1093	cap_1	Phildin tavern	nao	Diana on the capital's history; innkeeper lines at the end.
+1_003_TN05100_12	1095	cap_1	Phildin Guild	nao	Banban returned; on to the third test.
+1_004_TN05200_03	1100	cap_1	Phildin residential	nao	Neighbors about the quarreling couple Lance and Hannah; blocks from before and after the fix.
+1_004_TN05200_06	1101	cap_1	Phildin residential	nao	Couple fighting again, Marty struggling.
+1_004_TN05200_01	1102	cap_1	Phildin residential	nao	Soldier's wife Amelia and son Nils; Muse reassures them (she knows General Diren). Do not reveal her rank.
+1_004_TN05200_02	1103	cap_1	Phildin residential	nao	Grandmother Ziel about the convent and Idun festival.
+1_004_TN05200_04	1104	cap_1	Phildin residential	nao	Lovey-dovey couple; Marty mediating; Myle's flower trick saves the day.
+1_004_TN05200_05	1105	cap_1	Phildin residential	sim	Myle admits he made up the flower meaning; Marty joins for the final test. Comic scene.
+1_003_TN05100_07	1130	cap_1	Phildin Guild	nao	Guildmaster gives map and magic; Marty joins as examiner for the mine job.
+1_003_TN05100_06	1140	cap_1	Phildin Guild	nao	Guildmaster after tests: reports on Tibri, the mine, rank and magic. Avin is now a licensed adventurer in later blocks.
+1_003_TN05100_13	1145	cap_1	Phildin	nao	Test passed; Muse (still incognito) joins to go to Tibri; Marty's brother the soldier (Myle's remark).
+1_003_TN05100_16	1150	cap_1	Phildin gate	nao	Licensed now; the road closes again; Muse hints she can open it.
+1_003_TN05100_17	1155	cap_1	Phildin gate	sim	Muse whispers who she is to a guard (muttered, unheard): do NOT reveal she is the princess. Lines 022-024 speaker uncertain.
+1_011_RD04000_01	1160	cap_1	Tibri road	sim	Soldiers report Tibri seized by the Shamshir Gang. Muse, still incognito, knew about the decoy.
+1_011_RD04000_02	1165	cap_1	Tibri road	nao	Road sign and redirection lines.
+1_012_TN09000_01	1180	cap_1	Tibri	sim	Village leader, Shannon's parents; Muse swears on Uriel and Sylviana: her mother and grandmother, i.e. she is the princess.
+1_012_TN09000_03	1182	cap_1	Tibri	nao	Villagers before the rescue of Shannon; General Diren warns the princess; Muse hears insults to Fatima.
+1_012_TN09000_02	1185	cap_1	Tibri	nao	Villagers around the rescue; later blocks after it (Shannon in love with Myle) and after the collapse in the forest.
+1_002_TN05000_07	1190	cap_1	Phildin inn	nao	Elsie, Muse's friend, nearly says 'Mildi...' before Muse stops her; Muse's identity still unsaid here.
+1_009_TN07010_01	1195	cap_1	Phildin Castle	nao	Guards at the castle, states before and after Muse is known as Mildine; rumors inflate Avin into a 'knight'.
+1_009_TN07010_02	1196	cap_1	Phildin Castle	nao	Guards grumbling about the tomboy princess.
+1_005_TN05210_04	1200	cap_1	Royal Library	nao	Dozing girl gag, then the search for the Book of Life with Professor Logos. Muse present, incognito.
+1_005_TN05210_05	1201	cap_1	Royal Library	sim	Borrowing 'The Bond of Life' as a decoy for the Book of Life; then readable novel Saphy vol. 1-4 (literary narration).
+1_005_TN05210_01	1202	cap_1	Royal Library	nao	Professor Logos, after and before the Book of Life ruse; 'Beard General' is Diren.
+1_005_TN05210_06	1210	cap_1	Royal Library	sim	Novel Saphy the Swordswoman vol. 2-4, noir literary register; jewel-named characters are a naming game.
+1_005_TN05210_07	1211	cap_1	Royal Library	sim	Saphy vol. 5-7; same literary register.
+1_005_TN05210_08	1212	cap_1	Royal Library	sim	Saphy vol. 8, history book by Wallace Meyer, and an old poem Avin reads: keep poem lyrical, it echoes the healing song.
+1_005_TN05210_09	1213	cap_1	Royal Library	nao	Book on rare metals (foreshadows the Gear factory).
+1_005_TN05210_10	1214	cap_1	Royal Library	nao	Aptitude quiz book: questions and result texts.
+1_005_TN05210_11	1215	cap_1	Royal Library	nao	Quiz results, then children's book 'Mito's Star Badge' part 1.
+1_005_TN05210_12	1216	cap_1	Royal Library	sim	Children's book part 2; 'Outline of the Spirit Goddess' on Durga (lore).
+1_005_TN05210_13	1217	cap_1	Royal Library	sim	Castaway log about the Gagharv; Saphy final vol. 9 (ending of the novel).
+1_012_TN09000_04	1220	cap_1	Tibri	sim	Rescue done: Fatima escaped; Diren catches Muse leaving.
+1_012_TN09000_05	1225	cap_1	Tibri	sim	Princess Mildine leaves the party with General Diren.
+1_012_TN09000_06	1230	cap_1	Tibri	nao	Marty says goodbye (advice); later block: Avin and Myle wake in Shannon's house after being paralyzed in the forest.
+1_013_TN10000_01	1250	cap_1	Sage's Manor	sim	First meeting with Dinarken; Remulas is dead (news confirmed here). Avin polite.
+1_013_TN10000_02	1255	cap_1	Sage's Manor	sim	Revelation: Aimel is the Daughter of Durga. Solemn, lore terms.
+1_013_TN10000_03	1260	cap_1	Sage's Manor	sim	Dinarken refuses to say more; Avin accepts and leaves.
+1_014_RD06000_01	1270	cap_1	Prayerwood	sim	Ambush: the black-haired girl (unnamed) paralyzes them to get the Cabeza, which they no longer carry.
+1_012_TN09000_07	1290	cap_1	Tibri	nao	Leaving Shannon's house to go back to Sage Dinerken; Liebe Leaf against paralysis.
+1_012_TN09000_08	1295	cap_1	Tibri	sim	Shannon decides to follow Myle, parents cheer; the boys slip away. Comic romance.
+1_013_TN10000_04	1300	cap_1	Sage's Manor	sim	Return: a nameless black-haired girl (Lutice, name unknown) and Buster threaten Dinarken for the Cabeza.
+1_013_TN10000_05	1305	cap_1	Sage's Manor	sim	Girl retreats; Avin states his resolve. Her name is not yet known.
+1_013_TN10000_06	1310	cap_1	Sage's Manor	sim	Creation myth: Baldus, Octum, Durga, Church and Apostles. Formal legend voice.
+1_013_TN10000_07	1315	cap_1	Sage's Manor	sim	Dinarken sends them to Valkud and High Mentor Croire with the Cabeza.
+1_013_TN10000_08	1320	cap_1	Sage's Manor	sim	Myle insists on going with Avin ('I'll guard your back'). End of part 1. Shelf texts at the end.
+1_016_RD07000_01	2000	cap_2	Bornn road	nao	Chest and road sign text.
+1_015_TN12000_09	2010	cap_2	Bornn	sim	Couple Lance and Hannah reappear; arrival in Bornn hears the children's song. Speakers of the couple blocks vary.
+1_015_TN12000_10	2012	cap_2	Bornn	sim	Children's song; then the Guildmaster tells Castor's lineage and Mayor Doyle arrives.
+1_015_TN12000_01	2015	cap_2	Bornn lottery	nao	Lottery clerk explains the rules.
+1_015_TN12000_19	2016	cap_2	Bornn lottery	nao	Prize exchange menus and shop lines.
+1_015_TN12000_20	2017	cap_2	Bornn shop	nao	Generic shop menu.
+1_015_TN12000_23	2018	cap_2	Bornn	nao	Weapon shop menu and companions' redirection lines.
+1_018_RD08000_01	2024	cap_2	Road near Bornn	nao	Poison blowgun bandits; also road signs. Line 016 speaker uncertain.
+1_015_TN12000_03	2025	cap_2	Bornn Guild	nao	Bandit hideout found; also generic Guild lines.
+1_015_TN12000_02	2030	cap_2	Bornn Guild	nao	Guildmaster and Douglas lines; Douglas teams up against bandits to recover his sword. Some blocks are after the Water Match.
+1_015_TN12000_11	2050	cap_2	Bornn Guild	nao	Mayor Doyle asks Avin to represent Bornn in the Water Match.
+1_015_TN12000_12	2060	cap_2	Bornn inn	nao	Avin accepts; the hostess takes him for a cute boy.
+1_015_TN12000_13	2065	cap_2	Bornn inn	nao	Avin and Myle prepare for the match; Myle teases, then speaks sincerely.
+1_015_TN12000_14	2070	cap_2	Bornn inn	sim	Luca, unnamed small boy at first, asks for help finding his sister.
+1_015_TN12000_15	2071	cap_2	Bornn inn	sim	Luca describes his sister Lutice (16, black hair and eyes). Nobody links her to the girl who ambushed them.
+1_015_TN12000_16	2072	cap_2	Bornn	nao	Searching town; Douglas demands his master's sword from the mayor and storms off.
+1_015_TN12000_21	2074	cap_2	Bornn tavern	nao	Bartender saw a spiky-haired man with a black-haired girl (Buster and Lutice, unnamed). Douglas lines too.
+1_015_TN12000_22	2075	cap_2	Bornn inn	nao	Bartender and hostess about Douglas's appetite; separate blocks.
+1_015_TN12000_05	2076	cap_2	Bornn docks	nao	Dockworkers, Foreman Kuman; each block a separate person, before and after the match.
+1_015_TN12000_07	2077	cap_2	Bornn	nao	Luca and children asking about his sister; children rehearse the Spring Breeze Rondo.
+1_015_TN12000_08	2078	cap_2	Bornn	nao	Visitors Kukri, Citta, Old Giron (superstitious, says 'pretty girl' playfully).
+1_015_TN12000_06	2085	cap_2	Bornn	nao	Bettors and dockworkers around the match; separate people.
+1_015_TN12000_17	2090	cap_2	Bornn	sim	Luca returns to Gear; three days later Avin wins the Water Match (narration); mayor's thanks.
+1_015_TN12000_04	2095	cap_2	Bornn	nao	Mayor Doyle and townsfolk, states around the festival; black-haired, black-eyed girl sought is Luca's sister.
+1_015_TN12000_18	2100	cap_2	Bornn	sim	Prize sword is Douglas's Lightning Sword; narration recaps the match.
+1_019_RD09000_01	2150	cap_2	Road	nao	Road sign only.
+1_020_CH06000_01	2151	cap_2	Road	nao	Companions say not to detour to Bornn.
+1_017_TN13000_13	2200	cap_2	New Bornn tavern	sim	Avin returns the Lightning Sword; proud quarrel between Avin and Douglas.
+1_017_TN13000_14	2202	cap_2	New Bornn tavern	sim	Myle scolds both; Douglas accepts the sword. Character turning point.
+1_017_TN13000_15	2203	cap_2	New Bornn tavern	nao	Douglas stows the sword until he is worthy.
+1_017_TN13000_16	2204	cap_2	New Bornn	sim	Douglas joins; rumor of a girl in Echo Woods (Alchem, Avin hopes it is Aimel). Miasma first seen.
+1_017_TN13000_03	2205	cap_2	New Bornn	nao	Mayor greets the two champions; town of wind and woods.
+1_017_TN13000_19	2211	cap_2	New Bornn	nao	Douglas eats a plate in one gulp; diner and weaponsmith lines.
+1_017_TN13000_11	2212	cap_2	New Bornn	nao	Calamus needs material for his new novel.
+1_017_TN13000_12	2213	cap_2	New Bornn	nao	Jamaney flirts with Douglas; Meefa noises with Alchem.
+1_017_TN13000_04	2220	cap_2	New Bornn	nao	Guildmaster and hunter's wife Porna; states before, during, after the miasma.
+1_017_TN13000_05	2222	cap_2	New Bornn	nao	Hunter Rob; separate states.
+1_017_TN13000_06	2224	cap_2	New Bornn	sim	Old Giron quotes the saying about harming the fragrant beast; Alchem, hunter Tony.
+1_017_TN13000_07	2226	cap_2	New Bornn	nao	Meefa hunters and Alchem; separate speakers.
+1_017_TN13000_02	2230	cap_2	New Bornn	nao	Mayor about the High Priest's hunting decree; blocks: before, during (choking) the miasma.
+1_023_TN15000_10	2235	cap_2	Benequia Convent	nao	Nuns turning away men; redirect lines. Some labelled Douglas are a nun speaking.
+1_023_TN15000_01	2236	cap_2	Benequia Convent	nao	Abaris and nuns; blocks from before and after. Convent is closed to men.
+1_023_TN15000_02	2237	cap_2	Benequia Convent	nao	Novice Shuna, Aimel's friend, shouts at the male intruders.
+1_023_TN15000_03	2240	cap_2	Benequia Convent	sim	Alchem gives her grandfather's letter; Abaris tears it up. Avin explodes.
+1_023_TN15000_04	2245	cap_2	Benequia Convent	nao	Alchem stays patient; later block: party must find Meefa to save New Bornn.
+1_021_RD10000_01	2250	cap_2	New Bornn road	sim	A nameless man in a blue bandanna (Madram, not yet known) sprinkles holy water; later blocks: heading to take Alchem home.
+1_017_TN13000_21	2255	cap_2	New Bornn	sim	Miasma falls; Shannon arrives and collapses; redirect lines.
+1_017_TN13000_22	2256	cap_2	New Bornn	nao	Shannon reunites with Myle and faints.
+1_017_TN13000_20	2258	cap_2	New Bornn	nao	Weaponsmith Hilt, old comrade of Douglas; mentions Lucias ('Sapphire Eye'); states before, during, after miasma.
+1_017_TN13000_17	2300	cap_2	New Bornn	sim	The Meefa have cleared the miasma; next, confront Abaris. Barman blocks mixed.
+1_017_TN13000_18	2305	cap_2	New Bornn diner	nao	Waitress Emmet after the crisis (Shannon recovering) and during it.
+1_017_TN13000_08	2310	cap_2	New Bornn	nao	Little Citta calls Douglas 'mister' (ojisan); running gag, he is 28.
+1_017_TN13000_09	2312	cap_2	New Bornn	nao	Lamicam, new shopkeeper, picks what to sell.
+1_017_TN13000_10	2314	cap_2	New Bornn	nao	Rookie Silva, proud, can't drink, teased by Douglas.
+1_023_TN15000_05	2340	cap_2	Benequia Chapel	sim	The blue-bandanna man (name not yet said in this scene) confronts Abaris over Dominique, 15 years ago.
+1_023_TN15000_06	2345	cap_2	Benequia Chapel	sim	Douglas faces Madram; Olesia stops them and names him.
+1_023_TN15000_07	2350	cap_2	Benequia Convent	sim	Olesia tells of Madram and Dominique; Abaris confesses; Douglas is proposed as escort.
+1_023_TN15000_08	2355	cap_2	Abaris's room	nao	Douglas accepts; comic ledger search. Lines 012-033 speakers uncertain (party member who examined); decide by voice.
+1_023_TN15000_09	2356	cap_2	Convent rooms	nao	Comic search (plush cat, lace books). Many speakers uncertain; decide by voice. Nuns at the end.
+1_017_TN13000_01	2360	cap_2	New Bornn	nao	Mayor Leblanc thanking after High Priest Abaris was caught, plus earlier states (greetings, miasma).
+1_022_TN14000_01	2400	cap_2	Benequia Convent	nao	Nuns after Olesia reunion: Aimel was here and left. Sister Kuhn is curt and moody; separate nuns.
+1_022_TN14000_02	2405	cap_2	Benequia Convent	sim	Olesia, now abbess, recognizes Avin; later Douglas's farewell to escort Abaris.
+1_022_TN14000_03	2410	cap_2	Benequia Convent	nao	Leaving for Gear; later lines: first passing the convent, nuns suspect fur buyers.
+1_024_RD11000_01	2450	cap_2	Echo Woods road	sim	Farewell to Alchem: she likes Avin, he is oblivious.
+1_024_RD11000_02	2452	cap_2	Echo Woods road	sim	Parting; Myle teases Avin for being dense; narration closes the New Bornn arc, heading to Gear.
+1_025_TN24000_10	2500	cap_2	Gear	sim	Arrival; Jamaney and Rael. Lines 027-032 are a much later recap (Lutice travels with Avin) and belong late in the game.
+1_025_TN24000_11	2501	cap_2	Gear	nao	Rael (unnamed boy) and Eleanor (unnamed woman) introduced by chase.
+1_025_TN24000_12	2502	cap_2	Gear	nao	Rael names himself and asks to join; fast, cocky boy.
+1_025_TN24000_13	2503	cap_2	Gear	nao	Eleanor names herself; gate guard; redirect lines from several states.
+1_025_TN24000_03	2504	cap_2	Gear	nao	Old Basso misses his quarreling neighbor Granny Lao (false modesty).
+1_025_TN24000_04	2505	cap_2	Gear	nao	Factory workers, Rael, Graham; separate people.
+1_025_TN24000_05	2506	cap_2	Gear inn	nao	Barker Theo.
+1_025_TN24000_07	2507	cap_2	Gear	nao	Townswomen; separate people, mixed states.
+1_025_TN24000_08	2508	cap_2	Gear	nao	Cecile the happy wife; menu choice about fish.
+1_025_TN24000_09	2509	cap_2	Gear	nao	Calamus again, material for 'Ravin the Gale'.
+1_025_TN24000_14	2535	cap_2	Gear	sim	Josie delivers a letter 'from Aimel' (actually a trap; do not hint). Lines 001-030 speakers uncertain: decide by voice.
+1_025_TN24000_19	2537	cap_2	Gear	sim	Letter text and Myle's breathing drill; Avin nervous. Myle suspects the Corna lead was wrong.
+1_025_TN24000_15	2540	cap_2	Gear, Lao's house	sim	'Granny Lao' serves drugged tea: she is Lutice in disguise; keep the old-woman voice and do not reveal.
+1_025_TN24000_16	2545	cap_2	Gear, Lao's house	sim	Myle sees through; impostor switches to a young woman's voice. Madram confronts the unnamed black-haired girl.
+1_025_TN24000_17	2550	cap_2	Gear, Lao's house	sim	Luca recognizes his sister Lutice. Big reveal of her name and tie.
+1_025_TN24000_18	2560	cap_2	Gear	sim	Aftermath; Eleanor and Rael; Josie brings a letter from Aimel (variant of the earlier trap).
+1_025_TN24000_01	2602	cap_2	Gear	nao	Gatekeeper, mixed states, including after the attack and the Granny Lao impostor.
+1_025_TN24000_02	2603	cap_2	Gear	nao	Little Josie: talks in third person, baby words. Mixed states.
+1_025_TN24000_06	2650	cap_2	Gear	nao	Engineer Dalton and Eleanor; blocks after the factory attack and earlier.
+1_026_TN26000_06	2795	cap_2	Gear factory	nao	Searching for Aimel news; speakers uncertain (likely Myle, then Foreman Cassel).
+1_026_TN26000_01	2800	cap_2	Gear factory	nao	Back in Gear after Corna: Luca, brooding, checks furnaces; workers talk.
+1_026_TN26000_02	2801	cap_2	Gear factory	nao	Furnace workers 1-4; separate people.
+1_026_TN26000_03	2810	cap_2	Gear factory	sim	Fire; the Apostles demand rare-metal weapons; Eleanor summons Undine (incantation).
+1_026_TN26000_04	2820	cap_2	Gear factory	sim	Dark Priest Borgade, oily polite, threatens the furnace; Luca snaps. A girl (Lutice) shouts stop.
+1_026_TN26000_05	2830	cap_2	Gear factory	sim	Climax: Lutice turns on Borgade, Madram intervenes, the furnace blows.
+0_061_OP02000_01	5000	cap_5	Urt	sim	Epilogue, autumn 937. Avin, Myle and Aimel talk about the Harvest Festival; Shannon bursts in. Gods are gone; Aimel is home.
+0_061_OP02000_02	5010	cap_5	Urt	sim	Epilogue: Avin splits wood waiting for Lutice, who returns ("I'm home"). Romance payoff, then closing narration.
+0_061_OP02000_03	5020	cap_5	Narration	sim	Final verse narration and staff roll. Keep the rhythm; the vermilion drop is the game's title.
+1_001_TN00000_05	9000	cap_0	Debug menu	nao	Development leftover
+1_001_TN00000_06	9000	cap_0	Debug menu	nao	Development leftover

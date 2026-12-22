@@ -67,7 +67,9 @@ def junta():
             if len({re.sub(r"\W", "", e).lower() for e in conta}) > 1: aberto.append((jp, en, dict(conta)))
         genero = "/".join(sorted(gen))
         out.append((jp, en, "; ".join(x for x in (nota, ",".join(sorted(tipos - {""})), genero and f"gênero {genero}", ",".join(sorted(jogos))) if x)))
-    return out, aberto
+    # nome simples vale dentro do composto mesmo sem decisão: ロボス Robos -> 武器屋のロボス Weaponsmith Robos
+    base = {jp: {"ingles": en} for jp, en, _ in out if re.fullmatch(r"[ァ-ヶー]{2,}", jp) and re.fullmatch(r"[A-Z][a-z]+", en)}
+    return [(jp, en if jp in dec else compoe(jp, en, {d: base[d] for d in re.findall(r"[ァ-ヶー]+", jp) if d in base}, votos), n) for jp, en, n in out], aberto
 
 
 if __name__ == "__main__":

@@ -57,4 +57,4 @@ Estado: lido inteiro (work/leitura/ed3_3.txt e ed3_4.txt). O cap. 6 continua na 
 ## Cuidados
 - Piadas intraduzíveis: nomes errados de Ethos (c3_041_np01_026-037); セキ けほけほ/げほげほ (c3_017); サラダ/皿 e けんじゃ (c4_045_np_003, c4_047_np01_008); カラタル = paródia de karaokê (c4_078_np01_018-033); "行ってミロ" (c6_008_ev_002); "うらまやしい" (c5_045_np_025); 3 voltas plantando bananeira (c5_069_np_007).
 - Grafia do mapa x texto: Lake RUTINAS x ルピナス; AMDERA x アンデラ; "Phenthe" = フュエンテ?; ロップ島 = Rotphe? Confirmar.
-- Falas com falante trocado na extração (narração e outros sob ジュリオ, アルフレッド, カーリー王妃, ベラート): ex. c5_108_ev_031-034, c6_049, c3_018. O tradutor não deve confiar no rótulo.
+- Falante trocado na extração: corrigido depois no JSON (campo speaker); o .txt segue antigo.

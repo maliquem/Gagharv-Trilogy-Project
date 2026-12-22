@@ -1,0 +1,206 @@
+cena	ordem	arco	lugar	chave	nota
+1_369_RD02200_01	1050	cap_1	Road between Phildin and Urt	nao	Avin and Myle, just set out, think about turning back home and drop the idea. Signpost line first. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+1_388_RD33000_01	2100	cap_2	Great Canyon, Garden Hill elevator	nao	Avin and Myle, searching for red-haired Aimel, meet Nereid, a guild adventurer. First meeting with her. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+1_381_RD44000_01	2300	cap_2	Snowy mountain road	nao	Rael, Avin and Myle see old snow. Exact spot uncertain. Do not foreshadow Myle's death. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_086_TN37005_07	2900	cap_2	Brizack	sim	Gawain exposes Lutice following them after Myle was lost and Aimel taken, then leaves the two alone.
+2_086_TN37005_08	2910	cap_2	Brizack	sim	Lutice tells Avin her past: parents killed, theft, her brother Luca. Private and serious.
+2_086_TN37005_09	2920	cap_2	Brizack	sim	Lutice finishes: joined the apostles under Belias; meant to die for Avin. Avin asks her to travel with him.
+2_086_TN37005_10	2930	cap_2	Brizack	sim	Lutice joins the party. Then Marion and signposts. Uncertain speaker labels read right. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_087_TN37015_01	2940	cap_2	Brizack	sim	Gawain takes Avin and Lutice by boat toward the Isle of Truth; children and locals first. Lutice smiles for the first time.
+2_086_TN37005_01	3000	cap_3	Brizack	nao	Townsfolk after monster attacks; each block is a separate person (shop, Lisette, Garcia, soldiers). Marion offers condolences for Myle.
+2_086_TN37005_02	3005	cap_3	Brizack	nao	Two rookie soldiers, Labio and Todd; separate blocks.
+2_086_TN37005_03	3010	cap_3	Brizack	nao	Jamaney, the pushy editor, gushes over Avin and Douglas; knows Lucias by a pet name. Novel modeled on Avin.
+2_086_TN37005_04	3015	cap_3	Brizack harbor	nao	Jamaney, alone, rages that the novelist Calamus escaped by ship, then gives Avin a book.
+2_086_TN37005_05	3020	cap_3	Brizack tavern	nao	Old novelist Calamus pesters Lucias and Avin for material; Douglas wants to be the hero.
+2_086_TN37005_06	3025	cap_3	Brizack	nao	Calamus gets inspired; then barkeep and shopkeepers, separate blocks. News of the attack on a beast wagon (Avin's).
+2_088_TN37105_01	3045	cap_3	Brizack tavern	nao	Variant of the Calamus scene with Lucias and Douglas; keep wording consistent with the other copy.
+2_088_TN37105_02	3047	cap_3	Brizack inn	nao	Calamus gets inspired (same text as the other copy); innkeeper price prompt.
+2_085_TN36005_01	3050	cap_3	Brizack harbor	nao	Avin and Lutice leave for Baloa; guildmaster asks Douglas or Lucias to stay and guard the holy city.
+2_085_TN36005_02	3060	cap_3	Brizack harbor	sim	Douglas stays, Lucias comes along. Farewell with banter. Lutice warns about her former comrades.
+2_099_TN35005_01	3090	cap_3	Ship to Baloa	nao	Sailors and clerk; arrival in Baloa. Lutice and Lucias learn Avin wants to report to Conrod first.
+2_098_TN34005_04	3100	cap_3	Baloa, baron's mansion	sim	Teresa greets Avin and senses grief before he says anything; baron is out patrolling Anor Road. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_098_TN34005_01	3105	cap_3	Baloa, baron's mansion	nao	Teresa and Conrod see the party off to fight; separate town blocks follow. Roland the poet flirts with Lucias.
+2_096_TN33005_01	3110	cap_3	Baloa	nao	Townsfolk after Baron Conrod was attacked by hooded men; each block is a separate person. Quatre is a fan of the Ravin novel.
+2_096_TN33005_02	3112	cap_3	Baloa	nao	Townsfolk and the guildmaster; separate blocks. Cornell and children guard the town while the baron is away.
+2_096_TN33005_03	3114	cap_3	Baloa guild	nao	Guildmaster hears about the Apostles of Octum from the party, asks Lucias to stay.
+2_096_TN33005_04	3116	cap_3	Baloa	nao	Shop prompts and Clone; signpost; Avin wants to see the baron about Aimel and Myle. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_097_TN33015_01	3120	cap_3	Baloa	nao	Greedy merchant Garcia boasts about Kito gold dust whose price is about to crash; party aside in whispers.
+2_098_TN34005_02	3125	cap_3	Baloa	sim	Roland the poet flirts with Lucias then Lutice; mock-poetic verse. Then stranded travelers, separate blocks.
+2_103_CH16005_01	3150	cap_3	Anor Road	nao	Party rescues Conrod from a dark mage; then the same rescue's opening lines. Conrod does not yet know about Myle.
+2_098_TN34005_03	3160	cap_3	Baloa, baron's mansion	sim	The party tells Conrod that Myle is dead and Aimel taken; he regrets his duty keeps him from helping. Departure for Gear. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_104_RD17005_01	3170	cap_3	Road to Gear	nao	Signposts and direction reminders; separate alternatives. Uncertain speaker labels read right.
+2_105_TN24005_07	3195	cap_3	Gear	nao	Arrival: Lutice will not face her brother Luca. Also separate direction reminders.
+2_105_TN24005_01	3200	cap_3	Gear	nao	Townsfolk and gate guard; separate blocks, several game stages. Rael is in town in some.
+2_105_TN24005_02	3205	cap_3	Gear	nao	Old neighbors Granny Lao and Old Basso bicker; workers and engineer Dalton talk about the rare metal furnace.
+2_105_TN24005_03	3207	cap_3	Gear	nao	Townsfolk wives and Granny Lao; separate blocks after the mine accident.
+2_106_TN25005_01	3215	cap_3	Gear inn	nao	Dr. Bandol has tended Lucias; Lutice broods alone.
+2_105_TN24005_06	3220	cap_3	Gear	sim	Lutice waits at the inn hiding from Luca; news of a mine accident makes her panic. Rael and Eleanor join.
+2_107_TN26005_03	3225	cap_3	Gear mine entrance	nao	Workers report spiky monsters in the mine; Avin and Rael go in.
+2_108_TN26015_01	3227	cap_3	Gear	nao	Luca and others wish them well; Bandol tends the unconscious Lucias. A woman's lines precede naming her as Bandol.
+2_108_TN26015_02	3230	cap_3	Gear	sim	Lucias wakes: a silver-haired young man put her to sleep. Luca offers condolences; Avin takes a letter errand. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_108_TN26015_03	3235	cap_3	Gear	nao	Lucias stays to clear the mine. Luca asks about his sister; Avin lies that he has not seen her.
+2_106_TN25005_04	3245	cap_3	Gear inn	nao	Lutice joins again to go to the University; asks how Luca is. Guildmaster pays the party.
+2_107_TN26005_01	3250	cap_3	Gear factory	nao	Factory workers after the rescue; separate blocks, several game stages.
+2_107_TN26005_02	3255	cap_3	Gear factory	sim	Farewell: Luca, Rael and Eleanor see Avin, Lutice and Lucias off; workers' lines precede.
+2_105_TN24005_04	3260	cap_3	Gear, Lao's house	sim	Granny Lao gives Lutice a charm; Lutice confesses she once burgled this house; Lao pretends not to hear and forgives.
+2_105_TN24005_05	3262	cap_3	Gear, Lao's house	sim	Lao forgives Lutice; Lutice then decides to stay with Avin rather than with Luca. Next goal Garden Hill.
+2_106_TN25005_02	3270	cap_3	Gear	nao	Matchmaking factory manager's wife chases Lucias, Eleanor, Avin; comic. Some blocks are barkeeper, cook, Beck.
+2_106_TN25005_05	3272	cap_3	Gear guild	nao	Guildmaster scenes from different game stages; separate blocks, Lucias or Avin present. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_106_TN25005_03	3275	cap_3	Gear	nao	Townsfolk: teacher Magot drinks, Eleanor scolds; shop blocks. Lutice sits lost in thought about Luca.
+2_106_TN25005_06	3276	cap_3	Gear	nao	Shop prompts and an egg recipe book (souffle).
+2_106_TN25005_07	3277	cap_3	Gear	nao	Egg recipe book (cheese omelet).
+2_112_TN17005_01	3300	cap_3	Great Canyon	nao	Elevator and level signs.
+2_113_TN17015_01	3301	cap_3	Great Canyon	nao	Treasure messages and level signs.
+2_114_TN17025_01	3302	cap_3	Great Canyon	nao	Level signs.
+2_115_TN18005_01	3303	cap_3	Great Canyon	nao	Treasure messages.
+2_132_TN19005_01	3305	cap_3	Great Canyon	nao	Elevator signs.
+2_118_RD14005_01	3310	cap_3	Path to Garden Hill	nao	Avin, Lucias, Lutice doubt there is a village up here.
+2_119_TN20005_01	3320	cap_3	Garden Hill	nao	Elder Lapin receives the party looking for Idun's shrine; blocks from before and after the quest.
+2_119_TN20005_06	3325	cap_3	Garden Hill	nao	First arrival; later finds Leytol collapsed, attacked by a silver-haired stranger. Do not identify him.
+2_121_TN21005_01	3330	cap_3	Garden Hill	nao	Sisters Loretta and Meilin, packed lunches, Meefa; separate blocks from different stages.
+2_123_RD15005_01	3335	cap_3	Shrine path	nao	A sickly sweet smell: danger ahead.
+2_121_TN21005_02	3340	cap_3	Garden Hill and shrine path	sim	Errand: take Leytol his lunch. On the path, powder and a mysterious voice (Idun) asks to be stopped.
+2_121_TN21005_03	3345	cap_3	Shrine path	nao	The voice is gone; party turns back.
+2_122_TN21015_01	3350	cap_3	Idun's shrine	sim	Leytol refuses someone and is overpowered; the lid shuts. Later lines: powder giant moth flies off. Uncertain speaker labels read right.
+2_119_TN20005_07	3360	cap_3	Garden Hill, elder's house	nao	Leytol explains the moth is the corrupted spirit Idun; powder stops him from opening the shrine.
+2_119_TN20005_08	3370	cap_3	Garden Hill	sim	Avin thinks of Meefa; they return with the creatures and the air clears.
+2_125_TN13005_10	3385	cap_3	New Bornn	nao	Arrival and direction reminders; Lucias remembers Hilt without naming him.
+2_124_TN16005_01	3390	cap_3	Echo Woods, Caraba's house	nao	Avin brings bad news; Alchem, granddaughter of Caraba, learns Myle is dead. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_124_TN16005_02	3392	cap_3	Echo Woods, Caraba's house	sim	Alchem asks to help; Avin is deliberately harsh to protect her; Lutice and Lucias side with her. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_124_TN16005_03	3394	cap_3	Echo Woods	nao	Alchem calls Meefa to clear Garden Hill and joins.
+2_119_TN20005_02	3410	cap_3	Garden Hill	nao	Meefa and Alchem have cleared the poison powder; elder, Leytol and villagers. Separate blocks.
+2_119_TN20005_03	3412	cap_3	Garden Hill	nao	Villagers during and after the powder; drowsy speech in the poisoned ones. Separate blocks.
+2_119_TN20005_04	3414	cap_3	Garden Hill	nao	Children and shopkeepers; a silver-haired stranger passed by. Do not identify him.
+2_119_TN20005_05	3416	cap_3	Garden Hill	nao	Meefa brings Alchem a book; shop prompts.
+2_119_TN20005_09	3430	cap_3	Garden Hill, elder's house	nao	Air is clean; Leytol agrees to open the shrine. Later lines: after Idun is freed, next goal Nephthys near Avin's village.
+2_133_TN22005_01	3440	cap_3	Idun's shrine	nao	Treasure messages; the moth attacks and Meefa wake everyone. Voice lines 017-018 are Meefa. Uncertain speaker labels read right.
+2_134_TN23005_01	3450	cap_3	Idun's shrine	sim	Idun, corrupted then freed, gives the right arm relic. Archaic divine voice.
+2_122_TN21015_02	3460	cap_3	Idun's shrine	sim	Idun freed; Leytol thanks them. Shrine inscription in verse.
+2_119_TN20005_10	3470	cap_3	Garden Hill	nao	Farewells; Alchem talks about visiting Sister Olesia; Lutice is quietly jealous. Uncertain speaker labels read right.
+2_125_TN13005_01	3480	cap_3	New Bornn	nao	Mayor Leblanc; separate blocks from different stages.
+2_125_TN13005_02	3481	cap_3	New Bornn	nao	Mayor, guildmaster and Polna; separate blocks.
+2_125_TN13005_03	3482	cap_3	New Bornn	nao	Hunter Rob, Alchem and old Giron; separate blocks.
+2_125_TN13005_04	3483	cap_3	New Bornn	nao	Reformed Meefa poachers Tony and Gratz; Alchem teases them.
+2_125_TN13005_05	3484	cap_3	New Bornn	nao	Little Citta misses Meefa; Silva; Lamicam's new shop. Separate blocks.
+2_111_RD11005_01	3485	cap_3	Road to New Bornn	nao	Signposts; Alchem asks to come to the convent.
+2_125_TN13005_11	3486	cap_3	New Bornn	nao	Direction reminders and signposts.
+2_125_TN13005_08	3490	cap_3	New Bornn	nao	Alchem stays behind and asks to talk with Lutice alone. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_125_TN13005_09	3492	cap_3	New Bornn	sim	Alchem and Lutice: both care for Avin; Alchem yields to Lutice. Tactful, unspoken love.
+2_127_RD10005_01	3495	cap_3	Road to Benequia	nao	Signposts.
+2_128_TN14005_01	3500	cap_3	Benequia Convent	sim	Mixed: farewells (Lucias, Olesia, Shuna) used later, then the arrival during a masked attack.
+2_128_TN14005_02	3505	cap_3	Benequia Convent	nao	Fight inside; the masked men want Sister Olesia and novice Shuna.
+2_129_TN15005_07	3507	cap_3	Benequia Convent	nao	Lucias offers to stay; earlier lines, the arrival and the first nuns rescued.
+2_129_TN15005_03	3510	cap_3	Benequia bell tower	sim	Borgade holds Olesia and Shuna hostage; polite sadism.
+2_129_TN15005_04	3512	cap_3	Benequia bell tower	sim	Lutice answers Borgade about true strength; Fatima and the Shamshir Gang break with the apostles.
+2_129_TN15005_05	3515	cap_3	Benequia bell tower	sim	Madram saves them; he once freed Fatima's gang. Do not reveal why he hunts relics.
+2_129_TN15005_06	3520	cap_3	Benequia Convent	sim	Madram says Dominique, a former Daughter of Durga, died in the gods' war. Then aftercare with Olesia.
+2_129_TN15005_02	3522	cap_3	Benequia Convent	nao	Olesia refuses to flee; Lucias stays as guard. Alternate copy of a later scene; keep identical wording. Uncertain speaker labels read right.
+2_129_TN15005_01	3525	cap_3	Benequia Convent	nao	After the attack: wounded nuns, admirers of Lucias, Linde's letter for her grandmother.
+2_130_TN15015_01	3527	cap_3	Benequia Convent	nao	Nuns after and during the attack; each block is a separate person.
+2_130_TN15015_02	3528	cap_3	Benequia Convent	nao	Wounded nuns; each block is a separate person.
+2_125_TN13005_06	3530	cap_3	New Bornn	nao	Barkeep, Emmet and arms dealer Hilt; many blocks about the convent attack and Douglas being away.
+2_125_TN13005_07	3532	cap_3	New Bornn	nao	Hilt, injured ex-adventurer, on his duty; old friendship with Lucias and Douglas.
+2_126_TN13015_01	3534	cap_3	Road from New Bornn	nao	Dr. Bandol agrees to go to the attacked convent; then Kukri, Lucias's admirer.
+2_126_TN13015_02	3536	cap_3	New Bornn inn	nao	Inn prompts.
+2_135_RD08005_01	3550	cap_3	Mountain road near Bornn	nao	Signposts.
+2_137_RD09005_01	3551	cap_3	Road to Bornn	nao	Signposts.
+2_138_CH06005_01	3560	cap_3	Highway to Phildin	nao	General Diren, stern old soldier, leading the Royal Army; teases Avin about the princess.
+2_138_CH06005_02	3561	cap_3	Highway to Phildin	nao	Avin and Lutice after the army passes.
+2_139_TN12005_01	3570	cap_3	Bornn	nao	Lottery guide Tia explains rules; guildmaster. Separate blocks.
+2_139_TN12005_02	3571	cap_3	Bornn	nao	Townsfolk and children; Calamus asks Lutice for stories. Separate blocks.
+2_139_TN12005_03	3572	cap_3	Bornn	nao	Calamus inspired by Lutice; Nereid again.
+2_139_TN12005_04	3573	cap_3	Bornn lottery counter	nao	Prize exchange menu.
+2_139_TN12005_05	3574	cap_3	Bornn	nao	Barkeep consoles Avin over Myle without knowing what happened; cook and shops. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_139_TN12005_06	3576	cap_3	Bornn	nao	Shop prompts and signposts.
+2_140_TN12015_01	3577	cap_3	Bornn lottery	nao	Lottery operator Flick; spin choices.
+2_140_TN12015_02	3578	cap_3	Bornn lottery	nao	Flick announces prize colors; Avin reacts. Keep colors and ranks exact.
+2_140_TN12015_03	3579	cap_3	Bornn lottery	nao	Losing reactions, short mutters; inn prompt. Uncertain speaker labels read right.
+2_141_RD07005_01	3580	cap_3	Road Bornn to Phildin	nao	Treasure message and signpost.
+2_142_RD07105_01	3581	cap_3	Road Bornn to Phildin	nao	Treasure messages.
+2_143_RD07205_01	3582	cap_3	Road Bornn to Phildin	nao	Treasure message and signpost.
+2_146_TN05205_03	3600	cap_3	Phildin	nao	Arrival; Avin recalls getting his license here; direction reminders. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_144_TN05005_01	3601	cap_3	Phildin	nao	Jamaney, soldiers, maid Elsie, Princess Muse and aide Marty; separate blocks.
+2_144_TN05005_02	3602	cap_3	Phildin	nao	Townsfolk about the Urt incident; some think of a handsome blond boy (Myle). Separate blocks.
+2_144_TN05005_03	3603	cap_3	Phildin	nao	Townsfolk; rookie adventurer Isaac. Separate blocks.
+2_144_TN05005_04	3604	cap_3	Phildin guild	nao	Jack and Muse trade barbs; Jack offers Avin a drink, asks where the blond boy went.
+2_145_TN05105_02	3606	cap_3	Phildin	nao	Townsfolk, the princess in disguise recognized or not; separate blocks.
+2_146_TN05205_01	3607	cap_3	Phildin	nao	Townsfolk: soldier's family, Nils's birthday, Linde's grandmother. Separate blocks.
+2_146_TN05205_02	3608	cap_3	Phildin	nao	Grandmother's reward; quarrelling couple Lance and Hanna; separate blocks.
+2_147_TN05215_01	3609	cap_3	Phildin Royal Library	nao	Professor Logos and librarian; separate blocks. Sages wait inside.
+2_147_TN05215_02	3610	cap_3	Phildin Royal Library	nao	Lapis failed the minister exam; sleeping girl; Muse hides her rank from Lapis.
+2_147_TN05215_03	3611	cap_3	Library books	nao	Novel Saphy, volumes 1-3: gem-named characters, literary pulp style.
+2_147_TN05215_04	3612	cap_3	Library books	nao	Novel Saphy, volumes 4-6: duel, wound, nightmare; literary pulp style.
+2_147_TN05215_05	3613	cap_3	Library books	nao	Novel Saphy volumes 7-8 and a history of El Phildin (formal).
+2_147_TN05215_06	3614	cap_3	Library books	sim	Old poetry book (verse) and a rare metal treatise; Myle speaks to Avin, early stage. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_144_TN05005_06	3615	cap_3	Phildin	nao	Sees Myle's father sleepwalking; direction reminders. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_147_TN05215_07	3616	cap_3	Library books	nao	Job aptitude quiz; answers must stay short.
+2_147_TN05215_08	3617	cap_3	Library books	nao	Quiz results and a children's book, Mito's Star Badge part 1, simple voice.
+2_147_TN05215_09	3618	cap_3	Library books	nao	Mito part 2 (child voice) and an essay on the Spirit Goddess.
+2_147_TN05215_10	3619	cap_3	Library books	sim	Sea captain's log about the discovery expedition to Gagharv, then Saphy volume 9, the ending.
+2_148_TN05405_01	3621	cap_3	Phildin inn	nao	Inn prompts.
+2_149_TN05415_01	3622	cap_3	Phildin	nao	Fururu's mother; separate stages.
+2_149_TN05415_02	3623	cap_3	Phildin	nao	Fana gossips about the princess, not knowing Muse is her. Separate blocks.
+2_149_TN05415_03	3624	cap_3	Phildin	nao	Old Roberts retells the king's history and praises the royal blood; Muse and Marty listen. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_149_TN05415_04	3625	cap_3	Phildin	nao	Garcia ruined, resolves to go straight; little Fururu and her toy friend Banban.
+2_149_TN05415_05	3626	cap_3	Library books	nao	Children's book (Mito part 2) and vegetable recipes.
+2_151_TN07015_02	3628	cap_3	Phildin Castle gate	sim	Myle's father, controlled, paralyzes the guards with a spell. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_151_TN07015_01	3630	cap_3	Phildin Castle gate	sim	Muse whips Myle's father, who attacked the gate; also guard lines from later. Then Avin recognizes him. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_150_TN07005_01	3640	cap_3	Phildin Castle	nao	Guards and maid Marcia; Muse offers Lutice a dress. Separate blocks.
+2_150_TN07005_02	3642	cap_3	Phildin Castle	nao	Maid Misha; King Milligan XVI grants support. Last line is a developer note. Uncertain speaker labels read right.
+2_150_TN07005_03	3646	cap_3	Phildin Castle	sim	Muse secured Myle's father's custody; Marty, now a minister, is her aide. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_150_TN07005_04	3648	cap_3	Phildin Castle	nao	Muse and Marty join; audience with the king; Avin awkwardly formal. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_150_TN07005_05	3650	cap_3	Phildin Castle	nao	The king on the Adventurers' Guild; Muse's bed; speakers: king, Muse, Avin.
+2_145_TN05105_07	3660	cap_3	Phildin guild	nao	Curse diagnosed; Marty suggests sage Dinarken. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_144_TN05005_05	3662	cap_3	Phildin	sim	Myle's father, empty-eyed; guards give Dinarken's message. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_145_TN05105_03	3664	cap_3	Phildin	nao	Corrupt parish chief and townsfolk; Myle's father lies cursed. Separate blocks. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_145_TN05105_05	3670	cap_3	Phildin guild	sim	Lutice lifts the curse with Jenice's water; Myle's father says Myle came home. Shock. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_145_TN05105_06	3672	cap_3	Phildin guild	sim	Myle's father cannot recall beyond Myle's odd hair color. Whispered asides. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_145_TN05105_08	3680	cap_3	Phildin	sim	Muse concludes Myle may be alive. Do not reveal he is controlled. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_153_RD02005_01	3700	cap_3	Road to Urt	sim	Rookie Isaac flees panicking: Urt villagers attack. His garbled speech is a joke. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_154_RD02105_01	3702	cap_3	Road to Urt	nao	Signpost.
+2_152_TN04005_01	3710	cap_3	Urt	nao	Elder Loan, Myle's parents, soldiers; lines from before and after the village is freed, and controlled villagers. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_02	3712	cap_3	Urt	nao	Villagers, enthralled (silent, Avin's thoughts) or freed; Yuzu is Avin's big sister figure. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_03	3714	cap_3	Urt	sim	Avin, invisible by Hide magic, spots Myle and talks to Elder Loan through the window. Thoughts in parentheses. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_04	3716	cap_3	Urt	sim	Loan recounts Myle's cold return. Belias controls Myle: ids _034 to _037 (body of Myle, mock-gentle voice). Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_05	3718	cap_3	Urt	sim	Belias controls Myle: _002 to _039 marked Myle are Belias imitating Myle's soft voice to recruit Avin. Do not reveal yet. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_06	3720	cap_3	Urt	sim	Belias voice: _005 to _028 (marked Myle, mask slips: cold, adult, imperious) and _031. Muse and Lutice unmask him. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_07	3722	cap_3	Urt	sim	Belias voice: _003, _004, _007, _008, _009. Lutice exposes him; then Avin comforts Myle's mother. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_08	3724	cap_3	Urt	nao	Family talk: Myle is controlled by Belias; Remulas looked after Nephthys's shrine. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_09	3726	cap_3	Urt	nao	Soldiers arrive; Myle's father is home. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_11	3728	cap_3	Urt	nao	Shop prompts and Avin's inner thoughts while searching; separate alternatives. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_158_TN00005_01	3770	cap_3	Lookout Cabin	sim	Searching the late sage Remulas's home; his grave, where he raised Avin.
+2_158_TN00005_02	3772	cap_3	Lookout Cabin	sim	Avin speaks silently to Remulas's grave, then finds the letter in the scarecrow. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_158_TN00005_03	3774	cap_3	Lookout Cabin	sim	Remulas's posthumous letter: an old man's playful, warm voice.
+2_158_TN00005_04	3776	cap_3	Lookout Cabin	nao	Books of the sage (scholarly, doctrinal) and a recipe.
+2_159_TN01005_01	3778	cap_3	Nephthys's shrine	sim	Opening the shrine; inscription in verse.
+2_160_TN02005_01	3779	cap_3	Nephthys's shrine	nao	Treasure messages.
+2_161_TN03005_01	3780	cap_3	Nephthys's shrine	sim	Corrupted Nephthys fought and freed; Muse's grand self-introduction is interrupted. Left arm relic.
+2_145_TN05105_01	3790	cap_3	Phildin	nao	Isaac, little Toa (crush on tutor Marty), after the Urt trouble. Big old man seen: do not name him.
+2_145_TN05105_04	3792	cap_3	Phildin guild	nao	Guildmaster after the Urt rescue; separate blocks and stages. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_152_TN04005_10	3796	cap_3	Urt	nao	After Nephthys: five relics; farewell, next to Valkud. Then shopkeeper. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_162_TN06005_01	3800	cap_3	Phildin library, inner room	nao	Sages Dinarken and Gawain greet Avin.
+2_162_TN06005_02	3802	cap_3	Phildin library, inner room	nao	Gawain and Dinarken explain the transfer gate of the Blue People.
+2_162_TN06005_03	3804	cap_3	Phildin library, inner room	nao	Gawain teases Avin about risk; farewell to Muse and Marty. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_163_TN06015_01	3810	cap_3	Transfer gate	nao	First use of the gate to Valkud; later lines at the Sealed Land (Myle freed, back in the party) belong to part 4. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_131_TN55005_01	3850	cap_3	Canapia village	nao	Thomas and shops; elder Miralme. Some lines come after the graveyard fog clears; Gawain hides his mood.
+2_131_TN55005_02	3852	cap_3	Canapia village	sim	Villagers mourn Dominique and wonder about Madram, attack of 15 years ago; separate blocks.
+2_131_TN55005_03	3854	cap_3	Canapia village	nao	Winia, Marka, the roving merchant; white lily's flower meaning. Separate blocks.
+2_131_TN55005_05	3860	cap_3	Canapia, elder's house	sim	Keeper question; Winia sent out before the story of Dominique. Michel is present, a stranger to local lore.
+2_131_TN55005_06	3862	cap_3	Canapia, elder's house	sim	Gawain tells the tragedy of Dominique and Madram. Solemn; do not add Madram's fate.
+2_131_TN55005_07	3864	cap_3	Canapia	sim	Winia's lilies, then, after the shrine, Elysion is complete; Gawain subdued (do not say why). Merchant reappears. Secret: Myle's death/revival is told only in 1_371_EV05101_02.
+2_131_TN55005_08	3866	cap_3	Canapia	nao	Roving merchant from Baloa reassures Avin through the paired earring that Aimel is alive.
+2_167_TN56005_01	3890	cap_3	Canapia cemetery	sim	At Dominique's grave; Lutice implies Madram rests there too. Gawain's inner resolve; homing pigeon from Thomas.
+2_131_TN55005_04	3920	cap_3	Canapia harbor	nao	Shop prompts; Thomas stays aboard to repair the Planetos.
+1_384_TN54100_01	4100	cap_4	Planetos, Baloa harbor	nao	Thomas, Gawain's sailor, readies the ship; Gawain needs a large Crimson Flame for the voyage. Thomas calls Gawain boss.
+1_384_TN54100_02	4110	cap_4	Planetos, Baloa harbor	nao	After an earthquake: the large Crimson Flame is lost (Lutice feels guilty). Michel whispers a plan; do not reveal what it is.
+1_389_CV13301_01	4500	cap_4	Road near the Sealed Land front	sim	Douglas and Lucias, cornered by deathless masked apostles, are rescued by Michel. Alchem got away.
+1_368_EV05100_04	4800	cap_4	Sealed Land, Cathedral	sim	Final battle. Belias, transformed by Octum, faces Avin, Lutice, Gawain and others; Aimel is his captive. No hint yet that Myle will die.
+1_371_EV05101_01	4900	cap_4	Sealed Land, Cathedral	sim	Belias beaten; Avin reunites with his sister Aimel; Lutice, Gawain, Myle present. Do not foreshadow Myle's death in the next scene.
+1_371_EV05101_02	4910	cap_4	Sealed Land, Cathedral	sim	Myle turns pale; dying Belias speaks. First reveal that Myle died in the Holy City Road attack and was kept alive by Octum.
+1_371_EV05101_03	4920	cap_4	Sealed Land, Cathedral	sim	Myle fades and says goodbye to Avin; Aimel, Lutice, Gawain watch. The voice at the end is Baldus, unnamed.
+1_371_EV05101_04	4930	cap_4	Sealed Land, Cathedral	sim	Baldus speaks to Avin in archaic god voice and opens the Gate of the Netherworld, ruled by Durga, so Avin can fetch Myle back.
+1_371_EV05101_05	4940	cap_4	Sealed Land, Cathedral	sim	Avin leaps in; friends arrive one by one and wait. The last voice is Michel greeting Avin and Myle on their return.
+1_371_EV05101_06	4950	cap_4	Sealed Land, Cathedral	sim	Avin and Myle are back. Elysion is now empty; Aimel speaks with Durga's voice.
+1_371_EV05101_07	4960	cap_4	Sealed Land, Cathedral	sim	Durga explains that Baldus and Octum were one being and have left. Gawain quotes scripture; theme of the vermilion tear.
+1_371_EV05101_08	4970	cap_4	Sealed Land, Cathedral	sim	Durga takes leave; the party weighs a future without gods. Comic banter returns; Michel points to a third land beyond Gagharv.
+1_371_EV05101_09	4980	cap_4	Sealed Land, Cathedral	sim	Closing lines: Muse snaps at Marty, then Avin bids Baldus farewell and heads home with everyone.

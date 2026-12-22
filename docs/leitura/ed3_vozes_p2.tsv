@@ -1,0 +1,189 @@
+falante	genero	idade	registro	pronome	cadencia	nota	ids
+ジュリオ	m	young	timid, sincere country boy	boku	Short simple sentences; hesitant, wonders aloud; keep the 'smell' slip	The player character; pliable but brave when it counts.	c3_043_np02_010,c3_048_ev01_008,c5_087_ev01_016
+クリス	f	young	bossy, quick, sharp-tongued girl	atashi/watashi	Fast, imperative, teasing; polite and careful before royals; drifts toward Shara's swagger	Julio's childhood companion.	c2_109_ev01_014,c3_061_np02_008,c5_028_ev02_018
+アルフレッド	m	adult	regal but playful king	watashi	Grand formal phrasing that slips into breezy 'yes, yes, really'	Travels as Alf; secret until c2_083_ev01_015.	c2_083_ev01_031,c2_083_ev02_010,c2_090_ev_005
+モリスン	m	old	impeccable butler; a mage teacher	watakushi	Very formal, no contractions, 'Master Julio', 'Miss Chris'; plainer with Magisa	Knows about the staff and Lap.	c3_064_ev03_019,c4_000_ev_011,c3_086_ev01_027
+グース	m	young	boastful, unlucky thief	ore	Loose, swaggering, contractions, excuses; soft heart shows rarely	Secretly a good cook.	c4_000_ev_015,c3_054_ev02_024,c5_106_ev03_001
+フィリー	f	young	refined, gentle young lady	watashi	Soft, polished, complete sentences, 'Shall we go?'	Apothecary; in love with Julio.	c4_095_ev01_009,c5_028_ev01_001,c4_071_ev_025
+ローディ	m	young	blunt swordsman	ore	Short, direct, dry; calmer and sincere after c3_048	Gives up revenge in c3_048_ev02.	c3_048_ev02_020,c3_048_ev02_038,c2_109_np_005
+シャーラ	f	adult	brusque woman thief boss	atashi	Snappy, mocking, 'kid' for Julio; rhetorical questions	Calls Julio 'boya'.	c4_028_ev01_010,c5_106_ev01_027,c5_106_ev02_006
+アンビッシュの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Many different soldiers under one label; adjust to context.	c2_069_ev01_003,c3_041_np02_011,c3_086_np_005
+ホルクの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Many soldiers of King Carrack; gruff at blockades, later relaxed.	c4_032_ev_003,c5_069_ev04_028,c5_105_np_014
+侍女	f	young	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Several maids, gossipy among themselves; one is Shara in disguise (do not hint before reveal).	c3_051_ev01_008,c3_068_ev_011,c5_087_np_019
+アンヌ	f	young	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Item seller courted by Knox; bashful when engaged.	c3_037_ev01_011,c3_038_ev02_007,c3_039_np_019
+大神官デンケン	m	old	solemn clergy	-	Measured, no contractions, aphoristic	Kindly archaic old man; self 'washi' = warm grandfatherly gravity, not comedy.	c4_109_ev01_010,c4_110_ev01_019,c4_110_np_004
+バダット	m	young	rough, hearty shopkeeper	ore	Short, loud, contractions: take a look, got it	Brawny adventurer; rough, direct, loyal; 'ore'.	c6_012_ev_004,c6_038_ev_015,c6_049_ev01_037
+ジョルノ	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Castle chef/host; very formal and theatrical with guests; calls them Master Julio / Miss Chris.	c3_042_ev_009,c3_052_np01_009,c3_056_np_005
+ベラート	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Villain. In public: pompous inflated vocabulary. Alone or angry: coarse and short.	c5_103_ev03_019,c5_106_ev01_029,c6_012_ev_035
+ウドルの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Gentle checkpoint and castle soldiers.	c3_088_ev01_002,c4_041_np01_003,c5_043_np_011
+リュネル	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Oldos gatekeeper, friendly big-brother tone.	c4_094_ev01_001,c4_114_ev02_026,c5_026_ev01_038
+入国管理員	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Border officer; casual-polite.	c5_045_ev_020,c5_047_ev01_036,c6_000_np_026
+鍛冶屋のジル	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Proud solitary craftsman; gruff; self 'washi'.	c2_052_np_020,c2_053_np_022,c2_054_np_024
+エネトン王	m	adult	royal	-	Composed, gracious, few contractions	Indecisive, frets, soft; sheepish with his wife; calls Philly by a pet form.	c4_086_np01_011,c5_087_ev02_013,c5_108_ev_013
+キャラック王	m	adult	royal	-	Composed, gracious, few contractions	Twin king; suspicious at first, then candid and warm.	c5_070_ev01_004,c5_070_ev02_023,c5_108_ev_019
+フィーロ先生	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Doctor; easygoing, chuckles, precise about medicine.	c4_090_np01_028,c4_094_ev02_010,c4_095_ev03_005
+シフールの賢者	m	adult	solemn clergy	-	Measured, no contractions, aphoristic	Real sage is mild and sleepy. The impostor (Kazim) uses the same label early in c4_020/c4_045: smooth and courteous.	c4_020_ev01_002,c4_041_np01_019,c4_047_np02_011
+リズ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Apothecary, Philly's mother figure; motherly, polite, knowledgeable.	c4_071_ev_004,c4_071_np01_039,c5_076_np_022
+ハイゼンの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Easygoing, laughs.	c4_078_ev_003,c4_086_np01_002,c5_091_np_036
+マギサ	f	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Cando Master; soft, warm, gracious; calls Morrison her teacher.	c2_089_np01_025,c3_060_ev03_023,c3_065_np01_040
+武器屋のハルス	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Sifur weapon seller.	c4_045_ev02_011,c4_046_ev02_017,c4_047_np01_033
+武器屋のバイス	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Bolt weapon seller.	c2_083_ev03_005,c2_084_ev_007,c3_000_np_009
+ラバー村長	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Ashwood mayor; dignified, forest-loving; 'washi'.	c4_049_np01_025,c4_050_np02_016,c4_051_ev_024
+カーリー王妃	f	adult	royal	-	Composed, gracious, few contractions	Airy, unflappable, slightly oblivious; very polite, leisurely.	c5_071_ev_017,c5_104_ev01_004,c5_108_ev_028
+ノックス	m	young	plain townsman	-	Everyday speech with contractions, medium length	Stammers badly near Anne (O-o-oh); later fickle.	c3_037_ev01_009,c3_037_np02_018,c3_039_np_033
+武器屋のハール	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Ashwood seller; lectures on living with nature; calmer than other smiths.	c4_049_ev_001,c4_050_ev01_018,c4_050_np02_027
+武器屋のマデール	m	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Amdera weapon seller; very polite.	c3_041_ev01_014,c3_043_ev_010,c3_044_ev_012
+道具屋のロレン	m	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Sifur item seller.	c4_045_ev02_004,c4_046_ev02_008,c4_047_np01_031
+オルドスの神官	m	adult	solemn clergy	-	Measured, no contractions, aphoristic	Gate priest and quizmaster; formal.	c4_097_np02_002,c4_097_np02_018,c5_010_np_007
+ゴンロ	m	young	plain townsman	-	Everyday speech with contractions, medium length	Lost brother; wails and calls for 'Bro'; comic.	c6_036_ev_015,c6_040_ev01_023,c6_040_ev02_016
+エトス	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Amdera medicine man; forgetful, mixes up names; 'washi'.	c3_041_np01_024,c3_042_ev_020,c3_044_np_024
+ジョリナ王妃	f	adult	royal	-	Composed, gracious, few contractions	Queen of Ambisch; gentle, motherly. Also appears under the short label without the title.	c3_061_np02_001,c3_062_np_020,c3_065_np01_036
+砂漠の商人	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Loud haggling desert trader.	c6_010_np_003,c6_010_np_012,c6_010_np_029
+酒場のパルダ	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Barkeep; helpful tips.	c4_045_ev02_030,c4_047_ev02_011,c4_047_np01_024
+宿酒場のドミンゴ	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Very hearty innkeeper, old-salt 'drink up!'.	c3_041_ev02_001,c3_041_ev02_016,c3_044_ev_014
+武器屋のダンク	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Haizen weapon seller.	c4_078_ev_018,c5_091_ev_013,c5_091_np_027
+行商人コメル	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Peddler stuck at Fort Dotta.	c2_069_np01_004,c3_086_np_007,c3_086_np_016
+僧兵	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Warrior monk; solemn and polite.	c4_099_ev_001,c4_103_ev_028,c4_103_np_016
+カンドのオルク	m	old	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Old Cando master; 'ja' speech, kindly.	c4_045_ev01_034,c4_046_np_021,c4_047_np01_023
+行商人グラン	m	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Weapon peddler at the border.	c5_047_np01_008,c6_000_np_008,c6_000_np_016
+武器屋のグラッド	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Holk weapon seller.	c5_061_ev02_001,c5_062_ev_011,c5_062_np_016
+道具屋のシーア	f	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Holk item seller.	c5_061_np01_019,c5_062_np_006,c5_062_np_015
+パッシン	m	young	plain townsman	-	Everyday speech with contractions, medium length	Excitable traveler, the 10,000th crosser; self-deprecating.	c2_064_ev_026,c2_069_np01_027,c3_086_np_022
+リオ	m	child	boy or girl	-	Lively, informal, whiny or bragging; short	Marble-mad brat, precocious talk; runs away from errands.	c3_037_np02_025,c3_038_ev01_029,c3_044_np_035
+モーナ	f	young	plain townswoman	-	Friendly everyday speech, medium length	Amdera woman entering the contest.	c3_041_np01_004,c3_044_np_005,c3_044_np_017
+チャッペルのクラーヌ	f	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Gender uncertain.	c4_049_ev_016,c4_050_ev01_033,c4_050_np02_038
+アンジー	f	child	small child	-	Very short sentences, simple words, blunt	Darts girl; lisps once, says 'atai'; defiant then bright.	c2_051_ev02_001,c2_052_np_008,c2_054_np_002
+チャッペルのモラト	m	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Gender uncertain.	c2_083_ev03_016,c2_084_ev_016,c3_000_np_020
+パッド	m	young	plain townsman	-	Everyday speech with contractions, medium length	Friendly Ashwood man, known from earlier chapters; polite to Julio.	c4_049_np02_001,c4_050_ev01_006,c4_051_ev_008
+カンドのエトフ	m	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Gender uncertain.	c2_089_np02_001,c2_090_np_005,c2_091_np_006
+チャッペルのポーラ	f	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c3_037_ev02_024,c3_038_ev02_020,c3_039_ev_022
+スラブ老人	m	old	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Castle librarian; courtly, loves books.	c3_061_np02_035,c3_063_ev01_008,c3_065_np02_003
+ウドルの入国係員	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Chatty clerk.	c3_088_ev02_001,c3_088_np01_018,c3_088_np01_031
+ギドナの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions		c5_047_ev01_031,c5_047_np01_007,c6_000_np_007
+エイカ	f	young	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats	Pilgrim inn hostess; sweet and polite.	c4_045_ev01_002,c4_047_ev02_017,c4_047_np01_022
+ジョイ	m	young	plain townsman	-	Everyday speech with contractions, medium length	Ashwood youth, grateful, polite to Julio.	c4_049_np01_002,c4_050_np01_002,c4_051_ev_009
+フュエンテの兵士	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Relaxed border soldier.	c5_045_ev_002,c5_045_ev_017,c5_045_np_005
+ナジェ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Baraka woman who shelters the heroes; calm, formal-polite.	c6_049_ev01_005,c6_049_ev01_025,c6_049_ev01_032
+神官長レゾン	m	old	solemn clergy	-	Measured, no contractions, aphoristic	Sermon voice; tells listeners to sit down.	c4_103_ev_007,c4_103_ev_014,c4_103_np_022
+武器屋のオーレイ	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Outdoor stall hawker, 'step right up!'.	c4_114_np01_013,c4_114_np01_020,c4_114_np01_026
+道具屋のエレガレ	?	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats		c2_087_ev_001,c2_087_ev_008,c3_002_np_002
+ベルヌ	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Amdera townsman.	c3_037_np01_014,c3_038_np01_019,c3_039_np_012
+ストック王	m	old	royal	-	Composed, gracious, few contractions	Jolly old king of Udor; 'ja' speech, grumbles about the missing sage.	c4_041_np02_002,c4_041_np02_009,c4_041_np02_016
+ペブラ	m	young	plain townsman	-	Everyday speech with contractions, medium length	Simple-minded guard of the Sharine; obedient.	c4_045_ev01_020,c4_046_ev02_034,c4_047_np01_006
+ガステル	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Proud of Ashwood's pedigree.	c4_049_np01_010,c4_050_np01_011,c4_050_np01_021
+道具屋のラキス	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it		c4_092_ev_002,c4_092_ev_010,c4_092_np_002
+レンジ	m	young	plain townsman	-	Everyday speech with contractions, medium length	Second lost brother; comic wailing.	c6_036_ev_008,c6_040_ev02_011,c6_040_ev02_027
+ナップ村長	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Darts mayor; polite, then lively; same man as the mayor in c2_051.	c2_051_ev01_001,c2_051_ev01_029,c2_051_np_003
+チャッペルのベーヌ	?	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c4_045_ev01_029,c4_046_np_010,c4_047_np01_013
+ピリア王妃	f	adult	royal	-	Composed, gracious, few contractions	Sharp-tongued wife who scolds Eneton.	c4_086_np01_025,c5_087_ev02_034,c5_087_np_015
+神官プネウマ	?	adult	solemn clergy	-	Measured, no contractions, aphoristic	Gender uncertain.	c4_107_ev_001,c4_107_ev_011,c4_107_ev_022
+チャッペルのパニア	f	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c5_061_ev01_027,c5_062_ev_006,c5_062_np_002
+カンドのジャン	m	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c5_063_ev_001,c5_064_ev_001,c5_064_np_009
+ルパド	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Relentless bad puns, laughs them off.	c4_045_np_003,c4_046_np_006,c4_047_np01_008
+ガイドのエクス	f	young	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Peppy tour guide, sing-song 'This way, everyone!'.	c2_064_ev_010,c2_064_ev_012,c2_064_np_001
+ルネ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Rio's mother or sister; exasperated.	c3_038_ev01_009,c3_041_np02_022,c3_044_np_034
+カラン	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Deadpan carrot man.	c3_041_np01_017,c3_043_np01_024,c3_044_np_023
+バーニィ	m	child	boy or girl	-	Lively, informal, whiny or bragging; short	Ashwood child.	c4_049_np02_006,c4_050_np02_032,c4_050_np02_036
+カンドのコンシャ	f	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Gender uncertain.	c4_078_ev_008,c5_091_ev_003,c5_091_np_001
+チャッペルのイング	m	old	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Old-fashioned, very formal.	c4_078_ev_013,c5_091_ev_008,c5_091_np_002
+カンドのラルム	?	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c4_090_ev_004,c4_090_np01_035,c5_004_ev_005
+武器屋のロボス	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Open-air stall, cheery.	c4_114_np01_001,c4_114_np01_007,c4_114_np01_010
+橋番ポンテ	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Bridge keeper.	c2_063_ev_001,c2_063_ev_012,c3_094_np_007
+漁師モルサ	m	adult	rough, hearty shopkeeper	ore	Short, loud, contractions: take a look, got it	Hard-working fisherman; 'ore'.	c2_087_np_005,c2_088_np_006,c3_002_np_007
+行商人カトル	m	adult	polite shopkeeper	-	Cheerful full sentences; stock shop phrases identical across repeats		c3_022_np01_026,c3_022_np01_032,c3_022_np01_036
+幻術使いカジム	m	old	plain townsman	-	Everyday speech with contractions, medium length	Villain: oily courtesy, then open menace ('I will...'). Keep calm, no shouting until the curse.	c4_020_ev01_014,c4_020_ev02_018,c4_123_bt_002
+ネルフ	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c4_045_np_013,c4_046_np_014,c4_047_np01_017
+メリアばあさん	f	old	folksy old woman	-	Warm chatty sentences, 'dear', gentle scolding	Philly's patient; affectionate.	c4_078_np02_014,c4_078_np02_023,c5_091_np_032
+キタラ弾きのトロバ	m	young	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Gentle musician; modest, poetic but plain.	c2_051_ev01_002,c2_051_ev01_010,c2_051_ev01_015
+橋番モスト	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Laughs off ghosts.	c2_063_np_002,c3_094_ev_022,c3_094_np_001
+ジュリオ＆クリス	?	young	party line, both kids in unison	-	One-word or very short		c2_083_ev02_040,c5_026_ev01_011,c5_105_ev02_032
+ギムレ老人	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Bolt inn owner.	c2_083_np_008,c3_000_np_012,c3_000_np_015
+イグニスの賢者	?	old	solemn clergy	-	Measured, no contractions, aphoristic	Kindly sage; 'ojaru'-free formal old speech.	c3_022_ev01_001,c3_022_ev01_009,c3_023_ev_001
+ユグム	?	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Once lodged Log. Gender uncertain.	c3_022_np01_009,c3_022_np01_019,c3_022_np01_025
+トリナ婆さん	f	old	folksy old woman	-	Warm chatty sentences, 'dear', gentle scolding	Gossipy, self-satisfied; 'washi'.	c3_037_np02_024,c3_038_np02_005,c3_039_np_036
+ノイヤ	?	adult	plain townsman	-	Everyday speech with contractions, medium length	Gender uncertain.	c3_041_np01_014,c3_043_np01_015,c3_044_np_020
+サバト	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Corrects Julio's accent.	c3_041_np02_001,c3_043_np02_006,c3_044_np_028
+シノン	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Son of Marthe; family man, visited Lap in Ragpick; polite to the kids.	c3_086_ev01_013,c3_086_ev01_020,c3_086_ev02_006
+ティマン	?	adult	plain townsman	-	Everyday speech with contractions, medium length	Gender uncertain.	c4_078_np01_012,c4_078_np01_017,c5_091_np_009
+看護婦エピーヌ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Nurse; polite, reassuring.	c4_090_np01_016,c4_090_np01_023,c4_090_np01_027
+スピール	?	young	plain townsman	-	Everyday speech with contractions, medium length	Gender uncertain.	c4_094_np_025,c4_094_np_030,c5_008_np_009
+見張り番	m	adult	official on duty; clipped and polite	-	Short declaratives, instructions first; light contractions	Friendly lookout.	c4_114_np02_012,c4_114_np02_016,c4_114_np02_021
+マジオ長老	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Repeats 'just as that girl said'; solemn memory of Gerd.	c5_063_np_003,c5_064_np_002,c5_064_np_007
+ルーレ	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Darts old man; exuberant, 'Bravo!'.	c2_051_ev01_033,c2_051_ev02_007,c2_051_ev02_011
+橋番ブリオ	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c2_064_ev_023,c2_064_np_019,c3_093_np_003
+マール	f	young	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Prize presenter. Gender uncertain.	c2_064_ev_024,c2_064_ev_030,c2_064_np_023
+フリゼ夫人	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Fisherman's wife.	c2_087_np_010,c2_088_np_009,c3_002_np_010
+ボンゴ	m	child	boy or girl	-	Lively, informal, whiny or bragging; short	Temple boy, 8; eager, shows off.	c3_022_ev01_017,c3_022_ev01_021,c3_022_np02_002
+マルテ	f	old	folksy old woman	-	Warm chatty sentences, 'dear', gentle scolding	Sharp-tongued grandmother: 'That boy!'.	c3_037_np01_001,c3_038_ev01_023,c3_039_np_004
+ゴーダ	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c3_037_np01_004,c3_038_ev01_011,c3_039_np_005
+ピエール	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Farmer.	c3_037_np01_007,c3_038_np01_003,c3_039_np_008
+イベール	f	young	plain townswoman	-	Friendly everyday speech, medium length	Pert contestant, teasing.	c3_037_np01_010,c3_038_np01_011,c3_039_np_011
+エスター	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c3_041_np01_001,c3_043_np01_002,c3_044_np_003
+山賊アペゴ	m	adult	bandit underling	-	Sloppy, eager; calls leader Boss; dropped g's sparingly		c5_104_ev02_007
+ルシル	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Lupad's sister or neighbor; dry about his jokes.	c4_045_np_007,c4_046_np_008,c4_047_np01_012
+ペスター	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Town directions.	c4_045_np_024,c4_046_np_026,c4_047_np01_030
+酒場のロンダー	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling		c4_078_np01_024,c4_078_np01_029,c5_091_np_021
+グリーアばあさん	f	old	folksy old woman	-	Warm chatty sentences, 'dear', gentle scolding		c4_078_np02_001,c4_078_np02_006,c5_091_np_026
+ポート	m	child	boy or girl	-	Lively, informal, whiny or bragging; short	Calls Julio 'mister'.	c4_092_np_008,c4_092_np_013,c4_092_np_016
+チャッペルのシュラー	?	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors	Quotes High Priests verbatim.	c4_097_ev_001,c4_097_np01_004,c5_010_np_005
+キディ	f	young	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical	Casino dealer; playful, confident, feminine; taunts on wins and losses.	c2_059_ev01_001,c2_059_ev01_019,c2_059_ev01_020
+漁師のペスカ	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it		c2_083_np_013,c2_084_np_011,c3_000_np_017
+ピアラ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c2_083_np_017,c2_084_np_013,c2_084_np_014
+コレス	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Calls Julio his celery buddy.	c3_041_np03_001,c3_041_np03_003,c3_044_np_037
+ジョリナ	f	adult	royal	-	Composed, gracious, few contractions	The queen again, under the short label.	c3_056_ev_008,c3_056_np_003,c3_064_ev01_030
+山賊グネス	m	adult	bandit underling	-	Sloppy, eager; calls leader Boss; dropped g's sparingly	Blustering.	c4_028_ev02_007,c4_028_ev02_017
+ウルバ	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Flirt, calls Shara a looker.	c4_037_np_021,c4_037_np_027,c4_037_np_030
+アテリ王妃	f	adult	royal	-	Composed, gracious, few contractions	Breezy and gentle.	c4_041_np02_025,c4_041_np02_027,c4_041_np02_031
+リック	m	young	plain townsman	-	Everyday speech with contractions, medium length	Pilgrim.	c4_045_np_017,c4_046_np_018,c4_047_np01_020
+アンカ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c4_049_np01_020,c4_050_np01_023,c4_050_np01_025
+ミリア	f	young	plain townswoman	-	Friendly everyday speech, medium length	Ashwood woman, partner of Joy.	c4_049_np01_023,c4_050_np01_027,c4_050_np01_029
+コルテ	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Self-appointed town watch.	c4_078_np01_003,c4_078_np01_008,c5_091_np_005
+フラッタ	f	young	plain townswoman	-	Friendly everyday speech, medium length	Tavern worker, loves the barrel singing.	c4_078_np01_018,c4_078_np01_023,c5_091_np_017
+エウロじいさん	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Barrel-singing inventor; 'no drinks for kids'.	c4_078_np01_032,c4_078_np01_035,c5_091_np_023
+《ルピナス湖のほとりで》	?	adult	book text	-	Written storybook or history prose, no contractions	History of the twin queen's realm.	c4_086_ev_003,c4_086_ev_004,c4_086_ev_005
+レバリー	?	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Castle worrier; 'ja' speech.	c4_082_np_020,c4_082_np_025,c5_083_np_013
+カリス老人	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Bookish old man; chides bad language.	c4_086_np01_030,c4_086_np01_036,c5_087_np_017
+パレン	?	adult	plain townswoman	-	Friendly everyday speech, medium length	Lends the curse-breaking book; very kind.	c4_090_ev_001,c4_090_np01_004,c4_090_np01_007
+ウービィ	m	young	boy or girl	-	Lively, informal, whiny or bragging; short	Fakes illness; whiny, calls himself 'boku'.	c4_090_ev_009,c4_090_ev_013,c5_004_ev_007
+宿屋のクラフ	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling	Praises the guest's growth.	c4_094_np_009,c4_094_np_014,c5_008_np_001
+グリック	m	old	solemn clergy	-	Measured, no contractions, aphoristic		c4_099_np_008,c4_099_np_013,c4_099_np_016
+入国係員	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical		c4_114_np02_022,c4_114_np02_026,c4_114_np02_028
+パーセ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Moving to Udor.	c5_047_np01_034,c6_000_np_027,c6_000_np_029
+ファル	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c5_047_np02_001,c6_000_np_031,c6_000_np_036
+チゼル	?	child	small child	-	Very short sentences, simple words, blunt	Darts child.	c2_052_np_014,c2_053_np_012,c2_054_np_005
+ガーナ	f	young	plain townswoman	-	Friendly everyday speech, medium length	Coy clerk with a fiance.	c3_088_ev01_009,c3_088_np01_009
+山賊ヌーラ	m	adult	bandit underling	-	Sloppy, eager; calls leader Boss; dropped g's sparingly		c5_105_ev01_019
+山賊コンタ	m	adult	bandit underling	-	Sloppy, eager; calls leader Boss; dropped g's sparingly	Slow and lazy.	c5_106_ev01_004
+リエタ	f	child	boy or girl	-	Lively, informal, whiny or bragging; short	Gender and age uncertain.	c4_078_np02_009,c4_078_np02_013,c5_091_np_029
+ルング	m	adult	solemn clergy	-	Measured, no contractions, aphoristic		c4_099_np_001,c4_099_np_004,c4_099_np_007
+ポリシェ	f	young	plain townswoman	-	Friendly everyday speech, medium length	Darts woman; resigned, then hopeful.	c2_052_np_001,c2_053_np_002,c2_054_np_001
+シェラ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Inn mistress worried about guests.	c2_083_np_007,c2_084_np_006,c3_000_np_010
+漁師ローア	m	adult	rough, hearty shopkeeper	-	Short, loud, contractions: take a look, got it	Sceptic.	c2_087_np_001,c2_088_np_001,c3_002_np_001
+ジュディ	f	young	plain townswoman	-	Friendly everyday speech, medium length		c3_037_np01_023,c3_038_np01_034,c3_039_np_022
+リーザ	f	adult	plain townswoman	-	Friendly everyday speech, medium length	Irritable traveler with an enormous name.	c3_088_np02_001,c3_088_np02_005,c3_088_np02_007
+カンドのエポール	?	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c4_037_np_015,c4_037_np_017,c4_037_np_020
+ドルシー	?	adult	plain townswoman	-	Friendly everyday speech, medium length	Gender uncertain.	c4_045_np_011,c4_046_np_012,c4_047_np01_015
+カペラ夫人	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c4_049_np01_037,c4_050_np02_028,c4_050_np02_030
+《怪傑ワイルドキャット》	?	adult	book text	-	Written storybook or history prose, no contractions	Adventure storybook; dashing pulp narration.	c4_086_ev_010,c4_086_ev_011,c4_086_ev_012
+パンチャ	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c4_094_np_035,c5_008_np_013,c5_008_np_014
+デフ	?	adult	plain townsman	-	Everyday speech with contractions, medium length		c4_097_np01_001,c5_010_np_001,c5_010_np_002
+ジョワ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c4_099_np_017,c4_099_np_019,c4_099_np_022
+リスベ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c4_114_np02_035,c4_114_np02_036,c4_114_np02_037
+チャッペルのラポール	?	adult	formal magic instructor	-	Calm complete sentences, no slang; same wording as other instructors		c5_043_np_014,c5_043_np_016,c5_043_np_019
+案内係コムン	m	adult	courteous clerk	-	Set phrases, full sentences; keep repeated lines identical		c5_047_np01_019,c5_047_np01_021,c6_000_np_019
+ルコ	?	child	small child	-	Very short sentences, simple words, blunt		c5_047_np02_008,c6_000_np_038
+シオーネ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c5_061_np01_014,c5_061_np01_016,c5_062_np_003
+ラーク	m	adult	plain townsman	-	Everyday speech with contractions, medium length		c5_061_np01_032,c5_062_np_019,c5_062_np_021
+アッティ	?	adult	plain townsman	-	Everyday speech with contractions, medium length		c5_063_np_015,c5_063_np_017,c5_064_np_016
+グリル	m	young	plain townsman	-	Everyday speech with contractions, medium length	Eldest lost brother; grumbles.	c6_036_ev_019,c6_036_np_003
+ジェンヌ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c2_053_np_009,c2_054_np_004
+トニカ	m	child	boy or girl	-	Lively, informal, whiny or bragging; short	Darts boy, 'oira'; defensive of his village.	c2_052_np_015,c2_053_np_013,c2_054_np_006
+クリスの声	f	young	boy or girl	-	Lively, informal, whiny or bragging; short	Chris shouting from off screen.	c2_097_ev_003,c2_097_ev_006,c2_097_ev_009
+コックのプーニョ	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Castle cook.	c4_041_np02_018,c4_041_np02_020,c4_041_np02_022
+宿酒場のキリム	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Ashwood innkeeper.	c4_049_ev_024,c4_049_ev_025,c4_049_ev_028
+ヒポ	?	adult	plain townsman	-	Everyday speech with contractions, medium length		c4_078_np02_025,c4_078_np02_027,c5_091_np_033
+オーズイ	m	old	folksy old man	-	Relaxed, rambling, 'well now', 'I tell ya'; no dialect spelling		c4_090_np01_010,c4_090_np01_012,c4_090_np01_014
+神官フォルト	m	adult	solemn clergy	-	Measured, no contractions, aphoristic	Organist; gracious.	c4_107_np_002,c4_107_np_004,c4_107_np_007
+宿屋のモンセス	m	adult	plain townsman	-	Everyday speech with contractions, medium length	Holk innkeeper.	c5_061_ev01_025,c5_062_ev_004,c5_062_ev_005
+ユニオ	?	adult	plain townsman	-	Everyday speech with contractions, medium length		c5_061_np01_035,c5_062_np_022,c5_062_np_023
+サーナ	f	adult	plain townswoman	-	Friendly everyday speech, medium length		c5_063_np_013,c5_064_np_012,c5_064_np_014

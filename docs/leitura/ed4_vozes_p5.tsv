@@ -1,0 +1,70 @@
+falante	genero	idade	registro	pronome	cadencia	nota	ids
+アヴィン	m	17-18	Blunt, hot-headed hero; casual, rude to enemies, plain and polite to sages and elders	俺	Short direct lines, contractions, 'hey'; repeats words when shaken; softens with friends	Protagonist, p5 covers parts 3-4 and ending	2_167_TN56005_02_005,2_170_TN59005_01_021,2_348_TN10005_01_008
+ルティス	f	16-17	Composed, thoughtful, gentle; formal with strangers and elders, plain with Avin	私	Measured full sentences; few contractions when formal; trails off on feelings	Former Apostle of Octum	2_370_RD02205_02_002,3_304_EP00002_02_030,3_304_EP00002_04_002
+賢者ガウェイン	m	elderly	Old warrior sage: hearty, grave, old-fashioned	俺	Weighty sentences, little slang, old-soldier idiom; roars in crisis	Sage of Strength; Madram's teacher	2_167_TN56005_02_009,2_252_CV11005_03_002
+ミューズ	f	18	Haughty, sharp-tongued princess; sweetly formal in public	わたくし	Crisp, grand diction, no contractions when posing; teasing	Princess Mildine in disguise; mock royal 'warawa' only in letters, tips and debug	2_375_TN07105_03_026,2_341_CV02005_01_018
+邪神官ボルゲイド	m	adult (unstated)	Oily mock courtesy that breaks into raving	私	Smooth long sentences with 'ahem' politeness; frenzy: short, stretched cackles	Villain	2_168_TN57005_01_018,2_252_CV11005_02_003
+マドラム	m	about 35	Grim, terse, weary assassin with literary flair	俺	Short clipped lines, no contractions in solemn moments; respectful to his teacher	Keeper of Zaal; Dominique's former guard	2_167_TN56005_02_027,2_252_CV11005_02_031
+マーティ	m	young adult (unstated)	Polite, bookish, mildly ironic aide	僕	Courteous, careful; 'Your Highness'; dry asides	Muse's attendant	2_375_TN07105_04_009,2_370_RD02205_03_017
+マイル	m	18-19	Soft, kind, sensible friend; teases Avin	僕	Gentle, rounded sentences, hedges; broken syllables while enthralled	Childhood partner	2_376_CV19005_01_006,3_302_EP00000_01_005
+ミラボー夫人	f	adult (unstated)	Gracious, businesslike marchioness	わたくし	Elegant, warm formal speech	Widow ruling Brizack; a few lines under her name sit in variant branches	2_172_TN53015_01_001,2_172_TN53015_02_005
+エレノア	f	adult (unstated)	Polite, scholarly, patient teacher with dry wit	私	Complete courteous sentences, no slang; icy sweetness when Rael misbehaves	Professor at the College of Magic	2_240_TN28005_02_009,2_300_TN27005_01_008
+ミッシェル	m	28	Courteous, calm, observant foreigner	私	Polite, precise, gently humorous; never slangy	From beyond Gagharv	2_228_TN62005_01_004,3_307_EP00005_01_021
+ラエル	m	boy	Cheeky, energetic prodigy	おいら	Childish contractions, laughter 'nyahaha', 'big bro' feel without that title	Eleanor's pupil	2_243_TN31005_01_011,2_300_TN27005_03_007
+賢者ディナーケン	m	elderly	Reserved, scholarly, dry	私	Formal, economical, explanatory	Sage of Wisdom, recluse	2_348_TN10005_02_004,2_348_TN10005_03_009
+受付係	?	adult	Courteous front desk	?	Polite service phrases	College receptionist	2_300_TN27005_01_001,2_300_TN27005_01_015
+兵士	m	adult	Castle guards: dutiful, some chatty	俺	Barracks-plain; stiff formal to the princess	Several different soldiers	2_375_TN07105_01_001,2_375_TN07105_01_018
+マックス	m	27	Friendly veteran adventurer	俺	Easy, casual	Baby-faced, mistaken for a student	2_300_TN27005_07_003,2_300_TN27005_07_009
+ダグラス	m	28	Loud, warm, big-brother swordsman	俺	Rough, slangy-rhythm contractions, joking	Calls himself Big Brother Douglas: avoid as a title	2_197_RD21105_01_011,2_197_RD21105_02_009
+シオン学長	m	adult (unstated)	Dignified but impish college president	私	Grave academic phrases, then a hearty laugh	Reads romance novels	2_300_TN27005_02_016,2_300_TN27005_02_022
+道具屋の主人	m	adult	Cheerful shopkeeper	?	Brisk sales patter	Different villages	2_241_TN28015_01_027,2_345_TN09005_04_025
+アイメル	f	15	Sweet, earnest; polite to others, clingy-affectionate with her brother	私	Soft, simple sentences	Avin's sister; calls him by 'my brother' or name per rules	3_302_EP00000_01_021,3_313_EP00011_01_004
+エスペリウスの霊	m	elderly (dead)	Gentle, remorseful old master	私	Old-fashioned, slow, tender	Ghost of Grand Master Esperius	2_228_TN62005_02_003,2_228_TN62005_02_038
+アロン	m	young adult	Foppish flirt noble	私	Flowery, florid, self-satisfied	Duke's heir	2_375_TN07105_02_022,2_375_TN07105_03_028
+リリエナ	f	student	Lively, practical student	私	Youthful, casual	Wants to be a teacher; afraid of dogs	2_300_TN27005_06_001,2_300_TN27005_06_020
+ジャンプさん	?	-	Debug menu persona	-	Flat polite; development leftover	Test map only	9_menu_teste_04_001
+ソシエ	f	young	Sheltered, airy young lady	わたくし	Breathless, refined, naive	Marchioness's daughter, in love with Thomas	2_172_TN53015_03_005,2_172_TN53015_03_015
+シャロ	?	student	Earnest student	僕	Casual, a bit unsure	Minister's Exam hopeful	2_300_TN27005_04_018,2_300_TN27005_04_033
+キルケ	m	student	Offhand student	俺	Casual, slangy	Complains about Gaston	2_300_TN27005_05_001,2_300_TN27005_05_013
+シャノン	f	teen	Exuberant lovestruck girl, third person	シャノン	Gushing, exclamations, polite-cute; keeps saying her own name	Chasing Myle	3_302_EP00000_01_011,3_302_EP00000_01_028
+精霊ザール	m	ageless	Archaic, majestic spirit	我	No contractions, formal cadence without thee/thou	Spirit of fire	2_170_TN59005_01_003,2_170_TN59005_01_018
+ミゼル夫人	f	old	Motherly, chatty widow	わたし	Warm, drawn-out 'oh my'	Mends and serves tea	2_241_TN28015_02_008,2_241_TN28015_02_017
+侍女カリン	f	adult	Fussy nanny-like maid	カリン	Scolding, long breathless complaints, third person	Muse's maid	2_375_TN07105_05_011,2_375_TN07105_05_024
+船乗りトーマス	m	27	Hearty sailor, easygoing	俺	Contractions, nautical ease; 'Professor Lap'	Gawain's sailor; calls Luca 'boy Luca'	3_307_EP00005_01_006,3_307_EP00005_01_024
+ベリアス卿	m	adult (unstated)	Cold, lofty, courteous fanatic	私	Slow, formal, no contractions	Leader of the Apostles	2_256_CV14005_01_009,2_256_CV14005_01_024
+ウェヌカ	f	student	Dreamy student	私	Curious, casual-polite	Interested in ancient ruins	2_300_TN27005_04_001,2_300_TN27005_04_005
+ルキアス	f	23	Dry, tough swordswoman	?	Terse, frank, teasing	Known as Sapphire Eye	2_297_RD15105_01_005,2_300_TN27005_07_026
+ガストン先生	m	adult	Stiff, earnest teacher	私	Formal, lecturing	Scolds Magot	2_300_TN27005_03_034,2_300_TN27005_07_039
+サクヤ先生	f	adult	Breezy young teacher	あたし	Casual, playful		2_300_TN27005_03_001,2_300_TN27005_03_011
+シャノンの父	m	adult	Jovial, unworried dad	私	Hearty 'ha ha'		2_345_TN09005_03_004,2_345_TN09005_03_005
+エルマー伯爵	m	adult	Pompous snob, turns sycophant	私	Puffed-up diction, stammers when caught		2_375_TN07105_02_003,2_375_TN07105_02_020
+ノサップ	m	adult	Easygoing villager who loves dogs	俺	Relaxed, rural without dialect		2_240_TN28005_01_022,2_240_TN28005_01_027
+村長夫人	f	adult	Effusive, deferential	?	Honorific gushing	Chibri chief's wife	2_345_TN09005_02_001,2_345_TN09005_02_005
+テッサ	f	young	Fretful bookworm	?	Sighing, casual	Overdue library books	2_345_TN09005_04_001,2_345_TN09005_04_002
+ボルカン	m	adult	Practical dog trainer	?	Plain, fatherly		2_241_TN28015_02_031,2_241_TN28015_02_035
+ワッツ	m	young	Lovesick young villager	俺	Dreamy, casual		2_241_TN28015_01_001,2_241_TN28015_01_002
+ノエル	f	adult	Village mother, chatty	?	Homey, casual		2_241_TN28015_01_017,2_241_TN28015_01_022
+ルド長老	m	old	Humble village elder	?	Old-man courtesy		2_345_TN09005_01_005,2_345_TN09005_01_007
+シャノンの母	f	adult	Calm, kind mother	?	Polite, gentle		2_345_TN09005_03_007,2_345_TN09005_03_010
+ハリック	m	child	Brave little boy	おいら	Childish, proud	Crush on Shannon	2_345_TN09005_04_013,2_345_TN09005_04_024
+司書ルイーズ	f	adult	Refined librarian	私	Polite, precise		2_375_TN07105_04_001,2_375_TN07105_04_011
+文官ミハイル	m	adult	Gossipy official	私	Polite, speculative		2_375_TN07105_04_031,2_375_TN07105_04_033
+ビヒータ	f	adult	Devout, kind villager	私	Gentle chatter		2_240_TN28005_01_001,2_240_TN28005_01_002
+ルカ	m	about 14	Earnest, gentle younger brother	?	Polite; breaks into childish crying with his sister	Lutice's brother	2_251_CV18105_01_003,2_251_CV18105_01_024
+アナベル女史	f	adult	Cultured researcher	私	Feminine, scholarly		2_375_TN07105_04_018,2_375_TN07105_04_022
+ロイド宰相	m	adult	Measured statesman	?	Formal, slow, 'hmm'	Chancellor	2_375_TN07105_05_001,2_375_TN07105_05_009
+パド	m	child	Proud little dog trainer	ボク	Childish, chirpy		2_241_TN28015_03_001,2_241_TN28015_03_007
+庭師カピラ	m	adult	Down-to-earth gardener	俺	Craftsman's plain talk		2_300_TN27005_06_031,2_300_TN27005_06_033
+ルド村長	m	old	Grateful village chief	?	Old-fashioned courtesy		2_345_TN09005_01_001,2_345_TN09005_01_028
+最高導師クロワール	m	old	Kindly, wise church head	わし	Old-man rhythm, unhurried	Head of the Church of Baldus	3_303_EP00001_01_002,3_303_EP00001_01_006
+鉱夫	m	adult	Panicked miner	?	Rough, urgent		2_250_CV18005_01_010,2_250_CV18005_01_015
+犬	?	-	Dog barks	-	Onomatopoeia: woof, arf		2_240_TN28005_01_016,2_240_TN28005_01_028
+賢者レミュラス	m	84 (dead)	Gruff, loving old mentor	わし	Folksy old man, short proud remarks	Sage of Mercy; raised Avin	2_338_TN32005_01_014,2_338_TN32005_01_020
+レミュラスの霊	m	dead	Same voice as Remulas, fading farewell	わし	Gruff tenderness		2_380_EV07005_01_009,2_380_EV07005_01_020
+哀しげな女性	f	about 20 (dead)	Soft, pleading	私	Quiet, halting	Dominique, unnamed in the box	2_338_TN32005_02_001,2_338_TN32005_02_004
+木こりのビクトル	m	adult	Neighborly woodcutter	俺	Casual		2_345_TN09005_03_025,2_345_TN09005_03_026
+バスター	m	adult (dead)	Coarse, bitter, secretly caring rival	俺	Rough slurred speech, sneers	Former Apostle	2_338_TN32005_01_028,2_338_TN32005_01_032
+アルチェム	f	young	Gentle, earnest forest girl	?	Polite, soft		2_184_RD12305_01_001,2_189_RD11105_01_008
+コンロッド男爵	m	young adult	Gallant, formal baron	私	Grand, civic rhetoric		2_380_EV07005_02_001,3_303_EP00001_01_009
+執事ロナルド	m	old	Impeccable butler	私	Very formal, 'madam'		2_172_TN53015_04_025,2_172_TN53015_04_032
+グラハム親方	m	adult	Gruff foreman	俺	Rough, defiant		2_251_CV18105_01_001,2_251_CV18105_01_005

@@ -1,5 +1,5 @@
 # ed4, leitura dos arquivos ed4_5 e ed4_6 (lidos inteiros)
-Atenção do tradutor: o campo "falante" é pegajoso; muita linha de NPC herda アヴィン, マイル, ガウェイン, ダグラス, ラエル, コンロッド ou ミッシェル. Provas: 1_053_TN05410_03_001, 1_056_TN13010_02_007, 1_063_TN25000_09_007, 1_068_TN28010_05_016, 1_073_TN33010_02_014, 1_164_TN41100_01_006.
+Atenção do tradutor: o campo "falante" é pegajoso; muita linha de NPC herda アヴィン, マイル, ガウェイン, ダグラス, ラエル, コンロッド ou ミッシェル. Provas: 1_053_TN05410_03_001, 1_056_TN13010_02_007, 1_063_TN25000_10_007, 1_068_TN28010_05_016, 1_073_TN33010_02_014, 1_164_TN41100_01_006.
 
 ## Enredo (ordem da história)
 - Parte 1 (936, Avin 17): Avin e Myle viram aventureiros; mina e Muse (1_248_CV00000, 1_223_CV05000); Chibli, Muse é a princesa (1_221_RD04100, 1_054, 1_199); Phildin (1_053); duelo de água com Douglas em Bornn (1_174, 1_366); dardos do bando Shamshir levam o sino de Myle e a Cabeza, recuperados (1_055, 1_202, 1_289).
@@ -30,7 +30,7 @@ Atenção do tradutor: o campo "falante" é pegajoso; muita linha de NPC herda �
 - Gawain: 俺, velho e grave, ～ぬ/～のだ, おぬし (1_165_EV03000_05_036). Linhas em わし/じゃ com o nome dele são de NPC.
 - Croire: わし, ～じゃ, そなた (1_272_TN45001_08_010). Michel: 私, polidez leve e brincalhona (1_090_TN40000_02_007); pensa em fala simples (01_035).
 - Douglas: 俺, お前さん, ～くんな (1_055_TN12010_08_015). Rael: おいら, にゃはは, 兄ちゃん. Eleanor: です・ます de professora, ～ですわ.
-- Muse: わたくし, 貴方, ～てちょうだい, ～なくってよ (1_248_CV00000_02_021). Lucias: あたし, seca, ～かい (1_091_RD28000_02_001).
+- Muse: わたくし, 貴方, ～てちょうだい, ～なくってよ (1_248_CV00000_02_021). Lucias: あたし, seca, ～かい (1_091_RD28000_02_002).
 - Fatima: あたし, ～かい, bandoleira. Belias: 私, frio e cortês, 妹御 (1_335_RD21001_01_036). Borgeid: です・ます sinistro. Calamus e Garcia: わし, ～じゃ. Jamaney: アタシ, あァた, ～よォ. Shannon: fala de si na 3ª pessoa, ～ですの. Espíritos e Octum: arcaico, 人の子よ, 汝.
 
 ## Frases que voltam

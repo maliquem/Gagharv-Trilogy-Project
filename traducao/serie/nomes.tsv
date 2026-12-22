@@ -2,6 +2,11 @@ japones	ingles	nota
 -殺-	-KILL-	magia/golpe; ed4
 RESERVE28	RESERVE28	magia/golpe; ed4
 {MAGIA}{MAGIA}{MAGIA}	{MAGIA}{MAGIA}{MAGIA}	rótulo; ed4
+《ルピナス湖のほとりで》	"On the Shores of Lake Lupinus"	ed3; livro
+《怪傑ワイルドキャット》	"The Mysterious Wildcat"	ed3; livro
+《海賊王ラモンの隠し財宝》	"The Hidden Treasure of Ramon the Pirate King"	ed3; livro
+《追伸》	"Postscript"	ed3; parte de carta ou livro
+《黒き波を召喚する法》	"The Rite of Summoning the Black Wave"	ed3; livro
 あぶくエビ	Bubble Shrimp	monstro; ed3
 あやしい商人	Shady Merchant	rótulo; ed4
 ある決闘	Certain Duel	obra; ed3
@@ -209,7 +214,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 エトスの薬	Ethos's Medicine	item; ed3
 エトフ	Etoff	pessoa (figurante); ed3
 エニー	Enny	pessoa,pessoa (figurante); gênero f; ed3
-エニーばあさん	Granny Eny	pessoa,pessoa (figurante); gênero f; ed3
+エニーばあさん	Granny Enny	pessoa,pessoa (figurante); gênero f; ed3
 エネトン王	King Eneton	pessoa,pessoa (figurante); gênero m; ed3
 エビルアイ	Evil Eye	monstro; ed3
 エピーヌ	Epine	pessoa (figurante); gênero f; ed3
@@ -228,7 +233,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 エルノ	Elno	pessoa; gênero m; ed3
 エルポ	Elpo	pessoa; gênero m; ed3
 エルマー	Elmer	pessoa; gênero m; ed4
-エルマー伯爵	Count Elmar	pessoa; gênero m; ed4
+エルマー伯爵	Count Elmer	pessoa; gênero m; ed4
 エルマ婆さん	Granny Elma	pessoa; gênero f; ed3
 エル・フィルディン	El Phildin	comum; continente do ed4; grafia da Falcom; continente,lugar; ed4
 エル・フィルディンの魔法体系	Magic Systems of El Phildin	livro; ed4
@@ -321,7 +326,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カリオ	Cario	pessoa; gênero m; ed3
 カリオン	Carion	pessoa; gênero m; ed4
 カリガ町長	Mayor Kariga	pessoa; gênero m; ed3
-カリス	Kalis	pessoa; gênero m; ed3
+カリス	Charis	ed3; pessoa; gênero m; ed3
 カリス老人	Old Charis	pessoa,pessoa (figurante); gênero m; ed3
 カリメ	Calime	monstro; ed4
 カリメサラダ	Calime Salad	item; ed4
@@ -335,10 +340,10 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カンドのオウレム	Cando Master Orem	pessoa; ed3
 カンドのオステン	Cando Master Osten	pessoa; ed3
 カンドのオルク	Cando Master Olk	pessoa; ed3
-カンドのガラド	Cando Master Galad	pessoa; ed3
+カンドのガラド	Cando Master Garad	pessoa; ed3
 カンドのコンシャ	Cando Master Concha	pessoa; ed3
 カンドのジャン	Cando Master Jean	pessoa; ed3
-カンドのヌルー	Cando Master Nulu	pessoa; ed3
+カンドのヌルー	Cando Master Nuru	pessoa; ed3
 カンドのミサ	Cando Master Misa	pessoa; ed3
 カンドのメッケン	Cando Master Mecken	pessoa; ed3
 カンドのラルム	Cando Master Larme	pessoa; ed3
@@ -379,7 +384,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ガーネット	Garnet	personagem de livro,pessoa,pessoa (ficção); gênero m; ed3,ed4
 キケル	Kikel	pessoa; ed4
 キタラ	kithara	item; ed3
-キタラ弾きのトロバ	Kithara Player Trova	pessoa; ed3
+キタラ弾きのトロバ	Kithara Player Troba	pessoa; ed3
 キテロ	Kitero	pessoa; gênero m; ed3
 キディ	Kiddy	pessoa,pessoa (figurante); gênero f; ed3
 キト	Kito	ed4; aldeia,lugar; ed4
@@ -426,7 +431,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 クラスタ蜂	Cluster Bee	monstro; ed4
 クラソン	Corazon	pessoa; ed4
 クラタン	Kratan	pessoa; gênero m; ed3
-クラフ	Kraff	pessoa (figurante); gênero m; ed3
+クラフ	Kraft	ed3 e ed4; pessoa (figurante); gênero m; ed3
 クラブ	Club	item; ed4
 クラーヌ	Crane	pessoa (figurante); ed3
 クリオシール	Cryo Seal	monstro; ed3
@@ -499,7 +504,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 コズミックブラスティス	Cosmic Blastis	magia/golpe; ed4
 コックのプーニョ	Cook Pugno	pessoa; ed3
 コック長	head cook	pessoa,titulo; gênero m; ed3
-コッペル	Coppel	pessoa; gênero f; ed4
+コッペル	Koppel	ed3 e ed4; pessoa; gênero f; ed4
 コッペル婆さん	Granny Koppel	pessoa; gênero f; ed4
 コムン	Comun	pessoa (figurante); ed3
 コメル	Comel	pessoa (figurante); gênero m; ed3
@@ -524,7 +529,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 コーネル	Cornell	pessoa; gênero m; ed4
 コール	Call	pessoa (figurante); gênero f; ed3
 ゴア	goa	conceito,moeda,unidade de rapika; ed3
-ゴダル	Godard	pessoa; gênero m; ed3
+ゴダル	Godal	ed3; pessoa; gênero m; ed3
 ゴダル村長	Mayor Godal	pessoa; gênero m; ed4
 ゴッチ	Gotch	pessoa; gênero m; ed3
 ゴメリ	Gomeri	pessoa; gênero m; ed3
@@ -666,7 +671,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジョゴル	Jogol	pessoa; gênero m; ed3
 ジョゼ	Josie	ed4; pessoa; gênero f; ed4
 ジョゼフ	Joseph	pessoa; gênero m; ed3
-ジョリナ	Jorina	pessoa; gênero f; ed3
+ジョリナ	Jolina	ed3; pessoa; gênero f; ed3
 ジョリナ王妃	Queen Jolina	pessoa; gênero f; ed3
 ジョルノ	Giorno	pessoa; gênero m; ed3
 ジョルノ・グルーメ	Giorno Gourmet	pessoa; gênero m; ed3
@@ -805,10 +810,10 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 チャッペルのエバル	Chapel Master Ebal	pessoa; ed3
 チャッペルのクラーヌ	Chapel Master Crane	pessoa; ed3
 チャッペルのグレイス	Chapel Master Grace	pessoa; ed3
-チャッペルのシュラー	Chapel Master Schuler	pessoa; ed3
+チャッペルのシュラー	Chapel Master Schuller	pessoa; ed3
 チャッペルのドミナ	Chapel Master Domina	pessoa; ed3
 チャッペルのパニア	Chapel Master Pania	pessoa; ed3
-チャッペルのベーヌ	Chapel Master Baine	pessoa; ed3
+チャッペルのベーヌ	Chapel Master Vaine	pessoa; ed3
 チャッペルのペリオ	Chapel Master Perio	pessoa; ed3
 チャッペルのポーラ	Chapel Master Paula	pessoa; ed3
 チャッペルのモラト	Chapel Master Morato	pessoa; ed3
@@ -920,7 +925,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 トルー	Torue	pessoa; gênero m; ed3
 トレダ	Treda	pessoa; gênero m; ed3
 トレッケ	Trekke	pessoa,pessoa (figurante); ed3
-トロバ	Troba	pessoa,pessoa (figurante); gênero m; ed3
+トロバ	Troba	ed3; de trovador; pessoa,pessoa (figurante); gênero m; ed3
 トンキー	Tonkee	item; ed4
 トンジャ	Tonja	pessoa; gênero m; ed3
 トーマス	Thomas	comum; pessoa; gênero m; ed4
@@ -1024,7 +1029,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ハーブ茶	herbal tea	item; ed3
 ハーミットブーツ	Hermit Boots	item; ed4
 ハール	Haar	pessoa (figurante); gênero m; ed3
-バイス	Vice	pessoa (figurante); gênero m; ed3
+バイス	Weiss	"Vice" lê-se como vício; pessoa (figurante); gênero m; ed3
 バインド	Bind	magia,magia/golpe; ed4
 バインドウィップ	Bind Whip	magia/golpe; ed4
 バエット	Baet	pessoa; gênero m; ed3
@@ -1116,7 +1121,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ヒルト	Hilt	pessoa; gênero m; ed4
 ヒートスラッシュ	Heat Slash	magia/golpe; ed4
 ヒートビーク	Heatbeak	monstro; ed3
-ビアノ	Bianor	pessoa; gênero m; ed3
+ビアノ	Viano	pessoa; gênero m; ed3
 ビクトル	Victor	pessoa; gênero m; ed4
 ビシオ	Bisio	pessoa,pessoa (figurante); ed3
 ビッキィ	Bikky	pessoa; ed4
@@ -1256,8 +1261,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ヘルゲーター	Hell Gator	monstro; ed3
 ヘル・フレア	Hell Flare	magia/golpe; ed4
 ヘヴィメイス	Heavy Mace	item; ed4
-ベイル	Vail	pessoa; gênero m; ed4
-ベイル船長	Captain Bale	pessoa; gênero m; ed4
+ベイル	Vail	ed4; capitão que achou o Gagharv; pessoa; gênero m; ed4
+ベイル船長	Captain Vail	ed4; pessoa; gênero m; ed4
 ベザントアーマー	Bezant Armor	item; ed4
 ベック	Beck	pessoa; gênero m; ed4
 ベネ	Bene	pessoa; ed3
@@ -1667,7 +1672,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 レヴィヤタンの符	Leviathan Tag	item; ed4
 レーゲン	Regen	pessoa; gênero m; ed3
 レーヤ	Leya	pessoa; gênero f; ed4
-ロアン	Loan	pessoa; gênero m; ed4
+ロアン	Roan	ed4; ancião; pessoa; gênero m; ed4
 ロアン長老	Elder Roan	pessoa; gênero m; ed4
 ロイアス	Loias	pessoa; gênero m; ed4
 ロイド宰相	Chancellor Lloyd	pessoa; gênero m; ed4
@@ -1691,7 +1696,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ロヒッチ	Lohitch	pessoa; gênero m; ed4
 ロブ	Rob	pessoa; gênero m; ed3,ed4
 ロベット	Lobet	pessoa; gênero m; ed3
-ロベルス	Roberts	pessoa; gênero m; ed4
+ロベルス	Robels	ed4; pessoa; gênero m; ed4
 ロベルス老人	Old Robels	pessoa; gênero m; ed4
 ロベール	Robert	pessoa; gênero m; ed4
 ロボス	Robos	pessoa (figurante); gênero m; ed3
@@ -1753,7 +1758,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 修道女セラス	Sister Ceras	pessoa; gênero f; ed4
 修道女ミルヒ	Sister Milch	pessoa; gênero f; ed4
 修道女リンデ	Sister Linde	pessoa; gênero f; ed4
-修道女ロミュ	Sister Romu	pessoa; gênero f; ed4
+修道女ロミュ	Sister Romy	pessoa; gênero f; ed4
 修道院長	Abbess	pessoa; gênero f; ed4
 倉庫番ビアノ	Warehouse Keeper Viano	pessoa; ed3
 倒れた修道女	Fallen Sister	pessoa; gênero f; ed4
@@ -1922,7 +1927,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 宿屋のピゲル	Innkeeper Pigel	pessoa; ed3
 宿屋のホリー	Innkeeper Holly	pessoa; ed3
 宿屋のポラレ	Innkeeper Polare	pessoa; ed3
-宿屋のモンセス	Innkeeper Monces	pessoa; ed3
+宿屋のモンセス	Innkeeper Monses	pessoa; ed3
 宿酒場のキリム	Tavern Keeper Kilim	pessoa; ed3
 宿酒場のジャルテ	Tavern Keeper Jarte	pessoa; ed3
 宿酒場のドミンゴ	Tavern Keeper Domingo	pessoa; ed3
@@ -1948,7 +1953,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 山崎	Yamazaki	equipe Falcom; ed3
 山賊たち	Bandits	pessoa; gênero m; ed3
 山賊アペゴ	Bandit Apego	pessoa; gênero m; ed3
-山賊グネス	Bandit Gunes	pessoa; gênero m; ed3
+山賊グネス	Bandit Gness	pessoa; gênero m; ed3
 山賊コンタ	Bandit Conta	pessoa; gênero m; ed3
 山賊ヌーラ	Bandit Nula	pessoa; gênero m; ed3
 山賊ブラザーズ	Bandit Brothers	alcunha; ed3
@@ -2019,7 +2024,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 抗夫ロブ	Miner Rob	pessoa; ed3
 抗魔の呪符	Warding Ofuda	item; ed4
 拡散ファイア攻撃	Scatter Fire	magia/golpe; ed4
-支配人リバレ	Manager Rivale	pessoa; ed3
+支配人リバレ	Manager Ribale	pessoa; ed3
 放蕩イカ	Prodigal Squid	monstro; ed4
 教区長	parish head	titulo; ed4
 文官ミハイル	Official Mikhail	pessoa; gênero m; ed4
@@ -2066,7 +2071,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 根治ヤドカリ	Cure-All Hermit Crab	monstro; ed4
 格子扉の鍵	Grate Key	item; ed4
 案内係	Guide	pessoa; ed4
-案内係コムン	Guide Commun	pessoa; ed3
+案内係コムン	Guide Comun	pessoa; ed3
 案内係ダニイ	Guide Danny	pessoa; ed3
 案内嬢のグリジェ	Guide Grige	pessoa; gênero f; ed3
 案内嬢グリジェ	Guide Grige	pessoa; gênero f; ed3
@@ -2076,7 +2081,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 楽しいお料理	Joy of Cooking	obra; ed3
 樫のロッド	Oak Rod	item; ed3
 樫の杖	oak staff	item; ed3
-橋番バリオ	Bridgekeeper Barrio	pessoa; ed3
+橋番バリオ	Bridgekeeper Vario	pessoa; ed3
 橋番ブリオ	Bridgekeeper Brio	pessoa; ed3
 橋番ポンテ	Bridgekeeper Ponte	pessoa; ed3
 橋番モスト	Bridgekeeper Most	pessoa; ed3
@@ -2087,23 +2092,23 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 正邪の槍	Spear of Good and Evil	item; ed3
 武力を司る右	Right Hand Governing Might	monstro; ed4
 武器屋のアトレイ	Weaponsmith Atley	pessoa; ed3
-武器屋のオーレイ	Weaponsmith Aurei	pessoa; ed3
+武器屋のオーレイ	Weaponsmith Aurey	pessoa; ed3
 武器屋のカリオ	Weaponsmith Cario	pessoa; ed3
-武器屋のグラッド	Weaponsmith Glad	pessoa; ed3
+武器屋のグラッド	Weaponsmith Grad	pessoa; ed3
 武器屋のジャック	Weaponsmith Jack	pessoa; ed3
 武器屋のダロン	Weaponsmith Daron	pessoa; ed3
 武器屋のダンク	Weaponsmith Dunk	pessoa; ed3
-武器屋のトルー	Weaponsmith Trou	pessoa; ed3
+武器屋のトルー	Weaponsmith Torue	pessoa; ed3
 武器屋のハルス	Weaponsmith Hals	pessoa; ed3
 武器屋のハール	Weaponsmith Haar	pessoa; ed3
 武器屋のバイス	Weaponsmith Weiss	pessoa; ed3
 武器屋のバンゴ	Weaponsmith Bango	pessoa; ed3
 武器屋のブーレ	Weaponsmith Boule	pessoa; ed3
-武器屋のベロネ	Weaponsmith Belone	pessoa; ed3
+武器屋のベロネ	Weaponsmith Verone	pessoa; ed3
 武器屋のマデール	Weaponsmith Madere	pessoa; ed3
 武器屋のマルキ	Weaponsmith Marquis	pessoa; ed3
 武器屋のロイド	Weaponsmith Lloyd	pessoa; ed3
-武器屋のロボス	Weaponsmith Lobos	pessoa; ed3
+武器屋のロボス	Weaponsmith Robos	pessoa; ed3
 武器屋の主人	Weaponsmith	pessoa; gênero m; ed4
 武器屋ヒルト	Hilt the Weaponsmith	rótulo; ed4
 武道着	Martial Uniform	item; ed3
@@ -2158,14 +2163,14 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 滅－ホロビ－	Horobi - Ruin	magia/golpe; ed4
 漁師	Fisherman	pessoa; gênero m; ed3
 漁師のペスカ	Fisherman Pesca	pessoa; ed3
-漁師エルノ	Fisherman Erno	pessoa; ed3
+漁師エルノ	Fisherman Elno	pessoa; ed3
 漁師トバイ	Fisherman Tobai	pessoa; ed3
 漁師ビブル	Fisherman Bible	pessoa; ed3
 漁師モルサ	Fisherman Morsa	pessoa; ed3
-漁師ユッタ	Fisherman Jutta	pessoa; ed3
+漁師ユッタ	Fisherman Yutta	pessoa; ed3
 漁師ラバ	Fisherman Lava	pessoa; ed3
 漁師リック	Fisherman Rick	pessoa; ed3
-漁師ローア	Fisherman Loa	pessoa; ed3
+漁師ローア	Fisherman Roa	pessoa; ed3
 漆黒の翼	Jet-Black Wings	magia/golpe; ed4
 漿血コウモリ	Plasma Bat	monstro; ed4
 潮さいの道	Surfsound Road	lugar; ed3
@@ -2291,7 +2296,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 神官エオリア	Priest Aeolia	rótulo; ed4
 神官オレシア	Priestess Olesia	pessoa; gênero f; ed4
 神官カドフェル	Priest Cadfael	pessoa; gênero m; ed4
-神官カリオン	Priest Carrion	rótulo; ed4
+神官カリオン	Priest Carion	"Carrion" é carniça; rótulo; ed4
 神官ギリアム	Priest Gilliam	pessoa; gênero m; ed4
 神官クオーレ	Priest Cuore	pessoa; ed3
 神官クリステル	Priestess Christel	pessoa; gênero f; ed4
@@ -2402,10 +2407,10 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 行商人コレット	Peddler Colette	pessoa; ed3
 行商人トレダ	Peddler Treda	pessoa; ed3
 行商人ポルカ	Peddler Polka	pessoa; ed3
-行商人ポルベ	Peddler Porbe	pessoa; ed3
+行商人ポルベ	Peddler Polbe	pessoa; ed3
 行者	ascetic	título; ed4
 行者の道	Ascetic's Path	lugar; ed4
-行者レイトル	Raitor the Ascetic	pessoa; gênero m; ed4
+行者レイトル	Leytol the Ascetic	pessoa; gênero m; ed4
 衝撃シビル	Shock Sibyl	monstro; ed4
 衝撃ゼリー	Shock Jelly	item; ed4
 西の原	West Field	lugar; ed3
@@ -2443,7 +2448,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 身体構成物質・硬化	Body Hardening	magia/golpe; ed4
 転位門	transfer gate	lugar,objeto,termo; ed4
 輪廻の呪符	Samsara Ofuda	item; ed4
-轟腕クラブ	Ironarm Crab	monstro; ed4
+轟腕クラブ	Ironarm Crab	ed4; monstro; monstro; ed4
 迅雷のダグラス	Douglas the Thunderbolt	epíteto,titulo; gênero m; ed4
 近藤	Kondo	equipe Falcom; ed3
 近衛兵団長	Commander of the Royal Guard	pessoa; gênero m; ed3
@@ -2479,7 +2484,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 酒場のシガロ	Barkeep Cigaro	pessoa; ed3
 酒場のネウロ	Barkeep Neuro	pessoa; ed3
 酒場のパルダ	Barkeep Parda	pessoa; ed3
-酒場のベルド	Barkeep Verde	pessoa; ed3
+酒場のベルド	Barkeep Berd	pessoa; ed3
 酒場のライセン	Barkeep Lysen	pessoa; ed3
 酒場のロンダー	Barkeep Ronder	pessoa; ed3
 酔い止めの薬	Seasickness Medicine	item; ed3

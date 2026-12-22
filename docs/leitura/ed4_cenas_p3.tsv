@@ -1,0 +1,246 @@
+cena	ordem	arco	lugar	chave	nota
+1_053_TN05410_02	1130	cap_1	royal capital Phildin	nao	Garcia laments losses and shows a lilac pelt (from hunted Meefa, not yet explained); Avin, Myle, Muse. Comic.
+1_053_TN05410_03	1140	cap_1	royal capital Phildin	nao	Townspeople; blocks are separate people. Gossip about the princess while Muse is in the party: nobody may recognize her outright.
+1_053_TN05410_04	1150	cap_1	royal capital Phildin	nao	Fana's alms for the church, then readable children's story and recipes; narration.
+1_054_TN09001_01	1240	cap_1	Tibri Village	nao	Village chief and Shannon's family plead with Muse, addressed as Your Highness; Marty explains royal relatives to Avin.
+1_054_TN09001_02	1250	cap_1	Tibri Village	nao	Villagers, shop, then Diren begins the hostage exchange with bandit chief Fatima.
+1_054_TN09001_03	1260	cap_1	Tibri Village	sim	Standoff: Fatima holds Shannon as hostage and states her ambition; a second trick is revealed.
+1_054_TN09001_04	1270	cap_1	Tibri Village	nao	Fatima double-crosses the army; the party decides to sneak into the hideout.
+1_055_TN12010_01	1500	cap_1	Bornn	nao	Dr. Bandol congratulates the boys on the bandits, gives health advice and her catchphrase farewell. She is a woman.
+1_055_TN12010_02	1510	cap_1	Bornn	nao	Old Calamus, writer hiding from his editor, gets a story idea from the boys.
+1_055_TN12010_03	1520	cap_1	Bornn	nao	Jamaney, Calamus's flamboyant editor, used Avin's name; then lottery clerk Flick.
+1_055_TN12010_04	1560	cap_1	Bornn	nao	Douglas takes the boys to the lottery stall run by Flick; comic.
+1_055_TN12010_05	1562	cap_1	Bornn	nao	Lottery prize results; Flick's patter.
+1_055_TN12010_06	1564	cap_1	Bornn	nao	More lottery results; a swordsman and a deep voice ask about "Douglas the Thunderclap".
+1_055_TN12010_07	1400	cap_1	inn in Bornn	sim	Avin and Myle wake; Douglas, a stranger to them, explains they were hit by sleep darts. Cabeza and Myle's bell are gone.
+1_055_TN12010_08	1410	cap_1	inn in Bornn	nao	Douglas lost his late master's sword Raiko the same way; after doubting their age, lets them join. Innkeeper lines are later variants.
+1_055_TN12010_09	1570	cap_1	inn in Bornn	nao	Night before the match: nervous Avin, Myle's fighting advice, call to the stage.
+1_056_TN13010_01	2150	cap_2	New Bornn	nao	Kukri and Emmet with a Meefa; small talk and baby talk to the animal.
+1_056_TN13010_02	2160	cap_2	New Bornn	nao	Kukri pities the Meefa being hunted; Citta adores one; Douglas flirts.
+1_056_TN13010_03	2170	cap_2	New Bornn	nao	Shannon has turned up (a waitress looks after her); party leaves to take Alchem home through Echo Woods.
+1_056_TN13010_04	2180	cap_2	New Bornn inn	nao	Myle wants to flee before Shannon wakes; Avin teases him.
+1_057_TN15010_01	2700	cap_2	Benequia Convent	nao	Olesia asks them to tell High Priest Abaris what they saw; Shuna eavesdrops.
+1_057_TN15010_02	2750	cap_2	Benequia Convent	nao	Sisters after Abaris's arrest; each block is a separate nun. Some talk about Aimel travelling alone.
+1_057_TN15010_03	2760	cap_2	Benequia bell tower	nao	Sisters Aisa and Sarai chatter about the vanished High Priest; childlike.
+1_057_TN15010_04	2300	cap_2	Benequia Convent	sim	Reunion with Olesia, Avin's teacher and foster mother figure; Aimel left the convent. Polite from Avin here.
+1_057_TN15010_05	2310	cap_2	Benequia Convent	sim	Olesia asks Avin to find Aimel and blesses him; Shuna complains about the High Priest's Meefa hunt.
+1_057_TN15010_06	2320	cap_2	Benequia Convent	nao	Farewell; Shuna blames Abaris; Olesia hints she will act if he does not mend his ways.
+1_058_TN16000_01	2230	cap_2	Caraba's house	nao	Caraba points the mountain path and invites them back with the sister; meets the newcomers.
+1_058_TN16000_02	2200	cap_2	Caraba's house, Echo Woods	sim	Party explains the search for Aimel; old Caraba tells why he lives apart and of the Meefa' near extinction.
+1_058_TN16000_03	2400	cap_2	Caraba's house	nao	Caraba learns the High Priest promotes the hunt; a delivery to the convent is arranged.
+1_058_TN16000_04	2410	cap_2	Caraba's house	nao	Alchem asks to come along; Caraba calls her stubborn; then news of trouble in New Bornn.
+1_058_TN16000_05	2500	cap_2	Caraba's house	nao	Report of the New Bornn miasma; Caraba connects it to the wind from the woods and Golda Cave.
+1_058_TN16000_06	2510	cap_2	Caraba's house	nao	Alchem wants to go to Golda Cave alone; Avin refuses; Caraba's blessing.
+1_063_TN25000_01	3310	cap_3	Gear	nao	Manager's wife thanks the boys and meets Eleanor; offers to matchmake. Comic.
+1_063_TN25000_02	3315	cap_3	Gear tavern	nao	Avin and Myle dodge; townspeople feed Avin.
+1_063_TN25000_03	3320	cap_3	Gear tavern	nao	Diner hostess stuffs bread in Avin's mouth; Beck the iron buyer talks about Douglas.
+1_063_TN25000_04	3305	cap_3	Gear tavern	nao	Drunk Magot terrified of Eleanor; comic.
+1_063_TN25000_05	3300	cap_3	Gear	nao	Professor Magot, hungover, excuses himself; College of Magic as the other place to learn magic.
+1_063_TN25000_06	2800	cap_2	Gear	sim	Townspeople, inn and shop; ends with Avin and Myle meeting their friend Luca.
+1_063_TN25000_07	2810	cap_2	Gear	nao	Luca greets them warmly; they explain a letter from Aimel.
+1_063_TN25000_08	2820	cap_2	Gear factory	sim	Foreman Cassel: the house in the letter belongs to Granny Lao, away on pilgrimage, so the letter is suspicious. Head for Corna.
+1_063_TN25000_09	2830	cap_2	Gear	nao	Party weighs whether to trust a rescuer; Luca sends them off with sweets.
+1_063_TN25000_10	2890	cap_2	Gear	nao	Avin wants to return the manager's reward money; Guildmaster and shopkeeper.
+1_063_TN25000_11	2895	cap_2	Gear	nao	Shopkeepers, inn and recipe book; separate people.
+1_063_TN25000_12	2896	cap_2	Gear	nao	Egg recipe narration; Myle suggests reporting Aimel first.
+1_064_TN26010_01	2850	cap_2	Gear factory	sim	Luca broods by the furnace; Cassel talks about him. Do not reveal his sister is Lutice.
+1_064_TN26010_02	2860	cap_2	Gear factory	nao	Luca congratulates Avin on the water match; a clue about his sister surfaces.
+1_064_TN26010_03	2870	cap_2	Gear factory	nao	Cassel, furnace talk; an earlier visitor asked for Luca.
+1_064_TN26010_04	2880	cap_2	Gear	sim	Lutice, after taking Cabeza, is shown to be Luca's sister; she shares information and leaves. Revelation.
+1_065_TN28000_01	2920	cap_2	Corna, chapel of Durga	nao	Vihita and Nosap tell about goddess Durga; rumor of the gang; a dog barks.
+1_065_TN28000_02	2930	cap_2	Corna	nao	Rael stays to read old texts and sends the others to the College of Magic; a helper is promised.
+1_065_TN28000_03	2980	cap_2	Corna	nao	Eleanor senses Rael misusing ancient magic; asks for help.
+1_065_TN28000_04	3050	cap_3	Corna	sim	Eleanor tests Rael; Fatima, bitter about Dark Priest Borgade, appears.
+1_065_TN28000_05	2910	cap_2	Corna	nao	Short hints while chasing Rael; road sign.
+1_066_TN30000_01	3100	cap_3	road to Temple of Ice	nao	Myle urges Avin on to look for Aimel.
+1_067_TN31000_01	3105	cap_3	Temple of Ice	sim	A voice calls Aimel my daughter; Aimel answers. Past vision, mysterious, do not name the voice before she does.
+1_068_TN28010_01	3012	cap_3	Corna chapel	nao	Eleanor assures Watts it is safe and makes Rael apologize.
+1_068_TN28010_02	2990	cap_2	Corna	nao	After the incident: Watts, caretaker, grumbles; Rael apologizes; key to the temple gate.
+1_068_TN28010_03	2995	cap_2	Corna	nao	Villagers and shop after the dog uproar; separate people.
+1_068_TN28010_04	2994	cap_2	Corna	nao	Mrs. Misel and Volkan; Rael, pale with cold, says he is fine; clue: ice temple.
+1_068_TN28010_05	2993	cap_2	Corna	nao	Volkan treats them to grilled fish and talks about Corna dogs.
+1_068_TN28010_06	2992	cap_2	Corna	nao	Pado and villagers about the wild dogs; party unlocks a gate.
+1_068_TN28010_07	2991	cap_2	Corna	sim	Rael's spell has made the village dogs run wild; chase; Eleanor questions him.
+1_068_TN28010_08	3000	cap_3	Corna	sim	Eleanor scolds Rael: he is still a child; Rael explains the rush of power. Avin and Myle prepare to return to Gear.
+1_068_TN28010_09	3010	cap_3	Corna	nao	Rael insists on joining because of the danger and of Luca; joins the party.
+1_069_TN31010_01	3110	cap_3	Temple of Ice	sim	Voice of Durga calls Aimel her daughter and keeper of life (vision; speaker is the goddess).
+1_070_TN31001_01	3120	cap_3	Temple of Ice	nao	Party admires the ice temple and finds a hidden book (Book of Life).
+1_070_TN31001_02	3130	cap_3	Temple of Ice	nao	They open the old book in sacred script; Rael's find; Avin insists it go back to the village.
+1_071_TN27000_01	2940	cap_2	College of Magic	nao	Receptionist takes them for guild adventurers; Eleanor asks President Sion for leave.
+1_071_TN27000_02	2945	cap_2	College of Magic	nao	Teachers and students; each block is a separate person. Magot is absent with a feigned cold; Marty mentioned.
+1_071_TN27000_03	2960	cap_2	College of Magic	sim	Eleanor, asked about the rare old book, is attacked by Fatima; Avin saves her.
+1_071_TN27000_04	2970	cap_2	College of Magic	nao	Eleanor learns Rael sent for her and frets about his uncontrolled power; receptionist repeats.
+1_071_TN27000_05	2950	cap_2	College library	nao	Readable book on El Phildin's magic systems; narration.
+1_071_TN27000_06	2952	cap_2	College library	nao	Readable book on spirit magic; narration.
+1_072_TN26100_01	3200	cap_3	Temple of Ice / Gear road	sim	Dark Priest Borgade takes the book and mocks; Madram clashes with Lutice's side; Lutice hurries to dying Luca. Grief.
+1_073_TN33010_01	3700	cap_3	Baloa	nao	Dr. Bandol treats Lytton; urges them to help the sister.
+1_073_TN33010_02	3710	cap_3	Baloa	nao	Clone frets over Lytton; Garcia begs the Baron to save his cargo, then insults the boys.
+1_073_TN33010_03	3720	cap_3	Baloa	sim	Avin remembers Garcia bought stolen goods (the sold sword) and confronts him. Comic.
+1_073_TN33010_04	3730	cap_3	Baloa	nao	Garcia storms off; Aimel, now with them, asks if Avin is tired; inn.
+1_074_TN1400Z_01	3800	cap_3	flashback: Benequia	sim	Aimel narrates to her brother (first person, past): life at the convent after parting. Intimate.
+1_075_TN1500Z_01	3810	cap_3	flashback: Benequia	sim	Aimel narrates: missed Avin; Olesia told her to travel and gave her the treasure Cuerpo.
+1_076_TN1501Z_01	3820	cap_3	flashback: Benequia	sim	Aimel narrates: a voice like her dead mother's called to her as her fate.
+1_077_TN2400Z_01	3830	cap_3	flashback	sim	Aimel narrates: left without telling anyone, hoping to see Avin.
+1_078_TN2800Z_01	3840	cap_3	flashback: Corna	sim	Aimel narrates: the voice led her to the village.
+1_079_TN3100Z_01	3850	cap_3	flashback: Temple of Ice	sim	Aimel narrates: Durga named herself and called her daughter.
+1_080_TN3101Z_01	3860	cap_3	flashback: Temple of Ice	sim	Prophecy of Durga quoted by Aimel: world in peril, she at the center of fate; gave a crimson jewel. Verse-like.
+1_081_TN3100Y_01	3870	cap_3	flashback	sim	Aimel's memory ends; she woke in the Baron's house.
+1_082_TN47000_01	4935	cap_4	Cathedral dungeon	nao	Disgraced Abaris begs in terror of Octum; Avin and Myle despise yet pity him.
+1_082_TN47000_02	4936	cap_4	Cathedral dungeon	nao	Madram judges Avin's stance; learns Aimel is Durga's daughter; he knows the secret passages.
+1_082_TN47000_03	4937	cap_4	Cathedral dungeon	nao	Madram greets his master Gawain; an old man who is tough; escape.
+1_082_TN47000_04	4938	cap_4	Cathedral dungeon	nao	Treasure chest messages only.
+1_083_TN37100_01	4410	cap_4	inn	nao	Inn lines.
+1_089_TN39000_01	3970	cap_3	ancient ruins, Isle of Truth	nao	Gawain explains the Blue People's ruins; Lutice with them, cool toward Avin.
+1_090_TN40000_01	3990	cap_3	ancient ruins	nao	Revelation over; the stranger has vanished; he sounded not born in El Phildin.
+1_090_TN40000_02	3980	cap_3	ancient ruins	nao	Michel prepares the vision; unease about the stranger.
+1_090_TN40000_03	3975	cap_3	ancient ruins	nao	A robed stranger (Michel, do not name before he does) offers help to read the revelation.
+1_091_RD28000_01	4300	cap_4	road to Valkud	nao	Douglas meets Lucias again; a swordswoman trick cuts cleanly; merchant Barak.
+1_091_RD28000_02	4310	cap_4	road to Brizack	nao	Lucias asks if Douglas mastered Raiko; merchant vanished; road sign.
+1_092_RD02100_01	4320	cap_4	road sign	nao	Road sign.
+1_093_TN50000_01	4150	cap_4	Kito area	nao	Little Rita looks for Jimmy (hide and seek); Douglas accepts a duel of skill with Lucias.
+1_093_TN50000_02	4160	cap_4	Shrine of Scotia ruins	sim	Sacred-script inscription about the guardians read by Lutice; ritual verse.
+1_094_TN51000_01	4390	cap_4	dungeon	nao	Treasure chest messages only.
+1_095_TN52000_01	4170	cap_4	Shrine of Scotia	sim	Borgade has darkened spirit Scotia's heart with the Book of Life. Villain sermon.
+1_095_TN52000_02	4180	cap_4	Shrine of Scotia	sim	Freed Scotia speaks in archaic voice of the gods' renewed war; children Rita found.
+1_109_RD07100_01	4392	cap_4	dungeon	nao	Treasure chest messages only.
+1_110_RD07200_01	4394	cap_4	dungeon	nao	Chest messages and road sign.
+1_155_TN24001_01	3400	cap_3	Gear	sim	Monsters attack the town; gatekeepers hold the gate; go to the factory.
+1_155_TN24001_02	3410	cap_3	Gear	nao	Short urgent cries during the attack; Rael with them.
+1_156_TN25001_01	3450	cap_3	Gear	nao	Townspeople after the attack; separate people. Some joke, a child waits for her father.
+1_156_TN25001_02	3460	cap_3	Gear	nao	Frightened families and Guildmaster ask for help; shop line.
+1_156_TN25001_03	3465	cap_3	Gear	nao	Shop and inn lines.
+1_164_TN41100_01	4400	cap_4	Valkud	nao	Old Balza's saying about heroes and history of the holy city; separate chat with Gawain.
+1_164_TN41100_02	4402	cap_4	Valkud	nao	Townsfolk Josh and Iona; separate people; earthquakes and dog sleds.
+1_164_TN41100_03	4404	cap_4	Valkud	nao	Prim and her cat Lulu; childish.
+1_164_TN41100_04	4940	cap_4	Valkud or siege camp	sim	Calamus reunites: Ravin's last volume is inspired by the boys (Myle back, Lutice, Gawain present).
+1_164_TN41100_05	4942	cap_4	same	nao	Calamus and Jamaney on ending the serial; the ending depends on the heroes.
+1_164_TN41100_06	4944	cap_4	same	nao	Jamaney greets Myle; happy that the serial ends; next project.
+1_164_TN41100_07	4946	cap_4	same	nao	Jamaney gloomy: stuck with the old man again. Comic.
+1_164_TN41100_08	4948	cap_4	same	nao	Calamus finished the final volume; Lutice praises him as author of a swordswoman novel.
+1_164_TN41100_09	4949	cap_4	same	nao	Jamaney hands over the final volume of Ravin.
+1_164_TN41100_10	4406	cap_4	Valkud	nao	Barak ruined after the bribe exposure; other townspeople, separate.
+1_164_TN41100_11	4408	cap_4	Valkud inn	nao	Innkeeper line.
+1_165_EV03000_01	4700	cap_4	Planetos	nao	Lutice awed aboard the famed ship of the Sage of Strength, once feared by her own order (Apostles).
+1_165_EV03000_02	4710	cap_4	Planetos	sim	Thomas's dream: sail past the Gagharv like his boss; a freak sea begins.
+1_165_EV03000_03	4720	cap_4	Planetos	nao	Crew chatter about tiny Canapia; storm; Avin will not give up.
+1_165_EV03000_04	4730	cap_4	Planetos	sim	A half-drowned stranger pulled aboard is the man from the ruins, Michel.
+1_165_EV03000_05	4740	cap_4	Planetos	sim	Michel wakes; does not know the Church of Baldus, hints at coming from beyond. Do not confirm before 165_06.
+1_165_EV03000_06	4750	cap_4	Planetos	sim	Michel gives full name, Michel de Lap Heaven, and origin beyond the Gagharv, Tirasweel. Major revelation.
+1_165_EV03000_07	4760	cap_4	Planetos	nao	Michel offers to clear the disturbed ley line; launch of the boat.
+1_166_EV04000_01	4770	cap_4	sea barrier	sim	Planetos braves the storm while Michel destroys it with crimson flame; narration of arrival toward Canapia.
+1_171_TN3101Y_01	4800	cap_4	Shrine of Zaal	sim	Spirit Zaal recites the litany of the six relics. Solemn archaic verse.
+1_174_TN12100_01	1550	cap_1	Idunn Festival, Bornn	sim	Water-stage match day: townspeople, children's song, rules. Song of spring must stay singable.
+1_174_TN12100_02	1610	cap_1	water stage	sim	Water match exchange and verdict build-up; Douglas and Avin trade taunts.
+1_174_TN12100_03	1630	cap_1	water stage	nao	Awards from both mayors; blessing of the wind spirit Idunn.
+1_177_RD12000_01	2100	cap_2	woods near New Bornn	nao	A girl stands between hunters and a Meefa; Avin first thinks of Aimel. Douglas steps in.
+1_177_RD12000_02	2110	cap_2	woods near New Bornn	nao	Children and hunters see a real Meefa; the girl sends it back. Girl not yet named.
+1_177_RD12000_03	2120	cap_2	woods near New Bornn	sim	The girl introduces herself as Alchem and asks for escort home.
+1_178_RD12100_01	2560	cap_2	field dungeon	nao	Treasure chest messages only.
+1_179_RD12200_01	2550	cap_2	road to New Bornn	nao	Party meets Dr. Bandol again, known to Alchem too; Avin offers escort.
+1_180_RD12300_01	2562	cap_2	road sign	nao	Road sign to Golda Cave.
+1_186_RD11100_01	2192	cap_2	road sign	nao	Road sign; Myle says wrong way.
+1_187_RD11200_01	2190	cap_2	field dungeon	nao	Treasure chest messages only.
+1_188_RD11300_01	2194	cap_2	road sign	nao	Road sign.
+1_192_RD17100_01	4420	cap_4	dungeon	nao	Treasure chest messages only.
+1_193_RD18100_01	3500	cap_3	Baloa	sim	Monsters in town; a well-dressed man introduces himself as Conrod, lord of Baloa.
+1_193_RD18100_02	3520	cap_3	Baloa	nao	Young sailor and Thomas recognize the boys from Gear; Conrod takes them to the silver mine.
+1_199_CV02000_01	1300	cap_1	Shamshir hideout	sim	Rescue of Shannon; her fortune told of a destined prince and she decides it is Myle.
+1_199_CV02000_02	1310	cap_1	Shamshir hideout	nao	Shannon wakes and clings to Myle as her prince; Avin looks back on this as their first adventure.
+1_200_RD03000_01	1100	cap_1	Gem Quarry	nao	Miners thank the young adventurers; Muse, with them, brushes off questions about herself.
+1_201_CV16000_01	1435	cap_1	field dungeon	nao	Treasure chest messages only.
+1_202_CV16100_01	1440	cap_1	thieves' cave	sim	Party corners the blowgun and machete thieves; loot is already partly sold.
+1_202_CV16100_02	1450	cap_1	thieves' cave	nao	Douglas learns his sword was sold and knocks the thieves out again.
+1_203_CV03000_01	2600	cap_2	Golda Cave	sim	Alchem coaxes the frightened Meefa; ends with Avin's voice-over that they learned of Aimel at the convent.
+1_204_RD32000_01	2620	cap_2	field dungeon	nao	Treasure chest messages only.
+1_205_RD13000_01	1438	cap_1	field dungeon	nao	Chest messages; Douglas refuses to enter a cave.
+1_206_RD28100_01	4850	cap_4	Dios Approach	nao	Forked path; Myle: Aimel is in the sealed land; Gawain: last treasure first (mixed states).
+1_207_RD28200_01	4430	cap_4	road signs	nao	Signs; Michel wants to blast the dragon vein from Brizack side; Gawain: no time.
+1_211_RD34100_01	2900	cap_2	road sign near Corna	nao	Road sign.
+1_213_CV09000_01	4330	cap_4	cave	nao	Bribe evidence found; Lucias looks for the brat Jimmy.
+1_214_CV09100_01	4340	cap_4	cave	sim	Monsters swarm; Dr. Bandol notes something abnormal happened; worry for Jimmy.
+1_214_CV09100_02	4350	cap_4	cave	nao	Healing, a hooded thief turns out to be Jimmy.
+1_214_CV09100_03	4360	cap_4	cave	nao	Lucias shakes down Jimmy for the stolen treasure of merchant Barak; Lutice: stealing is stealing.
+1_214_CV09100_04	4370	cap_4	cave	sim	Lutice warns Jimmy that theft empties the heart (her own past); Lucias calls in his debt.
+1_215_CV17000_01	4550	cap_4	Aiton Cave exit	nao	Escape during an earthquake; Gawain, Lutice, Michel's voice.
+1_215_CV17000_02	4560	cap_4	peat swamp	nao	Search for the crimson flame in peat mud; Michel discusses crown and church power.
+1_216_RD19000_01	3540	cap_3	Silver Mine	nao	Miners and Baron Conrod; chest messages.
+1_219_RD30100_01	4500	cap_4	Road of Farewell	sim	Rain on the road to Dominique's grave; Gawain visits yearly. Elegiac.
+1_220_RD35000_01	4510	cap_4	Aiton Trail	sim	Quake over; Lutice scolds Avin's softness toward Belias; plan to regroup in Brizack.
+1_220_RD35000_02	4520	cap_4	Aiton Cave	nao	Marchioness's key; crimson flame is grown inside.
+1_221_RD04100_01	1200	cap_1	outside Tibri Village	sim	Soldiers hold the line; Muse insists on helping. A general recognizes her as Princess Mildine at the end of this scene.
+1_221_RD04100_02	1210	cap_1	outside Tibri Village	sim	General Diren presents the First Princess; Muse explains her alias from her initials. Avin and Myle learn it now.
+1_221_RD04100_03	1220	cap_1	outside Tibri Village	nao	Muse (now known as the princess) argues with General Diren; Avin insults him. The gang holds the village.
+1_221_RD04100_04	1230	cap_1	outside Tibri Village	nao	Diren agrees to deliver the ancient book (Book of Life) as a decoy before storming.
+1_222_CV13000_01	4860	cap_4	Cathedral approach	sim	Ambush; Muse and Marty arrive to help; Gawain asks about King Milligan. One Avin-labelled cry is probably Muse.
+1_222_CV13000_02	4870	cap_4	cliff above sealed land	nao	Lore of old legends; Aimel is below the cliff.
+1_223_CV05000_01	1020	cap_1	Sewers	sim	Avin and Myle run into a haughty runaway girl who calls herself Muse; men are chasing her. Do not reveal she is Princess Mildine.
+1_223_CV05000_02	1030	cap_1	Sewers	nao	Avin picks up the girl's doll Banban. Later lines (locked door, Madram) are a return visit during the Cathedral escape.
+1_225_CV13200_01	4875	cap_4	Cathedral outskirts	sim	Surprise ally: Rael and Eleanor arrive. A woman and boy are heard before seen.
+1_225_CV13200_02	4876	cap_4	Cathedral outskirts	nao	Rael and Eleanor stay behind to hold the line.
+1_226_CV13300_01	4877	cap_4	Cathedral outskirts	nao	Chest messages; Rael jokes.
+1_227_CV13400_01	4880	cap_4	Cathedral outskirts	sim	Baron Conrod drops in to fight; devoted to his wife Teresa.
+1_229_CV12000_01	4885	cap_4	Cathedral grounds	nao	Tough monsters; Avin anxious for Aimel; Lutice knows things.
+1_231_CV12200_01	4886	cap_4	Cathedral grounds	nao	Treasure chest messages only.
+1_234_CV12400_01	4890	cap_4	Cathedral	sim	Armor soldiers; Douglas arrives with Raiko and stays behind.
+1_236_CV12700_01	4895	cap_4	Cathedral	sim	Lucias holds the rear; Alchem cheers Avin.
+1_236_CV12700_02	4896	cap_4	Cathedral	nao	Alchem reunites, glad Myle is safe (order with 257 varies by map); Lucias joins.
+1_236_CV12700_03	4897	cap_4	Cathedral	nao	Treasure chest messages only.
+1_247_CV07100_01	3550	cap_3	Silver Mine	nao	Battle won; Myle connects these monsters with the gem quarry test with Marty and Muse.
+1_247_CV07100_02	3560	cap_3	Silver Mine	nao	Miners thank the Baron.
+1_248_CV00000_01	1060	cap_1	Gem Quarry	nao	Guild test: Avin and Myle back up Muse against thieves and monsters; Marty supervises. Muse's identity is still secret.
+1_248_CV00000_02	1070	cap_1	Gem Quarry	nao	Muse bosses the boys around while they clear monsters; Marty will report the Shamshir Gang.
+1_249_CV00100_01	1080	cap_1	Gem Quarry	nao	End of the last guild test. Muse deflects questions about who she is.
+1_257_CV14006_01	4900	cap_4	Cathedral	sim	Myle, freed from the curse, hair turned silver, wakes to Avin's voice; he had been used by Belias. Climax.
+1_257_CV14006_02	4910	cap_4	Cathedral	nao	Avin introduces Gawain and Michel to Myle.
+1_257_CV14006_03	4920	cap_4	hall to the Sealed Land	sim	Myle warns about Octum and pleads for Aimel; partners again.
+1_257_CV14006_04	4930	cap_4	hall to the Sealed Land	sim	Michel stays behind to guard the lift and gets serious.
+1_258_TN4801Z_01	3981	cap_3	vision	nao	Vision: lake house, likely Kito Village.
+1_259_TN5000Z_01	3982	cap_3	vision	nao	Vision of the third treasure.
+1_260_TN2101Z_01	3983	cap_3	vision	nao	Vision: highlands, probably Garden of the Gods.
+1_261_TN0000Z_01	3984	cap_3	vision	sim	Vision: lookout cabin where Sage Remulas lived, Avin's childhood home.
+1_262_TN0100Z_01	3985	cap_3	vision	nao	Vision: ruins where Avin and Myle played; Avin speaks, grief.
+1_263_TN5600Z_01	3986	cap_3	vision	nao	Vision: a graveyard; Gawain silent.
+1_271_EV05000_01	4990	cap_4	Sealed Land	sim	God Octum wakes and speaks, archaic and indifferent, then departs after Baldus. Climax.
+1_272_TN45001_01	4005	cap_4	Grand Basilica, Valkud	sim	Avin wakes broken after losing Myle and Aimel; Gawain tells him to rest; Grand Master Croire apologizes.
+1_272_TN45001_02	4010	cap_4	Grand Basilica	nao	Croire bows to Myle and Avin after the curse is lifted; send-off. Myle alive: late-game branch.
+1_272_TN45001_03	4015	cap_4	Grand Basilica	sim	Shannon asks Myle to come back safely; shy romance.
+1_272_TN45001_04	3920	cap_3	Grand Basilica	nao	Reports about treasures Derebra and Isbra to Croire; Lutice with them; an old man laments.
+1_272_TN45001_05	3930	cap_3	Grand Basilica	sim	Grieving Avin is told of a keepsake of Myle (the bell).
+1_272_TN45001_06	3940	cap_3	Grand Basilica	sim	Gawain and Croire say Myle must be dead given the blood; Avin refuses to believe.
+1_272_TN45001_07	3950	cap_3	Grand Basilica	sim	Gawain explains the black barrier by Belias and the six-part soul of Baldus. Lore exposition.
+1_272_TN45001_08	3960	cap_3	Grand Basilica	sim	Gawain: true strength is power, wisdom and compassion; entrusted with treasures to seek revelation.
+1_272_TN45001_09	4000	cap_4	Grand Basilica	sim	Croire explains Aimel as Durga's daughter and shrine maiden; Avin's hatred for Myle's killer.
+1_272_TN45001_10	4020	cap_4	Grand Basilica	sim	Gawain reports the visions; shrines, four spirit epithets, a separate blade needed.
+1_272_TN45001_11	4025	cap_4	Grand Basilica	nao	Gawain arranges a rare-metal sword with the Gear manager; Avin thanks him; next treasures.
+1_272_TN45001_12	4030	cap_4	Grand Basilica	nao	Croire sends them west to Kito, the lovely water spirit; comments on corrupt clergy and on Lutice.
+1_272_TN45001_13	4200	cap_4	Grand Basilica	nao	Avin reports Kito, shows treasure Derepie; rare-metal sword under way; next two treasures.
+1_272_TN45001_14	5000	cap_5	front line	sim	Army, warrior monks and guild gather; a chosen few will go in; road to the Cathedral; Michel present.
+1_272_TN45001_15	5010	cap_5	front line	sim	Croire recites scripture on the sacred sword; send-off blessing.
+1_274_EV06000_01	3620	cap_3	Planetos	sim	Thomas's crew and Baron Conrod catch Fatima; she admits defeat. Comic sailors.
+1_274_EV06000_02	3630	cap_3	Planetos	nao	Aimel is safe; Fatima orders her men to fight.
+1_275_EV06100_01	3640	cap_3	Planetos	nao	Ship ride with Baron; Myle has a chill; comic.
+1_276_EV06200_01	3600	cap_3	coast road	sim	Kidnapped Aimel argues with Fatima on the way to the handover.
+1_278_RD04200_01	1320	cap_1	road, Phildin to Tibri	nao	Road sign; narration.
+1_279_RD06100_01	1330	cap_1	field dungeon	nao	Treasure chest messages only.
+1_280_RD03100_01	1160	cap_1	road near Phildin	nao	Myle stops Avin from taking the wrong road (to the gem mine).
+1_283_RD32100_01	2630	cap_2	field dungeon	nao	Treasure chest messages only.
+1_285_RD05100_01	1340	cap_1	field dungeon	nao	Treasure chest messages only.
+1_287_CV02200_01	1350	cap_1	Shamshir hideout	nao	Treasure chest messages only.
+1_288_CV02100_01	1355	cap_1	Shamshir hideout	nao	Treasure chest messages only.
+1_289_CV16200_01	1430	cap_1	thieves' cave	nao	Myle hears his father's bell ringing; chest messages.
+1_290_CV03100_01	2590	cap_2	Golda Cave	nao	Meefa cries; searching the cave.
+1_291_CV03200_01	2595	cap_2	Golda Cave	nao	Treasure chest messages only.
+1_299_CV09200_01	4380	cap_4	cave	nao	Treasure chest messages only.
+1_301_TN48200_01	4100	cap_4	Moss Lake, ship Scotia	nao	Lucias, Douglas and villagers aboard before the monster hunt; separate chats.
+1_301_TN48200_02	4110	cap_4	ship Scotia	sim	Lucias confronts Douglas for never using Raiko and betraying their late master.
+1_301_TN48200_03	4120	cap_4	Shrine of Scotia	sim	Monster attack; Scotia's voice; the guardian invocation, inscription verse.
+1_301_TN48200_04	4130	cap_4	ship Scotia	nao	Monster was a changed spirit; Oscar steers on.
+1_331_CH06010_01	4210	cap_4	barrier approach	nao	Gawain: not yet time; gather the last treasure first.
+1_335_RD21001_01	3900	cap_3	Cathedral	sim	Buster gloats over capturing Aimel and the treasures; Lord Belias kills him. Lutice cries out. Climax; death.
+1_335_RD21001_02	3910	cap_3	Cathedral	sim	Lutice turns against Belias over her brother; Myle falls, apparently dead (bloody bell). Do not hint he survives.
+1_336_CV17100_01	4570	cap_4	Aiton	nao	Flame obtained; another quake; back to Brizack.
+1_366_TN12001_01	1600	cap_1	water stage	sim	Avin discovers his opponent, representing New Bornn, is Douglas. Match and dunking, mayors argue.
+1_366_TN12001_02	1620	cap_1	water stage	nao	Crowd chants for Avin; Douglas, beaten, tells the winner not to look glum.
+1_368_EV05100_01	4960	cap_4	Sealed Land altar	sim	Belias welcomes them to the rite; Octum wakes tonight. Final confrontation opens.
+1_368_EV05100_02	4970	cap_4	Sealed Land altar	sim	Myle's fate thanks to Avin; Belias reveals the ancient catastrophe that split the world. Revelation.
+1_368_EV05100_03	4975	cap_4	Sealed Land altar	sim	The Gagharv as remnant of the catastrophe; Avin rejects saving the world by stealing happiness.

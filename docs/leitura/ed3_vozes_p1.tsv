@@ -1,0 +1,180 @@
+falante	genero	idade	registro	pronome	cadencia	nota	ids
+ジュリオ	m	14	Boyish, open, easygoing and a bit timid; grows braver	boku	Short simple sentences, "Aw, man", "heh heh", "you know"; trails off; slurs the word for smell ("smeww")	Hero and frequent narrator-voice. Never crude.	c0_000_ev01_019,c0_076_np01_006,c0_085_ev02_033
+クリス	f	15	Bossy, sharp, lively childhood friend; polite and poised with adults	watashi	Quick commands, teasing, "Fine by me", "Very well"; blows raspberries; softens only now and then	Kicks and scolds Julio; affection shows indirectly. Cooks badly.	c0_000_ev01_025,c0_060_ev01_004,c0_001_np_001
+ローディ	m	early 20s?	Blunt, confident swordsman, dry teasing	ore	Curt, contractions, "Let's go", no ornament	Vengeance against Garga; teaches combat. Hates being called "Mister".	c1_088_ev01_008,c2_000_ev_008,c1_080_ev_002
+アルフ	m	young adult	Lofty, courtly, naive about money; sincere	watashi	Full formal sentences, few contractions; starts a grand address then corrects to plain "you"; "Insolent!"	Hidden rank: never state it. Softens with time.	c1_053_np02_007,c1_054_tx01_021,c1_092_ev_006
+ルーレ	m	very old	Sly, jolly old gambler; steel when it counts	washi	Old-timer drawl, "ho ho ho", "lass", "m'boy"; goes cold and terse when threatening	Calls Chris a pretty lady. Grandson Red. Past is only hinted.	c2_029_ev03_020,c2_002_ev02_024,c2_027_ev01_009
+ジルバ船長	m	middle-aged	Courteous, firm captain	watashi	Measured, complete sentences, maxims	Puts pilgrims to work: no free passengers.	c0_065_ev_026,c0_066_np01_020,c0_069_ev01_014
+ボスレイ	m	adult	Hearty sailor	ore	Slangy, contractions, "kid"; clipped "yes, sir" to the captain	Coins the nickname JuliChris.	c0_066_ev_001,c0_066_np01_002,c0_066_np01_005
+漁師トバイ	m	young adult	Rustic fisherman, gruff and kind	ora	Light rural speech (dropped g, "ain't", "lemme"); no heavy caricature	Some lines tagged to him are narration: keep those standard.	c0_089_ev_006,c1_000_ev_005,c1_009_ev01_005
+グース	m	young adult	Cocky small-time thief	ore	Street slang, bravado, grumbles	Has a motto he repeats. Bickers with Shara.	c0_072_ev01_030,c0_073_ev01_022,c0_082_ev01_008
+ハック	m	middle-aged	Pompous, excitable amateur scholar; Chris's uncle	watashi	Flowery, "my dear boy", "do tell"; catchphrase about a twist of fate	White Witch researcher, dodges debts. Comic.	c0_061_ev01_026,c0_073_ev02_015,c0_073_ev02_020
+シャーラ	f	young adult	Sharp-tongued thief	atashi	Snappy, scolding; switches to sugary ladylike when faking	Poses as a minstrel at first. Calls kids "boy/kiddo".	c0_084_ev02_027,c0_082_ev01_035,c0_082_ev01_031
+コック長	m	elderly	Grumpy-warm ship's cook	washi	Folksy old man, grunts, proverbs	Calls Chris "little Miss Chris". "Cooking is love".	c0_074_ev_017,c0_070_np_013,c0_066_np01_023
+ガートン	m	adult	Jolly singing sailor	ore/oira	Sing-song, rolling; songs need rhythm and English lyric feel	Two songs: comic shanty and wistful ballad.	c0_067_np_002,c0_068_np_001,c0_066_np01_009
+メナートの兵士	m	adult	Tired soldiers (several different men)	ore/washi	Plain, weary, rebuilding talk	Generic label; each block may be a different man.	c1_064_np01_003,c1_064_np01_006,c1_064_np01_008
+抗夫テッド	m	adult	Practical miner	ore	Plain working-class, contractions	Leads the mine escape plan.	c1_031_ev01_006,c1_032_ev_016,c1_032_ev_015
+抗夫ボリー	m	adult	Easy-going miner	ore	Plain, directions-giving	Peat mine.	c1_029_np_011,c1_029_ev_003
+抗夫アイル	m	adult	Cocksure miner	ore	Boastful hunches	Trusts his gut.	c1_032_ev_026,c1_033_np_009
+抗夫のベン	m	adult	Friendly miner	ore	Informal welcome	Stands watch for pilgrims.	c1_023_np_001,c1_023_np_005
+抗夫のモック	m	adult	Careful miner	?	Plain cautious	Checks unstable ground.	c1_023_np_023,c1_023_np_026
+抗夫シラフ	m	adult	Protective miner	?	Scolds children gently	Shoos kids from depths.	c1_029_np_007,c1_029_np_008
+抗夫ロブ	m	adult	Prankster miner	?	Jokey, scary tone then laughs	Only if used; 4 lines.	c1_027_ev_009,c1_027_ev_004
+ラップじいさん	m	about 70	Hearty, sly village elder	washi	Old-man bluster and chuckles; boasts then backpedals	Do not hint at any other identity.	c0_005_np_001,c0_006_ev_016,c0_006_ev_023
+道具屋のエルサ	f	young adult	Cheerful shopkeeper	watashi	Bright, bubbly sales talk	Shop menu lines recur.	c1_096_ev_020,c1_096_ev_016,c1_096_ev_023
+武器屋のトルー	m	adult	Vague, absent-minded weaponsmith	?	Hesitant "uh... I think", laid-back	Keeps forgetting the exchange rate.	c1_096_ev_010,c1_096_ev_011,c1_096_ev_007
+ナップ村長	m	elderly	Defeatist then rallied mayor of Darts	washi	Sighing, slow; fires up later	Comic collapse when the string breaks.	c2_047_ev_006,c2_047_ev_013,c2_047_np_010
+キタラ弾きのトロバ	m	young adult	Gentle, earnest wandering musician	boku	Soft, polite, touched	Plays the yearly song at Darts.	c2_039_ev_023,c2_048_ev02_022,c2_049_ev_003
+ロジャー	m	young adult	Polite newlywed husband	boku	Courteous, a bit anxious	Travels with Tess.	c0_057_np_018,c0_069_ev01_004,c0_075_np_002
+テス	f	young adult	Warm, teasing newlywed	watashi	Friendly, knowing advice about girls	Travels with Roger.	c0_058_np_027,c0_073_ev03_004
+両替のマニー	?	adult	Casino money changer	?	Polite clerk, apologetic rule-quoting	Menu lines; gender not certain.	c2_025_ev_015,c2_025_np01_040,c2_025_ev_011
+ヘストン 	m	adult	Smooth wealthy gentleman (before unmasked)	watashi	Refined, boastful, courteous	JSON has a trailing space in this speaker name. Secret thief: give nothing away.	c0_075_np_023,c0_076_np02_013,c0_076_np02_016
+ヘストン	m	adult	Same man, unmasked	watashi	Courtesy turns cold and smug	Wanted thief.	c0_072_ev01_007,c0_108_ev_006
+エメナ	f	adult	Dignified, kind woman leaving her island	watashi	Gracious, soft, complete sentences	Mother of Inta.	c1_002_ev01_020,c1_015_np_009,c1_021_ev_006
+インタ	m	child	Excited little boy	boku	Short eager lines, "Wow"	Plays pirates.	c1_015_np_018,c1_002_ev01_008,c1_009_ev01_034
+リム	m	child	Rough-spoken island boy	ore	Blunt kid speech, hides sadness	Inta's friend.	c1_013_np01_015,c1_009_ev01_026
+ブルト	m	adult	Jovial sailor	ore	Chatty, food-loving	Explains Garga.	c0_066_np01_018,c0_067_ev01_009,c0_067_ev01_017
+ナダル村長	m	elderly	Gruff mayor of Arude	washi	Stern old man, grudging approval	Reads the letter from Raspa.	c0_126_np02_013,c0_126_np02_002,c0_126_np02_008
+ラスパ町長	m	adult/elderly	Mayor of Neeri	washi/ore	Earnest, rough-polite	Hints at an ignored prophecy.	c0_103_np01_019,c0_103_np01_020
+ウッディ	m	adult	Lonely woodcutter who loves guests	?	Chatty, cozy, pleased	Herbal tea and naming puns.	c2_002_ev02_012,c2_002_ev01_003,c2_002_ev02_018
+トルタ村長	m	elderly	Ragpick mayor, formal explainer of the rite	watashi/washi	Ceremonial, measured; solemn in blessings	Also tagged Torita: same man.	c0_001_ev01_014,c0_001_ev01_017
+トリタ村長	m	elderly	Same as Torta	?	Same voice	Spelling variant in the script.	c0_000_np_003,c0_000_np_005
+トンジャ	m	adult	Lazy, defensive sailor	ore	Grumbling, sleepy, "I'm not slacking"	Gets drugged tea.	c0_075_np_012,c0_076_np02_004
+道具屋のテルノ	m	adult	Friendly village shopkeeper	ore	Familiar, teasing	Knew Julio since little.	c0_001_np_018,c0_003_np_007
+武器屋のダロン	m	middle-aged	Self-proclaimed stubborn old smith	ore	Gruff, short, proud	Relays Chris's password.	c0_060_ev02_007,c0_061_ev02_020
+ログ	m	teen/young adult	Older-brother friend	ore	Casual, encouraging, proverbs	"Company makes the road".	c0_003_np_011,c0_003_np_010
+武器屋のカリオ	m	adult	Courteous shopkeeper	?	Polite advice	Menu lines.	c0_101_ev01_024,c0_101_ev01_031
+ミゲルじいさん	m	elderly	Calm old villager	washi	Slow, stoic	Sprained ankle.	c0_131_np_003,c0_131_ev_005
+バロン	m	middle-aged+	Refined, loyal official in Dice	watashi	Formal, grave, warm	Calls the gambler by another name once; play straight.	c2_032_ev01_014,c2_032_ev01_017
+ディーネの賢者	?	elderly?	Wise shrine keeper	watashi	Calm, solemn, courteous	Explains witches and mirrors.	c0_044_ev01_002,c0_044_ev01_004
+テグラの賢者	?	adult+	Scholarly shrine keeper	watashi	Calm, explanatory, hedged	Sharine of Tegra.	c1_019_ev01_005,c1_019_ev01_008
+ジュリオの母	f	adult	Warm, proper mother	watashi	Polite-affectionate, light teasing		c0_001_ev01_002,c0_001_np_004
+ジュリオの父	m	adult	Gruff, proud, affectionate dad	ore	Hearty, contractions	"That's my boy".	c0_001_ev01_001,c0_001_ev01_006
+クリスの母	f	adult	Practical mother	?	Calm, gently firm; calls her Christina	Promises the music box.	c0_000_ev01_023,c0_000_ev02_010
+クリスの父	m	adult	Gentle, mild father	?	Soft, careful, polite	Worries about his tomboy.	c0_000_np_007,c0_003_ev_020
+武器屋のベロネ	?	adult	Formal shopkeeper	?	Very polite shop talk	Menu lines.	c0_126_ev_009,c0_126_ev_007
+紀行家ジョゼフ	m	young adult	Travel writer, history buff	boku	Enthusiastic, conversational lecturer	Tells the Ortega legend.	c1_110_np02_015,c1_110_np02_020
+クラタン	m	adult	Stranded foreign gambler	boku/watashi	Self-important then pitiful	Lost his fare.	c2_025_np01_023,c2_027_ev01_032
+パッド	m	young	Polite deserter	boku	Apologetic, earnest, "Mr. Julio" softened to plain name	Friend of Joy.	c0_060_np_016,c0_061_ev01_012
+ジョイ	m	young	Wounded deserter, principled	ore	Weak, earnest	Resents Lebas.	c0_061_ev01_013,c0_061_np_020
+宿屋のポラレ	f	adult	Kindly innkeeper	?	Homey, welcoming		c2_025_np01_032,c2_027_np_003
+チャノムの兵士	m	adult	Official guard	watashi	Stiff, formal warnings	Gets scolded to tears in one scene.	c2_031_ev02_002,c2_032_np_004
+イーリン	?	young adult	Bridge messenger/apprentice, kind	watashi	Friendly, helpful	Gender not stated in the text.	c0_029_ev_007,c0_029_np_002
+案内嬢のグリジェ	f	young adult	Harbor guide	watashi	Professional brochure voice		c0_057_ev_015,c0_058_ev_002
+羊飼いムトン	m	young	Timid shepherd	oira	Whiny, rustic-light	Fears his boss; sheep Sachi.	c2_004_ev_006,c2_004_ev_013
+倉庫番ビアノ	m	adult	Kindly warehouse keeper	watashi	Gentle, reassuring	Farewell to Emena.	c1_009_ev01_017,c1_015_np_001
+クロワばあさん	f	old	Blunt, warm old woman	atashi	Down-to-earth, wry about her age	Knew Gerd.	c2_040_np02_006,c2_040_np02_009
+行商人ポルベ	m	old	Wily peddler	washi	Sales patter, old-man	Sells "candy" that is seal bait.	c0_127_np02_010,c0_127_np02_011
+カンドのガラド	m	elderly?	Reflective magic master	watashi/washi	Grave, self-questioning	Nelva lost faith in magic.	c1_066_np_029,c1_067_np_024
+アンジー	f	child	Eager little girl	atashi	Bouncy child speech	Waits for Trova; dances for Roulet.	c2_047_ev_020,c2_047_ev_025
+フォルティアの兵士	m	adult	Draft-era soldiers (several)	ore/boku	Officious, curt	Each block may be a different man.	c0_058_ev_006,c0_058_np_033
+マーシャ	f	adult	Immigration officer	watashi	Polite, friendly-official		c0_101_ev01_004,c0_101_ev01_005
+近衛兵団長	m	young adult	Royal guard commander	?	Very respectful to the king, soft suggestions	Addresses the king as "Your Majesty".	c0_230_ev_010,c0_230_ev_011
+行商人ポルカ	?	adult	Profit-minded peddler	watashi	Pun on own name, businesslike	Introduces himself each time.	c1_078_np_002,c1_078_np_004
+シェリル	f	child/teen	Cheerful Laguna girl	boku (girl)	Lively, casual	Once found Julio lost.	c0_057_ev_011,c0_060_np_010
+行商人トレダ	m	adult	Loud hawker	?	Market cries		c0_101_ev01_037,c0_101_np_024
+カイ	m	child	Cheeky little boy	boku/oira	Kid slang, "mister, miss"	Takes the dagger; gives the White Stone.	c0_103_ev_028,c0_102_ev_010
+ロベット	m	old	Weary peddler	washi	Grumbling	Blocked by landslide.	c1_041_np_002,c1_041_np_004
+ゴロガ	m	adult	Modest shopkeeper	?	Plain friendly		c1_053_ev02_002,c1_053_ev02_007
+レッド	m	young adult	Long-suffering guard, Roulet's grandson	ore	Resigned, apologetic	Calls him "Grandpa".	c1_103_ev02_007,c1_103_ev01_024
+道具屋のトラン	m	adult	Shopkeeper	?	Polite menu talk		c2_024_ev01_020,c2_024_np01_006
+支配人リバレ	m	adult	Harried casino manager	watashi	Smooth, then despairing		c2_028_np_024,c2_030_np_001
+パピー	?	child?	Darts local who fished with strings	?	Chatty, innocent	Returns the last string.	c2_040_np01_003,c2_040_np01_005
+プレイン	m	adult	Bitter Darts man	ore	Sullen, self-mocking		c2_047_np_004,c2_049_np_003
+キリー	m	young	Village gate lookout	ore	Friendly nagging		c0_005_ev_001,c0_007_ev_024
+シノン	m	adult	Grateful traveler from Ambisch	watashi	Polite, earnest recollection	Father of the family Lap saved.	c0_014_ev_015,c0_014_ev_025
+カンドのヌルー	?	old	Cando master	?	Grave warning, formal	Menu lines.	c0_057_np_009,c0_058_np_015
+酒場のネウロ	m	adult	Barkeep	?	Easy chat		c0_101_ev01_020,c0_101_ev01_019
+ジーン	m	adult	Boisterous do-gooder of Neeri	ore	Loud hero bravado	Running gag: help each other.	c0_102_ev_008,c0_102_ev_007
+パステ	m	old	Spry elderly pilgrim	washi	Proud, "still got it"		c1_019_ev01_027,c1_019_ev01_026
+ドリト老人	m	old	Grandfather traveler	washi	Rambling politeness	Asks about grandchildren.	c1_060_np_004,c1_060_np_018
+武器屋のアトレイ	?	adult	Shopkeeper	?	Matter-of-fact		c1_064_ev_013,c1_064_ev_018
+武器屋のマルキ	?	adult	Shopkeeper	?	Polite, frank about rates		c2_024_ev02_006,c2_024_np01_018
+カンドのオステン	?	adult	Cando master	?	Warning about greed, formal		c2_025_np01_016,c2_025_ev_004
+チャッペルのグレイス	?	adult	Principled Chapel master	?	Serene, blessing phrases		c2_025_np01_019,c2_025_ev_009
+行商人コレット	?	young	Chipper peddler	?	Eager sales talk	Gender not stated.	c0_044_np_011,c0_044_np_017
+ゴッチ	m	adult	Debt collector	?	Mock-polite menace, "Professor"	Chases Huck.	c0_061_ev01_031,c0_061_ev02_004
+水夫のジム	m	adult	Hearty sailor	ore	Rough-friendly	Ticket check.	c0_107_ev_009,c0_108_ev_001
+うわついた兵士	m	young	Flighty chatty soldier	ore	Loose, daydreaming	Cannot swim.	c0_109_np_014,c0_109_np_020
+道具屋のコイル	?	adult	Shopkeeper	?	Polite menu talk		c1_013_np04_017,c1_013_np04_021
+ジェネ婆さん	f	very old	Wise, sharp old woman	atashi/watashi	Slow, weighty, storytelling	Knew Gerd; key revelations.	c1_097_np02_013,c1_097_np02_032
+チゼル	f	child	Polite, proud Darts girl	watashi	Grown-up manner, hurt pride	Thanks Chris.	c2_031_ev02_033,c2_031_ev01_018
+吟遊詩人	?	young adult	Minstrel (actually Shara)	boku/watashi	Elegant, lyrical	Keep it persuasive; the disguise must not show.	c0_002_ev_021,c0_002_ev_024
+カンドのミサ	?	adult	Cando master	?	Brief polite formula	Menu lines.	c0_126_ev_013,c0_126_ev_012
+モズク	?	adult	Shopkeeper	?	Gentle advice		c1_053_ev01_027,c1_053_ev01_032
+ポゴリ村長	m	adult/old	Money-minded mayor who gives in	washi	Calculating then generous	Henpecked by Canna.	c1_053_np01_016,c1_053_np01_004
+女主人ジュリア	f	adult	Shop mistress	?	Gracious menu talk		c1_064_ev_025,c1_064_ev_027
+ペネ	f	young	Kind innkeeper girl	watashi/boku	Friendly, "sorry!"	Inn used by wounded soldiers.	c1_066_np_026,c1_067_np_021
+モリスン	m	adult	Devoted retainer	?	Highly deferential, whispers in parentheses	Addresses Alf by full name with "Lord" once alone.	c1_098_ev_013,c1_098_ev_015
+関所の兵士	m	adult	Checkpoint soldiers	ore/washi	Teasing Roulet		c1_103_np_004,c1_103_ev02_030
+薬屋のリーナ	f	adult	Apothecary	?	Careful, polite		c0_058_ev_012,c0_057_np_010
+マタリ	m	adult	Citta guard	?	Cautious, calm		c1_045_ev01_018,c1_045_np_004
+パブル	m	adult	Rolled-omelet vendor	?	Cheery patter	Daily special cry.	c1_053_ev01_018,c1_053_ev01_025
+ダンク隊長	m	adult	Nelva captain	?	Firm, apologetic command		c1_066_np_005,c1_066_ev_013
+宿屋のホリー	f	adult	Courteous innkeeper	?	Very respectful about her departed guest		c1_099_np_018,c1_096_np_026
+ボロル隊長	m	adult	Guard captain hunting deserters	watashi	Stiff official		c0_058_ev_027,c0_061_ev01_018
+コルバ老人	m	old	Worried citizen	?	Old man politics	Praises Durzel.	c0_058_np_018,c0_057_np_013
+クルム	m	old	Old friend of the captain	washi	Hearty praise		c0_057_np_015,c0_058_np_022
+ルドルフ王	m	adult	King, restless convalescent	?	Relaxed but dignified	Position in story unproven.	c0_230_ev_009,c0_230_ev_013
+副団長	m	adult	Vice commander	?	Loyal, frank		c0_231_ev_010,c0_231_ev_004
+カンナ夫人	f	adult	Scolding, compassionate wife	?	Sharp wifely nagging		c1_053_np01_013,c1_053_np01_019
+ハボン	m	adult	Traveler from Citta	watashi	Conversational		c0_126_np02_033,c0_126_np02_036
+アポカ	?	old	Nostalgic villager	?	"Used to be lively" lament		c1_099_np_016,c1_096_np_023
+グランツ	?	adult	Casino onlooker	watashi	Awed commentary		c2_028_np_030,c2_029_np_011
+マイアー	m	adult	Casino swindler, polite shill	watashi	Silky friendliness, then cold arithmetic	Cheats the kids.	c2_028_np_028,c2_028_np_029,c2_029_ev01_020
+用心棒	m	adult	Casino bouncer	?	Forced politeness	Servile after Roulet.	c2_030_np_010,c2_030_np_012
+トニカ	m	child	Scared little boy	boku	Stutters, baby talk	With Chisel.	c2_031_ev01_017,c2_031_ev01_009
+宿酒場のジャルテ	m	adult	Tavern keeper	?	Easy, offers chicken soup		c0_058_np_003,c0_058_np_002
+カミル	m	young	Swordsman-wannabe	?	Dreamy, silly	Wants to impress girls.	c2_024_np02_001,c2_024_np02_002
+ディーラーのキディ	f	adult	Flashy card dealer	watashi	Theatrical, flirty confidence		c2_025_np01_038,c2_026_np01_038
+ティップ	m	adult	Casino regular	ore	Casual		c2_026_np01_014,c2_025_np01_012
+ミンケ	f	child	Girl playing hide-and-seek	atashi	Child speech		c0_126_np01_001,c0_127_np01_006
+ジョゴル	m	child/young	Casino gossip	boku	Informal		c2_025_np01_004,c2_026_np01_005
+リッチ	m	adult	Gambler with opinions	watashi	Smug analysis		c2_025_np01_009,c2_025_np01_008
+ブルーメ	m	adult	Irritable gambler	ore	Snappish		c2_024_np01_008,c2_024_np01_010
+ひつじ	?	-	Sheep	-	Bleats only	Sound effects.	c2_004_np_003,c2_004_np_004
+グラーク	m	adult	Indecisive gambler	boku/watashi	Wordy dithering	Choice menu.	c2_024_np01_026,c2_024_np01_035
+グレド	m	child	Food-loving boy	?	Mouth full, "munch"		c1_053_np01_032,c1_053_np01_030
+タロス	m	adult	Citta guard	?	Patient with Chris		c1_045_ev01_022,c1_045_np_001
+サントス	m	adult	Fisherman witness	ore	Plain, excited report	Saw Garga.	c1_111_np_001,c1_111_np_003
+漁師ラバ	m	adult	Loose-lipped fisherman	ore	Rustic-light, blurts secrets		c0_126_np02_027,c0_126_np02_026
+漁師ユッタ	m	adult	Fisherman	?	Rustic-light		c0_127_np01_009,c0_127_np01_010
+管理人パロ	?	adult	Fuel store caretaker	?	Explanatory		c0_126_np02_024,c0_126_np02_022
+宿屋のデンタ	?	adult	Innkeeper	?	Brisk apology		c0_126_ev_019,c0_127_ev02_007
+ヒバナ	?	adult	Citta villager	?	Casual chatter		c1_053_np02_030,c1_053_np02_031
+サリナ	f	adult	Gossiping villager	?	Informal		c0_126_np02_031,c0_126_np02_030
+ナムル	m	adult	Nelva man	ore	Rough, sympathetic		c1_060_ev_006,c1_060_ev_011
+オリビア	f	child	Brave little girl	watashi	Child bravado; recites the charm	Charm is a motif.	c1_064_np01_023,c1_064_np01_026
+エレック村長	m	old	Weary Tegra mayor	washi	Tired, resigned		c1_015_np_019,c1_015_np_023
+チャッペルのモール	f	adult	Warm, resilient Chapel master	watashi	Soft feminine encouragement		c1_013_np03_035,c1_013_np03_040
+チャッペルのリント	?	adult	Chapel master	?	Polite blessing		c1_064_np01_034,c1_064_ev_037
+司書官のルトス	?	adult	Librarian	watashi	Very polite, bookish		c0_044_np_006,c0_044_np_007
+ペルナ夫人	f	adult	Village well-wisher	?	Gentle encouragement		c0_001_np_010,c0_003_ev_010
+ルーナ	f	adult	Neeri woman, eager helper	?	Motherly "if you're in trouble"	Running gag.	c0_102_np_007,c0_102_np_009
+カップ	m	adult	Neeri innkeeper	watashi	Delighted, polite		c0_103_ev_037,c0_103_ev_034
+キルマ	f	adult	Neeri helper	?	Kindly insistence	Running gag.	c0_102_np_002,c0_103_np02_015
+ガンチョ	m	adult	Neeri man, leaps to help	?	Hearty	Running gag.	c0_101_np_019,c0_102_ev_029
+テナー	f	adult	Laguna townswoman	atashi	Brassy, helpful		c0_058_np_007,c0_058_np_006
+ピック	m	small child	Clingy little boy	none	Baby talk, kana only; write simply	Wants to play.	c0_001_np_031,c0_003_np_008
+シアラ	f	adult	Traveler, Shinon's wife	watashi	Warm, cautionary	Mother of Elpo.	c0_014_ev_024,c0_014_ev_008
+レミオ	m	young	Casino bystander	boku	Mild warning		c2_025_np01_021,c2_025_np01_022
+ジュリオ＆クリス	?	-	Both kids together	-	Short shared exclamations		c0_072_ev01_017,c0_003_ev_007
+グレマ	?	adult	Dice townsperson	?	Gossipy		c2_025_np01_036,c2_026_np01_036
+ボーイ	m	adult	Casino waiter	?	Formal stock phrases		c2_025_ev_031,c2_025_np02_001
+トバック	m	adult	Mansion retainer	watashi	Deferential		c2_032_ev01_028,c2_032_np_029
+シトラ	?	old	Darts elder	washi	Gloomy then punning	Kithara pun.	c2_047_np_001,c2_049_np_001
+リグレ	f	adult	Darts woman	atashi	Bitter, direct		c2_047_np_020,c2_047_np_021
+バスレ	m	adult	Darts man, turns over new leaf	ore	Plain, resolve		c2_048_ev02_013,c2_047_np_022
+シャンス	?	adult	Gambler gossip	?	Skeptical		c2_025_ev_035,c2_025_ev_033
+レント	?	adult	Dice townsman	?	Breezy		c2_025_np01_001,c2_025_np01_002
+ビル	m	adult	Nelva man	ore/watashi	Rueful	Recalls the silver-haired woman.	c1_066_np_001,c1_067_np_002
+エポ	?	adult	Roulet's neighbor	?	Exasperated gossip		c1_096_np_005,c1_099_np_005
+パーシア	f	adult	Tyuyell woman with news	?	Chatty worry		c1_096_np_008,c1_099_np_007
+シオン	f	adult	Gossip about Nelva	?	Feminine chatter		c1_096_np_012,c1_097_np01_007
+ウガナ老人	m	old	Stern Nelva elder	?	Weighty, quotes prophecy		c1_068_np_019,c1_068_np_016
+親衛隊長ラトレ	?	adult	Guard chief	?	Formal		c1_097_ev01_006,c1_097_ev01_008
+モガン隊長	m	adult	Recruiting captain	?	Bellowed proclamation	One line.	c0_025_ev_007
+ケビンじいさん	m	very old	Fussy, long-winded gem craftsman	washi	Old-man ramble, "y'see", chuckles	Gives the gem errand; knows Lodi's past.	c1_013_np02_013,c1_013_np02_027,c1_013_np02_035
+仕事熱心な兵士	m	adult	By-the-book customs soldier	ore	Stiff, explanatory	Pier at Neeri.	c0_109_np_007,c0_109_np_010
+キテロ	?	adult	Tegra neighbor	?	Confiding, plain	Keeps Emena's secret.	c1_013_np01_006,c1_013_np01_007
+武器屋のジャック	m	adult	Plucky shopkeeper in ruins	?	Candid, friendly	Admits weapons cannot beat Garga.	c1_013_np04_011,c1_013_np04_001
