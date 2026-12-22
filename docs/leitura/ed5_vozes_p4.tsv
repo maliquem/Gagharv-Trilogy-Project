@@ -1,0 +1,201 @@
+falante	genero	idade	registro	pronome	cadencia	nota	ids
+マクベイン	m	about 60	Old showman-musician, warm, sly, theatrical; grandfatherly scolding, quick to clown; serious and wise about music and duty	washi	Rolling, folksy sentences; old-man turns of phrase without dialect; booming calls when barking; "heh", "now then"	Born in Austen, troupe leader, "Mac" to old friends, "Grandpa" to Forte, "Master" to Shao; no first-name introductions from him	c3_m217_02_006,c3_m217_02_012,c3_m217_08_003,c4_m110_03_022
+フォルト	m	early teens	Frank, curious boy; blunt teasing of his grandpa; polite-plain to adults	boku	Short natural lines, contractions, "huh", "hey"; thoughts in parentheses	Protagonist; calls McBain Grandpa; Uuna "Uuna"	c3_m216_01_001,c3_m216_01_008,c4_m269_02_028,c4_m269_02_032
+アイーダ	f	15	Bubbly, bold, loud puppeteer and born emcee; cheeky, hides grief with cheer	atashi	Exclamations, stretched words, "Yahoo!", "Ta-da!", "Ehem!"; fast and breezy; quiet and halting when about Capri	Age stated c4_m115_01_006; calls McBain "Mac" with polite suffix, Rozet Grandpa	c3_m216_01_012,c3_m216_01_035,c5_m196_07_005,c5_m196_07_006,c5_m197_03_023
+ウーナ	f	early teens	Gentle, earnest, polite, sometimes dreamy; scolds Forte mildly	watashi	Soft sentences, trailing drawl at ends (render with light "...okay?" not baby talk)	Forte's childhood friend; calls him "Fol" (diminutive) and McBain "Grandpa Mac"	c4_m110_03_027,c4_m110_03_029
+フロード	m	30s	Glib, breezy swindler persona: casual, flattering, self-mocking; learned underneath	ore	Loose contractions, winks, "well now"; turns crisp and serious on lore	Alias of Captain Thomas; revealed c4_m193_02. Calls McBain Mr. McBain	c4_m111_02_008,c4_m187_02_034,c4_m187_02_035
+トーマス	m	30s	Famous captain: hearty, confident, friendly, decisive commands; theatrical intro	ore	Loud nautical orders, contractions, short punch lines	Same man as ed4 sailor Thomas, 7 years on: now master of Planetos II, legend, calmer command; calls Michel "Lap"	c4_m269_02_026,c4_m269_02_036,c6_m013_02_005,c6_m013_02_019
+パルマン	m	young adult	Upright, courteous officer; speaks formally to elders, plain and firm in command; idealist	watashi	Measured full sentences; few contractions when formal; urgent short shouts for Aria	Ex-captain of Numeros; secretly Prince Ector (revealed c5_m196_03); calls Forte with polite "Forte"	c5_m196_03_014,c5_m196_03_017,c5_m256_02_029,c5_m256_02_030
+ロゼット	m	about 60	Gruff, proud doll maker, old friend of McBain; affectionate with Aida	washi	Old craftsman, plain and short, "hm"	Aida's grandfather; Mac to McBain	c3_m217_03_002,c3_m217_06_017
+レイチェル	f	20s	Big-sisterly, sharp-tongued, confident, resourceful	atashi	Brisk, teasing; "leave it to your big sis"	Shao's daughter; calls Forte/Uuna by name, McBain "Mac"; do not use honorifics	c3_m216_04_003,c3_m216_04_011,c3_m217_08_012
+シャオ	m	middle-aged	Comic clown, McBain's former pupil; silly sound effects, sincere loyalty	wagahai	Mock-grand self-reference ("yours truly"), sing-song stretched endings ("yo-hoo"); no dialect caricature	Calls McBain "Master"; mimics Nekros's laugh	c3_m217_05_017,c3_m217_05_030,c3_m217_11_027
+ゼノン司令	m	adult	Cold, arrogant, scheming commander; formal, sneering	watashi	Clipped commands, few contractions, gloating "hahaha"	Numeros supreme commander; hates green peppers (c5_m125_09_017)	c3_m205_02_024,c3_m205_02_025,c5_m256_03_002,c5_m256_03_006
+ネクロス	m	old	Oily sorcerer; fake-polite then vicious; cackles	washi	Drawn-out courtesy, "heh heh heh" / "eee-hee-hee"; old voice	Unnamed "old man in black" until he gives his name; military adviser	c3_m217_06_018,c3_m217_06_025,c3_m215_01_037,c5_m127_01_021
+黒衣の老人	m	old	Same voice as Nekros before he names himself	washi	Same	Label must stay "Old Man in Black"	c3_m217_06_018,c3_m217_06_019,c3_m217_06_021
+ブレガー大使	m	middle-aged	Pompous, gloating ambassador; stiff formality, explosive temper	watakushi/ware	Grandiose sentences, barked "!"; dying lines broken	Numeros ambassador; mutates and dies c5_m197_02	c3_m215_01_038,c3_m215_01_039,c5_m197_02_012,c5_m197_02_021
+ホルスト町長	m	elderly	Affable small-town mayor, chatty, a bit timid	watashi	Polite, roundabout, folksy	Met McBain on Lytum Island	c3_m217_03_007,c3_m217_03_008,c3_m222_01_028
+町長婦人	f	middle-aged	Gracious, homely, chatty	watashi	Polite full sentences	Mayor's wife	c3_m222_03_017,c3_m222_03_020,c3_m222_03_025
+アルトス	m	young adult	Earnest, humble, polite violinist	boku	Courteous, restrained	Calls McBain "Mr. McBain"	c3_m201_03_008,c3_m201_03_018,c3_m205_02_006,c3_m205_02_008
+アリア	f	young adult	Quiet, gentle, formal priestess of the People of the Deep	watashi	Few words, no slang, few contractions; broken fragments when sensing	Silent much of the time	c6_m133_01_009,c6_m133_01_010,c6_m132_08_014
+デミール市長	m	middle-aged	Spirited mayor, formal but sporting	watashi	Firm, polished		c3_m201_07_001,c3_m201_07_002,c3_m205_03_001
+メリトス女史	f	adult	Sharp, elegant business leader	watashi/wa	Crisp, courteous, dry wit	"Ms. Melitos", president of the Melitos Group	c3_m201_03_020,c3_m201_03_022
+ヴォルフ	m	adult	Harsh, proud concert violinist	ore	Barked criticism, gruff praise		c3_m201_04_001,c3_m201_04_016
+マシュー親方	m	middle-aged	Rough, big-hearted shop boss	ore	Tough-guy shop talk	Alto's employer	c3_m202_01_003,c3_m202_01_021,c3_m202_01_009
+駐在武官	m	adult	Stiff, decent Numeros attache	watashi/ore	Formal military courtesy		c3_m204_02_027,c3_m205_03_023
+衛兵	?	adult	Guards in many places, each a different man: casual, friendly or stiff	boku/ore/watashi	Plain; the step-watching one is scrupulously polite	Generic label	c4_m111_01_024,c4_m111_01_032,c4_m245_01_001
+衛兵隊長	m	adult	Practical checkpoint captain	watashi	Formal-blunt		c4_m098_01_027,c4_m098_03_001,c4_m098_02_032
+ヌメロス兵	m	adult	Cavallo/occupation soldiers: coarse, boastful, or soft-hearted; separate men	ore	Drunk ones slur; eating ones mumble	Generic	c3_m206_03_028,c3_m206_03_031
+ヌメロス兵士	m	adult	Numeros rank and file, separate men: bullying, gossiping or friendly	ore	Barked orders, rough slang in moderation	Generic; includes the jailer gossips	c5_m125_06_003,c5_m125_06_004
+兵士	?	adult	Escort and Brodain soldiers: respectful, loyal	ore/watashi	Plain military	Generic	c6_m133_02_010,c6_m132_02_013,c6_m132_13_027
+ブロデイン兵士	m	adult	Loyal, earnest Brodain guards	watashi	Formal; "Your Highness"		c6_m129_01_016,c6_m129_03_010,c6_m129_02_031
+門番	?	adult	Gatekeepers, separate people	ore/boku	Plain	Generic	c6_m132_01_010,c6_m133_01_002,c5_m218_01_016
+門衛	m	adult	Pukasas gate guards, cocky senior to rookie	ore	Lecturing	Generic	c5_m125_05_006,c5_m125_01_007,c5_m125_04_009
+先輩兵士	m	young adult	Cocky senior soldier	ore	Rough, friendly		c5_m125_02_008,c5_m125_07_016
+ナレサ隊長	m	middle-aged	Decent, shrewd, overworked captain	washi/watashi	Officious military diction with kindly slips	Friendly after the empire falls	c5_m125_03_019,c6_m129_03_024,c6_m129_03_025
+長老	m	old	Humble, cautious Gezalg village elder; obsequious to soldiers	washi	Old, deferential, "please"	Loyal to Prince Ector	c5_m189_02_002,c5_m189_03_013
+キシュカ	m	child (~12)	Cocky, loyal village boy	oira	Street-kid bravado, "you bet"	"Kishka"; calls Parman "Lord Ector"	c5_m189_01_023
+キシュカの父	m	adult	Plain forced worker	ore/watashi	Earnest		c5_m119_04_001,c5_m196_03_001,c5_m218_05_034
+キシュカの母	f	adult	Worried, steady mother	atashi	Plain polite		c5_m196_02_016,c5_m119_04_010,c5_m218_05_037
+メナ	f	small child	Sweet, clingy girl	Mena (third person)	Very simple sentences		c5_m189_07_029,c5_m189_03_026,c5_m189_01_027
+リロル	m	small child	Timid, then bright boy	boku	Simple child speech		c5_m189_08_006,c5_m189_03_025,c5_m189_05_029
+メナの父	m	adult	Grateful villager	ore/watashi	Plain		c5_m119_03_010,c5_m218_05_030,c5_m196_03_006
+メナの母	f	adult	Polite, anxious mother	watashi	Soft polite		c5_m218_10_018,c5_m119_03_008,c5_m218_03_014
+リロルの父	m	adult	Villager, forced worker	ore/watashi	Plain		c5_m196_04_017,c5_m119_03_015,c5_m196_02_009
+リロルの母	f	adult	Practical mother	atashi	Plain		c5_m119_03_004,c5_m196_02_014,c5_m218_09_011
+タクト	m	young adult	Energetic villager	ore	Upbeat, "man!"		c5_m119_03_018,c5_m218_06_016,c5_m218_04_031
+リージ	m	adult	Worker loyal to Ector	ore	Plain, respectful to Ector		c5_m196_01_020,c5_m218_08_037,c5_m218_09_001
+コルツ	m	adult	Exhausted, then over-energized worker	ore	Comic swings		c5_m218_08_024,c5_m196_02_001,c5_m218_04_028
+ギメル	m	adult	Worker	ore	Plain		c5_m218_10_008,c5_m196_02_011,c5_m218_03_001
+べイン	m	adult	Worker, hearty	ore	Loud when revived	Both spellings are the same man (Bein); keep one English name	c5_m218_09_029,c5_m218_10_001,c5_m218_04_033
+ベイン	m	adult	Worker, hearty	ore	Loud when revived	Both spellings are the same man (Bein); keep one English name	c5_m196_02_005
+バティ	m	adult	Worker, earnest	ore	Plain	Both spellings same man	c5_m196_02_004,c5_m196_04_015
+バティー	m	adult	Worker, earnest	ore	Plain	Both spellings same man	c5_m218_06_005,c5_m218_06_006,c5_m218_06_007
+男	m	adult	Unnamed: in c5 Kulda it is Parman in disguise (deferential to guards); c6 m196_03 reveal	watashi	Obsequious then low whispers	Keep label "Man"	c5_m218_01_020,c5_m218_01_024
+監督	m	adult	Factory foreman, bossy	ore	Barked short orders	Generic	c5_m218_02_004,c5_m218_04_023,c5_m218_10_027
+研究員	m	adult	Tired lab researchers	ore	Rambling, careless with secrets	Generic	c5_m126_01_008,c5_m126_02_004,c5_m197_02_007
+コック	m	adult	Castle cook, grumpy-kind	ore	Curt		c5_m256_01_033,c5_m256_02_003
+豪商リッシュ	m	middle-aged	Greedy merchant, whiny, unctuous	watashi	Wheedling then petulant	"Lisch"	c5_m125_10_001,c5_m125_10_008
+ラウゼン皇帝	m	adult	Cold usurper emperor	yo/none	Few words, regal		c5_m126_02_008,c5_m126_02_010
+ネクロスの笑い声	m	old	Laugh only	-	"Eee-hee-hee"	Offscreen label	c3_m215_02_023
+ジャン	m	animal	Dog	-	"Woof", "Bow-wow"; one pun on paw in rock-paper-scissors	Troupe dog	c3_m205_05_006,c3_m222_05_003,c5_m130_01_004
+リック	?	animal	Flying mouse	-	"Squeak", "chirp"	Troupe pet	c3_m205_05_021,c4_m112_01_005,c5_m120_01_005
+カプリ	?	puppet	Cheeky puppet voice made by Aida's ventriloquism	boku/none	All in katakana: render in small caps or clipped robot-like "Yoo-hoo, Ai-da"; dying fragment "...i-da"	Not a golem in Aida's eyes; "it" or "he": decide	c3_m217_03_018,c3_m217_03_025,c5_m197_03_027
+ペドロ	?	puppet	Aida's ventriloquism: cheeky sidekick	boku	Same katakana style as Capri	Calls itself Pedro	c4_m251_02_030,c5_m189_03_033
+タビィ	f	small child	Whiny, sweet girl; voices her bear	none	Child speech, stretched words		c3_m216_02_026,c3_m222_06_022,c3_m222_07_018
+バンバン（タビィ）	?	-	Tabby doing her bear's voice	-	Squeaky "Hell-ooo"		c3_m222_05_022,c3_m222_05_025
+クラム	m	child	Bratty boy secretly fond of Aida	ore/oira	Insults then pleads	Calls Aida "big sis Aida"	c3_m222_08_029,c3_m222_09_018
+メル	f	small child	Precocious, sweet	Mel (third person)	Child speech with grown-up words		c3_m222_09_027,c3_m222_10_010
+マノン	f	young adult	Motherly townswoman	watashi	Soft polite		c3_m222_11_002,c3_m222_10_038
+キャリバー	m	adult	Lumberman, Tabby's father	ore	Hearty woodsman		c3_m222_04_006,c3_m222_04_024,c3_m222_04_022
+ナテラ	f	adult	Tabby's mother	watashi	Kind polite		c3_m222_05_007,c3_m222_04_029
+コルクス	m	young man	Friendly neighbor	ore	Casual		c3_m222_07_034,c3_m222_08_007,c3_m216_01_018
+漁師バルカス	m	middle-aged	Loud fishmonger from Jiraf	ore	Hawker cries, hearty		c3_m222_13_031,c3_m222_14_024,c3_m216_01_004
+砂漠の交易商	m	adult	Austen trader	ore/watashi	Chatty merchant		c3_m222_12_001,c3_m222_13_005,c3_m222_11_022
+バーテン	m	adult	Bartenders in several towns (separate men); at the Oasis it is Frood	ore	Casual counter talk; the Cavallo one whispers	Generic label	c3_m204_02_030,c3_m204_02_031,c4_m250_02_018,c4_m250_02_021
+ニセ・スレイド	m	30s	Fake diplomat from Polka (= Frood = Thomas)	ore	Jaunty, caught-out chuckles	Label "Fake Slade"	c4_m250_02_019,c4_m250_02_028,c4_m250_03_005
+ガートン	m	about 60	Boisterous bazaar boss, McBain's boyhood friend	ore	Bluff, teasing insults ("two-bit fiddler")	"Boss" to staff	c4_m117_03_025,c4_m117_03_029
+ユニ	f	young woman	Cheerful, tart bazaar employee	watashi	Casual polite		c4_m117_07_017,c4_m117_09_001,c4_m117_08_021
+戦士シドール	m	adult	Stern Shanoon warrior, very formal, archaic	ware/wagaryo	Solemn, no contractions; no thee/thou	Terrifying stare	c4_m253_01_013,c4_m253_01_014,c4_m116_01_006
+オデッサ族長	f	old	Shanoon chieftainess: earthy, commanding, warm; old-woman lore-teller	atashi/washi	Alternates brisk matriarch and solemn narrator	Called "Granny" (baa-sama) by villagers: female	c4_m252_01_009,c4_m251_04_029,c4_m251_04_030
+アーガス	m	young adult	Friendly, hot-blooded sitar player	ore	Casual		c4_m251_01_022,c4_m251_02_005,c4_m253_02_001
+カチュア	f	teens	Lively dancer, Argus's sister	atashi	Bouncy casual		c4_m251_01_019,c4_m253_02_006,c4_m251_02_016
+バジル老人	m	old	Gruff, then moved villager	washi	Rustic old speech		c4_m253_03_037,c4_m253_04_001,c4_m251_03_010
+ユーゴ	m	child	Cheeky kid	ore	Kid slang		c4_m253_03_007,c4_m251_03_009,c4_m251_01_009
+タム	m	child	Frank kid	boku/ore	Simple		c4_m253_03_015,c4_m251_05_011,c4_m251_01_010
+カリオン	m	young man	Villager	ore	Casual		c4_m253_02_015,c4_m251_05_012
+マリエル	f	young woman	Villager	watashi	Casual		c4_m253_02_017,c4_m251_03_011
+シャリン	f	young woman	Polite ruin-guarding villager	watakushi	Refined, formal		c4_m253_02_028,c4_m253_02_033,c4_m253_02_027
+アダン	m	young men	Wary, then warm villagers	ore/boku	Gruff to friendly		c4_m253_04_021,c4_m253_04_020,c4_m253_04_024
+ザイン	m	young men	Wary, then warm villagers	ore/boku	Gruff to friendly		c4_m253_04_029,c4_m253_04_027,c4_m253_04_030
+エルマ	f	adult	Gossiping wives	atashi	Stage-whisper gossip		c4_m253_04_007,c4_m253_04_004,c4_m253_04_010
+ナナイ	f	adult	Gossiping wives	atashi	Stage-whisper gossip		c4_m253_04_012,c4_m253_04_013,c4_m253_04_005
+易者	m	old	Fortune teller, archaic oracle	ware/none	Ceremonial verse-like sentences; stick-rattling sound; same fee formula every time	Riddles must stay riddles	c4_m117_16_002,c4_m117_16_013,c4_m117_17_032
+果物売り	m	adult	Fruit hawker	ore	Rhythmic street cries		c4_m117_12_022,c4_m117_12_023,c4_m117_12_016
+食材屋	m	adult	Food stall man	ore	Hearty		c4_m117_13_010,c4_m117_13_011,c4_m117_13_007
+宝石商	m	adult	Jewel merchant	watashi	Smooth sales talk		c4_m117_13_031,c4_m117_13_032,c4_m117_13_020
+古物商	f	young woman	Flirty antique dealer	atashi	Chatty, coy		c4_m117_11_005,c4_m117_11_002,c4_m117_11_016
+反物屋	m	adult	Cloth merchant	uchi/ore	Sales cries		c4_m117_14_001,c4_m117_14_003,c4_m117_14_012
+交易商	m	adult	Trader from the north, beer lover	watashi	Comic gulps		c4_m117_10_022,c4_m117_10_002,c4_m117_10_011
+行商人	m	adult	Peddler(s)	boku	Plain		c4_m117_09_012,c4_m117_09_011,c4_m117_09_017
+靴磨きのフリオ	m	child	Street-smart shoeshine boy, devoted brother	ore	Kid patter; calls Forte "mister"	Older than his sister Shena	c4_m117_14_019,c4_m117_14_021
+バサラ	m	adult	Cheery locals: one obsessed with shiny shoes, one with fruit	boku	Enthusiastic		c4_m117_18_008,c4_m117_18_010,c4_m117_18_011
+シューメ	m	adult	Cheery locals: one obsessed with shiny shoes, one with fruit	boku	Enthusiastic		c4_m117_18_017,c4_m117_18_016,c4_m117_18_023
+フィン	f	young woman	Bookworm	watashi	Gentle		c4_m114_07_012,c4_m114_07_010,c4_m114_07_001
+ガイド	f	adult	Professional bridge tour guide	watashi	Announcer politeness	Guidebook diction	c4_m245_02_004,c4_m245_02_018
+サウル	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m110_02_001,c4_m110_03_019
+シン	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m110_02_006,c4_m110_03_038
+ヒックス	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m111_03_008,c4_m111_03_001,c4_m111_03_002
+バーゼル	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m114_06_010,c4_m114_06_014,c4_m114_06_012
+スレイン	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m245_01_022,c4_m245_02_012,c4_m245_04_002
+ユーニス	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m245_04_004,c4_m245_02_006
+スーラ	m	adult	Travelers and tourists, each a different person, casual	ore/boku/watashi	Plain; Slain is scared of heights, Eunice jokes, Sura is a villager living large		c4_m245_03_018,c4_m245_02_034
+フェリル	m	adult	Smitten newlywed husband	boku/watashi	Flowery then polite		c4_m110_02_008,c4_m110_04_013,c4_m110_03_008
+ラクシ	f	adult	Sweet, emotional newlywed	watashi	Soft, breathy		c4_m110_03_002,c4_m110_04_015,c4_m110_02_012
+ダリン	m	adult	Minor travelers/residents	ore	Plain		c4_m111_03_012,c4_m111_03_013
+ドミゴ	m	adult	Minor travelers/residents	ore	Plain		c4_m111_03_010,c4_m111_03_009,c4_m111_03_011
+ロイック	m	adult	Minor travelers/residents	ore	Plain		c4_m114_02_003,c4_m114_02_001,c4_m114_02_002
+イリヤ	m	adult	Minor travelers/residents	ore	Plain		c4_m114_02_005,c4_m114_02_004,c4_m114_02_006
+ディクス	m	adult	Minor travelers/residents	ore	Plain		c4_m245_04_016,c4_m245_04_017,c4_m245_04_018
+タッソ	m	adult	Minor travelers/residents	ore	Plain		c4_m110_05_002,c4_m110_05_001,c4_m110_05_003
+マリアナ	f	small child	Chirpy traveler's daughter	Mariana (third person)	Baby-ish: "travul musishun"		c4_m245_05_010,c4_m245_05_028
+シルビア	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m245_04_010,c4_m245_04_012,c4_m245_04_007
+パレナ	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m117_19_014,c4_m117_19_019,c4_m117_19_007
+アヒノアム	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m110_05_007,c4_m110_05_004,c4_m110_05_006
+グレース	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m110_04_019,c4_m110_04_018
+コレット	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m110_04_021,c4_m110_04_022,c4_m110_04_020
+マチア	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m245_06_002,c4_m245_06_003,c4_m245_06_001
+アレンティ	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m245_05_005,c4_m245_05_003,c4_m245_05_004
+カルコ	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m245_05_001,c4_m245_05_002
+カリラ	f	adult	Minor women, each different	watashi	Plain polite; Parena swoons over the bartender		c4_m117_19_004,c4_m117_19_003,c4_m117_19_005
+シレル	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_01_002,c4_m114_01_004,c4_m114_01_001
+ルル	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_01_009,c4_m114_01_008,c4_m114_01_006
+ジェイン	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_01_013,c4_m114_01_010,c4_m114_01_011
+リーア	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_01_015,c4_m114_01_017,c4_m114_01_021
+アーナス	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_02_007,c4_m114_02_009,c4_m114_02_010
+タルド	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_05_009,c4_m114_05_011,c4_m114_05_010
+ナーシェ	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_05_007,c4_m114_05_005,c4_m114_05_006
+シェナ	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_05_017,c4_m114_05_015,c4_m114_05_018
+リカルド	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_06_007,c4_m114_06_004,c4_m114_06_003
+メラー	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_05_001,c4_m114_05_003,c4_m114_05_004
+トピカ婆さん	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_04_019,c4_m114_04_021,c4_m114_04_022
+ゼイネル老人	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_06_019,c4_m114_06_017,c4_m114_06_020
+リカーモ老人	?	mixed	Ened residents, each separate; granny/old man labels set voice	-	Plain; Lia and Shena are little girls, Ricardo is a timid Numeros tourist	gender follows label	c4_m114_04_013,c4_m114_04_014,c4_m114_04_016
+ウェイトレス	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m202_01_027,c3_m202_01_023,c3_m202_01_022
+ユバ老人	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_01_007,c3_m203_01_004,c3_m203_01_006
+エノラ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_01_013,c3_m203_01_008,c3_m203_01_015
+イーシャ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_01_018,c3_m203_01_019,c3_m203_01_022
+ガランド	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_01_028,c3_m203_01_025,c3_m203_01_026
+レイハ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_01_033,c3_m203_01_032,c3_m203_01_034
+ラッド老人	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_02_007,c3_m203_02_009,c3_m203_02_008
+クーン婆さん	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_02_019,c3_m203_02_016,c3_m203_02_017
+ドーサ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m204_01_004,c3_m204_01_003,c3_m204_01_001
+セリーヌ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m204_01_010,c3_m204_01_007,c3_m204_01_008
+カイト	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m204_01_018,c3_m204_01_020,c3_m204_01_019
+ピナ	?	mixed	Cavallo townspeople, each separate	-	Old men (washi), Kuhn a granny, Pina a little girl speaking of herself by name, Kite a boy, Enora rough young man	gender follows label	c3_m203_02_001,c3_m203_01_037
+受付嬢	f	adult	Receptionist	watakushi	Very formal service language		c4_m114_04_011,c6_m129_04_004,c6_m129_01_002
+旅人	?	adult	Traveler	boku	Plain		c4_m098_03_017,c4_m098_03_019,c4_m098_03_020
+声	?	-	Offscreen voices	-	Short	Do not name the speaker	c6_m132_08_016
+聞き覚えのある声	?	-	Offscreen voices	-	Short	Do not name the speaker	c6_m132_08_016
+村人たち	?	-	Villagers in chorus; in c5_m218_02 mind-controlled chant	-	Broken chant when controlled		c5_m218_02_017,c5_m218_02_018
+部下	m	adult	Bregar's subordinate; village patrol officer	watakushi/ore	Deferential / curt		c5_m197_01_019,c5_m197_01_020,c5_m189_04_029,c5_m189_04_031
+隊長	m	adult	Bregar's subordinate; village patrol officer	watakushi/ore	Deferential / curt		c5_m197_01_019,c5_m197_01_020,c5_m189_04_029,c5_m189_04_031
+ミッシェル	m	30s	Courteous scholar-mage, calm, faintly playful	watashi	Smooth polite full sentences; grave on danger	Same as ed4: polite, but less teasing and more urgent here; Thomas calls him "Lap"	c4_m269_01_001,c4_m269_01_002,c6_m013_01_028,c6_m013_01_029
+アヴィン	m	24	Seasoned, straight-talking swordsman; encourages Forte like a senior	ore	Short, casual, contractions; less blurting than at 17, still sarcastic	vs ed4: mature mentor, keeps temper ("junk puppets" quip); "Avin" and Myle	c6_m013_01_034,c6_m013_01_036,c6_m132_09_005
+マイル	m	25	Gentle, level-headed, considerate; polite with strangers	boku	Soft complete sentences, "you know"	vs ed4: same softness, more composed and adult politeness	c6_m129_02_020,c6_m129_02_034,c6_m132_09_018
+ルカ	m	about 20	Capable vice-captain and engineer; respectful yet dry with his captain	boku	Polite crisp; urgent commands in crisis	vs ed4 shy apprentice of ~13: now confident, engineer; both labels same person	c6_m013_02_012,c6_m013_02_016,c4_m193_02_019,c4_m193_02_020
+ルカ副長	m	about 20	Capable vice-captain and engineer; respectful yet dry with his captain	boku	Polite crisp; urgent commands in crisis	vs ed4 shy apprentice of ~13: now confident, engineer; both labels same person	c6_m013_02_012,c6_m013_02_016,c4_m193_02_019,c4_m193_02_020
+船乗り	m	adult	Planetos crew	ore	"Aye aye", reports, proud chatter	Generic	c6_m013_01_012,c6_m013_02_001,c4_m269_01_004
+スレイド外交官	m	adult	The real diplomat Slade: chatty, warm, comic merchant-like western-Japan speech	watashi/waite	Folksy, rambling, lively idioms; NO caricature accent: convey by chatty rhythm and pet phrases	Same man under both labels	c6_m132_06_001,c6_m132_06_015,c6_m132_08_029
+スレイド	m	adult	The real diplomat Slade: chatty, warm, comic merchant-like western-Japan speech	watashi/waite	Folksy, rambling, lively idioms; NO caricature accent: convey by chatty rhythm and pet phrases	Same man under both labels	c6_m132_06_001,c6_m132_06_015,c6_m132_08_029
+スレイドの妻	f	adult	Refined, talkative wife	watakushi	Genteel "do come by"		c6_m132_08_024,c6_m132_06_011,c6_m132_10_002
+デュオール	m	young man	Noble, warm, modest crown prince	watashi	Measured, gracious; kind to children		c6_m132_10_025,c6_m132_10_028,c6_m129_01_011
+スティグマ	?	adult	Regent, formal	watakushi	Very formal	Gender not proven in these parts	c6_m132_10_027,c6_m132_10_029
+アインス	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_04_036,c6_m132_05_002
+アハト	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_05_025,c6_m132_05_023,c6_m132_05_007
+ジーベン	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_03_007,c6_m132_03_001,c6_m132_03_002
+デイオ	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_07_009,c6_m132_07_013,c6_m132_07_007
+ドルナー	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_15_001,c6_m132_15_003,c6_m132_15_005
+ラスカー	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_13_019,c6_m132_13_018,c6_m132_13_015
+ノース	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_11_023,c6_m129_02_014
+エリム婆さん	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_13_002,c6_m132_13_001,c6_m132_13_005
+ジュアン	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_14_002,c6_m132_14_014,c6_m132_14_012
+ケイラ	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_12_019,c6_m132_12_020,c6_m132_12_021
+フューア	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_08_004,c6_m132_09_019
+ノイ	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m132_07_022,c6_m132_09_017
+ヤッジ	?	mixed	Grabadol townsfolk, each separate	-	Old Eins (washi); Rasker speaks in lofty aphorisms; Kayla slangy young woman; Juan chatty granny; Noas elderly; Fuere and Noy anxious women	gender follows role; Noas uses female endings	c6_m129_02_023,c6_m129_03_004
+ソニィ	?	child	Grabadol children	boku/atachi	Child speech; Mirya lisps; Ruby is very polite; Acil wants to be a puppeteer	Sony is a boy, Mirya/Ruby girls	c6_m132_04_016,c6_m132_09_013
+ミーリャ	?	child	Grabadol children	boku/atachi	Child speech; Mirya lisps; Ruby is very polite; Acil wants to be a puppeteer	Sony is a boy, Mirya/Ruby girls	c6_m132_03_024,c6_m132_09_011
+ルビー	?	child	Grabadol children	boku/atachi	Child speech; Mirya lisps; Ruby is very polite; Acil wants to be a puppeteer	Sony is a boy, Mirya/Ruby girls	c6_m132_12_001,c6_m132_12_002,c6_m132_12_008
+ロカ	?	child	Grabadol children	boku/atachi	Child speech; Mirya lisps; Ruby is very polite; Acil wants to be a puppeteer	Sony is a boy, Mirya/Ruby girls	c6_m132_14_016,c6_m132_14_017,c6_m132_14_021
+エーシル	?	child	Grabadol children	boku/atachi	Child speech; Mirya lisps; Ruby is very polite; Acil wants to be a puppeteer	Sony is a boy, Mirya/Ruby girls	c6_m132_02_027,c6_m132_02_023,c6_m132_02_025
+ルナルドじいさん	m	old / adult	Renard: rustic herb maker; his son: earnest worker	washi / boku	"yer" rustic old-timer (light)		c5_m189_08_025,c5_m189_09_004
+ルナルドの息子	m	old / adult	Renard: rustic herb maker; his son: earnest worker	washi / boku	"yer" rustic old-timer (light)		c5_m196_01_002,c5_m218_09_009,c5_m119_02_019
+ラクーンばあさん	f	old	Kindly granny, friend of Croto	atashi	Warm, "dear"	"Granny Raccoon"	c5_m189_10_014,c5_m119_01_012,c5_m189_03_027
+シーリン	f	adult	Refined, loyal villager	watakushi	Polite formal		c5_m196_03_004,c5_m119_02_010,c5_m218_06_003
+シナリオ進行さん	?	-	Developer guide NPC	-	Out of world; debug	Likely not reachable	c4_m265_02_003,c4_m265_02_004
+ルイン	m	adult	Pukasas residents, fearful	washi/ore	Plain		c5_m125_04_004,c5_m125_04_003
+シノリ	m	adult	Pukasas residents, fearful	washi/ore	Plain		c5_m125_04_002,c5_m125_04_001
+少年	m	child	Flashback boy (young McBain): frank, a bit rough, curious	boku	Simple short child speech; no old-man washi yet	Do not reveal it is McBain before the text does; label "Boy"	c4_m249_02_018,c4_m249_02_027
+青年	m	young adult	Caged young man (Leone): gentle, serene, poetic	boku	Soft, unhurried, warm; small aphorisms	Label "Young Man"; he is Leone	c4_m249_02_036,c4_m249_02_037
+元締め	m	adult	Peddlers' boss at the Oasis bazaar, blunt and worldly	ore	Short, businesslike; "so, who are these?"	Frood's boss; bringer of news	c4_m117_03_014,c4_m117_03_015,c4_m117_03_021
+ミッピ	?	small child	Excited tourist child	-	Squeals, onomatopoeia, sing-song	Keep the made-up tickly-feeling word consistent	c4_m245_02_002,c4_m245_03_005

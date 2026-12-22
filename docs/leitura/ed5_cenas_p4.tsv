@@ -1,0 +1,243 @@
+cena	ordem	arco	lugar	chave	nota
+c3_m201_03	3300	cap_3	Cavallo International Theater	sim	Plan to rescue Aria: Wolf is hurt, Alto volunteers as violinist. Forte, McBain, Mayor Demir, Ms. Melitos, Balthazar, Wendy. Line 024-026 is the printed invitation.
+c3_m201_04	3302	cap_3	Cavallo International Theater	nao	Harsh rehearsal: Wolf drills Alto; Theodora, Balthazar, Forte, Uuna, McBain watch. Parentheses = whispered asides.
+c3_m201_05	3304	cap_3	Cavallo International Theater	nao	Lines 001-003 look unused (confirm prompt). 004-008: tickets handed out; report to Melitos; Balthazar arrives late.
+c3_m201_06	3306	cap_3	Cavallo International Theater	nao	Final briefing before the operation; farewell to Demir and Melitos. Parman joins the rescue; he is only "Captain Parman" here.
+c3_m201_07	3308	cap_3	Cavallo, City Hall side	nao	Mayor, Melitos and city officials (secretary, diplomat, archivist, waterworks clerk); separate people, after the Numeros occupation.
+c3_m202_01	3290	cap_3	Cavallo, Master Matthew's shop	nao	Matthew gives Alto leave; later blocks: Matthew after the propaganda concert, then his waitress. Alto's ties are told in other parts.
+c3_m203_01	3320	cap_3	Cavallo streets	nao	Townspeople during the decoy concert (Numeros soldiers invited first). Each name is a separate person.
+c3_m203_02	3322	cap_3	Cavallo streets	nao	Townspeople: little Pina, old Rad, granny Kuhn. Uuna's line 012 is an aside.
+c3_m204_01	3324	cap_3	Cavallo houses	nao	Townspeople after the golem attack; Dorsa, Celine, young Kite.
+c3_m204_02	3312	cap_3	Numeros embassy and bar, Cavallo	nao	McBain collects the last entry permit; bartender is in on the plot; a guard wishes Captain Parman were here.
+c3_m204_03	3313	cap_3	Cavallo	nao	A Numeros guard recognizes Parman, his former captain.
+c3_m205_01	3240	cap_3	Cavallo gate	sim	Return to the city after the golem raid Zenon staged (not yet known). Soldiers give the official story; Alto meets the group.
+c3_m205_02	3242	cap_3	Cavallo	sim	Alto reports damage; Zenon arrests Aria as the culprit. Alto joins the party. Alto does not yet say what Aria is to him.
+c3_m205_03	3250	cap_3	Cavallo	sim	Demir and Melitos confront Zenon; aides reveal he released the golems himself. Do not leak this earlier.
+c3_m205_04	3310	cap_3	Cavallo streets	nao	Ticket handout wrap-up; start of the barker act (dog Jean, flying mouse Rick).
+c3_m205_05	3314	cap_3	Outside the International Theater	sim	Barker routine, shouted in big type: comic timing; "Stardust Cantata" announced.
+c3_m205_06	3316	cap_3	Theater and City Hall	sim	Zenon takes his seat; Parman relieves a guard; they find and free Aria.
+c3_m205_07	3318	cap_3	City Hall to aqueduct	sim	Escape with Aria via Melitos's room and the raised aqueduct.
+c3_m206_01	3311	cap_3	Cavallo streets	nao	Separate Numeros soldiers receive invitations; some were healed by a mysterious voice.
+c3_m206_02	3311	cap_3	Cavallo streets	nao	More soldiers receiving invitations; each block is a different soldier.
+c3_m206_03	3311	cap_3	Cavallo streets	sim	Drunk soldier misreads "Cantata" (line 028): pun. Other soldiers separate people.
+c3_m206_04	3311	cap_3	Cavallo streets	sim	Same pun (001); drunk, hungry and chewing soldiers.
+c3_m206_05	3311	cap_3	Cavallo streets	nao	More soldiers; one asks only about pretty women.
+c3_m210_01	3700	cap_3	Jiraf village	nao	Dog Jean used as decoy past a dog-loving soldier (rock-paper-scissors gag). Shao, Rachel present.
+c3_m210_02	3760	cap_3	Jiraf village	sim	Aida arrives with puppet Pedro; learns Capri was taken. Lines 025-026 are closing narration (after the lighthouse).
+c3_m210_03	3702	cap_3	Jiraf village	nao	Decoy gag repeat; thoughts in parentheses.
+c3_m211_01	3710	cap_3	Jiraf lighthouse entrance	nao	Breaking into the lighthouse.
+c3_m214_01	3720	cap_3	Jiraf lighthouse	nao	Guards, golem guarding a chest, key puzzle.
+c3_m215_01	3730	cap_3	Jiraf lighthouse top	sim	Confront Nekros and Ambassador Bregar, Rozet held. Nekros shows the Wind resonance stone. Shao mimics his laugh.
+c3_m215_02	3740	cap_3	Jiraf lighthouse top	sim	Rozet freed but Capri is shipped off; Nekros laughs from the warship.
+c3_m215_03	3745	cap_3	Jiraf lighthouse	nao	Rozet asks them to stop the golems.
+c3_m216_01	3540	cap_3	Ekyl central square	nao	Aida emcees an impromptu concert; big crowd.
+c3_m216_02	3542	cap_3	Ekyl central square	nao	After the show: little Tabby lost her teddy bear Banban.
+c3_m216_03	3550	cap_3	Ekyl	nao	Search for Banban; lines 023-024 are a developer error message.
+c3_m216_04	3590	cap_3	Ekyl	nao	Rachel offers to sew a new bear; golem alarm. Lines 025+ mixed later banter (Ekyl performance, stone search).
+c3_m217_01	3500	cap_3	Rozet's workshop, Ekyl	nao	Aida makes McBain's group surprise Rozet and Mayor Holst.
+c3_m217_02	3502	cap_3	Rozet's workshop	nao	Old friends reunite; McBain explains the Cavallo golems are Numeros work.
+c3_m217_03	3504	cap_3	Rozet's workshop	sim	Introduces puppet Capri: Aida voices it by ventriloquism (all-katakana speech in source).
+c3_m217_04	3506	cap_3	Rozet's workshop	nao	Capri smashes a rock; Rozet says it was not made to fight. McBain explains the resonance stones.
+c3_m217_05	3510	cap_3	Rozet's workshop	nao	Wind Cave location; Shao and Rachel show up; plan a joint show.
+c3_m217_06	3530	cap_3	Rozet's workshop	sim	Cast leaves; a black-robed old man (Nekros) asks to buy Capri. His name comes out in line 022.
+c3_m217_07	3532	cap_3	Rozet's workshop	nao	McBain sends Nekros away; Shao mimics the laugh.
+c3_m217_08	3580	cap_3	Rozet's workshop	nao	Council: Shao, Rachel and Aida stay to guard the workshop.
+c3_m217_09	3600	cap_3	Rozet's workshop	nao	Delivery of Croto's thread; departure for the Wind Cave.
+c3_m217_10	3690	cap_3	Rozet's workshop	sim	After the Wind Cave: Rozet and Capri kidnapped, Aida out cold. Banban clue reveals the waterway route.
+c3_m217_11	3800	cap_3	Ekyl	nao	After the rescue: McBain promises to recover Capri; Shao and Rachel stay in Merherose.
+c3_m217_12	3802	cap_3	Ekyl	sim	Aida insists on joining, shows folding puppet Pedro.
+c3_m217_13	3804	cap_3	Ekyl	sim	Rozet warns: damage to Pedro feeds back into Aida (sets up later fight). Farewells; Aida joins.
+c3_m222_01	3545	cap_3	Ekyl town	nao	Townsfolk across several phases (bartender, mayor); each block a separate state of the story.
+c3_m222_02	3546	cap_3	Ekyl town	nao	Mayor Holst: after the show, the warehouse key, golem warning.
+c3_m222_03	3547	cap_3	Ekyl town	nao	The mayor's wife, several phases; she remembers Lytum Island.
+c3_m222_04	3548	cap_3	Ekyl town	nao	Lumberman Caliber (Tabby's father) and her mother Natera.
+c3_m222_05	3549	cap_3	Ekyl town	nao	Natera and little Tabby; line 022 and 025 are Tabby speaking for her bear.
+c3_m222_06	3650	cap_3	Ekyl town	nao	Banban returned; Rachel adds a second bear, Dondon.
+c3_m222_07	3652	cap_3	Ekyl town	nao	Variant of the bear return; Korks, neighbor.
+c3_m222_08	3552	cap_3	Ekyl town	nao	Korks and boy Klum, who feigns dislike of Aida.
+c3_m222_09	3553	cap_3	Ekyl town	nao	Klum and his sister Mel; he hides a crush on Aida.
+c3_m222_10	3554	cap_3	Ekyl town	nao	Mel and Manon; farewells.
+c3_m222_11	3806	cap_3	Ekyl town	nao	Manon and a desert trader; farewells and Cavallo news.
+c3_m222_12	3555	cap_3	Ekyl town	nao	Desert trader: Selbart dances, teddy bear, item trade.
+c3_m222_13	3808	cap_3	Ekyl town	nao	Trader and Balkas the fisherman from Jiraf.
+c3_m222_14	3556	cap_3	Ekyl town	nao	Balkas feeds Jean and Rick; waterway hint.
+c3_m227_01	3000	cap_3	Chapter card	sim	Title card of chapter 3, "Serenade of the Hermits" (copy with no use found). Keep one title everywhere.
+c3_m241_01	3950	cap_3	Numeros warship	sim	Nekros and Bregar gloat over Capri's technology and golems.
+c4_m098_01	4010	cap_4	Grimm Bridge east checkpoint	nao	Guards, first visit; optional concert to get the cave door opened.
+c4_m098_02	4012	cap_4	Grimm Bridge east checkpoint	nao	Guards and captain across several phases; captain asks for a concert.
+c4_m098_03	4700	cap_4	Grimm Bridge east checkpoint	nao	After Numeros left Cavallo; guards and a traveler.
+c4_m110_01	4100	cap_4	Austen, west end of Grimm Bridge	nao	First steps into Austen; McBain's homeland; three stone signals.
+c4_m110_02	4102	cap_4	Grimm Bridge viewpoint	nao	Newlyweds Ferrill and Raksh; concert as wedding present.
+c4_m110_03	4103	cap_4	Grimm Bridge viewpoint	nao	Same event, variant; Uuna gives her first opening speech.
+c4_m110_04	4104	cap_4	Grimm Bridge viewpoint	nao	Thanks after the concert; tourists Grace and Colette.
+c4_m110_05	4106	cap_4	Grimm Bridge viewpoint	nao	Passers-by (Tasso, Ahinoam).
+c4_m111_01	4110	cap_4	Grimm Bridge west checkpoint	nao	Guards; one repeats "watch your step" (running gag).
+c4_m111_02	4112	cap_4	Grimm Bridge stairs	nao	Step-watching guard vs McBain; Frood present in one block.
+c4_m111_03	4114	cap_4	Grimm Bridge west checkpoint	nao	Travelers and the bridge tour guide.
+c4_m111_04	4600	cap_4	Grimm Bridge west checkpoint	nao	The guide sees McBain cheerful after good news; Frood teases him.
+c4_m112_01	4150	cap_4	Desert road	nao	Heat; Aida, now with Frood, pushes on toward Ened. Frood's "swindler" is teased.
+c4_m112_02	4151	cap_4	Desert road sign	nao	Signpost.
+c4_m113_01	4160	cap_4	Ened sign	nao	Place name.
+c4_m114_01	4170	cap_4	Ened port town	nao	Townspeople under Numeros soldiers; little Lia has a Rozet doll.
+c4_m114_02	4900	cap_4	Ened port	sim	Numeros blockade; after Selbart, McBain goes back to force through.
+c4_m114_03	4910	cap_4	Ened pier	sim	Fight: new golems built with Capri's technology.
+c4_m114_04	4172	cap_4	Ened port	nao	Bartender, receptionist, old folks; ferries halted.
+c4_m114_05	4174	cap_4	Ened port	nao	Residents; Frio's family (he secretly works to buy his sister a gift).
+c4_m114_06	4176	cap_4	Ened port	nao	Shoeshine boy Frio and stranded foreigners.
+c4_m114_07	4178	cap_4	Ened port	nao	Fin, a reader, gives Forte a book.
+c4_m115_01	4800	cap_4	Desert road to Selbart	nao	Rushing to Selbart under Numeros threat; Aida says she is 15. Frood's aside: he did not expect them so soon.
+c4_m116_01	4200	cap_4	Selbart	nao	Arrival: Shanoon practice; warrior Sidol asks them to remember why Leone came here.
+c4_m117_01	4850	cap_4	Oasis bazaar	nao	Mixed phases: searching the stone, chasing Numeros, shop clerks.
+c4_m117_02	4300	cap_4	Oasis bazaar	nao	Shop counters.
+c4_m117_03	4420	cap_4	Oasis tavern	sim	Boss Garton turns out to be McBain's boyhood friend.
+c4_m117_04	4422	cap_4	Oasis tavern	sim	Garton tells of Leone's capture 50 years ago; McBain remembers his old house.
+c4_m117_05	4424	cap_4	Oasis	nao	Going to McBain's birthplace; Frood joins.
+c4_m117_06	4810	cap_4	Oasis bazaar	nao	Numeros troops head for Selbart; later return toward Ened.
+c4_m117_07	4310	cap_4	Oasis bazaar	nao	Barmaid Yuni about the market, old house and Frood.
+c4_m117_08	4812	cap_4	Oasis bazaar	nao	Yuni sends them off to Selbart and Ened; she likes Frood.
+c4_m117_09	4320	cap_4	Oasis bazaar	nao	Peddlers; each block separate.
+c4_m117_10	4322	cap_4	Oasis bazaar	nao	Traders; seal stamp mistaken for the stone.
+c4_m117_11	4324	cap_4	Oasis bazaar	nao	Antique dealer (young woman, fond of bartender Frood); tip about the boss's find.
+c4_m117_12	4326	cap_4	Oasis bazaar	nao	Fruit seller's patter.
+c4_m117_13	4328	cap_4	Oasis bazaar	nao	Food seller and jeweler; Frood lends a book.
+c4_m117_14	4330	cap_4	Oasis bazaar	nao	Cloth merchant (Lacos Palma dye) and shoeshine Frio.
+c4_m117_15	4332	cap_4	Oasis bazaar	nao	Frio's pumice; fortune teller introduces himself.
+c4_m117_16	4334	cap_4	Oasis bazaar	sim	Fortune teller's riddling prophecies (archaic voice).
+c4_m117_17	4880	cap_4	Oasis bazaar	sim	Prophecies about the next steps and the "black flame and priestess".
+c4_m117_18	4882	cap_4	Oasis bazaar	sim	Last prophecy (white ship) and locals Basara, Shume.
+c4_m117_19	4340	cap_4	Oasis bazaar	nao	Women shoppers; Parena is fond of the bartender Frood.
+c4_m186_01	4280	cap_4	Selbart underground ruins	nao	Pillar mechanism over the lava.
+c4_m187_01	4290	cap_4	Selbart underground ruins	sim	Fire stone and Leone's tablet verse; warning about a threat. Lines 009-010 are debug.
+c4_m187_02	4292	cap_4	Selbart underground ruins	sim	First sight of the Dark Sun and its stele; Frood reads the ancient script. Frood's true identity still hidden.
+c4_m187_03	4293	cap_4	Selbart underground ruins	sim	Stele text (Dark Sun epitaph).
+c4_m192_01	4270	cap_4	Selbart underground ruins	nao	Lava chamber puzzle.
+c4_m193_01	4930	cap_4	Ened pier	sim	Zenon escapes; golems surround them; white ship Planetos II shells them. Vice-captain Luca.
+c4_m193_02	4940	cap_4	Aboard Planetos II	sim	Reveal: Frood (ex fake Slade) is Captain Thomas; Michel welcomes them. Line 036 is a debug notice.
+c4_m242_01	4020	cap_4	Grimm Bridge	nao	First crossing; Aida is afraid of heights.
+c4_m243_01	4600	cap_4	Grimm Bridge, cave stairs	nao	Asking to open the limestone cave; lines 006-011 after all Austen stones; Frood present.
+c4_m243_02	4030	cap_4	Grimm Bridge	nao	Tourists Husky and old Owen.
+c4_m244_01	4022	cap_4	Grimm Bridge	nao	Aida's fear of heights.
+c4_m245_01	4024	cap_4	Grimm Bridge	nao	Guard treats McBain as old; guide explains the dam.
+c4_m245_02	4026	cap_4	Grimm Bridge	nao	Guided tour: tourists and the bridge's unknown builders.
+c4_m245_03	4028	cap_4	Grimm Bridge	nao	Tourists ask for a concert.
+c4_m245_04	4029	cap_4	Grimm Bridge	nao	Tourists: acrophobic Slain, Eunice, Sylvia and others.
+c4_m245_05	4031	cap_4	Grimm Bridge	nao	Tourists; little Mariana wants to be a "travul musishun".
+c4_m245_06	4032	cap_4	Grimm Bridge	nao	Travelers praising food and view.
+c4_m246_01	4018	cap_4	Grimm Bridge approach	nao	First sight of the bridge; Aida hides her fear.
+c4_m249_01	4430	cap_4	Flashback, Oasis 50 years ago	sim	A boy (young McBain) hears a caged man whistling; soldiers escort him. Do not name either: "Boy" and "Young Man" (Leone).
+c4_m249_02	4431	cap_4	Flashback	sim	Leone inspires the boy and entrusts him with a fragment of "possibility" (the Dark stone).
+c4_m249_03	4432	cap_4	Flashback	sim	Parting; the boy hides the object.
+c4_m250_01	4210	cap_4	Oasis bazaar	nao	First arrival: McBain amazed by the new market. The bartender is the fake Slade (not revealed yet).
+c4_m250_02	4212	cap_4	Oasis tavern	sim	Bartender slips by saying "McBain"; he is the fake diplomat Slade from Polka.
+c4_m250_03	4214	cap_4	Oasis tavern	sim	He gives the name Heron Frood, swindler. That is also not his real name.
+c4_m250_04	4425	cap_4	McBain's old house	sim	Frood joins (001-013); then the ruined house: McBain remembers the night 50 years ago.
+c4_m250_05	4440	cap_4	McBain's old house	sim	Dark stone recovered; Leone's whistle was his origin. All six fierce stones gathered.
+c4_m251_01	4220	cap_4	Selbart	nao	Kids flee; reunion with Argus (sitar) and his sister Cachua (dancer). Aida introduces Pedro.
+c4_m251_02	4222	cap_4	Selbart	nao	Concert to win the villagers' trust.
+c4_m251_03	4224	cap_4	Selbart dance ground and chief's house	sim	Chief Odessa welcomes them; lines 022-037 after returning from the ruins.
+c4_m251_04	4820	cap_4	Selbart	sim	Numeros raid; Frood releases a carrier pigeon (hint of his identity).
+c4_m251_05	4822	cap_4	Selbart	sim	Battle, earthquake.
+c4_m252_01	4230	cap_4	Selbart chief's house	sim	Odessa tells of Leone's visit 50 years ago and gives the pillar key.
+c4_m252_02	4294	cap_4	Selbart chief's house	sim	Lore: sealing of the evil power, origin of the Dark Sun.
+c4_m252_03	4860	cap_4	Selbart	sim	Dark Sun and Aria were taken; Odessa asks McBain to pursue.
+c4_m253_01	4216	cap_4	Selbart	nao	Villagers, chief's guard Sidol (formal, archaic).
+c4_m253_02	4232	cap_4	Selbart	nao	Villagers: Argus, Cachua, Carrion, Mariel, Sharin.
+c4_m253_03	4234	cap_4	Selbart	nao	Kids Yugo and Tam, old Basil.
+c4_m253_04	4236	cap_4	Selbart	nao	Old Basil, gossiping wives Elma and Nanai, young men.
+c4_m259_01	4830	cap_4	Selbart shrine	sim	Temple has risen; Zenon orders Nekros to unseal the Dark Sun.
+c4_m259_02	4832	cap_4	Selbart shrine	sim	Seal broken; Aria appears and contains it, then is seized.
+c4_m259_03	4834	cap_4	Selbart	nao	Odessa, Sidol and Cachua rout the guards.
+c4_m261_01	4836	cap_4	Selbart	nao	Cachua sends them after the Dark Sun; 004-006 unused road sign and banter.
+c4_m265_01	4610	cap_4	Limestone cave under Grimm Bridge	sim	Six stone tablets with inscriptions; break them with attack resonance magic.
+c4_m265_02	4612	cap_4	Limestone cave	nao	Come back with Dark and Fire; "Scenario Guide" lines are developer help.
+c4_m266_01	4650	cap_4	Limestone cave	sim	Ensemble power: the six spirits speak.
+c4_m269_01	4950	cap_4	Aboard Planetos II	nao	Michel explains the wave he sensed; ship follows Zenon.
+c4_m269_02	4952	cap_4	Aboard Planetos II	sim	Thomas, Michel, Luca; two helpers in Cavallo; Michel = "Lap"; they come from beyond the Great Serpent's Backbone.
+c4_m269_03	4954	cap_4	Aboard Planetos II, off Gezalg	nao	Plan and farewell.
+c4_m277_01	4640	cap_4	Limestone cave	sim	Six spirit servants test them; solemn litany.
+c5_m119_01	5180	cap_5	Gezalg village	nao	Villagers and soldiers under occupation; a granny; debug lines.
+c5_m119_02	5860	cap_5	Gezalg village	nao	Villagers after the blast in Pukasas; separate people.
+c5_m119_03	5862	cap_5	Gezalg village	nao	Families of Ril, Mena, others reunited; separate people.
+c5_m119_04	5550	cap_5	Gezalg / Kulda	nao	Kishka's parents; lines 011-014 recap the run back to Kulda.
+c5_m120_01	5520	cap_5	Highway to Kulda	nao	Aida's feelings for Capri; talk about Prince Ector (already revealed). Gezalg return.
+c5_m122_01	5330	cap_5	Trap corridor	nao	McBain fools and knocks out a soldier.
+c5_m123_01	5340	cap_5	Mirror Cave	sim	Mirror selves fight; riddle "right to left, left to right"; Mirror stone. Line 027 is debug.
+c5_m124_01	5880	cap_5	Pukasas lake	nao	Parman goes to save Aria; uniform change.
+c5_m125_01	5950	cap_5	Pukasas castle and checkpoint	nao	After the climax: trade blockade toward Brodain; soldier disguise errands.
+c5_m125_02	5640	cap_5	Pukasas castle	nao	New recruit Forte; Captain Naresa's orders.
+c5_m125_03	5620	cap_5	Pukasas castle	nao	Naresa enlists them; Uuna mishears the military word for rations.
+c5_m125_04	5650	cap_5	Pukasas streets	nao	Townspeople and soldiers; separate people.
+c5_m125_05	5652	cap_5	Pukasas streets	nao	Guards and soldiers, many states.
+c5_m125_06	5700	cap_5	Pukasas castle	nao	Soldiers talk about the beautiful prisoner Aria.
+c5_m125_07	5610	cap_5	Pukasas castle	nao	Lisch begs for payment (006-012 in 125_10); uniform found; fake golem rampage to impress Naresa.
+c5_m125_08	5612	cap_5	Pukasas	sim	Naresa questions them; McBain's crying-farmer act.
+c5_m125_09	5660	cap_5	Pukasas castle	nao	Delivering meals to Zenon, Nekros, Naresa; soldiers' lines.
+c5_m125_10	5670	cap_5	Pukasas archive	sim	Merchant Lisch dismissed by Emperor Lausen; files on the Dark Sun, mud-lake organisms, chimeras.
+c5_m125_11	5672	cap_5	Pukasas archive	sim	Reports on Aria and on the experiment (written style).
+c5_m125_12	5680	cap_5	Pukasas castle	nao	Parman (as recruit) asks to be jailer.
+c5_m125_13	5710	cap_5	Pukasas castle	nao	Forte's note; road signs; labels.
+c5_m126_01	5665	cap_5	Experiment facility	nao	Researchers.
+c5_m126_02	5750	cap_5	Experiment site	sim	Emperor watches; experiment goes wrong (Forte hidden).
+c5_m127_01	5780	cap_5	Experiment site	sim	Aria to be crucified; Nekros's Mud stone slows the party (drawn-out speech); monster appears. 031-038 is a developer joke quiz.
+c5_m130_01	5120	cap_5	Elder's basement, Gezalg	nao	Aida built a fake golem to get past the gate.
+c5_m185_01	5630	cap_5	Mud cave under Pukasas	sim	Mud stone and its inscription; Parman present; handed to the enemy on purpose.
+c5_m185_02	5632	cap_5	Mud cave	nao	Dev NPC "Majuu 6" joke; uniform reminder.
+c5_m189_01	5000	cap_5	Gezalg village	sim	Arrival by Thomas; boy Kishka, children Mena and Ril whose parents are forced labor.
+c5_m189_02	5002	cap_5	Gezalg village	nao	Village elder bribes a soldier; Kishka wants to go to Kulda.
+c5_m189_03	5004	cap_5	Elder's house, Gezalg	sim	Elder explains Lausen's coup and Prince Ector (unnamed link to Parman: keep hidden). Aida cheers the children.
+c5_m189_04	5006	cap_5	Gezalg village	nao	Pedro's show for the children; officer checks.
+c5_m189_05	5008	cap_5	Gezalg village	nao	Elder offers help in exchange for scouting Kulda; Aida asks for strong thread.
+c5_m189_06	5125	cap_5	Gezalg	nao	Mixed: report after Kulda (001-034), and fake-golem gate break (035-040).
+c5_m189_07	5130	cap_5	Gezalg village	nao	Townspeople in several phases; Mena.
+c5_m189_08	5132	cap_5	Gezalg village	nao	Ril and old Renard (Royal Herb); several phases.
+c5_m189_09	5134	cap_5	Gezalg village	nao	Renard, Kishka, elder; several phases.
+c5_m189_10	5136	cap_5	Gezalg village	nao	Elder, Granny Raccoon, drunk soldiers.
+c5_m189_11	5138	cap_5	Gezalg village	nao	Drunk soldier.
+c5_m196_01	5420	cap_5	Kulda golem factory	nao	Workers; Parman hurt after Bregar saw through them.
+c5_m196_02	5422	cap_5	Kulda factory	nao	Forced workers after the betrayal; separate people.
+c5_m196_03	5200	cap_5	Kulda factory tunnel	sim	REVEAL: the "Ector" infiltrating is Parman. Before this he is only Parman or "Man".
+c5_m196_04	5210	cap_5	Kulda factory tunnel	nao	Parman's tunnel plan; mission to fetch the Royal Herb.
+c5_m196_05	5320	cap_5	Kulda factory	sim	Royal Herb delivered; Mirror stone race; factory power destroyed with lightning.
+c5_m196_06	5500	cap_5	Kulda factory	sim	Factory fallen; plan to infiltrate Pukasas as soldiers.
+c5_m196_07	5540	cap_5	Kulda	sim	Aida puts on a brave face after losing Capri and Pedro.
+c5_m197_01	5440	cap_5	Factory research floor	sim	Aida finds Capri being rebuilt; Bregar and subordinate.
+c5_m197_02	5450	cap_5	Factory research floor	sim	Bregar mutated by the Dark Sun dies; then rebuilt Capri attacks.
+c5_m197_03	5460	cap_5	Factory research floor	sim	Aida destroys Capri with Pedro; Capri seems to say her name (dropped syllable "...ida").
+c5_m218_01	5150	cap_5	Kulda factory yard	nao	Infiltration; "Man" (Parman in disguise) bribes guards. Do not name him.
+c5_m218_02	5380	cap_5	Kulda factory	sim	Errand for reports (early); Bregar's mind-controlled workers attack Parman (late).
+c5_m218_03	5382	cap_5	Kulda factory	sim	Workers break free of the Puzzlement stone; herb delivery.
+c5_m218_04	5300	cap_5	Kulda factory	nao	Golems sent to Gezalg; secret passage; herb.
+c5_m218_05	5250	cap_5	Kulda factory	nao	Soldiers and workers; report errand.
+c5_m218_06	5530	cap_5	Kulda factory / Gezalg	nao	After the factory falls; thread for the fake golem.
+c5_m218_07	5545	cap_5	Kulda to Pukasas	nao	Departure; guard lines from the infiltration phase.
+c5_m218_08	5535	cap_5	Kulda factory	nao	Aida builds the golem; later revisits.
+c5_m218_09	5270	cap_5	Kulda factory	nao	Workers and guards; Royal Herb rounds.
+c5_m218_10	5280	cap_5	Kulda factory	nao	Workers and supervisor; herb and reports.
+c5_m218_11	5152	cap_5	Kulda factory	nao	Cannot leave; signs.
+c5_m256_01	5662	cap_5	Pukasas castle	nao	Whispered intel from party members; cook's delivery orders.
+c5_m256_02	5655	cap_5	Castle kitchen and cell	sim	First meal duty, Naresa's stomach, stone plan; reaching Aria's cell.
+c5_m256_03	5720	cap_5	Castle cell	sim	Zenon taunts Aria; quake lets them break out.
+c5_m308_01	5800	cap_5	Experiment lake	sim	Nekros dies; Dark Sun monster; Parman shields Aria.
+c6_m013_01	6800	cap_6	Aboard Planetos II	sim	Voyage to the Otherworld: Forte, Uuna, Avin, Thomas, Michel; McBain stayed in Brodain. 003-014 are sailor chatter.
+c6_m013_02	6810	cap_6	Planetos II	sim	001-021 and 036-037: Ramon chase and warp into the Otherworld. 022-035 belong earlier (end of ch5): two unnamed youths (Avin, Myle) see the Dark Sun fly to Brodain.
+c6_m129_01	6050	cap_6	Numeros-Brodain checkpoint	nao	Soldiers and receptionist, several phases; Prince Duor on a later visit.
+c6_m129_02	6010	cap_6	Numeros-Brodain checkpoint	nao	Golem attack at the border; Avin and Myle with the party. Naresa now leads volunteers.
+c6_m129_03	6012	cap_6	Numeros-Brodain checkpoint	nao	After the fight; Naresa arrives.
+c6_m129_04	6008	cap_6	Numeros-Brodain checkpoint	nao	Entry formalities.
+c6_m132_01	6600	cap_6	Grabadol castle gate	nao	Gatekeepers, several phases (Violarium risen later).
+c6_m132_02	6150	cap_6	Grabadol	nao	Soldiers; boy Acil collects the "Puppet Knight" books.
+c6_m132_03	6152	cap_6	Grabadol	nao	Townsfolk; little Mirya (lisps "atachi").
+c6_m132_04	6154	cap_6	Grabadol	nao	Boy Sony, old Eins; several phases.
+c6_m132_05	6156	cap_6	Grabadol	nao	Townsfolk; Acht explains the Witches' Isle phenomenon on Lekto Island.
+c6_m132_06	6158	cap_6	Grabadol, Slade's home	nao	The real Slade (Kansai-style speech) and his wife.
+c6_m132_07	6160	cap_6	Grabadol	nao	Townsfolk; Aria senses a vessel (016-019).
+c6_m132_08	6100	cap_6	Grabadol	sim	Aria collapses; real Slade helps; Duor absent; golem alarm.
+c6_m132_09	6102	cap_6	Grabadol	nao	Avin and Myle save the kids Mirya and Sony.
+c6_m132_10	6120	cap_6	Grabadol	sim	Slade brings the regent's summons; Duor returns; white ship sighted.
+c6_m132_11	6162	cap_6	Grabadol tavern	nao	Bartender and granny Noas; lore on Duor's upbringing.
+c6_m132_12	6164	cap_6	Grabadol	nao	Little Ruby and Kayla.
+c6_m132_13	6166	cap_6	Grabadol	nao	Old people and soldiers.
+c6_m132_14	6168	cap_6	Grabadol	nao	Granny Juan and boy Loca.
+c6_m132_15	6170	cap_6	Grabadol	nao	Drinker Dorner.
+c6_m133_01	6400	cap_6	Grabadol castle	nao	Meeting the regent; Aria resting; Slade; descent underground.
+c6_m133_02	6402	cap_6	Grabadol castle	nao	Soldiers, several phases; calendar room.

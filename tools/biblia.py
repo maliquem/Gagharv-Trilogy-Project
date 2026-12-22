@@ -4,17 +4,13 @@
                                              rodar sem agente gravando e reenviar os lotes com tools/lote.py envia)"""
 import collections, csv, json, re, subprocess, sys
 import lote as L
+import nomes as N
 
 R = L.RAIZ / "traducao"
 CJK = L.CJK
 
 
-def serie():
-    out = {}
-    with open(R / "serie/nomes.tsv", encoding="utf-8-sig", newline="") as f:
-        for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-            for s in r["japones"].split("/"): out[s.strip()] = r["ingles"]
-    return out
+def serie(jogo): return {k: r["ingles"] for k, r in N.do_jogo(jogo).items()}
 
 
 def igual(a, b):
@@ -52,7 +48,7 @@ def confere(j):
     for g in b["glossary"]: por_en[g["en"].lower(), g["category"]].add(g["source"])
     a += [f"mesmo inglês '{k[0]}': {' / '.join(s)}" for k, s in por_en.items() if len(s) > 1]
     nomes = {s: g["en"] for g in b["glossary"] for s in [g["source"], *g.get("aliases", [])]} | {v["speaker_id"]: v["display_name_en"] for v in b["voices"]}
-    S = serie()
+    S = serie(j)
     e += [f"nomes.tsv diz {s} = {S[s]}; aqui {n}" for s, n in nomes.items() if s in S and not igual(n, S[s])]
     e += [f"nome comum da trilogia aparece no roteiro e falta na Bíblia: {s} = {S[s]}" for s in S if s not in nomes and L.tem(s, tudo)]
     print(f"{j}: {len(b['voices'])} vozes, {len(b['relations'])} relações, {len(b['callbacks'])} ecos, {len(b['glossary'])} termos, {len(b['duvidas'])} dúvidas; {len(e)} erros, {len(a)} avisos")

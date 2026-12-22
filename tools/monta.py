@@ -4,7 +4,7 @@ Parte editorial (traducao/<jogo>/editorial.json, escrita à mão): bible, voices
 glossary (extra), duvidas. Nome em inglês só muda em traducao/serie/decisoes.tsv; refazer é rodar de novo."""
 import collections, json, re, sys
 import lote as L
-from nomes import R, SERIE, tabela
+from nomes import R, do_jogo, tabela
 
 CAT = [("character", "pessoa|figurante|alcunha|falante|grupo de falas"), ("location", "lugar|cidade|vila|pa[ií]s|castelo|ilha|lago|posto|cordilheira|loja|constru|continente|mundo"),
        ("creature", "monstro|criatura|inimigo|animal"), ("skill", "magia|golpe|habilidade|feiti"), ("faction", "organiza|povo|grupo|bando"),
@@ -46,7 +46,7 @@ def monta(j):
         for n, r in enumerate(ordem, 1):
             f.write("\t".join([r["cena"], str(n), r["arco"], r["lugar"], r["chave"], (r["nota"] or "").strip()]) + "\n")
     # vozes: vale a ficha de quem leu mais falas da pessoa; as notas se somam
-    nomes = {r["japones"]: r for r in tabela(SERIE / "nomes.tsv")}
+    nomes = do_jogo(j)
     falas = collections.Counter((x["speaker"], dono.get(c)) for c, v in cenas.items() for x in v if x.get("speaker"))
     fichas = collections.defaultdict(list)
     for r in junta(j, "vozes"): fichas[r["falante"].strip()].append(r)

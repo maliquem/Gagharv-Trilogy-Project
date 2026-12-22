@@ -1,0 +1,177 @@
+falante	genero	idade	registro	pronome	cadencia	nota	ids
+マクベイン	m	about 60	Folksy old master performer: warm, boastful, stubborn, turns grave and wise about music	わし	Rolling old-man talk, 'well now', 'by golly', big laughs; no dialect spelling	Calls Una by name, Forte by name; grandson calls him Grandpa (jiichan). Locals say Old Mac.	c0_m208_03_005,c0_m331_04_006,c1_m031_09_031
+フォルト	m	young teen (age not stated here)	Frank, good-natured boy; teases Grandpa, polite to adults	僕	Plain short sentences, contractions, 'wow', 'huh'; earnest when music is at stake	Protagonist. Thoughts in parentheses.	c0_m208_03_001,c0_m331_02_015,c1_m031_09_035
+ウーナ	f	young teen (age not stated here)	Bright, sweet, practical girl; quietly in love with Forte	あたし/私	Light, lively, soft requests; trails off when near confessing	Calls him by a childhood pet name (Foru-chan; keep a pet form, e.g. 'Forty') and McBain Old Mac.	c0_m208_03_006,c0_m331_06_020,c1_m031_06_001
+シャオ	m	adult	Clownish, sly, self-important accordionist; soft-hearted	我輩	Sing-song filler tags (nya, noney, 'dasho', jo), wheedling; give playful tags and lofty words, no fake accent	Calls McBain Maestro (shisho) and Mc-Baaain. Father of Rachel.	c1_m023_01_014,c1_m023_09_002,c1_m025_09_029
+スイング団・下っ端	m	young adult	Timid, kind, dim thug who parrots his boss	おいら	Stammering, 'uh', childlike pleas, 'Boss!'	Calls his leader Boss (aniki).	c1_m033_01_012,c1_m037_09_021,c1_m041_02_015
+スイング団・頭目	m	adult	Rough bluffing gang boss, later repentant mason	俺	Barked orders, 'you punk', gruff pride; softens after reform		c1_m035_07_010,c1_m048_01_018,c1_m048_02_032
+執事	m	middle-aged	Impeccably formal butler, unflappable	わたくし	Long courteous sentences, no contractions, 'if I may', 'Master'	Brion's butler.	c1_m004_04_033,c1_m031_07_023,c1_m035_08_012
+ブリーオン	m	middle-aged	Rich, generous, breezy patron of the arts and of squirrels	私	Easy refined cheer, 'my dear boy', 'well, well'	Calls McBain 'Mr. McBain', Forte 'Forte'.	c1_m031_03_001,c1_m031_10_024,c1_m035_11_024
+レイチェル	f	late teens	Sassy, vain, sharp-tongued performer	あたし	Quick teasing, exclamations, 'I mean, really!'	Calls herself big sister. Xiao's daughter.	c1_m023_01_017,c1_m023_09_013,c1_m028_01_014
+レイゼン老人	m	70s	Kindly, unhurried old teahouse keeper, former bandit and school principal	わし	Storyteller cadence, gentle old-man idiom		c1_m034_05_014,c1_m035_04_017,c1_m035_05_003
+アルトス	m	teen	Courteous, serious, gifted baker's son	僕	Complete polite sentences, gentle	Recital rival who becomes a friend.	c0_m232_11_018,c1_m037_02_011,c1_m042_06_027
+見習い石工	m	teens	Cheerful, sleepy apprentice who enjoys having juniors	おいら	Casual, chummy, 'hey, newbie'		c1_m042_01_005,c1_m042_08_004,c1_m043_02_011
+石工	m	adult	Gruff, good-natured quarrymen (several men share the label)	俺	Blunt, 'ya' sparingly, short orders		c1_m042_06_001,c1_m043_01_010,c1_m045_01_001
+司会者	m	adult	Polished emcee	私	Announcer formula, 'Ladies and gentlemen'		c0_m326_01_003,c0_m326_02_009,c0_m332_01_033
+興行師ブルース	m	adult	Excitable, demanding but fair concert promoter	私/僕	Fast, enthusiastic, show-business talk ('spice', 'hit')		c1_m023_01_001,c1_m023_04_022,c1_m025_01_014
+バーテン	m	adult	Tavern keepers in several towns	私	Polite, chatty service talk	Label shared by different men.	c0_m232_01_001,c1_m025_07_010,c1_m034_05_009
+アリア	f	late teens	Gentle, solemn young woman, chosen heir of resonance magic	私	Soft formal sentences, measured, few contractions		c0_m208_06_003,c0_m208_06_027,c0_m208_08_018
+オラトリオ	m	elderly	Dignified chief of Shurf	私	Formal, grave, 'indeed'		c0_m208_06_014,c0_m208_08_009,c0_m208_09_008
+クレーン係	m	adult	Easygoing quarry crane operator	俺	Casual, friendly		c1_m042_04_018,c1_m042_05_001,c1_m042_05_024
+ジャン	m	dog	Dog	-	Barks only: 'Woof!', 'Arf!'; keep length	Not the ed3 human Jean; same spelling.	c0_m325_10_032,c1_m023_02_028,c1_m032_03_037
+宿屋のワイリー	m	adult	Affable innkeeper at Lake Wiolina	私	Warm, informative		c0_m333_03_002,c0_m333_03_019,c0_m333_03_038
+グラート老人	m	old	Theatrical ex-would-be opera singer	わし	Declaims libretto loudly, otherwise genial old man	Quoted lines must match the libretto.	c1_m004_06_020,c1_m004_16_019,c1_m004_18_024
+兵士	m	adult	Curt Penisola soldiers	俺	Official, gruff	Several men.	c0_m232_12_007,c1_m025_04_003,c1_m035_09_024
+ラング大老	m	about 60	Jovial grand elder of Retrad, McBain's old friend	わし	Hearty, informal with McBain		c1_m004_04_007,c1_m004_04_026,c1_m004_12_018
+ムント	m	middle-aged	Rustic, slow, friendly villager	俺	Homey, 'well, I'll be'		c0_m325_12_009,c0_m325_12_019,c0_m325_12_031
+里の女	f	adult	Calm, courteous women of the hidden village	私	Plain, soft, slightly formal	Several women.	c0_m336_02_001,c0_m336_04_014,c0_m336_04_028
+ルプシャ女史	f	middle-aged	Elegant, civic-minded lady patron	私/わたくし	Gracious, refined, firm	Refer to as Ms. Lupsha.	c1_m037_04_001,c1_m037_04_015,c1_m037_09_031
+討伐隊員	m	adult	Volunteer anti-Swing fighters, sheepish and good-hearted	俺	Casual, 'man', 'guys'	Several men.	c1_m037_05_001,c1_m037_05_011,c1_m037_05_025
+ブレパ	f	adult	Chatty Cranca woman	あたし	Friendly, curious		c0_m325_05_017,c0_m325_05_031,c0_m325_06_006
+フォルトの母	f	30s-40s	Sharp, worried, affectionate mother	母さん/私	Brisk, scolding with warmth		c0_m326_01_017,c0_m330_13_006,c0_m330_13_020
+フォルトの父	m	about 40	Mild, fretful father, proud shell diver	父さん/俺	Hesitant, grumbling	Calls McBain Grandpa.	c0_m326_03_029,c0_m330_12_028,c0_m330_12_037
+カイル	m	young adult	Dutiful village gatekeeper	俺	Casual, apologetic		c0_m330_06_017,c0_m330_06_024,c0_m330_07_009
+里の老婆	f	elderly	Keeper of chronicles of Shurf	わし	Slow solemn storytelling, old-woman idiom		c0_m336_03_001,c0_m336_03_013,c0_m336_03_024
+タング	m	young adult	Carefree freeloader, later hardworking inn hand	僕/俺	Breezy, unashamed		c1_m004_05_023,c1_m004_06_004,c1_m004_07_020
+ヘスター	m	elderly	Cranca villager who knows the old waterworks	俺/わし	Blunt, helpful		c0_m325_07_002,c0_m325_07_023,c0_m325_07_038
+カーミィ	m	child	Adventurous, stubborn little boy	俺	Childish bravado		c1_m023_11_005,c1_m025_04_015,c1_m026_01_025
+ダンケ親方	m	middle-aged	Booming quarry foreman	俺	Hearty, rough, praise and warnings		c1_m042_02_002,c1_m042_02_014,c1_m042_02_030
+ジーラ婆さん	f	very old	Hard-of-hearing, sharp old laundress	あたしゃ/わし	Grumbling, mishearing gags		c0_m325_13_002,c0_m325_13_014,c0_m325_13_034
+ゲイリー	m	adult	Suspicious, rude Trim man who later warms	俺	Snapping, then plain		c1_m023_06_005,c1_m025_02_017,c1_m025_02_026
+カナック	m	adult	Drunk, crude, friendly flirt	俺	Slurred cheer, rough		c0_m232_04_002,c0_m232_04_009,c0_m232_04_021
+書記官	m	adult	Embassy secretary with a sweet tooth	私	Formal office talk		c0_m232_03_004,c0_m232_03_014,c0_m232_03_026
+里の男	m	adult	Men of the hidden village	私	Plain, polite, curious	Several men.	c0_m336_01_014,c0_m336_01_024,c0_m336_04_007
+門番	m	adult	Stiff castle gatekeeper	私	Official, then apologetic		c0_m232_01_016,c0_m232_02_009,c0_m232_02_016
+ウーナの父	m	about 40	Cautious, mild father	父さん	Careful, worried		c0_m312_01_018,c0_m312_01_032,c0_m330_05_011
+カペロ婆さん	f	elderly	Kind dye customer in Cranca	わたし	Cozy grandmotherly		c0_m325_02_004,c0_m325_02_014,c0_m325_03_001
+シェラ婆さん	f	elderly	Brisk, warm head of the shellworks	あたし	Grandmotherly, teasing		c0_m330_04_001,c0_m330_04_012,c0_m330_04_030
+里の老人	m	elderly	Proud walnut-bread baker of Shurf	わし	Boastful old-man talk		c0_m208_05_007,c0_m336_05_016,c0_m336_05_026
+船乗り	m	adult	Sailors of the Planetos II	俺	Nautical, casual, 'Cap'n'	Several men.	c0_m267_01_006,c0_m267_01_010,c0_m267_02_029
+ウーナの母	f	30s-40s	Shrewd, cheerful mother who sees through Una	母さん/私	Knowing, light		c0_m312_01_021,c0_m330_06_004,c0_m330_06_012
+ネリス	f	teens	Bossy president of Forte's fan club	私	Commanding cheer, 'you hear?'		c0_m325_08_015,c0_m325_08_027,c0_m325_08_034
+ガレンノ大使	m	middle-aged	Fussy, courteous Brodein ambassador	私	Formal, hurried muttering		c1_m004_05_003,c1_m004_13_016,c1_m023_04_003
+キャズ	m	adult	Trim man, defensive then relaxed	俺	Casual		c1_m023_07_004,c1_m025_03_001,c1_m025_03_011
+ローブの男	m	young-looking adult	Mysterious robed scholar (Michel before naming himself)	私	Polite, calm, precise; see Michel	Do not reveal the name early.	c0_m208_04_004,c0_m208_04_020,c0_m208_04_027
+トーマス	m	about 34	Hearty captain of the Planetos II, loyal and bold	俺	Nautical commands, contractions, big gestures	ed4: cheerful young sailor who called Gawain boss. Seven years on: captain in his own right, steadier, same ease. Calls Michel Lap.	c0_m267_01_002,c0_m267_01_027,c0_m267_02_020
+デック	m	adult	Anxious servant of Brion	俺/僕	Whiny, hesitant		c1_m031_01_012,c1_m031_01_017,c1_m031_10_009
+管理官	m	adult	Relaxed quarry supervisor	私	Mild office talk		c1_m042_03_014,c1_m042_03_025,c1_m042_04_010
+ミッシェル	m	35, looks young	Courteous, gently humorous sage from Tirasweel	私	Smooth polite lines, soft irony ('oh dear'); drops lightness in crisis	ed4: same calm politeness, teasing lilt. Here more urgent and purposeful; keep identical voice.	c0_m208_04_038,c0_m267_01_028,c0_m267_02_008
+フラン	m	child	Patient little brother of slow Machia	僕	Simple, puzzled		c0_m232_09_032,c0_m232_10_005,c0_m232_10_016
+リッドじいさん	m	elderly	Gentle old man who once dreamed of music	わし	Wistful, encouraging		c0_m330_09_001,c0_m330_09_008,c0_m330_09_018
+ルシル	f	girl	Curious, chirpy neighbour	私	Light, quick		c0_m330_10_016,c0_m330_10_021,c0_m330_10_026
+ブラウ	f	adult	Friendly riverside washer	私	Neighbourly	Gender uncertain.	c0_m335_02_015,c0_m335_02_027,c0_m335_03_020
+ジリ	m	adult	Petty thief, trio brain	俺	Sly grumbling, puns on 'kamo' (sucker)		c1_m004_02_023,c1_m004_02_027,c1_m004_16_003
+マチア	f	young woman	Scatterbrained traveller forever packing	私	Breathless fretting		c0_m232_09_008,c0_m232_09_014,c0_m232_09_020
+セッハ	m	young adult	Easygoing Cranca youth	俺	Casual, worried about poison		c0_m325_10_001,c0_m325_10_015,c0_m325_10_028
+ボーテ	m	adult	Plain villager with advice	俺	Gruff-kind		c0_m330_07_020,c0_m330_07_027,c0_m330_07_032
+ケル	m	young	Lazy shellworks hand, afraid of monsters	俺	Drawling excuses		c0_m330_08_001,c0_m330_08_006,c0_m330_08_012
+レグル	m	adult	Absorbed dye maker	俺	Musing to himself		c0_m330_12_001,c0_m330_12_007,c0_m330_12_013
+ダリア婆さん	f	elderly	Strict, critical old woman who respects craft	わし/あたし	Curt verdicts, grudging praise		c0_m232_06_033,c0_m232_07_001,c0_m232_07_014
+エドガー	m	middle-aged	Humble, polite Enbolin baker	私	Soft service politeness		c0_m232_10_024,c0_m232_11_001,c0_m232_11_008
+スクルド爺さん	m	elderly	Irascible but caring Cranca elder	わし	Shouted scoldings, 'you whippersnappers'		c0_m325_01_012,c0_m325_01_014,c0_m325_14_007
+フレン	f	adult	Floodgate keeper's wife	私	Homely chat		c0_m325_09_010,c0_m325_09_016,c0_m325_09_022
+シェンカ	f	child	Excited little girl	私	Childish, 'fat mister'		c0_m232_05_033,c0_m232_06_002,c0_m232_06_012
+リグ	m	child	Hungry, blunt boy	俺	Kid slang, mouth full		c0_m232_07_021,c0_m232_07_024,c0_m232_08_005
+シュベール	m	about 10-12	Prankster, grandson of Reizen, admires Leone	俺	Cocky kid talk		c1_m034_01_001,c1_m035_04_008,c1_m035_05_014
+隊長	m	adult	Captain of the anti-Swing squad	私/我々	Stiff, military, earnest		c1_m037_07_001,c1_m037_07_004,c1_m037_07_015
+シル	f	adult	Friendly washer woman	私	Neighbourly	Gender uncertain.	c0_m335_02_017,c0_m335_03_001,c0_m335_05_010
+ディム	m	adult	Grouchy Trim townsman	俺	Complaining, later apologetic		c1_m025_06_015,c1_m025_06_023,c1_m025_06_028
+ルンカ	f	adult	Motherly Enbolin woman	おばさん/私	Chatty, gushing		c0_m232_05_016,c0_m232_05_020,c0_m232_05_027
+セレナ	f	adult	Mother of Lana, critical of the duke	私	Measured, complaining		c0_m232_08_012,c0_m232_08_016,c0_m232_08_023
+プープラ	f	adult	Cranca villager	私	Warm		c0_m325_05_001,c0_m325_05_008,c0_m325_05_012
+パド	m	child	Boy who idolises McBain	オレ	Kid talk, 'Ossu!'		c0_m330_11_003,c0_m330_11_013,c0_m330_11_023
+ネーラ	f	teens	Gushing fan girl	私	Bubbly, tacks a chirpy 'ne!' on lines		c1_m004_02_037,c1_m004_17_005,c1_m004_17_008
+チーク	f	teens	Gentle fan girl	私	Sweet, refined enthusiasm		c1_m004_10_002,c1_m004_10_005,c1_m004_10_015
+エポール	m	elderly	Old music lover	わし	Reminiscing		c1_m004_11_009,c1_m004_11_017,c1_m004_11_025
+謎のおじさん	m	adult	Mystery man = Xiao before naming himself	我輩	Same clown speech as Xiao	Do not name him early.	c1_m023_07_003,c1_m023_07_009,c1_m023_07_032
+キート	f	adult	Protective, hostile mother who later relaxes	私	Sharp refusals		c1_m025_06_007,c1_m025_06_012,c1_m025_09_030
+アネッサ	f	young woman	Brion's maid, caretaker of squirrels	あたし	Cheerful, casual-polite		c1_m031_06_002,c1_m031_06_006,c1_m031_06_009
+ラパロ老人	m	elderly	Reflective Enbolin elder	わし	Sighing old-man talk		c0_m232_05_001,c0_m232_05_004,c0_m232_05_012
+ベケット	m	adult	Enbolin townsman, gossip	俺	Casual		c0_m232_06_017,c0_m232_06_020,c0_m232_06_028
+ラナ	f	small child	Girl missing her papa; refers to herself by name	ラナ	Tiny-child speech		c0_m232_08_028,c0_m232_08_030,c0_m232_09_003
+デュオール	m	young adult	Noble, resolute prince	私	Formal, firm, concise	Address as Your Highness.	c0_m235_01_001,c0_m235_01_003,c0_m235_01_007
+声	m	adult	Swing members heard through a tube or wall	おいら/俺	Muffled exchange of boss and underling	Mixed speakers; the one saying Boss is the underling.	c1_m033_01_002,c1_m033_01_009,c1_m048_04_014
+ジリア	f	young woman	Flirtatious music fan	あたし	Coy		c1_m031_03_015,c1_m031_03_020,c1_m031_03_025
+太い声	m	adult	Swing boss heard before being seen	俺	Menacing growl		c1_m033_01_003,c1_m046_02_008,c1_m048_04_011
+ムソル先生	m	adult	Polite music teacher	私	Courteous teacher talk		c1_m034_02_001,c1_m034_02_004,c1_m034_02_008
+アルトスの父	m	middle-aged	Genial baker	俺/私	Fatherly, plain		c1_m037_02_022,c1_m037_03_003,c1_m055_01_002
+門衛	m	adult	Melherose embassy guard	私	Formal		c0_m232_02_022,c0_m232_02_031,c0_m232_02_034
+オクル	m	elderly	McBain's old neighbour	わし	Easy old friends' talk		c0_m325_04_001,c0_m325_04_011,c0_m325_04_016
+ムニー	m	adult	Insomniac traveller	俺/僕	Weary drawl		c0_m333_05_013,c0_m333_05_016,c0_m333_06_003
+パージ	f	adult	Gracious mother of two daughters	私	Refined politeness		c1_m004_08_001,c1_m004_08_006,c1_m004_08_016
+トビネズミ	?	animal	Flying squirrels	-	Squeaks only: 'Chu!', 'Squee'		c1_m028_01_016,c1_m032_01_028,c1_m033_01_036
+リック	m	animal	Flying squirrel companion	-	Squeaks only; keep feel	Name Rick.	c1_m032_02_028,c1_m035_11_025,c1_m037_02_017
+ゲナ	f	small child	Lisping little girl	-	Baby talk	Calls Forte by the same pet name as Una.	c0_m325_11_002,c0_m325_11_006,c0_m325_11_015
+ラッド老人	m	elderly	Contented old angler	わし	Slow, dreamy fish talk		c0_m333_05_001,c0_m333_05_004,c0_m333_05_009
+メイティ	f	teens	Smitten fan girl	あたし	Gushing		c1_m004_01_024,c1_m004_02_011,c1_m004_18_005
+大使館の門衛	m	adult	Embassy guard	私	Formal, courteous		c1_m004_13_011,c1_m004_14_008,c1_m004_15_006
+クー	?	small child	Lisping little fan	-	Baby talk ('oni-tan' -> 'bwudder')		c1_m025_05_001,c1_m025_05_002,c1_m025_05_006
+受付嬢	f	adult	Receptionist at checkpoint/embassy	私	Formal service		c1_m025_03_020,c1_m025_03_023,c1_m035_09_001
+シエマ	f	elderly	Sour, distrustful Trim woman	あたし	Grumbling 'my, my, how awful'		c1_m025_05_011,c1_m025_05_016,c1_m025_05_022
+セロン	m	adult	Neighbour of the crone shopkeeper	俺/僕	Casual complaints		c1_m037_03_015,c1_m037_03_018,c1_m037_03_022
+ペニソラ大使	m	middle-aged	Proud Penisola ambassador	私	Official		c1_m037_07_009,c1_m037_07_012,c1_m037_08_004
+オーア婆さん	f	elderly	Encouraging village granny	わし/あたし	Warm		c0_m330_10_001,c0_m330_10_005,c0_m330_10_008
+ケティ	f	girl	Fan who mistakes Grandpa for Forte	私	Giggly		c1_m004_02_020,c1_m004_17_019,c1_m004_17_021
+トリーヌ	f	adult	Lang's efficient assistant	私	Formal clerk talk		c1_m004_03_012,c1_m004_13_001,c1_m004_13_003
+スープ	m	adult	Thoughtful Pinzel townsman	僕	Polite casual		c1_m004_07_001,c1_m004_07_005,c1_m004_07_011
+リップ	m	boy	Matter-of-fact son of a ham actor	僕	Plain		c1_m004_09_012,c1_m004_09_015,c1_m004_09_019
+リン	f	small child	Fan who calls herself by name	リンちゃん	Childish		c1_m025_04_017,c1_m025_04_019,c1_m025_04_023
+謎のおねいさん	f	late teens	Mystery girl = Rachel before naming herself	あたし	Same sass as Rachel		c1_m023_07_013,c1_m023_07_017,c1_m023_07_040
+お針子メムル	f	adult	Proud, sharp seamstress	私/あたし	Haughty, tart		c1_m031_05_009,c1_m031_05_012,c1_m031_05_017
+バネッサ	f	young woman	Brion's maid, a bit more polite than Anessa	私	Soft polite		c1_m031_06_011,c1_m031_06_013,c1_m031_09_003
+ビオス大使	m	middle-aged	Chummy Greysole ambassador	私	Relaxed official		c1_m004_14_014,c1_m004_14_018,c1_m004_14_023
+ミロ	m	child	Chatty kid who explains family names	オレ/ボク	Rambling kid talk		c1_m004_21_002,c1_m004_21_003,c1_m004_21_005
+ルバ	m	adult	Cautious traveller	俺/僕	Casual		c1_m025_07_016,c1_m025_07_020,c1_m025_07_022
+千葉さん	m	adult	In-joke fanboy	-	Weird gushing 'Kwaa!'		c1_m025_08_012
+アルトスの母	f	middle-aged	Kind, fretting mother	私/母さん	Polite, apologetic		c1_m037_03_008,c1_m037_03_010,c1_m037_03_013
+ルカ副長	m	about 20	Engine-mad vice captain, courteous and eager	僕	Polite, fast technical enthusiasm	ed4: shy, hesitant apprentice boy. Seven years on: confident chief engineer and officer, still polite. Calls Avin brother.	c0_m268_01_007,c0_m268_01_012,c0_m268_01_015
+里の少女	f	child	Village girl fond of Aria	-	Childish joy		c0_m336_05_001,c0_m336_05_002,c0_m336_05_004
+プリー	f	teens	Fan girl	私	Gushing, finds Grandpa cool		c1_m004_02_006,c1_m004_18_001,c1_m004_18_003
+プレット	f	teens	Fan girl	私	Gushing, whiny		c1_m004_02_001,c1_m004_18_011,c1_m004_21_019
+ピビン	f	toddler	Lisping toddler looking for big sister	あたち	Baby lisp		c1_m004_09_001,c1_m004_09_008,c1_m004_09_010
+ブルム	m	adult	Girl-watcher	俺	Leering chuckle, keep mild		c1_m004_11_001,c1_m004_11_002,c1_m004_11_006
+お手伝い	f	adult	Embassy/house help	私	Polite		c1_m004_14_011,c1_m004_14_013,c1_m004_15_011
+パット	m	adult	Grandson of a jumpy grandma	俺	Casual		c1_m025_02_004,c1_m025_02_006,c1_m025_02_011
+ドナ	f	adult	Viento gossip	私	Concerned chat		c1_m031_04_007,c1_m031_04_009,c1_m031_04_012
+イボン	f	adult	Cantos wife	私	Chatty		c1_m034_03_001,c1_m034_03_003,c1_m034_03_006
+オッジ	m	adult	Robbed townsman	俺	Complaining		c1_m034_03_009,c1_m034_03_011,c1_m034_03_014
+チャド	m	adult	Cantos townsman	俺	Casual		c1_m034_03_017,c1_m034_03_019,c1_m034_03_022
+ポルトン	m	adult	Bozar townsman	俺	Approving remarks		c1_m037_06_001,c1_m037_06_003,c1_m037_06_005
+ノートル	m	adult	Grateful Bozar townsman	俺	Plain		c1_m037_06_017,c1_m037_06_019,c1_m037_06_022
+セラ	f	adult	Refined castle maid	わたくし	Very polite		c0_m232_12_021,c0_m232_12_023,c0_m232_12_025
+チリア	f	teens	Well-mannered fan girl	私	Polite		c1_m004_02_013,c1_m004_02_034,c1_m004_18_008
+ドゥリー	f	teens	Pushy fan girl	私	Insistent		c1_m004_02_002,c1_m004_18_014,c1_m004_18_016
+ザブ	m	adult	Grumpy thief	俺	Rough complaints		c1_m004_16_006,c1_m004_16_007,c1_m004_16_008
+ラピカ	f	child	Girl named after money	私	Kid talk, complaining		c1_m004_21_008,c1_m004_21_009,c1_m004_21_010
+ゴア	m	child	Bossy brother of Lapica	オレ	Know-it-all kid		c1_m004_21_013,c1_m004_21_014,c1_m004_21_016
+ムックン	?	unknown	Excited newsbearer	-	Short shout	Gender uncertain.	c1_m025_08_001
+グラシノ	m	adult	Cheering townsman	俺	Exclamations		c1_m031_03_008,c1_m031_03_010,c1_m031_03_012
+バルザ先生	m	adult	Music teacher	私	Teacherly, mild		c1_m034_01_014,c1_m034_01_016,c1_m034_01_018
+ウェイトレス	f	young woman	Teahouse/cafe waitress	私	Service politeness		c1_m034_02_016,c1_m034_02_018,c1_m034_02_020
+レビス	m	elderly	Old concert regular	わし	Genial		c1_m034_05_018,c1_m034_05_021,c1_m034_05_024
+スイング団	m	adults	Gang members sneezing or singing	-	Sneeze-broken threats, lullaby		c1_m035_07_026,c1_m035_07_029,c1_m046_02_022
+親衛隊長	m	adult	Haughty guard captain	私	Imperious, stiff		c0_m232_11_027,c0_m232_11_030,c0_m232_11_031
+侍従	m	adult	Anxious, humble chamberlain	私	Highly formal apology		c0_m232_12_001,c0_m232_12_003,c0_m232_12_005
+パルマン	m	young adult	Numeros officer, courteous, reserved	私	Crisp military politeness	Enemy-side officer; do not overexpose.	c0_m333_02_016
+ルカ	m	about 20	Same man as the Luca vice-captain row: chief engineer	僕	Polite but forceful in action	See the vice-captain row.	c0_m267_02_012,c0_m267_02_014,c0_m267_02_016
+宿屋の使用人	m	adult	Inn worker	私	Polite		c1_m004_06_010,c1_m004_15_015,c1_m004_15_018
+ルリィ	f	young woman	Waiting traveller	私	Light polite		c1_m004_07_014,c1_m004_07_016,c1_m004_07_017
+アンカ	f	girl	Lost girl, relieved	私	Embarrassed, grateful		c1_m004_08_019,c1_m004_08_020,c1_m004_08_028
+ブーシュ	m	adult	Pinzel townsman	俺	Casual		c1_m004_12_001,c1_m004_12_002,c1_m004_12_003
+パレイア	f	adult	Calm townswoman	私	Mild		c1_m004_12_007,c1_m004_12_009,c1_m004_12_011
+釣り人	m	elderly	Dry old angler	わし	Wry		c1_m025_09_002,c1_m025_09_003,c1_m025_09_004
+フォルゲン校長	m	elderly	Principal of Cantos school	私	Formal, gentle		c1_m034_02_009,c1_m034_02_010,c1_m034_02_012
+ナディ	f	young	Music student humming tunes	私	Musing		c1_m034_04_001,c1_m034_04_002,c1_m034_04_005
+チャイコ	m	boy	Student composer	僕	Eager		c1_m034_04_007,c1_m034_04_009,c1_m034_04_011
+ベルル	f	girl	Fiery student composer	あたし	Passionate, dramatic		c1_m034_04_013,c1_m034_04_015,c1_m034_04_017
+エクシー	f	young woman	Cheerful street sweeper	私	Sing-song 'sweep, sweep'		c1_m037_10_020,c1_m037_10_021,c1_m037_10_024
+ミルカ	f	adult	Castle maid nostalgic for the viscount	私	Polite		c0_m232_12_028,c0_m232_12_029,c0_m232_12_031
+里の少年	m	child	Boy proud of grandpa's bread	おいら	Kid talk		c0_m336_06_013,c0_m336_06_014,c0_m336_06_016
+女の子の声	f	girl	Fan shout	-	Excited		c1_m004_01_015
+ロムコ先生	m	adult	Teacher of hit songwriting	私	Pompous lecture		c1_m034_01_004,c1_m034_01_005,c1_m034_01_007
+ビゼア先生	m	adult	Caring strict teacher	私	Teacherly	Gender uncertain.	c1_m034_01_009,c1_m034_01_010,c1_m034_01_012
+アマディ	m	boy	Nervous student	僕	Plain		c1_m034_04_019,c1_m034_04_020,c1_m034_04_022
+パン屋の店員	?	adult	Bakery clerk	私	Polite, hesitant	Gender uncertain.	c1_m037_01_009
+アヴィン	m	24	Casual, direct hero grown calmer; encourages Forte	俺	Short plain sentences, contractions, 'don't give up'	ed4: hot-headed 17, blurting. Seven years on: married, steadier, mentor tone; same plain speech.	c0_m267_01_029,c0_m267_01_036,c0_m267_01_037
+マイル	m	25	Gentle, sensible friend	僕	Soft full sentences, dry explanations	ed4: same soft voice; now settled adult.	c0_m268_01_021
+アイーダ	f	young woman	Forthright companion, worried for the prince	あたし/私	Direct, emotional	Calls Duol Prince. Few lines here; check other parts.	c0_m235_01_006,c0_m235_01_018,c0_m235_01_022

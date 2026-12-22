@@ -1,91 +1,158 @@
 japones	ingles	nota
+(没)ビー玉	Marble	item; ed5
+(没)ミントキャンディ	Mint Candy	item; ed5
+(没)旅券手帳	Passport Booklet	ed5; item sem uso; item; ed5
+(没)楽譜帳	Music Book	item; ed5
+(没)焼き立てパン	Fresh Bread	item; ed5
+(没)釣竿(没アイテム)	Fishing Rod	item; ed5
+(没)魔法の地図	Magic Map	item; ed5
 -殺-	-KILL-	magia/golpe; ed4
+M クラゲラー	M Jellyfishra	golpe; ed5
+M ブリザード	M Blizzard	golpe; ed5
+M ミニサンダ	M Mini Thunder	golpe; ed5
+M 地法	M Earth Art	golpe; ed5
+M 岩落し	M Rockfall	golpe; ed5
+M 弾け風	M Burst Wind	golpe; ed5
+M 水玉	M Water Orb	golpe; ed5
+M 火の玉爆発	M Fireball Blast	golpe; ed5
+M 火法１長距離版	M Fire Art 1	golpe; ed5
+M 闇法	M Dark Art	golpe; ed5
+M 闇玉爆風	M Dark Orb Blast	golpe; ed5
+M 風法	M Wind Art	golpe; ed5
 RESERVE28	RESERVE28	magia/golpe; ed4
+ed5:ジャン	Jan	cão do grupo; no ed3 ジャン é gente (Jean)
+ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 {MAGIA}{MAGIA}{MAGIA}	{MAGIA}{MAGIA}{MAGIA}	rótulo; ed4
 《ルピナス湖のほとりで》	"On the Shores of Lake Lupinus"	ed3; livro
-《怪傑ワイルドキャット》	"The Mysterious Wildcat"	ed3; livro
+《怪傑ワイルドキャット》	"The Daring Wildcat"	ed3; livro
 《海賊王ラモンの隠し財宝》	"The Hidden Treasure of Ramon the Pirate King"	ed3; livro
 《追伸》	"Postscript"	ed3; parte de carta ou livro
 《黒き波を召喚する法》	"The Rite of Summoning the Black Wave"	ed3; livro
 あぶくエビ	Bubble Shrimp	monstro; ed3
 あやしい商人	Shady Merchant	rótulo; ed4
 ある決闘	Certain Duel	obra; ed3
+いざないの歌	Song of Invitation	música; ed5
 いにしえの民を訪ねる	In Search of the Ancient People	livro; ed4
 いねむり少女	Dozing Girl	pessoa; gênero f; ed4
+うちわ	Paper Fan	item; ed5
 うわついた兵士	Flighty Soldier	pessoa; gênero m; ed3
+おじさんの声	Man's Voice	rótulo; ed5
 おにぎり弁当	Rice Ball Lunch	item; ed4
+おねいさんの声	Lady's Voice	rótulo; gênero f; ed5
+おやじ	Old Man	pessoa; ed5
 お弁当	Boxed Lunch	item; ed4
+お手伝い	Housemaid	pessoa; ed5
 お札流し	wish-slip floating	rito; ed4
+お菓子	Sweets	item; ed5
+お調子者の新兵	Cheery Recruit	pessoa; gênero m; ed5
+お針子メムル	Memul the Seamstress	pessoa; ed5
+お食事	Meal	item; ed5
 かぎ爪パンダ	Claw Panda	monstro; ed3
+かくされた洞穴	Hidden Cavern	lugar; ed5
 かんしゃく玉	Cracker Ball	item; ed4
 きつい女の声	Shrill Woman	pessoa; gênero f; ed4
+くまのぬいぐるみ	Teddy Bear	item; ed5
 この場のみんな	Everyone	pessoa; ed3
 さうんどちゃん	Soundy	rótulo; ed4
 さざなみは終わった	ripples have ended.	conceito; ed3
 さざなみヵ浜	Ripple Beach	lugar; ed3
 すずかけ落とし	Sycamore Drop	magia/golpe; ed4
 それ見よ、我が元気！	Behold My Vigor!	obra; ed3
+それ見よ我が元気	Behold My Vigor!	ed5; item,obra; ed5
 だんだん峠	Terrace Pass	lugar; ed3
 ちびコンペファイア	Mini Compe Fire	magia/golpe; ed4
 ちょわ～(滅)	Hi-yah!	magia/golpe; ed4
+つむぎ洞	Spinner's Cave	lugar; ed5
+でぶでぶ	DebuDebu	meta; ed5
+ともに踊らん	Come, Dance With Me	item; ed5
 とれたてキャベツ	Fresh Cabbage	item; ed4
 とれたてトマト	Fresh Tomato	item; ed4
 とんがり岬	Pointed Cape	lugar; ed3
+とんがり帽子	Pointed Hat	item; ed5
+なすか	Nasca	pessoa; ed5
+なめし革の鎧	Tanned Leather Armor	item; ed5
+ならず者	Ruffian	monstro; ed5
 なわとびの縄	Jump Rope	item; ed4
+にせ木人兵	Fake Soldier	ed5; monstro, 12 letras; monstro; ed5
+ねずみ	Mouse	pessoa; ed5
 ひつじ	Sheep	pessoa; ed3
 ひゃははは！　燃えろ！　砕けろ！	Hyahaha! Burn! Shatter!	magia/golpe; ed4
 ひゃは！　蝕まれてしまえっ	Hyaha! Rot away!	magia/golpe; ed4
 ひらめきの短剣	Flash Dagger	item; ed3
 ふっくらねずみ	Chubby Mouse	pessoa; ed3
+べイン	Bain	pessoa; ed5
 まろうどの賛歌	Hymn for the Honored Guest	música; ed3
 もぎたてトマト	Fresh-Picked Tomato	item; ed4
 もみの木ヵ原	Fir Tree Plain	lugar; ed3
+ゆかいな小鳥	Merry Little Bird	item; ed5
 ゆれる紫煙	Drifting Smoke	obra; ed3
+ようこのようは	Yoko's Yo	item; ed5
 アイサ	Aisa	pessoa; gênero f; ed4
+アイスジェル	Ice Gel	monstro; ed5
 アイスジャベリン	Ice Javelin	magia/golpe; ed4
 アイスドール	Ice Doll	monstro; ed3
 アイトン	Aiton	lugar; ed4
 アイトン山道	Aiton Trail	lugar; ed4
 アイトン洞窟	Aiton Cave	lugar; ed4
 アイナ	Aina	pessoa; gênero f; ed4
+アイボール	Eyeball	monstro; ed5
 アイメル	Aimel	ed4; pessoa; gênero f; ed4
 アイメルの手紙	Aimel's Letter	item; ed4
 アイル	Ail	pessoa; gênero m; ed3
+アインス	Eins	pessoa; ed5
 アイ・レーザー	Eye Laser	magia/golpe; ed4
+アイーダ	Aida	pessoa; gênero f; ed5
 アウダー	Auder	pessoa,pessoa (figurante); ed3
 アオフ	Auf	pessoa; ed3
 アキナス	Akinakes	item; ed4
 アクアストリーム	Aqua Stream	magia/golpe; ed4
 アクアブレス	Aqua Breath	magia/golpe; ed4
+アクアリップ	Aqua Rip	magia; ed5
 アクア・スプラッシュ	Aqua Splash	magia/golpe; ed4
 アクア・バニッシュ	Aqua Banish	magia/golpe; ed4
+アコーディオン	accordion	instrumento; ed5
 アサシン	Assassin	monstro; ed4
 アサシン0	Assassin 0	monstro; ed4
 アザラシのエサ	Seal Food	item; ed3
 アシスト蜂	Assist Bee	monstro; ed4
 アシッドテンタクル	Acid Tentacle	magia/golpe; ed4
+アシューロッド	Ashwood Rod	item; ed5
 アスタベル	Astabel	monstro; ed3
 アストラド	Astrado	pessoa; gênero f; ed4
+アダム	Adam	pessoa; gênero m; ed5
 アダン	Adan	pessoa; ed4
+アダージョ	Adagio	magia; ed5
 アッチ	Atch	pessoa; gênero m; ed3
 アッティ	Atti	pessoa,pessoa (figurante); ed3
+アッパーカット	Uppercut	golpe; ed5
+アッパ－カット	Uppercut	magia; ed5
 アテリ王妃	Queen Ateri	pessoa,pessoa (figurante); gênero f; ed3
 アトレイ	Atley	pessoa; gênero m; ed3
 アドレイ	Adlay	pessoa,pessoa (figurante); gênero m; ed3
 アナベル女史	Ms. Annabel	pessoa; gênero f; ed4
+アネッサ	Anessa	pessoa; gênero f; ed5
 アネット	Annette	pessoa; gênero f; ed3
 アネロ	Anello	pessoa,pessoa (figurante); gênero m; ed3
 アノール街道	Anor Road	lugar; ed4
+アハト	Acht	pessoa; ed5
 アバリス	Abaris	pessoa; gênero m; ed4
 アバリス大神官	High Priest Abaris	pessoa; gênero m; ed4
+アヒノアム	Ahinoam	pessoa; ed5
+アプロート	Aprote	lugar; ed5
 アペゴ	Apego	pessoa; gênero m; ed3
 アポカ	Apoka	pessoa; gênero m; ed3
+アマディ	Amadi	ed5; pessoa; gênero m; ed5
 アミ	Ami	pessoa; gênero f; ed4
 アメジス	Amethys	personagem de livro,pessoa,pessoa (ficção); gênero m; ed3,ed4
+アメジスト	Amethyst	item; ed5
 アメリア	Amelia	pessoa; gênero f; ed4
+アユ	Sweetfish	item; ed5
 アラクネ	Arachne	monstro; ed4
 アラクネの符	Arachne Tag	item; ed4
+アランナ	Alanna	pessoa; gênero f; ed5
+アリア	Aria	pessoa; gênero f; ed5
 アリス	Alice	pessoa; ed3
+アリマージュ	Alimage	espírito,monstro; ed5
 アルグレス	Algres	criatura sagrada; ed3
 アルサ	Alsa	pessoa; gênero f; ed4
 アルチェム	Alchem	ed4; pessoa; gênero f; ed4
@@ -94,20 +161,33 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 アルテ街道	Arte Road	lugar; ed4
 アルデ	Arude	lugar; ed3
 アルト	Alto	pessoa; gênero m; ed3
+アルトス	Altos	ed5; de alto; pessoa; gênero m; ed5
+アルトスの母	Altos's Mother	rótulo; gênero f; ed5
+アルトスの父	Altos's Father	pessoa; ed5
 アルノー	Arnaud	pessoa; gênero m; ed4
+アルバイトの子	Part-Timer	pessoa; ed5
 アルフ	Alf	pessoa,pessoa (apelido); gênero m; ed3
 アルフの声	Alf's Voice	pessoa; gênero m; ed3
 アルフの指輪	Alf's Ring	item; ed3
 アルフレッド	Alfred	pessoa; gênero m; ed3
 アルフレッドの声	Alfred's Voice	pessoa; gênero m; ed3
 アルブレヒト	Albrecht	criatura,dragão,lenda; gênero m; ed4
+アルマジロン	Armadiron	monstro; ed5
+アレグロ	Allegro	magia; ed5
+アレンティ	Alenti	pessoa; ed5
+アレーヌ	Arlene	pessoa; gênero f; ed5
 アロザ	Aroza	lugar; ed3
+アロマ街道	Aroma Road	lugar; ed5
 アロン	Aron	pessoa; gênero m; ed4
-アンカ	Anka	pessoa,pessoa (figurante); gênero f; ed3
+アンカ	Anka	pessoa,pessoa (figurante); gênero f; ed3,ed5
+アングラー	Angler	obra; ed5
 アングラール	Anglar	monstro; ed3
 アンゴラの道	Angora Path	lugar; ed3
+アンサンブル	ensemble	magia; ed5
 アンジー	Angie	pessoa,pessoa (figurante); gênero f; ed3
-アンチマジック	Anti-Magic	magia/golpe; ed4
+アンダーブランチ	Underbranch	pessoa; gênero m; ed5
+アンチシェル	Anti Shell	monstro; ed5
+アンチマジック	Anti-Magic	magia,magia/golpe; ed4,ed5
 アンテリ	Anteri	pessoa (figurante); ed3
 アンディ	Andy	erro de nome; gênero m; ed3
 アンデラ	Amdera	ed3; grafia da Falcom no mapa; capital/castelo,lugar; ed3
@@ -118,23 +198,32 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 アンヌ	Anne	pessoa,pessoa (figurante); gênero f; ed3,ed4
 アンビッシュ	Ambisch	país do ed3; grafia da Falcom; lugar,país; ed3
 アンビッシュの兵士	Ambisch Soldier	pessoa; gênero m; ed3
+アンブレラ	Umbrella	monstro; ed5
 アンリ	Henri	pessoa; gênero m; ed4
-アヴィン	Avin	ed4; pessoa; gênero m; ed4
+アヴィン	Avin	ed4; pessoa; gênero m; ed4,ed5
 アヴィンの声	Avin's Voice	pessoa; gênero m; ed4
 アヴィン＆ダグラス	Avin & Douglas	rótulo; ed4
 アヴィン＆マイル	Avin & Myle	rótulo; ed4
 アヴィン＆ルティス	Avin & Lutice	rótulo; ed4
 ア・バータル	A-Baatar	monstro; ed4
+アーガス	Argus	pessoa; gênero m; ed5
 アーキュヴァス	Arquebus Cuirass	item; ed4
 アークガード	Arc Guard	monstro; ed4
 アーケロン	Archelon	monstro; ed3
 アースアター	Earth Attar	monstro; ed3
+アースアーマー	Earth Armor	item; ed5
+アースクエイク	Earthquake	magia; ed5
 アーススタンプ	Earth Stamp	magia/golpe; ed4
 アース・ブラスト	Earth Blast	magia/golpe; ed4
 アーツ	Arts	pessoa; ed4
 アーデル	Adel	pessoa; gênero m; ed3
+アーナス	Arnas	pessoa; ed5
+アーベンコトル	Arben Kotl	lugar; ed5
+アームド	Armed	monstro; ed5
 アーヴ・タル	Arv Tal	monstro; ed4
+イアン	Ian	pessoa; gênero m; ed5
 イェドラ	Yedra	monstro; ed4
+イエガー	Jaeger	item; ed5
 イオナ	Iona	pessoa; gênero f; ed4
 イカの照り焼き	Teriyaki Squid	item; ed4
 イグニス	Ignis	ed3; fogo em latim; o mapa diz Igunis; lugar,lugar/santuário; ed3
@@ -148,6 +237,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 イスピエ	Ispie	item,objeto; ed4
 イスブラ	Isbra	item,objeto,relíquia; ed4
 イゾルデ	Isolde	pessoa; ed3
+イチイの弓	Yew Bow	item; ed5
 イチジクの実	Fig	item; ed3
 イテル	Iter	pessoa,pessoa (figurante); gênero f; ed3
 イドゥン	Idun	ed4; vento; deus,espirito,espírito,monstro; gênero f; ed4
@@ -156,25 +246,42 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 イドゥン祭り実行委員	Idunn Festival Committee	rótulo; ed4
 イノシシ	Boar	monstro; ed3
 イベール	Iver	pessoa,pessoa (figurante); gênero f; ed3
+イボン	Yvonne	pessoa; gênero f; ed5
 イリア	Ilia	pessoa; gênero f; ed4
+イリヤ	Ilya	pessoa; ed5
+イワナ	Char	item; ed5
 イング	Ing	pessoa (figurante); gênero m; ed3
 インタ	Inta	pessoa; gênero m; ed3
 インパクト	Impact	magia/golpe; ed4
 インパクトオーブ	Impact Orb	item; ed4
+イーグルダガー	Eagle Dagger	item; ed5
+イーシャ	Isha	pessoa; gênero f; ed5
+イースト	East	pessoa; ed5
+イートン	Eaton	pessoa; gênero m; ed5
 イーリン	Eelin	pessoa; gênero m; ed3
 イール	Eel	pessoa; gênero m; ed3
 イーヴィル・ストーム	Evil Storm	magia/golpe; ed4
+ウィオリナ	Wiolina	lugar; ed5
+ウィオリナ湖	Lake Wiolina	lugar; ed5
+ウィオリナ街道	Wiolina Road	lugar; ed5
+ウィック	Wick	pessoa; ed5
 ウィニア	Winia	pessoa; gênero f; ed4
 ウィルドハーケン	Wyrd Haken	item; ed4
+ウェイトレス	Waitress	rótulo; gênero f; ed5
 ウェヌカ	Wenuka	pessoa; gênero f; ed4
+ウェンディ	Wendy	pessoa; gênero f; ed5
 ウォレス・マイヤー	Wallace Meyer	autor,pessoa; gênero m; ed4
+ウォータアーマー	Water Armor	item; ed5
 ウォーターカッター	Water Cutter	magia/golpe; ed4
 ウォータープレッシャー	Water Pressure	magia/golpe; ed4
 ウォーハンマ	War Hammer	item; ed4
+ウォーハンマー	War Hammer	item; ed5
 ウガナ老人	Old Ugana	pessoa; gênero m; ed3
 ウコス隊長	Captain Ukos	pessoa; gênero m; ed3
+ウサ耳	Bunny Ears	item; ed5
 ウッディ	Woody	pessoa; gênero m; ed3
 ウッドシールド	Wood Shield	item; ed4
+ウッドン	Woodon	monstro; ed5
 ウドル	Udor	país do ed3; grafia da Falcom; lugar,país; ed3
 ウドルの入国係員	Udor Immigration Officer	pessoa; ed3
 ウドルの兵士	Udor Soldier	pessoa; gênero m; ed3
@@ -193,37 +300,67 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ウロボロスの符	Ouroboros Tag	item; ed4
 ウンディーネ	Undine	magia,monstro; gênero f; ed4
 ウンディーネの符	Undine Tag	item; ed4
+ウーナ	Una	ed5; pessoa; gênero f; ed5
+ウーナの母	Una's Mother	rótulo; gênero f; ed5
+ウーナの父	Una's Father	rótulo; gênero m; ed5
+ウーナ＆アイーダ	Una & Aida	pessoa; ed5
+ウーナ＆レイチェル	Una & Rachel	pessoa; ed5
 ウービィ	Ubi	pessoa,pessoa (figurante); gênero m; ed3
+エアアーマー	Air Armor	item; ed5
+エアギュレート	Airgulate	magia; ed5
 エアリアル・ラブリス	Aerial Labrys	magia/golpe; ed4
 エアロ・ストーム	Aero Storm	magia/golpe; ed4
+エアーボウ	Air Bow	item; ed5
 エイカ	Eika	pessoa,pessoa (figurante); gênero f; ed3
 エイベル	Abel	pessoa; gênero m; ed4
 エウロじいさん	Old Euro	pessoa,pessoa (figurante); gênero m; ed3
 エオリア	Aeolia	pessoa; gênero f; ed4
+エキュル	Ecul	ed5; lugar; ed5
+エキュル地下水路	Ecul Underground Canal	lugar; ed5
+エクシー	Exy	pessoa; gênero f; ed5
 エクス	Ex	pessoa (figurante); ed3
 エクスキュージョナー	Executioner	magia/golpe; ed4
 エクソムドリス	Exomdris	monstro; ed4
+エクトル	Ector	pessoa; gênero m; ed5
+エグール	Egul	ed5; monstro,pessoa; gênero m; ed5
+エコノミィリング	Economy Ring	item; ed5
+エサ８	Bait 8	item; ed5
+エサ９	Bait 9	item; ed5
 エスター	Esther	pessoa,pessoa (figurante); gênero f; ed3
 エストック	Estoc	item; ed4
+エスフィン	Esfin	lugar; ed5
+エスフィン城	Esfin Castle	lugar; ed5
 エスペランサー	Esperancer	comum; ed4 batiza a Elysion com este nome, "aquele que abre caminho para a esperança"; ed3 é a mesma espada; artefato,item; ed3,ed4
 エスペリウス	Esperius	pessoa; gênero m; ed4
 エスペリウスの霊	Esperius's Spirit	pessoa; gênero m; ed4
+エズナ街道	Edzna Road	lugar; ed5
+エチュード	Etude	item; ed5
 エッグ	Egg	pessoa; gênero m; ed3
 エッダ	Edda	pessoa; gênero f; ed4
 エトス	Ethos	pessoa,pessoa (figurante); gênero m; ed3
 エトスの薬	Ethos's Medicine	item; ed3
 エトフ	Etoff	pessoa (figurante); ed3
+エドガー	Edgar	pessoa; gênero m; ed5
+エドガーズ・ベーカリー	Edgar's Bakery	lugar,organização; ed5
+エナジーリング	Energy Ring	item; ed5
 エニー	Enny	pessoa,pessoa (figurante); gênero f; ed3
 エニーばあさん	Granny Enny	pessoa,pessoa (figurante); gênero f; ed3
 エネトン王	King Eneton	pessoa,pessoa (figurante); gênero m; ed3
+エネド	Ened	lugar; ed5
+エノラ	Enora	pessoa; gênero m; ed5
 エビルアイ	Evil Eye	monstro; ed3
 エピーヌ	Epine	pessoa (figurante); gênero f; ed3
 エポ	Epo	pessoa; gênero m; ed3
-エメット	Emmet	pessoa; gênero f/m; ed4
+エポール	Epol	pessoa; gênero m; ed5
+エメット	Emmet	pessoa; gênero f em ed4 e m em ed4; ed4
 エメナ	Emena	pessoa; gênero f; ed3
+エメラルド	Emerald	item; ed5
 エメラルド海	Emerald Sea	lugar; ed3
 エリス	Elise	pessoa; gênero f; ed4
+エリム婆さん	Granny Erim	pessoa; ed5
 エリュシオン	Elysion	ed4; espada,objeto,outro; ed4
+エリーゼ	Elise	monstro,pessoa; gênero f; ed5
+エリーゼ＆ローランド	Elise & Roland	pessoa; ed5
 エルカルゴ	Elcargo	monstro,outro; ed4
 エルガ	Elga	pessoa; ed3
 エルサ	Elsa	pessoa; gênero f; ed3
@@ -231,11 +368,14 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 エルシー	Elsie	pessoa; gênero f; ed4
 エルテ神父	Father Erte	pessoa,pessoa (figurante); gênero m; ed3
 エルノ	Elno	pessoa; gênero m; ed3
+エルブ	Elb	pessoa; ed5
 エルポ	Elpo	pessoa; gênero m; ed3
+エルマ	Elma	pessoa; ed5
 エルマー	Elmer	pessoa; gênero m; ed4
 エルマー伯爵	Count Elmer	pessoa; gênero m; ed4
 エルマ婆さん	Granny Elma	pessoa; gênero f; ed3
-エル・フィルディン	El Phildin	comum; continente do ed4; grafia da Falcom; continente,lugar; ed4
+エルムロッド	Elm Rod	item; ed5
+エル・フィルディン	El Phildin	comum; continente do ed4; grafia da Falcom; continente,lugar; ed4,ed5
 エル・フィルディンの魔法体系	Magic Systems of El Phildin	livro; ed4
 エル・フィルディン三賢者	Three Sages of El Phildin	título; ed4
 エル・フィルディン外史	Unofficial History of El Phildin	obra; ed4
@@ -247,24 +387,41 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 エレクトロ・ブラスト	Electro Blast	magia/golpe; ed4
 エレック村長	Mayor Elek	pessoa; gênero m; ed3
 エレノア	Eleanor	pessoa; gênero f; ed4
+エレボニウス	Erebonius	espírito,monstro; ed5
 エレメントアンク	Element Ankh	item; ed4
+エレン	Ellen	pessoa; gênero f; ed5
 エレ・ライトニング	Ele-Lightning	magia/golpe; ed4
 エンシア	Encia	pessoa,pessoa (figurante); ed3
+エンジェリクボウ	Angelic Bow	item; ed5
 エント	Ent	monstro; ed4
 エントの符	Ent Tag	item; ed4
 エンペラーソード	Emperor Sword	item; ed4
+エンボリン	Embolin	ed5; lugar; ed5
+エーシル	Acil	pessoa; ed5
+エーデル	Edel	lugar; ed5
+オアシス	Oasis	lugar; ed5
 オオハマカゲス	Giant Shorekages	monstro; ed4
+オカリナ	ocarina	instrumento; ed5
+オキサイドリング	Oxide Ring	magia; ed5
 オキサイド・サークル	Oxide Circle	magia/golpe; ed4
 オキサイド・リング	Oxide Ring	magia/golpe; ed4
+オクティー	Octy	monstro; ed5
 オクトゥム	Octum	ed4; deus das trevas; deus; gênero m; ed4
 オクトゥムの使徒	Apostles of Octum	ed4; organização; ed4
 オクトゥム神	God Octum	rótulo; ed4
 オクトパスハンマ	Octopus Hammer	item; ed4
+オクトプラス	Octoplus	monstro; ed5
+オクトメイジ	Octo Mage	monstro; ed5
+オクル	Okul	ed5; pessoa; gênero m; ed5
 オスカー	Oscar	pessoa; gênero m; ed4
 オスカーの声	Oscar's Voice	pessoa; gênero m; ed4
+オスガ	Osga	pessoa; gênero m; ed5
 オステン	Osten	pessoa; gênero m; ed3
+オッジ	Oggi	pessoa; gênero m; ed5
 オッフル	Offle	pessoa; ed3
 オッペル	Oppel	pessoa (figurante); gênero m; ed3
+オデッサ	Odessa	pessoa; gênero f; ed5
+オデッサ族長	Chief Odessa	pessoa; ed5
 オニオンスライサー	Onion Slicer	magia/golpe; ed4
 オニール	O'Neil	pessoa; ed3
 オヌール	Honneur	pessoa; gênero f; ed3
@@ -273,8 +430,10 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 オブセス	Obsess	monstro; ed4
 オベロン	Oberon	monstro; ed4
 オベロンの符	Oberon Tag	item; ed4
+オラトリオ	Oratorio	pessoa; gênero m; ed5
 オリエ	Orie	pessoa; gênero f; ed4
 オリビア	Olivia	pessoa; gênero f; ed3
+オルカハンマー	Orca Hammer	item; ed5
 オルク	Olk	pessoa (figurante); gênero m; ed3
 オルテガ	Ortega	comum; o ed3 insinua que é Michel e não diz; nunca escrever; pessoa,pessoa/lenda; gênero m; ed3
 オルドス	Oldos	comum; país do ed3; grafia da Falcom; cidade-estado,lugar; ed3
@@ -282,20 +441,34 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 オルマズド	Ormazd	monstro; ed4
 オルマズドの符	Ormazd Tag	item; ed4
 オレシア	Olesia	pessoa; gênero f; ed4
+オーア	Oa	pessoa; gênero f; ed5
+オーア婆さん	Granny Ooa	pessoa; gênero f; ed5
+オークロッド	Oak Rod	item; ed5
+オーケストラ	orchestra	termo; ed5
+オースタン	Austan	ed5; lugar,região; ed5
+オースタン  入国	Austan Entry Stamp	item; ed5
+オースタン  出国	Austan Exit Stamp	item; ed5
 オーズイ	Ozui	pessoa,pessoa (figurante); gênero m; ed3
 オーセ	Ose	pessoa; gênero m; ed4
-オールアタック	All Attack	magia/golpe; ed4
+オールアタック	All Attack	magia,magia/golpe; ed4,ed5
 オーレイ	Aurey	pessoa (figurante); gênero m; ed3
 カイ	Kai	pessoa; gênero m; ed3
 カイザーアクス	Kaiser Axe	item; ed4
+カイト	Kaito	pessoa; gênero m; ed5
 カイトシールド	Kite Shield	item; ed4
+カイル	Kyle	pessoa; gênero m; ed5
 カウター	Couter	item; ed4
+カエデの弓	Maple Bow	item; ed5
 カエルの甘露煮	Candied Frog	item; ed4
+カシエル	Cassiel	pessoa; ed5
+カジノ	Casino	lugar; ed5
 カジム	Kazim	ed3; pessoa; gênero m; ed3
 カストル	Castor	pessoa; gênero m; ed4
+カセック	Kasek	pessoa; gênero m; ed5
 カゼ薬	Cold Medicine	item; ed3
 カタリア	Cataria	item; ed4
 カタール	Katar	item; ed4
+カチュア	Katua	ed5; pessoa; gênero f; ed5
 カチューシャ	Hairband	item; ed3,ed4
 カッシュ	Cash	pessoa; gênero m; ed4
 カッセル	Cassel	pessoa; gênero m; ed4
@@ -304,25 +477,35 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カッロ	Carlo	pessoa; gênero m; ed3
 カテドラール	Cathedral	ed4; ruína-sede dos Apóstolos; sempre "the Cathedral"; lugar; ed4
 カトル	Quatre	pessoa,pessoa (figurante); gênero m; ed3,ed4
+カナック	Kanak	pessoa,rótulo; gênero m; ed5
 カナピア	Canapia	ed4; o mapa diz Kanaphia; lugar; ed4
 カナピア島	Canapia Island	ed4; lugar; ed4
 カナータ	Canata	pessoa; gênero m; ed4
 カノンストラップ	Cannon Strap	item; ed4
 カピ	Capi	pessoa; gênero m; ed3
 カピレ	Capile	pessoa; ed3
+カプリ	Capri	boneco,marionete,monstro; ed5
+カプリ・オラトリオ	Capri Oratorio	pessoa; ed5
 カベッサ	Cabeza	item,objeto,outro,relíquia; ed4
 カペラ夫人	Mrs. Capella	pessoa,pessoa (figurante); gênero f; ed3
+カペロ	Capero	pessoa; gênero f; ed5
+カペロ婆さん	Grandma Capero	pessoa; gênero f; ed5
 カボル老人	Old Cabor	pessoa; gênero m; ed4
 カマイタチ	Wind Sickle	magia; ed3
 カマキリ弾	Mantis Shot	magia/golpe; ed4
 カミル	Camil	pessoa; gênero m; ed3
-カラタル	karataru	ed3; brincadeira de taberna, trocadilho com karaoke; costume,lugar; ed3
+カメリア	Camellia	pessoa; gênero f; ed5
+カモノ	Kamono	monstro; ed5
+カラカルン	Karakarun	monstro; ed5
+カラタル	karataru	ed3; brincadeira de taberna, trocadilho com karaoke; costume,instrumento,lugar; ed3,ed5
 カラバ	Caraba	pessoa; gênero m; ed4
 カラバ老人	Old Caraba	pessoa; gênero m; ed4
+カラミティ	Calamity	criatura; ed5
 カラムス	Calamus	ed4; pessoa; gênero m; ed4
 カラムス先生	Master Calamus	pessoa; gênero m; ed4
 カラムロ・カラムス	Calamulo Calamus	pessoa; gênero m; ed4
 カラン	Karan	pessoa,pessoa (figurante); gênero m; ed3
+カラ樽	empty barrel	instrumento; ed5
 カリオ	Cario	pessoa; gênero m; ed3
 カリオン	Carion	pessoa; gênero m; ed4
 カリガ町長	Mayor Kariga	pessoa; gênero m; ed3
@@ -330,13 +513,18 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カリス老人	Old Charis	pessoa,pessoa (figurante); gênero m; ed3
 カリメ	Calime	monstro; ed4
 カリメサラダ	Calime Salad	item; ed4
+カリラ	Carilla	pessoa; ed5
 カリン	Karin	pessoa; ed4
+カルコ	Calco	pessoa; ed5
+カルニコス	Carnicos	monstro; ed5
 カルメリオン	Calmerion	monstro; ed3
 カンダタ	Kandata	pessoa; gênero m; ed3
 カンダタの声	Kandata's Voice	pessoa; gênero m; ed3
+カントス	Cantos	lugar; ed5
+カントス音楽学校	Cantos School of Music	ed5; lugar,organização; ed5
 カンド	Cando	comum; magia de ataque; conceito,escola de magia/templo,organizacao; ed3
 カンドのエトフ	Cando Master Etoff	pessoa; ed3
-カンドのエポール	Cando Master Epaule	pessoa; ed3
+カンドのエポール	Cando Master Epol	pessoa; ed3
 カンドのオウレム	Cando Master Orem	pessoa; ed3
 カンドのオステン	Cando Master Osten	pessoa; ed3
 カンドのオルク	Cando Master Olk	pessoa; ed3
@@ -349,41 +537,66 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 カンドのラルム	Cando Master Larme	pessoa; ed3
 カンドマスター	Cando Master	ed3; conceito,título; ed3
 カンナ夫人	Mrs. Canna	pessoa; gênero f; ed3
+カヴァロ	Cavallo	ed5; lugar; ed5
+カヴァロの歴史	History of Cavallo	obra; ed5
+カヴァロ・タイムズ	Cavallo Times	obra; ed5
+カヴァロ三重奏	Cavallo Trio	ed5; obra,organização; ed5
+カヴァロ国際劇場	Cavallo International Theater	organização; ed5
 カークシュタイン	Kirkstein	item; ed4
 カース	Curse	monstro; ed3
+カーボ	Carbo	pessoa; gênero m; ed5
+カーミィ	Cammy	pessoa; gênero m; ed5
 カーリー王妃	Queen Carly	pessoa,pessoa (figurante); gênero f; ed3
 ガイア・クエイク	Gaia Quake	magia/golpe; ed4
+ガイド	Guide	pessoa; ed5
 ガイドのエクス	Guide Ex	pessoa; ed3
 ガウェイン	Gawain	comum; pessoa; gênero m; ed4
-ガガーブ	Gagharv	comum; grafia da Falcom e da Bandai; fenda,lugar,mundo; ed3,ed4
-ガガーブ暦	Gagharv Calendar	comum; em data: "Year 937 of the Gagharv Calendar" por extenso, "G.C. 937" em lápide e tabela; calendário,outro,titulo; ed3,ed4
+ガガーブ	Gagharv	comum; grafia da Falcom e da Bandai; fenda,lugar,mundo; ed3,ed4,ed5
+ガガーブ暦	Gagharv Calendar	comum; em data: "Year 937 of the Gagharv Calendar" por extenso, "G.C. 937" em lápide e tabela; calendário,outro,titulo; ed3,ed4,ed5
 ガガーブ歴	Gagharv Calendar	conceito; ed3
 ガザの洞窟	Gaza Cave	lugar; ed3
 ガステル	Gastel	pessoa,pessoa (figurante); gênero m; ed3
 ガストボーン	Gust Bone	monstro; ed3
+ガストン	Gaston	pessoa; gênero m; ed5
 ガストン先生	Professor Gaston	pessoa; gênero m; ed4
 ガスパ	Gaspar	ed3; pessoa; gênero m; ed3
 ガゼナル	Gazenal	pessoa; gênero m; ed3
+ガゼル	Gazel	pessoa; gênero m; ed5
+ガゼル艦長	Captain Gazelle	pessoa; ed5
 ガッツメダル	Guts Medal	item; ed4
 ガボット	Gavotte	pessoa; gênero f; ed3
+ガラの悪い水夫	Rough Deckhand	rótulo; ed5
+ガラの悪い海賊	Rough Pirate	pessoa; ed5
 ガラド	Garad	pessoa; gênero m; ed3
+ガラン	Garan	pessoa; gênero m; ed5
+ガランド	Galand	pessoa; gênero m; ed5
+ガリート街道	Garito Road	lugar; ed5
 ガルガ	Galga	ed3; fera marinha; criatura,monstro; ed3
 ガルガ計画	Galga Plan	plano; ed3
 ガルシア	Garcia	pessoa; gênero m; ed4
 ガルシア商会	Garcia Trading Company	organização; ed4
 ガルシャーク	Gal Shark	monstro; ed3
 ガルタイガー	Gal Tiger	monstro; ed3
+ガレットル	galletle	unidade; ed5
+ガレンノ	Galenno	ed5; pessoa,rótulo; gênero m; ed5
+ガレンノ大使	Ambassador Galenno	pessoa; gênero m; ed5
 ガンチョ	Gancho	pessoa; gênero m; ed3
 ガントレット	Gauntlet	item; ed3
 ガージョ	Gajo	pessoa; ed3
-ガーディアン	Guardian	item; ed4
+ガーディアン	Guardian	item,monstro; ed4,ed5
 ガーデンヒル	Garden Hill	aldeia,lugar; ed4
-ガートン	Garton	pessoa; gênero m; ed3
-ガードコア	Guard Core	monstro; ed4
+ガートン	Garton	pessoa; gênero m; ed3,ed5
+ガードアップ	Guard Up	magia; ed5
+ガードコア	Guard Core	monstro; ed4,ed5
+ガードジャケット	Guard Jacket	item; ed5
 ガーナ	Gana	ed3; pessoa,pessoa (figurante); gênero f; ed3
 ガーネット	Garnet	personagem de livro,pessoa,pessoa (ficção); gênero m; ed3,ed4
 キケル	Kikel	pessoa; ed4
-キタラ	kithara	item; ed3
+キサラ	Kisara	pessoa; gênero f; ed5
+キシュカ	Kishka	pessoa; gênero m; ed5
+キシュカの母	Kishka's Mother	pessoa; ed5
+キシュカの父	Kishka's Father	pessoa; ed5
+キタラ	kithara	instrumento,item; ed3,ed5
 キタラ弾きのトロバ	Kithara Player Troba	pessoa; ed3
 キテロ	Kitero	pessoa; gênero m; ed3
 キディ	Kiddy	pessoa,pessoa (figurante); gênero f; ed3
@@ -391,24 +604,41 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 キト村	Kito Village	lugar; ed4
 キト間道	Kito Byway	lugar; ed4
 キバオオカミ	Fang Wolf	monstro; ed3
+キメラの研究	Study of Chimeras	item,obra; ed5
 キャスミン	Kasmin	pessoa; gênero f; ed4
-キャプテン・トーマス	Captain Thomas	lenda; gênero m; ed3
+キャズ	Kaz	pessoa; gênero m; ed5
+キャッツアイ	Cat's Eye	item; ed5
+キャプテン・トーマス	Captain Thomas	lenda,pessoa; gênero m; ed3,ed5
 キャプテン・トーマスの大航海	Captain Thomas's Great Voyage	obra; ed3
 キャプテン・Ｒ・トーマス	Captain R. Thomas	pessoa/lenda; gênero m; ed3
 キャラックの親書	Carrack's Letter	item; ed3
 キャラック王	King Carrack	pessoa,pessoa (figurante); gênero m; ed3
+キャリバー	Caliber	pessoa; ed5
+キャンサー	Cancer	monstro; ed5
 キュアクラブ	Cure Crab	monstro; ed3
+キュアパラライズ	Cure Paralyze	magia; ed5
+キュアポイズン	Cure Poison	magia; ed5
 キュア・ポイズン	Cure Poison	magia/golpe; ed4
+キュアーの中瓶	Medium Cure Vial	item; ed5
+キュアーの大瓶	Large Cure Vial	item; ed5
+キュアーの小瓶	Small Cure Vial	item; ed5
+キュアーソード	Cure Sword	item; ed5
 キュラヌイの水鏡	Curanui Water Mirror	item; ed4
+キラーカモノ	Kill Kamono	monstro; ed5
+キラークロー	Killer Claw	monstro; ed5
 キラージラフ	Killer Giraffe	monstro; ed3
 キラーブル	Killer Bull	monstro; ed3
+キラーベア	Killer Bear	monstro; ed5
 キリム	Kilim	pessoa (figurante); ed3
 キリル	Kirill	pessoa; gênero f; ed3
 キリー	Killy	pessoa; gênero m; ed3
 キルケ	Kirke	pessoa; ed4
 キルシェ	Kirsche	pessoa; gênero f; ed4
+キルニードル	Kill Needle	monstro; ed5
 キルマ	Kilma	pessoa; gênero f; ed3
 キンバリー	Kimberly	pessoa,pessoa (figurante); ed3
+キンブナ	Golden Carp	item; ed5
+キート	Keet	pessoa; gênero f; ed5
 キール教区長	Parish Head Kiel	rótulo; ed4
 ギア	Gear	ed4; cidade das máquinas; o mapa diz Guia; cidade,lugar; ed4
 ギア鉱山	Gear Mine	ed4; lugar; ed4
@@ -418,22 +648,33 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ギブディア	Gibdeer	monstro; ed3
 ギムレ	Gimle	pessoa (figurante); gênero m; ed3
 ギムレ老人	Old Gimlet	pessoa; gênero m; ed3
+ギメル	Gimel	pessoa; ed5
 ギャルヴァ	Galva	monstro; ed3
 ギルバゼラー	Gil Bazeller	monstro; ed3
 クィーンビュート	Queen Whip	item; ed4
 クイルブイリ	Cuir Bouilli	item; ed4
 クエルポ	Cuerpo	item,objeto; ed4
+クォーターヒット	Quarter Hit	magia; ed5
 クオーレ	Cuore	pessoa (figurante); ed3
 ククリ	Kukri	item,pessoa; gênero f; ed4
+クサビ	Wedge	item; ed5
+クプレ	Couplet	pessoa; gênero f; ed5
 クマン	Kuman	pessoa; gênero m; ed4
 クマン親方	Foreman Kuman	pessoa; gênero m; ed4
 クモの糸	Spider Web	magia; ed3
+クラゲラー	Jellyfishra	monstro; ed5
 クラスタ蜂	Cluster Bee	monstro; ed4
 クラソン	Corazon	pessoa; ed4
 クラタン	Kratan	pessoa; gênero m; ed3
+クラビィ	Clabby	monstro; ed5
 クラフ	Kraft	ed3 e ed4; pessoa (figurante); gênero m; ed3
 クラブ	Club	item; ed4
-クラーヌ	Crane	pessoa (figurante); ed3
+クラブィ	Clabby	monstro; ed5
+クラム	Clam	pessoa; ed5
+クランカ	Clanca	ed5; lugar; ed5
+クランカの人たち	People of Clanca	rótulo; ed5
+クランカ織	Clanca weave	ed5; item; ed5
+クラーヌ	Crane	pessoa,pessoa (figurante); gênero m; ed3,ed5
 クリオシール	Cryo Seal	monstro; ed3
 クリス	Chris	pessoa; gênero f; ed3
 クリスの声	Chris's Voice	pessoa; gênero f; ed3
@@ -443,83 +684,140 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 クリスタルコフィン	Crystal Coffin	magia/golpe; ed4
 クリスチーナ	Christina	pessoa; gênero f; ed3
 クリムゾンダイブ	Crimson Dive	magia/golpe; ed4
+クリン	Kurin	pessoa; ed5
+クルダ	Kulda	ed5; lugar; ed5
+クルダ分道	Kulda Byway	lugar; ed5
+クルミを割る兵隊人形	Nutcracking Toy Soldier	obra; ed5
+クルミパン	walnut bread	item; ed5
 クルム	Krum	pessoa; gênero m; ed3
 クレア	Claire	pessoa; gênero f; ed4
+クレイジェル	Clay Gel	monstro; ed5
 クレイモア	Claymore	item; ed4
 クレセントアクス	Crescent Axe	item; ed4
+クレセントダガー	Crescent Dagger	item; ed5
+クレーン係	Crane Operator	pessoa; ed5
 クロスアーマー	Cloth Armor	item; ed4
 クロスブレード	Cross Blade	item; ed4
 クロスヘルム	Close Helm	item; ed4
+クロダイ	Black Porgy	item; ed5
 クロッサスの羽	Crossus Feather	item; ed4
+クロト	Clotho	ed5; fiandeira, como a Parca; pessoa; gênero f; ed5
+クロトの糸	Clotho's Thread	item; ed5
+クロトの糸の代金	Payment for Clotho Thread	item; ed5
+クロト婆さん	Granny Clotho	pessoa; ed5
 クロワばあさん	Granny Croix	pessoa; gênero f; ed3
 クロワール	Croire	ed4; "crer" em francês, é o líder da Igreja; pessoa; gênero m; ed4
 クロード	Claude	pessoa; gênero m; ed4
 クローヌ	Clone	pessoa; gênero f; ed4
+クローラー	Crawler	monstro; ed5
 クワーレル	Quarrel	monstro; ed3
+クー	Koo	pessoa; ed5
 クーン	Kuhn	ed4; "Coon" é ofensa em inglês; pessoa; gênero f; ed4
+クーン婆さん	Granny Kuhn	pessoa; gênero f; ed5
 グイル街道	Guile Road	lugar; ed3
 グスカ師範	Master Guska	rótulo; ed4
 グネス	Gness	pessoa; gênero m; ed3
+グラシノ	Grasino	pessoa; gênero m; ed5
 グラッツ	Gratz	pessoa; gênero m; ed4
 グラッド	Grad	pessoa (figurante); gênero m; ed3
 グラハム親方	Foreman Graham	pessoa; gênero m; ed4
+グラバドル	Grabadol	ed5; capital de Brodain; lugar; ed5
+グラバドル城	Grabadol Castle	lugar; ed5
+グラバドル城下町	Grabadol Town	lugar; ed5
+グラバドル城北壁	Grabadol North Wall	lugar; ed5
+グラバドル城地下	Beneath Grabadol Castle	lugar; ed5
 グラビティクロー	Gravity Claw	magia/golpe; ed4
 グラビティ・アックス	Gravity Axe	magia/golpe; ed4
 グラン	Gran	pessoa (figurante); gênero m; ed3
 グランツ	Glanz	pessoa; gênero m; ed3
+グランティス	Grantis	espírito,monstro; ed5
+グランドスラム	Grand Slam	magia; ed5
 グランドヘルム	Grand Helm	item; ed4
+グランブル号	Grumble	lugar,navio; ed5
+グランブル号船長	Captain of the Grumble	rótulo; gênero m; ed5
 グラーク	Glark	pessoa; gênero m; ed3
+グラート	Grato	pessoa; gênero m; ed5
+グラート老人	Old Grato	pessoa; ed5
+グリシス洞窟	Glicis Cave	ed5; de glissando; lugar; ed5
 グリジェ	Grige	pessoa; gênero f; ed3
 グリック	Glick	pessoa,pessoa (figurante); gênero m; ed3
+グリム橋	Grimm Bridge	lugar; ed5
 グリル	Grill	pessoa; gênero m; ed3
 グリルの声	Grill's Voice	pessoa; ed3
 グリーアばあさん	Granny Greer	pessoa,pessoa (figurante); gênero f; ed3
+グレイ	Gray	pessoa; gênero m; ed5
 グレイス	Grace	pessoa; gênero f; ed3
+グレイスール	Graysur	ed5; lugar,região; ed5
+グレイスール入国	Graysur Entry Stamp	item; ed5
+グレイスール共和国	Republic of Graysur	ed5
+グレイスール出国	Graysur Exit Stamp	item; ed5
 グレイス山地	Grace Highlands	lugar; ed3
 グレイタウン	Graytown	comum; lugar de livro; lugar,lugar de livro; ed3,ed4
 グレイデス暗礁海域	Glades Reef	lugar; ed3
 グレイブアーマー	Grave Armor	item; ed4
 グレイブキャノン	Grave Cannon	magia/golpe; ed4
+グレイ隊員	Private Gray	pessoa; ed5
+グレゴリウス	Gregorius	nome recusado; gênero m; ed5
 グレド	Gredo	pessoa; gênero m; ed3
 グレマ	Grema	pessoa; gênero m; ed3
 グレリー	Gregory	pessoa; gênero m; ed3
+グレース	Grace	pessoa; ed5
 グレートアクス	Great Axe	item; ed4
 グレートソード	Greatsword	item; ed4
 グース	Goose	pessoa; gênero m; ed3
 グースの声	Goose's Voice	pessoa; gênero m; ed3
 グース＆シャーラ	Goose & Shara	pessoa; ed3
 グーデン老人	Old Guden	pessoa; gênero m; ed3
+ケイラ	Kayla	pessoa; ed5
 ケイルばあさん	Granny Kale	pessoa,pessoa (figurante); gênero f; ed3
+ケティ	Ketty	pessoa; gênero f; ed5
 ケド	Ked	pessoa; gênero m; ed4
 ケビン	Kevin	pessoa; gênero m; ed3
 ケビンじいさん	Old Kevin	pessoa; gênero m; ed3
+ケル	Kel	pessoa; gênero m; ed5
 ケルケドル	Kerkedol	monstro; ed3
 ケルベロス	Cerberus	monstro; ed4
 ケルベロスの符	Cerberus Tag	item; ed4
+ゲイリー	Gary	pessoa; gênero m; ed5
+ゲザルグ	Gezalg	lugar; ed5
+ゲスト１	Guest 1	pessoa; ed5
+ゲスト２	Guest 2	pessoa; ed5
 ゲッペウス	Geppeus	pessoa/lenda; gênero m; ed3
+ゲナ	Gena	pessoa; gênero f; ed5
 ゲルド	Gerd	comum; nome nórdico; a Bandai usou Gueld; pessoa,pessoa/lenda; gênero f; ed3
 ゲルドの丘	Gerd's Hill	lugar; ed3
 ゲルドの杖	Gerd's Staff	item; ed3
+ゲートキープ	Gatekeeper	monstro; ed5
+ゲート係	Gate Clerk	rótulo; ed5
 コイル	Coil	pessoa; gênero m; ed3
 コズミックブラスティス	Cosmic Blastis	magia/golpe; ed4
+コック	Cook	pessoa; ed5
 コックのプーニョ	Cook Pugno	pessoa; ed3
+コック見習い	Apprentice Cook	pessoa; ed5
 コック長	head cook	pessoa,titulo; gênero m; ed3
 コッペル	Koppel	ed3 e ed4; pessoa; gênero f; ed4
 コッペル婆さん	Granny Koppel	pessoa; gênero f; ed4
+コバルトリング	Cobalt Ring	item; ed5
 コムン	Comun	pessoa (figurante); ed3
 コメル	Comel	pessoa (figurante); gênero m; ed3
+コメルス	Commerce	pessoa; gênero m; ed5
 コル	Kol	pessoa; gênero m; ed3
+コルクス	Corx	pessoa; ed5
+コルツ	Koltz	pessoa; ed5
 コルテ	Corte	pessoa,pessoa (figurante); gênero m; ed3
 コルナ	Corna	ed4; aldeia,lugar; ed4
 コルナ山道	Corna Trail	lugar; ed4
 コルナ犬	Corna dog	ed4; criatura; ed4
 コルバ老人	Old Korba	pessoa; gênero m; ed3
+コルブラント	Colbrand	item; ed5
 コレス	Coles	pessoa,pessoa (figurante); gênero m; ed3
 コレット	Colette	pessoa; gênero m; ed3
 コンシャ	Concha	pessoa (figurante); gênero f; ed3
 コンタ	Conta	pessoa; gênero m; ed3
 コンドッタ川	Condotta River	rio; ed3
-コンフュージョン	Confusion	magia/golpe; ed4
+コンドルダガー	Condor Dagger	item; ed5
+コンフュナックル	Confuse Knuckle	item; ed5
+コンフュージョン	Confusion	magia,magia/golpe; ed4,ed5
 コンペ	Compe	monstro; ed4
 コンペイ糖	Konpeito	item; ed4
 コンロッド	Conrod	pessoa; gênero m; ed4
@@ -528,11 +826,16 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 コーディック	Cordic	ed3; criatura,monstro; ed3
 コーネル	Cornell	pessoa; gênero m; ed4
 コール	Call	pessoa (figurante); gênero f; ed3
-ゴア	goa	conceito,moeda,unidade de rapika; ed3
+コールベル	Call Bell	item; ed5
+ゴア	goa	conceito,moeda,pessoa,unidade de rapika; gênero m; ed3,ed5
+ゴセット	Gossec	pessoa; gênero m; ed5
+ゴセット老人	Old Gossec	pessoa; gênero m; ed5
 ゴダル	Godal	ed3; pessoa; gênero m; ed3
 ゴダル村長	Mayor Godal	pessoa; gênero m; ed4
 ゴッチ	Gotch	pessoa; gênero m; ed3
+ゴバック風	Gobak style	obra; ed5
 ゴメリ	Gomeri	pessoa; gênero m; ed3
+ゴルジュ	Gorge	pessoa; gênero m; ed5
 ゴルダ山道	Golda Trail	lugar; ed4
 ゴルダ洞窟	Golda Cave	lugar; ed4
 ゴロガ	Goroga	pessoa; gênero m; ed3
@@ -540,12 +843,15 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ゴンロ＆レンジ	Gonro & Renji	pessoa; ed3
 ゴージャスリボン	Gorgeous Ribbon	item; ed4
 ゴージョ	Gojo	pessoa; ed3
+ゴースト	Ghost	monstro; ed5
 ゴーダ	Gouda	pessoa,pessoa (figurante); gênero m; ed3
 ゴートコンペ	Goat Compe	monstro; ed4
 ゴールドアンク	Gold Ankh	item; ed4
+ゴーレム	Golem	monstro; ed5
 サイト	Saito	ed3; pessoa,pessoa (figurante); gênero m; ed3
-サイレス	Silence	magia/golpe; ed4
+サイレス	Silence	magia,magia/golpe; ed4,ed5
 サイレントクロー	Silent Claw	magia/golpe; ed4
+サウル	Saul	pessoa; ed5
 サクヤ先生	Professor Sakuya	pessoa; gênero f; ed4
 サジ	Saji	pessoa; gênero m; ed3
 サソリンガー	Scorpinger	monstro; ed3
@@ -557,20 +863,30 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 サファイア・アイ	Sapphire Eye	apelido,epíteto; gênero f; ed4
 サフィー	Saphy	comum; heroína de livro nos dois jogos; lenda,obra,personagem de livro,pessoa; gênero f; ed3,ed4
 サペレ	Sapere	pessoa; ed3
+サボテン	Cactus	monstro; ed5
 サメ	shark	criatura; ed3
 サライ	Sarai	pessoa; gênero f; ed4
 サラマンダー	Salamander	monstro; ed4
 サラマンダーの符	Salamander Tag	item; ed4
-サリナ	Sarina	pessoa; gênero f; ed3
+サリナ	Sarina	pessoa; gênero f; ed3,ed5
+サリナ婆さん	Granny Sarina	pessoa; ed5
 サリバ夫人	Mrs. Saliba	pessoa; gênero f; ed3
 サルティ	Salty	pessoa; ed3
 サンク	Sank	pessoa; gênero m; ed3
+サンショウウオ	Salamander	item; ed5
 サンダー	Thunder	magia; ed3
+サンダーナックル	Thunder Knuckle	item; ed5
+サンチョ	Sancho	pessoa; gênero m; ed5
 サントス	Santos	pessoa; gênero m; ed3
+サンドタート	Sand Turtle	monstro; ed5
+サンバール街道	Sambar Road	lugar; ed5
+サンフィッシュ号	Sunfish	lugar; ed5
 サークレット	Circlet	item; ed4
 サーナ	Sana	pessoa,pessoa (figurante); gênero f; ed3
 サーペント・ポイズン	Serpent Poison	magia/golpe; ed4
 ザイル	Zeil	pessoa; gênero m; ed3
+ザイン	Zain	pessoa; ed5
+ザブ	Zab	ed5; monstro,pessoa; gênero m; ed5
 ザムザ	Zamza	pessoa; gênero m; ed4
 ザラ・ストラ	Zara Stra	monstro; ed4
 ザリア	Zaria	lugar,pessoa; gênero m; ed4
@@ -581,61 +897,105 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ザン・ゼム	Zan Zem	monstro; ed4
 ザール	Zaal	ed4; fogo; espirito,espírito; ed4
 ザールの祠	Shrine of Zaal	lugar; ed4
+シアナアーマー	Cyana Armor	item; ed5
 シアラ	Ciara	pessoa; gênero f; ed3
-シェラ	Shera	pessoa,pessoa (figurante); gênero f; ed3
+シェイラ街道	Sheila Road	lugar; ed5
+シェナ	Shena	pessoa; ed5
+シェラ	Shera	pessoa,pessoa (figurante); gênero f; ed3,ed5
+シェラ婆さん	Grandma Shera	pessoa; gênero f; ed5
 シェリル	Cheryl	pessoa; gênero f; ed3
+シェル	Shell	monstro; ed5
 シェルスタンプ	Shell Stamp	magia/golpe; ed4
 シェルチャージ	Shell Charge	magia/golpe; ed4
+シェン	Shen	pessoa; gênero m; ed5
+シェンカ	Shenka	ed5; pessoa,rótulo; gênero f; ed5
+シエマ	Shiema	pessoa; gênero f; ed5
 シエラ婆さん	Granny Sierra	pessoa; gênero f; ed4
 シオン	Sion	ed3 e ed4; pessoa; gênero f; ed3,ed4
 シオン学長	President Sion	pessoa; gênero m; ed4
 シオーネ	Sione	pessoa,pessoa (figurante); gênero f; ed3
 シケット	Siquette	pessoa,pessoa (figurante); gênero m; ed3
+シザークロー	Scissor Claw	monstro; ed5
+シザーテイル	Scissor Tail	monstro; ed5
+シザーヘル	Scissor Hell	monstro; ed5
+シタール	sitar	instrumento; ed5
 シトラ	Citra	pessoa,pessoa (figurante); gênero m; ed3
+シド・バルタザール	Sid Balthazar	pessoa; gênero m; ed5
+シドール	Sidol	pessoa; gênero m; ed5
+シナリオ進行さん	Mr. Scenario Skipper	pessoa; ed5
+シノリ	Shinori	pessoa; ed5
 シノン	Shinon	pessoa; gênero m; ed3
 シフール	Sifur	ed3; vento; o mapa diz Shifool; cidade/santuário,lugar; ed3
 シフールの賢者	Sage of Sifur	pessoa; ed3
 シメラ夫人	Mrs. Shimera	ed3; pessoa; gênero f; ed3
-シャインブレッド	Shine Bread	magia; ed4
+シャインブレッド	Shine Bread	magia; ed4,ed5
 シャイン・ブレット	Shine Bullet	magia/golpe; ed4
+シャウトダガー	Shout Dagger	item; ed5
+シャオ	Shao	ed5; pessoa; gênero m; ed5
+シャオ一座	Shao's Troupe	organização; ed5
+シャドウダガー	Shadow Dagger	item; ed5
+シャドー	Shadow	monstro; ed5
+シャヌーン	Shanoon	clã,povo; ed5
 シャノン	Shannon	pessoa; gênero f; ed4
 シャノンの母	Shannon's Mother	pessoa; gênero f; ed4
 シャノンの父	Shannon's Father	pessoa; gênero m; ed4
 シャムシール団	Shamshir Gang	organização; ed4
 シャムシール団手下	Shamshir Gang Member	rótulo; ed4
 シャリネ	Sharine	comum; palavra própria de Tirasweel, diferente de shrine (祠); conceito,instituição,lugar,titulo; ed3,ed4
+シャリン	Sharin	pessoa; ed5
+シャルム	Charme	pessoa; gênero f; ed5
 シャロ	Charo	pessoa; ed4
 シャンス	Chance	pessoa; gênero m; ed3
+シャークハンマー	Shark Hammer	item; ed5
 シャーラ	Shara	pessoa; gênero f; ed3
 シュゼット	Suzette	pessoa; gênero f; ed4
 シュナ	Shuna	pessoa; gênero f; ed4
 シュノ	Schno	pessoa,pessoa (figurante); ed3
+シュベール	Schubel	pessoa; gênero m; ed5
+シュベール・エクスプロージョン	Schubel Explosion	invenção; ed5
+シュマルカスタ	Schumarcasta	lugar; ed5
 シュラー	Schuller	pessoa (figurante); ed3
 シュリンパス	Shrimpus	monstro; ed3
+シュルフ	Schulf	ed5; lugar; ed5
 シューベル	Schubel	pessoa; gênero m; ed3
+シューメ	Schume	pessoa; ed5
+ショットダガー	Shot Dagger	item; ed5
 ショートソード	Short Sword	item; ed4
+シラノ	Cyrano	pessoa; gênero m; ed5
 シラフ	Siraf	pessoa; gênero m; ed3
+シル	Sil	pessoa; ed5
 シルバ	Silva	pessoa; gênero m; ed4
 シルバーアンク	Silver Ankh	item; ed4
+シルバーリング	Silver Ring	item; ed5
+シルビア	Sylvia	pessoa; ed5
 シルフィング	Sylphing	espada de livro,item,outro; ed3,ed4
 シルヴィアナ	Sylviana	ed4; forma o S de Muse; pessoa; gênero f; ed4
+シレル	Sirel	pessoa; ed5
+シン	Shin	pessoa; ed5
 シンディ	Sandy	erro de nome; gênero m; ed3
 シーア	Sia	pessoa (figurante); ed3
 シードレイン	Seed Rain	magia/golpe; ed4
 シープ街道	Sheep Road	lugar; ed4
+シーラス	Glass Eel	item; ed5
+シーリン	Shirin	pessoa; ed5
 シールドオーブ	Shield Orb	item; ed4
 シールドサークル	Shield Circle	magia; ed3
 シールドベルト	Shield Belt	item; ed4
 シールドローブ	Shield Robe	item; ed3
+ジェイク	Jake	pessoa; ed5
+ジェイン	Jane	pessoa; ed5
 ジェシカ	Jessica	pessoa; gênero f; ed3
 ジェニスの輝水	Jenice's Radiant Water	item; ed4
 ジェネ婆さん	Granny Gene	pessoa; gênero f; ed3
 ジェノサイド・サークル	Genocide Circle	magia/golpe; ed4
 ジェラール	Gerard	pessoa; gênero m; ed4
+ジェント	gent	moeda; ed5
 ジェンヌ	Jeanne	pessoa,pessoa (figurante); gênero f; ed3
+ジグ	Jig	pessoa; gênero m; ed5
 ジジキ山道	Jijiki Pass	lugar; ed4
 ジジキ洞窟	Jijiki Cave	lugar; ed4
 ジニフ	Ginif	pessoa; ed3
+ジニーアーマー	Genie Armor	item; ed5
 ジミー	Jimmy	pessoa; gênero m; ed4
 ジミーの声	Jimmy's Voice	pessoa; gênero m; ed4
 ジム	Jim	pessoa; gênero m; ed3
@@ -645,13 +1005,18 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジャスティスハンマー	Justice Hammer	magia/golpe; ed4
 ジャック	Jack	pessoa; gênero m; ed3,ed4
 ジャックローズ	Jack Rose	item; ed3
+ジャック・スレイド	Jack Slade	pessoa; gênero m; ed5
 ジャマネー	Jamaney	ed4; pessoa; gênero m; ed4
 ジャマネー＆ラエル	Jamaney & Rael	rótulo; ed4
 ジャルテ	Jarte	pessoa; gênero m; ed3
-ジャン	Jean	pessoa (figurante); ed3
+ジャン	Jean	animal,criatura,pessoa (animal),pessoa (figurante); gênero m; ed3,ed5
 ジャンケン	rock-paper-scissors	obra; ed3
+ジャンプくん	Jump	rótulo; ed5
 ジャンプさん	Jump	rótulo; ed4
 ジャンプちゃん	Jumpy	rótulo; ed4
+ジャンプラッシュ	Jump Rush	magia; ed5
+ジャン＆リック	Jan & Rick	pessoa; ed5
+ジュアン	Juan	pessoa; ed5
 ジュエルロード	Jewel Road	lugar; ed4
 ジュエル街道	Jewel Road	lugar; ed3
 ジュディ	Judy	pessoa,pessoa (figurante); gênero f; ed3
@@ -671,13 +1036,20 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジョゴル	Jogol	pessoa; gênero m; ed3
 ジョゼ	Josie	ed4; pessoa; gênero f; ed4
 ジョゼフ	Joseph	pessoa; gênero m; ed3
+ジョリィホルダー	Jolly Holder	item; ed5
 ジョリナ	Jolina	ed3; pessoa; gênero f; ed3
 ジョリナ王妃	Queen Jolina	pessoa; gênero f; ed3
 ジョルノ	Giorno	pessoa; gênero m; ed3
 ジョルノ・グルーメ	Giorno Gourmet	pessoa; gênero m; ed3
 ジョワ	Joie	pessoa,pessoa (figurante); gênero f; ed3
 ジョーカー	Joker	pessoa; ed4
-ジル	Gil	pessoa (figurante); gênero m; ed3
+ジラフ	Giraffe	ed5; farol; lugar; ed5
+ジラフの塔	Giraffe Tower	lugar; ed5
+ジラフの灯台	Giraffe Lighthouse	lugar; ed5
+ジラフの風窟	Giraffe Wind Cave	lugar; ed5
+ジリ	Jiri	monstro,pessoa; gênero m; ed5
+ジリア	Gilia	pessoa; gênero f; ed5
+ジル	Gil	pessoa,pessoa (figurante); gênero f em ed5 e m em ed3; ed3,ed5
 ジルバ船長	Captain Silva	pessoa; gênero m; ed3
 ジロル	Girol	pessoa; gênero m; ed3
 ジロン	Giron	pessoa; gênero m; ed4
@@ -685,14 +1057,24 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ジン	Jinn	monstro; ed4
 ジンの符	Jinn Tag	item; ed4
 ジンガ	Jinga	pessoa; gênero m; ed3
+ジーベン	Sieben	pessoa; ed5
+ジーラ	Zira	pessoa; gênero f; ed5
+ジーラ婆さん	Granny Zira	pessoa; gênero f; ed5
 ジール夫人	Mrs. Ziel	pessoa; gênero f; ed4
 ジーン	Gene	ed3 e ed4; Jean é ジャン; pessoa; gênero m; ed3
+スイング団	Swing Gang	monstro,organização; ed5
+スイング団・下っ端	Swing Gang Underling	pessoa; ed5
+スイング団・頭目	Swing Gang Boss	pessoa; ed5
+スイング団員	Swing Thug	monstro; ed5
+スイング団頭	Swing Chief	monstro; ed5
 スウェアブレード	Swear Blade	item; ed4
 スカラ夫人	Mrs. Scala	pessoa; gênero f; ed3
 スクイラの壺焼き	Grilled Squilla in Shell	item; ed4
 スクウィッドサンダー	Squid Thunder	magia/golpe; ed4
+スクルド	Skuld	pessoa; gênero m; ed5
 スクルドの仙薬	Skuld's Panacea	item; ed4
 スクルドの秘薬	Skuld's Elixir	magia/golpe; ed4
+スクルド爺さん	Old Skuld	pessoa; gênero m; ed5
 スケールメイル	Scale Mail	item; ed4
 スコティア	Scotia	ed4; água; espirito,espírito,monstro; gênero f; ed4
 スコティアの声	Scotia's Voice	pessoa; gênero f; ed4
@@ -700,20 +1082,29 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 スコティア号	Scotia	lugar,navio; ed4
 スコル	Skoll	pessoa; gênero m; ed3
 スタッフ一同	All Staff	pessoa; ed3
+スタンリー	Stanley	pessoa; gênero m; ed5
+スターサファイア	Star Sapphire	item; ed5
+スターサファイヤ	Star Sapphire	item; ed5
 スターリング	Star Ring	item; ed4
+スティグマ	Stigma	monstro,pessoa; ed5
+スティグマの声	Stigma's Voice	pessoa; ed5
 スティレット	Stiletto	item; ed4
+ステップラッシュ	Step Rush	magia; ed5
 ステラ	Stella	pessoa; gênero f; ed3
 ステラ＆デュルゼル	Stella & Durzel	pessoa; ed3
 ストック王	King Stock	pessoa,pessoa (figurante); gênero m; ed3
 ストバ	Stoba	pessoa,pessoa (figurante); ed3
+ストマック号	Stomach	lugar,navio; ed5
 ストライクトルク	Strike Torc	item; ed4
+ストライクヘッド	Strike Head	magia; ed5
 ストリスク	Strisk	monstro; ed3
+ストーンブラスト	Stone Blast	magia; ed5
 ストーン・ブラスト	Stone Blast	magia/golpe; ed4
 スパイダーナイフ	Spider Knife	item; ed3
 スパッチ	Spatch	pessoa; ed3
 スピットニードル	Spit Needle	magia/golpe; ed4
 スピリッツ	Spirits	monstro; ed3
-スピンソーサー	Spin Saucer	item; ed4
+スピンソーサー	Spin Saucer	item; ed4,ed5
 スピンテイル	Spin Tail	item; ed4
 スピール	Spiel	pessoa,pessoa (figurante); ed3
 スプリの護符	Spri Talisman	item; ed4
@@ -721,69 +1112,121 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 スプリアの護符	Spria Talisman	item; ed4
 スプリアの霊薬	Spria Tincture	item; ed4
 スプレリアの霊薬	Sprelia Tincture	item; ed4
+スプーンセット	Spoon Set	item; ed5
 スミラ	Sumira	pessoa; gênero f; ed3
+スモッグ	Smog	monstro; ed5
 スラップラッシュ	Slap Rush	magia/golpe; ed4
 スラブ老人	Old Slav	pessoa,pessoa (figurante); gênero m; ed3
 スラム	slums	lugar; ed3
-スリープ	Sleep	magia,magia/golpe; ed3,ed4
+スリープ	Sleep	magia,magia/golpe; ed3,ed4,ed5
+スリープボウ	Sleep Bow	item; ed5
+スレイド	Slade	alcunha,pessoa; gênero m; ed5
+スレイドの妻	Slade's Wife	pessoa; ed5
+スレイド外交官	Envoy Slade	pessoa; ed5
+スレイン	Slane	pessoa; ed5
 スレッド	Thred	pessoa; gênero m; ed3
 スロー	Slow	magia/golpe; ed4
+スローインダガー	Throwing Dagger	item; ed5
+スワロウダガー	Swallow Dagger	item; ed5
 スージー	Susie	pessoa; gênero f; ed3
 スージーおばさん	Auntie Susie	pessoa; gênero f; ed3
+スープ	Soup	pessoa; gênero m; ed5
+スーラ	Sura	pessoa; ed5
 ズッカ	Zucca	pessoa; gênero m; ed4
+ズバン	Zuban	pessoa; gênero m; ed5
 セイレーン	Siren	lenda,monstro; gênero f; ed3,ed4
 セイレーンの符	Siren Tag	item; ed4
 セシル	Cecile	pessoa; gênero f; ed4
+セジル	Cecil	pessoa; gênero m; ed5
+セッハ	Secha	ed5; pessoa; gênero m; ed5
+セネカ	Seneca	pessoa; ed5
 セノン	Xenon	pessoa; ed3
+セラ	Sera	pessoa; gênero f; ed5
 セラス	Ceras	pessoa; gênero f; ed4
 セラン	Seran	pessoa; gênero f; ed3
 セリー	Sally	pessoa; ed3
-セリーヌ	Celine	pessoa; gênero f; ed4
+セリーヌ	Celine	pessoa; gênero f; ed4,ed5
 セルカ	Serka	pessoa; ed4
 セルティス	Celtis	item; ed4
+セルバート	Selbart	lugar; ed5
+セレナ	Serena	pessoa,rótulo; gênero f; ed5
 セレブ	Celeb	pessoa; gênero m; ed3
 セレント	Selent	pessoa; ed3
+セロン	Seron	pessoa; gênero m; ed5
 セータ	Theta	ed4; grafia da Falcom; cidade,lugar; ed4
 セービング	Saving	magia; ed3
+ゼイネル老人	Old Zeinel	pessoa; ed5
+ゼクスト	Sext	pessoa; ed5
 ゼノビウス	Xenobius	monstro; ed4
+ゼノン	Zenon	pessoa; gênero m; ed5
+ゼノン司令	Commander Zenon	pessoa; gênero m; ed5
 ゼピュロスハンマ	Zephyrus Hammer	item; ed4
 ゼロ・フィールド	Zero Field	item; ed4
 ソシエ	Socie	ed3 e ed4; pessoa,pessoa (figurante); gênero f; ed3,ed4
 ソティス	Sothis	pessoa; gênero f; ed3
 ソナ	Sona	pessoa; gênero f; ed3
+ソニィ	Sonny	pessoa; ed5
 ソニックスクリーム	Sonic Scream	magia/golpe; ed4
 ソニックスラッシュ	Sonic Slash	magia/golpe; ed4
 ソノ巨イナル「咆哮」ハ天空ニ虚無ナル孔ヲ穿ツ	Its Great ROAR Bores a Void in the Heavens	magia/golpe; ed4
 ソフィアス街道	Sophias Road	lugar; ed4
 ソルバン	Solvan	pessoa; gênero m; ed4
+ソールコア	Soul Core	monstro; ed5
+ソーンハンマー	Thorn Hammer	item; ed5
+ゾンビー	Zombie	monstro; ed5
 タイムカードマシーン	Time Card Machine	pessoa; ed3
+タイムストップ	Time Stop	magia; ed5
+タクト	Takt	pessoa; ed5
 タゴス	Tagos	monstro; ed4
+タスク	Tusk	pessoa; gênero m; ed5
+タック	Tack	pessoa; gênero m; ed5
 タックル	Tackle	magia/golpe; ed4
+タッソ	Tasso	pessoa; ed5
+タビィ	Tabby	pessoa; gênero f; ed5
+タム	Tam	pessoa; ed5
 タラ	Tara	pessoa; gênero f; ed4
 タラッタ号	Thalatta	navio; ed3
 タリム	Tarim	pessoa; ed4
 タルサ	Tarsa	pessoa; ed3
+タルド	Tardo	pessoa; ed5
 タルーガ街道	Taruga Road	lugar; ed4
 タロス	Talos	pessoa; gênero m; ed3
+タング	Tang	pessoa; gênero m; ed5
 タンド	Tando	pessoa; ed4
 タンドル	Tandor	pessoa; ed3
+タンブラン街道	Tambourine Road	lugar; ed5
 タンブル	Tumble	pessoa; gênero m; ed3
+ターゲット	Target	magia; ed5
 タージェ	Targe	item; ed4
+タートン	Turton	monstro; ed5
+タープ	Tarp	item; ed5
+ターンクロー	Turn Claw	monstro; ed5
 ダイク	Dyke	pessoa; gênero m; ed4
 ダイス	Dice	ed3; par de Darts; cidade,lugar; ed3
 ダガー	Dagger	item; ed4
 ダグラス	Douglas	ed4; pessoa; gênero m; ed4
 ダグラスの声	Douglas's Voice	pessoa; gênero m; ed4
-ダッシュ	Dash	magia/golpe; ed4
+ダグレー	Dagray	pessoa; gênero m; ed5
+ダック	Duck	pessoa; gênero m; ed5
+ダッグ	Dug	monstro; ed5
+ダッシュ	Dash	magia,magia/golpe; ed4,ed5
 ダッシュブーツ	Dash Boots	item; ed4
 ダニイ	Danny	pessoa (figurante); ed3
+ダブルショット	Double Shot	magia; ed5
+ダブルストライク	Double Strike	magia; ed5
 ダブルファング	Double Fang	magia/golpe; ed4
+ダリア	Daria	pessoa; gênero f; ed5
+ダリア婆さん	Granny Daria	rótulo; gênero f; ed5
+ダリン	Darin	pessoa; ed5
 ダルダ	Darda	monstro; ed4
 ダルディーム	Dardeem	monstro; ed4
 ダルトン	Dalton	pessoa; gênero m; ed4
 ダロン	Daron	pessoa; gênero m; ed3
+ダン	Dan	pessoa; gênero m; ed5
 ダンク	Dunk	pessoa (figurante); gênero m; ed3
 ダンク隊長	Captain Dunk	pessoa; gênero m; ed3
+ダンケ	Danke	pessoa; gênero m; ed5
+ダンケ親方	Master Danke	pessoa; ed5
 ダンテル	Dantel	pessoa; gênero m; ed3
 ダーク	Dirk	item; ed4
 ダークチラス	Dark Chiras	monstro; ed3
@@ -793,18 +1236,26 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ダークロア	Darkloa	monstro; ed4
 ダーツ	Darts	ed3; par de Dice; item,lugar,vila; ed3,ed4
 チアナ	Tiana	pessoa; gênero f; ed3
+チアナ婆さん	Granny Tiana	pessoa; gênero f; ed5
+チアボイス	Cheer Voice	magia; ed5
+チェイスダガー	Chase Dagger	item; ed5
 チェインメイル	Chain Mail	item; ed4
+チェスト	Chest!	magia; ed5
 チェニィ	Cheney	pessoa,pessoa (figurante); gênero m; ed3
 チェリー	Cherry	pessoa; gênero f; ed3,ed4
+チェル	Chel	pessoa; gênero f; ed5
+チェロ	cello	instrumento; ed5
 チェーンベルト	Chain Belt	item; ed4
 チケット	Ticket	pessoa,pessoa (figurante); gênero f; ed3
 チゼル	Chisel	pessoa,pessoa (figurante); gênero f; ed3
+チチェナ街道	Chichena Road	lugar; ed5
 チッタ	Citta	ed3: cidade; ed4: pessoa; o mapa do ed3 diz Tituta; cidade,lugar,pessoa; gênero f; ed3,ed4
 チブリ	Tibri	ed4; grafia da Falcom; aldeia,lugar; ed4
 チブリ村	Tibri	ed4; vila; lugar; ed4
 チブリ街道	Tibri Road	lugar; ed4
+チャイコ	Chaiko	pessoa; gênero m; ed5
 チャイム	Chime	pessoa; gênero f; ed4
-チャクラム	Chakram	item; ed4
+チャクラム	Chakram	item; ed4,ed5
 チャッペル	Chapel	comum; magia de cura; conceito,escola de magia/templo,organizacao; ed3
 チャッペルのイング	Chapel Master Ing	pessoa; ed3
 チャッペルのエバル	Chapel Master Ebal	pessoa; ed3
@@ -821,21 +1272,34 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 チャッペルのラポール	Chapel Master Rapport	pessoa; ed3
 チャッペルのリント	Chapel Master Lint	pessoa; ed3
 チャッペルマスター	Chapel Master	título; ed3
+チャド	Chad	pessoa; gênero m; ed5
 チャノム	Chanom	país do ed3; grafia da Falcom; lugar,país; ed3
 チャノムの兵士	Chanom Soldier	pessoa; gênero m; ed3
+チリア	Chiria	pessoa; gênero f; ed5
 チーカ	Chica	pessoa; ed3
+チーク	Cheek	pessoa; gênero f; ed5
 ツインコンペ	Twin Compe	monstro; ed4
 ツインテイル	Twin Tail	monstro; ed3
 ツイン・ローリング	Twin Rolling	magia/golpe; ed4
+ツノりす	Horn Squirel	monstro; ed5
+ツノギャイ	Horn Gyai	monstro; ed5
+ツベルフ	Zwolf	pessoa; ed5
 ティア	Tia	pessoa; gênero f; ed4
 ティア橋	Tia Bridge	lugar; ed4
 ティオ	Tio	pessoa; ed4
+ティカル街道	Tikal Road	lugar; ed5
 ティップ	Tip	pessoa; gênero m; ed3
 ティマン	Thiman	pessoa,pessoa (figurante); gênero m; ed3
-ティラスイール	Tirasweel	comum; continente do ed3; grafia da Falcom; continente,lugar; ed3,ed4
+ティラスイール	Tirasweel	comum; continente do ed3; grafia da Falcom; continente,lugar; ed3,ed4,ed5
 ティラスイール三景	Three Great Views of Tirasweel	expressão; ed3
+ティル	Til	pessoa; gênero m; ed5
+ティルス	Tilus	pessoa; gênero m; ed5
+ティル爺さん	Old Till	pessoa; gênero m; ed5
+ティーア	Tia	pessoa; gênero f; ed5
 ティーナ	Tina	pessoa,pessoa (figurante); gênero f; ed3
+テイクハンマー	Take Hammer	item; ed5
 テオ	Theo	pessoa; gênero m; ed4
+テオドラ	Theodora	pessoa; gênero f; ed5
 テキスト	Text	rótulo; ed4
 テグラ	Tegra	ed3; terra; o mapa diz Tegura, romaji duro; lugar,lugar/santuário; ed3
 テグラの賢者	Sage of Tegra	pessoa; ed3
@@ -854,7 +1318,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 テレサ	Teresa	pessoa; gênero f; ed4
 テレシアの護符	Theresia Talisman	item; ed4
 テレシアの輝水	Theresia's Radiant Water	item; ed4
-テレポート	Teleport	magia,magia/golpe; ed3,ed4
+テレポアーマー	Telepo Armor	item; ed5
+テレポート	Teleport	magia,magia/golpe; ed3,ed4,ed5
 テワム	Tewam	pessoa; gênero m; ed4
 テンタクルズ	Tentacles	monstro; ed3
 テント	Tent	item; ed4
@@ -863,33 +1328,47 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 テール	Tail	pessoa; gênero m; ed3
 ディアナ	Diana	pessoa; gênero f; ed4
 ディオス参道	Dios Approach	lugar; ed4
+ディクス	Dix	pessoa; ed5
 ディック	Dick	pessoa; gênero m; ed3,ed4
 ディナーケン	Dinarken	ed4; pessoa; gênero m; ed4
 ディナーケンの声	Dinarken's Voice	pessoa; gênero m; ed4
+ディノ	Dino	pessoa; gênero m; ed5
 ディバインロッド	Divine Rod	magia/golpe; ed4
 ディフェンダー	Defender	item; ed4
 ディベル	Dibel	pessoa; gênero m; ed3
+ディム	Dim	pessoa; gênero m; ed5
 ディルト関所	Dirt Checkpoint	lugar,posto; ed3
 ディレン	Diren	ed4; pessoa; gênero m; ed4
 ディレン将軍	General Diren	ed4; pessoa; gênero m; ed4
 ディーネ	Deane	ed3; grafia da Falcom; santuário da água; lugar,lugar/santuário; ed3
 ディーネの賢者	Sage of Deane	pessoa; ed3
+ディーラー	Dealer	monstro; ed5
 ディーラーのキディ	Dealer Kiddy	pessoa; ed3
+デイオ	Dayo	pessoa; ed5
 デイトス	Deitos	pessoa; ed4
 デイビス	Davis	pessoa; gênero m; ed4
 デジレ	Desiree	ed3; pessoa,pessoa (figurante); ed3
 デスカルゴ	Deathcargot	monstro; ed3
+デスク	Desk Chief	pessoa; ed5
+デスフラワー	Death Flower	monstro; ed5
+デスボアー	Death Boar	monstro; ed5
 デスレイス	Death Wraith	monstro; ed3
 デス・クエイク	Death Quake	magia/golpe; ed4
 デス・サイズ	Death Scythe	magia/golpe; ed4
+デック	Deck	pessoa; gênero m; ed5
 デビルインプ	Devil Imp	monstro; ed3
 デフ	Def	pessoa,pessoa (figurante); gênero m; ed3
 デミシュ	Demish	pessoa; gênero m; ed4
+デミール	Demir	pessoa; gênero m; ed5
+デミール市長	Mayor Demir	pessoa,título; gênero m; ed5
+デュオール	Duor	ed5; traidor só em c8_m314_01; pessoa; gênero m; ed5
+デュオール王子	Prince Duor	pessoa; ed5
 デュシス	Dusis	ed4; grafia da Falcom; oeste; lugar,região; ed4
 デュシス地方	Dusis Region	ed4; lugar; ed4
 デュルゼル	Durzel	comum; pessoa; gênero m; ed3
 デュルゼルの手紙	Durzel's Letter	obra; ed3
 デューク	Duke	pessoa; gênero m; ed3
+デリゲント街道	Dirigent Road	ed5; regente em alemão; lugar; ed5
 デルタシールド	Delta Shield	item; ed4
 デルポ	Delpo	pessoa; ed3
 デレピエ	Derepie	item,objeto; ed4
@@ -902,20 +1381,29 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 トニカ	Tonica	pessoa,pessoa (figurante); gênero m; ed3
 トニス	Tonis	pessoa; ed3
 トネリコ	Ashwood	ed3; toneriko é o freixo; lugar,vila; ed3
+トネリコの弓	Ashwood Bow	item; ed5
 トバイ	Tobai	pessoa; gênero m; ed3
 トバック	Tobac	pessoa; gênero m; ed3
 トパーズ	Topaz	personagem de livro; gênero m; ed4
 トパーズの海	Topaz Sea	lugar; ed3
 トパーズ国王	King Topaz	pessoa,pessoa (ficção); gênero m; ed3,ed4
 トパーズ海岸	Topaz Coast	lugar; ed3
+トビネズミ	flying squirrel	criatura; ed5
 トビー	Toby	pessoa; gênero m; ed3
+トピカ婆さん	Granny Topica	pessoa; ed5
 トマホーク	Tomahawk	item; ed4
+トムソン	Thomson	pessoa; gênero m; ed5
+トライアングル ラプソディ	Triangle Rhapsody	música; ed5
 トラン	Tran	pessoa; gênero m; ed3
+トランキの薬	Tranqui Medicine	item; ed5
+トランスパー	Transpar	magia; ed5
+トリエ	Trie	pessoa; gênero f; ed5
 トリタ村長	Mayor Torta	ed3; erro do original, é トルタ; pessoa; gênero m; ed3
 トリナ婆さん	Granny Trina	pessoa,pessoa (figurante); gênero f; ed3
 トリノ	Torino	pessoa; gênero m; ed4
 トリフの関所	Trif Checkpoint	lugar,posto; ed3
-トリーヌ	Torine	pessoa; gênero f; ed4
+トリム	Trim	lugar; ed5
+トリーヌ	Torine	pessoa; gênero f; ed4,ed5
 トルカス廃道	Abandoned Torcas Road	lugar; ed4
 トルカス洞窟	Torcas Cave	lugar; ed4
 トルタ村長	Mayor Torta	ed3; pessoa; gênero m; ed3
@@ -925,49 +1413,74 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 トルー	Torue	pessoa; gênero m; ed3
 トレダ	Treda	pessoa; gênero m; ed3
 トレッケ	Trekke	pessoa,pessoa (figurante); ed3
+トロイ	Troy	pessoa; gênero f; ed5
 トロバ	Troba	ed3; de trovador; pessoa,pessoa (figurante); gênero m; ed3
 トンキー	Tonkee	item; ed4
 トンジャ	Tonja	pessoa; gênero m; ed3
-トーマス	Thomas	comum; pessoa; gênero m; ed4
+トーマス	Thomas	comum; pessoa; gênero m; ed4,ed5
 トーマスのメダル	Thomas's Medal	item; ed3
 トーリア	Toria	ed3; pessoa,pessoa (figurante); ed3
 トール	Thor	monstro; ed4
 トールの符	Thor Tag	item; ed4
 ドイル	Doyle	pessoa; gênero m; ed4
 ドイル町長	Mayor Doyle	pessoa; gênero m; ed4
+ドゥリー	Dooley	pessoa; gênero f; ed5
 ドゥルガー	Durga	ed4; deus,espírito-deus; gênero f; ed4
 ドゥルガーによる生命の秘蹟	Durga's Sacrament of Life	obra; ed4
 ドゥルガーの娘	Daughter of Durga	ed4; outro,titulo,título; gênero f; ed4
 ドゥルガー神域	Durga's Sanctuary	lugar; ed4
+ドガーナ	Dogana	lugar; ed5
+ドグマ	Dogma	conceito,monstro; ed5
+ドグマスティグマ	Dogma Stigma	lugar; ed5
+ドッジアップ	Dodge Up	magia; ed5
 ドッタ	Dotta	forte; ed3
 ドッタの砦	Fort Dotta	lugar; ed3
 ドッチ	Dotch	pessoa; gênero m; ed3
+ドナ	Donna	pessoa; gênero f; ed5
 ドマチ	Domachi	pessoa; ed3
+ドミゴ	Domigo	pessoa; ed5
 ドミナス橋	Dominus Bridge	lugar; ed4
 ドミニク	Dominique	pessoa; gênero f; ed4
 ドミンゴ	Domingo	pessoa; gênero m; ed3
+ドラコナス	Draconas	monstro; ed5
 ドラゴンティル	Dragon Tail	magia/golpe; ed4
 ドラゴンブレス	Dragon Breath	magia/golpe; ed4
 ドリト老人	Old Dorito	pessoa; gênero m; ed3
 ドリナ	Dorina	pessoa; ed3
 ドリム	Dorim	pessoa; gênero f; ed3
-ドルク	Dolk	pessoa; gênero m; ed4
+ドルク	Dolk	pessoa; gênero m; ed4,ed5
+ドルク隊員	Private Dolk	pessoa; ed5
 ドルシー	Dorsey	pessoa,pessoa (figurante); gênero f; ed3
+ドルソ	Dorso	pessoa; gênero m; ed5
+ドルナー	Dolnar	pessoa; ed5
 ドルフェス	Dolphes	ed3; o mapa diz Dorufes; lugar,lugar de prisão; ed3
 ドルフェスの塔	Dolphes Tower	lugar; ed3
+ドンク	Donk	pessoa; gênero m; ed5
+ドンドン	Dondon	item; ed5
 ドークス	Dawkes	ed4; cidade,lugar; ed4
+ドーサ	Doza	pessoa; gênero m; ed5
 ドームトード	Dome Toad	monstro; ed3
 ナイトシールド	Knight Shield	item; ed4
 ナイトブリンガー	Nightbringer	item; ed4
+ナイトロ	Nitro	pessoa; gênero m; ed5
 ナイフ	Knife	item; ed4
 ナジェ	Nadje	ed3; trocadilho com なぜ; pessoa; gênero f; ed3
 ナダル村長	Mayor Nadal	pessoa; gênero m; ed3
 ナップ村長	Mayor Nap	pessoa,pessoa (figurante); gênero m; ed3
+ナテラ	Natella	pessoa; ed5
+ナディ	Nadi	pessoa; gênero f; ed5
 ナデル	Nadel	pessoa; gênero m; ed3
+ナナイ	Nanai	pessoa; ed5
 ナパームブレス	Napalm Breath	magia/golpe; ed4
 ナムル	Namul	pessoa; gênero m; ed3
 ナリス	Naris	pessoa,pessoa (figurante); gênero f; ed3
+ナレサ	Naresa	pessoa; gênero m; ed5
+ナレサ隊長	Captain Naresa	pessoa; ed5
 ナンチ	Nanchi	pessoa,pessoa (figurante); gênero m; ed3
+ナーシェ	Nashe	pessoa; ed5
+ニジマス	Rainbow Trout	item; ed5
+ニセ・スレイド	Fake Slade	pessoa; gênero m; ed5
+ニセ操舵手	Fake Helmsman	pessoa; ed5
 ニック	Nick	pessoa; gênero m; ed3
 ニモス	Nimos	pessoa; ed3
 ニューボルン	New Bornn	ed4; grafia da Falcom; cidade,lugar; ed4
@@ -975,38 +1488,70 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ニーゼン	Niesen	pessoa,pessoa (figurante); ed3
 ニータ	Nita	pessoa; gênero f; ed4
 ニードルシャワー	Needle Shower	magia/golpe; ed4
+ニードルダガー	Needle Dagger	item; ed5
 ニーリ	Neeri	lugar; ed3
 ニール	Neil	pessoa; gênero m; ed4
+ヌエ	Nue	monstro; ed5
+ヌメロス	Numeros	lugar,país; ed5
+ヌメロス    入国	Numeros Entry Stamp	item; ed5
+ヌメロス    出国	Numeros Exit Stamp	item; ed5
+ヌメロス兵	Numeros Army	monstro; ed5
+ヌメロス兵士	Numeros Soldier	pessoa; ed5
+ヌメロス軍艦	Numeros Warship	lugar; ed5
 ヌルー	Nuru	pessoa; gênero m; ed3
 ヌーラ	Nula	pessoa; gênero m; ed3
 ネイプル	Naple	pessoa; gênero f; ed3
+ネイルハンマー	Nail Hammer	item; ed5
 ネウロ	Neuro	pessoa; gênero m; ed3
 ネガル島	Negar Island	ilha,lugar; ed3,ed4
+ネクロス	Necros	ed5; monstro,pessoa; gênero m; ed5
+ネクロスの笑い声	Necros's Laughter	pessoa; ed5
 ネコミミ	Cat Ears	item; ed4
 ネフティス	Nephthys	ed4; terra; deus,espirito,espírito,monstro; gênero f; ed4
 ネフティスのお札	Nephthys Wish Slip	item; ed4
 ネフティスの御札	Nephthys Charm Slip	item; ed4
 ネフティスの淵	Nephthys's Pool	lugar; ed4
 ネフティスの祠	Shrine of Nephthys	lugar; ed4
+ネモ	Nemo	pessoa; gênero m; ed5
+ネライディア	Neraidia	ed5; espírito da água; espírito,monstro; ed5
+ネランディア	Neraidia	ed5; mesmo espírito, grafado errado no original
 ネラ夫人	Mrs. Nera	pessoa; gênero f; ed3
+ネリス	Neris	pessoa; gênero f; ed5
 ネルバ	Nelva	cidade,lugar; ed3
 ネルフ	Nerf	pessoa,pessoa (figurante); gênero m; ed3
 ネレイド	Nereid	pessoa; gênero f; ed4
-ネーラ婆さん	Granny Nella	pessoa; gênero f; ed3
+ネーラ	Nera	pessoa; gênero f; ed5
+ネーラ婆さん	Granny Nera	pessoa; gênero f; ed3
+ノイ	Neu	pessoa; ed5
+ノイズベル	Noise Bell	item; ed5
 ノイヤ	Noia	pessoa,pessoa (figurante); gênero m; ed3
 ノエル	Noelle	pessoa; gênero f; ed4
 ノサップ	Nosap	pessoa; gênero m; ed4
 ノックス	Knox	pessoa,pessoa (figurante); gênero m; ed3,ed4
+ノックソード	Knock Sword	item; ed5
+ノックナックル	Knock Knuckle	item; ed5
+ノックボウ	Knock Bow	item; ed5
 ノトス	Notos	ed4; sul; lugar,região; ed4
 ノトスの森	Notos Forest	lugar; ed4
 ノトス地方	Notos Region	lugar; ed4
 ノバ婆さん	Granny Nova	pessoa; gênero f; ed3
+ノラ	Nora	pessoa; ed5
 ノルディック	Nordic	pessoa; gênero m; ed3
+ノワール	Noir	pessoa; gênero m; ed5
+ノース	North	pessoa; ed5
+ノートル	Nortre	pessoa; gênero m; ed5
+ノームアーマー	Gnome Armor	item; ed5
+ハイゲイラー	High Gayla	item; ed5
 ハイゼン	Haizen	cidade,lugar; ed3
 ハイゼンの兵士	Haizen Soldier	pessoa; gênero m; ed3
+ハイチャクラム	High Chakram	item; ed5
 ハイド	Hide	magia,magia/golpe; ed4
+ハイドリーチ	Hydro Leech	monstro; ed5
 ハイネ婆さん	Granny Heine	pessoa; gênero f; ed4
 ハイパーウィップ	Hyper Whip	item; ed4
+ハイパーハンマー	Hyper Hammer	item; ed5
+ハイブーメラン	High Boomerang	item; ed5
+ハイボルガー	High Volger	monstro; ed5
 ハイマ	Haima	pessoa,pessoa (figurante); ed3
 ハイリザード	High Lizard	monstro; ed3
 ハザマン	Hazaman	monstro; ed4
@@ -1015,8 +1560,12 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ハック	Huck	pessoa; gênero m; ed3
 ハックの声	Huck's Voice	pessoa; gênero m; ed3
 ハックの手帳	Huck's Notebook	obra; ed3
+ハッピィホルダー	Happy Holder	item; ed5
 ハボン	Havon	pessoa; gênero m; ed3
 ハマカゲス	Hamakages	ed4; monstro,outro; ed4
+ハリイアップ	Hurry Up	magia; ed5
+ハリケンダガー	Hurricane Dagger	item; ed5
+ハリス	Harris	pessoa; gênero m; ed5
 ハリック	Harrick	pessoa; gênero m; ed4
 ハルス	Hals	pessoa (figurante); gênero m; ed3
 ハルバード	Halberd	item; ed4
@@ -1025,19 +1574,26 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ハンナ	Hannah	pessoa; gênero f; ed4
 ハーキュリーブロー	Hercules Blow	magia/golpe; ed4
 ハーディ	Hardy	erro de nome; gênero m; ed3
+ハードシェル	Hard Shell	monstro; ed5
 ハーフプレート	Half Plate	item; ed4
 ハーブ茶	herbal tea	item; ed3
 ハーミットブーツ	Hermit Boots	item; ed4
 ハール	Haar	pessoa (figurante); gênero m; ed3
+ハーレクイン	Harlequin	pessoa; ed5
+バイオリン	violin	instrumento; ed5
 バイス	Weiss	"Vice" lê-se como vício; pessoa (figurante); gênero m; ed3
-バインド	Bind	magia,magia/golpe; ed4
+バイロダイン国	Bairodyne	lugar; ed5
+バインド	Bind	magia,magia/golpe; ed4,ed5
 バインドウィップ	Bind Whip	magia/golpe; ed4
 バエット	Baet	pessoa; gênero m; ed3
+バケツ	Bucket	item; ed5
+バサラ	Basara	pessoa; ed5
 バシカ	Bashka	ed3; pessoa; gênero f; ed3
 バシレス竜	Basiles Drake	monstro; ed4
 バジリスク	Basilisk	monstro; ed4
 バジリスクの符	Basilisk Tag	item; ed4
 バジル	Basil	pessoa; gênero m; ed3
+バジル老人	Old Basil	pessoa; ed5
 バスター	Buster	pessoa; gênero m; ed4
 バスタードソード	Bastard Sword	item; ed4
 バスレ	Basle	pessoa,pessoa (figurante); gênero m; ed3
@@ -1050,17 +1606,27 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 バックラー	Buckler	item; ed4
 バッソ	Basso	pessoa; gênero m; ed4
 バッソ老人	Old Basso	pessoa; gênero m; ed4
+バティ	Batty	pessoa; ed5
+バティー	Batty	pessoa; ed5
 バトルアクス	Battle Axe	item; ed4
 バトルピック	Battle Pick	item; ed4
 バトルリスト	Battle Wrist	item; ed4
 バド	Bud	pessoa; gênero m; ed3
+バドル洞窟	Baddle Cave	lugar; ed5
 バニッシュウェーブ	Banish Wave	magia/golpe; ed4
 バニッシュロッド	Banish Rod	magia/golpe; ed4
+バニー	Bunny	pessoa; ed5
+バネッサ	Vanessa	pessoa; gênero f; ed5
+バフィ	Buffy	pessoa; gênero f; ed5
 バラカ	Baraka	cidade,lugar; ed3
 バリオ	Vario	pessoa (figurante); gênero m; ed3
 バリー	Barry	pessoa; ed3
+バルカス	Barkas	pessoa; gênero m; ed5
 バルク	Barc	pessoa; gênero m; ed4
+バルザ	Balza	ed5; pessoa; gênero m; ed5
+バルザ先生	Mr. Balza	pessoa; ed5
 バルザ老人	Old Balza	pessoa; gênero m; ed4
+バルタザール	Balthazar	ed5; pessoa; gênero m; ed5
 バルディッツ	Bardiche	item; ed4
 バルドゥス	Baldus	ed4; deus da luz; deus; gênero m; ed4
 バルドゥスの剣	Sword of Baldus	item; ed4
@@ -1070,60 +1636,90 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 バルドゥス教会	Church of Baldus	ed4; organização; ed4
 バルハラ	Valhalla	lugar,lugar de livro; ed3,ed4
 バルー	Balu	pessoa; gênero m; ed3
+バレンケ街道	Palenque Road	lugar; ed5
 バロア	Baloa	ed4; o mapa diz Balloa; cidade,lugar; ed4
 バロア銀鉱山	Baloa Silver Mine	lugar; ed4
 バロン	Baron	pessoa; gênero m; ed3
 バンカーフックⅣ世	Bunkerhook IV	pessoa (ficção); gênero m; ed3
+バンケット号	Banquet	lugar,navio; ed5
+バンダナの青年	Man in Bandanna	pessoa; ed5
 バンデ	Bande	pessoa; gênero m; ed3
 バンディツメイル	Bandit Mail	item; ed4
 バンドル	Bandol	pessoa; gênero f; ed4
-バンバン	Banban	animal,brinquedo/bicho,item,obra,pessoa; gênero m; ed3,ed4
+バンバン	Banban	animal,brinquedo,brinquedo/bicho,item,obra,pessoa; gênero m; ed3,ed4,ed5
+バンバン（タビィ）	Bambam (Tabby)	pessoa; ed5
 バンパイアフィアー	Vampire Fear	magia/golpe; ed4
+バーストハンマー	Burst Hammer	item; ed5
+バーゼル	Basel	pessoa; ed5
 バーテン	Bartender	pessoa; ed4
 バーニィ	Barney	pessoa,pessoa (figurante); gênero m; ed3
 バーニナー	Burniner	monstro; ed3
 パイル	Pyle	pessoa; gênero m; ed3
 パイルウィップ	Pile Whip	item; ed4
+パオ	Pao	pessoa; gênero m; ed5
+パオ＆ダン	Pao & Dan	pessoa; ed5
 パシア	Pasha	pessoa; gênero f; ed3
 パステ	Paste	pessoa; gênero m; ed3
 パッシン	Passin	pessoa,pessoa (figurante); gênero m; ed3
+パット	Pat	pessoa; gênero m; ed5
 パッド	Pad	pessoa,pessoa (figurante); gênero m; ed3
 パティ	Patty	pessoa; gênero f; ed4
 パディ	Paddy	pessoa; gênero f; ed4
-パド	Pado	pessoa; gênero m; ed4
+パド	Pado	pessoa; gênero m; ed4,ed5
 パナケア	panacea	lenda; ed4
+パナシアの薬	Panacea Medicine	item; ed5
 パナン海流	Panan Current	lugar; ed3
 パニア	Pania	pessoa (figurante); ed3
 パニマ	Panima	pessoa; ed3
 パピィドラゴ	Puppy Drago	monstro; ed3
 パピー	Pappy	ed3; pessoa; gênero m; ed3
 パブル	Pablo	pessoa; gênero m; ed3
+パペットいけ！	Puppet, Go!	magia; ed5
+パペットもどれ！	Puppet, Return!	magia; ed5
 パペットマン	Puppet Man	monstro; ed3
 パルダ	Parda	pessoa (figurante); gênero m; ed3
 パルマ	Palma	pessoa,pessoa (figurante); gênero f; ed3
+パルマン	Palman	ed5; é o príncipe Ector, escondido até c5_m196_03; pessoa; gênero m; ed5
+パレイア	Pareia	pessoa; gênero f; ed5
+パレナ	Palena	pessoa; ed5
 パレル	Parel	pessoa; ed3
 パレン	Palen	pessoa,pessoa (figurante); gênero m; ed3
 パロ	Palo	pessoa; gênero m; ed3
 パワーエンブレム	Power Emblem	item; ed4
 パワーリスト	Power Wrist	item; ed4
 パンチャ	Pancha	pessoa,pessoa (figurante); ed3
+パン入り大袋	Big Bag of Bread	item; ed5
+パン屋のおじさん	Baker	pessoa; ed5
+パン屋の店員	Bakery Clerk	pessoa; ed5
 パーシア	Persia	pessoa; gênero f; ed3
+パージ	Purge	pessoa; gênero f; ed5
 パーセ	Perse	pessoa,pessoa (figurante); gênero f; ed3
+パール	Pearl	item; ed5
 パーン	Parn	ed4; pessoa; gênero m; ed4
+ヒイラギの弓	Holly Bow	item; ed5
 ヒエラクロゥ	Hiera Crow	monstro; ed3
 ヒスイ	Jade	personagem de livro; ed4
 ヒスイ男爵	Baron Jade	pessoa (ficção); gênero m; ed3
 ヒスイ男爵家	House of Baron Jade	organização; ed4
 ヒスイ街道	Jade Road	lugar; ed3
+ヒックス	Hicks	pessoa; ed5
 ヒバナ	Hibana	pessoa; gênero m; ed3
 ヒポ	Hippo	pessoa,pessoa (figurante); ed3
 ヒュノビウス	Hypnobius	monstro; ed4
+ヒル	Leech	monstro; ed5
 ヒルト	Hilt	pessoa; gênero m; ed4
 ヒートスラッシュ	Heat Slash	magia/golpe; ed4
 ヒートビーク	Heatbeak	monstro; ed3
+ビアナ	Biana	pessoa; gênero f; ed5
 ビアノ	Viano	pessoa; gênero m; ed3
+ビエント	Viento	lugar; ed5
+ビオス	Bios	pessoa; gênero m; ed5
+ビオス大使	Ambassador Bios	pessoa; ed5
+ビオラリューム	Violarium	ed5; de viola; lugar,lugar/objeto,relíquia; ed5
 ビクトル	Victor	pessoa; gênero m; ed4
 ビシオ	Bisio	pessoa,pessoa (figurante); ed3
+ビゼア	Bizea	pessoa; ed5
+ビゼア先生	Mr. Bizea	pessoa; ed5
 ビッキィ	Bikky	pessoa; ed4
 ビッグモス	Big Moth	monstro; ed3
 ビヒータ	Vihita	pessoa; gênero f; ed4
@@ -1131,32 +1727,52 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ビブル	Bible	pessoa; gênero m; ed3
 ビリエ	Billie	pessoa,pessoa (figurante); ed3
 ビル	Bill	pessoa; gênero m; ed3
+ビロードの小袋	Velvet Pouch	item; ed5
 ビンチ老人	Old Vinci	pessoa; gênero m; ed3
 ビーダ	Vida	pessoa; ed3
+ビートダガー	Beat Dagger	item; ed5
 ビートラー	Beetler	monstro; ed3
+ビートルハンマー	Beetle Hammer	item; ed5
 ビートン	Beaton	monstro; ed4
 ビー・ニードル	Bee Needle	magia/golpe; ed4
-ビー玉	Marble	item; ed3,ed4
+ビー玉	Marble	item; ed3,ed4,ed5
 ピア	pia	moeda do ed3; conceito,moeda; ed3
+ピアニストシド・バルタザール	pianist Sid Balthazar	pessoa; gênero m; ed5
+ピアノ	piano	instrumento; ed5
 ピアラ	Piara	pessoa,pessoa (figurante); gênero f; ed3
 ピエタばあさん	Granny Pieta	pessoa,pessoa (figurante); gênero f; ed3
 ピエルナ	Pierna	pessoa; gênero f; ed4
+ピエロの行進	March of the Pierrots	música; ed5
 ピエール	Pierre	pessoa,pessoa (figurante); gênero m; ed3
-ピスカ	pisca	ed4; trocado por dinheiro; item,moeda,moeda/vale,outro; ed4
+ピスカ	pisca	ed4; trocado por dinheiro; item,moeda,moeda/vale,outro; ed4,ed5
 ピック	Pick	pessoa; gênero m; ed3
+ピッグサブレ	Pig Sable Cookie	item; ed5
+ピッグテイル	Pig Tail	lugar; ed5
+ピッグノーズ	Pig Nose	lugar; ed5
+ピッコロ	piccolo	instrumento; ed5
+ピナ	Pina	pessoa; gênero f; ed5
 ピニカ夫人	Mrs. Pinika	pessoa; gênero f; ed3
+ピビン	Pibin	pessoa; gênero f; ed5
+ピュラアーマー	Pyra Armor	item; ed5
 ピリア王妃	Queen Pilia	pessoa,pessoa (figurante); gênero f; ed3
+ピリフィの薬	Purify Medicine	item; ed5
+ピンゼル	Pinsel	ed5; lugar; ed5
 ファイア	Fire	magia; ed3
 ファイアブラスト	Fire Blast	magia/golpe; ed4
 ファイアブレス	Fire Breath	magia/golpe; ed4
 ファイアー・ボール	Fireball	magia/golpe; ed4
+ファイヤアーマー	Fire Armor	item; ed5
+ファイヤーボール	Fireball	magia; ed5
 ファインシールド	Fine Shield	item; ed4
+ファゴット	Fagott	lugar; ed5
 ファズバット	Fuzz Bat	monstro; ed3
 ファティマ	Fatima	pessoa; gênero f; ed4
 ファナ	Fana	pessoa; gênero f; ed4
 ファム	Fam	ed3 e ed4; pessoa; gênero m; ed3,ed4
 ファル	Fal	pessoa,pessoa (figurante); gênero m; ed3
 ファレン	Fallen	pessoa; ed3
+ファング	Fang	monstro; ed5
+ファントム	Phantom	monstro; ed5
 ファントムキラー	Phantom Killer	item; ed4
 フィアー・ガープ	Fear Garp	magia/golpe; ed4
 フィリー	Philly	pessoa; gênero f; ed3
@@ -1164,17 +1780,28 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 フィルディン周辺の民俗学	Folklore Around Phildin	livro; ed4
 フィルディン城	Phildin Castle	lugar; ed4
 フィルディン王軍	Phildin Royal Army	organização; ed4
+フィン	Fin	pessoa; ed5
 フィーロ先生	Dr. Philo	pessoa,pessoa (figurante); gênero m; ed3
+フェアロッド	Fair Rod	item; ed5
 フェイ	Faye	pessoa; gênero f; ed4
 フェザーマント	Feather Cloak	item; ed4
 フェニックス	Phoenix	monstro; ed4
 フェニックスの符	Phoenix Tag	item; ed4
 フェリコン	Ferricon	monstro; ed3
+フェリル	Ferril	pessoa; ed5
 フェンリル	Fenrir	criatura,monstro; ed4
 フェンリルの符	Fenrir Tag	item; ed4
+フォルちゃん	Forty	ed5; apelido que Una dá a Forte; apelido; gênero m; ed5
+フォルゲン	Forgen	pessoa; gênero m; ed5
+フォルゲン校長	Principal Forgen	pessoa; gênero m; ed5
 フォルティア	Pholthia	país do ed3; grafia da Falcom; lugar,país; ed3
 フォルティアの兵士	Pholthian Soldier	pessoa; gênero m; ed3
-フォルト	Forte	pessoa (figurante); ed3
+フォルテッシモ	Fortissimo	magia; ed5
+フォルト	Forte	ed5: protagonista; ed3: figurante; termo de música; pessoa,pessoa (figurante); gênero m; ed3,ed5
+フォルトの母	Forte's Mother	rótulo; gênero f; ed5
+フォルトの父	Forte's Father	rótulo; gênero m; ed5
+フォルト＆ウーナ	Forte & Una	pessoa; ed5; rótulo; ed5
+フォルト＆ウーナ＆マクベイン	Forte, Una & McBain	rótulo; ed5
 フォレストマント	Forest Cloak	item; ed4
 フォースアップ	Force Up	magia; ed3
 フォールワシ	Dive Eagle	monstro; ed3
@@ -1182,15 +1809,23 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 フマール	Fumar	pessoa; ed3
 フュエンテ	Phenthe	país do ed3; grafia da Falcom; lugar,país; ed3
 フュエンテの兵士	Phenthe Soldier	pessoa; gênero m; ed3
+フューア	Vier	pessoa; ed5
+フライヤー	Flyer	monstro; ed5
 フライング・マイマイ	Flying Snail	magia/golpe; ed4
 フラダンシング・オールナイト	Hula Dancing All Night	obra; ed3
+フラッシュダガー	Flash Dagger	item; ed5
 フラッタ	Flatta	pessoa,pessoa (figurante); gênero f; ed3
+フラン	Fran	pessoa; gênero m; ed5
 フリゼ夫人	Mrs. Frise	pessoa,pessoa (figurante); gênero f; ed3
 フリック	Flick	pessoa; gênero m; ed4
 フリッグ	Frigg	monstro; ed4
 フリッグの符	Frigg Tag	item; ed4
 フリッサ	Flyssa	item; ed4
+フリップマント	Flip Cloak	item; ed5
 フリーズ	Freeze	magia; ed3
+フリーズソード	Freeze Sword	item; ed5
+フリーズン	Freezon	monstro; ed5
+フルムーンダガー	Full Moon Dagger	item; ed5
 フルル	Fururu	ed4; pessoa; gênero f; ed4
 フルルの母	Fururu's Mother	ed4; pessoa; gênero f; ed4
 フルーツサンド	Fruit Sandwich	item; ed4
@@ -1198,50 +1833,100 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 フレア・ガイスト	Flare Geist	magia/golpe; ed4
 フレア・ゴースト	Flare Ghost	magia/golpe; ed4
 フレイム	Flame	magia; ed3
+フレイムソード	Flame Sword	item; ed5
 フレイムブラスト	Flame Blast	magia/golpe; ed4
 フレイム・バースト	Flame Burst	magia/golpe; ed4
+フレイルハンマー	Flail Hammer	item; ed5
+フレン	Fren	pessoa; gênero f; ed5
 フロイ	Floy	pessoa,pessoa (figurante); gênero m; ed3
-フローター	Floater	monstro; ed3
+フローター	Floater	monstro; ed3,ed5
+フロートアイ	Float Eye	monstro; ed5
+フロード	Froude	ed5; sobrenome real que soa como fraud; é Thomas, escondido até c4_m193_02; personagem,pessoa; gênero m; ed5
+フロード　10巻	Froude the Swindler Vol. 10	livro; ed5
+フロード　11巻	Froude the Swindler Vol. 11	livro; ed5
+フロード　12巻	Froude the Swindler Vol. 12	livro; ed5
+フロード　１巻	Froude the Swindler Vol. 1	livro; ed5
+フロード　２巻	Froude the Swindler Vol. 2	livro; ed5
+フロード　３巻	Froude the Swindler Vol. 3	livro; ed5
+フロード　４巻	Froude the Swindler Vol. 4	livro; ed5
+フロード　５巻	Froude the Swindler Vol. 5	livro; ed5
+フロード　６巻	Froude the Swindler Vol. 6	livro; ed5
+フロード　７巻	Froude the Swindler Vol. 7	livro; ed5
+フロード　８巻	Froude the Swindler Vol. 8	livro; ed5
+フロード　９巻	Froude the Swindler Vol. 9	livro; ed5
+フローレ	florlet	criatura; ed5
+フローレの虫カゴ	Florlet Bug Cage	item; ed5
 フント	Hunt	pessoa; gênero m; ed4
 フードの男	Hooded Man	pessoa; gênero m; ed3,ed4
 ブエナ神父	Father Buena	pessoa,pessoa (figurante); gênero m; ed3
+ブラウ	Blau	pessoa; gênero m; ed5
 ブラキャメル	Brachamel	monstro; ed3
+ブラストダガー	Blast Dagger	item; ed5
+ブラックバス	Black Bass	item; ed5
+ブラッスル街道	Brassel Road	lugar; ed5
 ブラッド	Brad	comum; personagem de livro; lenda,personagem de livro,pessoa,pessoa (ficção); gênero m; ed3,ed4
 ブラッドテンタクル	Blood Tentacle	magia/golpe; ed4
+ブラッドヒル	Blood Leech	monstro; ed5
+ブラン	Blanc	ed5; pessoa; gênero m; ed5
 ブリオ	Brio	pessoa (figurante); ed3
 ブリオッシュ	brioche	item; ed3
 ブリガンディン	Brigandine	item; ed4
 ブリザック	Brizack	ed4; o mapa diz Brizahc; cidade,lugar; ed4
 ブリット隊長	Captain Britt	pessoa; gênero m; ed3
 ブリューナク	Brionac	pessoa; gênero m; ed4
+ブリーオン	Brion	pessoa; gênero m; ed5
 ブルト	Bruto	pessoa; gênero m; ed3
+ブルム	Blum	pessoa; gênero m; ed5
 ブルー	Blue	pessoa; gênero m; ed3
+ブルージェル	Blue Gel	monstro; ed5
+ブルース	Bruce	pessoa; gênero m; ed5
+ブルーダイヤ	Blue Diamond	item; ed5
 ブルーメ	Blume	pessoa; gênero m; ed3
 ブルー・アセンション	Blue Ascension	magia/golpe; ed4
+ブレイクハンマー	Break Hammer	item; ed5
 ブレイド	Blade	pessoa; gênero m; ed4
 ブレイブラッシュ	Brave Rush	magia/golpe; ed4
+ブレガー	Breger	ed5; monstro,pessoa; gênero m; ed5
+ブレガー大使	Ambassador Breger	ed5; falso; monstro,pessoa; gênero m; ed5
+ブレスリング	Bless Ring	item; ed5
+ブレパ	Brepa	pessoa; gênero f; ed5
 ブレードエッジ	Blade Edge	item; ed4
+ブロックコート	Block Coat	item; ed5
+ブロデイン	Brodain	ed5; lugar,país; ed5
+ブロデイン  入国	Brodain Entry Stamp	item; ed5
+ブロデイン  出国	Brodain Exit Stamp	item; ed5
+ブロデイン兵士	Brodain Soldier	pessoa; ed5
+ブロデイン王国	Kingdom of Brodain	ed5
 ブロードソード	Broadsword	item; ed4
+ブーシュ	Boosh	pessoa; gênero m; ed5
 ブースカン	Booskan	monstro; ed4
-ブーメラン	Boomerang	item; ed4
+ブーメラン	Boomerang	item; ed4,ed5
+プカサス	Pukasas	lugar; ed5
+プカサス魔法	Pukasas Magic	monstro; ed5
+プセマタ・カルニコス	Psemata carnicos	criatura; ed5
 プネウマ	Pneuma	pessoa (figurante); gênero m; ed3
 プハーブ茶	Ahhh-bal tea	item; ed3
 プピル	Pupil	monstro,outro; ed4
 プピルプディング	Pupil Pudding	item; ed4
 プピレム	Pupilem	monstro; ed4
+プラネトス	Planetos	navio; ed5
+プラネトスⅡ世号	Planetos II	lugar,navio; ed5
 プラネトス号	Planetos	comum; navio; lugar,navio; ed3,ed4
 プリカ	Prica	pessoa; ed3
+プリマ諸島	Prima Islands	lugar; ed5
 プリム	Prim	pessoa; gênero f; ed4
-プレア	Prea	magia/golpe; ed4
+プリー	Pry	pessoa; gênero f; ed5
+プレア	Prea	magia,magia/golpe; ed4,ed5
 プレアの秘薬	Prea Elixir	item; ed4
 プレアの護符	Prea Talisman	item; ed4
 プレアウッド	Prayerwood	ed4; o mapa diz Prayerwoods; lugar; ed4
-プレアラ	Preala	magia/golpe; ed4
+プレアラ	Preala	magia,magia/golpe; ed4,ed5
 プレアラの秘薬	Preala Elixir	item; ed4
 プレアラの護符	Preala Talisman	item; ed4
 プレイン	Plain	pessoa,pessoa (figurante); gênero m; ed3
 プレゴン山道	Pregon Trail	lugar; ed4
 プレゴン洞窟	Pregon Cave	lugar; ed4
+プレット	Plet	pessoa; gênero f; ed5
 プレートメイル	Plate Mail	item; ed4
 プロクル神官長	Head Priest Procul	rótulo; ed4
 プロテクション	Protection	magia/golpe; ed4
@@ -1249,22 +1934,33 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 プロテクトブーツ	Protect Boots	item; ed4
 プーチ	Pooch	pessoa,pessoa (figurante); gênero f; ed3
 プーニョ	Pugno	pessoa (figurante); gênero m; ed3
+プープラ	Poupla	ed5; pessoa; gênero f; ed5
 プールス	Pools	pessoa; ed3
+ヘイズ	Haze	magia; ed5
+ヘスター	Hester	pessoa; gênero m; ed5
 ヘストン	Heston	pessoa; gênero m; ed3
+ヘゼルロッド	Hazel Rod	item; ed5
 ヘッズ街道	Heads Road	lugar; ed3
 ヘッドクラッシュ	Head Crush	magia/golpe; ed4
+ヘドロン	Hedron	monstro; ed5
+ヘビーアーム	Heavy Arm	monstro; ed5
 ヘビーテイル	Heavy Tail	magia/golpe; ed4
 ヘビーボア	Heavy Boa	monstro; ed3
 ヘム	Hem	pessoa; gênero m; ed3
 ヘリオスブレード	Helios Blade	item; ed4
 ヘリオフライ	Heliofly	monstro; ed3
 ヘルゲーター	Hell Gator	monstro; ed3
+ヘルハウンド	Hellhound	monstro; ed5
 ヘル・フレア	Hell Flare	magia/golpe; ed4
+ヘロン・フロード	Heron Froude	ed5; é Thomas, escondido até c4_m193_02; pessoa,pessoa/lenda; gênero m; ed5
+ヘヴィハンマー	Heavy Hammer	item; ed5
 ヘヴィメイス	Heavy Mace	item; ed4
 ベイル	Vail	ed4; capitão que achou o Gagharv; pessoa; gênero m; ed4
 ベイル船長	Captain Vail	ed4; pessoa; gênero m; ed4
+ベイン	Bain	pessoa; ed5
+ベケット	Beckett	pessoa; gênero m; ed5
 ベザントアーマー	Bezant Armor	item; ed4
-ベック	Beck	pessoa; gênero m; ed4
+ベック	Beck	pessoa; gênero m; ed4,ed5
 ベネ	Bene	pessoa; ed3
 ベネア	Benea	pessoa; gênero f; ed4
 ベネア婆さん	Granny Benea	pessoa; gênero f; ed4
@@ -1272,6 +1968,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ベネキア修道院	Benequia Convent	ed4; lugar; gênero f; ed4
 ベヒモス	Behemoth	monstro; ed4
 ベヒモスの符	Behemoth Tag	item; ed4
+ベラ	Bella	pessoa; gênero f; ed5
 ベラート	Berat	ed3; pessoa; gênero m; ed3
 ベリアス	Belias	ed4; pessoa; gênero m; ed4
 ベリアスちょっぷ	Belias Chop	magia/golpe; ed4
@@ -1280,6 +1977,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ベルチ	Berch	ed3; pessoa,pessoa (figurante); gênero m; ed3
 ベルド	Berd	pessoa (figurante); gênero m; ed3
 ベルヌ	Verne	pessoa,pessoa (figurante); gênero m; ed3
+ベルル	Berle	pessoa; gênero f; ed5
 ベル夫人	Mrs. Bell	pessoa; gênero f; ed3
 ベレッタ	Beretta	pessoa; ed3
 ベロネ	Verone	pessoa; gênero m; ed3
@@ -1289,34 +1987,62 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ペギー	Peggy	pessoa,pessoa (figurante); gênero f; ed3
 ペスカ	Pesca	pessoa,pessoa (figurante); gênero m; ed3,ed4
 ペスター	Pester	pessoa,pessoa (figurante); gênero m; ed3
-ペネ	Pene	pessoa; gênero f; ed3
+ペドロ	Pedro	marionete,pessoa; gênero m; ed5
+ペニソラ	Penisola	ed5; península em italiano; lugar,país; ed5
+ペニソラ    入国	Penisola Entry Stamp	item; ed5
+ペニソラ    出国	Penisola Exit Stamp	item; ed5
+ペニソラ公国	Duchy of Penisola	país; ed5
+ペニソラ公爵	Duke Penisola	título; gênero m; ed5
+ペニソラ兵士	Penisola Soldier	pessoa; ed5
+ペニソラ大使	Penisola Ambassador	pessoa; ed5
+ペネ	Penne	ed3; "Pene" é pênis em espanhol e italiano; pessoa; gênero f; ed3
 ペブラ	Pebra	pessoa,pessoa (figurante); gênero m; ed3
+ペブル	Pebble	personagem; gênero m; ed5
+ペペカ	Pepeka	pessoa; ed5
 ペルコ	Perco	pessoa,pessoa (figurante); gênero m; ed3
 ペルス	Pels	pessoa; ed3
 ペルタ	Pelta	pessoa; ed3
 ペルナ	Perna	pessoa,pessoa (figurante); gênero f; ed3
 ペルナ夫人	Mrs. Perna	pessoa; gênero f; ed3
+ペロキュア	Lick Cure	magia; ed5
+ペロペロキュア	Lick-Lick Cure	magia; ed5
+ペロリンキュア	Big Lick Cure	magia; ed5
+ペンペン	Penpen	monstro; ed5
+ホエールウィンド	Whale Wind	item; ed5
+ホエールハンマー	Whale Hammer	item; ed5
 ホッカー	Hocker	pessoa; ed3
 ホッピングボム	Hopping Bomb	magia/golpe; ed4
 ホッブス	Hobbes	pessoa; gênero m; ed4
+ホテル・ザ・メリトス	Hotel The Melitos	lugar; ed5
 ホフカ	Hofka	pessoa; gênero f; ed3
 ホブライト	Hoplite Shield	item; ed4
-ホリー	Holly	pessoa; gênero f; ed3
+ホリー	Holly	pessoa; gênero f; ed3,ed5
 ホルク	Holk	ed3; o mapa diz Horuku; cidade,lugar; ed3
 ホルクの兵士	Holk Soldier	pessoa; gênero m; ed3
 ホルクの兵士の声	Holk Soldier's Voice	pessoa; gênero m; ed3
 ホルクの砦	Fort Holk	lugar; ed3
+ホルスト	Holst	pessoa; gênero m; ed5
+ホルスト町長	Mayor Holst	pessoa; gênero m; ed5
 ホワイトストーン	White Stone	item; ed3
+ホワイトリング	White Ring	item; ed5
 ホーゼ	Hoze	ed3; pessoa; gênero m; ed3
+ホーマー	Homer	magia; ed5
 ホーリィ	Holly	pessoa; gênero f; ed4
 ホーンサラス	Horn Salas	monstro; ed3
+ボザオネ街道	Bozaone Road	lugar; ed5
+ボザール	Bozar	lugar; ed5
+ボスコ	Bosco	pessoa; gênero m; ed5
+ボスコ老人	Old Bosco	pessoa; ed5
 ボスレイ	Bosley	pessoa; gênero m; ed3
 ボス用テレポート	Teleport	magia/golpe; ed4
+ボツ	Unused	monstro; ed5
 ボツ最終巻	Scrapped Final Vol.	item; ed4
 ボツ１０巻	Scrapped Vol. 10	item; ed4
 ボツ１１巻	Scrapped Vol. 11	item; ed4
+ボムトータス	Bomb Tortois	monstro; ed5
 ボラン	Bolan	pessoa; ed3
 ボリー	Bolly	pessoa; gênero m; ed3
+ボルカノン	Volcanon	monstro; ed5
 ボルカン	Volkan	pessoa; gênero m; ed4
 ボルゲイド	Borgade	ed4; pessoa; gênero m; ed4
 ボルト	Bolt	lugar,porto; ed3
@@ -1327,17 +2053,26 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ボロル隊長	Captain Borol	pessoa; gênero m; ed3
 ボンゴ	Bongo	pessoa,pessoa (figurante); gênero m; ed3
 ボーイ	Waiter	pessoa; gênero m; ed3
+ボーテ	Bote	pessoa; gênero m; ed5
 ボーフィ	Bofi	pessoa; ed3
-ポイズン	Poison	magia/golpe; ed4
+ボーンクロー	Bone Claw	monstro; ed5
+ボーンフライ	Bone Fly	monstro; ed5
+ボーンロッド	Bone Rod	monstro; ed5
+ポイズン	Poison	magia/golpe,monstro; ed4,ed5
 ポイズンラッシュ	Poison Rush	magia/golpe; ed4
 ポイゾンセス	Poisonceps	monstro; ed3
+ポコタロー	Pokotaro	nome recusado; gênero m; ed5
 ポゴリ村長	Mayor Pogoli	pessoa; gênero m; ed3
+ポスター	Poster	item; ed5
 ポッポ	Poppo	animal,pessoa; ed4
+ポッポちゃん	Poppo	criatura; ed5
+ポモ	Pomo	pessoa; ed5
 ポラレ	Polare	pessoa; gênero f; ed3
 ポリシェ	Poliche	ed3; "Polish" lê-se como polonês; pessoa,pessoa (figurante); gênero f; ed3
-ポルカ	Polka	pessoa; gênero m; ed3
+ポルカ	Polka	lugar,pessoa; gênero m; ed3,ed5
 ポルキュイン	Porcuin	monstro; ed3
-ポルナ	Porna	pessoa; gênero f; ed4
+ポルトン	Porton	pessoa; gênero m; ed5
+ポルナ	Polna	ed4; "Porna" lê-se como pornô; pessoa; gênero f; ed4
 ポルベ	Polbe	pessoa; gênero m; ed3
 ポンテ	Ponte	pessoa (figurante); ed3
 ポート	Port	pessoa,pessoa (figurante); gênero m; ed3
@@ -1346,52 +2081,82 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 マイアー	Meyer	pessoa; gênero m; ed3
 マイザー	Miser	pessoa; gênero m; ed3
 マイスター	Guildmaster	cargo,outro,pessoa,titulo,título; gênero m; ed4
-マイル	Myle	ed4; "Mile" da Bandai colide com a unidade; pessoa; gênero m; ed4
+マイスター・ロゼット	Master Rozet	título; gênero m; ed5
+マイル	Myle	ed4; "Mile" da Bandai colide com a unidade; pessoa; gênero m; ed4,ed5
 マイルの声	Myle's Voice	pessoa; gênero m; ed4
 マイルの母	Myle's Mother	pessoa; gênero f; ed4
 マイルの父	Myle's Father	pessoa; gênero m; ed4
+マインドアイズ	Mind Eyes	magia; ed5
 マイ・ダイアリー	My Diary	obra; ed3
 マギサ	Magisa	pessoa; gênero f; ed3
+マクベイン	McBain	ed5; pessoa; gênero m; ed5
+マクベイン一座	McBain Troupe	ed5; organização; ed5
+マグノリアの弩	Magnolia Crossbow	item; ed5
+マグノリア将軍	General Magnolia	pessoa; gênero m; ed5
 マゴット	Magot	pessoa; gênero m; ed4
 マゴット先生	Professor Magot	pessoa; gênero m; ed4
+マシュー	Matthew	pessoa; gênero m; ed5
+マシューズ・ベーカリー	Matthew's Bakery	lugar,organização; ed5
+マシュー親方	Master Matthew	pessoa; gênero m; ed5
 マジオ長老	Elder Magio	pessoa,pessoa (figurante); gênero m; ed3
-マジックシールド	Magic Shield	magia/golpe; ed4
+マジックシールド	Magic Shield	magia,magia/golpe; ed4,ed5
 マスター	Barkeep	pessoa; ed4
 マスターナイフ	Master Knife	item; ed3
 マタリ	Matari	pessoa; gênero m; ed3
+マチア	Matia	ed5; pessoa; gênero f; ed5
+マック	Mac	apelido; gênero m; ed5
+マックじいさん	Old Mac	apelido,tratamento; gênero m; ed5
 マックス	Max	pessoa; gênero m; ed4
+マッドアイ	Mad Eye	monstro; ed5
+マッドン	Muddon	monstro; ed5
 マデール	Madere	pessoa (figurante); ed3
 マドラム	Madram	ed4; pessoa; gênero m; ed4
+マドレン街道	Madeleine Road	lugar; ed5
 マニー	Manny	pessoa,pessoa (figurante); gênero f; ed3
+マノン	Manon	pessoa; ed5
 マノン婆さん	Granny Manon	pessoa; gênero f; ed3
 マハト老人	Old Macht	pessoa; gênero m; ed4
+マユー	Mayu	pessoa; gênero f; ed5
+マユーの姉	Mayu's Sister	rótulo; gênero f; ed5
+マリアナ	Mariana	pessoa; ed5
+マリエル	Mariel	pessoa; ed5
 マリオン	Marion	pessoa; gênero m; ed4
 マリオン小隊長	Platoon Leader Marion	rótulo; ed4
 マリオン隊長	Captain Marion	rótulo; ed4
+マリン	Marin	pessoa; gênero f; ed5
 マルカ	Marka	pessoa; gênero f; ed4
 マルキ	Marquis	pessoa; gênero m; ed3
 マルシェ	Marche	pessoa; ed3
-マルテ	Marthe	pessoa,pessoa (figurante); gênero f; ed3
+マルチャ	Marcia	ed5; marcha em italiano; lugar; ed5
+マルテ	Marthe	pessoa,pessoa (figurante); gênero f; ed3,ed5
+マルバ	Malva	pessoa; gênero m; ed5
+マルベリーロッド	Mulberry Rod	item; ed5
 マロニア	Maronia	pessoa; gênero f; ed4
+マンディ	Mundy	pessoa; ed5
 マントン	Manton	pessoa,pessoa (figurante); ed3
 マーシャ	Marsha	ed3 e ed4; pessoa; gênero f; ed3,ed4
 マーティ	Marty	ed4; pessoa; gênero m; ed4
 マーティの声	Marty's Voice	pessoa; gênero m; ed4
 マーニャ	Manya	pessoa; gênero f; ed4
-マール	Marl	pessoa,pessoa (figurante); gênero m; ed3,ed4
+マール	Marl	pessoa,pessoa (figurante); gênero f em ed5 e m em ed4; ed3,ed4,ed5
 マーレ	Mare	pessoa; ed3
 マーヴェルメイル	Marvel Mail	item; ed4
 ミアサ婆さん	Granny Miasa	pessoa; gênero f; ed3
 ミゲルじいさん	Old Miguel	pessoa; gênero m; ed3
 ミサ	Misa	pessoa; gênero f; ed3
+ミスター	Mister	pessoa; ed5
+ミスト	Mist	magia; ed5
+ミストアイ	Mist Eye	monstro; ed5
 ミゼル夫人	Mrs. Misel	pessoa; gênero f; ed4
 ミッキー	Mickey	pessoa,pessoa (figurante); gênero m; ed3
-ミッシェル	Michel	comum; ed3 esconde: é ラップじいさん; pessoa; gênero m; ed4
+ミッシェル	Michel	comum; ed3 esconde: é ラップじいさん; pessoa; gênero m; ed4,ed5
 ミッシェルの声	Michel's Voice	pessoa; gênero m; ed4
-ミッシェル・ド・ラップ・ヘブン	Michel de Lap Heaven	comum; no ed3 só se revela em c3_086_ev01_027; pessoa; gênero m; ed3,ed4
+ミッシェル・ド・ラップ・ヘブン	Michel de Lap Heaven	comum; no ed3 só se revela em c3_086_ev01_027; pessoa; gênero m; ed3,ed4,ed5
+ミッピ	Mippi	pessoa; ed5
 ミト	Mito	personagem de livro,pessoa; gênero m; ed4
 ミトの星のバッチ	Mito's Star Badge	obra; ed4
-ミニスカート	Miniskirt	item; ed4
+ミドルハンマー	Middle Hammer	item; ed5
+ミニスカート	Miniskirt	item; ed4,ed5
 ミネルバ	Minerva	monstro; ed4
 ミネルバの符	Minerva Tag	item; ed4
 ミミちゃん	Mimi	pessoa; gênero f; ed4
@@ -1409,6 +2174,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ミリガン・ノルド・エル・フィルディニア	Milligan Nord El Phildinia	pessoa; gênero m; ed4
 ミリガン１６世	Milligan XVI	pessoa; gênero m; ed4
 ミリス	Milis	pessoa; gênero f; ed3
+ミルカ	Milka	pessoa; gênero f; ed5
 ミルディーヌ	Mildine	ed4; é Muse; pessoa; gênero f; ed4
 ミルディーヌ・ウリエル・シルヴィアナ・エスメラス	Mildine Uriel Sylviana Esmeras	ed4; as iniciais formam MUSE; pessoa; gênero f; ed4
 ミルディーヌ姫殿下　ご成長の記録	Princess Mildine: A Record of Her Growth	livro; ed4
@@ -1416,38 +2182,71 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ミルヒ	Milch	pessoa; gênero f; ed4
 ミレイユ	Mireille	pessoa; gênero f; ed4
 ミレイユ先生	Professor Mireille	pessoa; gênero f; ed4
-ミロ	milo	comum; distância; conceito,moeda/unidade,outro,titulo,unidade; ed3,ed4
+ミロ	milo	comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5
 ミンケ	Minke	pessoa; gênero f; ed3
-ミーシャ	Misha	pessoa; gênero f; ed4
+ミントキャンディ	mint candy	item; ed5
+ミーシャ	Misha	pessoa; gênero f em ed4 e m em ed5; ed4,ed5
 ミーファ	Meefa	ed4; criatura,outro; ed4
 ミーファたち	Meefa	pessoa; ed4
 ミーファの声	Meefa's Voice	rótulo; ed4
 ミーファの毛皮	Meefa Pelt	item; ed4
+ミーリャ	Mirya	pessoa; ed5
+ムソル	Mussor	ed5; de Mussorgsky; pessoa; gênero m; ed5
+ムソル先生	Mr. Mussor	pessoa; ed5
+ムックン	Muckn	pessoa; ed5
 ムトン	Mouton	pessoa; gênero m; ed3
+ムニー	Muny	pessoa; gênero m; ed5
+ムント	Mund	ed5; boca em alemão; pessoa; gênero m; ed5
+ムース	Mousse	lugar; ed5
 ムーチェ	Mooche	pessoa; gênero m; ed4
 ムーンイヤリング	Moon Earrings	item; ed4
 ムーンリング	Moon Ring	item; ed4
 メイア	Meia	pessoa,pessoa (figurante); ed3
 メイス	Mace	item; ed4
+メイティ	Mathie	pessoa; gênero f; ed5
+メイド	Maid	pessoa; ed5
 メイビー	Maybe	pessoa; gênero f; ed3
+メイベル	Mabel	pessoa; gênero f; ed5
+メイベル婆さん	Granny Mabel	pessoa; ed5
 メイリン	Meilin	pessoa; gênero f; ed4
+メガトンハンマー	Megaton Hammer	magia; ed5
 メギドフレイル	Megiddo Flail	item; ed4
+メジナ	Opaleye	item; ed5
 メスチス	Mesthis	monstro; ed4
 メスチゼル	Mesthel	monstro; ed4
 メスチゾア	Mesthoa	monstro; ed4
+メタルクラブ	Metal Crab	monstro; ed5
 メタルジャケット	Metal Jacket	item; ed4
 メテオ	Meteor	magia/golpe; ed4
 メテオブレイカー	Meteor Breaker	magia/golpe; ed4
+メナ	Mena	pessoa; ed5
+メナの母	Mena's Mother	pessoa; ed5
+メナの父	Mena's Father	pessoa; ed5
 メナート	Menarth	país do ed3; grafia da Falcom; lugar,país; ed3
 メナートの兵士	Menarthian Soldier	pessoa; gênero m; ed3
 メナートの兵士たち	Menarthian Soldiers	pessoa; gênero m; ed3
+メナ＆リロル	Mena & Lirol	pessoa; ed5
 メノウの鍵	Agate Key	item; ed4
 メビウス	Moebius	monstro; ed4
 メビウスの符	Moebius Tag	item; ed4
 メビウスリング	Moebius Ring	item; ed4
+メムル	Memul	pessoa; gênero f; ed5
+メモ	Memo	item; ed5
+メラー	Mellar	pessoa; ed5
 メリアばあさん	Granny Melia	pessoa,pessoa (figurante); gênero f; ed3
+メリトス	Melitos	pessoa; gênero f; ed5
+メリトスグループ	Melitos Group	ed5; organização; ed5
+メリトス女史	Madame Melitos	pessoa; gênero f; ed5
+メリュジーヌボウ	Melusine Bow	item; ed5
+メル	Mel	pessoa; ed5
+メルヘローズ	Melherose	ed5; lugar,país; ed5
+メルヘローズ入国	Melherose Entry Stamp	item; ed5
+メルヘローズ出国	Melherose Exit Stamp	item; ed5
 メルル	Merle	obra,pessoa; gênero f; ed4
+メルヴィール	Melvir	lugar; ed5
+メルヴィール女王	Queen Melvir	pessoa; gênero f; ed5
 モガン隊長	Captain Morgan	ed3; pessoa; gênero m; ed3
+モスキート	Mosquito	monstro; ed5
 モスコス	Moscos	pessoa; ed3
 モスト	Most	pessoa (figurante); gênero m; ed3
 モス湖	Moss Lake	ed4; grafia da Falcom; lugar; ed4
@@ -1462,71 +2261,111 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 モリスンの声	Morrison's Voice	pessoa; gênero m; ed3
 モルサ	Morsa	pessoa (figurante); gênero m; ed3
 モンガール	Mongal	monstro; ed3
+モンキ	Monki	monstro; ed5
 モンセス	Monses	pessoa (figurante); ed3
+モンチ	Monchi	monstro; ed5
 モース	Morse	pessoa (figurante); ed3
 モーナ	Mona	pessoa,pessoa (figurante); gênero f; ed3
 モーニングスター	Morning Star	item; ed4
-モール	Maul	item,pessoa; gênero f; ed3,ed4
+モール	Maul	item,monstro,pessoa; gênero f; ed3,ed4,ed5
+ヤッジ	Yadge	pessoa; ed5
 ヤト	Yato	pessoa; gênero m; ed4
 ヤト老人	Old Yato	pessoa; gênero m; ed4
 ヤヌート	Yanut	pessoa; gênero m; ed4
+ヤマメ	Cherry Trout	item; ed5
 ヤン	Yan	pessoa; gênero m; ed4
 ユウミ	Yumi	pessoa; gênero f; ed3
 ユグム	Yugum	pessoa,pessoa (figurante); gênero m; ed3
+ユグル	Yugul	pessoa; gênero m; ed5
 ユズ	Yuzu	pessoa; gênero f; ed4
+ユズの弓	Yuzu Bow	item; ed5
 ユタ	Yuta	pessoa; gênero m; ed4
 ユッタ	Yutta	pessoa; gênero m; ed3
+ユニ	Yuni	pessoa; gênero f; ed5
 ユニオ	Unio	pessoa,pessoa (figurante); ed3
+ユバ老人	Old Yuba	pessoa; gênero m; ed5
+ユーク	Yuke	pessoa; gênero m; ed5
+ユーゴ	Hugo	pessoa; ed5
+ユート	Yuto	pessoa; gênero m; ed5
+ユートの声	Yuto's Voice	rótulo; ed5
+ユーニス	Yunis	pessoa; ed5
+ユーフォリア	Euphoria	item; ed5
 ヨッシュ	Josh	pessoa; gênero m; ed4
 ヨロイアリ	Armor Ant	monstro; ed3
+ライアン	Ryan	pessoa; gênero m; ed5
 ライゼ	Reise	pessoa,pessoa (figurante); ed3
 ライゼ老人	Old Reise	pessoa; gênero m; ed4
+ライトアーム	Right Arm	monstro; ed5
 ライトシールド	Light Shield	item; ed4
 ライトニングストーム	Lightning Storm	magia/golpe; ed4
 ライトニングボルト	Lightning Bolt	magia/golpe; ed4
+ライトハンマー	Light Hammer	item; ed5
 ライトフレイル	Light Flail	item; ed4
 ライファント	Lifant	monstro; ed3
 ライマ	Raima	pessoa; gênero f; ed3
+ラインラッシュ	Line Rush	magia; ed5
 ラウアール	Raual	comum; "the Wave of Raual"; conceito,fenômeno; ed3
 ラウアールの波	Wave of Raual	comum; conceito; ed3
+ラウゼン	Lausen	pessoa; gênero m; ed5
+ラウゼン皇帝	Emperor Lausen	pessoa; ed5
+ラウラナ	Laurana	pessoa; gênero f; ed5
 ラウンドシールド	Round Shield	item; ed4
+ラウンドラッシュ	Round Rush	magia; ed5
 ラエル	Rael	pessoa; gênero m; ed4
 ラエルの声	Rael's Voice	pessoa; gênero m; ed4
 ラオ	Lao	pessoa; gênero f; ed4
 ラオ婆さん	Granny Lao	pessoa; gênero f; ed4
 ラキス	Lakis	pessoa (figurante); ed3
+ラキティの薬	Rakity Medicine	item; ed5
 ラク	Raku	pessoa; ed3
+ラクシ	Lakshi	pessoa; ed5
+ラクーンばあさん	Granny Raccoon	pessoa; ed5
 ラグピック	Ragpick	ed3; grafia da Falcom; lugar,vila; ed3
 ラグピック村	Ragpick	ed3; vila
 ラグー	Ragu	pessoa,pessoa (figurante); gênero m; ed3
 ラグーナ	Laguna	ed3; o mapa diz Raguna; cidade,lugar; ed3
 ラケルタ竜	Lacerta Drake	monstro; ed4
+ラコスパルマ	Lacos Palma	lugar; ed5
 ラジエル	Raziel	pessoa; ed4
+ラスカー	Lasker	pessoa; ed5
 ラスパの手紙	Raspa's Letter	item; ed3
 ラスパ町長	Mayor Raspa	pessoa; gênero m; ed3
 ラズム	Razm	pessoa; ed3
 ラセリア	Laceria	pessoa; gênero f; ed4
 ラチカ	Latika	pessoa; ed3
+ラッキィホルダー	Lucky Holder	item; ed5
+ラッシュダッシュ	Rush Dash	magia; ed5
 ラッシュビュート	Rush Whip	item; ed4
-ラップ	Lap	comum; pessoa; gênero m; ed3
+ラッド	Radd	pessoa; gênero m; ed5
+ラッド老人	Old Radd	pessoa; gênero m; ed5
+ラッパ	trumpet	instrumento; ed5
+ラップ	Lap	comum; pessoa; gênero m; ed3,ed5
 ラップじいさん	Old Lap	comum; é Michel; no ed3 não usar Michel antes de c3_086_ev01_027; pessoa; gênero m; ed3
 ラップの杖	Lap's Staff	item; ed3
 ラップ・ビー・ラップ	Lap Be Lap	magia/golpe; ed4
 ラップ先生	Master Lap	comum; Thomas a Michel no ed4; apelido; gênero m; ed4
 ラップ様	Master Lap	tratamento; gênero m; ed3
-ラテル	Latel	pessoa,pessoa (figurante); gênero m; ed3
+ラティーナ	Lattina	pessoa; gênero f; ed5
+ラテル	Latel	pessoa,pessoa (figurante); gênero m; ed3,ed5
+ラテル隊員	Private Latel	pessoa; ed5
 ラトレ	Latre	pessoa; gênero m; ed3
-ラナ	Lana	pessoa; gênero f; ed3
+ラナ	Lana	pessoa; gênero f; ed3,ed5
 ラバ	Raba	pessoa; gênero m; ed3
 ラバド	Rabad	pessoa; gênero m; ed3
 ラバー村長	Mayor Raber	ed3; pessoa,pessoa (figurante); gênero m; ed3
+ラパロ	Raparo	pessoa; gênero m; ed5
+ラパロ老人	Old Raparo	rótulo; ed5
 ラパン	Lapin	pessoa; gênero m; ed4
 ラパン長老	Elder Lapin	pessoa; gênero m; ed4
 ラビオ	Labio	pessoa; gênero m; ed4
-ラピカ	lapica	conceito,material/moeda,moeda; ed3
+ラビット	Rabbit	pessoa; gênero m; ed5
+ラピカ	lapica	conceito,material/moeda,moeda,pessoa; gênero f; ed3,ed5
 ラピス	Lapis	pessoa; gênero f; ed4
+ラピスラズリ	Lapis Lazuli	item; ed5
 ラピス街道	Lapis Road	lugar; ed3
+ラファーリア	Raphalia	ed5; espírito,monstro; ed5
 ラファールハンマ	Rafale Hammer	item; ed4
+ラフレシア	Rafflesia	monstro; ed5
 ラプチャーロッド	Rapture Rod	item; ed4
 ラプピ	Lapupi	monstro; ed4
 ラプレア	La Prea	magia/golpe; ed4
@@ -1535,9 +2374,15 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ラミカム	Lamicam	pessoa; gênero m; ed4
 ラモナ	Ramona	pessoa; gênero f; ed4
 ラモナ＆ブレイド	Ramona & Blade	lenda,pessoas; ed4
+ラモン	Ramon	pessoa; gênero m; ed5
+ララバイ	Lullaby	magia; ed5
 ラルム	Larme	pessoa (figurante); ed3
 ラルヴァス	Larvas	monstro; ed4
 ラレア	La Rea	magia/golpe; ed4
+ランカーに夢を乗せて	Casting Dreams for a Lunker	obra; ed5
+ランクルケイン	Rankle Cane	item; ed5
+ラング	Lang	pessoa; gênero m; ed5
+ラング大老	Grand Elder Lang	ed5; pessoa,título; gênero m; ed5
 ランス	Lance	pessoa; gênero m; ed4
 ランス＆ハンナ	Lance & Hannah	rótulo; ed4
 ランディ	Randy	erro de nome; gênero m; ed3
@@ -1546,16 +2391,24 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ラヴィン	Ravin	ed4; herói de livro inspirado em Avin; pessoa; gênero m; ed4
 ラ・ルヴァ	La Luva	monstro; ed4
 ラーク	Lark	pessoa,pessoa (figurante); ed3
+ラークダガー	Lark Dagger	item; ed5
 ラージカース	Large Curse	monstro; ed3
 ラージチャクラム	Large Chakram	item; ed4
 ラール老人	Old Lahr	pessoa; gênero m; ed3
+リェイ	Riey	pessoa; ed5
 リエタ	Rieta	pessoa,pessoa (figurante); gênero f; ed3
 リオ	Rio	pessoa,pessoa (figurante); gênero m; ed3
+リカルド	Ricardo	pessoa; ed5
+リカーモ老人	Old Ricamo	pessoa; ed5
 リクカゲス	Landkages	monstro; ed4
+リグ	Rig	pessoa,rótulo; gênero m; ed5
 リグレ	Rigret	pessoa,pessoa (figurante); gênero f; ed3
 リコ	Rico	pessoa; ed3
+リコンヌ	Riconne	lugar; ed5
+リザレクの薬	Resurrect Medicine	item; ed5
+リザレクリング	Resurrect Ring	item; ed5
 リステル	Listel	pessoa; gênero f; ed4
-リストア	Restore	magia/golpe; ed4
+リストア	Restore	magia,magia/golpe; ed4,ed5
 リストア1	Restore 1	magia/golpe; ed4
 リストバンド	Wristband	item; ed4
 リスベ	Lisbe	pessoa,pessoa (figurante); ed3
@@ -1565,43 +2418,75 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 リセット	Lisette	pessoa; gênero f; ed4
 リタ	Rita	pessoa; gênero f; ed4
 リタの声	Rita's Voice	pessoa; gênero f; ed4
-リック	Rick	pessoa,pessoa (figurante); gênero m; ed3
+リック	Rick	animal,criatura,pessoa,pessoa (animal),pessoa (figurante); gênero m; ed3,ed5
 リックシールド	Lick Shield	item; ed4
+リックブーメラン	Rick Boomerang	magia; ed5
+リッシュ	Riche	ed5; rico, em francês; monstro,pessoa; gênero m; ed5
+リッシュ・キャンベル	Riche Campbell	ed5; pessoa; gênero m; ed5
+リッシュ人形	Riche Doll	item; ed5
 リッチ	Rich	pessoa; gênero m; ed3
 リッチモンド	Richmond	pessoa; gênero m; ed4
 リッチー	Lich	monstro; ed3
 リットン	Lytton	pessoa; gênero m; ed4
+リッド	Ridd	pessoa; gênero m; ed5
+リッドじいさん	Old Ridd	pessoa; gênero m; ed5
+リップ	Lip	pessoa; gênero m; ed5
+リップル・リング	Ripple Ring	organização; ed5
 リティカ	Ritika	pessoa,pessoa (figurante); gênero f; ed3
+リナ	Rina	pessoa; gênero f; ed5
+リナ婆さん	Granny Rina	pessoa; gênero f; ed5
 リバレ	Ribale	pessoa; gênero m; ed3
 リヒャルド	Richard	pessoa; gênero m; ed4
 リヒャルド伯	Count Richard	pessoa; gênero m; ed4
+リフレックス	Reflex	magia; ed5
 リフレッシュ	Refresh	magia/golpe; ed4
 リム	Rim	pessoa; gênero m; ed3
+リュトム	Rytom	ed5; de ritmo; lugar; ed5
+リュトムパイ	Lytom Pie	item; ed5
+リュトム島	Rytom Island	ed5; lugar; ed5
 リュネル	Lunel	pessoa,pessoa (figurante); gênero m; ed3
 リュネルの声	Lunel's Voice	pessoa; ed3
+リュミエール	Lumiere	espírito,monstro; ed5
 リューコップ	Ryukop	monstro; ed3
 リラ	Lila	pessoa; gênero f; ed4
 リリエナ	Liliena	pessoa; gênero f; ed4
+リル	lil	moeda; ed5
 リル夫人	Mrs. Lil	pessoa; gênero f; ed3
+リロル	Lirol	pessoa; ed5
+リロルの母	Lirol's Mother	pessoa; ed5
+リロルの父	Lirol's Father	pessoa; ed5
+リン	Lin	pessoa; gênero f; ed5
 リングメイル	Ring Mail	item; ed4
 リンデ	Linde	pessoa; gênero f; ed4
 リンデの手紙	Linde's Letter	item; ed4
 リント	Lint	pessoa; gênero m; ed3
+リーア	Leah	pessoa; ed5
 リーザ	Liza	pessoa; ed3
-リーナ	Lina	pessoa; gênero f; ed3
+リージ	Lizi	pessoa; ed5
+リーチ	Bloodsucker	monstro; ed5
+リーナ	Lina	pessoa; gênero f; ed3,ed5
+リープアーマー	Leap Armor	item; ed5
 リーベの葉	Liebe Leaf	item,outro; ed4
 リーボル	Lybol	pessoa; gênero m; ed4
+リーマン老人	Old Riemann	pessoa; gênero m; ed5
 リーン・カルナシオン	Reincarnation	magia/golpe; ed4
 ルイ	Louis	pessoa; ed3
 ルイズ関所	Luiz Checkpoint	lugar,posto; ed3
+ルイン	Ruin	pessoa; ed5
 ルゥイ	Louie	ed4; Louis é ルイ; pessoa; gênero m; ed4
-ルカ	Luca	ed4; irmão de Lutice, menino; pessoa; gênero m; ed4
+ルカ	Luca	ed4; irmão de Lutice, menino; pessoa; gênero m; ed4,ed5
+ルカ副長	First Mate Luca	pessoa; gênero m; ed5
 ルキアス	Lucias	ed4; mulher; pessoa; gênero f; ed4
 ルキアス＆ダグラス	Lucias & Douglas	rótulo; ed4
 ルコ	Ruco	pessoa,pessoa (figurante); gênero m; ed3
 ルコネ	Ruconne	pessoa,pessoa (figurante); ed3
-ルシル	Lucille	pessoa,pessoa (figurante); gênero f; ed3
+ルサルクⅡ世	Rusalk II	pessoa; gênero m; ed5
+ルザーク	Luzark	pessoa; gênero m; ed5
+ルザークⅠ世	Luzark I	pessoa; gênero m; ed5
+ルザークⅡ世	Luzark II	pessoa; gênero m; ed5
+ルシル	Lucille	pessoa,pessoa (figurante); gênero f; ed3,ed5
 ルック	Luke	pessoa; gênero m; ed4
+ルッコ	Rucco	pessoa; ed5
 ルティス	Lutice	ed4; pessoa; gênero f; ed4
 ルティスの声	Lutice's Voice	pessoa; gênero f; ed4
 ルディ	Rudy	pessoa; gênero f; ed4
@@ -1613,15 +2498,29 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ルド村長	Mayor Rudd	pessoa; gênero m; ed4
 ルド長老	Elder Rudd	pessoa; gênero m; ed4
 ルナブレード	Luna Blade	item; ed4
+ルナルド	Renard	pessoa; gênero m; ed5
+ルナルドじいさん	Grandpa Lunald	pessoa; ed5
+ルナルドの息子	Lunald's Son	pessoa; ed5
 ルネ	Rene	pessoa,pessoa (figurante); gênero f; ed3,ed4
+ルバ	Luba	pessoa; gênero m; ed5
 ルパド	Lupad	pessoa,pessoa (figurante); gênero m; ed3
+ルビー	Ruby	item; ed5
 ルビーの杖	Ruby Staff	item; ed3
 ルピナス湖	Lake Lupinus	ed3; o mapa diz Rupinas; lago,lugar; ed3
 ルピナス湖のほとりで	By the Shores of Lake Lupinus	obra; ed3
 ルブラン	Leblanc	pessoa; gênero m; ed4
 ルブラン町長	Mayor Leblanc	pessoa; gênero m; ed4
-ルル	Lulu	criatura,pessoa; gênero f/m; ed4
+ルプシャ	Lupusha	ed5; pessoa; gênero f; ed5
+ルプシャ女史	Madame Lupusha	pessoa; gênero f; ed5
+ルミナ	Lumina	pessoa; gênero f; ed5
+ルリィ	Luli	pessoa; gênero f; ed5
+ルル	Lulu	criatura,pessoa; gênero f em ed4 e m em ed4; ed4
+ルン	Lun	pessoa; gênero f; ed5
+ルンカ	Runca	pessoa; gênero f; ed5
 ルング	Lung	pessoa,pessoa (figurante); ed3
+ルヴァンパッソ	Levant Passo	lugar; ed5
+ルージュ	Rouge	pessoa; ed5
+ルース街道	Ruth Road	ed5; lugar; ed5
 ルートウィップ	Root Whip	magia/golpe; ed4
 ルード	Rood	ed3; o mapa diz Roudo; lugar; ed3
 ルード城	Rood Castle	ed3; castelo,lugar; ed3
@@ -1630,7 +2529,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ルーレじじい	Old Man Roulet	ed3
 ルーンブーツ	Rune Boots	item; ed4
 レぺルト	Repert	pessoa; ed3
-レア	Rhea	ed4; magia de cura; magia,magia/golpe; ed4
+レア	Rhea	ed4; magia de cura; magia,magia/golpe; ed4,ed5
 レアの秘薬	Rhea Elixir	ed4; item; ed4
 レアの護符	Rhea Talisman	ed4; item; ed4
 レアノ	Leano	pessoa; ed3
@@ -1638,24 +2537,54 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 レアメタルソード	Rare Metal Sword	item; ed4
 レイク	Lake	pessoa; gênero m; ed4
 レイク老人	Old Lake	pessoa; gênero m; ed3
+レイゼン	Reisen	ed5; pessoa; gênero m; ed5
+レイゼン老人	Old Reisen	pessoa; ed5
 レイチェ	Leche	pessoa; ed3
+レイチェル	Rachel	pessoa; gênero f; ed5
+レイチェル＆ウーナ	Rachel & Una	pessoa; ed5
 レイテルバーシュ	Reiterpallasch	item; ed4
 レイトル	Leytol	pessoa; gênero m; ed4
 レイドブーメラン	Raid Boomerang	item; ed4
+レイハ	Reiha	pessoa; ed5
 レイビウス	Raybius	monstro; ed4
+レインショット	Rain Shot	magia; ed5
 レイン・ブレット	Rain Bullet	magia/golpe; ed4
+レオーネ	Leone	pessoa; gênero m; ed5
+レオーネのエチュード	Leone's Etude	ed5; música,obra,obra musical; ed5
+レオーネの小屋	Leone's Hut	lugar; ed5
+レオーネ・フレデリック・リヒター	Leone Frederick Richter	ed5; pessoa; gênero m; ed5
+レオーネ・Ｆ・リヒター	Leone F. Richter	pessoa; gênero m; ed5
+レオーネ豆	Leone beans	item; ed5
 レギオン山脈	Legion Range	lugar; ed4
+レクト島	Lect Island	ed5; lugar; ed5
+レグル	Regle	ed5; pessoa; gênero m; ed5
 レザーアーマー	Leather Armor	item; ed4
 レザーブーツ	Leather Boots	item; ed4
 レザーヘルム	Leather Helm	item; ed4
 レザーベルト	Leather Belt	item; ed4
 レザーマント	Leather Cloak	item; ed4
 レジーナラッシュ	Regina Rush	magia/golpe; ed4
+レストアの薬	Restore Medicine	item; ed5
+レゾナストーン	Resona Stone	item; ed5
+レゾナブレード	Resona Blade	item; ed5
 レゾン神官長	Chief Priest Raison	pessoa (figurante); gênero m; ed3
+レッシュの中瓶	Medium Resh Vial	item; ed5
+レッシュの大瓶	Large Resh Vial	item; ed5
+レッシュの小瓶	Small Resh Vial	item; ed5
+レッシュナックル	Resh Knuckle	item; ed5
 レッド	Red	pessoa; gênero m; ed3
-レバス	Levas	ed3; pessoa; gênero m; ed3
+レトラッド	Retlad	ed5; lugar,país; ed5
+レトラッド  入国	Retlad Entry Stamp	item; ed5
+レトラッド  出国	Retlad Exit Stamp	item; ed5
+レトラッド兵士	Retlad Soldier	rótulo; ed5
+レナ	Lena	pessoa; gênero f; ed5
+レバス	Levas	ed3; pessoa; gênero m; ed3,ed5
 レバスの声	Levas's Voice	pessoa; gênero m; ed3
+レバス１３世	Levas XIII	pessoa; gênero m; ed5
+レバス１４世	Levas XIV	pessoa; gênero m; ed5
 レバリー	Reverie	pessoa,pessoa (figurante); gênero m; ed3
+レビス	Levis	pessoa; gênero m; ed5
+レフトアーム	Left Arm	monstro; ed5
 レフリー	Referee	pessoa; gênero m; ed3
 レミオ	Remio	pessoa; gênero m; ed3
 レミュラス	Remulas	ed4; pessoa; gênero m; ed4
@@ -1675,16 +2604,26 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ロアン	Roan	ed4; ancião; pessoa; gênero m; ed4
 ロアン長老	Elder Roan	pessoa; gênero m; ed4
 ロイアス	Loias	pessoa; gênero m; ed4
+ロイック	Loic	pessoa; ed5
 ロイド宰相	Chancellor Lloyd	pessoa; gênero m; ed4
+ロイヤルハーブ	Royal Herb	item; ed5
 ロイヤルパウダー	Royal Powder	item; ed4
+ロカ	Roca	pessoa; ed5
 ロガル	Rogal	pessoa; ed3
 ログ	Log	ed3; pessoa; gênero m; ed3
 ロゴス	Logos	pessoa; gênero m; ed4
 ロゴス先生	Professor Logos	pessoa; gênero m; ed4
+ロザリア	Rosalia	pessoa; gênero f; ed5
 ロジャー	Roger	pessoa; gênero m; ed3
 ロジャー＆テス	Roger & Tess	pessoa; ed3
 ロス	Ross	pessoa; gênero m; ed3
 ロゼ	roze	comum; moeda do ed4; moeda; ed4
+ロゼット	Rozet	ed5; homem, mestre dos bonecos; pessoa; gênero m; ed5
+ロゼット工房	Rozet Workshop	ed5; lugar; ed5
+ロチカ婆さん	Granny Rochka	pessoa; gênero f; ed5
+ロックラッシュ	Rock Rush	golpe,magia,técnica; ed5
+ロッコ	Rocco	pessoa; gênero m; ed5
+ロッコ隊員	Private Rocco	pessoa; ed5
 ロッジ親方	Foreman Lodge	pessoa; gênero m; ed4
 ロップ島	Lop Island	ed3; o mapa diz Rotphe; ilha,lugar; ed3
 ロテリー	Lottery	pessoa; gênero f; ed3
@@ -1694,57 +2633,155 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ロネ	Rone	pessoa; gênero m; ed4
 ロネット	Ronette	pessoa; gênero f; ed4
 ロヒッチ	Lohitch	pessoa; gênero m; ed4
+ロビン	Robin	pessoa; gênero m; ed5
 ロブ	Rob	pessoa; gênero m; ed3,ed4
+ロブスター	Lobster	monstro; ed5
+ロブバボラー	Lobbabolar	ed5; criatura; ed5
 ロベット	Lobet	pessoa; gênero m; ed3
 ロベルス	Robels	ed4; pessoa; gênero m; ed4
 ロベルス老人	Old Robels	pessoa; gênero m; ed4
 ロベール	Robert	pessoa; gênero m; ed4
 ロボス	Robos	pessoa (figurante); gênero m; ed3
 ロミュ	Romy	pessoa; gênero f; ed4
+ロムコ	Romco	pessoa; gênero m; ed5
+ロムコ先生	Mr. Romko	pessoa; ed5
 ロラン	Roland	pessoa; gênero m; ed4
 ロレッタ	Loretta	pessoa; gênero f; ed4
 ロレン	Loren	pessoa (figurante); ed3
 ロンク	Ronk	pessoa,pessoa (figurante); ed3
+ロングショット	Long Shot	magia; ed5
 ロングスマッシャー	Long Smasher	magia/golpe; ed4
 ロングソード	Long Sword	item; ed4
+ロングハンマー	Long Hammer	item; ed5
 ロングブーメラン	Long Boomerang	item; ed4
 ロンダー	Ronder	pessoa (figurante); gênero m; ed3
 ローア	Roa	pessoa (figurante); gênero m; ed3
+ローズベイロッド	Rosebay Rod	item; ed5
 ローディ	Lodi	ed3; pessoa; gênero m; ed3
 ローディの声	Lodi's Voice	pessoa; gênero m; ed3
+ローブの男	Robed Man	pessoa; ed5
 ローブ姿の男	Robed Man	pessoa; gênero m; ed4
-ワイリー	Wiley	pessoa; gênero m; ed4
+ローランド	Roland	pessoa; gênero m; ed5
+ローランドの声	Roland's Voice	pessoa; ed5
+ワイアット	Wyatt	pessoa; gênero m; ed5
+ワイリー	Wiley	pessoa; gênero m; ed4,ed5
 ワッシュ	Wash	pessoa; gênero m; ed4
 ワッシュ老人	Old Wash	pessoa; gênero m; ed4
 ワッツ	Watts	pessoa; gênero m; ed4
+ワヤン	Wayan	pessoa; gênero m; ed5
+ワヤン老人	Old Wayan	pessoa; ed5
 ワルーンソード	Walloon Sword	item; ed4
 ワープ	Warp	magia,magia/golpe; ed3,ed4
 ヴァダルタ竜	Vadarta Drake	monstro; ed4
+ヴァルキリー	Valkyrie	magia; ed5
 ヴァルクド	Valkud	ed4; o mapa diz Valkd; cidade,lugar; ed4
 ヴァルチャー	Vulture	monstro; ed3
-ヴェルトルーナ	Weltluna	comum; continente do ed5; não confundir com El Phildin; lugar; ed4
+ヴェルトルーナ	Weltluna	comum; continente do ed5; não confundir com El Phildin; continente,lugar; ed4,ed5
+ヴォルフ	Wolf	pessoa; gênero m; ed5
 一同	Everyone	pessoa; ed4
 一撃必殺・ギガント・クロー	Lethal Blow: Gigant Claw	magia/golpe; ed4
+三叉の槍	Trident	item; ed5
 三賢者	Three Sages	ed4; outro,título; ed4
 三都橋	Three Capitals Bridge	ed3; lugar,ponte; ed3
 下卑た声	Coarse Voice	pessoa; gênero m; ed4
 不思議な声	Mysterious Voice	rótulo; ed4
 不気味な声	Eerie Voice	rótulo; ed4
 両替のマニー	Money Changer Manny	pessoa; ed3
+中型の盾	Medium Shield	item; ed5
 中野	Nakano	equipe Falcom; ed3
+乗船券	Boarding Ticket	item; ed5
 乱の呪石	Confusion Hexstone	item; ed4
 乾燥麦	Dried Wheat	item; ed3
 争いの果てに	At the End of the Strife	obra; ed4
+二叉の槍	Bident	item; ed5
 二都街道	Twin Towns Road	lugar; ed4
+井戸の底	Bottom of the Well	lugar; ed5
+交換屋	Trader	pessoa; ed5
+交易商	Merchant	pessoa; ed5
+交易商コメルス	Commerce the Trader	pessoa; ed5
 交易商ゴメス	Gomez the Trader	pessoa; gênero m; ed4
+人	Person	pessoa; ed5
+人形の騎士	Puppet Knight	item,livro,obra; ed5
+人形の騎士 第 1巻	Puppet Knight Vol. 1	livro; ed5
+人形の騎士 第 2巻	Puppet Knight Vol. 2	livro; ed5
+人形の騎士 第 3巻	Puppet Knight Vol. 3	livro; ed5
+人形の騎士 第 4巻	Puppet Knight Vol. 4	livro; ed5
+人形の騎士 第 5巻	Puppet Knight Vol. 5	livro; ed5
+人形の騎士 第 6巻	Puppet Knight Vol. 6	livro; ed5
+人形の騎士 第 7巻	Puppet Knight Vol. 7	livro; ed5
+人形の騎士 第 8巻	Puppet Knight Vol. 8	livro; ed5
+人形の騎士 第 9巻	Puppet Knight Vol. 9	livro; ed5
+人形の騎士 第10巻	Puppet Knight Vol. 10	livro; ed5
+人形の騎士 第11巻	Puppet Knight Vol. 11	livro; ed5
+人形の騎士 第12巻	Puppet Knight Vol. 12	livro; ed5
+人形の騎士 第13巻	Puppet Knight Vol. 13	livro; ed5
+人形の騎士 第14巻	Puppet Knight Vol. 14	livro; ed5
+人形の騎士 第15巻	Puppet Knight Vol. 15	livro; ed5
+人形の騎士 第16巻	Puppet Knight Vol. 16	livro; ed5
+人形の騎士 第17巻	Puppet Knight Vol. 17	livro; ed5
+人形の騎士 第18巻	Puppet Knight Vol. 18	livro; ed5
+人形の騎士 第19巻	Puppet Knight Vol. 19	livro; ed5
+人形の騎士 第20巻	Puppet Knight Vol. 20	livro; ed5
+人形の騎士 第21巻	Puppet Knight Vol. 21	livro; ed5
+人形の騎士 第22巻	Puppet Knight Vol. 22	livro; ed5
+人形の騎士　10巻	Puppet Knight Vol. 10	livro; ed5
+人形の騎士　11巻	Puppet Knight Vol. 11	livro; ed5
+人形の騎士　12巻	Puppet Knight Vol. 12	livro; ed5
+人形の騎士　13巻	Puppet Knight Vol. 13	livro; ed5
+人形の騎士　14巻	Puppet Knight Vol. 14	livro; ed5
+人形の騎士　15巻	Puppet Knight Vol. 15	livro; ed5
+人形の騎士　16巻	Puppet Knight Vol. 16	livro; ed5
+人形の騎士　17巻	Puppet Knight Vol. 17	livro; ed5
+人形の騎士　18巻	Puppet Knight Vol. 18	livro; ed5
+人形の騎士　19巻	Puppet Knight Vol. 19	livro; ed5
+人形の騎士　20巻	Puppet Knight Vol. 20	livro; ed5
+人形の騎士　21巻	Puppet Knight Vol. 21	livro; ed5
+人形の騎士　22巻	Puppet Knight Vol. 22	livro; ed5
+人形の騎士　１巻	Puppet Knight Vol. 1	livro; ed5
+人形の騎士　２巻	Puppet Knight Vol. 2	livro; ed5
+人形の騎士　３巻	Puppet Knight Vol. 3	livro; ed5
+人形の騎士　４巻	Puppet Knight Vol. 4	livro; ed5
+人形の騎士　５巻	Puppet Knight Vol. 5	livro; ed5
+人形の騎士　６巻	Puppet Knight Vol. 6	livro; ed5
+人形の騎士　７巻	Puppet Knight Vol. 7	livro; ed5
+人形の騎士　８巻	Puppet Knight Vol. 8	livro; ed5
+人形の騎士　９巻	Puppet Knight Vol. 9	livro; ed5
+人形の騎士の本	Puppet Knight	item; ed5
+人形の騎士・第１巻　人形使いの弟子	Puppet Knight, Vol. 1: The Puppeteer's Apprentice	livro; ed5
+人形の騎士・第１０巻　かすかな痛み	Puppet Knight, Vol. 10: A Faint Ache	livro; ed5
+人形の騎士・第１１巻　魔人襲来	Puppet Knight, Vol. 11: The Fiend Attacks	livro; ed5
+人形の騎士・第１２巻　紅蓮の悪魔	Puppet Knight, Vol. 12: The Crimson Devil	livro; ed5
+人形の騎士・第１３巻　別れの挨拶	Puppet Knight, Vol. 13: A Parting Farewell	livro; ed5
+人形の騎士・第１４巻　欺瞞の代償	Puppet Knight, Vol. 14: The Price of Deceit	livro; ed5
+人形の騎士・第１５巻　ささやかな決意	Puppet Knight, Vol. 15: A Small Resolve	livro; ed5
+人形の騎士・第１６巻　公爵家別邸	Puppet Knight, Vol. 16: The Duke's Villa	livro; ed5
+人形の騎士・第１７巻　そして少年は男になる	Puppet Knight, Vol. 17: And the Boy Becomes a Man	livro; ed5
+人形の騎士・第１８巻　赤と青の決戦	Puppet Knight, Vol. 18: Red Against Blue	livro; ed5
+人形の騎士・第１９巻　灼熱の咆哮	Puppet Knight, Vol. 19: The Scorching Roar	livro; ed5
+人形の騎士・第２巻　蒼騎士	Puppet Knight, Vol. 2: The Azure Knight	livro; ed5
+人形の騎士・第２０巻　死闘の行方	Puppet Knight, Vol. 20: Outcome of the Death Match	livro; ed5
+人形の騎士・第２１巻　傀儡師たちの思惑	Puppet Knight, Vol. 21: The Puppet Masters' Designs	livro; ed5
+人形の騎士・第２２巻　大団円～ひとときの安らぎ	Puppet Knight, Vol. 22: Finale: A Moment of Peace	livro; ed5
+人形の騎士・第３巻　都の帰路にて	Puppet Knight, Vol. 3: On the Road Home from the Capital	livro; ed5
+人形の騎士・第４巻　義を見てせざるは	Puppet Knight, Vol. 4: To See What Is Right	livro; ed5
+人形の騎士・第５巻　空色の瞳の少女	Puppet Knight, Vol. 5: The Girl with Sky-Blue Eyes	livro; ed5
+人形の騎士・第６巻　王女の憂鬱	Puppet Knight, Vol. 6: The Princess's Melancholy	livro; ed5
+人形の騎士・第７巻　穏やかならざる日々	Puppet Knight, Vol. 7: Uneasy Days	livro; ed5
+人形の騎士・第８巻　闇を震わせるもの	Puppet Knight, Vol. 8: That Which Shakes the Dark	livro; ed5
+人形の騎士・第９巻　小王宮の午後	Puppet Knight, Vol. 9: Afternoon at the Lesser Palace	livro; ed5
+人形使いの弟子	Puppeteer's Apprentice	livro; ed5
 仕事熱心な兵士	Zealous Soldier	pessoa; gênero m; ed3
 会場の人たち	Crowd	pessoa; ed3
+伝令	Messenger	pessoa; ed5
+伝票	Delivery Slip	item; ed5
 低い声	Low Voice	rótulo; ed4
 低い男性の声	Low Male Voice	pessoa; gênero m; ed4
 侍女	Lady-in-Waiting	pessoa; gênero f; ed3
 侍女カリン	Maid Karin	pessoa; gênero f; ed4
 侍女マーシャ	Maid Marsha	pessoa; gênero f; ed4
 侍女ミーシャ	Maid Misha	pessoa; gênero f; ed4
+侍従	Chamberlain	rótulo; ed5
+侍従長	Lord Chamberlain	título; gênero m; ed5
 侠客イカ	Outlaw Squid	monstro; ed4
 信心のお守り	Faith Charm	item; ed3
 修羅の呪符	Asura Ofuda	item; ed4
@@ -1760,19 +2797,42 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 修道女リンデ	Sister Linde	pessoa; gênero f; ed4
 修道女ロミュ	Sister Romy	pessoa; gênero f; ed4
 修道院長	Abbess	pessoa; gênero f; ed4
+倉庫の鍵	Warehouse Key	item; ed5
 倉庫番ビアノ	Warehouse Keeper Viano	pessoa; ed3
 倒れた修道女	Fallen Sister	pessoa; gênero f; ed4
+傘地蔵。	Kasa Jizo	obra; ed5
 僧兵	warrior monk	comum; pessoa,rótulo; gênero m; ed3,ed4
 僧兵団	warrior monks	ed4; organização; ed4
 優しげな女性	Gentle Woman	pessoa; gênero f; ed4
+元・スイング団	Ex-Swing Gang	pessoa; ed5
+元・スイング団・下っ端	Ex-Swing Gang Underling	pessoa; ed5
+元・スイング団・頭目	Ex-Swing Gang Boss	pessoa; ed5
+元締め	Ringleader	pessoa; ed5
+先輩兵士	Senior Soldier	pessoa; ed5
+先輩石工の声	Senior Mason's Voice	pessoa; ed5
+光	Light	item; ed5
+光の共鳴石	Light Resonance Stone	item; ed5
 光の呪石	Light Hexstone	item; ed4
 光明の杖	Radiant Staff	item; ed3
+光炎球	Blaze Orb	monstro; ed5
+兜割りの弓	Helm Splitter Bow	item; ed5
+入り江の灯台	Cove Lighthouse	lugar; ed5
 入国係員	Immigration Officer	pessoa; ed3
 入国管理員	Immigration Officer	pessoa; ed3
+入国管理官	Immigration Officer	rótulo; ed5
 全体回復	Heal All	magia; ed3
 全完全回復	Full Restoration	magia/golpe; ed4
+公爵への手紙	Letter to the Duke	item; ed5
+共鳴木人兵	Echo Soldier	ed5; monstro, 12 letras; monstro; ed5
+共鳴法	resonance arts	conceito; ed5
+共鳴石	resonance stone	conceito,item,objeto; ed5
+共鳴魔法	resonance magic	conceito,magia; ed5
 兵団長	Troop Commander	pessoa; gênero m; ed3
 兵士	Soldier	pessoa; gênero m; ed3,ed4
+兵士たち	Soldiers	pessoa; ed5
+兵士の声	Soldier's Voice	pessoa; ed5
+兵士の槍	Soldier's Spear	item; ed5
+円形の盾	Round Shield	item; ed5
 再戦の時	Rematch	obra; ed3
 冒険者の地図	Adventurer's Map	item; ed4
 冒険者イザック	Isaac the Adventurer	pessoa; gênero m; ed4
@@ -1781,8 +2841,21 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 冥府	netherworld	ed4; mundo,termo; ed4
 冥府門	Gate of the Netherworld	ed4; lugar,mundo,termo; ed4
 冬至の路	Solstice Path	lugar; ed3
+凍結サボテン	Frost Cactus	monstro; ed5
 凛とした声	Crisp Voice	rótulo; ed4
+凧型の盾	Kite Shield	item; ed5
+切り裂きの剣	Ripper Sword	item; ed5
+刺客クワット	Quat	monstro; ed5
+刺客ツヴェル	Zwell	monstro; ed5
+刺客ノーヴェ	Nove	monstro; ed5
+刻	Time	item; ed5
+刻　タイムストップ	Time: Time Stop	golpe; ed5
+刻の共鳴石	Time Resonance Stone	item; ed5
+前川	Maekawa	pessoa; ed5
 剛剣デ貫ク	Pierced by the Mighty Sword	magia/golpe; ed4
+剣士の剣	Swordsman's Sword	item; ed5
+剣士の盾	Swordsman's Shield	item; ed5
+剣士の鎧	Swordsman's Armor	item; ed5
 剣士教本	Swordsman's Primer	obra; ed3
 剣士風の男	Swordsman	pessoa; gênero m; ed4
 剣帝ザムザ	Sword Emperor Zamza	ed4; livro; livro,obra; ed4
@@ -1803,22 +2876,41 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 剣聖・風神斬	Sword Saint: Wind God Slash	magia/golpe; ed4
 剣風閃	Blade Gale Flash	magia/golpe; ed4
 副団長	Vice Commander	pessoa; gênero m; ed3
+力	Power	item; ed5
+力　フォルテッシモ	Power: Fortissimo	golpe; ed5
+力の共鳴石	Power Resonance Stone	item; ed5
 力の賢者	Sage of Strength	ed4; titulo,título; gênero m; ed4
 力強い声	Powerful Voice	rótulo; ed4
+動物の声	Animal's Cry	pessoa; ed5
+勝者のグローブ	Victor's Gloves	item; ed5
+化石樹の森	Fossil Tree Forest	lugar; ed5
 北ヒーツ街道	North Heats Road	lugar; ed3
+十三工房	Thirteen Workshops	facção; ed5
+十字の弓	Cross Bow	item; ed5
 千年呪い	thousand-year curse	magia; ed3
+千葉さん	Mr. Chiba	pessoa; gênero m; ed5
+南	Minami	pessoa; ed5
 南ヒーツ街道	South Heats Road	lugar; ed3
 南北街道	North-South Road	estrada; ed3
 南方海域漂流記	Adrift in the Southern Seas	obra; ed4
 占星術師	astrologer	conceito; ed3
+厚革のグローブ	Thick Leather Gloves	item; ed5
+厨房	Kitchen	lugar; ed5
 双竜谷	Twin Dragon Valley	lugar; ed3
 双竜谷の関所	Twin Dragon Valley Checkpoint	lugar; ed3
+反物屋	Draper	pessoa; ed5
 収穫祭	Harvest Festival	evento,outro; ed4
+取手	Toride	pessoa; ed5
 受け付け嬢コール	Receptionist Call	pessoa; gênero f; ed3
 受付係	Receptionist	pessoa; ed4
+受付嬢	Receptionist	rótulo; gênero f; ed5
+古い鍵	Old Key	item; ed5
+古の遺跡	Ancient Ruins	lugar; ed5
 古代の剣	Ancient Sword	item; ed3
+古代杉	Ancient Cedar	obra; ed5
 古代語	ancient tongue	termo; ed4
 古代魔法の系譜	Lineage of Ancient Magic	livro; ed4
+古物商	Antique Dealer	pessoa; ed5
 召喚の短刀	Summoning Knife	item; ed3
 右の僧兵	Right Warrior Monk	ed4; rótulo; ed4
 右の兵士	Right Soldier	rótulo; ed4
@@ -1830,6 +2922,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 司書ルイーズ	Louise the Librarian	pessoa; gênero f; ed4
 司書官のルトス	Librarian Lutos	pessoa; ed3
 各地のシャリネ	Sharines of the Land	ed3; obra; ed3
+合鍵	Spare Key	item; ed5
 吉田	Yoshida	equipe Falcom; ed3
 名刀インパルス	Master Blade Impulse	item; ed4
 名剣シルフィング	Sylphing	item; ed3
@@ -1842,8 +2935,11 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 吟遊詩人	Minstrel	pessoa; ed3
 吸血	Blood Drain	magia/golpe; ed4
 吹き矢使い	Blowgunner	monstro; ed4
+吹雪の弓	Blizzard Bow	item; ed5
 呪術使い	Hexer	monstro; ed4
+咆哮のグローブ	Roaring Gloves	item; ed5
 哀しげな女性	Sorrowful Woman	pessoa; gênero f; ed4
+唐辛子	Red Pepper	item; ed5
 商人ノックス	Knox the Merchant	pessoa; gênero m; ed4
 商人バーラク	Barak	pessoa; gênero m; ed4
 喜捨箱	Alms Box	item; ed4
@@ -1852,9 +2948,24 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 回復Ⅰ	Heal I	magia; ed3
 回復Ⅱ	Heal II	magia; ed3
 回復の指輪	Ring of Recovery	item; ed4
+国際劇場	International Theater	lugar; ed5
 園田	Sonoda	equipe Falcom; ed3
+地×水	Earth x Water	magia; ed5
+地×火	Earth x Fire	magia; ed5
+地×闇	Earth x Dark	magia; ed5
+地×雷	Earth x Thunder	magia; ed5
+地×風	Earth x Wind	magia; ed5
+地下倉庫	Underground Storeroom	lugar; ed5
+地下室の鍵	Cellar Key	item; ed5
+地下水路跡	Old Underground Canal	lugar; ed5
 地下水道	Sewers	lugar; ed4
+地下遺跡	Underground Ruins	lugar; ed5
+地法　グランドル	Earth: Grandol	magia; ed5
+地法　ランドブル	Earth: Landbull	magia; ed5
+地精　グランティス	Earth Spirit Grantis	golpe; ed5
+地精グランティス	Earth Spirit Grantis	magia; ed5
 地霊	Earth Spirit	monstro; ed4
+執事	Butler	rótulo; ed5
 執事のオッペル	Butler Oppel	pessoa; ed3
 執事ロナルド	Butler Ronald	pessoa; gênero m; ed4
 塩カルゴ焼き	Salt-Grilled Cargot	item; ed4
@@ -1863,6 +2974,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 変化したイドゥン	Transformed Idunn	pessoa; gênero f; ed4
 変化したネフティス	Transformed Nephthys	pessoa; gênero f; ed4
 変化したベリアス	Transformed Belias	pessoa; gênero m; ed4
+外交官	Diplomat	rótulo; ed5
 夢見の剣	Dream Sword	item; ed3
 夢見街道	Dreaming Road	lugar; ed3
 大ねずみ	Big Rat	monstro; ed3
@@ -1871,30 +2983,43 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 大ネズミ	giant rat	criatura; ed3
 大ビートン	Great Beaton	monstro; ed4
 大ヤドカリ	Giant Hermit Crab	monstro; ed3
+大使館の門衛	Embassy Guard	pessoa; ed5
 大商人ガルシア	Garcia the Great Merchant	pessoa; gênero m; ed4
+大地	Earth	frase,item; ed5
+大地の共鳴石	Earth Resonance Stone	item; ed5
+大地の弓	Earth Bow	item; ed5
 大地の祈り	Prayer of the Earth	magia/golpe; ed4
-大型の盾	Large Shield	item; ed3
+大型の盾	Large Shield	item; ed3,ed5
+大型木人兵	Huge Soldier	ed5; monstro, 12 letras; monstro; ed5
 大峡谷	Great Canyon	ed4; lugar; ed4
+大毒虫	Giant Bug	monstro; ed5
 大激流	Great Torrent	magia/golpe; ed4
 大神官	High Priest	conceito,titulo,título; ed3,ed4
 大神官の声	High Priest's Voice	pessoa; gênero m; ed4
 大神官への手紙	Letter to the High Priest	item; ed4
 大神官アバリス	High Priest Abaris	pessoa; gênero m; ed4
 大神官デンケン	High Priest Denken	pessoa; gênero m; ed3
+大老	Elder	título; gênero m; ed5
+大老邸門衛	Elder's Gate Guard	pessoa; ed5
 大聖堂	Grand Basilica	comum; no ed4 não pode colidir com カテドラール; lugar; ed3,ed4
 大聖門	Great Holy Gate	lugar; ed3
 大臣試験	Minister's Exam	outro; ed4
 大蛇のすそ野	Serpent's Foothills	lugar; ed3
-大蛇の背骨	Great Serpent's Backbone	comum; a Falcom escreveu "the backbone of the Great Serpent" nos créditos do ed3; cordilheira,lugar; ed3
+大蛇の背骨	Great Serpent's Backbone	comum; a Falcom escreveu "the backbone of the Great Serpent" nos créditos do ed3; cordilheira,lugar; ed3,ed5
 大蛇の舌	Serpent's Tongue	lugar; ed3
 大魔道師	archmage	conceito,título; ed3
 大魔道師オルテガ	Archmage Ortega	lenda; gênero m; ed3
 大魔道師オルテガの竜退治	Great Archmage Ortega Slays the Dragons	obra; ed3
+天の回廊	Sky Corridor	lugar; ed5
 天儀室	Orrery Chamber	lugar; ed3
 天覇のロッド	Heaven's Rod	item; ed3
 太い声	Deep Voice	rótulo; ed4
+太った男	Fat Man	monstro; ed5
 太った魔道師	Fat Mage	pessoa; gênero m; ed4
+太陽のよう☆	Like the Sun	item; ed5
 奇剣ティアマト	Strange Sword Tiamat	item; ed4
+奇跡のフレーズ	Miracle Phrase	magia; ed5
+奇跡の鎧	Miracle Armor	item; ed5
 女	Woman	pessoa; gênero f; ed3
 女の声	Woman's Voice	pessoa; gênero f; ed3,ed4
 女の子	Girl	pessoa; gênero f; ed4
@@ -1904,6 +3029,10 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 女剣士サフィー	Saphy the Swordswoman	comum; livro; obra; gênero f; ed3,ed4
 女性	Woman	pessoa; gênero f; ed4
 女性の声	Woman's Voice	pessoa; gênero f; ed4
+女性の悲鳴	Woman's Scream	rótulo; gênero f; ed5
+女性？	Woman?	rótulo; gênero f; ed5
+女王宮の衛兵	Palace Guard	pessoa; ed5
+妖精の弓	Fairy Bow	item; ed5
 妖術使いゲッペウス	Geppeus the Sorcerer	lenda; gênero m; ed3
 妖術使いゲッペウスの宝	Sorcerer Geppeus's Treasure	obra; ed3
 威厳のある男性	Dignified Man	pessoa; gênero m; ed4
@@ -1911,14 +3040,25 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 娘の声	Young Woman's Voice	pessoa; gênero f; ed4
 子供たち	Children	pessoa; ed4
 子供の声	Child's Voice	rótulo; ed4
+子守歌	Lullaby	canção/pedra,frase,item; ed5
+子守歌　ララバイ	Lullaby: Lullaby	golpe; ed5
+子守歌の共鳴石	Lullaby Resonance Stone	item; ed5
+子爵の紹介状	Viscount's Letter	item; ed5
 子猫	Kitten	pessoa; ed4
+季節風街道	Monsoon Road	lugar; ed5
 守りの指輪	Guard Ring	item; ed3
+守衛	Guard	pessoa; ed5
+守護の盾	Guardian Shield	item; ed5
 宝剣エルフィード	Treasured Sword Elfeed	item; ed4
 宝剣カシュナード	Treasured Sword Cashnard	item; ed4
+宝石商	Jeweler	pessoa; ed5
 宝石採掘所	Gem Quarry	lugar; ed4
+宝箱	Chest	monstro; ed5
 宝鞭エスプリ	Treasured Whip Esprit	item; ed4
 宮廷剣士	Court Swordsman	conceito; ed3
 宮廷料理百選	Hundred Court Dishes	livro; ed4
+害周波	harmful frequency	magia; ed5
+宿屋	Innkeeper	rótulo; ed5
 宿屋のおかみ	Innkeeper	pessoa; gênero f; ed4
 宿屋のアノン	Innkeeper Anon	pessoa; ed3
 宿屋のクラフ	Innkeeper Kraft	pessoa; ed3
@@ -1928,36 +3068,49 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 宿屋のホリー	Innkeeper Holly	pessoa; ed3
 宿屋のポラレ	Innkeeper Polare	pessoa; ed3
 宿屋のモンセス	Innkeeper Monses	pessoa; ed3
+宿屋のワイリー	Wiley the Innkeeper	pessoa; gênero m; ed5
+宿屋の使用人	Inn Servant	pessoa; ed5
+宿泊客	Lodger	rótulo; ed5
 宿酒場のキリム	Tavern Keeper Kilim	pessoa; ed3
 宿酒場のジャルテ	Tavern Keeper Jarte	pessoa; ed3
 宿酒場のドミンゴ	Tavern Keeper Domingo	pessoa; ed3
 寄生獣バゼラー	parasite beast Bazeller	criatura; ed3
 富豪の道	Rich Man's Road	lugar; ed4
+寝坊のタッド	Sleepyhead Tad	música; ed5
 封印の地	Sealed Land	ed4; lugar; ed4
 封呪刀	Spellseal Blade	magia/golpe; ed4
 封盾アスタルテ	Seal Shield Astarte	item; ed4
 射手座のマント	Sagittarius Cloak	item; ed3
+射的の弓	Target Bow	item; ed5
 将軍	General	pessoa; ed4
 導師	Preceptor	título; ed4
 小ねずみ	Little Rat	monstro; ed3
 小型の剣	Small Sword	item; ed3
-小型の盾	Small Shield	item; ed3
+小型の盾	Small Shield	item; ed3,ed5
+小太りの紳士	Plump Gentleman	pessoa; ed5
+小川	Ogawa	meta; ed5
 小林	Kobayashi	equipe Falcom; ed3
 小林＆田村	Kobayashi & Tamura	pessoa; ed3
 小柄な少年	Small Boy	pessoa; gênero m; ed4
 小隊長	Platoon Leader	rótulo; ed4
 小隊長の声	Platoon Leader's Voice	rótulo; ed4
 少女の声	Girl's Voice	pessoa; gênero f; ed4
+少年	Boy	pessoa; ed5
 尾添	Ozoe	equipe Falcom; ed3
 山刀使い	Machete Wielder	monstro; ed4
 山崎	Yamazaki	equipe Falcom; ed3
 山賊たち	Bandits	pessoa; gênero m; ed3
+山賊の刀	Bandit Blade	item; ed5
 山賊アペゴ	Bandit Apego	pessoa; gênero m; ed3
 山賊グネス	Bandit Gness	pessoa; gênero m; ed3
 山賊コンタ	Bandit Conta	pessoa; gênero m; ed3
 山賊ヌーラ	Bandit Nula	pessoa; gênero m; ed3
 山賊ブラザーズ	Bandit Brothers	alcunha; ed3
+岩オオカミ	Rock Wolf	monstro; ed5
+岩モンチ	Rock Monchi	monstro; ed5
 岩ヲ降リ注グ	Rain of Rocks	magia/golpe; ed4
+岩柱の鍵	Rock Pillar Key	item; ed5
+峠の茶屋	Pass Teahouse	lugar; ed5
 巡礼	pilgrimage	conceito; ed3
 巡礼の旅	pilgrimage	titulo; ed3
 巣立ち	leaving the nest	termo; ed4
@@ -1975,42 +3128,78 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 巨大グモ	Giant Spider	monstro; ed3
 巻き卵	rolled omelet	item; ed3
 布の服	Cloth Clothes	item; ed3
+帆布の盾	Canvas Shield	item; ed5
 常務	Managing Director	equipe Falcom; ed3
+常夜の地	Land of Endless Night	lugar; ed5
 常時回復	Constant Regen	magia/golpe; ed4
-幅広の剣	Broadsword	item; ed3
+幅広の剣	Broadsword	item; ed3,ed5
 幕の内弁当	Deluxe Boxed Lunch	item; ed4
 幸運の指輪	Luck Ring	item; ed3
 幸運の服	Lucky Clothes	item; ed3
+幻のメロディー	Phantom Melody	ed5; música,obra; ed5
+幻の釣り場を求めて	In Search of the Phantom Fishing Spot	obra; ed5
 幻術使い	illusionist	conceito; ed3
 幻術使いカジム	Kazim the Illusionist	pessoa; gênero m; ed3
 幻術使いカジムの声	Voice of Kazim the Illusionist	pessoa; gênero m; ed3
 庭師カピラ	Kapila the Gardener	pessoa; gênero m; ed4
+強化革鎧	Hardened Leather	item; ed5
+影のグローブ	Shadow Gloves	item; ed5
 影縫い	Shadow Stitch	magia/golpe; ed4
+役人	Official	pessoa; ed5
 御者	Coachman	pessoa; gênero m; ed3
 御魂	sacred soul	termo; ed4
+復活のフレーズ	Revival Phrase	magia; ed5
 復讐の刃	Blade of Vengeance	obra; ed3
+心を開いて	Open Your Heart	item,obra; ed5
+心眼	Mind's Eye	frase,item; ed5
+心眼　マインドアイズ	Mind's Eye: Mind Eyes	golpe; ed5
+心眼の共鳴石	Mind's Eye Resonance Stone	item; ed5
 心眼の帯	Mind's Eye Sash	item; ed4
+忍耐	Endurance	item; ed5
+忍耐　ガードアップ	Endurance: Guard Up	golpe; ed5
+忍耐の共鳴石	Endurance Resonance Stone	item; ed5
 忍耐の盾	Shield of Patience	item; ed3
 忘れじの街道	Unforgotten Road	lugar; ed3
 怒り心頭	Boiling Rage	magia/golpe; ed4
 怒濤の突っつき	Raging Pecks	magia/golpe; ed4
+怪しいおやじ	Shady Old Man	pessoa; ed5
 怪傑ワイルドキャット	Daring Wildcat	obra,obra/alcunha; ed3
 怪傑ワイルドキャット団	Daring Wildcat Gang	organização; ed3
 悪夢	Nightmare	obra; ed3
 悲鳴	Scream	pessoa; ed4
 惑乱の呪符	Daze Ofuda	item; ed4
 惜別の道	Road of Farewell	lugar; ed4
+意地の悪い水夫	Nasty Deckhand	rótulo; ed5
+愛	Love	item; ed5
+愛　奇跡のフレーズ	Love: Miracle Phrase	golpe; ed5
+愛　復活のフレーズ	Love: Revival Phrase	golpe; ed5
+愛　覚醒のフレーズ	Love: Awakening Phrase	golpe; ed5
+愛の共鳴石	Love Resonance Stone	item; ed5
+愛の歌　奇跡	Song of Love: Miracle	magia; ed5
+愛の歌　覚醒	Song of Love: Awakening	magia; ed5
 感謝祭	Thanksgiving Festival	titulo; ed3
 慈悲の賢者	Sage of Mercy	título; gênero m; ed4
 懐血コウモリ	Scurvy Bat	monstro; ed4
 成人の儀式	coming-of-age rite	conceito; ed3
 戒めの盾	Shield of Restraint	item; ed3
+戦乙女の槍	Valkyrie Spear	item; ed5
+戦士の剣	Warrior's Sword	item; ed5
+戦士の盾	Warrior's Shield	item; ed5
+戦士の鎧	Warrior's Armor	item; ed5
+戦士シドール	Sidor the Warrior	pessoa; ed5
 戦槌トール	War Hammer Thor	item; ed4
+戸惑い	Wavering	item; ed5
+戸惑い　ハリイアップ	Wavering: Hurry Up	golpe; ed5
+戸惑いの共鳴石	Wavering Resonance Stone	item; ed5
 手下	Henchman	pessoa; ed4
 手下たち	Henchmen	pessoa; ed4
 手下の声	Henchman's Voice	rótulo; ed4
 手作りのお弁当	Homemade Lunch	item; ed4
 手作り弁当	Homemade Boxed Lunch	item; ed4
+手琴	lyre	instrumento; ed5
+技	Skill	item; ed5
+技　ドッジアップ	Skill: Dodge Up	golpe; ed5
+技の共鳴石	Skill Resonance Stone	item; ed5
 技師ダルトン	Engineer Dalton	pessoa; gênero m; ed4
 投擲カルゴ	Slinger Cargot	monstro; ed4
 投網グモ	Net Spider	monstro; ed3
@@ -2023,26 +3212,47 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 抗夫ボリー	Miner Bolly	pessoa; ed3
 抗夫ロブ	Miner Rob	pessoa; ed3
 抗魔の呪符	Warding Ofuda	item; ed4
+招待券	Invitation	item; ed5
+招待券の束	Bundle of Invitations	item; ed5
 拡散ファイア攻撃	Scatter Fire	magia/golpe; ed4
+拳法家のグローブ	Martial Artist Gloves	item; ed5
+採石場	Quarry	lugar; ed5
+操舵手	Helmsman	pessoa; ed5
 支配人リバレ	Manager Ribale	pessoa; ed3
 放蕩イカ	Prodigal Squid	monstro; ed4
 教区長	parish head	titulo; ed4
 文官ミハイル	Official Mikhail	pessoa; gênero m; ed4
+料理長	Head Chef	pessoa; ed5
 斥候鳥	Scout Bird	monstro; ed4
 斬撃バサミ	Slashing Pincer	monstro; ed4
 断ち切りの剣	Sever Sword	item; ed3
 新兵トッド	Recruit Todd	pessoa; gênero m; ed4
 新兵ラビオ	Recruit Labio	pessoa; gênero m; ed4
+新月刀	New Moon Blade	item; ed5
 新津	Niitsu	equipe Falcom; ed3
 新鮮野菜の簡単レシピ	Easy Recipes with Fresh Vegetables	obra; ed4
 旅人	Traveler	pessoa; ed3
+旅人たちの前奏曲	Travelers' Prelude	item,música; ed5
+旅券手帳	passport booklet	ed5; item; ed5
+旅芸人の服	Minstrel's Garb	item; ed5
+旅芸人の盾	Minstrel's Shield	item; ed5
+旅芸人の竹光	Minstrel's Bamboo Sword	item; ed5
+旋風の弓	Whirlwind Bow	item; ed5
 日本ファルコム	Nihon Falcom	obra; ed3
+旧型木人兵	Old Soldier	ed5; monstro, 12 letras; monstro; ed5
+旧式木人兵	Old Soldier	ed5; monstro, 12 letras; monstro; ed5
+旧採石場	Old Quarry	lugar; ed5
 旧聖都街道	Old Holy City Road	lugar; ed4
 早川	Hayakawa	equipe Falcom; ed3
 早業の短剣	Quickhand Dagger	item; ed3
+易者	Fortune Teller	pessoa; ed5
+星屑のカンタータ	Stardust Cantata	música,obra,obra musical; ed5
+星屑の剣	Stardust Sword	item; ed5
 春風のロンド	Spring Breeze Rondo	obra; ed4
 時空停止	Time Stop	magia; ed3
 時空間迷宮	Space-Time Labyrinth	lugar; ed4
+暦の部屋	Calendar Room	lugar; ed5
+書記官	Clerk	pessoa; ed5
 最高導師	High Mentor	ed4; título de クロワール; cargo,outro,titulo; gênero m; ed4
 最高導師エスペリウス	High Mentor Esperius	ed4; pessoa; gênero m; ed4
 最高導師クロワール	High Mentor Croire	ed4; pessoa; gênero m; ed4
@@ -2053,8 +3263,11 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 木の弓	Wooden Bow	item; ed3
 木の杖	Wooden Staff	item; ed3
 木の盾	Wooden Shield	item; ed3
+木人	Wooden Man	pessoa; ed5
+木人兵	wooden soldier	ed5; criatura,monstro; ed5
 木偶	Wooden Puppet	monstro; ed3
-木刀	Wooden Sword	item; ed4
+木刀	Wooden Sword	item; ed4,ed5
+木漏れ日の詩	Song of Dappled Sunlight	item; ed5
 木綿のローブ	Cotton Robe	item; ed3
 木霊の森	Echo Woods	ed4; lugar; ed4
 朱紅い雫	vermilion tear	comum; título do ed4; em título e nome próprio: Vermilion Tear; termo; ed4
@@ -2062,11 +3275,18 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 村の青年たち	Village Youths	rótulo; ed4
 村人たち	Villagers	pessoa; ed4
 村長夫人	Chief's Wife	pessoa; gênero f; ed4
+束縛	Binding	item; ed5
+束縛　バインド	Binding: Bind	golpe; ed5
+束縛の共鳴石	Binding Resonance Stone	item; ed5
 束縛の呪符	Binding Ofuda	item; ed4
 東の大陸	eastern continent	lugar; ed4
 松村	Matsumura	equipe Falcom; ed3
 松村＆石橋	Matsumura & Ishibashi	pessoa; ed3
 板金の鎧	Plate Armor	item; ed3
+板金鎧	Plate Armor	item; ed5
+果物売り	Fruit Seller	pessoa; ed5
+染料の支払い	Dye Payment	item; ed5
+染料の袋	Sack of Dye	item; ed5
 柔和そうな老人	Kindly Old Man	pessoa; gênero m; ed4
 根治ヤドカリ	Cure-All Hermit Crab	monstro; ed4
 格子扉の鍵	Grate Key	item; ed4
@@ -2076,9 +3296,15 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 案内嬢のグリジェ	Guide Grige	pessoa; gênero f; ed3
 案内嬢グリジェ	Guide Grige	pessoa; gênero f; ed3
 案内嬢ソティス	Guide Sothis	pessoa; gênero f; ed3
+森と海のメモリア	Memoria of Forest and Sea	item; ed5
 森の一軒家	House in the Woods	lugar; ed4
+森道	Forest Path	lugar; ed5
 業火の呪符	Hellfire Ofuda	item; ed4
 楽しいお料理	Joy of Cooking	obra; ed3
+楽士	court musician	título; ed5
+楽士シラノ	Cyrano the Minstrel	pessoa; ed5
+楽士タイデル	Minstrel Tidel	pessoa; gênero m; ed5
+楽譜帳	Music Book	item; ed5
 樫のロッド	Oak Rod	item; ed3
 樫の杖	oak staff	item; ed3
 橋番バリオ	Bridgekeeper Vario	pessoa; ed3
@@ -2087,10 +3313,14 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 橋番モスト	Bridgekeeper Most	pessoa; ed3
 橋番ラング	Bridgekeeper Lang	pessoa; ed3
 橋番ランド	Bridgekeeper Land	pessoa; ed3
+歌劇『水底の民』	People of the Deep	obra; ed5
 歌声	Singing Voice	rótulo; ed4
+歌姫ウェンディ	Wendy the Diva	pessoa; gênero f; ed5
 歌姫ディアナ	Diva Diana	pessoa; gênero f; ed4
 正邪の槍	Spear of Good and Evil	item; ed3
 武力を司る右	Right Hand Governing Might	monstro; ed4
+武器屋	Weapon Seller	rótulo; ed5
+武器屋のお姉さん	Weapon Shop Girl	rótulo; gênero f; ed5
 武器屋のアトレイ	Weaponsmith Atley	pessoa; ed3
 武器屋のオーレイ	Weaponsmith Aurey	pessoa; ed3
 武器屋のカリオ	Weaponsmith Cario	pessoa; ed3
@@ -2115,56 +3345,109 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 歴戦のマント	Veteran's Cloak	item; ed3
 毒	Poison	magia/golpe; ed4
 毒の呪石	Venom Hexstone	item; ed4
+毒ツムリ	Venom Snail	monstro; ed5
+毒トゲネズミ	Thorn Rat	monstro; ed5
 毒沼地帯	Poison Marsh	lugar; ed3
 毒消し草	Antidote Herb	item; ed4
 毒混乱麻痺無効	Poison/Confuse/Paralyze Immunity	magia/golpe; ed4
 毒無効	Poison Immunity	magia/golpe; ed4
+毒虫	Poison Bug	monstro; ed5
 毒針	Poison Needle	magia/golpe; ed4
+毒針ねずみ	Sting Rat	monstro; ed5
+毛皮	Fur Pelt	item; ed5
+気付けのお守り	Reviving Charm	item; ed5
 気付け薬	Smelling Salts	item; ed4
 気孔弾	Ki Shot	magia/golpe; ed4
+水	Water	frase,item; ed5
+水×火	Water x Fire	magia; ed5
+水×闇	Water x Dark	magia; ed5
+水×雷	Water x Thunder	magia; ed5
+水×風	Water x Wind	magia; ed5
+水の共鳴石	Water Resonance Stone	item; ed5
+水の回廊	Water Corridor	lugar; ed5
+水の手投げ玉	Water Bomb	item; ed5
+水の玉座	Water Throne	lugar; ed5
 水上試合	Water Match	outro; ed4
-水夫	Deckhand	pessoa; ed4
+水夫	Deckhand	monstro,pessoa; ed4,ed5
+水夫たち	Sailors	pessoa; ed5
 水夫のジム	Sailor Jim	pessoa; ed3
 水夫のナイフ	Sailor's Knife	item; ed3
 水夫アルノー	Deckhand Arnaud	pessoa; gênero m; ed4
 水夫ケルジュ	Deckhand Kerj	pessoa; gênero m; ed4
+水夫ダン	Deckhand Dan	rótulo; ed5
+水夫パオ	Pao the Sailor	pessoa; ed5
 水夫ベレス	Deckhand Beres	pessoa; gênero m; ed4
 水夫ボーメ	Deckhand Baume	pessoa; gênero m; ed4
+水夫ライアン	Ryan the Sailor	pessoa; ed5
+水底のメロディー	Melody of the Deep	ed5; livro de Leone e música perdida; item,obra,obra musical; ed5
+水底の子守唄	Lullaby of the Deep	ed5
+水底の子守歌	Undersea Lullaby	música; ed5
+水底の民	People of the Deep	ed5; descendem do Blue People; povo; ed5
 水晶のロッド	Crystal Rod	item; ed3
 水晶の衣	Crystal Raiment	magia/golpe; ed4
 水晶湖	Crystal Lake	lugar; ed3
+水法　スパッシュ	Water: Spash	magia; ed5
+水法　レイレイン	Water: Rayrain	magia; ed5
 水泡の呪符	Bubble Ofuda	item; ed4
 水激衝	Torrent Strike	magia/golpe; ed4
+水玉リボン	Polka-Dot Ribbon	item; ed5
+水琴窟	Water Harp Cave	lugar; ed5
 水精	Water Spirit	monstro; ed4
+水精　ネライディア	Water Spirit Neraidia	golpe; ed5
+水精ネランディア	Water Spirit Neraidia	magia; ed5
 水連激衝	Chain Torrent Strike	magia/golpe; ed4
+水門小屋	Sluice Gate Hut	lugar; ed5
 氷の神殿	Temple of Ice	lugar; ed4
+氷精	Ice Imp	monstro; ed5
 氷雪の槍	Frost Spear	item; ed3
 沈黙の呪符	Silence Ofuda	item; ed4
 沈黙トード	Silence Toad	monstro; ed4
+沢辺	Sawabe	pessoa; ed5
 治癒クラゲ	Healing Jellyfish	monstro; ed4
+泥湖の原生生物	Native Life of the Mud Lake	ed5; livro; item,obra; ed5
+泥濘	Mire	item; ed5
+泥濘　アダージョ	Mire: Adagio	golpe; ed5
+泥濘の共鳴石	Mire Resonance Stone	item; ed5
 泥濘の呪符	Mire Ofuda	item; ed4
+泥濘洞窟	Mire Cave	lugar; ed5
 泥炭	peat	item; ed3
+洞窟道	Cave Path	lugar; ed5
 活性剤	Stimulant	item; ed4
 流星の呪符	Meteor Ofuda	item; ed4
 流星の槍	Meteor Spear	item; ed3
 浄化	Purify	magia; ed3
+浄化のお守り	Purifying Charm	item; ed5
 浮遊魚	Floating Fish	monstro; ed3
-海の白鷲	White Eagle of the Sea	ed4; apelido do Planetos; epíteto,titulo; ed4
+海の白鷲	White Eagle of the Sea	ed4; apelido do Planetos; epíteto,titulo; ed4,ed5
 海の英雄	Hero of the Seas	titulo; gênero m; ed4
+海底洞窟	Seabed Cave	lugar; ed5
 海獣ガルガ	Galga the sea beast	criatura; ed3
-海賊王ラモン	Ramon the Pirate King	lenda; gênero m; ed3
+海賊	Pirate	monstro; ed5
+海賊たち	Pirates	pessoa; ed5
+海賊の盾	Pirate Shield	item; ed5
+海賊ダン	Dan the Pirate	pessoa; ed5
+海賊パオ	Pao the Pirate	pessoa; ed5
+海賊ライアン	Ryan the Pirate	pessoa; ed5
+海賊王ラモン	Ramon the Pirate King	epíteto,lenda,monstro,título; gênero m; ed3,ed5
 海賊王ラモンの隠し財宝	The Hidden Treasure of Ramon the Pirate King	comum; livro; obra; ed3
+海賊船	Pirate Ship	lugar; ed5
 深緑マイマイ	Deepgreen Snail	monstro; ed4
 混乱無効	Confusion Immunity	magia/golpe; ed4
 混乱鱗粉	Confusion Scales	magia/golpe; ed4
 混沌の渦	Maelstrom of Chaos	ed4; lugar,outro; ed4
 渇きの砂漠	Desert of Thirst	lugar; ed3
 渓谷コウモリ	Gorge Bat	monstro; ed4
+渡航客＆招待客	Passengers & Guests	pessoa; ed5
+湖底洞窟	Lakebed Cave	lugar; ed5
+湖畔の祠	Lakeside Shrine	lugar; ed5
+湿地帯	Marshland	lugar; ed5
+溶岩窟	Lava Cavern	lugar; ed5
 滅－ホロビ－	Horobi - Ruin	magia/golpe; ed4
 漁師	Fisherman	pessoa; gênero m; ed3
 漁師のペスカ	Fisherman Pesca	pessoa; ed3
 漁師エルノ	Fisherman Elno	pessoa; ed3
 漁師トバイ	Fisherman Tobai	pessoa; ed3
+漁師バルカス	Barkas the Fisherman	pessoa; ed5
 漁師ビブル	Fisherman Bible	pessoa; ed3
 漁師モルサ	Fisherman Morsa	pessoa; ed3
 漁師ユッタ	Fisherman Yutta	pessoa; ed3
@@ -2174,20 +3457,45 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 漆黒の翼	Jet-Black Wings	magia/golpe; ed4
 漿血コウモリ	Plasma Bat	monstro; ed4
 潮さいの道	Surfsound Road	lugar; ed3
+火×闇	Fire x Dark	magia; ed5
+火×雷	Fire x Thunder	magia; ed5
+火×風	Fire x Wind	magia; ed5
+火法　ファイヤー	Fire: Fire	magia; ed5
+火法　ラフレイム	Fire: La Flame	magia; ed5
+火炎樹	Flame Tree	monstro; ed5
 火焔の呪符	Flame Ofuda	item; ed4
 火竜の牙	Fire Dragon Fang	item; ed4
+火精　アリマージュ	Fire Spirit Alimage	golpe; ed5
+火精アリマージュ	Fire Spirit Alimage	magia; ed5
+灯台の鍵	Lighthouse Key	item; ed5
 灰色街	Graytown	obra; ed3
 灼熱の魂	Blazing Soul	item; ed4
+炎	Flame	item; ed5
+炎の共鳴石	Flame Resonance Stone	item; ed5
+炎の手投げ玉	Fire Bomb	item; ed5
 炎の短剣	Flame Dagger	item; ed3
 炎撃シビル	Flame Sibyl	monstro; ed4
 烈震の呪符	Quake Ofuda	item; ed4
+焼き立てパン	Fresh-Baked Bread	item; ed5
 焼き肉弁当	Grilled Meat Lunch	item; ed4
+熊爪グローブ	Bear Claw Gloves	item; ed5
+熟練者の剣	Veteran's Sword	item; ed5
+燃料室の報告書	Fuel Room Report	item; ed5
 爆弾	Bomb	magia; ed3
 爆炎シビル	Blast Sibyl	monstro; ed4
 父の剣	Her Father's Sword	obra; ed3
+牙イノシシ	Tusk Boar	monstro; ed5
 牢屋の鍵	Jail Key	item; ed3
+牧童の弓	Herdsman's Bow	item; ed5
 特甲虫	Superarmor Bug	monstro; ed4
 犬	Dog	pessoa; ed4
+状態回復３	Status Heal 3	magia; ed5
+状態回復４	Status Heal 4	magia; ed5
+状態回復５	Status Heal 5	magia; ed5
+状態回復６	Status Heal 6	magia; ed5
+狂戦士の毛皮	Berserker Pelt	item; ed5
+狙撃手の弓	Sniper's Bow	item; ed5
+狩人の弓	Hunter's Bow	item; ed5
 狼ラヴィン	Ravin the Wolf	livro; ed4
 狼ラヴィン最終巻	Ravin the Wolf, Final Vol.	item; ed4
 狼ラヴィン１巻	Ravin the Wolf, Vol. 1	item; ed4
@@ -2201,17 +3509,29 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 狼ラヴィン７巻	Ravin the Wolf, Vol. 7	item; ed4
 狼ラヴィン８巻	Ravin the Wolf, Vol. 8	item; ed4
 狼ラヴィン９巻	Ravin the Wolf, Vol. 9	item; ed4
+狼爪グローブ	Wolf Claw Gloves	item; ed5
 猛毒フグ	Venom Puffer	monstro; ed3
 猟師ロブ	Rob the Hunter	pessoa; gênero m; ed4
 王宮舞踊団	Royal Dance Troupe	organizacao; ed3
 王立図書館	Royal Library	lugar; ed4
 王者のカトラス	King's Cutlass	item; ed3
+王者のグローブ	Champion's Gloves	item; ed5
 王軍	Royal Army	organização; ed4
 王都フィルディン	royal capital Phildin	lugar; ed4
 王都街道	Royal Road	comum; lugar; ed3,ed4
 理力の指輪	Ring of Reason	item; ed4
+環鎖鎧	Ring Mail	item; ed5
 生き返り	Revive	magia; ed3
+生命	Life	frase,item,pedra; ed5
+生命　全体回復	Life: Heal All	magia; ed5
+生命　回復Ⅰ	Life: Heal I	magia; ed5
+生命　回復Ⅱ	Life: Heal II	magia; ed5
+生命　完全回復	Life: Full Heal	magia; ed5
+生命の共鳴石	Life Resonance Stone	item; ed5
 生命の書	Book of Life	ed4; livro,obra; ed4
+生命の歌　全体回復	Song of Life: Heal All	magia; ed5
+生命の歌　回復	Song of Life: Heal	magia; ed5
+生命の歌　完全回復	Song of Life: Full Heal	magia; ed5
 生命の絆	The Bond of Life	ed4; livro; livro,obra; ed4
 生命を司る魂	Soul Governing Life	monstro; ed4
 生意気そうな少年	Cheeky Boy	pessoa; gênero m; ed4
@@ -2222,6 +3542,8 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 甲殻パグルス	Armored Pagurus	monstro; ed4
 甲毒虫	Venom Beetle	monstro; ed4
 男	Man	pessoa; gênero m; ed4
+男たち	Men	pessoa; ed5
+男たちの声	Men's Voices	pessoa; ed5
 男のいびき	Snoring Man	pessoa; gênero m; ed3
 男の声	Man's Voice	pessoa; gênero m; ed3,ed4
 男の子	Boy	pessoa; gênero m; ed4
@@ -2231,7 +3553,19 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 男性	Man	pessoa; gênero m; ed4
 男性の声	Man's Voice	pessoa; gênero m; ed4
 男爵の手紙	Baron's Letter	item; ed4
-異界	Otherworld	comum; lugar; ed3
+町長婦人	Mayor's Wife	pessoa; ed5
+異界	Otherworld	comum; lugar,mundo; ed3,ed5
+異界の女の子	Otherworld Girl	pessoa; ed5
+異界の女性	Otherworld Woman	pessoa; ed5
+異界の子供	Otherworld Child	pessoa; ed5
+異界の月	Otherworld Moon	mundo; ed5
+異界の村人	Otherworld Villager	pessoa; ed5
+異界の村人の声	Otherworld Villager's Voice	pessoa; ed5
+異界の男	Otherworld Man	pessoa; ed5
+異界の男の子	Otherworld Boy	pessoa; ed5
+異界の町人	Otherworld Townsman	pessoa; ed5
+異界の老人	Otherworld Old Man	pessoa; ed5
+異界の老婆	Otherworld Old Woman	pessoa; ed5
 疾風のラヴィン	Ravin the Gale	ed4; livro; livro,obra; gênero m; ed4
 疾風のラヴィン１	Ravin the Gale, Vol. 1	ed4; livro; item; ed4
 疾風のラヴィン２	Ravin the Gale, Vol. 2	ed4; livro; item; ed4
@@ -2251,9 +3585,14 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 白川	Shirakawa	equipe Falcom; ed3
 白銀の杖	Silver-White Staff	item; ed3
 白魔法概論	Outline of White Magic	livro; ed4
+的	Mark	item; ed5
+的　ターゲット	Mark: Target	golpe; ed5
+的の共鳴石	Mark Resonance Stone	item; ed5
+皇帝の休日	Emperor's Holiday	música; ed5
 皮のかたびら	Leather Shirt	item; ed3
 皮の鎧	Leather Armor	item; ed3
 盗賊	Thief	pessoa; ed4
+監督	Foreman	pessoa; ed5
 目標ヲ粉砕スル	Target Will Be Crushed	magia/golpe; ed4
 看護婦エピーヌ	Nurse Epine	pessoa; ed3
 真実の島	Isle of Truth	ed4; lugar; ed4
@@ -2263,6 +3602,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 真空の剣	Vacuum Sword	item; ed3
 真空グマ	Vacuum Bear	monstro; ed3
 真空波	Vacuum Wave	magia/golpe; ed4
+真紅のバンダナ	Crimson Bandana	item; ed5
 真紅の炎	Crimson Flame	comum; gema explosiva; não confundir com vermilion (朱紅い); conceito,item,objeto; ed3,ed4
 真鍮の鍵	Brass Key	item; ed4
 眠りへと誘う	Lure to Sleep	magia/golpe; ed4
@@ -2275,14 +3615,29 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 瞑想のイアリング	Meditation Earrings	item; ed4
 知恵の賢者	Sage of Wisdom	título; gênero m; ed4
 短剣	Dagger	item; ed3
+短槍	Short Spear	item; ed5
 石けん詰め合せ	Soap Gift Set	item; ed3
 石川	Ishikawa	equipe Falcom; ed3
+石工	Stonemason	pessoa; ed5
 石橋	Ishibashi	equipe Falcom; ed3
+石盤	Stone Slab	monstro; ed5
+石盤(光)	Slab	monstro; ed5
+石盤(地)	Slab	monstro; ed5
+石盤(水)	Slab	monstro; ed5
+石盤(火)	Slab	monstro; ed5
+石盤(闇)	Slab	monstro; ed5
+石盤(風)	Slab	monstro; ed5
+砂漠の交易商	Desert Merchant	pessoa; ed5
 砂漠の商人	Desert Merchant	pessoa; gênero m; ed3
+砂漠の舞い	Desert Dance	música; ed5
 砂漠の黒豹	Black Panther of the Desert	ed3; alcunha,pessoa; gênero f; ed3
+砂漠猫	Desert Cat	monstro; ed5
+研究員	Researcher	pessoa; ed5
+研究員たち	Researchers	pessoa; ed5
 破魔の呪符	Spellbreak Ofuda	item; ed4
 碧水カマキリ	Jadewater Mantis	monstro; ed4
 碧草蜂	Jadegrass Bee	monstro; ed4
+磁気ネックレス	Magnetic Necklace	item; ed5
 礫石の呪符	Pebble Ofuda	item; ed4
 社長	Company President	pessoa; gênero m; ed3
 神々と精霊の系譜	Genealogy of Gods and Spirits	obra; ed4
@@ -2316,17 +3671,31 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 神速の呪符	Swiftness Ofuda	item; ed4
 神速カリメ	Swift Calime	monstro; ed4
 神鎧クリュプトン	Divine Armor Krypton	item; ed4
+祠の鍵	Shrine Key	item; ed5
+禊	Purification	frase,item; ed5
+禊　コンテレクト	Ablution: Contelect	magia; ed5
+禊　リカバリー	Ablution: Recovery	magia; ed5
+禊の共鳴石	Ablution Resonance Stone	item; ed5
+禊の歌　コンテレクト	Ablution Song: Contelect	magia; ed5
+禊の歌　リカバリー	Ablution Song: Recovery	magia; ed5
 福引き券	Raffle Ticket	item; ed4
+秘書官	Secretary	rótulo; ed5
 究極魔法・インフィニティ	Ultimate Magic: Infinity	magia/golpe; ed4
 突き刺す	Skewer	magia/golpe; ed4
+突撃兵の盾	Assault Shield	item; ed5
+突撃騎兵の槍	Charger's Lance	item; ed5
 突撃鳥	Charger Bird	monstro; ed4
 竜の咆吼	Dragon's Roar	item; ed4
 竜巻の呪符	Tornado Ofuda	item; ed4
+竜爪グローブ	Dragon Claw Gloves	item; ed5
+竜騎兵の槍	Dragoon Lance	item; ed5
 笠原	Kasahara	equipe Falcom; ed3
 第3の大地	third land	lugar; ed4
 管理人パロ	Caretaker Palo	pessoa; ed3
+管理官	Overseer	pessoa; ed5
 簡易復活	Minor Revival	magia/golpe; ed4
-精霊	spirits	povo; ed3
+精霊	spirits	item,povo; ed3,ed5
+精霊の共鳴石	Spirit Resonance Stone	item; ed5
 精霊の祠	spirit shrine	termo; ed4
 精霊の護符	Spirit Talisman	item; ed4
 精霊アラクネ	Spirit Arachne	magia/golpe; ed4
@@ -2354,53 +3723,81 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 精霊ミネルバ	Spirit Minerva	magia/golpe; ed4
 精霊メビウス	Spirit Moebius	magia/golpe; ed4
 精霊レヴィヤタン	Spirit Leviathan	magia/golpe; ed4
-精霊神	Spirit Goddess	outro; gênero f; ed4
+精霊神	Spirit Goddess	deus,outro; gênero f; ed4,ed5
 精霊神の巫女	priestess of the spirit goddess	título; gênero f; ed4
 精霊神概説	Outline of the Spirit Goddess	obra; ed4
 精霊魔法概論	Outline of Spirit Magic	livro; ed4
 紀行家ジョゼフ	Travel Writer Joseph	pessoa; ed3
 紅いビー玉	Red Marble	item; ed4
+紅蓮の爪	Crimson Claw	item; ed5
 紋章のマント	Crest Cloak	item; ed3
 素早さの指輪	Agility Ring	item; ed3
+細身の剣	Slim Sword	item; ed5
+紳士	Gentleman	pessoa; ed5
+組立て室の報告書	Assembly Room Report	item; ed5
 絆の耳飾り	Earring of Bonds	item; ed4
 絹のローブ	Silk Robe	item; ed3
 緑の晶石	Green Crystal	item; ed4
 緑の輝石	Green Gem	item; ed4
 緑の高原	Green Highlands	lugar; ed3
+編集員	Editor	pessoa; ed5
 縛の呪石	Binding Hexstone	item; ed4
 羊飼いムトン	Shepherd Mouton	pessoa; ed3
 老人の声	Old Man's Voice	pessoa; gênero m; ed4
+老婆の声	Old Woman's Voice	pessoa; ed5
 聖兜ミストラル	Holy Helm Mistral	item; ed4
 聖女の道	Saint's Road	ed4; lugar; ed4
 聖槌フリュステン	Holy Hammer Frysten	item; ed4
 聖盾エクレイル	Holy Shield Eclair	item; ed4
 聖都街道	Holy City Road	lugar; ed4
 聖鎧リュミエール	Holy Armor Lumiere	item; ed4
+聞き覚えのある声	Familiar Voice	pessoa; ed5
+胞子玉	Spore Ball	monstro; ed5
+胸当て	Breastplate	item; ed5
+腐肉	Rotflesh	monstro; ed5
 腕の傷	Wounded Arm	obra; ed3
 自動販売機	Vending Machine	pessoa; ed3
 自然治癒	Regeneration	magia/golpe; ed4
 自爆	Self-Destruct	magia/golpe; ed4
+興行師ブルース	Bruce the Promoter	pessoa; ed5
 航海日誌	ship's log	obra; ed3
 船乗り	Sailor	pessoa; ed4
+船乗りたち	Seamen	pessoa; ed5
+船乗りの刀	Sailor's Cutlass	item; ed5
 船乗りの声	Sailor's Voice	rótulo; ed4
 船乗りの青年	Young Sailor	pessoa; gênero m; ed4
 船乗りトーマス	Sailor Thomas	pessoa; gênero m; ed4
 船乗りハンス	Sailor Hans	pessoa; gênero m; ed4
 船乗りベンマ	Sailor Benma	pessoa; gênero m; ed4
 船乗りポール	Sailor Paul	pessoa; gênero m; ed4
+船員	Crewman	rótulo; ed5
+船員全員	Whole Crew	pessoa; ed5
 船着場	Landing	lugar; ed3
+船長	Captain	rótulo; ed5
 若い船乗り	Young Sailor	pessoa; gênero m; ed4
+若い隊長	Young Captain	pessoa; ed5
 若者の声	Youth's Voice	rótulo; ed4
 英傑のマント	Hero's Cloak	item; ed3
 英知のローブ	Robe of Wisdom	item; ed3
 英雄伝説III	Legend of Heroes III	obra; ed3
+草原結界	Prairie Barrier	lugar; ed5
 落石ザル	Rockfall Ape	monstro; ed4
 蒼甲虫	Blue Beetle	monstro; ed4
 蒼角ガエル	Bluehorn Frog	monstro; ed4
+蒼騎士	Azure Knight	ed5; livro; obra,título; gênero m; ed5
+蒼騎士の剣	Azure Knight's Sword	item; ed5
+薄手のグローブ	Thin Gloves	item; ed5
 薬屋のリーナ	Apothecary Lina	pessoa; ed3
+藤の盾	Rattan Shield	item; ed5
 蘇生能力始動	Revival Activated	magia/golpe; ed4
+虎爪グローブ	Tiger Claw Gloves	item; ed5
 虚ろな表情のマイル	Blank-Faced Myle	pessoa; gênero m; ed4
+虫かご	Bug Cage	item; ed5
+虫カゴ	Bug Cage	item; ed5
+蛇紋刀	Serpentine Blade	item; ed5
+蛇身の槍	Serpent Spear	item; ed5
 蛍茸	firefly mushroom	ed4; item; ed4
+行商人	Peddler	pessoa; ed5
 行商人カトル	Peddler Quatre	pessoa; ed3
 行商人グラン	Peddler Gran	pessoa; ed3
 行商人コメル	Peddler Comel	pessoa; ed3
@@ -2411,25 +3808,81 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 行者	ascetic	título; ed4
 行者の道	Ascetic's Path	lugar; ed4
 行者レイトル	Leytol the Ascetic	pessoa; gênero m; ed4
+行進	March	item,pedra; ed5
+行進　アレグロ	March: Allegro	golpe; ed5
+行進の共鳴石	March Resonance Stone	item; ed5
+衛兵	Guard	rótulo; ed5
+衛兵隊長	Guard Captain	rótulo; ed5
 衝撃シビル	Shock Sibyl	monstro; ed4
 衝撃ゼリー	Shock Jelly	item; ed4
+装甲兵の鎧	Armored Trooper Mail	item; ed5
 西の原	West Field	lugar; ed3
 覆面の男	Masked Man	pessoa; gênero m; ed4
+覇者のグローブ	Conqueror's Gloves	item; ed5
 見張り	Lookout	pessoa; ed4
 見張り番	Lookout	pessoa; ed3
 見晴らし小屋	Lookout Cabin	lugar; ed4
 見習い修道女	Novice	pessoa; gênero f; ed4
+見習い石工	Apprentice Stonemason	pessoa; ed5
+覚醒のフレーズ	Awakening Phrase	magia; ed5
 親子ザル	Parent and Child Monkeys	monstro; ed3
+親方	Boss	monstro; ed5
+親衛隊長	Captain of the Guard	rótulo; ed5
 親衛隊長ラトレ	Guard Captain Latre	pessoa; ed3
 観客	Spectator	pessoa; ed4
+観客のみんな	Audience	pessoa; ed5
 観客の声	Crowd	pessoa; ed4
-詠唱のティアラ	Tiara of Chanting	item; ed4
+角つき兜	Horned Helm	item; ed5
+討伐隊員	Posse Member	pessoa; ed5
+記念コイン	Commemorative Coin	item; ed5
+詐欺師フロード	Froude the Swindler	ed5; série de livros; item; ed5
+詐欺師フロード 第 1巻	Froude the Swindler Vol. 1	livro; ed5
+詐欺師フロード 第 2巻	Froude the Swindler Vol. 2	livro; ed5
+詐欺師フロード 第 3巻	Froude the Swindler Vol. 3	livro; ed5
+詐欺師フロード 第 4巻	Froude the Swindler Vol. 4	livro; ed5
+詐欺師フロード 第 5巻	Froude the Swindler Vol. 5	livro; ed5
+詐欺師フロード 第 6巻	Froude the Swindler Vol. 6	livro; ed5
+詐欺師フロード 第 7巻	Froude the Swindler Vol. 7	livro; ed5
+詐欺師フロード 第 8巻	Froude the Swindler Vol. 8	livro; ed5
+詐欺師フロード 第 9巻	Froude the Swindler Vol. 9	livro; ed5
+詐欺師フロード 第10巻	Froude the Swindler Vol. 10	livro; ed5
+詐欺師フロード 第11巻	Froude the Swindler Vol. 11	livro; ed5
+詐欺師フロード 第12巻	Froude the Swindler Vol. 12	livro; ed5
+詐欺師フロードの本	Froude the Swindler	item; ed5
+詐欺師フロードの華麗なる冒険・第１巻	Froude the Swindler's Splendid Adventures, Vol. 1	livro; ed5
+詐欺師フロードの華麗なる冒険・第１０巻	Froude the Swindler's Splendid Adventures, Vol. 10	livro; ed5
+詐欺師フロードの華麗なる冒険・第１１巻	Froude the Swindler's Splendid Adventures, Vol. 11	livro; ed5
+詐欺師フロードの華麗なる冒険・第１２巻	Froude the Swindler's Splendid Adventures, Vol. 12	livro; ed5
+詐欺師フロードの華麗なる冒険・第２巻	Froude the Swindler's Splendid Adventures, Vol. 2	livro; ed5
+詐欺師フロードの華麗なる冒険・第３巻	Froude the Swindler's Splendid Adventures, Vol. 3	livro; ed5
+詐欺師フロードの華麗なる冒険・第４巻	Froude the Swindler's Splendid Adventures, Vol. 4	livro; ed5
+詐欺師フロードの華麗なる冒険・第５巻	Froude the Swindler's Splendid Adventures, Vol. 5	livro; ed5
+詐欺師フロードの華麗なる冒険・第６巻	Froude the Swindler's Splendid Adventures, Vol. 6	livro; ed5
+詐欺師フロードの華麗なる冒険・第７巻	Froude the Swindler's Splendid Adventures, Vol. 7	livro; ed5
+詐欺師フロードの華麗なる冒険・第８巻	Froude the Swindler's Splendid Adventures, Vol. 8	livro; ed5
+詐欺師フロードの華麗なる冒険・第９巻	Froude the Swindler's Splendid Adventures, Vol. 9	livro; ed5
+詠唱のティアラ	Tiara of Chanting	item; ed4,ed5
 詩人ロラン	Roland the Poet	pessoa; gênero m; ed4
+誕生	Birth	item; ed5
+誕生の共鳴石	Birth Resonance Stone	item; ed5
+語り部	lorekeeper	título; ed5
 誰かの声	Someone's Voice	rótulo; ed4
+諸刃の剣	Double-Edged Sword	item; ed5
+謎のおじさん	Mystery Man	pessoa; ed5
+謎のおねいさん	Mystery Lady	pessoa; ed5
 謎の声	Mysterious Voice	rótulo; ed4
+謎の紳士	Mystery Gentleman	pessoa; ed5
 護りの鈴	Warding Bell	ed4; item,objeto; ed4
 護人	Keeper	ed4; titulo,título; ed4
+護衛兵	Escort Soldier	rótulo; ed5
+護身刀	Guard Knife	item; ed5
+豪商リッシュ	Riche the Tycoon	pessoa; ed5
 豪快ガニ	Bruiser Crab	monstro; ed4
+貝の髪飾り	Shell Hairpin	item; ed5
+貝ツムリ	Shell Snail	monstro; ed5
+負の想念	negative thought	magia; ed5
+貫通の槍	Piercing Spear	item; ed5
+資料管理官	Archivist	rótulo; ed5
 賢さの指輪	Wisdom Ring	item; ed3
 賢者	sage	titulo; ed3
 賢者の館	Sage's Manor	ed4; lugar; ed4
@@ -2440,24 +3893,35 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 赤い装丁の本	Red-Bound Book	item; ed4
 赤の晶石	Red Crystal	item; ed4
 赤の輝石	Red Gem	item; ed4
-赤の部族	Red Tribe	povo; ed4
+赤の部族	Red Tribe	povo; ed4,ed5
 赤鰭ガエル	Redfin Frog	monstro; ed4
+跳ねりす	Hop Squirrel	monstro; ed5
+跳ねリス	Hop Squirrel	monstro; ed5
+跳ね虫	Hop Bug	monstro; ed5
 跳躍の呪符	Leap Ofuda	item; ed4
 身かわしのローブ	Evasion Robe	item; ed3
 身なりの良い男性	Well-Dressed Man	pessoa; gênero m; ed4
 身体構成物質・硬化	Body Hardening	magia/golpe; ed4
+軍人の刀	Officer's Saber	item; ed5
+軍曹	Sergeant	pessoa; ed5
 転位門	transfer gate	lugar,objeto,termo; ed4
 輪廻の呪符	Samsara Ofuda	item; ed4
 轟腕クラブ	Ironarm Crab	ed4; monstro; monstro; ed4
 迅雷のダグラス	Douglas the Thunderbolt	epíteto,titulo; gênero m; ed4
+迎撃の槍	Intercept Spear	item; ed5
 近藤	Kondo	equipe Falcom; ed3
 近衛兵団長	Commander of the Royal Guard	pessoa; gênero m; ed3
 迷いの森	Lost Woods	ed3; lugar; ed3
 追伸	P.S.	obra; ed3
 透明人間	Invisibility	magia; ed3
+通りすがりのおじさん	Passing Man	pessoa; ed5
+通りすがりのおねぃさん	Passing Lady	pessoa; ed5
 通常攻撃	Attack	magia/golpe; ed4
+進行係	Emcee	pessoa; ed5
 遊撃鳥	Raider Bird	monstro; ed4
 道具問屋のセルジオ	Wholesaler Sergio	pessoa; gênero m; ed3
+道具屋	Item Seller	pessoa; ed5
+道具屋のおやじ	Item Seller	pessoa; ed5
 道具屋のイスリ	Item Seller Isli	pessoa; ed3
 道具屋のエルサ	Item Seller Elsa	pessoa; ed3
 道具屋のエレガレ	Item Seller Elegare	pessoa; ed3
@@ -2481,6 +3945,9 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 邪眼	Evil Eye	magia/golpe; ed4
 邪神官	Dark Priest	monstro; ed4
 邪神官ボルゲイド	Dark Priest Borgade	pessoa; gênero m; ed4
+部下	Subordinate	pessoa; ed5
+部品室の報告書	Parts Room Report	item; ed5
+都市管理官	City Administrator	rótulo; ed5
 酒場のシガロ	Barkeep Cigaro	pessoa; ed3
 酒場のネウロ	Barkeep Neuro	pessoa; ed3
 酒場のパルダ	Barkeep Parda	pessoa; ed3
@@ -2488,45 +3955,105 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 酒場のライセン	Barkeep Lysen	pessoa; ed3
 酒場のロンダー	Barkeep Ronder	pessoa; ed3
 酔い止めの薬	Seasickness Medicine	item; ed3
+里の女	Village Woman	rótulo; gênero f; ed5
+里の少女	Village Girl	rótulo; gênero f; ed5
+里の少年	Village Boy	rótulo; ed5
+里の男	Village Man	rótulo; ed5
+里の老人	Village Elder	rótulo; ed5
+里の老婆	Old Village Woman	rótulo; gênero f; ed5
+重量鎧	Heavy Armor	item; ed5
+野いちご摘み	Picking Wild Strawberries	música; ed5
+野球のグローブ	Baseball Glove	item; ed5
 野田	Noda	equipe Falcom; ed3
 金のペンダント	Gold Pendant	item; ed3
 金剛の呪符	Adamant Ofuda	item; ed4
 金縛り	Paralyze	magia; ed3
+金髪の青年	Blond Man	pessoa; ed5
+釣り人	Angler	rótulo; ed5
+釣竿	Fishing Rod	item; ed5
 鉄の剣	Iron Sword	item; ed3
-鉄の鍵	Iron Key	item; ed3
+鉄の火掻き棒	Iron Fire Poker	item; ed5
+鉄の鍵	Iron Key	item; ed3,ed5
+鉄壁の盾	Ironwall Shield	item; ed5
+鉄心のグローブ	Iron Will Gloves	item; ed5
 鉄片の鎧	Scale Armor	item; ed3
+鉄甲つきグローブ	Iron-Plate Gloves	item; ed5
+鉄甲の盾	Iron Shield	item; ed5
 鉱夫	Miner	pessoa; ed4
 鉱夫たち	Miners	pessoa; ed4
 銀の短剣	silver dagger	conceito,item,objeto; ed3
 銀色の小瓶	Silver Vial	item; ed4
+銀髪の少女	Silver-Haired Girl	pessoa; ed5
 銅の鍵	Copper Key	item; ed3
+鋲つきグローブ	Studded Gloves	item; ed5
+鋲つき鎧	Studded Armor	item; ed5
 鋼の剣	Steel Sword	item; ed3
 鋼の槍	Steel Spear	item; ed3
 鋼の鍵	Steel Key	item; ed3
 鋼鉄のナックル	Steel Knuckles	item; ed3
+鋼鉄の剣	Steel Sword	item; ed5
 鍛冶屋のジル	Blacksmith Gil	pessoa; ed3
+鍵盤の魔術師	Magician of the Keys	título; ed5
+鎖かたびら	Chain Mail	item; ed5
 鎖のかたびら	Chain Shirt	item; ed3
 鎖の鎧	Chain Armor	item; ed3
+鏡	Mirror	item; ed5
+鏡　リフレックス	Mirror: Reflex	golpe; ed5
+鏡の共鳴石	Mirror Resonance Stone	item; ed5
+鏡の幻影	Mirage	monstro; ed5
+鏡の洞窟	Mirror Cave	lugar; ed5
 長友	Nagatomo	equipe Falcom; ed3
+長槍	Long Spear	item; ed5
+長老	Elder	pessoa; ed5
 長老への手紙	Letter to the Elder	item; ed4
 門番	Gatekeeper	pessoa; ed4
+門衛	Gate Guard	pessoa; ed5
+閃光の槍	Flash Spear	item; ed5
+開発室の鍵	Dev Room Key	item; ed5
+関所	Checkpoint	lugar; ed5
 関所の兵士	Checkpoint Soldier	pessoa; gênero m; ed3
+闇	Darkness	item; ed5
+闇の共鳴石	Darkness Resonance Stone	item; ed5
+闇の太陽	Dark Sun	ed5; entidade,item,lenda,relíquia; ed5
 闇の暗殺者	Dark Assassin	rótulo; ed4
 闇の結界	barrier of darkness	termo; ed4
 闇の魔道師	Dark Mage	rótulo; ed4
 闇ニ穢ガレシ生命ノ水	Waters of Life Defiled by Darkness	magia/golpe; ed4
 闇ノ吐息	Breath of Darkness	magia/golpe; ed4
+闇光	Dark Light	monstro; ed5
+闇法　ダークネス	Dark: Darkness	magia; ed5
+闇法　ブロッケン	Dark: Brocken	magia; ed5
+闇精　エレボニウス	Dark Spirit Erebonius	golpe; ed5
+闇精エレボニウス	Dark Spirit Erebonius	magia; ed5
 闇縛り	Shadow Bind	magia; ed3
+闘魂はちまき	Fighting Spirit Band	item; ed5
 陸生ペンギン	Land Penguin	monstro; ed3
+陽気な旅人	Cheerful Traveler	item; ed5
 陽炎の鎧	Heat Haze Armor	item; ed3
 陽炎カリメ	Mirage Calime	monstro; ed4
+隊員たち	Troopers	pessoa; ed5
+隊長	Captain	pessoa; ed5
+隠者	Hermit	frase,item; ed5
+隠者　トランスパー	Hermit: Transpar	golpe; ed5
+隠者の共鳴石	Hermit Resonance Stone	item; ed5
+雄叫び	War Cry	pessoa; ed5
+雑貨屋	Shopkeeper	pessoa; ed5; rótulo; ed5
 雪原道	Snowfield Road	lugar; ed4
+雷×闇	Thunder x Dark	magia; ed5
+雷の祠	Thunder Shrine	lugar; ed5
 雷光剣	Lightning Sword	item,objeto,outro,técnica; ed4
 雷光斬	Lightning Slash	magia/golpe; ed4
+雷撃槍	Thunder Spear	item; ed5
+雷法　サンダラン	Thunder: Thunderan	magia; ed5
+雷法　シャイニン	Thunder: Shinin	magia; ed5
 雷王降臨斬	Thunder King's Advent	magia/golpe; ed4
 雷球	Thunder Orb	magia/golpe; ed4
 雷神斬	Thunder God Slash	magia/golpe; ed4
+雷精	Thunder Imp	monstro; ed5
+雷精　リュミエール	Thunder Spirit Lumiere	golpe; ed5
+雷精リュミエール	Thunder Spirit Lumiere	magia; ed5
 雷雨の呪符	Thunderstorm Ofuda	item; ed4
+雷鳴の弓	Thunderclap Bow	item; ed5
 震撃マンティス	Quake Mantis	monstro; ed4
 霊刀ティルフィン	Spirit Blade Tyrfing	item; ed4
 霊盾イーリス	Spirit Shield Iris	item; ed4
@@ -2534,30 +4061,59 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 霧	Mist	magia; ed3
 霧の海	Sea of Mist	lugar; ed4
 青いバンダナの男	Man in the Blue Bandanna	pessoa; gênero m; ed4
+青き葬送	Blue Dirge	música; ed5
 青の晶石	Blue Crystal	item; ed4
-青の民	Blue People	comum; civilização mágica cujo colapso abriu Gagharv; povo; ed4
+青の民	Blue People	comum; civilização mágica cujo colapso abriu Gagharv; povo; ed4,ed5
 青の輝石	Blue Gem	item; ed4
 青年	Young Man	pessoa; gênero m; ed4
 青年の声	Young Man's Voice	pessoa; gênero m; ed4
+青木	Aoki	pessoa; ed5
 青真珠のロッド	Blue Pearl Rod	item; ed3
+青竜の槍	Blue Dragon Spear	item; ed5
 青銅の鎧	Bronze Armor	item; ed3
 静寂の森	Silent Forest	lugar; ed3
 静寂の海	Silent Sea	lugar; ed3
+革のグローブ	Leather Gloves	item; ed5
+革鎧	Leather Armor	item; ed5
+靴磨きのフリオ	Julio the Shoeshine	pessoa; ed5
+頭目	Ringleader	monstro; ed5
 頭－全テヲ超越セシモノ－封印解除	Head, Transcender of All: Seal Broken	magia/golpe; ed4
+風	Wind	item; ed5
+風×闇	Wind x Dark	magia; ed5
+風×雷	Wind x Thunder	magia; ed5
+風のセレナーデ	Serenade of the Wind	música,obra; ed5
+風の共鳴石	Wind Resonance Stone	item; ed5
 風の子守歌	Lullaby of the Wind	magia/golpe; ed4
 風切マンティス	Windcutter Mantis	monstro; ed4
+風法　サイクロン	Wind: Cyclone	magia; ed5
+風法　ハリケーン	Wind: Hurricane	magia; ed5
+風窟	Wind Cave	lugar; ed5
+風精　ラファーリア	Wind Spirit Raphalia	golpe; ed5
+風精ラファーリア	Wind Spirit Raphalia	magia; ed5
 風谷の関所	Windvale Checkpoint	lugar,posto; ed3
 風魔	Wind Fiend	monstro; ed4
+飛びリス	Fly Squirrel	monstro; ed5
 食堂のおかみ	Diner Hostess	pessoa; gênero f; ed4
+食材屋	Grocer	pessoa; ed5
+駆狼	Running Wolf	monstro; ed5
+駐在武官	Embassy Officer	pessoa; ed5
+騎兵の槍	Cavalry Lance	item; ed5
+騎士の剣	Knight's Sword	item; ed5
+騎士の盾	Knight's Shield	item; ed5
+騎士の鎧	Knight's Armor	item; ed5
+高速サボテン	Swift Cactus	monstro; ed5
 魂を削る	Soul Shave	magia/golpe; ed4
 魔剣士	Dark Swordsman	monstro; ed4
 魔力の指輪	Magic Ring	item; ed3
 魔女	witches	povo; gênero f; ed3
 魔女の島	Witches' Isle	comum; ilha,lugar; ed3
-魔女の巡礼	Witches' Pilgrimage	obra; ed3
+魔女の島現象	Witches' Isle phenomenon	lenda; ed5
+魔女の巡礼	Witches' Pilgrimage	lenda,obra; ed3,ed5
 魔女の海	Witches' Sea	comum; lugar; ed3
 魔女の海岸線	Witch Coast	lugar; ed3
 魔女の踏み石	Witch's Stepping Stone	lugar; ed3
+魔法で起きた魔王	Demon King Woken by Magic	livro,obra; ed5
+魔法の地図	magic map	item; ed5
 魔法の鏡	magic mirror	item,objeto; ed3
 魔法大学校	College of Magic	ed4; instituição,lugar,organização; ed4
 魔法抵抗の指輪	Resist Ring	item; ed3
@@ -2568,13 +4124,19 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 魔獣のハサミ	Beast Claw	item; ed4
 魔獣の角	Beast Horn	item; ed4
 魔獣全書	Compendium of Beasts	obra; ed4
+魔獣観察手帳	Beast Observation Log	item; ed5
+魔王	Demon King	lenda; ed5
 魔甲冑	Cursed Armor	monstro; ed4
 魔盾ワルクス	Demon Shield Walx	item; ed4
 魔道師	Mage	monstro; ed4
 魔道師の杖	Mage's Staff	item; ed3
 魔鎧トライデント	Demon Armor Trident	item; ed4
 魔陣の呪符	Circle Ofuda	item; ed4
+鳳凰の槍	Phoenix Spear	item; ed5
 鳴き声	Cry	pessoa; ed4
+鳴り石	Singing Stone	item; ed5
+鳴り石のかけら	Singing Stone Shard	item; ed5
+鳴石	Singing Stone	item; ed5
 鷹の爪号	Hawk's Talon	navio; ed3
 麻のマント	Hemp Cloak	item; ed3
 麻痺無効	Paralysis Immunity	magia/golpe; ed4
@@ -2582,16 +4144,24 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 麻痺鱗粉	Paralysis Scales	magia/golpe; ed4
 黄の晶石	Yellow Crystal	item; ed4
 黄の輝石	Yellow Gem	item; ed4
+黄砂の道	Yellow Sand Road	lugar; ed5
 黄金酒	Golden Liquor	item; ed4
 黒き波を召喚する法	Art of Summoning the Black Wave	obra; ed3
 黒ク染マリシ大地ノ断末魔	Death Cry of the Blackened Earth	magia/golpe; ed4
+黒法師	Black Priest	título; gênero m; ed5
+黒法師の手甲	Black Priest's Gauntlets	item; ed5
+黒竜号	Black Dragon	navio; ed5
+黒衣の老人	Old Man in Black	pessoa; ed5
+黒装束の男たち	Men in Black	pessoa; ed5
 黒髪の少女	Black-Haired Girl	pessoa; gênero f; ed4
 黒魔法概論	Outline of Black Magic	livro; ed4
 １等引換券	1st Prize Voucher	item; ed4
+１階の報告書	First Floor Report	item; ed5
 １０等引換券	10th Prize Voucher	item; ed4
 ２人の剣士	Two Swordsmen	obra; ed3
 ２段突き	Double Thrust	magia/golpe; ed4
 ２等引換券	2nd Prize Voucher	item; ed4
+３人	All Three	pessoa; ed5
 ３等引換券	3rd Prize Voucher	item; ed4
 ４等引換券	4th Prize Voucher	item; ed4
 ５等引換券	5th Prize Voucher	item; ed4
@@ -2599,6 +4169,7 @@ RESERVE28	RESERVE28	magia/golpe; ed4
 ７等引換券	7th Prize Voucher	item; ed4
 ８等引換券	8th Prize Voucher	item; ed4
 ９等引換券	9th Prize Voucher	item; ed4
+Ａ	A	rótulo; ed5
 ＡＴブレイク	AT Break	magia/golpe; ed4
 Ｄｒ．バンドル	Dr. Bandol	ed4; pessoa,rótulo; gênero f; ed4
 Ｆａｌｃｏｍ	Falcom	lugar; ed3

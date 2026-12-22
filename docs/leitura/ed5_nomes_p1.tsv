@@ -1,0 +1,263 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+マクベイン	McBain	pessoa	m	c0_m000_01_005,c0_m007_07_005	troupe leader, 62, Forte's grandfather (father's side)
+フォルト	Forte	pessoa	m	c0_m000_01_003	protagonist, McBain's grandson; nomes.tsv
+フォルちゃん	Forty	apelido	m	c0_m000_01_022,c0_m000_06_003	Una's (and her mother's) childish pet name; one form everywhere; DECIDE
+ウーナ	Una	pessoa	f	c0_m000_01_015,c0_m024_10_001	Forte's childhood friend, in love with him
+ジャン	Jean	animal	m	c0_m000_02_005	McBain's dog; nomes.tsv
+アルトス	Altos	pessoa	m	c0_m010_01_001,c0_m010_01_019	violinist and baker; searches for his sister (Aria; do not reveal)
+アルトスの母	Altos's Mother	rótulo	f	c0_m010_01_038	
+アリア	Aria	pessoa	f	c0_m018_07_027	comum; singer, heir of resonance magic in Schulf; Altos's sister is revealed late
+レオーネ	Leone	pessoa	m	c0_m007_06_030,c0_m056_01_004	composer, about 50 years ago
+レオーネ・フレデリック・リヒター	Leone Friedrich Richter	pessoa	m	c0_m007_07_036	text of the book; kana says Frederick, p5 has Friedrich: check
+レオーネ・Ｆ・リヒター	Leone F. Richter	pessoa	m	c0_m010_01_008	
+シャオ	Shao	pessoa	m	c0_m007_07_020,c0_m054_07_001	McBain's former apprentice, accordion
+レイチェル	Rachel	pessoa	f	c0_m054_04_010	Shao's daughter
+エドガー	Edgar	pessoa	m	c0_m054_01_009,c0_m072_08_001	baker in Embolin
+ペニソラ公爵	Duke Penisola	título	m	c0_m054_02_022	
+エグール	Egul	pessoa	m	c0_m054_01_022	viscount of Dogana
+ルミナ	Lumina	pessoa	f	c0_m058_16_001	
+ユート	Yuto	pessoa	m	c0_m058_02_019	small boy
+ベック	Beck	pessoa	m	c0_m058_04_021	Yuto's father; nomes.tsv
+デミール市長	Mayor Demir	título	m	c0_m103_01_017	mayor of Cavaro
+メリトス女史	Madame Melitos	pessoa	f	c0_m103_01_017	businesswoman, Melitos Group
+メリトスグループ	Melitos Group	organização	-	c0_m085_04_020	
+マシュー親方	Master Matthew	pessoa	m	c0_m103_03_031,c0_m104_02_001	baker in Cavaro; the title becomes Master
+エノラ	Enora	pessoa	m	c0_m103_03_002,c0_m104_01_001	young man once lost in the lightning zone
+歌姫ウェンディ	Wendy the Diva	pessoa	f	c0_m085_04_024	label keeps the Diva title
+バルタザール	Balthasar	pessoa	m	c0_m085_02_003	pianist, "Magician of the Keys"; p5 none
+テオドラ	Theodora	pessoa	f	c0_m085_03_015	cellist
+ヴォルフ	Wolf	pessoa	m	c0_m085_03_016	violinist
+カヴァロ三重奏	Cavaro Trio	organização	-	c0_m107_01_002	
+鍵盤の魔術師	Magician of the Keys	título	-	c0_m085_02_003	
+フォルゲン校長	Principal Forgen	pessoa	m	c0_m073_02_006	head of a music school
+カントス音楽学校	Cantos School of Music	lugar	-	c0_m169_03_016	comum
+パルマン	Palman	pessoa	m	c0_m018_08_025	officer of the Numeros navy (p5: former royal Ector)
+ゼノン司令	Commander Zenon	pessoa	m	c0_m085_01_012	Numeros
+ガレンノ大使	Ambassador Galleno	pessoa	m	c0_m008_02_030,c0_m006_06_001	Brodain ambassador
+ブレガー大使	Ambassador Bregar	pessoa	m	c0_m104_05_028	fake ambassador
+リッシュ	Riche	pessoa	m	c0_m054_02_028,c0_m072_03_001	tycoon behind the duke
+ヘロン・フロード	Heron Fraud	pessoa/lenda	m	c0_m006_10_001,c0_m006_10_001	comum; gentleman swindler of book series; pun Fraud kept (p5 Fraud books)
+キャプテン・トーマス	Captain Thomas	lenda	m	c0_m006_11_009,c0_m109_02_036	comum; nomes.tsv
+プラネトス	Planetos	navio	-	c0_m103_02_006	comum; Planetos II
+ストマック号	Stomach	navio	-	c0_m006_06_016,c0_m009_02_010	pun "Stomach Claw"; ship name must keep the joke
+グランブル号	Grumble	navio	-	c0_m018_09_010	
+水底の民	the Undersea Folk	povo	-	c0_m007_03_010,c0_m090_04_007	comum; also called Blue People; "People of the Deep" would be an option
+青の民	Blue People	povo	-	c0_m090_04_007	comum; nomes.tsv
+赤の部族	Red Tribe	povo	-	c0_m090_05_022	comum; nomes.tsv
+大蛇の背骨	Great Serpent's Backbone	lugar	-	c0_m109_02_017	comum; nomes.tsv
+ヴェルトルーナ	Weltluna	lugar	-	c0_m006_11_001	comum; nomes.tsv
+ガガーブ暦	Gagharv Calendar	calendário	-	c0_m090_05_023	comum; "G.943" -> "G.C. 943"
+ラコスパルマ	Lacos Palma	lugar	-	c0_m000_01_002	
+レトラッド	Retlad	lugar	-	c0_m006_01_024	
+クランカ	Clanca	lugar	-	c0_m000_01_002	
+ピンゼル	Pinsel	lugar	-	c0_m000_03_019	
+ファゴット	Fagott	lugar	-	c0_m002_02_002	
+トリム	Trim	lugar	-	c0_m006_06_015	
+ボザール	Bozar	lugar	-	c0_m010_01_002	
+グレイスール	Graysur	lugar	-	c0_m001_02_009	comum
+ブロデイン	Brodain	lugar	-	c0_m001_02_009	comum
+ペニソラ	Penisola	lugar	-	c0_m039_01_001	comum
+ドガーナ	Dogana	lugar	-	c0_m018_09_006	
+エンボリン	Embolin	lugar	-	c0_m018_09_005	
+ムース	Mousse	lugar	-	c0_m054_15_017	
+リュトム島	Lytom Island	lugar	-	c0_m018_07_016	
+メルヘローズ	Melheroz	lugar	-	c0_m058_13_016	comum
+ポルカ	Polka	lugar	-	c0_m018_07_023	nomes.tsv (there as a person in ed3)
+エーデル	Edel	lugar	-	c0_m083_01_001	
+ウィオリナ湖	Lake Violina	lugar	-	c0_m083_03_002	
+マルチャ	Marcia	lugar	-	c0_m085_01_002	
+カヴァロ	Cavaro	lugar	-	c0_m018_09_012	
+エキュル	Ecul	lugar	-	c0_m109_02_023	
+シュルフ	Schulf	lugar	-	c0_m090_01_005	hidden village
+オースタン	Austan	lugar	-	c0_m001_06_026	
+ヌメロス	Numeros	lugar	-	c0_m083_02_013	comum
+ルース街道	Ruth Road	lugar	-	c0_m001_03_031	
+チチェナ街道	Chichena Road	lugar	-	c0_m003_01_008	
+グリム橋	Grimm Bridge	lugar	-	c0_m018_08_001	
+国際劇場	International Theater	lugar	-	c0_m072_01_024	
+ホテル・ザ・メリトス	Hotel The Melitos	lugar	-	c0_m103_03_018	
+マシューズ・ベーカリー	Matthew's Bakery	lugar	-	c0_m085_04_011	
+エドガーズ・ベーカリー	Edgar's Bakery	lugar	-	c0_m054_05_033	
+雷の祠	Thunder Shrine	lugar	-	c0_m103_07_008	
+ミロ	milo	moeda/unidade	-	c0_m000_01_002	comum; nomes.tsv
+大老	Elder	título	m	c0_m001_02_007,c0_m108_01_004	Retlad office, equivalent to mayor; "Elder Lang"
+ラング大老	Elder Lang	pessoa	m	c0_m001_02_007	
+スイング団	Swing Gang	organização	-	c0_m010_02_007	
+木人兵	wooden soldiers	criatura	-	c0_m109_02_029	
+共鳴石	resonance stone	conceito	-	c0_m000_03_001	comum
+共鳴魔法	resonance magic	conceito	-	c0_m088_01_027,c0_m090_03_017	comum
+共鳴法	resonance arts	conceito	-	c0_m090_03_004	comum
+語り部	lorekeeper	título	-	c0_m090_03_003	the calendar one is Lorekeeper of the Calendar
+魔法の地図	magic map	item	-	c0_m000_03_017	
+魔王	Demon King	lenda	-	c0_m056_02_002	
+魔法で起きた魔王	The Demon King Woken by Magic	obra	-	c0_m056_02_002	picture book, told in prologue
+水底のメロディー	Melody of the Deep	obra	-	c0_m007_06_037,c0_m056_01_005	Leone's book; also the lost music; matches "Undersea"? see ecos
+幻のメロディー	Phantom Melody	música	-	c0_m007_07_030	
+旅人たちの前奏曲	Travelers' Prelude	música	-	c0_m002_16_024	
+星屑のカンタータ	Stardust Cantata	música	-	c0_m085_03_020	
+幻の釣り場を求めて	In Search of the Phantom Fishing Spot	obra	-	c0_m024_05_031	
+ランカーに夢を乗せて	Casting Dreams for a Lunker	obra	-	c0_m018_06_003	
+アングラー	The Angler	obra	-	c0_m056_01_018	magazine-like book
+アンダーブランチ	Underbranch	pessoa	m	c0_m018_06_012	angling author, Lord Underbranch
+カヴァロ・タイムズ	Cavaro Times	obra	-	c0_m109_02_029	newspaper
+カヴァロの歴史	History of Cavaro	obra	-	c0_m104_01_035	
+古代杉	Ancient Cedar	obra	-	c0_m109_02_022,c0_m109_02_001	title of local-history booklet
+旅券手帳	passport booklet	item	-	c0_m001_01_011	
+キタラ	kithara	instrumento	-	c0_m000_03_002	nomes.tsv
+手琴	lyre	instrumento	-	c0_m000_05_003	McBain's hand-held stringed instrument
+ラッパ	trumpet	instrumento	-	c0_m000_04_001	
+ピッコロ	piccolo	instrumento	-	c0_m001_05_034	
+バイオリン	violin	instrumento	-	c0_m010_01_016	
+チェロ	cello	instrumento	-	c0_m085_03_015	
+ピアノ	piano	instrumento	-	c0_m085_03_014	
+アコーディオン	accordion	instrumento	-	c0_m024_03_019	
+カラ樽	empty barrel	instrumento	-	c0_m006_09_010	used as a drum
+ロックラッシュ	Rock Rush	golpe	-	c0_m007_04_001	
+シェラ婆さん	Grandma Shera	pessoa	f	c0_m000_04_001	nomes.tsv Shera
+カペロ婆さん	Grandma Capello	pessoa	f	c0_m000_04_005	
+スクルド爺さん	Old Skuld	pessoa	m	c0_m002_01_009	
+ドルソ	Dorso	pessoa	m	c0_m002_05_031	sluice keeper, angler
+フレン	Fren	pessoa	f	c0_m002_09_009	
+ヘスター	Hester	pessoa	m	c0_m002_06_021	
+ネリス	Neris	pessoa	f	c0_m002_07_008	
+オクル	Okul	pessoa	m	c0_m002_02_024	
+プープラ	Poupla	pessoa	?	c0_m002_05_001	
+ブレパ	Brepa	pessoa	f	c0_m002_05_017	
+セッハ	Sech	pessoa	m	c0_m002_10_001	
+ゲナ	Gena	pessoa	f	c0_m002_05_016	toddler
+ムント	Mund	pessoa	m	c0_m002_12_009	
+ジーラ婆さん	Granny Jira	pessoa	f	c0_m002_13_001	
+ウーナの父	Una's Father	rótulo	m	c0_m000_05_001	
+ウーナの母	Una's Mother	rótulo	f	c0_m000_06_001	
+フォルトの父	Forte's Father	rótulo	m	c0_m000_07_026	
+フォルトの母	Forte's Mother	rótulo	f	c0_m000_14_001	
+カイル	Kyle	pessoa	m	c0_m000_07_001	
+ボーテ	Bote	pessoa	?	c0_m000_08_004	
+ケル	Kel	pessoa	m	c0_m000_09_001	
+リッドじいさん	Old Ridd	pessoa	m	c0_m000_10_001	
+ルシル	Lucille	pessoa	f	c0_m000_11_015	nomes.tsv
+オーア婆さん	Granny Ooa	pessoa	f	c0_m000_11_001	
+パド	Pado	pessoa	m	c0_m000_12_001	nomes.tsv
+レグル	Regle	pessoa	m	c0_m000_09_014	
+ブラウ	Blau	pessoa	m	c0_m001_02_015	
+シル	Sil	pessoa	?	c0_m001_02_017	
+ジリ	Jiri	pessoa	m	c0_m006_01_015	thief boss
+ザブ	Zab	pessoa	m	c0_m006_04_001	
+ダック	Duck	pessoa	m	c0_m006_03_034	
+イアン	Ian	pessoa	m	c0_m006_05_010	
+ズバン	Zuban	pessoa	m	c0_m006_05_012	
+ポモ	Pomo	pessoa	?	c0_m006_07_001	
+アダム	Adam	pessoa	m	c0_m006_07_006	
+マルテ	Marthe	pessoa	f	c0_m006_08_001	nomes.tsv
+ゴルジュ	Gorge	pessoa	m	c0_m006_08_007	
+アレーヌ	Arlene	pessoa	f	c0_m006_08_013	
+ロチカ婆さん	Granny Rochka	pessoa	f	c0_m006_09_001	
+セジル	Cecil	pessoa	m	c0_m006_10_010	
+ルッコ	Rucco	pessoa	?	c0_m006_11_001	
+マンディ	Mundy	pessoa	?	c0_m006_11_009	
+タスク	Tusk	pessoa	m	c0_m006_11_014	
+エレン	Ellen	pessoa	f	c0_m006_12_001	
+アンカ	Anka	pessoa	f	c0_m006_12_018	nomes.tsv
+ハリス	Harris	pessoa	m	c0_m006_13_001	
+ユグル	Yugul	pessoa	m	c0_m006_13_014	
+クラーヌ	Crane	pessoa	m	c0_m006_14_001	nomes.tsv
+バフィ	Buffy	pessoa	f	c0_m006_15_001	
+ベラ	Bella	pessoa	f	c0_m006_15_001	
+マユー	Mayu	pessoa	f	c0_m010_02_006	
+グランブル号船長	Captain of the Grumble	rótulo	m	c0_m073_03_001	
+ローランド	Roland	pessoa	m	c0_m073_03_023,c0_m073_03_001	cook, captain's brother
+ゴセット老人	Old Gosset	pessoa	m	c0_m073_01_027	
+シャルム	Charme	pessoa	?	c0_m073_01_030	
+ルプシャ女史	Madame Lupsha	pessoa	f	c0_m073_02_002	
+マチア	Matia	pessoa	?	c0_m073_02_004	
+ドンク	Donk	pessoa	m	c0_m058_13_014	
+楽士タイデル	Minstrel Tidel	pessoa	m	c0_m058_13_001	
+ラティーナ	Lattina	pessoa	f	c0_m058_14_001	
+リーマン老人	Old Riemann	pessoa	m	c0_m058_14_018	
+チアナ婆さん	Granny Tiana	pessoa	f	c0_m058_15_001	nomes.tsv
+宿屋のワイリー	Wiley the Innkeeper	pessoa	m	c0_m083_03_002	nomes.tsv
+ラッド老人	Old Rudd	pessoa	m	c0_m083_05_001	
+ムニー	Muny	pessoa	?	c0_m083_05_012	
+ロビン	Robin	pessoa	m	c0_m085_01_014	
+セネカ	Seneca	pessoa	?	c0_m085_02_001	
+クリン	Kurin	pessoa	?	c0_m085_02_011	
+マルバ	Malva	pessoa	m	c0_m085_02_016	
+ワイアット	Wyatt	pessoa	m	c0_m085_03_005	
+ホリー	Holly	pessoa	f	c0_m085_03_013	nomes.tsv
+ユーク	Yuke	pessoa	m	c0_m085_04_001	
+ティルス	Tilus	pessoa	m	c0_m085_04_007	
+ラウラナ	Laurana	pessoa	f	c0_m085_04_010	
+イースト	East	pessoa	?	c0_m085_04_020	
+カシエル	Cassiel	pessoa	?	c0_m085_05_001	
+チェル	Chel	pessoa	f	c0_m054_04_017	toddler
+スタンリー	Stanley	pessoa	m	c0_m085_06_001	
+トムソン	Thomson	pessoa	m	c0_m085_06_010	
+ロザリア	Rosalia	pessoa	f	c0_m103_01_021	city hall receptionist
+リナ婆さん	Granny Lina	pessoa	f	c0_m107_01_001	
+カーボ	Carbo	pessoa	m	c0_m107_01_003	
+ユバ老人	Old Yuba	pessoa	m	c0_m107_01_007	
+ガランド	Galand	pessoa	m	c0_m107_02_021	
+レイハ	Reiha	pessoa	?	c0_m107_02_027	
+ピナ	Pina	pessoa	f	c0_m107_03_008	
+クーン婆さん	Granny Kuhn	pessoa	f	c0_m107_03_024	nomes.tsv Kuhn
+イーシャ	Isha	pessoa	f	c0_m107_03_035	
+ドーサ	Doza	pessoa	m	c0_m108_01_001	
+セリーヌ	Celine	pessoa	f	c0_m108_01_016	nomes.tsv
+カイト	Kaito	pessoa	m	c0_m108_01_025	
+ブラン	Blanc	pessoa	?	c0_m018_06_012	
+ノワール	Noir	pessoa	?	c0_m169_04_010	
+ルージュ	Rouge	pessoa	?	c0_m169_05_001	
+ティル爺さん	Old Till	pessoa	m	c0_m104_08_023	
+キサラ	Kisara	pessoa	f	c0_m149_01_003	card-game hostess
+オラトリオ	Oratorio	pessoa	m	c0_m090_01_001	chief of Schulf
+傘地蔵。	Kasa Jizo	obra	-	c0_m039_03_026	Japanese folk tale parody in developer extra
+ジャンプくん	Jump	rótulo	-	c0_m000_15_018	debug speaker; nomes.tsv has Jumpy for the -chan variant
+おじさんの声	Man's Voice	rótulo	-	c0_m054_04_004	
+おねいさんの声	Lady's Voice	rótulo	f	c0_m054_04_005	
+ウェイトレス	Waitress	rótulo	f	c0_m103_02_036	
+カナック	Kanak	rótulo	-	c0_m054_04_015	
+ガラの悪い水夫	Rough Deckhand	rótulo	-	c0_m054_17_022	
+ガレンノ	Galleno	rótulo	-	c0_m006_06_009	
+クランカの人たち	People of Clanca	rótulo	-	c0_m002_16_025	
+ゲート係	Gate Clerk	rótulo	-	c0_m006_16_001	
+シェンカ	Shenka	rótulo	f	c0_m054_05_009	
+セレナ	Serena	rótulo	f	c0_m054_13_029	
+ダリア婆さん	Granny Daria	rótulo	f	c0_m054_05_039	
+フォルト＆ウーナ	Forte & Una	rótulo	-	c0_m002_16_023	
+フォルト＆ウーナ＆マクベイン	Forte, Una & McBain	rótulo	-	c0_m003_03_008	
+マユーの姉	Mayu's Sister	rótulo	f	c0_m010_02_007	
+ユートの声	Yuto's Voice	rótulo	-	c0_m058_07_016	
+ラパロ老人	Old Rapallo	rótulo	-	c0_m054_04_016	
+リグ	Rig	rótulo	-	c0_m054_05_040	
+レトラッド兵士	Retlad Soldier	rótulo	-	c0_m006_05_001	
+侍従	Chamberlain	rótulo	-	c0_m054_08_026	
+入国管理官	Immigration Officer	rótulo	-	c0_m058_02_001	
+受付嬢	Receptionist	rótulo	f	c0_m006_15_011	
+執事	Butler	rótulo	-	c0_m058_03_003	
+外交官	Diplomat	rótulo	-	c0_m104_05_027	
+女性の悲鳴	Woman's Scream	rótulo	f	c0_m003_01_010	
+女性？	Woman?	rótulo	f	c0_m003_02_012	
+宿屋	Innkeeper	rótulo	-	c0_m006_08_001	
+宿泊客	Lodger	rótulo	-	c0_m039_04_001	
+意地の悪い水夫	Nasty Deckhand	rótulo	-	c0_m054_17_021	
+武器屋	Weapon Seller	rótulo	-	c0_m002_14_008	
+武器屋のお姉さん	Weapon Shop Girl	rótulo	f	c0_m002_14_003	
+水夫ダン	Deckhand Dan	rótulo	-	c0_m054_16_001	
+秘書官	Secretary	rótulo	-	c0_m104_05_001	
+船員	Crewman	rótulo	-	c0_m073_01_007	
+船長	Captain	rótulo	-	c0_m008_01_012	
+衛兵	Guard	rótulo	-	c0_m058_02_012	
+衛兵隊長	Guard Captain	rótulo	-	c0_m058_12_003	
+親衛隊長	Captain of the Guard	rótulo	-	c0_m054_08_023	
+護衛兵	Escort Soldier	rótulo	-	c0_m103_09_029	
+資料管理官	Archivist	rótulo	-	c0_m104_06_018	
+都市管理官	City Administrator	rótulo	-	c0_m104_07_009	
+里の女	Village Woman	rótulo	f	c0_m090_02_001	
+里の少女	Village Girl	rótulo	f	c0_m090_05_001	
+里の少年	Village Boy	rótulo	-	c0_m090_06_013	
+里の男	Village Man	rótulo	-	c0_m090_01_014	
+里の老人	Village Elder	rótulo	-	c0_m090_05_013	
+里の老婆	Old Village Woman	rótulo	f	c0_m090_03_001	
+釣り人	Angler	rótulo	-	c0_m006_16_017	
+雑貨屋	General Store Keeper	rótulo	-	c0_m083_03_001	
+Ａ	A	rótulo	-	c0_m018_06_034	

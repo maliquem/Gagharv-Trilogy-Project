@@ -1,0 +1,228 @@
+cena	ordem	arco	lugar	chave	nota
+c0_m330_01	20	cap_0	Lacospalma, Forte's home	nao	House and fishing trophy; McBain's ever-growing fish story; beds. Home = a beached shipwreck.
+c0_m330_02	25	cap_0	Lacospalma, Forte's home	nao	Resting, sleep talk, the well. Short idle lines.
+c0_m330_07	40	cap_0	Lacospalma gate	nao	Gatekeeper Kyle is told to keep McBain in; villager Bote. McBain was widowed five years ago.
+c0_m330_06	45	cap_0	Lacospalma	nao	Una's mother; Kyle. Forte's father wants to know if McBain plans to travel.
+c0_m330_12	50	cap_0	Lacospalma	nao	Regl invents dye colors; Forte's father asks him to spy on Grandpa.
+c0_m330_13	55	cap_0	Lacospalma, Forte's home	nao	Forte's mother and father worry that McBain will leave again (he retired about ten years ago).
+c0_m330_11	60	cap_0	Lacospalma	nao	Boy Pado admires McBain ('ossu' greeting).
+c0_m330_09	65	cap_0	Lacospalma	nao	Old Ridd, who once dreamed of being a musician; Una hints she does not want Forte gone.
+c0_m330_10	70	cap_0	Lacospalma	nao	Old Oa and Lucille (bored of shellfish dinners). Separate people.
+c0_m330_08	75	cap_0	Lacospalma, shellworks	nao	Lazy worker Kel, afraid of monsters. Separate state-based lines.
+c0_m330_05	80	cap_0	Lacospalma	nao	Shera and Una's father; lines change once the troupe leaves.
+c0_m331_01	90	cap_0	Lacospalma lighthouse	nao	Forte finds McBain practising alone on the lyre; chased off.
+c0_m331_02	100	cap_0	Lacospalma lighthouse	sim	McBain admits he means to travel; sends Forte to help Shera.
+c0_m330_04	110	cap_0	Lacospalma, shellworks	nao	Old Shera sends Forte and Una with dye to Cranca (matchmaking for Una). Later lines: sending off the troupe.
+c0_m335_02	120	cap_0	Luce road to Cranca	nao	Una, happy to be alone with Forte; Blau and Sil rinse cloth; later lines with McBain.
+c0_m335_03	130	cap_0	Luce road	sim	Una starts to confess at the brackish water ('kisui' recalls 'kiss'). McBain lines belong to later visits.
+c0_m335_04	140	cap_0	Luce road	sim	Una asks whom Forte likes: 'Grandpa'. Her confession keeps being interrupted by monsters.
+c0_m335_05	145	cap_0	Riverbank	sim	Una nearly says 'I love you' and swerves to 'jealous you can play' (ga... gakki). Keep the swerve.
+c0_m335_06	150	cap_0	Road to Cranca	nao	Una acts odd; McBain's group lines about the river and cloth.
+c0_m325_01	155	cap_0	Cranca / road to Pinzel	nao	Old Skuld forbids children to go to Pinzel alone; dead ends, marble find, debug line.
+c0_m325_03	160	cap_0	Cranca	nao	Forte and Una deliver dye to Capero and get pocket money. Contains a debug message (lines 016-017).
+c0_m331_03	200	cap_0	Lacospalma lighthouse	sim	McBain names his dream: the music of the People of the Deep. Monster attack; he shows his technique.
+c0_m331_04	205	cap_0	Lacospalma lighthouse	nao	Rock Rush; monster falls through the roof into the locked room. Banter.
+c0_m331_05	210	cap_0	Lighthouse, sealed room	nao	McBain came from Austen about 40 years ago; Forte mocks his repeated stories.
+c0_m331_06	220	cap_0	Lighthouse, sealed room	sim	Treasure chest riddle ('bottom of the hole that draws water' = well) and the magic map.
+c0_m331_08	225	cap_0	Lighthouse, sealed room	nao	The chest is unlocked.
+c0_m331_07	230	cap_0	Lighthouse	sim	Magic map; Xiao's parcel letter (nonsense style, addressed to 'Master'); Leone's book text on the 24 phrases.
+c0_m330_14	250	cap_0	Lacospalma gate	nao	Kyle tries to stop McBain going to Cranca; send-off. Lines 016-024 are debug text.
+c0_m325_02	270	cap_0	Cranca	nao	Signpost; old Capero and Okuru; McBain asks villagers about a small stone with a score. Poison leaking in the waterway.
+c0_m325_04	275	cap_0	Cranca	nao	Old Okuru, McBain's friend; after the poison is solved lines differ. Separate conversations by story state.
+c0_m325_05	280	cap_0	Cranca	nao	Pupra and Brepa; McBain searches for the stone; poison. Each block a separate person.
+c0_m325_06	285	cap_0	Cranca, watermill	sim	Brepa: the old sewers were filled in; lead to Hester. Resonance stone clue.
+c0_m325_07	290	cap_0	Cranca	nao	Hester on the old waterworks; McBain kisses his cheek in gratitude (gag).
+c0_m325_08	300	cap_0	Cranca	nao	Hester and daughter Neris, president of Forte's fan club.
+c0_m325_09	305	cap_0	Cranca	nao	Neris and Fren, wife of the floodgate keeper Dorso.
+c0_m325_13	310	cap_0	Cranca	nao	Old laundress Zira, hard of hearing, deadpan banter with McBain.
+c0_m325_14	315	cap_0	Cranca	nao	Elder Skuld on the poison monsters; Munt tips the troupe; McBain decides to go to Skuld.
+c0_m325_15	320	cap_0	Cranca	nao	McBain talks Skuld into shutting the floodgate so he can explore underground.
+c0_m325_10	340	cap_0	Cranca	nao	Young man Seha. Lines 026-027 are labelled Forte but 026 is Seha speaking to Forte.
+c0_m325_11	345	cap_0	Cranca	nao	Little Gena ('Forte-chan' baby talk) asks to hear the trumpet; villager Munt.
+c0_m325_12	350	cap_0	Cranca	nao	Gena's reaction, gift; Munt on McBain's old send-off concerts.
+c0_m330_03	400	cap_0	Lacospalma lighthouse	sim	After the first stone: McBain gives Forte a kithara lesson and says he leaves after the recital.
+c0_m312_01	420	cap_0	Lacospalma, night	nao	Before the recital: McBain dreams of touring again; Una asks her parents about travelling (thoughts in parentheses).
+c0_m326_01	500	cap_0	Pinzel recital hall	sim	Recital competition: Forte plays 'Behold My Vigor!', Artos 'Serenade of the Wind'. Forte and Artos are strangers.
+c0_m332_01	500	cap_0	Pinzel recital hall	sim	Second copy of c0_m326_01 (Artos's review differs slightly).
+c0_m326_02	510	cap_0	Pinzel recital hall	sim	Results: Artos first, Forte second, both qualify for Cavaro. Forte is not satisfied.
+c0_m332_02	510	cap_0	Pinzel recital hall	sim	Copy of c0_m326_02.
+c0_m326_03	520	cap_0	Pinzel	sim	Forte decides to join McBain's tour; Una, unconfessed, insists on coming. Turning point.
+c0_m332_03	520	cap_0	Pinzel	sim	Copy of c0_m326_03.
+c0_m335_07	600	cap_0	Road	nao	McBain suggests a warm-up.
+c1_m004_01	600	cap_0	Pinzel	nao	Arrival; fan girls after the recital. Lines 001-009 are a reminder after the passport recovery.
+c1_m004_02	605	cap_0	Pinzel	nao	Fan girls crowd Forte; thief Jiri gets an idea (kamo = sucker/duck pun).
+c1_m004_03	610	cap_0	Pinzel, Elder Lang's house	nao	Torine receives them for the passport.
+c1_m004_04	615	cap_0	Pinzel, Lang's house / embassies	nao	Elder Lang, McBain's oldest friend, issues passports; Brodein embassy.
+c1_m004_05	620	cap_0	Pinzel embassies	nao	Galenno and clerks stamp entry permits; inn guest Tang finds an old score.
+c1_m004_13	625	cap_0	Pinzel, Lang's house	nao	Torine, gate guards, Ambassador Galenno.
+c1_m004_14	630	cap_0	Pinzel embassies	nao	Butlers, guards, Ambassador Bios; theft-state variants.
+c1_m004_15	635	cap_0	Pinzel embassies / inn	nao	Staff lines; passport theft variants.
+c1_m004_06	640	cap_0	Pinzel inn / stage	sim	Tang gives Leone's score; old Grat shouts an opera line (act 6 sc.3): same English as c1_m004_19.
+c1_m004_07	655	cap_0	Pinzel	nao	Townspeople; lines differ before/after the passport theft. Tang dodging the inn bill.
+c1_m004_08	660	cap_0	Pinzel	nao	Mother Purge and lost daughter Anka; reward.
+c1_m004_09	662	cap_0	Pinzel	nao	Lisping toddler Pibin; Lip on his father's opera. Separate people.
+c1_m004_10	665	cap_0	Pinzel	nao	Cheek on the recital and the thieves.
+c1_m004_11	670	cap_0	Pinzel	nao	Blum wants girls; old Epol recognises McBain.
+c1_m004_12	675	cap_0	Pinzel	nao	Villagers; Lang on the stolen passport and after recovery.
+c0_m335_01	700	cap_0	Road outside Lacospalma	sim	Passport stolen: McBain's 'treasures of the heart' speech on the road; other lines are about Cranca's poison. Mixed states.
+c1_m004_16	700	cap_0	Pinzel, plaza stage	nao	Thieves Jiri, Zab, Duck; Grat lends his opera books; naughty kids.
+c1_m004_19	720	cap_0	Grat's bookshelf	sim	Leone's opera 'The People of the Deep': full libretto excerpts. Verse with rhythm; prophetic for the finale.
+c1_m004_20	725	cap_0	Pinzel plaza	nao	Grat and grandchildren; asks for a concert.
+c1_m004_21	800	cap_0	Pinzel plaza	nao	Kids Milo, Lapica, Goa (puns on 'miles', 'lapica' = money); fans block the way.
+c1_m004_17	810	cap_0	Pinzel	nao	Fan girls' goodbyes. Line 013 is labelled Forte but is a fan talking to him.
+c1_m004_18	815	cap_0	Pinzel	sim	Fan goodbyes; Grat names Leone's opera and offers his eight volumes.
+c1_m004_22	820	cap_0	Pinzel plaza	nao	Farewell concert; the thieves get beaten by fans; McBain dismisses the crowd.
+c1_m004_23	830	cap_0	Pinzel	nao	McBain on popularity; on to Fagott.
+c1_m005_01	850	cap_0	Retrad road	nao	McBain yields the way to young Luli ('ladies first').
+c1_m025_03	1015	cap_1	Trim harbor	nao	Townsfolk and clerk; refusals; Captain Nemo silent.
+c1_m025_10	1020	cap_1	Trim	nao	System lines: don't leave town, immigration first; debug list.
+c1_m023_06	1030	cap_1	Trim	nao	Two men accuse the troupe of being the Swing Gang.
+c1_m023_07	1032	cap_1	Trim	sim	Xiao (accordion) and Rachel rescue them; unnamed 'mystery man/lady' until they give names.
+c1_m023_08	1034	cap_1	Trim	nao	Xiao found Leone's book; explains the Swing Gang; asks McBain to help win back the town.
+c1_m023_02	1070	cap_1	Trim	nao	Bruce arranges a new song; everyone takes posters. Debug line 026.
+c1_m023_03	1080	cap_1	Trim	nao	Jean makes Rachel work; kids mistake the troupe for thieves; stone locations on the map.
+c1_m025_01	1085	cap_1	Trim	nao	Posters and ideas; Bruce on the Meritos Group.
+c1_m025_02	1087	cap_1	Trim	nao	Wary townsfolk; each block a separate person (Pat, Gary); hint of a stone in the cave.
+c1_m025_04	1090	cap_1	Trim	nao	Soldier; kids Cammy and Lin become fans (before/after).
+c1_m025_05	1092	cap_1	Trim	nao	Lisping Koo; hostile Shiema.
+c1_m025_06	1094	cap_1	Trim	nao	Mother Keet and grumpy Dim; torn posters.
+c1_m025_07	1096	cap_1	Trim tavern	nao	Bartender; traveller Luba.
+c1_m025_08	1098	cap_1	Trim	nao	Muckn, 'Old Z' (99), 'Mr. Chiba' (in-joke NPCs).
+c1_m025_09	1100	cap_1	Trim	nao	Angler; Xiao and Rachel suggest exploring the cave; mother Keet and Cammy.
+c1_m027_01	1110	cap_1	Grisis Cave	nao	'Eyes of truth: right right left right left' riddle; Mind's Eye phrase inspires Xiao.
+c1_m049_01	1120	cap_1	Grisis Cave	sim	'Knock and it shall be opened'; Mind's Eye stone.
+c1_m023_04	1130	cap_1	Trim harbor / stage	sim	Ambassador Galenno invites them to Rytom (001-013); Bruce's song 'Open Your Heart' is ready.
+c1_m023_05	1140	cap_1	Trim	sim	Show day: the posters have been torn down; McBain says to win people with sincerity.
+c1_m023_09	1150	cap_1	Trim	nao	Xiao and Rachel join; Una discouraged, Rachel rallies her.
+c1_m023_10	1160	cap_1	Trim stage	sim	Rehearsal not enough for Bruce ('spice'); later, no audience comes. Low point.
+c1_m023_11	1170	cap_1	Trim stage	sim	Three children sneak out to listen; the small show goes on.
+c1_m023_01	1180	cap_1	Trim	nao	After the show: farewell to promoter Bruce; Xiao and Rachel tag along.
+c1_m026_01	1190	cap_1	Road south of Trim	nao	Cammy chased by monsters; variants by who speaks the thanks.
+c1_m028_01	1200	cap_1	Road to Viento	sim	Starving flying squirrel; Jean takes Rachel's hidden snack.
+c1_m028_02	1205	cap_1	Road	nao	Shopkeeper greeting.
+c1_m031_07	1210	cap_1	Viento	nao	Arrival; split up; butler assigns part-time jobs.
+c1_m031_02	1215	cap_1	Viento tavern	nao	Xiao has already taken an advance from rich Brion; McBain grumbles.
+c1_m031_08	1220	cap_1	Brion mansion	nao	Forte gets the cellar rat job.
+c1_m031_12	1225	cap_1	Viento	nao	Reminders not to leave town.
+c1_m031_13	1228	cap_1	Viento	nao	Debug list and townspeople lines.
+c1_m053_02	1235	cap_1	Brion mansion cellar	sim	Forte meets the hungry flying squirrels.
+c1_m031_01	1240	cap_1	Viento, Brion mansion	nao	Rachel sewing; servants; lines after the kidnapping.
+c1_m053_01	1245	cap_1	Brion mansion	nao	Xiao and Rachel walked out; sweets left for the squirrels. Debug line.
+c1_m031_10	1260	cap_1	Brion mansion	sim	Ransom letter: Swing Gang holds Una and two maids; Forte insists on going.
+c1_m031_11	1265	cap_1	Viento	nao	Brion agrees; townspeople.
+c1_m033_01	1270	cap_1	Suikinkutsu	sim	Timid Swing underling vs McBain and Forte; rats rout the gang.
+c1_m033_02	1280	cap_1	Suikinkutsu	nao	Reunion with Una and the maids.
+c1_m031_05	1288	cap_1	Viento, Brion mansion	nao	Butler and seamstress Memul; Rachel quits.
+c1_m031_03	1290	cap_1	Viento	nao	Brion and townsfolk; several story states (before job, after rescue, after Swing caught).
+c1_m031_04	1292	cap_1	Viento	nao	Gilia, Donna, bartender; separate townspeople.
+c1_m031_06	1295	cap_1	Viento, Brion mansion	nao	Maids Anessa and Vanessa with Una; townspeople.
+c1_m031_09	1300	cap_1	Brion mansion	sim	After the rescue: squirrels helped; Brion pledges to save forests; pays; water stone.
+c1_m050_01	1302	cap_1	Suikinkutsu	nao	Tuning the dripping water.
+c1_m050_02	1304	cap_1	Suikinkutsu	sim	Riddle: find the discord; Water stone warning.
+c1_m050_03	1306	cap_1	Suikinkutsu	nao	Water harp sounds true; talking treasure chest.
+c1_m032_01	1310	cap_1	Roads around Suikinkutsu	nao	Direction hints; Una praises the rescue; a flying squirrel wants to come.
+c1_m032_02	1320	cap_1	Road	sim	Naming quarrel: Rick / Gregorius / Pokotaro; Rick joins.
+c1_m032_03	1330	cap_1	Road to Cantos	sim	McBain: a musician he met as a boy inspired him (unnamed). A stone moved on the map.
+c1_m032_04	1335	cap_1	Mountain pass	sim	McBain's creed: a travelling performer helps people; music is one means.
+c1_m032_05	1340	cap_1	Road	nao	Signposts.
+c1_m034_01	1350	cap_1	Cantos music school	nao	Schubert and teachers; state-based lines around the disrupted recitals.
+c1_m034_02	1355	cap_1	Cantos music school	nao	Teachers Mussol, principal Forgen, waitress. Separate people.
+c1_m034_03	1360	cap_1	Cantos	nao	Townspeople Yvonne, Oggi, Chad; separate.
+c1_m034_04	1365	cap_1	Cantos music school	nao	Students named after composers (Chaiko, Berle, Amady); nutcracker-title joke.
+c1_m034_06	1370	cap_1	Cantos	nao	Townspeople; debug list.
+c1_m035_03	1385	cap_1	Teahouse	nao	Forte finds Schubert.
+c1_m035_04	1390	cap_1	Teahouse	sim	Reizen (first principal) tells how Leone's violin stopped him turning bandit 50 years ago.
+c1_m035_05	1395	cap_1	Teahouse	sim	Beans and music: origin of the Cantos school and Leone's Etudes.
+c1_m035_06	1405	cap_1	Teahouse	sim	McBain asks about the stone; variant of c1_m035_01.
+c1_m035_01	1410	cap_1	Teahouse at the pass	sim	Reizen shows the 'Life' stone but will not give it up: only to the right person.
+c1_m035_13	1420	cap_1	Pass teahouse	sim	Leone's monument to 'the kind-hearted bandits'; Reizen in danger.
+c1_m035_07	1430	cap_1	Teahouse	sim	Swing boss seizes Reizen for the stone; Schubert's pepper bomb; sneezing gag.
+c1_m034_05	1440	cap_1	Cantos	nao	Recital about to start; Reizen as acting principal; old Levis.
+c1_m035_11	1486	cap_1	Near checkpoint	nao	Variant: butler and Brion with Rick; who is greeted varies.
+c1_m035_12	1488	cap_1	Near checkpoint	nao	Variant: Brion vouches.
+c1_m035_02	1490	cap_1	Inn near checkpoint	nao	Brion and butler offer to vouch; state-based.
+c1_m035_08	1492	cap_1	Near checkpoint	nao	Butler offers Brion as guarantor.
+c1_m035_09	1496	cap_1	Checkpoint	nao	Clerk and soldiers; closed because of the Swing Gang.
+c1_m035_10	1498	cap_1	Checkpoint	nao	Brion passes them. Lines 015-018 are McBain, mislabelled Forte.
+c1_m038_01	1510	cap_1	Checkpoint	nao	Signs.
+c1_m040_01	1520	cap_1	Old quarry road	nao	Warning sign: quarry sealed.
+c1_m037_10	1530	cap_1	Bozar	nao	Signposts and passers-by; cleaner gives a book.
+c1_m042_09	1530	cap_1	Quarry	nao	Debug event list.
+c1_m037_11	1540	cap_1	Bozar	nao	Townsfolk; rats help again.
+c1_m037_12	1545	cap_1	Bozar	nao	Townsfolk; stone search resumes.
+c1_m037_13	1546	cap_1	Bozar	nao	Duplicate list of townsfolk lines; parody names (Adol, Rios) masked.
+c1_m037_01	1550	cap_1	Bozar, Ripple Ring bakery	nao	Artos recognised; he is the recital winner and a baker's son.
+c1_m037_02	1555	cap_1	Ripple Ring bakery	nao	Artos's new bread; delivery to Ms. Lupsha.
+c1_m055_01	1560	cap_1	Ripple Ring / Lupsha residence	nao	Delivering a forgotten invoice; squad sets out.
+c1_m037_03	1565	cap_1	Ripple Ring / Bozar	nao	Artos's parents; neighbour Seron. State-based.
+c1_m037_07	1570	cap_1	Bozar, Lupsha residence	nao	Squad captain, Penisola ambassador (hag in basement), leaving-town reminders.
+c1_m037_04	1575	cap_1	Bozar	nao	Ms. Lupsha, who funds the anti-Swing squad, asks for a concert.
+c1_m037_05	1580	cap_1	Lupsha residence	nao	Squad members; each block a separate man.
+c1_m037_06	1582	cap_1	Bozar	nao	Townsfolk and bartender; hint of a symbol pillar at the quarry.
+c1_m042_04	1590	cap_1	Quarry	nao	Supervisor and crane operator explain the job.
+c1_m043_04	1591	cap_1	Quarry	nao	Mason ribs the dozing apprentice.
+c1_m043_01	1592	cap_1	Quarry	nao	Masons; candy lines; state-based.
+c1_m042_02	1595	cap_1	Quarry gym	nao	Foreman Danke tests newcomers; party choice.
+c1_m042_03	1597	cap_1	Quarry	nao	Duplicate test lines; supervisor pays wages.
+c1_m042_08	1600	cap_1	Quarry	nao	Apprentice and his seniors; water bucket; pay.
+c1_m044_01	1602	cap_1	Quarry	nao	Masons; reactions by story state.
+c1_m043_03	1610	cap_1	Quarry	nao	Watering chores.
+c1_m044_02	1612	cap_1	Quarry	nao	Watering chore.
+c1_m042_05	1620	cap_1	Quarry	nao	Crane operator; splitting stone by watering wedges.
+c1_m046_01	1630	cap_1	Quarry ruins	sim	Leone's crest pillar; inscription 'Heed the voice of stone'.
+c1_m046_02	1640	cap_1	Quarry ruins	sim	Tone puzzle; Swing boss sings them to sleep with a lullaby (song).
+c1_m042_06	1650	cap_1	Quarry	sim	Masons; Artos finds everyone put to sleep by the Swing Gang.
+c1_m042_07	1660	cap_1	Quarry	sim	Earth stone stolen; only the mint-eater stayed awake; Artos joins.
+c1_m043_02	1670	cap_1	Quarry	nao	Apprentice explains the mint candy. Lines 007-008 labelled McBain in an odd casual voice.
+c1_m042_01	1680	cap_1	Quarry	nao	Mint candy from the apprentice mason; join the squad.
+c1_m041_01	1700	cap_1	Old quarry	sim	Squad knocked out; underling stayed to help them and begs for his boss's life.
+c1_m037_09	1705	cap_1	Old quarry	sim	Swing underling says the Lullaby stone did it; unnamed soldierly men bought stones (do not name Numeros).
+c1_m041_02	1710	cap_1	Old quarry	sim	Variant of c1_m037_09: Lullaby stone, strange buyers; Lupsha takes the wounded back.
+c1_m048_02	1720	cap_1	Old quarry	sim	Speaking tube: boss beats the underling for turning. First two lines garbled on purpose.
+c1_m041_03	1735	cap_1	Old quarry	nao	Plan with mint candy; squad to rescue the underling.
+c1_m048_03	1740	cap_1	Old quarry	sim	Boss releases a monster on them; speaking tube.
+c1_m048_04	1750	cap_1	Old quarry	nao	Confrontation; voice-only chatter of gang (before/after).
+c1_m048_01	1760	cap_1	Old quarry	sim	Gang defeated; boss repents; they get quarry jobs.
+c1_m045_01	1890	cap_1	Quarry	sim	Reformed Swing Gang now work and sing as masons. Only after their defeat.
+c1_m045_02	1892	cap_1	Quarry	nao	Watering chore.
+c1_m037_08	1900	cap_1	Bozar	sim	Chapter 1 ends: Penisola permit; Una etc. Old crone's sing-song pitch 'beautiful swap shop'.
+c0_m287_01	1990	cap_1	Puzzle room (map 287)	nao	Forte solves a tone puzzle on the first try; position in story not proven (no flags).
+c0_m240_01	2050	cap_2	Enbolin	nao	Innkeeper, road signs, McBain steering Forte to the duke and the bakery; Artos is with them.
+c0_m232_01	2100	cap_2	Enbolin	nao	McBain troupe asks for the duke and hands out bakery bread; Xiao and Rachel's act flopped here before. Blocks are separate townspeople.
+c0_m232_02	2110	cap_2	Enbolin	nao	Bread promotion for Edgar's Bakery; gate guards, embassy guard. Lines 011-021 after the fountain concert.
+c0_m232_03	2115	cap_2	Enbolin, Melherose embassy	nao	Secretary gives the Melherose entry stamp; tastes the bread; complaints about merchant Riche.
+c0_m232_04	2120	cap_2	Enbolin, tavern	nao	Drunk Kanak, a crude flirt; Riche's deckhands took the liquor. Una sulks at 'no sex appeal'.
+c0_m232_05	2130	cap_2	Enbolin	nao	Townspeople; little Schenka saw the 'fat man' performer (Xiao) with a girl (Rachel). Each block a separate person.
+c0_m232_06	2135	cap_2	Enbolin	nao	Schenka after the concert; Beckett; old Daria distrusts merchant Riche. Separate people.
+c0_m232_07	2140	cap_2	Enbolin	nao	Old Daria scolds bad performers, then praises the troupe; boy Rig.
+c0_m232_08	2145	cap_2	Enbolin	nao	Rig; Serena and little Lana, whose father guards Riche's party on Rytom Island.
+c0_m232_09	2150	cap_2	Enbolin	nao	Lana; Machia, who never finishes packing, and her brother Fran.
+c0_m232_10	2155	cap_2	Enbolin, bakery	nao	Fran; then Edgar, Artos, captain of the guard and Duke of Penisola. Edgar gives lunch.
+c0_m232_11	2160	cap_2	Enbolin, bakery	nao	Edgar and Artos (now helping his bakery); Master Matthew of Cavaro recommended. Guard captain, duke after the concert.
+c0_m232_12	2170	cap_2	Enbolin Castle	nao	Chamberlain, soldiers, maids after the concert moved the duke. Viscount Egul is returning.
+c0_m333_01	3100	cap_3	Forest road, Lake Wiolina	sim	A woman singing by the lake vanishes (Aria, unnamed here). Leone's crest on a locked shrine.
+c0_m333_03	3110	cap_3	Lakeside inn	nao	Innkeeper Wiley names Aria; lends the shrine key; Leone is loved in Cavaro.
+c0_m333_05	3115	cap_3	Lakeside	nao	Old angler Radd and insomniac Muny.
+c0_m333_06	3120	cap_3	Lakeside inn	nao	Forte plays Muny to sleep: music for one listener.
+c0_m333_02	3130	cap_3	Lake shrine	nao	Inside the shrine area; Palman of Numeros appears, half-remembers them from Polka. They do not give their names.
+c0_m333_04	3135	cap_3	Lakeside inn	nao	Return the key; Palman was asking about Aria.
+c0_m208_03	3800	cap_3	Shurf hidden village	sim	Forte, Una, McBain see the far side of the Great Serpent's Backbone for the first time; no one here knows the other lands yet.
+c0_m208_04	3802	cap_3	Shurf hidden village	sim	Robed man explains the three worlds; he is Michel, unnamed until line 037. Speaker label 'Robed Man' until then.
+c0_m208_05	3810	cap_3	Shurf hidden village	nao	Michel vanishes. Villager's walnut bread tastes like Matthew's bakery in Cavaro; kids think it, do not say why.
+c0_m208_06	3815	cap_3	Shurf, chief's hut	sim	Aria and Chief Oratorio reveal resonance magic, the People of the Deep and the sealed evil. Formal lore.
+c0_m208_07	3818	cap_3	Shurf, chief's hut	sim	McBain ready to give up the stones; Aria asks them to collect all 24 before the Numeros Empire does.
+c0_m208_08	3821	cap_3	Shurf, chief's hut	sim	McBain accepts. Phantom Melody lost for 950 years; Leone's Melody of the Deep is the fallback.
+c0_m208_09	3824	cap_3	Shurf, chief's hut	sim	Warning: never use stones near the ember of evil (explosion). 13 stones collected, 11 to go.
+c0_m208_10	3827	cap_3	Shurf flower garden	nao	Farewells. McBain asks about Michel; Aria and Oratorio do not know the name. Aria must stay hidden from Numeros soldiers.
+c0_m336_01	3880	cap_3	Shurf	nao	Oratorio and Aria see the troupe off; a villager on 943 years without visitors. Variant of c0_m090/208.
+c0_m336_02	3882	cap_3	Shurf	nao	Villagers: descendants of the People of the Deep recognise each other. Line 022 speaker uncertain.
+c0_m336_03	3884	cap_3	Shurf	sim	Old woman recites the chronicle: gods, sealed dark god, spirit goddess, resonance magic. Solemn, legend register.
+c0_m336_04	3886	cap_3	Shurf	nao	Villagers: 'Blue People' was the old name; Leone rebuilt the Phantom Melody by instinct.
+c0_m336_05	3888	cap_3	Shurf	nao	Little girl meets Jean; boastful old baker; elder on the Blue People's three legacies: skill, vessel, karma.
+c0_m336_06	3890	cap_3	Shurf	nao	Villagers on Aria, chosen heir at four, separated from parents and a brother. Do not hint who the brother is.
+c0_m235_01	6500	cap_6	Underground ruins	sim	Prince Duol works a dangerous pressure device and stays behind; Aida, Aria, Palman, McBain. Late game: all allies.
+c0_m235_02	6510	cap_6	Underground ruins	nao	Joke debug character 'Debakkun' warns intruders.
+c0_m267_01	7050	cap_7	Planetos II, at sea	sim	Aboard Captain Thomas's ship heading to the Otherworld: Michel, Avin, Forte, Una. McBain stayed in Brodein. Luca is chief engineer.
+c0_m268_01	7100	cap_7	Planetos II, Otherworld	nao	Sailors and vice captain Luca; Myle says Luca is Avin's brother-in-law. Levas holds the last stone.
+c0_m268_02	7110	cap_7	Planetos II	nao	Shop greetings; McBain offers a rest.
+c0_m267_02	7450	cap_7	Planetos II / Otherworld rift	sim	Ramon gives chase, ship jumps the rift; two unnamed youths (bandanna, blond) watch; narration of Numeros's fall; keep them anonymous.

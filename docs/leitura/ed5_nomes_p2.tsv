@@ -1,0 +1,229 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+フォルト	Forte	pessoa	m	c0_m208_03_001,c0_m335_05_032	protagonist; official III-EN 'Forte'
+ウーナ	Una	pessoa	f	c0_m208_03_006,c0_m335_02_004	heroine; official 'Una'
+マクベイン	McBain	pessoa	m	c0_m208_03_003,c0_m336_02_013	Forte's grandfather; official 'McBain'
+マックじいさん	Old Mac	apelido	m	c0_m208_03_006,c0_m330_08_018	villagers' and Una's name for McBain
+マクベイン一座	McBain's Troupe	organização		c0_m232_02_021,c0_m335_03_013	
+シャオ	Xiao	pessoa	m	c0_m232_10_024,c1_m025_01_010	accordionist, McBain's self-styled disciple
+シャオ一座	Xiao's Troupe	organização		c0_m232_10_024	
+レイチェル	Rachel	pessoa	f	c1_m023_01_016,c1_m025_09_012	Xiao's daughter
+アルトス	Artos	pessoa	m	c0_m232_11_005,c1_m037_08_015	violinist, baker's son
+リック	Rick	pessoa (animal)	m	c0_m208_05_015,c1_m032_02_029	flying squirrel; same as serie
+ジャン	Jean	pessoa (animal)	m	c0_m208_05_015,c1_m028_01_010	the troupe's dog; same spelling as ed3 human Jean
+グレゴリウス	Gregorius	nome recusado	m	c1_m032_02_006,c1_m032_02_018	rejected name for Rick
+ポコタロー	Pokotaro	nome recusado	m	c1_m032_02_010,c1_m032_02_021	rejected silly name for Rick
+トビネズミ	flying squirrel	criatura		c0_m232_03_020,c1_m032_01_035	animal; not a jerboa here
+レオーネ	Leone	pessoa	m	c0_m208_06_028,c1_m034_02_016	comum; legendary composer; official 'Leone'
+レオーネ・フレデリック・リヒター	Leone Frederick Richter	pessoa	m	c0_m331_07_037,c1_m004_19_020	comum; full name
+ミッシェル	Michel	pessoa	m	c0_m208_04_037,c0_m267_02_007	comum; from ed4
+ミッシェル・ド・ラップ・ヘブン	Michel de Lap Heaven	pessoa	m	c0_m208_04_037	comum; serie says Heaven, official IV-EN 'Michel de Lap Haven': decide
+ラップ	Lap	pessoa	m	c0_m208_04_037,c0_m235_01_004	comum; what Captain Thomas calls Michel
+トーマス	Thomas	pessoa	m	c0_m267_01_001,c0_m267_02_009	comum; from ed4
+アヴィン	Avin	pessoa	m	c0_m267_01_029,c0_m267_01_038	comum; from ed4
+マイル	Myle	pessoa	m	c0_m268_01_021,c0_m268_01_023	comum; from ed4
+ルカ	Luca	pessoa	m	c0_m232_09_008,c0_m267_02_012	comum; from ed4; official IV-EN 'Rouca', serie keeps Luca
+ラモン	Ramon	pessoa	m	c0_m267_02_003	comum; pirate king, rival of Thomas
+アリア	Aria	pessoa	f	c0_m208_06_002,c0_m208_09_029	
+オラトリオ	Oratorio	pessoa	m	c0_m208_06_001,c0_m208_08_021	chief of Shurf
+パルマン	Palman	pessoa	m	c0_m235_01_013,c0_m333_02_016	Numeros officer
+デュオール	Duol	pessoa	m	c0_m235_01_001,c0_m235_01_009	prince
+アイーダ	Aida	pessoa	f	c0_m235_01_006,c0_m235_01_018	
+レバス	Levas	pessoa	?	c0_m268_01_007	holds the last stone
+ブルース	Bruce	pessoa	m	c1_m023_01_001,c1_m023_05_033	concert promoter in Trim
+ガレンノ	Galenno	pessoa	m	c0_m326_01_034,c1_m004_13_021	Brodein ambassador
+ビオス	Bios	pessoa	m	c0_m326_01_033,c1_m004_14_018	Greysole ambassador
+ラング	Lang	pessoa	m	c0_m326_01_033,c1_m004_04_027	Grand Elder of Retrad
+グラート	Grato	pessoa	m	c1_m004_06_019,c1_m004_16_025	old opera lover
+レイゼン	Reizen	pessoa	m	c1_m034_02_002,c1_m035_04_035	first principal of Cantos
+シュベール	Schubel	pessoa	m	c1_m032_01_003,c1_m034_06_011	Reizen's grandson (nod to Schubert)
+フォルゲン	Forgen	pessoa	m	c1_m034_02_009,c1_m034_02_018	principal of the Cantos school
+ムソル	Mussol	pessoa	m	c1_m034_02_001,c1_m034_02_007	teacher (nod to Mussorgsky)
+ロムコ	Romco	pessoa	m	c1_m034_01_004,c1_m034_01_006	teacher (nod to Rimsky-Korsakov, unproven)
+ビゼア	Bizea	pessoa	?	c1_m034_01_009,c1_m034_01_011	teacher (nod to Bizet)
+バルザ	Barza	pessoa	?	c1_m034_01_014,c1_m034_01_018	teacher (nod to Bartok, unproven)
+チャイコ	Chaiko	pessoa	m	c1_m034_04_007,c1_m034_04_010	student (nod to Tchaikovsky)
+ベルル	Berle	pessoa	f	c1_m034_04_013,c1_m034_04_016	student (nod to Berlioz)
+アマディ	Amady	pessoa	m	c1_m034_04_019,c1_m034_04_021	student (nod to Amadeus)
+ブリーオン	Brion	pessoa	m	c1_m025_10_009,c1_m035_02_014	rich patron in Viento
+ルプシャ	Lupsha	pessoa	f	c1_m034_03_017,c1_m037_12_015	patron of the anti-Swing squad (Ms. Lupsha)
+エドガー	Edgar	pessoa	m	c0_m232_01_008,c0_m232_10_028	baker in Enbolin
+マシュー	Matthew	pessoa	m	c0_m208_05_020,c0_m232_11_013	master baker in Cavaro
+ダンケ	Danke	pessoa	m	c1_m037_12_006,c1_m042_02_030	quarry foreman
+エグール	Egul	pessoa	m	c0_m232_01_017,c0_m232_05_015	viscount
+リッシュ	Riche	pessoa	m	c0_m232_02_016,c0_m232_06_037	merchant of Rytom party
+リッシュ・キャンベル	Riche Campbell	pessoa	m	c1_m004_13_012	full name
+アネッサ	Anessa	pessoa	f	c1_m031_01_013,c1_m031_06_015	maid
+バネッサ	Vanessa	pessoa	f	c1_m031_01_013,c1_m031_09_015	maid
+メムル	Memul	pessoa	f	c1_m031_05_009,c1_m031_05_015	seamstress
+カイル	Kyle	pessoa	m	c0_m330_06_017,c0_m330_07_003	Lacospalma gatekeeper
+シェラ	Shera	pessoa	f	c0_m325_01_010,c0_m330_04_030	same as serie
+ボーテ	Bote	pessoa	m	c0_m325_02_007,c0_m330_07_030	
+ケル	Kel	pessoa	m	c0_m325_02_007,c0_m330_08_010	
+リッド	Ridd	pessoa	m	c0_m330_09_001,c0_m330_09_016	
+オーア	Oa	pessoa	f	c0_m330_10_001,c0_m330_10_007	
+ルシル	Lucille	pessoa	f	c0_m330_10_015,c0_m330_10_025	
+パド	Pado	pessoa	m	c0_m330_11_001,c0_m330_11_014	
+レグル	Regl	pessoa	m	c0_m330_08_014,c0_m330_12_010	
+スクルド	Skuld	pessoa	m	c0_m325_01_001,c0_m325_12_025	
+カペロ	Capero	pessoa	f	c0_m325_01_009,c0_m325_02_025	
+オクル	Okuru	pessoa	m	c0_m325_02_024,c0_m325_04_012	
+プープラ	Pupra	pessoa	f	c0_m325_05_001,c0_m325_05_010	
+ブレパ	Brepa	pessoa	f	c0_m325_05_017,c0_m325_06_006	
+ヘスター	Hester	pessoa	m	c0_m325_06_021,c0_m325_07_025	
+ネリス	Neris	pessoa	f	c0_m325_07_008,c0_m325_08_030	fan club president
+フレン	Fren	pessoa	f	c0_m325_09_009,c0_m325_09_018	
+ドルソ	Dorso	pessoa	m	c0_m325_05_031,c0_m325_07_032	floodgate keeper
+セッハ	Seha	pessoa	m	c0_m325_10_001,c0_m325_10_020	
+ゲナ	Gena	pessoa	f	c0_m325_05_016,c0_m325_11_013	
+ムント	Munt	pessoa	m	c0_m325_12_009,c0_m325_12_027	
+ジーラ	Zira	pessoa	f	c0_m325_13_001,c0_m325_13_020	
+ブラウ	Blau	pessoa	?	c0_m335_02_015,c0_m335_03_016	
+シル	Sil	pessoa	?	c0_m335_02_017,c0_m335_03_008	
+ネーラ	Nera	pessoa	f	c1_m004_01_021,c1_m004_17_007	fan
+チーク	Cheek	pessoa	f	c1_m004_10_001,c1_m004_10_013	fan
+メイティ	Mathie	pessoa	f	c1_m004_01_024,c1_m004_18_005	fan
+プリー	Pry	pessoa	f	c1_m004_01_023,c1_m004_18_002	fan
+プレット	Plet	pessoa	f	c1_m004_02_001,c1_m004_18_012	fan
+ドゥリー	Dooley	pessoa	f	c1_m004_02_002,c1_m004_18_014	fan
+チリア	Chiria	pessoa	f	c1_m004_01_027,c1_m004_18_008	fan
+ケティ	Ketty	pessoa	f	c1_m004_01_022,c1_m004_17_019	fan
+トリーヌ	Torine	pessoa	f	c1_m004_03_006,c1_m004_04_013	same as serie
+タング	Tang	pessoa	m	c1_m004_05_022,c1_m004_06_012	inn freeloader
+ジリ	Jiri	pessoa	m	c1_m004_02_023,c1_m004_16_005	thief
+ザブ	Zab	pessoa	m	c1_m004_16_006,c1_m004_22_003	thief
+ダック	Duck	pessoa	m	c1_m004_16_001,c1_m004_22_017	thief
+ミロ	Milo	pessoa	m	c1_m004_16_028,c1_m004_21_003	child; named after the distance unit, serie 'milo' (pun)
+ラピカ	Lapica	pessoa	f	c1_m004_16_029,c1_m004_21_010	child girl; named after the currency, serie 'lapica' (pun)
+ゴア	Goa	pessoa	m	c1_m004_16_030,c1_m004_21_015	child; named after the currency, serie 'goa' (pun)
+アンカ	Anka	pessoa	f	c1_m004_08_002,c1_m004_08_026	lost girl
+ピビン	Pibin	pessoa	f	c1_m004_09_001,c1_m004_09_008	toddler
+パージ	Purge	pessoa	f	c1_m004_08_001,c1_m004_08_008	mother of Anka
+スープ	Soup	pessoa	m	c1_m004_07_001,c1_m004_07_010	
+リップ	Lip	pessoa	m	c1_m004_09_012,c1_m037_01_004	
+エポール	Epol	pessoa	m	c1_m004_11_009,c1_m004_11_018	
+ブーシュ	Boosh	pessoa	m	c1_m004_12_001,c1_m004_12_004	
+ブルム	Blum	pessoa	m	c1_m004_11_001,c1_m004_11_005	
+パレイア	Pareia	pessoa	f	c1_m004_12_007,c1_m004_12_010	
+ルリィ	Luli	pessoa	f	c1_m004_07_014,c1_m005_01_004	
+ペペカ	Pepeka	pessoa	?	c0_m326_02_009,c0_m332_02_009	recital contestant, third place
+ワイリー	Wiley	pessoa	m	c0_m333_03_002,c0_m333_03_033	Lake Wiolina innkeeper
+ラッド	Radd	pessoa	m	c0_m333_05_001,c0_m333_06_009	angler
+ムニー	Muny	pessoa	m	c0_m333_05_012,c0_m333_05_025	
+カーミィ	Cammy	pessoa	m	c1_m023_03_017,c1_m025_04_023	
+リン	Lin	pessoa	f	c1_m023_03_022,c1_m025_04_020	
+キート	Keet	pessoa	f	c1_m025_06_007,c1_m025_09_030	
+ディム	Dim	pessoa	m	c1_m025_06_015,c1_m025_06_023	
+ゲイリー	Gary	pessoa	m	c1_m023_06_001,c1_m025_02_020	
+キャズ	Kaz	pessoa	m	c1_m023_06_002,c1_m025_03_004	
+パット	Pat	pessoa	m	c1_m025_02_004,c1_m025_02_009	
+シエマ	Shiema	pessoa	f	c1_m025_05_011,c1_m025_05_017	
+クー	Koo	pessoa	?	c1_m023_03_019,c1_m025_05_003	child
+ルバ	Luba	pessoa	m	c1_m025_07_016,c1_m031_03_007	
+ムックン	Muckn	pessoa	?	c1_m025_08_001,c1_m025_08_005	
+千葉さん	Mr. Chiba	pessoa	m	c1_m025_08_012,c1_m025_08_018	developer in-joke
+ネモ	Nemo	pessoa	m	c1_m025_03_019	Captain Nemo nod
+ドナ	Donna	pessoa	f	c1_m031_04_007,c1_m031_04_011	
+ジリア	Gilia	pessoa	f	c1_m031_03_015,c1_m031_03_022	
+デック	Deck	pessoa	m	c1_m031_01_012,c1_m031_10_008	
+グラシノ	Grasino	pessoa	m	c1_m031_03_008,c1_m031_03_013	
+セロン	Seron	pessoa	m	c1_m037_03_015,c1_m037_03_021	
+ノートル	Nortre	pessoa	m	c1_m037_06_017,c1_m037_06_021	
+ポルトン	Porton	pessoa	m	c1_m037_06_001,c1_m037_06_005	
+チャド	Chad	pessoa	m	c1_m034_03_017,c1_m034_03_021	
+オッジ	Oggi	pessoa	m	c1_m034_03_009,c1_m034_03_013	
+イボン	Yvonne	pessoa	f	c1_m034_03_001,c1_m034_03_005	
+エクシー	Exy	pessoa	f	c1_m037_10_020,c1_m037_10_024	
+ナディ	Nadi	pessoa	f	c1_m034_04_001,c1_m034_04_004	
+レビス	Levis	pessoa	m	c1_m034_05_018,c1_m034_05_022	
+ルンカ	Runca	pessoa	f	c0_m232_05_016,c0_m232_05_024	
+ダリア	Daria	pessoa	f	c0_m232_06_033,c0_m232_07_006	
+ラパロ	Raparo	pessoa	m	c0_m232_05_001,c0_m232_05_007	
+ベケット	Beckett	pessoa	m	c0_m232_06_017,c0_m232_06_025	
+シェンカ	Schenka	pessoa	f	c0_m232_05_033,c0_m232_06_007	
+リグ	Rig	pessoa	m	c0_m232_07_020,c0_m232_08_001	
+セレナ	Serena	pessoa	f	c0_m232_08_012,c0_m232_08_021	
+ラナ	Lana	pessoa	f	c0_m232_08_028,c0_m232_08_036	same as serie
+マチア	Machia	pessoa	f	c0_m232_09_008,c0_m232_09_019	
+フラン	Fran	pessoa	m	c0_m232_09_032,c0_m232_10_011	
+カナック	Kanak	pessoa	m	c0_m232_04_001,c0_m232_04_015	
+ミルカ	Milka	pessoa	f	c0_m232_12_028,c0_m232_12_030	
+セラ	Sera	pessoa	f	c0_m232_12_021,c0_m232_12_024	
+ヴェルトルーナ	Weltluna	lugar		c0_m208_03_007,c0_m331_06_024	comum; continent; official III-EN
+ティラスイール	Tirasweel	lugar		c0_m208_04_020,c0_m208_04_021	comum
+エル・フィルディン	El Phildin	lugar		c0_m208_04_022,c0_m208_04_023	comum
+ガガーブ	Gagharv	lugar		c0_m208_04_013,c0_m208_04_017	comum; the great rift
+大蛇の背骨	Great Serpent's Backbone	lugar		c0_m208_03_005,c0_m208_03_010	comum
+異界	Otherworld	lugar		c0_m267_01_033,c0_m268_01_002	comum
+レトラッド	Retrad	lugar		c1_m004_04_035,c1_m004_15_006	nation
+グレイスール	Greysole	lugar		c0_m232_03_009,c1_m004_05_021	nation
+ペニソラ	Penisola	lugar		c0_m232_01_018,c1_m004_15_010	duchy; watch the English look: alternative 'Peninsola'
+メルヘローズ	Melherose	lugar		c0_m232_02_022,c0_m232_11_012	nation
+ブロデイン	Brodein	lugar		c0_m267_01_019,c1_m004_04_029	kingdom
+オースタン	Austen	lugar		c0_m331_05_006,c0_m335_06_016	McBain's homeland
+ヌメロス	Numeros	lugar		c0_m208_07_033,c0_m267_02_029	empire
+ラコスパルマ	Lacospalma	lugar		c0_m325_01_009,c0_m331_05_003	home village
+クランカ	Cranca	lugar		c0_m325_01_020,c0_m330_08_017	village
+ピンゼル	Pinzel	lugar		c0_m312_01_006,c1_m004_01_010	capital of Retrad
+ファゴット	Fagott	lugar		c0_m325_02_002,c1_m004_10_020	town (bassoon)
+トリム	Trim	lugar		c1_m023_03_032,c1_m025_10_013	town
+ビエント	Viento	lugar		c1_m023_01_007,c1_m031_13_015	town
+カントス	Cantos	lugar		c1_m023_02_010,c1_m034_01_009	music school town
+ボザール	Bozar	lugar		c0_m232_03_009,c1_m037_06_001	town
+エンボリン	Enbolin	lugar		c0_m232_01_016,c0_m232_12_004	Penisola capital
+ムース	Mousse	lugar		c0_m232_04_002,c0_m232_10_016	port
+ドガーナ	Dogana	lugar		c0_m232_05_015,c0_m232_10_034	
+エーデル	Edel	lugar		c0_m333_01_001,c0_m333_03_006	
+ポルカ	Polka	lugar		c0_m232_09_008,c0_m333_02_012	port; same as serie
+カヴァロ	Cavaro	lugar		c0_m232_02_033,c0_m333_03_038	city of the International Theater
+シュルフ	Shurf	lugar		c0_m208_07_032,c0_m336_01_015	hidden village
+リュトム	Rytom	lugar		c0_m232_01_001,c1_m031_05_001	island
+ウィオリナ	Wiolina	lugar		c0_m333_03_002	lake (violin)
+水琴窟	Water Harp Cave	lugar		c1_m031_04_012,c1_m032_01_005	suikinkutsu, Japanese water-chime chamber
+グリシス洞窟	Grisis Cave	lugar		c1_m025_01_006,c1_m026_01_001	
+ルース街道	Luce Road	lugar		c0_m335_03_031	
+サンバール街道	Sambar Road	lugar		c1_m004_07_014	
+ストマック号	the Stomach	navio		c1_m023_08_029,c1_m035_09_006	comum; ferry; odd name, confirm with other readers
+プラネトスⅡ世号	Planetos II	navio		c0_m267_01_003,c0_m267_02_037	comum; Planetos in ed4
+スイング団	Swing Gang	organização		c1_m023_01_008,c1_m034_03_002	
+リップル・リング	Ripple Ring	organização		c1_m037_01_004,c1_m037_12_012	Artos family bakery
+エドガーズ・ベーカリー	Edgar's Bakery	organização		c0_m232_01_008,c0_m232_06_022	
+マシューズ・ベーカリー	Matthew's Bakery	organização		c0_m208_05_020	
+メリトスグループ	Meritos Group	organização		c1_m023_02_004,c1_m025_01_029	
+カントス音楽学校	Cantos Music School	organização		c1_m035_04_008,c1_m035_05_008	
+カヴァロ国際劇場	Cavaro International Theater	organização		c0_m326_02_006,c1_m004_10_002	
+ラング大老	Grand Elder Lang	título		c0_m326_01_033,c1_m004_04_027	
+水底の民	People of the Deep	povo		c0_m208_04_035,c1_m004_16_017	comum; = Blue People
+青の民	Blue People	povo		c0_m336_04_007,c0_m336_05_024	comum
+赤の部族	Red Tribe	povo		c0_m336_05_022,c0_m336_05_025	comum
+共鳴魔法	resonance magic	magia		c0_m208_06_003,c0_m208_06_038	comum
+共鳴石	resonance stone	item		c0_m208_06_027,c1_m035_01_003	official 'Leone's Resonance Stones'
+闇の太陽	the Dark Sun	lenda		c0_m267_02_036,c1_m004_19_021	comum
+魔王	Demon King	lenda		c0_m208_06_020,c0_m336_04_008	
+水底のメロディー	Melody of the Deep	obra		c0_m208_07_002,c0_m267_01_034	
+幻のメロディー	Phantom Melody	obra		c0_m208_07_008,c0_m208_08_021	
+歌劇『水底の民』	The People of the Deep (opera)	obra		c1_m004_06_027,c1_m004_19_006	
+レオーネのエチュード	Leone's Etudes	obra		c1_m035_05_011	
+それ見よ我が元気	Behold My Vigor!	obra		c0_m326_01_003,c0_m332_01_003	same as serie (ed3)
+風のセレナーデ	Serenade of the Wind	obra		c0_m326_01_026,c0_m332_01_026	
+心を開いて	Open Your Heart	obra		c1_m023_04_019,c1_m023_11_014	
+クルミを割る兵隊人形	The Nutcracking Toy Soldier	obra		c1_m034_04_010	Nutcracker parody
+旅券手帳	passport book	item		c0_m335_01_011,c1_m004_13_020	
+レオーネ豆	Leone beans	item		c1_m034_02_016,c1_m034_05_013	
+クルミパン	walnut bread	item		c0_m208_05_014,c0_m336_05_016	
+ミントキャンディ	mint candy	item		c0_m232_08_015,c1_m042_07_020	
+キタラ	kithara	instrumento		c0_m312_01_007,c0_m335_04_035	same as serie
+手琴	lyre	instrumento		c0_m330_05_005,c0_m330_13_029	
+アコーディオン	accordion	instrumento		c0_m232_05_005,c1_m023_07_036	
+バイオリン	violin	instrumento		c0_m326_01_016,c1_m004_01_025	
+オカリナ	ocarina	instrumento		c0_m326_02_009,c0_m332_02_009	
+ラッパ	trumpet	instrumento		c0_m312_01_007,c0_m325_11_017	
+ジェント	gent	moeda		c1_m031_02_014,c1_m031_09_027	currency
+リル	lil	moeda		c1_m037_08_010,c1_m037_08_014	currency
+ロックラッシュ	Rock Rush	técnica		c0_m331_04_001	McBain/Forte attack
+禊	Purification	frase		c0_m331_07_030,c1_m049_01_006	stone phrase
+心眼	Mind's Eye	frase		c0_m331_07_030,c1_m027_01_020	stone phrase
+生命	Life	frase		c0_m331_07_030,c1_m035_01_020	stone phrase
+大地	Earth	frase		c1_m042_07_005,c1_m046_02_007	stone phrase
+水	Water	frase		c1_m031_09_031,c1_m050_02_029	stone phrase
+子守歌	Lullaby	frase		c0_m331_07_030,c1_m041_01_037	stone phrase
+隠者	Hermit	frase		c0_m331_07_030	stone phrase; also chapter 3 title

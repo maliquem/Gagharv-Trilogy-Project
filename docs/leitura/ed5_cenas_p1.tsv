@@ -1,0 +1,218 @@
+cena	ordem	arco	lugar	chave	nota
+c0_m000_01	40	cap_0	Lacos Palma, Forte's wrecked-ship home	nao	Signs plus home chatter: McBain (grandpa, 62) repeats his coelacanth story, stretching the hours; Forte, Una. Beds double as rest point.
+c0_m000_02	45	cap_0	Lacos Palma, Forte's home	nao	Rest-point one-liners; Jean is McBain's dog. Una sleep-talks "I like..." (she is secretly in love with Forte; he misses it).
+c0_m000_03	280	cap_0	Lacos Palma lighthouse	sim	Clanca stone found. McBain coaches Forte on kithara and decides on his last journey after the Pinzel recital. Grandfather-grandson warmth.
+c0_m000_04	60	cap_0	Lacos Palma dye works	nao	Grandma Shera, dye worker and Una's boss, over several visits (before delivery, after, before departure). Her aside in parentheses is about Una's confession.
+c0_m000_05	60	cap_0	Lacos Palma	nao	Una's father, several visits over time (before errand, recital, departure, return). Polite, entrusts Una.
+c0_m000_06	60	cap_0	Lacos Palma	sim	Una's mother calls Forte by a childish pet name; Forte muses that Una copied it from her. The nickname needs one English form used everywhere.
+c0_m000_07	62	cap_0	Lacos Palma	nao	Kyle, village lookout; Forte's parents asked him to keep McBain from leaving. Several separate visits.
+c0_m000_08	62	cap_0	Lacos Palma	nao	Una and Bote at the dye works, across several visits. McBain's wife died five years ago.
+c0_m000_09	62	cap_0	Lacos Palma	nao	Kel, lazy dye worker allergic to monsters. Several separate visits.
+c0_m000_10	62	cap_0	Lacos Palma	nao	Old Ridd, who once dreamed of being a traveling musician. Separate visits; Forte-McBain bickering, Una scolds.
+c0_m000_11	62	cap_0	Lacos Palma	nao	Granny Ooa (Forte, McBain) and Lucille (a fan of McBain's playing). Each block is separate.
+c0_m000_12	62	cap_0	Lacos Palma	nao	Pado, a boy who greets with "Ossu!" and admires McBain. Running greeting gag.
+c0_m000_13	62	cap_0	Lacos Palma	nao	Regle (dye colors research) and Forte's parents worrying about McBain. Each block is separate.
+c0_m000_14	62	cap_0	Lacos Palma	nao	Forte's mother and father: keep an eye on Grandpa. McBain is the father's father. Separate visits.
+c0_m000_15	360	cap_0	Lacos Palma exit	nao	Send-off: villagers see the troupe off. Also leftover debug lines (the Jump mascot, joke text) that players likely never see.
+c0_m001_01	520	cap_0	Ruth Road near Lacos Palma	sim	Passport booklet was just stolen; the troupe, just seen off, is too embarrassed to re-enter the village. McBain's speech about the road and the heart's treasure returns later.
+c0_m001_02	70	cap_0	Ruth Road to Clanca	nao	First errand: Forte and Una deliver dye alone (Una plans to confess). Later lines with McBain are after departure (Blau and Sil, cloth rinsers).
+c0_m001_03	75	cap_0	Ruth Road	nao	Blau and Sil at the river; Una tries to confess near the brackish water (kisui, sounds like "kiss"). Also a visit after departure with McBain showing off.
+c0_m001_04	72	cap_0	Ruth Road	sim	Una asks who Forte likes most; answer: Grandpa. Confession attempt fails. Keep the dramatic irony.
+c0_m001_05	76	cap_0	River before Clanca	sim	Another confession attempt: "I... Forte... " turns into "I envy your playing"; she plays piccolo for him.
+c0_m001_06	77	cap_0	River before Clanca	nao	Forte praises Una's piccolo; she is frustrated. Later McBain-side variant about Clanca cloth and Lacos Palma dye.
+c0_m001_07	400	cap_0	Road	nao	One McBain line offering practice.
+c0_m002_01	90	cap_0	Clanca	nao	Dead-end gag, errand reminders, Old Skuld blocking children from Pinzel; then McBain's lines after the waterway (different times).
+c0_m002_02	100	cap_0	Clanca	nao	Signs and Capello, Okul: McBain asks about a small stone carved with music. Blocks span several visits.
+c0_m002_03	100	cap_0	Clanca, Capello's house	nao	Errand: dye delivery, tip. Debug error text at the end is developer-facing.
+c0_m002_04	245	cap_0	Clanca	nao	Old Okul, an old friend of McBain. Several states (departing, waterway, poison).
+c0_m002_05	230	cap_0	Clanca	nao	Poupla and Brepa (waterwheel girl). Separate visits: missing passport, recital, waterway, after finding the stone.
+c0_m002_06	220	cap_0	Clanca watermill	nao	Brepa says Hester may know about the old waterway. McBain asks for the stone.
+c0_m002_07	222	cap_0	Clanca	nao	Hester tells of a carved slab in the sealed waterway; McBain kisses his cheek for joy (gag). Dorso, the sluice keeper, knows more.
+c0_m002_08	230	cap_0	Clanca	nao	Hester and daughter Neris, self-appointed president of Forte's fan club (Una jealous). Some lines after the recital (runner-up).
+c0_m002_09	230	cap_0	Clanca	nao	Neris and Fren (Dorso's wife). Separate visits.
+c0_m002_10	230	cap_0	Clanca	nao	Sech, young man watching the waterway poison. Separate states.
+c0_m002_11	232	cap_0	Clanca	nao	Little Gena; her baby talk and pet names. McBain hates being called just "gramps".
+c0_m002_12	380	cap_0	Clanca	nao	Gena (trumpet: "you stink/you're great") and Mund (stage man). Includes send-off after departure.
+c0_m002_13	225	cap_0	Clanca washing place	nao	Old Jira, hard of hearing: McBain shouts. She explains the sealed waterway and poison monsters.
+c0_m002_14	260	cap_0	Clanca	nao	Old Jira, the weapon-shop woman (talks like a man) and elder Skuld thanking McBain after the poison stops.
+c0_m002_15	379	cap_0	Clanca stage	nao	Performance prompts and Mund's tips; some lines belong to the first arrival on the errand.
+c0_m002_16	380	cap_0	Clanca stage	sim	Troupe's first public show after leaving home, piece "Prelude for Travelers"; villagers cheer. Also the first map search for the stone (earlier).
+c0_m002_17	382	cap_0	Clanca stage	nao	Mund pays McBain after the show.
+c0_m003_01	390	cap_0	Chichena Road	nao	Leaving Clanca for Pinzel; a woman screams (attack).
+c0_m003_02	392	cap_0	Chichena Road	nao	Rescued traveler is a woman from a weapon-dealer family who speaks like a man; McBain mistook the gender. Then a treasure chest area.
+c0_m003_03	395	cap_0	Chichena Road	nao	Trapped chest with a fire bomb; McBain links it to whoever hid the magic map.
+c0_m006_01	500	cap_0	Fagott dock	sim	Thief Jiri watches them. Una tries to confess while Forte frets about seasickness. Also a sign and a debug error.
+c0_m006_02	505	cap_0	Fagott dock	nao	Jiri, posing as friendly, offers chili pepper as a seasickness cure; he is a thief.
+c0_m006_03	510	cap_0	Fagott dock	nao	Chili gag; while they writhe, Jiri and henchman Duck steal the passport booklet.
+c0_m006_04	515	cap_0	Fagott	nao	Discovery of theft; dog leads to the thieves. McBain swears revenge with chili.
+c0_m006_05	570	cap_0	Fagott dock	nao	Thieves arrested; Ian and Zuban (warehouse); departure by ferry.
+c0_m006_06	700	cap_0	Fagott ferry deck	nao	Ambassador Galleno of Brodain boards; departure of the Stomach for Trim in Graysur. Bartender and tip lines follow.
+c0_m006_07	540	cap_0	Fagott tavern	nao	Tavern: Pomo, Bartender menu, Adam; each block separate. Passengers after the performance.
+c0_m006_08	505	cap_0	Fagott	nao	Townsfolk (Marthe, Gorge, Arlene) react to theft, then to the arrest. Each block is a separate person.
+c0_m006_09	505	cap_0	Fagott	nao	Old Rochka and Adam (sings beating an empty barrel). Separate states.
+c0_m006_10	505	cap_0	Fagott	nao	Pomo and Cecil (rates everything in stars). Pomo mentions the swindler Heron Frode (book series).
+c0_m006_11	505	cap_0	Fagott	nao	Rucco, Mundy (first mention of Captain Thomas, hero pirate), old Tusk. Each block separate.
+c0_m006_12	505	cap_0	Fagott	nao	Ellen (robbed traveler) and Anka, separated from family: she is Page's daughter, met at the Pinzel inn.
+c0_m006_13	505	cap_0	Fagott	nao	Harris (tourist) and Yugul (waiting for the ferry). Separate people.
+c0_m006_14	505	cap_0	Fagott	nao	Crane (impatient passenger), Ian and Zuban. Separate people.
+c0_m006_15	560	cap_0	Fagott ferry counter	nao	Buffy and granddaughter Bella; ticket clerk. Some lines repeat before and after getting the passport.
+c0_m006_16	565	cap_0	Fagott ferry gate	nao	Gate clerk lines; a fisherman.
+c0_m007_01	130	cap_0	Lacos Palma lighthouse	nao	Forte, with the dog, looks for McBain, who shoos him away to practice alone.
+c0_m007_02	135	cap_0	Lacos Palma lighthouse top	sim	Forte confronts McBain about leaving; McBain admits preparing a last journey.
+c0_m007_03	137	cap_0	Lacos Palma lighthouse top	sim	McBain names his dream: the music of the People of the Deep. Una nearly confesses; monster attacks.
+c0_m007_04	140	cap_0	Lacos Palma lighthouse	nao	McBain's special move; bickering; the fall opens a hole to a locked room.
+c0_m007_05	150	cap_0	Lighthouse locked room	nao	McBain came from Austan about 40 years ago; he "settled in a wreck". Treasure hunt begins.
+c0_m007_06	160	cap_0	Lighthouse locked room	sim	Locked chest and riddle "bottom of the hole that draws water" (= the well). Later the magic map is opened.
+c0_m007_07	200	cap_0	Lighthouse / Lacos Palma	sim	Magic map legend; then package from Shao: Leone's book "Melody of the Deep", with Shao's clownish letter and the book text (formal).
+c0_m007_08	202	cap_0	Lighthouse	nao	McBain names the magic map; chest opened.
+c0_m008_01	710	cap_0	Stomach deck	nao	First sea voyage; passengers seasick (Buffy, Bella, Crane).
+c0_m008_02	715	cap_0	Stomach	nao	Captain has no medicine; sailors' saying about thinking of chili peppers. McBain plans a concert.
+c0_m008_03	725	cap_0	Stomach deck	sim	McBain's medicine-peddler patter before the show (wordplay: medicine taken by ear). Galleno recovers; Trim in sight.
+c0_m009_01	718	cap_0	Stomach cabin	nao	Ambassador Galleno seasick; invited on deck. Keep him formal.
+c0_m009_02	720	cap_0	Stomach	nao	Gathering passengers; Yugul jokes the ship is the "Stomach Claw" (a wrestling hold).
+c0_m010_01	1200	cap_1	Bozar, Altos's home bakery	sim	Altos (won the Pinzel recital) plays violin to find the older sister he was parted from as a child. Secret: the sister is Aria, not to be revealed here.
+c0_m010_02	1210	cap_1	Bozar	nao	Leaving Altos to work; Mayu and her sister, stuck until the Swing Gang was gone.
+c0_m017_01	235	cap_0	Clanca waterway / washing place	nao	Door to the drained waterway; Old Jira.
+c0_m018_01	232	cap_0	Clanca sluice hut	nao	Dorso must close the sluice with the elder's permission; chest system lines.
+c0_m018_02	245	cap_0	Clanca sluice hut	nao	Dorso operates the sluice; stone recovered; several states.
+c0_m018_03	231	cap_0	Clanca sluice hut	nao	Dorso small talk and fishing; several states.
+c0_m018_04	233	cap_0	Clanca sluice hut	nao	McBain pries out of Dorso the slab with Leone's crest.
+c0_m018_05	372	cap_0	Clanca sluice hut	nao	Dorso's farewell gift: a score signed by Leone, left by a traveler his late grandfather lodged.
+c0_m018_06	240	cap_0	Clanca sluice hut	nao	Two fishing books (Dorso's diary; Lord Underbranch's essay); rest lines; debug menu at the end.
+c0_m018_07	998	cap_0	Debug menu	nao	Developer chapter-jump menu; players do not see it.
+c0_m018_08	998	cap_0	Debug menu	nao	Developer chapter-jump menu; players do not see it.
+c0_m018_09	998	cap_0	Debug menu	nao	Developer menu; players do not see it.
+c0_m019_01	180	cap_0	Bottom of the well	nao	Rope broke; McBain teaches Rock Rush to break the cave wall. Jean barks from outside.
+c0_m019_02	185	cap_0	Cave by the well	nao	Key found; McBain teases Forte about holding grudges.
+c0_m020_01	250	cap_0	Clanca waterway	sim	First resonance stone (Purification); McBain explains its use.
+c0_m021_01	248	cap_0	Clanca waterway	sim	Leone's crest slab with ancient inscription; poison monsters defeated.
+c0_m022_01	560	cap_0	Fagott warehouse basement	nao	Thieves' hideout: showdown with Jiri, Zab, Duck; chili revenge. Comic villains.
+c0_m024_01	170	cap_0	Lacos Palma well	nao	Going down the well after the riddle; Una goes first because of her skirt.
+c0_m024_02	10	cap_0	Well, then pier	sim	Rope snaps while McBain and Forte quarrel; second half is a fishing quarrel ("hetappi" = klutz) that opens the game.
+c0_m024_03	20	cap_0	Lacos Palma pier	sim	Kyle delivers Shao's package; McBain reads the first lines of the letter. Departure not yet planned.
+c0_m024_04	120	cap_0	Lacos Palma	nao	Forte practices; parents discover McBain (62) is rehearsing and fear he will travel again.
+c0_m024_05	350	cap_0	Lacos Palma lighthouse	nao	Father asks Forte to probe Grandpa; last practice before leaving; McBain grabbed the wrong book.
+c0_m024_06	320	cap_0	Lacos Palma	sim	Parents send Forte along; recital day; McBain's grand farewell speech (stiff ceremonial register).
+c0_m024_07	50	cap_0	Lacos Palma dye works	nao	Shera asks Forte and Una to deliver dye to Clanca (she is setting them up).
+c0_m024_08	126	cap_0	Lacos Palma	nao	Una reveals McBain told her he wants to travel once more before dying.
+c0_m024_09	128	cap_0	Lacos Palma lighthouse	nao	Room under the hole; McBain says to pick kithara for the recital.
+c0_m024_10	48	cap_0	Lacos Palma dye works	sim	Una confides to Shera that she loves Forte as more than a childhood friend. Secret from Forte.
+c0_m039_01	1900	cap_1	Graysur-Penisola border	nao	Border guards and exit procedure.
+c0_m039_02	999	cap_0	Extra (developer anecdote)	nao	Unnamed adult narrator tells a school-pool crayfish prank from childhood; outside the story. Comic storytelling.
+c0_m039_03	999	cap_0	Extra (developer anecdote)	nao	End of the crayfish anecdote plus a parody fable title (Kasa Jizo).
+c0_m039_04	1800	cap_1	Border inn	nao	A lodger short of money sells a book.
+c0_m052_01	2000	cap_2	Unknown chest	nao	System line.
+c0_m054_01	2400	cap_2	Embolin	sim	Arrival with Altos; Edgar, friend of Altos's father, runs a closed bakery. The city looks suspiciously rich.
+c0_m054_02	2410	cap_2	Embolin bakery	nao	Edgar explains Duke Penisola changed since allying with tycoon Riche. After the first castle visit.
+c0_m054_03	2405	cap_2	Embolin bakery	nao	Alternate version of the same talk depending on when visited.
+c0_m054_04	2420	cap_2	Embolin	nao	Shao and daughter Rachel are doing street promotion offscreen.
+c0_m054_05	2422	cap_2	Embolin fountain square	sim	Shao and Rachel's sing-song bakery ad (rhymed patter and riddle).
+c0_m054_06	2424	cap_2	Embolin fountain square	nao	Ad flops; McBain scolds Shao, his former pupil.
+c0_m054_07	2426	cap_2	Embolin	nao	Shao, Rachel, Altos; Shao wants the Lytom audition but lacks a sponsor.
+c0_m054_08	2430	cap_2	Embolin, castle gate	nao	Shao learns they have a sponsor; chase gag; then the Duke arrives and refuses the letter.
+c0_m054_09	2432	cap_2	Embolin Castle gate	sim	McBain challenges the Duke and is thrown out. Duke is cold here, not evil.
+c0_m054_10	2434	cap_2	Embolin	nao	Aftermath; artists' courtesy rule: cannot take over Shao's job.
+c0_m054_11	2500	cap_2	Embolin bakery	nao	Back from Dogana; Shao quit the job; McBain takes it over.
+c0_m054_12	2501	cap_2	Embolin bakery	nao	Alternate version of m054_11.
+c0_m054_13	2510	cap_2	Embolin fountain square	sim	Troupe's bakery parade and concert; McBain's showman patter.
+c0_m054_14	2512	cap_2	Embolin	nao	Waiting for the castle to notice.
+c0_m054_15	2514	cap_2	Embolin bakery	nao	Tip from Edgar; idea of sending bread to the stranded at Muse port.
+c0_m054_16	2540	cap_2	Embolin	nao	Rough deckhands (pirates in disguise) seek the castle; captain of the guard summons the troupe.
+c0_m054_17	2550	cap_2	Embolin bakery and castle gate	nao	Before the audience with the Duke; meet the deckhands again.
+c0_m056_01	30	cap_0	Forte's home, bookshelf	sim	Leone's book (formal prose) and three fishing books (McBain's own diary).
+c0_m056_02	32	cap_0	Forte's home	sim	Picture book "The Demon King Woken by Magic": children's storybook voice, with a lullaby line. Foreshadows the finale.
+c0_m058_01	2100	cap_2	Dogana	nao	Entering Penisola with Altos; map shows two stones.
+c0_m058_02	2102	cap_2	Dogana checkpoint	nao	Immigration officer; boy Yuto walks in alone, pleased.
+c0_m058_03	2200	cap_2	Dogana, Viscount Egul's mansion	sim	Rescued viscount explains the duke sent troops to Riche's party; he owns a stone.
+c0_m058_04	2210	cap_2	Egul's mansion	sim	Viscount gives the Endurance stone with Leone's saying, asks them to slay the cave monster. Then father Beck looks for son Yuto.
+c0_m058_05	2180	cap_2	Dogana	nao	Beck scolds Yuto after the rescue.
+c0_m058_06	2220	cap_2	Egul's mansion	nao	Cave monster slain; McBain politely refuses a feast; talk of the duke's responsibility.
+c0_m058_07	2225	cap_2	Egul's mansion	nao	Letter of introduction and a report for the duke; Yuto thanks them.
+c0_m058_08	2450	cap_2	Egul's mansion	sim	Back after the duke's refusal; Egul tells of their old friendship.
+c0_m058_09	2455	cap_2	Egul's mansion	sim	Egul entrusts a bag of childhood marbles as last appeal; if it fails he will rise against the duke.
+c0_m058_10	2110	cap_2	Dogana	nao	Town leads and later follow-ups with Egul (after Muse incident; after the duke's change). Mixed times.
+c0_m058_11	2130	cap_2	Egul's mansion	nao	Butler admits the viscount went alone to fight the monster.
+c0_m058_12	2105	cap_2	Dogana checkpoint	nao	Guard captain and butler: monster zone, later troops returning.
+c0_m058_13	2105	cap_2	Dogana	nao	Townsfolk: minstrel Tidel, rustic traveler Donk. Lines for several story states.
+c0_m058_14	2105	cap_2	Dogana	nao	Lattina (adores the viscount) and old Riemann. Several states.
+c0_m058_15	2105	cap_2	Dogana	nao	Old Tiana and Beck. Several states.
+c0_m058_16	2115	cap_2	Dogana	nao	Little Lumina worried about crybaby Yuto. Child speech.
+c0_m058_17	2108	cap_2	Dogana	nao	Yuto blurts the "man-to-man promise" with the viscount (child's macho talk). Calls the butler "sheep" by mistake (shitsuji/hitsuji).
+c0_m058_18	2105	cap_2	Dogana tavern	nao	Bartender news, several states; a bait seller.
+c0_m059_01	2150	cap_2	Cave road	sim	Troupe saves the wounded viscount.
+c0_m060_01	2160	cap_2	Cave road	nao	Yuto, lost and crying, is heard in the dark.
+c0_m060_02	2165	cap_2	Cave road	nao	Yuto found; monster fight.
+c0_m062_01	2505	cap_2	Embolin	nao	Signs, inn line, bread-handout progress prompts for the parade minigame.
+c0_m062_02	2502	cap_2	Embolin bakery	nao	Short lines: Una hands bread.
+c0_m072_01	2600	cap_2	Embolin Castle	sim	Audience: McBain feigns humility (stiff honorific speech) to humble the duke.
+c0_m072_02	2610	cap_2	Embolin Castle	nao	Duke offers to sponsor them and insults Brodain.
+c0_m072_03	2620	cap_2	Embolin Castle	sim	McBain and Forte confront the duke; he orders arrest.
+c0_m072_04	2630	cap_2	Embolin Castle	sim	Fight; Forte hands him the marbles.
+c0_m072_05	2640	cap_2	Embolin Castle	sim	Duke's childhood memory: he cheated at marbles against the baker's son (Edgar, unnamed until m072_08); he repents.
+c0_m072_06	2650	cap_2	Embolin Castle	nao	Reconciliation.
+c0_m072_07	2660	cap_2	Embolin Castle	nao	Narration; duke gives a Leone score from Lytom Island.
+c0_m072_08	2670	cap_2	Embolin	sim	Edgar reveals he was the baker's son and gives the Technique stone; hints at a tie to Leone he will not explain.
+c0_m072_09	2680	cap_2	Embolin	nao	Farewell; McBain half-guesses Edgar's link to Leone.
+c0_m073_01	2750	cap_2	Grumble deck	nao	Forte gives his first stage greeting; Gosset and grandchild Charme.
+c0_m073_02	2752	cap_2	Grumble deck	nao	Applause; Principal Forgen, Madame Lupsha.
+c0_m073_03	2754	cap_2	Grumble	sim	Captain's account: Riche bought Lytom Island after pirate raids; his brother Roland is the party cook.
+c0_m073_04	2751	cap_2	Grumble	nao	Passengers Gosset and Charme (small child).
+c0_m073_05	2746	cap_2	Grumble	nao	Lupsha, sailors and captain after the fight with the deckhands.
+c0_m074_01	2747	cap_2	Grumble	nao	Donk, Matia, Forgen react.
+c0_m074_02	2748	cap_2	Grumble	nao	Sailor about the pirate-like deckhands.
+c0_m083_01	3100	cap_3	Lake Violina forest	sim	Troupe hears a mysterious singer (Aria) who vanishes; Leone's crest on a locked shrine.
+c0_m083_02	3110	cap_3	Lake Violina shrine	nao	Captain Parman of the Numeros army appears; troupe plays dumb.
+c0_m083_03	3105	cap_3	Lake Violina inn	nao	Innkeeper Wiley: the singer is Aria.
+c0_m083_04	3115	cap_3	Lake Violina inn	nao	Returning the key; Parman is looking for Aria.
+c0_m083_05	3112	cap_3	Lake Violina inn	nao	Old Rudd (angler) and sleepless guest Muny.
+c0_m083_06	3113	cap_3	Lake Violina inn	nao	Lullaby-like piece for Muny; theme: music for one listener.
+c0_m085_01	3200	cap_3	Cavaro gates	nao	Signs and gate lines, some from later crisis (Commander Zenon). Robin on the fountains.
+c0_m085_02	3210	cap_3	Cavaro streets	nao	Seneca, Kurin, Malva: separate townspeople.
+c0_m085_03	3210	cap_3	Cavaro streets	nao	Malva, old Wyatt, Holly (art-critic similes of the Cavaro Trio).
+c0_m085_04	3210	cap_3	Cavaro streets	nao	Yuke, Tilus, Laurana, East: separate people.
+c0_m085_05	3212	cap_3	Cavaro streets	nao	Cassiel; little Chel mispronounces names (child speech).
+c0_m085_06	3212	cap_3	Cavaro streets	nao	Stanley, Thomson: separate people.
+c0_m088_01	3800	cap_3	Ancient stele near the lake	sim	Aria invites them: reach the holy place on their own. Aria speaks in riddling formal tone.
+c0_m088_02	3805	cap_3	Ancient stele	sim	Two-thread color puzzle; Numeros soldiers must not notice.
+c0_m090_01	3920	cap_3	Schulf	sim	Chief Oratorio, Aria, villagers: leaving via transfer gate. 943 years without outsiders.
+c0_m090_02	3910	cap_3	Schulf	nao	Village woman: descendants recognize each other; McBain is not one.
+c0_m090_03	3912	cap_3	Schulf	sim	Calendar keeper recites world history (gods, split land, resonance magic): solemn storyteller voice.
+c0_m090_04	3914	cap_3	Schulf	nao	Villagers explain "Blue People"; Leone rebuilt the Phantom Melody.
+c0_m090_05	3916	cap_3	Schulf	nao	Little girl, old baker-elder. Elder mentions Skill, Vessel, Karma legacy of the Blue People.
+c0_m090_06	3918	cap_3	Schulf	sim	Aria was chosen heir at 4 and parted from parents and little brother (Altos, unnamed here). Do not reveal.
+c0_m103_01	3220	cap_3	Cavaro	nao	Arrival: aqueduct, city of art; Rosalia at city hall.
+c0_m103_02	3230	cap_3	Cavaro City Hall	nao	Mayor Demir, met at the Lytom party: joint concert with Melitos.
+c0_m103_03	3250	cap_3	Melitos Hotel tavern	nao	McBain plays for a waitress; bread smell.
+c0_m103_04	3240	cap_3	Cavaro, bakery and aqueduct	nao	Matthew's walnut bread; Una tries romance, Forte talks aqueducts.
+c0_m103_05	3242	cap_3	Numeros Embassy	nao	Guard turns the children away; later state with Commander Zenon inside.
+c0_m103_06	3260	cap_3	Melitos Hotel	nao	Madame Melitos hands tickets for "Stardust Cantata".
+c0_m103_07	3280	cap_3	Melitos Hotel	nao	Thunder Shrine lead; Forte saw Parman chasing Aria (offscreen).
+c0_m103_08	3300	cap_3	Matthew's Bakery	nao	McBain asks Matthew how to cross the lightning, reveals his dream.
+c0_m103_09	3310	cap_3	Matthew's Bakery / Melitos Hotel	nao	Altos, now apprentice baker here, appears; later Commander Zenon arrives.
+c0_m103_10	3400	cap_3	Matthew's Bakery	nao	Altos's first walnut bread is approved.
+c0_m104_01	3270	cap_3	Cavaro City Hall	nao	Mayor: Enora was lost in the lightning zone 10 years ago; records room.
+c0_m104_02	3290	cap_3	Cavaro City Hall	nao	The one who rescued the boy was baker Matthew.
+c0_m104_03	3420	cap_3	Cavaro City Hall	nao	Zenon's divide-and-rule attempt; mayor and Melitos see through it.
+c0_m104_04	3225	cap_3	Cavaro City Hall	nao	Receptionist Rosalia as tour guide (very polite).
+c0_m104_05	3226	cap_3	Cavaro City Hall	nao	Secretary (overworked, fan of Theodora) and diplomat; several states.
+c0_m104_06	3227	cap_3	Cavaro City Hall	nao	Diplomat and sleepy archivist; several states.
+c0_m104_07	3228	cap_3	Cavaro City Hall	nao	Archivist, city manager, Matthew; several states.
+c0_m104_08	3320	cap_3	Cavaro	nao	Matthew promises to teach Altos; waitress, old Till.
+c0_m107_01	3330	cap_3	Cavaro	nao	Concert-goers: Lina, Carbo (fled wooden puppets), old Yuba, Enora. Separate people.
+c0_m107_02	3332	cap_3	Cavaro	nao	Enora recalls the accident; Galand, Reiha. Separate people.
+c0_m107_03	3334	cap_3	Cavaro	nao	Townsfolk: Reiha, little Pina, Rudd, old Kuhn, Isha. Separate people.
+c0_m107_04	3336	cap_3	Cavaro	nao	Isha on the trio.
+c0_m108_01	3338	cap_3	Cavaro	nao	Doza, Celine, young Kaito. Separate people.
+c0_m108_02	3339	cap_3	Cavaro tavern	nao	Kaito wants to be a pianist; bartender lines for several states.
+c0_m109_01	3285	cap_3	City Hall records room	nao	"History of Cavaro", year G.C. 933.
+c0_m109_02	3286	cap_3	City Hall records room	nao	Readable books and Cavaro Times articles (journalistic/encyclopedic voice); one is from the later martial law.
+c0_m109_03	3440	cap_3	Cavaro Times	nao	Newspaper items.
+c0_m149_01	3245	cap_3	Card minigame	nao	Kisara, card-game hostess: sugary childish speech that turns bratty when she wins.
+c0_m169_01	3350	cap_3	Cavaro International Theater	sim	Rehearsal: Wendy, Balthasar; violinist Wolf challenges the "child" troupe; cellist Theodora.
+c0_m169_02	3352	cap_3	Theater	sim	Small talk plus four lines of the "Stardust Cantata" sung by Wendy (verse).
+c0_m169_03	3354	cap_3	Theater	nao	Wolf softens; Theodora, Forgen's pupil.
+c0_m169_04	3356	cap_3	Theater	nao	Performers Blanc, Noir, Theodora. Separate people.
+c0_m169_05	3358	cap_3	Theater	nao	Rouge. Short lines.
+c0_m184_01	3600	cap_3	Lever puzzle room (Thunder Shrine area)	sim	Ancient inscription riddle; a resonance stone is obtained.
+c0_m208_01	3900	cap_3	Schulf flower field, chief's hut	sim	First arrival, after Aria was saved in Cavaro. Chief Oratorio: hidden descendants of the People of the Deep.
+c0_m208_02	3902	cap_3	Schulf, chief's hut	sim	Oratorio explains Aria and the ancestors' sin.

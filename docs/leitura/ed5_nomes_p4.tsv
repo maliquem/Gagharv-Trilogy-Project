@@ -1,0 +1,134 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+フォルト	Forte	pessoa	m	c3_m201_03	nomes.tsv (entrada de figurante do ed3); protagonista do ed5: confirmar que nao ha colisao
+ウーナ	Uuna	pessoa	f	c3_m201_04, c3_m217_02	amiga de infancia; chama Forte de フォルちゃん
+マクベイン	McBain	pessoa	m	c3_m201_03	lider da trupe; マック = Mac
+マック	Mac	apelido	m	c3_m201_04, c4_m117_03	apelido do McBain
+マクベイン一座	McBain Troupe	organização	?	c3_m215_01	trupe
+アイーダ	Aida	pessoa	f	c3_m210_02	15 anos (c4_m115_01_006)
+ロゼット	Rozet	pessoa	m	c3_m210_02, c3_m217_02	mestre marioneteiro, avo de Aida
+マイスター・ロゼット	Master Rozet	título	m	c4_m117_11	nomes.tsv tem マイスター=Guildmaster; aqui e mestre artesao
+カプリ	Capri	marionete	?	c3_m210_02	boneco karakuri, roubado; destruido
+ペドロ	Pedro	marionete	?	c3_m210_02	boneco de combate da Aida
+レイチェル	Rachel	pessoa	f	c3_m210_01	filha do Shao
+シャオ	Shao	pessoa	m	c3_m210_01	ex-discipulo do McBain
+ジャン	Jean	animal	m	c3_m205_04	cachorro; nomes.tsv: Jean (de outro personagem): soa estranho para cao
+リック	Rick	animal	?	c3_m205_04	トビネズミ (flying mouse); comum
+アルトス	Altos	pessoa	m	c3_m201_03	violinista de Cavallo; outras partes provam parentesco
+アリア	Aria	pessoa	f	c3_m201_03, c3_m205_02	sacerdotisa do povo das profundezas
+パルマン	Parman	pessoa	m	c3_m201_06	segredo: e エクトル
+エクトル	Ector	pessoa	m	c5_m119_02, c5_m189_02	principe legitimo da Numeros; revelado c5_m196_03
+ゼノン司令	Commander Zenon	pessoa	m	c3_m201_03, c3_m205_02	chefe militar da Numeros
+ネクロス	Nekros	pessoa	m	c3_m210_02, c3_m215_01	mago; risada
+ブレガー	Bregar	pessoa	m	c3_m210_02	embaixador da Numeros
+ラウゼン	Lausen	pessoa	m	c3_m206_03	imperador usurpador
+ナレサ	Naresa	pessoa	m	c5_m125_02	capitao
+ウェンディ	Wendy	pessoa	f	c3_m201_03	diva
+ヴォルフ	Wolf	pessoa	m	c3_m201_03	violinista
+テオドラ	Theodora	pessoa	f	c3_m201_04	violoncelista
+シド・バルタザール	Sid Balthazar	pessoa	m	c3_m216_01	pianista
+バルタザール	Balthazar	pessoa	m	c3_m201_03	
+カヴァロ三重奏	Cavallo Trio	obra	?	c3_m201_03	grupo musical
+星屑のカンタータ	Stardust Cantata	obra	?	c3_m201_03	titulo do concerto
+デミール市長	Mayor Demir	pessoa	m	c3_m201_03	
+メリトス	Melitos	pessoa	f	c3_m201_03	tambem grupo comercial (Melitos Group)
+マシュー親方	Master Matthew	pessoa	m	c3_m202_01	
+ホルスト町長	Mayor Holst	pessoa	m	c3_m216_01	
+タビィ	Tabby	pessoa	f	c3_m216_01, c3_m216_02	
+バンバン	Banban	item	?	c3_m216_02	urso de pelucia
+ドンドン	Dondon	item	?	c3_m222_06	segundo urso
+クロト	Croto	pessoa	f	c3_m217_09	fiandeira de Marcha
+ルナルド	Renard	pessoa	m	c5_m119_02, c5_m189_08	
+キシュカ	Kishka	pessoa	m	c5_m119_01, c5_m189_01	
+フロード	Frood	pessoa	m	c4_m111_02, c4_m112_01	pseudonimo do Thomas; soa como 'fraud' (alternativa: Fraud); decidir com os outros leitores (obra 詐欺師フロード)
+ヘロン・フロード	Heron Frood	pessoa	m	c4_m250_03	nome inteiro falso; obra 詐欺師フロード
+スレイド	Slade	pessoa	m	c4_m193_02, c6_m132_06	diplomata real (fala de Kansai)
+ニセ・スレイド	Fake Slade	pessoa	m	c4_m193_02, c4_m250_02	rotulo
+ガートン	Garton	pessoa	m	c4_m117_03	nomes.tsv
+ユニ	Yuni	pessoa	f	c4_m117_06	
+レオーネ	Leone	pessoa	m	c3_m217_04	compositor, 50 anos atras; comum
+レオーネ・フレデリック・リヒター	Leone Friedrich Richter	pessoa	m	c4_m253_03	フリードリヒ em outra parte: o texto aqui diz フレデリック (Frederick): escolher um so
+オデッサ	Odessa	pessoa	f	c4_m251_03, c4_m251_02	chefe de Selbart
+シドール	Sidol	pessoa	m	c4_m116_01	guerreiro
+アーガス	Argus	pessoa	m	c4_m110_01	sitar
+カチュア	Cachua	pessoa	f	c4_m110_01	dancarina
+オラトリオ	Oratorio	pessoa	?	c4_m252_02	chefe de Shurf
+トーマス	Thomas	pessoa	m	c4_m193_02	comum; ed3 ed4
+キャプテン・トーマス	Captain Thomas	lenda	m	c4_m193_02	comum
+ミッシェル	Michel	pessoa	m	c4_m193_02	comum; ed4
+ラップ	Lap	pessoa	m	c4_m265_02, c4_m269_02	comum; = Michel
+アヴィン	Avin	pessoa	m	c6_m013_01	comum; ed4
+マイル	Myle	pessoa	m	c6_m129_02	comum; ed4
+ルカ	Luca	pessoa	m	c3_m216_01, c4_m193_01	comum; ed4; vice-capitao
+ラモン	Ramon	pessoa	m	c4_m114_02, c4_m269_02	comum; pirata
+海賊王ラモン	Ramon the Pirate King	título	m	c4_m114_02	comum
+リッシュ	Lisch	pessoa	m	c4_m251_01	mercador
+ルザーク	Luzark	pessoa	m	c6_m132_05	rei pai de Duor (ルザークⅡ世)
+デュオール	Duor	pessoa	m	c6_m129_01	principe de Brodain
+スティグマ	Stigma	pessoa	?	c6_m132_10	regente
+蒼騎士	Blue Knight	obra	?	c6_m132_02	item do livro
+人形の騎士	The Puppet Knight	obra	?	c6_m132_02	serie de 22 volumes
+泥湖の原生生物	Primitive Life of the Mud Lake	obra	?	c5_m125_10	
+キメラの研究	A Study of Chimeras	obra	?	c5_m125_10	
+プセマタ・カルニコス	Psemata carnicos	criatura	?	c5_m125_10	nome cientifico
+ロブバボラー	Lobuvore	criatura	?	c5_m125_10	apelido; grafia a decidir
+ネライディア	Neraidia	espírito	?	c4_m266_01	agua
+グランティス	Grantis	espírito	?	c4_m266_01	terra
+リュミエール	Lumiere	espírito	?	c4_m266_01	luz
+アリマージュ	Alimage	espírito	?	c4_m266_01	
+ラファーリア	Raphalia	espírito	?	c4_m266_01	
+エレボニウス	Erebonius	espírito	?	c4_m266_01	trevas
+精霊神	Spirit Goddess	deus	f	c4_m277_01	nomes.tsv; comum
+水底の民	People of the Deep	povo	?	c4_m187_01	comum ed5; proposta
+シャヌーン	Shanoon	povo	?	c3_m222_12	descendentes do povo das profundezas
+共鳴石	resonance stone	item	?	c3_m215_01, c3_m217_05	
+共鳴魔法	resonance magic	magia	?	c4_m252_02, c4_m251_03	
+闇の太陽	Dark Sun	relíquia	?	c4_m114_03, c4_m187_02	comum ed5
+害周波	harmful frequency	magia	?	c4_m252_02	
+負の想念	negative thought	magia	?	c4_m252_02	
+ビオラリューム	Violarium	relíquia	?	c6_m132_01	aparece sem explicacao nestas partes
+幻のメロディー	Phantom Melody	obra	?	c4_m252_02	
+水底のメロディー	Melody of the Deep	obra	?	c4_m252_03	
+木人兵	wooden soldier	criatura	?	c3_m205_01, c3_m210_02	arma da Numeros (木人 = golem de madeira)
+カラタル	karataru	instrumento	?	c4_m251_02	nomes.tsv
+シタール	sitar	instrumento	?	c4_m251_01	
+バイオリン	violin	instrumento	?	c3_m201_03	
+ロイヤルハーブ	Royal Herb	item	?	c5_m119_04, c5_m189_08	tonico caseiro
+クランカ織	Kranka weave	item	?	c4_m117_14	tecido de Retlad
+ミロ	milo	unidade	?	c3_m222_08, c4_m098_01	comum
+ガレットル	galletle	unidade	?	c4_m245_01	volume; grafia a decidir
+ゴバック風	Gobak style	obra	?	c4_m245_01	estilo arquitetonico
+ヴェルトルーナ	Weltluna	lugar	?	c3_m222_13	comum
+エル・フィルディン	El Phildin	lugar	?	c4_m269_02	comum
+ティラスイール	Tirasweel	lugar	?	c4_m269_02	comum
+大蛇の背骨	Great Serpent's Backbone	lugar	?	c4_m269_02	comum
+ガガーブ	Gagharv	lugar	?	c4_m245_02	comum
+レトラッド	Retlad	lugar	?	c3_m204_02	pais de origem
+メルヘローズ	Merherose	lugar	?	c3_m204_02	comunidade
+グレイスール	Greysur	lugar	?	c3_m204_02	
+ペニソラ	Penisola	lugar	?	c3_m204_02	
+ヌメロス	Numeros	lugar	?	c3_m201_05, c3_m203_01	imperio
+ブロデイン	Brodain	lugar	?	c3_m204_02	reino
+オースタン	Austen	lugar	?	c3_m217_11, c4_m098_01	deserto, povo livre
+ラコスパルマ	Lacos Palma	lugar	?	c3_m222_13	
+カヴァロ	Cavallo	lugar	?	c3_m201_03	
+マルチャ	Marcha	lugar	?	c3_m201_06	
+エキュル	Ekyl	lugar	?	c3_m216_01	
+ジラフ	Jiraf	lugar	?	c3_m217_05	nao e girafa
+エーデル	Edel	lugar	?	c3_m205_03	
+シュルフ	Shurf	lugar	?	c3_m215_02	
+カントス	Cantos	lugar	?	c4_m110_04	
+リュトム	Lytum	lugar	?	c3_m215_01	ilha da audicao; Lytum ou Rhythm, decidir
+ポルカ	Polka	lugar	?	c4_m250_02	cidade
+グリム橋	Grimm Bridge	lugar	?	c3_m222_08	ponte-represa
+エネド	Ened	lugar	?	c4_m111_01, c4_m113_01	porto
+セルバート	Selbart	lugar	?	c3_m222_12	
+ゲザルグ	Gezalg	lugar	?	c4_m114_05, c5_m119_01	porto
+クルダ	Kulda	lugar	?	c4_m269_01, c5_m119_01	
+プカサス	Pukasas	lugar	?	c4_m269_02, c5_m119_02	capital da Numeros
+グラバドル	Grabadol	lugar	?	c5_m125_13, c6_m132_01	capital de Brodain
+レクト島	Lekto Island	lugar	?	c6_m132_02, c6_m132_05	ilha-prisao
+デリゲント街道	Deligent Highway	lugar	?	c6_m133_02	
+ジラフの塔	Jiraf Tower	lugar	?	c3_m217_05	farol
+魔女の島現象	Witches' Isle phenomenon	lenda	?	c6_m132_05	comum? ligar com ed3
+小川	Ogawa	meta	?	c3_m216_03	nome de desenvolvedor em aviso de debug
+でぶでぶ	DebuDebu	meta	?	c3_m216_03	ferramenta interna de bugs

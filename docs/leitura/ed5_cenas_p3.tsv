@@ -1,0 +1,256 @@
+cena	ordem	arco	lugar	chave	nota
+c1_m057_01	1310	cap_1	Cantos Music School	nao	A boy (Schubel) flees; Musor apologizes to Forte, Una, McBain after a pepper bomb. Lines 22-24 are teachers with the principal and Schubel.
+c1_m057_08	1320	cap_1	Cantos Music School	nao	Musor meets McBain's troupe, explains the school tied to Leone and invites them to the recital.
+c1_m071_01	1330	cap_1	Cantos school practice room	nao	Schubel, the prankster, befriends Forte while Una scolds. Recital preparation.
+c1_m071_02	1340	cap_1	Cantos school practice room	sim	Schubel plays Leone's Etude and hands Forte the score.
+c1_m057_02	1350	cap_1	Cantos school	sim	Principal Forgen tests Schubel: a score learned by heart has done its job; students are the real treasure.
+c1_m057_03	1360	cap_1	Cantos school recital	sim	Recital starts; the Swing Gang boss and henchmen barge in demanding the school's treasure.
+c1_m057_04	1370	cap_1	Cantos school recital	sim	Gang's bomb bluff (a flash ball); principal hands over Leone's score; they return angry that it is worthless to them.
+c1_m057_05	1375	cap_1	Cantos school	sim	Gang really wants the resonance stone held by the first principal, Reisen; Schubel denies being a thief.
+c1_m057_06	1380	cap_1	Cantos principal's office	sim	Teachers blame Schubel; the principal knows a real burglar did it and teaches trust.
+c1_m057_07	1390	cap_1	Cantos school / teahouse	sim	Recital ends; old Reisen gives the Life stone as a special prize; farewells to Schubel; next stop Bozar.
+c1_m055_02	1710	cap_1	Bozar	nao	McBain troupe joins the hunt for the Swing Gang with Altos; a gang underling pleads for his boss and mentions the Lullaby stone.
+c1_m055_03	1720	cap_1	Bozar	sim	Underling explains how they found the Lullaby stone and that military-sounding strangers egged them on. Strangers unidentified.
+c1_m055_04	1790	cap_1	Bozar	nao	Farewell to Lupusha; Altos joins until Embolin; his parents see them off.
+c2_m064_01	2100	cap_2	Mousse port	nao	Crowded ferry landing; rude sailors check guests; someone used the troupe's name.
+c2_m064_02	2110	cap_2	Mousse port	nao	Sailors only board party guests; travelers protest; the troupe's names are on the list.
+c2_m064_03	2120	cap_2	Mousse port	nao	The troupe is already marked as boarded, so they are refused as impostors. Then hungry passengers and a bartender.
+c2_m064_04	2130	cap_2	Mousse port	nao	Bartender asks for bread (Altos in Embolin). Later lines: Lupusha and Principal Forgen confront sailors. Branches by progress.
+c2_m064_12	2140	cap_2	Mousse port	nao	Gatekeeper takes the ticket back; bartender laments sailors stole the food; thanks after bread arrives.
+c2_m064_13	2150	cap_2	Mousse port	nao	Ship-nut Eaton and vain minstrel Cyrano wait; each block is a separate person.
+c2_m064_14	2160	cap_2	Mousse port	nao	Waiting travelers Donk and Matia complain; separate people.
+c2_m064_15	2170	cap_2	Mousse port	nao	Old Gossec chats with McBain while waiting; mentions Captain Thomas rumor.
+c2_m064_16	2180	cap_2	Mousse port	nao	Little Charme is hungry; Forte may give her bread. She calls herself by name.
+c2_m064_09	2190	cap_2	Mousse departure office	nao	Receptionist: exit permit, ticket, fare; includes debug error lines.
+c2_m064_10	2200	cap_2	Mousse pier gate	nao	Gatekeeper about ticket and pier; variants by progress.
+c2_m064_11	2210	cap_2	Mousse pier gate	nao	Gatekeeper variants; same as previous with small wording changes.
+c2_m064_17	2400	cap_2	Mousse port	nao	Sailors Ryan, Pao, Dan screen the queue; McBain keeps the casino from the kids.
+c2_m064_18	2410	cap_2	Mousse port	nao	After Penisola's duke reforms: Altos reports; soldiers withdrawn from Lytom Island.
+c2_m064_19	2420	cap_2	Mousse port	nao	Townsfolk and guests reacting; separate people, before and after the duke's change.
+c2_m064_20	2430	cap_2	Mousse port	nao	Townsfolk: Troy on the port's decline; old Osga longs for Lytom, where his friend was village chief.
+c2_m064_21	2440	cap_2	Mousse port	nao	Girl Lina, born of Lytom evacuees, talks about the island and the ships.
+c2_m064_05	2450	cap_2	Mousse port	sim	McBain announces the duke cut ties with Rich; fight with the pirate-like sailors.
+c2_m064_06	2460	cap_2	Mousse port	sim	Viscount Egour, recovered, arrests the sailors.
+c2_m064_07	2470	cap_2	Mousse port	sim	Egour thanks them and quotes Leone's maxim; Altos says goodbye.
+c2_m064_08	2480	cap_2	Mousse pier	sim	Altos's farewell: see you at the Cavaro contest. Ship departs; narration.
+c2_m065_02	2490	cap_2	Aboard the Grumble	nao	Eaton tells of a white ghost ship (the Planetos II, not to be named).
+c2_m065_01	2500	cap_2	Lytom Island pier	nao	Grumble captain (Roland's brother) lands the troupe; goodbyes to Charme, Donk, Matia.
+c2_m159_01	2510	cap_2	Lytom Island	sim	Alanna and guide Elise welcome them; McBain flirts; tour of Rich's mansion.
+c2_m159_02	2512	cap_2	Lytom Island shore	nao	Elise shows Pig Nose and Pig Tail, the only unaltered parts. She hides she is from here.
+c2_m159_03	2514	cap_2	Lytom open-air stage and annex	sim	Elise hints she is local; Leone's crest is on a shore rock.
+c2_m159_04	2516	cap_2	Lytom annex	nao	McBain finds Shao, who used their name; Shao flees calling McBain Master.
+c2_m159_08	2517	cap_2	Outside the annex room	sim	Romance: Rachel coaches Una to confess to Forte; whispered lines in parentheses.
+c2_m159_05	2518	cap_2	Lytom shore	nao	Rachel pulls Una aside; crab attacks Elise; rock with the crest.
+c2_m159_06	2520	cap_2	Lytom shore rock	sim	Elise allows them to break the rock; resonance stone found.
+c2_m159_07	2522	cap_2	Lytom shore rock	sim	Elise gives the stone and asks them to play that piece at the audition.
+c2_m163_01	2530	cap_2	Rich's mansion lobby	sim	Rich's opening speech: proud 'wicked merchant', unctuous; guests bicker.
+c2_m163_02	2540	cap_2	Lytom mansion	nao	Ambassador Galenno invites McBain; Breger greets Galenno. Breger is shady; do not reveal.
+c2_m163_03	2550	cap_2	Galenno's VIP room	sim	Galenno on missing soldiers, Numeros militarizing, suspicious guest list; awaiting Slade.
+c2_m163_04	2555	cap_2	Galenno's VIP room	nao	Short variant leaving the ambassador.
+c2_m163_05	2560	cap_2	Lytom open-air stage	sim	Practice; head chef Roland, island-born, grew up with this song.
+c2_m163_06	2570	cap_2	Lytom mansion	nao	Roland's note to Elise; missing flour; to the basement bar.
+c2_m168_01	2580	cap_2	Lytom basement bar	sim	Roland: Rich ships food out; Elise is the daughter of the chief who sold the island.
+c2_m168_02	2590	cap_2	Lytom basement bar	sim	Romance: Roland admits he loves Elise.
+c2_m163_07	2600	cap_2	Lytom guest room	nao	Night one: resolve to win; dinner; narration to day two.
+c2_m160_01	2610	cap_2	Lytom lobby	nao	Guests before the opening: Galenno, Demir, Lupusha, Forgen. Separate conversations.
+c2_m160_02	2612	cap_2	Lytom grounds	nao	Brion, Mayor Holst, President Melitos, Rachel; separate conversations.
+c2_m160_03	2614	cap_2	Lytom grounds	nao	Contestants Argus and Katua Shanoon, singer Wendy; McBain flirts.
+c2_m160_04	2616	cap_2	Lytom grounds	nao	Balthazar's doubts about why he plays; Cyrano brags; Elise calls to the ceremony.
+c2_m160_05	2618	cap_2	Lytom reception	nao	After the speech; Elise at the desk.
+c2_m160_06	2620	cap_2	Lytom reception	sim	Elise bitterly blames the chief who sold the island (her father; not yet stated).
+c2_m160_07	2622	cap_2	Lytom reception	sim	Elise admits the chief was her father; Alanna and butler variants.
+c2_m165_01	2630	cap_2	Lytom guest rooms	nao	Guests' chatter before the audition; separate people.
+c2_m068_01	2640	cap_2	Rich's private floor	nao	Guard turns the party away.
+c2_m069_01	2642	cap_2	Lytom kitchen	nao	Head chef Roland and cooking talk; separate blocks by progress.
+c2_m069_02	2644	cap_2	Lytom kitchen	nao	Apprentice cook chatter.
+c2_m070_01	2646	cap_2	Lytom casino	nao	Brion, Demir at roulette, Melitos; separate people.
+c2_m070_02	2648	cap_2	Lytom casino bar	nao	Sailor Dan apologizes and gives coins; bartender's menu.
+c2_m070_03	2649	cap_2	Lytom casino	nao	Dealers and bunny girls; system lines.
+c2_m066_01	2650	cap_2	Lytom annex upstairs	nao	Rest spot and a sign about guard crabs.
+c2_m067_01	2652	cap_2	Lytom rock beach	nao	McBain loses Shao; reminder of the appointment with Elise.
+c2_m172_01	2690	cap_2	Audition stage	sim	Audition opens; Cyrano flops; Balthazar plays. Host is formal and showy.
+c2_m172_02	2695	cap_2	Audition stage	nao	Wendy, then the Shanoon siblings; McBain once studied with the Shanoon.
+c2_m172_03	2700	cap_2	Audition stage	sim	Shao and Rachel play; then McBain's troupe.
+c2_m171_01	2710	cap_2	Audition stage	nao	Contestants comment after performances; separate speakers.
+c2_m171_02	2712	cap_2	Audition stage	sim	Balthazar and Cyrano stunned by the troupe's performance.
+c2_m172_04	2715	cap_2	Audition stage	sim	Elise moved; Una urges her to leave with Roland; results: McBain troupe wins.
+c2_m172_05	2718	cap_2	Audition stage	sim	McBain's speech; Rich names the piece the island anthem, an insult to Elise.
+c2_m178_01	2720	cap_2	Lytom casino and lobby	nao	Brion, butler, Demir's losses after the audition; separate people.
+c2_m179_01	2722	cap_2	Lytom grounds	sim	McBain suspects a scheme at the ship party; Una worries for Elise.
+c2_m179_02	2724	cap_2	Lytom shore	sim	Roland and the troupe search for Elise; she regrets dreaming of leaving.
+c2_m179_03	2726	cap_2	Lytom shore	sim	Roland's harsh plea; Elise rejects him. Climax of their romance.
+c2_m179_04	2728	cap_2	Lytom mansion	sim	Roland bluffs past the butler to Breger and Ramon; someone whispers (Slade).
+c2_m179_05	2729	cap_2	Lytom mansion	nao	Slade explains who Ramon is and slips between 'ore' and 'watashi'; next morning lines with Forgen.
+c2_m178_02	2730	cap_2	Lytom basement bar	nao	Drunk Roland after the rejection; bartender.
+c2_m182_01	2732	cap_2	Lytom basement bar	nao	Drunk Roland calls Forte 'Fol-chan' like Una does; Galenno present.
+c2_m182_02	2734	cap_2	Lytom basement bar	sim	Una talks sense into Roland; rough sailors take over the bar.
+c2_m182_03	2736	cap_2	Lytom basement bar	sim	Fight; Galenno held; a 'mystery gentleman' steps in.
+c2_m182_04	2738	cap_2	Lytom basement bar	sim	He introduces himself as diplomat Jack Slade. He is an impostor: do not reveal or hint.
+c2_m182_05	2739	cap_2	Lytom basement bar	nao	Sailors let slip Rich is not their boss.
+c2_m178_03	2740	cap_2	Lytom casino	nao	Galenno on men drinking their sorrows; dealers.
+c2_m191_01	2800	cap_2	Lytom casino exchange	nao	Coin exchange menu; prizes include the Puppet Knight books.
+c2_m191_02	2801	cap_2	Lytom casino exchange	nao	Repeated exchange messages.
+c2_m191_03	2802	cap_2	Lytom casino	nao	Dealer prompts.
+c2_m153_01	2803	cap_2	Lytom casino roulette	nao	Roulette rules and calls.
+c2_m153_02	2804	cap_2	Lytom casino roulette	nao	Number calls and controls.
+c2_m154_01	2805	cap_2	Lytom casino blackjack	nao	Blackjack rules and dealer.
+c2_m154_02	2806	cap_2	Lytom casino blackjack	nao	Dealer reactions; error strings.
+c2_m150_01	2807	cap_2	Lytom casino poker	nao	Open poker rules; two caricature guests: a snooty lady and a loud boor.
+c2_m150_02	2808	cap_2	Lytom casino poker	nao	Poker hands and results.
+c2_m150_03	2809	cap_2	Lytom casino poker	nao	Control help.
+c2_m181_01	2810	cap_2	Rich's upstairs storeroom	sim	Overheard: Breger, Rich, Ramon; truth of the island raid three years ago; Roland bursts in.
+c2_m181_02	2812	cap_2	Rich's private room	sim	Ramon takes Roland as ship's cook; troupe hides; a voice advises waiting.
+c2_m181_03	2814	cap_2	Rich's upstairs storeroom	nao	Slade leads them out.
+c2_m180_02	2820	cap_2	Lytom annex	nao	Shao sulks over the lost prize; McBain asks how he got upstairs.
+c2_m180_03	2822	cap_2	Lytom grounds	nao	Contestants' remarks; Balthazar regains why he plays.
+c2_m180_04	2824	cap_2	Lytom mansion	nao	Alanna and butler: party upstairs is closed; ship soon leaves.
+c2_m180_01	2826	cap_2	Lytom mansion	sim	Galenno: Numeros mobilizing under Emperor Lausen; Prince Duor of Brodain. Guests' chatter.
+c2_m183_01	2828	cap_2	Lytom mansion	nao	Guests after the audition; Forgen asks to copy the score; fears of Numeros.
+c2_m183_02	2829	cap_2	Lytom mansion	nao	Melitos tries to recruit them; Eaton and the ship.
+c2_m175_01	2830	cap_2	Lytom mansion fence	nao	Shao shows a removable fence; he keeps watch; Slade is already inside.
+c2_m175_02	2832	cap_2	Rich's upstairs	sim	Planning: Rich and Ramon will stage a hijack at sea tomorrow for ransom.
+c2_m175_03	2834	cap_2	Lytom mansion fence	nao	Shao sings and meets Slade; night narration; day three begins.
+c2_m175_04	2835	cap_2	Lytom mansion fence	nao	Shao impatient on watch.
+c2_m176_01	2836	cap_2	Rich's private floor	nao	Guard variants about intruders.
+c2_m177_01	2838	cap_2	Lytom kitchen	nao	Apprentice cook alarmed that the chef is drunk or gone.
+c2_m173_01	2900	cap_2	Lytom pier	sim	Morning: Una confronts Elise; McBain says some know the right road yet cannot take it.
+c2_m173_04	2902	cap_2	Lytom pier	nao	Eaton raves about the paddle steamer; Cyrano cries over zero votes.
+c2_m173_05	2903	cap_2	Lytom pier	nao	Farewells: Shao, Rachel, Argus, Katua.
+c2_m173_06	2904	cap_2	Lytom pier	nao	Farewells: Wendy and Balthazar.
+c2_m173_02	2905	cap_2	Lytom pier	nao	Grumble captain asks after Roland; Slade's message; boarding.
+c2_m173_03	2906	cap_2	Lytom pier	nao	Readiness check before boarding.
+c2_m174_01	2907	cap_2	Lytom annex and pier	nao	Rest spot; Alanna says Elise is aboard the Banquet.
+c2_m075_04	2910	cap_2	Aboard the Banquet	nao	Before the party: practice; a fake helmsman slips.
+c2_m075_05	2912	cap_2	Aboard the Banquet	nao	Slade asks for a great performance.
+c2_m012_02	2914	cap_2	Aboard the Banquet	nao	Guests before the party: Galenno, Demir, Melitos, Forgen.
+c2_m012_03	2916	cap_2	Aboard the Banquet	nao	Guests' chatter: Brion, Holst, the Demir-Melitos quarrel.
+c2_m012_04	2918	cap_2	Banquet galley	nao	Elise, attendant and apprentice cook make do without Roland.
+c2_m012_01	2920	cap_2	Banquet cabin	sim	Eavesdropping on Rich and Breger's hostage plot; Slade goes for help. Whispers in parentheses.
+c2_m075_03	2922	cap_2	Banquet deck	nao	Guests on board; Eaton lists Black Dragon and Planetos II.
+c2_m075_01	2925	cap_2	Banquet deck	sim	Slade's carrier pigeon; roles assigned; the troupe plays to start the party.
+c2_m075_02	2930	cap_2	Banquet deck	sim	Ramon's ship appears; a white sailing ship drives it off; whispers in parentheses.
+c2_m016_01	2933	cap_2	Black Dragon	sim	Ramon orders the attack.
+c2_m076_01	2936	cap_2	Banquet deck	sim	Ramon boards; Rich and Breger act as brave hostages.
+c2_m076_02	2939	cap_2	Banquet deck	sim	Fake helmsman disabled; boarding fight; Lupusha falls for Slade.
+c2_m076_03	2942	cap_2	Black Dragon	sim	Slade joins; confrontation; Ramon half-recognizes Slade.
+c2_m076_04	2945	cap_2	Both ships	sim	Roland rescued and takes command; guests' reactions.
+c2_m076_05	2948	cap_2	Banquet deck	nao	Battle variants; debug error lines.
+c2_m078_01	2955	cap_2	Black Dragon	sim	Planetos II opens fire; Ramon flees.
+c2_m077_01	2960	cap_2	Banquet deck	sim	Planetos II arrives; Elise at peace with her father and together with Roland. Captain stays unseen.
+c2_m077_02	2970	cap_2	Banquet and Planetos II	sim	First mate Luca (grown, from ED4) sails off; 'captain is away'. Narration closes chapter.
+c3_m106_01	3010	cap_3	Polka port, Melheroz	nao	Slade drops them off and leaves; map shows one stone at Lake Violina. Zenon not yet here.
+c3_m079_01	3020	cap_3	Polka	nao	Road sign only.
+c3_m079_02	3025	cap_3	Polka port	sim	A gluttonous gentleman says he is Jack Slade, Brodain diplomat.
+c3_m079_03	3030	cap_3	Polka inn	sim	The real Slade confirmed; the one they knew was fake, identity unknown here.
+c3_m079_04	3040	cap_3	Polka	nao	Real Slade hides from soldiers; says Numeros commander Zenon has arrived.
+c3_m106_02	3050	cap_3	Polka harbor	sim	Zenon orders Palman to find a mysterious singer; troupe overhears. Palman's squad.
+c3_m079_05	3060	cap_3	Polka	nao	After spying; bartender chatter.
+c3_m079_06	3065	cap_3	Polka	nao	Receptionist and merchant; separate blocks by progress.
+c3_m079_07	3070	cap_3	Polka	nao	Townsfolk Biana and boy Rico; each block is separate.
+c3_m079_08	3075	cap_3	Polka	nao	Real Slade says goodbye variants and a spoon set.
+c3_m079_09	3080	cap_3	Polka	nao	Cyrano reappears.
+c3_m079_10	3085	cap_3	Polka	nao	Old Sarina from Penisola.
+c3_m080_01	3090	cap_3	Polka-Edel road	nao	Real Slade attacked by deserters.
+c3_m080_02	3095	cap_3	Polka-Edel road	nao	Slade is merely starving; Palman arrests the deserters (name heard here).
+c3_m081_01	3110	cap_3	Edel village	nao	Deserters rob villagers; signs; troupe drives them off.
+c3_m081_02	3112	cap_3	Edel village	nao	Deserters at the bar; boy Jig confronts them and a wooden soldier.
+c3_m081_03	3114	cap_3	Edel village	sim	First fight with a wooden soldier; sister Trie.
+c3_m081_04	3116	cap_3	Edel village	nao	McBain sets Jig's broken leg.
+c3_m081_05	3120	cap_3	Edel village	nao	Young squad leader (Palman) passes; Jig healed by an unknown singer.
+c3_m081_06	3122	cap_3	Edel village	sim	Villagers describe a black-haired girl whose song heals. Her name unknown here.
+c3_m081_07	3124	cap_3	Edel village	nao	Jig chatter; mentions a black-haired young man with an instrument case (Altos).
+c3_m081_08	3126	cap_3	Edel village	nao	Trie: legend of the lake spirit; lightning-rod hint.
+c3_m081_09	3128	cap_3	Edel village	nao	Granny Mabel and her spoon set; separate variants.
+c3_m081_10	3130	cap_3	Edel village	nao	Dino and wife Lena.
+c3_m081_11	3132	cap_3	Edel village	nao	Little Marin and old drunk Bosco.
+c3_m081_12	3134	cap_3	Edel village	nao	Carbo and barmaid Milka; Stardust Cantata ticket.
+c3_m081_13	3136	cap_3	Edel village	sim	Milka's chatter, then storybook 'The Demon King Woken by Magic' with its lullaby. Storybook voice.
+c3_m082_01	3140	cap_3	Edel	nao	Road sign only.
+c3_m195_01	3200	cap_3	Cavaro aqueduct	sim	Romance beat: Una alone with Forte; Aria and Palman pass; Altos learns bread from Matthew.
+c3_m100_06	3210	cap_3	Cavaro	nao	Teacher Musor in Cavaro.
+c3_m100_05	3215	cap_3	Matthew's Bakery, Cavaro	nao	Altos and Matthew; Musor; variants by progress.
+c3_m100_01	3300	cap_3	Matthew's Bakery, Cavaro	nao	Matthew gives the poker as a lightning rod; Altos joins.
+c3_m099_01	3310	cap_3	Marsh wetlands	sim	Palman's squad surrounds them; polite standoff.
+c3_m099_02	3312	cap_3	Palman's camp	nao	Each side states its business; Palman hides the real mission.
+c3_m099_03	3314	cap_3	Palman's camp	nao	Tent offered; rest lines.
+c3_m099_04	3316	cap_3	Marsh wetlands	nao	Lightning hazard; rod hint.
+c3_m099_05	3318	cap_3	Marsh wetlands	nao	Palman's advice; Una shoots the rod with her bow.
+c3_m099_06	3320	cap_3	Thunder Shrine	nao	Stone found after a lightning beast; debug lines.
+c3_m099_07	3322	cap_3	Palman's camp	nao	Camp empty.
+c3_m099_08	3324	cap_3	Palman's camp	sim	Letters: Palman's report on Aria and Zenon's operation orders (torn, with gaps).
+c3_m099_09	3326	cap_3	Palman's camp	sim	Palman defies Zenon and dissolves his squad; the men follow him.
+c3_m099_10	3328	cap_3	Northern marsh road	sim	Palman badly wounded protecting his men; thinks he is dying.
+c3_m099_11	3330	cap_3	Northern marsh road	sim	Aria's song heals him; parentheses are thoughts.
+c3_m099_12	3332	cap_3	Palman's camp	sim	Revelation: Zenon's plan, Undersea Folk, wooden soldiers.
+c3_m099_13	3334	cap_3	Palman's camp	nao	Palman and Gray variants.
+c3_m099_14	3336	cap_3	Palman's camp	nao	Squad members Latel and Rocco; separate blocks.
+c3_m099_15	3338	cap_3	Palman's camp	nao	Squad member Dolk; burnt iron spit.
+c3_m100_04	3348	cap_3	Melitos Group office	nao	Melitos on the wooden puppets and the letters; variants by progress.
+c3_m100_02	3350	cap_3	Melitos Group office	sim	Zenon flatters Melitos, denies Breger exists; she sends him off. Silky over-polite menace.
+c3_m100_03	3352	cap_3	Melitos Group office	nao	Melitos asks them to check city hall; meets Altos.
+c3_m201_01	3400	cap_3	Cavaro hideout	sim	Zenon frames Aria; plan a concert to lure soldiers; Palman arrives.
+c3_m201_02	3405	cap_3	Cavaro hideout	sim	Plan set: Stardust Cantata; violinist's hand is hurt.
+c3_m200_01	3410	cap_3	Cavaro hideout	nao	Altos trains for the violin part; Palman reports escape routes.
+c3_m200_02	3412	cap_3	Cavaro hideout	nao	Musicians Wolf, Theodora, Bran, Noir.
+c3_m200_03	3414	cap_3	Cavaro	nao	Townsfolk healed by Aria's song; separate people.
+c3_m200_04	3416	cap_3	Cavaro hideout	nao	Townsfolk and Altos practicing; city clerk Rosalia.
+c3_m200_05	3418	cap_3	Cavaro	nao	Citizens after the attack; separate people.
+c3_m199_05	3420	cap_3	Cavaro	nao	Musor variants and a groaning soldier.
+c3_m198_01	3440	cap_3	Cavaro gates	nao	Lockdown; soldiers; handing out invitations.
+c3_m198_02	3442	cap_3	Cavaro gates	nao	Gate soldiers' variants.
+c3_m198_03	3444	cap_3	Cavaro city hall door	nao	Troupe tricks the guard with tickets.
+c3_m198_04	3446	cap_3	Cavaro	nao	Newspaper editorial (formal written style) and citizens' chatter.
+c3_m198_05	3448	cap_3	Cavaro city hall	sim	Break-in; guard recognizes Palman.
+c3_m199_01	3480	cap_3	Cavaro city hall	sim	Aria meets rescuers; Palman stays as decoy.
+c3_m199_02	3485	cap_3	Cavaro aqueduct	sim	Two unnamed young men with boomerangs help (ED4 heroes: never name them here). Palman's speech.
+c3_m199_03	3490	cap_3	Cavaro	sim	Palman's men return for him; escape.
+c3_m199_04	3495	cap_3	Cavaro	nao	Matthew's farewell and townsfolk.
+c3_m086_01	3500	cap_3	Outside Cavaro	nao	Escape on foot; McBain's back.
+c3_m086_02	3505	cap_3	Road to Marcia	sim	Aria formally introduced; asks to go west.
+c3_m086_03	3507	cap_3	Road to Marcia	nao	Peddler one-liner.
+c3_m087_01	3510	cap_3	Marcia village	sim	Resonance stones shown on the map, one beyond the Great Serpent's Backbone.
+c3_m087_02	3512	cap_3	Marcia village	nao	Aida defends her grandfather against villagers Sancho and Garan.
+c3_m087_03	3514	cap_3	Marcia village	nao	McBain clears Roset; Aida recognizes 'Mac-san'.
+c3_m087_04	3516	cap_3	Marcia spinner's	nao	Granny Kurot takes Aida's thread order; Aida joins.
+c3_m089_01	3520	cap_3	North meadow	nao	March stone found.
+c3_m092_01	3600	cap_3	Ecul	nao	Aida leads to the workshop; road signs; waterway key.
+c3_m105_01	3610	cap_3	Roset Workshop	nao	Old friends chat; Shao and Rachel; Tabby's lost Banban.
+c3_m093_01	3620	cap_3	Ecul waterway	nao	Wooden soldiers block the way.
+c3_m105_02	3630	cap_3	Roset Workshop	nao	Variants; first volume of the Puppet Knight appears elsewhere in this group.
+c3_m101_02	3640	cap_3	Ecul waterway	nao	Jean tracks Banban; Aida worries about Tabby.
+c3_m105_03	3650	cap_3	Roset Workshop	nao	Shao and old men variants.
+c3_m105_04	3660	cap_3	Roset Workshop	nao	Rachel sews a replacement Banban; storybook 'Puppet Knight' vol. 1.
+c3_m087_05	3665	cap_3	Marcia village	nao	Bartender's news by progress.
+c3_m087_06	3666	cap_3	Marcia spinner's	sim	Kurot's spinning song; Shao adds a greedy second verse.
+c3_m087_07	3667	cap_3	Marcia spinner's	sim	Thread pickup; song again.
+c3_m087_08	3668	cap_3	Marcia village	nao	Villagers by progress; each block separate.
+c3_m087_09	3669	cap_3	Marcia village	nao	Old Wayan and Garan; separate blocks.
+c3_m087_10	3670	cap_3	Marcia village	nao	Kasek and Lun; separate blocks.
+c3_m087_11	3671	cap_3	Marcia village	nao	Boy Shen.
+c3_m194_01	3700	cap_3	Roset Workshop	sim	Decoy attack: Roset and Capri taken, Aida knocked out; her childish diary.
+c3_m194_02	3710	cap_3	Roset Workshop	nao	Aida vows to get Capri back.
+c3_m097_01	3720	cap_3	Giraffe village and Wind Cave	nao	Wind gusts puzzle.
+c3_m097_02	3730	cap_3	Giraffe lighthouse road	sim	Breger and Necros meet; Roset in danger.
+c3_m097_03	3740	cap_3	Giraffe village	nao	Fisherman Barkas and Marl; separate blocks.
+c3_m097_04	3745	cap_3	Giraffe village	nao	Boy Misha, old Til and Granny Lina.
+c3_m097_05	3750	cap_3	Giraffe village	nao	Granny Lina and Tack.
+c3_m097_06	3752	cap_3	Giraffe tavern	nao	Laconic self-styled poet bartender; coded warning.
+c3_m097_07	3754	cap_3	Giraffe village	nao	Bored vacationer Dagray.
+c3_m097_08	3756	cap_3	Giraffe tavern	nao	Numeros soldier and the salted shellfish barrel.
+c3_m101_01	3800	cap_3	Wind Cave	sim	Banban found; empty chest; chase of soldiers carrying Roset.
+c3_m094_01	3900	cap_3	Ecul checkpoint	nao	Road signs only.
+c2_m272_01	7500	cap_7	Ensemble inscriptions	sim	Riddle inscriptions for ensemble magic; keep terse and rhythmic.
+c2_m290_01	8100	cap_8	Brodain town road	nao	Shao and Rachel arrive; the 'Slade' here speaks Kyoto-style: the real diplomat, not the impostor.
+c2_m291_01	8200	cap_8	Brodain castle	sim	Finale: Duor, McBain, Michel, Palman, Avin, Myle, Thomas; Dark Sun gone; Aria freed; Altos and Aria are siblings.
+c2_m292_01	8300	cap_8	Brodain departure	sim	Farewells; Aida ships Palman and Aria; Thomas offers passage.
+c2_m292_02	8310	cap_8	Brodain departure	sim	Last goodbyes; see you in Cavaro.
+c2_m152_01	9001	cap_9	Debug menu	nao	Developer chapter-skip menu.
+c2_m152_02	9002	cap_9	Debug menu	nao	Developer chapter-skip menu.
+c2_m152_03	9003	cap_9	Debug menu	nao	Developer scene-skip menu.
+c2_m148_01	9500	cap_9	Developer joke room	nao	Out-of-story parody gags (pop-culture); not canon.
+c2_m148_02	9501	cap_9	Developer joke room	nao	Parody gags.
+c2_m148_03	9502	cap_9	Developer joke room	nao	Parody shop gags.
+c2_m148_04	9503	cap_9	Developer joke room	nao	Parody of a famous robot-cat cartoon.
+c2_m148_05	9504	cap_9	Developer joke room	nao	Same parody continues.
+c2_m148_06	9505	cap_9	Developer joke room	nao	Minigames: shouting at sea, dog race, babysitting.
+c2_m148_07	9506	cap_9	Developer joke room	nao	Minigame messages.

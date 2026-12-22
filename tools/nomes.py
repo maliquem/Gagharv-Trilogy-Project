@@ -1,6 +1,6 @@
 """Fecha a tabela de nomes da trilogia: listas dos leitores + decisões -> traducao/serie/nomes.tsv.
   python -X utf8 tools/nomes.py          grava e lista o que ainda diverge sem decisão
-A decisão (traducao/serie/decisoes.tsv) vence. Sem ela: a grafia mais votada; no empate, a do leitor que viu o nome em cena."""
+A decisão (traducao/serie/decisoes.tsv) vence; "ed5:ジャン" vale só no ed5, quando o mesmo nome é de outra pessoa. Sem ela: a grafia mais votada; no empate, a do leitor que viu o nome em cena."""
 import collections, csv, difflib, re, sys, unicodedata
 from pathlib import Path
 
@@ -27,7 +27,7 @@ def tabela(p):
 def dentro(d, jp):
     """O nome decidido aparece inteiro no composto (não como pedaço de outra palavra em katakana)?"""
     k = r"[ァ-ヶー]"
-    return d != jp and len(d) > 1 and re.search((rf"(?<!{k})" if re.match(k, d) else "") + re.escape(d) + (rf"(?!{k})" if re.search(k + "$", d) else ""), jp)
+    return d != jp and len(d) > 1 and d in jp and re.search((rf"(?<!{k})" if re.match(k, d) else "") + re.escape(d) + (rf"(?!{k})" if re.search(k + "$", d) else ""), jp)
 
 
 def compoe(jp, en, dec, votos):
@@ -44,9 +44,16 @@ def compoe(jp, en, dec, votos):
     return en
 
 
+def do_jogo(jogo):
+    """nomes.tsv visto por um jogo -> {japonês: linha}."""
+    t = {r["japones"]: r for r in tabela(SERIE / "nomes.tsv")}
+    geral = {k: r for k, r in t.items() if ":" not in k}
+    return geral | {k.split(":", 1)[1]: r for k, r in t.items() if k.startswith(jogo + ":")}
+
+
 def junta():
     dec = {r["japones"]: r for r in tabela(SERIE / "decisoes.tsv")}
-    votos, dados = collections.defaultdict(list), collections.defaultdict(lambda: [set(), set(), set()])
+    votos, dados = collections.defaultdict(list), collections.defaultdict(lambda: [set(), set(), collections.defaultdict(set)])
     for p in sorted((R / "docs/leitura").glob("ed?_nomes_p?.tsv")):
         for r in tabela(p):
             jp = (r["japones"] or "").strip()
@@ -54,7 +61,7 @@ def junta():
             if r.get("ingles_sugerido"): votos[jp].append((limpa(jp, r["ingles_sugerido"]), p.name in LOTE))
             d = dados[jp]
             d[0].add(p.name[:3]); d[1].add((r.get("tipo") or "").strip())
-            if (g := (r.get("gênero") or "").strip()) in ("m", "f"): d[2].add(g)
+            if (g := (r.get("gênero") or "").strip()) in ("m", "f"): d[2][g].add(p.name[:3])
     out, aberto = [], []
     for jp in sorted(set(votos) | set(dec)):
         jogos, tipos, gen = dados[jp]
@@ -65,7 +72,7 @@ def junta():
             cena = {e for e, lote in votos[jp] if not lote}
             en, nota = compoe(jp, max(conta, key=lambda e: (conta[e], e in cena)), dec, votos), ""
             if len({re.sub(r"\W", "", e).lower() for e in conta}) > 1: aberto.append((jp, en, dict(conta)))
-        genero = "/".join(sorted(gen))
+        genero = next(iter(gen)) if len(gen) == 1 else " e ".join(f"{g} em {'/'.join(sorted(j))}" for g, j in sorted(gen.items()))
         out.append((jp, en, "; ".join(x for x in (nota, ",".join(sorted(tipos - {""})), genero and f"gênero {genero}", ",".join(sorted(jogos))) if x)))
     # nome simples vale dentro do composto mesmo sem decisão: ロボス Robos -> 武器屋のロボス Weaponsmith Robos
     base = {jp: {"ingles": en} for jp, en, _ in out if re.fullmatch(r"[ァ-ヶー]{2,}", jp) and re.fullmatch(r"[A-Z][a-z]+", en)}

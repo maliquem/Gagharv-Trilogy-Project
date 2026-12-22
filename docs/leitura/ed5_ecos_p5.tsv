@@ -1,0 +1,35 @@
+japones	ids	tipo	ingles_sugerido	nota
+白き魔女は海を越える	c8_m306_01_002	cross_game_echo	The White Witch crosses the sea	Closing card before Fin; White Witch is fixed series English (ed3).
+Ｔｈｅ　Ｌｅｇｅｎｄ　ｏｆ　ＨｅｒｏｅｓⅢ	c8_m306_01_001	cross_game_echo	49th years later... The Legend of Heroes III World.	Original is already English with the slip '49th years later'; fix to '49 years later'.
+ルーレ爺さん	c9_m161_02_016,c9_m161_03_016,c9_m161_04_016,c9_m161_05_016	cross_game_echo	Old man Roulet	Backstage joke: Thomas will be old man Roulet in III (ed3).
+僕、Ⅲでオルドスにいるんだよ	c9_m161_02_001,c9_m161_03_001,c9_m161_04_001,c9_m161_05_001	cross_game_echo	You know, in III I'm in Oldos.	Backstage joke about ed3; Oldos is the series spelling.
+ラウアールの波	c6_m270_03_040,c6_m270_04_001	cross_game_echo	the Wave of Raual	Fixed in ed3 biblia; Michel compares it to the Dark Sun disaster.
+ガガーブ	c7_m140_15_032,c7_m146_02_005,c7_m146_02_007,c7_m146_02_008	cross_game_echo	Gagharv	Series rift and calendar; same spelling in all three games.
+大蛇の背骨	c8_m295_01_003,c8_m295_01_016,c8_m338_01_007	cross_game_echo	the Great Serpent's Backbone	Fixed in ed3; Forte wants to see beyond it.
+シャリネ	c7_m140_21_010,c7_m140_21_011,c7_m140_21_012,c7_m146_02_008	cross_game_echo	Sharine	ed3 shrines of the witches' pilgrimage; here explained as built by otherworld descendants.
+魔女の巡礼	c7_m140_21_039	cross_game_echo	the Witches' Pilgrimage	Queen explains the origin of the ed3 pilgrimage.
+ティラスイール	c7_m138_03_004,c7_m138_03_006,c7_m140_21_008,c7_m140_21_009	cross_game_echo	Tirasweel	ed3 land, Michel's homeland.
+エル・フィルディン	c7_m138_03_005,s_magias_03_001,s_magias_03_002,s_magias_03_003	cross_game_echo	El Phildin	ed4 land; spell descriptions and Avin's homeland.
+アイアイサー	c6_m135_01_003,c6_m135_02_034,c6_m223_03_035	running_gag	Aye aye, sir!	Crew answer (Luca, sailors); keep identical.
+追っかけーるのさー	c6_m223_04_012	running_gag	Let's go chaase 'em!	Shao's drawl; keep the stretched vowel.
+気合い	c6_m223_03_034,c8_m293_02_013,c8_m309_03_009,c8_m309_03_012	running_gag	willpower	McBain's cure-all: 'Willpower!'; Una and Forte quote it in the finale.
+ゆ、ゆうれい	c6_m260_01_009	running_gag	a g-ghost	Captain Thomas's fear of ghosts.
+お前には、あれが目に入らねーのか	c6_m233_01_014	running_gag	Can't you see that?!	Pun: literally 'won't that fit in your eye'; reply takes it literally (something that big won't fit).
+幻のメロディー	c6_m133_10_020,c6_m133_10_022,c6_m133_10_031,c6_m219_06_008	leitmotif	the Phantom Melody	McBain's lifelong quest; = the Undersea Melody.
+水底のメロディー	c6_m133_10_016,c6_m133_10_017,c6_m133_10_024,c6_m257_08_007	leitmotif	the Undersea Melody	Leone's title; also the contest piece 'Undersea Melody ~Birth~'.
+青き葬送	c6_m133_16_004,c6_m234_01_005,c6_m234_03_021,c8_m311_02_018	leitmotif	Blue Dirge	Brodain melody; also password at the sealed door.
+水底の子守歌	c8_m309_01_020,c8_m309_01_022,c8_m311_02_019,c8_m311_02_020	leitmotif	the Undersea Lullaby	Melody of ending; shares an obbligato with Blue Dirge.
+我が生命を的にして　光なる愛をその鏡に映せしば　刻の子守歌に精霊たちも戸惑わん	c6_m271_01_007,c6_m271_02_001,c8_m309_04_001	foreshadowing	With my Life as the Mark, should the Light that is Love shine in that Mirror, at the Lullaby of Time even Spirits shall know Wavering.	Verse 1 of 3; capitalized words are the 24 resonance piece names (keep in sync with item names).
+水と大地の民　あたかも泥濘を行進する隠者のごとし	c6_m271_01_008,c6_m271_02_002,c8_m309_04_002	foreshadowing	The people of Water and Earth are like a Hermit who must March through the Mire.	Verse 2.
+風と炎、力と技　束縛から我らを解き放ち　忍耐と心眼をもって闇を禊ぐ　誕生の歌を高らかに歌わん	c6_m271_01_009,c6_m271_02_003,c8_m309_04_003	foreshadowing	Wind and Flame, Power and Skill, free us from our Binding; with Endurance and the Mind's Eye, Ablution for the Dark: let us sing aloud the song of Birth.	Verse 3.
+月に秘めた戒め	c6_m133_13_003,c6_m238_01_010	foreshadowing	A warning hidden in the moon	Aria's oracle: 'With the warning hidden in the moon, a world adrift in the void; those who stayed, those who left; when the moons cross, warped space passes time and the way opens.'
+虚無の中に漂う世界	c6_m133_13_001,c6_m238_01_011	foreshadowing	a world adrift in the void	Oracle line; repeated when the party solves it.
+我々を窮地に立たせたのも魔法だが	c6_m133_10_032,c7_m146_01_031	leitmotif	Magic drove us to the brink, yet magic also saved the world.	Ancient inscription at Selbart.
+誕生は死と対に存在している	c7_m143_03_010	leitmotif	Birth stands paired with death.	Leone on the meaning of Birth; 'behind birth is hidden peaceful sleep'.
+ひとりでも行き着けば希望はある	c8_m309_03_001,c8_m318_01_014,c8_m328_01_014	leitmotif	If even one of us gets there, there's hope.	McBain in the final run; hope motif echoing the ending narration images.
+来るべき日が訪れた	c6_m223_04_008	foreshadowing	The long-awaited day has come.	Stigma's first crack in the mask.
+闇は時を戻す	c6_m220_01_004	foreshadowing	Darkness turns back time	Switch riddle on Lect Island.
+脆き床は奈落へと導く	c6_m220_01_005	foreshadowing	A brittle floor leads to the abyss	Switch riddle pair.
+心眼を怠るな	c8_m273_01_001	leitmotif	Never neglect the Mind's Eye	Puzzle inscription; same frame as the Ablution one.
+禊を怠るな	c8_m274_01_001	leitmotif	Never neglect Ablution	Puzzle inscription.
+愛の姿を見せし者に、愛の力は宿らん	c6_m257_06_020	foreshadowing	In the one who shows the shape of love, the power of love shall dwell.	Inscription on the Love stone.

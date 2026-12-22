@@ -1,0 +1,970 @@
+japones	ingles_sugerido	tipo	gênero	cenas	nota
+旅芸人の竹光	Minstrel's Bamboo Sword	item	-	s_itens_00_01_001	
+護身刀	Guard Knife	item	-	s_itens_00_01_002,c9_m147_01_003	
+山賊の刀	Bandit Blade	item	-	s_itens_00_01_003,c9_m147_01_004	
+鋼鉄の剣	Steel Sword	item	-	s_itens_00_01_004,c9_m147_01_005	
+船乗りの刀	Sailor's Cutlass	item	-	s_itens_00_01_005,c9_m147_01_006	
+軍人の刀	Officer's Saber	item	-	s_itens_00_01_006,c9_m147_01_007	
+戦士の剣	Warrior's Sword	item	-	s_itens_00_01_007,c9_m147_01_008	
+切り裂きの剣	Ripper Sword	item	-	s_itens_00_01_008,c9_m147_01_009	
+細身の剣	Slim Sword	item	-	s_itens_00_01_009,c9_m147_01_010	
+剣士の剣	Swordsman's Sword	item	-	s_itens_00_01_010,c9_m147_01_011	
+蛇紋刀	Serpentine Blade	item	-	s_itens_00_01_011,c9_m147_01_012	
+幅広の剣	Broadsword	item	-	s_itens_00_01_012,c9_m147_01_013	nomes.tsv
+騎士の剣	Knight's Sword	item	-	s_itens_00_01_013,c6_m132_02_018	
+新月刀	New Moon Blade	item	-	s_itens_00_01_014,c9_m147_01_015	
+熟練者の剣	Veteran's Sword	item	-	s_itens_00_01_015,c9_m147_01_016	
+星屑の剣	Stardust Sword	item	-	s_itens_00_01_016,c9_m147_01_017	
+レゾナブレード	Resona Blade	item	-	s_itens_00_01_017	
+木刀	Wooden Sword	item	-	s_itens_00_01_018	nomes.tsv
+蒼騎士の剣	Azure Knight's Sword	item	-	s_itens_00_01_019,c6_m132_02_018	
+薄手のグローブ	Thin Gloves	item	-	s_itens_00_01_020,c9_m147_01_019	
+革のグローブ	Leather Gloves	item	-	s_itens_00_01_021,c9_m147_01_020	
+厚革のグローブ	Thick Leather Gloves	item	-	s_itens_00_01_022,c9_m147_01_021	
+鋲つきグローブ	Studded Gloves	item	-	s_itens_00_01_023,c9_m147_01_022	
+鉄甲つきグローブ	Iron-Plate Gloves	item	-	s_itens_00_01_024,c9_m147_01_023	
+狼爪グローブ	Wolf Claw Gloves	item	-	s_itens_00_01_025,c9_m147_01_024	
+影のグローブ	Shadow Gloves	item	-	s_itens_00_01_026,c9_m147_01_025	
+拳法家のグローブ	Martial Artist Gloves	item	-	s_itens_00_01_027,c9_m147_01_026	
+虎爪グローブ	Tiger Claw Gloves	item	-	s_itens_00_01_028,c9_m147_01_027	
+咆哮のグローブ	Roaring Gloves	item	-	s_itens_00_01_029,c9_m147_01_028	
+勝者のグローブ	Victor's Gloves	item	-	s_itens_00_01_030,c9_m147_01_029	
+熊爪グローブ	Bear Claw Gloves	item	-	s_itens_00_01_031,c9_m147_01_030	
+鉄心のグローブ	Iron Will Gloves	item	-	s_itens_00_01_032,c9_m147_01_031	
+王者のグローブ	Champion's Gloves	item	-	s_itens_00_01_033,c9_m147_01_032	
+竜爪グローブ	Dragon Claw Gloves	item	-	s_itens_00_01_034,c9_m147_01_033	
+覇者のグローブ	Conqueror's Gloves	item	-	s_itens_00_01_035,c9_m147_01_034	
+黒法師の手甲	Black Priest's Gauntlets	item	-	s_itens_00_01_036,c6_m132_02_019	
+野球のグローブ	Baseball Glove	item	-	s_itens_00_01_037,c2_m191_01_015	
+スローインダガー	Throwing Dagger	item	-	s_itens_01_01_001,c9_m147_02_001	
+ニードルダガー	Needle Dagger	item	-	s_itens_01_01_002,c9_m147_02_002	
+ラークダガー	Lark Dagger	item	-	s_itens_01_01_003,c9_m147_02_003	
+ショットダガー	Shot Dagger	item	-	s_itens_01_01_004,c9_m147_02_004	
+スワロウダガー	Swallow Dagger	item	-	s_itens_01_01_005,c9_m147_02_005	
+フラッシュダガー	Flash Dagger	item	-	s_itens_01_01_006,c9_m147_02_006	
+シャドウダガー	Shadow Dagger	item	-	s_itens_01_01_007,c9_m147_02_007	
+コンドルダガー	Condor Dagger	item	-	s_itens_01_01_008,c9_m147_02_008	
+ハリケンダガー	Hurricane Dagger	item	-	s_itens_01_01_009,c9_m147_02_009	
+クレセントダガー	Crescent Dagger	item	-	s_itens_01_01_010,c9_m147_02_010	
+チェイスダガー	Chase Dagger	item	-	s_itens_01_01_011,c9_m147_02_011	
+イーグルダガー	Eagle Dagger	item	-	s_itens_01_01_012,c9_m147_02_012	
+ブラストダガー	Blast Dagger	item	-	s_itens_01_01_013,c9_m147_02_013	
+ビートダガー	Beat Dagger	item	-	s_itens_01_01_014,c9_m147_02_014	
+シャウトダガー	Shout Dagger	item	-	s_itens_01_01_015,c9_m147_02_015	
+フルムーンダガー	Full Moon Dagger	item	-	s_itens_01_01_016,c9_m147_02_016	
+短槍	Short Spear	item	-	s_itens_01_01_021,c9_m147_02_017	
+二叉の槍	Bident	item	-	s_itens_01_01_022,c9_m147_02_018	
+長槍	Long Spear	item	-	s_itens_01_01_023,c9_m147_02_019	
+兵士の槍	Soldier's Spear	item	-	s_itens_01_01_024,c9_m147_02_020	
+蛇身の槍	Serpent Spear	item	-	s_itens_01_01_025,c9_m147_02_021	
+騎兵の槍	Cavalry Lance	item	-	s_itens_01_01_026,c9_m147_02_022	
+三叉の槍	Trident	item	-	s_itens_01_01_027,c9_m147_02_023	
+閃光の槍	Flash Spear	item	-	s_itens_01_01_028,c9_m147_02_024	
+迎撃の槍	Intercept Spear	item	-	s_itens_01_01_029,c9_m147_02_025	
+青竜の槍	Blue Dragon Spear	item	-	s_itens_01_01_030,c9_m147_02_026	
+貫通の槍	Piercing Spear	item	-	s_itens_01_01_031,c9_m147_02_027	
+突撃騎兵の槍	Charger's Lance	item	-	s_itens_01_01_032,c9_m147_02_028	
+鳳凰の槍	Phoenix Spear	item	-	s_itens_01_01_033,c9_m147_02_029	
+雷撃槍	Thunder Spear	item	-	s_itens_01_01_034,c9_m147_02_030	
+戦乙女の槍	Valkyrie Spear	item	-	s_itens_01_01_035,c9_m147_02_031	
+竜騎兵の槍	Dragoon Lance	item	-	s_itens_01_01_036,c9_m147_02_032	
+テイクハンマー	Take Hammer	item	-	s_itens_02_01_001,c9_m147_03_001	
+ライトハンマー	Light Hammer	item	-	s_itens_02_01_002,c9_m147_03_002	
+ソーンハンマー	Thorn Hammer	item	-	s_itens_02_01_003,c9_m147_03_003	
+ビートルハンマー	Beetle Hammer	item	-	s_itens_02_01_004,c9_m147_03_004	
+ロングハンマー	Long Hammer	item	-	s_itens_02_01_005,c9_m147_03_005	
+ネイルハンマー	Nail Hammer	item	-	s_itens_02_01_006,c9_m147_03_006	
+ミドルハンマー	Middle Hammer	item	-	s_itens_02_01_007,c9_m147_03_007	
+シャークハンマー	Shark Hammer	item	-	s_itens_02_01_008,c9_m147_03_008	
+フレイルハンマー	Flail Hammer	item	-	s_itens_02_01_009,c9_m147_03_009	
+ヘヴィハンマー	Heavy Hammer	item	-	s_itens_02_01_010,c9_m147_03_010	
+ブレイクハンマー	Break Hammer	item	-	s_itens_02_01_011,c9_m147_03_011	
+オルカハンマー	Orca Hammer	item	-	s_itens_02_01_012,c9_m147_03_012	
+ウォーハンマー	War Hammer	item	-	s_itens_02_01_013,c9_m147_03_013	
+ハイパーハンマー	Hyper Hammer	item	-	s_itens_02_01_014,c9_m147_03_014	
+ホエールハンマー	Whale Hammer	item	-	s_itens_02_01_015,c9_m147_03_015	
+バーストハンマー	Burst Hammer	item	-	s_itens_02_01_016,c9_m147_03_016	
+射的の弓	Target Bow	item	-	s_itens_02_01_021,c9_m147_03_017	
+ユズの弓	Yuzu Bow	item	-	s_itens_02_01_022,c9_m147_03_018	
+牧童の弓	Herdsman's Bow	item	-	s_itens_02_01_023,c9_m147_03_019	
+旋風の弓	Whirlwind Bow	item	-	s_itens_02_01_024,c9_m147_03_020	
+カエデの弓	Maple Bow	item	-	s_itens_02_01_025,c9_m147_03_021	
+狩人の弓	Hunter's Bow	item	-	s_itens_02_01_026,c9_m147_03_022	
+吹雪の弓	Blizzard Bow	item	-	s_itens_02_01_027,c9_m147_03_023	
+イチイの弓	Yew Bow	item	-	s_itens_02_01_028,c9_m147_03_024	
+狙撃手の弓	Sniper's Bow	item	-	s_itens_02_01_029,c9_m147_03_025	
+雷鳴の弓	Thunderclap Bow	item	-	s_itens_02_01_030,c9_m147_03_026	
+ヒイラギの弓	Holly Bow	item	-	s_itens_02_01_031,c9_m147_03_027	
+兜割りの弓	Helm Splitter Bow	item	-	s_itens_02_01_032,c9_m147_03_028	
+十字の弓	Cross Bow	item	-	s_itens_02_01_033,c9_m147_03_029	
+妖精の弓	Fairy Bow	item	-	s_itens_02_01_034,c9_m147_03_030	
+トネリコの弓	Ash Bow	item	-	s_itens_02_01_035,c9_m147_03_031	
+大地の弓	Earth Bow	item	-	s_itens_02_01_036,c9_m147_03_032	
+マグノリアの弩	Magnolia Crossbow	item	-	s_itens_02_01_037	
+ブーメラン	Boomerang	item	-	s_itens_03_01_001,c3_m199_02_018	nomes.tsv
+ハイブーメラン	High Boomerang	item	-	s_itens_03_01_002	
+チャクラム	Chakram	item	-	s_itens_03_01_003	nomes.tsv
+ハイチャクラム	High Chakram	item	-	s_itens_03_01_004	
+ハイゲイラー	High Gayla	item	-	s_itens_03_01_005	
+スピンソーサー	Spin Saucer	item	-	s_itens_03_01_006	nomes.tsv
+イエガー	Jaeger	item	-	s_itens_03_01_007	
+ホエールウィンド	Whale Wind	item	-	s_itens_03_01_008	
+ヘゼルロッド	Hazel Rod	item	-	s_itens_03_01_009	
+マルベリーロッド	Mulberry Rod	item	-	s_itens_03_01_010	
+ローズベイロッド	Rosebay Rod	item	-	s_itens_03_01_011	
+フェアロッド	Fair Rod	item	-	s_itens_03_01_012	
+エルムロッド	Elm Rod	item	-	s_itens_03_01_013	
+アシューロッド	Ashwood Rod	item	-	s_itens_03_01_014	
+ランクルケイン	Rankle Cane	item	-	s_itens_03_01_015	
+オークロッド	Oak Rod	item	-	s_itens_03_01_016	
+旅芸人の服	Minstrel's Garb	item	-	s_itens_03_01_019,c9_m147_04_001	
+毛皮	Fur Pelt	item	-	s_itens_03_01_020,c1_m034_03_007	
+革鎧	Leather Armor	item	-	s_itens_03_01_021,c9_m147_04_003	
+なめし革の鎧	Tanned Leather Armor	item	-	s_itens_03_01_022,c9_m147_04_004	
+強化革鎧	Hardened Leather	item	-	s_itens_03_01_023,c9_m147_04_005	
+鋲つき鎧	Studded Armor	item	-	s_itens_03_01_024,c9_m147_04_006	
+戦士の鎧	Warrior's Armor	item	-	s_itens_03_01_025,c9_m147_04_007	
+胸当て	Breastplate	item	-	s_itens_03_01_026,c9_m147_04_008	
+環鎖鎧	Ring Mail	item	-	s_itens_03_01_027,c9_m147_04_009	
+剣士の鎧	Swordsman's Armor	item	-	s_itens_03_01_028,c9_m147_04_010	
+鎖かたびら	Chain Mail	item	-	s_itens_03_01_029,c9_m147_04_011	
+板金鎧	Plate Armor	item	-	s_itens_03_01_030,c9_m147_04_012	
+騎士の鎧	Knight's Armor	item	-	s_itens_03_01_031,c9_m147_04_013	
+狂戦士の毛皮	Berserker Pelt	item	-	s_itens_03_01_032,c9_m147_04_014	
+装甲兵の鎧	Armored Trooper Mail	item	-	s_itens_03_01_033,c9_m147_04_015	
+奇跡の鎧	Miracle Armor	item	-	s_itens_03_01_034,c9_m147_04_016	
+重量鎧	Heavy Armor	item	-	s_itens_03_01_035,c2_m191_01_013	
+ミニスカート	Miniskirt	item	-	s_itens_03_01_036,c2_m191_01_014	nomes.tsv
+旅芸人の盾	Minstrel's Shield	item	-	s_itens_04_01_001,c9_m147_04_017	
+帆布の盾	Canvas Shield	item	-	s_itens_04_01_002,c9_m147_04_018	
+小型の盾	Small Shield	item	-	s_itens_04_01_003,c9_m147_04_019	nomes.tsv
+藤の盾	Rattan Shield	item	-	s_itens_04_01_004,c9_m147_04_020	
+円形の盾	Round Shield	item	-	s_itens_04_01_005,c9_m147_04_021	
+海賊の盾	Pirate Shield	item	-	s_itens_04_01_006,c9_m147_04_022	
+戦士の盾	Warrior's Shield	item	-	s_itens_04_01_007,c9_m147_04_023	
+中型の盾	Medium Shield	item	-	s_itens_04_01_008,c9_m147_04_024	
+凧型の盾	Kite Shield	item	-	s_itens_04_01_009,c9_m147_04_025	
+剣士の盾	Swordsman's Shield	item	-	s_itens_04_01_010,c9_m147_04_026	
+大型の盾	Large Shield	item	-	s_itens_04_01_011,c9_m147_04_027	nomes.tsv
+鉄甲の盾	Iron Shield	item	-	s_itens_04_01_012,c9_m147_04_028	
+騎士の盾	Knight's Shield	item	-	s_itens_04_01_013,c9_m147_04_029	
+突撃兵の盾	Assault Shield	item	-	s_itens_04_01_014,c9_m147_04_030	
+鉄壁の盾	Ironwall Shield	item	-	s_itens_04_01_015,c9_m147_04_031	
+守護の盾	Guardian Shield	item	-	s_itens_04_01_016,c9_m147_04_032	
+うちわ	Paper Fan	item	-	s_itens_04_01_017,c0_m072_09_012	
+禊の共鳴石	Ablution Resonance Stone	item	-	s_itens_04_01_021	
+心眼の共鳴石	Mind's Eye Resonance Stone	item	-	s_itens_04_01_022	
+水の共鳴石	Water Resonance Stone	item	-	s_itens_04_01_023	
+生命の共鳴石	Life Resonance Stone	item	-	s_itens_04_01_024	
+大地の共鳴石	Earth Resonance Stone	item	-	s_itens_04_01_025	
+子守歌の共鳴石	Lullaby Resonance Stone	item	-	s_itens_04_01_026	
+忍耐の共鳴石	Endurance Resonance Stone	item	-	s_itens_04_01_027	
+技の共鳴石	Skill Resonance Stone	item	-	s_itens_04_01_028	
+束縛の共鳴石	Binding Resonance Stone	item	-	s_itens_04_01_029	
+的の共鳴石	Mark Resonance Stone	item	-	s_itens_04_01_030	
+光の共鳴石	Light Resonance Stone	item	-	s_itens_04_01_031	
+行進の共鳴石	March Resonance Stone	item	-	s_itens_04_01_032	
+力の共鳴石	Power Resonance Stone	item	-	s_itens_04_01_033	
+闇の共鳴石	Darkness Resonance Stone	item	-	s_itens_04_01_034,c4_m265_02_003	
+風の共鳴石	Wind Resonance Stone	item	-	s_itens_04_01_035	
+精霊の共鳴石	Spirit Resonance Stone	item	-	s_itens_04_01_036	
+炎の共鳴石	Flame Resonance Stone	item	-	s_itens_04_01_037,c4_m187_01_018	
+戸惑いの共鳴石	Wavering Resonance Stone	item	-	s_itens_04_01_038	
+泥濘の共鳴石	Mire Resonance Stone	item	-	s_itens_04_01_039,c5_m127_01_017	
+鏡の共鳴石	Mirror Resonance Stone	item	-	s_itens_04_01_040	
+愛の共鳴石	Love Resonance Stone	item	-	s_itens_05_01_001,c8_m273_01_003	
+刻の共鳴石	Time Resonance Stone	item	-	s_itens_05_01_002	
+隠者の共鳴石	Hermit Resonance Stone	item	-	s_itens_05_01_003	
+誕生の共鳴石	Birth Resonance Stone	item	-	s_itens_05_01_004,c8_m275_01_023	
+それ見よ我が元気	Look How Lively I Am	item	-	s_itens_05_01_012,c0_m326_01_003	
+木漏れ日の詩	Song of Dappled Sunlight	item	-	s_itens_05_01_013	
+ゆかいな小鳥	Merry Little Bird	item	-	s_itens_05_01_014	
+旅人たちの前奏曲	The Travelers' Prelude	item	-	s_itens_05_01_015,c0_m002_16_024	
+陽気な旅人	The Cheerful Traveler	item	-	s_itens_05_01_016	
+ともに踊らん	Come, Dance With Me	item	-	s_itens_05_01_017	
+心を開いて	Open Your Heart	item	-	s_itens_05_01_018,c1_m023_04_019	
+エチュード	Etude	item	-	s_itens_05_01_019,c1_m032_04_005	
+森と海のメモリア	Memoria of Forest and Sea	item	-	s_itens_05_01_020	
+フリーズソード	Freeze Sword	item	-	s_itens_05_01_021	
+フレイムソード	Flame Sword	item	-	s_itens_05_01_022	
+キュアーソード	Cure Sword	item	-	s_itens_05_01_023	
+ノックソード	Knock Sword	item	-	s_itens_05_01_024	
+諸刃の剣	Double-Edged Sword	item	-	s_itens_05_01_025,c0_m072_08_029	
+コンフュナックル	Confuse Knuckle	item	-	s_itens_05_01_026	
+サンダーナックル	Thunder Knuckle	item	-	s_itens_05_01_027	
+レッシュナックル	Resh Knuckle	item	-	s_itens_05_01_028	
+ノックナックル	Knock Knuckle	item	-	s_itens_05_01_029	
+スリープボウ	Sleep Bow	item	-	s_itens_05_01_031	
+ノックボウ	Knock Bow	item	-	s_itens_05_01_032	
+エアーボウ	Air Bow	item	-	s_itens_05_01_033	
+テレポアーマー	Telepo Armor	item	-	s_itens_05_01_036	
+アースアーマー	Earth Armor	item	-	s_itens_05_01_037	
+ウォータアーマー	Water Armor	item	-	s_itens_05_01_038	
+ファイヤアーマー	Fire Armor	item	-	s_itens_05_01_039	
+エアアーマー	Air Armor	item	-	s_itens_05_01_040	
+闘魂はちまき	Fighting Spirit Band	item	-	s_itens_06_01_021	
+真紅のバンダナ	Crimson Bandana	item	-	s_itens_06_01_022	
+角つき兜	Horned Helm	item	-	s_itens_06_01_023,c9_m147_05_001	
+ブロックコート	Block Coat	item	-	s_itens_06_01_024	
+フリップマント	Flip Cloak	item	-	s_itens_06_01_025	
+ガードジャケット	Guard Jacket	item	-	s_itens_06_01_026	
+コバルトリング	Cobalt Ring	item	-	s_itens_06_01_027	
+ホワイトリング	White Ring	item	-	s_itens_06_01_028	
+シルバーリング	Silver Ring	item	-	s_itens_06_01_029	
+水玉リボン	Polka-Dot Ribbon	item	-	s_itens_06_01_030	
+貝の髪飾り	Shell Hairpin	item	-	s_itens_06_01_031	
+とんがり帽子	Pointed Hat	item	-	s_itens_06_01_032,c9_m147_05_004	
+ジョリィホルダー	Jolly Holder	item	-	s_itens_06_01_033	
+ハッピィホルダー	Happy Holder	item	-	s_itens_06_01_034	
+ラッキィホルダー	Lucky Holder	item	-	s_itens_06_01_035	
+磁気ネックレス	Magnetic Necklace	item	-	s_itens_06_01_036,c9_m147_05_008	
+コールベル	Call Bell	item	-	s_itens_06_01_037,c2_m191_01_009	
+ノイズベル	Noise Bell	item	-	s_itens_06_01_038,c2_m191_01_010	
+リザレクリング	Resurrect Ring	item	-	s_itens_06_01_039	
+エコノミィリング	Economy Ring	item	-	s_itens_06_01_040,c9_m147_05_009	
+エナジーリング	Energy Ring	item	-	s_itens_07_01_001,c9_m147_05_010	
+詠唱のティアラ	Tiara of Chanting	item	-	s_itens_07_01_002	nomes.tsv
+ブレスリング	Bless Ring	item	-	s_itens_07_01_003	
+リッシュ人形	Rich Doll	item	-	s_itens_07_01_004	
+記念コイン	Commemorative Coin	item	-	s_itens_07_01_005	
+紅蓮の爪	Crimson Claw	item	-	s_itens_07_01_006,c6_m132_02_020	
+ウサ耳	Bunny Ears	item	-	s_itens_07_01_007,c2_m191_01_016	
+浄化のお守り	Purifying Charm	item	-	s_itens_07_01_008,c2_m191_01_017	
+気付けのお守り	Reviving Charm	item	-	s_itens_07_01_009,c2_m191_01_018	
+キュアーの小瓶	Small Cure Vial	item	-	s_itens_07_01_021	
+キュアーの中瓶	Medium Cure Vial	item	-	s_itens_07_01_022	
+キュアーの大瓶	Large Cure Vial	item	-	s_itens_07_01_023	
+レッシュの小瓶	Small Resh Vial	item	-	s_itens_07_01_024	
+レッシュの中瓶	Medium Resh Vial	item	-	s_itens_07_01_025	
+レッシュの大瓶	Large Resh Vial	item	-	s_itens_07_01_026	
+ビー玉	Marble	item	-	s_itens_07_01_027,c0_m002_01_006	nomes.tsv
+釣竿	Fishing Rod	item	-	s_itens_07_01_028,c0_m107_03_024	
+ミントキャンディ	Mint Candy	item	-	s_itens_07_01_029,c0_m232_08_015	
+焼き立てパン	Fresh-Baked Bread	item	-	s_itens_07_01_030,c1_m037_01_005	
+ピリフィの薬	Purify Medicine	item	-	s_itens_07_01_031	
+ラキティの薬	Rakity Medicine	item	-	s_itens_07_01_032	
+レストアの薬	Restore Medicine	item	-	s_itens_07_01_033	
+トランキの薬	Tranqui Medicine	item	-	s_itens_07_01_034	
+パナシアの薬	Panacea Medicine	item	-	s_itens_07_01_035	
+リザレクの薬	Resurrect Medicine	item	-	s_itens_07_01_036	
+ピッグサブレ	Pig Sable Cookie	item	-	s_itens_07_01_037	
+リュトムパイ	Lytom Pie	item	-	s_itens_07_01_038	
+鳴り石のかけら	Singing Stone Shard	item	-	s_itens_08_01_001,c7_m143_01_014	
+タープ	Tarp	item	-	s_itens_08_01_002	
+炎の手投げ玉	Fire Bomb	item	-	s_itens_08_01_003	
+水の手投げ玉	Water Bomb	item	-	s_itens_08_01_004	
+アメジスト	Amethyst	item	-	s_itens_08_01_020	
+パール	Pearl	item	-	s_itens_08_01_021	
+ラピスラズリ	Lapis Lazuli	item	-	s_itens_08_01_022	
+エメラルド	Emerald	item	-	s_itens_08_01_023	
+キャッツアイ	Cat's Eye	item	-	s_itens_08_01_024	
+ルビー	Ruby	item	-	s_itens_08_01_025,c6_m132_12_001	
+スターサファイヤ	Star Sapphire	item	-	s_itens_08_01_026	
+ブルーダイヤ	Blue Diamond	item	-	s_itens_08_01_027	
+クロダイ	Black Porgy	item	-	s_itens_08_01_030,c0_m006_16_017	
+サンショウウオ	Salamander	item	-	s_itens_08_01_031,c0_m007_07_017	
+メジナ	Opaleye	item	-	s_itens_08_01_032,c0_m056_01_022	
+ブラックバス	Black Bass	item	-	s_itens_08_01_033	
+ニジマス	Rainbow Trout	item	-	s_itens_08_01_034	
+アユ	Sweetfish	item	-	s_itens_08_01_035	
+キンブナ	Golden Carp	item	-	s_itens_08_01_036	
+ヤマメ	Cherry Trout	item	-	s_itens_08_01_037	
+イワナ	Char	item	-	s_itens_08_01_038	
+シーラス	Glass Eel	item	-	s_itens_08_01_039,c0_m000_01_005	
+染料の袋	Sack of Dye	item	-	s_itens_09_01_001	
+旅券手帳	Passport Booklet	item	-	s_itens_09_01_002,c0_m001_01_011	
+乗船券	Boarding Ticket	item	-	s_itens_09_01_003,c9_m147_06_003	
+楽譜帳	Music Book	item	-	s_itens_09_01_004	
+合鍵	Spare Key	item	-	s_itens_09_01_005	
+染料の支払い	Dye Payment	item	-	s_itens_09_01_006	
+魔法の地図	Magic Map	item	-	s_itens_09_01_007,c0_m000_03_017	
+伝票	Delivery Slip	item	-	s_itens_09_01_008,c0_m018_09_025	
+古い鍵	Old Key	item	-	s_itens_09_01_009	
+バケツ	Bucket	item	-	s_itens_09_01_010,c0_m039_02_011	
+子爵の紹介状	Viscount's Letter	item	-	s_itens_09_01_011	
+公爵への手紙	Letter to the Duke	item	-	s_itens_09_01_012	
+ビロードの小袋	Velvet Pouch	item	-	s_itens_09_01_013	
+パン入り大袋	Big Bag of Bread	item	-	s_itens_09_01_014	
+唐辛子	Red Pepper	item	-	s_itens_09_01_015,c0_m006_01_017	
+鳴石	Singing Stone	item	-	s_itens_09_01_016,c0_m000_03_001	
+お菓子	Sweets	item	-	s_itens_09_01_017,c1_m023_02_032	
+祠の鍵	Shrine Key	item	-	s_itens_09_01_018	
+メモ	Memo	item	-	s_itens_09_01_019,c2_m069_01_013	
+クロトの糸	Kurot's Thread	item	-	s_itens_09_01_020,c3_m087_07_007	
+ポスター	Poster	item	-	s_itens_09_01_021,c1_m023_02_014	
+虫かご	Bug Cage	item	-	s_itens_09_01_022	
+鉄の鍵	Iron Key	item	-	s_itens_09_01_024,c7_m143_03_032	nomes.tsv
+レゾナストーン	Resona Stone	item	-	s_itens_09_01_025,c7_m143_01_004	
+招待券	Invitation	item	-	s_itens_09_01_026,c3_m198_02_006	
+スプーンセット	Spoon Set	item	-	s_itens_09_01_027,c3_m079_08_027	
+鉄の火掻き棒	Iron Fire Poker	item	-	s_itens_09_01_028	
+ロイヤルハーブ	Royal Herb	item	-	s_itens_09_01_029,c5_m119_04_011	
+組立て室の報告書	Assembly Room Report	item	-	s_itens_09_01_030,c5_m218_10_031	
+燃料室の報告書	Fuel Room Report	item	-	s_itens_09_01_031,c5_m218_10_033	
+部品室の報告書	Parts Room Report	item	-	s_itens_09_01_032,c5_m218_10_032	
+１階の報告書	First Floor Report	item	-	s_itens_09_01_033,c5_m197_02_003	
+招待券の束	Bundle of Invitations	item	-	s_itens_09_01_034	
+倉庫の鍵	Warehouse Key	item	-	s_itens_09_01_035,c3_m105_01_027	
+クロトの糸の代金	Payment for Kurot Thread	item	-	s_itens_09_01_036	
+くまのぬいぐるみ	Teddy Bear	item	-	s_itens_09_01_037	
+灯台の鍵	Lighthouse Key	item	-	s_itens_09_01_038	
+人形の騎士の本	The Puppet Knight	item	-	s_itens_09_01_039	
+詐欺師フロードの本	Fraud the Swindler	item	-	s_itens_09_01_040	
+岩柱の鍵	Rock Pillar Key	item	-	s_itens_10_01_001,c4_m252_01_026	
+クサビ	Wedge	item	-	s_itens_10_01_002,c1_m042_05_012	
+地下室の鍵	Cellar Key	item	-	s_itens_10_01_003,c6_m133_15_002	
+お食事	Meal	item	-	s_itens_10_01_004,c2_m075_02_002	
+闇の太陽	The Dark Sun	item	-	s_itens_10_01_005,c0_m018_08_002	comum
+泥湖の原生生物	Native Life of the Mud Lake	item	-	s_itens_10_01_006,c5_m125_10_024	
+キメラの研究	A Study of Chimeras	item	-	s_itens_10_01_007,c5_m125_10_031	
+魔獣観察手帳	Beast Observation Log	item	-	s_itens_10_01_008	
+水底のメロディー	Undersea Melody	item	-	s_itens_10_01_027,c0_m007_06_037	
+コルブラント	Colbrand	item	-	s_itens_10_01_028	
+ユーフォリア	Euphoria	item	-	s_itens_10_01_029	
+エンジェリクボウ	Angelic Bow	item	-	s_itens_10_01_030	
+メリュジーヌボウ	Melusine Bow	item	-	s_itens_10_01_031	
+リープアーマー	Leap Armor	item	-	s_itens_10_01_033	
+ノームアーマー	Gnome Armor	item	-	s_itens_10_01_034	
+シアナアーマー	Cyana Armor	item	-	s_itens_10_01_035	
+ピュラアーマー	Pyra Armor	item	-	s_itens_10_01_036	
+ジニーアーマー	Genie Armor	item	-	s_itens_10_01_037	
+人形の騎士 第 1巻	The Puppet Knight Vol. 1	livro	-	s_itens_11_01_012	
+人形の騎士 第 2巻	The Puppet Knight Vol. 2	livro	-	s_itens_11_01_013	
+人形の騎士 第 3巻	The Puppet Knight Vol. 3	livro	-	s_itens_11_01_014	
+人形の騎士 第 4巻	The Puppet Knight Vol. 4	livro	-	s_itens_11_01_015	
+人形の騎士 第 5巻	The Puppet Knight Vol. 5	livro	-	s_itens_11_01_016	
+人形の騎士 第 6巻	The Puppet Knight Vol. 6	livro	-	s_itens_11_01_017	
+人形の騎士 第 7巻	The Puppet Knight Vol. 7	livro	-	s_itens_11_01_018	
+人形の騎士 第 8巻	The Puppet Knight Vol. 8	livro	-	s_itens_11_01_019	
+人形の騎士 第 9巻	The Puppet Knight Vol. 9	livro	-	s_itens_11_01_020	
+人形の騎士 第10巻	The Puppet Knight Vol. 10	livro	-	s_itens_11_01_021	
+人形の騎士 第11巻	The Puppet Knight Vol. 11	livro	-	s_itens_11_01_022	
+人形の騎士 第12巻	The Puppet Knight Vol. 12	livro	-	s_itens_11_01_023	
+人形の騎士 第13巻	The Puppet Knight Vol. 13	livro	-	s_itens_11_01_024	
+人形の騎士 第14巻	The Puppet Knight Vol. 14	livro	-	s_itens_11_01_025	
+人形の騎士 第15巻	The Puppet Knight Vol. 15	livro	-	s_itens_11_01_026	
+人形の騎士 第16巻	The Puppet Knight Vol. 16	livro	-	s_itens_11_01_027	
+人形の騎士 第17巻	The Puppet Knight Vol. 17	livro	-	s_itens_11_01_028	
+人形の騎士 第18巻	The Puppet Knight Vol. 18	livro	-	s_itens_11_01_029	
+人形の騎士 第19巻	The Puppet Knight Vol. 19	livro	-	s_itens_11_01_030	
+人形の騎士 第20巻	The Puppet Knight Vol. 20	livro	-	s_itens_11_01_031	
+人形の騎士 第21巻	The Puppet Knight Vol. 21	livro	-	s_itens_11_01_032	
+人形の騎士 第22巻	The Puppet Knight Vol. 22	livro	-	s_itens_11_01_033	
+詐欺師フロード 第 1巻	Fraud the Swindler Vol. 1	livro	-	s_itens_11_01_037	
+詐欺師フロード 第 2巻	Fraud the Swindler Vol. 2	livro	-	s_itens_11_01_038	
+詐欺師フロード 第 3巻	Fraud the Swindler Vol. 3	livro	-	s_itens_11_01_039	
+詐欺師フロード 第 4巻	Fraud the Swindler Vol. 4	livro	-	s_itens_11_01_040	
+詐欺師フロード 第 5巻	Fraud the Swindler Vol. 5	livro	-	s_itens_12_01_001	
+詐欺師フロード 第 6巻	Fraud the Swindler Vol. 6	livro	-	s_itens_12_01_002	
+詐欺師フロード 第 7巻	Fraud the Swindler Vol. 7	livro	-	s_itens_12_01_003	
+詐欺師フロード 第 8巻	Fraud the Swindler Vol. 8	livro	-	s_itens_12_01_004	
+詐欺師フロード 第 9巻	Fraud the Swindler Vol. 9	livro	-	s_itens_12_01_005	
+詐欺師フロード 第10巻	Fraud the Swindler Vol. 10	livro	-	s_itens_12_01_006	
+詐欺師フロード 第11巻	Fraud the Swindler Vol. 11	livro	-	s_itens_12_01_007	
+詐欺師フロード 第12巻	Fraud the Swindler Vol. 12	livro	-	s_itens_12_01_008	
+地法　ランドブル	Earth: Landbull	magia	-	s_magias_01_001	
+地法　グランドル	Earth: Grandol	magia	-	s_magias_01_002	
+水法　スパッシュ	Water: Spash	magia	-	s_magias_01_005	
+水法　レイレイン	Water: Rayrain	magia	-	s_magias_01_006	
+火法　ファイヤー	Fire: Fire	magia	-	s_magias_01_009	
+火法　ラフレイム	Fire: La Flame	magia	-	s_magias_01_010	
+風法　ハリケーン	Wind: Hurricane	magia	-	s_magias_01_013	
+風法　サイクロン	Wind: Cyclone	magia	-	s_magias_01_014	
+雷法　サンダラン	Thunder: Thunderan	magia	-	s_magias_01_017	
+雷法　シャイニン	Thunder: Shinin	magia	-	s_magias_01_018	
+闇法　ブロッケン	Dark: Brocken	magia	-	s_magias_01_021	
+闇法　ダークネス	Dark: Darkness	magia	-	s_magias_01_022	
+地精グランティス	Earth Spirit Grantis	magia	-	s_magias_01_025	
+水精ネランディア	Water Spirit Neraida	magia	-	s_magias_01_026	
+火精アリマージュ	Fire Spirit Alimage	magia	-	s_magias_01_027	
+風精ラファーリア	Wind Spirit Rafalia	magia	-	s_magias_01_028	
+雷精リュミエール	Thunder Spirit Lumiere	magia	-	s_magias_01_029	
+闇精エレボニウス	Dark Spirit Erebonius	magia	-	s_magias_01_030	
+生命　回復Ⅰ	Life: Heal I	magia	-	s_magias_01_031	
+生命　回復Ⅱ	Life: Heal II	magia	-	s_magias_01_032	
+生命　全体回復	Life: Heal All	magia	-	s_magias_01_033	
+生命　完全回復	Life: Full Heal	magia	-	s_magias_01_034	
+覚醒のフレーズ	Awakening Phrase	magia	-	s_magias_01_035	
+復活のフレーズ	Revival Phrase	magia	-	s_magias_01_036	
+奇跡のフレーズ	Miracle Phrase	magia	-	s_magias_01_037	
+禊　コンテレクト	Ablution: Contelect	magia	-	s_magias_01_038	
+禊　リカバリー	Ablution: Recovery	magia	-	s_magias_01_039	
+状態回復３	Status Heal 3	magia	-	s_magias_01_040	
+状態回復４	Status Heal 4	magia	-	s_magias_02_001	
+状態回復５	Status Heal 5	magia	-	s_magias_02_002	
+状態回復６	Status Heal 6	magia	-	s_magias_02_003	
+フォルテッシモ	Fortissimo	magia	-	s_magias_02_004	
+ターゲット	Target	magia	-	s_magias_02_005	
+ガードアップ	Guard Up	magia	-	s_magias_02_006	
+ドッジアップ	Dodge Up	magia	-	s_magias_02_007	
+アレグロ	Allegro	magia	-	s_magias_02_008	
+アダージョ	Adagio	magia	-	s_magias_02_009	
+リフレックス	Reflex	magia	-	s_magias_02_010	
+トランスパー	Transpar	magia	-	s_magias_02_011	
+マインドアイズ	Mind Eyes	magia	-	s_magias_02_012	
+ララバイ	Lullaby	magia	-	s_magias_02_013	
+バインド	Bind	magia	-	s_magias_02_014,c0_m018_08_010	nomes.tsv
+タイムストップ	Time Stop	magia	-	s_magias_02_015	
+ハリイアップ	Hurry Up	magia	-	s_magias_02_016	
+地×水	Earth x Water	magia	-	s_magias_02_021	
+地×火	Earth x Fire	magia	-	s_magias_02_022	
+地×風	Earth x Wind	magia	-	s_magias_02_023	
+地×雷	Earth x Thunder	magia	-	s_magias_02_024	
+地×闇	Earth x Dark	magia	-	s_magias_02_025	
+水×火	Water x Fire	magia	-	s_magias_02_026	
+水×風	Water x Wind	magia	-	s_magias_02_027	
+水×雷	Water x Thunder	magia	-	s_magias_02_028	
+水×闇	Water x Dark	magia	-	s_magias_02_029	
+火×風	Fire x Wind	magia	-	s_magias_02_030	
+火×雷	Fire x Thunder	magia	-	s_magias_02_031	
+火×闇	Fire x Dark	magia	-	s_magias_02_032	
+風×雷	Wind x Thunder	magia	-	s_magias_02_033	
+風×闇	Wind x Dark	magia	-	s_magias_02_034	
+雷×闇	Thunder x Dark	magia	-	s_magias_02_035	
+ストーンブラスト	Stone Blast	magia	-	s_magias_03_001	
+アクアリップ	Aqua Rip	magia	-	s_magias_03_002	
+ファイヤーボール	Fireball	magia	-	s_magias_03_003	
+エアギュレート	Airgulate	magia	-	s_magias_03_004	
+シャインブレッド	Shine Bread	magia	-	s_magias_03_005	nomes.tsv
+オキサイドリング	Oxide Ring	magia	-	s_magias_03_006	
+レア	Rhea	magia	-	s_magias_03_007	nomes.tsv
+プレア	Prea	magia	-	s_magias_03_008	nomes.tsv
+プレアラ	Preala	magia	-	s_magias_03_009	nomes.tsv
+キュアポイズン	Cure Poison	magia	-	s_magias_03_010	
+キュアパラライズ	Cure Paralyze	magia	-	s_magias_03_011	
+リストア	Restore	magia	-	s_magias_03_012	nomes.tsv
+ダッシュ	Dash	magia	-	s_magias_03_014	nomes.tsv
+コンフュージョン	Confusion	magia	-	s_magias_03_015	nomes.tsv
+アンチマジック	Anti-Magic	magia	-	s_magias_03_016	nomes.tsv
+ヘイズ	Haze	magia	-	s_magias_03_017	
+テレポート	Teleport	magia	-	s_magias_03_019	nomes.tsv
+マジックシールド	Magic Shield	magia	-	s_magias_03_020	nomes.tsv
+サイレス	Silence	magia	-	s_magias_03_021	nomes.tsv
+ミスト	Mist	magia	-	s_magias_03_022	
+スリープ	Sleep	magia	-	s_magias_03_023	nomes.tsv
+ダブルストライク	Double Strike	magia	-	s_magias_03_031	
+ジャンプラッシュ	Jump Rush	magia	-	s_magias_03_033	
+クォーターヒット	Quarter Hit	magia	-	s_magias_03_034	
+ステップラッシュ	Step Rush	magia	-	s_magias_03_035	
+ラインラッシュ	Line Rush	magia	-	s_magias_03_036	
+ラウンドラッシュ	Round Rush	magia	-	s_magias_03_037	
+ロックラッシュ	Rock Rush	magia	-	s_magias_03_038,c0_m007_04_001	
+アッパ－カット	Uppercut	magia	-	s_magias_03_039	
+アースクエイク	Earthquake	magia	-	s_magias_03_040	
+ダブルショット	Double Shot	magia	-	s_magias_04_001	
+ロングショット	Long Shot	magia	-	s_magias_04_002	
+レインショット	Rain Shot	magia	-	s_magias_04_003	
+生命の歌　回復	Song of Life: Heal	magia	-	s_magias_04_004	
+ホーマー	Homer	magia	-	s_magias_04_005	
+メガトンハンマー	Megaton Hammer	magia	-	s_magias_04_006	
+生命の歌　全体回復	Song of Life: Heal All	magia	-	s_magias_04_007	
+生命の歌　完全回復	Song of Life: Full Heal	magia	-	s_magias_04_008	
+禊の歌　コンテレクト	Ablution Song: Contelect	magia	-	s_magias_04_009	
+チアボイス	Cheer Voice	magia	-	s_magias_04_011	
+禊の歌　リカバリー	Ablution Song: Recovery	magia	-	s_magias_04_012	
+愛の歌　覚醒	Song of Love: Awakening	magia	-	s_magias_04_013	
+愛の歌　奇跡	Song of Love: Miracle	magia	-	s_magias_04_014	
+チェスト	Chest!	magia	-	s_magias_04_016	
+ヴァルキリー	Valkyrie	magia	-	s_magias_04_017	
+グランドスラム	Grand Slam	magia	-	s_magias_04_018	
+パペットいけ！	Puppet, Go!	magia	-	s_magias_04_019	
+パペットもどれ！	Puppet, Return!	magia	-	s_magias_04_020	
+ペロキュア	Lick Cure	magia	-	s_magias_04_021	
+ペロペロキュア	Lick-Lick Cure	magia	-	s_magias_04_022	
+ペロリンキュア	Big Lick Cure	magia	-	s_magias_04_023	
+ストライクヘッド	Strike Head	magia	-	s_magias_04_024	
+リックブーメラン	Rick Boomerang	magia	-	s_magias_04_025	
+ラッシュダッシュ	Rush Dash	magia	-	s_magias_04_026	
+オールアタック	All Attack	magia	-	s_magias_04_030	nomes.tsv
+モンキ	Monki	monstro	-	a_inimigos_01_001	field 12 bytes
+アルマジロン	Armadiron	monstro	-	a_inimigos_01_002	field 12 bytes
+クラブィ	Clabby	monstro	-	a_inimigos_01_003	field 12 bytes
+ペンペン	Penpen	monstro	-	a_inimigos_01_004,c3_m222_09_024	field 12 bytes
+毒虫	Poison Bug	monstro	-	a_inimigos_01_005	field 12 bytes
+ダッグ	Dug	monstro	-	a_inimigos_01_006	field 12 bytes
+ジリ	Jiri	monstro	-	a_inimigos_01_007,c0_m006_01_015	field 12 bytes
+ザブ	Zabu	monstro	-	a_inimigos_01_008,c0_m006_04_001	field 12 bytes
+ウッドン	Woodon	monstro	-	a_inimigos_01_009	field 12 bytes
+ラフレシア	Rafflesia	monstro	-	a_inimigos_01_010	field 12 bytes
+跳ねリス	Hop Squirrel	monstro	-	a_inimigos_01_011	field 12 bytes
+タートン	Turton	monstro	-	a_inimigos_01_012	field 12 bytes
+ファントム	Phantom	monstro	-	a_inimigos_01_013	field 12 bytes
+宝箱	Chest	monstro	-	a_inimigos_01_014,c0_m003_02_039	field 12 bytes
+カモノ	Kamono	monstro	-	a_inimigos_01_015	field 12 bytes
+モンチ	Monchi	monstro	-	a_inimigos_01_016	field 12 bytes
+ツノりす	Horn Squirel	monstro	-	a_inimigos_01_017	field 12 bytes
+牙イノシシ	Tusk Boar	monstro	-	a_inimigos_01_018	field 12 bytes
+岩オオカミ	Rock Wolf	monstro	-	a_inimigos_01_019	field 12 bytes
+岩モンチ	Rock Monchi	monstro	-	a_inimigos_01_020	field 12 bytes
+ヒル	Leech	monstro	-	a_inimigos_01_021	field 12 bytes
+ディーラー	Dealer	monstro	-	a_inimigos_01_022,c2_m070_01_010	field 12 bytes
+親方	Boss	monstro	-	a_inimigos_01_023,c0_m103_03_031	field 12 bytes
+毒針ねずみ	Sting Rat	monstro	-	a_inimigos_01_024	field 12 bytes
+跳ね虫	Hop Bug	monstro	-	a_inimigos_01_025	field 12 bytes
+キラーベア	Killer Bear	monstro	-	a_inimigos_01_026	field 12 bytes
+クレイジェル	Clay Gel	monstro	-	a_inimigos_01_027	field 12 bytes
+ゾンビー	Zombie	monstro	-	a_inimigos_01_028	field 12 bytes
+頭目	Ringleader	monstro	-	a_inimigos_01_029,c1_m023_07_021	field 12 bytes
+スイング団	Swing Gang	monstro	-	a_inimigos_01_030,c0_m010_02_007	field 12 bytes
+エリーゼ	Elise	monstro	-	a_inimigos_01_031,c2_m012_04_001	field 12 bytes
+シザークロー	Scissor Claw	monstro	-	a_inimigos_01_032	field 12 bytes
+水夫	Deckhand	monstro	-	a_inimigos_01_033,c0_m054_16_001	field 12 bytes; nomes.tsv
+海賊	Pirate	monstro	-	a_inimigos_01_034,c0_m006_11_010	field 12 bytes
+海賊王ラモン	Ramon the Pirate King	monstro	-	a_inimigos_01_035,c2_m012_01_009	field 12 bytes; nomes.tsv
+ブレガー大使	Envoy Breger	monstro	-	a_inimigos_01_036,c0_m104_05_028	field 12 bytes
+リッシュ	Rich	monstro	-	a_inimigos_01_037,c0_m054_02_028	field 12 bytes
+オクティー	Octy	monstro	-	a_inimigos_01_038	field 12 bytes
+ブルージェル	Blue Gel	monstro	-	a_inimigos_01_039	field 12 bytes
+マッドアイ	Mad Eye	monstro	-	a_inimigos_01_040	field 12 bytes
+ミストアイ	Mist Eye	monstro	-	a_inimigos_02_001	field 12 bytes
+エグール	Egour	monstro	-	a_inimigos_02_002,c0_m054_01_022	field 12 bytes
+ならず者	Ruffian	monstro	-	a_inimigos_02_003,c3_m080_01_013	field 12 bytes
+木人兵	Wood Soldier	monstro	-	a_inimigos_02_004,c0_m109_02_029	field 12 bytes
+クローラー	Crawler	monstro	-	a_inimigos_02_005	field 12 bytes
+リーチ	Bloodsucker	monstro	-	a_inimigos_02_006	field 12 bytes
+モスキート	Mosquito	monstro	-	a_inimigos_02_007	field 12 bytes
+ヌエ	Nue	monstro	-	a_inimigos_02_008	field 12 bytes
+雷精	Thunder Imp	monstro	-	a_inimigos_02_009	field 12 bytes
+スモッグ	Smog	monstro	-	a_inimigos_02_010	field 12 bytes
+毒トゲネズミ	Thorn Rat	monstro	-	a_inimigos_02_011	field 12 bytes
+デスボアー	Death Boar	monstro	-	a_inimigos_02_012	field 12 bytes
+貝ツムリ	Shell Snail	monstro	-	a_inimigos_02_013	field 12 bytes
+毒ツムリ	Venom Snail	monstro	-	a_inimigos_02_014	field 12 bytes
+フリーズン	Freezon	monstro	-	a_inimigos_02_015	field 12 bytes
+ハイドリーチ	Hydro Leech	monstro	-	a_inimigos_02_016	field 12 bytes
+デスフラワー	Death Flower	monstro	-	a_inimigos_02_017	field 12 bytes
+キラーカモノ	Kill Kamono	monstro	-	a_inimigos_02_018	field 12 bytes
+クラゲラー	Jellyfishra	monstro	-	a_inimigos_02_019	field 12 bytes
+駆狼	Running Wolf	monstro	-	a_inimigos_02_020	field 12 bytes
+飛びリス	Fly Squirrel	monstro	-	a_inimigos_02_021	field 12 bytes
+メタルクラブ	Metal Crab	monstro	-	a_inimigos_02_022	field 12 bytes
+火炎樹	Flame Tree	monstro	-	a_inimigos_02_023	field 12 bytes
+ボムトータス	Bomb Tortois	monstro	-	a_inimigos_02_024	field 12 bytes
+キラークロー	Killer Claw	monstro	-	a_inimigos_02_025	field 12 bytes
+ハードシェル	Hard Shell	monstro	-	a_inimigos_02_026	field 12 bytes
+ヌメロス兵	Numeros Army	monstro	-	a_inimigos_02_027,c3_m087_01_003	field 12 bytes
+ブレガー	Breger	monstro	-	a_inimigos_02_028,c0_m104_05_028	field 12 bytes
+ネクロス	Necros	monstro	-	a_inimigos_02_029,c3_m097_02_018	field 12 bytes
+オクトプラス	Octoplus	monstro	-	a_inimigos_02_030	field 12 bytes
+太った男	Fat Man	monstro	-	a_inimigos_02_031	field 12 bytes
+サボテン	Cactus	monstro	-	a_inimigos_02_032	field 12 bytes
+カラカルン	Karakarun	monstro	-	a_inimigos_02_033	field 12 bytes
+サンドタート	Sand Turtle	monstro	-	a_inimigos_02_034	field 12 bytes
+凍結サボテン	Frost Cactus	monstro	-	a_inimigos_02_035	field 12 bytes
+高速サボテン	Swift Cactus	monstro	-	a_inimigos_02_036	field 12 bytes
+ゴーレム	Golem	monstro	-	a_inimigos_02_037,c0_m104_07_022	field 12 bytes
+ヘルハウンド	Hellhound	monstro	-	a_inimigos_02_038	field 12 bytes
+ブラッドヒル	Blood Leech	monstro	-	a_inimigos_02_039	field 12 bytes
+石盤	Stone Slab	monstro	-	a_inimigos_02_040,c0_m002_07_023	field 12 bytes
+グランティス	Grantis	monstro	-	a_inimigos_03_001,c4_m266_01_007	field 12 bytes
+ネライディア	Neraida	monstro	-	a_inimigos_03_002,c4_m266_01_009	field 12 bytes
+アリマージュ	Alimage	monstro	-	a_inimigos_03_003,c4_m266_01_010	field 12 bytes
+ラファーリア	Rafalia	monstro	-	a_inimigos_03_004,c4_m266_01_011	field 12 bytes
+リュミエール	Lumiere	monstro	-	a_inimigos_03_005,c4_m266_01_008	field 12 bytes
+エレボニウス	Erebonius	monstro	-	a_inimigos_03_006,c4_m266_01_012	field 12 bytes
+アイスジェル	Ice Gel	monstro	-	a_inimigos_03_007	field 12 bytes
+ヘドロン	Hedron	monstro	-	a_inimigos_03_008	field 12 bytes
+共鳴木人兵	Echo Woodman	monstro	-	a_inimigos_03_009	field 12 bytes
+鏡の幻影	Mirage	monstro	-	a_inimigos_03_010	field 12 bytes
+氷精	Ice Imp	monstro	-	a_inimigos_03_011	field 12 bytes
+キルニードル	Kill Needle	monstro	-	a_inimigos_03_012	field 12 bytes
+にせ木人兵	Fake Woodman	monstro	-	a_inimigos_03_013	field 12 bytes
+カルニコス	Carnicos	monstro	-	a_inimigos_03_014,c5_m125_10_025	field 12 bytes
+アイボール	Eyeball	monstro	-	a_inimigos_03_015	field 12 bytes
+ポイズン	Poison	monstro	-	a_inimigos_03_016	field 12 bytes; nomes.tsv
+大型木人兵	Big Woodman	monstro	-	a_inimigos_03_017	field 12 bytes
+ゴースト	Ghost	monstro	-	a_inimigos_03_018	field 12 bytes
+旧式木人兵	Old Woodman	monstro	-	a_inimigos_03_019	field 12 bytes
+刺客ノーヴェ	Nove	monstro	-	a_inimigos_03_020,c7_m141_04_014	field 12 bytes
+刺客ツヴェル	Zwell	monstro	-	a_inimigos_03_021,c7_m141_06_015	field 12 bytes
+刺客クワット	Quat	monstro	-	a_inimigos_03_022,c7_m142_03_005	field 12 bytes
+アンチシェル	Anti Shell	monstro	-	a_inimigos_03_023	field 12 bytes
+アンブレラ	Umbrella	monstro	-	a_inimigos_03_024	field 12 bytes
+フローター	Floater	monstro	-	a_inimigos_03_025	field 12 bytes; nomes.tsv
+シェル	Shell	monstro	-	a_inimigos_03_026,c0_m208_04_037	field 12 bytes
+ファング	Fang	monstro	-	a_inimigos_03_027	field 12 bytes
+ガードコア	Guard Core	monstro	-	a_inimigos_03_028	field 12 bytes; nomes.tsv
+ソールコア	Soul Core	monstro	-	a_inimigos_03_029	field 12 bytes
+シザーヘル	Scissor Hell	monstro	-	a_inimigos_03_030	field 12 bytes
+ゲートキープ	Gatekeeper	monstro	-	a_inimigos_03_031	field 12 bytes
+フロートアイ	Float Eye	monstro	-	a_inimigos_03_032	field 12 bytes
+オクトメイジ	Octo Mage	monstro	-	a_inimigos_03_033	field 12 bytes
+ガーディアン	Guardian	monstro	-	a_inimigos_03_034	field 12 bytes; nomes.tsv
+ヘビーアーム	Heavy Arm	monstro	-	a_inimigos_03_035	field 12 bytes
+光炎球	Blaze Orb	monstro	-	a_inimigos_03_036	field 12 bytes
+胞子玉	Spore Ball	monstro	-	a_inimigos_03_037	field 12 bytes
+アームド	Armed	monstro	-	a_inimigos_03_038	field 12 bytes
+ボーンフライ	Bone Fly	monstro	-	a_inimigos_03_039	field 12 bytes
+キャンサー	Cancer	monstro	-	a_inimigos_03_040	field 12 bytes
+シャドー	Shadow	monstro	-	a_inimigos_04_001	field 12 bytes
+ボルカノン	Volcanon	monstro	-	a_inimigos_04_002	field 12 bytes
+ハイボルガー	High Volger	monstro	-	a_inimigos_04_003	field 12 bytes
+スティグマ	Stigma	monstro	-	a_inimigos_04_004,c2_m291_01_004	field 12 bytes
+闇光	Dark Light	monstro	-	a_inimigos_04_005	field 12 bytes
+ライトアーム	Right Arm	monstro	-	a_inimigos_04_006	field 12 bytes
+レフトアーム	Left Arm	monstro	-	a_inimigos_04_007	field 12 bytes
+ドグマ	Dogma	monstro	-	a_inimigos_04_008,c2_m152_03_011	field 12 bytes
+ボーンクロー	Bone Claw	monstro	-	a_inimigos_04_009	field 12 bytes
+ボーンロッド	Bone Rod	monstro	-	a_inimigos_04_010	field 12 bytes
+ターンクロー	Turn Claw	monstro	-	a_inimigos_04_011	field 12 bytes
+大毒虫	Giant Bug	monstro	-	a_inimigos_04_012	field 12 bytes
+ツノギャイ	Horn Gyai	monstro	-	a_inimigos_04_013	field 12 bytes
+ロブスター	Lobster	monstro	-	a_inimigos_04_014	field 12 bytes
+人形の騎士・第１巻　人形使いの弟子	The Puppet Knight, Vol. 1: The Puppeteer's Apprentice	livro	-	s_livro_01_01_001,c3_m105_04_013	
+人形の騎士・第２巻　蒼騎士	The Puppet Knight, Vol. 2: The Azure Knight	livro	-	s_livro_02_01_001	
+人形の騎士・第３巻　都の帰路にて	The Puppet Knight, Vol. 3: On the Road Home from the Capital	livro	-	s_livro_03_01_001	
+人形の騎士・第４巻　義を見てせざるは	The Puppet Knight, Vol. 4: To See What Is Right	livro	-	s_livro_04_01_001	
+人形の騎士・第５巻　空色の瞳の少女	The Puppet Knight, Vol. 5: The Girl with Sky-Blue Eyes	livro	-	s_livro_05_01_001	
+人形の騎士・第６巻　王女の憂鬱	The Puppet Knight, Vol. 6: The Princess's Melancholy	livro	-	s_livro_06_01_001	
+人形の騎士・第７巻　穏やかならざる日々	The Puppet Knight, Vol. 7: Uneasy Days	livro	-	s_livro_07_01_001	
+人形の騎士・第８巻　闇を震わせるもの	The Puppet Knight, Vol. 8: That Which Shakes the Dark	livro	-	s_livro_08_01_001	
+人形の騎士・第９巻　小王宮の午後	The Puppet Knight, Vol. 9: Afternoon at the Lesser Palace	livro	-	s_livro_09_01_001	
+人形の騎士・第１０巻　かすかな痛み	The Puppet Knight, Vol. 10: A Faint Ache	livro	-	s_livro_10_01_001	
+人形の騎士・第１１巻　魔人襲来	The Puppet Knight, Vol. 11: The Fiend Attacks	livro	-	s_livro_11_01_001	
+人形の騎士・第１２巻　紅蓮の悪魔	The Puppet Knight, Vol. 12: The Crimson Devil	livro	-	s_livro_12_01_001	
+人形の騎士・第１３巻　別れの挨拶	The Puppet Knight, Vol. 13: A Parting Farewell	livro	-	s_livro_13_01_001	
+人形の騎士・第１４巻　欺瞞の代償	The Puppet Knight, Vol. 14: The Price of Deceit	livro	-	s_livro_14_01_001	
+人形の騎士・第１５巻　ささやかな決意	The Puppet Knight, Vol. 15: A Small Resolve	livro	-	s_livro_15_01_001	
+人形の騎士・第１６巻　公爵家別邸	The Puppet Knight, Vol. 16: The Duke's Villa	livro	-	s_livro_16_01_001	
+人形の騎士・第１７巻　そして少年は男になる	The Puppet Knight, Vol. 17: And the Boy Becomes a Man	livro	-	s_livro_17_01_001	
+人形の騎士・第１８巻　赤と青の決戦	The Puppet Knight, Vol. 18: Red Against Blue	livro	-	s_livro_18_01_001	
+人形の騎士・第１９巻　灼熱の咆哮	The Puppet Knight, Vol. 19: The Scorching Roar	livro	-	s_livro_19_01_001	
+人形の騎士・第２０巻　死闘の行方	The Puppet Knight, Vol. 20: Outcome of the Death Match	livro	-	s_livro_20_01_001	
+人形の騎士・第２１巻　傀儡師たちの思惑	The Puppet Knight, Vol. 21: The Puppet Masters' Designs	livro	-	s_livro_21_01_001	
+人形の騎士・第２２巻　大団円～ひとときの安らぎ	The Puppet Knight, Vol. 22: Finale: A Moment of Peace	livro	-	s_livro_22_01_001	
+詐欺師フロードの華麗なる冒険・第１巻	Fraud the Swindler's Splendid Adventures, Vol. 1	livro	-	s_livro_26_01_001	
+詐欺師フロードの華麗なる冒険・第２巻	Fraud the Swindler's Splendid Adventures, Vol. 2	livro	-	s_livro_27_01_001	
+詐欺師フロードの華麗なる冒険・第３巻	Fraud the Swindler's Splendid Adventures, Vol. 3	livro	-	s_livro_28_01_001	
+詐欺師フロードの華麗なる冒険・第４巻	Fraud the Swindler's Splendid Adventures, Vol. 4	livro	-	s_livro_29_01_001	
+詐欺師フロードの華麗なる冒険・第５巻	Fraud the Swindler's Splendid Adventures, Vol. 5	livro	-	s_livro_30_01_001	
+詐欺師フロードの華麗なる冒険・第６巻	Fraud the Swindler's Splendid Adventures, Vol. 6	livro	-	s_livro_31_01_001	
+詐欺師フロードの華麗なる冒険・第７巻	Fraud the Swindler's Splendid Adventures, Vol. 7	livro	-	s_livro_32_01_001	
+詐欺師フロードの華麗なる冒険・第８巻	Fraud the Swindler's Splendid Adventures, Vol. 8	livro	-	s_livro_33_01_001	
+詐欺師フロードの華麗なる冒険・第９巻	Fraud the Swindler's Splendid Adventures, Vol. 9	livro	-	s_livro_34_01_001	
+詐欺師フロードの華麗なる冒険・第１０巻	Fraud the Swindler's Splendid Adventures, Vol. 10	livro	-	s_livro_35_01_001	
+詐欺師フロードの華麗なる冒険・第１１巻	Fraud the Swindler's Splendid Adventures, Vol. 11	livro	-	s_livro_36_01_001	
+詐欺師フロードの華麗なる冒険・第１２巻	Fraud the Swindler's Splendid Adventures, Vol. 12	livro	-	s_livro_37_01_001	
+ラコスパルマ	Lacos Palma	lugar	-	s_lugares_01_001,c0_m000_01_002	
+クランカ	Clanca	lugar	-	s_lugares_01_002,c0_m000_01_002	
+ピンゼル	Pinsel	lugar	-	s_lugares_01_003,c0_m000_03_019	
+ファゴット	Fagott	lugar	-	s_lugares_01_004,c0_m002_02_002	
+トリム	Trim	lugar	-	s_lugares_01_005,c0_m006_06_015	
+森道	Forest Path	lugar	-	s_lugares_01_006,c0_m083_01_011	
+ビエント	Viento	lugar	-	s_lugares_01_007,c1_m023_01_007	
+カントス	Cantos	lugar	-	s_lugares_01_008,c0_m169_03_016	
+峠の茶屋	Pass Teahouse	lugar	-	s_lugares_01_009,c1_m032_01_003	
+ボザール	Bozar	lugar	-	s_lugares_01_010,c0_m010_01_002	
+採石場	Quarry	lugar	-	s_lugares_01_011,c0_m010_01_038	
+ドガーナ	Dogana	lugar	-	s_lugares_01_012,c0_m018_09_006	
+エンボリン	Embolin	lugar	-	s_lugares_01_013,c0_m018_09_005	
+ムース	Mousse	lugar	-	s_lugares_01_014,c0_m054_15_017	
+リュトム島	Lytom Island	lugar	-	s_lugares_01_015,c0_m018_07_016	
+ポルカ	Polka	lugar	-	s_lugares_01_016,c0_m018_07_023	nomes.tsv
+エーデル	Edel	lugar	-	s_lugares_01_017,c0_m083_01_001	
+ウィオリナ湖	Lake Violina	lugar	-	s_lugares_01_018,c0_m083_03_002	
+カヴァロ	Cavaro	lugar	-	s_lugares_01_019,c0_m018_09_012	
+湿地帯	Marshland	lugar	-	s_lugares_01_020,c0_m083_05_003	
+マルチャ	Marcia	lugar	-	s_lugares_01_021,c0_m085_01_002	
+エキュル	Ecul	lugar	-	s_lugares_01_022,c0_m109_02_023	
+ジラフ	Giraffe	lugar	-	s_lugares_01_023,c0_m018_07_035	
+グリム橋	Grimm Bridge	lugar	-	s_lugares_01_024,c0_m018_08_001	
+セルバート	Selbart	lugar	-	s_lugares_01_025,c2_m172_02_023	
+エネド	Ened	lugar	-	s_lugares_01_026,c2_m069_01_016	
+ゲザルグ	Gezalg	lugar	-	s_lugares_01_027,c0_m018_08_016	
+クルダ	Kurda	lugar	-	s_lugares_01_028,c0_m018_08_017	
+プカサス	Pukasas	lugar	-	s_lugares_01_029,c0_m018_08_018	
+グラバドル城	Glabado Castle	lugar	-	s_lugares_01_030,c6_m132_01_002	
+ストマック号	Stomach	lugar	-	s_lugares_01_031,c0_m006_06_016	
+グランブル号	Grumble	lugar	-	s_lugares_01_032,c0_m018_09_010	
+バンケット号	Banquet	lugar	-	s_lugares_01_033,c0_m018_07_020	
+サンフィッシュ号	Sunfish	lugar	-	s_lugares_01_034	
+プラネトスⅡ世号	Planetos II	lugar	-	s_lugares_01_035,c0_m103_02_006	
+ルース街道	Ruth Road	lugar	-	s_lugares_01_036,c0_m001_03_031	
+チチェナ街道	Chichena Road	lugar	-	s_lugares_01_037,c0_m003_01_008	
+サンバール街道	Sambar Road	lugar	-	s_lugares_01_038,c1_m004_07_014	
+季節風街道	Monsoon Road	lugar	-	s_lugares_01_039	
+シュマルカスタ	Schumarcasta	lugar	-	s_lugares_01_040	
+ボザオネ街道	Bozaone Road	lugar	-	s_lugares_02_001	
+アーベンコトル	Arben Kotl	lugar	-	s_lugares_02_002	
+ルヴァンパッソ	Levant Passo	lugar	-	s_lugares_02_003	
+エズナ街道	Edzna Road	lugar	-	s_lugares_02_004	
+ティカル街道	Tikal Road	lugar	-	s_lugares_02_005	
+ウィオリナ街道	Violina Road	lugar	-	s_lugares_02_006	
+アロマ街道	Aroma Road	lugar	-	s_lugares_02_007	
+草原結界	Prairie Barrier	lugar	-	s_lugares_02_008	
+タンブラン街道	Tambourine Road	lugar	-	s_lugares_02_009	
+マドレン街道	Madeleine Road	lugar	-	s_lugares_02_010	
+シェイラ街道	Sheila Road	lugar	-	s_lugares_02_011	
+黄砂の道	Yellow Sand Road	lugar	-	s_lugares_02_012	
+ガリート街道	Garito Road	lugar	-	s_lugares_02_013	
+クルダ分道	Kurda Byway	lugar	-	s_lugares_02_014	
+ブラッスル街道	Brassel Road	lugar	-	s_lugares_02_015	
+バレンケ街道	Palenque Road	lugar	-	s_lugares_02_016	
+デリゲント街道	Dirigent Road	lugar	-	s_lugares_02_017,c6_m133_02_028	
+関所	Checkpoint	lugar	-	s_lugares_02_018,c0_m018_08_029	
+グリシス洞窟	Glicis Cave	lugar	-	s_lugares_02_019,c1_m025_01_006	
+洞窟道	Cave Path	lugar	-	s_lugares_02_020,c0_m058_01_001	
+つむぎ洞	Spinner's Cave	lugar	-	s_lugares_02_021,c0_m208_09_021	
+旧採石場	Old Quarry	lugar	-	s_lugares_02_022,c1_m037_03_024	
+水琴窟	Water Harp Cave	lugar	-	s_lugares_02_023,c1_m031_04_012	
+シュルフ	Schulf	lugar	-	s_lugares_02_024,c0_m090_01_005	
+オアシス	Oasis	lugar	-	s_lugares_02_025,c0_m018_08_006	
+鏡の洞窟	Mirror Cave	lugar	-	s_lugares_02_026,c5_m196_05_010	
+ビオラリューム	Biolarium	lugar	-	s_lugares_02_027,c2_m152_03_010	
+レクト島	Lect Island	lugar	-	s_lugares_02_028,c0_m018_08_033	
+海賊船	Pirate Ship	lugar	-	s_lugares_02_029,c0_m073_04_005	
+アプロート	Aprote	lugar	-	s_lugares_02_030,c7_m138_01_001	
+化石樹の森	Fossil Tree Forest	lugar	-	s_lugares_02_031,c7_m139_01_001	
+常夜の地	Land of Endless Night	lugar	-	s_lugares_02_032,c7_m138_01_016	
+エスフィン	Esfin	lugar	-	s_lugares_02_033,c7_m138_01_001	
+リコンヌ	Riconne	lugar	-	s_lugares_02_034,c2_m152_03_006	
+レオーネの小屋	Leone's Hut	lugar	-	s_lugares_02_035	
+かくされた洞穴	Hidden Cavern	lugar	-	s_lugares_02_036	
+井戸の底	Bottom of the Well	lugar	-	s_lugares_02_037,c0_m000_02_014	
+入り江の灯台	Cove Lighthouse	lugar	-	s_lugares_02_038	
+水門小屋	Sluice Gate Hut	lugar	-	s_lugares_02_039,c0_m002_02_003	
+地下水路跡	Old Underground Canal	lugar	-	s_lugares_02_040	
+地下倉庫	Underground Storeroom	lugar	-	s_lugares_03_001,c1_m031_07_024	
+エスフィン城	Esfin Castle	lugar	-	s_lugares_03_002	
+ジラフの灯台	Giraffe Lighthouse	lugar	-	s_lugares_03_003,c0_m018_07_035	
+バドル洞窟	Baddle Cave	lugar	-	s_lugares_03_004	
+ロゼット工房	Rosette Workshop	lugar	-	s_lugares_03_005,c3_m087_02_004	
+厨房	Kitchen	lugar	-	s_lugares_03_006,c2_m075_01_007	
+カジノ	Casino	lugar	-	s_lugares_03_007,c2_m064_17_028	
+国際劇場	International Theater	lugar	-	s_lugares_03_008,c0_m072_01_024	
+湖畔の祠	Lakeside Shrine	lugar	-	s_lugares_03_009	
+泥濘洞窟	Mire Cave	lugar	-	s_lugares_03_010	
+溶岩窟	Lava Cavern	lugar	-	s_lugares_03_011	
+地下遺跡	Underground Ruins	lugar	-	s_lugares_03_012,c4_m251_01_003	
+ヌメロス軍艦	Numeros Warship	lugar	-	s_lugares_03_013	
+湖底洞窟	Lakebed Cave	lugar	-	s_lugares_03_014	
+海底洞窟	Seabed Cave	lugar	-	s_lugares_03_015,c0_m018_08_008	
+水の回廊	Water Corridor	lugar	-	s_lugares_03_016	
+水の玉座	Water Throne	lugar	-	s_lugares_03_017	
+天の回廊	Sky Corridor	lugar	-	s_lugares_03_018	
+エキュル地下水路	Ecul Underground Canal	lugar	-	s_lugares_03_019	
+ジラフの風窟	Giraffe Wind Cave	lugar	-	s_lugares_03_020	
+古の遺跡	Ancient Ruins	lugar	-	s_lugares_03_021	
+ドグマスティグマ	Dogma Stigma	lugar	-	s_lugares_03_022	
+グラバドル城下町	Glabado Town	lugar	-	s_lugares_03_023	
+グラバドル城地下	Beneath Glabado Castle	lugar	-	s_lugares_03_024,c6_m133_10_009	
+暦の部屋	Calendar Room	lugar	-	s_lugares_03_025,c0_m018_08_034	
+グラバドル城北壁	Glabado North Wall	lugar	-	s_lugares_03_026	
+グラバドル	Glabado	lugar	-	s_lugares_03_027,c0_m018_08_027	
+クラビィ	Clabby	monstro	-	s_monstros_01_001	field 12 bytes
+跳ねりす	Hop Squirrel	monstro	-	s_monstros_01_002	field 12 bytes
+モール	Maul	monstro	-	s_monstros_01_003	field 12 bytes; nomes.tsv
+腐肉	Rotflesh	monstro	-	s_monstros_01_004	field 12 bytes
+シザーテイル	Scissor Tail	monstro	-	s_monstros_01_005	field 12 bytes
+ボツ	Unused	monstro	-	s_monstros_01_006	unused
+砂漠猫	Desert Cat	monstro	-	s_monstros_01_007	field 12 bytes
+旧型木人兵	Old Woodman	monstro	-	s_monstros_01_008	field 12 bytes
+マッドン	Muddon	monstro	-	s_monstros_01_009	field 12 bytes
+フライヤー	Flyer	monstro	-	s_monstros_01_010	field 12 bytes
+スイング団頭	Swing Chief	monstro	-	s_monstros_01_011	field 12 bytes
+スイング団員	Swing Thug	monstro	-	s_monstros_01_012	field 12 bytes
+カプリ	Capri	monstro	-	s_monstros_01_013,c0_m018_07_030	field 12 bytes
+石盤(地)	Slab (Earth)	monstro	-	s_monstros_01_014	field 12 bytes
+石盤(水)	Slab (Water)	monstro	-	s_monstros_01_015	field 12 bytes
+石盤(火)	Slab (Fire)	monstro	-	s_monstros_01_016	field 12 bytes
+石盤(風)	Slab (Wind)	monstro	-	s_monstros_01_017	field 12 bytes
+石盤(光)	Slab (Light)	monstro	-	s_monstros_01_018	field 12 bytes
+石盤(闇)	Slab (Dark)	monstro	-	s_monstros_01_019	field 12 bytes
+ドラコナス	Draconas	monstro	-	s_monstros_01_020	field 12 bytes
+プカサス魔法	Pukas Magic	monstro	-	s_monstros_01_021	field 12 bytes
+アッパーカット	Uppercut	golpe	-	x_exe_habilidade_01_027	
+戸惑い　ハリイアップ	Wavering: Hurry Up	golpe	-	x_exe_habilidade_02_010	
+刻　タイムストップ	Time: Time Stop	golpe	-	x_exe_habilidade_02_011	
+束縛　バインド	Binding: Bind	golpe	-	x_exe_habilidade_02_012	
+子守歌　ララバイ	Lullaby: Lullaby	golpe	-	x_exe_habilidade_02_013	
+心眼　マインドアイズ	Mind's Eye: Mind Eyes	golpe	-	x_exe_habilidade_02_014	
+隠者　トランスパー	Hermit: Transpar	golpe	-	x_exe_habilidade_02_015	
+鏡　リフレックス	Mirror: Reflex	golpe	-	x_exe_habilidade_02_016	
+泥濘　アダージョ	Mire: Adagio	golpe	-	x_exe_habilidade_02_017	
+行進　アレグロ	March: Allegro	golpe	-	x_exe_habilidade_02_018	
+技　ドッジアップ	Skill: Dodge Up	golpe	-	x_exe_habilidade_02_019	
+忍耐　ガードアップ	Endurance: Guard Up	golpe	-	x_exe_habilidade_02_020	
+的　ターゲット	Mark: Target	golpe	-	x_exe_habilidade_02_021	
+力　フォルテッシモ	Power: Fortissimo	golpe	-	x_exe_habilidade_02_022	
+愛　奇跡のフレーズ	Love: Miracle Phrase	golpe	-	x_exe_habilidade_02_025	
+愛　復活のフレーズ	Love: Revival Phrase	golpe	-	x_exe_habilidade_02_026	
+愛　覚醒のフレーズ	Love: Awakening Phrase	golpe	-	x_exe_habilidade_02_027	
+闇精　エレボニウス	Dark Spirit Erebonius	golpe	-	x_exe_habilidade_02_032	
+雷精　リュミエール	Thunder Spirit Lumiere	golpe	-	x_exe_habilidade_02_033	
+風精　ラファーリア	Wind Spirit Rafalia	golpe	-	x_exe_habilidade_02_034	
+火精　アリマージュ	Fire Spirit Alimage	golpe	-	x_exe_habilidade_02_035	
+水精　ネライディア	Water Spirit Neraida	golpe	-	x_exe_habilidade_02_036	
+地精　グランティス	Earth Spirit Grantis	golpe	-	x_exe_habilidade_02_037	
+M 闇玉爆風	M Dark Orb Blast	golpe	-	x_exe_habilidade_02_038	
+M 闇法	M Dark Art	golpe	-	x_exe_habilidade_02_039	
+M ミニサンダ	M Mini Thunder	golpe	-	x_exe_habilidade_03_002	
+M クラゲラー	M Jellyfishra	golpe	-	x_exe_habilidade_03_003	
+M 弾け風	M Burst Wind	golpe	-	x_exe_habilidade_03_006	
+M 風法	M Wind Art	golpe	-	x_exe_habilidade_03_007	
+M 火の玉爆発	M Fireball Blast	golpe	-	x_exe_habilidade_03_010	
+M 火法１長距離版	M Fire Art 1 (Long)	golpe	-	x_exe_habilidade_03_011	
+M 水玉	M Water Orb	golpe	-	x_exe_habilidade_03_014	
+M ブリザード	M Blizzard	golpe	-	x_exe_habilidade_03_015	
+M 岩落し	M Rockfall	golpe	-	x_exe_habilidade_03_018	
+M 地法	M Earth Art	golpe	-	x_exe_habilidade_03_019	
+フロード　12巻	Fraud the Swindler Vol. 12	livro	-	x_exe_item_01_013	
+フロード　11巻	Fraud the Swindler Vol. 11	livro	-	x_exe_item_01_014	
+フロード　10巻	Fraud the Swindler Vol. 10	livro	-	x_exe_item_01_015	
+フロード　９巻	Fraud the Swindler Vol. 9	livro	-	x_exe_item_01_016	
+フロード　８巻	Fraud the Swindler Vol. 8	livro	-	x_exe_item_01_017	
+フロード　７巻	Fraud the Swindler Vol. 7	livro	-	x_exe_item_01_018	
+フロード　６巻	Fraud the Swindler Vol. 6	livro	-	x_exe_item_01_019	
+フロード　５巻	Fraud the Swindler Vol. 5	livro	-	x_exe_item_01_020	
+フロード　４巻	Fraud the Swindler Vol. 4	livro	-	x_exe_item_01_021	
+フロード　３巻	Fraud the Swindler Vol. 3	livro	-	x_exe_item_01_022	
+フロード　２巻	Fraud the Swindler Vol. 2	livro	-	x_exe_item_01_023	
+フロード　１巻	Fraud the Swindler Vol. 1	livro	-	x_exe_item_01_024	
+人形の騎士　22巻	The Puppet Knight Vol. 22	livro	-	x_exe_item_01_027	
+人形の騎士　21巻	The Puppet Knight Vol. 21	livro	-	x_exe_item_01_028	
+人形の騎士　20巻	The Puppet Knight Vol. 20	livro	-	x_exe_item_01_029	
+人形の騎士　19巻	The Puppet Knight Vol. 19	livro	-	x_exe_item_01_030	
+人形の騎士　18巻	The Puppet Knight Vol. 18	livro	-	x_exe_item_01_031	
+人形の騎士　17巻	The Puppet Knight Vol. 17	livro	-	x_exe_item_01_032	
+人形の騎士　16巻	The Puppet Knight Vol. 16	livro	-	x_exe_item_01_033	
+人形の騎士　15巻	The Puppet Knight Vol. 15	livro	-	x_exe_item_01_034	
+人形の騎士　14巻	The Puppet Knight Vol. 14	livro	-	x_exe_item_01_035	
+人形の騎士　13巻	The Puppet Knight Vol. 13	livro	-	x_exe_item_01_036	
+人形の騎士　12巻	The Puppet Knight Vol. 12	livro	-	x_exe_item_01_037	
+人形の騎士　11巻	The Puppet Knight Vol. 11	livro	-	x_exe_item_01_038	
+人形の騎士　10巻	The Puppet Knight Vol. 10	livro	-	x_exe_item_01_039	
+人形の騎士　９巻	The Puppet Knight Vol. 9	livro	-	x_exe_item_01_040,c2_m191_01_027	
+人形の騎士　８巻	The Puppet Knight Vol. 8	livro	-	x_exe_item_02_001,c2_m191_01_026	
+人形の騎士　７巻	The Puppet Knight Vol. 7	livro	-	x_exe_item_02_002,c2_m191_01_025	
+人形の騎士　６巻	The Puppet Knight Vol. 6	livro	-	x_exe_item_02_003,c2_m191_01_024	
+人形の騎士　５巻	The Puppet Knight Vol. 5	livro	-	x_exe_item_02_004,c2_m191_01_023	
+人形の騎士　４巻	The Puppet Knight Vol. 4	livro	-	x_exe_item_02_005,c2_m191_01_022	
+人形の騎士　３巻	The Puppet Knight Vol. 3	livro	-	x_exe_item_02_006,c2_m191_01_021	
+人形の騎士　２巻	The Puppet Knight Vol. 2	livro	-	x_exe_item_02_007,c2_m191_01_020	
+人形の騎士　１巻	The Puppet Knight Vol. 1	livro	-	x_exe_item_02_008,c2_m191_01_019	
+開発室の鍵	Dev Room Key	item	-	x_exe_item_02_039	
+太陽のよう☆	Like the Sun☆	item	-	x_exe_item_03_003	
+ようこのようは	Yoko's Yo	item	-	x_exe_item_03_004	
+詐欺師フロード	Fraud the Swindler	item	-	x_exe_item_03_019,c6_m133_08_005	
+人形の騎士	The Puppet Knight	item	-	x_exe_item_03_020,c2_m191_01_019	
+フローレの虫カゴ	Florlet Bug Cage	item	-	x_exe_item_03_036	
+虫カゴ	Bug Cage	item	-	x_exe_item_03_037,c7_m139_02_023	
+鳴り石	Singing Stone	item	-	x_exe_item_04_003,c7_m142_01_016	
+(没)魔法の地図	(Unused) Magic Map	item	-	x_exe_item_04_012	unused
+(没)楽譜帳	(Unused) Music Book	item	-	x_exe_item_04_015	unused
+(没)旅券手帳	(Unused) Passport	item	-	x_exe_item_04_017	unused
+エサ９	Bait 9	item	-	x_exe_item_04_029	
+エサ８	Bait 8	item	-	x_exe_item_04_030	
+スターサファイア	Star Sapphire	item	-	x_exe_item_04_032	
+(没)焼き立てパン	(Unused) Fresh Bread	item	-	x_exe_item_05_029	unused
+(没)ミントキャンディ	(Unused) Mint Candy	item	-	x_exe_item_05_030	unused
+(没)釣竿(没アイテム)	(Unused) Fishing Rod	item	-	x_exe_item_05_031	unused
+(没)ビー玉	(Unused) Marble	item	-	x_exe_item_05_032	unused
+ブロデイン  出国	Brodain Exit Stamp	item	-	x_exe_item_06_039	passport stamp
+ブロデイン  入国	Brodain Entry Stamp	item	-	x_exe_item_06_040	passport stamp
+ヌメロス    出国	Numeros Exit Stamp	item	-	x_exe_item_07_001	passport stamp
+ヌメロス    入国	Numeros Entry Stamp	item	-	x_exe_item_07_002	passport stamp
+オースタン  出国	Austan Exit Stamp	item	-	x_exe_item_07_003	passport stamp
+オースタン  入国	Austan Entry Stamp	item	-	x_exe_item_07_004	passport stamp
+メルヘローズ出国	Melheroz Exit Stamp	item	-	x_exe_item_07_005	passport stamp
+メルヘローズ入国	Melheroz Entry Stamp	item	-	x_exe_item_07_006	passport stamp
+ペニソラ    出国	Penisola Exit Stamp	item	-	x_exe_item_07_007	passport stamp
+ペニソラ    入国	Penisola Entry Stamp	item	-	x_exe_item_07_008	passport stamp
+グレイスール出国	Graysur Exit Stamp	item	-	x_exe_item_07_009,c0_m039_01_006	passport stamp
+グレイスール入国	Graysur Entry Stamp	item	-	x_exe_item_07_010	passport stamp
+レトラッド  出国	Retlad Exit Stamp	item	-	x_exe_item_07_011	passport stamp
+レトラッド  入国	Retlad Entry Stamp	item	-	x_exe_item_07_012	passport stamp
+誕生	Birth	item	-	x_exe_item_08_009,c0_m007_07_029	
+隠者	Hermit	item	-	x_exe_item_08_010,c0_m007_07_029	
+刻	Time	item	-	x_exe_item_08_011	
+愛	Love	item	-	x_exe_item_08_012	
+鏡	Mirror	item	-	x_exe_item_08_013	
+泥濘	Mire	item	-	x_exe_item_08_014,c0_m007_07_029	
+戸惑い	Wavering	item	-	x_exe_item_08_015,c0_m007_07_029	
+炎	Flame	item	-	x_exe_item_08_016	
+精霊	spirits	item	-	x_exe_item_08_017,c0_m007_07_029	my reading preferred "Spirit"; nomes.tsv
+風	Wind	item	-	x_exe_item_08_018	
+闇	Darkness	item	-	x_exe_item_08_019	
+力	Power	item	-	x_exe_item_08_020	
+行進	March	item	-	x_exe_item_08_021,c0_m007_07_029	
+光	Light	item	-	x_exe_item_08_022	
+的	Mark	item	-	x_exe_item_08_023	
+束縛	Binding	item	-	x_exe_item_08_024,c0_m007_07_029	
+技	Skill	item	-	x_exe_item_08_025	
+忍耐	Endurance	item	-	x_exe_item_08_026,c0_m007_07_029	
+子守歌	Lullaby	item	-	x_exe_item_08_027,c0_m007_07_029	
+大地	Earth	item	-	x_exe_item_08_028,c0_m007_07_029	
+生命	Life	item	-	x_exe_item_08_029,c0_m007_07_029	
+水	Water	item	-	x_exe_item_08_030	
+心眼	Mind's Eye	item	-	x_exe_item_08_031,c0_m007_07_029	
+禊	Ablution	item	-	x_exe_item_08_032	
+フロード	Fraud	personagem	m	x_exe_nome_01_001,c0_m006_10_001	
+ペブル	Pebble	personagem	m	x_exe_nome_01_002,c6_m133_16_030	
+皇帝の休日	The Emperor's Holiday	música	-		played song, title only in image DT02; Balthazar
+野いちご摘み	Picking Wild Strawberries	música	-		Wendy's song; lyrics only in image DT02/587
+砂漠の舞い	Desert Dance	música	-		image DT02
+風のセレナーデ	Serenade of the Wind	música	-	c0_m326_01_026	image DT02
+ピエロの行進	March of the Pierrots	música	-		image DT02; Shao & Rachel
+いざないの歌	Song of Invitation	música	-		image DT02; Aria / Forte
+寝坊のタッド	Sleepyhead Tad	música	-		image DT02
+トライアングル ラプソディ	Triangle Rhapsody	música	-		image DT02; Cyrano
+レオーネのエチュード	Leone's Etude	música	-	c1_m035_05_011	image DT02
+青き葬送	Blue Dirge	música	-	c6_m133_16_004	comum; the only melody handed down in Brodain; the Undersea Lullaby shares its obbligato
+水底の子守歌	Undersea Lullaby	música	-	c8_m309_01_020	the melody of ending (an end)
+幻のメロディー	Phantom Melody	música	-	c0_m007_07_030	verses use the 24 resonance piece names
+水底の民	the Undersea Folk	povo	-	c0_m007_03_010	comum; ancient ancestors
+異界の月	the Otherworld Moon	mundo	-	c1_m004_19_026	the Dark Sun as seen from the otherworld
+異界	Otherworld	mundo	-	c0_m267_01_033	comum; my reading preferred "the otherworld"; nomes.tsv
+魔女の巡礼	Witches' Pilgrimage	lenda	-	c7_m140_21_039	comum (ed3); my reading preferred "the Witches' Pilgrimage"; nomes.tsv
+共鳴魔法	resonance magic	magia	-	c0_m088_01_027	
+共鳴石	resonance stone	item	-	c0_m000_03_001	
+お調子者の新兵	Cheery Recruit	pessoa	m	c6_m223_01_002	
+メルヴィール	Melvir	lugar	-	c7_m138_01_027	world and queen name
+フローレ	florlet	criatura	-	c7_m138_03_010	glowing insects
+楽士	court musician	título	-	c0_m058_13_001	Leone's title in the otherworld
+デュオール	Duor	pessoa	m	c0_m018_08_032	prince of Brodain
+マクベイン	McBain	pessoa	m	c0_m000_01_005	comum
+ウーナ	Una	pessoa	f	c0_m000_01_015	
+フォルト	Forte	pessoa	m	c0_m000_01_003	nomes.tsv
+レオーネ	Leone	pessoa	m	c0_m007_06_030	full name Leone Friedrich Richter
+アリア	Aria	pessoa	f	c0_m018_07_027	
+パルマン	Palman	pessoa	m	c0_m018_08_025	former royal, real name Ector
+エクトル	Ector	pessoa	m	c5_m119_02_009	Palman's former name
+アイーダ	Aida	pessoa	f	c0_m018_06_031	
+シャオ	Shao	pessoa	m	c0_m007_07_020	
+レイチェル	Rachel	pessoa	f	c0_m054_04_010	
+ジャン	Jean	criatura	m	c0_m000_02_005	Forte or Una pet dog (barks); nomes.tsv Jean is an ed3 person, a different entity; my reading preferred "Jan"; nomes.tsv
+リック	Rick	criatura	m	c0_m007_07_036	flying squirrel pet; squeaks; nomes.tsv
+アルトス	Altos	pessoa	m	c0_m010_01_001	Aria's brother
+ラモン	Ramon	pessoa	m	c0_m267_02_003	pirate king
+レバス１３世	Levas XIII	pessoa	m	c7_m138_08_013	otherworld royal astrologer
+レバス１４世	Levas XIV	pessoa	m	c7_m139_02_001	child
+メルヴィール女王	Queen Melvir	pessoa	f	c7_m138_08_013	
+侍従長	Lord Chamberlain	título	m	c7_m139_02_012	
+スレイド	Slade	alcunha	m	c0_m018_07_025	Thomas's cover name as Brodain diplomat
+ルザークⅠ世	Ruzak I	pessoa	m	c6_m133_10_014	
+ルザークⅡ世	Ruzak II	pessoa	m	c6_m132_05_009	
+ルサルクⅡ世	Rusalk II	pessoa	m	s_livro_33_01_007	book parody of Ruzak II
+ブロデイン	Brodain	lugar	-	c0_m001_02_009	comum
+ヌメロス	Numeros	lugar	-	c0_m083_02_013	comum
+オースタン	Austan	lugar	-	c0_m001_06_026	
+メルヘローズ	Melheroz	lugar	-	c0_m058_13_016	
+ペニソラ	Penisola	lugar	-	c0_m039_01_001	
+グレイスール	Graysur	lugar	-	c0_m001_02_009	
+レトラッド	Retlad	lugar	-	c0_m006_01_024	
+ルカ副長	First Mate Luca	pessoa	m	c0_m267_01_004	comum (ed4)
+黒竜号	the Black Dragon	navio	-	c2_m012_01_003	Ramon's ship
+ポッポちゃん	Poppo	criatura	-	c8_m313_01_028	carrier pigeon
+十三工房	the Thirteen Workshops	facção	-	s_livro_21_01_009	
+プセマタ・カルニコス	Psemata Carnicos	criatura	-	c5_m125_10_025	book
+ロブバボラー	Lobbabolar	criatura	-	c5_m125_10_028	book
+ティーア	Tia	pessoa	f	s_livro_02_01_011	Puppet Knight
+ガストン	Gaston	pessoa	m	s_livro_06_01_005	Puppet Knight duke
+ハーレクイン	Harlequin	pessoa	-	s_livro_08_01_012	Puppet Knight
+ペドロ	Pedro	pessoa	m	c3_m105_04_013	Puppet Knight hero
+蒼騎士	the Azure Knight	título	m	c6_m132_02_016	
+黒法師	the Black Priest	título	m	c3_m105_04_025	
+カラミティ	Calamity	criatura	-	s_livro_11_01_016	devil puppet
+カメリア	Camellia	pessoa	f	s_livro_29_01_001	Fraud books
+マグノリア将軍	General Magnolia	pessoa	m	s_livro_30_01_007	Fraud books
+バイロダイン国	Bairodyne	lugar	-	s_livro_33_01_006	Fraud books
+ナイトロ	Nitro	pessoa	m	s_livro_33_01_006	Fraud books

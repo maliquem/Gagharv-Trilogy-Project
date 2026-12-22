@@ -1,0 +1,278 @@
+cena	ordem	arco	lugar	chave	nota
+c6_m257_01	6010	cap_6	Pukasas	nao	McBain's party with Palman and Aida; hurry to the mud lake, worried for Aria. Lab area.
+c6_m257_02	6020	cap_6	Cavaro	nao	Senior soldiers and townsfolk after Numeros falls; they learn the 'new recruit' fooled them. Gazelle captain grumbles.
+c6_m257_03	6030	cap_6	Numeros	nao	Captain Naresa and Numeros soldiers: navy will help rebuild; lightning reaches the castle.
+c6_m257_04	6040	cap_6	Numeros	sim	Experiment fails, Numeros struck by lightning; merchant Rich whines. Ch.6 title card 'Nocturne of Bygone Days'.
+c6_m257_05	6050	cap_6	Numeros	sim	Thomas and Michel arrive; Avin and Myle shown only as 'young man with bandana' / 'blond young man' until named.
+c6_m257_06	6060	cap_6	Numeros	sim	Naresa calls Palman 'Lord Ector': he is former royalty. He entrusts Mire and Love resonance stones. Reveal; keep hidden earlier.
+c6_m257_07	6070	cap_6	Numeros	sim	Palman refuses to rule: Ector no longer exists; the country belongs to its people. Michel agrees it is reborn.
+c6_m257_08	6080	cap_6	Numeros	nao	Planning next move: the Dark Sun flew to Brodain; Craft (Schulf) and Vessel (Brodain). Michel leaves; Palman stays.
+c6_m257_09	6090	cap_6	Numeros	sim	Aida leaves for Gezalg to repair Capri and Pedro; old woman's thread; Palman/Aria romance teased; parties split.
+c6_m257_10	6100	cap_6	Numeros	nao	Jan and Rick travel by ship; McBain's group sets out too.
+c6_m258_01	6110	cap_6	Numeros	nao	Cooks gossip: Palman turned out to be Lord Ector.
+c6_m270_05	6200	cap_6	Glabado Castle	sim	First arrival: courtly Regent Stigma welcomes McBain; Prince Duor is out. Aria wanders off murmuring 'Biola...'. Stigma's villainy is secret.
+c6_m270_06	6205	cap_6	Glabado Castle	nao	Forte explains Aria descends from the Undersea Folk; Stigma acts delighted; party follows her.
+c6_m271_01	6210	cap_6	Biolarium	sim	Under the castle: the Biolarium and its verse inscription (Phantom Melody) built from resonance piece names. Verse needs rhythm.
+c6_m133_03	6220	cap_6	Glabado Castle	nao	NPC soldiers thank McBain's troupe; worry about Prince Duor. Post-event variants by flags.
+c6_m133_04	6230	cap_6	Glabado Castle	nao	Soldiers report a roar from the sea and witch's island phenomenon; Duor proposes McBain as tactics instructor; McBain declines.
+c6_m133_05	6240	cap_6	Glabado Castle	nao	Gatekeepers wish the party well and pray for Duor's safe return and the end of the Dark Sun.
+c6_m133_06	6250	cap_6	Glabado Castle	nao	Gatekeepers and officials ask about Duor; Palman present in later variants.
+c6_m133_07	6260	cap_6	Glabado Castle	nao	Petitioners (Zwelf, Sext, Elb) and maid: the Dark Sun hovers over Lect Island; Duor likes things clean.
+c6_m133_08	6270	cap_6	Glabado Castle library	nao	Librarian gives McBain an item bought from a peddler; library open to all.
+c6_m133_09	6280	cap_6	Glabado Castle	nao	Stigma, courteous, about Aria's health and fetching a key. His betrayal is not yet known.
+c6_m133_10	6290	cap_6	Glabado Castle library	sim	History books: Lect prison island, Ruzak, Undersea Melody themes (24 piece names), ancient people, chord and obbligato.
+c6_m223_01	6300	cap_6	Glabado cliff	sim	Cheery recruit watches the 'witch's island phenomenon' after Planetos II vanished into Lect; Michel meets Duor.
+c6_m270_01	6310	cap_6	Glabado Castle	sim	Michel explains the Undersea Folk legend, Craft/Vessel/Art and the Biolarium as a giant tuning fork.
+c6_m270_02	6320	cap_6	Glabado Castle	sim	Phantom Melody = Undersea Melody on 24 stones; Duor hands over the Time stone his father made Leone carve.
+c6_m270_03	6330	cap_6	Glabado Castle	sim	Duor on his father's sins; harmful frequency; 'Wave of Raual' in Michel's homeland (ed3 echo).
+c6_m270_04	6340	cap_6	Glabado Castle	sim	World may end in days; list of 24 stones; Michel and Thomas join, Avin and Myle stay behind.
+c6_m238_01	6350	cap_6	Calendar Room	sim	Aria reads the room: oracle verse about moon, void, those who remain and leave. Missing stones: Time, Hermit, Birth.
+c6_m260_01	6400	cap_6	Lect Island	sim	Sailors at rocky island; running gag: Thomas is afraid of ghosts; Luca studies currents.
+c6_m260_02	6405	cap_6	Lect Island	nao	Item shop call and McBain suggests a rest.
+c6_m135_01	6410	cap_6	Lect Island	nao	Sailors greet Captain Thomas; the abandoned prison island is eerie.
+c6_m135_02	6420	cap_6	Lect Island	nao	Landing at the cliff; Duor along; Michel warns: no attack resonance magic near the Dark Sun. Luca: aye aye.
+c6_m137_01	6430	cap_6	Cave of wooden soldiers	nao	Duor charges ahead into wooden soldiers; party retreats to Glabado or pushes on.
+c6_m137_02	6440	cap_6	Cave of wooden soldiers	nao	Forte and Myle on reckless Duor; he says he chased the Dark Sun and joins.
+c6_m219_01	6500	cap_6	Lect prison	nao	Prisoner register: cells of dead inmates; Leone, special cell, life sentence.
+c6_m219_02	6510	cap_6	Lect prison	sim	Prisoner diaries: comic 'beaten again' entries; Leone played violin; hidden wedges (clue puzzle).
+c6_m219_03	6520	cap_6	Lect prison	nao	Deduce Leone's cell is atop the cliff; wedges needed to climb.
+c6_m219_04	6530	cap_6	Lect Island ruins	nao	Desolate ruins; wedge marks on cliff; Michel senses unstable space.
+c6_m219_05	6540	cap_6	Leone's cell	nao	Climbing up with wedges; McBain: 'at last, Leone'.
+c6_m219_06	6550	cap_6	Leone's cell	sim	Leone's desk and chest; hint he went to the otherworld; old papers.
+c6_m219_07	6560	cap_6	Leone's cell	sim	McBain reads Leone's carved message: play Life to get Hermit; Hermit moves the Calendar Room. Formal, solemn.
+c6_m220_01	6570	cap_6	Lect Island dungeon	sim	Switch puzzle with riddle signs (darkness turns back time; brittle floor leads to the abyss).
+c6_m133_11	6700	cap_6	Glabado Castle	nao	Duor collapses again, charges into danger; Una suggests checking the history books.
+c6_m133_12	6705	cap_6	Glabado Castle	nao	Una: let's check the books here.
+c6_m133_13	6710	cap_6	Calendar Room	sim	World adrift in void = otherworld; distortion windows; Avin insists on going this time.
+c6_m133_14	6720	cap_6	Glabado Castle	sim	Team picked for the otherworld; Duor stays to clear the way; chapter 6 closes on McBain's smile.
+c6_m223_02	7000	cap_7	Glabado port	nao	Farewells before leaving; Jan and Rick stay; Stigma sees Duor off (his secret intent hidden).
+c6_m223_04	7010	cap_7	Glabado port	sim	Departure; Stigma murmurs that the Undersea Folk's day has come (foreshadowing); Shao tails him.
+c6_m233_01	7020	cap_7	Sea	sim	Pirate Ramon and merchant Rich attack; Thomas jumps aboard alone; comic 'can't you see this' pun.
+c6_m233_02	7025	cap_7	Sea	sim	Thomas asked Ramon to find a second person (Altos, unnamed here); distortion window is short.
+c6_m223_03	7030	cap_7	Planetos II	nao	Arrival at the staging point; Luca waits; 12-second entry window; sailors 'aye aye'.
+c6_m225_01	7040	cap_7	Otherworld sea	sim	Arrival in the otherworld under a huge 'moon'; includes end-of-chapter narration about the last stone.
+c7_m138_01	7100	cap_7	Aprote	nao	Port signs, sailors, otherworld boy mentions Land of Endless Night.
+c7_m138_02	7105	cap_7	Aprote	sim	Old man: castaway rescued 50 years ago, boat vanished 2 years ago (Leone clues).
+c7_m138_03	7110	cap_7	Aprote	nao	Melvir is both world and queen; florlets; Michel says from Tirasweel, Avin from El Phildin.
+c7_m138_04	7115	cap_7	Aprote	nao	Clairvoyant girl and old woman point to Riconne, on the orbit of the Otherworld Moon.
+c7_m138_05	7120	cap_7	Aprote	nao	Villagers: the Otherworld Moon grows every year.
+c7_m138_06	7125	cap_7	Aprote	nao	Party realizes the otherworld Dark Sun is the 'Otherworld Moon'; kids play with fire magic.
+c7_m138_07	7130	cap_7	Aprote	sim	Everyone here is born with magic; some crew stay with the ship.
+c7_m138_08	7135	cap_7	Aprote	sim	Landing/departure; destructive emotions feed the moon; variant late scene: Levas XIII and Michel about assassins, 10 years left.
+c7_m138_09	7140	cap_7	Aprote	nao	Kids playing tag; the moon is beyond their world's limit; on to Esfin.
+c7_m157_01	7150	cap_7	Sea	nao	Sailors and Luca on the engine; rest or go on.
+c7_m139_01	7160	cap_7	Fossil Tree Forest	nao	Sign bans children; fireflies; Avin and Myle banter.
+c7_m139_02	7170	cap_7	Fossil Tree Forest	sim	A frightened child, Levas XIV, lashes out with magic: 'all of you, disappear'.
+c7_m254_01	7180	cap_7	Fossil Tree Forest	nao	Variant flow: hunting orange florlet; assassins' first encounter.
+c7_m255_01	7190	cap_7	Fossil Tree Forest	nao	Variant flow: asked to help a child; florlet as ticket to the Queen's Palace.
+c7_m255_02	7195	cap_7	Fossil Tree Forest	sim	Levas XIV can't find a florlet and loses control; party pulls back.
+c7_m255_03	7200	cap_7	Fossil Tree Forest	sim	The child's fear powers a shield linked to the moon; Levas XIII arrives.
+c7_m255_04	7205	cap_7	Fossil Tree Forest	sim	Una's Birth melody works; Levas XIII sustains it with the stone; offers escort.
+c7_m145_01	7210	cap_7	Fossil Tree Forest	nao	Alternate forest flow; some lines labelled palace guard 'Yes, Father' are really Levas XIV.
+c7_m140_01	7300	cap_7	Esfin	nao	Signs, shopkeepers, townsfolk about the Queen's Palace; farewell variant before leaving.
+c7_m140_02	7310	cap_7	Esfin	nao	Townsfolk: next queen's birthday gifts; an old man resigned to Endless Night.
+c7_m140_03	7315	cap_7	Esfin	nao	Old woman tour guide on Melvir history and the old capital.
+c7_m140_04	7320	cap_7	Esfin	nao	Orange florlet for little Lady Isabel; queen selection talk.
+c7_m140_05	7325	cap_7	Esfin	nao	How queens are chosen by astrology; party puzzled.
+c7_m140_06	7330	cap_7	Esfin	nao	Inn and palace guard chatter.
+c7_m140_07	7335	cap_7	Queen's Palace	nao	Guards explain the queen does everything alone; man points to the chamberlain.
+c7_m140_08	7340	cap_7	Queen's Palace	nao	Children: orange florlets are lucky; not every girl can be queen.
+c7_m140_09	7345	cap_7	Queen's Palace	sim	Maid and Queen lend Leone's old room; Levas XIII on astrology and Endless Night.
+c7_m140_10	7350	cap_7	Queen's Palace	nao	Meeting Levas XIII and XIV and the chamberlain.
+c7_m140_11	7355	cap_7	Queen's Palace	nao	Asking for an audience to deliver a birthday gift.
+c7_m140_12	7360	cap_7	Queen's Palace	sim	Chamberlain: the Court Musician (= Leone) retired and vanished.
+c7_m140_13	7365	cap_7	Queen's Palace	nao	Nerves before meeting Queen Melvir.
+c7_m140_14	7370	cap_7	Queen's Palace	sim	Audience with Queen Melvir: descendants of the Art; why the moon grows.
+c7_m140_15	7375	cap_7	Queen's Palace	sim	Harmful frequency arises from human hearts; born magic emits it.
+c7_m140_16	7380	cap_7	Queen's Palace	sim	Levas family oracle room; Selbart people as proxies on Weltluna.
+c7_m140_17	7385	cap_7	Queen's Palace	sim	Next queen Isabel; the second candidate child and why Leone fled with her.
+c7_m140_18	7390	cap_7	Queen's Palace	sim	Leone is in Endless Night; Levas XIII and Michel, his full name.
+c7_m140_19	7395	cap_7	Leone's room	sim	Hidden sheet music behind the shelf: a quiet, soothing melody (Birth).
+c7_m140_20	7400	cap_7	Queen's Palace	nao	Queen hopes Leone returns with the candidate child.
+c7_m140_21	7405	cap_7	Queen's Palace	sim	Departure to Endless Night; Queen explains the Witches' Pilgrimage and time difference (ed3 link).
+c7_m140_22	7410	cap_7	Queen's Palace	nao	Queen asks them to look after Leone and the child.
+c7_m146_01	7420	cap_7	Queen's Palace library	sim	Book 'The Ancient People Who Vanished into the Sea'; chronicle offered.
+c7_m146_02	7425	cap_7	Queen's Palace library	sim	Melvir Chronicle timeline (B.G. 59 to 739). Dry annals style.
+c7_m155_01	7430	cap_7	Sea	nao	Sailors and Luca; joke lines parodying an airship anime (debug).
+c7_m141_01	7500	cap_7	Road to Riconne	nao	Rotten signposts; sailors; villagers in Riconne.
+c7_m141_02	7510	cap_7	Riconne	sim	Villagers: old man Leone came 2 years ago with a baby girl, lives to the north.
+c7_m141_03	7520	cap_7	Riconne	nao	Warnings about the night road; old capital ruins.
+c7_m141_06	7530	cap_7	Land of Endless Night	sim	Eerie continent; ghost scare gag for Thomas; barrier sound; stowaway assassin.
+c7_m142_01	7540	cap_7	Barrier pedestals	nao	Stones on pedestals make a sound barrier; removing one.
+c7_m142_02	7545	cap_7	Endless Night ruins	nao	Pedestal puzzle, big tremor.
+c7_m142_03	7550	cap_7	Endless Night ruins	sim	Assassins Quat, Nove, Zwell go to extremes.
+c7_m142_04	7555	cap_7	Endless Night ruins	nao	Assassins spot two children; hurry.
+c7_m142_05	7560	cap_7	Endless Night ruins	nao	Una opens a chest; back to the others.
+c7_m142_06	7565	cap_7	Endless Night ruins	nao	Michel on resonance stone shards that amplify magic or disarm traps.
+c7_m143_01	7600	cap_7	Leone's hut	nao	Michel warns about the assassins; silver-haired girl; party splits guard duty.
+c7_m143_02	7610	cap_7	Leone's hut	sim	Meeting Leone, calm old musician; the Birth stone is not here.
+c7_m143_03	7620	cap_7	Leone's hut	sim	Levas holds the Birth stone; Leone recites what Birth means (pairs with death). Verse-like.
+c7_m143_04	7630	cap_7	Leone's hut	sim	Leone on what a traveling musician should be; Singing Stone shards in the ruins.
+c7_m143_05	7640	cap_7	Leone's hut	sim	Shards are weak near the Dark Sun; assassins attack; 3-year-old girl's barrier.
+c7_m143_06	7650	cap_7	Leone's hut	nao	Assassins down but alive; Leone and party restrain them.
+c7_m143_07	7660	cap_7	Leone's hut	sim	Leone's past: hid the stones, let himself be jailed on Lect, composed the gate.
+c7_m143_08	7670	cap_7	Leone's hut	sim	Assassins stay on as Leone's guards.
+c7_m143_09	7680	cap_7	Land of Endless Night	sim	Plan: go back to Esfin for the Birth stone; inscription about the barrier sound.
+c7_m141_04	7690	cap_7	Leone's hut	sim	Farewell to Leone; he asks Michel to seal the stones afterwards; Nove promises to protect the girl.
+c7_m140_23	7800	cap_7	Queen's Palace	sim	Report after meeting Leone and the child; Queen accepts.
+c7_m140_24	7810	cap_7	Queen's Palace	sim	Flashback: Leone gives the Birth stone to Levas XIII; possibility, not prophecy.
+c7_m141_05	7830	cap_7	Riconne	nao	Old man on Leone's youthfulness; Thomas and Michel.
+c6_m133_15	8000	cap_8	Glabado Castle	sim	McBain's side: Stigma hands the cellar key (joke error line); McBain uneasy; final chapter opens.
+c6_m133_16	8010	cap_8	Glabado Castle	sim	Duor plays 'Blue Dirge', Brodain's only melody; Palman and Aida arrive; Pebble puppet.
+c6_m133_17	8020	cap_8	Glabado Castle	nao	Stigma's voice; Palman, Duor, Aria and Aida join McBain.
+c6_m234_01	8030	cap_8	Beneath Glabado Castle	sim	'Play Blue Dirge' opens the sealed door; Stigma waits above (betrayal not yet revealed); Aria senses Biolarium.
+c6_m234_02	8040	cap_8	Beneath Glabado Castle	sim	Books: Ruzak I's notes (gaps), Biolarium, Dark Sun.
+c6_m234_03	8050	cap_8	Beneath Glabado Castle	nao	Aria reacts; door opens; Duor leads on.
+c8_m236_01	8060	cap_8	Beneath Glabado Castle	nao	Aida and Duor at the pressure-control shaft.
+c8_m237_01	8070	cap_8	Beneath Glabado Castle	nao	Water pushed out; risk of flooding the cellar.
+c8_m273_01	8080	cap_8	Underground passage	sim	Riddle inscriptions: don't neglect the Mind's Eye; play Love.
+c8_m274_01	8085	cap_8	Underground passage	sim	Riddle inscription: don't neglect Ablution.
+c8_m278_01	8090	cap_8	Underground spring	nao	Narration: clear spring restores strength.
+c8_m275_01	8100	cap_8	Seabed cave exit	sim	Past the seabed cave; reunion with those back from the otherworld; play Life; thunder and wind ensemble.
+c8_m275_02	8110	cap_8	Biolarium approach	sim	Aida and friends back the party; Michel rushed off; Avin and Myle cover the rear.
+c6_m271_02	8120	cap_8	Biolarium	sim	Biolarium rises; inscription again; Palman urges: destroy the Dark Sun.
+c8_m314_01	8200	cap_8	Biolarium	sim	Betrayal: Duor reveals he wants to rule with the Biolarium.
+c8_m314_02	8210	cap_8	Biolarium	sim	Duor vs Palman, Aria, McBain: send the Dark Sun to the otherworld?
+c8_m314_03	8220	cap_8	Biolarium	sim	Stigma shows true nature (hidden mastermind), strikes down Duor; drop the courtly tone.
+c8_m314_04	8230	cap_8	Biolarium	sim	Stigma steals Aria's voice and paralyzes the party; Palman shields her.
+c8_m314_05	8240	cap_8	Biolarium	sim	McBain breaks free by sheer willpower; Shao and Rachel appear.
+c8_m314_06	8250	cap_8	Biolarium	sim	Michel: Stigma's family = the otherworld astrologers' line; Undersea Lullaby is the way. One McBain label is Michel.
+c8_m317_01	8260	cap_8	Biolarium	nao	Stigma screams.
+c8_m309_01	8300	cap_8	Top of the Biolarium	sim	Aida cares for Aria and Palman; final confrontation with Stigma and the Dark Sun.
+c8_m309_02	8310	cap_8	Top of the Biolarium	sim	Stigma loses control; Dark Sun flows back into him.
+c8_m309_03	8320	cap_8	Top of the Biolarium	sim	Run on willpower; 'if even one reaches, there is hope'. Trailing debug words.
+c8_m309_04	8325	cap_8	Top of the Biolarium	sim	Full inscription verse again.
+c8_m311_01	8340	cap_8	Glabado Castle	nao	Shao and Rachel chase a suspect; Thomas alias Slade; Forte leaves prince to Rachel.
+c8_m311_02	8350	cap_8	Glabado Castle	sim	Fallen Duor gives the Blue Dirge counter-line (shares obbligato with Undersea Lullaby).
+c8_m311_03	8360	cap_8	Glabado Castle	sim	Michel: you will not die, you will be reborn and work.
+c8_m329_01	8365	cap_8	Glabado Castle	sim	Copy of Michel rescuing Duor.
+c8_m318_02	8400	cap_8	Top of the Biolarium	sim	Altos arrives for 'Sis'; Forte and Una play the Lullaby; Dark Sun stops.
+c8_m318_01	8410	cap_8	Top of the Biolarium	sim	Done: Dark Sun gone; McBain: 'that's my grandson'.
+c8_m328_01	8412	cap_8	Top of the Biolarium	sim	Variant copy of the victory scene.
+c8_m328_02	8414	cap_8	Top of the Biolarium	sim	Variant copy of Altos and the Lullaby.
+c8_m318_03	8420	cap_8	Top of the Biolarium	nao	Escape arrangements: Michel takes Duor, Avin leads the others; Planetos II coming.
+c8_m321_01	8430	cap_8	Collapsing bridge	nao	Bridge falls; Shao and Rachel panic; jump to Ramon's Black Dragon.
+c8_m320_01	8440	cap_8	Sinking Biolarium	nao	Thomas counts down the jump into the sea.
+c8_m313_01	8500	cap_8	Sea	sim	Michel tends survivor; Lect Island mostly gone; carrier-pigeon Poppo; 'days later'.
+c8_m293_01	8600	cap_8	Aboard ship	sim	Una: resonance magic is prayer; Michel plans a school for mages; McBain hands him the stones.
+c8_m293_02	8610	cap_8	Aboard ship	sim	McBain and Forte about Leone and seeing people again.
+c8_m293_03	8620	cap_8	Aboard ship	sim	Arriving at Retlad; farewells; Forte on bonds; 'we never asked the girl's name'.
+c8_m296_01	8700	cap_8	Retlad	sim	What if the otherworld attacks someday; McBain on seeds of hope; Cavaro concert training; he will travel alone.
+c8_m295_01	8710	cap_8	Retlad	sim	Draft/debug variant: Forte announces his own journey; Una starts to confess; joke lines.
+c8_m338_01	8720	cap_8	Retlad	sim	Romance: Forte wants to travel on his own; Una's confession is cut off.
+c8_m297_01	8800	cap_8	Cavaro theatre	sim	Contest: Forte plays Undersea Melody ~Birth~; McBain runs away.
+c8_m298_01	8810	cap_8	Cavaro	sim	McBain: let me travel alone!
+c8_m306_01	8900	cap_8	Epilogue	sim	'49th years later... The Legend of Heroes III World' and 'The White Witch crosses the sea' (ed3 link), Fin.
+c9_m147_01	9001	extra	Debug viewer	nao	Item-name list viewer cutscene, comic one-liners per item.
+c9_m147_02	9002	extra	Debug viewer	nao	Item-name list viewer, continued.
+c9_m147_03	9003	extra	Debug viewer	nao	Item-name list viewer, continued.
+c9_m147_04	9004	extra	Debug viewer	nao	Item-name list viewer, continued.
+c9_m147_05	9005	extra	Debug viewer	nao	Item-name list viewer: accessories.
+c9_m147_06	9006	extra	Debug viewer	nao	Item-name list viewer: key items, lunch box.
+c9_m151_01	9010	extra	Golf minigame	nao	Golf minigame help by score range.
+c9_m161_01	9020	extra	Debug room	sim	Debug sergeant with mangled polite speech.
+c9_m161_02	9030	extra	Backstage room	sim	Post-game 'backstage' jokes by the cast; fourth wall, III and Roulet references.
+c9_m161_03	9031	extra	Backstage room	sim	Same backstage jokes (copy 2).
+c9_m161_04	9032	extra	Backstage room	sim	Same backstage jokes (copy 3).
+c9_m161_05	9033	extra	Backstage room	sim	Same backstage jokes (copy 4).
+c9_m161_06	9034	extra	Backstage room	sim	Same backstage jokes (copy 5).
+c9_m161_07	9040	extra	Debug room	nao	Animation name labels, developer menu.
+c9_m162_01	9050	extra	Debug room	nao	Debug sergeant options.
+c9_m167_01	9060	extra	Undersea Melody sign	sim	Sign text of the Undersea Melody legend.
+c9_m231_01	9101	extra	Bar (radio-drama parody)	sim	Bonus skit parodying a Saturday bar radio drama with 1998 real-world references.
+c9_m231_02	9102	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued: editor and Jake banter.
+c9_m231_03	9103	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_04	9104	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_05	9105	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_06	9106	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_07	9107	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_08	9108	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_09	9109	extra	Bar (radio-drama parody)	sim	Bonus bar skit, continued; puns and pop-culture jokes.
+c9_m231_10	9110	extra	Bar (radio-drama parody)	sim	Bonus bar skit, closing.
+s_itens_00_01	9501	extra	System tables	nao	Item names and descriptions.
+s_itens_01_01	9502	extra	System tables	nao	Item names and descriptions.
+s_itens_02_01	9503	extra	System tables	nao	Item names and descriptions.
+s_itens_03_01	9504	extra	System tables	nao	Item names and descriptions.
+s_itens_04_01	9505	extra	System tables	nao	Item names and descriptions.
+s_itens_05_01	9506	extra	System tables	nao	Item names and descriptions.
+s_itens_06_01	9507	extra	System tables	nao	Item names and descriptions.
+s_itens_07_01	9508	extra	System tables	nao	Item names and descriptions.
+s_itens_08_01	9509	extra	System tables	nao	Item names and descriptions.
+s_itens_09_01	9510	extra	System tables	nao	Item names and descriptions.
+s_itens_10_01	9511	extra	System tables	nao	Item names and descriptions.
+s_itens_11_01	9512	extra	System tables	nao	Item names and descriptions.
+s_itens_12_01	9513	extra	System tables	nao	Item names and descriptions.
+s_livro_01_01	9514	extra	Book	sim	Book 01: Puppet Knight novel serial, storybook narration.
+s_livro_02_01	9515	extra	Book	sim	Book 02: Puppet Knight novel serial, storybook narration.
+s_livro_03_01	9516	extra	Book	sim	Book 03: Puppet Knight novel serial, storybook narration.
+s_livro_04_01	9517	extra	Book	sim	Book 04: Puppet Knight novel serial, storybook narration.
+s_livro_05_01	9518	extra	Book	sim	Book 05: Puppet Knight novel serial, storybook narration.
+s_livro_06_01	9519	extra	Book	sim	Book 06: Puppet Knight novel serial, storybook narration.
+s_livro_07_01	9520	extra	Book	sim	Book 07: Puppet Knight novel serial, storybook narration.
+s_livro_08_01	9521	extra	Book	sim	Book 08: Puppet Knight novel serial, storybook narration.
+s_livro_09_01	9522	extra	Book	sim	Book 09: Puppet Knight novel serial, storybook narration.
+s_livro_10_01	9523	extra	Book	sim	Book 10: Puppet Knight novel serial, storybook narration.
+s_livro_11_01	9524	extra	Book	sim	Book 11: Puppet Knight novel serial, storybook narration.
+s_livro_12_01	9525	extra	Book	sim	Book 12: Puppet Knight novel serial, storybook narration.
+s_livro_13_01	9526	extra	Book	sim	Book 13: Puppet Knight novel serial, storybook narration.
+s_livro_14_01	9527	extra	Book	sim	Book 14: Puppet Knight novel serial, storybook narration.
+s_livro_15_01	9528	extra	Book	sim	Book 15: Puppet Knight novel serial, storybook narration.
+s_livro_16_01	9529	extra	Book	sim	Book 16: Puppet Knight novel serial, storybook narration.
+s_livro_17_01	9530	extra	Book	sim	Book 17: Puppet Knight novel serial, storybook narration.
+s_livro_18_01	9531	extra	Book	sim	Book 18: Puppet Knight novel serial, storybook narration.
+s_livro_19_01	9532	extra	Book	sim	Book 19: Puppet Knight novel serial, storybook narration.
+s_livro_20_01	9533	extra	Book	sim	Book 20: Puppet Knight novel serial, storybook narration.
+s_livro_21_01	9534	extra	Book	sim	Book 21: Puppet Knight novel serial, storybook narration.
+s_livro_22_01	9535	extra	Book	sim	Book 22: Puppet Knight novel serial, storybook narration.
+s_livro_26_01	9536	extra	Book	sim	Book 26: Fraud the Swindler serial, boastful first-person voice.
+s_livro_27_01	9537	extra	Book	sim	Book 27: Fraud the Swindler serial, boastful first-person voice.
+s_livro_28_01	9538	extra	Book	sim	Book 28: Fraud the Swindler serial, boastful first-person voice.
+s_livro_29_01	9539	extra	Book	sim	Book 29: Fraud the Swindler serial, boastful first-person voice.
+s_livro_30_01	9540	extra	Book	sim	Book 30: Fraud the Swindler serial, boastful first-person voice.
+s_livro_31_01	9541	extra	Book	sim	Book 31: Fraud the Swindler serial, boastful first-person voice.
+s_livro_32_01	9542	extra	Book	sim	Book 32: Fraud the Swindler serial, boastful first-person voice.
+s_livro_33_01	9543	extra	Book	sim	Book 33: Fraud the Swindler serial, boastful first-person voice.
+s_livro_34_01	9544	extra	Book	sim	Book 34: Fraud the Swindler serial, boastful first-person voice.
+s_livro_35_01	9545	extra	Book	sim	Book 35: Fraud the Swindler serial, boastful first-person voice.
+s_livro_36_01	9546	extra	Book	sim	Book 36: Fraud the Swindler serial, boastful first-person voice.
+s_livro_37_01	9547	extra	Book	sim	Book 37: Fraud the Swindler serial, boastful first-person voice.
+s_livro_40_01	9548	extra	Book	sim	Book 40: In-world document on the Undersea Folk / lab research; formal, some lacunae.
+s_livro_41_01	9549	extra	Book	sim	Book 41: In-world document on the Undersea Folk / lab research; formal, some lacunae.
+s_livro_42_01	9550	extra	Book	sim	Book 42: In-world document on the Undersea Folk / lab research; formal, some lacunae.
+s_livro_43_01	9551	extra	Book	sim	Book 43: In-world document on the Undersea Folk / lab research; formal, some lacunae.
+s_lojas_01	9552	extra	Shops	nao	Shopkeeper lines (item, weapon, exchange, inn). Exchange hag cackles.
+s_lojas_02	9553	extra	Shops	nao	Shopkeeper lines (item, weapon, exchange, inn). Exchange hag cackles.
+s_lugares_01	9554	extra	System tables	nao	Place names shown on arrival.
+s_lugares_02	9555	extra	System tables	nao	Place names shown on arrival.
+s_lugares_03	9556	extra	System tables	nao	Place names shown on arrival.
+s_magias_01	9557	extra	System tables	nao	Spell and skill names and descriptions.
+s_magias_02	9558	extra	System tables	nao	Spell and skill names and descriptions.
+s_magias_03	9559	extra	System tables	nao	Spell and skill names and descriptions.
+s_magias_04	9560	extra	System tables	nao	Spell and skill names and descriptions.
+s_magias_05	9561	extra	System tables	nao	Spell and skill names and descriptions.
+s_monstros_01	9562	extra	System tables	nao	Monster names (12-byte field).
+x_cfg_ui_01	9563	extra	System tables	nao	Config tool UI.
+x_exe_batalha_01	9564	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_habilidade_01	9565	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_habilidade_02	9566	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_habilidade_03	9567	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_01	9568	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_02	9569	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_03	9570	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_04	9571	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_05	9572	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_06	9573	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_07	9574	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_08	9575	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_09	9576	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_10	9577	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_11	9578	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_12	9579	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_item_13	9580	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_nome_01	9581	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_sistema_01	9582	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_sistema_02	9583	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_ui_01	9584	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_ui_02	9585	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_ui_03	9586	extra	System tables	nao	Executable strings: battle, names, menus, system.
+x_exe_ui_04	9587	extra	System tables	nao	Executable strings: battle, names, menus, system.
