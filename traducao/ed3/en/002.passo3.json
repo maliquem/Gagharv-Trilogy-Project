@@ -1,0 +1,496 @@
+[
+ {
+  "scene_id": "c0_058_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_058_ev_033: the garbled source sentence is rendered as her skill shining brighter, now identical to c0_057_ev.",
+  "issues": [
+   {
+    "line_id": "c0_058_ev_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar com c0_057_ev_025. Sugestão: Huh? I'm fine. I don't need any medicine.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_019. Sugestão: Welcome to the world of the power woven from words.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_020. Sugestão: Whom shall I bestow it upon?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_021. Sugestão: Which spell do you wish for?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_022. Sugestão: {MAGIA}, is it? Please use it in a way that will not shame your conscience.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_023. Sugestão: Please call again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesma fala de c0_057_ev_026. Sugestão: Come on in. Sorry, but I can't serve drinks to youngsters. How about some chicken soup instead?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_030",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo de obra como em c0_057_ev_031. Sugestão: {x18}<<Saphy the Swordswoman, Volume 1: Two Swordsmen>>{N}{x1F}Few know why she is called Saphy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: narracao no passado, igual a c0_057_ev_032. Sugestão: Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c0_057_ev_034. Sugestão: Even among men who lived by the sword, her skill did not pale. Far from it: it seemed to shine all the brighter.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c0_057_ev_035. Sugestão: There was only one whom Saphy the Swordswoman acknowledged as her worthy rival: Brad, swordsman of Valhalla.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c0_057_ev_036. Sugestão: The fame of these two reached even the ears of royalty, and their swords knew no fear. Until the day they met...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_037",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c0_057_ev_038. Sugestão: There are nine volumes of that book in all, but they're terribly hard to come by.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_ev_038",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c0_057_ev_039. Sugestão: Whenever you feel like reading it again, you're welcome to, any time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_066_ev03",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c6_066_ev03_009: the clerk's polite formula about lapica keeps meaning and gives no gender.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_058_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_058_np_018: Durzel as counselor and finest swordsman is kept, with no fact added.",
+  "issues": [
+   {
+    "line_id": "c0_058_np_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Julio e educado com adultos. Sugestão: Aw, ma'am! Please, give it a rest.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_np_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"had even me all in a fidget\" nao e ingles corrente. Sugestão: Did you find her? You did? Well, isn't that a load off. Even I was getting all fidgety.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_np_020",
+    "kind": "addition",
+    "detail": "CORRIGIDO: \"the other man\" nao existe no original; sokkin = assessor proximo. Sugestão: it seems Lord Durzel doesn't see eye to eye with Levas, the king's right-hand man. It's a knotty business.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_058_np_021",
+    "kind": "address",
+    "detail": "CORRIGIDO: san entre vizinhos = nome sem titulo (Biblia). Sugestão: Huck ought to stop fussing over witches and magic and hurry up and find himself a wife.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_060_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_060_ev01_001: koe ga chiisai is Chris making him shout the password; 'I can't hear you!' does that job.",
+  "issues": [
+   {
+    "line_id": "c0_060_ev01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ordem japonesa e \"kind-looking me\". Sugestão: So in that crowd at the harbor they spotted me, saw how kind I looked, and spoke up.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_060_ev01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Who's kind-looking?\" nao se diz. Sugestão: Who looks kind?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_060_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_060_ev02_017: Huck's note keeps the fixed 'trick of fate' wording without 'unavoidable', since the source has none.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_060_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_060_np_012: Lero's toddler mispronunciation is light and still understood.",
+  "issues": [
+   {
+    "line_id": "c0_060_np_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Oh, you wouldn't be...?\" esta torto. Sugestão: Oh, could you be...? You're that boy who got lost once and was crying, aren't you?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_061_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_061_ev01_027: Gotch turns Huck's 'throw away everything' against him with the debt; the joke lands.",
+  "issues": [
+   {
+    "line_id": "c0_061_ev01_030",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Within next week\" esta errado. Sugestão: C-could you wait just a little longer? Before next week is out, without fail.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_061_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_061_ev02_021: Julio's denial that she is his sweetheart adds no romance.",
+  "issues": [
+   {
+    "line_id": "c0_061_ev02_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Chris diz Father/Mother (lote 001). Sugestão: ...Just like Father said, he does seem a bit odd.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_061_ev02_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"weirdo\" e giria moderna. Sugestão: Huh? Isn't he famous for being a strange one?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_061_ev02_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: acompanha a linha anterior. Sugestão: If strange is the trouble, Old Lap's plenty strange himself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_061_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_061_np_015: Huck asks after his brother and sister-in-law, matching the family tie.",
+  "issues": [
+   {
+    "line_id": "c0_061_np_025",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: item em conversa vai em minusculas. Sugestão: Have a little faith in me. Here, the cold medicine.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_107_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_107_ev_009: Jim's rough grammar fits a sailor and the free passage is clear.",
+  "issues": [
+   {
+    "line_id": "c0_107_ev_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"ride a ship\" e decalque de noru. Sugestão: Wow! Is that the ship we're taking?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_107_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_107_np_001: both pleasures, sailing and idling by a moored ship, are kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_108_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_108_ev_009: the proverb about two gifts keeps Goose's self-flattering excuse; Heston stays a gentleman.",
+  "issues": [
+   {
+    "line_id": "c0_108_ev_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: construcao calcada. Sugestão: Losing the treasure makes you just \"a bit\" of a blockhead!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_108_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_108_np_001: last run of the year to Neeri, stated clearly.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_065_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_065_ev_026: the motto is the fixed wording and the chores are split as in the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_065_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_065_np_005: six passengers, twenty barrels of peat and dried fish are kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_081_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_081_ev01_004: Chris's honeymoon tease stays childish, with nothing added.",
+  "issues": [
+   {
+    "line_id": "c0_081_ev01_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I could just sigh\" inverte o elogio em ingles. Sugestão: It really is! What a lovely room. It takes my breath away.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_066_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_066_ev_009: the log keeps drift ice, winter leave and the two passengers.",
+  "issues": [
+   {
+    "line_id": "c0_066_ev_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo entre <<>> como no lote 001. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_066_ev_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo entre <<>> como no lote 001. Sugestão: {x18}<<Sea Chart of Tirasweel>>{N}{x14}It is a map of Tirasweel. The names of the countries, the ports, the sea routes and more are written all over it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_066_np01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_066_np01_007: Garton tacks his own head onto the lookout report; 'all clear between my ears' keeps the gag.",
+  "issues": [
+   {
+    "line_id": "c0_066_np01_007",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: ijou nashi aplicado a propria cabeca e \"tudo em ordem\", como um relatorio. Sugestão: Starboard, all clear! Port, all clear! And all clear between my ears, too!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_066_np01_020",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"You may leave the cabin\" soa como mandar sair. Sugestão: Will you be cleaning in here, too? The captain's cabin you may skip. I keep it in good order myself. A captain must be a model to every sailor. I have just finished writing up the log. I put you two in it. If you are curious about a captain's work, you are welcome to read it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_066_np02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_066_np02_002: the fork in the soup is the whole joke and is intact.",
+  "issues": [
+   {
+    "line_id": "c0_066_np02_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ganbatte repetido como \"do your best\". Sugestão: Work hard, Julio.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_075_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_075_ev01_025: Tonja's verdict, neither bad nor good but full of character, is exact.",
+  "issues": [
+   {
+    "line_id": "c0_075_ev01_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"Apart how?\" nao faz sentido. Sugestão: Different how?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_075_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_075_np_009: the gem made from coal mud over years is stated without naming more than the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_075_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_075_ev02_010: the bag as Heston's dearest possession is planted without any hint.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_081_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_081_ev02_006: Goose's unfinished realisation that sound carries both ways is left hanging.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_082_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_082_ev01_013: the naughty-book beat stays childlike.",
+  "issues": [
+   {
+    "line_id": "c0_082_ev01_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ganbaru repetido como \"do our best\". Sugestão: All riiight. I'm going to work hard tomorrow, too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_082_ev01_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ganbaru repetido. Sugestão: Yeah. Let's give it our all.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_082_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_082_ev02_009: Julio takes the hidden guest for shy; gender stays open.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_067_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_067_ev01_017: the Galga warning keeps the condition: only if the ship strays into its nest.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_067_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_067_ev02_007: the important person at Deane has no stated gender and none is given.",
+  "issues": [
+   {
+    "line_id": "c0_067_ev02_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo entre <<>>. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_067_ev02_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"ride a ship\" e decalque. Sugestão: It's just what that important person at Deane said. Tegra's an island, so we get to sail on a ship again!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_067_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_067_np_002: the Captain Thomas song uses the fixed lyrics, and 067_np_006 carries the authorship joke.",
+  "issues": [
+   {
+    "line_id": "c0_067_np_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Just saying\" e giria moderna. Sugestão: Nah. \"Words and music by Garton.\" Heh.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_067_np_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ganbatte repetido como \"do your best\". Sugestão: Today's the day I make something tasty. You work hard too, Julio!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_083_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_083_ev_025: Goose's slip 'grim old geezer' and his quick correction survive.",
+  "issues": [
+   {
+    "line_id": "c0_083_ev_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ganbaru repetido. Sugestão: Julio, let's work hard again today.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_083_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_083_np_002: Bosley says they just missed each other, as in the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_068_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_068_ev_003: direction of the relief checked: Julio takes over from Garton.",
+  "issues": [
+   {
+    "line_id": "c0_068_ev_028",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: mistura I e us; toritsugu = levar ate o capitao. Sugestão: There's something I'd like a word with the captain about... Would you take me to him?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_068_ev_032",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo entre <<>>. Sugestão: {x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_068_ev_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: titulo entre <<>>. Sugestão: {x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_068_ev_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"The Tirasweel lands\" soa traduzido. Sugestão: Tirasweel sure is big...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_068_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_068_np_003: the girl back home was the one fond of the song; the subject is not inverted.",
+  "issues": [
+   {
+    "line_id": "c0_068_np_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: assunto pendurado no comeco. Sugestão: It was a favorite of the girl I left back home.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

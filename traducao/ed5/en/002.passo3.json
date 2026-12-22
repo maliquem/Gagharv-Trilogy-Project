@@ -1,0 +1,520 @@
+[
+ {
+  "scene_id": "c0_m330_09",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_09_011: Una worries about Forte leaving without saying why; duplicates match the m000 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m001_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m001_02_008: McBain's explanation of the identity paper keeps {ITEM} in a position that works with any name.",
+  "issues": [
+   {
+    "line_id": "c0_m001_02_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Do my best\" é decalque de がんばろう. Sugestão: (Grandma Shera went to all that trouble to arrange it...) (I've got to make it count.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m001_02_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"It's fine\" não responde se atacaram. Sugestão: We're fine, we beat them.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m001_02_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: お使い、ご苦労さん ficou colado. Sugestão: Did you, now? Good of you to run the errand.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_10",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_10_007: the old man is her own husband; duplicates match the m000 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m001_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m001_04_015: the flat one-word 'Grandpa' keeps the joke.",
+  "issues": [
+   {
+    "line_id": "c0_m001_04_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: All right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m001_04_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Ela diz que o assunto pode esperar até ser lembrado. Sugestão: Oh, never mind. It'll keep till one of us remembers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m001_03_033: 'the river kisses the sea' sets up Una's 'Kisses...' as the fixed callback does.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_08",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_08_019: who fights monsters matches the m000 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m001_05",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m001_05_034: read through from 029, 'I'm in l-- ...in lessons!' cuts where love would be and carries on.",
+  "issues": [
+   {
+    "line_id": "c0_m001_05_024",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Item em conversa vai em minúsculas. Sugestão: It's nice here. I'd like to bring a boxed lunch next time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_06",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m001_06_029: Forte's surprise about his own village keeps the modest tone.",
+  "issues": [
+   {
+    "line_id": "c0_m001_06_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo latido do c0_m024_03_005. Sugestão: Whine...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_05",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_05_009: the father's guess matches the m000 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m002_01_010: Skuld's old idiom becomes a scolding of the same force.",
+  "issues": [
+   {
+    "line_id": "c0_m002_01_010",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"!?\" e nunca \"?!\". Sugestão: Children going off to Pinsel by themselves!? Of all the harebrained, reckless nonsense!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_01_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"!?\" e nunca \"?!\". Sugestão: Didn't I tell you children aren't to go to Pinsel by themselves!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I did it\" fixo para やったー. Sugestão: Yes!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"gave up on the item\" é decalque de あきらめた. Sugestão: {C13}They found a marble in the corner of the wall, but Forte and Una's bags were full, so they had to leave the {ITEM} behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m331_01_005: the protest that he is not scared stays childish.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m002_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m002_02_020: McBain's roundabout question about the stone keeps 'seen or not seen'.",
+  "issues": [
+   {
+    "line_id": "c0_m002_02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Do your very best\" é decalque de がんばっておくれ. Sugestão: We'll all help however we can, so please, give it everything you've got.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_02_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: All right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_02_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placa no mesmo formato das outras. Sugestão: {C13}North: Sluice Gate Hut",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m002_02_006",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"there are sort of reasons\" não é inglês. Sugestão: Well... something sort of came up...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m002_03_009: the exchange-money remark stays as a brush-off of the tip.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m331_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m331_02_014: McBain's stubborn logic about needless worry is intact.",
+  "issues": [
+   {
+    "line_id": "c0_m331_02_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いまさら virou \"at this time of day\". Sugestão: Who do you take me for? As if I'd enter some recital for amateurs at this stage of my life.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_04_014: the headshake hidden from Forte matches the m000 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m024_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_04_032: the father's fear of putting the idea in McBain's head is intact.",
+  "issues": [
+   {
+    "line_id": "c0_m024_04_007",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Entrada no grupo é \"joined the party\". Sugestão: {C13}Jan joined the party.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_04_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 目は確か sobre música: \"sharp eye\" soa torto. Sugestão: So the kithara suits me, huh... I wouldn't trust him on much, but when it comes to music, Grandpa knows what he's talking about.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_04_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Don't just 'is he?' at me\" não se diz. Sugestão: Never mind \"Is he?\" How old do you think Grandpa is this year? He's sixty-two.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m335_02_004: Una's parenthetical resolve stays unnamed.",
+  "issues": [
+   {
+    "line_id": "c0_m335_02_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Do my best\" é decalque de がんばろう. Sugestão: (Grandma Shera went to all that trouble to arrange it...) (I've got to make it count.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_08",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_08_016: 'he'll die traveling' keeps the father's twist on Una's words.",
+  "issues": [
+   {
+    "line_id": "c0_m024_08_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 人騒がせ é alvoroço, não \"nuisance\". Sugestão: Grandpa might be planning to go off traveling. At his age! He'll have everybody in a flap, right? So I'm trying to find out... on the quiet.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_08_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"big-league\" é gíria de beisebol moderna. Sugestão: A special move...? He's not a child. Do you think that sort of thing will work against real, proper monsters?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_08_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesmo. Sugestão: What do you mean, proper monsters?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_08_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Mesmo. Sugestão: Those are your proper monsters.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_09",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_09_031: the verdict still puts the kithara above the trumpet.",
+  "issues": [
+   {
+    "line_id": "c0_m024_09_023",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Xingamento fixado é Amateur. Sugestão: Don't you call me an amateur.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_09_033",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Xingamento fixado é Amateur. Sugestão: See you later, amateur.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_09_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: Yeah. I think this one will open.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_09_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 目は確か sobre música: \"sharp eye\" soa torto. Sugestão: So the kithara suits me, huh... I wouldn't trust him on much, but when it comes to music, Grandpa knows what he's talking about.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_09_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そんなことないよ nega o medo. Sugestão: N-No, of course not.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_01_015: same text as the c0_m331_01 copy.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m335_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m335_03_034: 'Kisses...' answers the brackish water line.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m007_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_02_006: amateur is used in its plain sense of the recital entrants.",
+  "issues": [
+   {
+    "line_id": "c0_m007_02_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: いまさら virou \"at this time of day\". Sugestão: Who do you take me for? As if I'd enter some recital for amateurs at this stage of my life.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_03_006: the double 'worry' keeps McBain's wordplay.",
+  "issues": [
+   {
+    "line_id": "c0_m007_03_035",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"cool\" proibido e frase torta. Sugestão: Amazing!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m007_03_036",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"way too cool\" é gíria moderna. Sugestão: What was that just now? Grandpa, you were magnificent!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m007_03_037",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 必殺技 é \"special move\" nas falas em volta. Sugestão: That was one of the special moves I came up with myself!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_04_006: the performers' creed keeps both protecting and cutting down evil.",
+  "issues": [
+   {
+    "line_id": "c0_m007_04_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 年寄りのじいちゃんでも: \"even\". Sugestão: But if you're this strong, there's no need to worry even if you do go traveling. Even an old grandpa will be fine.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m007_04_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Eco da fala anterior. Sugestão: \"Even an old grandpa\"... did you say?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m007_04_010",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"dropped off\" lê como carona. Sugestão: Forte, would you like to go over the edge too?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m007_04_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Eco de 落とす. Sugestão: You're the one who said you'd throw me over, Grandpa.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m335_04_015: same deadpan 'Grandpa' as the first copy.",
+  "issues": [
+   {
+    "line_id": "c0_m335_04_022",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: All right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m335_04_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Ela diz que o assunto pode esperar até ser lembrado. Sugestão: Oh, never mind. It'll keep till one of us remembers.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_05",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m335_05_025: the swallowed confession matches c0_m001_05_034.",
+  "issues": [
+   {
+    "line_id": "c0_m335_05_015",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Item em conversa vai em minúsculas. Sugestão: It's nice here. I'd like to bring a boxed lunch next time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_05",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_05_013: Forte quotes the shipwreck story in McBain's words.",
+  "issues": [
+   {
+    "line_id": "c0_m007_05_020",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Entrada no grupo é \"joined the party\". Sugestão: {C13}McBain joined the party.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_06",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m335_06_006: Forte notices stiffness and nothing else.",
+  "issues": [
+   {
+    "line_id": "c0_m335_06_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo latido do c0_m024_03_005. Sugestão: Whine...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m325_01_012: same scolding as the c0_m002_01 copy.",
+  "issues": [
+   {
+    "line_id": "c0_m325_01_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"!?\" e nunca \"?!\". Sugestão: Children going off to Pinsel by themselves!? Of all the harebrained, reckless nonsense!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_01_014",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"!?\" e nunca \"?!\". Sugestão: Didn't I tell you children aren't to go to Pinsel by themselves!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I did it\" fixo para やったー. Sugestão: Yes!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m325_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"gave up on the item\" é decalque de あきらめた. Sugestão: {C13}They found a marble in the corner of the wall, but Forte and Una's bags were full, so they had to leave the {ITEM} behind.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_06",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m007_06_019: Una is the first to say 'well', as the riddle requires.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m325_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m325_03_014: Shera's payment stays distinct from the tip.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m024_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_01_012: the skirt line stays plain and innocent.",
+  "issues": [
+   {
+    "line_id": "c0_m024_01_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: All right.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_01_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: Right, I'll go first.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_01_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Sem \"okay\". Sugestão: All ri-ight.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"first of all\" quer dizer outra coisa. Sugestão: I'm going down first.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m019_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m019_01_006: Forte's objection picks up McBain's 'may'.",
+  "issues": []
+ }
+]

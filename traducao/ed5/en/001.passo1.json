@@ -1,0 +1,723 @@
+[
+ {
+  "scene_id": "c0_m024_02",
+  "summary": "McBain, Forte and Una are all hanging on one well rope; it creaks and snaps. Then McBain and Forte swap 'amateur' over fishing until Una catches them at it again.",
+  "tone_profile": "slapstick opening, then childish bickering",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_02_001",
+    "end_line_id": "c0_m024_02_037",
+    "mood": "panic then squabble",
+    "pacing_hint": "quick short volleys"
+   }
+  ],
+  "invariants": [
+   "Three people on one rope is why it breaks",
+   "The amateur insult escalates, same word both sides",
+   "McBain has caught nothing either"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_02_003",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "McBain climbs above and steps on Forte's head",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_02_016",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Forte complains Grandpa came down too",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m024_02_022",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "hetappi = McBain's 'Amateur'",
+    "subtext": "first jab of the fishing quarrel",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_03",
+  "summary": "At the pier Una breaks up the quarrel; lookout Kyle brings a parcel and letter from Shao; McBain reads the odd greeting, pockets it and will not say what the parcel is.",
+  "tone_profile": "sunny village banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_03_001",
+    "end_line_id": "c0_m024_03_031",
+    "mood": "homely",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Shao is an accordion player McBain knew on the road",
+   "Only the opening of the letter is read",
+   "Parcel contents stay unknown",
+   "No departure decided"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_03_021",
+    "resolved_subject": "Shao",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "odoroki momo no ki sanshou no ki, twisted into salamander",
+    "subtext": "goofy drawled greeting from a former pupil",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_01",
+  "summary": "At home: a locked object, the signpost, McBain's Glass Eel trophy whose fight grows from 3 to 6 to 12 hours, and the beds.",
+  "tone_profile": "tall tale and domestic chatter",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_01_001",
+    "end_line_id": "c0_m330_01_029",
+    "mood": "warm comic",
+    "pacing_hint": "storyteller roll then deflation"
+   }
+  ],
+  "invariants": [
+   "Hours grow 3, 6, 12",
+   "Bait was a gold coin because the fish loves shiny things",
+   "The fish swallowed the hook",
+   "Forte's bed is bottom right"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_01_009",
+    "resolved_subject": "McBain",
+    "addressee": "family",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_02",
+  "summary": "Short rest lines: naps, Jan in the bed, Una sleep-talking 'I like...', the well.",
+  "tone_profile": "sleepy and light",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_02_001",
+    "end_line_id": "c0_m330_02_020",
+    "mood": "drowsy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Una never says what she likes",
+   "McBain jokes it may be him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_02_009",
+    "resolved_subject": "Una",
+    "addressee": "nobody",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sleep talk, object unsaid",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m056_01",
+  "summary": "Leone's book on the People of the Deep, their 24 phrases, the Melody of the Deep, stones and magic map; then McBain's fishing diary and two fishing books.",
+  "tone_profile": "formal prose, then comic fishing books",
+  "beats": [
+   {
+    "start_line_id": "c0_m056_01_001",
+    "end_line_id": "c0_m056_01_031",
+    "mood": "solemn then playful",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "24 phrases in fixed order and names",
+   "Phantom Melody weaves all 24",
+   "Leone recreated it, named it Melody of the Deep, fears misuse",
+   "24 resonance stones hidden, only one map"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m056_01_002",
+    "resolved_subject": "the book",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sent by someone Grandpa knew on the road",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m056_02",
+  "summary": "Picture book: magic wakes the Demon King; the People of the Deep sing him to sleep, forbid magic and leave.",
+  "tone_profile": "bedtime storybook",
+  "beats": [
+   {
+    "start_line_id": "c0_m056_02_001",
+    "end_line_id": "c0_m056_02_031",
+    "mood": "gentle wonder",
+    "pacing_hint": "read aloud rhythm"
+   }
+  ],
+  "invariants": [
+   "Lullaby line sung loud then gentle, same words",
+   "The sound of magic was what woke him",
+   "The People of the Deep went home far away and were never seen again"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_01",
+  "summary": "Same home chatter as the prologue: sign, trophy tall tale, beds.",
+  "tone_profile": "tall tale and domestic chatter",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_01_001",
+    "end_line_id": "c0_m000_01_028",
+    "mood": "warm comic",
+    "pacing_hint": "storyteller roll"
+   }
+  ],
+  "invariants": [
+   "Hours grow 3, 6, 12",
+   "The fish swallowed the hook",
+   "Forte's bed is bottom right"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m330_07",
+  "summary": "Lookout Kyle is asked to keep McBain in the village; Una asks Forte to help deliver dye; Bote on McBain's widowhood and the rocky shore.",
+  "tone_profile": "village small talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_07_001",
+    "end_line_id": "c0_m330_07_039",
+    "mood": "friendly",
+    "pacing_hint": "separate short visits"
+   }
+  ],
+  "invariants": [
+   "Kyle's real watch is on McBain",
+   "McBain's wife died five years ago",
+   "No harbor because of rocks",
+   "Forte lives in a wrecked ship"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_07_011",
+    "resolved_subject": "Kyle",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fragments; a name is slotted between",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m330_07_034",
+    "resolved_subject": "Bote",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Forte takes after his grandpa",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_02",
+  "summary": "Rest lines again, plus McBain never fixed the well rope and promises to before bed.",
+  "tone_profile": "sleepy and light",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_02_001",
+    "end_line_id": "c0_m000_02_027",
+    "mood": "drowsy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Una never says what she likes",
+   "Well rope still broken; salt water otherwise"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_02_009",
+    "resolved_subject": "Una",
+    "addressee": "nobody",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sleep talk",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m000_02_023",
+    "resolved_subject": "Una",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "ido naosu",
+    "subtext": "the well rope",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_06",
+  "summary": "Una's mother greets Forte as Forty and entrusts Una to McBain; Kyle passes on that Forte's father and Una are looking for him.",
+  "tone_profile": "teasing, neighborly",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_06_001",
+    "end_line_id": "c0_m330_06_033",
+    "mood": "warm",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Forte blames Una's mother for the nickname",
+   "McBain has been practicing daily",
+   "Mother hints at Una's feelings without saying"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_06_013",
+    "resolved_subject": "Una",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "stubborn like her father",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_10",
+  "summary": "Una tells Grandma Shera she likes Forte as more than a childhood friend and cannot bring herself to confess.",
+  "tone_profile": "shy, tender, simple",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_10_001",
+    "end_line_id": "c0_m024_10_019",
+    "mood": "confiding",
+    "pacing_hint": "slow, trailing"
+   }
+  ],
+  "invariants": [
+   "Secret from Forte",
+   "She can only say it when they are alone",
+   "Nothing more than shy young liking"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_10_007",
+    "resolved_subject": "Una",
+    "addressee": "Shera",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "yes but not only that",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_07",
+  "summary": "Shera sends Forte and Una to Grandma Capero in Clanca with dye, a setup; Forte's father asks about Grandpa.",
+  "tone_profile": "bustling, sly",
+  "beats": [
+   {
+    "start_line_id": "c0_m024_07_001",
+    "end_line_id": "c0_m024_07_035",
+    "mood": "cheerful errand",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Capero's house is first in the village, west of the stage",
+   "Shera is giving Una a chance",
+   "Debug warning names Ogawa and DebuDebu"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_07_005",
+    "resolved_subject": "Una",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "thrilled to be paired with Forte",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_12",
+  "summary": "Regle dreams up new dye colors with Forte's petal idea; Forte's father asks him and Una to watch McBain.",
+  "tone_profile": "enthusiasm and fretting",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_12_001",
+    "end_line_id": "c0_m330_12_038",
+    "mood": "eager then worried",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Petals were Forte's idea",
+   "Father distrusts McBain's plans",
+   "Red ink from shells is the current dye"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_12_022",
+    "resolved_subject": "Forte's father",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "calls his own father Dad",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_13",
+  "summary": "Forte's mother and father fret that McBain means to travel again, about ten years after retiring.",
+  "tone_profile": "henpecked household comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_13_001",
+    "end_line_id": "c0_m330_13_030",
+    "mood": "worried, wry",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "McBain retired about ten years ago",
+   "Father is a shell diver",
+   "He gets an upset stomach from cold drinks"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_13_024",
+    "resolved_subject": "Forte's father",
+    "addressee": "family",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "refuses to be blamed for Forte",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_04",
+  "summary": "Shera at the dye works over several visits; Una signals she did not confess; the group looks like a troupe.",
+  "tone_profile": "warm, teasing",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_04_001",
+    "end_line_id": "c0_m000_04_039",
+    "mood": "homely",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Una did not confess and Forte must not notice",
+   "McBain Troupe idea; McBain says they must improve",
+   "Shells give red ink that supports the village"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_04_014",
+    "resolved_subject": "Una",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "aside: did you tell him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_05",
+  "summary": "Una's father worries McBain will travel, then entrusts Una to him and Forte.",
+  "tone_profile": "mild, polite worry",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_05_001",
+    "end_line_id": "c0_m000_05_020",
+    "mood": "careful",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Recital in Pinsel",
+   "Una is as stubborn as her mother"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_06",
+  "summary": "Una's mother calls Forte Forty; he muses Una got it from her; she sees what Una feels.",
+  "tone_profile": "teasing, knowing",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_06_001",
+    "end_line_id": "c0_m000_06_021",
+    "mood": "warm",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Nickname comes from the mother",
+   "Her aside says only half of what she knows"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_06_013",
+    "resolved_subject": "Una",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "ganbaru",
+    "subtext": "quiet push about Forte",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_11",
+  "summary": "Pado greets with Yo and admires McBain, who practices alone at the old lighthouse.",
+  "tone_profile": "running greeting gag",
+  "beats": [
+   {
+    "start_line_id": "c0_m330_11_001",
+    "end_line_id": "c0_m330_11_025",
+    "mood": "lively",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Pros only let people watch when paid",
+   "McBain dislikes being called geezer"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_07",
+  "summary": "Kyle the lookout, separate visits: Forte's father, Una, and keeping McBain in.",
+  "tone_profile": "casual teasing",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_07_001",
+    "end_line_id": "c0_m000_07_033",
+    "mood": "breezy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Parents asked Kyle to keep McBain in",
+   "McBain practices every day"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_07_028",
+    "resolved_subject": "Kyle",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fragments joined with a name",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_08",
+  "summary": "Una and Bote at the dye works across visits.",
+  "tone_profile": "hearty village talk",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_08_001",
+    "end_line_id": "c0_m000_08_023",
+    "mood": "friendly",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "McBain's wife died five years ago",
+   "No harbor because of rocks"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_09",
+  "summary": "Kel, lazy dye worker allergic to monsters, is glad others deliver the dye.",
+  "tone_profile": "slack comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_09_001",
+    "end_line_id": "c0_m000_09_021",
+    "mood": "lazy",
+    "pacing_hint": "loose"
+   }
+  ],
+  "invariants": [
+   "Monsters give Kel hives",
+   "He will help Regle's petal research"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_09_010",
+    "resolved_subject": "the listener",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "thanks for going",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_10",
+  "summary": "Old Ridd asks if Forte will follow McBain; Una fears he would leave; Ridd recalls his own dream; Forte and McBain bicker.",
+  "tone_profile": "nostalgic and comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_10_001",
+    "end_line_id": "c0_m000_10_035",
+    "mood": "wistful then squabble",
+    "pacing_hint": "slow then quick"
+   }
+  ],
+  "invariants": [
+   "Forte has not decided",
+   "Una's worry is that he would go away, left unfinished",
+   "Ridd wished for talent and a grandson"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_10_007",
+    "resolved_subject": "Forte",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "kanojo",
+    "subtext": "teasing about Una",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m000_10_013",
+    "resolved_subject": "Una",
+    "addressee": "Ridd",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "unfinished",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_11",
+  "summary": "Granny Ooa and Lucille, a fan of McBain's playing, over several visits; Lucille frets over shellfish suppers.",
+  "tone_profile": "homely praise and comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_11_001",
+    "end_line_id": "c0_m000_11_036",
+    "mood": "friendly",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Ooa's husband wanted to be a traveling musician",
+   "Lucille heard McBain play the lyre about ten years ago",
+   "Every supper is shellfish"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m000_11_007",
+    "resolved_subject": "Ooa's husband",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "uchi no jiisan = my husband",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m000_11_011",
+    "resolved_subject": "McBain",
+    "addressee": "Ooa",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Forte teasing his grandpa",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_12",
+  "summary": "Pado's greeting gag and admiration for McBain.",
+  "tone_profile": "running greeting gag",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_12_001",
+    "end_line_id": "c0_m000_12_025",
+    "mood": "lively",
+    "pacing_hint": "snappy"
+   }
+  ],
+  "invariants": [
+   "Pros only let people watch when paid",
+   "McBain dislikes being called geezer"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_13",
+  "summary": "Regle's dye research; Forte's father worries and asks for news of McBain.",
+  "tone_profile": "enthusiasm and fretting",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_13_001",
+    "end_line_id": "c0_m000_13_038",
+    "mood": "eager then worried",
+    "pacing_hint": "separate visits"
+   }
+  ],
+  "invariants": [
+   "Petals were Forte's idea",
+   "Father wants McBain stopped if he means to leave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m000_14",
+  "summary": "Forte's mother and father on keeping an eye on Grandpa.",
+  "tone_profile": "henpecked household comedy",
+  "beats": [
+   {
+    "start_line_id": "c0_m000_14_001",
+    "end_line_id": "c0_m000_14_030",
+    "mood": "worried, wry",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "McBain retired about ten years ago",
+   "Father is a shell diver"
+  ],
+  "cjk_notes": []
+ }
+]

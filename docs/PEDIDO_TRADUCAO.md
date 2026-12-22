@@ -51,6 +51,9 @@ Personagem com menos de 18 anos, ou que pareça ter: romance e duplo sentido fic
 - "guys" não serve para adulto falando a adultos. やったね, やった: "We did it!", "Yes!", conforme quem fala; não "I did it" fixo.
 - Entrada no grupo: "X joined the party." nos três jogos.
 - Frase de loja, menu, baú, guilda, placa e bordão: procurar o inglês já aprovado em `traducao/<jogo>/en/*.tsv` antes de escrever outro.
+- 頑張る nem sempre é "do your best"; さん entre vizinhos não é "Mr."; sem gíria de hoje ("cool", "weirdo", "just saying", "big leagues"); ご苦労 não é "Thank you for your hard work".
+- Rei e nobre em fala formal não contraem ("cannot", "will not"); os demais contraem.
+- Título entre 《》: manter como está no inglês já aprovado do mesmo jogo.
 - O `confere` lista "mania de tradução": reescrever cada uma, salvo quando for mesmo a frase certa.
 
 ## Passo 3: auditoria (`passo3.json`)

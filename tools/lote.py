@@ -25,7 +25,7 @@ MODELO = "claude-sonnet"
 PROIBIDO = [
     (r"\b(Big|Elder|Older|Little|Senior|Junior) (Brother|Sister)\b(?! of)", "tratamento de parentesco ao pé da letra"),
     (r"\b(Onii|Onee|Nii|Nee|Senpai|Sensei)\b|\b[A-Z]\w+-(san|sama|kun|chan|dono|sensei)\b", "honorífico"),
-    (r"\b(okay|ok)\b|~", "sem 'okay' e sem '~'"),
+    (r"\b([Oo]kay|ok)\b|~", "sem 'okay' e sem '~'"),
     (r"\b(grey|(colou|honou|favou|neighbou|armou|rumou|labou|splendou|harbou|humou)r\w*|practis\w+|defence|jewellery|marvellous"
      r"|centre|theatre|(real|recogn|apolog)is(e|ed|es|ing)|travell(er|ing|ed)\w*)\b", "grafia americana"),
 ]

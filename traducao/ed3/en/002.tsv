@@ -1,0 +1,738 @@
+c0_058_ev_001	Hello, welcome!
+c0_058_ev_002	Are you traveling on the Hawk's Talon? She's being made ready for her next voyage just now. Please bear with us a little longer until she sails.
+c0_058_ev_003	Are you traveling on the Hawk's Talon? She'll be setting sail very soon. If you mean to board, please hurry.
+c0_058_ev_004	Hey! Hold it right there.
+c0_058_ev_005	Huh?
+c0_058_ev_006	There may be a deserter hiding in this town. We've got orders not to let a single soul through until the scoundrel's caught.
+c0_058_ev_007	Say, young man, could you wait a moment?
+c0_058_ev_008	What is it?
+c0_058_ev_009	I don't suppose it has anything to do with you, but my commanding officer says nobody's to leave town. Sorry, you'll just have to put up with it.
+c0_058_ev_010	Welcome.
+c0_058_ev_011	Excuse me. Do you have any medicine?
+c0_058_ev_012	Is it for a cold? If it's a cold... is it a runny nose? A cough that won't stop? Or do you ache all over?
+c0_058_ev_013	Huh? Um... give me one that works really well.
+c0_058_ev_014	I have just the medicine. But it looks as though you can't carry any more. Would you get rid of something?
+c0_058_ev_015	There you are. That will be {PRECO}. Please take care of yourself.
+c0_058_ev_016	{x14}Julio bought {ITEM}.
+c0_058_ev_017	Do treat that cold early. Please take care.
+c0_058_ev_018	Welcome. This is the apothecary. What sort of medicine do you need?
+c0_058_ev_019	Huh? I'm fine. I don't need any medicine.
+c0_058_ev_020	Welcome to the world of the power woven from words.
+c0_058_ev_021	Whom shall I bestow it upon?
+c0_058_ev_022	Which spell do you wish for?
+c0_058_ev_023	{MAGIA}, is it? Please use it in a way that will not shame your conscience.
+c0_058_ev_024	Please call again.
+c0_058_ev_025	Come on in. Sorry, but I can't serve drinks to youngsters. How about some chicken soup instead?
+c0_058_ev_026	They say there's a deserter in this town... Well, my men are watching the way in.
+c0_058_ev_027	And I've asked that no one who can't prove who they are be let aboard the ship. At the very least, he won't be getting out of town.
+c0_058_ev_028	Hmm. Was our information wrong...? All this searching, and still no deserter.
+c0_058_ev_029	{x14}There is a book with a blue spine. Will you read it?
+c0_058_ev_030	{x18}<<Saphy the Swordswoman, Volume 1: Two Swordsmen>>{N}{x1F}Few know why she is called Saphy.
+c0_058_ev_031	Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.
+c0_058_ev_032	{N}Her rapier was harder to catch than the wind, and more certain than the sun itself.
+c0_058_ev_033	Even among men who lived by the sword, her skill did not pale. Far from it: it seemed to shine all the brighter.
+c0_058_ev_034	There was only one whom Saphy the Swordswoman acknowledged as her worthy rival: Brad, swordsman of Valhalla.
+c0_058_ev_035	The fame of these two reached even the ears of royalty, and their swords knew no fear. Until the day they met...
+c0_058_ev_036	Did you enjoy it?
+c0_058_ev_037	There are nine volumes of that book in all, but they're terribly hard to come by.
+c0_058_ev_038	Whenever you feel like reading it again, you're welcome to, any time.
+c0_058_ev_039	Not right now, thanks.
+c6_066_ev03_001	Welcome.
+c6_066_ev03_002	This is the retail counter for the general public.
+c6_066_ev03_003	What may I get for you?
+c6_066_ev03_004	{ITEM}, is it? That will be {PRECO}.
+c6_066_ev03_005	What would you like us to take off your hands?
+c6_066_ev03_006	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c6_066_ev03_007	The exchange rate is 16 pia to the goa. Will that do?
+c6_066_ev03_008	That comes to {NUM} in all.
+c6_066_ev03_009	You have no lapica, I see. Once you have saved some, please come by any time.
+c6_066_ev03_010	Is there anything else I can do for you?
+c6_066_ev03_011	Thank you very much.
+c0_058_np_001	You two really do make a fine pair. Come on, have a bowl of chicken soup to celebrate finding each other.
+c0_058_np_002	So did you find that girl you travel with? Well, good for you! Have a bowl of chicken soup to keep your spirits up.
+c0_058_np_003	Got separated from the girl you travel with? You'll find her in no time. Come on, have a bowl of chicken soup.
+c0_058_np_004	Young lady, I wish you could've seen the look on this boy's face when you were gone.
+c0_058_np_005	Aw, ma'am! Please, give it a rest.
+c0_058_np_006	Did you find her? You did? Well, isn't that a load off. Even I was getting all fidgety.
+c0_058_np_007	Oh, there you are. A girl who sounds like your partner was talking with the weaponsmith, I hear. It was only just now, so hurry on over.
+c0_058_np_008	Have I seen the girl who was with you? A redhead with a bit of a temper, was it...?
+c0_058_np_009	I don't think she's been in this tavern. If I spot her, I'll be sure to let you know.
+c0_058_np_010	My, oh my, a sea voyage is hard going at my age. The ground's still rocking under me.
+c0_058_np_011	The ship I came on was ever so fast, and it was fun! Only, the captain's face was a little bit scary.
+c0_058_np_012	It must be lonely, all by yourself so far from home, but you're a boy, aren't you? No crying, now.
+c0_058_np_013	The old weaponsmith in this town is as stubborn as they come, but he seems a very good sort at heart. Everyone says he stands up for the weak.
+c0_058_np_014	It's a fine thing to be young. You can believe in your own strength and go forward.
+c0_058_np_015	Cando and Chapel are separate today, but in the beginning they were one and the same.
+c0_058_np_016	Medicinal herbs give all sorts of effects, depending on how you blend them. Perhaps that is a kind of magic, too.
+c0_058_np_017	I've a bad feeling about this draft, I have.
+c0_058_np_018	If only Lord Durzel would put a stop to it. He's King Rudolf's trusted counselor, and the finest swordsman in Pholthia besides.
+c0_058_np_019	But then,
+c0_058_np_020	it seems Lord Durzel doesn't see eye to eye with Levas, the king's right-hand man. It's a knotty business.
+c0_058_np_021	Huck ought to stop fussing over witches and magic and hurry up and find himself a wife.
+c0_058_np_022	Come to call on Huck, have you? Oh, I've known him for ages, but you won't find another man in this world as odd as that.
+c0_058_np_023	An inquiring mind is a man's treasure, but in Huck's case it's sent his whole life off the rails.
+c0_058_np_024	A debt collector at Huck's place? Oh, that happens all the time.
+c0_058_np_025	Huck's never done an honest day's work in his life. Says he's studying the White Witch.
+c0_058_np_026	Word is we'll be able to board the Hawk's Talon soon. A ship that big! I can't wait.
+c0_058_np_027	The girl you're traveling with has vanished? Oh, I'm sure she just wants you to go looking for her. Girls can be like that, you know.
+c0_058_np_028	A pilgrimage? What a romantic custom.
+c0_058_np_029	To tell the truth, I'd love to board the Hawk's Talon and go traveling myself.
+c0_058_np_030	But if I went off traveling, there'd be nobody left to sell the tickets.
+c0_058_np_031	So enjoy the voyage enough for both of us.
+c0_058_np_032	Sorry to put you to this trouble. It's my job, you see. Just bear with it.
+c0_058_np_033	I can't stand kids and dogs. Always scampering about and making a racket. So don't you come over here!
+c0_060_ev01_001	I can't hear you!
+c0_060_ev01_002	Aw. What's with her...
+c0_060_ev01_003	{F24}CRYBABY JULIO!!
+c0_060_ev01_004	Very well.
+c0_060_ev01_005	Why are you hiding in a place like this?
+c0_060_ev01_006	Never mind that, just hurry and get in here.
+c0_060_ev01_007	You must be Julio. I'm sorry we had you worried.
+c0_060_ev01_008	I'm Pad. That's my friend Joy, lying down.
+c0_060_ev01_009	Pad and Joy say they're deserters.
+c0_060_ev01_010	Deserters?
+c0_060_ev01_011	They were forced into the army at Rood, so they came all the way to Laguna, meaning to get away by ship.
+c0_060_ev01_012	That's right.
+c0_060_ev01_013	We were just about to get aboard when Joy fell sick...
+c0_060_ev01_014	The army's after us, so we can't move an inch.
+c0_060_ev01_015	So in that crowd at the harbor they spotted me, saw how kind I looked, and spoke up.
+c0_060_ev01_016	Who looks kind?
+c0_060_ev01_017	Me. Who else?
+c0_060_ev01_018	Anyway, Julio. Joy's in such a bad way we can't take our eyes off him. It's more than my magic can handle. Julio, go and buy some medicine. And you mustn't let the soldiers catch on. I'm counting on you.
+c0_060_ev01_019	Please buy the medicine with this. I think it'll be enough.
+c0_060_ev01_020	And if there's any change, please keep it. It's the least I can do to show my thanks.
+c0_060_ev01_021	Huh, really?
+c0_060_ev01_022	Are you sure?
+c0_060_ev01_023	Yes. I'm sorry to ask, but we're counting on you.
+c0_060_ev01_024	{x14}Julio received {NUM}.
+c0_060_ev01_025	I wonder what's behind this locked door.
+c0_060_ev01_026	That's a rotten password.
+c0_060_ev01_027	...Crybaby Julio.
+c0_060_ev02_001	Oh, there you are, boy. You took your time. Been waiting ages. The password is "Crybaby Julio."
+c0_060_ev02_002	What? That password...
+c0_060_ev02_003	A girl called Chris asked me to. Want to hear it again?
+c0_060_ev02_004	I got it, I got it! Once is plenty for something like that.
+c0_060_ev02_005	Go stand by the storeroom door and say the password. The girl ought to come out.
+c0_060_ev02_006	Say the password in front of the storeroom door, you hear.
+c0_060_ev02_007	A customer, eh... I'll tell you now, I'm a stubborn old man and I'm the first to own it. Pile up all the money you like, I only sell a weapon that suits the one who'll use it.
+c0_060_ev02_008	For the likes of you, something around here ought to do.
+c0_060_ev02_009	That's {PRECO}. Take good care of it.
+c0_060_ev02_010	I'll take off your hands whatever you don't need. A long road's easier when you travel light.
+c0_060_ev02_011	In that case, I'll buy it off you for {MEIO_PRECO}.
+c0_060_ev02_012	The rate's 15 pia to the goa. If that suits you, I'll take them.
+c0_060_ev02_013	That's {NUM} all told.
+c0_060_ev02_014	No lapica, by the look of it. Get out there and earn some.
+c0_060_ev02_015	What else can I do for you?
+c0_060_ev02_016	Drop in again.
+c0_060_ev02_017	{x14}By a trick of fate, I will be away for some time.{N}{N}By Huck
+c0_060_np_001	Why, it's the little boy from back then. How the time does fly. That little crybaby, grown up so fine.
+c0_060_np_002	You've lost the young lady you came with? Go and ask around town. Somebody may have seen her.
+c0_060_np_003	In all my time as mayor, I never had so painful a duty. To have to draft even those who have no wish to serve!
+c0_060_np_004	What's the matter? Why the long face? You haven't gone and got lost, have you?
+c0_060_np_005	Huh? N-no, nothing like that. I'm perfectly fine on my own.
+c0_060_np_006	So you did get lost.
+c0_060_np_007	So you've gone and got lost again.
+c0_060_np_008	Oh, could you be...? You're that boy who got lost once and was crying, aren't you?
+c0_060_np_009	I knew it! That takes me back. So you're on your pilgrimage now. No more crying if you get lost, you hear?
+c0_060_np_010	I'm glad you came to see me. How do you like Laguna? It's smaller than the capital, but it's a pretty town. You've got a lovely girlfriend with you, so have a good look around.
+c0_060_np_011	Going off to Rood and leaving a child this small behind... Why do men find soldiering so wonderful?
+c0_060_np_012	Daddy... my daddy... he went to be a soljer.
+c0_060_np_013	Ugh... Me... in the army... never...
+c0_060_np_014	Miria... I'll be home... soon...
+c0_060_np_015	...Miria is Joy's fiancee. If it weren't for the draft, they'd have had their wedding by now...
+c0_060_np_016	I'm sorry, Julio. If I'm found, I'll be hauled off to the capital. Please, get the medicine for Joy...
+c0_060_np_017	Yeah. Soldiers are scary, huh. Leave it to me.
+c0_060_np_018	Please. We're counting on you.
+c0_060_np_019	Hurry, Julio! We have to get that fever down, whatever it takes.
+c0_061_ev01_001	{x14}Chris gave Joy the Cold Medicine.
+c0_061_ev01_002	Ugh...
+c0_061_ev01_003	Joy!
+c0_061_ev01_004	...Pad? Where is this?
+c0_061_ev01_005	Don't worry. The soldiers won't come this far. More to the point, how do you feel?
+c0_061_ev01_006	Oh, I seem to be all better.
+c0_061_ev01_007	Be grateful to Chris and Julio. If it hadn't been for them, who knows where you'd be now.
+c0_061_ev01_008	So that's how it was. All that for me, a total stranger. Thank you, truly.
+c0_061_ev01_009	It's Julio who did all the hard work.
+c0_061_ev01_010	You did too, Chris.
+c0_061_ev01_011	Anyway, I'm glad. Glad you're better. But why did you desert?
+c0_061_ev01_012	We didn't run because we hated being in the army. We broke away because we couldn't accept the way Levas does things.
+c0_061_ev01_013	We swore our loyalty to the king, but we couldn't stomach the high-handed ways of Levas, the man at his side. ...What's to become of Pholthia now?
+c0_061_ev01_014	We'll be all right now. We'll impose here a little longer, and then we'll be on our way.
+c0_061_ev01_015	Thank you for everything. Here's hoping your pilgrimage goes well.
+c0_061_ev01_016	I have word that a deserter is hiding in this town. Do you know anything about it?
+c0_061_ev01_017	... A deserter?
+c0_061_ev01_018	That's right, a deserter. He ought to be lying low somewhere around here. You haven't seen anyone suspicious?
+c0_061_ev01_019	N-no. I don't know anything. I never saw him and I never heard of him!
+c0_061_ev01_020	Maybe he's not in this town anymore... No, sorry to have bothered you. You may go.
+c0_061_ev01_021	But what brings you here? It must have been a long way from Ragpick. Don't tell me you've run off together...
+c0_061_ev01_022	Uncle! We're on our pilgrimage.
+c0_061_ev01_023	A pilgrimage, you say!!
+c0_061_ev01_024	...
+c0_061_ev01_025	Uncle Huck?
+c0_061_ev01_026	Splendid!! Why, you're following the very road the White Witch took. This, too, may be a trick of fate! Her many prophecies! Her turbulent life!! I have staked half my life on the study of her. That's why people treat me as an oddity. Buuut! I must discover the truth about her! Even if I have to throw away everything to do it!!
+c0_061_ev01_027	Just don't throw away that debt while you're at it, eh, Professor?
+c0_061_ev01_028	M-Mr. Gotch...
+c0_061_ev01_029	Today you're payin' up.
+c0_061_ev01_030	C-could you wait just a little longer? Before next week is out, without fail.
+c0_061_ev01_031	That puts me in a spot, Professor. Pretty sure you said the very same thing last week.
+c0_061_ev01_032	Did I?
+c0_061_ev01_033	I could show you your signed pledge, if you like.
+c0_061_ev01_034	Oh, that's right! I seem to remember putting a little something in that cabinet over there...
+c0_061_ev01_035	This cabinet here?
+c0_061_ev01_036	Y-yes. The second shelf, or the third... it might even be the very top one.
+c0_061_ev01_037	Honestly. Get a grip, will ya?
+c0_061_ev01_038	Uncle, what's this about a debt...?
+c0_061_ev01_039	Shh. This, too, is a trick of fate.
+c0_061_ev01_040	Chris, Julio, events having unfolded as you see, I shall be making my escape by the back window. We shall meet again someday!
+c0_061_ev02_001	Professor, there ain't a single coin in here.
+c0_061_ev02_002	Professor?
+c0_061_ev02_003	Don't tell me... the professor's gone and...?
+c0_061_ev02_004	{x18}Julio & Chris{N}{x1F}Eh, heh heh.
+c0_061_ev02_005	Blast it all! He's given me the slip again!!
+c0_061_ev02_006	...Just like Father said, he does seem a bit odd.
+c0_061_ev02_007	A bit? Way more than a bit.
+c0_061_ev02_008	Oh, no! The ship's leaving. Julio! We have to hurry.
+c0_061_ev02_009	Yeah.
+c0_061_ev02_010	You leave those two to me. I'll keep them hidden till they've got their strength back. Now then, buying anything?
+c0_061_ev02_011	For the likes of you, something around here ought to do.
+c0_061_ev02_012	That's {PRECO}. Take good care of it.
+c0_061_ev02_013	I'll take off your hands whatever you don't need. A long road's easier when you travel light.
+c0_061_ev02_014	In that case, I'll buy it off you for {MEIO_PRECO}.
+c0_061_ev02_015	The rate's 15 pia to the goa. If that suits you, I'll take them.
+c0_061_ev02_016	That's {NUM} all told.
+c0_061_ev02_017	No lapica, by the look of it. Get out there and earn some.
+c0_061_ev02_018	What else can I do for you?
+c0_061_ev02_019	Drop in again.
+c0_061_ev02_020	Did you find that girl Chris? Going to all that trouble for folks she's never laid eyes on. You're a lucky lad, having a sweetheart as good as that.
+c0_061_ev02_021	Sh-she's not my sweetheart! You only think so because you don't know what Chris is usually like, mister!
+c0_061_ev02_022	Ha ha ha, no need to get so worked up. Anyway, as long as they're down in that cellar, the soldiers won't find them.
+c0_061_ev02_023	As long as they're in the cellar, those two are safe.
+c0_061_ev02_024	{x14}By a trick of fate, I will be away for some time.{N}{N}By Huck
+c0_061_ev02_025	Hold it right there!
+c0_061_ev02_026	Hey, Julio. While we're at it, let's drop in at Uncle Huck's.
+c0_061_ev02_027	Huh? Isn't he famous for being a strange one?
+c0_061_ev02_028	If strange is the trouble, Old Lap's plenty strange himself.
+c0_061_np_001	You seem to be in a great rush. Mind you don't hurry yourself right into the river.
+c0_061_np_002	Off to board the ship now? I hope you have a pleasant voyage.
+c0_061_np_003	Far be it from me to oppose what King Rudolf has in mind, but...
+c0_061_np_004	No, I simply cannot bring myself to approve of this draft!
+c0_061_np_005	No, no. It won't do for me, the mayor, to go saying such things.
+c0_061_np_006	Did you find the girl you've been traveling with?
+c0_061_np_007	So you're Chris. You should've seen the state he was in after you disappeared.
+c0_061_np_008	Honestly! Julio, you're so embarrassing!
+c0_061_np_009	Say what you like, but anybody would get a fright if you just up and vanished like that.
+c0_061_np_010	I wish he'd hurry up and quit soldiering and come home. I'm so worried I can't...
+c0_061_np_011	My daddy, you know, he's really, really strong...
+c0_061_np_012	But... I like it better when he stays with me.
+c0_061_np_013	Oh? And you two are...?
+c0_061_np_014	You're Uncle Huck, aren't you? I'm Christina, from Ragpick.
+c0_061_np_015	Ohh, you're that little Chris!? How you've grown. Are my brother and his wife keeping well?
+c0_061_np_016	Yes, very well. Uncle, let me introduce you. This is Julio. We grew up together.
+c0_061_np_017	Hello.
+c0_061_np_018	Welcome, Julio. We can hardly talk standing up, so do have a seat.
+c0_061_np_019	Ugh... Me... join the army... never...
+c0_061_np_020	Thank you, truly. As soon as I'm myself again, I'll set off right away.
+c0_061_np_021	You and the people of this town sheltered us, with the army on our heels. We'll never forget it as long as we live.
+c0_061_np_022	Please, the medicine, as fast as you can.
+c0_061_np_023	Please hurry and give Chris the medicine. I wouldn't really know what to do with it.
+c0_061_np_024	Did it go all right? The soldiers didn't spot you, did they?
+c0_061_np_025	Have a little faith in me. Here, the cold medicine.
+c0_061_np_026	{x14}Julio handed Chris the Cold Medicine.
+c0_061_np_027	Hurry, Julio! And whatever you do, don't let the soldiers catch you.
+c0_107_ev_001	Wow! Is that the ship we're taking?
+c0_107_ev_002	What a big ship. It looks like it's only just come in.
+c0_107_ev_003	Hey, let's go and see it up close!
+c0_107_ev_004	I've never been on a ship before.
+c0_107_ev_005	All right. Let's go.
+c0_107_ev_006	There are people getting off the ship. I wonder where they're from.
+c0_107_ev_007	What a crowd! Hey, Chri...
+c0_107_ev_008	Chriiis!! ...Where did you go now...
+c0_107_ev_009	If you're boarding the Hawk's Talon, let's see your ticket. Oho, a silver dagger! A pilgrim don't need no ticket. We're busy just now getting ready for the next voyage, so there's nobody to look after you, but have a look around.
+c0_107_ev_010	Hold it right there!
+c0_107_np_001	I love it when I'm out sailing, but I also like just taking it easy, looking at a ship tied up at the pier.
+c0_107_np_002	How do you like the Hawk's Talon?
+c0_107_np_003	Ah, the pilgrim. Walk about the upper deck all you please.
+c0_108_ev_001	If you're boarding the Hawk's Talon, let's see your ticket. Oho, a silver dagger! A pilgrim don't need no ticket. We'll be setting out for Neeri any time now. Hurry aboard.
+c0_108_ev_002	Go on, Tess. You first.
+c0_108_ev_003	Aw, how sweet of you.
+c0_108_ev_004	Good work. It isn't much, but do take it.
+c0_108_ev_005	A-are you sure, sir?
+c0_108_ev_006	You are the ones carrying me to Neeri, so it is the least I can do to show my respect. No need to be shy.
+c0_108_ev_007	Well, then, much obliged.
+c0_108_ev_008	Thanks to you we missed out on a perfectly good treasure and then got lost on the way. What a disaster!!
+c0_108_ev_009	You know what they say: heaven never hands out two gifts to one man. I got the looks, so it's only right I'm a bit of a blockhead.
+c0_108_ev_010	Losing the treasure makes you just "a bit" of a blockhead!?
+c0_108_ev_011	You've got a woman right in front of you with beauty and brains both. So watch your mouth.
+c0_108_ev_012	Where?
+c0_108_ev_013	That does it! Get on that ship, now!
+c0_108_ev_014	Hold it right there!
+c0_108_np_001	Last run of the year to Neeri. The Hawk's Talon's all ready, and there's nothing left but to wait for sailing time.
+c0_108_np_002	Hey there, young pilgrims. So you're leaving Pholthia for Menarth at last. Come on, get yourselves aboard.
+c0_065_ev_001	Um, this ship goes to Menarth, right?
+c0_065_ev_002	That she does. Straight through to Neeri.
+c0_065_ev_003	Oh, good. We made it in time. We're on our pilgrimage.
+c0_065_ev_004	{x14}Julio showed his silver dagger.
+c0_065_ev_005	Oh! A silver dagger. It's been a while since I saw one of those. With that, you ride for free, don't you?
+c0_065_ev_006	Only,
+c0_065_ev_007	{x18}Julio & Chris{N}{x1F}Only...?
+c0_065_ev_008	The boy cleans the ship, the girl does the cooking and washing. Slack off and you're shark bait.
+c0_065_ev_009	{x18}Julio & Chris{N}{x1F}Whaaat!
+c0_065_ev_010	Ha ha ha. Joking, joking. Come on, I'll introduce you to the captain.
+c0_065_ev_011	Come on, come on. Do your sightseeing later, at your leisure. I haven't got all day, you know.
+c0_065_ev_012	Captain Silva, got a moment? We've got some unusual passengers, sir. Pilgrims, no less.
+c0_065_ev_013	What's that? Pilgrims? Now that is good luck. Show them in at once.
+c0_065_ev_014	I'm telling you, you can gawk all you like later, so come along.
+c0_065_ev_015	(Wh-what a scary face...)
+c0_065_ev_016	How do you do, Captain Silva. I'm Chris, from Ragpick.
+c0_065_ev_017	Hello. I'm Julio.
+c0_065_ev_018	Welcome aboard the Hawk's Talon. I am her captain, Silva.
+c0_065_ev_019	It gives me great pleasure to help you along on your pilgrimage.
+c0_065_ev_020	Go on, show the captain your silver dagger.
+c0_065_ev_021	Oh, right.
+c0_065_ev_022	{x14}Julio showed his silver dagger.
+c0_065_ev_023	Ahh, a silver dagger indeed. How many years has it been since I last carried a pilgrim? This voyage is off to a fine start.
+c0_065_ev_024	By the way, do you know the motto of the Hawk's Talon?
+c0_065_ev_025	{x18}Julio & Chris{N}{x1F}...?
+c0_065_ev_026	He who does not work shall not eat. I am afraid you two are not guests aboard this ship. You are pilgrims. Julio will take on the cleaning, and Chris the cooking and laundry.
+c0_065_ev_027	{x18}Julio & Chris{N}{x1F}Whaaat!? You mean it wasn't a joke?
+c0_065_ev_028	Ha ha ha... The part about being shark bait was a joke.
+c0_065_ev_029	Anyway, I'll show you to your cabin. Come on, follow me.
+c0_065_ev_030	Ah, Julio, Chris. Until we reach Neeri you are counted as crew, so you may go wherever you please.
+c0_065_ev_031	Enjoy the life of a sailor to the full.
+c0_065_ev_032	Hey! We're run off our feet getting things ready down below. Be good kids and stick to the upper deck, all right?
+c0_065_ev_033	Hey, open that door there and a ghost'll come out!
+c0_065_ev_034	...You're kidding, right?
+c0_065_ev_035	Would I kid you? We're getting rid of that ghost right now. Better wait a bit longer before you go in.
+c0_065_np_001	Once you can handle the masts any way you please, I'd say you can call yourself a real sailor.
+c0_065_np_002	Ohh? On a pilgrimage, are you? Till we reach Neeri, I'll stuff you full of my pride-and-joy cooking.
+c0_065_np_003	A meal eaten while the ship rocks you is something special, you know.
+c0_065_np_004	The voyage from Neeri to Laguna has also ended safely...
+c0_065_np_005	Passengers this time... six, was it? Cargo, twenty barrels of peat, and dried fish...
+c0_065_np_006	Looks like they're really busy. We'd better not get in the way.
+c0_065_np_007	You're right. Let's go.
+c0_081_ev01_001	Wowww! What a really pretty room.
+c0_081_ev01_002	It really is! What a lovely room. It takes my breath away.
+c0_081_ev01_003	Like it, do you? Not a bad cabin for second class, eh?
+c0_081_ev01_004	Hey, Julio. There's a bed and a table and everything. It's like we're on our honeymoon.
+c0_081_ev01_005	...
+c0_081_ev01_006	Hey, Julio. It's just like a honeymoon. Hey, hey. I said, hey!
+c0_081_ev01_007	...
+c0_081_ev01_008	Answer me.
+c0_081_ev01_009	...(Blush!)
+c0_081_ev01_010	Hey, Chris.
+c0_081_ev01_011	Julio's turned red right round to the backs of his ears. Don't tease him too much. Well, I'll come and get you later. Rest up for a while.
+c0_081_ev01_012	Say, Captain Silva has an awfully scary face. Is he just as scary when he's angry?
+c0_081_ev01_013	The captain's got a rough mug, but funnily enough he's gentle with children. There's nothing to be scared of. Now, you get changed and be ready for work.
+c0_081_ev01_014	Oh, and keep your cabin tidy at all times. That's Captain Silva's rule.
+c0_081_ev01_015	Isn't it great, Julio? Everyone on the ship seems so nice.
+c0_081_ev01_016	It looks like it'll be a fun voyage.
+c0_081_ev01_017	I wonder how many days it takes to get to Neeri in Menarth.
+c0_081_ev01_018	Three or four, I think, if all goes well.
+c0_081_ev01_019	Hmm...? Julio, are you by any chance scared of the ship?
+c0_081_ev01_020	N-no, I'm not.
+c0_081_ev01_021	I... I can swim, so I'm fine.
+c0_081_ev01_022	Hmmm. Putting on a brave face, are we?
+c0_081_ev01_023	I-I'm not. We've got a long pilgrimage ahead of us. A ship's nothing.
+c0_081_ev01_024	That's more like it. After all, we're pilgrims, and we're going to travel all over Tirasweel.
+c0_081_ev01_025	Did you hear that?
+c0_081_ev01_026	Of course.
+c0_081_ev01_027	Heeey, Julio! Chris!
+c0_081_ev01_028	Time you got to work, all right?
+c0_081_ev01_029	Julio, you're cleaning the ship. Chris, you're helping in the galley.
+c0_081_ev01_030	Yeah.
+c0_081_ev01_031	Leave it to me! I'm itching to get started.
+c0_081_ev01_032	Not a bad room.
+c0_081_ev01_033	What's with that scary-looking captain? He's not going to turn pirate the moment we're out of port, is he?
+c0_081_ev01_034	Thanks for showing us the way. Sorry, no tip.
+c0_066_ev_001	Right then, Julio. Let's have you start by cleaning the cabins. There are eight rooms in all. Most of the passengers will be relaxing in theirs, so mind your manners. Oh, and you can skip the hold.
+c0_066_ev_002	Hmm. Say, let's put some more pepper in.
+c0_066_ev_003	Ah! No, no. You can't put in that much!
+c0_066_ev_004	It's tastier this way.
+c0_066_ev_005	Oh, boy...
+c0_066_ev_006	What? Got a problem with that?
+c0_066_ev_007	...
+c0_066_ev_008	Julio. You're in the way, so go over there!
+c0_066_ev_009	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
+c0_066_ev_010	{x18}<<Sea Chart of Tirasweel>>{N}{x14}It is a map of Tirasweel. The names of the countries, the ports, the sea routes and more are written all over it.
+c0_066_ev_011	My house isn't on here.
+c0_066_ev_012	Miss Chris. Come and give this one a taste for me, will you?
+c0_066_ev_013	Coming.
+c0_066_np01_001	Work hard and your food tastes all the better! Clean it up nice, now.
+c0_066_np01_002	Julio. You can't fool old Bosley's eye. Haven't you left something undone? Captain Silva likes things spotless. You can't skimp even where it doesn't show.
+c0_066_np01_003	You're a harder worker than I expected, Julio. Keep it up tomorrow.
+c0_066_np01_004	Good work.
+c0_066_np01_005	Looks like supper's about ready, so go eat with Chris in the crew's quarters and call it a day. I've already taken the other passengers their meals. We start early tomorrow, so get a good rest.
+c0_066_np01_006	Hey, you're working hard. I'm working hard on lookout, too.
+c0_066_np01_007	Starboard, all clear! Port, all clear! And all clear between my ears, too!
+c0_066_np01_008	... Weird.
+c0_066_np01_009	Ohhh, ohhh!{N}I'm a sailor, and the ship sails on!{N}Waves like mountains? Bring them on!{N}Seven seas in a single stride,{N}and a girl on every tide!{N}Storms may scare me, just a bit...{N}but hey, I'll get the hang of it!
+c0_066_np01_010	... Weird song.
+c0_066_np01_011	Ain't the sea grand? So wide, and so blue...
+c0_066_np01_012	You think so too, don't you?
+c0_066_np01_013	Yeah, I never get tired of just watching the waves.
+c0_066_np01_014	Boy, am I glad I became a sailor.
+c0_066_np01_015	Say, that food Chris made was the best!
+c0_066_np01_016	Really?
+c0_066_np01_017	Really! Tell a lie at sea and the Siren'll punish you for it.
+c0_066_np01_018	The head cook's food is the best there is. But that smell today, it's kind of... a bit different from usual...? Did he change the seasoning, I wonder?
+c0_066_np01_019	Ah, Julio. I see you have set to work already.
+c0_066_np01_020	Will you be cleaning in here, too? The captain's cabin you may skip. I keep it in good order myself. A captain must be a model to every sailor. I have just finished writing up the log. I put you two in it. If you are curious about a captain's work, you are welcome to read it.
+c0_066_np01_021	I, too, partook of Chris's cooking. It was... how shall I put it... a taste all its own.
+c0_066_np01_022	Do not be overeager and wear yourself out.
+c0_066_np01_023	Julio, I always keep the galley clean, so never you mind cleaning in here. Now then, Miss Chris.
+c0_066_np01_024	Hurry along, hurry along.
+c0_066_np01_025	Miss Chris does have a flair for cooking, but...
+c0_066_np01_026	she seems to be a mite too original.
+c0_066_np01_027	Now, off to the crew's quarters with you, or your food'll get cold.
+c0_066_np01_028	Miss Chris? She took the food and went off to the crew's quarters.
+c0_066_np01_029	She took yours along too, so off you go and eat.
+c0_066_np01_030	Only,
+c0_066_np01_031	Only...?
+c0_066_np01_032	today of all days, I can't vouch for the taste.
+c0_066_np01_033	...
+c0_066_np01_034	My, how these sailors can eat. And fussy about the taste besides. So I can't let up for a moment.
+c0_066_np02_001	Arranging the food so it looks pretty is fun.
+c0_066_np02_002	Chris... Why is there a fork in the soup?
+c0_066_np02_003	This time I'm going to make it taste good, you just wait!
+c0_066_np02_004	Smells good, doesn't it? That's what lured you in here.
+c0_066_np02_005	No. I came to clean.
+c0_066_np02_006	No. I came to see how you were getting on.
+c0_066_np02_007	Did you, now? No sneaking tastes, all right?
+c0_066_np02_008	How do you suppose the old cook gets to be so good at this?
+c0_066_np02_009	There are all sorts of plates. I bet this one's from Laguna.
+c0_066_np02_010	It's almost ready.
+c0_066_np02_011	I'm nearly done cleaning up. Wait for me in our room, Julio.
+c0_066_np02_012	Move, move. I'm busy.
+c0_066_np02_013	Work hard, Julio.
+c0_066_np02_014	You're such a lonely little thing, Julio.
+c0_066_np02_015	I am not! I was just a bit curious, that's all. I'll be waiting in the room.
+c0_075_ev01_001	Yup. Spick and span!
+c0_075_ev01_002	All finished.
+c0_075_ev01_003	Good work. I would like to give you a tip, but as ill luck would have it, I have run out of small change. A gold brooch is about all I have on me just now.
+c0_075_ev01_004	I-I can't take something that expensive! I'm sorry!
+c0_075_ev01_005	Huh? You've got some dust on your head.
+c0_075_ev01_006	Thank you.
+c0_075_ev01_007	My, how handsome! I'd hardly have known it.
+c0_075_ev01_008	Huh?
+c0_075_ev01_009	Oh, you. I mean the room.
+c0_075_ev01_010	Say, the food's got something different about it today.
+c0_075_ev01_011	...
+c0_075_ev01_012	Different how?
+c0_075_ev01_013	Hmm...
+c0_075_ev01_014	You mean it's tastier than usual, don't you?
+c0_075_ev01_015	...Nope.
+c0_075_ev01_016	You're not saying it's awful, are you?
+c0_075_ev01_017	...Nope.
+c0_075_ev01_018	Well, which is it!
+c0_075_ev01_019	...
+c0_075_ev01_020	Why have you gone quiet?
+c0_075_ev01_021	...Nope.
+c0_075_ev01_022	C-come on, that's all right... I'm sure he means it's good.
+c0_075_ev01_023	Right? That's what you mean, isn't it?
+c0_075_ev01_024	Nope.
+c0_075_ev01_025	A man of the sea's got to be honest. It ain't bad, and it ain't good. What you might call a flavor with character.
+c0_075_ev01_026	See, Chris? He's praising you. Isn't that nice?
+c0_075_ev01_027	...Nope.
+c0_075_ev01_028	{x14}Julio felt that unless he changed the subject quickly, things would turn nasty.
+c0_075_ev01_029	Hey, Chris.
+c0_075_ev01_030	Something really funny happened.
+c0_075_ev01_031	When I went to clean Mr. Heston's room just now, he was out of small change, so he nearly handed me a gold brooch for a tip. I got out of there in a hurry. Rich people are weird, huh?
+c0_075_ev01_032	Giving away something as pricey as a gold brooch without even blinking.
+c0_075_ev01_033	Ha ha ha, isn't that funny...
+c0_075_ev01_034	...huh?
+c0_075_ev01_035	All that talk, and you haven't eaten a single bite, Julio! I worked my hardest to make this food, you know!
+c0_075_ev01_036	Y-yeah. You eat some too, Chris.
+c0_075_ev01_037	Of course I'll eat it.
+c0_075_ev01_038	{x18}Julio & Chris{N}{x1F}...
+c0_075_ev01_039	{x14}After one mouthful, the two of them somehow fell silent.
+c0_075_ev01_040	{x18}Julio & Chris{N}{x1F}Munch, munch, munch...
+c0_075_np_001	Hello.
+c0_075_np_002	Hello there. So you were on the same ship after all. Working your passage to Neeri as one of the crew? Now that's admirable. That's a pilgrim for you.
+c0_075_np_003	This ship is a very comfortable ride. I expect that's thanks to crewmen who work as hard as you do.
+c0_075_np_004	Honestly, why do women love jewels so? I've been made to promise I'll buy her one in Menarth.
+c0_075_np_005	My, what a darling little sailor. Look after us till we get to Neeri, won't you?
+c0_075_np_006	Um, may I clean your room?
+c0_075_np_007	Oh, would you?
+c0_075_np_008	Yeah. Leave it to me.
+c0_075_np_009	In Menarth there's a famous gem that they make out of coal mud, over years and years. I can't wait to see it.
+c0_075_np_010	Oh, there you are at last. I started without you. Come on, take your seat.
+c0_075_np_011	You must be worn out today too, Julio. Get back to your room soon and turn in.
+c0_075_np_012	I'll have you know I'm not slacking. This is the crew's quarters, where off-duty sailors rest. I stay here till my watch. Oh, I get it. You're that boy on a pilgrimage. The road's full of dangers, so you watch yourself. But you're safe aboard this ship, 'cause we're here.
+c0_075_np_013	My turn's not up yet. I'll rest a bit more till it's time. You can leave the night sailing to yours truly.
+c0_075_np_014	Hello.
+c0_075_np_015	Yes? What is it?
+c0_075_np_016	I came to clean your room.
+c0_075_np_017	Ah, I see. That is good of you.
+c0_075_np_018	Well then, I leave it to you.
+c0_075_np_019	{x14}A gold brooch gleamed on Heston's collar.
+c0_075_np_020	He appeared to be a man of considerable wealth.
+c0_075_np_021	Ah, the little sailor from before. Have you ever been to Chanom?
+c0_075_np_022	Oh? Most impressive, at your age. The casino in Dice is superb. I am very fond of that town myself.
+c0_075_np_023	There is a casino in the town of Dice, where I once won five million pia in a single night. You should try your luck if ever you have the chance.
+c0_075_np_024	I am a great lover of travel. Nothing delights me more than visiting strange lands.
+c0_075_np_025	My, it really is clean now. It can't compare with my own mansion, but simple decor is nice once in a while.
+c0_075_np_026	Julio, sit down, sit down. I've been waiting for you.
+c0_075_np_027	It's my own special recipe. Take your time and savor it.
+c0_075_ev02_001	Thanks for the meal. I've got to go and clean up.
+c0_075_ev02_002	Julio.
+c0_075_ev02_003	You go on back to the room without me.
+c0_075_ev02_004	Yep, she's made a run for it.
+c0_075_ev02_005	...I'm sure she'll get good at it one of these days.
+c0_075_ev02_006	I'd be obliged if she got better before we reach Neeri.
+c0_075_ev02_007	This is an empty room.
+c0_075_ev02_008	All right, I'll just get the cleaning done, anyway.
+c0_075_ev02_009	You there, you there.
+c0_075_ev02_010	That bag is the most precious thing I own. Would you kindly not touch it?
+c0_081_ev02_001	Pilgrims, they say. It's those brats. Fancy them landing on the same ship as us.
+c0_081_ev02_002	This time I'm going to make off with that silver dagger.
+c0_081_ev02_003	But don't those children know our faces?
+c0_081_ev02_004	It'd be bad if they spotted us.
+c0_081_ev02_005	Are we hiding or are we stealing? Which is it?
+c0_081_ev02_006	Hold on! If we can hear their voices over there, that means...
+c0_081_ev02_007	The people next door are awfully lively.
+c0_081_ev02_008	Let's go over and visit them later.
+c0_081_ev02_009	Our chaaance! They've left the room.
+c0_081_ev02_010	Come on, let's sneak in while we can and help ourselves to that silver dagger.
+c0_081_ev02_011	Hmm, silver dagger... Silver dagger... where are you.
+c0_081_ev02_012	Honestly, where could they have put it?
+c0_081_ev02_013	Hiding it so even I can't find it... That brat's not one to sneeze at.
+c0_081_ev02_014	I bet that Julio kid keeps it on him day and night, doesn't he?
+c0_081_ev02_015	Yeah, you're probably right.
+c0_081_ev02_016	Anyway, looks like it's risky to stay in here. Better get back to our room.
+c0_081_ev02_017	What, so we end up hiding after all.
+c0_081_ev02_018	Hmph. A pro never rushes.
+c0_081_ev02_019	Now we can't even leave this place.
+c0_081_ev02_020	Haah... All I can do is sigh.
+c0_082_ev01_001	Yup. Nice and clean.
+c0_082_ev01_002	All right! That's this room done.
+c0_082_ev01_003	Anybody theeere?
+c0_082_ev01_004	(Oh, for goodness' sake.) (Say something.)
+c0_082_ev01_005	(Me?)
+c0_082_ev01_006	(Who else is there but you?)
+c0_082_ev01_007	(Tch. Oh, all right.)
+c0_082_ev01_008	K-kind of you to offer, but we're having a nap, so never mind the cleaning. We'll do it ourselves later. Leave it to us.
+c0_082_ev01_009	Is that so? All right, I'll leave it to you.
+c0_082_ev01_010	Haah... All I can do is sigh.
+c0_082_ev01_011	Oh! There's Captain Thomas. Maybe I'll have a good long read, it's been ages.
+c0_082_ev01_012	Huh? What's this book?
+c0_082_ev01_013	...Whoa. This is kind of naughty.
+c0_082_ev01_014	I-is this all right? Nobody's around, right?
+c0_082_ev01_015	Julio. What are you reading?
+c0_082_ev01_016	N-nothing! Really and truly nothing!
+c0_082_ev01_017	Very fishy.
+c0_082_ev01_018	It's not fishy at all! Anyway, you must be tired too, Chris. Let's go to bed.
+c0_082_ev01_019	Hmmm. Well, all right. We have to be up early, so let's sleep.
+c0_082_ev01_020	(Phew...)
+c0_082_ev01_021	I was running all over the ship the whole day, so I didn't even get seasick.
+c0_082_ev01_022	Nothing but sea all around the ship. That's amazing.
+c0_082_ev01_023	Around Ragpick it's nothing but mountains, after all.
+c0_082_ev01_024	All riiight. I'm going to work hard tomorrow, too.
+c0_082_ev01_025	Yeah. Let's give it our all.
+c0_082_ev01_026	{x14}And so the first day aboard the Hawk's Talon was over in the blink of an eye.
+c0_082_ev01_027	Huh? It won't open.
+c0_082_ev01_028	...
+c0_082_ev01_029	Excuse me, are you out? I came to clean your room.
+c0_082_ev01_030	(Uh-oh.) (What's that brat doing coming round to clean?)
+c0_082_ev01_031	(How should I know?) (Never mind that, we're in trouble if he peeks in through the window!)
+c0_082_ev01_032	They're our neighbors, so I should at least say hello.
+c0_082_ev01_033	Good eveniiing.
+c0_082_ev01_034	(He's back again!) (Should I wring his neck?)
+c0_082_ev01_035	(Idiot!) (There's no getting off this ship till Neeri.) (Think of something to fool him!)
+c0_082_ev01_036	Snore, snore! Nnngaaah, gahhh.
+c0_082_ev01_037	They're asleep already. That's some snoring, though.
+c0_082_ev01_038	If they won't let me in, I'll only get more curious what kind of people they are.
+c0_082_ev01_039	With snoring that loud, you'd never get any sleep in the same room.
+c0_082_ev02_001	I've got to clean our own room, too. ...Huh?
+c0_082_ev02_002	It looks kind of different from a while ago...
+c0_082_ev02_003	Must be my imagination.
+c0_082_ev02_004	This one's an empty room. All right! I'll make it sparkle.
+c0_082_ev02_005	This is bad!
+c0_082_ev02_006	That brat's peeking in!
+c0_082_ev02_007	Hide!
+c0_082_ev02_008	Huh? Where's the guest who has this room?
+c0_082_ev02_009	Could they be really, really shy?
+c0_082_ev02_010	Chris sure is taking her time...
+c0_082_ev02_011	I'll read a book while I wait.
+c0_067_ev01_001	Right, today I want you to clean the deck.
+c0_067_ev01_002	Yeah.
+c0_067_ev01_003	You're a huge help, Julio. There's plenty of work even on a passenger ship.
+c0_067_ev01_004	I've got to check the hold, so have the deck cleaned by the time I get back, would you? Thanks!
+c0_067_ev01_005	This is pretty fun.
+c0_067_ev01_006	Hey there, Julio. Thanks for swabbing the deck.
+c0_067_ev01_007	So how about it? A sailor's life, crossing the wide blue sea, ain't half bad, is it?
+c0_067_ev01_008	Yeah. It's the best.
+c0_067_ev01_009	But it ain't all calm days like this, you know. There's days of storm, and times you run into sea monsters. Ever heard of Galga the sea beast?
+c0_067_ev01_010	A monster of the deep, bigger than a whale. If Galga goes for you, you haven't got a chance.
+c0_067_ev01_011	Bigger than a whale!?
+c0_067_ev01_012	Yep, a great whopping thing.
+c0_067_ev01_013	The sea's full of creatures way beyond anything folks can imagine.
+c0_067_ev01_014	Aww, no. What do you do if a monster that big attacks you?
+c0_067_ev01_015	Ha ha ha, don't you worry. Galga may be big, but as a rule it's a peaceable beast.
+c0_067_ev01_016	So long as you don't go near where it lives, it won't come after you.
+c0_067_ev01_017	Mind you, if a ship strays off course and blunders into Galga's nest, she's done for. A sailor's job means danger's always right at your elbow.
+c0_067_ev01_018	Well, you leave that sort of thing to us, and stick to cleaning the deck.
+c0_067_ev01_019	Yeah.
+c0_067_ev01_020	Huh? Chris.
+c0_067_ev01_021	So you're hard at it too, Julio. Now then, next I have to hang these out.
+c0_067_ev01_022	All of this? You've got it rough too, Chris. But how are you going to hang it up?
+c0_067_ev01_023	That's just the problem.
+c0_067_ev01_024	Phew, sorting cargo wears a man out. Oh, Chris. Drying that, are you? Right, I'll hang it up for you.
+c0_067_ev01_025	There you go. That's how it's done!
+c0_067_ev01_026	Thank you, Bosley.
+c0_067_ev01_027	That's amazing!
+c0_067_ev01_028	Never mind that. Have you finished the deck, Julio?
+c0_067_ev01_029	Yeah, it's done.
+c0_067_ev01_030	Good work. Take it easy for the rest of the day.
+c0_067_ev01_031	I want to do more work. What should I do next?
+c0_067_ev01_032	Huh? You mean it? You're a rare one for a kid these days. All right, go ask Captain Silva if he's got a job your size.
+c0_067_ev01_033	Chris, you're helping in the galley. Give us another tasty meal today.
+c0_067_ev01_034	Okaaay!
+c0_067_ev01_035	I'm off to the galley, then.
+c0_067_ev01_036	I'll go and see Captain Silva.
+c0_067_ev01_037	And I'll get on with checking the cargo.
+c0_067_ev01_038	Right, let's give it all we've got!
+c0_067_ev01_039	Yeah!
+c0_067_ev02_001	Captain Silva!
+c0_067_ev02_002	Huh...? Where did he go?
+c0_067_ev02_003	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
+c0_067_ev02_004	He hasn't written today's yet.
+c0_067_ev02_005	{x14}Julio looked at the Sea Chart of Tirasweel.
+c0_067_ev02_006	Tegra, where we're going next, is... There it is!
+c0_067_ev02_007	It's just what that important person at Deane said. Tegra's an island, so we get to sail on a ship again!
+c0_067_np_001	Come on, let's put our backs into it!
+c0_067_np_002	What lies out beyond the sea?{N}Pirate Ramon, wait for me!{N}For I am, oh yes, I am{N}the king of the waves,{N}Captain Thoooomas!
+c0_067_np_003	What song is that?
+c0_067_np_004	Good song, ain't it? It's the song of Captain Thomas.
+c0_067_np_005	Oh, I know Captain Thomas. My mom used to read it to me when I was little. So that story has a song, too.
+c0_067_np_006	Nah. "Words and music by Garton." Heh.
+c0_067_np_007	...
+c0_067_np_008	This time of day, the captain ought to be making his rounds of the ship.
+c0_067_np_009	The horizon as far as the eye can see... You can tell why the Hawk's Talon starts to feel like home, can't you?
+c0_067_np_010	Oh, Captain Silva? I saw him leave his cabin a little while ago.
+c0_067_np_011	Cleaning the deck again today? Oh, yes, Captain Silva was singing your praises. Says you're a good lad and a hard worker.
+c0_067_np_012	Heh heh, you're making me shy.
+c0_067_np_013	Well, today it's another joint effort in the kitchen with Miss Chris.
+c0_067_np_014	Captain Silva truly treasures this ship and her crew.
+c0_067_np_015	Whenever he has a spare moment, he goes round looking in on every part of her.
+c0_067_np_016	Today's the day I make something tasty. You work hard too, Julio!
+c0_067_np_017	Move, move. Today's the day I'll have all those sailors oohing and aahing.
+c0_067_np_018	First, getting everything ready. I'm pretty sure of myself up to about this point.
+c0_067_np_019	Julio! You're slacking! Hurry up and get to work.
+c0_067_np_020	No, I'm not! I'm looking for the captain.
+c0_083_ev_001	Julio, let's work hard again today.
+c0_083_ev_002	My job today is the washing and helping with the cooking.
+c0_083_ev_003	I'm going to get the washing done by noon, so if you've got any dirty things, put them out.
+c0_083_ev_004	No, mine are fine...
+c0_083_ev_005	No, they're not. If you don't wash them, they'll stink.
+c0_083_ev_006	I said they're fine.
+c0_083_ev_007	You have to change your underwear every day. Come on, Julio, show me!
+c0_083_ev_008	Waah!? I said they're fine! Cut it out!
+c0_083_ev_009	No!
+c0_083_ev_010	They're fine! I'll wash them myself.
+c0_083_ev_011	You just don't know when to give up!
+c0_083_ev_012	I've got to go and clean the deck.
+c0_083_ev_013	Hand over your underwear first!
+c0_083_ev_014	Honestly! It's always like this with you.
+c0_083_ev_015	Those brats are full of beans first thing in the morning.
+c0_083_ev_016	And here we are, stuck sitting still in here all day again...?
+c0_083_ev_017	Cooped up in a place like this, we'll end up seasick.
+c0_083_ev_018	Well, what are we going to do about it?
+c0_083_ev_019	Just what do you think you're doing...
+c0_083_ev_020	Long as I'm in here, nobody can possibly peek at me.
+c0_083_ev_021	Are you going to stay like that the whole time?
+c0_083_ev_022	Gaaah.
+c0_083_ev_023	Excuse me! Is Captain Silva in here?
+c0_083_ev_024	...!?
+c0_083_ev_025	That grim old geezer... I mean, no, the captain hasn't been by.
+c0_083_ev_026	Thank you very much.
+c0_083_ev_027	(Where did the captain go, I wonder?) (The people here never come out, either.) (There sure are strange things on a ship.)
+c0_083_ev_028	The captain's not in here, I guess.
+c0_083_ev_029	The people in here are strange, too. They never once come out...
+c0_083_ev_030	Oh, I have to go to the captain's cabin.
+c0_083_ev_031	What sort of people are in there, I wonder?
+c0_083_ev_032	Oh, I have to get on lookout.
+c0_083_ev_033	Tch! That brat's peeking in.
+c0_083_ev_034	Hide!
+c0_083_ev_035	Huh? I can't see a thing.
+c0_083_np_001	The deck is the face of a ship. Get it clean down to the last corner!
+c0_083_np_002	The captain? He was just here to see how I was getting on. You must've missed each other.
+c0_083_np_003	Big as she is, there's no doubt he's somewhere aboard. Well, take your time looking, and see the sights while you're at it.
+c0_083_np_004	So it's lookout now, is it? Let's both give it our best!
+c0_083_np_005	Got a job off the captain already, have you?
+c0_068_ev_001	Report our present course.
+c0_068_ev_002	The Panan Current has us drifting a touch to the southeast, but once we catch the afternoon wind we should come back on course.
+c0_068_ev_003	Good work. Then there is no harm in Julio relieving you, is there?
+c0_068_ev_004	None, sir. We're long since clear of Glades Reef.
+c0_068_ev_005	Very well, Julio. Take up the lookout at the bow at once.
+c0_068_ev_006	From here on, I want you to mind other ships more than our course.
+c0_068_ev_007	Garton, you take your post below the second mast.
+c0_068_ev_008	Aye aye, sir!
+c0_068_ev_009	I am counting on you, Julio.
+c0_068_ev_010	Aye aye, sir!!
+c0_068_ev_011	Heh... Very good.
+c0_068_ev_012	Now then.
+c0_068_ev_013	Chris! You're not going to...
+c0_068_ev_014	I'll show you I can take in the washing as smartly as Bosley. Watch me, Julio.
+c0_068_ev_015	Chris! That's dangerous!!
+c0_068_ev_016	I'll be fine. You know how good I am at climbing trees, don't you?
+c0_068_ev_017	It was a little bit risky, but that was perfect, wasn't it!
+c0_068_ev_018	It was not perfect! What if you'd gone and got hurt?
+c0_068_ev_019	...Julio, you're so sweet.
+c0_068_ev_020	If you got hurt, I'd have to carry you on my back all the way to Oldos.
+c0_068_ev_021	...So that's how it is.
+c0_068_ev_022	Are you mad?
+c0_068_ev_023	A little.
+c0_068_ev_024	Well, I'm going back to my cooking, but no slacking!
+c0_068_ev_025	...Guess I'll get back to the lookout.
+c0_068_ev_026	Julio!
+c0_068_ev_027	What is it?
+c0_068_ev_028	There's something I'd like a word with the captain about... Would you take me to him?
+c0_068_ev_029	Sure. Let's go right now.
+c0_068_ev_030	Captain Silva!
+c0_068_ev_031	Huh...? Where did he go?
+c0_068_ev_032	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
+c0_068_ev_033	{x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.
+c0_068_ev_034	At this rate, we should reach Neeri at dawn on the third day, as planned. Blessings upon the pilgrims!
+c0_068_ev_035	Still, the pair in the second-class cabin have not shown themselves from it a single time. Are they shy, perhaps...
+c0_068_ev_036	He hasn't written today's yet.
+c0_068_ev_037	{x14}Julio looked at the Sea Chart of Tirasweel.
+c0_068_ev_038	Tirasweel sure is big...
+c0_068_ev_039	It might really take about three months, like the mayor said.
+c0_068_ev_040	Looking at a map this big isn't going to tell me where the captain is.
+c0_068_np_001	Always, I was losing sight{N}of a dream of mine.{N}I stared out at the sea by night,{N}swaying in time...{N}I'll wash my old scars away.
+c0_068_np_002	That's a nice song.
+c0_068_np_003	It was a favorite of the girl I left back home.
+c0_068_np_004	Captain Silva? The captain's got a strong sense of duty, you see.
+c0_068_np_005	I reckon he's making the rounds, to see the passengers are comfortable.
+c0_068_np_006	Hey, Julio.
+c0_068_np_007	Word is you've been looking for him, so the captain's waiting for you.
+c0_068_np_008	Uh-oh. Slack off and Chris'll give you an earful. Back to your post at the bow, off you go.
+c0_068_np_009	Watching the sea gives me a funny feeling. I wonder what this ship looks like from the bottom of the ocean?
+c0_068_np_010	I saw Captain Silva going down toward the hold. Don't fret, take your time looking.
+c0_068_np_011	Hey, Julio. The captain went off toward the bow.
+c0_068_np_012	Hey, Julio. I hear you're on lookout at the bow now.
+c0_068_np_013	Lookout may seem like a dull sort of job, but you can't sail safely without it. Give it your best.
+c0_068_np_014	Julio. Watching the route ahead is also an important part of a sailor's work. See that you do not leave the bow.
+c0_068_np_015	Captain Silva!
+c0_068_np_016	Julio. Is something the matter?
+c0_068_np_017	Yeah. I've finished swabbing the deck, so I thought I'd get my next job.
+c0_068_np_018	Hmm. A promising lad.
+c0_068_np_019	Garton!
+c0_068_np_020	Come here a moment.
+c0_068_np_021	Yes, Captain.
+c0_068_np_022	Captain Silva started out as a deckhand and worked his way all the way up to captain.
+c0_068_np_023	That's why he loves this ship and her crew from the bottom of his heart. I'm sure he's making his rounds.
+c0_068_np_024	Looks like it's going to turn out well today.
+c0_068_np_025	These plates here, I picked out every one in Neeri. Pretty pattern, ain't it?
+c0_068_np_026	Here now, Julio. Let me by, will you?
+c0_068_np_027	Mm-hm! Cooking is all about love.
+c0_068_np_028	Let's put our hearts into it again today! The food you eat aboard ship becomes part of your memories, too.
+c0_068_np_029	The first thing a sailor needs is eyes that can see far off. Luckily, you seem to have good ones, Julio.
+c0_068_np_030	Yeah. In Ragpick, only Log's were better.
+c0_068_np_031	Calm down, calm down. If you take it slow, you can do it just fine.
+c0_068_np_032	Yes! It's starting to smell good.
+c0_068_np_033	Out of the way, quick! I've just had a brilliant idea!
+c0_068_np_034	Julio, will you have a taste for me?
+c0_068_np_035	Umm. It's a bit on the spicy side.
+c0_068_np_036	Julio, you're slacking again!
+c0_068_np_037	This time I'll make something so tasty even the captain will be amazed!

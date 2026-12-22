@@ -1,0 +1,1536 @@
+[
+ {
+  "scene_id": "c0_230_ev",
+  "summary": "A convalescing King Rudolf, out on a walk, chats with the Royal Guard commander about rest, the passing of time and their days at Dolphes; someone is announced and the king notices something.",
+  "tone_profile": "quiet, warm, a little tired",
+  "beats": [
+   {
+    "start_line_id": "c0_230_ev_001",
+    "end_line_id": "c0_230_ev_016",
+    "mood": "calm reminiscence",
+    "pacing_hint": "unhurried"
+   }
+  ],
+  "invariants": [
+   "The king is recovering from illness and has slipped out of the castle",
+   "They first met at Dolphes",
+   "Say nothing about the queen or the cause of the illness"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_230_ev_003",
+    "resolved_subject": "commander",
+    "addressee": "the king",
+    "register_level": "deferential",
+    "idiom_or_pun": "",
+    "subtext": "announces himself"
+   },
+   {
+    "line_id": "c0_230_ev_015",
+    "resolved_subject": "commander",
+    "addressee": "the king",
+    "register_level": "formal",
+    "idiom_or_pun": "失礼します",
+    "subtext": "excuses himself to deal with something"
+   },
+   {
+    "line_id": "c0_230_ev_016",
+    "resolved_subject": "something seen",
+    "addressee": "himself",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "unfinished"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_231_ev",
+  "summary": "Vice commander says the castle has come alive since the queen arrived; the commander is uneasy; they speak of the current monster hunt and its young captain; the commander notes it is snowing.",
+  "tone_profile": "low-key, faint unease",
+  "beats": [
+   {
+    "start_line_id": "c0_231_ev_001",
+    "end_line_id": "c0_231_ev_013",
+    "mood": "small talk with unease underneath",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "The king himself rescued and nursed the queen, and people talk about it",
+   "A monster hunt led by a young, well-regarded captain is under way",
+   "Do not add foreshadowing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_231_ev_004",
+    "resolved_subject": "the king",
+    "addressee": "commander",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "rumour: the king nursed her with his own hands"
+   },
+   {
+    "line_id": "c0_231_ev_012",
+    "resolved_subject": "commander",
+    "addressee": "vice commander",
+    "register_level": "plain",
+    "idiom_or_pun": "後はまかせたぞ",
+    "subtext": "leaving him in charge"
+   },
+   {
+    "line_id": "c0_231_ev_013",
+    "resolved_subject": "commander",
+    "addressee": "himself",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "it has started to snow"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_232_ev01",
+  "summary": "On the eve of departure Chris finds Julio daydreaming at his favorite spot; banter about a green acorn; Log calls for Julio.",
+  "tone_profile": "gentle childhood banter",
+  "beats": [
+   {
+    "start_line_id": "c0_232_ev01_001",
+    "end_line_id": "c0_232_ev01_022",
+    "mood": "lazy afternoon",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Green or not, it's an acorn",
+   "They leave tomorrow",
+   "Julio has not packed yet"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_232_ev01_014",
+    "resolved_subject": "a green (unripe) acorn",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "青い = green",
+    "subtext": "Julio's idle wonder"
+   },
+   {
+    "line_id": "c0_232_ev01_019",
+    "resolved_subject": "the acorn",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "by the time they get back it may have turned brown"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_232_ev02",
+  "summary": "Log joins and tells them to behave; says Julio's father is looking for him; Chris orders Julio to pack today, echoing her mother.",
+  "tone_profile": "comic bossiness",
+  "beats": [
+   {
+    "start_line_id": "c0_232_ev02_001",
+    "end_line_id": "c0_232_ev02_019",
+    "mood": "friendly ribbing",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Chris says she has done nothing to be scolded for YET today",
+   "Chris closes with her verdict 'Very well.'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_232_ev02_014",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "bossy",
+    "idiom_or_pun": "こと = instruction",
+    "subtext": "imitates a parent"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_000_ev01",
+  "summary": "Julio's parents tease him on the eve of the pilgrimage; he must hunt a giant boar for his own farewell feast. At home Chris and her mother talk about tomorrow and about Julio.",
+  "tone_profile": "homely comedy, affection under teasing",
+  "beats": [
+   {
+    "start_line_id": "c0_000_ev01_001",
+    "end_line_id": "c0_000_ev01_013",
+    "mood": "teasing",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_000_ev01_014",
+    "end_line_id": "c0_000_ev01_022",
+    "mood": "errand",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_000_ev01_023",
+    "end_line_id": "c0_000_ev01_030",
+    "mood": "mother and daughter",
+    "pacing_hint": "warmer"
+   }
+  ],
+  "invariants": [
+   "Julio got lost on an errand to Laguna at ten and cried",
+   "The father fears Julio has inherited HIS lack of direction",
+   "Julio has to catch his own celebration dinner",
+   "Chris calls Julio a crybaby and worries; her mother says he has a manly side"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_000_ev01_003",
+    "resolved_subject": "the robe",
+    "addressee": "father",
+    "register_level": "casual",
+    "idiom_or_pun": "へるもんじゃない",
+    "subtext": "it won't wear out"
+   },
+   {
+    "line_id": "c0_000_ev01_008",
+    "resolved_subject": "sense of direction",
+    "addressee": "mother",
+    "register_level": "casual",
+    "idiom_or_pun": "方向オンチ",
+    "subtext": "self-deprecating: if he takes after me"
+   },
+   {
+    "line_id": "c0_000_ev01_009",
+    "resolved_subject": "that would be the worst",
+    "addressee": "husband",
+    "register_level": "polite dry",
+    "idiom_or_pun": "",
+    "subtext": "agrees at his expense"
+   },
+   {
+    "line_id": "c0_000_ev01_012",
+    "resolved_subject": "father",
+    "addressee": "Julio",
+    "register_level": "hearty",
+    "idiom_or_pun": "と、いうわけだ",
+    "subtext": "sets up the errand"
+   },
+   {
+    "line_id": "c0_000_ev01_013",
+    "resolved_subject": "father",
+    "addressee": "himself",
+    "register_level": "hearty",
+    "idiom_or_pun": "",
+    "subtext": "settles on giant boar"
+   },
+   {
+    "line_id": "c0_000_ev01_024",
+    "resolved_subject": "Chris",
+    "addressee": "her mother",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she is the reliable one"
+   },
+   {
+    "line_id": "c0_000_ev01_027",
+    "resolved_subject": "Chris",
+    "addressee": "herself",
+    "register_level": "fond",
+    "idiom_or_pun": "お姉さんぶる",
+    "subtext": "playing big sister; not a real sister"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_000_ev02",
+  "summary": "Chris finds the herbs used up, opens her mother's music box and recalls the promise; goes to West Field. Then Julio passes: Pick, Chris's father, and Log startled.",
+  "tone_profile": "tender then comic",
+  "beats": [
+   {
+    "start_line_id": "c0_000_ev02_001",
+    "end_line_id": "c0_000_ev02_014",
+    "mood": "tender",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_000_ev02_015",
+    "end_line_id": "c0_000_ev02_020",
+    "mood": "errands",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "The last herbs went on Log's carpentry injury",
+   "The music box is promised as a gift after the coming-of-age rite",
+   "Chris's mother tells her not to be too much of a tomboy"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_000_ev02_011",
+    "resolved_subject": "the promise",
+    "addressee": "mother",
+    "register_level": "plain",
+    "idiom_or_pun": "きっとよ",
+    "subtext": "promise me"
+   },
+   {
+    "line_id": "c0_000_ev02_015",
+    "resolved_subject": "Julio",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "dizzy from spinning Pick"
+   },
+   {
+    "line_id": "c0_000_ev02_016",
+    "resolved_subject": "Pick",
+    "addressee": "Julio",
+    "register_level": "baby talk",
+    "idiom_or_pun": "",
+    "subtext": "more!"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_000_np",
+  "summary": "Villagers on the eve, one block each: parents, the Mayor, Chris's parents, Mrs. Perna, Log, item seller Terno's shop lines, Skoll, Tiana, Pick.",
+  "tone_profile": "warm village chatter",
+  "beats": [],
+  "invariants": [
+   "Chris's illness last year postponed the pilgrimage",
+   "15 pia per goa",
+   "The magic mirror is worth not blinking for",
+   "Tiana and her husband married thanks to the pilgrimage"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_000_np_012",
+    "resolved_subject": "Log",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he travelled alone, the mirror drove off the loneliness"
+   },
+   {
+    "line_id": "c0_000_np_015",
+    "resolved_subject": "shopkeeper",
+    "addressee": "Julio",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "customer sells to him: 'what will you sell'"
+   },
+   {
+    "line_id": "c0_000_np_018",
+    "resolved_subject": "shopkeeper",
+    "addressee": "customer",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "what are you selling me"
+   },
+   {
+    "line_id": "c0_000_np_026",
+    "resolved_subject": "あの人 = her husband",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_000_np_028",
+    "resolved_subject": "Julio",
+    "addressee": "Pick",
+    "register_level": "play",
+    "idiom_or_pun": "鬼ごっこ",
+    "subtext": "tag"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_005_ev",
+  "summary": "Killy, stuck on lookout duty, begs Julio not to leave the village before he has the silver dagger.",
+  "tone_profile": "put-upon friendliness",
+  "beats": [
+   {
+    "start_line_id": "c0_005_ev_001",
+    "end_line_id": "c0_005_ev_002",
+    "mood": "pleading",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Killy gets chewed out by the Mayor if Julio gets out"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_005_np",
+  "summary": "Old Lap recalls his pilgrimage 50 years ago: everything changed, only here is his village. Julio tries to talk his way out past Killy.",
+  "tone_profile": "nostalgia and comedy",
+  "beats": [],
+  "invariants": [
+   "Old Lap made his pilgrimage 50 years ago",
+   "Julio angles to get out; Killy sees through it",
+   "Nothing about who Lap really is"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_005_np_001",
+    "resolved_subject": "Old Lap",
+    "addressee": "listener",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "ends on a trailing 'in the end' completed by the next line"
+   },
+   {
+    "line_id": "c0_005_np_005",
+    "resolved_subject": "Julio",
+    "addressee": "Killy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fishing for an excuse to go out"
+   },
+   {
+    "line_id": "c0_005_np_007",
+    "resolved_subject": "the mayor's talk",
+    "addressee": "Killy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_005_np_011",
+    "resolved_subject": "Julio",
+    "addressee": "Killy",
+    "register_level": "casual",
+    "idiom_or_pun": "かわってあげる = I'll take over your watch",
+    "subtext": "a ruse"
+   },
+   {
+    "line_id": "c0_005_np_012",
+    "resolved_subject": "Killy",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "I am watching YOU"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_009_ev",
+  "summary": "Julio has just saved Chris from a big boar; she learns he came for the feast, not for her, and then helps carry it.",
+  "tone_profile": "comic deflation, fondness",
+  "beats": [
+   {
+    "start_line_id": "c0_009_ev_001",
+    "end_line_id": "c0_009_ev_009",
+    "mood": "relief to banter",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Julio came for boar stew, not to rescue her",
+   "Chris will eat at home tonight with her family"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_009_ev_004",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "な～んだ",
+    "subtext": "let down"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_135_bt",
+  "summary": "Battle: Julio whines she did not invite him; Chris yells for help.",
+  "tone_profile": "comic panic",
+  "beats": [],
+  "invariants": [
+   "Julio complains he was left out"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_135_bt_001",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_135_bt_002",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "sharp",
+    "idiom_or_pun": "",
+    "subtext": "do something"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_001_ev01",
+  "summary": "Feast at Julio's house; the Mayor and his wife explain the rite: five mirrors at the Sharines, about three months, the silver dagger. Then Chris opens the music box.",
+  "tone_profile": "warm ceremony with comic impatience",
+  "beats": [
+   {
+    "start_line_id": "c0_001_ev01_001",
+    "end_line_id": "c0_001_ev01_011",
+    "mood": "feast",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_001_ev01_012",
+    "end_line_id": "c0_001_ev01_034",
+    "mood": "lecture",
+    "pacing_hint": "measured, long"
+   },
+   {
+    "start_line_id": "c0_001_ev01_035",
+    "end_line_id": "c0_001_ev01_040",
+    "mood": "quiet close",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Five shrines called Sharines, each with a magic mirror",
+   "Goal is the last mirror in Oldos; first stop Deane",
+   "Ice floes stop ships from Neeri, so return west via Pholthia",
+   "Silver dagger: free lodging and passage, pass at checkpoints",
+   "What matters is what you find on your journey",
+   "Mayor tells Chris to keep an eye on Julio"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_001_ev01_001",
+    "resolved_subject": "father expected Julio to give up",
+    "addressee": "Julio",
+    "register_level": "proud",
+    "idiom_or_pun": "さすがは我が息子",
+    "subtext": "pride"
+   },
+   {
+    "line_id": "c0_001_ev01_015",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "formal",
+    "idiom_or_pun": "知ったかぶり",
+    "subtext": "don't play know-it-all on the road"
+   },
+   {
+    "line_id": "c0_001_ev01_023",
+    "resolved_subject": "journey length",
+    "addressee": "Julio",
+    "register_level": "elder",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_001_ev01_028",
+    "resolved_subject": "Julio",
+    "addressee": "Mayor",
+    "register_level": "casual",
+    "idiom_or_pun": "好きかってに",
+    "subtext": "his cheeky summary"
+   },
+   {
+    "line_id": "c0_001_ev01_035",
+    "resolved_subject": "Pick",
+    "addressee": "Julio",
+    "register_level": "baby",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_001_ev01_036",
+    "resolved_subject": "Julio wants to hear it",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she offers the music box"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_001_ev02",
+  "summary": "Chris's father entrusts his tomboy daughter to Julio.",
+  "tone_profile": "gentle, comic hedging",
+  "beats": [
+   {
+    "start_line_id": "c0_001_ev02_001",
+    "end_line_id": "c0_001_ev02_002",
+    "mood": "fatherly",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "He loses confidence halfway: she has a ladylike side... surely"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_001_np",
+  "summary": "Evening before departure, villagers one block each; shop lines; Pick begs for tag.",
+  "tone_profile": "warm village chatter",
+  "beats": [],
+  "invariants": [
+   "It turns much colder across the sea in Menarth",
+   "15 pia per goa; 10 goa is 150 pia",
+   "Pick will 'go bad' if Julio won't play"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_001_np_001",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "bossy",
+    "idiom_or_pun": "承知しない",
+    "subtext": "or you'll be sorry"
+   },
+   {
+    "line_id": "c0_001_np_012",
+    "resolved_subject": "the mayor",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_001_np_015",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "he used to buy useless things"
+   },
+   {
+    "line_id": "c0_001_np_023",
+    "resolved_subject": "shopkeeper",
+    "addressee": "Julio",
+    "register_level": "mock scolding",
+    "idiom_or_pun": "",
+    "subtext": "don't tease a grown-up"
+   },
+   {
+    "line_id": "c0_001_np_028",
+    "resolved_subject": "Tiana's child Pick",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "この子 = the little one",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_002_ev",
+  "summary": "Departure morning: Julio oversleeps; a minstrel sings a ballad to hold the village while her partner steals the silver dagger; the partner blurts it out.",
+  "tone_profile": "comedy, then a sincere song, then farce",
+  "beats": [
+   {
+    "start_line_id": "c0_002_ev_001",
+    "end_line_id": "c0_002_ev_019",
+    "mood": "morning",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_002_ev_020",
+    "end_line_id": "c0_002_ev_026",
+    "mood": "song",
+    "pacing_hint": "still, lyrical"
+   },
+   {
+    "start_line_id": "c0_002_ev_027",
+    "end_line_id": "c0_002_ev_038",
+    "mood": "farce",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "The ballad is beautiful and sincere; 'scar' and 'our sins' stay literal; the girl is not named",
+   "Do not reveal she is a thief before c0_002_ev_027",
+   "Partner calls her Shara",
+   "Ballad uses the fixed English"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_002_ev_006",
+    "resolved_subject": "Julio",
+    "addressee": "father listens",
+    "register_level": "casual",
+    "idiom_or_pun": "大物 or 抜けてる",
+    "subtext": "great man or just dim"
+   },
+   {
+    "line_id": "c0_002_ev_010",
+    "resolved_subject": "we (parents)",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_002_ev_018",
+    "resolved_subject": "the mayor",
+    "addressee": "Log",
+    "register_level": "relaxed",
+    "idiom_or_pun": "堅いこと",
+    "subtext": "caught enjoying the show"
+   },
+   {
+    "line_id": "c0_002_ev_028",
+    "resolved_subject": "minstrel",
+    "addressee": "herself",
+    "register_level": "rough",
+    "idiom_or_pun": "アチャー",
+    "subtext": "he has blown it"
+   },
+   {
+    "line_id": "c0_002_ev_030",
+    "resolved_subject": "Goose",
+    "addressee": "Goose",
+    "register_level": "rough",
+    "idiom_or_pun": "トーヘンボク",
+    "subtext": "blockhead"
+   },
+   {
+    "line_id": "c0_002_ev_033",
+    "resolved_subject": "the travellers",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_006_ev",
+  "summary": "The fleeing thieves bump into Old Lap and drop the dagger; he invents having wrested it from them; Log teases him.",
+  "tone_profile": "farce, tall tale",
+  "beats": [
+   {
+    "start_line_id": "c0_006_ev_001",
+    "end_line_id": "c0_006_ev_008",
+    "mood": "chase",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "c0_006_ev_009",
+    "end_line_id": "c0_006_ev_031",
+    "mood": "tall tale",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "He did not take it: they dropped it",
+   "Minstrel calls her partner Goose",
+   "Lap half recognises the dagger"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_006_ev_009",
+    "resolved_subject": "the minstrel, the traveller, the thief",
+    "addressee": "Lap",
+    "register_level": "breathless",
+    "idiom_or_pun": "",
+    "subtext": "Julio jumbles it: minstrel and traveller were thieves in league"
+   },
+   {
+    "line_id": "c0_006_ev_018",
+    "resolved_subject": "Old Lap",
+    "addressee": "kids",
+    "register_level": "blustery",
+    "idiom_or_pun": "",
+    "subtext": "backpedals into a boast"
+   },
+   {
+    "line_id": "c0_006_ev_025",
+    "resolved_subject": "Old Lap",
+    "addressee": "Log",
+    "register_level": "storyteller",
+    "idiom_or_pun": "sound effects",
+    "subtext": "grabbed by the collar and threw him"
+   },
+   {
+    "line_id": "c0_006_ev_028",
+    "resolved_subject": "Log",
+    "addressee": "Lap",
+    "register_level": "cheeky",
+    "idiom_or_pun": "",
+    "subtext": "tell better lies"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_003_ev",
+  "summary": "The silver dagger ceremony with the pilgrim's blessing, farewells from both families, the party forms.",
+  "tone_profile": "solemn then tearful and comic",
+  "beats": [
+   {
+    "start_line_id": "c0_003_ev_001",
+    "end_line_id": "c0_003_ev_012",
+    "mood": "ceremony",
+    "pacing_hint": "stately"
+   },
+   {
+    "start_line_id": "c0_003_ev_013",
+    "end_line_id": "c0_003_ev_027",
+    "mood": "farewells",
+    "pacing_hint": "tender"
+   },
+   {
+    "start_line_id": "c0_003_ev_028",
+    "end_line_id": "c0_003_ev_032",
+    "mood": "shop and acorns",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Blessing uses the five fixed lines in order",
+   "Pilgrims may not return until they have visited every Sharine",
+   "Chris's uncle Huck lives in Laguna and is a bit odd"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_003_ev_014",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "mother",
+    "idiom_or_pun": "",
+    "subtext": "don't put Chris in danger"
+   },
+   {
+    "line_id": "c0_003_ev_019",
+    "resolved_subject": "your father",
+    "addressee": "husband",
+    "register_level": "polite dry",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_003_ev_021",
+    "resolved_subject": "your younger brother",
+    "addressee": "husband",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_003_ev_022",
+    "resolved_subject": "Huck",
+    "addressee": "Chris's family",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_003_np",
+  "summary": "Farewells, one block per villager.",
+  "tone_profile": "warm",
+  "beats": [],
+  "invariants": [
+   "Some monsters leave behind lapica, which shops buy",
+   "Tiana: Julio is a year younger but protecting the girl is his job"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_003_np_006",
+    "resolved_subject": "Deane is past the Crystal Lake bridge",
+    "addressee": "kids",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_003_np_011",
+    "resolved_subject": "someone you meet",
+    "addressee": "kids",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_003_np_014",
+    "resolved_subject": "Julio is the younger one",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_007_ev",
+  "summary": "Old Lap tells the departing pair to think on the bright side and gives Chris his old oak staff, downplaying it.",
+  "tone_profile": "folksy wisdom",
+  "beats": [
+   {
+    "start_line_id": "c0_007_ev_001",
+    "end_line_id": "c0_007_ev_023",
+    "mood": "advice and gift",
+    "pacing_hint": "unhurried"
+   },
+   {
+    "start_line_id": "c0_007_ev_024",
+    "end_line_id": "c0_007_ev_026",
+    "mood": "send-off",
+    "pacing_hint": "brief"
+   }
+  ],
+  "invariants": [
+   "Think of things for the best",
+   "The staff was used as a laundry pole, or so he says",
+   "Do not hint he is anyone special"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_007_ev_016",
+    "resolved_subject": "Julio/Chris",
+    "addressee": "Chris",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "inventory full gag"
+   },
+   {
+    "line_id": "c0_007_ev_022",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "old",
+    "idiom_or_pun": "いっぱしの口",
+    "subtext": "look who's talking like a grown man"
+   },
+   {
+    "line_id": "c0_007_ev_023",
+    "resolved_subject": "Lap",
+    "addressee": "Julio",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "hey!"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_007_np",
+  "summary": "Old Lap dodges being called a sorcerer; Killy; the visiting family Shinon, Ciara, little Elpo.",
+  "tone_profile": "folksy, cheerful",
+  "beats": [],
+  "invariants": [
+   "Lap does not deny being a sorcerer outright",
+   "The family thinks Lap is a great sorcerer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_007_np_003",
+    "resolved_subject": "the Shinons",
+    "addressee": "listener",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_007_np_007",
+    "resolved_subject": "Julio and Chris in unison",
+    "addressee": "Killy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "is that a compliment?"
+   },
+   {
+    "line_id": "c0_007_np_011",
+    "resolved_subject": "Elpo",
+    "addressee": "listener",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "lisping simple speech"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_014_ev",
+  "summary": "On the Green Highlands the family from Ambisch says Old Lap, a great sorcerer, saved them from wolves ten years ago; the kids doubt it.",
+  "tone_profile": "friendly, comic disbelief",
+  "beats": [
+   {
+    "start_line_id": "c0_014_ev_001",
+    "end_line_id": "c0_014_ev_030",
+    "mood": "meeting",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "He drove off a wolf pack ten years ago",
+   "He held that staff then",
+   "Rough soldiers gather at Rudera Border Gate"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_014_ev_007",
+    "resolved_subject": "Lap",
+    "addressee": "Shinon",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "did he trouble you?"
+   },
+   {
+    "line_id": "c0_014_ev_011",
+    "resolved_subject": "nobody could mistake him",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_014_ev_020",
+    "resolved_subject": "Lap has high hopes for Chris",
+    "addressee": "Chris",
+    "register_level": "polite",
+    "idiom_or_pun": "見込まれる",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_014_ev_028",
+    "resolved_subject": "people",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "人は見かけによらない",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_016_ev",
+  "summary": "Signpost with distances.",
+  "tone_profile": "plain signage",
+  "beats": [],
+  "invariants": [
+   "Distances in milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c8_114_ev",
+  "summary": "Same signpost.",
+  "tone_profile": "plain signage",
+  "beats": [],
+  "invariants": [
+   "Same text as c0_016_ev"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_018_ev",
+  "summary": "Signpost and a book found on the ground.",
+  "tone_profile": "plain",
+  "beats": [],
+  "invariants": [
+   "Distances in milo"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_025_ev",
+  "summary": "At Rudera Border Gate Captain Morgan recruits soldiers in King Rudolf's name; young men weigh it; Chris talks back to soldiers.",
+  "tone_profile": "unease under bustle",
+  "beats": [
+   {
+    "start_line_id": "c0_025_ev_001",
+    "end_line_id": "c0_025_ev_012",
+    "mood": "recruiting",
+    "pacing_hint": "varied"
+   },
+   {
+    "start_line_id": "c0_025_ev_013",
+    "end_line_id": "c0_025_ev_016",
+    "mood": "rebuffs",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "The draft promises a rank closed to commoners",
+   "Levas, the king's adviser, interviews applicants in person",
+   "Famine in Menarth drives Blue to enlist",
+   "Soldiers differ in manner"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_025_ev_006",
+    "resolved_subject": "the soldier",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "えばる",
+    "subtext": "because he was being bossy"
+   },
+   {
+    "line_id": "c0_025_ev_008",
+    "resolved_subject": "Fam",
+    "addressee": "another youth",
+    "register_level": "country speech",
+    "idiom_or_pun": "オラ",
+    "subtext": "frank country lad"
+   },
+   {
+    "line_id": "c0_025_ev_012",
+    "resolved_subject": "the soldier",
+    "addressee": "soldier",
+    "register_level": "cheeky",
+    "idiom_or_pun": "えばりんぼ",
+    "subtext": "bossy-boots"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_025_np",
+  "summary": "Alto doubts the draft but wants to test himself.",
+  "tone_profile": "thoughtful",
+  "beats": [],
+  "invariants": [
+   "The purpose of the draft is unclear"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_025_np_001",
+    "resolved_subject": "Alto",
+    "addressee": "child",
+    "register_level": "mild",
+    "idiom_or_pun": "",
+    "subtext": "don't poke fun at grown-ups"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_029_ev",
+  "summary": "Eelin warns the bridge to Deane is broken and points to the lower path.",
+  "tone_profile": "helpful",
+  "beats": [
+   {
+    "start_line_id": "c0_029_ev_001",
+    "end_line_id": "c0_029_ev_011",
+    "mood": "directions",
+    "pacing_hint": "clear"
+   }
+  ],
+  "invariants": [
+   "Soldiers from the gate will repair it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_029_ev_004",
+    "resolved_subject": "I keep watch",
+    "addressee": "kids",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_029_np",
+  "summary": "Eelin's short advice.",
+  "tone_profile": "gentle",
+  "beats": [],
+  "invariants": [
+   "Some things are missed if you run"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_031_ev",
+  "summary": "At Crystal Lake Chris asks Julio to find her a pretty stone; first he gives one, then wanders off and finds junk.",
+  "tone_profile": "light first romantic beat, comic, simple (children)",
+  "beats": [
+   {
+    "start_line_id": "c0_031_ev_001",
+    "end_line_id": "c0_031_ev_017",
+    "mood": "sweet",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "c0_031_ev_018",
+    "end_line_id": "c0_031_ev_030",
+    "mood": "comic search",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Nothing romantic beyond the lines",
+   "Chris will treasure the stone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_031_ev_003",
+    "resolved_subject": "this place",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "より道",
+    "subtext": "detour"
+   },
+   {
+    "line_id": "c0_031_ev_011",
+    "resolved_subject": "Julio",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "should have just said so"
+   },
+   {
+    "line_id": "c0_031_ev_018",
+    "resolved_subject": "Chris calls after Julio",
+    "addressee": "Julio",
+    "register_level": "sharp",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_031_ev_026",
+    "resolved_subject": "a shard of bottle worn smooth",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "junk find"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_031_np",
+  "summary": "Chris cheers Julio on.",
+  "tone_profile": "light",
+  "beats": [],
+  "invariants": [
+   "Chris urges him as a boy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_033_ev",
+  "summary": "Eelin says the bridge is repaired and heads back to the shrine.",
+  "tone_profile": "friendly",
+  "beats": [],
+  "invariants": [
+   "The soldiers repaired the bridge"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_044_ev01",
+  "summary": "At Deane Sharine the Sage explains the witches built the shrines; the mirror shows a dark omen; he sends them on to Tegra. Notebook and books, the White Witch record of 971.",
+  "tone_profile": "calm lore, then unease",
+  "beats": [
+   {
+    "start_line_id": "c0_044_ev01_001",
+    "end_line_id": "c0_044_ev01_023",
+    "mood": "lore",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c0_044_ev01_024",
+    "end_line_id": "c0_044_ev01_038",
+    "mood": "library",
+    "pacing_hint": "curious"
+   }
+  ],
+  "invariants": [
+   "Only witches or children can see the mirrors",
+   "Witches cast magic by will alone, no spells",
+   "Chris is really 15",
+   "The Sage cannot explain the clouds and reassures without conviction",
+   "The White Witch's visit in Year 971 is the last recorded witch visit",
+   "Next: Tegra Sharine on Negar Island via ship from Laguna to Menarth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_044_ev01_004",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "courteous",
+    "idiom_or_pun": "",
+    "subtext": "more eager than tired"
+   },
+   {
+    "line_id": "c0_044_ev01_009",
+    "resolved_subject": "the shrine's purpose",
+    "addressee": "kids",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_044_ev01_013",
+    "resolved_subject": "the age rule",
+    "addressee": "Chris",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_044_ev01_024",
+    "resolved_subject": "unknown caller",
+    "addressee": "someone",
+    "register_level": "courteous",
+    "idiom_or_pun": "",
+    "subtext": "someone is at the door"
+   },
+   {
+    "line_id": "c0_044_ev01_029",
+    "resolved_subject": "Julio's handwriting",
+    "addressee": "Julio",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_044_ev02",
+  "summary": "Library: a private diary, the Captain Thomas storybook, memories of playing pirates.",
+  "tone_profile": "comic, nostalgic",
+  "beats": [],
+  "invariants": [
+   "Chris always played Captain Thomas"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_044_ev02_002",
+    "resolved_subject": "あの人: unnamed, gender unknown",
+    "addressee": "diary",
+    "register_level": "private",
+    "idiom_or_pun": "",
+    "subtext": "someone dear"
+   },
+   {
+    "line_id": "c0_044_ev02_004",
+    "resolved_subject": "Julio",
+    "addressee": "librarian",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_044_ev02_007",
+    "resolved_subject": "mother",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_044_np",
+  "summary": "Deane residents, one block each: Sage, librarian, peddler Colette, Bashka, Hoze, apprentice Eelin.",
+  "tone_profile": "calm, small comedy",
+  "beats": [],
+  "invariants": [
+   "The mirror's answer lies in Oldos",
+   "Only pilgrims may enter the Mirror Chamber",
+   "Hoze came from Laguna for nothing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_044_np_009",
+    "resolved_subject": "the librarian",
+    "addressee": "kids",
+    "register_level": "very polite",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_044_np_017",
+    "resolved_subject": "peddler",
+    "addressee": "kids",
+    "register_level": "salesman",
+    "idiom_or_pun": "大サービス",
+    "subtext": "bonus rate"
+   },
+   {
+    "line_id": "c0_044_np_031",
+    "resolved_subject": "Eelin",
+    "addressee": "kids",
+    "register_level": "friendly",
+    "idiom_or_pun": "",
+    "subtext": "gender unstated"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_045_ev",
+  "summary": "Mirror chamber: instead of the beautiful view they see an ominous whirlpool.",
+  "tone_profile": "hushed, then shaken",
+  "beats": [
+   {
+    "start_line_id": "c0_045_ev_001",
+    "end_line_id": "c0_045_ev_010",
+    "mood": "anticipation",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "c0_045_ev_011",
+    "end_line_id": "c0_045_ev_016",
+    "mood": "shock",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "They see a whirlpool, not the promised beauty",
+   "Julio is standing on the pedestal",
+   "Chris is shaken and lingers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_045_ev_005",
+    "resolved_subject": "water",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_045_ev_006",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "dry",
+    "idiom_or_pun": "",
+    "subtext": "you're standing on it"
+   },
+   {
+    "line_id": "c0_045_ev_016",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "subdued",
+    "idiom_or_pun": "",
+    "subtext": ""
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_051_ev",
+  "summary": "Beach horseplay: Chris pulls Julio's back hair.",
+  "tone_profile": "playful",
+  "beats": [],
+  "invariants": [
+   "The tuft at the back is handy to pull"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_053_ev",
+  "summary": "Julio shows Chris barnacles, which she hates.",
+  "tone_profile": "playful",
+  "beats": [],
+  "invariants": [
+   "He knows she can't stand them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_057_ev",
+  "summary": "Laguna: Cheryl, who once found Julio lost; harbor guide, Cando master, apothecary, tavern keeper, guard captain; volume 1 of Saphy.",
+  "tone_profile": "bustling harbor, then storybook narration",
+  "beats": [
+   {
+    "start_line_id": "c0_057_ev_001",
+    "end_line_id": "c0_057_ev_029",
+    "mood": "arrival",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_057_ev_030",
+    "end_line_id": "c0_057_ev_040",
+    "mood": "book",
+    "pacing_hint": "storyteller"
+   }
+  ],
+  "invariants": [
+   "The ship Hawk's Talon runs Laguna to Neeri under Captain Silva",
+   "Chris insists they see Deane before Laguna",
+   "Saphy series has nine volumes, hard to find",
+   "Saphy and Brad knew no fear until they met"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_057_ev_007",
+    "resolved_subject": "Cheryl",
+    "addressee": "Cheryl",
+    "register_level": "casual",
+    "idiom_or_pun": "お姉さん",
+    "subtext": "not a sister: the older girl"
+   },
+   {
+    "line_id": "c0_057_ev_019",
+    "resolved_subject": "Cando master",
+    "addressee": "customer",
+    "register_level": "formal",
+    "idiom_or_pun": "言葉のおりなす力",
+    "subtext": "power woven of words"
+   },
+   {
+    "line_id": "c0_057_ev_034",
+    "resolved_subject": "her skill",
+    "addressee": "reader",
+    "register_level": "narration",
+    "idiom_or_pun": "見劣りするばかりか...逆に",
+    "subtext": "source garbled: far from paling, it shone brighter"
+   },
+   {
+    "line_id": "c0_057_ev_040",
+    "resolved_subject": "Julio",
+    "addressee": "guide",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "not now"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_057_np",
+  "summary": "Laguna townsfolk, one block each: draft rumors, the White Witch died about 20 years ago, Huck is the town oddball, newlyweds Roger and Tess.",
+  "tone_profile": "town gossip, faint unease",
+  "beats": [],
+  "invariants": [
+   "The White Witch died some 20 years ago; Regen brushes it off",
+   "Huck is often away and talks nonsense",
+   "Roger and Tess married last week in the royal capital"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_057_np_004",
+    "resolved_subject": "my older brother and his wife",
+    "addressee": "listener",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_057_np_008",
+    "resolved_subject": "old story",
+    "addressee": "Julio",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": ""
+   },
+   {
+    "line_id": "c0_057_np_009",
+    "resolved_subject": "Chris",
+    "addressee": "Chris",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "don't misuse magic"
+   },
+   {
+    "line_id": "c0_057_np_010",
+    "resolved_subject": "apothecary",
+    "addressee": "customer",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "don't come behind the counter while mixing"
+   },
+   {
+    "line_id": "c0_057_np_024",
+    "resolved_subject": "Chris",
+    "addressee": "soldier",
+    "register_level": "sharp",
+    "idiom_or_pun": "えば..",
+    "subtext": "cut off mid 'bossy'"
+   }
+  ]
+ }
+]

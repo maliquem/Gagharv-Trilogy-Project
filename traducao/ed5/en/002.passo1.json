@@ -1,0 +1,640 @@
+[
+ {
+  "scene_id": "c0_m330_09",
+  "summary": "Old Ridd asks whether Forte will follow McBain as a traveling musician; Una, who does not want him gone, deflates the old man, who recalls his own lost dream. Later lines: grandfather and grandson squabble until Una stops them, and Ridd cheers the revived troupe.",
+  "tone_profile": "homely, teasing, a little wistful",
+  "beats": [],
+  "invariants": [
+   "Forte has not decided yet",
+   "Una's reluctance is about losing Forte, never stated outright",
+   "Ridd once dreamed of being a musician and had no talent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_09_007",
+    "addressee": "Forte, with Una beside him",
+    "subtext": "teasing him for having a girl along"
+   },
+   {
+    "line_id": "c0_m330_09_022",
+    "resolved_subject": "McBain cuts in: it is he who lets things slide"
+   },
+   {
+    "line_id": "c0_m330_09_035",
+    "addressee": "the troupe, back after leaving",
+    "idiom_or_pun": "remembering urgent business = echo of McBain's excuse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_02",
+  "summary": "Forte and Una set off with dye for Clanca, Una secretly set on confessing. A later variant has McBain explaining passports and visas; the cloth rinsers greet them.",
+  "tone_profile": "sunny, brisk, homely",
+  "beats": [],
+  "invariants": [
+   "Una's plan stays in parentheses and unnamed",
+   "{ITEM} is an identity document stamped at embassies in Pinsel",
+   "Lacos Palma dye, Clanca cloth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_02_004",
+    "subtext": "Grandma Shera arranged this errand so they could be alone",
+    "register_level": "private thought"
+   },
+   {
+    "line_id": "c0_m001_02_018",
+    "idiom_or_pun": "さん: Capero is called Grandma Capero elsewhere"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_10",
+  "summary": "Old Ooa frets and encourages Forte about the Pinsel recital; Lucille asks about McBain's practice, muses on eating shellfish again, and flatters McBain.",
+  "tone_profile": "cozy village chatter",
+  "beats": [],
+  "invariants": [
+   "McBain's practice by the lighthouse has been noticed",
+   "Lucille heard McBain play the lyre about ten years ago",
+   "Shellfish every night"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_10_013",
+    "addressee": "McBain, rough-affectionate from an old woman"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_04",
+  "summary": "Una asks who Forte especially likes; he answers Grandpa. Monsters and her own nerves keep the confession from happening.",
+  "tone_profile": "comic romantic near-miss",
+  "beats": [
+   {
+    "start_line_id": "c0_m001_04_008",
+    "end_line_id": "c0_m001_04_018",
+    "mood": "shy hope then letdown",
+    "pacing_hint": "let the Grandpa answer land"
+   }
+  ],
+  "invariants": [
+   "Forte notices nothing",
+   "The answer is Grandpa",
+   "The confession is never said"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_04_017",
+    "idiom_or_pun": "'the closer you are the more you fight'",
+    "subtext": "hiding disappointment"
+   },
+   {
+    "line_id": "c0_m001_04_024",
+    "subtext": "giving up for now"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_03",
+  "summary": "The rinsers meet a gleeful McBain and later the departing troupe, then the sheepishly returning one. Una tries to confess by the brackish water.",
+  "tone_profile": "comic, then shy",
+  "beats": [],
+  "invariants": [
+   "kisui (brackish water) sounds like kiss",
+   "Forte notices nothing",
+   "Rinsers privately pity the children"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_03_016",
+    "register_level": "thought",
+    "subtext": "pity for the kids stuck with McBain"
+   },
+   {
+    "line_id": "c0_m001_03_034",
+    "idiom_or_pun": "kisui/kiss: fixed English from the callback"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_08",
+  "summary": "Lazy dye worker Kel grumbles about delivering to Clanca, thanks whoever goes for him, and later sees the troupe off.",
+  "tone_profile": "slack, casual comedy",
+  "beats": [],
+  "invariants": [
+   "Kel breaks out in hives at monsters",
+   "He will research petal colors after hearing from Regle",
+   "Una protests they are not going to fight monsters"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_08_014",
+    "resolved_subject": "Kel, having heard from Regle, has decided to help the dye research"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_05",
+  "summary": "At the river below Clanca, Una twice nearly confesses and swerves into being jealous of his playing; then she plays piccolo for him.",
+  "tone_profile": "gentle, comic near-miss",
+  "beats": [],
+  "invariants": [
+   "The cut 'in l--... in lessons' stays in place",
+   "McBain answers every request to learn the sword with 'willpower'",
+   "Boxed lunch wish; Forte wants to bring Grandpa"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_05_034",
+    "idiom_or_pun": "ga... (almost 'suki') becomes gakki: fixed English"
+   },
+   {
+    "line_id": "c0_m001_05_035",
+    "subtext": "that was not what she meant to say",
+    "register_level": "thought"
+   },
+   {
+    "line_id": "c0_m001_05_011",
+    "idiom_or_pun": "chiku-chiku: keep pricking them from range"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_06",
+  "summary": "Forte praises her piccolo and misses the point; he says she is acting stiff. McBain-side variant at the river about Clanca cloth, famous as far as Austan, dyed with Lacos Palma dye.",
+  "tone_profile": "gentle comedy, then homely pride",
+  "beats": [],
+  "invariants": [
+   "Una's inner frustration stays small",
+   "Cloth is traded as far as Austan in the far west",
+   "Rinsing is the life of the cloth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_06_005",
+    "subtext": "she wants him to notice her, not the piccolo"
+   },
+   {
+    "line_id": "c0_m001_06_023",
+    "idiom_or_pun": "dog's dreamy noise, stays a bark/sigh"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_05",
+  "summary": "Grandma Shera and Una's father: he warns McBain may be itching to travel, later entrusts Una to the troupe and sees them off.",
+  "tone_profile": "mild worry, warm",
+  "beats": [],
+  "invariants": [
+   "Father gives in; Una is stubborn like her mother",
+   "McBain has been practicing the lyre",
+   "Pinsel recital approaching"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_05_014",
+    "addressee": "McBain",
+    "register_level": "polite to an elder"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_01",
+  "summary": "Forte's dead-end habit, a full-inventory marble, errand reminders, Old Skuld barring children from Pinsel, and McBain's later lines about the map and resonance stone.",
+  "tone_profile": "slapstick and shouting",
+  "beats": [],
+  "invariants": [
+   "Children may not go to Pinsel without an adult",
+   "Map proved real, stone found, poison affair solved (later state)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_01_010",
+    "idiom_or_pun": "yake no yanpachi: sheer reckless folly"
+   },
+   {
+    "line_id": "c0_m002_01_001",
+    "idiom_or_pun": "rubbing his face on the wall at a dead end, literal gag"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_01",
+  "summary": "Forte climbs the lighthouse with the dog, a bit spooked, and is shooed off by McBain who wants to practice alone.",
+  "tone_profile": "comic bravado, then quiet awe",
+  "beats": [],
+  "invariants": [
+   "Forte insists he is not scared",
+   "McBain wants no interruption"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m331_01_009",
+    "subtext": "still protesting he is not scared"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_02",
+  "summary": "Clanca signs; Grandma Capero chats about the recital and, later, the poisoned waterway; McBain asks about a pebble carved with music.",
+  "tone_profile": "homely, then purposeful",
+  "beats": [],
+  "invariants": [
+   "Signs keep distances in milo",
+   "McBain seeks a stone carved with a score",
+   "Capero knows nothing of it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_02_007",
+    "resolved_subject": "Capero will have Bote or Kel carry dye"
+   },
+   {
+    "line_id": "c0_m002_02_013",
+    "addressee": "the party heading underground"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m002_03",
+  "summary": "Dye delivery to Grandma Capero, a tip of money, payment for Shera; developer error message.",
+  "tone_profile": "warm errand",
+  "beats": [],
+  "invariants": [
+   "{RIL} tip and Shera's payment are different things",
+   "Debug text is developer-facing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m002_03_009",
+    "subtext": "it's worth little once changed, so just take it"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m331_02",
+  "summary": "McBain admits he intends to travel one last time and sends Forte away to help Shera.",
+  "tone_profile": "awe, then a stubborn quarrel",
+  "beats": [
+   {
+    "start_line_id": "c0_m331_02_014",
+    "end_line_id": "c0_m331_02_023",
+    "mood": "defiance",
+    "pacing_hint": "short punchy exchanges"
+   }
+  ],
+  "invariants": [
+   "McBain is preparing a last journey, not leaving at once",
+   "He scorns amateur recitals",
+   "Forte was sent by his parents"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m331_02_008",
+    "resolved_subject": "Forte's dad asked Forte to snoop",
+    "addressee": "Forte"
+   },
+   {
+    "line_id": "c0_m331_02_017",
+    "subtext": "a last journey, said lightly"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_04",
+  "summary": "Shera explains the shellfish dye trade and sends Forte and Una to Capero; on return she quietly asks Una how it went and gives her time off; later she sends the troupe off.",
+  "tone_profile": "brisk, motherly matchmaking",
+  "beats": [],
+  "invariants": [
+   "Shera and Una's silent exchange: it did not happen",
+   "The troupe's name is McBain Troupe",
+   "McBain was no ordinary performer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m330_04_013",
+    "register_level": "aside",
+    "subtext": "did you tell him?"
+   },
+   {
+    "line_id": "c0_m330_04_036",
+    "addressee": "Una or the children: do not give Old Mac trouble"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_04",
+  "summary": "Forte practices; monsters and Jan join; his parents realize McBain is practicing and fear he will travel at 62 and die.",
+  "tone_profile": "family alarm, comic",
+  "beats": [],
+  "invariants": [
+   "McBain is 62",
+   "Parents think he would not come back alive",
+   "Forte trusts Grandpa's ear: kithara suits him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_04_003",
+    "resolved_subject": "Forte muses whether the kithara suits him; Grandpa said so"
+   },
+   {
+    "line_id": "c0_m024_04_018",
+    "subtext": "could it really be..."
+   },
+   {
+    "line_id": "c0_m024_04_032",
+    "idiom_or_pun": "yabuhebi: asking might put the idea in his head"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_02",
+  "summary": "Second copy of the dye errand setup: Una happy to be alone with Forte; rinsers; McBain explains documents.",
+  "tone_profile": "sunny",
+  "beats": [],
+  "invariants": [
+   "Same lines as c0_m001_02 get identical English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m024_08",
+  "summary": "Una reveals McBain told her he wants to see the world once more before dying; the parents worry; the children go down into the hole.",
+  "tone_profile": "alarm and banter",
+  "beats": [],
+  "invariants": [
+   "McBain tells girls what he hides from family",
+   "Una heard it at the lighthouse",
+   "Forte has faith in Grandpa's special move"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_08_016",
+    "idiom_or_pun": "not travel before dying but die traveling"
+   },
+   {
+    "line_id": "c0_m024_08_019",
+    "idiom_or_pun": "honba: the real big-league monsters"
+   },
+   {
+    "line_id": "c0_m024_08_030",
+    "resolved_subject": "McBain teases that the fallen monsters may be alive"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_09",
+  "summary": "Forte drops into the locked room, opens the south door; McBain tells him to pick the kithara for the recital and leaves to practice.",
+  "tone_profile": "comic ribbing with real advice",
+  "beats": [],
+  "invariants": [
+   "McBain's verdict: kithara over trumpet",
+   "He calls Forte unskilled",
+   "Forte wonders if Grandpa will enter the recital"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_09_023",
+    "addressee": "Jan, who seems to mock him"
+   },
+   {
+    "line_id": "c0_m024_09_033",
+    "idiom_or_pun": "hetappi: clumsy player"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_01",
+  "summary": "Copy of the lighthouse search: Forte and Jan look for McBain, who shoos them away.",
+  "tone_profile": "comic",
+  "beats": [],
+  "invariants": [
+   "Identical lines to c0_m331_01"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m335_03",
+  "summary": "Copy of the brackish water scene: rinsers, McBain's glee, Una's attempt.",
+  "tone_profile": "comic, shy",
+  "beats": [],
+  "invariants": [
+   "kisui/kiss",
+   "Identical to c0_m001_03"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m007_02",
+  "summary": "Forte confronts McBain about leaving; McBain admits preparing a last journey.",
+  "tone_profile": "awe and quarrel",
+  "beats": [],
+  "invariants": [
+   "Same text as c0_m331_02",
+   "Last journey"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m007_03",
+  "summary": "McBain says he wants, before he dies, to find and play the music said to be made by the People of the Deep. Una nearly confesses to his playing; monsters attack and he shows off.",
+  "tone_profile": "wonder, romance, then action",
+  "beats": [
+   {
+    "start_line_id": "c0_m007_03_008",
+    "end_line_id": "c0_m007_03_013",
+    "mood": "dream",
+    "pacing_hint": "slow down"
+   },
+   {
+    "start_line_id": "c0_m007_03_029",
+    "end_line_id": "c0_m007_03_037",
+    "mood": "action",
+    "pacing_hint": "short shouts"
+   }
+  ],
+  "invariants": [
+   "The piece is only said to be by the People of the Deep",
+   "A book at home explains it",
+   "McBain goes with Jan"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m007_03_006",
+    "idiom_or_pun": "if family worry worried me I'd never have been a performer"
+   },
+   {
+    "line_id": "c0_m007_03_012",
+    "subtext": "you're hopeless if you don't know"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m007_04",
+  "summary": "McBain names his Rock Rush and boasts of performers' self-defense; bickering on the ledge; the fall broke a hole into the locked room.",
+  "tone_profile": "bluster and banter",
+  "beats": [],
+  "invariants": [
+   "Rock Rush is the move's name",
+   "Performers fight to defend themselves and others",
+   "The room below was jammed shut"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m007_04_009",
+    "subtext": "offended at 'old'"
+   },
+   {
+    "line_id": "c0_m007_04_019",
+    "resolved_subject": "a monster fell and made the hole"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_04",
+  "summary": "Copy of the Grandpa-answer scene with monster interruptions, then talk of the bridge, bow and sword.",
+  "tone_profile": "comic near-miss",
+  "beats": [],
+  "invariants": [
+   "Answer is Grandpa",
+   "Willpower"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m335_05",
+  "summary": "Copy of the riverbank confession scene.",
+  "tone_profile": "comic near-miss",
+  "beats": [],
+  "invariants": [
+   "The gakki swerve",
+   "Identical to c0_m001_05/06"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m007_05",
+  "summary": "McBain says he has never been inside; he left Austan about forty years ago; Forte quotes his shipwreck story; treasure hunt begins.",
+  "tone_profile": "nostalgic ribbing, excitement",
+  "beats": [],
+  "invariants": [
+   "McBain came from Austan about 40 years ago",
+   "The family lives in a wrecked ship that drifted in then",
+   "'That faraway look'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m007_05_011",
+    "idiom_or_pun": "callback: that faraway look"
+   },
+   {
+    "line_id": "c0_m007_05_013",
+    "subtext": "Forte quoting McBain verbatim"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_06",
+  "summary": "Copy of the river lines: Una stiff, McBain's group on cloth.",
+  "tone_profile": "gentle",
+  "beats": [],
+  "invariants": [
+   "Identical to c0_m001_06"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m325_01",
+  "summary": "Copy of the Old Skuld, dead end and marble lines, plus McBain calling Skuld and map lines.",
+  "tone_profile": "slapstick",
+  "beats": [],
+  "invariants": [
+   "Identical to c0_m002_01"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m007_06",
+  "summary": "A locked chest and a scratched riddle; Forte and McBain guess wrong before Una says the well; later the magic map by Leone that reacts to resonance stones.",
+  "tone_profile": "excited puzzle, then wonder",
+  "beats": [
+   {
+    "start_line_id": "c0_m007_06_001",
+    "end_line_id": "c0_m007_06_009",
+    "mood": "flustered",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c0_m007_06_022",
+    "end_line_id": "c0_m007_06_038",
+    "mood": "wonder",
+    "pacing_hint": "slower"
+   }
+  ],
+  "invariants": [
+   "Do not say 'well' before Una",
+   "Leone made one magic map and scattered the stones",
+   "Leone composed Melody of the Deep and carved its score on stones"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m007_06_011",
+    "idiom_or_pun": "riddle: bottom of the hole where water is drawn"
+   },
+   {
+    "line_id": "c0_m007_06_032",
+    "resolved_subject": "the book by Leone that an old companion sent McBain"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m325_03",
+  "summary": "Copy of the dye delivery to Capero.",
+  "tone_profile": "warm",
+  "beats": [],
+  "invariants": [
+   "Identical to c0_m002_03"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m024_01",
+  "summary": "Going down the well for the key; Una goes first because of her skirt; Jan guards the bucket.",
+  "tone_profile": "light adventure",
+  "beats": [],
+  "invariants": [
+   "Jan stays up so nobody pulls up the bucket",
+   "The skirt line stays innocent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m024_01_012",
+    "subtext": "plain modesty"
+   },
+   {
+    "line_id": "c0_m024_01_016",
+    "addressee": "Jan"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m019_01",
+  "summary": "Rope snapped; McBain hears Jan through the thin wall and teaches Rock Rush.",
+  "tone_profile": "grumbling, then showmanship",
+  "beats": [],
+  "invariants": [
+   "The cave runs along the peninsula",
+   "Rock Rush breaks suspicious walls"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m019_01_003",
+    "idiom_or_pun": "whistling to dodge blame"
+   },
+   {
+    "line_id": "c0_m019_01_018",
+    "subtext": "striking a cool pose is part of the lesson"
+   }
+  ]
+ }
+]

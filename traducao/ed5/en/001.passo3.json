@@ -1,0 +1,352 @@
+[
+ {
+  "scene_id": "c0_m024_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_02_028: the self-mocking retort keeps the same word Forte then throws back, so the Amateur volley escalates cleanly.",
+  "issues": [
+   {
+    "line_id": "c0_m024_02_022",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: Amateur.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_027",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: Amateur.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: I'm practicing because I'm an amateur.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: Amateuuur!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: What did you call me, you amateur!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: Right back at you, amateuuur!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_033",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: {S28}Amateur!!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_034",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: {S28}Amateuuur!!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_035",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: {S36}Amateur!!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Crick soa fraco para a corda rachando. Sugestão: {C13}Crack.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m024_02_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Crick soa fraco para a corda rachando. Sugestão: {C13}{S28}Crack.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m024_03",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_03_021: Shao's twisted exclamation lands as 'knock me over with a salamander', a mangled stock phrase like the Japanese one.",
+  "issues": [
+   {
+    "line_id": "c0_m024_03_030",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: See you later, amateur.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_01_024: Una's lazy excuse stays plain and childlike, and the hours 3, 6 and 12 keep growing.",
+  "issues": [
+   {
+    "line_id": "c0_m330_01_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: O xingamento fixado é Amateur, não Klutz. Sugestão: Amateur.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_02_009: the sleep talk leaves the object unsaid, so nothing is confessed early.",
+  "issues": [
+   {
+    "line_id": "c0_m330_02_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I like... so much...\" não é fala de ninguém. Sugestão: I really like...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m056_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m056_01_007: the twenty-four themes follow the fixed order and names.",
+  "issues": [
+   {
+    "line_id": "c0_m056_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"It is told that\" não é inglês corrente. Sugestão: {NEW}{C14}Melody of the Deep{N}{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m056_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m056_02_021: the lullaby is the fixed verse, identical loud and soft.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_01",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_01_016: the swallowed hook and McBain's regret match the prologue copy of the tale.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_07",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_07_015: the fragment reads correctly after any of the inserted names.",
+  "issues": [
+   {
+    "line_id": "c0_m330_07_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"leave something missing\" é torto depois do nome. Sugestão: is going to feel like something's missing, like a day with no afternoon snack.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m330_07_034",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Seeing you like this, that Forte\" não liga. Sugestão: You know, looking at you now, I'd say Forte's really starting to take after his grandpa.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_02",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_02_026: the 'Right?' echo turns into McBain's grudging 'All right'.",
+  "issues": [
+   {
+    "line_id": "c0_m000_02_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala do sono. Sugestão: I really like...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_06",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_06_002: the thought stays split across two parentheses and blames the nickname on the mother.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m024_10",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_10_007: Una's correction keeps the difference between childhood liking and the new feeling, with nothing added.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m024_07",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m024_07_005: the wordless thrill stays in parentheses and is not explained.",
+  "issues": [
+   {
+    "line_id": "c0_m024_07_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Okaaay\" contraria a regra da casa (sem okay). Sugestão: Yeeees!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m330_12",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_12_023: 'how many years have you been my son' keeps McBain's comeback.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_13",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_13_024: the father refuses the blame for himself, as the next line about your dad shows.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_04",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_04_015: the headshake hidden from Forte keeps the secret without saying what it is.",
+  "issues": [
+   {
+    "line_id": "c0_m000_04_013",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 確かに é a entrega conferida, não \"that's right\". Sugestão: Yes, it's all here. Thank you both, you've done well.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m000_04_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Thank you for your hard work\" é decalque de ご苦労. Sugestão: Good work, dear, and thank you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_05",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_05_007: the father's reasoning keeps both the recital and the old travel fever.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_06",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_06_019: the aside says only that there is no need to worry, leaving Una's feelings unsaid.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m330_11",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m330_11_021: Pado's rough praise keeps the doubled 'geezer' that McBain objects to next.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_07",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_07_032: the fragment reads correctly after any of the inserted names.",
+  "issues": [
+   {
+    "line_id": "c0_m000_07_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala em pedaços. Sugestão: is going to feel like something's missing, like a day with no afternoon snack.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_08",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_08_016: 'A fellow does worry' keeps the hidden subject as Bote speaking generally.",
+  "issues": [
+   {
+    "line_id": "c0_m000_08_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesma fala. Sugestão: You know, looking at you now, I'd say Forte's really starting to take after his grandpa.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_09",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_09_019: the subject is Una and the others, as in the Japanese, with no fighting added before her denial.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_10",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_10_011: Una's worry is about Forte leaving, and the third person fits because she answers Ridd.",
+  "issues": [
+   {
+    "line_id": "c0_m000_10_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: そんなの・・・ é protesto que não sai; \"And that's\" não diz isso. Sugestão: But that's just...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m000_10_024",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Se houver \"?!\", é \"!?\". Sugestão: What was that!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_11",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_11_007: うちのじいさん is rendered as her husband ('my old man'), not as anyone's grandfather.",
+  "issues": [
+   {
+    "line_id": "c0_m000_11_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ウチのじいちゃん dito a uma vizinha é o avô dele. Sugestão: My grandpa isn't all that dependable, after all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m000_11_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Supper is decided\" é decalque de 決定. Sugestão: That settles it: shellfish rice for supper!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m000_11_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"What a bother for you\" não se diz. Sugestão: Poor you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m000_12",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_12_022: McBain's complaint keeps the repeated 'geezer'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_13",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_13_022: 父さん is McBain, addressed as Dad by his son.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m000_14",
+  "approved": true,
+  "summary": "Read against the Japanese; riskiest line c0_m000_14_025: the father's boast keeps the free diving without inventing equipment.",
+  "issues": [
+   {
+    "line_id": "c0_m000_14_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês e situação de c0_m330_13_002. Sugestão: All right, I will.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m000_14_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: はい responde à despedida; \"Yes?\" vira pergunta. Sugestão: We will.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,419 @@
+[
+ {
+  "scene_id": "c0_230_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_230_ev_009: the two thoughts (slipped away / idleness makes him fret) stay in order; the king now speaks without contractions, as the Bible asks.",
+  "issues": [
+   {
+    "line_id": "c0_230_ev_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: o rei usa poucas ou nenhuma contracao. Sugestão: Still such a worrier.{N}I am much better now.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_230_ev_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: o rei usa poucas ou nenhuma contracao. Sugestão: Besides, I went to the trouble of slipping away. Yet if I sit still, I cannot seem to stop fretting over the castle, and that will not do.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_230_ev_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: o rei usa poucas ou nenhuma contracao. Sugestão: You are right. It has been a long time since the two of us talked like this.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_231_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_231_ev_004: the rumor that the king himself nursed her stays hearsay and adds no foreshadowing.",
+  "issues": [
+   {
+    "line_id": "c0_231_ev_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"various things on my mind\" e decalque de iroiro. Sugestão: No, there are just a few things weighing on me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_232_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_232_ev01_015: the acorn proverb uses the fixed 'Green or not, it's an acorn.'",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_232_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_232_ev02_005: 'Not yet' keeps the joke that Chris expects to earn a scolding before the day ends.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_000_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_000_ev01_008: the father blames HIS OWN lack of direction, so the subject of the worry is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_000_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_000_ev02_009: the music box question matches the fixed wording of the leitmotif.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_000_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_000_np_022: Terno jokes that Julio has no money to change; the sense holds.",
+  "issues": [
+   {
+    "line_id": "c0_000_np_017",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: virgulas truncam a frase de loja. Sugestão: Sure thing. {ITEM}, is it? You can have it for {PRECO}.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_005_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_005_ev_002: Killy fears being the one scolded, not Julio; the roles are right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_005_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_005_np_001: the sentence runs on into 005_np_002 and the two halves now read as one thought.",
+  "issues": [
+   {
+    "line_id": "c0_005_np_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the only village that's mine\" e calque. Sugestão: this is the only village that's home to me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_009_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_009_ev_004: Chris's letdown that he came for stew and not for her is plain without adding romance.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_135_bt",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_135_bt_001: Julio complains he was not invited, as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_001_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_001_ev01_027: long speech keeps every condition of the dagger and the fixed theme 'what you find on your journey'.",
+  "issues": [
+   {
+    "line_id": "c0_001_ev01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"To think...\" proibido pelo pedido. Sugestão: Little Julio, who was forever crying, off on his pilgrimage already. Boy, how the time does fly...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_001_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_001_ev02_001: the father's loss of confidence halfway through survives the self-correction.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_001_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_001_np_031: Pick's small-child threat stays childish and harmless.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_002_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_002_ev_025: the ballad uses the fixed English, one fragment per line, without naming the girl.",
+  "issues": [
+   {
+    "line_id": "c0_002_ev_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: riso romanizado. Sugestão: Aww, thank you. My mother made them for me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_006_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_006_ev_009: Julio's scrambled account stays scrambled on purpose, so Chris's reply makes sense.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_003_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_003_ev_005: the blessing keeps wind, flame, earth, water and sky in the fixed order.",
+  "issues": [
+   {
+    "line_id": "c0_003_ev_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Uh, uuh\" nao soa como choro em ingles. Sugestão: Julio. Y-You come home safe, you hear. Sniff... ohh...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_003_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_003_np_014: Tiana now speaks to Julio about being a year younger, as the addressee in passo 1 says.",
+  "issues": [
+   {
+    "line_id": "c0_003_np_014",
+    "kind": "address",
+    "detail": "CORRIGIDO: fala dirigida ao proprio Julio, o mais novo. Sugestão: You may be a year younger, Julio, but you've got to step up when it counts. Protecting a girl is a man's job, you know.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_007_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_007_ev_019: Lap plays the staff down as a laundry pole and gives nothing away about who he is.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_007_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_007_np_001: Lap neither admits nor denies being a sorcerer.",
+  "issues": [
+   {
+    "line_id": "c0_007_np_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"There may have been times like that\" soa traduzido. Sugestão: Me, a sorcerer? Hmm. Could be there was a time, at that.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_014_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_014_ev_021: 'the great sorcerer Lap' is what the family believes; no hint beyond the text.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_016_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_016_ev_001: signpost format and the three distances match the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c8_114_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c8_114_ev_001: identical to the c0_016 signpost, as it must be.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_018_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_018_ev_001: four destinations, one per line, directions and distances checked.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_025_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_025_ev_007: the proclamation keeps rank closed to commoners, the oath and the interview by Levas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_025_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_025_np_002: Alto's doubt about the draft and his wish to test himself are both kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_029_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_029_ev_007: Eelin asked the soldiers for help and the bridge should be mended by their return.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_029_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_029_np_002: the advice about missing things when running keeps its quiet tone.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_031_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_031_ev_026: the junk find is a worn bit of bottle, keeping the comic letdown.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_031_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_031_np_001: Chris urges him as a boy, which the English keeps.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_033_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_033_ev_006: the repair is credited to the soldiers, matching 029_ev_007.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_044_ev01",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_044_ev01_011: only witches or children see the mirrors, hence the age of fourteen; the logic is intact.",
+  "issues": [
+   {
+    "line_id": "c0_044_ev01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: comparacao enrolada. Sugestão: It seems your eagerness to see the magic mirror far outweighs your weariness. Very well. But before you look into it, I must ask you to hear what I have to tell you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_044_ev01_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: kashira e receio, nao pergunta negativa. Sugestão: Until then it was such a beautiful view. What if something bad is going to happen?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_044_ev02",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_044_ev02_002: ano hito has no stated gender; 'my dear one' keeps it unstated.",
+  "issues": [
+   {
+    "line_id": "c0_044_ev02_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: bibliotecario muito polido. Sugestão: P-Please don't read my diary!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_044_ev02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: riso romanizado. Sugestão: Heh heh. Did I?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_044_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_044_np_010: 'The mirror's answer lies in Oldos' is the fixed recurring line.",
+  "issues": [
+   {
+    "line_id": "c0_044_np_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: daisaabisu e um favor de vendedor, nao \"bargain\". Sugestão: All right, a special deal, just for you! I'll take them at 16 pia to the goa!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_044_np_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: frase confusa. Sugestão: No leading me on, now. I've got a living to make.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_044_np_029",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"You've got to be kidding me\" e giria moderna. Sugestão: It's over...? Oh, no... And I came all the way from Laguna.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_044_np_030",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Boo-hoo\" soa zombaria. Sugestão: Just my luck...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_045_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_045_ev_006: Julio is standing on the pedestal, and Chris's question makes that clear.",
+  "issues": [
+   {
+    "line_id": "c0_045_ev_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Engrave it upon your hearts\" e calque. Sugestão: From here on is sacred ground, which only pilgrims may enter. You will see this magic mirror only once in your life. Be sure to hold it fast in your hearts.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_051_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_051_ev_005: the back-of-head tuft gag reads naturally.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_053_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_053_ev_002: she hates barnacles and he knows it; nothing added.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_057_ev",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_057_ev_034: the source sentence is garbled; the context says her skill shone brighter, and the English follows that.",
+  "issues": [
+   {
+    "line_id": "c0_057_ev_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: mesmo japones de c0_058_ev_001. Sugestão: Hello, welcome!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_ev_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"even in all Pholthia\" nao e ingles. Sugestão: Will you be traveling on the Hawk's Talon? She is a fast ship that runs between Laguna and Neeri. As passenger vessels go, she is likely the largest anywhere in Pholthia. From Captain Silva on down, her crew are all first-rate. I'm sure we can promise you a pleasant voyage.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_ev_025",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar com c0_058_ev_019. Sugestão: Huh? I'm fine. I don't need any medicine.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_ev_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar com c0_058_ev_025. Sugestão: Come on in. Sorry, but I can't serve drinks to youngsters. How about some chicken soup instead?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_ev_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar com c0_058_ev_032; {N} do original. Sugestão: {N}Her rapier was harder to catch than the wind, and more certain than the sun itself.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_ev_040",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar com c0_058_ev_039. Sugestão: Not right now, thanks.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_057_np",
+  "approved": true,
+  "summary": "Conferida contra o japonês. Linha mais arriscada c0_057_np_006: the White Witch's death about twenty years ago is stated plainly and matches the Bible.",
+  "issues": [
+   {
+    "line_id": "c0_057_np_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"nigh on\" e arcaismo. Sugestão: It must be going on twenty years now since the White Witch lost her life. How quickly the time goes.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_057_np_014",
+    "kind": "address",
+    "detail": "CORRIGIDO: san entre vizinhos = nome sem titulo (Biblia). Sugestão: Did you come to see Huck? He's forever saying things that make no sense, and he seems to be away a lot. His house is on the other side of the bridge. The whole town says he's an odd one, so you'd better watch yourself.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
