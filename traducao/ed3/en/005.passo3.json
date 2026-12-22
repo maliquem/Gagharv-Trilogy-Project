@@ -1,0 +1,281 @@
+[
+ {
+  "scene_id": "c1_009_ev01",
+  "approved": true,
+  "summary": "Partida de Negar fiel e calorosa, sotaque de Tobai leve. Risco em c1_009_ev01_017: 'Negar Island is your island' guarda que a ilha continua sendo o lar de Emena e que ela pode voltar.",
+  "issues": [
+   {
+    "line_id": "c1_009_ev01_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'can't be left like that' e decalque de しかたねぇ. Sugestão: Aw, what's a fella to do? You've already boarded my boat, so I'm in this with you now. I'll wait right here.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_009_ev01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'in about that long' soa traduzido. Sugestão: Yeah, we're only going to the Sharine of Tegra, so that should be plenty of time.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_049_ev",
+  "approved": true,
+  "summary": "Cena curta do soldado mudo; c3_049_ev_002 le かわいそう como incomodar o timido, o que o ingles diz; a narracao de Lodi dormindo esta certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_009_ev02",
+  "approved": true,
+  "summary": "Despedida dos meninos e embarque corretos apos os consertos. Risco em c1_009_ev02_020: bordao de pescador 'hooked, netted and landed' segura a graca de ガッテン承知の助.",
+  "issues": [
+   {
+    "line_id": "c1_009_ev02_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'This is a setting sail' nao e ingles. Sugestão: Come now, chin up, both of you. A ship's about to sail.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_009_ev02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Agreed?' nao e o que se diz aqui. Sugestão: This time we really are getting on the boat, all right?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_009_ev02_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: ガッテン承知の助 e bordao brincalhao; 'I've got you, loud and clear' e moderno e sem graca. Sugestão: Say no more. I've got it hooked, netted and landed! Now hop aboard.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_009_ev02_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'We're still all right' e literal. Sugestão: That so? Well, we've still got time. No call to rush. I'll be waiting right here.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_009_np",
+  "approved": true,
+  "summary": "Nick sobre Lodi e a pressa de Inta, fieis. Risco em c1_009_np_002: 血相を変えて dito como 'red in the face', e o barco pequeno fica.",
+  "issues": [
+   {
+    "line_id": "c1_009_np_004",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: e o barco de pesca, nao um navio. Sugestão: Hey, do we get to ride on that boat by the pier? I want to get on soon.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_021_ev",
+  "approved": true,
+  "summary": "Encontro na estrada com registro polido de Emena. Risco em c1_021_ev_006: a lista de estragos e o plano de ir aos parentes estao completos.",
+  "issues": [
+   {
+    "line_id": "c1_021_ev_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Forgive the trouble' e decalque de すみません. Sugestão: What? Do you mean it? Would you really? We hate to impose, but yes, please do.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_013_np01",
+  "approved": true,
+  "summary": "Ruinas de Tegra com humor seco. Risco em c1_013_np01_005: 'Me and my big mouth' rende o segredo que Kitero deixa escapar em あっ言っちゃった.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_013_np02",
+  "approved": true,
+  "summary": "Passado de Lodi contado sem exagero. Risco em c1_013_np02_035: 'left my side, his own grandfather's' guarda que Kevin e o avo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_013_np03",
+  "approved": true,
+  "summary": "Pedido das gemas e aviso das explosivas completos. Risco em c1_013_np03_030: 'other folks' children worry about me, and yet...' deixa a queixa contra o neto implicita.",
+  "issues": [
+   {
+    "line_id": "c1_013_np03_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'more than a man can take' pesa e soa traduzido. Sugestão: That's got to really gall him.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_013_np04",
+  "approved": true,
+  "summary": "Lojas alinhadas com as frases aprovadas. Risco em c1_013_np04_024: アコヤ貝 como 'pearl oysters in peat' mantem a origem das gemas vermelhas.",
+  "issues": [
+   {
+    "line_id": "c1_013_np04_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: frase de loja ja aprovada. Sugestão: That's {NUM} in all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_013_np04_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igualar ao 004. Sugestão: Changing money, is it? It comes to 15 pia to the goa. Will that do?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_013_np04_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: frase de loja ja aprovada no 004. Sugestão: I shall pay you {NUM}.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_015_np",
+  "approved": true,
+  "summary": "Profecia com o ingles fixado nas duas vezes. Risco em c1_015_np_023: a bruxa ja teria visto a ruina no espelho, e o ingles nao a nomeia como White Witch.",
+  "issues": [
+   {
+    "line_id": "c1_015_np_018",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: e o barco de pesca, nao um navio; igual a c1_009_np_004/005. Sugestão: Hey, do we get to ride on that boat by the pier? I want to get on soon. I should've brought Rim along...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_015_ev",
+  "approved": true,
+  "summary": "Tres falas leves de partida; c1_015_ev_002 e o grito de crianca e esta natural.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_019_ev01",
+  "approved": true,
+  "summary": "Exposicao do Sabio formal e sem contracao. Risco em c1_019_ev01_012: 'Every answer lies in Oldos' repete o verbo da fala fixada e Ignis fica a leste de Amdera Castle.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_019_ev02",
+  "approved": true,
+  "summary": "Livro de Ramon em tom de conto. Risco em c1_019_ev02_009: quem afunda quem (Thomas afunda Ramon e a frota) esta certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_019_np",
+  "approved": true,
+  "summary": "Falas curtas sobre o Sabio abalado. Risco em c1_019_np_004: ele se retirou para os fundos e nao voltou, como no japones.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_023_np",
+  "approved": true,
+  "summary": "Ben e Mock com frases repetidas identicas. Risco em c1_023_np_023: a causa (Galga passou por cima e o solo afrouxou) esta inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_027_ev",
+  "approved": true,
+  "summary": "Susto de Rob e elevador, comicos. Risco em c1_027_ev_010: Chris repete a frase de Rob em tom de estranheza, entre aspas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_027_np",
+  "approved": true,
+  "summary": "Duas falas do mineiro sobre a mania de Rob; c1_027_np_001 completa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_031_ev01",
+  "approved": true,
+  "summary": "Desabamento e conversa dos mineiros com bom ritmo comico. Risco em c1_031_ev01_022: a pausa longa e o seco 'there isn't one!' preservam a piada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_031_np",
+  "approved": true,
+  "summary": "Duas observacoes de Bolly; c1_031_np_002 da a direcao oeste.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_031_ev02",
+  "approved": true,
+  "summary": "Plano da gema-bomba claro: rolar, avisar antes, tres gemas. Risco em c1_031_ev02_014: 'Just roll it' e o que evita a explosao.",
+  "issues": [
+   {
+    "line_id": "c1_031_ev02_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'But we can throw it, sure, only' e truncado. Sugestão: Sure, we can hit it with that, but it'll go off right away, won't it? Then we'd blow up, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_032_ev",
+  "approved": true,
+  "summary": "Explosao e novo desabamento, sem perda. Risco em c1_032_ev_026: a logica do novo buraco aberto pelo abalo esta certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_032_np",
+  "approved": true,
+  "summary": "Aviso desajeitado a Bolly. Risco em c1_032_np_005: 'We're all buried alive' inclui os mineiros, que e a surpresa dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_031_ev03",
+  "approved": true,
+  "summary": "Fundo da mina e narracao no passado. Risco em c1_031_ev03_004: らしい rendido por 'looks like', sem afirmar mais que Julio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_033_ev",
+  "approved": true,
+  "summary": "Escada humana e buraco no teto. Risco em c1_033_ev_012: 'Oh, I can see' fica inocente e sem explicacao, como pede a idade de Chris.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_033_np",
+  "approved": true,
+  "summary": "Raciocinio dos mineiros coerente. Risco em c1_033_np_009: 'what's above this spot is right about where I was digging' mantem o palpite de Ail na ordem certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_029_ev",
+  "approved": true,
+  "summary": "Despedida dos mineiros. Risco em c1_029_ev_002: e Ail quem reconhece a propria escavacao.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_029_np",
+  "approved": true,
+  "summary": "Mineiros por andar. Risco em c1_029_np_011: a esquerda no carrinho e a direita volta ao pool, conferido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_001_ev",
+  "approved": true,
+  "summary": "Partida em tom de livro. Risco em c1_001_ev_013: as duas opinioes sobre a bruxa e a duvida de Julio ficam sem resolver.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_001_np",
+  "approved": true,
+  "summary": "Conves com Inta e Tobai. Risco em c1_001_np_005: vento contrario na volta explica por que ele nao pode largar o barco.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_002_ev01",
+  "approved": true,
+  "summary": "Enjoo, remedio e trigo, fieis. Risco em c1_002_ev01_010: お兄ちゃん/お姉ちゃん como 'mister, miss', sem virar parentesco.",
+  "issues": [
+   {
+    "line_id": "c1_002_ev01_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: なおっちゃった e 'sarei'; 'It's all gone' se entende como o remedio acabou. Sugestão: Wow! I'm all better! I'm all better!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

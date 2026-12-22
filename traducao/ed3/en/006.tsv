@@ -1,0 +1,612 @@
+c1_002_ev02_001	{x14}There is a book on the shelf. It is a book about Captain Thomas.
+c1_002_ev02_002	The cover says "Captain Thomas's Great Voyage." It is a story Julio loves.
+c1_002_ev02_003	It is a little long. Would you like to read it?
+c1_002_ev02_004	{x18}{LIMPA}<<Captain Thomas's Great Voyage>>{N}{x1F}The sea threw back the morning sun and sparkled. This was the Emerald Sea, the most beautiful of the seven seas. Gulls wheeled overhead, and dolphins swam by in schools.
+c1_002_ev02_005	{LIMPA}A ship with her white sails spread wide was cutting boldly through the waves. She was the Planetos, the "White Bird of Passage," under the command of Captain Thomas. Today, as ever, the Planetos roamed the sea as she pleased.
+c1_002_ev02_006	{LIMPA}At long last, Captain Thomas had found the lair of Ramon the Pirate King. Ramon, the ruffian of the sea. Who could ever have imagined that his stronghold lay here, in the beautiful Emerald Sea...
+c1_002_ev02_007	{LIMPA}"This time you will not get away!" Standing on the deck in the morning sun, Captain Thomas clenched his strong arm, burned a deep copper, and muttered these words. The battle would be fought at evening, in the waters 1200 milo southwest of Pirate Island.
+c1_002_ev02_008	{LIMPA}The Planetos made good headway and reached the appointed waters soon after noon. He had fought Ramon the Pirate King many times, but never before on the pirate's own ground. There was no telling what traps lay in wait. Thomas dropped anchor and posted a lookout.
+c1_002_ev02_009	{LIMPA}By and by, when the sun had sunk low, the fleet of Ramon the Pirate King came into view. There were six ships, every one a warship mounting enormous cannons. Thomas had cannons too, but he had only the one ship, the Planetos.
+c1_002_ev02_010	{LIMPA}But this was no time to turn his back on the enemy. "Today is the day we settle it once and for all..." On the Emerald Sea, dyed by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
+c1_002_ev02_011	{LIMPA}Ramon's guns opened fire. They made a fearful noise, but their shot fell short. Captain Thomas brought his ship around and took the wind. "Curse you! You have stolen the wind from me!" cried Ramon the Pirate King bitterly. Now his cannonballs would never hit.
+c1_002_ev02_012	{LIMPA}But only now did Captain Thomas's true plan begin. "Spread every sail!!" At his call, white flowers burst open all at once from the masts. The Planetos shot forward like a cannonball.
+c1_002_ev02_013	{LIMPA}No one could stop the Planetos when she rode the wind. "Ram Ramon's ship! We will fight them hand to hand!" The wheel spun like a pulley, and the Planetos steered straight for Ramon's ship.
+c1_002_ev02_014	{LIMPA}Any ship that got in the way was answered with cannon fire. Before she ever reached her mark, the Planetos had already sunk three of them. "Curse that impudent Captain Thomas!" Ramon the Pirate King stamped his feet in rage.
+c1_002_ev02_015	{LIMPA}The Planetos drove into the side of Ramon's ship. "Board her! Leap across!" The crews of the two locked ships surged together, and the hand-to-hand fight began. Captain Thomas raced across the sinking ship in search of Ramon the Pirate King.
+c1_002_ev02_016	{LIMPA}"Ramon! Where are you? It is I, Captain Thomas, who will face you!!" All at once Ramon the Pirate King struck at him from behind. "Hyaah!" Thomas dodged by a hair's breadth. "You coward!" Sparks flew from their clashing swords.
+c1_002_ev02_017	{LIMPA}The flooded hull began to list badly. "Ramon! Today is your last!" "I... wouldn't be so sure. You are finished too!" In desperation, Ramon set fire to the explosives.
+c1_002_ev02_018	{LIMPA}"Everyone, into the sea!!" Shouting, Captain Thomas dived into the sea. The two ships, still locked together, blew apart with a mighty roar. So the curtain fell on the Captain's last voyage.
+c1_002_ev02_019	{LIMPA}After this battle, there was no more trouble from pirates. But from that day on, no one ever again saw the gallant figure of Captain Thomas. Whenever we see a bird of passage, we will remember: the man who drove the Planetos across the seven seas.
+c1_002_ev02_020	{LIMPA}We will remember that there once was a Captain Thomas...{N}THE END
+c1_002_ev02_021	{x14}Julio was a little happy to learn that Tobai was a fan of Captain Thomas, too.
+c1_002_np_001	Even once I've left my home on Negar Island and crossed to the mainland, I know there are hard times ahead. But for Inta's sake, too, I have to do my best.
+c1_047_ev_001	Thank you, Tobai.
+c1_047_ev_002	Thank you, Tobai. You really saved us.
+c1_047_ev_003	Aw, think nothing of it. Leave a job half done and you're no man of the sea.
+c1_047_ev_004	You leave Emena and Inta to me. I'll see to it they get set up right in Neeri. I'll answer for it.
+c1_047_ev_005	Take care, you two.
+c1_047_ev_006	Mister, miss, thank you for everything. Stay well, Chris.
+c1_047_ev_007	I will. Bye now. You stay well too, Inta.
+c1_047_ev_008	Come on, Julio. Let's start climbing.
+c1_047_ev_009	Yeah.
+c1_047_ev_010	Up we go, up we go.
+c1_047_ev_011	Up we go, up we go.
+c1_047_ev_012	Up we go, and up... there!
+c1_047_ev_013	Up we go. Chris... you climb too fast.
+c1_047_ev_014	You're just slow. Hurry up and keep up with me!
+c1_047_ev_015	Why is it Chris always gets so keen at times like this? ...And up we go.
+c1_047_ev_016	Up we go.
+c1_047_ev_017	And up!
+c1_047_ev_018	Heeey! Julio! Chris! You watch yourselves out there!
+c1_047_ev_019	Thank you, Tobaaai!
+c1_047_ev_020	Tobaaai, take care of yourself!
+c1_047_ev_021	Bye-byyye!
+c1_047_ev_022	Bye-byyye!
+c1_047_ev_023	When you hit the highway, you head south! All right!? You got that!?
+c1_047_ev_024	Got it! And you take good care of Inta!
+c1_047_ev_025	Just you leave it to meee!
+c1_047_ev_026	Take care of yourself!
+c1_047_ev_027	Bye-byyye!
+c1_047_ev_028	{x14}{LIMPA}Julio and Chris waved until the Thalatta was out of sight. Tobai, Emena and Inta went on waving back to them the whole time. Quietly the boat made her way across the sea, bound for Arude.
+c1_047_ev_029	Well, shall we go?
+c1_047_ev_030	Yeah. Next is the Sharine of fire in Ignis, right? Our first stop is Citta. Come on, let's go!
+c1_047_ev_031	No, Julio. What if you fall off the cliff?
+c1_047_ev_032	And the boat's gone now, so there's no use climbing back down, is there?
+c1_047_ev_033	Come on, let's hurry to Citta.
+c1_039_ev_001	This is it. This is the landslide the old man in Arude told us about.
+c1_039_ev_002	I knew it. The road still hasn't been fixed.
+c1_039_ev_003	Good thing we had Tobai bring us over to this side.
+c1_039_ev_004	But after he went to the trouble of bringing us, it wouldn't do for us to take the wrong road.
+c1_039_ev_005	Come on, let's hurry south to Citta.
+c1_039_ev_006	Yeah.
+c1_039_ev_007	Emena should be getting to Arude about now. I hope Inta makes friends soon.
+c1_039_ev_008	Yeah.
+c1_039_ev_009	Emena should be getting to Arude about now.
+c1_039_ev_010	Oh, that's right, Alf. That dried wheat we gave you the other day came from Emena.
+c1_039_ev_011	Is that so.
+c1_039_ev_012	{x18}Julio & Chris{N}{x1F}"Emena, I am obliged to you for the meal." Right?
+c1_039_ev_013	...
+c1_041_np_001	Hello there, I'm Lobet, a traveling merchant.
+c1_041_np_002	I came meaning to do some trade in Arude, but the landslide has shut the road. So I've given it up, and I'm on my way home.
+c1_041_np_003	That's too bad. The people in Arude, and in Neeri past it, are all waiting for merchants to come.
+c1_041_np_004	Well, telling me that won't help... With a landslide like that, it'll be no good for some time yet. Never mind, I'll just come again before long.
+c1_041_np_005	By the way, is there anything you two need? Why not have a look at my wares?
+c1_041_np_006	I think I'll take it easy here a while longer. Take care, now.
+c1_041_np_007	What'll you have?
+c1_041_np_008	That'll be {PRECO}.
+c1_041_np_009	And what will you sell me?
+c1_041_np_010	{ITEM}? That'd be {MEIO_PRECO}.
+c1_041_np_011	Changing money, are you? Business has been poor lately, so I'm sorry, but it's 13 pia to the goa. Will that do?
+c1_041_np_012	There you are, {NUM}.
+c1_041_np_013	Come again when you've saved up some lapica.
+c1_041_np_014	Is there anything else you need?
+c1_045_ev01_001	Here we are. Well done, everyone. This is the village of Citta.
+c1_045_ev01_002	My legs have turned to sticks.
+c1_045_ev01_003	Here at last, are we? That's hard going for old bones.
+c1_045_ev01_004	This is a post town, so there's got to be something to eat, right?
+c1_045_ev01_005	Don't you worry, Gredo. We've got money, so your big sister will buy you something.
+c1_045_ev01_006	Hooray!
+c1_045_ev01_007	You there! Do not go off and leave me behind. You are being insolent, all of you. I say... I say there!
+c1_045_ev01_008	What's the matter with those people?
+c1_045_ev01_009	They didn't seem like travelers the way we are, either.
+c1_045_ev01_010	And the very last one was sort of strange. He talked a bit funny, and he was way out of step with the others.
+c1_045_ev01_011	There are people like that, you know.
+c1_045_ev01_012	Just like you, Julio.
+c1_045_ev01_013	...
+c1_045_ev01_014	Why?
+c1_045_ev01_015	Never mind, never mind. Come on, let's get into Citta too.
+c1_045_ev01_016	Hold on, you two. This way takes you toward Nelva.
+c1_045_ev01_017	Are you meaning to go to Nelva? It may still be dangerous over there.
+c1_045_ev01_018	You'd better wait and see how things go here in Citta for a while. I don't expect it'll come this far, but Galga's still prowling about.
+c1_045_ev01_019	You'd better not go to Nelva just yet.
+c1_045_ev01_020	Wait a little longer, and go once we're sure there's no danger from Galga.
+c1_045_ev01_021	But Galga isn't in Nelva anymore, is it? We have to pass through Nelva to go on with our pilgrimage.
+c1_045_ev01_022	Look, young lady. Say what you like, we still don't know where Galga's got to.
+c1_045_ev01_023	Come on, can't you let us through?
+c1_045_ev01_024	No, no! What if Galga comes back?
+c1_045_ev01_025	It's not going to come back to a place it's already been through.
+c1_045_ev01_026	No, no! Now back you go to Citta. Back you go.
+c1_045_ev01_027	Julio, Julio...
+c1_045_ev01_028	Huh? What is it?
+c1_045_ev01_029	Julio, leave this to me.
+c1_045_ev01_030	Leave it to you... What are you going to do?
+c1_045_ev01_031	Never mind, never mind.
+c1_045_np_001	We're posted here because of people like you, trying to head for Nelva.
+c1_045_np_002	There'll be plenty more people fleeing here from Nelva yet. What's to become of it all...
+c1_045_np_003	You'd better wait and see how things go here in Citta for a while. I don't expect it'll come this far, but Galga's still prowling about.
+c1_045_np_004	Oh, you're the travelers from before. Nelva's likely still dangerous, so be careful.
+c1_054_tx01_001	(Where in the world has that Morrison got to...)
+c1_054_tx01_002	(Dear me, this is a fix...)
+c1_054_tx01_003	What are you doing, mister?
+c1_054_tx01_004	...
+c1_054_tx01_005	Hey, Julio. It's that mister we saw at the way into Citta, the odd one who was out of step.
+c1_054_tx01_006	Oh, so it is.
+c1_054_tx01_007	Hey, mister. What are you doing out here?
+c1_054_tx01_008	...Hm?
+c1_054_tx01_009	He seems kind of dazed.
+c1_054_tx01_010	Maybe he's hungry.
+c1_054_tx01_011	{x14}Grr, grrrowl!
+c1_054_tx01_012	Alf's stomach rumbled.
+c1_054_tx01_013	Yes, looks like it.
+c1_054_tx01_014	Listen, mister. If you sit around in a daze out here, you'll catch cold.
+c1_054_tx01_015	...?
+c1_054_tx01_016	What is this? Who might you be?
+c1_054_tx01_017	I'm only being kind, so don't you "what is this" me.
+c1_054_tx01_018	When you're worn out from traveling, it's dangerous to be all by yourself. You'll end up collapsing by the roadside.
+c1_054_tx01_019	Chris, leave him be...
+c1_054_tx01_020	I could understand if you collapsed out on the highway, but collapsing in the middle of a village would be shameful, wouldn't it?
+c1_054_tx01_021	Insolent! I, collapse by the roadside? A man such as I, of all people... The very idea!
+c1_054_tx01_022	He's still going on like that.
+c1_054_tx01_023	Anyone can come to grief if he gets careless. If you're going to travel, you'll have to be more willing to listen, or you won't live long, mister.
+c1_054_tx01_024	Do not call me mister!
+c1_054_tx01_025	But a mister is a mister!!
+c1_054_tx01_026	Nngh, nnnrrrgh...!{N}{x18}Chris{N}{x1F}Nn, nnnnngggghhh!!
+c1_054_tx01_027	{x14}To Julio, it looked as though sparks were flying between Chris and Alf as they glared at each other.
+c1_054_tx01_028	Crack...!!
+c1_054_tx01_029	Ugh... Oh, woe. Splendidly done... I am beaten.
+c1_054_tx01_030	{x14}Grrrowl, gurgle, grrr!
+c1_054_tx01_031	Alf's stomach rumbled again.
+c1_054_tx01_032	Julio. We've still got that dried wheat Emena gave us, haven't we? Get it out of the pack for me.
+c1_054_tx01_033	Oh, sure. Um... here it is.
+c1_054_tx01_034	{x14}Julio handed Chris the bag of dried wheat.
+c1_054_tx01_035	You lost, mister, so you do as you're told. Here, eat this.
+c1_054_tx01_036	{x14}Alf took the bag of dried wheat from Chris.
+c1_054_tx01_037	Young lady...
+c1_054_tx01_038	Never mind that, just hurry up and eat.
+c1_054_tx01_039	But with you watching... it is embarrassing.
+c1_054_tx01_040	What a lot of trouble you are, mister. All right. We'll go stand a little way off. Now eat every bit of it, and don't leave any.
+c1_054_tx02_001	Yes.
+c1_053_ev01_001	Oh, wow, wow. He's eating it, he's really eating it.
+c1_053_ev01_002	Stop it, Julio. It's rude to stare.
+c1_053_ev01_003	{x14}Alf must have been terribly hungry, for in no time at all he had polished off a whole bag of dried wheat.
+c1_053_ev01_004	Looks like he's done.
+c1_053_ev01_005	You were watching out of the corner of your eye, weren't you?
+c1_053_ev01_006	Well, it was amazing.
+c1_053_ev01_007	I am late in saying it, but my name is Alf. Pray stop calling me mister. I am obliged to you for the meal.
+c1_053_ev01_008	You have my thanks.
+c1_053_ev01_009	Wow, one good meal and all at once you look so much sturdier. You'll be all right now.
+c1_053_ev01_010	He still talks kind of funny, though.
+c1_053_ev01_011	D-Do I...?
+c1_053_ev01_012	Well, Alf, we're going, but you'd better stick with the people you came with.
+c1_053_ev01_013	Ah, yes. I shall do that.
+c1_053_ev01_014	I am quite all right now. I will never in all my life forget the taste of that dried wheat you gave me.
+c1_053_ev01_015	{x14}Alf joined the party.
+c1_053_ev01_016	Sorry! Today's rolled omelets are all sold out. Come by again some other time.
+c1_053_ev01_017	Citta's specialty, rolled omelet, piping hot! Fresh off the pan! Today only, two for 3 pia. How about it? Have some while you're here.
+c1_053_ev01_018	Yes, hello, welcome! How about a fresh-made rolled omelet, you folks? They're mighty tasty. Today I'll give you a special deal, two rolled omelets for 3 pia. Delicious, they are!
+c1_053_ev01_019	Here you go, two for 3 pia. They're hot, so careful how you eat them.
+c1_053_ev01_020	{x14}{LIMPA}Julio and the others each took a steaming rolled omelet. As they filled their mouths, the sweet taste of sugar spread across their tongues.
+c1_053_ev01_021	It really is good...
+c1_053_ev01_022	Yeah, it's really, really good.
+c1_053_ev01_023	See? Tasty, aren't they? How about one more each?
+c1_053_ev01_024	Oh, you haven't got enough pia.
+c1_053_ev01_025	Right you are. Tasty as a rolled omelet may be, eat too many and you'll upset your stomach. Come by again when you fancy another.
+c1_053_ev01_026	Is that so? They really are good, though. Try one just once, and I'll bet you'll be telling folks about it for ages.
+c1_053_ev01_027	Welcome. Are the weapons and armor you have now easy to handle? When your skill improves, you should trade up to a better weapon. Would you care to look at the goods we're proud of? They won't bring down Galga, of course, but we have quite a fine selection.
+c1_053_ev01_028	What may I get for you?
+c1_053_ev01_029	A good choice. Would you care for anything else?
+c1_053_ev01_030	What would you like us to take off your hands?
+c1_053_ev01_031	For {ITEM}, we can take it for {MEIO_PRECO}.
+c1_053_ev01_032	Changing money, is it? It comes to 16 pia to the goa. Will that do?
+c1_053_ev01_033	I shall pay you {NUM}.
+c1_053_ev01_034	You have no lapica, I see.
+c1_053_ev01_035	Is there anything else you need?
+c1_053_ev01_036	Thank you very much. We look forward to seeing you again.
+c1_053_ev02_001	Welcome. Ah, you're travelers.
+c1_053_ev02_002	We don't carry many goods here, but folks speak well of them. Go on, have a look.
+c1_053_ev02_003	What may I get for you?
+c1_053_ev02_004	Thanks for your business.
+c1_053_ev02_005	What would you like us to take off your hands?
+c1_053_ev02_006	For {ITEM}, that comes to {MEIO_PRECO}.
+c1_053_ev02_007	Changing money, is it? It comes to 16 pia to the goa. All right?
+c1_053_ev02_008	I shall pay you {NUM}.
+c1_053_ev02_009	How much lapica do you have?
+c1_053_ev02_010	What? None?
+c1_053_ev02_011	Well now, that's a shame.
+c1_053_ev02_012	Is there anything else you need?
+c1_053_ev02_013	Thank you very much. Please come again.
+c1_053_np01_001	Well, well, welcome! I'm Pogoli, mayor of Citta. Have you come from Nelva too?
+c1_053_np01_002	We're on our pilgrimage.
+c1_053_np01_003	Well, now, that's no small undertaking.
+c1_053_np01_004	You see, I was wondering why we had such a crowd of guests, and what do you know, they say the capital, Nelva, has been attacked by Galga the sea beast.
+c1_053_np01_005	This is terrible. Menarth's in a real fix.
+c1_053_np01_006	Um, Mayor. You really don't look as if you think it's all that terrible...
+c1_053_np01_007	Oh, dear. So it shows, does it? Citta's a post town, you see. The more folks stay the night, the more we make.
+c1_053_np01_008	Hooray, you'll make a fortune!
+c1_053_np01_009	That's it, that's it.
+c1_053_np01_010	What are you saying... Think how the people feel who had their homes smashed by Galga.
+c1_053_np01_011	That's right. The young lady is quite right.
+c1_053_np01_012	No, well... um... I'm sorry.
+c1_053_np01_013	You're the mayor, dear. Making money is all very well, but don't you feel like doing something for the people who've fled here from Nelva?
+c1_053_np01_014	Yes, you're absolutely right.
+c1_053_np01_015	Well, what are you going to do?
+c1_053_np01_016	I'll open up the flower field out back to the refugees. And I'll call on everyone in the village to help keep the night dew off them. So they can stay for half what the inn charges.
+c1_053_np01_017	So you are going to charge them.
+c1_053_np01_018	Well, of course I am.
+c1_053_np01_019	Honestly, that husband of mine. He's the mayor, and all he thinks of is business. What am I to do with him? He's a good man at heart, but he could give a little more of himself for others and for the world.
+c1_053_np01_020	Don't you worry. You can stay at our house for free.
+c1_053_np01_021	Huh? Weren't we supposed to come in here? Well, we're in already. It was awful, though. Galga came at us out of nowhere. The castle's squashed flat.
+c1_053_np01_022	Nelva is the capital of Menarth, just past Citta, isn't it? Is it all right for everyone to run away like this?
+c1_053_np01_023	The soldiers and the young people are there. We're moving the old folks and children to the villages nearby, out of harm's way, until the town's cleared up.
+c1_053_np01_024	Still, to think of Galga attacking us. I was truly astonished.
+c1_053_np01_025	It's a mite chilly here, but it's cozy enough. Feels a bit like a stay at a cottage in the country. Heh, heh, heh...
+c1_053_np01_026	I wonder where Galga's headed... Carry on the way it was going, and it'd cross the sea to Lop Island. Farther on, you'd be somewhere around Bolt in Ambisch. At this rate the damage will only spread. Somebody's got to do something...
+c1_053_np01_027	Walking all the way from Nelva has made me hungry. Maybe I'll have another rolled omelet. No, I'll hold back. Eat too much and I'll get fat.
+c1_053_np01_028	Gredo, do you want seconds?
+c1_053_np01_029	Mmf, munch, munch...
+c1_053_np01_030	Honestly, Gredo... You look like you've got room for plenty more.
+c1_053_np01_031	Mmf, munch, munch... yeah.
+c1_053_np01_032	The rolled omelet here is the very best. I could eat any number of them. Munch, munch, munch...
+c1_053_np01_033	Sis, seconds!
+c1_053_np01_034	Mmf, munch, munch...
+c1_053_np01_035	Take your time, now, and enjoy yourselves.
+c1_053_np02_001	(Now, what am I to do...) (I have not a single pia...) (And I have lost Morrison, too...)
+c1_053_np02_002	Oh? Why... it is you. How long have you been there?
+c1_053_np02_003	You look like you've got time on your hands, Alf.
+c1_053_np02_004	(W-What a cutting thing to say...)
+c1_053_np02_005	Aww. The guards say Nelva's dangerous and won't let us through.
+c1_053_np02_006	We came all the way to Citta, but if we can't get to Nelva, we can't go on with our pilgrimage.
+c1_053_np02_007	A pilgrimage? I did think you were rather young to be ordinary travelers. So, my young wayfarers-- that is, you two are pilgrims.
+c1_053_np02_008	That's right. We're going all the way to Oldos.
+c1_053_np02_009	But the way things are, there's no telling how long we'll be stuck here in Citta.
+c1_053_np02_010	The guards say it's too dangerous for children on their own, and they won't even listen. I wish somebody would tell them off. Good and sharp.
+c1_053_np02_011	Ahh... I see, I see... Children alone will not do, but with a grown-up it is another matter. Very well, I shall go with you.
+c1_053_np02_012	{x18}Julio & Chris{N}{x1F}Whaaat!? Really?
+c1_053_np02_013	The truth is, when I fled Nelva I was separated from my companion. It seems I have come out on the wrong side. Citta lies on this side of Nelva, which means that Tyuyell lies on the far side. I was thinking of going to Tyuyell myself.
+c1_053_np02_014	Ha! Losing your friend and winding up in a village on the wrong side. That's just like you, Alf.
+c1_053_np02_015	(A-Another cutting remark...)
+c1_053_np02_016	What do you say, Julio?
+c1_053_np02_017	He's a bit unreliable, but he is a grown-up, sort of.
+c1_053_np02_018	(Grrr...!)
+c1_053_np02_019	Then it's settled. We're counting on you, Alf.
+c1_053_np02_020	So be it!
+c1_053_np02_021	I hear the capital, Nelva, was attacked by Galga. Who'd have thought Galga would come up onto land... Such things do happen.
+c1_053_np02_022	We came by way of Negar Island, and Galga had wrecked the village of Tegra, too. It's as if Galga is going on ahead of us.
+c1_053_np02_023	My, so Galga got Tegra as well...
+c1_053_np02_024	I'd always heard Galga was a gentle animal. I wonder why it's taken to coming ashore and wrecking towns.
+c1_053_np02_025	Hey, looks like I'll get along fine with the folks from Nelva, too.
+c1_053_np02_026	Oh, it's you! So these people let you join them. Good for you.
+c1_053_np02_027	Do not address me so freely. Insolent!
+c1_053_np02_028	What's with him? Funny sort.
+c1_053_np02_029	Well, mister, you know what they say. Every road needs company. Anyway, good for you.
+c1_053_np02_030	Things have livened up, thanks to the folks who fled from Nelva, but any more and the village might burst. Why not just make the village bigger and build more houses? That's it. Then if I started some business, there'd be lots of customers, and I'd surely make money. Yes, that's the thing to do.
+c1_053_np02_031	Come to think of it, there was a man from Nelva sitting all alone in the northeast corner of the village. Hasn't he got any friends? Poor fellow.
+c1_053_np02_032	Did you know? The rolled omelets they sell at the inn's tavern here are really, really good. I eat as many as three a day.
+c1_053_np02_033	There aren't many children in Citta, so I had nobody to play with.
+c1_053_np02_034	There's a kid who fled here from Nelva, so maybe I'll go ask them to play later.
+c1_053_np02_035	I hope they'll be friends with me.
+c1_045_ev02_001	Ahem, excuse me.
+c1_045_ev02_002	Yes? What is it?
+c1_045_ev02_003	I wish to pass through here.
+c1_045_ev02_004	What's this fellow on about...
+c1_045_ev02_005	{x14}Julio and Chris could not see it, but Alf seemed to be rummaging about and showing the two guards something.
+c1_045_ev02_006	Huh...? Isn't that...
+c1_045_ev02_007	Indeed, indeed.
+c1_045_ev02_008	I wonder if it's real...
+c1_045_ev02_009	Nnngh, mmmmmmmm!!{N}{x18}Matari{N}{x1F}Hrrmm, mmmmmmm!
+c1_045_ev02_010	{x14}Matari watched Alf with sharp eyes, sounding him out. Alf, not to be outdone, stared right back. To Julio and Chris, it looked as though sparks were flying between the two as they glared.
+c1_045_ev02_011	{x14}Crack!!
+c1_045_ev02_012	I yield to you, sir.
+c1_045_ev02_013	It is all settled.
+c1_045_ev02_014	Say, what did you do to them?
+c1_045_ev02_015	Oh, nothing much. I merely won a staring contest. Hah, hah, hah...!
+c1_045_ev02_016	There's something fishy about this.
+c1_045_ev02_017	What does it matter? Anyway, let us hurry to Nelva. Hah, hah, hah, hah...
+c1_045_ev02_018	Oh, over there. That must be the way into Citta.
+c1_045_ev02_019	{x14}{LIMPA}Welcome to Citta, village of lilies of the valley!{N}East: Nelva, 665 milo{N}West: Arude, 1108 milo
+c1_060_ev_001	Gramps! I found one for you.
+c1_060_ev_002	Gramps, who are these people?
+c1_060_ev_003	You were so long about it that I had them keep me company.
+c1_060_ev_004	Sorry about that. So, are you folks headed for Nelva?
+c1_060_ev_005	That is our intention.
+c1_060_ev_006	You've picked a bad time to come. The harvest failed this year, and on top of that Galga went and tore the place to pieces.
+c1_060_ev_007	About this Galga. When it left Nelva, which way did it go...? Is it still heading south?
+c1_060_ev_008	Let me see, now.
+c1_060_ev_009	If it carries on that way, it'll reach Lop Island. If worst comes to worst, clear to Ambisch...
+c1_060_ev_010	...
+c1_060_ev_011	Aw, let's drop that talk. Let me rest a bit, too. I'm worn out from running all over the woods.
+c1_060_ev_012	We'll rest a little ourselves, and then head on to Citta.
+c1_060_ev_013	{x14}East: Nelva, 330 milo{N}West: Citta, 335 milo
+c1_060_ev_014	Somehow... it's hard, having to see another town that Galga has wrecked.
+c1_060_ev_015	Yeah... It's scary to think what if Ragpick ended up like that.
+c1_060_ev_016	The next Sharine is Ignis, in Ambisch, is it not? Then the only road lies through Nelva. Once we reach Tyuyell, you may choose whether to go overland by way of Chanom or cross to Bolt by ship.
+c1_060_ev_017	Why, Alf. You know all about it. I'm surprised.
+c1_060_ev_018	Oh, not so very much...
+c1_060_ev_019	{x14}Nelva, royal capital of Menarth{N}West: Citta, 665 milo
+c1_060_np_001	Hello, sir.
+c1_060_np_002	Well, well, hello.
+c1_060_np_003	Is something the matter?
+c1_060_np_004	I've gone and broken my trusty walking stick. The fellow with me is out looking for a branch that'll serve.
+c1_060_np_005	Where were you going?
+c1_060_np_006	To join my family. They went on to Citta ahead of me.
+c1_060_np_007	We were in Citta ourselves just a while ago.
+c1_060_np_008	Oh! Then did you happen to meet my Yumi and Gredo? A lively pair, they are.
+c1_060_np_009	It's got to be those two!
+c1_060_np_010	Those two were eating rolled omelets, fit as can be.
+c1_060_np_011	Yeah. They were getting along really well, so you don't need to worry.
+c1_060_np_012	Is that so, is that so. Well, that's good. It puts my mind at ease to hear it.
+c1_060_np_013	Hmm... Chris, did we meet them?
+c1_060_np_014	I'm sorry, sir. I don't think we did.
+c1_060_np_015	...Is that so. Now that worries me.
+c1_060_np_016	You folks take care on your way, too. Thank you kindly for hearing an old man out.
+c1_060_np_017	No, it is I who have heard something useful. I must thank you.
+c1_060_np_018	The sun is slow, but every single day, without fail, up into the sky it climbs. Walk your road as surely.
+c1_060_np_019	It's not far to Nelva now. The folks who live there are friendly, so go on in and be easy.
+c1_064_ev_001	The soldiers have a hard time of it, too.
+c1_064_ev_002	Hmm. Indeed they do.
+c1_064_ev_003	I know it's to protect their country, but with something like Galga to face, you have to feel sorry for them. They haven't a chance of winning.
+c1_064_ev_004	That reminds me. Lodi, from Old Kevin's house on Negar Island... I wonder if he ever caught up with Galga.
+c1_064_ev_005	From the look of things, he didn't find it at Nelva. There's no talk of him in town.
+c1_064_ev_006	This Lodi you speak of, what sort of person is he?
+c1_064_ev_007	From what I heard, long ago he lost his father and mother at sea because of Galga. Ever since, he's been training with his sword and traveling on Galga's trail, to bring it down.
+c1_064_ev_008	So there are people who live like that.
+c1_064_ev_009	I hope he gets his revenge... But can a man truly prevail against Galga...
+c1_064_ev_010	What's wrong, Alf? You've gone all thoughtful.
+c1_064_ev_011	Oh, it is only that, seeing this damage with my own eyes once more, I felt that something must be done.
+c1_064_ev_012	Ah, welcome, travelers.
+c1_064_ev_013	Even our weapons were no match for Galga, I'll grant you, but they'll help you on the road. Go on, have a look.
+c1_064_ev_014	I've got just the thing for you.
+c1_064_ev_015	That'll be {PRECO}. Here you are.
+c1_064_ev_016	I'll gladly take whatever you don't need. Goods are short, you see.
+c1_064_ev_017	We can take that for {MEIO_PRECO}.
+c1_064_ev_018	The exchange rate is 14 pia to the goa. It's a poor rate, but bear with me.
+c1_064_ev_019	That makes {NUM} in all.
+c1_064_ev_020	You've got no lapica. When you get some, be sure to bring it here.
+c1_064_ev_021	Is there anything else I can do for you?
+c1_064_ev_022	Drop in any time.
+c1_064_ev_023	Welcome. How may I help you?
+c1_064_ev_024	I'm afraid we haven't much of a selection...
+c1_064_ev_025	That will be {PRECO}. Thank you very much.
+c1_064_ev_026	If you have anything you aren't using, please don't hesitate.
+c1_064_ev_027	We can take that for {MEIO_PRECO}.
+c1_064_ev_028	The exchange rate is 14 pia to the goa.
+c1_064_ev_029	I shall pay you {NUM} in all.
+c1_064_ev_030	When you have saved up some lapica, please come again.
+c1_064_ev_031	Is there anything else I can do for you?
+c1_064_ev_032	May a fair wind help you on your journey.
+c1_064_ev_033	Welcome to the Chapel of Nelva.
+c1_064_ev_034	Whom shall I bestow it upon?
+c1_064_ev_035	Which spell do you wish for?
+c1_064_ev_036	{MAGIA}, is it? I shall bestow it upon you.
+c1_064_ev_037	May your magic serve not only to destroy, but to nourish hope.
+c1_064_np01_001	Oh, travelers. Things have come to a terrible pass.
+c1_064_np01_002	That Galga. Of all the places it could flatten, did it have to be the capital of Menarth...
+c1_064_np01_003	Dear, oh dear... It's a pity, but it'd be quicker to build this house over from scratch. It does look like it hit Bande awfully hard.
+c1_064_np01_004	He's been standing there just like that ever since his house came down.
+c1_064_np01_005	Most of the houses in Nelva are in this state.
+c1_064_np01_006	The weapons in this shop are all first-rate. They use them at Nelva Castle, too. But we were up against the wrong foe. All of us soldiers went at Galga in a body, and we couldn't do a thing.
+c1_064_np01_007	We may be soldiers of Nelva, but nobody trained us to fight giant beasts. There was nothing we could do.
+c1_064_np01_008	Actually, I came to buy medicinal herbs. A lot of us Nelva soldiers got hurt in Galga's attack. It's a great help that Julia's shop has plenty of herbs. Well, so long.
+c1_064_np01_009	Awful, isn't it? The seawater got in and everything's soaked.
+c1_064_np01_010	Might be better to just rebuild it as a port town.
+c1_064_np01_011	Now, where do we start? Looking at all this damage, to tell the truth, I'm at a complete loss.
+c1_064_np01_012	What a sorry sight. How anything could smash up so much, so thoroughly... Thanks to it, most of this town has sunk into the sea. Whatever is to become of us?
+c1_064_np01_013	Oh, that hateful Galga!
+c1_064_np01_014	It was really, really something! Can you believe it? It was a monster thiiis big! Nelva Castle got smashed in no time at all. It really was something, I tell you.
+c1_064_np01_015	Now that I think of it... Where did King Nordic go? You don't think... it got him?
+c1_064_np01_016	Aaah... My house... Ohh... what a thing to happen...
+c1_064_np01_017	All Galga did was pass through, and there isn't a trace of the castle left. A dreadful thing. With the town so badly hit, I truly think it's a miracle our house was spared.
+c1_064_np01_018	I'm thinking of opening our house to the people of Menarth who've suffered. Well? Isn't that a fine idea?
+c1_064_np01_019	The soldiers have set up temporary headquarters at the inn and started on the rebuilding. Galga got the castle, but Nelva's inn is the biggest in Menarth, so it's just the place for headquarters.
+c1_064_np01_020	Still, to think of Galga coming up onto land... I only hope it isn't a sign of something worse to come...
+c1_064_np01_021	Some twenty years ago, it was. It seems to me someone said a thing like this would happen. Aye... a young girl, she was. A traveling girl, like you. That girl did say it, sure enough... Word went round the town at once, and it must have reached King Nordic's ears, too... So talk is never anything more than talk, is it? But what a hollow thing. To think we let that girl's prophecy go to waste...
+c1_064_np01_022	When I think of that girl, it pains my heart.
+c1_064_np01_023	I wasn't scared of Galga one little bit. 'Cause I know a charm. Want me to teach you my charm?
+c1_064_np01_024	Eheheh. All right, I'll teach you. With my charm, you say this three times.
+c1_064_np01_025	Spirits, O spirits who guard the traveler,{N}kind hearts of this land,{N}gather as one and keep us safe.
+c1_064_np01_026	My grandma taught it to me. She said a witch told it to her, when the witch stopped in this town on her pilgrimage.
+c1_064_np01_027	No? But my charm works really, really well.
+c1_064_np01_028	Don't forget that charm, all right?
+c1_064_np01_029	To stand up to that Galga, we'll need weapons like none we've ever had.
+c1_064_np01_030	The town was badly wrecked, but it's a mercy, at least, that no one lost their life.
+c1_064_np01_031	So long as the people are safe, the town will soon be just as it was.
+c1_064_np01_032	Hi there. I thought I'd buy a weapon at this shop and use it for leveling the ground.
+c1_064_np01_033	It was a great blow, seeing the town wrecked, but we can't go on grieving forever.
+c1_064_np01_034	The Chapel is in this state, but please, stay and rest a while.
+c1_064_np01_035	I've never been so scared in all my born days. To think there are animals like that in the world.
+c1_064_np01_036	Just remembering it gives me the shakes.
+c1_064_np01_037	Our house is gone. But that's all right. 'Cause we get to stay here.
+c1_064_np01_038	Galga got my house, too.
+c1_064_np01_039	They're letting me stay here tonight.
+c1_064_np01_040	Tomorrow I think I'll get Julia at the item shop to put me up!
+c1_064_np02_001	Good grief, what a time of it. Who'd have thought a brute like that would show up.
+c1_064_np02_002	Seems Old Dorito and his family, who had their house smashed, have fled to Citta for now... I do wonder if he'll be all right at his age.
+c1_064_np02_003	Well, if you're fleeing Nelva, it's Citta or Tyuyell, but I like Citta better myself, country village that it is.
+c1_064_np02_004	When all this fuss dies down, maybe I'll go to Citta too. A body does need someone to drink tea with.
+c1_064_np02_005	Nelva was the most beautiful town in all Menarth, and Galga's attack has left it in ruins. You really never know when disaster will come calling.
+c1_064_np02_006	Darn that Galga... It got my house, too.
+c1_064_np02_007	But why would a thing like that show up all of a sudden? It's weird...
+c1_066_ev_001	Hey!
+c1_066_ev_002	Use the doorway!
+c1_066_ev_003	He's awfully strict.
+c1_066_ev_004	But you can feel how much they all want to put this town back the way it was.
+c1_066_ev_005	Soldiers wearing themselves to the bone for their country... This is how it ought to be.
+c1_066_ev_006	Welcome to the Cando of Nelva.
+c1_066_ev_007	Whom shall I bestow it upon?
+c1_066_ev_008	Which spell do you wish for?
+c1_066_ev_009	{MAGIA}, is it? I shall bestow it upon you.
+c1_066_ev_010	May magic be a good friend to you.
+c1_066_ev_011	Hear me! Nelva, the royal capital of our land, now stands on the brink of ruin!
+c1_066_ev_012	We shall bring light and the laughter of its people back to this town!
+c1_066_ev_013	And we shall restore Nelva Castle, so that we may welcome King Nordic home at the earliest day. Now, every man to his post!!
+c1_066_ev_014	Aye!
+c1_066_ev_015	Sorry to keep you waiting. Word has come that King Nordic has arrived in Tyuyell, so you may pass now.
+c1_066_ev_016	We wish you a safe journey.
+c1_066_ev_017	Travelers, are you?
+c1_066_ev_018	I'm sorry, but the highway is closed until King Nordic reaches Tyuyell. Please wait in Nelva for a while.
+c1_066_ev_019	Blast it... To be laid up with an injury at a time like this! Just when this country needs us most.
+c1_066_np_001	Oh, hello... Just because my place wasn't damaged, you know, I can't very well be glad, with the town in this state. I feel sorry for the people who lost their homes, and I don't want to be called heartless. Hmm, it's an awkward spot.
+c1_066_np_002	I suppose at times like this it's best to go about with a grave face...
+c1_066_np_003	I saw it, you know. Just now. King Nordic, heading off toward Tyuyell with his attendants. With the castle gone, I expect he means to sit and watch from Tyuyell till Nelva's back to rights. But if you ask me, this is just when a king ought to be at one with his people, getting the country back on its feet.
+c1_066_np_004	Well, I suppose a king has a king's reasons. Still, he has no business sneaking around.
+c1_066_np_005	Ah, travelers, are you? I'm sorry, but this inn is being used as temporary headquarters for the Nelva army. I must ask you to forgo lodging here.
+c1_066_np_006	Please don't wander about too much.
+c1_066_np_007	We'll show what the pride of a Nelva soldier is made of.
+c1_066_np_008	We won't be beaten down.
+c1_066_np_009	When I was little I used to help my old man with his work. He was the best carpenter in the village.
+c1_066_np_010	We'll have this town back the way it was in no time, you'll see.
+c1_066_np_011	The town where I was born and raised... I'll put it back the way it was, no matter what.
+c1_066_np_012	That Galga. Just you wait.
+c1_066_np_013	Who'd have thought the biggest town around would crumble as easily as that.
+c1_066_np_014	Dear, oh dear... Still, it certainly made a thorough job of it.
+c1_066_np_015	Right! Let's give it all we've got!
+c1_066_np_016	We'll make it a finer town than before.
+c1_066_np_017	First thing is to get shelter from the wind and rain.
+c1_066_np_018	Here, you two. It's dangerous, so don't come too close.
+c1_066_np_019	When Galga came ashore, it was as if a mountain had marched on us. ...But it's a living thing, same as any. If it attacks again, I swear I'll get in one blow. ...Ow, ow. The wound still hurts when I get worked up...
+c1_066_np_020	I'm a soldier of Nelva, and proud of it. I'll be back on my feet soon and put this town right.
+c1_066_np_021	Oh, a customer?
+c1_066_np_022	I'm Penne. This is my family's inn.
+c1_066_np_023	Um, can't we stay here tonight?
+c1_066_np_024	I'm so sorry. The soldiers have the whole place for the time being, so we're closed to guests.
+c1_066_np_025	There are wounded soldiers recovering in the back, too, and we've got our hands full. Sorry!
+c1_066_np_026	A great many soldiers will be coming back at night, so you can't stay over. But until then, you're welcome to rest as long as you like.
+c1_066_np_027	I'm very sorry. We'll treat you to something extra the next time you stay, so do come again once things have settled down. My apologies.
+c1_066_np_028	In the old days, the people of Tirasweel could use far more powerful magic than now.
+c1_066_np_029	But we came to treat magic as a matter of form, and so, when Galga came and the town was wrecked, we had no magic that was of any use... Is it not lamentable?
+c1_066_np_030	I cannot face the witches who came across the sea and brought magic to this land.
+c1_066_np_031	It seems King Nordic has taken refuge in Tyuyell. It must be nice for important people, having somewhere to run.
+c1_066_np_032	Cando magic is different from Chapel magic. A lot of it is for attack. It's handy magic for driving off monsters. But not just anybody can use it. Same with Chapel magic. You have to be born with the knack.
+c1_066_np_033	You're traveling too, so I expect you'd find it a great help to have even one companion who can use Cando magic.
+c1_066_np_034	A little while ago the king set off for Tyuyell with his attendants. So the highway to Tyuyell is closed for a while, to keep the road from getting crowded.
+c1_066_np_035	Important people are so selfish.
+c1_067_ev_001	Welcome to the Cando of Nelva.
+c1_067_ev_002	Whom shall I bestow it upon?
+c1_067_ev_003	Which spell do you wish for?
+c1_067_ev_004	{MAGIA}, is it? I shall bestow it upon you.
+c1_067_ev_005	May magic be a good friend to you.
+c1_067_ev_006	Sorry to keep you waiting. Word has come that King Nordic has arrived in Tyuyell, so you may pass now.
+c1_067_ev_007	We wish you a safe journey.
+c1_067_ev_008	Travelers, are you?
+c1_067_ev_009	I'm sorry, but the highway is closed until King Nordic reaches Tyuyell. This is for His Majesty's safety.
+c1_067_ev_010	Blast it... I'll heal this wound as fast as I can and help the others.
+c1_067_np_001	Who'd have thought it would happen just the way that traveling woman said.
+c1_067_np_002	I was still little, so I don't remember her well, but she had silver-white hair and she was very beautiful.
+c1_067_np_003	She was a prophet who had crossed the sea... It's a bit late to realize that now, I suppose...
+c1_067_np_004	I saw it, you know. Just now. King Nordic, heading off toward Tyuyell with his attendants. With the castle gone, I expect he means to sit and watch from Tyuyell till Nelva's back to rights. But if you ask me, this is just when a king ought to be at one with his people, getting the country back on its feet.
+c1_067_np_005	Well, I suppose a king has a king's reasons. Still, he has no business sneaking around.
+c1_067_np_006	This inn is at present under the authority of the Nelva army. I am sorry, but travelers must forgo lodging here.
+c1_067_np_007	Please do not get in the way of the army's work.
+c1_067_np_008	The next time you visit, I promise we'll show you a splendid town.
+c1_067_np_009	Ohh... my head's spinning. It's rough, working on so little food.
+c1_067_np_010	But I'm a soldier of Nelva, too. It'll take more than this to beat me.
+c1_067_np_011	I never knew how painful, how sad it would be to see the town where I was born and raised torn down...
+c1_067_np_012	When it's smashed up this badly, you sort of go numb and don't feel a thing.
+c1_067_np_013	Our Nelva will come out of this a finer town than ever! That's what I believe.
+c1_067_np_014	Watch out for the rubble. There's no telling what might come down.
+c1_067_np_015	When Galga came ashore, it was as if a mountain had marched on us. ...But it's a living thing, same as any. If it attacks again, I swear I'll get in one blow. ...Ow, ow. The wound still hurts when I get worked up...
+c1_067_np_016	I'm a soldier of Nelva, and proud of it. I'll be back on my feet soon and put this town right.
+c1_067_np_017	Oh, a customer?
+c1_067_np_018	I'm Penne. This is my family's inn.
+c1_067_np_019	We can't stay tonight?
+c1_067_np_020	I'm so sorry. The soldiers have the whole place for the time being, so we're closed to guests.
+c1_067_np_021	There are wounded soldiers resting in the back, too. We've got our hands full. Sorry!
+c1_067_np_022	You and the young lady are on your pilgrimage, aren't you? It only comes once in a lifetime. What a shame.
+c1_067_np_023	I'm very sorry. We'll treat you to something extra the next time you stay, so do come again once things have settled down. My apologies.
+c1_067_np_024	I can use magic of most every kind, and yet I couldn't so much as slow Galga's steps...
+c1_067_np_025	I cannot face the witches who came across the sea and brought magic to this land.
+c1_067_np_026	The only things King Nordic is quick at are collecting taxes and running away. Oh, but keep that to yourself.
+c1_067_np_027	All Menarth can be short of food, and there's still a ball at the castle nearly every night.
+c1_067_np_028	I wonder if they have any idea what we go through? Oh, and keep that to yourself, too.
+c1_067_np_029	Cando magic is different from Chapel magic. A lot of it is for attack. It's handy magic for driving off monsters. But not just anybody can use it. Same with Chapel magic. You have to be born with the knack.
+c1_067_np_030	You're traveling too, so I expect you'd find it a great help to have even one companion who can use Cando magic.
+c1_067_np_031	A little while ago the king set off for Tyuyell with his attendants. So the highway to Tyuyell is closed for a while, to keep the road from getting crowded.
+c1_067_np_032	Important people are so selfish.
+c1_068_ev_001	The castle's really gone, isn't it?
+c1_068_ev_002	It's frightening, somehow.
+c1_068_ev_003	So Galga grows more savage each time it comes ashore... Something must be done...
+c1_068_ev_004	The castle stood right here...
+c1_068_ev_005	With a town as big as this one, I bet it was a splendid castle.
+c1_068_ev_006	Is there nothing people can do against Galga...?
+c1_068_ev_007	Ngh... This is dreadful. I had no idea Galga's power of destruction was so great.
+c1_068_ev_008	This is... horrible, somehow.
+c1_068_ev_009	It hurts, deep in my chest... I don't want to see any more sights like this.
+c1_068_ev_010	Galga. I'll bring you down with my own hands. Count on it.
+c1_068_np_001	"The mountain of woe shall rise from the sea and turn the capital to rubble," eh...
+c1_068_np_002	So this is what it meant...
+c1_068_np_003	Good sir, what are those words?
+c1_068_np_004	Oh, well... A girl who visited this city long ago said them.
+c1_068_np_005	A girl...!?
+c1_068_np_006	The girl of whom you speak would be the White Witch.
+c1_068_np_007	"Of whom you speak," he says. Alf, you're talking funny again.
+c1_068_np_008	Huh?
+c1_068_np_009	But how come you know about the White Witch, Alf?
+c1_068_np_010	She left those same words behind in my country, too.
+c1_068_np_011	Come to think of it, what country are you from, Alf?
+c1_068_np_012	Ah... I am from Ambisch.
+c1_068_np_013	Oh, so that's it... That's how you knew about the Sharine of Ignis in Ambisch.
+c1_068_np_014	Indeed. That is the way of it.
+c1_068_np_015	Yet to think that the White Witch visited this land as well, and left behind the same words as in Ambisch...
+c1_068_np_016	Alf, you called yourself, I believe. Nelva has been destroyed by Galga, just as was foretold.
+c1_068_np_017	If the same words were left in Ambisch, then make haste.
+c1_068_np_018	You had best return to your country without a moment's delay and tell your king that Galga is coming.
+c1_068_np_019	Nelva knew the prophecy, and still, to its shame, let Galga destroy it. Let this city of Nelva be the only one to throw away the White Witch's words.
+c1_068_np_020	Good sir, I receive your counsel with gratitude.
+c1_068_np_021	We can't just stand around. Let's set out right away.
+c1_068_np_022	Yeah, let's.
+c1_068_np_023	Julio. Alf. We're going to tell the King of Ambisch about Galga. Let's hurry.
+c1_068_np_024	But, leaving me aside, you two are in the middle of your pilgrimage, are you not?
+c1_068_np_025	This is no time to be worrying about that.
+c1_068_np_026	Yeah. Besides, we're headed for Ignis anyway. It's the same direction. Lots of people's lives are at stake. We can't just leave it.
+c1_068_np_027	Is that so... Thank you. You are the finest traveling companions a man could have.
+c1_068_np_028	Galga will surely appear. Make haste to Ambisch.
+c1_074_ev_001	{x14}Nelva, royal capital of Menarth{N}South: Tyuyell, 2050 milo
+c1_074_ev_002	It's 2050 milo to Tyuyell.
+c1_074_ev_003	That's quite a long way.
+c1_074_ev_004	Yes, it is a fair distance. But there is only the one road, so if we follow it we cannot go astray. Let us hurry.
+c1_074_ev_005	Huh? It's a dead end.
+c1_074_ev_006	Oh, honestly! That won't do!
+c1_074_ev_007	I can't help it. Even my dad has no sense of direction.
+c1_074_ev_008	Sorry! I got it wrong. This road's a dead end.
+c1_074_ev_009	Ha ha ha. You've got no sense of direction either, Chris.
+c1_074_ev_010	What! I caught it from you, that's all!
+c1_074_ev_011	You don't have to blame even that on me!
+c1_074_ev_012	...Now, now.
+c1_074_ev_013	Forgive me. I have taken the wrong road right at the start. Let us go back a little.
+c1_074_ev_014	{x18}Julio & Chris{N}{x1F}Whaaat?
+c1_074_ev_015	Alf, didn't you come through here on your way?
+c1_074_ev_016	Honestly. Pull yourself together.
+c1_074_ev_017	Do not scold me so. I have said I am sorry, have I not? Sorry! Hmph!
+c1_078_ev_001	{x14}East: Nelva, 1065 milo{N}West: Tyuyell, 985 milo
+c1_078_ev_002	Um... so we've got about half to go.
+c1_078_ev_003	I don't like being in the woods. It feels like you could get lost.
+c1_078_ev_004	Really? I like the smeel of the trees.
+c1_078_ev_005	Julio. Do you notice nothing besides the smell of the trees?
+c1_078_ev_006	Sniff... The smeel of the sea!
+c1_078_ev_007	That's right, the sea is just ahead.
+c1_078_ev_008	Julio, you're like a dog.
+c1_078_ev_009	...Fine, whatever.
+c1_078_ev_010	We've already come halfway.
+c1_078_ev_011	It really is more fun with three.
+c1_078_ev_012	The view should change before long.
+c1_078_ev_013	{x18}Julio & Chris{N}{x1F}?
+c1_078_ev_014	You will be able to see the Topaz Sea.
+c1_078_ev_015	Hooray!
+c1_078_ev_016	We seem to be making good progress. 985 milo to go.
+c1_078_ev_017	Phew... I'm a little tired.
+c1_078_ev_018	No piggyback rides.
+c1_078_ev_019	I wasn't going to ask! Stop treating me like a little kid all the time!
+c1_078_ev_020	You are a little kid.
+c1_078_ev_021	So are you, Chris!
+c1_078_ev_022	...Now, now.
+c1_078_np_001	Hey there, good day. Headed for Tyuyell?
+c1_078_np_002	I'm Polka, and I dance after profit wherever trade takes me. I'm on my way to deliver goods to the item shop in Nelva. I hear Galga the sea beast came ashore at Nelva and there was terrible trouble. Are the townspeople all right?
+c1_078_np_003	Yes, it's true. The buildings and everything were smashed to bits... But everyone's working really hard to put the town back the way it was.
+c1_078_np_004	I see, so it was that bad. I hope the goods I'm carrying will be of some little use. Say, if you need anything yourselves, you'd better buy it now. There are some nasty monsters around here.
+c1_078_np_005	Now then, what can I do for you?
+c1_078_np_006	Better safe than sorry, as they say.
+c1_078_np_007	Much obliged! {ITEM}, is it? That'll be {PRECO}.
+c1_078_np_008	Nothing beats traveling light. What will you sell me?
+c1_078_np_009	{ITEM}, is it? Then I'll take it for {MEIO_PRECO}.
+c1_078_np_010	Our meeting here must be fate! All right! I'll change it at 16 pia to the goa.
+c1_078_np_011	Much obliged! Here's your {NUM}. Don't drop it, now.
+c1_078_np_012	Now, don't tease me. You haven't got any lapica.
+c1_078_np_013	Nothing else I can do for you?
+c1_078_np_014	Thank you kindly. I'll take a little rest myself before I set off.
+c1_078_np_015	Take care on the road!
+c1_092_ev_001	{x14}South: Tyuyell{N}North: Nelva, 2050 milo
+c1_092_ev_002	We have reached Tyuyell at last. Now then, I only hope there is a ship in the harbor.
+c1_092_ev_003	They may have stopped sailing for fear of Galga.
+c1_092_ev_004	So long as the ships are running, we can go all the way to Bolt in a single bound.
+c1_092_ev_005	What? Honestly, Alf. You haven't got a single pia, so how do you plan to get on a ship?
+c1_092_ev_006	What? Oh... ah. So I haven't, have I...

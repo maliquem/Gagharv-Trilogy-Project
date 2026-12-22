@@ -1,0 +1,1182 @@
+[
+ {
+  "scene_id": "1_039_TN41000_05",
+  "summary": "At the Valkud docks Foreman Lodge grumbles about supply shipments under monster attacks and praises Ramona & Blade; Lucias and Douglas trade jabs; Avin asks the way to the old Cathedral and is warned off. Later states show the roads being cut off.",
+  "tone_profile": "Gruff, busy, comic bickering with a rising sense of siege.",
+  "beats": [
+   {
+    "start_line_id": "1_039_TN41000_05_001",
+    "end_line_id": "1_039_TN41000_05_009",
+    "mood": "bustle",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_039_TN41000_05_010",
+    "end_line_id": "1_039_TN41000_05_014",
+    "mood": "bickering",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "1_039_TN41000_05_015",
+    "end_line_id": "1_039_TN41000_05_034",
+    "mood": "war worries",
+    "pacing_hint": "steady"
+   },
+   {
+    "start_line_id": "1_039_TN41000_05_035",
+    "end_line_id": "1_039_TN41000_05_040",
+    "mood": "warning",
+    "pacing_hint": "firm"
+   }
+  ],
+  "invariants": [
+   "Ramona & Blade rival Lucias the Sapphire Eye and Douglas the Thunderbolt",
+   "The Cathedral has been closed since a great disaster 8 years ago; it lies west off the south highroad",
+   "Theta shipments delayed by monsters; Gawain will ask the warrior monks to reinforce the road"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_039_TN41000_05_010",
+    "resolved_subject": "Blade",
+    "addressee": "Douglas, indirectly",
+    "register_level": "curt",
+    "idiom_or_pun": "お調子者 = clown",
+    "subtext": "jab at Douglas",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_05_011",
+    "resolved_subject": "a certain someone = Lucias",
+    "addressee": "Lucias, indirectly",
+    "register_level": "lazy teasing",
+    "idiom_or_pun": "どこかの誰かさん echoes 010",
+    "subtext": "returns the jab",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_05_014",
+    "resolved_subject": "Lucias and Douglas",
+    "addressee": "Avin's thought",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "they could learn from Ramona and Blade",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_05_028",
+    "resolved_subject": "Lodge owes Gawain",
+    "addressee": "Gawain",
+    "register_level": "rough polite まさぁ",
+    "idiom_or_pun": "",
+    "subtext": "gratitude",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_06",
+  "summary": "Young Tarim relays the Guildmaster's ranking of adventurers, needling Douglas and Lucias; later talks of monsters and his friend Mock; Calamus, fleeing Jamaney again, fishes for plot ideas.",
+  "tone_profile": "Comic, childlike.",
+  "beats": [
+   {
+    "start_line_id": "1_039_TN41000_06_001",
+    "end_line_id": "1_039_TN41000_06_013",
+    "mood": "needling",
+    "pacing_hint": "rule of three"
+   },
+   {
+    "start_line_id": "1_039_TN41000_06_014",
+    "end_line_id": "1_039_TN41000_06_022",
+    "mood": "kid chatter",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_039_TN41000_06_023",
+    "end_line_id": "1_039_TN41000_06_036",
+    "mood": "Calamus farce",
+    "pacing_hint": "lively"
+   }
+  ],
+  "invariants": [
+   "Lucias tops completion rate; Douglas strongest but clumsy; Ramona & Blade best overall",
+   "Calamus is hiding from Jamaney",
+   "Douglas met the old writer on the eastern continent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_039_TN41000_06_029",
+    "resolved_subject": "Calamus",
+    "addressee": "Calamus",
+    "register_level": "casual",
+    "idiom_or_pun": "ジャマネーのおっさん = that Jamaney guy",
+    "subtext": "running joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_06_032",
+    "resolved_subject": "Douglas and Calamus",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "only met face to face",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_08",
+  "summary": "Direction reminders from companions at many story points; each line stands alone, plus two signposts.",
+  "tone_profile": "Short practical prompts.",
+  "beats": [
+   {
+    "start_line_id": "1_039_TN41000_08_001",
+    "end_line_id": "1_039_TN41000_08_024",
+    "mood": "guidance",
+    "pacing_hint": "clipped"
+   }
+  ],
+  "invariants": [
+   "Exits: Kito/Theta north, Brizack south, Moss Lake west",
+   "High Mentor sent them to Garden Hill",
+   "Sacred Treasure not yet obtained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_039_TN41000_08_007",
+    "resolved_subject": "the boy Lucias is chasing",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "坊主 = kid",
+    "subtext": "worry",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_08_019",
+    "resolved_subject": "someone Avin knows",
+    "addressee": "Avin",
+    "register_level": "urgent",
+    "idiom_or_pun": "",
+    "subtext": "fight at north gate",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_01",
+  "summary": "Ramona chats with Lucias (drafted to train volunteers) and Douglas; then comforts Avin, shaken after seeing the Cathedral barrier, or offers help while he bristles at being called a kid.",
+  "tone_profile": "Friendly teasing, then quiet sympathy.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_01_001",
+    "end_line_id": "1_040_TN42000_01_016",
+    "mood": "old rivals",
+    "pacing_hint": "breezy"
+   },
+   {
+    "start_line_id": "1_040_TN42000_01_017",
+    "end_line_id": "1_040_TN42000_01_028",
+    "mood": "the barrier",
+    "pacing_hint": "subdued"
+   },
+   {
+    "start_line_id": "1_040_TN42000_01_029",
+    "end_line_id": "1_040_TN42000_01_040",
+    "mood": "crushed boy",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "The barrier is beyond human power",
+   "Avin rejects being called a kid and says he has not looked ready to cry",
+   "Lucias is taking a break from guild work"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_01_005",
+    "resolved_subject": "Douglas and Lucias",
+    "addressee": "Ramona",
+    "register_level": "joking",
+    "idiom_or_pun": "赤い糸 = red thread of fate",
+    "subtext": "flirt",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_01_011",
+    "resolved_subject": "Lucias",
+    "addressee": "Lucias",
+    "register_level": "casual",
+    "idiom_or_pun": "勝ち逃げ = quitting while ahead",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_01_033",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "soft",
+    "idiom_or_pun": "abandoned puppy",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_02",
+  "summary": "Blade describes a fearsome man with a blue bandana (unnamed) and asks Douglas for a bout, then gives stern advice to Avin; Butler Ronald and Socie each think the other is lost.",
+  "tone_profile": "Terse swordsman, then farce.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_02_001",
+    "end_line_id": "1_040_TN42000_02_024",
+    "mood": "warrior's words",
+    "pacing_hint": "short, weighty"
+   },
+   {
+    "start_line_id": "1_040_TN42000_02_025",
+    "end_line_id": "1_040_TN42000_02_036",
+    "mood": "lost lady farce",
+    "pacing_hint": "florid"
+   }
+  ],
+  "invariants": [
+   "The man with the blue bandana is not named",
+   "Blade ranks him above himself",
+   "Cathedral is off west partway down the south highroad",
+   "Grand Basilica north, inn west"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_02_007",
+    "resolved_subject": "Douglas, by epithet",
+    "addressee": "Douglas",
+    "register_level": "curt",
+    "idiom_or_pun": "迅雷の = Thunderbolt",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_02_012",
+    "resolved_subject": "that man = Douglas",
+    "addressee": "Blade to Ramona",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "being outshone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_02_029",
+    "resolved_subject": "Ronald",
+    "addressee": "herself",
+    "register_level": "very proper",
+    "idiom_or_pun": "じい = her old butler",
+    "subtext": "oblivious",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_03",
+  "summary": "Warrior monks on duty; old Macht, whose son and daughter-in-law died when the Cathedral fell, talks with Gawain about the hero, the barrier and his hope to bury them.",
+  "tone_profile": "Solemn, restrained.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_03_001",
+    "end_line_id": "1_040_TN42000_03_006",
+    "mood": "monks' resolve",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "1_040_TN42000_03_007",
+    "end_line_id": "1_040_TN42000_03_032",
+    "mood": "old grief",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The son and daughter-in-law were priests who died 8 years ago leaving a baby granddaughter",
+   "Monsters grew stronger just before the Cathedral was occupied, then the dark went quiet",
+   "Gawain does not want to call Avin a hero yet; Avin bristles"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_03_010",
+    "resolved_subject": "the hero who revives the divine sword",
+    "addressee": "Gawain",
+    "register_level": "old man speech",
+    "idiom_or_pun": "",
+    "subtext": "rumor about Avin",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_03_021",
+    "resolved_subject": "people of the holy city",
+    "addressee": "Gawain",
+    "register_level": "reflective",
+    "idiom_or_pun": "",
+    "subtext": "maybe only wanting to forget",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_099_TN35005_01",
+  "summary": "Sailors explain delays and the clockwise ferry route; arriving at Baloa, Avin says he first wants to report to Baron Conrod, a benefactor of his and Aimel's.",
+  "tone_profile": "Matter-of-fact, then quiet.",
+  "beats": [
+   {
+    "start_line_id": "2_099_TN35005_01_001",
+    "end_line_id": "2_099_TN35005_01_011",
+    "mood": "harbor talk",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "2_099_TN35005_01_012",
+    "end_line_id": "2_099_TN35005_01_021",
+    "mood": "arrival",
+    "pacing_hint": "quieter"
+   },
+   {
+    "start_line_id": "2_099_TN35005_01_022",
+    "end_line_id": "2_099_TN35005_01_023",
+    "mood": "crew warnings",
+    "pacing_hint": "brief"
+   }
+  ],
+  "invariants": [
+   "Route: Teba River mouth, small boats to Bornn, west across to Brizack, then Theta, Baloa",
+   "Conrod helped Avin and Aimel",
+   "Avin feels he has to report to him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_099_TN35005_01_014",
+    "resolved_subject": "a benefactor",
+    "addressee": "Lucias",
+    "register_level": "plain",
+    "idiom_or_pun": "恩人",
+    "subtext": "Conrod",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_099_TN35005_01_018",
+    "resolved_subject": "Avin",
+    "addressee": "Lutice",
+    "register_level": "plain",
+    "idiom_or_pun": "報告",
+    "subtext": "about Aimel and Myle, unsaid",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_04",
+  "summary": "Grandmother Sierra speaks of the monks, the Sunday school pause, the death anniversary of her son and his wife and her bright granddaughter Holly.",
+  "tone_profile": "Gentle, devout.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_04_001",
+    "end_line_id": "1_040_TN42000_04_012",
+    "mood": "quiet devotion",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "The anniversary is near; they cannot visit the grave, so flowers at the Grand Basilica",
+   "Holly barely remembers her parents"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_04_009",
+    "resolved_subject": "Holly",
+    "addressee": "listener",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_05",
+  "summary": "Orphan Holly talks of the parents she barely remembers; Lutice, orphaned too, tells her they live in her heart and prays silently for herself and Luca. Then trade menu and Mooche's replies.",
+  "tone_profile": "Tender, childlike, understated.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_05_001",
+    "end_line_id": "1_040_TN42000_05_021",
+    "mood": "parents in the heart",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_040_TN42000_05_022",
+    "end_line_id": "1_040_TN42000_05_031",
+    "mood": "school news",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "1_040_TN42000_05_032",
+    "end_line_id": "1_040_TN42000_05_036",
+    "mood": "trade",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "Lutice's thought asks her parents to watch over Luca and her; do not explain more",
+   "Loias got the most marks",
+   "Holly loves Sunday school and Professor Mireille"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_05_002",
+    "resolved_subject": "the Cathedral",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_05_008",
+    "resolved_subject": "the whole party",
+    "addressee": "party",
+    "register_level": "child",
+    "idiom_or_pun": "おにいさんたち is not kinship",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_05_034",
+    "resolved_subject": "Mooche was forward",
+    "addressee": "Avin",
+    "register_level": "sheepish",
+    "idiom_or_pun": "",
+    "subtext": "trade refused",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_05_036",
+    "resolved_subject": "Mooche",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "trade accepted",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_06",
+  "summary": "Avin receives an item from the ruins and Mooche settles to read.",
+  "tone_profile": "Comic.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_06_001",
+    "end_line_id": "1_040_TN42000_06_007",
+    "mood": "swap",
+    "pacing_hint": "lazy"
+   }
+  ],
+  "invariants": [
+   "Item found in southern ruins on a guild job",
+   "Avin's thought: he reads lying down anyway"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_040_TN42000_07",
+  "summary": "Lazy adventurer Mooche loves Sword Emperor Zamza, the book that made him take up the sword, asks to trade, and loafs between bursts of efficient work.",
+  "tone_profile": "Deadpan lazy comedy.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_07_001",
+    "end_line_id": "1_040_TN42000_07_015",
+    "mood": "nostalgia and trade",
+    "pacing_hint": "drawling"
+   },
+   {
+    "start_line_id": "1_040_TN42000_07_016",
+    "end_line_id": "1_040_TN42000_07_031",
+    "mood": "loafing states",
+    "pacing_hint": "lazy"
+   },
+   {
+    "start_line_id": "1_040_TN42000_07_032",
+    "end_line_id": "1_040_TN42000_07_040",
+    "mood": "others vouch",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Mooche is a veteran who does his jobs properly despite laziness",
+   "Laze, laze... is his tic",
+   "Book: Sword Emperor Zamza set"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_07_003",
+    "resolved_subject": "Mooche",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "無性に = out of nowhere craving",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_07_025",
+    "resolved_subject": "Mooche",
+    "addressee": "Avin's aside",
+    "register_level": "plain",
+    "idiom_or_pun": "極端 = all or nothing",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_08",
+  "summary": "Separate visits to lazing Mooche by Lucias, Douglas, Gawain and Avin.",
+  "tone_profile": "Banter.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_08_001",
+    "end_line_id": "1_040_TN42000_08_015",
+    "mood": "old acquaintances",
+    "pacing_hint": "lazy"
+   },
+   {
+    "start_line_id": "1_040_TN42000_08_016",
+    "end_line_id": "1_040_TN42000_08_031",
+    "mood": "Gawain scolds",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_040_TN42000_08_032",
+    "end_line_id": "1_040_TN42000_08_040",
+    "mood": "advice to tense Avin",
+    "pacing_hint": "drowsy but kind"
+   }
+  ],
+  "invariants": [
+   "Mooche claims he gave alms recently to dodge training",
+   "He offers Avin his bed; Avin has no time"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_08_003",
+    "resolved_subject": "Lucias and Mooche",
+    "addressee": "Avin's thought",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_08_029",
+    "resolved_subject": "Mooche",
+    "addressee": "Gawain",
+    "register_level": "whiny",
+    "idiom_or_pun": "喜捨したばかり = already paid up",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_09",
+  "summary": "Tavern talk: merchants Deitos, Tando, Barak and adventurer Dick.",
+  "tone_profile": "Casual, complaining.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_09_001",
+    "end_line_id": "1_040_TN42000_09_013",
+    "mood": "Deitos",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "1_040_TN42000_09_014",
+    "end_line_id": "1_040_TN42000_09_023",
+    "mood": "Tando and Barak",
+    "pacing_hint": "grumbling"
+   },
+   {
+    "start_line_id": "1_040_TN42000_09_024",
+    "end_line_id": "1_040_TN42000_09_027",
+    "mood": "Dick",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "The royal capital's Garcia Trading Company is near bankruptcy after dirty dealings",
+   "Dick escorted a passenger from the ship; the child took to him but called him mister"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_09_011",
+    "resolved_subject": "the merchant",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "命あってのものだね = you need to be alive",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_10",
+  "summary": "Guild clerk Tio frets about the war, then gushes over Lucias in several states.",
+  "tone_profile": "Bubbly starstruck.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_10_001",
+    "end_line_id": "1_040_TN42000_10_006",
+    "mood": "anxious",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_040_TN42000_10_007",
+    "end_line_id": "1_040_TN42000_10_040",
+    "mood": "Lucias worship",
+    "pacing_hint": "squealing"
+   }
+  ],
+  "invariants": [
+   "Lucias will not take jobs for a while and promises to return to Valkud",
+   "A boy with Lucias makes Tio wonder"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_10_033",
+    "resolved_subject": "Lucias came while Tio was out",
+    "addressee": "party",
+    "register_level": "chatty",
+    "idiom_or_pun": "らしい = hearsay",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_10_035",
+    "resolved_subject": "Lucias brought a lively boy",
+    "addressee": "party",
+    "register_level": "chatty",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_11",
+  "summary": "Tio praises Lucias's quick-draw; Douglas is crushed that she has never heard of him; other states.",
+  "tone_profile": "Comic.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_11_001",
+    "end_line_id": "1_040_TN42000_11_009",
+    "mood": "admiring",
+    "pacing_hint": "gushing"
+   },
+   {
+    "start_line_id": "1_040_TN42000_11_010",
+    "end_line_id": "1_040_TN42000_11_018",
+    "mood": "Douglas deflated",
+    "pacing_hint": "punchline"
+   },
+   {
+    "start_line_id": "1_040_TN42000_11_019",
+    "end_line_id": "1_040_TN42000_11_029",
+    "mood": "waiting",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Tio has never heard of Douglas; he is less famous on this side",
+   "居合い = draw-and-cut in one stroke"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_11_016",
+    "resolved_subject": "Douglas",
+    "addressee": "Avin's thought",
+    "register_level": "plain",
+    "idiom_or_pun": "西の大陸 = here in the west",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_15",
+  "summary": "Diana, knowing only rumors, warns a distraught Avin it is even odds he dies if he charges ahead, and that his life is not his alone; the third song opens.",
+  "tone_profile": "Lofty, grave.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_15_001",
+    "end_line_id": "1_040_TN42000_15_005",
+    "mood": "age joke",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_040_TN42000_15_006",
+    "end_line_id": "1_040_TN42000_15_014",
+    "mood": "song and greeting",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_040_TN42000_15_015",
+    "end_line_id": "1_040_TN42000_15_032",
+    "mood": "warning",
+    "pacing_hint": "slow, weighty"
+   }
+  ],
+  "invariants": [
+   "Fifty-fifty chance of the netherworld",
+   "She deduced it from rumors: attacked beast cart, injured taken to the Grand Basilica",
+   "Song lines are fixed",
+   "His life is not his own alone"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_15_005",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "old courtly",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_15_027",
+    "resolved_subject": "Diana",
+    "addressee": "Avin",
+    "register_level": "old courtly",
+    "idiom_or_pun": "echoes Dinarken",
+    "subtext": "mockery of sage caution",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_15_029",
+    "resolved_subject": "the feelings that raised him",
+    "addressee": "Avin",
+    "register_level": "solemn",
+    "idiom_or_pun": "想い = the love and hopes",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_20",
+  "summary": "Narration: Avin, in despair, heads for the occupied Cathedral. Later Shannon catches up asking for Myle; Avin evades, she sees through it, and he chooses to tell her himself.",
+  "tone_profile": "Narration, then comedy turning painful.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_20_001",
+    "end_line_id": "1_040_TN42000_20_004",
+    "mood": "narration",
+    "pacing_hint": "storybook"
+   },
+   {
+    "start_line_id": "1_040_TN42000_20_005",
+    "end_line_id": "1_040_TN42000_20_015",
+    "mood": "Shannon's arrival",
+    "pacing_hint": "gushing"
+   },
+   {
+    "start_line_id": "1_040_TN42000_20_016",
+    "end_line_id": "1_040_TN42000_20_038",
+    "mood": "evasion",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "Avin's evasions stay evasions: Myle is 'somewhere far'",
+   "Shannon senses the lie",
+   "Gawain offers to tell her; Avin refuses"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_20_013",
+    "resolved_subject": "Shannon",
+    "addressee": "Gawain",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_20_034",
+    "resolved_subject": "Avin need not force himself",
+    "addressee": "Avin",
+    "register_level": "gruff whisper",
+    "idiom_or_pun": "",
+    "subtext": "offer to break the news",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_066_TN30000_01",
+  "summary": "Myle urges Avin onward to search for Aimel.",
+  "tone_profile": "Plain.",
+  "beats": [
+   {
+    "start_line_id": "1_066_TN30000_01_001",
+    "end_line_id": "1_066_TN30000_01_001",
+    "mood": "resolve",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "They are searching for Aimel"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_098_TN34005_04",
+  "summary": "Teresa welcomes Avin and senses grief from his weak smile; she defers the story until the baron returns, who is late from patrolling Anor Road.",
+  "tone_profile": "Gentle, restrained.",
+  "beats": [
+   {
+    "start_line_id": "2_098_TN34005_04_001",
+    "end_line_id": "2_098_TN34005_04_008",
+    "mood": "welcome",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_098_TN34005_04_009",
+    "end_line_id": "2_098_TN34005_04_016",
+    "mood": "unspoken grief",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "2_098_TN34005_04_017",
+    "end_line_id": "2_098_TN34005_04_030",
+    "mood": "baron is late",
+    "pacing_hint": "concern"
+   }
+  ],
+  "invariants": [
+   "Do not reveal Myle's fate or revival",
+   "Teresa admits she is a little uneasy",
+   "Avin must tell about Aimel and Myle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_098_TN34005_04_022",
+    "resolved_subject": "the baron",
+    "addressee": "Avin",
+    "register_level": "lady",
+    "idiom_or_pun": "あの人 = he",
+    "subtext": "affection",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_098_TN34005_04_029",
+    "resolved_subject": "the door",
+    "addressee": "player",
+    "register_level": "system",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_197_RD21105_01",
+  "summary": "Douglas, after repelling monsters in the holy city, reunites with Avin, mistakes Lutice for Aimel, then asks about Myle and hits a sore spot.",
+  "tone_profile": "Easygoing, then sudden silence.",
+  "beats": [
+   {
+    "start_line_id": "2_197_RD21105_01_001",
+    "end_line_id": "2_197_RD21105_01_008",
+    "mood": "cleanup",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_197_RD21105_01_009",
+    "end_line_id": "2_197_RD21105_01_016",
+    "mood": "reunion",
+    "pacing_hint": "hearty"
+   },
+   {
+    "start_line_id": "2_197_RD21105_01_017",
+    "end_line_id": "2_197_RD21105_01_029",
+    "mood": "mistaken identity",
+    "pacing_hint": "comic turning awkward"
+   },
+   {
+    "start_line_id": "2_197_RD21105_01_030",
+    "end_line_id": "2_197_RD21105_01_033",
+    "mood": "Myle",
+    "pacing_hint": "silence"
+   }
+  ],
+  "invariants": [
+   "Douglas thinks Lutice is Aimel",
+   "He does not know what happened to Myle"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_197_RD21105_01_018",
+    "resolved_subject": "Avin found her",
+    "addressee": "Avin, whispered",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "congratulating the search",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_197_RD21105_01_020",
+    "resolved_subject": "Avin is the brother",
+    "addressee": "Lutice",
+    "register_level": "casual",
+    "idiom_or_pun": "お兄さん = your brother",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_197_RD21105_01_029",
+    "resolved_subject": "Lutice",
+    "addressee": "Lutice",
+    "register_level": "rough",
+    "idiom_or_pun": "似ても似つかねえ = nothing alike",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_197_RD21105_02",
+  "summary": "Douglas realizes, scolds Avin gently for the hangdog face and takes him to a tavern; signpost.",
+  "tone_profile": "Big-brotherly.",
+  "beats": [
+   {
+    "start_line_id": "2_197_RD21105_02_001",
+    "end_line_id": "2_197_RD21105_02_009",
+    "mood": "comfort",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_197_RD21105_02_010",
+    "end_line_id": "2_197_RD21105_02_010",
+    "mood": "signpost",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "Douglas offers to listen and help",
+   "Signpost: South Holy City Valkud, North Theta 318 milo"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_197_RD21105_02_009",
+    "resolved_subject": "Douglas himself",
+    "addressee": "Avin",
+    "register_level": "friendly",
+    "idiom_or_pun": "ダグラス兄さん = self-reference, not kinship",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_21",
+  "summary": "Avin tells Shannon that Myle died protecting his sister; she refuses to believe and runs. Gawain tells him not to blame himself; then monsters break through the barrier and the party helps.",
+  "tone_profile": "Painful, then urgent.",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_21_001",
+    "end_line_id": "1_040_TN42000_21_013",
+    "mood": "the news",
+    "pacing_hint": "halting"
+   },
+   {
+    "start_line_id": "1_040_TN42000_21_014",
+    "end_line_id": "1_040_TN42000_21_023",
+    "mood": "guilt",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_040_TN42000_21_024",
+    "end_line_id": "1_040_TN42000_21_039",
+    "mood": "attack",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "1_040_TN42000_21_040",
+    "end_line_id": "1_040_TN42000_21_040",
+    "mood": "narration",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The body was carried off so survival is not impossible, but Avin advises no hope",
+   "Shannon refuses to believe",
+   "Holy city has a ward against monsters that was breached"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_21_007",
+    "resolved_subject": "Myle's body",
+    "addressee": "Shannon",
+    "register_level": "plain",
+    "idiom_or_pun": "亡骸",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_21_012",
+    "resolved_subject": "Avin, a liar",
+    "addressee": "Avin",
+    "register_level": "childish",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_21_030",
+    "resolved_subject": "Avin",
+    "addressee": "monk",
+    "register_level": "plain",
+    "idiom_or_pun": "はしくれ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_067_TN31000_01",
+  "summary": "A voice calls Aimel her daughter and leads her; Aimel guesses it is the goddess Durga.",
+  "tone_profile": "Mysterious, motherly.",
+  "beats": [
+   {
+    "start_line_id": "1_067_TN31000_01_001",
+    "end_line_id": "1_067_TN31000_01_008",
+    "mood": "calling",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Voice is unnamed until Aimel names it",
+   "No contractions for the voice"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_098_TN34005_01",
+  "summary": "Conrod and Teresa see the party off; Avin says Teresa feels like a mother. Town states: cargo piling up, and Roland the Poet flirting with Lucias, who threatens him.",
+  "tone_profile": "Warm farewell, then comedy.",
+  "beats": [
+   {
+    "start_line_id": "2_098_TN34005_01_001",
+    "end_line_id": "2_098_TN34005_01_015",
+    "mood": "farewell",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "2_098_TN34005_01_016",
+    "end_line_id": "2_098_TN34005_01_022",
+    "mood": "harbor worries",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "2_098_TN34005_01_023",
+    "end_line_id": "2_098_TN34005_01_033",
+    "mood": "poet rebuffed",
+    "pacing_hint": "florid then dry"
+   }
+  ],
+  "invariants": [
+   "Conrod supports from here without fighting",
+   "Lucias once stripped a pestering noble brat to his underwear with her sword",
+   "Ferry runs but Gear is mostly cut off"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_098_TN34005_01_010",
+    "resolved_subject": "Teresa",
+    "addressee": "Avin",
+    "register_level": "shy",
+    "idiom_or_pun": "母さん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_098_TN34005_01_030",
+    "resolved_subject": "Lucias",
+    "addressee": "Roland",
+    "register_level": "sarcasm",
+    "idiom_or_pun": "",
+    "subtext": "a threat disguised as liking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_01",
+  "summary": "Dawkes fishing village: fish sauce, endless rough seas, the Sea of Mist; an old man offers rest; villagers thank the Church and Gawain asks patience.",
+  "tone_profile": "Weary country talk.",
+  "beats": [
+   {
+    "start_line_id": "1_036_TN38000_01_001",
+    "end_line_id": "1_036_TN38000_01_017",
+    "mood": "trade and ruins",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_036_TN38000_01_018",
+    "end_line_id": "1_036_TN38000_01_031",
+    "mood": "rough sea",
+    "pacing_hint": "grumbling"
+   },
+   {
+    "start_line_id": "1_036_TN38000_01_032",
+    "end_line_id": "1_036_TN38000_01_040",
+    "mood": "village life",
+    "pacing_hint": "resigned"
+   }
+  ],
+  "invariants": [
+   "Ruins of a phantom people about a thousand years old",
+   "Sea of Mist lies north beyond the Isle of Truth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_036_TN38000_01_033",
+    "resolved_subject": "her husband",
+    "addressee": "party",
+    "register_level": "plain",
+    "idiom_or_pun": "うちの人 = husband",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_036_TN38000_01_014",
+    "resolved_subject": "fish are removed, clear liquid used",
+    "addressee": "party",
+    "register_level": "country",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_069_TN31010_01",
+  "summary": "Durga tells Aimel to awaken her inner power: she is the goddess's daughter and keeper of life.",
+  "tone_profile": "Solemn, tender.",
+  "beats": [
+   {
+    "start_line_id": "1_069_TN31010_01_001",
+    "end_line_id": "1_069_TN31010_01_003",
+    "mood": "awakening",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "Aimel is called daughter and keeper of life",
+   "No contractions"
+  ],
+  "cjk_notes": []
+ }
+]

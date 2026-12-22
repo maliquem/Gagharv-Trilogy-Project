@@ -1,0 +1,1042 @@
+[
+ {
+  "scene_id": "c1_002_ev02",
+  "summary": "Julio reads the Captain Thomas book in the cabin: the last battle with Ramon.",
+  "tone_profile": "storybook adventure",
+  "beats": [
+   {
+    "start_line_id": "c1_002_ev02_001",
+    "end_line_id": "c1_002_ev02_003",
+    "mood": "prompt",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_002_ev02_004",
+    "end_line_id": "c1_002_ev02_020",
+    "mood": "rousing tale",
+    "pacing_hint": "read aloud"
+   },
+   {
+    "start_line_id": "c1_002_ev02_021",
+    "end_line_id": "c1_002_ev02_021",
+    "mood": "warm",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Same text as c0_091_ev: same English.",
+   "Nobody saw Thomas again."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_002_np",
+  "summary": "Emena braces herself for life on the mainland, for Inta.",
+  "tone_profile": "quiet resolve",
+  "beats": [
+   {
+    "start_line_id": "c1_002_np_001",
+    "end_line_id": "c1_002_np_001",
+    "mood": "resolve",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Same as c1_002_ev01."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_047_ev",
+  "summary": "Farewell to Tobai, Emena and Inta; the children climb the cliff and set out for Citta.",
+  "tone_profile": "warm, bustling",
+  "beats": [
+   {
+    "start_line_id": "c1_047_ev_001",
+    "end_line_id": "c1_047_ev_007",
+    "mood": "thanks",
+    "pacing_hint": "unhurried"
+   },
+   {
+    "start_line_id": "c1_047_ev_008",
+    "end_line_id": "c1_047_ev_017",
+    "mood": "climbing banter",
+    "pacing_hint": "short grunts"
+   },
+   {
+    "start_line_id": "c1_047_ev_018",
+    "end_line_id": "c1_047_ev_027",
+    "mood": "shouted goodbyes",
+    "pacing_hint": "long vowels"
+   },
+   {
+    "start_line_id": "c1_047_ev_028",
+    "end_line_id": "c1_047_ev_028",
+    "mood": "narration",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c1_047_ev_029",
+    "end_line_id": "c1_047_ev_033",
+    "mood": "setting out",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Next goal is Ignis, Sharine of fire, by way of Citta.",
+   "Tobai takes charge of settling Emena and Inta in Neeri."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_047_ev_025",
+    "resolved_subject": "Tobai: I",
+    "addressee": "Chris",
+    "register_level": "rough dialect",
+    "idiom_or_pun": "まっか、しっとけ = 任せとけ",
+    "subtext": "leave it to me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_047_ev_031",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "scolding",
+    "idiom_or_pun": "",
+    "subtext": "Julio moves toward the cliff edge or back down",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_047_ev_003",
+    "resolved_subject": "Tobai",
+    "addressee": "children",
+    "register_level": "sailor",
+    "idiom_or_pun": "海の男の名おれ",
+    "subtext": "would shame a seaman",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_039_ev",
+  "summary": "Back at the landslide; the road is still blocked so they were right to sail. Talk of Emena and of the dried wheat.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c1_039_ev_001",
+    "end_line_id": "c1_039_ev_005",
+    "mood": "confirm",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_039_ev_006",
+    "end_line_id": "c1_039_ev_009",
+    "mood": "small talk",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c1_039_ev_010",
+    "end_line_id": "c1_039_ev_013",
+    "mood": "Alf is told where his meal came from",
+    "pacing_hint": "comic"
+   }
+  ],
+  "invariants": [
+   "The dried wheat Alf ate came from Emena."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_039_ev_012",
+    "resolved_subject": "Julio and Chris imitate Alf",
+    "addressee": "Alf",
+    "register_level": "lofty parody",
+    "idiom_or_pun": "このたびは御馳走になった",
+    "subtext": "they prompt him with his own stiff phrase",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_039_ev_013",
+    "resolved_subject": "Alf",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "embarrassed silence",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_041_np",
+  "summary": "Old peddler Lobet heads home because of the landslide; shop.",
+  "tone_profile": "plain, grumbling",
+  "beats": [
+   {
+    "start_line_id": "c1_041_np_001",
+    "end_line_id": "c1_041_np_006",
+    "mood": "chat",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c1_041_np_007",
+    "end_line_id": "c1_041_np_014",
+    "mood": "shop",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "Exchange rate 13 pia to the goa."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_045_ev01",
+  "summary": "Refugees from Nelva arrive; a pompous man lags behind; guards bar the road because of Galga; Alf says to leave it to him.",
+  "tone_profile": "lively, then stalled",
+  "beats": [
+   {
+    "start_line_id": "c1_045_ev01_001",
+    "end_line_id": "c1_045_ev01_006",
+    "mood": "refugees arrive",
+    "pacing_hint": "tired"
+   },
+   {
+    "start_line_id": "c1_045_ev01_007",
+    "end_line_id": "c1_045_ev01_015",
+    "mood": "the odd man",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c1_045_ev01_016",
+    "end_line_id": "c1_045_ev01_026",
+    "mood": "guards refuse",
+    "pacing_hint": "firm"
+   },
+   {
+    "start_line_id": "c1_045_ev01_027",
+    "end_line_id": "c1_045_ev01_031",
+    "mood": "Alf's offer",
+    "pacing_hint": "sly"
+   }
+  ],
+  "invariants": [
+   "Do not reveal Alf's rank."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_045_ev01_007",
+    "resolved_subject": "Alf",
+    "addressee": "the refugees",
+    "register_level": "lofty",
+    "idiom_or_pun": "そなたたち",
+    "subtext": "a man used to being waited for",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_045_ev01_025",
+    "resolved_subject": "Galga",
+    "addressee": "guards",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "a monster won't come back the same way",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_045_np",
+  "summary": "Guards explain their post and warn about Galga.",
+  "tone_profile": "cautious",
+  "beats": [
+   {
+    "start_line_id": "c1_045_np_001",
+    "end_line_id": "c1_045_np_004",
+    "mood": "warnings",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Line 003 repeats c1_045_ev01_018."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_054_tx01",
+  "summary": "The children find the hungry stranger; Chris scolds him, wins a staring contest and feeds him dried wheat.",
+  "tone_profile": "high comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_054_tx01_001",
+    "end_line_id": "c1_054_tx01_013",
+    "mood": "lost man",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_054_tx01_014",
+    "end_line_id": "c1_054_tx01_029",
+    "mood": "clash",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_054_tx01_030",
+    "end_line_id": "c1_054_tx01_040",
+    "mood": "feeding",
+    "pacing_hint": "bossy, shy"
+   }
+  ],
+  "invariants": [
+   "No rank or full name for Alf.",
+   "'Do not call me mister!' / 'But a mister is a mister!'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_054_tx01_001",
+    "resolved_subject": "Alf",
+    "addressee": "himself",
+    "register_level": "lofty",
+    "idiom_or_pun": "",
+    "subtext": "Morrison is his companion",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_054_tx01_026",
+    "resolved_subject": "Alf then Chris",
+    "addressee": "each other",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "wordless growls of a staring contest",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_054_tx02",
+  "summary": "Alf agrees.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "c1_054_tx02_001",
+    "end_line_id": "c1_054_tx02_001",
+    "mood": "assent",
+    "pacing_hint": "one word"
+   }
+  ],
+  "invariants": [
+   "One word."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_053_ev01",
+  "summary": "Alf wolfs the wheat, thanks them formally and joins; omelet seller and weapon shop.",
+  "tone_profile": "comic, homely",
+  "beats": [
+   {
+    "start_line_id": "c1_053_ev01_001",
+    "end_line_id": "c1_053_ev01_015",
+    "mood": "Alf recovers and joins",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c1_053_ev01_016",
+    "end_line_id": "c1_053_ev01_026",
+    "mood": "omelets",
+    "pacing_hint": "patter"
+   },
+   {
+    "start_line_id": "c1_053_ev01_027",
+    "end_line_id": "c1_053_ev01_036",
+    "mood": "shop",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "Alf joins the party.",
+   "Omelets two for 3 pia; rate 16 pia to the goa."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_053_ev01_007",
+    "resolved_subject": "Alf",
+    "addressee": "children",
+    "register_level": "lofty",
+    "idiom_or_pun": "御馳走になった",
+    "subtext": "stiff thanks",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_053_ev01_012",
+    "resolved_subject": "we",
+    "addressee": "Alf",
+    "register_level": "",
+    "idiom_or_pun": "仲間の人たち",
+    "subtext": "the people he came with",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_053_ev02",
+  "summary": "Citta shop.",
+  "tone_profile": "friendly trade",
+  "beats": [
+   {
+    "start_line_id": "c1_053_ev02_001",
+    "end_line_id": "c1_053_ev02_013",
+    "mood": "shop",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "Rate 16 pia to the goa."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_053_np01",
+  "summary": "Mayor Pogoli gloats over paying guests, his wife shames him into helping; refugees talk.",
+  "tone_profile": "comic with worry",
+  "beats": [
+   {
+    "start_line_id": "c1_053_np01_001",
+    "end_line_id": "c1_053_np01_020",
+    "mood": "mayor and wife",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c1_053_np01_021",
+    "end_line_id": "c1_053_np01_026",
+    "mood": "refugee news",
+    "pacing_hint": "serious"
+   },
+   {
+    "start_line_id": "c1_053_np01_027",
+    "end_line_id": "c1_053_np01_035",
+    "mood": "food",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Galga may go on to Lop Island and Bolt.",
+   "The mayor still charges half price."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_053_np01_021",
+    "resolved_subject": "Egg",
+    "addressee": "mayor",
+    "register_level": "",
+    "idiom_or_pun": "ここ入っちゃいけなかったの",
+    "subtext": "he has wandered into the flower field",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_053_np01_030",
+    "resolved_subject": "Yumi (label says Gredo)",
+    "addressee": "Gredo",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "speaker label is wrong in the source",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_053_np01_033",
+    "resolved_subject": "Gredo",
+    "addressee": "Yumi",
+    "register_level": "child",
+    "idiom_or_pun": "お姉ちゃん",
+    "subtext": "sister",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_053_np02",
+  "summary": "Alf, penniless and separated from Morrison, offers to chaperone them to Tyuyell; villagers chat.",
+  "tone_profile": "comic bargain",
+  "beats": [
+   {
+    "start_line_id": "c1_053_np02_001",
+    "end_line_id": "c1_053_np02_020",
+    "mood": "deal",
+    "pacing_hint": "banter"
+   },
+   {
+    "start_line_id": "c1_053_np02_021",
+    "end_line_id": "c1_053_np02_024",
+    "mood": "Galga worry",
+    "pacing_hint": "thoughtful"
+   },
+   {
+    "start_line_id": "c1_053_np02_025",
+    "end_line_id": "c1_053_np02_035",
+    "mood": "villagers",
+    "pacing_hint": "casual"
+   }
+  ],
+  "invariants": [
+   "Do not explain Morrison.",
+   "'Every road needs company.'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_053_np02_007",
+    "resolved_subject": "Alf",
+    "addressee": "children",
+    "register_level": "lofty breaking off",
+    "idiom_or_pun": "そな・・いや",
+    "subtext": "starts そなた and corrects to 君",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_053_np02_013",
+    "resolved_subject": "Alf",
+    "addressee": "children",
+    "register_level": "fairly plain",
+    "idiom_or_pun": "反対側",
+    "subtext": "came out on the wrong side of Nelva",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_045_ev02",
+  "summary": "Alf shows the guards something unseen, stares one down and they pass.",
+  "tone_profile": "comic mystery",
+  "beats": [
+   {
+    "start_line_id": "c1_045_ev02_001",
+    "end_line_id": "c1_045_ev02_013",
+    "mood": "standoff",
+    "pacing_hint": "slow then snap"
+   },
+   {
+    "start_line_id": "c1_045_ev02_014",
+    "end_line_id": "c1_045_ev02_019",
+    "mood": "explanation",
+    "pacing_hint": "evasive"
+   }
+  ],
+  "invariants": [
+   "Never say what he shows."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_045_ev02_007",
+    "resolved_subject": "Alf",
+    "addressee": "guards",
+    "register_level": "lofty",
+    "idiom_or_pun": "",
+    "subtext": "confirms what the guard half recognizes",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_045_ev02_009",
+    "resolved_subject": "Alf then Matari",
+    "addressee": "each other",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "staring contest noises",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_060_ev",
+  "summary": "Old Dorito and Namul; Galga's path; Alf knows the routes.",
+  "tone_profile": "weary, serious",
+  "beats": [
+   {
+    "start_line_id": "c1_060_ev_001",
+    "end_line_id": "c1_060_ev_012",
+    "mood": "talk on the road",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_060_ev_013",
+    "end_line_id": "c1_060_ev_019",
+    "mood": "signs and worry",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "Next Sharine is Ignis in Ambisch.",
+   "Alf knows geography suspiciously well."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_060_ev_003",
+    "resolved_subject": "Dorito: they kept me company",
+    "addressee": "Namul",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_060_ev_008",
+    "resolved_subject": "Dorito",
+    "addressee": "Alf",
+    "register_level": "old",
+    "idiom_or_pun": "そうさの",
+    "subtext": "let me think",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_060_np",
+  "summary": "Dorito asks after Yumi and Gredo; two answers depending on whether they met them.",
+  "tone_profile": "kindly",
+  "beats": [
+   {
+    "start_line_id": "c1_060_np_001",
+    "end_line_id": "c1_060_np_012",
+    "mood": "met them",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c1_060_np_013",
+    "end_line_id": "c1_060_np_015",
+    "mood": "not met",
+    "pacing_hint": "worried"
+   },
+   {
+    "start_line_id": "c1_060_np_016",
+    "end_line_id": "c1_060_np_019",
+    "mood": "parting",
+    "pacing_hint": "sayings"
+   }
+  ],
+  "invariants": [
+   "The sun saying."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_064_ev",
+  "summary": "Ruined Nelva; Chris retells Lodi's past; Alf is shaken; shops and chapel.",
+  "tone_profile": "sober, then trade",
+  "beats": [
+   {
+    "start_line_id": "c1_064_ev_001",
+    "end_line_id": "c1_064_ev_011",
+    "mood": "reflection",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c1_064_ev_012",
+    "end_line_id": "c1_064_ev_037",
+    "mood": "shops and chapel",
+    "pacing_hint": "formulaic"
+   }
+  ],
+  "invariants": [
+   "Lodi lost father and mother at sea to Galga, as Chris heard it.",
+   "Rate 14 pia to the goa."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_064_ev_004",
+    "resolved_subject": "Lodi",
+    "addressee": "Chris",
+    "register_level": "",
+    "idiom_or_pun": "ガルガに会えた",
+    "subtext": "did he ever track Galga down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_064_np01",
+  "summary": "Townspeople amid the rubble; Urab recalls a traveling girl's warning twenty years ago; Olivia teaches a charm.",
+  "tone_profile": "shock and grit",
+  "beats": [
+   {
+    "start_line_id": "c1_064_np01_001",
+    "end_line_id": "c1_064_np01_020",
+    "mood": "damage",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_064_np01_021",
+    "end_line_id": "c1_064_np01_022",
+    "mood": "the girl's warning",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c1_064_np01_023",
+    "end_line_id": "c1_064_np01_028",
+    "mood": "charm",
+    "pacing_hint": "childish"
+   },
+   {
+    "start_line_id": "c1_064_np01_029",
+    "end_line_id": "c1_064_np01_040",
+    "mood": "carrying on",
+    "pacing_hint": "mixed"
+   }
+  ],
+  "invariants": [
+   "The girl is not named here.",
+   "Charm text is fixed.",
+   "No one died."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_064_np01_003",
+    "resolved_subject": "Bande",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "the shocked man is Bande",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_064_np01_021",
+    "resolved_subject": "a young girl",
+    "addressee": "Alf and children",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "regret that the warning was wasted",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_064_np02",
+  "summary": "Grumbling, worried residents.",
+  "tone_profile": "weary",
+  "beats": [
+   {
+    "start_line_id": "c1_064_np02_001",
+    "end_line_id": "c1_064_np02_007",
+    "mood": "complaints",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Dorito's family fled to Citta."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_066_ev",
+  "summary": "Captain Dunk rallies soldiers; Cando shop; road reopens once the king is in Tyuyell.",
+  "tone_profile": "rousing",
+  "beats": [
+   {
+    "start_line_id": "c1_066_ev_001",
+    "end_line_id": "c1_066_ev_005",
+    "mood": "soldiers",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c1_066_ev_006",
+    "end_line_id": "c1_066_ev_010",
+    "mood": "Cando",
+    "pacing_hint": "formal"
+   },
+   {
+    "start_line_id": "c1_066_ev_011",
+    "end_line_id": "c1_066_ev_014",
+    "mood": "speech",
+    "pacing_hint": "rhythm"
+   },
+   {
+    "start_line_id": "c1_066_ev_015",
+    "end_line_id": "c1_066_ev_019",
+    "mood": "road",
+    "pacing_hint": "official"
+   }
+  ],
+  "invariants": [
+   "King Nordic has gone to Tyuyell."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_066_ev_002",
+    "resolved_subject": "a soldier",
+    "addressee": "soldier",
+    "register_level": "barked",
+    "idiom_or_pun": "戸口から出んか",
+    "subtext": "use the door, not the hole in the wall",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_066_np",
+  "summary": "Gossip about the king, soldiers, the closed inn, fading magic.",
+  "tone_profile": "mixed",
+  "beats": [
+   {
+    "start_line_id": "c1_066_np_001",
+    "end_line_id": "c1_066_np_004",
+    "mood": "gossip",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c1_066_np_005",
+    "end_line_id": "c1_066_np_027",
+    "mood": "inn and soldiers",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_066_np_028",
+    "end_line_id": "c1_066_np_035",
+    "mood": "magic and king",
+    "pacing_hint": "reflective"
+   }
+  ],
+  "invariants": [
+   "Witches from across the sea brought magic.",
+   "The road is closed for the king."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_067_ev",
+  "summary": "Cando shop again; road closed, then open.",
+  "tone_profile": "official",
+  "beats": [
+   {
+    "start_line_id": "c1_067_ev_001",
+    "end_line_id": "c1_067_ev_005",
+    "mood": "Cando",
+    "pacing_hint": "formulaic"
+   },
+   {
+    "start_line_id": "c1_067_ev_006",
+    "end_line_id": "c1_067_ev_010",
+    "mood": "road",
+    "pacing_hint": "official"
+   }
+  ],
+  "invariants": [
+   "Same lines as c1_066_ev where identical."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_067_np",
+  "summary": "Bill recalls the silver-haired woman who foretold it; more town talk.",
+  "tone_profile": "regret",
+  "beats": [
+   {
+    "start_line_id": "c1_067_np_001",
+    "end_line_id": "c1_067_np_003",
+    "mood": "memory",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c1_067_np_004",
+    "end_line_id": "c1_067_np_032",
+    "mood": "town talk",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The woman had silver-white hair, crossed the sea; not named.",
+   "Nordic is quick only at taxes and fleeing."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_068_ev",
+  "summary": "Castle ruins; Alf troubled; Lodi vows to kill Garga unseen.",
+  "tone_profile": "grim",
+  "beats": [
+   {
+    "start_line_id": "c1_068_ev_001",
+    "end_line_id": "c1_068_ev_009",
+    "mood": "ruins",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c1_068_ev_010",
+    "end_line_id": "c1_068_ev_010",
+    "mood": "vow",
+    "pacing_hint": "hard"
+   }
+  ],
+  "invariants": [
+   "Galga grows fiercer at each landing."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_068_ev_010",
+    "resolved_subject": "Lodi",
+    "addressee": "Galga",
+    "register_level": "blunt",
+    "idiom_or_pun": "しとめる",
+    "subtext": "hunting it down",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_068_np",
+  "summary": "Ugana quotes the prophecy; Alf says the White Witch left it in Ambisch too; they resolve to warn the king.",
+  "tone_profile": "grave",
+  "beats": [
+   {
+    "start_line_id": "c1_068_np_001",
+    "end_line_id": "c1_068_np_019",
+    "mood": "prophecy",
+    "pacing_hint": "weighty"
+   },
+   {
+    "start_line_id": "c1_068_np_020",
+    "end_line_id": "c1_068_np_028",
+    "mood": "resolve",
+    "pacing_hint": "quickening"
+   }
+  ],
+  "invariants": [
+   "Prophecy text fixed.",
+   "Alf is from Ambisch; his rank hidden."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_068_np_016",
+    "resolved_subject": "Ugana",
+    "addressee": "Alf",
+    "register_level": "old formal",
+    "idiom_or_pun": "アルフ殿",
+    "subtext": "courteous",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_068_np_007",
+    "resolved_subject": "Chris mimics Alf",
+    "addressee": "Julio",
+    "register_level": "",
+    "idiom_or_pun": "ことであろう",
+    "subtext": "mocks his lofty speech",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_074_ev",
+  "summary": "Wrong turn on the Jade Road.",
+  "tone_profile": "bickering",
+  "beats": [
+   {
+    "start_line_id": "c1_074_ev_001",
+    "end_line_id": "c1_074_ev_004",
+    "mood": "sign",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_074_ev_005",
+    "end_line_id": "c1_074_ev_017",
+    "mood": "lost",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "'No sense of direction' wording fixed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_074_ev_010",
+    "resolved_subject": "Chris",
+    "addressee": "Julio",
+    "register_level": "",
+    "idiom_or_pun": "うつっちゃった",
+    "subtext": "I caught it from you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_078_ev",
+  "summary": "Easy walk; Julio smells the sea; Alf mentions the Topaz Sea.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c1_078_ev_001",
+    "end_line_id": "c1_078_ev_009",
+    "mood": "forest",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c1_078_ev_010",
+    "end_line_id": "c1_078_ev_022",
+    "mood": "halfway",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Julio says smeel.",
+   "985 milo left."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_078_ev_020",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "",
+    "idiom_or_pun": "子供じゃない",
+    "subtext": "rising: you ARE a child",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_078_np",
+  "summary": "Peddler Polka, shop.",
+  "tone_profile": "cheery",
+  "beats": [
+   {
+    "start_line_id": "c1_078_np_001",
+    "end_line_id": "c1_078_np_004",
+    "mood": "chat",
+    "pacing_hint": "patter"
+   },
+   {
+    "start_line_id": "c1_078_np_005",
+    "end_line_id": "c1_078_np_015",
+    "mood": "shop",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Rate 16 pia to the goa."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_078_np_002",
+    "resolved_subject": "Polka",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "商で利を追うポルカ",
+    "subtext": "self-introduction playing on his name",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_092_ev",
+  "summary": "Arrival at Tyuyell; Chris reminds Alf he is penniless.",
+  "tone_profile": "wry",
+  "beats": [
+   {
+    "start_line_id": "c1_092_ev_001",
+    "end_line_id": "c1_092_ev_004",
+    "mood": "arrival",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c1_092_ev_005",
+    "end_line_id": "c1_092_ev_006",
+    "mood": "punchline",
+    "pacing_hint": "deflate"
+   }
+  ],
+  "invariants": [
+   "Ships may be stopped for fear of Galga."
+  ],
+  "cjk_notes": []
+ }
+]

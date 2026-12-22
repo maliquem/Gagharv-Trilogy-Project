@@ -1,0 +1,285 @@
+[
+ {
+  "scene_id": "c1_002_ev02",
+  "approved": true,
+  "summary": "Livro do Capitao Thomas igual ao ingles ja aprovado. Risco em c1_002_ev02_004: titulo entre <<>> mantido como no aprovado, com quebra antes do texto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_002_np",
+  "approved": true,
+  "summary": "Uma fala, identica a de c1_002_ev01 no lote 005.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_047_ev",
+  "approved": true,
+  "summary": "Despedida e subida fieis apos o conserto. Risco em c1_047_ev_025: まっか、しっとけ e 任せとけ em fala arrastada, rendido por 'leave it to meee'.",
+  "issues": [
+   {
+    "line_id": "c1_047_ev_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 張り切る e animar-se, nao 'full of herself' (arrogante). Sugestão: Why is it Chris always gets so keen at times like this? ...And up we go.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_047_ev_023",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: ordem '!?'. Sugestão: When you hit the highway, you head south! All right!? You got that!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_039_ev",
+  "approved": true,
+  "summary": "Deslizamento e lembranca de Emena. Risco em c1_039_ev_012: as criancas ensaiam a fala de Alf reaproveitando 'I am obliged to you for the meal'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_041_np",
+  "approved": true,
+  "summary": "Lobet e loja com voz de velho. Risco em c1_041_np_011: cambio de 13 pia e o pedido de desculpa pelo mau negocio conferidos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_045_ev01",
+  "approved": true,
+  "summary": "Chegada dos refugiados e bloqueio. Risco em c1_045_ev01_007: Alf soberbo e sem contracao, sem revelar posicao.",
+  "issues": [
+   {
+    "line_id": "c1_045_ev01_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Good work, everyone' e decalque de お疲れさま. Sugestão: Here we are. Well done, everyone. This is the village of Citta.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_045_np",
+  "approved": true,
+  "summary": "Guardas Talos e Matari, falas claras. c1_045_np_003 igual a c1_045_ev01_018.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_054_tx01",
+  "approved": true,
+  "summary": "Encontro com Alf com a briga comica inteira. Risco em c1_054_tx01_025: 'But a mister is a mister!!' e a resposta fixada; nada revela quem ele e.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_054_tx02",
+  "approved": true,
+  "summary": "Uma concordancia de Alf, agora na voz dele.",
+  "issues": [
+   {
+    "line_id": "c1_054_tx02_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Alf nao diz 'Yeah'. Sugestão: Yes.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_053_ev01",
+  "approved": true,
+  "summary": "Refeicao, entrada no grupo e lojas. Risco em c1_053_ev01_015: formula 'Alf joined the party.' conferida.",
+  "issues": [
+   {
+    "line_id": "c1_053_ev01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'something fine to talk about' soa traduzido. Sugestão: Is that so? They really are good, though. Try one just once, and I'll bet you'll be telling folks about it for ages.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_053_ev02",
+  "approved": true,
+  "summary": "Loja de Goroga. Risco em c1_053_ev02_010: a reacao a falta de lapica fica em duas falas curtas, como no japones.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_053_np01",
+  "approved": true,
+  "summary": "Prefeito e refugiados. Risco em c1_053_np01_030: rotulo Gredo mas a fala e de Yumi; o ingles se le como dela.",
+  "issues": [
+   {
+    "line_id": "c1_053_np01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'another hard road' nao se entende. Sugestão: Well, now, that's no small undertaking.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_053_np01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'A dire pinch' e decalque de 大ピンチ. Sugestão: This is terrible. Menarth's in a real fix.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_053_np01_025",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'country holiday' e britanico. Sugestão: It's a mite chilly here, but it's cozy enough. Feels a bit like a stay at a cottage in the country. Heh, heh, heh...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_053_np02",
+  "approved": true,
+  "summary": "Alf se oferece de acompanhante. Risco em c1_053_np02_007: a frase grandiosa interrompida mostra そな・・いや.",
+  "issues": [
+   {
+    "line_id": "c1_053_np02_012",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: ordem '!?'. Sugestão: {x18}Julio & Chris{N}{x1F}Whaaat!? Really?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_045_ev02",
+  "approved": true,
+  "summary": "Alf passa pelos guardas sem revelar o que mostra. Risco em c1_045_ev02_005: a narracao so diz que ele remexe e mostra algo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_060_ev",
+  "approved": true,
+  "summary": "Dorito, Namul e placas. Risco em c1_060_ev_016: as duas rotas (terra por Chanom ou navio a Bolt) estao certas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_060_np",
+  "approved": true,
+  "summary": "Conversa sobre os netos. Risco em c1_060_np_018: o ditado do sol guarda a ideia de avancar com constancia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_064_ev",
+  "approved": true,
+  "summary": "Nelva em ruinas e lojas. Risco em c1_064_ev_007: Chris diz que Lodi perdeu pai e mae, como o japones, sem harmonizar.",
+  "issues": [
+   {
+    "line_id": "c1_064_ev_037",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'bring not only destruction, but nourish hope' esta quebrado. Sugestão: May your magic serve not only to destroy, but to nourish hope.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_064_np01",
+  "approved": true,
+  "summary": "Moradores e a garota de 20 anos atras. Risco em c1_064_np01_025: o amuleto usa o texto fixado.",
+  "issues": [
+   {
+    "line_id": "c1_064_np01_030",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'blessing in the midst of misfortune' e decalque de 不幸中の幸い. Sugestão: The town was badly wrecked, but it's a mercy, at least, that no one lost their life.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_064_np02",
+  "approved": true,
+  "summary": "Queixas curtas dos moradores. Risco em c1_064_np02_002: os fugidos sao Dorito e a familia, e o ingles diz isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_066_ev",
+  "approved": true,
+  "summary": "Ordens de Dunk e Cando. Risco em c1_066_ev_002: 戸口から出んか e ordem para usar a porta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_066_np",
+  "approved": true,
+  "summary": "Soldados, fofocas e Garad. Risco em c1_066_np_030: 'I cannot face the witches' rende 申し訳がない sem inventar.",
+  "issues": [
+   {
+    "line_id": "c1_066_np_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'he's no business' soa britanico e truncado. Sugestão: Well, I suppose a king has a king's reasons. Still, he has no business sneaking around.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_067_ev",
+  "approved": true,
+  "summary": "Falas repetidas de Cando e estrada. Risco em c1_067_ev_009: o motivo e a seguranca do rei, mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_067_np",
+  "approved": true,
+  "summary": "Nelva depois do aviso. Risco em c1_067_np_003: a mulher era profetisa vinda do mar; nenhum nome e antecipado.",
+  "issues": [
+   {
+    "line_id": "c1_067_np_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: igual a c1_066_np_004. Sugestão: Well, I suppose a king has a king's reasons. Still, he has no business sneaking around.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_068_ev",
+  "approved": true,
+  "summary": "Castelo destruido e voto de Lodi. Risco em c1_068_ev_010: fala curta e dura, na voz dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_068_np",
+  "approved": true,
+  "summary": "Profecia fixada e decisao de avisar o rei. Risco em c1_068_np_012: Alf diz so o pais, sem revelar que e o rei.",
+  "issues": [
+   {
+    "line_id": "c1_068_np_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: {N} solto no fim, que o original nao tem. Sugestão: Huh?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_074_ev",
+  "approved": true,
+  "summary": "Placas e caminho errado. Risco em c1_074_ev_007: 'no sense of direction' e o termo fixado.",
+  "issues": [
+   {
+    "line_id": "c1_074_ev_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'off you' e britanico. Sugestão: What! I caught it from you, that's all!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_078_ev",
+  "approved": true,
+  "summary": "Conversa na floresta. Risco em c1_078_ev_020: 子供じゃない afirma que Julio e crianca, e a resposta 'So are you' encaixa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_078_np",
+  "approved": true,
+  "summary": "Polka mascate. Risco em c1_078_np_002: 'I dance after profit' guarda o trocadilho com o nome.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_092_ev",
+  "approved": true,
+  "summary": "Chegada a Tyuyell. Risco em c1_092_ev_005: a falta de dinheiro de Alf fica como cobranca de Chris.",
+  "issues": [
+   {
+    "line_id": "c1_092_ev_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'So it is, is it not' nao responde a nada. Sugestão: What? Oh... ah. So I haven't, have I...",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -3216,7 +3216,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 戦士の剣	Warrior's Sword	item; ed5
 戦士の盾	Warrior's Shield	item; ed5
 戦士の鎧	Warrior's Armor	item; ed5
-戦士シドール	Sidor the Warrior	pessoa; ed5
+戦士シドール	Sidol the Warrior	ed3; pessoa
 戦槌トール	War Hammer Thor	item; ed4
 戸惑い	Doubt	ed5; item; ed5
 戸惑い　ハリイアップ	Doubt: Hurry Up	ed5; golpe; ed5
@@ -3237,7 +3237,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 抗夫のベン	Miner Ben	pessoa; ed3
 抗夫のモック	Miner Mock	pessoa; ed3
 抗夫アイル	Miner Ail	ed3; pessoa; é o アイル; pessoa; ed3
-抗夫ザイル	Miner Zyle	pessoa; ed3
+抗夫ザイル	Miner Zeil	ed3; pessoa; pessoa; ed3
 抗夫シラフ	Miner Siraf	pessoa; ed3
 抗夫テッド	Miner Ted	pessoa; ed3
 抗夫ボリー	Miner Bolly	pessoa; ed3
@@ -3491,7 +3491,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 漁師ビブル	Fisherman Bibul	ed3; pessoa; pessoa; ed3
 漁師モルサ	Fisherman Morsa	pessoa; ed3
 漁師ユッタ	Fisherman Yutta	pessoa; ed3
-漁師ラバ	Fisherman Lava	pessoa; ed3
+漁師ラバ	Fisherman Raba	ed3; pessoa; pessoa; ed3
 漁師リック	Fisherman Rick	pessoa; ed3
 漁師ローア	Fisherman Roa	pessoa; ed3
 漆黒の翼	Jet-Black Wings	magia/golpe; ed4

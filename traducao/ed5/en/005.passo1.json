@@ -1,0 +1,903 @@
+[
+ {
+  "scene_id": "c0_m006_10",
+  "summary": "Tavern talk in Fagott: Pomo mentions a smart swindler abroad called Heron Froude who only cheats bad people, praises music; Cecil rates everything in stars.",
+  "tone_profile": "light town chatter",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_10_001",
+    "end_line_id": "c0_m006_10_023",
+    "mood": "gossip and comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Heron Froude only dupes the wicked; no hint who he is",
+   "Star counts: 3, 4, 1, 5, 10 exactly",
+   "Passport booklet stolen then recovered changes the rating"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_10_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "star rating running gag",
+    "subtext": "he mocks their misfortune cheerfully",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_11",
+  "summary": "Rucco, Mundy and Tusk comment on the recital, the thieves in the warehouse cellar and a rumored pirate, Captain Thomas, who beats bad pirates.",
+  "tone_profile": "townspeople gossip",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_11_001",
+    "end_line_id": "c0_m006_11_019",
+    "mood": "rumor, then relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Retlad is the smallest country in Weltluna",
+   "Recital is held every four years",
+   "Captain Thomas is a pirate of justice, only a rumor here",
+   "A girl on the east side was also swindled out of all her luggage"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m006_12",
+  "summary": "Ellen, robbed, repeats her story to Forte, who has been robbed too. Anka is separated from her family; McBain later tells her Purge and her sister wait at the Pinsel inn.",
+  "tone_profile": "comic then kind",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_12_001",
+    "end_line_id": "c0_m006_12_032",
+    "mood": "commiseration and reunion",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ellen speaks in lists and repeats herself",
+   "Anka's family: mother and younger sister at the Pinsel inn; each mistook the meeting inn",
+   "Entry permit reapplication is slow"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_12_012",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "we only lost the booklet; dry understatement",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_12_027",
+    "resolved_subject": "your mother and sister",
+    "addressee": "Anka",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Forte and Una recognize Purge",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_13",
+  "summary": "Harris the dreamy tourist gives advice on thieves; Yugul waits impatiently for the ferry and explains the inland sea.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_13_001",
+    "end_line_id": "c0_m006_13_020",
+    "mood": "chatter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Weltluna is long east-west with an inland sea through it; countries are reached mostly by ship",
+   "Harris sees they were already robbed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m006_14",
+  "summary": "Crane fumes about the late ferry; Ian and Zuban, warehouse workers, sort cargo, and later marvel at the thieves in the cellar.",
+  "tone_profile": "working-day grumbling",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_14_001",
+    "end_line_id": "c0_m006_14_024",
+    "mood": "impatience and surprise",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Dye of Lacos Palma is famous abroad",
+   "Cargo had been turning up in the wrong places",
+   "Thieves were caught buying ink remover to forge the booklet; the item shop does not sell it"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_14_017",
+    "resolved_subject": "you're from Lacos Palma",
+    "addressee": "troupe",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_03",
+  "summary": "At the dock Jiri claims red pepper cures seasickness; the troupe bite it and, writhing, lose their passport booklet to Jiri and Duck.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_03_001",
+    "end_line_id": "c0_m006_03_037",
+    "mood": "con and comic agony",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Red pepper (to Jiri a seasickness cure) is the distraction",
+   "McBain asks for more before suffering",
+   "Jiri takes only what he needs, a pro's secret",
+   "Forte cries 'water' in a mangled way"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_03_003",
+    "resolved_subject": "",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Forte covers for the eavesdropped talk",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_03_005",
+    "resolved_subject": "Jiri",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "McBain thinks he was concerned about them",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_03_035",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "pro only takes what he needs",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m326_02",
+  "summary": "Recital results: Pepeka third, Forte second, Altos first; top two qualify for the international concert at Cavallo next year. Forte is not happy.",
+  "tone_profile": "formal stage, then quiet",
+  "beats": [
+   {
+    "start_line_id": "c0_m326_02_001",
+    "end_line_id": "c0_m326_02_029",
+    "mood": "suspense, cheer, deflation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Top two qualify for Cavallo International Theater next year",
+   "Forte second, Altos of Graysur first",
+   "Forte's muted reaction is left unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m326_02_024",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "さすが",
+    "subtext": "Una is proud of him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m332_02",
+  "summary": "Copy of c0_m326_02.",
+  "tone_profile": "same",
+  "beats": [
+   {
+    "start_line_id": "c0_m332_02_001",
+    "end_line_id": "c0_m332_02_029",
+    "mood": "same",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Identical English to c0_m326_02"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m006_04",
+  "summary": "Waking from the chili the troupe find the booklet gone; Jan notices the thief in the item shop, McBain swears to feed him the rest of the pepper, and they trail him to the warehouse.",
+  "tone_profile": "comic pursuit",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_04_001",
+    "end_line_id": "c0_m006_04_038",
+    "mood": "alarm then sneaking",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Without the booklet they cannot board",
+   "Jiri came for ink remover at the item shop",
+   "McBain holds a grudge about the pepper"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_04_016",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "the pepper is the culprit",
+    "subtext": "dry joke",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_04_019",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "腹の虫が納まらん",
+    "subtext": "I won't rest until",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_04_031",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Jiri complains the shop has no ink remover",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m001_01",
+  "summary": "On Ruth Road, too embarrassed to go back into the village after their send-off, McBain tells them that he always wonders what treasure in his heart he will have when he walks the road back.",
+  "tone_profile": "warm, comic, then lyrical",
+  "beats": [
+   {
+    "start_line_id": "c0_m001_01_001",
+    "end_line_id": "c0_m001_01_028",
+    "mood": "embarrassment to wonder",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "'A treasure in our hearts' phrase returns later",
+   "Grandma Shera did Una a favor, she is back anyway",
+   "Clanca's waterway is still poisoned; they decide to go fix it",
+   "Forte's and Una's affection stays unstated"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m001_01_007",
+    "resolved_subject": "Shera",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "she arranged for Una to be alone with Forte; do not say it outright",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m001_01_026",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "it doesn't feel settled: the Clanca water",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m326_03",
+  "summary": "Forte says he will join McBain's tour to become a beloved player; Una, who has not confirmed his feelings, blurts that she is going too.",
+  "tone_profile": "turning point, comic warmth",
+  "beats": [
+   {
+    "start_line_id": "c0_m326_03_001",
+    "end_line_id": "c0_m326_03_032",
+    "mood": "declaration and panic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain has the map and his dream is now real",
+   "Una's thoughts stay shy; she never says she likes him",
+   "McBain: nobody who comes is turned away"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m326_03_018",
+    "resolved_subject": "",
+    "addressee": "everyone",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m326_03_028",
+    "resolved_subject": "McBain",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "he is completely into it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m332_03",
+  "summary": "Copy of c0_m326_03.",
+  "tone_profile": "same",
+  "beats": [
+   {
+    "start_line_id": "c0_m332_03_001",
+    "end_line_id": "c0_m332_03_032",
+    "mood": "same",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Identical English to c0_m326_03"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m006_07",
+  "summary": "After the performance in the Fagott tavern: applause, tips, a book from Adam; McBain teaches that smiles are a player's pay; the bartender recites menus.",
+  "tone_profile": "cozy, comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_07_001",
+    "end_line_id": "c0_m006_07_025",
+    "mood": "gratitude and banter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The real reward is the listeners' smiles",
+   "Adam gives a book he has finished",
+   "The third menu is all escargot"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_07_013",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "refers to the girl who ran to find family (Anka)",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_15",
+  "summary": "Ferry counter: Buffy and granddaughter Bella wait; the receptionist explains that ticket sales are suspended until the ferry's schedule is known, and that the ticket needs entry stamps.",
+  "tone_profile": "polite service and banter",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_15_001",
+    "end_line_id": "c0_m006_15_031",
+    "mood": "waiting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "First {ITEM} sold is the ticket; the other is the passport booklet with Graysur and Brodain permits",
+   "Fare 40 G",
+   "No return from the pier past the gate",
+   "Debug warning text is system text"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_15_005",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "McBain insists he is the one taking Forte",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m006_15_010",
+    "resolved_subject": "",
+    "addressee": "Forte",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃん is mister, not kin",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m022_01",
+  "summary": "In the warehouse cellar Jiri's gang is found because the dog barked and Forte shushed loudly; the troupe beat them, recover the booklet and force-feed them red pepper.",
+  "tone_profile": "cartoon villains",
+  "beats": [
+   {
+    "start_line_id": "c0_m022_01_001",
+    "end_line_id": "c0_m022_01_040",
+    "mood": "showdown, revenge",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Jiri asks which grudge they came about; answer is feeding them the pepper",
+   "Each villain suffers in turn",
+   "Booklet recovered"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m022_01_018",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "pepper grudge or stolen goods",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_16",
+  "summary": "Gate clerk apologizes for the late ferry, later takes the ticket; an angler mentions the fishing.",
+  "tone_profile": "polite, casual",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_16_001",
+    "end_line_id": "c0_m006_16_017",
+    "mood": "waiting",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Once through the gate there is no return to town",
+   "Ferry schedule badly off"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_16_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "クロダイン: a kind of fish (black bream)",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_05",
+  "summary": "The thieves are arrested; warehouse men thank them; the troupe board the ferry, the journey beginning.",
+  "tone_profile": "cheerful send-off",
+  "beats": [
+   {
+    "start_line_id": "c0_m006_05_001",
+    "end_line_id": "c0_m006_05_036",
+    "mood": "closure and excitement",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Forte lives in a wrecked ship he moved into uninvited",
+   "McBain: only did the natural thing, partly for themselves"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m006_05_027",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "his 'house' is the wreck",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_07",
+  "summary": "McBain offers a warm-up.",
+  "tone_profile": "casual",
+  "beats": [
+   {
+    "start_line_id": "c0_m335_07_001",
+    "end_line_id": "c0_m335_07_001",
+    "mood": "prompt",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "腕ならし: a little practice"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_01",
+  "summary": "In Pinsel with the booklet back, they plan permits; fan girls who saw the recital mob Forte.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_01_001",
+    "end_line_id": "c1_m004_01_029",
+    "mood": "plan, then ambush",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Pinsel can issue both countries' permits",
+   "Road signs keep distances",
+   "Forte placed second"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_01_027",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "girl fan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_02",
+  "summary": "The fan girls crowd Forte and kiss McBain by mistake; Jiri, broke, gets an idea (sitting duck pun).",
+  "tone_profile": "comic crush",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_02_001",
+    "end_line_id": "c1_m004_02_039",
+    "mood": "frenzy, jealousy, scheme",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Una's jealousy stays small",
+   "The kiss lands on McBain",
+   "Jiri's duck/might pun must survive"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_02_027",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "カモ sucker / かも maybe",
+    "subtext": "Jiri sees marks",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_02_020",
+    "resolved_subject": "Ketty",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "she kissed Grandpa by mistake",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_03",
+  "summary": "At Elder Lang's house, Torine receives them.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_03_001",
+    "end_line_id": "c1_m004_03_012",
+    "mood": "arrival",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "They came for the passport booklet"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_04",
+  "summary": "Grand Elder Lang, McBain's oldest friend, issues passports for his last tour around Weltluna, warns about militarist Numeros, sends them to the embassies; the Brodain butler takes the application.",
+  "tone_profile": "hearty old friends",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_04_001",
+    "end_line_id": "c1_m004_04_038",
+    "mood": "reunion and warning",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain has decided this is his last journey",
+   "Numeros was less militarist ten years ago",
+   "Lang moved: McBain retired to Lacos Palma when Torine was small",
+   "Lang is free today by chance"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_04_008",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "he notices the travel clothes",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_04_035",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "butler, no contractions",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_05",
+  "summary": "Ambassador Galenno asks the difference between traveling musicians and entertainers; Graysur stamps the permit; Tang the freeloading guest, now working, finds an old score.",
+  "tone_profile": "comic bureaucracy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_05_001",
+    "end_line_id": "c1_m004_05_036",
+    "mood": "paperwork and discovery",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Tang lasted six days, record was four",
+   "Retlad and Graysur are allies",
+   "The score is an old one left by a guest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_05_028",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Forte: Tang's one to talk",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_13",
+  "summary": "Torine explains the embassies; guard greets McBain; Galenno must attend Riche Campbell's mansion party on Rytom Island and packs.",
+  "tone_profile": "polite, gossipy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_13_001",
+    "end_line_id": "c1_m004_13_022",
+    "mood": "information",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Reissue takes over a month",
+   "Riche Campbell is a rich, bad, influential man buying islands",
+   "Galenno misplaces his own booklet"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_14",
+  "summary": "Brodain embassy staff and Ambassador Bios; variants before and after theft.",
+  "tone_profile": "formal then chummy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_14_001",
+    "end_line_id": "c1_m004_14_025",
+    "mood": "information",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Brodain reissue takes over three months",
+   "Admission needs Elder Lang's introduction",
+   "Bios voted for Forte",
+   "Allied countries make entry formality"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_15",
+  "summary": "Graysur embassy and inn staff lines.",
+  "tone_profile": "polite service",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_15_001",
+    "end_line_id": "c1_m004_15_019",
+    "mood": "information",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Graysur reissue over a month",
+   "Peninsola entry can be declared at the border checkpoint",
+   "Tang works hard at the inn"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_06",
+  "summary": "Tang gives Leone's score to the troupe; old Grato bellows an opera excerpt.",
+  "tone_profile": "warm then booming",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_06_001",
+    "end_line_id": "c1_m004_06_028",
+    "mood": "gift and declamation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Score by Leone",
+   "Libretto quotes use the fixed English",
+   "Act 6 scene 3 'Behold the Moon!'",
+   "Tang hates wasting useful things"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_06_010",
+    "resolved_subject": "",
+    "addressee": "Tang",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_06_023",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "opera quote; matches libretto",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_07",
+  "summary": "Townspeople: Soup on the recital and thieves, Luli waiting for a room, Tang testing how long he can stay unpaid, then working.",
+  "tone_profile": "town chatter",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_07_001",
+    "end_line_id": "c1_m004_07_029",
+    "mood": "varied",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Tang's record attempt",
+   "Luli met them on the Sambar Road bridge",
+   "Soup: tourists draw crooks"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_m004_08",
+  "summary": "Purge reunited with Anka, thanks them with a gift; Anka says they are a different kind of suspicious.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_08_001",
+    "end_line_id": "c1_m004_08_029",
+    "mood": "gratitude and gag",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "McBain's hand reaches out before he refuses",
+   "Each thinks of who is suspicious; Jan howls",
+   "Anka's punchline: a different sort of suspicious"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_08_021",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "McBain asks if they count as suspicious",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_m004_08_023",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "thought list, keep layout",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_09",
+  "summary": "Lisping toddler Pibin seeks her sister Anka; Lip talks about his father's opera singing, lost children and Tang.",
+  "tone_profile": "cute and matter-of-fact",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_09_001",
+    "end_line_id": "c1_m004_09_021",
+    "mood": "worry then relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Pibin lisps; Forte decodes 'ちりません'",
+   "Lip's father sings opera on the stage as his only hobby"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_09_001",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "baby lisp: ちりません = 知りません",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_10",
+  "summary": "Cheek praises the Cavallo qualification, hears of the theft, then of its outcome.",
+  "tone_profile": "sweet fan",
+  "beats": [
+   {
+    "start_line_id": "c1_m004_10_001",
+    "end_line_id": "c1_m004_10_023",
+    "mood": "admiration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Top two qualify for Cavallo",
+   "Thieves handed to soldiers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_m004_10_006",
+    "resolved_subject": "",
+    "addressee": "Cheek",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "keep it secret",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

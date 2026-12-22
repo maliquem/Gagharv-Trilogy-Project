@@ -1,0 +1,270 @@
+[
+ {
+  "scene_id": "2_096_TN33005_01",
+  "approved": true,
+  "summary": "Fãs, mineiros e barman com vozes distintas; o rótulo de Barão entre moradores fica como grito dele. Mais arriscada: 2_096_TN33005_01_023, certa porque それがし é juramento marcial e 'I shall defend Baloa' mantém esse tom; 038 saía com o sentido embolado.",
+  "issues": [
+   {
+    "line_id": "2_096_TN33005_01_038",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 水くさい é o Barão mantê-lo à distância; a frase dizia algo confuso e quase o contrário. Sugestão: Honestly, he didn't have to shut me out like that...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_02",
+  "approved": true,
+  "summary": "Menino sonhador, pescador e Calamus corretos, sem Avin dizer que Myle morreu. Mais arriscada: 1_036_TN38000_02_032, certa porque a resposta fica evasiva; um idiom estava errado.",
+  "issues": [
+   {
+    "line_id": "1_036_TN38000_02_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'if you'll have me' é idiom errado para わしで良ければ. Sugestão: What's the matter? If an old fellow like me will do, I'm all ears.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_096_TN33005_02",
+  "approved": true,
+  "summary": "Moradores e crianças com fala própria e a promessa entre homens preservada. Mais arriscada: 2_096_TN33005_02_013, certa porque a inveja de Demish sai em gramática de criança.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_036_TN38000_03",
+  "approved": true,
+  "summary": "Calamus sério e depois cômico, com os dois bordões fixos; lojas iguais às outras cidades. Mais arriscada: 1_036_TN38000_03_007, certa porque o romance é tratado como prova da viagem dos dois.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_036_TN38000_04",
+  "approved": true,
+  "summary": "Monge formal e Gawain sem contrações, sem dizer quem é a moça. Mais arriscada: 1_036_TN38000_04_004, certa porque só há 'motivos dela'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_096_TN33005_03",
+  "approved": true,
+  "summary": "Mestre da guilda direto e Lutice cautelosa. Mais arriscada: 2_096_TN33005_03_004, certa porque só um oficial foi repelido, não o grupo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_037_RD23000_01",
+  "approved": true,
+  "summary": "Mensagens de baú no molde das outras, códigos mantidos.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_096_TN33005_04",
+  "approved": true,
+  "summary": "Frases de loja idênticas e placa no molde. Mais arriscada: 2_096_TN33005_04_024, certa porque quem se feriu foram os novatos, não o Barão.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_070_TN31001_01",
+  "approved": true,
+  "summary": "Templo e feitiço corretos; uma resposta que concordava com uma pergunta, um 'Okaaay' proibido e o feitiço diferente do aprovado. Mais arriscada: 1_070_TN31001_01_028, certa porque as palavras não têm sentido próprio.",
+  "issues": [
+   {
+    "line_id": "1_070_TN31001_01_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうだね responde a uma pergunta: não há o que confirmar com 'You're right'. Sugestão: Good question...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_070_TN31001_01_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Okaaay' contraria o 'sem Okay'. Sugestão: ...All riiight!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_070_TN31001_01_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Feitiço de Rael usa aspas duplas no aprovado 1_068. Sugestão: {C3}\"Tremble of the earth, tail of a lizard...\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_070_TN31001_01_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma frase mágica do aprovado 1_068_TN28010_07_006. Sugestão: {C3}{G}\"Snack time is PUDDING!\"{P}{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_097_TN33015_01",
+  "approved": true,
+  "summary": "Garcia segue a ficha, com riso 'Hee hee hee', e os apartes de Lutice e Avin funcionam. Mais arriscada: 2_097_TN33015_01_002, certa porque ele trocou as pérolas pelo ouro e espera revender por cinco vezes.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_098_TN34005_02",
+  "approved": true,
+  "summary": "Roland empolado e Lutice seca. Mais arriscada: 2_098_TN34005_02_003, certa porque a ameaça fica cômica e sem nada sensual.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_039_TN41000_07",
+  "approved": true,
+  "summary": "Invasão rápida e Douglas no tom; uma preposição errada no juramento. Mais arriscada: 1_039_TN41000_07_027, certa porque ele já esperava Avin neste continente.",
+  "issues": [
+   {
+    "line_id": "1_039_TN41000_07_022",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: 'On the name of' não existe em inglês. Sugestão: Stay out of this, good monks! In the name of 'Douglas the Thunderbolt,' those monsters are...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_070_TN31001_02",
+  "approved": true,
+  "summary": "Rael convencido e Avin exigindo a devolução do livro. Mais arriscada: 1_070_TN31001_02_003, certa porque o bordão de gênio entra inteiro; códigos da abertura estavam trocados.",
+  "issues": [
+   {
+    "line_id": "1_070_TN31001_02_001",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Ordem dos códigos diferente do original ({N}{C3}). Sugestão: {N}{C3}Avin and the others tried leafing through the book.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_22",
+  "approved": true,
+  "summary": "Culpa de Avin e a pergunta de Douglas com o bordão fixo. Mais arriscada: 1_040_TN42000_22_009, certa porque contrapõe orgulho e o desejo do mestre como Myle fez.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_23",
+  "approved": true,
+  "summary": "Douglas entusiasmado, Lutice reservada e sem contrações. Mais arriscada: 1_040_TN42000_23_003, certa porque é estar vivo que permite salvar a irmã.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_24",
+  "approved": true,
+  "summary": "Recusa a Barak e reencontro claros. Mais arriscada: 1_040_TN42000_24_005, certa porque Lutice já decidiu acompanhar Avin até o fim.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_25",
+  "approved": true,
+  "summary": "Avisos de direção sem troca de saídas. Mais arriscada: 1_040_TN42000_25_030, certa porque Gawain fala a quem fugiu com Madram e o inglês não precisa nomear.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_13",
+  "approved": true,
+  "summary": "Versos iguais à Bíblia e Diana sem contrações; duas falas travadas. Mais arriscada: 1_040_TN42000_13_039, certa porque a frase sobre o clã fica cortada e sem explicação.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_13_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'listen in a daze' trava para うっとり. Sugestão: It's simply enchanting.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_13_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It is all tall tales' não tem antecedente claro e soa caipira para Diana. Sugestão: My words are full of fancies, so you would do well not to take them too much to heart.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_14",
+  "approved": true,
+  "summary": "Segunda canção igual ao callback e banter vivo. Mais arriscada: 1_040_TN42000_14_033, certa porque mantém a chance meio a meio anunciada antes.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_16",
+  "approved": true,
+  "summary": "Relatórios da guilda corretos e repetições idênticas. Mais arriscada: 1_040_TN42000_16_017, certa porque Lucias recusa por não ter sido um pedido formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_103_CH16005_01",
+  "approved": true,
+  "summary": "Resgate do Barão sem que ele saiba de Myle. Mais arriscada: 2_103_CH16005_01_031, certa porque o mago responde diretamente a Belias; um decalque proibido em まさか.",
+  "issues": [
+   {
+    "line_id": "2_103_CH16005_01_021",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque proibido. Sugestão: Who would have believed we should meet again in a place like this!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_17",
+  "approved": true,
+  "summary": "Guilda, Douglas e Gawain nas vozes certas; um 'expect of' calcado e códigos trocados. Mais arriscada: 1_040_TN42000_17_022, certa porque o elogio à espadachim não a nomeia.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_17_001",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Ordem dos códigos diferente do original ({N}{C3}). Sugestão: {N}{C3}Douglas handed over {C4}{ITEM269}{C3}.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_17_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'No more than one would expect of' é o decalque de さすが. Sugestão: A pupil of Sword Saint Castor, and it shows.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_18",
+  "approved": true,
+  "summary": "Lojistas e barman naturais, frases de loja idênticas. Mais arriscada: 1_040_TN42000_18_023, certa porque quem espera reza pelos que foram lutar.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_098_TN34005_03",
+  "approved": true,
+  "summary": "Barão contido e sem gíria; nada sobre Myle voltar. Mais arriscada: 2_098_TN34005_03_019, certa porque proteger Baloa enfraquece o inimigo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_104_RD17005_01",
+  "approved": true,
+  "summary": "Placas e avisos alinhados ao molde. Mais arriscada: 2_104_RD17005_01_005, certa porque o assunto é a espada de metal raro na fábrica.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_105_TN24005_07",
+  "approved": true,
+  "summary": "Recusa de Lutice e conselho de Lucias delicados; um 'there's no helping it'. Mais arriscada: 2_105_TN24005_07_011, certa porque é não encarar o irmão estando pela metade.",
+  "issues": [
+   {
+    "line_id": "2_105_TN24005_07_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'there's no helping it' é o decalque de しょうがない. Sugestão: Well, if that's how it is, fair enough.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_045_RD26000_01",
+  "approved": true,
+  "summary": "Shannon fala de si pelo nome e sente sem confirmar. Mais arriscada: 1_045_RD26000_01_004, certa porque さすが vira elogio curto sem gênero para quem foi rápido.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_072_TN26100_01",
+  "approved": true,
+  "summary": "Borgade untuoso, Madram seco e o luto de Luca contidos; o vocativo 'Sister' soava a freira. Mais arriscada: 1_072_TN26100_01_010, certa porque ele recusa amizade: Baldus também é inimigo.",
+  "issues": [
+   {
+    "line_id": "1_072_TN26100_01_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Sister...' como vocativo soa a freira; o aprovado 1_025_TN24000_17_040 usa 'my own sister'. Sugestão: Lutice... my own sister...",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

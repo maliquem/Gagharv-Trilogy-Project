@@ -1,0 +1,996 @@
+[
+ {
+  "scene_id": "2_096_TN33005_01",
+  "summary": "Around Baloa after Baron Conrod was attacked: Quatre gushes over Avin as the model for Ravin the Gale while Lucias warns Avin he is in for her kind of trouble; rookie Lake, crushed by the hooded men, is encouraged by Lucias; bartender, miners and Lytton talk about the baron and the monsters.",
+  "tone_profile": "warm, comic, townsfolk chatter",
+  "beats": [
+   {
+    "start_line_id": "2_096_TN33005_01_001",
+    "end_line_id": "2_096_TN33005_01_012",
+    "mood": "starstruck fan, embarrassed hero",
+    "pacing_hint": "bright and quick"
+   },
+   {
+    "start_line_id": "2_096_TN33005_01_013",
+    "end_line_id": "2_096_TN33005_01_022",
+    "mood": "discouragement turned to resolve",
+    "pacing_hint": "slower, sincere"
+   },
+   {
+    "start_line_id": "2_096_TN33005_01_023",
+    "end_line_id": "2_096_TN33005_01_038",
+    "mood": "local worry and gossip",
+    "pacing_hint": "separate voices"
+   }
+  ],
+  "invariants": [
+   "Avin is embarrassed to be the model of the novel.",
+   "The hooded attackers were highly skilled; Lucias admits she struggled."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_096_TN33005_01_010",
+    "resolved_subject": "あんた = Avin",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "fame trouble she knows well (the Sapphire Eye)",
+    "subtext": "amused sympathy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_096_TN33005_01_023",
+    "resolved_subject": "the baron speaks",
+    "addressee": "to everyone",
+    "register_level": "samurai-like soldierly それがし",
+    "idiom_or_pun": "",
+    "subtext": "rallying cry",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_096_TN33005_01_038",
+    "resolved_subject": "Lytton grumbles about the baron",
+    "addressee": "bystander",
+    "register_level": "casual",
+    "idiom_or_pun": "水くさい",
+    "subtext": "hurt to be left out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_02",
+  "summary": "Dawkes: a boy dreams of crossing the Gagharv, villagers talk fishing, Neil gives a book, and Calamus, who slipped Jamaney, runs into Avin, asks about his blond partner and offers an ear; Avin accepts.",
+  "tone_profile": "quiet, then grief surfacing",
+  "beats": [
+   {
+    "start_line_id": "1_036_TN38000_02_001",
+    "end_line_id": "1_036_TN38000_02_024",
+    "mood": "village life and a boy's sea dream",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_036_TN38000_02_025",
+    "end_line_id": "1_036_TN38000_02_035",
+    "mood": "chance meeting, grief held back",
+    "pacing_hint": "slow, pauses"
+   }
+  ],
+  "invariants": [
+   "Avin does not say outright that Myle is dead or gone here; the answer stays evasive and short.",
+   "Calamus does not know yet what happened."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_036_TN38000_02_019",
+    "resolved_subject": "Neil",
+    "addressee": "the party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_036_TN38000_02_021",
+    "resolved_subject": "Lutice asks if it is all right to take the book",
+    "addressee": "Neil",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_096_TN33005_02",
+  "summary": "Baloa townsfolk and guildmaster: Cornell and the children guard the town, parents push marriage, the guildmaster thanks Avin and Lucias for saving the baron and Avin asks about the attackers.",
+  "tone_profile": "homely, earnest, a little comic",
+  "beats": [
+   {
+    "start_line_id": "2_096_TN33005_02_001",
+    "end_line_id": "2_096_TN33005_02_006",
+    "mood": "loyalty and a son's complaint",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_096_TN33005_02_007",
+    "end_line_id": "2_096_TN33005_02_015",
+    "mood": "matchmaking, children's promise, admiration",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "2_096_TN33005_02_016",
+    "end_line_id": "2_096_TN33005_02_020",
+    "mood": "guild report",
+    "pacing_hint": "matter of fact"
+   }
+  ],
+  "invariants": [
+   "The boy made a man-to-man promise to the baron to protect his mother and little brother Demish.",
+   "Demish is very small; his envy shows through simple grammar."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_096_TN33005_02_012",
+    "resolved_subject": "Demish about his big brother",
+    "addressee": "listener",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_03",
+  "summary": "Avin tells Calamus everything about Myle; Calamus promises not to use it, Avin says to use it because the novel is proof of their journey, and Calamus vows a masterpiece and gets inspired. Dawkes shop lines; Gawain says the boat is ready.",
+  "tone_profile": "tender, then comic burst",
+  "beats": [
+   {
+    "start_line_id": "1_036_TN38000_03_001",
+    "end_line_id": "1_036_TN38000_03_018",
+    "mood": "grief shared, vow to write",
+    "pacing_hint": "slow then explosive"
+   },
+   {
+    "start_line_id": "1_036_TN38000_03_019",
+    "end_line_id": "1_036_TN38000_03_030",
+    "mood": "shop stock lines",
+    "pacing_hint": "routine"
+   },
+   {
+    "start_line_id": "1_036_TN38000_03_031",
+    "end_line_id": "1_036_TN38000_03_034",
+    "mood": "practical departure",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The novel is proof of Avin and Myle's journey; Avin believes Myle would not object.",
+   "Calamus will not trample a person's feelings; his two inspiration lines are the fixed ones."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_036_TN38000_03_002",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_04",
+  "summary": "At the Dawkes pier a warrior monk has the boat ready for Gawain, Avin and the girl; they may set out for the Isle of Truth.",
+  "tone_profile": "formal, calm",
+  "beats": [
+   {
+    "start_line_id": "1_036_TN38000_04_001",
+    "end_line_id": "1_036_TN38000_04_017",
+    "mood": "departure choice",
+    "pacing_hint": "measured"
+   }
+  ],
+  "invariants": [
+   "The monk does not know the girl; Gawain says only that there are reasons she comes along."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_036_TN38000_04_002",
+    "resolved_subject": "Gawain",
+    "addressee": "monk",
+    "register_level": "ご苦労 = thanks for the work",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_096_TN33005_03",
+  "summary": "At the Baloa guild Avin's party reports the Apostles of Octum, Lutice warns to stay alert, the guildmaster wishes them well; in another state he meets Avin and Lucias, asks them to stay, and Avin heads out to help the baron, who is later than usual. Spell learning and shop lines.",
+  "tone_profile": "serious, businesslike",
+  "beats": [
+   {
+    "start_line_id": "2_096_TN33005_03_001",
+    "end_line_id": "2_096_TN33005_03_009",
+    "mood": "report and farewell",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "2_096_TN33005_03_010",
+    "end_line_id": "2_096_TN33005_03_025",
+    "mood": "reunion and request",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "2_096_TN33005_03_026",
+    "end_line_id": "2_096_TN33005_03_031",
+    "mood": "guild and shop stock lines",
+    "pacing_hint": "routine"
+   }
+  ],
+  "invariants": [
+   "Only some officers were driven off, so vigilance is still needed.",
+   "The baron is late returning."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_096_TN33005_03_004",
+    "resolved_subject": "the party drove off an officer",
+    "addressee": "guildmaster",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_037_RD23000_01",
+  "summary": "Treasure chest messages.",
+  "tone_profile": "neutral system text",
+  "beats": [
+   {
+    "start_line_id": "1_037_RD23000_01_001",
+    "end_line_id": "1_037_RD23000_01_003",
+    "mood": "chest",
+    "pacing_hint": "flat"
+   }
+  ],
+  "invariants": [
+   "The party leaves the item because their bags are full."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_096_TN33005_04",
+  "summary": "Baloa shops, a neighbor about the hurt guild rookies and the guards, a signpost, and Avin deciding to go to the baron's house to tell him about Aimel and Myle.",
+  "tone_profile": "routine, then resolve",
+  "beats": [
+   {
+    "start_line_id": "2_096_TN33005_04_001",
+    "end_line_id": "2_096_TN33005_04_022",
+    "mood": "shop stock lines",
+    "pacing_hint": "routine"
+   },
+   {
+    "start_line_id": "2_096_TN33005_04_023",
+    "end_line_id": "2_096_TN33005_04_030",
+    "mood": "gossip, sign, resolve",
+    "pacing_hint": "light to grave"
+   }
+  ],
+  "invariants": [
+   "Avin does not say what happened to Myle."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_070_TN31001_01",
+  "summary": "The party admires Durga's ice temple, looks for traces of Aimel, and Rael senses power in the broken sacred statue and uses a silly pudding spell to reveal a hidden book.",
+  "tone_profile": "wonder, then comedy",
+  "beats": [
+   {
+    "start_line_id": "1_070_TN31001_01_001",
+    "end_line_id": "1_070_TN31001_01_012",
+    "mood": "awe and searching",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "1_070_TN31001_01_013",
+    "end_line_id": "1_070_TN31001_01_031",
+    "mood": "discovery and banter",
+    "pacing_hint": "bouncy"
+   }
+  ],
+  "invariants": [
+   "The temple is over a thousand years old; the statue broke in an earthquake.",
+   "Spell words have no meaning in themselves; Rael picks what helps him concentrate, hence pudding."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_097_TN33015_01",
+  "summary": "Garcia brags about buying Kito gold dust with his pearlstones, not knowing the Moss Lake monster trouble ended; Lutice and Avin whisper, Avin tells him, he panics; alternative where they let him be; inn lines.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "2_097_TN33015_01_001",
+    "end_line_id": "2_097_TN33015_01_006",
+    "mood": "gloating and whispers",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "2_097_TN33015_01_007",
+    "end_line_id": "2_097_TN33015_01_019",
+    "mood": "the news lands",
+    "pacing_hint": "escalating"
+   },
+   {
+    "start_line_id": "2_097_TN33015_01_020",
+    "end_line_id": "2_097_TN33015_01_030",
+    "mood": "let him be; inn",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "The price only stays high while the monster trouble lasts; it is long over.",
+   "Lines in parentheses are whispered asides between Lutice and Avin."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_097_TN33015_01_005",
+    "resolved_subject": "we (should tell him)",
+    "addressee": "Avin",
+    "register_level": "aside",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_098_TN34005_02",
+  "summary": "Roland flirts with Lucias, then Lutice, with flowery verse and is flatly rejected; stranded travelers and barkeep complain about monsters blocking the road.",
+  "tone_profile": "comic, then grumbling",
+  "beats": [
+   {
+    "start_line_id": "2_098_TN34005_02_001",
+    "end_line_id": "2_098_TN34005_02_016",
+    "mood": "foppish wooing and put-downs",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "2_098_TN34005_02_017",
+    "end_line_id": "2_098_TN34005_02_034",
+    "mood": "separate travelers",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Lucias once left Roland in only his underpants with a quick-draw strike.",
+   "Lutice does not know him."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_098_TN34005_02_002",
+    "resolved_subject": "Roland begs",
+    "addressee": "Lucias",
+    "register_level": "whiny",
+    "idiom_or_pun": "居合い = sword draw",
+    "subtext": "past humiliation",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_098_TN34005_02_015",
+    "resolved_subject": "Avin jumps into Roland's arms offer, mocking",
+    "addressee": "Roland",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "tease",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_039_TN41000_07",
+  "summary": "Calamus hears Lutice's story and is inspired; then Avin rushes to help the warrior monks at Valkud's gate, where Douglas is fighting; they reunite and Douglas joins.",
+  "tone_profile": "comic, then action and joy",
+  "beats": [
+   {
+    "start_line_id": "1_039_TN41000_07_001",
+    "end_line_id": "1_039_TN41000_07_013",
+    "mood": "writer's frenzy",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_039_TN41000_07_014",
+    "end_line_id": "1_039_TN41000_07_023",
+    "mood": "battle arrives",
+    "pacing_hint": "urgent"
+   },
+   {
+    "start_line_id": "1_039_TN41000_07_024",
+    "end_line_id": "1_039_TN41000_07_033",
+    "mood": "reunion",
+    "pacing_hint": "warm, fast"
+   }
+  ],
+  "invariants": [
+   "Douglas calls himself Douglas the Thunderbolt and assumed Avin would cross to this continent."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_039_TN41000_07_016",
+    "resolved_subject": "monk",
+    "addressee": "Avin and companions",
+    "register_level": "urgent",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_039_TN41000_07_019",
+    "resolved_subject": "unknown deep voice is Douglas before he is seen",
+    "addressee": "monk",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_070_TN31001_02",
+  "summary": "They open the old book in sacred script; Rael can read it and wants to borrow it; Avin makes him promise to return it to the villagers.",
+  "tone_profile": "curious, light",
+  "beats": [
+   {
+    "start_line_id": "1_070_TN31001_02_001",
+    "end_line_id": "1_070_TN31001_02_010",
+    "mood": "borrowing the book",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Avin insists the book goes back to the village.",
+   "The book may hold a clue to Aimel."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_040_TN42000_22",
+  "summary": "Avin blames himself for Myle's death and for living on without saving Aimel; Douglas asks what line Avin must hold, echoing what Myle once asked him.",
+  "tone_profile": "raw, quiet",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_22_001",
+    "end_line_id": "1_040_TN42000_22_004",
+    "mood": "guilt confessed",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_040_TN42000_22_005",
+    "end_line_id": "1_040_TN42000_22_011",
+    "mood": "the question returned",
+    "pacing_hint": "deliberate"
+   }
+  ],
+  "invariants": [
+   "Myle gave his life; Avin could not protect Aimel.",
+   "Myle's question to Douglas was about puny pride versus the master's hopes in the Lightning Sword; same wording as before."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_22_009",
+    "resolved_subject": "Myle asked",
+    "addressee": "Douglas recalling",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_23",
+  "summary": "Avin answers that he will save Aimel; Douglas tells him to stop being ashamed of surviving and joins the treasure hunt; Lutice refuses, then yields; a guildmaster interrupts with a monster attack.",
+  "tone_profile": "encouragement, then urgency",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_23_001",
+    "end_line_id": "1_040_TN42000_23_012",
+    "mood": "pulled back up",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "1_040_TN42000_23_013",
+    "end_line_id": "1_040_TN42000_23_032",
+    "mood": "the offer and the acceptance",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_040_TN42000_23_033",
+    "end_line_id": "1_040_TN42000_23_040",
+    "mood": "emergency",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "The sword with Baldus's power needs the remaining four Sacred Treasures to be completed and to break Octum's barrier.",
+   "Douglas still owes Avin for the Water Match and cannot yet use the Lightning Sword."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_23_032",
+    "resolved_subject": "Douglas",
+    "addressee": "Lutice",
+    "register_level": "friendly ちゃん",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_24",
+  "summary": "Avin puts saving lives first; after the job Douglas is free and they plan for Kito Village; Barak demands they recover goods from Pregon Cave, is refused and insults adventurers.",
+  "tone_profile": "brisk, then irritating comedy",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_24_001",
+    "end_line_id": "1_040_TN42000_24_019",
+    "mood": "job and plan",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_040_TN42000_24_020",
+    "end_line_id": "1_040_TN42000_24_038",
+    "mood": "pushy merchant",
+    "pacing_hint": "haughty"
+   }
+  ],
+  "invariants": [
+   "Lucias already turned Barak down.",
+   "Adventurers may choose jobs just as clients choose adventurers."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_24_007",
+    "resolved_subject": "Douglas: who is helping whom",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "gratitude",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_25",
+  "summary": "Grumbling about Barak, Lutice senses magic; then many alternative direction reminders from different companions at many story points.",
+  "tone_profile": "everyday",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_25_001",
+    "end_line_id": "1_040_TN42000_25_010",
+    "mood": "annoyance and a hunch",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_040_TN42000_25_011",
+    "end_line_id": "1_040_TN42000_25_033",
+    "mood": "direction prompts",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Lutice dismisses the magic she sensed as imagination."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_25_030",
+    "resolved_subject": "you and Madram fled",
+    "addressee": "a companion",
+    "register_level": "Gawain gruff",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_040_TN42000_25_028",
+    "resolved_subject": "let's not for now",
+    "addressee": "Avin",
+    "register_level": "Myle gentle",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_13",
+  "summary": "Diana finishes her ballad of two childhood friends, talks of Canapia fifteen years ago, of her own disbelief in light or dark, and lets slip her clan.",
+  "tone_profile": "lyrical, wry, mysterious",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_13_001",
+    "end_line_id": "1_040_TN42000_13_012",
+    "mood": "end of the song",
+    "pacing_hint": "hushed"
+   },
+   {
+    "start_line_id": "1_040_TN42000_13_013",
+    "end_line_id": "1_040_TN42000_13_028",
+    "mood": "talk and warning",
+    "pacing_hint": "stately"
+   },
+   {
+    "start_line_id": "1_040_TN42000_13_029",
+    "end_line_id": "1_040_TN42000_13_040",
+    "mood": "what do you believe",
+    "pacing_hint": "probing"
+   }
+  ],
+  "invariants": [
+   "Verses use the fixed English.",
+   "She believes in neither light nor darkness, sympathizes with spirits without worshipping them; her clan has no right to believe: cut off unexplained."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_13_039",
+    "resolved_subject": "my clan has no right",
+    "addressee": "Lutice",
+    "register_level": "archaic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_14",
+  "summary": "Diana shoos them on, sings her second song about a maiden in the broken land, banters, and guesses Avin charged the barrier of darkness and was saved.",
+  "tone_profile": "teasing, lyrical",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_14_001",
+    "end_line_id": "1_040_TN42000_14_012",
+    "mood": "farewell and trouble afar",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_040_TN42000_14_013",
+    "end_line_id": "1_040_TN42000_14_025",
+    "mood": "the song",
+    "pacing_hint": "hushed then comic"
+   },
+   {
+    "start_line_id": "1_040_TN42000_14_026",
+    "end_line_id": "1_040_TN42000_14_040",
+    "mood": "return and teasing",
+    "pacing_hint": "wry"
+   }
+  ],
+  "invariants": [
+   "The second song uses the fixed English.",
+   "It is by a genius musician of a few decades ago.",
+   "She saw Avin had even odds of going to the netherworld."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "1_040_TN42000_16",
+  "summary": "The Valkud guildmaster in several states: the last battle and volunteers, Douglas's sortie, the monster surge, Lucias refusing pay, Douglas turning in horns.",
+  "tone_profile": "grave, then friendly",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_16_001",
+    "end_line_id": "1_040_TN42000_16_008",
+    "mood": "war news",
+    "pacing_hint": "weighty"
+   },
+   {
+    "start_line_id": "1_040_TN42000_16_009",
+    "end_line_id": "1_040_TN42000_16_022",
+    "mood": "reports and rewards",
+    "pacing_hint": "businesslike"
+   }
+  ],
+  "invariants": [
+   "The Cathedral was taken eight years ago by the apostles of darkness.",
+   "Lucias did not take it as a job, so she refuses the reward."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_103_CH16005_01",
+  "summary": "The party saves Conrod from dark mages summoning monsters; he asks why Avin is not in the holy city with Aimel and Avin defers; then the battle opening lines.",
+  "tone_profile": "tense, then heavy",
+  "beats": [
+   {
+    "start_line_id": "2_103_CH16005_01_001",
+    "end_line_id": "2_103_CH16005_01_008",
+    "mood": "rescue",
+    "pacing_hint": "fast"
+   },
+   {
+    "start_line_id": "2_103_CH16005_01_009",
+    "end_line_id": "2_103_CH16005_01_017",
+    "mood": "explanations",
+    "pacing_hint": "slower, grave"
+   },
+   {
+    "start_line_id": "2_103_CH16005_01_018",
+    "end_line_id": "2_103_CH16005_01_032",
+    "mood": "the fight joined",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Conrod does not yet know about Myle or Aimel.",
+   "The mage at the back serves Belias directly."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_103_CH16005_01_016",
+    "resolved_subject": "narration",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_17",
+  "summary": "Valkud guild: Douglas reports Lucias killed the beast, guildmaster praises her; urgent jobs; Gawain thanked for joint training; Avin, hollow, says he is off duty; spell and shop lines.",
+  "tone_profile": "varied",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_17_001",
+    "end_line_id": "1_040_TN42000_17_016",
+    "mood": "rewards and jobs",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_040_TN42000_17_017",
+    "end_line_id": "1_040_TN42000_17_025",
+    "mood": "Gawain's visit",
+    "pacing_hint": "courteous"
+   },
+   {
+    "start_line_id": "1_040_TN42000_17_026",
+    "end_line_id": "1_040_TN42000_17_038",
+    "mood": "Avin low, spells",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "1_040_TN42000_17_039",
+    "end_line_id": "1_040_TN42000_17_040",
+    "mood": "shop",
+    "pacing_hint": "routine"
+   }
+  ],
+  "invariants": [
+   "Lucias is the top earner of the holy city and Dusis; Gawain is impressed by her, a student of Sword Saint Castor; Avin wonders who is meant."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_040_TN42000_17_024",
+    "resolved_subject": "who they mean",
+    "addressee": "Avin's thought",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_18",
+  "summary": "Valkud weapon shop, item shop and bartender: monsters, pilgrims, scarce Kito gold dust.",
+  "tone_profile": "everyday",
+  "beats": [
+   {
+    "start_line_id": "1_040_TN42000_18_001",
+    "end_line_id": "1_040_TN42000_18_022",
+    "mood": "shop lines",
+    "pacing_hint": "routine"
+   },
+   {
+    "start_line_id": "1_040_TN42000_18_023",
+    "end_line_id": "1_040_TN42000_18_031",
+    "mood": "bartender talk",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Monsters also plague the eastern continent; the Royal Army hunts across the sea."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_098_TN34005_03",
+  "summary": "The Conrods hear Myle is dead and Aimel taken; the baron regrets he cannot leave Baloa; Lutice and Lucias say each has a mission only they can do; farewells as the party leaves for Gear.",
+  "tone_profile": "grief, restraint, dignity",
+  "beats": [
+   {
+    "start_line_id": "2_098_TN34005_03_001",
+    "end_line_id": "2_098_TN34005_03_013",
+    "mood": "the news and Teresa's comfort",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_098_TN34005_03_014",
+    "end_line_id": "2_098_TN34005_03_029",
+    "mood": "duty",
+    "pacing_hint": "earnest"
+   },
+   {
+    "start_line_id": "2_098_TN34005_03_030",
+    "end_line_id": "2_098_TN34005_03_035",
+    "mood": "farewell",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Myle is dead and Aimel was taken; nothing about any revival.",
+   "Holding Baloa weakens the enemy and eases Avin's road."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_098_TN34005_03_034",
+    "resolved_subject": "both of you",
+    "addressee": "the Conrods",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "2_098_TN34005_03_035",
+    "resolved_subject": "Teresa surprised by 2人とも",
+    "addressee": "",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "2_104_RD17005_01",
+  "summary": "Signposts and direction reminders on the road to Gear.",
+  "tone_profile": "plain",
+  "beats": [
+   {
+    "start_line_id": "2_104_RD17005_01_001",
+    "end_line_id": "2_104_RD17005_01_007",
+    "mood": "directions",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Avin means to ask at the factory about the rare metal sword and to hurry to Gear."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "2_105_TN24005_07",
+  "summary": "In Gear Lutice will not face her brother Luca and waits at the inn; Lucias tells Avin to leave it be; then many separate direction reminders.",
+  "tone_profile": "quiet hurt, then prompts",
+  "beats": [
+   {
+    "start_line_id": "2_105_TN24005_07_001",
+    "end_line_id": "2_105_TN24005_07_024",
+    "mood": "Lutice holds back",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "2_105_TN24005_07_025",
+    "end_line_id": "2_105_TN24005_07_036",
+    "mood": "prompts",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Lutice feels she has not yet found her path and will not face Luca half-made.",
+   "Lucias tells Avin not to say anything unneeded to Luca."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "2_105_TN24005_07_025",
+    "resolved_subject": "Lutice urges to the mine",
+    "addressee": "Avin",
+    "register_level": "urgent",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_045_RD26000_01",
+  "summary": "Near Valkud they find Shannon, who has searched for Myle and collapses sure he is alive; Lucias then appears chasing the boy Jimmy, odd monsters attack, Douglas and Lucias fight side by side.",
+  "tone_profile": "fear, hope, then sparring",
+  "beats": [
+   {
+    "start_line_id": "1_045_RD26000_01_001",
+    "end_line_id": "1_045_RD26000_01_015",
+    "mood": "Shannon's faith",
+    "pacing_hint": "soft"
+   },
+   {
+    "start_line_id": "1_045_RD26000_01_016",
+    "end_line_id": "1_045_RD26000_01_027",
+    "mood": "Lucias and Jimmy",
+    "pacing_hint": "prickly"
+   },
+   {
+    "start_line_id": "1_045_RD26000_01_028",
+    "end_line_id": "1_045_RD26000_01_038",
+    "mood": "strange monsters",
+    "pacing_hint": "action, wary"
+   }
+  ],
+  "invariants": [
+   "Shannon feels Myle is alive; no one confirms it.",
+   "The monsters seemed controlled by someone unknown."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_045_RD26000_01_031",
+    "resolved_subject": "Douglas",
+    "addressee": "Lucias",
+    "register_level": "teasing",
+    "idiom_or_pun": "",
+    "subtext": "they share a master",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_072_TN26100_01",
+  "summary": "Borgade gloats over the flames and leaves; Madram says Baldus is his enemy too; Lutice holds her brother Luca, gravely hurt, who is glad she came back.",
+  "tone_profile": "menace, then grief",
+  "beats": [
+   {
+    "start_line_id": "1_072_TN26100_01_001",
+    "end_line_id": "1_072_TN26100_01_007",
+    "mood": "gloating",
+    "pacing_hint": "oily"
+   },
+   {
+    "start_line_id": "1_072_TN26100_01_008",
+    "end_line_id": "1_072_TN26100_01_011",
+    "mood": "Madram",
+    "pacing_hint": "cold"
+   },
+   {
+    "start_line_id": "1_072_TN26100_01_012",
+    "end_line_id": "1_072_TN26100_01_015",
+    "mood": "sister and brother",
+    "pacing_hint": "broken, slow"
+   }
+  ],
+  "invariants": [
+   "Madram did not help them out of friendship: Baldus is his enemy like Octum.",
+   "Luca is glad his sister came back; Lutice calls herself his sister."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_072_TN26100_01_015",
+    "resolved_subject": "姉さん = Lutice herself",
+    "addressee": "Luca",
+    "register_level": "tender",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

@@ -1,0 +1,719 @@
+[
+ {
+  "scene_id": "c1_009_ev01",
+  "summary": "On Negar landing Tobai offers to wait about two days for the ride back. Later Emena and Inta board; Viano sees them off; Rim finds Inta and learns he is leaving for good.",
+  "tone_profile": "warm, then a child's hurt",
+  "beats": [],
+  "invariants": [
+   "Tobai had meant to leave them on the island had Galga not struck",
+   "The island stays Emena's home; she can always come back",
+   "Inta thinks it is only a boat ride until Emena says they will live on the mainland"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_009_ev01_007",
+    "resolved_subject": "Tobai",
+    "addressee": "Chris",
+    "register_level": "rough",
+    "idiom_or_pun": "乗り掛かった船: in for a penny, and literally about boats",
+    "subtext": "gruff kindness",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_009_ev01_017",
+    "resolved_subject": "Viano",
+    "addressee": "Emena",
+    "register_level": "gentle",
+    "idiom_or_pun": "みんな = the villagers she is leaving without telling",
+    "subtext": "he will explain to them",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_009_ev01_025",
+    "resolved_subject": "Rim",
+    "addressee": "Inta",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "calling from offscreen",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_049_ev",
+  "summary": "Chris suggests leaving a shy-seeming soldier alone; Julio guesses he guards empty places; narration: Lodi sleeps.",
+  "tone_profile": "quiet, gently funny",
+  "beats": [],
+  "invariants": [
+   "The soldier says nothing",
+   "Lodi is asleep"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_049_ev_002",
+    "resolved_subject": "we",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "かわいそう = it's unkind to keep bothering him",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_009_ev02",
+  "summary": "Viano explains to Rim why they leave quietly; the boys promise letters; smiles for a sailing; Tobai agrees to take the passengers and waits.",
+  "tone_profile": "tearful then brisk",
+  "beats": [],
+  "invariants": [
+   "Departures should be seen off with smiles for luck",
+   "Tobai already knows Emena and Inta are the passengers",
+   "Drift ice will not close the sea for two or three days"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_009_ev02_019",
+    "resolved_subject": "Chris",
+    "addressee": "Tobai",
+    "register_level": "casual",
+    "idiom_or_pun": "そう言うわけなの = so that's how it is",
+    "subtext": "explaining the extra passengers",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_009_ev02_020",
+    "resolved_subject": "Tobai",
+    "addressee": "Chris",
+    "register_level": "rough",
+    "idiom_or_pun": "ガッテン承知の助: playful old-sailor 'got it'",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_009_ev02_028",
+    "resolved_subject": "Tobai",
+    "addressee": "Chris",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "no hurry",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_009_np",
+  "summary": "A man, Nick, mutters that Lodi rowed off alone after Galga; Inta is eager to board and wishes he had brought Rim.",
+  "tone_profile": "worried; childish",
+  "beats": [],
+  "invariants": [
+   "Lodi went alone, in a tiny boat"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_021_ev",
+  "summary": "On the road they meet Emena and Inta; the house is gone, the Sharine badly damaged; Chris offers them a ride on the fishing boat.",
+  "tone_profile": "polite, subdued",
+  "beats": [],
+  "invariants": [
+   "Emena plans to move to relatives on the mainland before drift ice closes the sea",
+   "They will wait in the harbor warehouse"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_013_np01",
+  "summary": "Ruined Tegra: innkeeper Jessica grumbles; Kitero blurts Emena's secret; Rim shows his wrecked home, a Chapel, and wonders where Inta is.",
+  "tone_profile": "wry amid ruin",
+  "beats": [],
+  "invariants": [
+   "Emena asked the neighbors to keep her leaving secret",
+   "Rim does not yet know Inta is leaving",
+   "Rim's mother runs the Chapel; Chris's home is one too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_013_np01_005",
+    "resolved_subject": "anyone",
+    "addressee": "travelers",
+    "register_level": "casual",
+    "idiom_or_pun": "言っちゃった = oops, I said it",
+    "subtext": "blurted secret",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np01_012",
+    "resolved_subject": "Chris's",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "お姉ちゃん = miss",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_013_np02",
+  "summary": "They deliver three Crimson Flames to Old Kevin and are rewarded; he tells how Galga killed his son, and Lodi's vow of revenge.",
+  "tone_profile": "grateful, then grave",
+  "beats": [],
+  "invariants": [
+   "The gems would have turned into bombs if left longer",
+   "Lodi's father (Kevin's son) was killed by Galga on Lodi's first fishing trip",
+   "Lodi drifted three days",
+   "Galga is normally gentle but goes wild as if possessed",
+   "Lodi came back and Galga appeared too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_013_np02_001",
+    "resolved_subject": "they",
+    "addressee": "Chris",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "thanks for running the errand",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np02_016",
+    "resolved_subject": "Lodi",
+    "addressee": "self",
+    "register_level": "old",
+    "idiom_or_pun": "命を捨てる",
+    "subtext": "fear for his grandson",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np02_018",
+    "resolved_subject": "the man at the landing",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np02_040",
+    "resolved_subject": "Chris",
+    "addressee": "Old Kevin",
+    "register_level": "polite",
+    "idiom_or_pun": "まだなの = not yet; Julio got lost",
+    "subtext": "she covers the delay",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_013_np03",
+  "summary": "Kevin asks them to fetch three gems from the peat pool, warning of overgrown explosive ones; Chapel Master Maul offers magic; Pyle remarks on Lodi's bad luck.",
+  "tone_profile": "chatty, caring",
+  "beats": [],
+  "invariants": [
+   "Gems must be left in peat neither too short nor too long",
+   "Kevin hurt his back fleeing Galga",
+   "Overgrown gems explode at a small shock",
+   "Three gems in the pool at the bottom of the mine",
+   "Lodi was down the mine when Galga came"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_013_np03_010",
+    "resolved_subject": "Julio had balked",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np03_030",
+    "resolved_subject": "a stranger's children worry, unlike Lodi",
+    "addressee": "self",
+    "register_level": "old",
+    "idiom_or_pun": "他人のお子でさえ",
+    "subtext": "grumble at his grandson",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np03_033",
+    "resolved_subject": "it",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "たまんねー = that's got to hurt",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_013_np03_035",
+    "resolved_subject": "Maul",
+    "addressee": "pilgrims",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "the Chapel stays open though wrecked",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_013_np04",
+  "summary": "Shopkeepers Jack and Coil; Nick tells how Kevin became the island's best gem maker.",
+  "tone_profile": "cheerful trade talk",
+  "beats": [],
+  "invariants": [
+   "15 pia to the goa",
+   "Kevin was once a fisherman",
+   "Red gems come from raising pearl oysters in peat"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_013_np04_024",
+    "resolved_subject": "anyone",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "アコヤ貝 = pearl oyster",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_015_np",
+  "summary": "Viano, then Emena's readiness; Mayor Elek recalls the witch's prophecy; Mrs. Scala credits a witch for showing them peat.",
+  "tone_profile": "weary, grave",
+  "beats": [],
+  "invariants": [
+   "Prophecy fixed wording",
+   "A witch came about twenty years ago and was laughed at",
+   "The witch probably saw this ruin in the mirror",
+   "She told them of peat in the cave; before that only fishing",
+   "The White Witch is not named here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_015_np_009",
+    "resolved_subject": "Emena",
+    "addressee": "self",
+    "register_level": "dignified",
+    "idiom_or_pun": "御恩返し",
+    "subtext": "she repays the island by helping",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_015_np_021",
+    "resolved_subject": "Mayor",
+    "addressee": "pilgrims",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "quoting the witch",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_015_ev",
+  "summary": "Emena was about to fetch Inta; he cheers; Viano walks them down.",
+  "tone_profile": "light",
+  "beats": [],
+  "invariants": [
+   "Viano goes with them part of the way"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_019_ev01",
+  "summary": "At the damaged Sharine the Sage shows the mirror; it shows Galga and a red light; next is Ignis. Paste will stay to help; the pair decide to go back to Tegra.",
+  "tone_profile": "solemn then uneasy",
+  "beats": [],
+  "invariants": [
+   "Pilgrimage became common for ordinary people only about twenty years ago",
+   "Witches and the five mirrors are linked, perhaps the mirrors were theirs",
+   "Visions are not certain to come true",
+   "Every answer lies in Oldos",
+   "Next: Ignis, at Serpent's Tongue east of Amdera Castle",
+   "They saw Galga and a red light",
+   "Tobai is waiting at the harbor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_019_ev01_012",
+    "resolved_subject": "the Sage",
+    "addressee": "pilgrims",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "reassures, sends them on",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_019_ev01_021",
+    "resolved_subject": "red light",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she is shaken",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_019_ev01_033",
+    "resolved_subject": "Old Kevin or Paste",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "おじいさん",
+    "subtext": "ask an old man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_019_ev02",
+  "summary": "Paste greets them; Julio reads of Ramon's treasure and Thomas; the Sage asks them to wait.",
+  "tone_profile": "cozy, storybook",
+  "beats": [],
+  "invariants": [
+   "Thomas and his brave fleet sank Ramon's fleet in the Emerald Sea",
+   "Treasure of hundreds of millions of pia never found"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_019_ev02_009",
+    "resolved_subject": "Ramon and his fleet",
+    "addressee": "reader",
+    "register_level": "book",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_019_np",
+  "summary": "Paste and Hofka fret over the shaken Sage; the Sage wishes them a fruitful journey.",
+  "tone_profile": "gentle concern",
+  "beats": [],
+  "invariants": [
+   "The Sage withdrew to the back after Galga appeared"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_019_np_001",
+    "resolved_subject": "you",
+    "addressee": "pilgrims",
+    "register_level": "old",
+    "idiom_or_pun": "",
+    "subtext": "trails off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_023_np",
+  "summary": "Miner Ben guides at the fork; Miner Mock minds the mine entrance.",
+  "tone_profile": "friendly",
+  "beats": [],
+  "invariants": [
+   "North: peat mine; east: Tegra Sharine",
+   "The ground is loose after Galga passed overhead"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_023_np_030",
+    "resolved_subject": "Ben",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "ベンちゃん = Ben, familiar",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_027_ev",
+  "summary": "Miner Rob startles them for fun; they go on; a scream (Rob's prank again) and the elevator.",
+  "tone_profile": "spooky then comic",
+  "beats": [],
+  "invariants": [
+   "The scream is a man's voice",
+   "Kevin's gems are the best"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_027_ev_011",
+    "resolved_subject": "people like him",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "wary of more pranksters",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_027_ev_018",
+    "resolved_subject": "unseen man",
+    "addressee": "",
+    "register_level": "shout",
+    "idiom_or_pun": "",
+    "subtext": "prank",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_027_np",
+  "summary": "Zeil says Rob's hobby is scaring visitors.",
+  "tone_profile": "amused",
+  "beats": [],
+  "invariants": [
+   "Elevator is on the north side"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_031_ev01",
+  "summary": "At the peat pool miners Ted, Bolly and Ail; a quake blocks the passage; the miners plot a risky method.",
+  "tone_profile": "comic peril",
+  "beats": [],
+  "invariants": [
+   "There is no other exit",
+   "The method is left unsaid here",
+   "Kids overhear them"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_031_ev01_022",
+    "resolved_subject": "exit",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "long pause then 'none'",
+    "subtext": "comic flat no",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_031_np",
+  "summary": "Bolly on peat and a bit of coal; the pool is west.",
+  "tone_profile": "chatty",
+  "beats": [],
+  "invariants": [
+   "Peat pool is west along the cave"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_031_ev02",
+  "summary": "The plan: roll an overgrown Crimson Flame into the rubble; they fetch gems; a quake follows.",
+  "tone_profile": "comic tension",
+  "beats": [],
+  "invariants": [
+   "Roll it, don't drop it",
+   "Warn before rolling",
+   "Three gems sunk in all"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_031_ev02_006",
+    "resolved_subject": "anyone",
+    "addressee": "Ted",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sarcasm",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_032_ev",
+  "summary": "The blast works, then a new collapse buries everyone; miners look for a new hole.",
+  "tone_profile": "relief then dismay",
+  "beats": [],
+  "invariants": [
+   "The blast likely caused the new collapse",
+   "Everyone is now buried alive, miners too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_032_ev_031",
+    "resolved_subject": "we",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "they must tell the miners",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_032_np",
+  "summary": "They tell Bolly everyone is buried; parting lines.",
+  "tone_profile": "sheepish",
+  "beats": [],
+  "invariants": [
+   "Another spot caved in from the blast"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_031_ev03",
+  "summary": "Stuck at the lowest level; narration says someone is beyond the rock.",
+  "tone_profile": "anxious",
+  "beats": [],
+  "invariants": [
+   "This is the bottom of the mine",
+   "Someone is on the other side"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_033_ev",
+  "summary": "Sand pours from the ceiling; a shoulder tower; Chris warns them not to peek; she opens a hole and climbs out.",
+  "tone_profile": "comic, hopeful",
+  "beats": [],
+  "invariants": [
+   "Chris is on top (miners say boy first, then miss climbs); Bolly's 'I can see' is the peeking joke, not spelled out",
+   "The hole leads up"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_033_ev_009",
+    "resolved_subject": "boy",
+    "addressee": "Julio",
+    "register_level": "rough",
+    "idiom_or_pun": "肩車",
+    "subtext": "Julio is in the tower",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_033_ev_012",
+    "resolved_subject": "Bolly sees up her skirt",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "見える",
+    "subtext": "keep innocent and unexplained; she is 15",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_033_np",
+  "summary": "Miners think the falling sand means a natural hole; Ted asks Chris to climb; talk of the second big gem.",
+  "tone_profile": "practical",
+  "beats": [],
+  "invariants": [
+   "Ail thinks his own dig is above",
+   "There were two overgrown gems; one is missing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_033_np_009",
+    "resolved_subject": "this spot's above",
+    "addressee": "miners",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "hunch",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_029_ev",
+  "summary": "Safe on the upper floor; Ail recognizes his dig; miners send them off.",
+  "tone_profile": "relieved",
+  "beats": [],
+  "invariants": [
+   "It is where Ail was digging"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_029_np",
+  "summary": "Miners on the levels: Siraf, Ted, Bolly, Ail.",
+  "tone_profile": "friendly",
+  "beats": [],
+  "invariants": [
+   "Siraf is told of the cave-in",
+   "Elevator in the next gallery",
+   "Turn left at the minecart; right goes back to the pool"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_001_ev",
+  "summary": "Departure from Negar with farewells; Julio wonders if the White Witch was good or frightening; Inta plays Captain Thomas with Tobai as Ramon; landing below the cliff.",
+  "tone_profile": "storybook, tender",
+  "beats": [],
+  "invariants": [
+   "Some say Menarth's troubles are the witch's curse, others thank her for peat",
+   "Tobai will land them past the landslide",
+   "Emena and Inta stay in Arude, later Neeri"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_001_ev_013",
+    "resolved_subject": "witch",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "おとぎ話の魔女",
+    "subtext": "he wants to know what she was like",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_001_ev_010",
+    "resolved_subject": "people on Negar",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_001_ev_015",
+    "resolved_subject": "Inta caught Ramon (Tobai)",
+    "addressee": "Emena",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "game",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_001_np",
+  "summary": "On deck Inta plays on; Tobai explains the route.",
+  "tone_profile": "breezy",
+  "beats": [],
+  "invariants": [
+   "Return trip the wind is against them",
+   "Tobai plays Ramon unwillingly"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c1_002_ev01",
+  "summary": "Inta is seasick; the pair give medicine; Emena gives boiled and dried wheat; Julio and Chris learn of her resolve; Tobai goes up on deck.",
+  "tone_profile": "gentle, grateful",
+  "beats": [],
+  "invariants": [
+   "Emena expects hardship but will try for Inta",
+   "Thalatta is not a passenger ship and carries no medicine",
+   "Medicine came from Captain Silva"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c1_002_ev01_010",
+    "resolved_subject": "Julio and Chris",
+    "addressee": "Inta",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃん、お姉ちゃん = mister and miss, not kin",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c1_002_ev01_022",
+    "resolved_subject": "Inta",
+    "addressee": "Tobai",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

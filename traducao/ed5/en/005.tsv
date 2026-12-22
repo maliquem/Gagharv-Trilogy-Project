@@ -1,0 +1,843 @@
+c0_m006_10_001	Across the sea there's some clever swindler called Heron Froude, I hear, who only cheats the bad ones and is making quite a name for himself.
+c0_m006_10_002	But the bag snatcher working round here is just a small-time crook. Nothing but a plague on ordinary folk. I do wish someone would catch him soon...
+c0_m006_10_003	When times are hard or you're feeling low, there's nothing like listening to music.
+c0_m006_10_004	Lovely, that.
+c0_m006_10_005	Word is, this place has a fine troupe dropping by.
+c0_m006_10_006	What troupe?
+c0_m006_10_007	I mean you folks!
+c0_m006_10_008	Folks are saying good things about you.
+c0_m006_10_009	Oh, wow, thank you!
+c0_m006_10_010	This tavern seems to do pretty well for itself. Plenty of variety in the meals, and they taste good. Yes, three stars.
+c0_m006_10_011	...Just kidding. I'm no food critic, and no travel writer either. Rating everything in stars is a hobby of mine.
+c0_m006_10_012	This tavern seems to do pretty well for itself.
+c0_m006_10_013	Plenty of variety in the meals, and they taste good. There's a stage, too, so four stars.
+c0_m006_10_014	...Just kidding. I'm no food critic, and no travel writer either. Rating everything in stars is a hobby of mine.
+c0_m006_10_015	Let's see, as for you folks today...
+c0_m006_10_016	Passport booklet stolen. Too bad.
+c0_m006_10_017	One star.
+c0_m006_10_018	This tavern seems to do pretty well for itself.
+c0_m006_10_019	Plenty of variety in the meals, and they taste good. It's near the sea, too, so five stars.
+c0_m006_10_020	...Just kidding. I'm no food critic, and no travel writer either. Rating everything in stars is a hobby of mine.
+c0_m006_10_021	Let's see, as for you folks today...
+c0_m006_10_022	Passport booklet recovered in grand style.
+c0_m006_10_023	Ten stars.
+c0_m006_11_001	Retlad is the smallest country in all Weltluna, and it's usually a sleepy sort of place. But before and after the Pinsel recital, it really comes alive.
+c0_m006_11_002	Never mind once every four years. I wish they'd hold the recital every year...
+c0_m006_11_003	What, thieves stole your {ITEM}?
+c0_m006_11_004	Anyone suspicious... I don't think they came past here.
+c0_m006_11_005	If it hasn't been long since your {ITEM} was taken, the thief may still be hiding somewhere in town.
+c0_m006_11_006	So that's it. The thieves were hiding under the warehouse.
+c0_m006_11_007	No wonder Zuban and Ian, working right there in the warehouse, never noticed them, hiding underground like that. Nobody's used the spare storeroom down below in years.
+c0_m006_11_008	I'm so glad you found your {ITEM}.
+c0_m006_11_009	Say, have you heard of Captain Thomas?
+c0_m006_11_010	He's a pirate who's been the talk lately. Puts the wicked pirates in their place. A pirate on the side of justice, they say. Sailors can't stop going on about him.
+c0_m006_11_011	Sad to say, there's bad folk in this world. Tough luck for you.
+c0_m006_11_012	Thieves hiding under the warehouse, were they?
+c0_m006_11_013	This town's turned into a dangerous place too...
+c0_m006_11_014	Thieves, pirates, swindlers... So now even Retlad gets to hear such alarming talk.
+c0_m006_11_015	What a nasty world it is...
+c0_m006_11_016	They say thieves swindled a young lady over on the east side out of all her luggage, too...
+c0_m006_11_017	What a dreadful world we live in...
+c0_m006_11_018	Oho, you beat the thieves, did you? Well done. Splendid!
+c0_m006_11_019	Mmm, it's been a long while since I heard a tale that cheered me up so.
+c0_m006_12_001	I'm a traveler, you see.
+c0_m006_12_002	I was thinking, what a kind person, and the moment I set my bags down, off they went with them.
+c0_m006_12_003	...
+c0_m006_12_004	My {ITEM}, my money, my change of clothes, my souvenirs, my snacks, they took it all, all of it, every bit.
+c0_m006_12_005	You'd better watch out.
+c0_m006_12_006	...Gulp.
+c0_m006_12_007	Money I can manage if I work, but it takes ages to get an entry permit reissued. You'd better watch out.
+c0_m006_12_008	I'm a traveler, you know.
+c0_m006_12_009	I was thinking, what a kind person, and the moment I set my bags down, off they went with them.
+c0_m006_12_010	...So are we.
+c0_m006_12_011	My {ITEM}, my money, my change of clothes, my souvenirs, my snacks, they took it all, all of it, every bit.
+c0_m006_12_012	...In our case it's only the {ITEM}.
+c0_m006_12_013	Money I can manage if I work, but it takes ages to get an entry permit reissued. Tough luck for you.
+c0_m006_12_014	You got your {ITEM} back?
+c0_m006_12_015	I'm so glad for you.
+c0_m006_12_016	{C13}The girl looks terribly forlorn.
+c0_m006_12_017	Is something the matter, young lady? You look very forlorn.
+c0_m006_12_018	I've gotten separated from the family I was traveling with...
+c0_m006_12_019	We'd agreed that if we got parted, we'd meet in front of the inn tavern. I've been waiting for days, but they haven't come.
+c0_m006_12_020	Um... is there anything we can do to help?
+c0_m006_12_021	Thank you. But I'll wait a little longer.
+c0_m006_12_022	{C13}The girl looks terribly forlorn.
+c0_m006_12_023	Young lady, you wouldn't happen to be Anka, would you?
+c0_m006_12_024	Oh, yes. I am.
+c0_m006_12_025	Then you're with Purge, the lady at the inn in Pinsel...
+c0_m006_12_026	So we were right.
+c0_m006_12_027	Your mother and your little sister are waiting for you at the inn in Pinsel. It seems each of you had the wrong inn in mind for meeting.
+c0_m006_12_028	Goodness!? So that's what happened.
+c0_m006_12_029	{C13}The girl's face lit up.
+c0_m006_12_030	Thank you for telling me.
+c0_m006_12_031	I must go right away.
+c0_m006_12_032	Well then, I'll take my leave.
+c0_m006_13_001	So this is Fagott, the port town that's Retlad's front door. What a pretty harbor. The girl I saw at the landing just now was pretty too.
+c0_m006_13_002	If you stand around daydreaming like that, some crook will set his sights on you.
+c0_m006_13_003	Huh? Oh, yes.
+c0_m006_13_004	Sightseers from out of town are easier game for crooks than the locals are... I'd better be careful.
+c0_m006_13_005	You don't look like you're from around here either.
+c0_m006_13_006	Listen, let me give you a word of advice.
+c0_m006_13_007	Sightseers from out of town are easier game for crooks than the locals are... You've got to be careful.
+c0_m006_13_008	...
+c0_m006_13_009	Oh. Looks like I'm a bit late.
+c0_m006_13_010	Well, don't let it get you down.
+c0_m006_13_011	Bad luck doesn't go on forever, you know.
+c0_m006_13_012	You caught the culprits yourselves? How splendid! That gives me a grand story to take home.
+c0_m006_13_013	When I get back to my village, I'll tell everyone, with a little exaggeration!
+c0_m006_13_014	Weltluna stretches a long way from east to west, with an inland sea cutting straight across it, you see.
+c0_m006_13_015	So to get to another country, you mostly have to cross the water by ship. Still, traveling by ship is grand.
+c0_m006_13_016	I love ships.
+c0_m006_13_017	The ferry still hasn't come. I wish it'd hurry up.
+c0_m006_13_018	I'm already in the mood to be on board, so the waiting's agony. ...You know that feeling, don't you?
+c0_m006_13_019	I've got a feeling the ferry's due any time now. It's only a hunch, though.
+c0_m006_13_020	If I don't think so, I can't bear the waiting.
+c0_m006_14_001	A man was looking at me and grinning just now.
+c0_m006_14_002	It gave me the creeps, but he didn't seem a bad sort, so I let him be. I wonder if he wanted something from me...
+c0_m006_14_003	I wish that ferry would hurry up and get here. It's so dull just sitting here waiting.
+c0_m006_14_004	I must be careful not to lose my {ITEM}. It'd be no good if the ship came at last and I couldn't board.
+c0_m006_14_005	...
+c0_m006_14_006	Oh, I've had all I can take.
+c0_m006_14_007	Regular ferry, my foot! It never once comes on time.
+c0_m006_14_008	When I get home, I'm writing to the Shipping Association about this!
+c0_m006_14_009	There's just two of us sorting everything that comes into Retlad and everything going out. My head's spinning.
+c0_m006_14_010	What do you think? Packed with cargo, isn't it? It's hard going.
+c0_m006_14_011	There's a spare storeroom downstairs, too. We're not full enough to need it yet, though, which is a mercy.
+c0_m006_14_012	A drink after a good stint in the warehouse is the best thing there is.
+c0_m006_14_013	Sorting cargo here, there and everywhere by where it's headed takes more strength than you'd think.
+c0_m006_14_014	I'll build myself up here and give it another good go tomorrow.
+c0_m006_14_015	Thieves hiding in the spare storeroom downstairs, and I never had the faintest idea.
+c0_m006_14_016	Gave me quite a turn.
+c0_m006_14_017	Right, so you're from Lacos Palma.
+c0_m006_14_018	The dye from Lacos Palma is first-rate, so it has a fine name even in countries overseas.
+c0_m006_14_019	Ian and I sort the warehouse cargo between us, but lately things have been turning up somewhere other than where we thought we'd put them.
+c0_m006_14_020	Are we just getting forgetful...?
+c0_m006_14_021	I had a quick look to see whether the thieves had rummaged through the cargo here, but there's no sign anything was touched.
+c0_m006_14_022	They were so busy trying to get out of the country that they couldn't spare a hand for the cargo right under their noses. What a pair of blockheads, eh?
+c0_m006_14_023	And you found them when they went to the item shop to buy ink remover so they could forge the passport booklet, didn't you?
+c0_m006_14_024	As if the item shop here would sell ink remover. Those fellows are a few strings short.
+c0_m006_03_001	And what business would you have with these children?
+c0_m006_03_002	Huh...? I-I'm nobody suspicious...
+c0_m006_03_003	He says chewing on a red pepper is good for seasickness. Ever heard that one, Grandpa?
+c0_m006_03_004	Hm? Oh, I see.
+c0_m006_03_005	You were talking about seasickness, so he got worried and spoke up. My apologies.
+c0_m006_03_006	Back where I come from, red pepper's the thing for seasickness. Always has been. Got a problem with that?
+c0_m006_03_007	No, no, I'm sorry. Don't be sore.
+c0_m006_03_008	It's news to me that red pepper cures seasickness, but now you mention it, it does sound as if it might.
+c0_m006_03_009	Here, then, have a bite of this.
+c0_m006_03_010	{C13}Forte and the others were handed red peppers.
+c0_m006_03_011	I expect it gives a real sting?
+c0_m006_03_012	Course it does, it's red pepper. But you know what they say: the nastier the medicine, the better it works.
+c0_m006_03_013	Shall we give it a try?
+c0_m006_03_014	Mm.
+c0_m006_03_015	Looks like fun.
+c0_m006_03_016	Here goes, take a bite!
+c0_m006_03_017	One, two, chomp...
+c0_m006_03_018	{C13}Forte and the others bit into the red peppers.
+c0_m006_03_019	Hmm...
+c0_m006_03_020	...Hah!!
+c0_m006_03_021	{S28}Yeeeowww!!
+c0_m006_03_022	What's the matter? You're making such a fuss. It's not hot enough to thrash about like that, is it?
+c0_m006_03_023	...Hm?
+c0_m006_03_024	{S28}It stiiiiiings!!
+c0_m006_03_025	Now even Una's hopping about. It's not the least bit hot.
+c0_m006_03_026	Say there, friend.
+c0_m006_03_027	Give me a good big heap more, would you?
+c0_m006_03_028	Hey, whoa. That's way too much, even for...
+c0_m006_03_029	{S36}Hwaaaaaaah!!
+c0_m006_03_030	Water, water, I say water!!
+c0_m006_03_031	Haah, haah, haah... W-Waddah!
+c0_m006_03_032	Hawawawa... Water!! Water!!
+c0_m006_03_033	Heh heh. Passport booklet, all mine!
+c0_m006_03_034	Boss, what about the other goodies?
+c0_m006_03_035	A pro only lays hands on what he needs, see?
+c0_m006_03_036	That's the secret to lasting in this line of work.
+c0_m006_03_037	That's our Boss.
+c0_m326_02_001	The judges' results have just arrived. Now, on whom will the goddess of melody smile?
+c0_m326_02_002	Let us have all our contestants take the stage once more.
+c0_m326_02_003	Contestants, if you please!
+c0_m326_02_004	The Pinsel recital, held once every four years. Not only is the winner awarded the honor of victory,
+c0_m326_02_005	but, wonder of wonders, the top two
+c0_m326_02_006	are also granted the right to take part in next year's international concert at the Cavallo International Theater, in Melherose's city of the arts!
+c0_m326_02_007	And now, the results!
+c0_m326_02_008	In third place!
+c0_m326_02_009	Pepeka, who played the ocarina for us! Congratulations!
+c0_m326_02_010	I can't believe it!
+c0_m326_02_011	Next, our runner-up!
+c0_m326_02_012	Young Forte, who came to join us from Lacos Palma!
+c0_m326_02_013	Congratulations!
+c0_m326_02_014	Waaah! It's Forty! Yes!
+c0_m326_02_015	At last, the moment to announce our winner!
+c0_m326_02_016	The winner is...
+c0_m326_02_017	Altos, who came to join us from Graysur!
+c0_m326_02_018	I hear the splendid tone of his violin left the judges quite enraptured.
+c0_m326_02_019	And now, our winner and runner-up, Altos and young Forte. Would you both step one pace forward?
+c0_m326_02_020	You have both been granted the right to take part in the international concert at the Cavallo International Theater.
+c0_m326_02_021	Congratulations!
+c0_m326_02_022	Yes, Forty! That's wonderful!
+c0_m326_02_023	Forty, you're amazing!
+c0_m326_02_024	Second place! I knew you could do it.
+c0_m326_02_025	Yeah... thanks.
+c0_m326_02_026	What's wrong, Forty? You don't look very happy.
+c0_m326_02_027	Coming in second is really something, you know.
+c0_m326_02_028	It's all right to be glad.
+c0_m326_02_029	...Yeah.
+c0_m332_02_001	The judges' results have just arrived. Now, on whom will the goddess of melody smile?
+c0_m332_02_002	Let us have all our contestants take the stage once more.
+c0_m332_02_003	Contestants, if you please!
+c0_m332_02_004	The Pinsel recital, held once every four years. Not only is the winner awarded the honor of victory,
+c0_m332_02_005	but, wonder of wonders, the top two
+c0_m332_02_006	are also granted the right to take part in next year's international concert at the Cavallo International Theater, in Melherose's city of the arts!
+c0_m332_02_007	And now, the results!
+c0_m332_02_008	In third place!
+c0_m332_02_009	Pepeka, who played the ocarina for us! Congratulations!
+c0_m332_02_010	I can't believe it!
+c0_m332_02_011	Next, our runner-up!
+c0_m332_02_012	Young Forte, who came to join us from Lacos Palma!
+c0_m332_02_013	Congratulations!
+c0_m332_02_014	Waaah! It's Forty! Yes!
+c0_m332_02_015	At last, the moment to announce our winner!
+c0_m332_02_016	The winner is...
+c0_m332_02_017	Altos, who came to join us from Graysur!
+c0_m332_02_018	I hear the splendid tone of his violin left the judges quite enraptured.
+c0_m332_02_019	And now, our winner and runner-up, Altos and young Forte. Would you both step one pace forward?
+c0_m332_02_020	You have both been granted the right to take part in the international concert at the Cavallo International Theater.
+c0_m332_02_021	Congratulations!
+c0_m332_02_022	Yes, Forty! That's wonderful!
+c0_m332_02_023	Forty, you're amazing!
+c0_m332_02_024	Second place! I knew you could do it.
+c0_m332_02_025	Yeah... thanks.
+c0_m332_02_026	What's wrong, Forty? You don't look very happy.
+c0_m332_02_027	Coming in second is really something, you know.
+c0_m332_02_028	It's all right to be glad.
+c0_m332_02_029	...Yeah.
+c0_m006_04_001	Those folks'll be coming back any moment.
+c0_m006_04_002	Let's clear out.
+c0_m006_04_003	Right.
+c0_m006_04_004	Haah... haah...
+c0_m006_04_005	Ugh... that was just awful.
+c0_m006_04_006	Yeah... I thought I was going to die.
+c0_m006_04_007	I-I thought it'd taken years off my life.
+c0_m006_04_008	Huh? Our bag's open.
+c0_m006_04_009	Huh...?
+c0_m006_04_010	Oh no!?
+c0_m006_04_011	We've been robbed... It was that fellow just now.
+c0_m006_04_012	Huh? What's wrong?
+c0_m006_04_013	{C13}The {ITEM} is nowhere to be found!
+c0_m006_04_014	This is bad... With our {ITEM} stolen, we can't even board a ship.
+c0_m006_04_015	Wh-What do we do?
+c0_m006_04_016	The red pepper did it.
+c0_m006_04_017	They've got to be around here still. We have to find them quick and get it back.
+c0_m006_04_018	Once we've got the {ITEM} back, I'm going to make that fellow eat the rest of the red peppers.
+c0_m006_04_019	I won't rest easy till I do.
+c0_m006_04_020	Whine...
+c0_m006_04_021	Hm...!?
+c0_m006_04_022	Is there someone in the item shop?
+c0_m006_04_023	Our red pepper culprit is in the item shop.
+c0_m006_04_024	I hadn't noticed.
+c0_m006_04_025	Aye, I'd have walked right past myself if Jan hadn't told me.
+c0_m006_04_026	Good work, Jan.
+c0_m006_04_027	Whine...
+c0_m006_04_028	If we follow him, he'll lead us to wherever the {ITEM} is.
+c0_m006_04_029	Heh heh heh... I'll have him chewing on this red pepper.
+c0_m006_04_030	(Grandpa... you really hold a grudge.)
+c0_m006_04_031	Tch. The least they could do is stock ink remover.
+c0_m006_04_032	Calls itself an item shop. Sheesh.
+c0_m006_04_033	He's coming out!
+c0_m006_04_034	Hide!
+c0_m006_04_035	After him.
+c0_m006_04_036	He went in here.
+c0_m006_04_037	We've got to get that {ITEM} back.
+c0_m006_04_038	There's no telling what's in there. Let's go carefully.
+c0_m001_01_001	Grandpa, are we going back to the village?
+c0_m001_01_002	We've only just had that big send-off, so it's a bit awkward to walk back in.
+c0_m001_01_003	It really is.
+c0_m001_01_004	That it is.
+c0_m001_01_005	Woof...
+c0_m001_01_006	(Oh... we've ended up back in Lacos Palma.)
+c0_m001_01_007	(And after Grandma Shera went to the trouble of arranging things...)
+c0_m001_01_008	Here we are.
+c0_m001_01_009	Grandpa, it's too embarrassing. We can't go back into the village.
+c0_m001_01_010	No, we can't.
+c0_m001_01_011	In all my long history on the road, getting stranded because someone stole my passport booklet is a first.
+c0_m001_01_012	Let's get away from here before we run into anyone from Lacos Palma.
+c0_m001_01_013	I don't think it's anything to be ashamed of, but if they hear our passport booklet got stolen, they'll all worry.
+c0_m001_01_014	True enough.
+c0_m001_01_015	Forte, Una. Whenever I set out to travel the world, I always think this.
+c0_m001_01_016	Look back, and there's the road you know so well.
+c0_m001_01_017	Look ahead, and there's a road that leads to new adventures.
+c0_m001_01_018	And the next time I come back along this road, I wonder, what treasure in my heart will I have found?
+c0_m001_01_019	A treasure in our hearts?
+c0_m001_01_020	Aye.
+c0_m001_01_021	You're quite the romantic, Old Mac.
+c0_m001_01_022	Ha ha ha, maybe I am.
+c0_m001_01_023	When our journey's over and we walk back up this road, I wonder what treasure in our hearts we'll have found.
+c0_m001_01_024	I'm sure you'll find a wonderful treasure.
+c0_m001_01_025	Aye.
+c0_m001_01_026	Still, something doesn't feel quite settled, does it?
+c0_m001_01_027	Clanca's waterway is still cloudy with poison.
+c0_m001_01_028	So it is. Let's go back to Clanca and sort it out properly.
+c0_m326_03_001	Grandpa, are you really going off on the road?
+c0_m326_03_002	Aye, now that I've got the map. My dream isn't just a dream anymore. As soon as we're back in the village, I'll get ready to leave.
+c0_m326_03_003	I'm coming with you.
+c0_m326_03_004	Eh...?
+c0_m326_03_005	...?
+c0_m326_03_006	Forte, what did you just say?
+c0_m326_03_007	{S28}I'm coming with you!
+c0_m326_03_008	...
+c0_m326_03_009	You want to travel the road with me?
+c0_m326_03_010	Yes, I do.
+c0_m326_03_011	I've started wanting to take music seriously. So I'm going with you, Grandpa.
+c0_m326_03_012	I'm going to be a player everyone loves, just like you.
+c0_m326_03_013	Well said, Forte!
+c0_m326_03_014	(W-Wait just a minute...)
+c0_m326_03_015	(I haven't even found out how he feels yet...)
+c0_m326_03_016	(Off on the road with Old Mac...)
+c0_m326_03_017	(There's no knowing when he'll come back...)
+c0_m326_03_018	W-Wait a minute!
+c0_m326_03_019	Huh...?
+c0_m326_03_020	I-In that case...
+c0_m326_03_021	I'm...
+c0_m326_03_022	{S28}I'm going too!
+c0_m326_03_023	Why you, Una?
+c0_m326_03_024	By all means. I never turn away anyone who comes.
+c0_m326_03_025	Grandpa... just like that?
+c0_m326_03_026	But the training will be hard. Once we're back in the village, we start practicing right away.
+c0_m326_03_027	If we're raising a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
+c0_m326_03_028	(...He's really getting into it.)
+c0_m326_03_029	We'll have to talk it over with Una's parents too...
+c0_m326_03_030	That's right.
+c0_m326_03_031	We're going to be busy, Jan.
+c0_m326_03_032	Woof!
+c0_m332_03_001	Grandpa, are you really going off on the road?
+c0_m332_03_002	Aye, now that I've got the map. My dream isn't just a dream anymore. As soon as we're back in the village, I'll get ready to leave.
+c0_m332_03_003	I'm coming with you.
+c0_m332_03_004	Eh...?
+c0_m332_03_005	...?
+c0_m332_03_006	Forte, what did you just say?
+c0_m332_03_007	{S28}I'm coming with you!
+c0_m332_03_008	...
+c0_m332_03_009	You want to travel the road with me?
+c0_m332_03_010	Yes, I do.
+c0_m332_03_011	I've started wanting to take music seriously. So I'm going with you, Grandpa.
+c0_m332_03_012	I'm going to be a player everyone loves, just like you.
+c0_m332_03_013	Well said, Forte!
+c0_m332_03_014	(W-Wait just a minute...)
+c0_m332_03_015	(I haven't even found out how he feels yet...)
+c0_m332_03_016	(Off on the road with Old Mac...)
+c0_m332_03_017	(There's no knowing when he'll come back...)
+c0_m332_03_018	W-Wait a minute!
+c0_m332_03_019	Huh...?
+c0_m332_03_020	I-In that case...
+c0_m332_03_021	I'm...
+c0_m332_03_022	{S28}I'm going too!
+c0_m332_03_023	Why you, Una?
+c0_m332_03_024	By all means. I never turn away anyone who comes.
+c0_m332_03_025	Grandpa... just like that?
+c0_m332_03_026	But the training will be hard. Once we're back in the village, we start practicing right away.
+c0_m332_03_027	If we're raising a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
+c0_m332_03_028	(...He's really getting into it.)
+c0_m332_03_029	We'll have to talk it over with Una's parents too...
+c0_m332_03_030	That's right.
+c0_m332_03_031	We're going to be busy, Jan.
+c0_m332_03_032	Woof!
+c0_m006_07_001	That was fine playing!
+c0_m006_07_002	Why, how kind. Thank you very much.
+c0_m006_07_003	Well played, everyone. It was a truly wonderful performance.
+c0_m006_07_004	This is a small token from the house. Please accept it.
+c0_m006_07_005	Well now, much obliged.
+c0_m006_07_006	I haven't got much money on me, so take this, at least.
+c0_m006_07_007	Huh, are you sure?
+c0_m006_07_008	Sure, it's a book I've already finished reading.
+c0_m006_07_009	Getting this many tips, we're really starting to look like traveling players.
+c0_m006_07_010	Forte, you've still got a long way to go.
+c0_m006_07_011	More than any money we're given, it's the smiles of the folk who listened that we must count as a traveling player's pay.
+c0_m006_07_012	Oh, I see. That's Grandpa for you.
+c0_m006_07_013	She ran off in an awful hurry, didn't she?
+c0_m006_07_014	I expect she was anxious, parted from her family.
+c0_m006_07_015	I wonder if she'll be all right on her own.
+c0_m006_07_016	If you're worried, we could go and make sure. Though I think that girl will manage just fine.
+c0_m006_07_017	Welcome, sir.
+c0_m006_07_018	Today's recommendations are fried white fish and boiled spinach in broth, consomme soup and miso dengaku.
+c0_m006_07_019	For dessert after your meal, we have our extra-special delicious coffee jelly.
+c0_m006_07_020	Welcome, sir.
+c0_m006_07_021	Today we recommend the seafood gratin and western-style chili con carne, with black bread and corn cream stew.
+c0_m006_07_022	The dessert course is tea cake and ice cream. Oh, such bliss.
+c0_m006_07_023	Welcome, sir.
+c0_m006_07_024	Today we recommend the steamy-steamed escargots and the savanna salad. And for dessert, we have escargot jelly, too!
+c0_m006_07_025	Escargots all squishy-squashy in your mouth. Ohhh, it's just too much!
+c0_m006_15_001	I'm off on a boat trip with my darling granddaughter Bella. Such a joy.
+c0_m006_15_002	I wish the ship would hurry up... If I went out to the end of the pier, I might see it...
+c0_m006_15_003	I'm going with my grandpa to visit relatives in Graysur. What about you?
+c0_m006_15_004	I'm taking my grandpa along, traveling round the world as a player and studying the kithara.
+c0_m006_15_005	Taking your grandpa along, is it? You mean your grandpa is taking you. One must be accurate about these things.
+c0_m006_15_006	Oh, the ship. Come on, Grandpa.
+c0_m006_15_007	Oh, the ship, is it? Coming.
+c0_m006_15_008	...Hm?
+c0_m006_15_009	There's no ship in at all.
+c0_m006_15_010	You get along well with your grandpa too, mister. Just like me.
+c0_m006_15_011	Welcome. This is the boarding point for the ferry to the port of Trim in Graysur.
+c0_m006_15_012	We are terribly sorry, but the ferry's arrival is presently delayed.
+c0_m006_15_013	To avoid confusion, until there is some prospect of it running,
+c0_m006_15_014	we are refraining from selling the {ITEM}.
+c0_m006_15_015	We ask for your understanding.
+c0_m006_15_016	Also, as I expect you are aware,
+c0_m006_15_017	in order to purchase the {ITEM},
+c0_m006_15_018	your {ITEM} must bear entry permit stamps from both Graysur and Brodain.
+c0_m006_15_019	Why, how very thorough of you.
+c0_m006_15_020	Those wishing to buy the {ITEM}
+c0_m006_15_021	should present their {ITEM} and pay the boarding fare of 40 G.
+c0_m006_15_022	So we do need the {ITEM} after all. We'd better come back later.
+c0_m006_15_023	I'm afraid you don't appear to have enough money.
+c0_m006_15_024	Yes, that's all in order.
+c0_m006_15_025	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-2E10.SRC)
+c0_m006_15_026	{C15}If you see this message, please report it to Ogawa or post it as a bug on DebuDebu. Thank you for your help.
+c0_m006_15_027	Once you pass through the gate, you cannot come back from the pier.
+c0_m006_15_028	If you have shopping or other errands, please see to them first, and then go through the gate.
+c0_m006_15_029	Why, how very thoughtful of you. Much obliged.
+c0_m006_15_030	Grandpa, stop going all mushy.
+c0_m006_15_031	I see you already have your {ITEM}.
+c0_m022_01_001	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-2227.SRC)
+c0_m022_01_002	{C15}If you see this message, please report it to Ogawa or post it as a bug on DebuDebu. Thank you for your help.
+c0_m022_01_003	It's the perfect spot for thieves to hide.
+c0_m022_01_004	Right, let's creep on further in.
+c0_m022_01_005	Woof!
+c0_m022_01_006	Shhh!
+c0_m022_01_007	And you call that creeping in?
+c0_m022_01_008	Anybody'd notice with a dog barking.
+c0_m022_01_009	And that "Shhh!" was pretty loud, too.
+c0_m022_01_010	Nice work finding this place.
+c0_m022_01_011	Now you've found it, we've got no choice. Sorry for you, but we can't let you walk out of here.
+c0_m022_01_012	You don't think much of us, do you?
+c0_m022_01_013	That red pepper was hot...
+c0_m022_01_014	How dare you... make us bite into red pepper that hot.
+c0_m022_01_015	My mouth is still stinging!
+c0_m022_01_016	You people...
+c0_m022_01_017	There's something... odd about you, isn't there?
+c0_m022_01_018	Did you come to gripe about the red pepper? Or did you come to get back what we took?
+c0_m022_01_019	...Which is it!
+c0_m022_01_020	Isn't it obvious?
+c0_m022_01_021	These leftover red peppers,
+c0_m022_01_022	we're going to feed them to you.
+c0_m022_01_023	Boss Jiri, these people aren't right in the head.
+c0_m022_01_024	This is a bother. Let's just rough 'em up, Boss.
+c0_m022_01_025	Heh heh heh... You think you can beat us? An old geezer and a couple of brats?
+c0_m022_01_026	Go on and try, if you can!
+c0_m022_01_027	This time you're going to eat those red peppers!
+c0_m022_01_028	Forte, look for the {ITEM}.
+c0_m022_01_029	Right!
+c0_m022_01_030	{C13}Forte and the others got back the {ITEM}.
+c0_m022_01_031	N-Not bad at all... Urk.
+c0_m022_01_032	Well then, eat up, just as we promised.
+c0_m022_01_033	Here, a red pepper.
+c0_m022_01_034	Mmph.
+c0_m022_01_035	Eeee, it'th hot!
+c0_m022_01_036	Here you are!
+c0_m022_01_037	Pfah! Bleh... Haaah. Here it comes, here it comes, here it comes!
+c0_m022_01_038	Sorry to keep you waiting.
+c0_m022_01_039	...Aah, don't, please don't...
+c0_m022_01_040	{S28}Ugyah, ugyaaah!
+c0_m006_16_001	I'm very sorry.
+c0_m006_16_002	The ferry schedule's gone badly off, and we haven't the faintest idea yet when the ship will arrive.
+c0_m006_16_003	Yes. The ferry should be arriving shortly. You've still got time, so take it easy.
+c0_m006_16_004	I'm very sorry.
+c0_m006_16_005	The ferry schedule's gone badly off, and we haven't the faintest idea yet when the ship will arrive.
+c0_m006_16_006	Excuse me.
+c0_m006_16_007	If you're taking the scheduled service, please buy the {ITEM}.
+c0_m006_16_008	Thank you very much
+c0_m006_16_009	for traveling with us.
+c0_m006_16_010	Once you pass through here, you can't go back into town. Is that all right?
+c0_m006_16_011	Right, I'll take your {ITEM}.
+c0_m006_16_012	Go on through.
+c0_m006_16_013	Thanks.
+c0_m006_16_014	There's still time to spare, so if you've errands to run, come back later.
+c0_m006_16_015	You want to go back into town?
+c0_m006_16_016	I'm sorry, but rules are rules. You'll just have to give up on it.
+c0_m006_16_017	Round these parts you get good catches of black porgy and the like.
+c0_m006_05_001	Thank you for your trouble. We're grateful for your help.
+c0_m006_05_002	No, no. We needed to get our passport booklet back ourselves. You might say it was all for our own sake.
+c0_m006_05_003	Still shtingsh... pleh... ptooey!
+c0_m006_05_004	Aww, we got caught...
+c0_m006_05_005	It was just an old geezer and some brats, so we let our guard down...
+c0_m006_05_006	Mister soldier, gimme some water...
+c0_m006_05_007	Questioning comes first!
+c0_m006_05_008	Well then, we'll be off.
+c0_m006_05_009	All right, march!
+c0_m006_05_010	Are you serious?
+c0_m006_05_011	What a shock. So that bunch was hiding down below.
+c0_m006_05_012	Anyway, let's check the cargo first.
+c0_m006_05_013	It'd be a disaster if something was missing from the warehouse.
+c0_m006_05_014	Aye.
+c0_m006_05_015	So you're the ones who caught them. I owe you one.
+c0_m006_05_016	Oh, it was nothing. Only what anyone would do.
+c0_m006_05_017	Modest, aren't you? Thanks.
+c0_m006_05_018	We'd better get back to our own journey.
+c0_m006_05_019	At last we can get on the ferry.
+c0_m006_05_020	We'll have to be careful nobody steals our {ITEM} again.
+c0_m006_05_021	Ooh, Forty. I can see the ship!
+c0_m006_05_022	Huh... where?
+c0_m006_05_023	There, over there!
+c0_m006_05_024	Where, where?
+c0_m006_05_025	Oh, you're right! I see it.
+c0_m006_05_026	Wow, amazing. What a big ship!
+c0_m006_05_027	It's about the size of my house.
+c0_m006_05_028	Your house... You mean the wrecked ship you moved into without asking anyone.
+c0_m006_05_029	Well, if you put it that way, I suppose.
+c0_m006_05_030	Time we went aboard too.
+c0_m006_05_031	Coming!
+c0_m006_05_032	Yeah.
+c0_m006_05_033	Now it's really starting to feel like the journey's begun.
+c0_m006_05_034	I can feel my old heart warming up.
+c0_m006_05_035	It's exciting, isn't it?
+c0_m006_05_036	Woof!
+c0_m335_07_001	How about a bit of practice to warm up?
+c1_m004_01_001	So next we just have to get entry permit stamps from the Republic of Graysur and the Kingdom of Brodain, right?
+c1_m004_01_002	Aye, Pinsel can give us permits for both countries, which is a real blessing.
+c1_m004_01_003	Now, let's get it done in a jiffy and be off round the world.
+c1_m004_01_004	(I just hope those fans don't catch us...)
+c1_m004_01_005	Grandpa, the ferry might have arrived at the Fagott landing by now.
+c1_m004_01_006	We've got our passport booklet back, so we can board with our heads held high.
+c1_m004_01_007	There's no point in loitering around here forever.
+c1_m004_01_008	Right, let's cross the sea and set out for Graysur!
+c1_m004_01_009	We'd best get our entry permits for Graysur and Brodain before we head to Fagott.
+c1_m004_01_010	{C14}Pinsel{N}{C13}West: Clanca, 268 milo
+c1_m004_01_011	{C14}Pinsel{N}{C13}South: Fagott, 212 milo
+c1_m004_01_012	Well, here we are in Pinsel.
+c1_m004_01_013	First we'll call on Grand Elder Lang and have him issue our {ITEM}.
+c1_m004_01_014	Oh, look, look!
+c1_m004_01_015	It's Forte from Lacos Palma, who came second in the recital!
+c1_m004_01_016	You're kidding!
+c1_m004_01_017	Eek, it really is him!
+c1_m004_01_018	He's soooo cute!
+c1_m004_01_019	Wha... wh-what's all this?
+c1_m004_01_020	Whine...
+c1_m004_01_021	He really is, and so cute!
+c1_m004_01_022	See, just like I told you.
+c1_m004_01_023	He's my top pick, too.
+c1_m004_01_024	When I saw him at the recital, my heart just went squeeze.
+c1_m004_01_025	The boy who played the violin was cute too. But it's got to be Forte, hasn't it?
+c1_m004_01_026	Um, did you want something with me?
+c1_m004_01_027	Tee hee, even his voice is cute.
+c1_m004_01_028	(Grandpa, they're still following us.)
+c1_m004_01_029	(What's going on here?)
+c1_m004_02_001	Are Grandpa and your girlfriend always with you?
+c1_m004_02_002	These days a boy ought to have a girlfriend at the very least.
+c1_m004_02_003	That's so true.
+c1_m004_02_004	Yes, yes.
+c1_m004_02_005	Excuse me, young ladies, would you let us by?
+c1_m004_02_006	Oh my, Grandpa's handsome too, in a seasoned sort of way!
+c1_m004_02_007	Ha ha, aren't I just?
+c1_m004_02_008	(Grandpa...)
+c1_m004_02_009	Um... excuse me.
+c1_m004_02_010	We're on our way to get our passport booklets. So if you'll excuse us.
+c1_m004_02_011	If you're going to get passport booklets... then at last our Forte's going out into the wide world!
+c1_m004_02_012	(Our Forte...?)
+c1_m004_02_013	Don't worry. We're fans who mind our manners.
+c1_m004_02_014	Eek, shake my hand!
+c1_m004_02_015	Me too, me too!
+c1_m004_02_016	And while I'm at it, I'll give him a kiss!
+c1_m004_02_017	Huh?
+c1_m004_02_018	Wha, wawawa!?
+c1_m004_02_019	N-No, no, you can't!
+c1_m004_02_020	Aww, I'm sorry. I got it wrong and kissed Grandpa.
+c1_m004_02_021	Not at all, make as many mistakes as you like.
+c1_m004_02_022	...
+c1_m004_02_023	Ahh, what a dead-end town. Can't get a lick of work done.
+c1_m004_02_024	Hey, what's all that racket?
+c1_m004_02_025	Damn, somebody's doing nicely for himself.
+c1_m004_02_026	...!!
+c1_m004_02_027	Got it! This might just be my sitting duck.
+c1_m004_02_028	Sitting duck. Might be.
+c1_m004_02_029	Um... excuse me.
+c1_m004_02_030	Excuse me!
+c1_m004_02_031	What is it, Forte?
+c1_m004_02_032	I'm sorry, but it's a nuisance for the townspeople, and we've got things to do, so, um...
+c1_m004_02_033	Oh, dear. We've been getting in your way.
+c1_m004_02_034	If we make trouble for Forte, we fail as fans.
+c1_m004_02_035	Let's back off quietly for now.
+c1_m004_02_036	Yes, let's.
+c1_m004_02_037	Go ahead and see to your business, Forte. See you laaater!
+c1_m004_02_038	(See you later...?)
+c1_m004_02_039	Byeee!
+c1_m004_03_001	What was all that about, with those girls?
+c1_m004_03_002	You say that, Grandpa, but you were pretty pleased.
+c1_m004_03_003	Let's hurry and go.
+c1_m004_03_004	You're getting our passport booklets from Grand Elder Lang, aren't you?
+c1_m004_03_005	Oh, so I am.
+c1_m004_03_006	Welcome.
+c1_m004_03_007	Hello.
+c1_m004_03_008	Thank you for having us.
+c1_m004_03_009	How may I help you?
+c1_m004_03_010	We'd like to have our {ITEM}.
+c1_m004_03_011	Certainly, your {ITEM}.
+c1_m004_03_012	I'll see to the paperwork right away, so please come over to this table.
+c1_m004_04_001	Mac!
+c1_m004_04_002	Well, if it isn't Lang. It's been a long time.
+c1_m004_04_003	I meant to pay my respects when I came for the recital, but I had my hands full keeping an eye on how my grandson Forte was doing.
+c1_m004_04_004	I thought as much.
+c1_m004_04_005	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-2E0D.SRC)
+c1_m004_04_006	{C15}If you see this message, please report it to Ogawa or post it as a bug on DebuDebu. Thank you for your help.
+c1_m004_04_007	And Forte did splendidly, taking second. With grandsons making their debuts, we're both getting on in years.
+c1_m004_04_008	Hmm...?
+c1_m004_04_009	That getup...? Don't tell me! McBain the traveling player rides again!
+c1_m004_04_010	Well, something like that.
+c1_m004_04_011	Grandfather, do you know him?
+c1_m004_04_012	Know him? He's my very dearest friend from way back.
+c1_m004_04_013	Mind you, he retired to Lacos Palma when Torine was still little. The young folk won't remember him, though...
+c1_m004_04_014	A traveling player who roamed the world, and a great adventurer besides. Mac has more than one or two tales of derring-do to his name.
+c1_m004_04_015	Now, it was your {ITEM} you wanted, wasn't it?
+c1_m004_04_016	How far are you going this time?
+c1_m004_04_017	All the way round Weltluna.
+c1_m004_04_018	Ohh...!
+c1_m004_04_019	Now that's a bold undertaking.
+c1_m004_04_020	I've made up my mind this will be my last journey, and I mean to walk every bit of it.
+c1_m004_04_021	I expect the world's changed a great deal since the days when you were last on the road, Mac.
+c1_m004_04_022	Back then, the Numeros Empire wasn't as set on militarism as it is now.
+c1_m004_04_023	Things in the world aren't what they were ten years ago. You take the greatest care.
+c1_m004_04_024	There, all done.
+c1_m004_04_025	Having a friend in a place like this certainly speeds up the paperwork.
+c1_m004_04_026	Not necessarily. I just happen to be free today.
+c1_m004_04_027	The Pinsel recital went off without a hitch, and I've come to a breathing space. It isn't usually like this.
+c1_m004_04_028	Well, forgive me, then.
+c1_m004_04_029	As I expect you know, this town has the embassies of the Republic of Graysur and the Kingdom of Brodain.
+c1_m004_04_030	Graysur goes without saying, since you're headed there first, but it'd be handy to get your Brodain entry permit here in town too.
+c1_m004_04_031	When you're on the road, paperwork doesn't always go as smoothly as you'd like.
+c1_m004_04_032	Aye, I'll do that.
+c1_m004_04_033	Welcome to the Brodain embassy. How may I be of service?
+c1_m004_04_034	We'd like an entry permit.
+c1_m004_04_035	Please show me your Retlad {ITEM}.
+c1_m004_04_036	And the purpose of your visit?
+c1_m004_04_037	A concert tour.
+c1_m004_04_038	Very good, a concert tour. Then please step this way.
+c1_m004_05_001	Please wait a moment. I shall attend to your entry formalities.
+c1_m004_05_002	Ah, excuse me.
+c1_m004_05_003	I'm Galenno, of the Brodain embassy here. There's something I'd like to ask you, if I may?
+c1_m004_05_004	By all means.
+c1_m004_05_005	It's been on my mind for some time. Is a traveling musician a different thing from a traveling player? And if so, what's the difference?
+c1_m004_05_006	Well, they're much the same.
+c1_m004_05_007	If you travel mainly playing music, you're a traveling musician. If you travel mainly doing acrobatics and skits, you're a traveling player. That's about the size of it.
+c1_m004_05_008	Hmm. Well, thank you very much.
+c1_m004_05_009	That was most helpful.
+c1_m004_05_010	(I wonder if that really did help him at all...)
+c1_m004_05_011	Thank you for waiting.
+c1_m004_05_012	Your entry formalities for Brodain are complete. Here you are.
+c1_m004_05_013	Welcome to the Graysur embassy.
+c1_m004_05_014	We'd like an entry permit.
+c1_m004_05_015	Please show me your {ITEM}.
+c1_m004_05_016	{C13}Forte and the others showed their {ITEM}.
+c1_m004_05_017	Yes, that will do.
+c1_m004_05_018	Then I shall stamp your entry permit.
+c1_m004_05_019	And... thump.
+c1_m004_05_020	That was awfully simple.
+c1_m004_05_021	Retlad and Graysur are allies, you see. There is no difficulty.
+c1_m004_05_022	Hey there.
+c1_m004_05_023	I was going for a record: how long I could stay here with no money for the bill before anyone found out.
+c1_m004_05_024	Got found out on day six. Shame, just short of a full week. Still, I beat my personal best of four days, so that'll do.
+c1_m004_05_025	So now you're working as a hired hand?
+c1_m004_05_026	Yeah, inn work's a lot of fun.
+c1_m004_05_027	All sorts of guests come through. Like fellows who strut around like some hero. Or fellows who couldn't possibly have the money for a room.
+c1_m004_05_028	(He's one to talk...)
+c1_m004_05_029	Right, that's most of the storeroom sorted.
+c1_m004_05_030	Huh, where did I get this out from, again?
+c1_m004_05_031	{C13}Tang was holding something like a musical score.
+c1_m004_05_032	What's that?
+c1_m004_05_033	Looks like a score some guest left behind.
+c1_m004_05_034	Pretty old, too.
+c1_m004_05_035	Would you let me have a look?
+c1_m004_05_036	Sure.
+c1_m004_13_001	The Brodain embassy is west of the open-air stage, and the Graysur embassy is east of it.
+c1_m004_13_002	Hand your {ITEM} to the official in charge, and they'll stamp it with their country's entry permit.
+c1_m004_13_003	If you lose your {ITEM}, it takes over a month to have it reissued, so please take care not to misplace it.
+c1_m004_13_004	Oh, is that so? How very trying...
+c1_m004_13_005	You really caught the thief yourselves and got your passport booklet back? That's amazing.
+c1_m004_13_006	Mr. McBain. It has been a long time, sir.
+c1_m004_13_007	Grand Elder Lang will be delighted, I am sure. Please, do go in.
+c1_m004_13_008	Grandpa, you're famous.
+c1_m004_13_009	I wouldn't say that.
+c1_m004_13_010	When you've lived a long while, you end up with a lot of friends.
+c1_m004_13_011	Your face is pass enough, Mr. McBain. Please, come and go as you like.
+c1_m004_13_012	Do you know Riche Campbell, the millionaire? He's been buying up islands all over lately. Now he's built himself a mansion on Rytom Island.
+c1_m004_13_013	He's a bad sort, but he's a man of influence. So I have to attend the party to celebrate the finished mansion. An official's lot is a miserable one.
+c1_m004_13_014	You had your passport booklets taken?
+c1_m004_13_015	What a calamity. Well, you'd do quicker to catch the thief. That's what you should do.
+c1_m004_13_016	Oh, busy, busy... I really must get ready for my trip...
+c1_m004_13_017	Ah, did you find your {ITEM}?
+c1_m004_13_018	Sorry for all the fuss. Here, as you see.
+c1_m004_13_019	{C13}McBain proudly showed off the {ITEM}.
+c1_m004_13_020	So you got your passport booklets back safe and sound. That is good news.
+c1_m004_13_021	Without a passport booklet, you can't board the ships to foreign ports either.
+c1_m004_13_022	Now, I'd better pack too. Let's see, where did I put my passport booklet...
+c1_m004_14_001	When Ambassador Galenno is away, I act as ambassador in his stead. It does make me rather nervous.
+c1_m004_14_002	I see, so you have been robbed by a thief.
+c1_m004_14_003	As the procedure requires an inquiry with our home country, a reissue will take over three months. Our country is, after all, a great distance away.
+c1_m004_14_004	I would advise you to reconsider.
+c1_m004_14_005	What, you have caught a gang of three thieves? That is most impressive!
+c1_m004_14_006	This is the Brodain embassy.
+c1_m004_14_007	No one without an introduction from Grand Elder Lang, foremost elder of Retlad, may pass. Good day to you.
+c1_m004_14_008	I see that Grand Elder Lang has issued your {ITEM}.
+c1_m004_14_009	Very well.
+c1_m004_14_010	Please, go on through.
+c1_m004_14_011	An official has all sorts of troubles, it seems.
+c1_m004_14_012	There are lots of bag snatchers at the harbor and the inns. You have to be careful.
+c1_m004_14_013	Oh, you caught the thief. Well, good for you!
+c1_m004_14_014	Retlad and Graysur are allies, so to tell the truth, there's really no need to bother with entry formalities anymore.
+c1_m004_14_015	It's only made compulsory so we can keep an eye out for criminals.
+c1_m004_14_016	Hm? You're...? You're Forte, who came second in the Pinsel recital, aren't you?
+c1_m004_14_017	Oh, yes.
+c1_m004_14_018	It was fine playing. I gave you one of my votes.
+c1_m004_14_019	Oh, th-thank you very much.
+c1_m004_14_020	Wow, Forty. It's like you're famous.
+c1_m004_14_021	I see, so you're becoming a traveling musician and setting out to train in earnest at last. Well, well, the future looks bright.
+c1_m004_14_022	You had your {ITEM} taken? So they got you.
+c1_m004_14_023	In that case, you'd do quicker to catch the thief than go through the reissue.
+c1_m004_14_024	Did you manage to catch the thieves and get your {ITEM} back?
+c1_m004_14_025	Well, that really is good. A reissue would have taken you a month.
+c1_m004_15_001	The Republic of Graysur is a fine country. Do enjoy your journey.
+c1_m004_15_002	What a misfortune for you. Owing to the procedure of inquiring with our home country, a reissue takes more than a month.
+c1_m004_15_003	Rather than applying for a reissue, you might do better to catch the thief and recover it...
+c1_m004_15_004	What, you have recovered the stolen {ITEM}. To get it back by your own efforts, that is quite a feat.
+c1_m004_15_005	This is the Graysur embassy.
+c1_m004_15_006	No one without an introduction from Grand Elder Lang, foremost elder of Retlad, may pass.
+c1_m004_15_007	I see that Grand Elder Lang has issued your {ITEM}.
+c1_m004_15_008	Very well.
+c1_m004_15_009	Please, go on through.
+c1_m004_15_010	The formalities for entering the Duchy of Peninsola from the Republic of Graysur can be declared at the border checkpoint.
+c1_m004_15_011	Just declare it there and it can be arranged right away, so please don't worry.
+c1_m004_15_012	What? You've had your {ITEM} stolen!
+c1_m004_15_013	You mustn't give up. I'm sure there's a clue at the scene, in Fagott.
+c1_m004_15_014	You got your {ITEM} back? I'm so glad.
+c1_m004_15_015	We have a guest who's in no hurry at all to pay for his room.
+c1_m004_15_016	I'm a little worried...
+c1_m004_15_017	He hasn't said a word about how long he means to stay, either...
+c1_m004_15_018	Tang, our hired hand, works tremendously hard, and he's such a help to us.
+c1_m004_15_019	I wish he'd stay on and keep working here...
+c1_m004_06_001	...Well, now. This is the score of '{ITEM}', composed by Leone.
+c1_m004_06_002	Is it something valuable?
+c1_m004_06_003	To us musicians, it is.
+c1_m004_06_004	Then it's no use to anyone lying in a storeroom like this. Take it with you, old timer.
+c1_m004_06_005	You say that, but... taking it away without a word...
+c1_m004_06_006	You run a troupe, all right. Such a stickler, old timer.
+c1_m004_06_007	All right, I'll ask for you.
+c1_m004_06_008	Hey,
+c1_m004_06_009	there's a grubby old score in the storeroom. All right if I give it away, yeah?
+c1_m004_06_010	Yes, I don't mind at all. I was going to throw it out.
+c1_m004_06_011	Thanks.
+c1_m004_06_012	Says it's fine. Here, take it.
+c1_m004_06_013	{C13}Forte and the others got the score '{ITEM}'.
+c1_m004_06_014	Sorry to have put you to the trouble.
+c1_m004_06_015	I reckon it's the same with anything. Leaving a useful thing to go to waste is the worst thing you can do.
+c1_m004_06_016	(I suppose that's true, but...)
+c1_m004_06_017	(I can't quite figure Tang out...)
+c1_m004_06_018	Well, I'll get on with the tidying.
+c1_m004_06_019	Oh, marvelous!
+c1_m004_06_020	That was fine playing you treated me to. Now, as promised, I shall show you my opera.
+c1_m004_06_021	{S36}Ohhh!!
+c1_m004_06_022	Eek...!!
+c1_m004_06_023	Lighting the sky!
+c1_m004_06_024	{S28}O black light of the Dark Sun!
+c1_m004_06_025	{S28}Behold the moon! And you shall be saved!
+c1_m004_06_026	Wh-What a voice.
+c1_m004_06_027	By Leone Frederick Richter. From the opera 'The People of the Deep', Act Six, Scene Three, "Behold the Moon!"... That was it.
+c1_m004_06_028	The spirit of the traveling player is alive and well! It did my heart good to listen, truly it did.
+c1_m004_07_001	The Pinsel recital was a huge success, wasn't it? I still haven't come down from the excitement.
+c1_m004_07_002	Hey, you. Aren't you Forte, who came second? Yes, it is you.
+c1_m004_07_003	Forte, your playing was splendid.
+c1_m004_07_004	Thank you very much.
+c1_m004_07_005	I'm sure you'll be a first-class musician some day.
+c1_m004_07_006	What's the long face for?
+c1_m004_07_007	Heh, just... a little something.
+c1_m004_07_008	You ran into a thief, didn't you?
+c1_m004_07_009	H-How did you know?
+c1_m004_07_010	I thought so. The townsfolk were saying law and order's poor this time of year.
+c1_m004_07_011	Crowds of sightseers come to see the recital, me among them, you know. And the crooks flock in after them.
+c1_m004_07_012	A lively town draws the crooks as well. You've got to watch out.
+c1_m004_07_013	I look forward to seeing Forte, runner-up at the Pinsel recital, make a big name in other countries too.
+c1_m004_07_014	Oh, you're the folk I passed on the bridge on the Sambar Road. Have you come back to Pinsel?
+c1_m004_07_015	Hello there.
+c1_m004_07_016	I'm told you can stop for a rest, but the inn seems to be full.
+c1_m004_07_017	I wonder if I should wait here a little longer.
+c1_m004_07_018	The inn at Pinsel's something else, all right. A handsome building, three good meals a day, and a comfy bed to boot.
+c1_m004_07_019	I was thinking of heading back to the country as soon as the recital was over, but I'd like to stay here a bit more.
+c1_m004_07_020	Maybe I'll see how long I can stay here with no money for the bill before anyone finds out.
+c1_m004_07_021	Right now I'm going for a record: how long I can stay here with no money for the bill before anyone finds out.
+c1_m004_07_022	No one's caught on yet. I might do pretty well.
+c1_m004_07_023	But what if they find out?
+c1_m004_07_024	I'll think about that when it happens.
+c1_m004_07_025	It's fine, just take it easy. Moping and pulling a gloomy face won't change anything. Keep laughing and your heart feels lighter.
+c1_m004_07_026	Save your energy, and you can get through just about any scrape.
+c1_m004_07_027	Speaking of which, you folks look awfully down.
+c1_m004_07_028	That won't do, going around with gloomy faces like that.
+c1_m004_07_029	Work, work. Maybe it's because I lazed about too long. Working's so much fun I can't help myself.
+c1_m004_08_001	I brought my two daughters to see the recital in Pinsel, but...
+c1_m004_08_002	there were such crowds that I got separated from my elder girl, Anka.
+c1_m004_08_003	Wherever can she be...
+c1_m004_08_004	I told her that if we got parted, we'd meet in front of the inn tavern...
+c1_m004_08_005	Thank you so much.
+c1_m004_08_006	I'm thinking the three of us will take it easy a little longer before we go home.
+c1_m004_08_007	Is that so? Well, at any rate, I'm glad you're together again.
+c1_m004_08_008	Oh, that reminds me. It's hardly what you'd call repayment, but
+c1_m004_08_009	if you'd care to, would you accept this {ITEM}?
+c1_m004_08_010	Oh, no, you really mustn't.
+c1_m004_08_011	Grandpa, your hand's out.
+c1_m004_08_012	...
+c1_m004_08_013	Honestly, Old Mac.
+c1_m004_08_014	Please.
+c1_m004_08_015	That's a great help. We'll gratefully accept.
+c1_m004_08_016	Oh, what a pity. I meant to give you this {ITEM} as a small token of thanks,
+c1_m004_08_017	but with all that luggage, you couldn't possibly carry it.
+c1_m004_08_018	Mr. McBain, all of you, do take the greatest care as you go on your journey. I shall pray for your safety.
+c1_m004_08_019	Oh, when I was all alone in Fagott, I didn't know what I was going to do.
+c1_m004_08_020	I never thought I'd get lost at my age... I didn't know left from right... and on top of that, suspicious people kept coming up to me...
+c1_m004_08_021	Do we count among those suspicious people, I wonder?
+c1_m004_08_022	{C13}Forte and the others exchanged glances.
+c1_m004_08_023	{NEW}{C14}McBain{C15}  (Nothing suspicious about me...){N}{C14}Una{C15}     (Old Mac might be suspicious...){N}{C14}Forte{C15}   (Well, with Grandpa along...){N}{C14}Jan{C15}     (Awooo...)
+c1_m004_08_024	Mr. McBain, you and yours are different.
+c1_m004_08_025	Phew... good.
+c1_m004_08_026	You're a different kind of suspicious.
+c1_m004_08_027	Oof...
+c1_m004_08_028	I really am grateful you spoke to me in Fagott.
+c1_m004_08_029	You saved me.
+c1_m004_09_001	Have you theen my big thithter?
+c1_m004_09_002	(Theen my thithter...? She must be asking if we've seen her big sister.)
+c1_m004_09_003	I don't... think I have.
+c1_m004_09_004	Oh. I thee.
+c1_m004_09_005	...Thniff.
+c1_m004_09_006	What's happened to your big sister?
+c1_m004_09_007	She'th gone.
+c1_m004_09_008	My big thithter'th gone off thomewhere!
+c1_m004_09_009	Waaah...
+c1_m004_09_010	I'm tho glad we found big thithter Anka.
+c1_m004_09_011	Thank you tho much.
+c1_m004_09_012	Singing opera up on that stage is the one hobby my dad's got.
+c1_m004_09_013	Sorry about it, but go easy on him, would you?
+c1_m004_09_014	By the way...
+c1_m004_09_015	Whenever lots of people gather for the recital and such, there's always a few who get lost.
+c1_m004_09_016	I wonder if it went all right this year.
+c1_m004_09_017	That Tang fellow staying at the inn. He doesn't look all that rich, but he's been staying an awfully long time.
+c1_m004_09_018	Wonder how his money holds out...
+c1_m004_09_019	That Tang who was staying at the inn. Turns out he didn't have any money after all.
+c1_m004_09_020	So I asked whether he'd been arrested, and it turns out he's working briskly as a hand at the inn, and the staff think the world of him.
+c1_m004_09_021	You never can tell, can you?
+c1_m004_10_001	I hear that anyone who places first or second at the Pinsel recital earns the right to appear in the concert at the famous Cavallo International Theater in Melherose.
+c1_m004_10_002	Being able to play at the Cavallo International Theater, the one everyone dreams of, is just too lovely.
+c1_m004_10_003	Oh... you're Forte, who came second at the recital, aren't you? You're so cute that I remembered you.
+c1_m004_10_004	And you've earned the right to appear at the Cavallo International Theater too, haven't you, Forte? Good for you.
+c1_m004_10_005	What's the matter, Forte? You seem down.
+c1_m004_10_006	Will you keep it a secret?
+c1_m004_10_007	Yes, if that's what you want.
+c1_m004_10_008	A thief stole our {ITEM} in Fagott, and now we can't get on the ferry.
+c1_m004_10_009	Oh, how awful...
+c1_m004_10_010	I think they're fellows who were hanging about these parts not long ago...
+c1_m004_10_011	Have you seen a band of three drifters, by any chance?
+c1_m004_10_012	Does anyone come to mind?
+c1_m004_10_013	Hmm... three drifters. I haven't seen them... around here.
+c1_m004_10_014	It's true I used to see them often. I wonder if they're hiding not in Pinsel, but somewhere in Fagott.
+c1_m004_10_015	Oh, Forte. Are you still in Pinsel?
+c1_m004_10_016	Only the other day Lip and I were saying how we wondered where you'd be traveling by now.
+c1_m004_10_017	I lost my {ITEM}, and it was awful.
+c1_m004_10_018	Did you find it?
+c1_m004_10_019	Yes, we found it.
+c1_m004_10_020	The thieves who took our {ITEM} were hiding in a warehouse down at Fagott harbor.
+c1_m004_10_021	So you took care of them, did you?
+c1_m004_10_022	Yeah. We handed them over to the soldiers properly, so they can't do any more mischief.
+c1_m004_10_023	You're not just good at playing, Forte, all of you. You've got more courage than most, too.

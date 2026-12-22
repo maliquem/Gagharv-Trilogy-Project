@@ -1,0 +1,369 @@
+[
+ {
+  "scene_id": "c0_m006_10",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_10_017: as estrelas (3, 4, 1, 5, 10) batem com o japonês e a piada seca de 016-017 ficou; Froude em 001 não dá pista de quem é.",
+  "issues": [
+   {
+    "line_id": "c0_m006_10_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"you lot\" é britanismo. Sugestão: I mean you folks!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m006_10_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"the lot of you\" é britanismo. Sugestão: Let's see, as for you folks today...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m006_10_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"the lot of you\" é britanismo (mesma fala de 015). Sugestão: Let's see, as for you folks today...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_11",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_11_010: Captain Thomas sai só como boato de pirata justiceiro, sem ligação com ninguém, como manda a Bíblia.",
+  "issues": [
+   {
+    "line_id": "c0_m006_11_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"all her travel luggage\" é decalque. Sugestão: They say thieves swindled a young lady over on the east side out of all her luggage, too...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_12",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_12_012: \"In our case it's only the {ITEM}\" mantém o eufemismo seco do original; o desencontro de Anka em 027 está claro.",
+  "issues": [
+   {
+    "line_id": "c0_m006_12_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 宿酒場 é \"inn tavern\" no lote aprovado (c0_m006_01_017). Sugestão: We'd agreed that if we got parted, we'd meet in front of the inn tavern. I've been waiting for days, but they haven't come.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_13",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_13_009: \"Looks like I'm a bit late\" mantém o conselho que chega depois do roubo.",
+  "issues": [
+   {
+    "line_id": "c0_m006_13_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"mind\" no fim da frase é britanismo. Sugestão: I've got a feeling the ferry's due any time now. It's only a hunch, though.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_14",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_14_024: 抜けてる virou \"a few strings short\", que diz que os ladrões são tapados e cabe num mundo de músicos.",
+  "issues": [
+   {
+    "line_id": "c0_m006_14_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"that lot\" é britanismo. Sugestão: As if the item shop here would sell ink remover. Those fellows are a few strings short.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_03_031: \"W-Waddah!\" reproduz o みじゅう engrolado, e 035-036 mantêm o lema do ladrão profissional.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m326_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m326_02_024: さすが virou \"I knew you could do it\", orgulho de Una sem calque; a reação contida de Forte não é explicada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m332_02",
+  "approved": true,
+  "summary": "Aprovada. Cópia de c0_m326_02: conferi que o inglês é igual linha a linha, inclusive c0_m332_02_024, a mais arriscada: \"I knew you could do it\" diz o orgulho de Una sem calque.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m006_04",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_04_016: \"The red pepper did it\" mantém a piada seca de culpar a pimenta, retomada em 023.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m001_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m001_01_007: a gentileza de Grandma Shera fica insinuada, sem dizer o motivo, e bate com c0_m001_02_004 aprovado; 019 e 023 usam \"treasure in our hearts\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m326_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m326_03_015: Una só diz que não sabe o que ele sente, e 021-022 cortam a frase como o original, sem confissão.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m332_03",
+  "approved": true,
+  "summary": "Aprovada. Cópia de c0_m326_03: inglês igual, inclusive a mais arriscada, c0_m332_03_015, em que Una só diz que não sabe o que ele sente, como o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m006_07",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_07_011: a lição do sorriso como paga do artista está inteira; o cardápio de escargot de 024-025 segue cômico.",
+  "issues": [
+   {
+    "line_id": "c0_m006_07_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ご苦労さまでした saiu como \"Thank you for your efforts\", calque. Sugestão: Well played, everyone. It was a truly wonderful performance.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_15",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_15_005: a inversão \"eu levo o vovô\" e a correção de McBain funcionam; 013-018 se repartem sem perder a condição dos dois carimbos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m022_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m022_01_018: os dois motivos (pimenta ou roubo) ficam como pergunta, e a resposta em 021-022 se encaixa entre os dois falantes.",
+  "issues": [
+   {
+    "line_id": "c0_m022_01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"You lot\" é britanismo. Sugestão: You people...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m022_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"There's something... funny about you?\" é pergunta quebrada. Sugestão: There's something... odd about you, isn't there?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_16",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_16_017: クロダイン é nome de variante do クロダイ na tabela de pesca (s_itens_08_01_030), não trocadilho com Brodain; usei o peixe do lote 001.",
+  "issues": [
+   {
+    "line_id": "c0_m006_16_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: クロダイ já está aprovado como \"black porgy\" (c0_m056_01_023). Sugestão: Round these parts you get good catches of black porgy and the like.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m006_05",
+  "approved": true,
+  "summary": "Aprovada. O risco é c0_m006_05_027-028: o navio do tamanho da \"casa\" e a resposta de que é um naufrágio ocupado sem pedir se ligam bem.",
+  "issues": [
+   {
+    "line_id": "c0_m006_05_002",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 頑張った saiu como \"did our best for our own sakes\", calque. Sugestão: No, no. We needed to get our passport booklet back ourselves. You might say it was all for our own sake.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m006_05_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"that lot\" é britanismo. Sugestão: What a shock. So that bunch was hiding down below.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m335_07",
+  "approved": true,
+  "summary": "Aprovada. Fala única, cópia do prólogo c0_m001_07.",
+  "issues": [
+   {
+    "line_id": "c0_m335_07_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Cópia de c0_m001_07_001, já aprovada no lote 004. Sugestão: How about a bit of practice to warm up?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_01",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_01_024-025: os gritos das fãs mantêm o afeto simples de adolescentes, sem nada sensual.",
+  "issues": [
+   {
+    "line_id": "c1_m004_01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"No way\" está na lista do que nunca escrever. Sugestão: You're kidding!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_02",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_02_027-028: o trocadilho カモ/かも precisa de \"sitting duck\" e \"might be\" juntos, como em c0_m006_01_015; 020 deixa claro que o beijo foi no avô.",
+  "issues": [
+   {
+    "line_id": "c1_m004_02_027",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"This one could be a duck\" não se entende como presa fácil. Sugestão: Got it! This might just be my sitting duck.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_02_028",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Completar o bordão no mesmo molde. Sugestão: Sitting duck. Might be.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_02_037",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"ne!\" é partícula japonesa no inglês. Sugestão: Go ahead and see to your business, Forte. See you laaater!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_03",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_03_002: Forte provoca o avô sobre as fãs e o tom ficou de neto, não de acusação.",
+  "issues": [
+   {
+    "line_id": "c1_m004_03_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: おじゃまします saiu como \"Sorry to intrude\", calque. Sugestão: Thank you for having us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_04",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_04_020: McBain diz que esta é a última viagem, sem acrescentar o porquê; o mordomo em 033-038 não contrai.",
+  "issues": [
+   {
+    "line_id": "c1_m004_04_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Hello...?\" de surpresa é britanismo e soa como cumprimento. Sugestão: Hmm...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_04_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"you wanted your {ITEM}, was it?\" não fecha. Sugestão: Now, it was your {ITEM} you wanted, wasn't it?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_05",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_05_023-024: o recorde de Tang (seis dias, o anterior era quatro) está exato; 028 entrega o \"olha quem fala\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_13",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_13_013: Galenno chama Riche Campbell de mau e influente e reclama do ofício, sem revelar nada além.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_14",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_14_003: o prazo de três meses da Brodain fica distinto do de um mês da Graysur; o mordomo não contrai.",
+  "issues": [
+   {
+    "line_id": "c1_m004_14_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Well done, you!\" é britanismo. Sugestão: Oh, you caught the thief. Well, good for you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_15",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_15_010: a declaração de entrada na Peninsola feita no posto de fronteira está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_06",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_06_023-025: os três gritos são o verso fixado da ópera, sem variar; 027 traz autor, obra, ato e cena.",
+  "issues": []
+ },
+ {
+  "scene_id": "c1_m004_07",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_07_025-026: a filosofia de Tang continua em fala corrente, sem virar sentença solene.",
+  "issues": [
+   {
+    "line_id": "c1_m004_07_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"you lot\" é britanismo. Sugestão: Speaking of which, you folks look awfully down.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_08",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_08_023-026: a lista de pensamentos mantém o layout e o fecho \"a different kind of suspicious\" fecha a piada.",
+  "issues": [
+   {
+    "line_id": "c1_m004_08_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 宿酒場 é \"inn tavern\" no lote aprovado (c0_m006_01_017). Sugestão: I told her that if we got parted, we'd meet in front of the inn tavern...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_09",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_09_001-002: o ceceio \"thithter\" é decifrado por Forte de modo legível.",
+  "issues": [
+   {
+    "line_id": "c1_m004_09_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: O ceceio de Pibin sumiu (そうれしゅか). Sugestão: Oh. I thee.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c1_m004_09_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: O ceceio de Pibin sumiu (ありがと、れしゅ). Sugestão: Thank you tho much.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c1_m004_10",
+  "approved": true,
+  "summary": "Aprovada. O risco é c1_m004_10_006-008: o segredo pedido por Forte e a explicação do roubo se ligam sem acrescentar fato.",
+  "issues": [
+   {
+    "line_id": "c1_m004_10_021",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"sorted them out\" é britanismo. Sugestão: So you took care of them, did you?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

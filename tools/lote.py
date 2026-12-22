@@ -233,6 +233,7 @@ def confere(j, lote, passo):
             er, av = confere_ingles(abre(x)[3], t[i], J.limite(x))
             if "{P}" not in x["source"] and re.search(r"[\w',]\{P\}", t[i]): avisos.append(f"{i}: balão trocado no meio da frase; enxugar para caber num só ou trocar em fim de frase: {t[i]}")
             if re.search(r"\{N\} +\S", t[i]) and not re.search(r"\{N\} +\S", x["source"]): e.append(f"{i}: espaço depois de {{N}} que o original não tem: {t[i]}")
+            if x["source"].startswith("{N}{") and re.match(r"\{C\d+\}\{N\}", t[i]): e.append(f"{i}: o {{N}} do começo vem antes da cor, como no original: {t[i]}")
             if placa(x["source"], t[i]) != t[i]: e.append(f"{i}: placa de estrada, escrever assim: {placa(x['source'], t[i])}")
             r = J.rot.get(abre(x)[3].strip())
             if lote[0] == "U" and r and J.limite(x) and t[i].strip() != r: e.append(f"{i}: rótulo curto obrigatório: {r}")

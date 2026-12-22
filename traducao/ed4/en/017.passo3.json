@@ -1,0 +1,276 @@
+[
+ {
+  "scene_id": "1_039_TN41000_05",
+  "approved": true,
+  "summary": "Doca, provocação entre Lucias e Douglas e aviso sobre a Cathedral conferidos. Mais arriscada: 1_039_TN41000_05_014, certa porque 'You two' é o pensamento de Avin sobre Lucias e Douglas e 'them' são Ramona e Blade.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_039_TN41000_06",
+  "approved": true,
+  "summary": "Ranking do Tarim e a farsa do Calamus com as piadas no lugar. Mais arriscada: 1_039_TN41000_06_011, certa porque a alfinetada vale para os dois e é o que provoca o resmungo em coro.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_039_TN41000_08",
+  "approved": true,
+  "summary": "Avisos de direção corretos, saídas norte, sul e oeste sem troca. Mais arriscada: 1_039_TN41000_08_010, certa porque Theta é o lado errado e Douglas manda ir pela saída sul.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_01",
+  "approved": true,
+  "summary": "Rivalidade cordial de Ramona e consolo a Avin fiéis; acerto em fala dura de ler e em um decalque. Mais arriscada: 1_040_TN42000_01_011, certa porque 勝ち逃げ é sair da disputa ainda na frente.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I won't lose to you on jobs completed' é decalque de 負けないわよ. Sugestão: Not as much as you. But I'm not letting you beat me on jobs finished this month.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'is nothing a human being can do anything about' se enrola. Sugestão: That thing... is far beyond anything a human being could handle.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'is nothing a human being can do anything about' se enrola. Sugestão: That thing... is far beyond anything a human being could handle.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_02",
+  "approved": true,
+  "summary": "Blade seco e a farsa de Ronald e Socie corretos, sem revelar o homem da bandana. Mais arriscada: 1_040_TN42000_02_012, certa porque 'That man' é Douglas, que acabou de ser chamado para o duelo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_03",
+  "approved": true,
+  "summary": "Luto de Macht contido, Gawain sem contrações. Mais arriscada: 1_040_TN42000_03_020, certa porque o que a cidade esquece são as forças das trevas citadas na fala anterior.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_099_TN35005_01",
+  "approved": true,
+  "summary": "Rota do navio na ordem certa e chegada a Baloa. Mais arriscada: 2_099_TN35005_01_017, certa porque 恩人 de Aimel é Conrod e a fala não explica mais que o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_04",
+  "approved": true,
+  "summary": "Avó devota e gentil, sem acréscimo. Mais arriscada: 1_040_TN42000_04_009, certa porque quem mal lembra os pais é a neta.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_05",
+  "approved": true,
+  "summary": "Cena-chave delicada e correta; o teste de escrita saía com 'círculos', que não diz nada em inglês. Mais arriscada: 1_040_TN42000_05_020, certa porque Lutice pede por Luca e por si sem explicar.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_05_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'got loads of circles' é a marca escolar japonesa calcada. Sugestão: I got loads of answers right on my writing test at Sunday school!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_05_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesmo decalque dos círculos. Sugestão: But the one who got the most right was a boy named Loias.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_06",
+  "approved": true,
+  "summary": "Troca do livro correta, item e códigos no lugar. Mais arriscada: 1_040_TN42000_06_006, certa porque o pensamento de Avin é a graça de ele ler deitado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_07",
+  "approved": true,
+  "summary": "Voz preguiçosa de Mooche consistente; um genitivo travado. Mais arriscada: 1_040_TN42000_07_025, certa porque 'all or nothing' dá 極端 sem inventar.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_07_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the darkness's stronghold' trava e perde 勢力. Sugestão: Looks like the other adventurers have either gone off to where the forces of darkness are holed up, or they're hunting monsters on the highroads.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_08",
+  "approved": true,
+  "summary": "Visitas a Mooche com cada voz certa. Mais arriscada: 1_040_TN42000_08_029, certa porque a esmola recente é a desculpa para escapar do treino.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_08_011",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'Does he know him?' não diz quem conhece quem. Sugestão: (...Do they know each other?)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_09",
+  "approved": true,
+  "summary": "Fregueses separados e claros; a piada de Dick usava título de irmão, que a Bíblia proíbe. Mais arriscada: 1_040_TN42000_09_027, refeita para manter a graça de ser visto como mais velho.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_09_027",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'big brother' é título de irmão traduzido, proibido, e soa estranho vindo de um adulto. Sugestão: My one complaint is getting called \"mister.\" I'd have liked to pass for someone a bit younger than that.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_10",
+  "approved": true,
+  "summary": "Tio efusiva e Lucias seca, repetições idênticas. Mais arriscada: 1_040_TN42000_10_036, certa porque Tio só estranha quem é o garoto, sem ciúme explícito.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_11",
+  "approved": true,
+  "summary": "Elogios de Tio e o tombo de Douglas funcionam; um 'do your best' de manual. Mais arriscada: 1_040_TN42000_11_012, certa porque ゆっくり話したことは無かった é nunca terem conversado com calma.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_11_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Do your best' é o decalque de 頑張ってください. Sugestão: It sounds like things have gotten serious. Good luck, both of you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_15",
+  "approved": true,
+  "summary": "Diana arcaica sem thee, versos e eco iguais aos callbacks. Mais arriscada: 1_040_TN42000_15_027, certa porque recusa dar a aula sobre conhecer as trevas, como nota a Bíblia.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_15_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Aspas das canções de Diana são duplas, como nos aprovados e no lote 018. Sugestão: {C3}\"Out of the holy hall the lamps have vanished...\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_15_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Aspas das canções de Diana são duplas, como nos aprovados e no lote 018. Sugestão: \"The fair and sacred land sinks into mighty dark...\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_15_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Aspas das canções de Diana são duplas, como nos aprovados e no lote 018. Sugestão: \"And now no spirit's breath can reach it more...\"{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_20",
+  "approved": true,
+  "summary": "Narração e revelação hesitante a Shannon corretas. Mais arriscada: 1_040_TN42000_20_037, certa porque é Avin quem decide contar, não Gawain.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_066_TN30000_01",
+  "approved": true,
+  "summary": "Fala única de Myle, natural e sem acréscimo.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_098_TN34005_04",
+  "approved": true,
+  "summary": "Teresa percebe o luto sem que nada seja dito. Mais arriscada: 2_098_TN34005_04_022, certa porque あの人 é o marido e ela o tranquiliza sobre ele.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_197_RD21105_01",
+  "approved": true,
+  "summary": "Engano de Douglas e o segredo preservados; um verbo errado e um ちゃん calcado. Mais arriscada: 2_197_RD21105_01_018, certa porque ele acha que Avin encontrou a irmã.",
+  "issues": [
+   {
+    "line_id": "2_197_RD21105_01_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'cleared that up' é esclarecer um mal-entendido, não despachar as feras. Sugestão: Well, we took care of that, somehow.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_197_RD21105_01_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'little Aimel' é o ちゃん calcado. Sugestão: Nice to meet you, Aimel.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_197_RD21105_01_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Mesmo decalque. Sugestão: Oh, so you're not Aimel.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_197_RD21105_02",
+  "approved": true,
+  "summary": "Douglas faz o irmão mais velho sem exagero e a placa segue o molde. Mais arriscada: 2_197_RD21105_02_009, certa porque ダグラス兄さん é ele falando de si, sem parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_040_TN42000_21",
+  "approved": true,
+  "summary": "A notícia da morte e o alarme dos monstros fiéis; uma interjeição japonesa e um grito sem naturalidade. Mais arriscada: 1_040_TN42000_21_019, onde o japonês diz 忘れるなとは言わぬ e o 'but' seguinte sustenta a leitura 'não mando esquecer'.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_21_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Eh' não é reação inglesa a choque. Sugestão: ...What?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_040_TN42000_21_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Trouble!!' sozinho não é grito de alarme. Sugestão: It's an emergency!!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_067_TN31000_01",
+  "approved": true,
+  "summary": "A voz chama Aimel sem se nomear antes dela. Mais arriscada: 1_067_TN31000_01_007, certa porque é Aimel quem arrisca o nome, em tom de pergunta.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_098_TN34005_01",
+  "approved": true,
+  "summary": "Despedida dos barões, marinheiros e o galanteio de Roland com as vozes certas. Mais arriscada: 2_098_TN34005_01_032, certa porque a ameaça de Lucias fica cômica e sem nada sensual.",
+  "issues": [
+   {
+    "line_id": "2_098_TN34005_01_026",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Roland fala com uma mulher: 'amie', igual à mesma exclamação no lote 018. Sugestão: {G}Oh, mon amie!{P}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_036_TN38000_01",
+  "approved": true,
+  "summary": "Aldeia de Dawkes com fala rural variada e Gawain formal. Mais arriscada: 1_036_TN38000_01_031, certa porque mantém a dúvida ingênua entre outro mundo e céu.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_069_TN31010_01",
+  "approved": true,
+  "summary": "Durga materna, sem contrações. Mais arriscada: 1_069_TN31010_01_002, certa porque 生命の守り手 vira 'keeper of life' sem explicar.",
+  "issues": []
+ }
+]
