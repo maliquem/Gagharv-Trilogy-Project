@@ -2725,7 +2725,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 二叉の槍	Bident	item; ed5
 二都街道	Twin Towns Road	lugar; ed4
 井戸の底	Bottom of the Well	lugar; ed5
-交換屋	Trader	pessoa; ed5
+交換屋	Trader	ed5
 交易商	Merchant	pessoa; ed5
 交易商コメルス	Commerce the Trader	pessoa; ed5
 交易商ゴメス	Gomez the Trader	pessoa; gênero m; ed4
@@ -3943,7 +3943,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 謎のおじさん	Mystery Man	pessoa; ed5
 謎のおねいさん	Mystery Lady	pessoa; ed5
 謎の声	Mysterious Voice	rótulo; ed4
-謎の紳士	Mystery Gentleman	pessoa; ed5
+謎の紳士	Mystery Gentleman	ed5
 護りの鈴	Warding Bell	ed4; item,objeto; ed4
 護人	Keeper	ed4; titulo,título; ed4
 護衛兵	Escort Soldier	rótulo; ed5

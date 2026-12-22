@@ -610,7 +610,7 @@
 | `c2_m180_01` | `c2_m180_01.json` | dialogo | - | 29 | 871 | pendente |
 | `c2_m180_02` | `c2_m180_02.json` | dialogo | - | 38 | 629 | lint_ok |
 | `c2_m180_03` | `c2_m180_03.json` | dialogo | - | 37 | 826 | lint_ok |
-| `c2_m180_04` | `c2_m180_04.json` | dialogo | - | 23 | 543 | pendente |
+| `c2_m180_04` | `c2_m180_04.json` | dialogo | - | 23 | 543 | passo1_ok |
 | `c2_m181_01` | `c2_m181_01.json` | dialogo | - | 38 | 929 | lint_ok |
 | `c2_m181_02` | `c2_m181_02.json` | dialogo | - | 35 | 546 | lint_ok |
 | `c2_m181_03` | `c2_m181_03.json` | dialogo | - | 3 | 46 | lint_ok |
