@@ -31,7 +31,7 @@
    "cap_0": "Prologue and early road, 'Travelers' Prelude' (scenes c0; many later town scenes also carry this number). Sunny, slow, homely. Village banter, a first concert, first coins. The duke and the marbles is a comedy that ends in a real apology. Children sound like children.",
    "cap_1": "'Bandits' Capriccio'. Farce: the Swing Gang sings people to sleep, the troupe is taken for them, a teahouse keeper has a past, a school recital goes wrong. The bandits are fools and get kindness. Leone's opera is the only solemn thing, and it is declaimed by a ham.",
    "cap_2": "'Pirates' March'. A party on an island, a boat raid, a ruined island behind the glitter. Glamour and swashbuckling, then Elise and Roland: bitter, adult, few adjectives. The helpful diplomat Slade is an impostor and nobody in the text may hint at it.",
-   "cap_3": "'Hermits' Serenade'. Cavallo under occupation. A heist played as a concert: quick, tense, funny. Aria enters and the talk around her becomes quieter. The loss of Capri is not a joke.",
+   "cap_3": "'Serenade of the Hermits'. Cavallo under occupation. A heist played as a concert: quick, tense, funny. Aria enters and the talk around her becomes quieter. The loss of Capri is not a joke.",
    "cap_4": "'Wanderers' Interlude'. Desert, bazaar, old friends insulting each other with love. The tablets of the Dark Sun, then the flashback of c4_m249, light and sunny although one of them is in a cage. Froude's unmasking is pure theater.",
    "cap_5": "'Rhapsody into Darkness'. Inside Numeros, undercover. Barracks comedy with Naresa over real dread: experiments, villagers with no will. Palman tells his name plainly. Capri's end: almost silent.",
    "cap_6": "'Nocturne of Bygone Days'. The empire falls by its own weapon. Heroes of ed4 arrive, older and calm. Long explanations: clear sentences, no jargon beyond the glossary. The inscription at the Violarium.",
@@ -2714,7 +2714,7 @@
   },
   {
    "speaker_id": "戦士シドール",
-   "display_name_en": "Sidor the Warrior",
+   "display_name_en": "Sidol the Warrior",
    "formality": "Stern Shanoon warrior, very formal, archaic",
    "vocabulary": "",
    "cadence": "Solemn, no contractions; no thee/thou",
@@ -11942,6 +11942,13 @@
    "notes": "ed5; lugar; ed5"
   },
   {
+   "source": "エンボリン城",
+   "aliases": [],
+   "en": "Embolin Castle",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "エーシル",
    "aliases": [],
    "en": "Acil",
@@ -13636,6 +13643,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "ジェット",
+   "aliases": [],
+   "en": "Jet",
+   "category": "character",
+   "notes": "ed5; pessoa"
+  },
+  {
    "source": "ジェント",
    "aliases": [],
    "en": "gent",
@@ -14110,6 +14124,20 @@
    "en": "Commander Zenon",
    "category": "character",
    "notes": "pessoa; gênero m; ed5"
+  },
+  {
+   "source": "ゼノン司令長官",
+   "aliases": [],
+   "en": "Commander-in-Chief Zenon",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
+   "source": "ゼノン閣下",
+   "aliases": [],
+   "en": "His Excellency Zenon",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "ソニィ",
@@ -15435,6 +15463,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "パーカー",
+   "aliases": [],
+   "en": "Parker",
+   "category": "concept",
+   "notes": "ed5; mordomo de Egul"
+  },
+  {
    "source": "パージ",
    "aliases": [],
    "en": "Purge",
@@ -16583,6 +16618,13 @@
    "notes": "lugar,pessoa; gênero m; ed3,ed5"
   },
   {
+   "source": "ポルカ港",
+   "aliases": [],
+   "en": "Polka Harbor",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "ポルトン",
    "aliases": [],
    "en": "Porton",
@@ -16695,6 +16737,13 @@
    "notes": "apelido; gênero m; ed5"
   },
   {
+   "source": "マックじい",
+   "aliases": [],
+   "en": "Gramps Mac",
+   "category": "concept",
+   "notes": "ed5; como a menina Gena o chama"
+  },
+  {
    "source": "マックじいさん",
    "aliases": [],
    "en": "Old Mac",
@@ -16805,6 +16854,13 @@
    "en": "Marl",
    "category": "character",
    "notes": "pessoa,pessoa (figurante); gênero f em ed5 e m em ed4; ed3,ed4,ed5"
+  },
+  {
+   "source": "ミカゲ石",
+   "aliases": [],
+   "en": "granite",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "ミスター",
@@ -17099,6 +17155,13 @@
    "en": "Melherose Exit Stamp",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "メルヘローズ大使館",
+   "aliases": [],
+   "en": "Melherose embassy",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "メルヴィール",
@@ -18420,8 +18483,8 @@
    "source": "交換屋",
    "aliases": [],
    "en": "Trader",
-   "category": "character",
-   "notes": "pessoa; ed5"
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "交易商",
@@ -18935,6 +18998,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "伝声管",
+   "aliases": [],
+   "en": "speaking tube",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "伝票",
    "aliases": [],
    "en": "Delivery Slip",
@@ -19383,6 +19453,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "司令長官",
+   "aliases": [],
+   "en": "Commander-in-Chief",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "司会者",
    "aliases": [],
    "en": "Emcee",
@@ -19430,6 +19507,13 @@
    "en": "Red Pepper",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "噴水広場",
+   "aliases": [],
+   "en": "fountain plaza",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "回復Ⅰ",
@@ -19925,8 +20009,8 @@
    "source": "小川",
    "aliases": [],
    "en": "Ogawa",
-   "category": "concept",
-   "notes": "meta; ed5"
+   "category": "character",
+   "notes": "ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5"
   },
   {
    "source": "小柄な少年",
@@ -20225,9 +20309,9 @@
   {
    "source": "戦士シドール",
    "aliases": [],
-   "en": "Sidor the Warrior",
+   "en": "Sidol the Warrior",
    "category": "character",
-   "notes": "pessoa; ed5"
+   "notes": "ed3; pessoa"
   },
   {
    "source": "戸惑い",
@@ -20547,9 +20631,9 @@
   {
    "source": "楽士",
    "aliases": [],
-   "en": "court musician",
+   "en": "minstrel",
    "category": "title",
-   "notes": "título; ed5"
+   "notes": "ed5; título; ed5"
   },
   {
    "source": "楽士シラノ",
@@ -22113,6 +22197,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "討伐隊",
+   "aliases": [],
+   "en": "posse",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "討伐隊員",
    "aliases": [],
    "en": "Posse Member",
@@ -22361,8 +22452,8 @@
    "source": "謎の紳士",
    "aliases": [],
    "en": "Mystery Gentleman",
-   "category": "character",
-   "notes": "pessoa; ed5"
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "護人",
@@ -22433,6 +22524,13 @@
    "en": "sage",
    "category": "title",
    "notes": "titulo; ed3"
+  },
+  {
+   "source": "賭けバトル",
+   "aliases": [],
+   "en": "wager battle",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "赤の部族",
@@ -22531,6 +22629,13 @@
    "en": "Item Seller",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "遠藤",
+   "aliases": [],
+   "en": "Endo",
+   "category": "character",
+   "notes": "ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira"
   },
   {
    "source": "遺跡",
@@ -22930,6 +23035,13 @@
    "en": "Hermit: Transpar",
    "category": "skill",
    "notes": "golpe; ed5"
+  },
+  {
+   "source": "隠者たちの小夜曲",
+   "aliases": [],
+   "en": "Serenade of the Hermits",
+   "category": "title",
+   "notes": "ed5; título do capítulo 3"
   },
   {
    "source": "隠者の共鳴石",

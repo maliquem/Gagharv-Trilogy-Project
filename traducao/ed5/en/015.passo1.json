@@ -1,0 +1,835 @@
+[
+ {
+  "scene_id": "c2_m178_01",
+  "summary": "Casino after the audition: Brion enjoys snacks, his butler relaxes, Mayor Demir loses at roulette and McBain consoles him about Balthazar.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m178_01_001",
+    "end_line_id": "c2_m178_01_018",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Demir lost money betting and fears he cannot go home",
+   "Demir blames Riche for a trap"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m178_01_010",
+    "resolved_subject": "the judges",
+    "addressee": "Demir",
+    "register_level": "genial",
+    "idiom_or_pun": "高級すぎた",
+    "subtext": "consoles him for losing a bet on Balthazar",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m178_01_015",
+    "resolved_subject": "Demir",
+    "addressee": "Demir",
+    "register_level": "dry",
+    "idiom_or_pun": "余裕 (time vs money)",
+    "subtext": "it is his wallet that cannot spare it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_01",
+  "summary": "McBain smells a scheme behind Riche's costly party and decides to board the Banquet; Una worries about Elise, then spots Roland.",
+  "tone_profile": "comic resolve",
+  "beats": [
+   {
+    "start_line_id": "c2_m179_01_001",
+    "end_line_id": "c2_m179_01_034",
+    "mood": "comic resolve",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The 10000 gent and party make no sense for a greedy man",
+   "Banquet party is where the plan hides",
+   "troupe boards to protect guests"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m179_01_030",
+    "resolved_subject": "McBain",
+    "addressee": "himself",
+    "register_level": "sheepish",
+    "idiom_or_pun": "おと = oops",
+    "subtext": "caught out after lecturing Forte",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_02",
+  "summary": "Roland searches for Elise; she says her father was wrong to sell the island and she shares the guilt.",
+  "tone_profile": "tense, sad",
+  "beats": [
+   {
+    "start_line_id": "c2_m179_02_001",
+    "end_line_id": "c2_m179_02_022",
+    "mood": "tense, sad",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Elise dreamed for a moment of leaving with Roland",
+   "the father sold the island"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m179_02_020",
+    "resolved_subject": "Elise/her father",
+    "addressee": "Elise herself",
+    "register_level": "wistful",
+    "idiom_or_pun": "あのとき",
+    "subtext": "regret over the sale",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_03",
+  "summary": "Roland tells Elise her guilt is selfish and begs her to choose life; she says she does not need him and returns to work.",
+  "tone_profile": "bitter romance",
+  "beats": [
+   {
+    "start_line_id": "c2_m179_03_001",
+    "end_line_id": "c2_m179_03_038",
+    "mood": "bitter romance",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Her father chose under pirate threat",
+   "only sea is left and development may erase it",
+   "she lies that she does not need him, the text must not say so here"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m179_03_007",
+    "resolved_subject": "Elise",
+    "addressee": "Elise",
+    "register_level": "blunt",
+    "idiom_or_pun": "村長の親父 = her father, village headman",
+    "subtext": "she hates him to feel unlike him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m179_03_031",
+    "resolved_subject": "Elise",
+    "addressee": "Roland",
+    "register_level": "restrained",
+    "idiom_or_pun": "必要ない",
+    "subtext": "she pushes him away",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_04",
+  "summary": "Roland bluffs past the butler to join Breger and the pirate Ramon; an unseen voice says Ramon is a pirate's name.",
+  "tone_profile": "comic then suspense",
+  "beats": [
+   {
+    "start_line_id": "c2_m179_04_001",
+    "end_line_id": "c2_m179_04_034",
+    "mood": "comic then suspense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Roland only pretends to be in on it",
+   "the whisper has no visible speaker"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m179_04_010",
+    "resolved_subject": "Ramon",
+    "addressee": "the butler",
+    "register_level": "curt",
+    "idiom_or_pun": "奴",
+    "subtext": "guest not named yet",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m179_04_018",
+    "resolved_subject": "Roland",
+    "addressee": "butler",
+    "register_level": "rough",
+    "idiom_or_pun": "１枚噛んでる",
+    "subtext": "bluff",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_05",
+  "summary": "Slade explains Ramon and hurries off; next morning Forgen returns the copied score and dozes off; the troupe heads out.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c2_m179_05_001",
+    "end_line_id": "c2_m179_05_035",
+    "mood": "light",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Slade stumbles between casual and formal 'I' with no further hint",
+   "Forgen copied the score all night"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m179_05_004",
+    "resolved_subject": "Ramon",
+    "addressee": "Slade",
+    "register_level": "plain",
+    "idiom_or_pun": "subjectless question",
+    "subtext": "Slade takes it as about Ramon",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m179_05_007",
+    "resolved_subject": "Slade",
+    "addressee": "Forte",
+    "register_level": "slips",
+    "idiom_or_pun": "俺 then 私",
+    "subtext": "stumble in self-reference; keep, add nothing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m178_02",
+  "summary": "Drunk Roland decides to leave the island; the bartender says the head chef 'quit' and McBain downs a Scotch.",
+  "tone_profile": "comic with worry",
+  "beats": [
+   {
+    "start_line_id": "c2_m178_02_001",
+    "end_line_id": "c2_m178_02_028",
+    "mood": "comic with worry",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The quitting story was arranged by others"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m178_02_026",
+    "resolved_subject": "Roland",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "someone arranged the story",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m182_01",
+  "summary": "Galenno, McBain and a plastered Roland, who calls Forte 'Forty'.",
+  "tone_profile": "comic drunk",
+  "beats": [
+   {
+    "start_line_id": "c2_m182_01_001",
+    "end_line_id": "c2_m182_01_014",
+    "mood": "comic drunk",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Roland copies Una's nickname"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m182_02",
+  "summary": "Una tells Roland that Elise refused him to spare him; he sobers; sailors take over the bar.",
+  "tone_profile": "heartfelt then tense",
+  "beats": [
+   {
+    "start_line_id": "c2_m182_02_001",
+    "end_line_id": "c2_m182_02_039",
+    "mood": "heartfelt then tense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Elise loves him more than the island (Una's reading)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m182_02_013",
+    "resolved_subject": "Roland",
+    "addressee": "Una",
+    "register_level": "rueful",
+    "idiom_or_pun": "一人相撲",
+    "subtext": "he thinks it was all one-sided",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m182_03",
+  "summary": "Rowdy deckhands attack; McBain roars; Galenno is taken hostage; a mystery gentleman steps in.",
+  "tone_profile": "brawl, comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m182_03_001",
+    "end_line_id": "c2_m182_03_037",
+    "mood": "brawl, comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Deckhands are not Riche's men",
+   "the newcomer says he is the ambassador's colleague"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m182_03_011",
+    "resolved_subject": "McBain",
+    "addressee": "McBain",
+    "register_level": "sneering",
+    "idiom_or_pun": "ニセ演奏家",
+    "subtext": "insult from the Mousse port",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m182_04",
+  "summary": "He introduces himself as Second Secretary Jack Slade of Brodain and chats about roulette.",
+  "tone_profile": "suave",
+  "beats": [
+   {
+    "start_line_id": "c2_m182_04_001",
+    "end_line_id": "c2_m182_04_035",
+    "mood": "suave",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Nothing may hint Slade is an impostor"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m182_05",
+  "summary": "They note the deckhands said they are not Riche's; Roland hurries off.",
+  "tone_profile": "light suspicion",
+  "beats": [
+   {
+    "start_line_id": "c2_m182_05_001",
+    "end_line_id": "c2_m182_05_013",
+    "mood": "light suspicion",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "There is another would-be boss besides Riche"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m182_05_007",
+    "resolved_subject": "the deckhands",
+    "addressee": "all",
+    "register_level": "plain",
+    "idiom_or_pun": "子分",
+    "subtext": "finishes Una's thought",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m178_03",
+  "summary": "Galenno says to leave Roland alone and wonders at Slade's delay; dealers and bunny greet guests.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c2_m178_03_001",
+    "end_line_id": "c2_m178_03_010",
+    "mood": "light",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Slade is expected from home and is late"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m073_05",
+  "summary": "On the Grumble, Lupusha, crew and captain thank the troupe; the captain asks for a concert.",
+  "tone_profile": "warm comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m073_05_001",
+    "end_line_id": "c0_m073_05_033",
+    "mood": "warm comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The viscount gave the captain a warning notice under Peninsolan law"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m073_05_003",
+    "resolved_subject": "the troupe",
+    "addressee": "McBain",
+    "register_level": "ornate",
+    "idiom_or_pun": "討伐",
+    "subtext": "praise for beating the Swing Gang",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m074_01",
+  "summary": "Donk, Matia and Forgen react after the fight and music.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m074_01_001",
+    "end_line_id": "c0_m074_01_023",
+    "mood": "warm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Forgen did not sponsor a pupil to be fair",
+   "the Leone piece is unpublished"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m074_01_009",
+    "resolved_subject": "Forte",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "split across two boxes",
+    "subtext": "fond",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m074_02",
+  "summary": "A crewman explains he hauled food and drink on the deckhands' orders.",
+  "tone_profile": "puzzled",
+  "beats": [
+   {
+    "start_line_id": "c0_m074_02_001",
+    "end_line_id": "c0_m074_02_007",
+    "mood": "puzzled",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The huge amount of food is suspicious"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m073_01",
+  "summary": "Forte gives his first stage greeting on deck.",
+  "tone_profile": "nervous warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m073_01_001",
+    "end_line_id": "c0_m073_01_036",
+    "mood": "nervous warm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "First time Forte speaks for the troupe"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m073_04",
+  "summary": "Old Gossec and little Charme talk of pirates and praise the music.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c0_m073_04_001",
+    "end_line_id": "c0_m073_04_021",
+    "mood": "gentle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Pirates raided Rytom before Riche bought it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m073_02",
+  "summary": "Applause; Forgen recognizes a Leone-like melody from Rytom; McBain grades Forte's greeting.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m073_02_001",
+    "end_line_id": "c0_m073_02_021",
+    "mood": "warm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The piece is a traditional one of Rytom Island"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m073_03",
+  "summary": "The captain explains how Riche got Rytom; Roland is his brother and the party cook.",
+  "tone_profile": "serious then eager",
+  "beats": [
+   {
+    "start_line_id": "c0_m073_03_001",
+    "end_line_id": "c0_m073_03_036",
+    "mood": "serious then eager",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Pirate raids led to the sale",
+   "resonance stone and audition are the goals"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m191_01",
+  "summary": "Coin exchange menu and prizes.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m191_01_001",
+    "end_line_id": "c2_m191_01_040",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Prices and item names fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m191_02",
+  "summary": "Repeated exchange messages.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m191_02_001",
+    "end_line_id": "c2_m191_02_040",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Identical wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m191_03",
+  "summary": "Exchange and dealer prompts.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m191_03_001",
+    "end_line_id": "c2_m191_03_025",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Identical wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m153_01",
+  "summary": "Roulette rules and calls.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m153_01_001",
+    "end_line_id": "c2_m153_01_039",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Payouts 36, 18, 12, 6, 9, 3, 2"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m153_01_013",
+    "resolved_subject": "bet",
+    "addressee": "player",
+    "register_level": "service",
+    "idiom_or_pun": "typo 2～24, 3～36 for 13-24, 25-36",
+    "subtext": "translate the real dozens",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m153_02",
+  "summary": "Number calls and controls.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m153_02_001",
+    "end_line_id": "c2_m153_02_029",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Red/black per number as given"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m154_01",
+  "summary": "Blackjack rules and dealer lines.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m154_01_001",
+    "end_line_id": "c2_m154_01_033",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Dealer wins ties",
+   "spade blackjack pays four times"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m154_02",
+  "summary": "Dealer reactions and error strings.",
+  "tone_profile": "service",
+  "beats": [
+   {
+    "start_line_id": "c2_m154_02_001",
+    "end_line_id": "c2_m154_02_021",
+    "mood": "service",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Error strings are engine text"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m150_01",
+  "summary": "Open poker rules and the two caricature guests.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m150_01_001",
+    "end_line_id": "c2_m150_01_037",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Each exchange costs 2 coins, at most five times"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m150_01_023",
+    "resolved_subject": "Guest 2",
+    "addressee": "table",
+    "register_level": "boor",
+    "idiom_or_pun": "straight vs curve pun",
+    "subtext": "his hand is a straight",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m150_02",
+  "summary": "Poker hands and results.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m150_02_001",
+    "end_line_id": "c2_m150_02_029",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Hand names and suit order"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m150_03",
+  "summary": "Control help.",
+  "tone_profile": "system",
+  "beats": [
+   {
+    "start_line_id": "c2_m150_03_001",
+    "end_line_id": "c2_m150_03_006",
+    "mood": "system",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Key names"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m181_01",
+  "summary": "Overheard: Breger, Riche and Ramon; the raid three years ago was Riche's; Roland bursts in.",
+  "tone_profile": "tense revelation",
+  "beats": [
+   {
+    "start_line_id": "c2_m181_01_001",
+    "end_line_id": "c2_m181_01_038",
+    "mood": "tense revelation",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Riche's thugs ran wild in the raid",
+   "Ramon apologized to the headman and got settlement money for islanders"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m181_01_008",
+    "resolved_subject": "the Duke",
+    "addressee": "Breger",
+    "register_level": "oily",
+    "idiom_or_pun": "表の利権",
+    "subtext": "the Duke only knows the legitimate side",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m181_01_022",
+    "resolved_subject": "the raid",
+    "addressee": "Breger",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "Riche's hired thugs caused the violence",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m181_02",
+  "summary": "Ramon knocks Roland down and takes him as ship's cook; the troupe hides; a voice advises waiting.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "c2_m181_02_001",
+    "end_line_id": "c2_m181_02_035",
+    "mood": "tense",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Voice is unnamed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m181_02_023",
+    "resolved_subject": "Roland",
+    "addressee": "Riche",
+    "register_level": "rough",
+    "idiom_or_pun": "惚れた女",
+    "subtext": "Ramon likes his motive",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m181_03",
+  "summary": "Slade leads them out.",
+  "tone_profile": "hushed",
+  "beats": [
+   {
+    "start_line_id": "c2_m181_03_001",
+    "end_line_id": "c2_m181_03_003",
+    "mood": "hushed",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Slade appeared without them noticing"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m180_02",
+  "summary": "Shao mourns the prize; McBain calls in the debt and asks how he got upstairs; Rachel is content.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m180_02_001",
+    "end_line_id": "c2_m180_02_038",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Loser owes double since the troupe won",
+   "Shao snuck into the main house"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m180_02_015",
+    "resolved_subject": "Shao",
+    "addressee": "Shao",
+    "register_level": "dry",
+    "idiom_or_pun": "名前を使った借り",
+    "subtext": "he used McBain's name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m180_02_017",
+    "resolved_subject": "the debt",
+    "addressee": "Shao",
+    "register_level": "mock",
+    "idiom_or_pun": "倍返し",
+    "subtext": "Shao's own boast turned on him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m180_03",
+  "summary": "Contestants' farewells; Argus gives a book; Balthazar remembers why he plays.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c2_m180_03_001",
+    "end_line_id": "c2_m180_03_037",
+    "mood": "warm",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Balthazar became a player because he loved soft bouncing sound"
+  ],
+  "cjk_notes": []
+ }
+]

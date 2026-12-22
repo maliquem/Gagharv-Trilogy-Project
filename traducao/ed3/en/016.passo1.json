@@ -1,0 +1,1029 @@
+[
+ {
+  "scene_id": "c4_110_ev01",
+  "summary": "Julio and Chris report the mirror's images and sounds to Denken; the word Raual shocks him, and Julio argues the mirrors give warnings, not fixed futures.",
+  "tone_profile": "grave, then quietly hopeful",
+  "beats": [
+   {
+    "start_line_id": "c4_110_ev01_001",
+    "end_line_id": "c4_110_ev01_040",
+    "mood": "grave, then quietly hopeful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Wave of Raual means the end of this world",
+   "Only someone who knows Otherworld magic can summon it",
+   "The mirrors show a warning, not the fixed future",
+   "King Rudolf may be affected: only a guess"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_110_ev01_009",
+    "resolved_subject": "Raual",
+    "addressee": "to himself",
+    "register_level": "old man, shock",
+    "idiom_or_pun": "",
+    "subtext": "the name alone terrifies him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev01_016",
+    "resolved_subject": "the Wave",
+    "addressee": "Julio and Chris",
+    "register_level": "grave",
+    "idiom_or_pun": "流れる = the Wave rolls",
+    "subtext": "careful explanation",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev01_022",
+    "resolved_subject": "a wizard from the Otherworld",
+    "addressee": "to himself",
+    "register_level": "old man",
+    "idiom_or_pun": "引き金 = trigger",
+    "subtext": "Pholthia is the trigger",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev01_025",
+    "resolved_subject": "Pholthia and its king",
+    "addressee": "Julio",
+    "register_level": "frightened",
+    "idiom_or_pun": "",
+    "subtext": "our country, our king",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev01_034",
+    "resolved_subject": "Julio and Chris's side",
+    "addressee": "Chris/Denken",
+    "register_level": "earnest",
+    "idiom_or_pun": "",
+    "subtext": "Chris fell to the curse just before the Sifur mirror",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_ev02",
+  "summary": "Denken praises Julio, they decide to go to Rood Castle, Chris notices Julio has grown; Denken realizes Gerd knew about the Wave but could not say it in an age that stoned witches.",
+  "tone_profile": "resolve, then sorrow",
+  "beats": [
+   {
+    "start_line_id": "c4_110_ev02_001",
+    "end_line_id": "c4_110_ev02_040",
+    "mood": "resolve, then sorrow",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio's chosen-heroes joke, Chris deflates it",
+   "Gerd knew everything and stayed silent",
+   "Witches were cursed at and stoned then"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_110_ev02_001",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "old man",
+    "idiom_or_pun": "頼もしい = heartening words",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev02_024",
+    "resolved_subject": "Denken",
+    "addressee": "Julio and Chris",
+    "register_level": "polite request",
+    "idiom_or_pun": "頼みましたぞ",
+    "subtext": "he is counting on them",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_110_ev02_029",
+    "resolved_subject": "Gerd",
+    "addressee": "Denken",
+    "register_level": "child",
+    "idiom_or_pun": "予言を説く = preach prophecies",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_ev03",
+  "summary": "Grief for Gerd; her fate is unknown, and Julio says she saved them many times; she laid a road for those who follow.",
+  "tone_profile": "quiet, tender",
+  "beats": [
+   {
+    "start_line_id": "c4_110_ev03_001",
+    "end_line_id": "c4_110_ev03_017",
+    "mood": "quiet, tender",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gerd's fate unknown",
+   "She left a path and messages for those who would listen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_110_ev03_008",
+    "resolved_subject": "Julio and others",
+    "addressee": "all",
+    "register_level": "child",
+    "idiom_or_pun": "救けられた = Gerd helped us",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_np",
+  "summary": "Denken's send-off.",
+  "tone_profile": "warm, grave",
+  "beats": [
+   {
+    "start_line_id": "c4_110_np_001",
+    "end_line_id": "c4_110_np_004",
+    "mood": "warm, grave",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gerd's will lives on in the mirrors and in their hearts"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_097_ev",
+  "summary": "Chapel teacher's service; Chris and Julio agree to hide Raual from Morrison so he can go home.",
+  "tone_profile": "businesslike, then considerate",
+  "beats": [
+   {
+    "start_line_id": "c4_097_ev_001",
+    "end_line_id": "c4_097_ev_016",
+    "mood": "businesslike, then considerate",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Morrison must not learn about Raual; Alf needs him back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_097_ev_010",
+    "resolved_subject": "it",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "内緒 = keep it from him",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_010_ev",
+  "summary": "The Chapel teacher's service lines again.",
+  "tone_profile": "formal",
+  "beats": [
+   {
+    "start_line_id": "c5_010_ev_001",
+    "end_line_id": "c5_010_ev_005",
+    "mood": "formal",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same English as c4_097_ev for the same Japanese"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_114_ev01",
+  "summary": "Lunel meets them; Morrison says farewell at the great gate; Philly joins; the narration closes Chapter 4.",
+  "tone_profile": "farewell, warm, then epic-quiet narration",
+  "beats": [
+   {
+    "start_line_id": "c4_114_ev01_001",
+    "end_line_id": "c4_114_ev01_040",
+    "mood": "farewell, warm, then epic-quiet narration",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio and Chris feel a little bad: they hid Raual from Morrison",
+   "Philly shyly says she might cry when parting from Julio"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_114_ev01_015",
+    "resolved_subject": "Julio and Chris",
+    "addressee": "Morrison's charges",
+    "register_level": "very formal",
+    "idiom_or_pun": "",
+    "subtext": "goodbye",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_114_ev01_028",
+    "resolved_subject": "we",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "悪いことした = keeping the secret",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_004_ev",
+  "summary": "Cando shop lines in Oldos; a boy stays in bed until Dr. Philo returns.",
+  "tone_profile": "formal, comic",
+  "beats": [
+   {
+    "start_line_id": "c5_004_ev_001",
+    "end_line_id": "c5_004_ev_007",
+    "mood": "formal, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ubi is faking illness"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_008_np",
+  "summary": "Oldos townsfolk after the visit; same lines as earlier.",
+  "tone_profile": "friendly",
+  "beats": [
+   {
+    "start_line_id": "c5_008_np_001",
+    "end_line_id": "c5_008_np_014",
+    "mood": "friendly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Reuse the earlier English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_010_np",
+  "summary": "Oldos residents, the two High Priest sayings, and the gate priest sending them on.",
+  "tone_profile": "solemn and homely",
+  "beats": [
+   {
+    "start_line_id": "c5_010_np_001",
+    "end_line_id": "c5_010_np_007",
+    "mood": "solemn and homely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The two sayings use the fixed English"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_010_np_007",
+    "resolved_subject": "you two",
+    "addressee": "Julio and Chris",
+    "register_level": "clergy, formal",
+    "idiom_or_pun": "参拝 = worship visit",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_016_ev",
+  "summary": "Philly corrects wrong turns; road signs.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c5_016_ev_001",
+    "end_line_id": "c5_016_ev_005",
+    "mood": "light",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Directions and distances exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_018_ev",
+  "summary": "Road sign at Holk.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_018_ev_001",
+    "end_line_id": "c5_018_ev_001",
+    "mood": "sign",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distance exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_022_ev",
+  "summary": "Road sign at Luiz Checkpoint.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_022_ev_001",
+    "end_line_id": "c5_022_ev_001",
+    "mood": "sign",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distance exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_024_ev",
+  "summary": "Road sign at Sandview Checkpoint.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_024_ev_001",
+    "end_line_id": "c5_024_ev_001",
+    "mood": "sign",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distance exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_026_ev01",
+  "summary": "Lunel catches up and relays Denken: the source of the trouble is in Rood Castle, behind a barrier; see Durzel, held at Dolphes, who knew Gerd.",
+  "tone_profile": "breathless, then formal message, then eager",
+  "beats": [
+   {
+    "start_line_id": "c5_026_ev01_001",
+    "end_line_id": "c5_026_ev01_040",
+    "mood": "breathless, then formal message, then eager",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Durzel, former court swordsman of Rood Castle, imprisoned at Dolphes",
+   "Durzel knew Gerd",
+   "Lodi had mentioned him as the only man he would call master"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_026_ev01_003",
+    "resolved_subject": "I",
+    "addressee": "Julio and Chris",
+    "register_level": "friendly",
+    "idiom_or_pun": "捕まって = caught up with you",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_026_ev01_012",
+    "resolved_subject": "the message",
+    "addressee": "the two",
+    "register_level": "formal report",
+    "idiom_or_pun": "",
+    "subtext": "Denken's words",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_026_ev01_020",
+    "resolved_subject": "Lodi",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Julio half remembers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_026_ev02",
+  "summary": "Lunel leaves; Chris wonders about Durzel; variant where Lunel is heard calling from behind.",
+  "tone_profile": "brisk",
+  "beats": [
+   {
+    "start_line_id": "c5_026_ev02_001",
+    "end_line_id": "c5_026_ev02_009",
+    "mood": "brisk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Voice is Lunel from the Oldos gate"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_028_ev01",
+  "summary": "Philly shows the animal trail she could have used, admits she wanted to stay longer with Julio, says goodbye; Chris thanks her.",
+  "tone_profile": "shy, childlike, sincere",
+  "beats": [
+   {
+    "start_line_id": "c5_028_ev01_001",
+    "end_line_id": "c5_028_ev01_040",
+    "mood": "shy, childlike, sincere",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Keep the liking childlike and half said",
+   "Chris was cured thanks to Philly"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_028_ev01_010",
+    "resolved_subject": "I",
+    "addressee": "Chris",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "unfinished confession",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_028_ev01_021",
+    "resolved_subject": "I would do anything",
+    "addressee": "Julio",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "half said",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_028_ev02",
+  "summary": "Farewell ends; Chris, cross, snaps at Julio, who says she sounds like Shara. Later prompts heading to Haizen.",
+  "tone_profile": "comic sulk",
+  "beats": [
+   {
+    "start_line_id": "c5_028_ev02_001",
+    "end_line_id": "c5_028_ev02_032",
+    "mood": "comic sulk",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Chris's jealousy is never named",
+   "Julio: you're starting to talk like Shara"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_028_ev02_017",
+    "resolved_subject": "you",
+    "addressee": "Chris",
+    "register_level": "child",
+    "idiom_or_pun": "fixed line",
+    "subtext": "Don't scare me like that",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_028_ev02_026",
+    "resolved_subject": "we",
+    "addressee": "Julio",
+    "register_level": "brisk",
+    "idiom_or_pun": "",
+    "subtext": "no time to go back to Holk",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_043_ev",
+  "summary": "At Trif Checkpoint Philly offers to guide them to Holk; Chris agrees with a loud, sour 'fine'.",
+  "tone_profile": "comic jealousy",
+  "beats": [
+   {
+    "start_line_id": "c5_043_ev_001",
+    "end_line_id": "c5_043_ev_022",
+    "mood": "comic jealousy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Philly can get home from Holk by an animal trail"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_043_ev_016",
+    "resolved_subject": "it",
+    "addressee": "Julio",
+    "register_level": "sarcastic",
+    "idiom_or_pun": "いいんじゃなーい = fine by me, loudly",
+    "subtext": "annoyed",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_043_np",
+  "summary": "Checkpoint soldier and Chapel Master at Trif.",
+  "tone_profile": "official, friendly",
+  "beats": [
+   {
+    "start_line_id": "c5_043_np_001",
+    "end_line_id": "c5_043_np_019",
+    "mood": "official, friendly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Haizen is west room, Holk east room; reuse earlier English"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_053_ev",
+  "summary": "Road sign.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_053_ev_001",
+    "end_line_id": "c5_053_ev_001",
+    "mood": "sign",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Distance exact"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_057_ev",
+  "summary": "Philly whispers how desperately Julio fought to save Chris; Chris deflects.",
+  "tone_profile": "whispered, teasing-warm",
+  "beats": [
+   {
+    "start_line_id": "c5_057_ev_001",
+    "end_line_id": "c5_057_ev_012",
+    "mood": "whispered, teasing-warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Parentheses are whispers",
+   "Chris claims he only feared she'd hit him"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_045_ev",
+  "summary": "Luiz Checkpoint: a Phenthe soldier guards the Ambisch side by agreement; later the border is shut over a north-south dispute.",
+  "tone_profile": "official, easygoing",
+  "beats": [
+   {
+    "start_line_id": "c5_045_ev_001",
+    "end_line_id": "c5_045_ev_025",
+    "mood": "official, easygoing",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "South Phenthe mans this post",
+   "Fastest way to Pholthia: cross South Phenthe, go north up Ghidona"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_045_np",
+  "summary": "Checkpoint staff, including a nervous immigration officer and Adlay who garbles 'jealous'.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c5_045_np_001",
+    "end_line_id": "c5_045_np_026",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Adlay's garble is corrected by Chris"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_045_np_019",
+    "resolved_subject": "my guess",
+    "addressee": "Julio",
+    "register_level": "clerk",
+    "idiom_or_pun": "当たって = guessed right",
+    "subtext": "he was not sure",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_045_np_025",
+    "resolved_subject": "Julio",
+    "addressee": "Julio",
+    "register_level": "slang",
+    "idiom_or_pun": "うらまやしい = syllables swapped",
+    "subtext": "jeavy / jealous",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_ev01",
+  "summary": "Holk: King Carrack has sealed the roads after Berat arrived; soldiers, innkeeper, Chapel teacher.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c5_061_ev01_001",
+    "end_line_id": "c5_061_ev01_031",
+    "mood": "uneasy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Roads sealed by King Carrack's order"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_061_ev01_011",
+    "resolved_subject": "I",
+    "addressee": "young travelers",
+    "register_level": "soldier muttering",
+    "idiom_or_pun": "",
+    "subtext": "he doubted Berat all along",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_ev02",
+  "summary": "Holk weapon shop.",
+  "tone_profile": "hearty shopkeeper",
+  "beats": [
+   {
+    "start_line_id": "c5_061_ev02_001",
+    "end_line_id": "c5_061_ev02_010",
+    "mood": "hearty shopkeeper",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Values and codes kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_061_np01",
+  "summary": "Townsfolk worry: a suspicious traveler, the unseen Queen Carly, the twin kings; shop lines.",
+  "tone_profile": "gossip, shop patter",
+  "beats": [
+   {
+    "start_line_id": "c5_061_np01_001",
+    "end_line_id": "c5_061_np01_039",
+    "mood": "gossip, shop patter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Older twin Eneton rules north from Haizen, younger Carrack south from Holk",
+   "The late queen divided the land",
+   "Carly has not been seen"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_061_np01_035",
+    "resolved_subject": "the two kings",
+    "addressee": "Julio and Chris",
+    "register_level": "townsman",
+    "idiom_or_pun": "北のハイゼン王 = the king of Haizen",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_np02",
+  "summary": "Berat was seen leaving with soldiers up the North-South Road.",
+  "tone_profile": "gossip",
+  "beats": [
+   {
+    "start_line_id": "c5_061_np02_001",
+    "end_line_id": "c5_061_np02_002",
+    "mood": "gossip",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "He took soldiers north"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_063_ev",
+  "summary": "Cando shop and the road-works excuse.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c5_063_ev_001",
+    "end_line_id": "c5_063_ev_008",
+    "mood": "polite",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The road leads to the fort"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_063_np",
+  "summary": "Townsfolk fear war; Elder Magio recalls Gerd's saying about the mother's blood.",
+  "tone_profile": "worried, solemn",
+  "beats": [
+   {
+    "start_line_id": "c5_063_np_001",
+    "end_line_id": "c5_063_np_023",
+    "mood": "worried, solemn",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gerd's saying uses the fixed English",
+   "Said about twenty years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_063_np_003",
+    "resolved_subject": "that girl (Gerd)",
+    "addressee": "to himself",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "she foretold it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_ev01",
+  "summary": "Stuck at the mansion, they plan to pose as envoys of Ambisch with Alf's ring and describe Alf in alternating praise and teasing.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c5_069_ev01_001",
+    "end_line_id": "c5_069_ev01_029",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio praises, Chris undercuts, alternately",
+   "The ring got them arrested in Bolt once"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_069_ev01_013",
+    "resolved_subject": "Alf",
+    "addressee": "Philly",
+    "register_level": "teasing",
+    "idiom_or_pun": "誰かと一緒 = just like someone",
+    "subtext": "Julio",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_np",
+  "summary": "Mansion guards; one bets he'll do a handstand and turn three times if the door guard lets them in.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c5_069_np_001",
+    "end_line_id": "c5_069_np_013",
+    "mood": "comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "The bet: handstand, turn around three times"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_069_ev02",
+  "summary": "The door guard disbelieves them and suspects the ring came from a thieves' market.",
+  "tone_profile": "comic standoff",
+  "beats": [
+   {
+    "start_line_id": "c5_069_ev02_001",
+    "end_line_id": "c5_069_ev02_033",
+    "mood": "comic standoff",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Guard suspects the ring"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_069_ev03",
+  "summary": "The guard quizzes them about Ambisch.",
+  "tone_profile": "comic quiz",
+  "beats": [
+   {
+    "start_line_id": "c5_069_ev03_001",
+    "end_line_id": "c5_069_ev03_025",
+    "mood": "comic quiz",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Answers: Giorno the head chef, Morrison the Cando scholar"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_069_ev03_020",
+    "resolved_subject": "you",
+    "addressee": "Julio",
+    "register_level": "scolding",
+    "idiom_or_pun": "呼び捨て = no title",
+    "subtext": "respect the great man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_ev04",
+  "summary": "The guard recognizes Philly, softens, and asks them to see the troubled king.",
+  "tone_profile": "warming",
+  "beats": [
+   {
+    "start_line_id": "c5_069_ev04_001",
+    "end_line_id": "c5_069_ev04_039",
+    "mood": "warming",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Liz's medicine cured the guard's old wife's neuralgia",
+   "Berat's visit changed the king"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_069_ev05",
+  "summary": "Waiting for the audience.",
+  "tone_profile": "anticipation",
+  "beats": [
+   {
+    "start_line_id": "c5_069_ev05_001",
+    "end_line_id": "c5_069_ev05_004",
+    "mood": "anticipation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "King wants to see them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_070_ev01",
+  "summary": "Carrack explains that Berat stirred fear of Eneton, a fort is being built at Lake Lupinus and Queen Carly is held there; Julio argues a fort will itself start war.",
+  "tone_profile": "serious light politics",
+  "beats": [
+   {
+    "start_line_id": "c5_070_ev01_001",
+    "end_line_id": "c5_070_ev01_040",
+    "mood": "serious light politics",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Carly is held as a hostage in all but name",
+   "Fort on the North-South Road by Lake Lupinus",
+   "Julio's argument about mutual suspicion"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_070_ev01_040",
+    "resolved_subject": "if the king moves",
+    "addressee": "all",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "Berat would notice and Carly be in danger",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_070_ev02",
+  "summary": "Plan: go to Haizen by the west road and animal trail with a royal letter; the guard owes the handstand.",
+  "tone_profile": "resolve, comic",
+  "beats": [
+   {
+    "start_line_id": "c5_070_ev02_001",
+    "end_line_id": "c5_070_ev02_029",
+    "mood": "resolve, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Carrack will stop Berat's rampage; rescue waits until Haizen is checked",
+   "Armor excuse for the handstand"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_070_ev02_001",
+    "resolved_subject": "you",
+    "addressee": "Julio",
+    "register_level": "Chris",
+    "idiom_or_pun": "",
+    "subtext": "stop scaring me",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_070_ev02_026",
+    "resolved_subject": "you",
+    "addressee": "guard",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "reminder of the bet",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_070_np",
+  "summary": "The guard pays up; soldiers, maids and butler on Berat.",
+  "tone_profile": "comic, worried",
+  "beats": [
+   {
+    "start_line_id": "c5_070_np_001",
+    "end_line_id": "c5_070_np_023",
+    "mood": "comic, worried",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Berat is a fraud and feeds the king gossip",
+   "Butler: but for Carly the king would call it off"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_076_np",
+  "summary": "At Liz's: the cure worked, Philly rushes off with the letter; Banban.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "c5_076_np_001",
+    "end_line_id": "c5_076_np_029",
+    "mood": "homely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Algres was still in the forest thanks to Udor's care",
+   "Banban's name: he bangs into things"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_076_np_027",
+    "resolved_subject": "Banban",
+    "addressee": "Julio",
+    "register_level": "child",
+    "idiom_or_pun": "バンバン = bang bang",
+    "subtext": "name pun",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_083_np",
+  "summary": "Haizen Castle: guards on break, maids and Reverie on Eneton's worry about Carrack.",
+  "tone_profile": "homely",
+  "beats": [
+   {
+    "start_line_id": "c5_083_np_001",
+    "end_line_id": "c5_083_np_013",
+    "mood": "homely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Eneton imagines the worst because no word comes from his brother"
+  ],
+  "cjk_notes": []
+ }
+]

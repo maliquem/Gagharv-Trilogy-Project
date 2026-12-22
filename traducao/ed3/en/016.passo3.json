@@ -1,0 +1,440 @@
+[
+ {
+  "scene_id": "c4_110_ev01",
+  "approved": true,
+  "summary": "The reveal is complete and Julio's argument holds. Riskiest c4_110_ev01_039: the mirrors show a 'warning', the word the Bible fixes.",
+  "issues": [
+   {
+    "line_id": "c4_110_ev01_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: a pontuação da casa é '!?'. Sugestão: ...What did you say!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_110_ev01_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque. Sugestão: No... I never imagined things had gone so far that the Wave of Raual is beginning to stir...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_110_ev01_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: a pontuação da casa é '!?'. Sugestão: A wave of ruin!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_110_ev01_036",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 秘薬 é 'secret remedy' (aprovado no 014). Sugestão: And it did it before the curse even started to show... It told us that Algres, who we needed for the secret remedy, was in the Lost Woods.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_ev02",
+  "approved": true,
+  "summary": "Resolve and Denken's account of Gerd are intact. Riskiest c4_110_ev02_032: Gerd's silence about the Wave of Raual is clear without adding facts.",
+  "issues": [
+   {
+    "line_id": "c4_110_ev02_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Even if' inverte a lógica da frase. Sugestão: Let a woman preach prophecy on a street corner, and people would revile her just for being a witch. Often enough, stones were thrown.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_ev03",
+  "approved": true,
+  "summary": "Grief stays quiet and Gerd's fate unknown. Riskiest c4_110_ev03_010: Denken only suspects she laid a road for successors.",
+  "issues": [
+   {
+    "line_id": "c4_110_ev03_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'lend their ears' é decalque de 耳を傾ける. Sugestão: Believing that one day people would appear who would listen, people such as you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_110_ev03_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'try Rood Castle' é decalque de 行ってみる. Sugestão: Well then, High Priest. We'll go and see what's at Rood Castle.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_110_np",
+  "approved": true,
+  "summary": "Gentle send-off. Riskiest c4_110_np_002: the Witch's will living on is hedged as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_097_ev",
+  "approved": true,
+  "summary": "Secrecy plan reads naturally. Riskiest c4_097_ev_012: Julio's reason, that Morrison would insist on coming, is preserved.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_010_ev",
+  "approved": true,
+  "summary": "Shop formulas are clean. Riskiest c5_010_ev_005: the reminder about the proper spirit matches the earlier visit.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_114_ev01",
+  "approved": true,
+  "summary": "Arrival, farewell and chapter close are complete. Riskiest c4_114_ev01_033: Philly's half confession stays a child's liking.",
+  "issues": [
+   {
+    "line_id": "c4_114_ev01_008",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 秘薬 é 'secret remedy' (aprovado no 014). Sugestão: We got the ingredients. All that's left is for Philly to make the secret remedy for us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_004_ev",
+  "approved": true,
+  "summary": "Menu and Ubi's dodge are accurate. Riskiest c5_004_ev_007: he stays in bed because the doctor is coming back.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_008_np",
+  "approved": true,
+  "summary": "Townsfolk sound plain and friendly. Riskiest c5_008_np_009: the remark about God expecting much is kept without piling on.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_010_np",
+  "approved": true,
+  "summary": "Maxims use the fixed wording. Riskiest c5_010_np_007: the priest sends them on toward a further goal.",
+  "issues": [
+   {
+    "line_id": "c5_010_np_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Your visit of worship is complete' é decalque. Sugestão: You have already paid your respects. Now, set out toward the goal that lies beyond.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_016_ev",
+  "approved": true,
+  "summary": "Directions and signs are correct. Riskiest c5_016_ev_004: one destination per line with distances intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_018_ev",
+  "approved": true,
+  "summary": "Holk sign: Luiz Checkpoint to the east, distance intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_022_ev",
+  "approved": true,
+  "summary": "Luiz Checkpoint sign: Holk to the west, distance intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_024_ev",
+  "approved": true,
+  "summary": "Sandview Checkpoint sign: Holk to the east, distance intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_026_ev01",
+  "approved": true,
+  "summary": "Message and reaction are accurate. Riskiest c5_026_ev01_020: Lodi's remark about Durzel is reported with the right relation of master.",
+  "issues": [
+   {
+    "line_id": "c5_026_ev01_018",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: a pontuação da casa é '!?'. Sugestão: Oh!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_026_ev01_024",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: a pontuação da casa é '!?'. Sugestão: Really!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_026_ev02",
+  "approved": true,
+  "summary": "Parting lines are right. Riskiest c5_026_ev02_009: it correctly identifies Lunel by the Oldos gate.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_028_ev01",
+  "approved": true,
+  "summary": "Philly's shy farewell works and nothing is added. Riskiest c5_028_ev01_010: the unfinished confession breaks off and resumes in the next line.",
+  "issues": [
+   {
+    "line_id": "c5_028_ev01_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I wanted, even a little longer' não é inglês. Sugestão: Well, you see, I... I only wanted, just a little longer...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_028_ev01_011",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: continuação da fala anterior. Sugestão: ...to be with you, Julio.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_028_ev02",
+  "approved": true,
+  "summary": "Chris's jealousy stays unsaid. Riskiest c5_028_ev02_023: the Shara comparison is clear.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_043_ev",
+  "approved": true,
+  "summary": "Philly's offer and Chris's pique read well. Riskiest c5_043_ev_017: the drawn-out sarcastic consent carries the tone.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_043_np",
+  "approved": true,
+  "summary": "Checkpoint instructions are clear. Riskiest c5_043_np_003: who shows the pass for which exit is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_053_ev",
+  "approved": true,
+  "summary": "Trif Checkpoint sign: Luiz Checkpoint to the south, distance intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_057_ev",
+  "approved": true,
+  "summary": "Whispered exchange is faithful. Riskiest c5_057_ev_010: Chris deflects with the threat of hitting him, as written.",
+  "issues": [
+   {
+    "line_id": "c5_057_ev_004",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: parêntese partido, com minúscula. Sugestão: (Chris. Julio is such a very kind person, isn't he?)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_057_ev_006",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: parêntese partido, com minúscula. Sugestão: (When the curse was put on you, Chris, Julio was quite desperate to save you.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_057_ev_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: parêntese partido. Sugestão: (Even Shara was impressed. He was wonderful.)",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_057_ev_010",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: parêntese partido; 'thump' é britânico. Sugestão: (I bet he thought that if he didn't save me, I'd wallop him for it later.)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_045_ev",
+  "approved": true,
+  "summary": "Border talk is accurate. Riskiest c5_045_ev_008: the long way round by the Three Capitals Bridge and Udor is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_045_np",
+  "approved": true,
+  "summary": "Staff voices work. Riskiest c5_045_np_025: the swapped-word joke must be understandable and get its correction in the next line.",
+  "issues": [
+   {
+    "line_id": "c5_045_np_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Ho ho' soa como riso. Sugestão: Oh, coming home from your pilgrimage, are you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_045_np_025",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: 'jeavy' não se entende. Sugestão: Must be nice, traveling with two girls. I'm green with ivy.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_045_np_026",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: a correção tem de acompanhar a piada. Sugestão: Um, I think you mean green with envy.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_ev01",
+  "approved": true,
+  "summary": "Blockade is clear and nothing about Berat is revealed early. Riskiest c5_061_ev01_006: the guard infers the eastern border is already closed.",
+  "issues": [
+   {
+    "line_id": "c5_061_ev01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It's ruin for business' soa torto. Sugestão: Now there won't be any travelers coming at all. It'll be the ruin of my business.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_ev02",
+  "approved": true,
+  "summary": "Shop patter is lively. Riskiest c5_061_ev02_006: the 16 pia per goa rate is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_061_np01",
+  "approved": true,
+  "summary": "Townsfolk exposition is accurate. Riskiest c5_061_np01_034: the late queen divided the land between the twins.",
+  "issues": [
+   {
+    "line_id": "c5_061_np01_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: sintaxe decalcada. Sugestão: You're all so young, and you sure get around! Good luck to you!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_061_np02",
+  "approved": true,
+  "summary": "Accurate. The traveler leaving with soldiers is reported as hearsay, as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_063_ev",
+  "approved": true,
+  "summary": "Shop and road-work excuse are fine. Riskiest c5_063_ev_008: the road leads out to the fort.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_063_np",
+  "approved": true,
+  "summary": "Magio quotes Gerd with due weight. Riskiest c5_063_np_007: the mother sharing her blood is not explained beyond the text.",
+  "issues": [
+   {
+    "line_id": "c5_063_np_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'no good' é decalque de ダメ. Sugestão: Are all three of them shut, then...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_ev01",
+  "approved": true,
+  "summary": "Plan and teasing about Alf work. Riskiest c5_069_ev01_013: the bad sense of direction jab points at Julio without naming him.",
+  "issues": [
+   {
+    "line_id": "c5_069_ev01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Look here' é britânico. Sugestão: Oh, come on...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_np",
+  "approved": true,
+  "summary": "Guard banter and the handstand bet are kept. Riskiest c5_069_np_009: the childish retort reads as a taunt.",
+  "issues": [
+   {
+    "line_id": "c5_069_np_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'be cross' é britânico. Sugestão: But they aren't bad people at heart, so please don't be mad at them.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_ev02",
+  "approved": true,
+  "summary": "Ring check is accurate. Riskiest c5_069_ev02_022: the guard doubts children could be envoys.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_069_ev03",
+  "approved": true,
+  "summary": "Quiz and honorific scolding work in English. Riskiest c5_069_ev03_020: the demand for Mister, Master or Lord carries the joke.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_069_ev04",
+  "approved": true,
+  "summary": "The guard's turnabout on recognizing Philly is clear. Riskiest c5_069_ev04_018: the medicine was for his old lady's nerve pains.",
+  "issues": [
+   {
+    "line_id": "c5_069_ev04_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a lonely house out there' é decalque de 一軒家. Sugestão: Phenthe. Right about halfway between north and south. I live in a house off by itself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_069_ev05",
+  "approved": true,
+  "summary": "Waiting lines are accurate. Riskiest c5_069_ev05_001: the question about the king's trouble is left open.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_070_ev01",
+  "approved": true,
+  "summary": "Carrack's account and Julio's reasoning are complete. Riskiest c5_070_ev01_030: the queen is taken to the fort as a virtual hostage.",
+  "issues": [
+   {
+    "line_id": "c5_070_ev01_038",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'It would be as well' é britânico. Sugestão: We ought to find out just who this Berat is, should we not?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_070_ev02",
+  "approved": true,
+  "summary": "Plan and royal letter are right. Riskiest c5_070_ev02_014: the reply to the prohibition agrees that no fighting will start.",
+  "issues": [
+   {
+    "line_id": "c5_070_ev02_029",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: é a Holk que não deve ir à luta; o inglês mandava Holk dizer que Eneton não marche. Sugestão: Please give my brother the letter, and speak to him, so that Holk, too, is not drawn into a fight.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_070_np",
+  "approved": true,
+  "summary": "Gag and household worries are accurate. Riskiest c5_070_np_022: only the queen's captivity keeps the king from stopping.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_076_np",
+  "approved": true,
+  "summary": "Liz is gentle and Banban's name joke lands. Riskiest c5_076_np_028: bang, bang explains the name.",
+  "issues": [
+   {
+    "line_id": "c5_076_np_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'mind you are' é britânico. Sugestão: Then off you go and deliver it, quickly. And be very careful to mind your manners.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_083_np",
+  "approved": true,
+  "summary": "Castle chatter is natural. Riskiest c5_083_np_013: lack of news breeding doubt is kept.",
+  "issues": []
+ }
+]

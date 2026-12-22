@@ -1,0 +1,330 @@
+[
+ {
+  "scene_id": "c2_m178_01",
+  "approved": true,
+  "summary": "Cassino fiel; a mais arriscada é c2_m178_01_015, onde o 'wallet to spare' devolve o trocadilho de 余裕 (tempo/dinheiro) do _014.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m179_01",
+  "approved": true,
+  "summary": "Raciocínio do McBain e broncas da Una completos; a mais arriscada é c2_m179_01_030 (おと。): pego logo depois do 'You too, Old Mac!', um 'Oops' é a reação natural e não inventa fala cortada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m179_02",
+  "approved": true,
+  "summary": "Elise e Roland soam naturais; c2_m179_02_018 ('just as guilty') mantém 同罪 sem exagero.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m179_03",
+  "approved": true,
+  "summary": "Clímax forte; c2_m179_03_031 'I don't... need you' casa com a citação em c2_m182_02_012.",
+  "issues": [
+   {
+    "line_id": "c2_m179_03_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: When you come down to it, you just want to hate your old man, the headman who sold Riche the island, so you can feel you're nothing like him!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m179_03_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Estourava a caixa e a pergunta vinha sem '?'. Sugestão: Coming back as hired help -- does that make you any different from your old man!? Does it mean you love this island more than anyone!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m179_03_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Estourava a caixa (4 linhas em 3). Sugestão: I know it. If the headman hadn't decided to give up the island back then, the pirates would've slaughtered every last one of us.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m179_03_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque de ～なんて. Sugestão: And all because my father gave the island up...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m179_04",
+  "approved": true,
+  "summary": "Blefe e cochicho sem revelar Slade; c2_m179_04_005 é a mais arriscada e a repetição entre aspas devolve a bronca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m179_05",
+  "approved": true,
+  "summary": "Sem pista do impostor; c2_m179_05_007 é a mais arriscada: a troca 俺/私 precisa passar de um 'Huh, me?' solto a uma autocorreção formal.",
+  "issues": [
+   {
+    "line_id": "c2_m179_05_007",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: A troca de 俺 para 私 quase não se ouvia. Sugestão: Huh, me? Ahem... that is, myself?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m179_05_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Hah...' lê-se como riso; はっ é o susto de quem acorda. Sugestão: Oh...! This will never do.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m178_02",
+  "approved": true,
+  "summary": "Bar coerente; c2_m178_02_020-021 ('the secret of the art') preserva a piada de 極意.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m182_01",
+  "approved": true,
+  "summary": "Bêbado claro; c2_m182_01_010 usa 'Forty' como a Una.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m182_02",
+  "approved": true,
+  "summary": "c2_m182_02_022 é a mais arriscada: diz que Elise mentiu para poupá-lo, exatamente como a Una explica.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m182_03",
+  "approved": true,
+  "summary": "Briga viva; c2_m182_03_009 mantém a pista de que não são capangas do Riche.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m182_04",
+  "approved": true,
+  "summary": "Slade suave e sem indício; c2_m182_04_015 (武官の資格) está certo como patente militar.",
+  "issues": [
+   {
+    "line_id": "c2_m182_04_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'saw off' é ambíguo. Sugestão: This is the one spot with a pleasant atmosphere, and without the sort we just chased off, a man could enjoy himself at the tables at leisure.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m182_05",
+  "approved": true,
+  "summary": "Dedução intacta; c2_m182_05_009 'another candidate for ringleader' guarda 親玉候補.",
+  "issues": [
+   {
+    "line_id": "c2_m182_05_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'pulling a face' é britânico. Sugestão: What's the matter, looking so grim all of a sudden?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m178_03",
+  "approved": true,
+  "summary": "Falas de cassino igualadas ao 014; c2_m178_03_002 é fiel ao sentido da bebedeira.",
+  "issues": [
+   {
+    "line_id": "c2_m178_03_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: If you would care for blackjack, please take a seat.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m178_03_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: If you would care for poker, please take a seat.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m178_03_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Welcome to the casiiino!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m178_03_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Go on and have yourself a real good tiiime.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m178_03_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala do 014. Sugestão: Hiii there. Having fuuun?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m073_05",
+  "approved": true,
+  "summary": "Agradecimentos fiéis; c0_m073_05_020 é a mais arriscada e o aviso mantém o registro de edital.",
+  "issues": [
+   {
+    "line_id": "c0_m073_05_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'No less than one would expect' é o decalque de さすが. Sugestão: Truly, the heroes who put down the Swing Gang!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m074_01",
+  "approved": true,
+  "summary": "Vozes distintas; c0_m074_01_009 repartido em dois parênteses lê-se como um pensamento só.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m074_02",
+  "approved": true,
+  "summary": "c0_m074_02_004 (frase repartida desde o _003) fecha bem ('Still, / does a mere party...').",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m073_01",
+  "approved": true,
+  "summary": "Primeira saudação do Forte natural; c0_m073_01_034-035 se encaixam como uma frase.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m073_04",
+  "approved": true,
+  "summary": "Charme fala como criança; c0_m073_04_021 guarda a 3a pessoa.",
+  "issues": [
+   {
+    "line_id": "c0_m073_04_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Mister and everybody' soa traduzido. Sugestão: You were all really, really wonderful!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m073_02",
+  "approved": true,
+  "summary": "c0_m073_02_019 é a mais arriscada: 口上 como 'patter' é o termo do ofício.",
+  "issues": [
+   {
+    "line_id": "c0_m073_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Mister and everybody' soa traduzido. Sugestão: You all look so dashing!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m073_03",
+  "approved": true,
+  "summary": "História da venda completa; c0_m073_03_016 é a mais arriscada e mantém a ordem causa (piratas) e decisão.",
+  "issues": [
+   {
+    "line_id": "c0_m073_03_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque de とは. Sugestão: Still, what a surprise. I never dreamed I'd get to hear \"{ITEM}\"...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m191_01",
+  "approved": true,
+  "summary": "Menu alinhado e nomes do glossário; c2_m191_01_011 usa a forma de lista 'Two-Edged Sword'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m191_02",
+  "approved": true,
+  "summary": "Mensagens idênticas entre si; c2_m191_02_002 é o molde repetido e está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m191_03",
+  "approved": true,
+  "summary": "Avisos do cassino consistentes; c2_m191_03_005 cobre 持ちきれない com 'scarcely hold'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m153_01",
+  "approved": true,
+  "summary": "Regras e pagamentos conferem; c2_m153_01_013 traz as dúzias corretas (13-24, 25-36), erro de digitação do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m153_02",
+  "approved": true,
+  "summary": "Cores e números conferem linha a linha; c2_m153_02_016 preto 29 segue o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m154_01",
+  "approved": true,
+  "summary": "Regras fiéis; c2_m154_01_016 é a mais arriscada (ás e valete de espadas) e está certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m154_02",
+  "approved": true,
+  "summary": "Reações curtas e corteses; c2_m154_02_019 guarda 見放されて.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m150_01",
+  "approved": true,
+  "summary": "Convidados caricatos; c2_m150_01_023 é a mais arriscada: está na posição da sequência (straight) e 'curveball' faz a piada de ストレート/カーブ soar natural.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m150_02",
+  "approved": true,
+  "summary": "Mãos e ordem dos naipes conferem; c2_m150_02_019 é a mais arriscada e está certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m150_03",
+  "approved": true,
+  "summary": "Ajuda de controles clara; c2_m150_03_004 separa escolher e confirmar.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m181_01",
+  "approved": true,
+  "summary": "Revelação completa; c2_m181_01_031-033 deixam claro que é a filha do chefe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m181_02",
+  "approved": true,
+  "summary": "c2_m181_02_034 é a mais arriscada: voz sem nome e sem pista.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m181_03",
+  "approved": true,
+  "summary": "Curto e fiel.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m180_02",
+  "approved": true,
+  "summary": "Cobrança cômica inteira; c2_m180_02_017 'pay back double' guarda o 倍返し.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m180_03",
+  "approved": true,
+  "summary": "Despedidas com vozes próprias; c2_m180_03_026 guarda o som macio e saltitante do Balthazar.",
+  "issues": [
+   {
+    "line_id": "c2_m180_03_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think' é decalque de なんて. Sugestão: How could I have forgotten something so simple!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
