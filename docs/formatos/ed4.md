@@ -1,12 +1,13 @@
 # ED4: 英雄伝説IV 朱紅い雫 (Windows, 2007), motor ED4_XP
 
-**Estado (2026-12-22):** textos extraídos (28.847 linhas, 968 cenas) e reinserção pronta. Provas a, b e c passaram. Nada foi testado no jogo aberto.
-**Próximo passo:** (1) abrir o jogo com `work/tmp/ed4/out/` e conferir falas longas e o comando novo 0x05; (2) decidir acentos e largura da letra; (3) redesenhar as imagens de `ed4_imagens.tsv` e o filme ED4OP1.
+**Estado (2026-12-22):** extração e reinserção prontas e testadas no jogo aberto (abertura, moradores, menus, loja, casa, batalha, gravar e carregar). Provas a, b e c passaram.
+**Próximo passo:** (1) encurtar os nomes do glossário que passam do limite (seção "Limites"); (2) traduzir os lotes; (3) ver em foto o que falta (fim da seção "Visto no jogo"); (4) redesenhar as imagens de `ed4_imagens.tsv` e o filme ED4OP1.
 
 ## Ferramentas
 - `tools/ed4/extract.py`: grava as cenas e o manifesto (~20 s).
 - `tools/ed4/insert.py TEXTOS.json SAIDA`: regrava os pacotes e os programas; recusa saída dentro de `work/game`.
-- `tools/ed4/insert.py --check`: provas a e b (~22 s).
+- `tools/ed4/insert.py --check`: provas a e b, mais o teste de quebra e página (`check_pages`).
+- `tools/ed4/letras.txt`: desenho dos sinais que faltam nas fontes prontas; `insert.py` grava no SYSTEM.
 - `tools/ed4/sobra.py`: prova c (4 processos, ~40 s).
 - `tools/ed4/script.py ARQ.bin`: lista as instruções de um roteiro.
 - `tools/ed4/images.py PACOTE ENTRADA SAIDA.png`: decodifica imagens. Não há reinserção de imagem.
@@ -19,7 +20,7 @@
 
 ## Provas
 - a) Sem mudança: 7 arquivos byte a byte iguais (SCENARIO, SYSTEM, BATTLE, ED4_XP, ED4_ENV, DXWDEV, MIDIDEV).
-- b) Texto maior: 42.029 leituras iguais, 94.904 ponteiros na mesma instrução, 498 falas depois de 64 KB.
+- b) Texto maior: 42.029 leituras iguais, todo comando na mesma posição, 39.529 comandos 05, 600 páginas a mais, 1.663 ponteiros de tabela.
 - b) Teste negativo: um salto estragado de propósito foi acusado.
 - c) Sobra: 122 trechos, todos ruído binário ou nota de desenvolvimento (lista em "Fora da extração").
 
@@ -55,28 +56,75 @@
 - 00 fim; 01 se; 02 vai para; 03 escolha por valor; 04 chama; 0A troca de mapa; 1E menu.
 - 42 abre caixa; 43 fecha; 44 fala; 45 limpa nome e cursor; 46 espera tecla; 48 limpa caixa; 49 nome de quem fala.
 - 74 página de livro; 85 texto por membro do grupo. 37 n lê a marca n; 35 n lê a variável n.
-- Nunca usados: 05 06 07 08 10 1C 63 7F 80. Função dos comandos não citados: não descoberta.
-- Cena acima de 64 KB: `insert.py` põe as falas mais longas no fim, lidas pelo comando 0x05 (código novo na seção `.ptbr` do exe). Não testado em execução.
+- Nunca usados no original: 05 06 07 08 10 1C 63 7F 80. Função dos comandos não citados: não descoberta.
+
+## Texto traduzido e o comando 05
+- Regra: nenhum comando do roteiro muda de posição, porque o save guarda posições (seção "Save").
+- No lugar de cada comando com texto novo fica `05 u24` e zeros até o tamanho original. O u24 é a posição na seção `.ptbr` do exe.
+- Lá está o comando original com o texto novo, seguido de `02` para o comando seguinte. O código do 05 fica na mesma seção.
+- O exe e a pasta LIB são sempre da mesma montagem. Misturar versões mostra texto errado ou trava.
+- Página extra de fala: `46 48 44`, igual ao original (espera o botão, limpa, mesmo falante). Página extra de livro: `75`.
+- Tabelas do SYSTEM e BATTLE continuam com o texto na própria entrada (limite de 64 KB por entrada).
+
+## Save
+- 0x4930A0 grava o número da cena, a parte, a pilha do roteiro e, por ator, base, posição e pilha do roteiro. Não grava o roteiro.
+- Por isso, mudar a posição de um comando fazia o save antigo travar.
+- Save do original abre na tradução; save de uma tradução abre em outra com textos de outro tamanho, e também no original (visto).
+- O cabeçalho do save lê nome de lugar começado por algarismo como número e trava (0x4975CF). `insert.py` recusa.
+- SAVE, LOAD e EXIT ficam apagados durante fala e menu: não se grava no meio de uma página.
+- Carregar primeiro um save do começo e depois outro deixa Magic, Equipment e Battle apagados. O original faz igual (visto); não é da tradução.
 
 ## Letra
-- Tudo por GDI: `CreateFontA` em 0x4265E0, ＭＳ 明朝 (0x4DA7B0), altura = tamanho, largura = metade, 8 a 32 pontos.
+- Tamanhos sem fonte pronta, por GDI: `CreateFontA` em 0x4265E0, ＭＳ 明朝 (0x4DA7B0), altura = tamanho, largura = metade, 8 a 32 pontos.
 - Conjunto 0x80 (Shift-JIS) em 0x426612. Peso 700 a partir de 20 pontos. Desenho sem suavização, 1 bit por ponto (0x4267A0).
 - Largura fixa: ASCII metade, japonês inteira.
 - Avanço no diálogo: 0x480BB4, 0x480BD2, 0x480C0F. Na interface: 0x4808C5 a 0x480904.
 - Teste do 1º byte de letra dupla: 0x480BC4 e 0x4808D1. Acento exige trocar o conjunto e esse teste; não feito.
-- Fontes de 12, 14 e 16 pontos também vêm do SYSTEM (cargas em 0x4A2258 e 0x4A22CA); onde são usadas: não descoberto.
+- Fontes prontas no SYSTEM, ASCII 0x20 a 0x7F: entrada 45 = 12 pontos, 50 = 14, 46 = 16.
+- 12: nomes e números do equipamento e data do save. 14: descrições, nome do lugar no menu e título de capítulo. 16: falas, menus, listas e o resto.
+- No original faltavam sinais nas três. Todos os que faltavam foram desenhados em `letras.txt`.
+- A largura do texto sai de uma função só, `width` em `insert.py`. Com letra proporcional, trocar só ela.
 
-## Caixas e limites
-- Quem quebra a linha é só o `{N}`. Não há quebra automática.
-- Diálogo: 512x80 na posição 16,368; letra 16, linha de 20. São 4 linhas contando a do nome (3 com nome), ~62 letras ASCII.
-- Livro: até 14 linhas, 46 bytes de largura. Menu: até 36 bytes por opção (medido no original).
-- Descrição de item e magia: 2 linhas. Descrição de lugar: 3 linhas.
-- Nome de lugar: 15 bytes fixos. Nome de lutador: 17 bytes fixos. Aumentar exige mexer no código; `insert.py` recusa maior.
-- Entrada de nome pelo jogador: não encontrada. Os nomes são texto comum.
+## Caixas
+- O motor só quebra linha no `{N}`. `insert.py` quebra entre palavras e abre outra página quando passa da caixa.
+- `{N}` escrito por quem traduz fica (poema, canção, lista). Troca de página em fim de frase quando dá.
+- Diálogo: 480 pontos (60 letras), 3 linhas com nome e 4 sem nome.
+- Narração que começa na segunda linha no original continua assim.
+- Livro: 368 pontos (46 letras), 14 linhas; medido no código, não visto na tela.
+- Opção de menu: uma linha de até 58 letras; `insert.py` recalcula a largura da moldura.
+- Texto por pessoa do grupo (comando 85): uma página, até 255 bytes.
+- Falante no original tem `{C2}` (dourado). Quem traduz mantém a etiqueta; sem ela o nome sai branco.
+
+## Limites
+- Ficam em `traducao/ed4/limites.json` [letras, linhas], na regra de `Jogo.limite`. `insert.py` recusa o que passa.
+- `caixa=` na nota da extração escolhe um limite próprio (golpe, tática e textos do exe).
+- Nome do grupo: 14, vizinho no painel de baixo (visto).
+- Nome de lugar: 15 bytes, campo fixo. Não pode começar por algarismo.
+- Monstro: 17 bytes, campo fixo; 17 cabem no painel de batalha (visto).
+- Item: 18, preço de três algarismos na loja com barra (visto) e lista do menu.
+- Magia: 22, número de MP na lista do menu (visto).
+- Descrição de item: 36 letras, 3 linhas. De magia: 36 letras, 2 linhas, porque a primeira é do cabeçalho (visto).
+- Rótulo de atributo: 7. `insert.py` completa com espaços, porque o número vem colado (visto).
+- Tática: 22 (visto). Descrição de tática: 50, estimado, não visto.
+- Golpe, descrição de lugar e títulos de capítulo e parte: do código e do original, não vistos na tela.
+- Item, membro e magia dentro de uma fala: espaço de 32 bytes, até 31.
+- Descrição montada de efeito: espaço de 123 bytes; por isso alvo 6, elemento 4, efeito 61 e efeito sem poder 47.
+- Aviso de inimigo: espaço de 100 bytes, até 31.
+- Vitória: linha de 70 bytes, linha até 29 e título até 35. Subida de nível: linha de 50 bytes, título até 26.
+- Moldura de lugar: espaço de 32 bytes. Dinheiro: 100 bytes. Lista de som do ED4_ENV: 14.
+- Mensagens de erro de DXWDEV e MIDIDEV: espaço de 260 bytes.
+- Glossário acima do limite: itens 64 (os volumes "Sword Emperor Zamza", "Ravin the Gale" e "Ravin the Wolf", e nomes de 19 a 25 letras).
+- Glossário acima do limite, lugares 12: Benequia Convent, House in the Woods, Baloa Silver Mine, Durga's Sanctuary, Space-Time Labyrinth, Shrine of Nephthys, Old Holy City Road, Outskirts of Urt, Road of Farewell, College of Magic, Shrine of Scotia, Abandoned Torcas Road.
+- Glossário acima do limite, monstros 3: Soul Governing Life, Right Hand Governing Might, Cure-All Hermit Crab.
+- Glossário acima do limite, magias 2: Sword Saint: Wind God Slash, Sword Saint: Blade Gale Flash. Elemento: Water (5, cabem 4).
+
+## Visto no jogo
+- Fotos em `work/teste/fotos/ed4_v2_*.png`, feitas com textos de teste, não com a tradução final.
+- Não visto: livro aberto, faixa com nome de golpe, janela de subida de nível, descrição de lugar, título de capítulo.
 
 ## Roteiros, modos e mundo comum
 - Há um roteiro só. Nenhum segundo roteiro ou modo de história foi encontrado.
-- "モードを選択してください" (0x4DA774) sai na tela de arquivo (0x425220), junto de "データがありません". Pela leitura, "modo" é a escolha Save, Load ou Erase; não confirmado na tela.
+- "モードを選択してください" (0x4DA774) sai na tela de arquivo (0x425220), junto de "データがありません". "Modo" é a escolha Save, Load, Erase ou Exit (visto).
 - "モードの切り替えはできません" (0x4D97C8) parece ser a troca janela/tela cheia; não confirmado.
 - アヴィン: 4.915 falas, protagonista. マイル: 1.702 falas. ルカ: 156 falas, 30 cenas (mais em TN24000 e TN24005).
 - ミッシェル: 203 falas, 16 cenas (EV03000, TN54000, CV14006, EV05100).

@@ -246,6 +246,10 @@ def tables(book, packs):
                     title = tag(b)
                 if b:
                     what = "nome" if off == min(cols) and name != "lugares" else f"descrição de {plain(title)}"
+                    if name == "magias" and what == "nome" and not rich(d, u16(d, base + r * step + max(cols))).strip(b" \x81\x40"):
+                        what += " | caixa=golpe"  # sem descrição nunca entra em lista: só aparece no letreiro da batalha
+                    if name == "taticas":
+                        what += f" | caixa=tatica{'_descricao' * (off != min(cols))}"
                     book.add(name, b, [file, entry, p], cat, f"registro {r}, {what}")
     pos, size = FIGHTER_NAME
     for entry, e in enumerate(packs["BATTLE.DAT"]):
@@ -259,7 +263,7 @@ def tables(book, packs):
         for p in spots:
             b = cstr(d, p)
             if entry == PARTY[0]:
-                book.add("lutadores", b, ["BATTLE.DAT", entry, p], "nome", "personagem do grupo", limit=size - 1)
+                book.add("lutadores", b, ["BATTLE.DAT", entry, p], "nome", "personagem do grupo", limit=14)  # 14 letras não encostam no vizinho no painel de baixo
             elif JP.search(b.decode("cp932", "replace")):
                 book.add("lutadores", b, ["BATTLE.DAT", entry, p], "monstro", "nome na batalha", limit=size - 1)
 
@@ -342,13 +346,26 @@ def dialog_texts(b):
     return out
 
 
+# textos do exe com espaço contado: tamanhos em traducao/ed4/limites.json, motivos em docs/formatos/ed4.md
+EXE_BOX = {va: box for box, at in {
+    "aviso_inimigo": [0x4D914C], "efeito_sem_poder": [0x4D91C8], "efeito": [0x4D91F8],
+    "alvo": [0x4D923C, 0x4D9244, 0x4D924C, 0x4D9254, 0x4D9284, 0x4D928C],
+    "elemento": range(0x4D925C, 0x4D9284, 4), "linha_vitoria": [0x4D9294, 0x4D92B4, 0x4D92FC],
+    "titulo_vitoria": [0x4D92D4, 0x4D931C, 0x4D938C], "titulo_nivel": [0x4D9350],
+    "moldura_lugar": [0x4DAA90], "dinheiro": [0x4DB52C],
+    "rotulo": range(0x4DB48C, 0x4DB4CC, 8), "tipo_item": [0x4DAA00, 0x4DAA10, 0x4DAA18, 0x4DAA20, 0x4DAA2C, 0x4DAA30],
+    "titulo_capitulo": [0x4DC5A8, 0x4DC5B4, 0x4DC5C0, 0x4DC5D4], "titulo_parte": [0x4DC5E4, 0x4DC5F0, 0x4DC5F8, 0x4DC600, 0x4DC608],
+}.items() for va in at}
+
+
 def executables(book):
     for f in EXES:
         d = (GAME / f).read_bytes()
         scene = "exe_" + Path(f).stem.lower()
         for va, (b, refs) in exe_strings(d).items():
             cat = "batalha" if f == EXES[0] and va < 0x4D93F8 else "sistema" if va >= 0x4DC620 or f != EXES[0] else "ui"
-            note = f"va={va:#x}" + ("; manter os %c %s %d na mesma ordem" if b"%" in b else "")
+            box = EXE_BOX.get(va) if f == EXES[0] else "lista_som" if f == EXES[1] and va == 0x40A040 else None
+            note = (f"caixa={box} | " if box else "") + f"va={va:#x}" + ("; manter os %c %s %d na mesma ordem" if b"%" in b else "")
             book.add(scene, b, [f, "exe", va], cat, note)
     f = EXES[1]
     for num, _, b in dialogs((GAME / f).read_bytes()):
