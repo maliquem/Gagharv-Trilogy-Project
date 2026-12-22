@@ -2011,6 +2011,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 ベン	Ben	pessoa; gênero m; ed3
 ベンマ	Benma	pessoa; gênero m; ed4
 ベーヌ	Vaine	pessoa (figurante); ed3
+ベール	veil	ed3
 ペギー	Peggy	pessoa,pessoa (figurante); gênero f; ed3
 ペスカ	Pesca	pessoa,pessoa (figurante); gênero m; ed3,ed4
 ペスター	Pester	pessoa,pessoa (figurante); gênero m; ed3
@@ -2302,6 +2303,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 モーナ	Mona	pessoa,pessoa (figurante); gênero f; ed3
 モーニングスター	Morning Star	item; ed4
 モール	Maul	item,monstro,pessoa; gênero f; ed3,ed4,ed5
+ヤグラ	watchtower	ed3
 ヤッジ	Yadge	pessoa; ed5
 ヤト	Yato	pessoa; gênero m; ed4
 ヤト老人	Old Yato	pessoa; gênero m; ed4
@@ -3351,6 +3353,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 柔和そうな老人	Kindly Old Man	pessoa; gênero m; ed4
 根治ヤドカリ	Cure-All Hermit Crab	monstro; ed4
 格子扉の鍵	Grate Key	item; ed4
+格闘王	Fighting King	ed3
 案内係	Guide	pessoa; ed4
 案内係コムン	Guide Comun	pessoa; ed3
 案内係ダニイ	Guide Danny	pessoa; ed3
@@ -3709,6 +3712,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 砂金	gold dust	ed4; termo
 研究員	Researcher	pessoa; ed5
 研究員たち	Researchers	pessoa; ed5
+砦	fort	ed3
 破魔の呪符	Spellbreak Ofuda	item; ed4
 碧水カマキリ	Jadewater Mantis	monstro; ed4
 碧草蜂	Jadegrass Bee	monstro; ed4
@@ -3824,6 +3828,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 縛の呪石	Binding Hexstone	item; ed4
 羊飼いムトン	Shepherd Mouton	pessoa; ed3
 義勇兵	volunteer soldier	ed4; termo
+義賊	noble outlaw	ed3
 老人の声	Old Man's Voice	pessoa; gênero m; ed4
 老婆の声	Old Woman's Voice	pessoa; ed5
 聖兜ミストラル	Holy Helm Mistral	item; ed4
@@ -4121,6 +4126,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 闇精　エレボニウス	Dark Spirit Erebonius	golpe; ed5
 闇精エレボニウス	Dark Spirit Erebonius	magia; ed5
 闇縛り	Shadow Bind	magia; ed3
+闘技場	arena	ed3
 闘魂はちまき	Fighting Spirit Band	item; ed5
 陸生ペンギン	Land Penguin	monstro; ed3
 陽気な旅人	Cheerful Traveler	item; ed5
