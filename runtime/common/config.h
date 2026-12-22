@@ -1,0 +1,35 @@
+#pragma once
+
+#include "actions.h"
+
+#include <string>
+
+namespace gag {
+
+enum class Crt : int { Off, ShadowMask, Aperture };
+enum class Filter : int { Sharp, Nearest, Integer, Pixels = Sharp }; // how the picture grows; Integer: whole times, black around
+
+struct Config {
+    bool fullscreen = true;      // borderless, on the monitor the window is on
+    int windowW = 1280, windowH = 720;
+    Filter filter = Filter::Sharp;
+    bool blurSides = false;      // what fills the sides of a 4:3 picture; false = black
+
+    Crt crt = Crt::Off;
+    float scanlines = 0.35f, mask = 0.25f, bloom = 0.08f, sharpness = 3.0f, curvature = 0.0f, brightness = 1.0f;
+
+    // Color correction, over the whole picture. Neutral values change nothing at all.
+    bool color = true;
+    float light = 1.0f, contrast = 1.0f, saturation = 1.0f, gamma = 1.0f, warmth = 0.0f; // warmth: -1 cold, 1 warm
+
+    float stickDeadzone = 0.24f, pointerSpeed = 1.0f;
+    std::string discFolder;      // with the files of the DVD; relative to the game. Empty: DISC
+    InputBindings controls = default_controls();
+};
+
+Config parse_config(const std::string& text);
+std::string config_text(const Config& cfg);
+Config load_config(const std::wstring& path);
+bool save_config(const std::wstring& path, const Config& cfg);
+
+} // namespace gag

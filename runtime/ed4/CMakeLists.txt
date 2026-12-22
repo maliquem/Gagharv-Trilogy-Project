@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(ed4_runtime LANGUAGES CXX)
+set(OUTPUT winmm)
+set(DEF winmm.def)
+set(SOURCES src/game.cpp src/winmm_proxy.cpp)
+include(../common/dll.cmake)

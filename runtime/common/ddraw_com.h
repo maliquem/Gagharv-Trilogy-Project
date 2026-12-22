@@ -1,0 +1,40 @@
+#pragma once
+
+#include <ddraw.h>
+#include <windows.h>
+
+#include <cstdint>
+#include <functional>
+
+namespace gag {
+
+using FrameSubmitCallback = std::function<void(
+    const uint32_t* bgra,         // rows without gaps
+    int width,
+    int height)>;
+using CooperativeHwndCallback = std::function<void(HWND hwnd)>;
+
+struct DirectDrawCallbacks {
+    FrameSubmitCallback onPresentFrame;
+    CooperativeHwndCallback onCooperativeHwnd;
+};
+
+// Creates a COM IDirectDraw proxy (supporting QueryInterface to IDirectDraw2 and IDirectDraw4,
+// surfaces with a palette or RGB565, as the display mode asks, Flip/Blt/BltFast/Lock/Unlock/GetDC/ReleaseDC/Clipper/Palette).
+HRESULT create_ddraw_proxy(const DirectDrawCallbacks& callbacks, void** outDirectDraw);
+
+// Creates a COM IDirectDraw interface for DirectDrawCreateEx (supports IID_IDirectDraw / 2 / 4).
+HRESULT create_ddraw_proxy_ex(const DirectDrawCallbacks& callbacks, REFIID iid, void** outDirectDraw);
+
+// A surface wider than the picture in use (widescreen): a Blt that asks for all of it means these first columns. 0: all.
+struct FullBlt { int surface = 0, shown = 0; };
+inline FullBlt g_fullBlt;
+inline int full_blt_width(int width) { return g_fullBlt.shown && width == g_fullBlt.surface ? g_fullBlt.shown : width; }
+
+// Bits per point of the screen mode the game chose; before that, of a common Windows.
+inline int g_displayBits = 32;
+
+// Without a palette, the only pixel format the game sees: RGB565.
+void fill_ddpixelformat(DDPIXELFORMAT& outPf);
+
+} // namespace gag

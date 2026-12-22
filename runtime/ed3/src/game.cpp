@@ -1,0 +1,17 @@
+// Everything specific to The Legend of Heroes III (Ed3_win.exe, built 2007-02-01).
+#include "code_patch.h"
+#include "host.h"
+
+namespace gag {
+
+const Game kGame = {
+    .discLabel = "ED3_DVD",
+    .discFile = "ED3_XP\\ED3_DT22.DAT",
+    .registryKey = nullptr,
+    .recognize = [] {
+        return has_bytes(0x41F360, {0x81, 0xEC, 0x44, 0x03, 0x00, 0x00, 0x53, 0x55}) && has_bytes(0x440990, {0xA0, 0xC4, 0x24, 0x4B, 0x00, 0x83, 0xEC, 0x6C}) && has_bytes(0x420640, {0x83, 0xEC, 0x54, 0x53, 0x56});
+    },
+    .install = [] {},
+};
+
+} // namespace gag

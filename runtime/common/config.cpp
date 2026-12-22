@@ -1,0 +1,107 @@
+#include "config.h"
+
+#include "common_str.h"
+
+#include <algorithm>
+#include <cmath>
+#include <cstdlib>
+#include <filesystem>
+#include <fstream>
+#include <iterator>
+#include <sstream>
+
+namespace gag {
+namespace {
+
+using gag_common::lower_ascii;
+using gag_common::trim_ascii;
+
+int number(const std::string& v, int fallback, int lo, int hi) {
+    char* end = nullptr;
+    const long n = std::strtol(v.c_str(), &end, 10);
+    return end == v.c_str() ? fallback : static_cast<int>(std::clamp<long>(n, lo, hi));
+}
+
+float number(const std::string& v, float fallback, float lo, float hi) {
+    char* end = nullptr;
+    const float n = std::strtof(v.c_str(), &end);
+    return end == v.c_str() || !std::isfinite(n) ? fallback : std::clamp(n, lo, hi);
+}
+
+template <size_t N> int choice(const std::string& v, int fallback, const char* const (&names)[N]) {
+    for (size_t i = 0; i < N; ++i) if (lower_ascii(v) == names[i]) return static_cast<int>(i);
+    return fallback;
+}
+
+constexpr const char* kCrts[] = {"off", "shadow", "aperture"};
+constexpr const char* kSides[] = {"black", "blur"};
+constexpr const char* kFilters[] = {"sharp", "nearest", "integer"}; // "smooth" and "pixels" of older versions: sharp
+
+} // namespace
+
+Config parse_config(const std::string& text) {
+    Config c;
+    std::istringstream in(text);
+    for (std::string line; std::getline(in, line);) {
+        line.resize(std::min(line.size(), line.find(';')));
+        const size_t eq = line.find('=');
+        if (eq == std::string::npos) continue;
+        const std::string key = lower_ascii(trim_ascii(line.substr(0, eq))), v = trim_ascii(line.substr(eq + 1));
+        if (key == "fullscreen") c.fullscreen = number(v, c.fullscreen, 0, 1);
+        else if (key == "window_width") c.windowW = number(v, c.windowW, 640, 7680);
+        else if (key == "window_height") c.windowH = number(v, c.windowH, 480, 4320);
+        else if (key == "screen_sides") c.blurSides = choice(v, c.blurSides, kSides);
+        else if (key == "screen_filter") c.filter = static_cast<Filter>(choice(v, static_cast<int>(c.filter), kFilters));
+        else if (key == "disc_folder") c.discFolder = v;
+        else if (key == "stick_deadzone") c.stickDeadzone = number(v, c.stickDeadzone, 0.04f, 0.44f);
+        else if (key == "pointer_speed") c.pointerSpeed = number(v, c.pointerSpeed, 0.2f, 2.2f);
+        else if (key == "crt") c.crt = static_cast<Crt>(choice(v, static_cast<int>(c.crt), kCrts));
+        else if (key == "crt_scanlines") c.scanlines = number(v, c.scanlines, 0.0f, 1.0f);
+        else if (key == "crt_mask") c.mask = number(v, c.mask, 0.0f, 1.0f);
+        else if (key == "crt_bloom") c.bloom = number(v, c.bloom, 0.0f, 0.5f);
+        else if (key == "crt_sharpness") c.sharpness = number(v, c.sharpness, 1.0f, 5.0f);
+        else if (key == "crt_curvature") c.curvature = number(v, c.curvature, 0.0f, 0.08f);
+        else if (key == "crt_brightness") c.brightness = number(v, c.brightness, 0.8f, 1.4f);
+        else if (key == "color_correction") c.color = number(v, c.color, 0, 1);
+        else if (key == "color_brightness") c.light = number(v, c.light, 0.5f, 1.5f);
+        else if (key == "color_contrast") c.contrast = number(v, c.contrast, 0.5f, 1.5f);
+        else if (key == "color_saturation") c.saturation = number(v, c.saturation, 0.0f, 2.0f);
+        else if (key == "color_gamma") c.gamma = number(v, c.gamma, 0.5f, 1.5f);
+        else if (key == "color_temperature") c.warmth = number(v, c.warmth, -1.0f, 1.0f);
+        else gag_common::parse_controls_ini_kv(c.controls, kActions, kActionCount, key, v);
+    }
+    return c;
+}
+
+std::string config_text(const Config& c) {
+    std::ostringstream o;
+    o << "; " << kGameTitle << ". Everything here is in the settings menu of the game (Home" << (gag_common::g_secondMenuKey ? " or F1" : "") << ").\n\n"
+      << "[screen]\n"
+      << "fullscreen=" << c.fullscreen << "\nwindow_width=" << c.windowW << "\nwindow_height=" << c.windowH
+      << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\n\n"
+      << "[old_tv]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
+      << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
+      << "\ncrt_brightness=" << c.brightness << "\n\n[color]\ncolor_correction=" << c.color << "\ncolor_brightness=" << c.light
+      << "\ncolor_contrast=" << c.contrast << "\ncolor_saturation=" << c.saturation << "\ncolor_gamma=" << c.gamma
+      << "\ncolor_temperature=" << c.warmth << "\n\n[gamepad]\nstick_deadzone=" << c.stickDeadzone << "\npointer_speed=" << c.pointerSpeed
+      << "\n\n; The folder with the files of the DVD, inside the folder of the game or anywhere else. Empty: DISC\n[disc]\ndisc_folder=" << c.discFolder << "\n";
+    gag_common::write_controls_ini_section(o, c.controls, kActions, kActionCount);
+    return o.str();
+}
+
+Config load_config(const std::wstring& path) {
+    std::ifstream in(std::filesystem::path(path), std::ios::binary);
+    return parse_config({std::istreambuf_iterator<char>(in), {}});
+}
+
+bool save_config(const std::wstring& path, const Config& cfg) {
+    const std::wstring temp = path + L".tmp";
+    {
+        std::ofstream out(std::filesystem::path(temp), std::ios::binary | std::ios::trunc);
+        out << config_text(cfg);
+        if (!out.flush()) return false;
+    }
+    return MoveFileExW(temp.c_str(), path.c_str(), MOVEFILE_REPLACE_EXISTING) != 0;
+}
+
+} // namespace gag

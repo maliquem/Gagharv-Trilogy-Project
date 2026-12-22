@@ -1,0 +1,729 @@
+// What the three games share: window, picture, keyboard, mouse, gamepad, disc, folder of the saves, registry, clock and test
+// screenshots. What belongs to one of them is in runtime/<game>/src/game.cpp.
+#include "host.h"
+
+#include "config.h"
+#include "dinput_com.h"
+#include "disc.h"
+#include "game_window.h"
+#include "hooks.h"
+#include "iat_hook.h"
+#include "menu.h"
+#include "png_writer.h"
+#include "presenter.h"
+#include "runtime_util.h"
+#include "sony_pad.h"
+
+#include <mmsystem.h>
+#include <windowsx.h>
+
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <mutex>
+#include <string>
+#include <vector>
+
+namespace gag {
+namespace {
+
+constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
+constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
+constexpr int kW = 640, kH = 480;
+constexpr char kWindowClass[] = "Falcom";   // in the three games
+
+Config g_cfg;
+Menu g_menu(g_cfg);
+Presenter g_presenter(g_cfg);
+bool g_presenting = false;
+bool g_isHost = false;
+HMODULE g_self = nullptr;
+std::wstring g_dirW;
+std::once_flag g_configOnce;
+HWND g_hwnd = nullptr;
+WNDPROC g_origWndProc = nullptr;
+
+// Test runs (tools/play.py). The window stays hidden; GAG_OUT=1920x1080 also draws the final picture, to memory, at that
+// size. GAG_WINDOW=1 uses the window like a normal run does (play.py opens it on a desktop nobody sees).
+const bool g_headless = GetEnvironmentVariableA("GAG_HEADLESS", nullptr, 0) != 0;
+const bool g_hidden = g_headless && !GetEnvironmentVariableA("GAG_WINDOW", nullptr, 0);
+int g_testW = 0, g_testH = 0;
+std::vector<uint32_t> g_lastFrame;
+int g_shotCount = 0;
+
+gag_common::XInputGamepad g_pad;
+std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
+ULONGLONG g_lastPadMs = 0;
+
+// Held keys and buttons, from window messages: by virtual key and by DirectInput code. A press shorter than a frame of the
+// game counts for kTapMs, because these games ask for the same key several times in one frame.
+constexpr ULONGLONG kTapMs = 40;
+struct Keys {
+    std::array<bool, 256> down{};
+    std::array<ULONGLONG, 256> since{};
+    void set(uint8_t k, bool on) {
+        if (on && !down[k]) since[k] = GetTickCount64();
+        down[k] = on;
+    }
+    bool held(uint8_t k) const { return down[k] || GetTickCount64() - since[k] < kTapMs; }
+    void clear() { down.fill(false); since.fill(0); }
+};
+Keys g_key, g_dik;
+int g_mouseX = kW / 2, g_mouseY = kH / 2, g_clientX = -1, g_clientY = -1;
+
+std::wstring ini_path() { return g_dirW + L"\\gagharv_runtime.ini"; }
+
+std::wstring env_text(const wchar_t* name) {
+    wchar_t v[MAX_PATH] = {};
+    return GetEnvironmentVariableW(name, v, MAX_PATH) < MAX_PATH ? v : L"";
+}
+
+void ensure_config() {
+    std::call_once(g_configOnce, [] {
+        RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
+        RuntimeLogger::instance().install_crash_logger();
+        const bool fresh = GetFileAttributesW(ini_path().c_str()) == INVALID_FILE_ATTRIBUTES;
+        if (fresh) size_first_window(g_cfg);
+        else g_cfg = load_config(ini_path());
+        if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in gagharv_runtime.log, in the folder of the game.");
+        if (fresh) save_config(ini_path(), g_cfg);
+        char size[32] = {};
+        if (g_hidden && GetEnvironmentVariableA("GAG_OUT", size, sizeof(size))) std::sscanf(size, "%dx%d", &g_testW, &g_testH);
+        std::wstring folder = g_headless ? env_text(L"GAG_DISC") : L"";
+        if (folder.empty()) folder = utf8_to_wstring(g_cfg.discFolder);
+        if (folder.empty()) folder = L"DISC";
+        if (folder.find(L':') == std::wstring::npos && folder[0] != L'\\') folder = g_dirW + L"\\" + folder;
+        disc::mount(folder, kGame.discLabel, utf8_to_wstring(kGame.discFile));
+        RuntimeLogger::instance().logf("Disc: %s (%c:)", wide_to_utf8(folder).c_str(), disc::letter() ? disc::letter() : '-');
+    });
+}
+
+// ---------------------------------------------------------------- window
+
+void size_menu() {
+    const RealPixels real;
+    RECT client{0, 0, g_testW, g_testH};
+    if (!g_testW) GetClientRect(g_hwnd, &client);
+    const SIZE most = largest_window(g_hwnd);
+    g_menu.set_screen(client.right, client.bottom, most.cx, most.cy, window_dpi(g_hwnd));
+}
+
+void apply_window() { if (!g_hidden && g_hwnd) place_window(g_hwnd, g_cfg); }
+
+void ensure_presenter() {
+    if (g_presenting || !g_hwnd || (g_hidden && !g_testW)) return;
+    const RealPixels real;
+    RECT rc{0, 0, g_testW, g_testH};
+    if (!g_hidden) GetClientRect(g_hwnd, &rc);
+    g_presenter.init(g_hidden ? nullptr : g_hwnd, std::max<int>(1, rc.right), std::max<int>(1, rc.bottom)); // if it fails, it keeps trying
+    g_presenting = true;
+}
+
+// ---------------------------------------------------------------- settings menu (Home, or Back+Start)
+
+void refresh_menu() {
+    if (!g_presenting) return;
+    const RECT c = g_menu.card();
+    g_presenter.set_menu(g_menu.is_open() ? &g_menu.render() : nullptr, c.left, c.top, c.right - c.left, c.bottom - c.top);
+    g_presenter.draw();
+}
+
+template <typename Input> void use_menu(Input input) {
+    const auto before = std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH};
+    if (input()) {
+        if (before != std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH}) apply_window();
+        save_config(ini_path(), g_cfg);
+    }
+    refresh_menu();
+}
+
+void release_keys() {
+    g_key.clear();
+    g_dik.clear();
+}
+
+void toggle_menu() {
+    size_menu();
+    g_menu.toggle();
+    release_keys();
+    refresh_menu();
+}
+
+// ---------------------------------------------------------------- input state
+
+uint8_t message_vk(WPARAM wp, LPARAM lp) {
+    const UINT scan = (lp >> 16) & 0xFF;
+    const bool ext = lp & (1 << 24);
+    if (wp == VK_PROCESSKEY) return static_cast<uint8_t>(MapVirtualKeyW(ext ? 0xE000 | scan : scan, MAPVK_VSC_TO_VK_EX)); // an IME took it
+    if (wp == VK_SHIFT) return scan == MapVirtualKeyW(VK_RSHIFT, MAPVK_VK_TO_VSC) ? VK_RSHIFT : VK_LSHIFT;
+    if (wp == VK_CONTROL) return ext ? VK_RCONTROL : VK_LCONTROL;
+    if (wp == VK_MENU) return ext ? VK_RMENU : VK_LMENU;
+    return static_cast<uint8_t>(wp);
+}
+
+bool raw_down(int vk) {
+    switch (vk) { // the menu binds either key of the pair
+        case VK_SHIFT: return g_key.held(VK_LSHIFT) || g_key.held(VK_RSHIFT);
+        case VK_CONTROL: return g_key.held(VK_LCONTROL) || g_key.held(VK_RCONTROL);
+        case VK_MENU: return g_key.held(VK_LMENU) || g_key.held(VK_RMENU);
+        default: return vk > 0 && vk < 256 && g_key.held(static_cast<uint8_t>(vk));
+    }
+}
+
+int action_of(int vk) {
+    for (int a = 0; a < kActionCount; ++a) if (kActions[a].origVk == vk) return a;
+    return -1;
+}
+
+// What the game sees for one of its keys, through the controls the player chose.
+bool action_down(int vk) {
+    const int a = action_of(vk);
+    if (a < 0) return raw_down(vk);
+    const auto& slot = g_cfg.controls.slots[a];
+    for (const uint16_t k : slot.keys) if (raw_down(k)) return true;
+    for (const PadButton p : slot.pads) if (p != PadButton::None && g_padDown[static_cast<size_t>(p)]) return true;
+    return false;
+}
+
+void set_key(WPARAM wp, LPARAM lp, bool down) {
+    g_key.set(message_vk(wp, lp), down);
+    g_dik.set(static_cast<uint8_t>((lp >> 16 & 0x7F) | (lp & (1 << 24) ? 0x80 : 0)), down);
+}
+
+void move_pointer(int x, int y) {
+    g_mouseX = std::clamp(x, 0, kW - 1);
+    g_mouseY = std::clamp(y, 0, kH - 1);
+}
+
+// Tests: GAG_PAD names a file with the held buttons (XINPUT_GAMEPAD bits, hexadecimal) and the left stick (x y).
+DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
+    char path[MAX_PATH] = {};
+    unsigned buttons = 0;
+    int x = 0, y = 0;
+    GetEnvironmentVariableA("GAG_PAD", path, sizeof(path));
+    FILE* f = slot == 0 ? std::fopen(path, "r") : nullptr;
+    if (!f) return ERROR_DEVICE_NOT_CONNECTED;
+    const bool ok = std::fscanf(f, "%x %d %d", &buttons, &x, &y) >= 1;
+    std::fclose(f);
+    state->gamepad.wButtons = static_cast<uint16_t>(buttons);
+    state->gamepad.sThumbLX = static_cast<int16_t>(x);
+    state->gamepad.sThumbLY = static_cast<int16_t>(y);
+    return ok ? ERROR_SUCCESS : ERROR_DEVICE_NOT_CONNECTED;
+}
+
+void poll_pad() {
+    static const bool active = [] {
+        if (g_headless && !GetEnvironmentVariableA("GAG_PAD", nullptr, 0)) return false;
+        if (g_headless) g_pad.set_get_state_fn_for_tests(&Test_GetPad);
+        g_pad.set_pointer_stick(kLeftStickPoints);
+        return true;
+    }();
+    const ULONGLONG now = GetTickCount64();
+    if (!active || now - g_lastPadMs < 8) return; // asked for many times in each frame
+    if (!g_headless && GetForegroundWindow() != g_hwnd) { // the gamepad belongs to the program in front
+        g_padDown.fill(false);
+        return;
+    }
+    const float dt = g_lastPadMs ? std::min<ULONGLONG>(now - g_lastPadMs, 100) / 1000.0f : 0.016f;
+    g_lastPadMs = now;
+    static bool connected = false;
+    g_pad.set_stick(g_cfg.stickDeadzone, g_cfg.pointerSpeed);
+    const auto out = g_pad.poll(now, dt, g_menu.is_open());
+    g_padDown = out.down;
+    g_menu.set_gamepad(out.connected, out.sony);
+    if (out.toggleMenuChord) return toggle_menu();
+    if (!g_menu.is_open()) {
+        // the stick's speed is in points of a 1080-line screen
+        static float x = 0, y = 0;
+        x += out.cursorDx * kH / 1080;
+        y += out.cursorDy * kH / 1080;
+        const int dx = static_cast<int>(x), dy = static_cast<int>(y);
+        x -= dx;
+        y -= dy;
+        if (dx || dy) move_pointer(g_mouseX + dx, g_mouseY + dy);
+    } else if (g_menu.capturing_pad() && out.firstCaptureButton != PadButton::None) {
+        use_menu([&] { return g_menu.on_pad_button(out.firstCaptureButton); });
+    } else if (out.navCount || connected != out.connected) {
+        use_menu([&] {
+            bool changed = false;
+            for (size_t i = 0; i < out.navCount; ++i) changed |= g_menu.on_nav(out.navEvents[i]);
+            return changed;
+        });
+    }
+    connected = out.connected;
+}
+
+int vk_of_dik(int dik) {
+    static const auto table = [] {
+        std::array<uint8_t, 256> t{};
+        for (int d = 1; d < 256; ++d) {
+            if (d >= 0x47 && d <= 0x53 && d != 0x4A && d != 0x4E) continue; // the numbers on the right: never the arrows of the player's controls
+            const UINT vk = MapVirtualKeyW(d & 0x80 ? 0xE000u | (d & 0x7F) : static_cast<UINT>(d), MAPVK_VSC_TO_VK_EX);
+            t[d] = static_cast<uint8_t>(vk == VK_LSHIFT || vk == VK_RSHIFT ? VK_SHIFT : vk == VK_LCONTROL || vk == VK_RCONTROL ? VK_CONTROL : vk == VK_LMENU || vk == VK_RMENU ? VK_MENU : vk);
+        }
+        return t;
+    }();
+    return table[dik];
+}
+
+void read_keyboard(uint8_t (&keys)[256]) {
+    poll_pad();
+    if (g_menu.is_open()) return;
+    for (int d = 1; d < 256; ++d) {
+        const int vk = vk_of_dik(d);
+        keys[d] = (vk && action_of(vk) >= 0 ? action_down(vk) : g_dik.held(static_cast<uint8_t>(d))) ? 0x80 : 0;
+    }
+}
+
+void read_mouse(MouseMove& out) {
+    static int x = g_mouseX, y = g_mouseY;
+    poll_pad();
+    out.x = g_mouseX - x;
+    out.y = g_mouseY - y;
+    x = g_mouseX;
+    y = g_mouseY;
+    if (g_menu.is_open()) return;
+    constexpr int vks[] = {VK_LBUTTON, VK_RBUTTON, VK_MBUTTON};
+    for (int i = 0; i < 3; ++i) out.buttons[i] = action_down(vks[i]) ? 0x80 : 0;
+}
+
+HRESULT WINAPI Hook_DirectInputCreateA(HINSTANCE, DWORD, void** out, IUnknown*) { return create_dinput({&read_keyboard, &read_mouse}, out); }
+
+SHORT WINAPI Hook_GetAsyncKeyState(int vk) {
+    poll_pad();
+    return !g_menu.is_open() && action_down(vk) ? static_cast<SHORT>(0x8000) : 0;
+}
+
+// The games press and release keys for the whole of Windows to tidy up after themselves: only their own keyboard hears it.
+void WINAPI Hook_keybd_event(BYTE vk, BYTE scan, DWORD flags, ULONG_PTR) {
+    set_key(vk, static_cast<LPARAM>(scan) << 16 | (flags & KEYEVENTF_EXTENDEDKEY ? 1 << 24 : 0), !(flags & KEYEVENTF_KEYUP));
+}
+
+UINT WINAPI Hook_joyGetNumDevs() { return 0; } // the gamepad acts as keys, through the player's controls
+MMRESULT WINAPI Hook_joyGetPosEx(UINT, LPJOYINFOEX) { return JOYERR_UNPLUGGED; }
+MMRESULT WINAPI Hook_joyGetPos(UINT, LPJOYINFO) { return JOYERR_UNPLUGGED; }
+MMRESULT WINAPI Hook_joyGetDevCapsA(UINT_PTR, LPJOYCAPSA, UINT) { return JOYERR_UNPLUGGED; }
+
+BOOL WINAPI Hook_GetCursorPos(LPPOINT p) {
+    poll_pad();
+    *p = {g_mouseX, g_mouseY};
+    return TRUE;
+}
+
+BOOL WINAPI Hook_SetCursorPos(int x, int y) {
+    move_pointer(x, y);
+    if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
+    const RealPixels real;
+    const Placement p = g_presenter.placement();
+    POINT at{std::lround(p.x + (g_mouseX + 0.5f - p.srcX) * p.w / p.srcW), std::lround(p.y + (g_mouseY + 0.5f) * p.h / kH)};
+    g_clientX = at.x; // the move it causes is not hers
+    g_clientY = at.y;
+    ClientToScreen(g_hwnd, &at);
+    return SetCursorPos(at.x, at.y);
+}
+
+// For the games the screen is the 640x480 picture, and their window covers it.
+BOOL WINAPI Hook_ClientToScreen(HWND hwnd, LPPOINT p) { return hwnd == g_hwnd ? TRUE : ClientToScreen(hwnd, p); }
+BOOL WINAPI Hook_ScreenToClient(HWND hwnd, LPPOINT p) { return hwnd == g_hwnd ? TRUE : ScreenToClient(hwnd, p); }
+BOOL WINAPI Hook_GetClientRect(HWND hwnd, LPRECT r) { return hwnd == g_hwnd ? SetRect(r, 0, 0, kW, kH) : GetClientRect(hwnd, r); }
+BOOL WINAPI Hook_GetWindowRect(HWND hwnd, LPRECT r) { return hwnd == g_hwnd ? SetRect(r, 0, 0, kW, kH) : GetWindowRect(hwnd, r); }
+int WINAPI Hook_GetSystemMetrics(int index) { return index == SM_CXSCREEN ? kW : index == SM_CYSCREEN ? kH : GetSystemMetrics(index); }
+
+// The games ask whether the screen has a palette before they make one.
+int WINAPI Hook_GetDeviceCaps(HDC dc, int index) {
+    const bool palette = g_displayBits == 8;
+    if (index == BITSPIXEL) return g_displayBits;
+    if (index == RASTERCAPS) return GetDeviceCaps(dc, index) | (palette ? RC_PALETTE : 0);
+    if (index == SIZEPALETTE && palette) return 256;
+    return GetDeviceCaps(dc, index);
+}
+
+UINT WINAPI Hook_GetSystemPaletteEntries(HDC, UINT first, UINT n, LPPALETTEENTRY out) {
+    for (UINT i = 0; out && i < n; ++i) out[i] = first + i == 255 ? PALETTEENTRY{255, 255, 255, 0} : PALETTEENTRY{};
+    return n;
+}
+
+// ---------------------------------------------------------------- window messages
+
+void save_shot() {
+    const std::string dir = wide_to_utf8(env_text(L"GAG_SHOT_DIR"));
+    if (g_lastFrame.empty() || dir.empty()) return;
+    write_bgra8_png(dir + "\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
+    std::vector<uint8_t> bgra(reinterpret_cast<const uint8_t*>(g_lastFrame.data()), reinterpret_cast<const uint8_t*>(g_lastFrame.data() + g_lastFrame.size()));
+    int w = kW, h = kH;
+    if (g_presenting) g_presenter.capture(bgra, w, h);
+    write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
+}
+
+bool ask_to_quit() {
+    return MessageBoxW(g_hwnd, L"Close the game? Anything not saved will be lost.", utf8_to_wstring(kGameTitle).c_str(), MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON2) == IDYES;
+}
+
+void on_mouse(UINT msg, WPARAM wp, int mx, int my) {
+    const bool move = msg == WM_MOUSEMOVE;
+    const bool down = msg == WM_LBUTTONDOWN || msg == WM_LBUTTONDBLCLK || msg == WM_RBUTTONDOWN || msg == WM_RBUTTONDBLCLK || msg == WM_MBUTTONDOWN || msg == WM_MBUTTONDBLCLK || msg == WM_XBUTTONDOWN || msg == WM_XBUTTONDBLCLK;
+    const uint8_t vk = msg >= WM_XBUTTONDOWN ? (GET_XBUTTON_WPARAM(wp) == XBUTTON1 ? VK_XBUTTON1 : VK_XBUTTON2) : msg >= WM_MBUTTONDOWN ? VK_MBUTTON : msg >= WM_RBUTTONDOWN ? VK_RBUTTON : VK_LBUTTON;
+    if (!move && !g_hidden) { if (down) SetCapture(g_hwnd); else ReleaseCapture(); }
+    if (g_menu.is_open()) {
+        if (!move && !down) return;
+        use_menu([&] { return move ? g_menu.on_mouse_move(mx, my, wp & MK_LBUTTON) : g_menu.on_mouse_button(vk, mx, my); });
+        return;
+    }
+    if (mx != g_clientX || my != g_clientY) { // Windows also sends moves when nothing moved
+        g_clientX = mx;
+        g_clientY = my;
+        const POINT at = g_presenting ? to_picture(g_presenter.placement(), mx, my) : POINT{mx, my};
+        move_pointer(at.x, at.y);
+    }
+    if (!move) g_key.set(vk, down);
+}
+
+LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
+    switch (msg) {
+        case WM_GAG_SHOT: save_shot(); return 0;
+        case WM_ERASEBKGND: return 1;
+        case WM_SETCURSOR:
+            if (LOWORD(lp) != HTCLIENT) return DefWindowProcA(hwnd, msg, wp, lp);
+            SetCursor(g_menu.is_open() ? g_menu.pointer() : nullptr); // the games draw their own
+            return TRUE;
+        case WM_SIZE:
+            if (g_hidden || wp == SIZE_MINIMIZED || !LOWORD(lp) || !HIWORD(lp)) return 0;
+            size_menu();
+            if (g_presenting) g_presenter.resize(LOWORD(lp), HIWORD(lp));
+            if (g_menu.is_open()) refresh_menu();
+            return 0;
+        case WM_CLOSE:
+            if (!g_headless && !ask_to_quit()) return 0;
+            g_gameQuitting = true;
+            DestroyWindow(hwnd); // their WM_DESTROY ends the main loop
+            return 0;
+        case WM_DISPLAYCHANGE:
+        case WM_DPICHANGED:
+        case WM_EXITSIZEMOVE:
+        case WM_MOVE:
+            if (!g_hidden) follow_monitor(hwnd, g_cfg);
+            return 0;
+        case WM_INPUT_DEVICE_CHANGE:
+        case WM_INPUT:
+            gag_common::sony_pads().on_message(msg, wp, lp);
+            return DefWindowProcA(hwnd, msg, wp, lp);
+        case WM_KILLFOCUS:
+            release_keys();
+            gag_common::sony_pads().release();
+            return 0;
+        case WM_NCACTIVATE: // the third game darkens its picture on this one, even before it has a picture
+        case WM_ACTIVATE:
+        case WM_ACTIVATEAPP: // the games stop reading the keyboard when Windows says they are not in front; they get only the first "you are"
+            if (msg == WM_ACTIVATEAPP && wp && lp == kFirstActivation) break;
+            return DefWindowProcA(hwnd, msg, wp, lp);
+        case WM_KEYDOWN:
+        case WM_SYSKEYDOWN: {
+            if (msg == WM_SYSKEYDOWN && wp == VK_F4) return DefWindowProcA(hwnd, msg, wp, lp);
+            const bool first = !(lp & (1 << 30));
+            if (first && wp == VK_HOME) { toggle_menu(); return 0; }
+            if (first && (wp == VK_F11 || (msg == WM_SYSKEYDOWN && wp == VK_RETURN))) {
+                g_cfg.fullscreen = !g_cfg.fullscreen;
+                apply_window();
+                save_config(ini_path(), g_cfg);
+                refresh_menu();
+                return 0;
+            }
+            if (g_menu.is_open()) {
+                if (first || !g_menu.capturing_key()) use_menu([&] { return g_menu.on_key(static_cast<uint16_t>(wp), GetKeyState(VK_SHIFT) < 0); });
+                return 0;
+            }
+            if (first) set_key(wp, lp, true);
+            break;
+        }
+        case WM_KEYUP:
+        case WM_SYSKEYUP:
+            set_key(wp, lp, false);
+            if (g_menu.is_open()) return 0;
+            break;
+        case WM_CHAR:
+        case WM_MOUSEWHEEL:
+            if (g_menu.is_open()) return 0;
+            break;
+        case WM_MOUSEMOVE:
+        case WM_LBUTTONDOWN: case WM_LBUTTONUP: case WM_LBUTTONDBLCLK:
+        case WM_RBUTTONDOWN: case WM_RBUTTONUP: case WM_RBUTTONDBLCLK:
+        case WM_MBUTTONDOWN: case WM_MBUTTONUP: case WM_MBUTTONDBLCLK:
+        case WM_XBUTTONDOWN: case WM_XBUTTONUP: case WM_XBUTTONDBLCLK:
+            on_mouse(msg, wp, GET_X_LPARAM(lp), GET_Y_LPARAM(lp));
+            if (g_menu.is_open()) return 0;
+            lp = MAKELPARAM(g_mouseX, g_mouseY);
+            break;
+        default: break;
+    }
+    return CallWindowProcA(g_origWndProc, hwnd, msg, wp, lp);
+}
+
+HWND WINAPI Hook_CreateWindowExA(DWORD ex, LPCSTR cls, LPCSTR title, DWORD style, int x, int y, int w, int h, HWND parent, HMENU menu, HINSTANCE inst, LPVOID param) {
+    const bool named = HIWORD(cls) != 0;
+    RuntimeLogger::instance().logf("Window: class %s, %dx%d", named ? cls : "?", w, h);
+    if (g_hwnd || !named || std::strcmp(cls, kWindowClass) != 0) return CreateWindowExA(ex, cls, title, style, x, y, w, h, parent, menu, inst, param);
+    {
+        const RealPixels real;
+        g_hwnd = CreateWindowExA(WS_EX_APPWINDOW, cls, kGameTitle, WS_POPUP, 0, 0, kW, kH, parent, menu, inst, param);
+    }
+    if (!g_hwnd) return nullptr;
+    g_origWndProc = reinterpret_cast<WNDPROC>(SetWindowLongPtrA(g_hwnd, GWLP_WNDPROC, reinterpret_cast<LONG_PTR>(&Hook_WndProc)));
+    if (!g_headless) gag_common::sony_pads().listen(g_hwnd);
+    apply_window();
+    size_menu();
+    ensure_presenter();
+    PostMessageA(g_hwnd, WM_ACTIVATEAPP, TRUE, kFirstActivation);
+    return g_hwnd;
+}
+
+// The place and the size of the window are the player's choice.
+BOOL WINAPI Hook_MoveWindow(HWND hwnd, int x, int y, int w, int h, BOOL paint) { return hwnd == g_hwnd ? TRUE : MoveWindow(hwnd, x, y, w, h, paint); }
+BOOL WINAPI Hook_SetWindowPos(HWND hwnd, HWND after, int x, int y, int w, int h, UINT flags) { return hwnd == g_hwnd ? TRUE : SetWindowPos(hwnd, after, x, y, w, h, flags); }
+LONG WINAPI Hook_SetWindowLongA(HWND hwnd, int index, LONG v) { return hwnd == g_hwnd && (index == GWL_STYLE || index == GWL_EXSTYLE) ? GetWindowLongA(hwnd, index) : SetWindowLongA(hwnd, index, v); }
+BOOL WINAPI Hook_ShowWindow(HWND hwnd, int cmd) { return hwnd == g_hwnd && cmd == SW_MINIMIZE ? TRUE : ShowWindow(hwnd, cmd); }
+HWND WINAPI Hook_GetForegroundWindow() { return g_hwnd; }
+BOOL WINAPI Hook_IsIconic(HWND hwnd) { return hwnd == g_hwnd ? FALSE : IsIconic(hwnd); }
+BOOL WINAPI Hook_SystemParametersInfoA(UINT action, UINT n, PVOID data, UINT save) { return action == SPI_GETWORKAREA ? SystemParametersInfoA(action, n, data, save) : TRUE; } // nothing of Windows changes
+BOOL WINAPI Hook_OpenClipboard(HWND hwnd) { return g_headless ? FALSE : OpenClipboard(hwnd); }
+
+int WINAPI Hook_MessageBoxA(HWND owner, LPCSTR text, LPCSTR title, UINT type) {
+    wchar_t w[1024] = {}, t[256] = {};
+    MultiByteToWideChar(932, 0, text ? text : "", -1, w, static_cast<int>(std::size(w)) - 1);
+    MultiByteToWideChar(932, 0, title ? title : "", -1, t, static_cast<int>(std::size(t)) - 1);
+    RuntimeLogger::instance().logf("Message box: %s", wide_to_utf8(w).c_str());
+    return g_headless ? (type & MB_TYPEMASK) == MB_YESNO ? IDNO : (type & MB_TYPEMASK) == MB_OK ? IDOK : IDCANCEL : MessageBoxW(owner, w, t, type);
+}
+
+// ---------------------------------------------------------------- folder of the saves
+
+// fsetup.dll, a system file of Falcom, is asked for one thing: the folder of the user. This DLL answers in its place, so
+// nothing has to be installed. The games add \Application Data\FALCOM\<game> to it.
+} // namespace
+extern "C" int __cdecl GetUserPath(const char*, char* out) {
+    std::wstring folder = g_dirW + L"\\user";
+    if (!g_headless) {
+        folder = env_text(L"USERPROFILE");
+    } else {
+        CreateDirectoryW(folder.c_str(), nullptr);
+        CreateDirectoryW((folder + L"\\Application Data").c_str(), nullptr);
+    }
+    return WideCharToMultiByte(CP_ACP, 0, folder.c_str(), -1, out, MAX_PATH, nullptr, nullptr);
+}
+namespace {
+
+HMODULE WINAPI Hook_LoadLibraryA(LPCSTR name) {
+    const char* file = name ? std::strrchr(name, '\\') : nullptr;
+    file = file ? file + 1 : name;
+    if (file && _stricmp(file, "fsetup.dll") == 0) return g_self;
+    const HMODULE m = LoadLibraryA(name);
+    char path[MAX_PATH] = {};
+    const std::string dir = m && GetModuleFileNameA(m, path, sizeof(path)) ? wide_to_utf8(g_dirW) + "\\" : "";
+    if (m != g_self && !dir.empty() && _strnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
+    return m;
+}
+
+BOOL WINAPI Hook_GetUserNameA(LPSTR out, LPDWORD size) {
+    if (!g_headless) return GetUserNameA(out, size);
+    if (!size || *size < 5) return FALSE;
+    std::memcpy(out, "test", *size = 5);
+    return TRUE;
+}
+
+// ---------------------------------------------------------------- registry
+
+// The key of the game is a file beside it. Anything else is only read.
+const HKEY kGameKey = reinterpret_cast<HKEY>(0x47414748);
+
+std::wstring options_path() { return g_dirW + L"\\gagharv_options.ini"; }
+
+LONG WINAPI Hook_RegCreateKeyExA(HKEY root, LPCSTR path, DWORD, LPSTR, DWORD, REGSAM, LPSECURITY_ATTRIBUTES, PHKEY out, LPDWORD what) {
+    if (what) *what = REG_OPENED_EXISTING_KEY;
+    if (!path || !kGame.registryKey || _stricmp(path, kGame.registryKey) != 0) return RegOpenKeyExA(root, path, 0, KEY_READ, out);
+    *out = kGameKey;
+    return ERROR_SUCCESS;
+}
+
+LONG WINAPI Hook_RegQueryValueExA(HKEY key, LPCSTR name, LPDWORD r, LPDWORD type, LPBYTE data, LPDWORD size) {
+    if (key != kGameKey) return RegQueryValueExA(key, name, r, type, data, size);
+    struct { DWORD type, size; BYTE bytes[504]; } v{};
+    if (!name || !GetPrivateProfileStructW(L"options", utf8_to_wstring(name).c_str(), &v, sizeof(v), options_path().c_str())) return ERROR_FILE_NOT_FOUND;
+    if (type) *type = v.type;
+    const DWORD room = size ? *size : 0;
+    if (size) *size = v.size;
+    if (!data) return ERROR_SUCCESS;
+    if (room < v.size) return ERROR_MORE_DATA;
+    std::memcpy(data, v.bytes, v.size);
+    return ERROR_SUCCESS;
+}
+
+LONG WINAPI Hook_RegSetValueExA(HKEY key, LPCSTR name, DWORD, DWORD type, const BYTE* data, DWORD size) {
+    struct { DWORD type, size; BYTE bytes[504]; } v{type, size, {}};
+    if (key != kGameKey || !name || size > sizeof(v.bytes)) return ERROR_ACCESS_DENIED;
+    std::memcpy(v.bytes, data, size);
+    return WritePrivateProfileStructW(L"options", utf8_to_wstring(name).c_str(), &v, sizeof(v), options_path().c_str()) ? ERROR_SUCCESS : ERROR_ACCESS_DENIED;
+}
+
+LONG WINAPI Hook_RegCloseKey(HKEY key) { return key == kGameKey ? ERROR_SUCCESS : RegCloseKey(key); }
+
+// ---------------------------------------------------------------- clock and sound
+
+// winmm.dll of Windows by its full path: for The Legend of Heroes IV this DLL is the winmm.dll beside the game.
+template <typename F> F winmm(const char* name) {
+    static const HMODULE m = [] {
+        wchar_t dir[MAX_PATH] = {};
+        GetSystemDirectoryW(dir, MAX_PATH);
+        return LoadLibraryW((std::wstring(dir) + L"\\winmm.dll").c_str());
+    }();
+    return reinterpret_cast<F>(reinterpret_cast<void*>(GetProcAddress(m, name)));
+}
+
+DWORD g_speed = 1; // tests: GAG_SPEED=n runs the game n times faster
+
+DWORD WINAPI Hook_timeGetTime() {
+    static const auto real = winmm<DWORD(WINAPI*)()>("timeGetTime");
+    static const DWORD from = (winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real());
+    return from + (real() - from) * g_speed;
+}
+
+// Tests: the MIDI synthesizer of Windows may play outside the sound session of the game, where tools/mute.py does not reach.
+MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
+    static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
+    return g_headless ? MMSYSERR_NODRIVER : real(out, device, n, callback, data, flags);
+}
+
+MMRESULT WINAPI Hook_auxSetVolume(UINT, DWORD) { return MMSYSERR_NOERROR; } // the volume of the CD drive, for all of Windows
+
+HMMIO WINAPI Hook_mmioOpenA(LPSTR name, LPMMIOINFO info, DWORD flags) {
+    static const auto real = winmm<HMMIO(WINAPI*)(LPSTR, LPMMIOINFO, DWORD)>("mmioOpenA");
+    static const auto realW = winmm<HMMIO(WINAPI*)(LPWSTR, LPMMIOINFO, DWORD)>("mmioOpenW");
+    if (!name) return real(name, info, flags);
+    std::wstring path = disc::real_path(name);
+    return realW(path.data(), info, flags);
+}
+
+// Videos and music tracks of the disc.
+MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR p) {
+    static const auto real = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandA");
+    if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
+    auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
+    const LPCSTR asked = open->lpstrElementName;
+    char path[MAX_PATH] = {};
+    WideCharToMultiByte(CP_ACP, 0, disc::real_path(asked).c_str(), -1, path, sizeof(path), nullptr, nullptr);
+    open->lpstrElementName = path;
+    const MCIERROR r = real(id, msg, flags, p);
+    open->lpstrElementName = asked;
+    RuntimeLogger::instance().logf("MCI: %s -> %lu", path, static_cast<unsigned long>(r));
+    return r;
+}
+
+HRESULT WINAPI Hook_AVIFileOpenA(void** out, LPCSTR name, UINT mode, LPCLSID handler) {
+    static const auto real = reinterpret_cast<HRESULT(WINAPI*)(void**, LPCWSTR, UINT, LPCLSID)>(reinterpret_cast<void*>(GetProcAddress(LoadLibraryW(L"avifil32.dll"), "AVIFileOpenW")));
+    const HRESULT r = real(out, disc::real_path(name).c_str(), mode, handler);
+    RuntimeLogger::instance().logf("AVI: %s -> 0x%08lX", name, static_cast<unsigned long>(r));
+    return r;
+}
+
+HANDLE WINAPI Hook_CreateFileA(LPCSTR path, DWORD access, DWORD share, LPSECURITY_ATTRIBUTES sa, DWORD how, DWORD flags, HANDLE model) {
+    const HANDLE h = disc::OpenFile(path, access, share, sa, how, flags, model);
+    if (g_headless && (access & GENERIC_WRITE)) RuntimeLogger::instance().logf("Writes: %s", path); // the tests check nothing goes outside the folder
+    if (g_headless && h == INVALID_HANDLE_VALUE) RuntimeLogger::instance().logf("Not found: %s", path);
+    return h;
+}
+
+HRESULT WINAPI Hook_CoCreateInstance(REFCLSID cls, LPUNKNOWN outer, DWORD context, REFIID iid, LPVOID* out) {
+    // shortcut: no videos in The Legend of Heroes IV. DirectShow would draw them on a DirectDraw surface of ours, which it cannot use; phase 2 plays them another way.
+    constexpr GUID kMultiMediaStream = {0x49C47CE5, 0x9BA4, 0x11D0, {0x82, 0x12, 0x00, 0xC0, 0x4F, 0xC3, 0x2C, 0x45}};
+    if (std::memcmp(&cls, &kMultiMediaStream, sizeof(GUID)) == 0) return *out = nullptr, REGDB_E_CLASSNOTREG;
+    return CoCreateInstance(cls, outer, context, iid, out);
+}
+
+HRESULT WINAPI Hook_DirectDrawCreate(GUID*, void** out, IUnknown*) { return create_ddraw_proxy(get_ddraw_callbacks(), out); }
+
+} // namespace
+
+void hook_imports(HMODULE module) {
+    const auto import = [module](const char* dll, const char* name, auto* hook) { patch_module_iat(module, dll, name, reinterpret_cast<void*>(hook), nullptr); };
+#define GAG_HOOK(dll, name) import(dll, #name, &Hook_##name)
+    GAG_HOOK("USER32.dll", CreateWindowExA);
+    GAG_HOOK("USER32.dll", MoveWindow);
+    GAG_HOOK("USER32.dll", SetWindowPos);
+    GAG_HOOK("USER32.dll", SetWindowLongA);
+    GAG_HOOK("USER32.dll", ShowWindow);
+    GAG_HOOK("USER32.dll", GetForegroundWindow);
+    GAG_HOOK("USER32.dll", IsIconic);
+    GAG_HOOK("USER32.dll", GetSystemMetrics);
+    GAG_HOOK("USER32.dll", GetClientRect);
+    GAG_HOOK("GDI32.dll", GetDeviceCaps);
+    GAG_HOOK("GDI32.dll", GetSystemPaletteEntries);
+    GAG_HOOK("USER32.dll", GetWindowRect);
+    GAG_HOOK("USER32.dll", ClientToScreen);
+    GAG_HOOK("USER32.dll", ScreenToClient);
+    GAG_HOOK("USER32.dll", GetCursorPos);
+    GAG_HOOK("USER32.dll", SetCursorPos);
+    GAG_HOOK("USER32.dll", GetAsyncKeyState);
+    GAG_HOOK("USER32.dll", keybd_event);
+    GAG_HOOK("USER32.dll", SystemParametersInfoA);
+    GAG_HOOK("USER32.dll", OpenClipboard);
+    GAG_HOOK("USER32.dll", MessageBoxA);
+    GAG_HOOK("KERNEL32.dll", LoadLibraryA);
+    GAG_HOOK("KERNEL32.dll", CreateFileA);
+    import("KERNEL32.dll", "GetDriveTypeA", &disc::DriveType);
+    import("KERNEL32.dll", "GetVolumeInformationA", &disc::VolumeInformation);
+    import("KERNEL32.dll", "FindFirstFileA", &disc::FindFirst);
+    import("KERNEL32.dll", "GetFileAttributesA", &disc::Attributes);
+    GAG_HOOK("ADVAPI32.dll", RegCreateKeyExA);
+    GAG_HOOK("ADVAPI32.dll", RegQueryValueExA);
+    GAG_HOOK("ADVAPI32.dll", RegSetValueExA);
+    GAG_HOOK("ADVAPI32.dll", RegCloseKey);
+    GAG_HOOK("ADVAPI32.dll", GetUserNameA);
+    GAG_HOOK("WINMM.dll", timeGetTime);
+    GAG_HOOK("WINMM.dll", joyGetNumDevs);
+    GAG_HOOK("WINMM.dll", joyGetPos);
+    GAG_HOOK("WINMM.dll", joyGetPosEx);
+    GAG_HOOK("WINMM.dll", joyGetDevCapsA);
+    GAG_HOOK("WINMM.dll", midiStreamOpen);
+    GAG_HOOK("WINMM.dll", auxSetVolume);
+    GAG_HOOK("WINMM.dll", mmioOpenA);
+    GAG_HOOK("WINMM.dll", mciSendCommandA);
+    GAG_HOOK("AVIFIL32.dll", AVIFileOpenA);
+    GAG_HOOK("DINPUT.dll", DirectInputCreateA);
+    GAG_HOOK("DDRAW.dll", DirectDrawCreate);
+    GAG_HOOK("ole32.dll", CoCreateInstance);
+#undef GAG_HOOK
+}
+
+void install_runtime_hooks(HMODULE selfDll) {
+    g_self = selfDll;
+    g_code = GetModuleHandleW(nullptr);
+    g_codeBase = 0x400000;
+    if (!kGame.recognize()) return; // unknown version: everything goes on to Windows
+    g_isHost = true;
+    wchar_t path[MAX_PATH] = {};
+    GetModuleFileNameW(g_code, path, MAX_PATH);
+    g_dirW = path;
+    g_dirW.resize(g_dirW.find_last_of(L'\\'));
+    ensure_config();
+    char speed[8] = {};
+    if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
+    kGame.install();
+    hook_imports(g_code);
+}
+
+DirectDrawCallbacks get_ddraw_callbacks() {
+    DirectDrawCallbacks cb;
+    cb.onCooperativeHwnd = [](HWND) { ensure_presenter(); };
+    cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
+        if (width != kW || height != kH) return;
+        RuntimeLogger::instance().alive();
+        if (g_headless) g_lastFrame.assign(bgra, bgra + kW * kH);
+        if (g_presenting) g_presenter.submit(bgra, kW);
+    };
+    return cb;
+}
+
+bool is_host_process() { return g_isHost; }
+
+} // namespace gag

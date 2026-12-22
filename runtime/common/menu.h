@@ -1,0 +1,70 @@
+#pragma once
+
+#include "config.h"
+#include "menu_theme.h"
+
+#include <windows.h>
+
+#include <cstdint>
+#include <string>
+#include <utility>
+#include <vector>
+
+namespace gag {
+
+// The settings menu: changes the configuration directly and draws itself with GDI.
+class Menu {
+public:
+    explicit Menu(Config& cfg) : m_cfg(cfg) {}
+
+    bool is_open() const { return m_open; }
+    bool capturing_key() const { return m_captureCol >= 0 && m_captureCol < 2; }
+    bool capturing_pad() const { return m_captureCol >= 2; }
+    void toggle();
+    HCURSOR pointer();                       // of the mouse over the menu, for WM_SETCURSOR
+    void set_theme(MenuTheme theme) { m_look = std::move(theme); m_pointerZoom = 0; layout(); } // before it, or without it: the plain look
+    // Window size, the largest window that fits the monitor, and window_dpi() (96: 100%). The menu grows with the picture and is
+    // never smaller than Windows makes its own text, while it fits.
+    void set_screen(int w, int h, int workW, int workH, int dpi = 96);
+    void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
+
+    // Each returns true when the configuration changed.
+    bool on_key(uint16_t vk, bool shift);
+    bool on_nav(gag_common::PadNavEvent ev);
+    bool on_pad_button(PadButton b);
+    bool on_mouse_move(int x, int y, bool leftDown);
+    bool on_mouse_button(uint16_t vk, int x, int y);
+
+    const std::vector<uint32_t>& render();   // BGRA, opaque text on a slightly transparent card
+    RECT card() const { return m_card; }
+    static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
+
+private:
+    enum Tab { General, Color, OldTv, Controls, TabCount };
+    int row_count() const;
+    void layout();
+    bool step(int row, int dir);
+    bool activate();
+    bool clear_slot();
+    bool bind_key(uint16_t vk);
+    bool set_slider(int row, int x);
+    std::wstring label(int row) const;
+    std::wstring value(int row) const;
+    float* slider(int row, float& lo, float& hi) const;
+
+    Config& m_cfg;
+    bool m_open = false, m_gamepad = false, m_sony = false;
+    int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
+    int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
+    float m_scale = 1;
+    MenuTheme m_look;
+    HCURSOR m_pointer = nullptr;             // Windows frees it with the process
+    float m_pointerZoom = 0;
+    RECT m_card{}, m_close{}, m_tabs[TabCount]{};
+    struct Row { RECT all{}, less{}, more{}, track{}, slots[4]{}; };
+    std::vector<Row> m_rows;
+    int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
+    std::vector<uint32_t> m_pixels;
+};
+
+} // namespace gag
