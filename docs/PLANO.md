@@ -33,6 +33,7 @@ Próximo passo: 1) auditar ed5 033 a 037 e os lotes U; 2) passada final (`repete
 - Títulos: III "The White Witch", IV "A Tear of Vermilion", V "Cagesong of the Ocean".
 - Piadas e pontos de gosto das Bíblias do ed3 e do ed4: seguir a recomendação (campo `aprovado` em `duvidas`); mesmo critério no ed5: piada nova quando a literal perde a graça, sem insulto, conta errada do original corrigida.
 - Lotes: os três jogos juntos, no máximo 6 agentes por vez, cerca de 98 lotes (estimativa de 25 a 35 milhões de tokens); começam quando o teste nos jogos passar.
+- Títulos de capítulo do ed3 no painel: 12 letras por linha, então saem encurtados (`x_capitulos`). Quando o texto em HD (A7) entrar com letra proporcional, trocar pelos títulos inteiros das falas ("Little Pilgrims" etc.).
 - Testes: cópias abertas em janela escondida e muda, pela fila, mesmo com ela no PC. Medir desempenho ou abrir janela visível: perguntar antes.
 
 ## 5. Medido

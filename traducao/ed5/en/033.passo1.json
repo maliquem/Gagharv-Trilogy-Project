@@ -1,0 +1,613 @@
+[
+ {
+  "scene_id": "c7_m138_09",
+  "summary": "Otherworld children play tag; the party sees the Otherworld Moon, far bigger and closer to bursting than their own Dark Sun, and agrees to hold back resonance magic.",
+  "tone_profile": "playful, then grave",
+  "beats": [
+   {
+    "start_line_id": "c7_m138_09_001",
+    "end_line_id": "c7_m138_09_040",
+    "mood": "kids' chatter then dread",
+    "pacing_hint": "playful, then grave"
+   }
+  ],
+  "invariants": [
+   "The Moon is the sphere of harmful frequency the People of the Deep sent away 950 years ago.",
+   "It is growing although it should not in the Otherworld.",
+   "Attack resonance magic may provoke it."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m138_09_005",
+    "resolved_subject": "girl",
+    "addressee": "the boy who is it",
+    "register_level": "child chant",
+    "idiom_or_pun": "tag chant: come and get me",
+    "subtext": "taunt",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m138_09_026",
+    "resolved_subject": "Michel",
+    "addressee": "Forte",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "asking them to refrain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m157_01",
+  "summary": "Aboard or at the ship: sailors urge care; Luca reacts to news of Leone's house and the stone, then brags about the engine.",
+  "tone_profile": "brisk, friendly",
+  "beats": [
+   {
+    "start_line_id": "c7_m157_01_001",
+    "end_line_id": "c7_m157_01_020",
+    "mood": "concern, then engine talk",
+    "pacing_hint": "brisk, friendly"
+   }
+  ],
+  "invariants": [
+   "Only a kid, a dog and a flying squirrel.",
+   "HF Model 6 Kai gives 3500 horsepower."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m157_01_005",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "sailor",
+    "idiom_or_pun": "oka = dry land in sailor talk",
+    "subtext": "the shore job is yours",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m157_01_017",
+    "resolved_subject": "that point",
+    "addressee": "Forte",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Luca agrees that is the flaw",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m139_01",
+  "summary": "Entering the Fossil Tree Forest: a warning sign, florlets glowing, Myle teasing Avin.",
+  "tone_profile": "quiet wonder, banter",
+  "beats": [
+   {
+    "start_line_id": "c7_m139_01_001",
+    "end_line_id": "c7_m139_01_020",
+    "mood": "wonder",
+    "pacing_hint": "quiet wonder, banter"
+   }
+  ],
+  "invariants": [
+   "Florlets look like fireflies; the party does not know the local word at first."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m139_02",
+  "summary": "A frightened boy, Levas XIV, searching for an orange florlet, is attacked by monsters and lashes out with uncontrolled magic.",
+  "tone_profile": "gentle to alarm",
+  "beats": [
+   {
+    "start_line_id": "c7_m139_02_001",
+    "end_line_id": "c7_m139_02_037",
+    "mood": "rising fear",
+    "pacing_hint": "gentle to alarm"
+   }
+  ],
+  "invariants": [
+   "His sorcery is learned, unlike inborn magic.",
+   "He is afraid, not cruel."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m139_02_010",
+    "resolved_subject": "system",
+    "addressee": "player",
+    "register_level": "debug text",
+    "idiom_or_pun": "",
+    "subtext": "developer error message",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m139_02_017",
+    "resolved_subject": "Levas XIV",
+    "addressee": "the other child",
+    "register_level": "polite child",
+    "idiom_or_pun": "majutsu vs mahou: sorcery vs magic",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m254_01",
+  "summary": "Variant: villagers hunt the lucky orange florlet; men in black show killing intent and summon monsters; the party reasons who they are.",
+  "tone_profile": "calm, then ambush",
+  "beats": [
+   {
+    "start_line_id": "c7_m254_01_001",
+    "end_line_id": "c7_m254_01_038",
+    "mood": "ambush and analysis",
+    "pacing_hint": "calm, then ambush"
+   }
+  ],
+  "invariants": [
+   "The attackers are probably close to the royal house; a warning, not a real attempt."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m254_01_010",
+    "resolved_subject": "Avin",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m254_01_028",
+    "resolved_subject": "life forced on the ancestors",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "guess at a grudge",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m255_01",
+  "summary": "Variant: the party is asked to help a child; finds an orange florlet as a ticket to the Queen's Palace.",
+  "tone_profile": "gentle",
+  "beats": [
+   {
+    "start_line_id": "c7_m255_01_001",
+    "end_line_id": "c7_m255_01_028",
+    "mood": "wonder and errand",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "The florlet may get them into the palace."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m255_02",
+  "summary": "Levas XIV finds no florlet, panics at monsters and loses control.",
+  "tone_profile": "alarm",
+  "beats": [
+   {
+    "start_line_id": "c7_m255_02_001",
+    "end_line_id": "c7_m255_02_028",
+    "mood": "panic",
+    "pacing_hint": "alarm"
+   }
+  ],
+  "invariants": [
+   "His sorcery is not resonance magic."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m255_03",
+  "summary": "The unconscious boy's fear raises a shield linked to the Moon; Una plays the Birth melody without a stone; Levas XIII arrives.",
+  "tone_profile": "tense, tender",
+  "beats": [
+   {
+    "start_line_id": "c7_m255_03_001",
+    "end_line_id": "c7_m255_03_022",
+    "mood": "crisis",
+    "pacing_hint": "tense, tender"
+   }
+  ],
+  "invariants": [
+   "Michel does not finish what the source of resonance magic is.",
+   "Una plays without a stone."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m255_03_014",
+    "resolved_subject": "Michel",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "hint left unfinished",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m255_03_020",
+    "resolved_subject": "the boy's inner fear",
+    "addressee": "himself",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m255_04",
+  "summary": "Levas XIII sustains the melody with the stone, the party breaks the cores, and he hands over the stone as Leone asked.",
+  "tone_profile": "battle, then gratitude",
+  "beats": [
+   {
+    "start_line_id": "c7_m255_04_001",
+    "end_line_id": "c7_m255_04_016",
+    "mood": "urgent then solemn",
+    "pacing_hint": "battle, then gratitude"
+   }
+  ],
+  "invariants": [
+   "Leone said a time would come when the stone was needed."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m255_04_015",
+    "resolved_subject": "system",
+    "addressee": "player",
+    "register_level": "debug text, slang debutte = debug it",
+    "idiom_or_pun": "",
+    "subtext": "developer joke message",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m145_01",
+  "summary": "A couple agrees to introduce the party to the chamberlain if they find an orange florlet; flashback-like bit of Levas XIII instructing his son, who later loses Isabel's florlet.",
+  "tone_profile": "homely, then stiff",
+  "beats": [
+   {
+    "start_line_id": "c7_m145_01_001",
+    "end_line_id": "c7_m145_01_035",
+    "mood": "bargain and worry",
+    "pacing_hint": "homely, then stiff"
+   }
+  ],
+  "invariants": [
+   "Only the pure of heart can find the orange florlet.",
+   "The boy is labelled Palace Guard: do not name him."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m145_01_007",
+    "resolved_subject": "the party",
+    "addressee": "husband",
+    "register_level": "wife",
+    "idiom_or_pun": "anata = dear",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m145_01_023",
+    "resolved_subject": "system",
+    "addressee": "player",
+    "register_level": "baby talk debug message",
+    "idiom_or_pun": "motemashen as matemashen",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_01",
+  "summary": "Esfin: signs, shopkeepers and townsfolk describe the Queen's Palace and the old capital.",
+  "tone_profile": "everyday",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_01_001",
+    "end_line_id": "c7_m140_01_022",
+    "mood": "town chatter",
+    "pacing_hint": "everyday"
+   }
+  ],
+  "invariants": [
+   "Palace is viewed from the lakeshore.",
+   "An old capital stood in what is now Endless Night."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_02",
+  "summary": "Townsfolk on the next queen's fourth birthday and the succession; an old man loves his world despite the Moon.",
+  "tone_profile": "warm, resigned",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_02_001",
+    "end_line_id": "c7_m140_02_035",
+    "mood": "festive to melancholy",
+    "pacing_hint": "warm, resigned"
+   }
+  ],
+  "invariants": [
+   "Legend: when the moon shatters the world ends.",
+   "The ancestors came to watch over the Moon."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_03",
+  "summary": "An old woman gives her tour-guide patter on the history of Melvir.",
+  "tone_profile": "storytelling",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_03_001",
+    "end_line_id": "c7_m140_03_023",
+    "mood": "nostalgic",
+    "pacing_hint": "storytelling"
+   }
+  ],
+  "invariants": [
+   "950 years of history; palace founded 200 years ago; old capital near Riconne."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_04",
+  "summary": "A girl and women talk about the orange florlet, the girl's missing brother and why queens are women.",
+  "tone_profile": "everyday",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_04_001",
+    "end_line_id": "c7_m140_04_030",
+    "mood": "chatter and worry",
+    "pacing_hint": "everyday"
+   }
+  ],
+  "invariants": [
+   "The girl's brother and father went florlet hunting."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_04_002",
+    "resolved_subject": "her own brother",
+    "addressee": "herself",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "real sibling",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c7_m140_04_017",
+    "resolved_subject": "my husband",
+    "addressee": "party",
+    "register_level": "wife",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_05",
+  "summary": "Townsfolk explain how queens are chosen by astrology; the party has doubts.",
+  "tone_profile": "curious",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_05_001",
+    "end_line_id": "c7_m140_05_040",
+    "mood": "exposition with doubt",
+    "pacing_hint": "curious"
+   }
+  ],
+  "invariants": [
+   "Nobody there questions the selection; about one eligible child in 50 years."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_05_021",
+    "resolved_subject": "sentei = choosing the sovereign",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_06",
+  "summary": "Inn and palace guards: small talk, Levas XIV rushing out, access to the palace.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_06_001",
+    "end_line_id": "c7_m140_06_040",
+    "mood": "routine",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "The party's room used to be the minstrel's."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_07",
+  "summary": "Guards say the queen does everything alone; the man takes the florlet and offers to introduce the party.",
+  "tone_profile": "polite, plain",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_07_001",
+    "end_line_id": "c7_m140_07_022",
+    "mood": "errand",
+    "pacing_hint": "polite, plain"
+   }
+  ],
+  "invariants": [
+   "The man's son is missing from home."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_08",
+  "summary": "Children on lucky florlets, being queen and the ban on attack magic.",
+  "tone_profile": "childlike",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_08_001",
+    "end_line_id": "c7_m140_08_029",
+    "mood": "prattle",
+    "pacing_hint": "childlike"
+   }
+  ],
+  "invariants": [
+   "Attack magic swells the Moon and is illegal.",
+   "Only women can rule."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_09",
+  "summary": "A maid shows Leone's old room; Queen Melvir asks discretion; Levas XIII explains astrology and why Endless Night is off limits.",
+  "tone_profile": "quiet, formal",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_09_001",
+    "end_line_id": "c7_m140_09_032",
+    "mood": "farewell and caution",
+    "pacing_hint": "quiet, formal"
+   }
+  ],
+  "invariants": [
+   "Keep the matter of Leone secret.",
+   "Resonance magic in Endless Night swells the Moon."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_09_018",
+    "resolved_subject": "people's daily lives",
+    "addressee": "himself",
+    "register_level": "formal",
+    "idiom_or_pun": "taigi = great cause",
+    "subtext": "concedes the point",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_10",
+  "summary": "Meeting little Levas XIV and the chamberlain; Leone officially retired for age.",
+  "tone_profile": "formal",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_10_001",
+    "end_line_id": "c7_m140_10_034",
+    "mood": "courtesy",
+    "pacing_hint": "formal"
+   }
+  ],
+  "invariants": [
+   "Leone's official retirement story; talk with the Queen is confidential."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_11",
+  "summary": "An audience with the chamberlain is arranged; Michel asks to handle it.",
+  "tone_profile": "low-key",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_11_001",
+    "end_line_id": "c7_m140_11_017",
+    "mood": "arrangement",
+    "pacing_hint": "low-key"
+   }
+  ],
+  "invariants": [
+   "Michel has a plan."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_12",
+  "summary": "Michel gets the chamberlain to admit Leone was the court minstrel and that the Moon is near its limit.",
+  "tone_profile": "probing",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_12_001",
+    "end_line_id": "c7_m140_12_040",
+    "mood": "polite interrogation",
+    "pacing_hint": "probing"
+   }
+  ],
+  "invariants": [
+   "Leone retired about three years ago after the Birth Festival and vanished.",
+   "The Moon's lifespan is a palace secret."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_13",
+  "summary": "Nerves before the audience.",
+  "tone_profile": "nervous",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_13_001",
+    "end_line_id": "c7_m140_13_011",
+    "mood": "anticipation",
+    "pacing_hint": "nervous"
+   }
+  ],
+  "invariants": [
+   "Why Leone vanished is unknown."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c7_m140_14",
+  "summary": "Queen Melvir reveals they descend from the People of the Deep and that Leone advised her; the party asks about the Phantom Melody.",
+  "tone_profile": "solemn",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_14_001",
+    "end_line_id": "c7_m140_14_040",
+    "mood": "audience",
+    "pacing_hint": "solemn"
+   }
+  ],
+  "invariants": [
+   "Her line carries the role of Burden.",
+   "She truly does not know where Leone is."
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c7_m140_14_009",
+    "resolved_subject": "we",
+    "addressee": "party",
+    "register_level": "royal",
+    "idiom_or_pun": "Go = Burden, the role left to those who left",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c7_m140_15",
+  "summary": "The Queen explains that born magic makes people emit harmful frequency, and that the Gagharv is the scar of the ancestors' sin.",
+  "tone_profile": "solemn",
+  "beats": [
+   {
+    "start_line_id": "c7_m140_15_001",
+    "end_line_id": "c7_m140_15_040",
+    "mood": "revelation",
+    "pacing_hint": "solemn"
+   }
+  ],
+  "invariants": [
+   "The harmful frequency comes from the descendants' own bodies.",
+   "The Gagharv was made when the Moon was sent away."
+  ],
+  "cjk_notes": []
+ }
+]
