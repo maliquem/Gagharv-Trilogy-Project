@@ -1,0 +1,265 @@
+[
+ {
+  "scene_id": "1_022_TN14000_01",
+  "approved": true,
+  "summary": "Freiras distintas, Kuhn curta até estourar. A mais arriscada é 1_022_TN14000_01_018: \"..E...nough.....al..rea..dy...\" é o resmungo engolido que 021 repete por inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_058_TN16000_03",
+  "approved": true,
+  "summary": "Caraba lento e grave. A mais arriscada é 1_058_TN16000_03_019: \"best I not speak carelessly\" mantém o segredo da calamidade.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_022_TN14000_02",
+  "approved": true,
+  "summary": "Reencontro sem revelar a voz antes de Avin; corrigido o vocativo de Douglas. A mais arriscada é 1_022_TN14000_02_024: \"roze-grubbing old ghoul\" é o sentido de ロゼの亡者.",
+  "issues": [
+   {
+    "line_id": "1_022_TN14000_02_027",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: \"Alchem, missy\" parece uma quarta pessoa. Sugestão: Avin, Myle, and young Miss Alchem.{N}It wasn't long, but you sure did a lot for me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_022_TN14000_03",
+  "approved": true,
+  "summary": "Partida e primeira visita coerentes. A mais arriscada é 1_022_TN14000_03_008: repete a bênção formal fixada.",
+  "issues": [
+   {
+    "line_id": "1_022_TN14000_03_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: お兄さん de conhecida usa o nome; \"Mister\" colide com a piada de Douglas e com a Shuna dos outros lotes. Sugestão: Avin, you take good care of Aimel, all right!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_04",
+  "approved": true,
+  "summary": "Alchem pede, Caraba avaliza. A mais arriscada é 1_058_TN16000_04_006: a imagem dos bois substitui テコでも動かん sem mudar o fato.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_024_RD11000_01",
+  "approved": true,
+  "summary": "O gosto de Alchem fica implícito e Avin segue sem notar. A mais arriscada é 1_024_RD11000_01_019: \"presuming far too much\" não diz o que ela esperava.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_024_RD11000_02",
+  "approved": true,
+  "summary": "Narração de contador e Myle sem explicar; corrigida a 02_016. A mais arriscada é 1_024_RD11000_02_013: \"I knew you were slow, but not this slow\" guarda a provocação sem explicá-la.",
+  "issues": [
+   {
+    "line_id": "1_024_RD11000_02_016",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 消息 é notícia de Aimel; ninguém sabe para onde ela foi. Sugestão: {N}And in the course of lending a hand to that nature-loving girl,{N}Avin at last got word of Aimel.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_10",
+  "approved": true,
+  "summary": "Jamaney e Rael barulhentos, recapitulação tardia correta. A mais arriscada é 1_025_TN24000_10_037: \"the tracks for the carts\" responde à ponte sem corrimão.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_10_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"and yet\" deixa a queixa sem sentido. Sugestão: All this worry is murder on my complexion,{N}I tell you... ugh, honestly!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_10_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês já aprovado no lote 008. Sugestão: You'll look after Teacher for me, won't you, darlings?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_05",
+  "approved": true,
+  "summary": "Cadeia de causa inteira: caça, sumiço, sem perfume, sem vento, miasma. A mais arriscada é 1_058_TN16000_05_014: mantém o aquecimento da floresta que gera o vento.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_11",
+  "approved": true,
+  "summary": "Menino e mulher seguem sem nome. A mais arriscada é 1_025_TN24000_11_032: \"a much younger brother\" é a leitura de 歳の離れた姉弟 pela ordem mulher e menino.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_11_027",
+    "kind": "addition",
+    "detail": "CORRIGIDO: \"like his pants were on fire\" é piada que o japonês não tem. Sugestão: He just ran past us right there.{N}Took off north in an awful hurry.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_12",
+  "approved": true,
+  "summary": "Rael convencido e aceleradíssimo. A mais arriscada é 1_025_TN24000_12_034: a frase cortada não completa o que ele quer testar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_13",
+  "approved": true,
+  "summary": "Eleanor exata, sem revelar o motivo do talento. A mais arriscada é 1_025_TN24000_13_031: \"go after your sister\" é de Eleanor a Avin, então a irmã é a dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_03",
+  "approved": true,
+  "summary": "Basso resmunga e nega a saudade, sem dizer que há impostora. A mais arriscada é 1_025_TN24000_03_012: a negação gaguejada preserva que ele se importa.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_03_001",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"the door next door\" tropeça. Sugestão: Those blasted monsters busted in my neighbor's door,{N}so I went and fixed it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_03_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"motormouth\" é gíria moderna. Sugestão: No, an old blabbermouth like that{N}wouldn't go senile that easy...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_04",
+  "approved": true,
+  "summary": "Operários, Rael e Graham em vozes separadas. A mais arriscada é 1_025_TN24000_04_015: o pensamento de Rael entrega que ele é o menino dos trilhos como o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_05",
+  "approved": true,
+  "summary": "Pregão de estalajadeiro. A mais arriscada é 1_025_TN24000_05_005: \"number one inn and tavern\" cobre 宿酒場 sem perder o exagero.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_07",
+  "approved": true,
+  "summary": "Moradores sem explicar a volta rápida de Lao. A mais arriscada é 1_025_TN24000_07_012: \"Was Valkud really that close?\" deixa a suspeita no ar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_08",
+  "approved": true,
+  "summary": "Cecile derretida; piada de Myle refeita. A mais arriscada é 1_025_TN24000_08_011: なるほど vira \"Ah, fried it is\" porque responde à escolha.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_08_021",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: ごちそうさま é a graça com o derretimento dela; o inglês parece falar de comida. Sugestão: ...Oh, my. I'm full just listening to you.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_09",
+  "approved": true,
+  "summary": "Calamus pomposo, falas fixas agora iguais às aprovadas. A mais arriscada é 1_025_TN24000_09_015: \"never heard of it\" mantém o descaso de Avin que provoca a bronca.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_09_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês já aprovado no lote 006. Sugestão: {C3}{N}Avin told him about their adventures so far.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_09_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida de Calamus, igual aos lotes 006 e 008. Sugestão: Indeed! I thank you for your cooperation!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_09_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida de Calamus, igual aos lotes 006 e 008. Sugestão: Right, time to write!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_09_036",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida de Calamus, igual aos lotes 006 e 008. Sugestão: ...And here... like so...{N}Mm-hm, mm-hm... Now I'm getting into my stride...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_06",
+  "approved": true,
+  "summary": "Recusa de Avin sem discurso grande. A mais arriscada é 1_058_TN16000_06_014: \"needn't be ashamed of\" é o 恥ずかしくない男 do irmão mais velho.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_14",
+  "approved": true,
+  "summary": "Nada denuncia a carta. A mais arriscada é 1_025_TN24000_14_017: assinatura \"-- Aimel\" substitui o alinhamento por espaços e a saudação não usa apelido traduzido.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_19",
+  "approved": true,
+  "summary": "Exercício de respiração e dúvida íntima de Myle. A mais arriscada é 1_025_TN24000_19_015: a morada atribuída a Aimel mantém Lao como quem a acolhe e o sudeste de Gear.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_19_001",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: だって aqui é espanto, não \"ele diz\". Sugestão: A letter from Aimel...{N}What do I do, Myle, what am I supposed to do?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_15",
+  "approved": true,
+  "summary": "Velha convincente, sem sinal de Lutice. A mais arriscada é 1_025_TN24000_15_003: \"little Aimel told me\" sabe demais só na medida do original.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_15_021",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês já aprovado no lote 002. Sugestão: Thank you, we'd love it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_15_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Isn't it, isn't it\" não é inglês de resposta. Sugestão: Isn't it just? Isn't it just?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_16",
+  "approved": true,
+  "summary": "Troca de voz na 010, sem contrações na moça; Madram sem nome nas falas. A mais arriscada é 1_025_TN24000_16_010: a primeira frase de Lutice já sai formal.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_025_TN24000_17",
+  "approved": true,
+  "summary": "Credo, boneco e \"destruction and rebirth\" fixos; reconhecimento refeito. A mais arriscada é 1_025_TN24000_17_014: \"moved by unseen strings\" é a frase fixada do boneco.",
+  "issues": [
+   {
+    "line_id": "1_025_TN24000_17_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"My sister?\" dito à própria irmã soa traduzido; pela Bíblia ele diz o nome nesta linha. Sugestão: L-Lutice...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_025_TN24000_17_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Vocativo \"My sister\" soa traduzido; o parentesco continua dito. Sugestão: Lutice...{N}my own sister... why...?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,1250 @@
+[
+ {
+  "scene_id": "1_022_TN14000_01",
+  "summary": "Nuns at Benequia send Avin on after Aimel; moody Sister Kuhn snaps at Douglas when pestered; Sister Ceras offers blessing, apology or a reminder that men are not allowed, depending on state.",
+  "tone_profile": "gentle farewells with a comic flare-up",
+  "beats": [
+   {
+    "start_line_id": "1_022_TN14000_01_001",
+    "end_line_id": "1_022_TN14000_01_018",
+    "mood": "worried, then withdrawn",
+    "pacing_hint": "short, trailing"
+   },
+   {
+    "start_line_id": "1_022_TN14000_01_019",
+    "end_line_id": "1_022_TN14000_01_025",
+    "mood": "comic",
+    "pacing_hint": "snap and retreat"
+   },
+   {
+    "start_line_id": "1_022_TN14000_01_026",
+    "end_line_id": "1_022_TN14000_01_037",
+    "mood": "formal",
+    "pacing_hint": "courteous"
+   }
+  ],
+  "invariants": [
+   "Aimel was here and has left",
+   "Kuhn's mumble (018) is a swallowed 'enough already'"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_022_TN14000_01_006",
+    "resolved_subject": "listener",
+    "addressee": "Avin party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "urging them to find the Meefa",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_01_018",
+    "resolved_subject": "Kuhn",
+    "addressee": "Douglas",
+    "register_level": "mumble",
+    "idiom_or_pun": "fragment of いいかげんにして",
+    "subtext": "she is losing patience",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_01_030",
+    "resolved_subject": "town pollution",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "the Church is more to blame than the townsfolk",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_01_033",
+    "resolved_subject": "Ceras",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "Aimel's family is their family",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_03",
+  "summary": "Caraba learns the Church's High Priest encourages the Meefa hunt, warns of calamity, writes a protest letter; the party will deliver it to Benequia Convent.",
+  "tone_profile": "grave, then resolute",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_03_001",
+    "end_line_id": "1_058_TN16000_03_021",
+    "mood": "alarm",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_058_TN16000_03_022",
+    "end_line_id": "1_058_TN16000_03_034",
+    "mood": "resolve",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Caraba stops himself before naming the calamity",
+   "Douglas is hired by the party"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_03_012",
+    "resolved_subject": "people in general",
+    "addressee": "all",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "wry wisdom",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_058_TN16000_03_023",
+    "resolved_subject": "this",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "これも何かの縁",
+    "subtext": "fate may have led them into this",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_058_TN16000_03_024",
+    "resolved_subject": "Douglas",
+    "addressee": "Avin and Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he follows his employers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_022_TN14000_02",
+  "summary": "Ceras coldly directs them to Abaris; the abbess turns out to be Olesia, Avin's old teacher; Avin resolves to confront Abaris; Douglas takes his leave.",
+  "tone_profile": "wary, then warm, then a fond goodbye",
+  "beats": [
+   {
+    "start_line_id": "1_022_TN14000_02_001",
+    "end_line_id": "1_022_TN14000_02_011",
+    "mood": "guarded",
+    "pacing_hint": "cool"
+   },
+   {
+    "start_line_id": "1_022_TN14000_02_012",
+    "end_line_id": "1_022_TN14000_02_021",
+    "mood": "reunion",
+    "pacing_hint": "let it breathe"
+   },
+   {
+    "start_line_id": "1_022_TN14000_02_022",
+    "end_line_id": "1_022_TN14000_02_040",
+    "mood": "parting",
+    "pacing_hint": "banter over feeling"
+   }
+  ],
+  "invariants": [
+   "Do not identify the voice before Avin does",
+   "Douglas still cannot use the Lightning Sword"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_022_TN14000_02_005",
+    "resolved_subject": "nuns",
+    "addressee": "Baldus",
+    "register_level": "prayer",
+    "idiom_or_pun": "",
+    "subtext": "she takes them for more fur sellers",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_02_024",
+    "resolved_subject": "Abaris",
+    "addressee": "party",
+    "register_level": "rough",
+    "idiom_or_pun": "ロゼの亡者",
+    "subtext": "money-mad man",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_02_025",
+    "resolved_subject": "Avin",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "バチは当たらん",
+    "subtext": "a jab at Abaris is allowed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_02_037",
+    "resolved_subject": "Douglas",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "ヤブヘビ",
+    "subtext": "Myle's wish backfires on him",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_022_TN14000_03",
+  "summary": "Leaving the convent for Gear with blessings; alternate state: first pass by the convent, where nuns suspect fur sellers.",
+  "tone_profile": "send-off; then cold reception",
+  "beats": [
+   {
+    "start_line_id": "1_022_TN14000_03_001",
+    "end_line_id": "1_022_TN14000_03_008",
+    "mood": "hopeful",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_022_TN14000_03_009",
+    "end_line_id": "1_022_TN14000_03_024",
+    "mood": "suspicious",
+    "pacing_hint": "curt"
+   }
+  ],
+  "invariants": [
+   "Avin promises to find and protect Aimel",
+   "Nuns suspect them of delivering Meefa pelts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_022_TN14000_03_002",
+    "resolved_subject": "Alchem",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "asks to walk part of the way",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_03_006",
+    "resolved_subject": "Shuna",
+    "addressee": "Avin",
+    "register_level": "casual girl",
+    "idiom_or_pun": "お兄さん",
+    "subtext": "she calls him by no sibling title in English",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_022_TN14000_03_022",
+    "resolved_subject": "Douglas",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "alternate state: go to the girl's home",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_04",
+  "summary": "Alchem asks to come with them; Caraba vouches for her stubbornness; on return she reports trouble in New Bornn.",
+  "tone_profile": "earnest",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_04_001",
+    "end_line_id": "1_058_TN16000_04_012",
+    "mood": "determined",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_058_TN16000_04_013",
+    "end_line_id": "1_058_TN16000_04_016",
+    "mood": "alarm",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Avin promises to bring her back"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_04_006",
+    "resolved_subject": "Alchem",
+    "addressee": "Avin",
+    "register_level": "old man",
+    "idiom_or_pun": "テコでも動かん",
+    "subtext": "stubborn as they come",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_058_TN16000_04_015",
+    "resolved_subject": "that and more",
+    "addressee": "Caraba",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the insult is the least of it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_024_RD11000_01",
+  "summary": "Alchem stops them in Echo Woods; asks why Avin is so kind; he says she reminds him of Aimel, which deflates her hope; Caraba arrives to fetch her.",
+  "tone_profile": "tender with quiet disappointment",
+  "beats": [
+   {
+    "start_line_id": "1_024_RD11000_01_001",
+    "end_line_id": "1_024_RD11000_01_013",
+    "mood": "shy hope",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_024_RD11000_01_014",
+    "end_line_id": "1_024_RD11000_01_020",
+    "mood": "hidden letdown",
+    "pacing_hint": "pauses"
+   },
+   {
+    "start_line_id": "1_024_RD11000_01_021",
+    "end_line_id": "1_024_RD11000_01_040",
+    "mood": "warm thanks",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Alchem likes Avin; never say it outright",
+   "Avin is oblivious"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_024_RD11000_01_003",
+    "resolved_subject": "Alchem",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "水くさい",
+    "subtext": "don't stand on ceremony",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_024_RD11000_01_019",
+    "resolved_subject": "Alchem",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "図々しいこと",
+    "subtext": "she thought he might like her",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_024_RD11000_01_023",
+    "resolved_subject": "Meefa",
+    "addressee": "Alchem",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "the Meefa dragged him here",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_024_RD11000_02",
+  "summary": "Parting; Myle sees Avin is dense; storybook narration closes the arc; signposts and redirect lines.",
+  "tone_profile": "bittersweet and teasing, then narrative",
+  "beats": [
+   {
+    "start_line_id": "1_024_RD11000_02_001",
+    "end_line_id": "1_024_RD11000_02_014",
+    "mood": "teasing",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "1_024_RD11000_02_015",
+    "end_line_id": "1_024_RD11000_02_022",
+    "mood": "narration",
+    "pacing_hint": "past tense, gentle"
+   },
+   {
+    "start_line_id": "1_024_RD11000_02_023",
+    "end_line_id": "1_024_RD11000_02_035",
+    "mood": "signs and redirects",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Myle does not explain what Alchem meant"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_024_RD11000_02_010",
+    "resolved_subject": "Avin",
+    "addressee": "Myle self",
+    "register_level": "casual",
+    "idiom_or_pun": "鈍い",
+    "subtext": "dense about girls",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_024_RD11000_02_012",
+    "resolved_subject": "Alchem's quest for Aimel",
+    "addressee": "-",
+    "register_level": "narration",
+    "idiom_or_pun": "面影",
+    "subtext": "she reminded him of Aimel",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_024_RD11000_02_021",
+    "resolved_subject": "these events",
+    "addressee": "-",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "was this too fate's guidance",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_10",
+  "summary": "Arrival in Gear; Jamaney hunts Calamus again, trades insults with Rael, gives volume 2; later-game recap lines; first look at the cart rails.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_10_001",
+    "end_line_id": "1_025_TN24000_10_026",
+    "mood": "farce",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_025_TN24000_10_027",
+    "end_line_id": "1_025_TN24000_10_032",
+    "mood": "later recap",
+    "pacing_hint": "warm, reflective"
+   },
+   {
+    "start_line_id": "1_025_TN24000_10_033",
+    "end_line_id": "1_025_TN24000_10_038",
+    "mood": "wonder",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "027-032 are a late-game recap; Lutice has changed",
+   "The letter was fake (recap only)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_10_002",
+    "resolved_subject": "Jamaney",
+    "addressee": "Jamaney",
+    "register_level": "rough",
+    "idiom_or_pun": "おっさん",
+    "subtext": "Avin calls him mister",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_10_009",
+    "resolved_subject": "Avin",
+    "addressee": "Jamaney",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "will give Calamus material",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_10_030",
+    "resolved_subject": "Avin",
+    "addressee": "unstated old acquaintance",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "listener not named",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_10_037",
+    "resolved_subject": "boy off screen",
+    "addressee": "Avin",
+    "register_level": "kid",
+    "idiom_or_pun": "トロッコ",
+    "subtext": "rail cart",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_05",
+  "summary": "Caraba explains: Meefa fragrance raised a wind that cleared swamp miasma from New Bornn; with Meefa gone the town will die; try Golda Cave.",
+  "tone_profile": "explanation turning urgent",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_05_001",
+    "end_line_id": "1_058_TN16000_05_017",
+    "mood": "grave",
+    "pacing_hint": "clear"
+   },
+   {
+    "start_line_id": "1_058_TN16000_05_018",
+    "end_line_id": "1_058_TN16000_05_025",
+    "mood": "urgent",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Cause chain: hunt, Meefa hide, no fragrance, no wind, miasma"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_05_012",
+    "resolved_subject": "wind",
+    "addressee": "Douglas",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "he finishes Myle's thought",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_058_TN16000_05_016",
+    "resolved_subject": "Meefa",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "they now fear humans",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_11",
+  "summary": "A chatty boy explains the carts, asks about them, flees; a woman looking for a blond boy asks and runs on; Avin recalls Luca.",
+  "tone_profile": "lively chase",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_11_001",
+    "end_line_id": "1_025_TN24000_11_022",
+    "mood": "cocky chatter",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "1_025_TN24000_11_023",
+    "end_line_id": "1_025_TN24000_11_032",
+    "mood": "flustered pursuit",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "1_025_TN24000_11_033",
+    "end_line_id": "1_025_TN24000_11_040",
+    "mood": "recap",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "Boy and woman are unnamed here",
+   "Text says the boy is about 13"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_11_009",
+    "resolved_subject": "Aimel",
+    "addressee": "boy",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she probably headed this way",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_11_024",
+    "resolved_subject": "the boy",
+    "addressee": "herself",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "his magic is unstable now",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_11_026",
+    "resolved_subject": "boy",
+    "addressee": "Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "about thirteen",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_11_033",
+    "resolved_subject": "boy",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "same age as Luca",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_12",
+  "summary": "Rael names himself, boasts of black magic, begs to join; Avin refuses.",
+  "tone_profile": "cocky and comic",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_12_001",
+    "end_line_id": "1_025_TN24000_12_013",
+    "mood": "introductions",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_025_TN24000_12_014",
+    "end_line_id": "1_025_TN24000_12_035",
+    "mood": "sales pitch",
+    "pacing_hint": "pushy"
+   }
+  ],
+  "invariants": [
+   "Rael's boasting is true"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_12_026",
+    "resolved_subject": "Rael",
+    "addressee": "party",
+    "register_level": "kid boast",
+    "idiom_or_pun": "天才",
+    "subtext": "signature boast",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_12_034",
+    "resolved_subject": "Rael",
+    "addressee": "party",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "cut off: wants to test his own power",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_12_035",
+    "resolved_subject": "Rael",
+    "addressee": "party",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "hurries off",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_13",
+  "summary": "Eleanor introduces herself and asks them to pass Rael a message; gate guard lets them in to see Luca; redirect lines.",
+  "tone_profile": "polite comedy",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_13_001",
+    "end_line_id": "1_025_TN24000_13_020",
+    "mood": "chase aftermath",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_025_TN24000_13_021",
+    "end_line_id": "1_025_TN24000_13_028",
+    "mood": "gate",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_025_TN24000_13_029",
+    "end_line_id": "1_025_TN24000_13_036",
+    "mood": "redirects",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Rael has too much magical talent; reason left unsaid"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_13_013",
+    "resolved_subject": "talent",
+    "addressee": "party",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "too much talent is the problem",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_13_018",
+    "resolved_subject": "Avin",
+    "addressee": "Myle",
+    "register_level": "casual",
+    "idiom_or_pun": "人のこと言えない",
+    "subtext": "you're one to talk",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_13_034",
+    "resolved_subject": "Rael",
+    "addressee": "Avin",
+    "register_level": "kid",
+    "idiom_or_pun": "",
+    "subtext": "alternate state",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_03",
+  "summary": "Old Basso misses his quarreling neighbor Granny Lao while pretending not to; later notes she returned acting oddly.",
+  "tone_profile": "grumpy comedy",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_03_001",
+    "end_line_id": "1_025_TN24000_03_014",
+    "mood": "bluster",
+    "pacing_hint": "gruff"
+   },
+   {
+    "start_line_id": "1_025_TN24000_03_015",
+    "end_line_id": "1_025_TN24000_03_021",
+    "mood": "puzzled",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "He cares and denies it",
+   "Do not say the returned Lao is an impostor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_03_006",
+    "resolved_subject": "Basso",
+    "addressee": "self",
+    "register_level": "old man",
+    "idiom_or_pun": "昔取った杵柄",
+    "subtext": "put old skills to use",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_03_020",
+    "resolved_subject": "the household next door",
+    "addressee": "party",
+    "register_level": "old man",
+    "idiom_or_pun": "",
+    "subtext": "the neighbor is on pilgrimage",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_04",
+  "summary": "Workers, a boy hiding from one, and Foreman Graham talk about hauling steel, the raid and dwindling ore.",
+  "tone_profile": "working town chatter",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_04_001",
+    "end_line_id": "1_025_TN24000_04_025",
+    "mood": "tired, informative",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "1_025_TN24000_04_026",
+    "end_line_id": "1_025_TN24000_04_035",
+    "mood": "gruff",
+    "pacing_hint": "rough"
+   }
+  ],
+  "invariants": [
+   "Rael hides that he is the rail-running child"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_04_017",
+    "resolved_subject": "worker",
+    "addressee": "Rael",
+    "register_level": "casual",
+    "idiom_or_pun": "坊や",
+    "subtext": "half recognizes him",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_04_035",
+    "resolved_subject": "miners",
+    "addressee": "-",
+    "register_level": "gruff",
+    "idiom_or_pun": "冷やかされる",
+    "subtext": "ribbed for going home to lunch",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_05",
+  "summary": "Barker Theo advertises the inn.",
+  "tone_profile": "sales patter",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_05_001",
+    "end_line_id": "1_025_TN24000_05_008",
+    "mood": "cheerful",
+    "pacing_hint": "sing-song"
+   }
+  ],
+  "invariants": [
+   "Guild is up the stairs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_05_006",
+    "resolved_subject": "guests",
+    "addressee": "passers-by",
+    "register_level": "sales",
+    "idiom_or_pun": "お食事ご休憩",
+    "subtext": "meals and rest, innocent",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_07",
+  "summary": "Townspeople: machines, the monster raid, masked strangers, Lao's return, lunches.",
+  "tone_profile": "gossip and worry",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_07_001",
+    "end_line_id": "1_025_TN24000_07_014",
+    "mood": "gossip",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "1_025_TN24000_07_015",
+    "end_line_id": "1_025_TN24000_07_027",
+    "mood": "tired worry",
+    "pacing_hint": "casual"
+   },
+   {
+    "start_line_id": "1_025_TN24000_07_028",
+    "end_line_id": "1_025_TN24000_07_038",
+    "mood": "unease then homely",
+    "pacing_hint": "warm"
+   }
+  ],
+  "invariants": [
+   "Lao's quick return is suspicious but unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_07_009",
+    "resolved_subject": "impostor",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "she looked just like Lao",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_07_012",
+    "resolved_subject": "Valkud",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "too soon to be back",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_07_036",
+    "resolved_subject": "Faye",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "planning father's lunch",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_08",
+  "summary": "Cecile the newlywed frets happily over dinner; fish menu choice.",
+  "tone_profile": "sweet domestic comedy",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_08_001",
+    "end_line_id": "1_025_TN24000_08_023",
+    "mood": "cheery",
+    "pacing_hint": "dreamy"
+   },
+   {
+    "start_line_id": "1_025_TN24000_08_024",
+    "end_line_id": "1_025_TN24000_08_028",
+    "mood": "content",
+    "pacing_hint": "soft"
+   }
+  ],
+  "invariants": [
+   "Myle's ごちそうさま is a joke about her gushing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_08_006",
+    "resolved_subject": "Eleanor",
+    "addressee": "Cecile",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "she hates matchmaking",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_08_021",
+    "resolved_subject": "Myle",
+    "addressee": "Cecile",
+    "register_level": "polite",
+    "idiom_or_pun": "ごちそうさまです",
+    "subtext": "enough sweetness, thanks",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_09",
+  "summary": "Calamus hides from Jamaney, demands material, gets Avin's adventures and is inspired.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_09_001",
+    "end_line_id": "1_025_TN24000_09_020",
+    "mood": "begging",
+    "pacing_hint": "blustery"
+   },
+   {
+    "start_line_id": "1_025_TN24000_09_021",
+    "end_line_id": "1_025_TN24000_09_036",
+    "mood": "inspiration",
+    "pacing_hint": "build to a shout"
+   }
+  ],
+  "invariants": [
+   "Fixed inspiration lines"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_09_010",
+    "resolved_subject": "anyone",
+    "addressee": "Calamus",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "needling a writer",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_09_022",
+    "resolved_subject": "Calamus",
+    "addressee": "Avin and Myle",
+    "register_level": "old man",
+    "idiom_or_pun": "あることないこと",
+    "subtext": "threat to invent things",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_09_024",
+    "resolved_subject": "Myle",
+    "addressee": "Calamus",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "only the true parts, please",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_058_TN16000_06",
+  "summary": "Alchem offers to go to Golda Cave alone so Avin can seek Aimel; he refuses; Caraba sends them off.",
+  "tone_profile": "earnest",
+  "beats": [
+   {
+    "start_line_id": "1_058_TN16000_06_001",
+    "end_line_id": "1_058_TN16000_06_015",
+    "mood": "quiet resolve",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_058_TN16000_06_016",
+    "end_line_id": "1_058_TN16000_06_025",
+    "mood": "warm banter",
+    "pacing_hint": "lighter"
+   }
+  ],
+  "invariants": [
+   "Avin wants to be a brother Aimel need not be ashamed of"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_058_TN16000_06_016",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "小僧",
+    "subtext": "Douglas's backhanded praise",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_058_TN16000_06_021",
+    "resolved_subject": "Alchem",
+    "addressee": "Myle",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "she is the one asking",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_14",
+  "summary": "A small girl delivers a letter from Aimel; Avin and a teary Myle rush to the house by the entrance.",
+  "tone_profile": "joy",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_14_001",
+    "end_line_id": "1_025_TN24000_14_015",
+    "mood": "surprise",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_025_TN24000_14_016",
+    "end_line_id": "1_025_TN24000_14_031",
+    "mood": "overjoyed",
+    "pacing_hint": "emotional"
+   }
+  ],
+  "invariants": [
+   "Do not hint the letter is false"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_14_006",
+    "resolved_subject": "Josie",
+    "addressee": "Avin",
+    "register_level": "baby talk",
+    "idiom_or_pun": "お兄ちゃん",
+    "subtext": "mister, not brother",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_14_009",
+    "resolved_subject": "Josie",
+    "addressee": "Avin",
+    "register_level": "baby talk",
+    "idiom_or_pun": "おてまみ",
+    "subtext": "mispronounced letter",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_14_017",
+    "resolved_subject": "Aimel (purportedly)",
+    "addressee": "Avin",
+    "register_level": "letter",
+    "idiom_or_pun": "お兄ちゃん",
+    "subtext": "dear brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_19",
+  "summary": "Variant: letter opened, Myle coaches breathing, nervous Avin; Myle privately doubts the Corna lead; redirects and signs.",
+  "tone_profile": "nervous joy",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_19_001",
+    "end_line_id": "1_025_TN24000_19_027",
+    "mood": "jitters",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "1_025_TN24000_19_028",
+    "end_line_id": "1_025_TN24000_19_037",
+    "mood": "redirects",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "Do not hint the letter is false"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_19_005",
+    "resolved_subject": "Myle",
+    "addressee": "Avin",
+    "register_level": "coaching",
+    "idiom_or_pun": "",
+    "subtext": "breathe out",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_19_027",
+    "resolved_subject": "story",
+    "addressee": "thought",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the Corna lead was wrong",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_15",
+  "summary": "'Granny Lao' welcomes them and serves tea; Avin grows sleepy; Rael spies and gets an idea.",
+  "tone_profile": "cozy, with a hidden edge",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_15_001",
+    "end_line_id": "1_025_TN24000_15_013",
+    "mood": "welcome",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_025_TN24000_15_014",
+    "end_line_id": "1_025_TN24000_15_038",
+    "mood": "tea",
+    "pacing_hint": "soothing"
+   }
+  ],
+  "invariants": [
+   "Do not reveal the old woman is Lutice"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_15_007",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "old woman",
+    "idiom_or_pun": "",
+    "subtext": "out on an errand",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_15_029",
+    "resolved_subject": "Lao",
+    "addressee": "Avin",
+    "register_level": "old woman",
+    "idiom_or_pun": "",
+    "subtext": "pressing more tea",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_16",
+  "summary": "Myle catches the impostor; both pass out; the girl takes Cabeza; a man stops her.",
+  "tone_profile": "tense",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_16_001",
+    "end_line_id": "1_025_TN24000_16_018",
+    "mood": "unmasking",
+    "pacing_hint": "slowing"
+   },
+   {
+    "start_line_id": "1_025_TN24000_16_019",
+    "end_line_id": "1_025_TN24000_16_035",
+    "mood": "standoff",
+    "pacing_hint": "terse"
+   }
+  ],
+  "invariants": [
+   "Girl remains unnamed",
+   "Madram unnamed",
+   "No contractions for the girl"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_16_010",
+    "resolved_subject": "Lutice as Lao",
+    "addressee": "Myle",
+    "register_level": "young woman",
+    "idiom_or_pun": "",
+    "subtext": "voice changes here",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_16_019",
+    "resolved_subject": "Avin",
+    "addressee": "self",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "she regrets using his search",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_16_030",
+    "resolved_subject": "Madram",
+    "addressee": "Madram",
+    "register_level": "hostile",
+    "idiom_or_pun": "犬",
+    "subtext": "Church lackey",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_16_034",
+    "resolved_subject": "the man",
+    "addressee": "herself",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "he moves",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_025_TN24000_17",
+  "summary": "The girl and Madram trade threats and creeds; Rael and Luca arrive; Luca recognizes his sister Lutice; she flees.",
+  "tone_profile": "confrontation, then shock",
+  "beats": [
+   {
+    "start_line_id": "1_025_TN24000_17_001",
+    "end_line_id": "1_025_TN24000_17_017",
+    "mood": "creeds",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_025_TN24000_17_018",
+    "end_line_id": "1_025_TN24000_17_031",
+    "mood": "comic arrival",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_025_TN24000_17_032",
+    "end_line_id": "1_025_TN24000_17_040",
+    "mood": "revelation",
+    "pacing_hint": "broken"
+   }
+  ],
+  "invariants": [
+   "Puppet line wording is fixed",
+   "Name first spoken in 040",
+   "destruction and rebirth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_025_TN24000_17_002",
+    "resolved_subject": "the girl",
+    "addressee": "Madram",
+    "register_level": "threat",
+    "idiom_or_pun": "首筋にナイフが生える",
+    "subtext": "a knife in your neck",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_17_015",
+    "resolved_subject": "the girl",
+    "addressee": "Madram",
+    "register_level": "formal",
+    "idiom_or_pun": "",
+    "subtext": "she accepts being a puppet",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_17_031",
+    "resolved_subject": "interruption",
+    "addressee": "self",
+    "register_level": "terse",
+    "idiom_or_pun": "",
+    "subtext": "Madram withdraws",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_025_TN24000_17_038",
+    "resolved_subject": "the man",
+    "addressee": "Rael",
+    "register_level": "kid",
+    "idiom_or_pun": "どこに目をつけて",
+    "subtext": "watch where you're going",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

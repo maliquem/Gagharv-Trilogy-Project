@@ -1,0 +1,1197 @@
+[
+ {
+  "scene_id": "1_023_TN15000_01",
+  "summary": "Short lines around the convent: Abaris brushes people off, the nuns complain about him and let in or send out the male visitors.",
+  "tone_profile": "prim nuns with sharp tongues, comic irritation",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_01_001",
+    "end_line_id": "1_023_TN15000_01_009",
+    "mood": "sour",
+    "pacing_hint": "clipped"
+   },
+   {
+    "start_line_id": "1_023_TN15000_01_010",
+    "end_line_id": "1_023_TN15000_01_033",
+    "mood": "proper, flustered",
+    "pacing_hint": "conversational"
+   }
+  ],
+  "invariants": [
+   "The former High Mentor banned Meefa hunting and Abaris must have known",
+   "The convent bars men",
+   "The nuns dislike Abaris but cannot throw him out because he is High Priest"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_01_004",
+    "resolved_subject": "Abaris",
+    "addressee": "visitor",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "the former High Mentor is Esperius, not named here",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_01_005",
+    "resolved_subject": "Abaris",
+    "addressee": "",
+    "register_level": "polite insult",
+    "idiom_or_pun": "さすが = trust him to",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_01_011",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "proper",
+    "idiom_or_pun": "",
+    "subtext": "Baldus grieves over murder more than anything",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_01_030",
+    "resolved_subject": "Abaris",
+    "addressee": "Douglas",
+    "register_level": "polite, hedging",
+    "idiom_or_pun": "",
+    "subtext": "she starts to say something against him and corrects herself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_02",
+  "summary": "Nuns gossip about Abaris; Olesia and Shuna send farewells; later the novice Shuna shrieks at the male intruders, suspects they bring Meefa pelts, and is won over by Alchem.",
+  "tone_profile": "comedy of a shrill gatekeeper, then warmth",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_02_001",
+    "end_line_id": "1_023_TN15000_02_011",
+    "mood": "gossip and farewells",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_023_TN15000_02_012",
+    "end_line_id": "1_023_TN15000_02_040",
+    "mood": "alarm turning friendly",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Shuna half recognizes the name Avin but cannot place it",
+   "Abaris is after roze, via Meefa pelts",
+   "Alchem came to ask him to stop encouraging the hunt"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_02_012",
+    "resolved_subject": "",
+    "addressee": "intruders",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "Shuna before naming herself",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_02_025",
+    "resolved_subject": "Alchem",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "she trusts only Alchem",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_02_028",
+    "resolved_subject": "",
+    "addressee": "Shuna",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "two men are Myle and Douglas",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_03",
+  "summary": "Alchem hands Abaris her grandfather's letter; he wanted pelts, mocks it, insults Esperius and tears it up. Avin explodes.",
+  "tone_profile": "rising anger",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_03_001",
+    "end_line_id": "1_023_TN15000_03_017",
+    "mood": "greedy welcome",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_023_TN15000_03_018",
+    "end_line_id": "1_023_TN15000_03_039",
+    "mood": "contempt and outburst",
+    "pacing_hint": "sharp"
+   }
+  ],
+  "invariants": [
+   "Legend says disaster follows if the Meefa vanish",
+   "Abaris calls Esperius an incompetent old wreck who lost the Cathedral",
+   "Myle whispers to Avin to hold back",
+   "Abaris keeps cold formal speech"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_03_016",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "sarcastic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_03_021",
+    "resolved_subject": "Meefa",
+    "addressee": "Abaris",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "like brothers and sisters to her",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_03_030",
+    "resolved_subject": "Esperius",
+    "addressee": "",
+    "register_level": "contempt",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_03_032",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "thought, parentheses",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_04",
+  "summary": "Abaris threatens Avin with trial, Douglas backs Avin, Alchem stays patient and thanks Avin for being angry; later the miasma makes the Meefa urgent and Abaris slips away.",
+  "tone_profile": "tension easing into tenderness, then comic bluster",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_04_001",
+    "end_line_id": "1_023_TN15000_04_012",
+    "mood": "standoff",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "1_023_TN15000_04_013",
+    "end_line_id": "1_023_TN15000_04_028",
+    "mood": "quiet resolve",
+    "pacing_hint": "gentle"
+   },
+   {
+    "start_line_id": "1_023_TN15000_04_029",
+    "end_line_id": "1_023_TN15000_04_039",
+    "mood": "urgent comedy",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Alchem has not given up",
+   "She felt a small relief when Avin got angry",
+   "Avin and Douglas are told by Myle to save New Bornn first",
+   "Abaris is gone at the end"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_04_016",
+    "resolved_subject": "Abaris",
+    "addressee": "Alchem",
+    "register_level": "casual",
+    "idiom_or_pun": "確信犯 = he knows exactly what he is doing",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_04_031",
+    "resolved_subject": "Abaris",
+    "addressee": "the others",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "New Bornn suffers because of him, he does not know yet",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_04_035",
+    "resolved_subject": "",
+    "addressee": "Abaris absent",
+    "register_level": "bluster",
+    "idiom_or_pun": "",
+    "subtext": "'I'll let you off for now'",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_021_RD10000_01",
+  "summary": "Leaving, the party plans to take Alchem home; a man in a blue bandanna sprinkles holy water on them and warns them to pass through New Bornn quickly. Road signs.",
+  "tone_profile": "quiet, then ominous",
+  "beats": [
+   {
+    "start_line_id": "1_021_RD10000_01_001",
+    "end_line_id": "1_021_RD10000_01_008",
+    "mood": "relieved",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "1_021_RD10000_01_009",
+    "end_line_id": "1_021_RD10000_01_023",
+    "mood": "mystery",
+    "pacing_hint": "slow"
+   }
+  ],
+  "invariants": [
+   "The man is not named in the lines labeled Man in the Blue Bandanna",
+   "The liquid protects them while it lasts",
+   "He says the town is being punished"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_021_RD10000_01_015",
+    "resolved_subject": "silver liquid",
+    "addressee": "party",
+    "register_level": "terse",
+    "idiom_or_pun": "まじない = a charm",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_021_RD10000_01_016",
+    "resolved_subject": "New Bornn",
+    "addressee": "party",
+    "register_level": "terse",
+    "idiom_or_pun": "",
+    "subtext": "報い = getting what it earned",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_021_RD10000_01_019",
+    "resolved_subject": "the man",
+    "addressee": "party",
+    "register_level": "soft",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_21",
+  "summary": "Hilt and shop lines, redirect lines for where to go, the air going still and miasma falling; Shannon arrives coughing and wishes for Myle.",
+  "tone_profile": "mixed: shop patter, unease, comedy",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_21_001",
+    "end_line_id": "1_017_TN13000_21_014",
+    "mood": "shop",
+    "pacing_hint": "stock"
+   },
+   {
+    "start_line_id": "1_017_TN13000_21_015",
+    "end_line_id": "1_017_TN13000_21_028",
+    "mood": "redirects",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "1_017_TN13000_21_029",
+    "end_line_id": "1_017_TN13000_21_036",
+    "mood": "unease",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_017_TN13000_21_037",
+    "end_line_id": "1_017_TN13000_21_040",
+    "mood": "comic heroine",
+    "pacing_hint": "dramatic"
+   }
+  ],
+  "invariants": [
+   "Lightning Sword came to Douglas from Sword Saint Castor",
+   "The cool north wind from Echo Woods has stopped",
+   "Shannon speaks of herself by name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_21_027",
+    "resolved_subject": "Douglas",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "asks them to come along to the mayor's",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_21_040",
+    "resolved_subject": "Myle",
+    "addressee": "herself",
+    "register_level": "storybook",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_22",
+  "summary": "Shannon finds Myle, gushes about fate and faints; Avin explains the miasma; road signs.",
+  "tone_profile": "comedy with worry underneath",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_22_001",
+    "end_line_id": "1_017_TN13000_22_013",
+    "mood": "swoon",
+    "pacing_hint": "big then fading"
+   },
+   {
+    "start_line_id": "1_017_TN13000_22_014",
+    "end_line_id": "1_017_TN13000_22_021",
+    "mood": "explanation",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Shannon followed Myle",
+   "Myle is embarrassed",
+   "New Bornn was covered in miasma"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_22_015",
+    "resolved_subject": "Shannon",
+    "addressee": "Douglas",
+    "register_level": "",
+    "idiom_or_pun": "色々 = long story",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_20",
+  "summary": "Hilt worries about Douglas meeting Sapphire Eye out west, praises the Meefa, stays open during the miasma and fears for his little sisters, and recognizes the Lightning Sword.",
+  "tone_profile": "gruff old comrade",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_20_001",
+    "end_line_id": "1_017_TN13000_20_009",
+    "mood": "gossip about the past",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_017_TN13000_20_010",
+    "end_line_id": "1_017_TN13000_20_031",
+    "mood": "crisis and after",
+    "pacing_hint": "gruff"
+   },
+   {
+    "start_line_id": "1_017_TN13000_20_032",
+    "end_line_id": "1_017_TN13000_20_040",
+    "mood": "recognition",
+    "pacing_hint": "wry"
+   }
+  ],
+  "invariants": [
+   "Do not state Sapphire Eye's gender or real name",
+   "Douglas and Sapphire Eye share a master and some history",
+   "Douglas works for free after getting the sword back",
+   "Avin beat Douglas in the water match"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_20_003",
+    "resolved_subject": "Sapphire Eye",
+    "addressee": "Hilt",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "gender not stated in Japanese",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_20_015",
+    "resolved_subject": "Hilt's little sisters",
+    "addressee": "Douglas",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_20_035",
+    "resolved_subject": "Douglas and Hilt",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "クサレ縁 = stuck with him for years",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_17",
+  "summary": "Miasma comes and the Meefa clear it; the party decides to confront Abaris once more; barman and Emmet react.",
+  "tone_profile": "relief and resolve",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_17_001",
+    "end_line_id": "1_017_TN13000_17_010",
+    "mood": "sickness and holy water",
+    "pacing_hint": "worried"
+   },
+   {
+    "start_line_id": "1_017_TN13000_17_011",
+    "end_line_id": "1_017_TN13000_17_022",
+    "mood": "cleansed, resolve",
+    "pacing_hint": "hopeful"
+   },
+   {
+    "start_line_id": "1_017_TN13000_17_023",
+    "end_line_id": "1_017_TN13000_17_034",
+    "mood": "townsfolk",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "The silver liquid was holy water",
+   "The Meefa saved the town",
+   "Alchem wants to persuade him for all life in the land",
+   "Abaris encourages the hunt though pelts sell high"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_17_008",
+    "resolved_subject": "the liquid",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_17_031",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "barman, casual",
+    "idiom_or_pun": "器用にやる = be less stubborn",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_17_034",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "sweet",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_04",
+  "summary": "Reunion with Olesia: Remulas is dead, Aimel lived at Benequia safely but left on her 15th birthday, called by Durga; her trail vanished.",
+  "tone_profile": "hushed, tender, then a blow",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_04_001",
+    "end_line_id": "1_057_TN15010_04_012",
+    "mood": "reunion",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_057_TN15010_04_013",
+    "end_line_id": "1_057_TN15010_04_024",
+    "mood": "relief",
+    "pacing_hint": "swelling"
+   },
+   {
+    "start_line_id": "1_057_TN15010_04_025",
+    "end_line_id": "1_057_TN15010_04_040",
+    "mood": "loss",
+    "pacing_hint": "halting"
+   }
+  ],
+  "invariants": [
+   "Aimel was safe from the Apostles of Octum",
+   "She left a letter and went without consulting anyone",
+   "She began hearing Durga's whisper",
+   "The Guild could not trace her"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_04_005",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_04_018",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "proverb",
+    "idiom_or_pun": "hide a leaf in a forest",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_04_029",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "お兄さん = Avin",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_04_039",
+    "resolved_subject": "Aimel's trail",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "神隠し = spirited away",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_381_RD44000_01",
+  "summary": "Rael, Avin and Myle see old snow on a mountain road.",
+  "tone_profile": "light travel chatter",
+  "beats": [
+   {
+    "start_line_id": "1_381_RD44000_01_001",
+    "end_line_id": "1_381_RD44000_01_004",
+    "mood": "wonder",
+    "pacing_hint": "easy"
+   }
+  ],
+  "invariants": [
+   "It is long past winter",
+   "Nothing foreshadows anything"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_381_RD44000_01_003",
+    "resolved_subject": "snow",
+    "addressee": "Avin",
+    "register_level": "matter-of-fact",
+    "idiom_or_pun": "万年雪 = snow that never melts",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_18",
+  "summary": "At the diner Emmet thanks the party, feeds Meefa, invents fruit sandwiches, is sick during the miasma, gossips about odd convent orders and fusses over Douglas.",
+  "tone_profile": "sweet and giggly",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_18_001",
+    "end_line_id": "1_017_TN13000_18_024",
+    "mood": "after the crisis, recipe",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "1_017_TN13000_18_025",
+    "end_line_id": "1_017_TN13000_18_029",
+    "mood": "sickness",
+    "pacing_hint": "faint"
+   },
+   {
+    "start_line_id": "1_017_TN13000_18_030",
+    "end_line_id": "1_017_TN13000_18_040",
+    "mood": "gossip and care",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "The recipe is bread, fruit and cream: the Fruit Sandwich",
+   "The convent orders liquor, meat and tobacco, unlike nuns",
+   "Shannon is recovering"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_18_012",
+    "resolved_subject": "Meefa",
+    "addressee": "Myle",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "this little one helped",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_18_019",
+    "resolved_subject": "",
+    "addressee": "herself",
+    "register_level": "",
+    "idiom_or_pun": "あれ = a dish she has in mind",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_08",
+  "summary": "Citta misses the Meefa, plans a festival, wounds Douglas with 'mister', praises Avin.",
+  "tone_profile": "child's chatter, running gag",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_08_001",
+    "end_line_id": "1_017_TN13000_08_006",
+    "mood": "wistful",
+    "pacing_hint": "sing-song"
+   },
+   {
+    "start_line_id": "1_017_TN13000_08_007",
+    "end_line_id": "1_017_TN13000_08_024",
+    "mood": "gag",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Citta calls Douglas mister, he is 28",
+   "Next year's festival is in New Bornn",
+   "Avin beat Douglas in the match"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_08_011",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "child",
+    "idiom_or_pun": "お兄ちゃん is not kinship",
+    "subtext": "calling him young would be gross",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_08_016",
+    "resolved_subject": "Avin",
+    "addressee": "Avin",
+    "register_level": "child",
+    "idiom_or_pun": "ボルン代表のお兄ちゃん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_08_024",
+    "resolved_subject": "",
+    "addressee": "Avin",
+    "register_level": "child",
+    "idiom_or_pun": "",
+    "subtext": "both should have won",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_05",
+  "summary": "Olesia asks Avin to find Aimel; Shuna says Aimel longed for him; Alchem pleads for the Meefa; Olesia will appeal to Preceptor Croire and blesses them.",
+  "tone_profile": "solemn and warm",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_05_001",
+    "end_line_id": "1_057_TN15010_05_017",
+    "mood": "a brother's vow",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_057_TN15010_05_018",
+    "end_line_id": "1_057_TN15010_05_035",
+    "mood": "the hunt",
+    "pacing_hint": "explanatory"
+   },
+   {
+    "start_line_id": "1_057_TN15010_05_036",
+    "end_line_id": "1_057_TN15010_05_040",
+    "mood": "farewell",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "Aimel's one wish was that her brother would come for her",
+   "Abaris rebuilt the church with donations and holds sway in Valkud",
+   "His inspection is a pretext for pelts",
+   "Croire is called Preceptor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_05_008",
+    "resolved_subject": "Aimel",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_05_011",
+    "resolved_subject": "Avin and Aimel",
+    "addressee": "Avin",
+    "register_level": "",
+    "idiom_or_pun": "想い = hearts",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_057_TN15010_05_018",
+    "resolved_subject": "Avin and party",
+    "addressee": "",
+    "register_level": "narration",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_09",
+  "summary": "Lamicam asks what shop to open; choices and replies.",
+  "tone_profile": "chirpy indecision",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_09_001",
+    "end_line_id": "1_017_TN13000_09_010",
+    "mood": "plans",
+    "pacing_hint": "bright"
+   },
+   {
+    "start_line_id": "1_017_TN13000_09_011",
+    "end_line_id": "1_017_TN13000_09_028",
+    "mood": "choice",
+    "pacing_hint": "bright"
+   }
+  ],
+  "invariants": [
+   "Three parallel branches: accessories, toys, boxed lunches",
+   "Menu entries stay short"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_09_017",
+    "resolved_subject": "",
+    "addressee": "himself",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "branch for accessories: practical goods",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_09_019",
+    "resolved_subject": "",
+    "addressee": "player",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "branch for toys: originality",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_10",
+  "summary": "Silva, left in charge by Douglas, gains confidence, thanks them, and trades barbs; he only hunts highway monsters.",
+  "tone_profile": "swagger that cracks",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_10_001",
+    "end_line_id": "1_017_TN13000_10_023",
+    "mood": "doubt to fire",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "1_017_TN13000_10_024",
+    "end_line_id": "1_017_TN13000_10_040",
+    "mood": "banter",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Silva cannot drink",
+   "He refuses to kill Meefa",
+   "Douglas cannot take Guild jobs for a while"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_10_011",
+    "resolved_subject": "Silva",
+    "addressee": "Douglas",
+    "register_level": "grudging",
+    "idiom_or_pun": "ダグラス・・・さん: adds the honorific reluctantly",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_10_035",
+    "resolved_subject": "",
+    "addressee": "Silva",
+    "register_level": "teasing",
+    "idiom_or_pun": "新人クン",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_06",
+  "summary": "Olesia hears about New Bornn; Shuna blames Abaris; Olesia hints she will act.",
+  "tone_profile": "grave, resolved",
+  "beats": [
+   {
+    "start_line_id": "1_057_TN15010_06_001",
+    "end_line_id": "1_057_TN15010_06_009",
+    "mood": "report",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_057_TN15010_06_010",
+    "end_line_id": "1_057_TN15010_06_017",
+    "mood": "decision",
+    "pacing_hint": "firm"
+   }
+  ],
+  "invariants": [
+   "Distrust of Abaris was already growing",
+   "Olesia has a plan if he does not mend his ways"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_057_TN15010_06_013",
+    "resolved_subject": "Abaris",
+    "addressee": "Olesia",
+    "register_level": "casual",
+    "idiom_or_pun": "あのオッサン = that old goat",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_05",
+  "summary": "Abaris gloats about taking Croire's seat; an unnamed man confronts him about Dominique, fifteen years ago; Abaris begs; the party arrives.",
+  "tone_profile": "cold menace against cowardice",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_05_001",
+    "end_line_id": "1_023_TN15000_05_005",
+    "mood": "gloating",
+    "pacing_hint": "smug"
+   },
+   {
+    "start_line_id": "1_023_TN15000_05_006",
+    "end_line_id": "1_023_TN15000_05_021",
+    "mood": "menace and alarm",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "1_023_TN15000_05_022",
+    "end_line_id": "1_023_TN15000_05_040",
+    "mood": "judgment",
+    "pacing_hint": "cold, then frantic"
+   }
+  ],
+  "invariants": [
+   "Do not name the man",
+   "Abaris brought disaster to Canapia and now New Bornn",
+   "He does not even remember Dominique",
+   "He was parish head of Brizack 15 years ago",
+   "The man is a ghost from those years"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_05_010",
+    "resolved_subject": "people who rely on gods",
+    "addressee": "Abaris",
+    "register_level": "terse",
+    "idiom_or_pun": "",
+    "subtext": "the man includes a weakness shared by believers",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_05_012",
+    "resolved_subject": "the man",
+    "addressee": "Abaris",
+    "register_level": "terse",
+    "idiom_or_pun": "亡霊 = ghost, 祟る = haunt",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_05_033",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "terse",
+    "idiom_or_pun": "冥土 = netherworld",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_06",
+  "summary": "The man says Abaris must pay; Douglas stands against him with Castor's teaching; Olesia stops them, names Madram, who says Abaris killed Dominique and withdraws.",
+  "tone_profile": "duel tension, then grief",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_06_001",
+    "end_line_id": "1_023_TN15000_06_013",
+    "mood": "standoff",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "1_023_TN15000_06_014",
+    "end_line_id": "1_023_TN15000_06_021",
+    "mood": "sword talk",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_023_TN15000_06_022",
+    "end_line_id": "1_023_TN15000_06_039",
+    "mood": "revelation and retreat",
+    "pacing_hint": "heavy"
+   }
+  ],
+  "invariants": [
+   "Madram is named only from line 022",
+   "Olesia was Dominique's best friend",
+   "Madram believes he cannot go where Dominique is",
+   "The fixed wording of Castor's teaching"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_06_009",
+    "resolved_subject": "God",
+    "addressee": "party",
+    "register_level": "terse",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_06_017",
+    "resolved_subject": "Douglas",
+    "addressee": "Douglas",
+    "register_level": "terse",
+    "idiom_or_pun": "the sword on your back will weep",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_06_034",
+    "resolved_subject": "Madram",
+    "addressee": "Olesia",
+    "register_level": "terse",
+    "idiom_or_pun": "",
+    "subtext": "he is damned, so no reunion",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_07",
+  "summary": "Abaris confesses graft; Olesia tells of herself, Madram and Dominique under Gawain; Avin proposes Douglas as escort.",
+  "tone_profile": "explanation with sorrow",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_07_001",
+    "end_line_id": "1_023_TN15000_07_012",
+    "mood": "confession",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "1_023_TN15000_07_013",
+    "end_line_id": "1_023_TN15000_07_023",
+    "mood": "the past",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "1_023_TN15000_07_024",
+    "end_line_id": "1_023_TN15000_07_032",
+    "mood": "arrangements",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "Pelts were bribes for nobles",
+   "Dominique died in an incident 15 years ago; details withheld",
+   "Abaris was indirectly involved",
+   "Gawain brought Avin to Remulas"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_07_012",
+    "resolved_subject": "the interruption",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "Douglas was saved by Olesia stepping in",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_07_015",
+    "resolved_subject": "Madram",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "顧問 = adviser to the Church",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_08",
+  "summary": "Douglas accepts escort duty; comic search of Abaris's room for the secret ledger.",
+  "tone_profile": "warm handover, then farce",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_08_001",
+    "end_line_id": "1_023_TN15000_08_011",
+    "mood": "handover",
+    "pacing_hint": "sincere"
+   },
+   {
+    "start_line_id": "1_023_TN15000_08_012",
+    "end_line_id": "1_023_TN15000_08_033",
+    "mood": "search",
+    "pacing_hint": "quick"
+   }
+  ],
+  "invariants": [
+   "Douglas promised to help Avin and still owes for the sword",
+   "Avin releases him",
+   "The alms register is the official record; a secret one is needed",
+   "Lace and embroidery books"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_08_005",
+    "resolved_subject": "Douglas",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_08_013",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "playful",
+    "idiom_or_pun": "ガサ入れ = toss the place",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_08_021",
+    "resolved_subject": "the register",
+    "addressee": "party",
+    "register_level": "casual",
+    "idiom_or_pun": "表向き = for show",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_09",
+  "summary": "Search of convent rooms: plush cat, hot fireplace; nuns send the men out.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "1_023_TN15000_09_001",
+    "end_line_id": "1_023_TN15000_09_022",
+    "mood": "search gags",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "1_023_TN15000_09_023",
+    "end_line_id": "1_023_TN15000_09_034",
+    "mood": "nuns",
+    "pacing_hint": "prim"
+   }
+  ],
+  "invariants": [
+   "Myle finds plush toys normal, the others do not",
+   "Men may not wander the convent"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_023_TN15000_09_006",
+    "resolved_subject": "Abaris",
+    "addressee": "Avin",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_023_TN15000_09_019",
+    "resolved_subject": "",
+    "addressee": "Douglas",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "he is poking somewhere hot",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_01",
+  "summary": "Mayor Leblanc thanks the party and gives an item; earlier states: greetings, cure by the Meefa, the hunting decree.",
+  "tone_profile": "warm civic gratitude",
+  "beats": [
+   {
+    "start_line_id": "1_017_TN13000_01_001",
+    "end_line_id": "1_017_TN13000_01_015",
+    "mood": "thanks",
+    "pacing_hint": "cordial"
+   },
+   {
+    "start_line_id": "1_017_TN13000_01_016",
+    "end_line_id": "1_017_TN13000_01_023",
+    "mood": "earlier states",
+    "pacing_hint": "cordial"
+   }
+  ],
+  "invariants": [
+   "Douglas stopped by while escorting Abaris",
+   "The High Priest's decree counts as the holy city's will"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "1_017_TN13000_01_017",
+    "resolved_subject": "Avin",
+    "addressee": "Douglas and Avin",
+    "register_level": "polite",
+    "idiom_or_pun": "ダグラス君",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "1_017_TN13000_01_022",
+    "resolved_subject": "",
+    "addressee": "party",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "what are we to do",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

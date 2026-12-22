@@ -1,0 +1,200 @@
+[
+ {
+  "scene_id": "1_023_TN15000_01",
+  "approved": true,
+  "summary": "Freiras formais e farpadas, Abaris seco. A mais arriscada é 1_023_TN15000_01_030: \"No. That gentleman is the High Priest\" mantém a autocorreção de Orie (de \"Abaris\" para \"aquele senhor\") sem dizer que ele não é homem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_02",
+  "approved": true,
+  "summary": "Shuna estridente e depois calorosa, Alchem suave. A mais arriscada é 1_023_TN15000_02_025: \"you lot / she looks like someone I can trust\" guarda que só Alchem ganhou a confiança.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_03",
+  "approved": true,
+  "summary": "Desprezo frio de Abaris e explosão de Avin certos; corrigidos o código do item e a 03_039. A mais arriscada é 1_023_TN15000_03_035: \"not to meddle in what is above him\" entrega 出過ぎた真似 sem contração.",
+  "issues": [
+   {
+    "line_id": "1_023_TN15000_03_009",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: O código {C4} pinta o verbo; tem de abrir antes do item, como nos lotes aprovados. Sugestão: {C3}Alchem handed over {C4}{ITEM289}{C3}.{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_023_TN15000_03_039",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 良い事と悪い事 é certo e errado; \"what you can get away with\" muda o sentido. Sugestão: Don't you even know the difference between right and wrong!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_023_TN15000_04",
+  "approved": true,
+  "summary": "Tensão vira ternura e depois comédia. A mais arriscada é 1_023_TN15000_04_016: \"knows exactly what he is doing\" é o sentido de 確信犯, não o de convicção moral.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_021_RD10000_01",
+  "approved": true,
+  "summary": "O homem segue sem nome, seco. A mais arriscada é 1_021_RD10000_01_016: \"paying for what it has done\" bate com a citação de Myle em 17_009.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_21",
+  "approved": true,
+  "summary": "Lojas iguais às aprovadas, Shannon fala de si pelo nome. A mais arriscada é 1_017_TN13000_21_018: \"out past the northeast side of Echo Woods\" mantém a direção de 北東に抜けた先.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_22",
+  "approved": true,
+  "summary": "Comédia de Shannon preservada; placas certas, com \"Benequia Convent\" inteiro. A mais arriscada é 1_017_TN13000_22_008: repete a simetria da frase de Shannon.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_20",
+  "approved": true,
+  "summary": "Hilt lacônico; gênero de Sapphire Eye fica oculto. A mais arriscada é 1_017_TN13000_20_015: \"my little sisters\" é a leitura natural de 妹たち dita pelo próprio Hilt, sem outro dono no texto.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_20_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O \"he\" logo depois de \"you-know-who\" parece ser Sapphire Eye (e revela gênero); quem decide é Douglas. Sugestão: Valkud's out west in the Dusis Region, and a certain someone ought to be out there... Wonder what Douglas means to do.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_20_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Acompanha a 002. Sugestão: Who's this \"certain someone\"?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_017_TN13000_20_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"I didn't train so soft\" é decalque. Sugestão: I've trained too hard to keel over from a thing like this. Go on, come round to the front counter.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_17",
+  "approved": true,
+  "summary": "Alívio e decisão claros. A mais arriscada é 1_017_TN13000_17_031: \"a bit less stubborn\" lê 器用にやる como o barman aconselhando jogo de cintura.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_057_TN15010_04",
+  "approved": true,
+  "summary": "Reencontro contido, sem contrações em Olesia. A mais arriscada é 1_057_TN15010_04_029: Shuna diz お兄さん e o inglês usa o nome, como manda a regra.",
+  "issues": [
+   {
+    "line_id": "1_057_TN15010_04_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Sem o \"どうしようって\" a frase fica solta. Sugestão: I kept thinking, what if she's dead... All this time... all this time I've been so worried...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_381_RD44000_01",
+  "approved": true,
+  "summary": "Conversa leve de estrada, sem prenúncio nenhum.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_18",
+  "approved": true,
+  "summary": "Emmet doce. A mais arriscada é 1_017_TN13000_18_019: \"I know just the thing\" cobre o あれ sem adiantar o sanduíche de frutas.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_18_001",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: O código {C4} pinta o verbo; mesmo molde dos lotes aprovados. Sugestão: Received {C4}{ITEM409}{C3}.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_017_TN13000_08",
+  "approved": true,
+  "summary": "Piada do \"Mister\" mantida e a 08_011 refeita. A mais arriscada é 1_017_TN13000_08_009: repete a fala fixa dos 28 anos.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_08_011",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: \"call you anything young\" não é fala de criança e a piada se perde; o contraste é com o \"boy from Bornn\". Sugestão: Well, I can't call you a boy. Eww, that'd be way too icky!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_05",
+  "approved": true,
+  "summary": "Pedido e bênção solenes. A mais arriscada é 1_057_TN15010_05_011: \"your two hearts were as one\" traduz 想い sem \"feelings\".",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_09",
+  "approved": true,
+  "summary": "Três ramos distintos e menu curto. A mais arriscada é 1_017_TN13000_09_017: \"Practical things really are best\" liga à opção de acessórios como o original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_10",
+  "approved": true,
+  "summary": "Bravata de Silva que racha. A mais arriscada é 1_017_TN13000_10_029: explica que 狩る é contra monstros da estrada, sem Meefa.",
+  "issues": [
+   {
+    "line_id": "1_017_TN13000_10_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"just so it's said\" soa traduzido. Sugestão: Still, I guess I oughta thank the rest of you, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_057_TN15010_06",
+  "approved": true,
+  "summary": "Despedida grave; Olesia só insinua que agirá. A mais arriscada é 1_057_TN15010_06_002: \"You have not left New Bornn yet?\" segue o japonês, partida de New Bornn.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_05",
+  "approved": true,
+  "summary": "Ameaça fria, homem sem nome, Abaris covarde. A mais arriscada é 1_023_TN15000_05_010: \"cling to gods\" estende a fraqueza a todos os que creem, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_06",
+  "approved": true,
+  "summary": "Duelo e luto; ensinamento de Castor na forma fixa; nome só a partir da 022. A mais arriscada é 1_023_TN15000_06_034: \"can no longer go where Dominique has gone\" guarda a condenação sem explicar.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_07",
+  "approved": true,
+  "summary": "Explicação com pesar, detalhes retidos. A mais arriscada é 1_023_TN15000_07_022: \"an indirect hand\" não acusa mais do que o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_08",
+  "approved": true,
+  "summary": "Passagem de bastão calorosa e farsa da busca. A mais arriscada é 1_023_TN15000_08_005: deixa claro que é Douglas quem ainda deve a Avin pela espada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_023_TN15000_09",
+  "approved": true,
+  "summary": "Farsa dos quartos com vozes coerentes. A mais arriscada é 1_023_TN15000_09_020: \"It would burn right up\" responde à ideia de esconder algo no fogo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_017_TN13000_01",
+  "approved": true,
+  "summary": "Gratidão calorosa do prefeito. A mais arriscada é 1_017_TN13000_01_022: \"Whatever are we to do?\" mantém o dilema antes do decreto cair.",
+  "issues": []
+ }
+]
