@@ -1,0 +1,345 @@
+[
+ {
+  "scene_id": "c6_049_ev02",
+  "approved": true,
+  "summary": "Nadje's offer and the Panther's sign work; no identity hint. Riskiest c6_049_ev02_034: The warning keeps Kandata as its target in a rousing register.",
+  "issues": [
+   {
+    "line_id": "c6_049_ev02_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O original termina em {N}: a fala seguinte entra na mesma caixa e sem ele as duas colam. Sugestão: The road through the ruins, then.{N}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_049_ev02_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O original termina em {N}: a fala seguinte entra na mesma caixa e sem ele as duas colam. Sugestão: The western highway, then.{N}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_049_np",
+  "approved": true,
+  "summary": "Each townsperson keeps a distinct voice; one calque recast. Riskiest c6_049_np_006: 'My husband' and the back-room business keep Mare as Kandata's wife.",
+  "issues": [
+   {
+    "line_id": "c6_049_np_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'big frog in a little well' é calque de 井の中の蛙. Sugestão: He throws his weight around in this town, but when it comes down to it, he's just a big fish in a small pond.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_000_ev",
+  "approved": true,
+  "summary": "Chris's unease is direct. Riskiest c6_000_ev_001: It keeps the destination and the bad feeling.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_000_np",
+  "approved": true,
+  "summary": "Border lines repeat the approved ones. Riskiest c6_000_np_025: The war talk stays a rumor.",
+  "issues": [
+   {
+    "line_id": "c6_000_np_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de c5_047_np01_015 (só muda a grafia de 落さない): mesmo inglês. Sugestão: That's {NUM} in all. Here you go, and don't drop it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_053_ev01",
+  "approved": true,
+  "summary": "The abduction is tense and clear. Riskiest c6_053_ev01_027: Urgit is named as where she goes if she is not the Panther.",
+  "issues": [
+   {
+    "line_id": "c6_053_ev01_033",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: What are you going to do with Chris!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_053_ev02",
+  "approved": true,
+  "summary": "Badatt sounds hearty; the fixed title is restored. Riskiest c6_053_ev02_024: No gender is added for the Panther.",
+  "issues": [
+   {
+    "line_id": "c6_053_ev02_016",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 格闘王 é o termo fixado Fighting King, com maiúsculas. Sugestão: I should've said before, but I'm Badatt. I'm a martial artist out to be the Fighting King.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c6_053_ev02_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 格闘王 é o termo fixado Fighting King, com maiúsculas. Sugestão: Fighting King?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_053_ev03",
+  "approved": true,
+  "summary": "The staged quarrel and the stinging insult land. Riskiest c6_053_ev03_024: 役不足 is misused on purpose by the guard: the boy is no match, which the English says.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_053_ev04",
+  "approved": true,
+  "summary": "Apology and patience are natural. Riskiest c6_053_ev04_005: Julio's hurt stays understated.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_004_ev",
+  "approved": true,
+  "summary": "Sign keeps distances and line breaks. Riskiest c6_004_ev_001: 57 and 955 milo match.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_054_ev",
+  "approved": true,
+  "summary": "The bracket is unambiguous. Riskiest c6_054_ev_013: Both wins are required before the two meet.",
+  "issues": [
+   {
+    "line_id": "c6_054_ev_015",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: (What!? There goes the plan...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_055_ev",
+  "approved": true,
+  "summary": "Announcer voice is right. Riskiest c6_055_ev_006: Four hits taken matches the original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_056_ev",
+  "approved": true,
+  "summary": "Narration is past tense and tense. Riskiest c6_056_ev_006: First fight against a villain, alone, is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_057_ev",
+  "approved": true,
+  "summary": "Fight reads well after one recast. Riskiest c6_057_ev_015: The promise Julio worries about stays unspecified.",
+  "issues": [
+   {
+    "line_id": "c6_057_ev_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the contestant Badatt' não é inglês de locutor. Sugestão: Now, as soon as contestant Badatt is ready, we will go straight on to the third match.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_008_ev",
+  "approved": true,
+  "summary": "The pun sign uses the fixed solution and reads on a signpost. Riskiest c6_008_ev_002: 'Who knows how many milo' is the Bible's sentence.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_058_ev01",
+  "approved": true,
+  "summary": "Whispered asides are lively and the woman stays unnamed. Riskiest c6_058_ev01_023: Badatt asks Julio to lose to him, not the reverse.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_058_ev02",
+  "approved": true,
+  "summary": "Two urgent lines. Riskiest c6_058_ev02_001: The pursuers and her house are both kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_059_ev",
+  "approved": true,
+  "summary": "The flattery act is charming and false. Riskiest c6_059_ev_007: The order is Kandata's and Nadje baits the guard with it.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_059_np",
+  "approved": true,
+  "summary": "Route advice is clear. Riskiest c6_059_np_005: North keeps the risk of getting lost, few monsters and treasure.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_048_ev",
+  "approved": true,
+  "summary": "Arrival reads naturally. Riskiest c6_048_ev_004: Julio wonders about the townspeople's hurry.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_063_ev01",
+  "approved": true,
+  "summary": "Barker patter has rhythm without adding anything. Riskiest c6_063_ev01_031: The papaya bounce stays a vendor's joke, no more than the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_063_ev02",
+  "approved": true,
+  "summary": "Snobbery and free lodging come through. Riskiest c6_063_ev02_005: Wholesale only is explicit.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_063_ev03",
+  "approved": true,
+  "summary": "Shop formulas match. Riskiest c6_063_ev03_008: 16 pia to the goa is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_064_ev03",
+  "approved": true,
+  "summary": "Exact repeat of the shop lines. Riskiest c6_064_ev03_008: Same rate as the first showing.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_063_np",
+  "approved": true,
+  "summary": "Fig scarcity and the chair gag are clear. Riskiest c6_063_np_030: Staying seated while turning is what surprises Julio.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_064_ev01",
+  "approved": true,
+  "summary": "The buyer's advice is complete. Riskiest c6_064_ev01_019: 'Right arm' carries the craving without the odd image.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_049_ev01",
+  "approved": true,
+  "summary": "Shelter and Badatt joining are faithful; line break restored. Riskiest c6_049_ev01_005: Nadje knows they are innocent with no hint of why.",
+  "issues": [
+   {
+    "line_id": "c6_049_ev01_039",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O original termina em {N}: a fala seguinte entra na mesma caixa e sem ele as duas colam. Sugestão: Well, that's all right, then.{N}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_064_ev02",
+  "approved": true,
+  "summary": "Deflated vendors keep their voices. Riskiest c6_064_ev02_022: Two or three figs a month is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_064_np",
+  "approved": true,
+  "summary": "Figs named clearly. Riskiest c6_064_np_032: Barry calls figs the most prized thing now.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_065_ev",
+  "approved": true,
+  "summary": "The fig-bomb gag and the fixed pun work. Riskiest c6_065_ev_019: It is the Bible's solution for the Nadje pun.",
+  "issues": [
+   {
+    "line_id": "c6_065_ev_011",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: Could it be...? A-Another b-b-bomb!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_066_ev01",
+  "approved": true,
+  "summary": "Nadje's gift and Badatt's refusal read well. Riskiest c6_066_ev01_012: The one-up 'and a half' is a child topping Badatt's boast.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_066_ev02",
+  "approved": true,
+  "summary": "Guard and vendors react to the fig. Riskiest c6_066_ev02_016: Everything but figs keeps the joke.",
+  "issues": [
+   {
+    "line_id": "c6_066_ev02_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: Why, that's... Isn't that a fig!? I'm amazed you got hold of one.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_066_np",
+  "approved": true,
+  "summary": "Townspeople talk is natural. Riskiest c6_066_np_009: Doubt about Urgit's reform is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_021_ev",
+  "approved": true,
+  "summary": "Veil lines clear. Riskiest c6_021_ev_003: Soldiers in pursuit are the reason.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_025_ev",
+  "approved": true,
+  "summary": "Exact repeat of the veil lines. Riskiest c6_025_ev_003: Same wording as 021.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_070_ev",
+  "approved": true,
+  "summary": "Disguise choice is clear. Riskiest c6_070_ev_003: Kandata is expected not to be in town.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_070_np",
+  "approved": true,
+  "summary": "Chris's location and the half-year change are exact. Riskiest c6_070_np_012: The ringleader taxing for merchants' gain is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_027_ev",
+  "approved": true,
+  "summary": "Short and worried. Riskiest c6_027_ev_003: Ghidonel is expected to be far worse than Baraka.",
+  "issues": []
+ },
+ {
+  "scene_id": "c6_075_ev01",
+  "approved": true,
+  "summary": "Audience and hoarding confession land. Riskiest c6_075_ev01_023: The crop failure is called a lie and Urgit the hoarder.",
+  "issues": [
+   {
+    "line_id": "c6_075_ev01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'figs were heaped up in a mountain' soa traduzido. Sugestão: {x14}{LIMPA}{N}The plate in front of Urgit was piled high with a mountain of figs.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_075_ev02",
+  "approved": true,
+  "summary": "Bluff, threat and Crimson Flame are faithful. Riskiest c6_075_ev02_035: Made only from Tegra peat is kept.",
+  "issues": [
+   {
+    "line_id": "c6_075_ev02_010",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: What!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c6_029_ev",
+  "approved": true,
+  "summary": "Friendly sparring reads well. Riskiest c6_029_ev_011: Badatt fears the sword, which explains asking for a fist.",
+  "issues": [
+   {
+    "line_id": "c6_029_ev_019",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 格闘王 é o termo fixado Fighting King, com maiúsculas. Sugestão: A man's got to fight with his own body, after all. If you're aiming to be the Fighting King, this much is only natural.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

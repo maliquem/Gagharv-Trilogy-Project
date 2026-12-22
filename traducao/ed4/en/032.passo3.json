@@ -1,0 +1,347 @@
+[
+ {
+  "scene_id": "1_164_TN41100_10",
+  "approved": true,
+  "summary": "Barak, o mordomo, Patty e Joy com vozes distintas e frases de estalagem iguais às aprovadas. Linha de risco 1_164_TN41100_10_015: 'they'd get suspicious' mantém o sujeito oculto sem inventar quem desconfia.",
+  "issues": [
+   {
+    "line_id": "1_164_TN41100_10_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: There are so many more monsters now that one can no longer leave the holy city without an escort.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_164_TN41100_10_035",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: It has been a truly wonderful pilgrimage to the holy city. All of this, too, we owe to the blessing of Baldus.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_164_TN41100_11",
+  "approved": true,
+  "summary": "Despedida da estalagem no texto já aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_083_TN37100_01",
+  "approved": true,
+  "summary": "Estalagem a 100 roze. Linha de risco 1_083_TN37100_01_003: 'Keep going a bit longer' é a opção já usada em todas as estalagens.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_192_RD17100_01",
+  "approved": true,
+  "summary": "Mensagens de baú no molde aprovado. Linha conferida 1_192_RD17100_01_005: código do item igual ao original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_207_RD28200_01",
+  "approved": true,
+  "summary": "Placas e direções certas; pressa de Gawain e gosto de Michel pela explosão preservados. Linha de risco 1_207_RD28200_01_004: 'ley line' é o termo fixado para 竜脈.",
+  "issues": [
+   {
+    "line_id": "1_207_RD28200_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: {N}{C7}East: Aiton Trail{N}North: holy city Valkud, 385 milo{N}South: Brizack, 127 milo{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_207_RD28200_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: {N}{C7}East: Brizack{N}West: holy city Valkud, 512 milo{C1}",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_207_RD28200_01_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: Aiton Cave is to the east. We have no time to go back to the holy city.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_219_RD30100_01",
+  "approved": true,
+  "summary": "Tom de luto contido, sem explicar nada sobre Dominique. Linha de risco 1_219_RD30100_01_005: 'loath to part with the dead' dá 別れを惜しみながら.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_389_CV13301_01",
+  "approved": true,
+  "summary": "Luta, reconhecimento de Lucias sobre o mestre e chegada de Michel corretos. Linha de risco 1_389_CV13301_01_003: あの子 é Alchem, e 'she' está certo.",
+  "issues": [
+   {
+    "line_id": "1_389_CV13301_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Ofego no padrão aprovado. Sugestão: Huff, huff...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_389_CV13301_01_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Mister Michel' para ミッシェルさん entre adultos. Sugestão: Michel, or whatever your name is, I owe you one!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_256_CV14005_01",
+  "approved": true,
+  "summary": "Belias sem contrações, grave e sem revelar o motivo; rótulos de desenvolvimento curtos. Linha de risco 2_256_CV14005_01_025: 'You had best come at me' é despedida séria, sem deboche.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_256_CV14005_02",
+  "approved": true,
+  "summary": "Avin entrega a espada e apanha para acordar Myle. Linha de risco 2_256_CV14005_02_005: 'to end his life' mantém que só a morte o libertaria, segundo Belias.",
+  "issues": [
+   {
+    "line_id": "2_256_CV14005_02_034",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Ofego no padrão aprovado. Sugestão: Huff, huff...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "2_256_CV14005_02_039",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Tosse no padrão aprovado. Sugestão: Koff...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_256_CV14005_03",
+  "approved": true,
+  "summary": "O sino e a volta de Myle claros; Michel some sem explicação. Linha de risco 2_256_CV14005_03_029: 親父さん é o pai de Myle, 'your dad'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_220_RD35000_01",
+  "approved": true,
+  "summary": "Tapa, defesa de Gawain e reconciliação sem declaração de amor. Linha de risco 1_220_RD35000_01_026: a preocupação mútua fica no tamanho do original.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_220_RD35000_02",
+  "approved": true,
+  "summary": "Chave, porta gradeada e baú corretos. Linha de risco 1_220_RD35000_02_003: 'Grate Key' é o nome do glossário.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_215_CV17000_01",
+  "approved": true,
+  "summary": "Desabamento, contagem e fuga completos. Linha de risco 1_215_CV17000_01_022: deixa claro que gastar a chama impede a ida a Canapia.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_215_CV17000_02",
+  "approved": true,
+  "summary": "Turfa, ilha de Negar e avisos corretos. Linha de risco 1_215_CV17000_02_006: 'they make gems over there too' acompanha a lembrança de Tirasweel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_336_CV17100_01",
+  "approved": true,
+  "summary": "Coleta, monstro e volta a Brizack. Linha de risco 1_336_CV17100_01_002: é fala de quando a chama que explode já foi obtida, e o pedido da marquesa continua valendo.",
+  "issues": [
+   {
+    "line_id": "1_336_CV17100_01_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 手に入れた: a chama que explode já foi obtida; não é a que ainda falta. Sugestão: We have a Crimson Flame that will explode, but this is a request from the marchioness, after all.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_336_CV17100_01_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'try taking it out once more' inventa uma tentativa anterior. Sugestão: Now then, let us get back to digging it out.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_336_CV17100_01_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Molde aprovado de item obtido, sem artigo. Sugestão: {C3}{N}Avin got {C4}{ITEM476}{C3}.{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_376_CV19005_01",
+  "approved": true,
+  "summary": "Myle restaurado guia o grupo, sem nada acrescentado. Linha de risco 2_376_CV19005_01_004: 'as he wakes' mantém Octum como quem desperta.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_377_CV19105_01",
+  "approved": true,
+  "summary": "Três itens de baú (400, 510, 511) no molde aprovado. Linha conferida 2_377_CV19105_01_005: código igual ao original.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_379_CV20005_01",
+  "approved": true,
+  "summary": "Entrada despercebida na ida. Linha de risco 2_379_CV20005_01_005: 'on the way in' dá 行きの時.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_165_EV03000_01",
+  "approved": true,
+  "summary": "Fama do Planetos pela ótica de Lutice e silêncio de Gawain. Linha de risco 1_165_EV03000_01_007: os piratas estavam a soldo dos Apostles, e a frase diz isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_378_CV19205_01",
+  "approved": true,
+  "summary": "Rótulos curtos de desenvolvimento e baús. Linha conferida 2_378_CV19205_01_007: retorno do Netherworld.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_165_EV03000_02",
+  "approved": true,
+  "summary": "Sonho de Thomas, Gagharv e conversa da tripulação completos. Linha de risco 1_165_EV03000_02_008: foi o chefe, Gawain, quem tentou cruzar quando jovem.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_165_EV03000_03",
+  "approved": true,
+  "summary": "Viagem, lembrança de Myle e Aimel e o mar anormal corretos. Linha de risco 1_165_EV03000_03_037: 'Hauling him in is your job' mantém quem puxa o náufrago.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_165_EV03000_04",
+  "approved": true,
+  "summary": "Michel reconhecido sem revelar origem. Linha de risco 1_165_EV03000_04_009: 'the man from that time' guarda o reencontro.",
+  "issues": [
+   {
+    "line_id": "1_165_EV03000_04_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: ミッシェル殿 não leva título em inglês. Sugestão: He is the young man who lent us his help at the ruins on the Isle of Truth. His name was... Michel, I believe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_165_EV03000_04_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Tosse no padrão aprovado. Sugestão: ...Koff, koff, koff....",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_165_EV03000_05",
+  "approved": true,
+  "summary": "Suspeita de Thomas e pergunta de Gawain sem adiantar Tirasweel. Linha de risco 1_165_EV03000_05_019: 'a power like mine' é o poder de Michel.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_165_EV03000_06",
+  "approved": true,
+  "summary": "Revelação com nome e origem exatos e o crescimento da chama. Linha de risco 1_165_EV03000_06_001: 'much the same thing' responde à pergunta sobre o céu.",
+  "issues": [
+   {
+    "line_id": "1_165_EV03000_06_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I'd expect no less of' é o molde decalcado de さすが. Sugestão: Nothing gets past the Sage of Strength, does it, Master Gawain?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_165_EV03000_07",
+  "approved": true,
+  "summary": "Michel pede para lançar a chama e dá certo. Linha de risco 1_165_EV03000_07_006: o remo foi ensinado por Gawain.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_166_EV04000_01",
+  "approved": true,
+  "summary": "Ordens náuticas, explosão e narração no passado. Linha de risco 1_166_EV04000_01_002: 取舵 é bombordo, 'Hard to port'.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_171_TN3101Y_01",
+  "approved": true,
+  "summary": "Litania no inglês fixado. Linha de risco 1_171_TN3101Y_01_008: 'longing' para 想い, como a Bíblia pede.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_368_EV05100_04",
+  "approved": true,
+  "summary": "Belias sem contrações, derrota atribuída a Baldus e nada sobre Myle. Linha de risco 1_368_EV05100_04_025: o portão fica fixo e o despertar não pode ser parado.",
+  "issues": [
+   {
+    "line_id": "1_368_EV05100_04_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'to think' é decalque proibido. Sugestão: I, who received the divine breath of Octum... that I should ever... be defeated...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_206_RD28100_01",
+  "approved": true,
+  "summary": "Bifurcação e variantes de estado corretas. Linha de risco 1_206_RD28100_01_005: 'Your brother' é Avin falando de si.",
+  "issues": [
+   {
+    "line_id": "1_206_RD28100_01_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de 1_331_CH06010_01_002 (lote 031). Sugestão: The day we break the barrier of darkness is not far off. But for now, gathering the last Sacred Treasure comes first.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_206_RD28100_01_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 聖都 é 'holy city' em minúscula na maioria dos aprovados. Sugestão: {N}{C7}West: Dios Approach{N}North: holy city Valkud, 229 milo{N}South: Brizack, 283 milo{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_222_CV13000_01",
+  "approved": true,
+  "summary": "Muse altiva, Marty e Myle corretos; a fala 002, rotulada Avin, chama Avin e é de Lutice. Linha de risco 1_222_CV13000_01_028: 甘くってよ é provocação a quem ataca.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_222_CV13000_02",
+  "approved": true,
+  "summary": "Lenda, caminho de Belias e perigo lá embaixo. Linha de risco 1_222_CV13000_02_017: foi Belias quem mandou os subordinados abrirem o caminho em oito anos.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_225_CV13200_01",
+  "approved": true,
+  "summary": "Chegada de Rael e Eleanor com a invocação fixa. Linha de risco 1_225_CV13200_01_022: versos iguais ao eco aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_225_CV13200_02",
+  "approved": true,
+  "summary": "Eleanor e Rael ficam para trás. Linha de risco 1_225_CV13200_02_009: Eleanor queria deixar Rael, e ele veio atrás.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_226_CV13300_01",
+  "approved": true,
+  "summary": "Baús e a piada de Rael. Linha conferida 1_226_CV13300_01_010: pergunta infantil direta, sem acréscimo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_227_CV13400_01",
+  "approved": true,
+  "summary": "Conrod cortês e apaixonado por Teresa. Linha de risco 1_227_CV13400_01_012: o elogio compara com o barão anterior, pai dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_229_CV12000_01",
+  "approved": true,
+  "summary": "Pressa de Avin, provocação e sussurros entre parênteses. Linha de risco 1_229_CV12000_01_028: a consciência pesada é de Avin.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_231_CV12200_01",
+  "approved": true,
+  "summary": "Baú do item 505 no molde aprovado.",
+  "issues": []
+ }
+]

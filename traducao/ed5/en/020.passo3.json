@@ -1,0 +1,378 @@
+[
+ {
+  "scene_id": "c3_m099_05",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_05_026: o arco de Una vem no lugar do arremesso, mais preciso.",
+  "issues": [
+   {
+    "line_id": "c3_m099_05_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうじゃな concorda com 'é melhor pensar com calma'; 'That we can' não responde a nada. Sugestão: So it would.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m099_05_026",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'there's that way' é decalque. Sugestão: Why, of course, there's always that! With your bow, Una, it'll be far more accurate than throwing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m205_07",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m205_07_010: お帰り refere os que voltaram do teatro, 'home' mantém.",
+  "issues": [
+   {
+    "line_id": "c3_m205_07_014",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 高架水路 = elevated aqueduct. Sugestão: From the back of Madame Melitos's room, we can climb up to the elevated aqueduct.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m104_08",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m104_08_009: おじさま é McBain visto pela garçonete e a neta inventada fica.",
+  "issues": [
+   {
+    "line_id": "c0_m104_08_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 言ってましたよ é 'ela me contou', não confirmação da modéstia. Sugestão: That's not what President Melitos told me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_06",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_06_017: Edgar sem 'Uncle' e a pedra recebida na despedida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m203_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m203_01_019: o irmão exige ver antes de Numeros, sujeito certo.",
+  "issues": [
+   {
+    "line_id": "c3_m203_01_025",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: Wooden men attacking the town... You never know what kind of disaster's going to strike in this world...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_01_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: Well, they did save Cavallo from the wooden men, so I suppose it wouldn't hurt to do that much for them.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_01_032",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: When the wooden men attacked my daughter, a Numeros soldier saved her.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_07",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_07_003: o recado possível é deixado para nós, sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m203_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m203_02_005: タビゲーニン vira 'travelformers', repetido por Pina em c0_m107_03.",
+  "issues": [
+   {
+    "line_id": "c3_m203_02_007",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: I hear those wooden men ran off to the south. No catfishing for me for a good while, then...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_02_019",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: I hear Wolf, the violinist, was attacked by the wooden men and hurt his arm.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_02_004",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'guys' proibido pela Bíblia. Sugestão: That was you playing in front of the International Theater just now, wasn't it, misters?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think...' é decalque proibido (e 木人 = wooden men). Sugestão: Who'd ever have thought wooden men would attack this town!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m203_02_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'proper' soa britânico. Sugestão: Well, they say once the Numeros soldiers have gone home, they'll hold a real concert for the rest of us, so I suppose we'll just look forward to it till then.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_08",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_08_013: lacunas decifráveis como no original; não há versão inteira da carta.",
+  "issues": [
+   {
+    "line_id": "c3_m099_08_018",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 第７師団 = Seventh Division. Sugestão: {NEW}{C14}Operation 1207{N}{C13}On the appointed day, rendezvous in Cavallo with the Seventh Division of the Numeros Army. Carry out the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m099_08_034",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 第７師団 = Seventh Division. Sugestão: {NEW}{C14}Operation 1207{N}{C13}On the appointed day, rendezvous in Cavallo with the Seventh Division of the Numeros Army. Carry out the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m204_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m204_01_001: o curador do osso do pai é a mesma pessoa acusada.",
+  "issues": [
+   {
+    "line_id": "c3_m204_01_004",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: All they did was chase off the wooden men. That's no reason for them to throw their weight around like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m204_01_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: My grandpa got hurt by the wooden men.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_09",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_09_019: o contraste com a captura é o ponto da fala.",
+  "issues": [
+   {
+    "line_id": "c3_m099_09_019",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Perde o contraste entre proteger e capturar (保護 x 捕獲). Sugestão: What I said was that we are going to protect her.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_10",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_10_032: a confissão e o castigo do céu ficam completos, sem contrações.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m107_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m107_01_026: じいさま é o velho que tocou, Enora fala rude.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m099_11",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_11_010: o pensamento em parênteses pergunta por que salvar até ele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m107_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m107_02_017: 恩人 é quem salvou a vida dele.",
+  "issues": [
+   {
+    "line_id": "c0_m107_02_028",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 高架水路 = elevated aqueduct. Sugestão: One, needless to say, is the International Theater. Another is the elevated aqueduct. Now, what do you suppose the last one is?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m107_02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 雷地帯 = lightning zone, como no 019. Sugestão: I was out playing and fell into a stream. It carried me farther and farther, and by the time I came to my senses, I was in the lightning zone.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_12",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_12_011: quem compôs a origem da Melody of the Deep é o People of the Deep.",
+  "issues": [
+   {
+    "line_id": "c3_m099_12_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Imperativo seguido de indicativo soa traduzido. Sugestão: Turn the mayor and Madame Melitos against each other until the citizens lose faith in them. Then exploit the opening, and have the Numeros Army occupy Cavallo.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m107_03_015: Pina fala de si pelo nome e お兄さん vira 'mister', sem parentesco.",
+  "issues": [
+   {
+    "line_id": "c0_m107_03_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'guys' proibido pela Bíblia. Sugestão: You're all dressed so funny, misters!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m107_03_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'guys' proibido pela Bíblia. Sugestão: So you're musicians too. Ohhh... is that so.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m107_03_023",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 湿地帯の西側 é o lado oeste do pântano, não a oeste dele. Sugestão: I've come all the way back to Cavallo. Maybe I'll do some catfishing on the west side of the marshland for the first time in ages.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_13",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_13_020: ツメが甘い é falhar no arremate.",
+  "issues": [
+   {
+    "line_id": "c3_m099_13_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m099_03_003. Sugestão: The area around the Thunder Shrine is dangerous, with frequent lightning strikes. You had best not push yourselves too hard.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m099_13_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_m099_03_004. Sugestão: I will keep the tent next door free for you. Please make whatever use of it you like.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m107_04_006: quem se perdeu é o irmão mais velho, na época do nascimento dela.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m099_14",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_14_002: o luxo a evitar é o motivo suposto da barraca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m108_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m108_01_004: o cargo de Grand Elder equivale ao de Demir, nessa direção.",
+  "issues": [
+   {
+    "line_id": "c0_m108_01_016",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 高架水路 = elevated aqueduct. Sugestão: The elevated aqueduct is handy, but it's a nuisance that it springs a leak now and then.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m108_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'instant critics with plenty to say' é decalque. Sugestão: The truth may just be that there are plenty of armchair critics around who love to find fault.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_15",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_15_003: 育ちがいい fala da criação sem revelar o segredo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m108_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m108_02_019: quem venceu a diva e o pianista são os artistas itinerantes.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m100_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m100_04_030: quer a limpeza de graça sem dever favor a Numeros.",
+  "issues": [
+   {
+    "line_id": "c3_m100_04_008",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: {C13}Forte and the others told her about the wooden men they had seen in Edel.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m100_04_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 宛て = endereçado a. Sugestão: A letter addressed to Commander-in-Chief Zenon...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m169_01_032: quem nunca venceu é Wolf, e de Balthazar.",
+  "issues": [
+   {
+    "line_id": "c0_m169_01_009",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome. Sugestão: Forte and Una?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m169_01_028",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'party-piece' é britanismo. Sugestão: That Rytom Island audition was nothing but a little sideshow of a contest put on by amateurs.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m169_01_039",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It's you, after all' é decalque de フォルちゃんだったら. Sugestão: If anyone will be fine, it's you, Forty.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m100_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m100_02_027: fala de assinatura do glossário de vozes, fiel.",
+  "issues": [
+   {
+    "line_id": "c3_m100_02_019",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 = wooden men. Sugestão: I am told that this fair city of the arts has lately been menaced by wooden men.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m169_02_024: verso fixado da canção, um por mensagem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m100_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m100_03_005: Zenon também deve ter abordado o prefeito.",
+  "issues": []
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "scene_id": "c5_087_ev01",
+  "approved": true,
+  "summary": "Plan is set up cleanly and the 'warning' word is fixed. Riskiest c5_087_ev01_005: 'No.' correctly answers the negative remark and leads into 006.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_087_ev02",
+  "approved": true,
+  "summary": "Signal, weapons and Pilia's reasons all survive; one passive recast. Riskiest c5_087_ev02_002: Chris's instructions turn to Eneton with the right side (north).",
+  "issues": [
+   {
+    "line_id": "c5_087_ev02_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Passiva decalcada ('a quarrel is taken advantage of'). Sugestão: It is because you are so indecisive that people can take advantage of a quarrel between brothers, and some fellow called Berat can set his sights on the country.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_087_ev03",
+  "approved": true,
+  "summary": "Books match the approved text word for word. Riskiest c5_087_ev03_013: Gerd's saying is the fixed English.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_087_np",
+  "approved": true,
+  "summary": "Castle talk is natural and keeps each voice. Riskiest c5_087_np_012: Berat's aim over the south is stated without adding facts.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_091_ev",
+  "approved": true,
+  "summary": "Shop and Chapel formulas follow the approved ones. Riskiest c5_091_ev_018: The rate of 15 pia to the goa matches the original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_091_np",
+  "approved": true,
+  "summary": "Townsfolk sound local and friendly. Riskiest c5_091_np_013: 'That's our Philly' fits a neighbour speaking despite the label.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_032_ev",
+  "approved": true,
+  "summary": "Signs keep directions and 000. Riskiest c5_032_ev_001: One line per destination.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_036_ev01",
+  "approved": true,
+  "summary": "The bandit cry plays well; one wrong subject fixed. Riskiest c5_036_ev01_012: Julio's mock reproach keeps the joke that he is standing here.",
+  "issues": [
+   {
+    "line_id": "c5_036_ev01_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 言ってたじゃない não é 'you said': Julio só conta que foi atacado depois, e o boato veio de outros. Sugestão: Weren't they saying there'd been some bandit trouble around here not long ago?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_036_ev02",
+  "approved": true,
+  "summary": "Roadblock formulas match. Riskiest c5_036_ev02_003: Route through Trif and Ambisch is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_036_np",
+  "approved": true,
+  "summary": "Soldiers stay clipped and repeat the pretext. Riskiest c5_036_np_006: South Phenthe doing road work matches the source.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_038_ev",
+  "approved": true,
+  "summary": "Warning about going back is clear. Riskiest c5_038_ev_002: Spoken to Chris despite the label.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_076_ev",
+  "approved": true,
+  "summary": "Signal plan is unambiguous. Riskiest c5_076_ev_004: Who shouts and who waits are not swapped.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_103_ev01",
+  "approved": true,
+  "summary": "Fire-magic exchange is lively and faithful. Riskiest c5_103_ev01_028: It keeps that no Chapel spell makes fire.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_103_ev02",
+  "approved": true,
+  "summary": "Comic timing holds. Riskiest c5_103_ev02_009: 'Don't you \"no\" me' uses Chris's own tic for the answer in 008.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_103_ev03",
+  "approved": true,
+  "summary": "Carly's innocence and Berat's menace are distinct. Riskiest c5_103_ev03_028: Berat locks the queen up too, with no exception.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_103_np",
+  "approved": true,
+  "summary": "Soldiers' remarks are natural. Riskiest c5_103_np_005: The puzzle about the missing flame survives.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_104_ev01",
+  "approved": true,
+  "summary": "Bandit voices and Carly's calm come through. Riskiest c5_104_ev01_004: It matches the Bible's sample for なるようにしかならない.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_104_ev02",
+  "approved": true,
+  "summary": "Decoy gag is intact. Riskiest c5_104_ev02_008: Shara's comparison to Julio stays.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_105_ev01",
+  "approved": true,
+  "summary": "Queen's order and the raid work after two fixes elsewhere in the scene. Riskiest c5_105_ev01_009: Carly's logic about guard and soldier is kept.",
+  "issues": [
+   {
+    "line_id": "c5_105_ev01_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: ん～ん é Goose procurando a frase; 'mmm' soa como comida. Sugestão: We'll comb every inch of this fort, and no matter what... uh...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_105_ev01_021",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: Why, why, why!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_ev04",
+  "approved": true,
+  "summary": "Key search is clear. Riskiest c5_103_ev04_005: Berat as the key holder is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_105_ev03",
+  "approved": true,
+  "summary": "Restored the line break so the split sentence reads. Riskiest c5_105_ev03_004: Both Berat and the bandits are called villains.",
+  "issues": [
+   {
+    "line_id": "c5_105_ev03_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: O original termina em {N} e a fala seguinte continua na mesma caixa; sem ele as duas colam. Sugestão: The soldiers were all tied up, but{N}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_105_np",
+  "approved": true,
+  "summary": "Tied soldiers read naturally. Riskiest c5_105_np_019: Cut down on the spot keeps Chris's grim reasoning.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_105_ev02",
+  "approved": true,
+  "summary": "Threat, refusal and key trick are faithful. Riskiest c5_105_ev02_024: Posing as the southern army is explicit.",
+  "issues": [
+   {
+    "line_id": "c5_105_ev02_007",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: Ah!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_106_ev01",
+  "approved": true,
+  "summary": "Naming the gang lands, with the fixed adjective. Riskiest c5_106_ev01_027: Daring Wildcat matches book and glossary.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_106_ev02",
+  "approved": true,
+  "summary": "The unexplained eye signal stays unexplained. Riskiest c5_106_ev02_018: Julio plants the stone without saying why.",
+  "issues": [
+   {
+    "line_id": "c5_106_ev02_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Sell 'em and that was cash' não se sustenta em inglês. Sugestão: You numbskulls! We could've sold 'em for cash. Cash!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_106_ev03",
+  "approved": true,
+  "summary": "Short and punchy. Riskiest c5_106_ev03_002: Bull's-eye fits the throw.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_107_ev01",
+  "approved": true,
+  "summary": "The hidden boss is only hinted. Riskiest c5_107_ev01_025: Goose guesses at another boss without confirming it.",
+  "issues": [
+   {
+    "line_id": "c5_107_ev01_029",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I will pay back this debt' é decalque de 借りは返す. Sugestão: I'll let you off this time. But remember this. I will repay you for this, without fail.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_107_ev01_017",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: A pontuação da casa é '!?', nunca '?!'. Sugestão: Ah!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_107_ev02",
+  "approved": true,
+  "summary": "Carly's echo of Goose is preserved in the new wording. Riskiest c5_107_ev02_031: It repeats the doubled 'cash' of 106_ev02_012.",
+  "issues": [
+   {
+    "line_id": "c5_107_ev02_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Ecoa a frase nova de c5_106_ev02_012. Sugestão: You can sell it for cash. Cash.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_107_ev02_036",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Let's meet again' é decalque da despedida. Sugestão: See you again, all right?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_108_ev",
+  "approved": true,
+  "summary": "Reconciliation and closing narration are in the right tense. Riskiest c5_108_ev_032: Who thwarted Berat is complete.",
+  "issues": [
+   {
+    "line_id": "c5_108_ev_033",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'no longer any chink in the heart of Phenthe' soa traduzido. Sugestão: Phenthe's heart no longer had any weak spot to be preyed upon. North and south alike, the two kings vowed to join their strength as brothers and build a land of peace.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_071_ev",
+  "approved": true,
+  "summary": "Farewells keep each voice. Riskiest c5_071_ev_024: Philly goes only as far as the western fork.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_071_np",
+  "approved": true,
+  "summary": "Handstand debt and apologies read well. Riskiest c5_071_np_003: Handstand and three turns are both there.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_062_ev",
+  "approved": true,
+  "summary": "Formulas consistent. Riskiest c5_062_ev_016: 16 pia is correct.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_062_np",
+  "approved": true,
+  "summary": "Townsfolk talk is natural. Riskiest c5_062_np_021: The late queen dividing the land is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_064_ev",
+  "approved": true,
+  "summary": "Cando formulas and Chris's urgency are fine. Riskiest c5_064_ev_006: It names the fort direction.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_064_np",
+  "approved": true,
+  "summary": "The White Witch memory keeps the fixed saying. Riskiest c5_064_np_002: 'that girl' is the Bible's choice for the witch.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_047_ev01",
+  "approved": true,
+  "summary": "Rumor stays a rumor and the closing line is the fixed one. Riskiest c5_047_ev01_024: The signpost sentence matches the Bible.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_047_ev02",
+  "approved": true,
+  "summary": "Three lines, faithful. Riskiest c5_047_ev02_003: Pholthia lies beyond Ghidona.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_047_np01",
+  "approved": true,
+  "summary": "Border talk is natural after one recast. Riskiest c5_047_np01_029: A whiff of gunpowder carries キナ臭い in a world with powder.",
+  "issues": [
+   {
+    "line_id": "c5_047_np01_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: しようがない saiu como o decalque proibido. Sugestão: That's the rule, you see. Nothing I can do about it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_047_np02",
+  "approved": true,
+  "summary": "Family's move is clear. Riskiest c5_047_np02_002: They left Ghidona, not Udor.",
+  "issues": []
+ }
+]

@@ -1,0 +1,949 @@
+c6_049_ev02_001	Oh, it's you two.
+c6_049_ev02_002	What's up?
+c6_049_ev02_003	It looks like Kandata took Chris off to Ghidonel, but the soldiers won't let us through at the edge of town.
+c6_049_ev02_004	Doesn't look like they'll lift the alert until they've caught the Black Panther of the Desert.
+c6_049_ev02_005	Oh, my...
+c6_049_ev02_006	We want to get to Ghidonel right away, but they won't let us out of town on our own.
+c6_049_ev02_007	I understand.
+c6_049_ev02_008	Then I'll have a word with the soldier for you.
+c6_049_ev02_009	If it's a soldier I know, he should listen to me.
+c6_049_ev02_010	Oh, yes. There are two roads: the north one, through the ruins, and the western highway. Which way do you mean to go?
+c6_049_ev02_011	The road through the ruins
+c6_049_ev02_012	The western highway
+c6_049_ev02_013	The road through the ruins, then.{N}
+c6_049_ev02_014	The western highway, then.{N}
+c6_049_ev02_015	All right. Come on, let's be off.
+c6_049_ev02_016	Take care, now.
+c6_049_ev02_017	There's nothing more I can do for you, but I hope with all my heart that Chris is safe.
+c6_049_ev02_018	My, what a shabby-looking customer.
+c6_049_ev02_019	Our goods are expensive.
+c6_049_ev02_020	Sorry, but be on your way. There's nothing here you can afford.
+c6_049_ev02_021	Now shoo, shoo. You're bad for business.
+c6_049_ev02_022	This is a weapon shop.
+c6_049_ev02_023	You want to buy a weapon?
+c6_049_ev02_024	What may I get for you?
+c6_049_ev02_025	{ITEM}, is it? That will be {PRECO}.
+c6_049_ev02_026	What will you sell me?
+c6_049_ev02_027	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c6_049_ev02_028	The exchange rate is 14 pia to the goa. Will that do?
+c6_049_ev02_029	That comes to {NUM} in all.
+c6_049_ev02_030	You have no lapica, I see. Once you have saved some, please come by any time.
+c6_049_ev02_031	Is there anything else I can do for you?
+c6_049_ev02_032	Thank you very much.
+c6_049_ev02_033	Until the Black Panther of the Desert is caught, no traveler of unknown background comes or goes. You'll be staying in this town for a while.
+c6_049_ev02_034	{x14}{LIMPA}The Black Panther of the Desert strikes!{N}Kandata, crooked merchant gorging on filthy profits,{N}know the wrath of the people!
+c6_049_ev02_035	That's so neat.
+c6_049_np_001	What's that?
+c6_049_np_002	So you've come to buy tools. Our goods are expensive. I trust you've got plenty of pia on you?
+c6_049_np_003	My, what a down-and-out face you've got.
+c6_049_np_004	Oh, I get it.
+c6_049_np_005	It's not shopping you're after. You mean the business we do out back?
+c6_049_np_006	Well, too bad. My husband's gone off to Ghidonel. He's taking some girl to Master Urgit.
+c6_049_np_007	That poor girl...
+c6_049_np_008	Oh, that's not it? Then don't go confusing people.
+c6_049_np_009	Pretty amazing, huh, the way it's wrecked... Ha ha ha, serves 'em right. Look at this mess!
+c6_049_np_010	I was asked to clean it up, but there's nothing anybody could do with this.
+c6_049_np_011	But I don't mind.
+c6_049_np_012	Seeing Kandata's house end up like this, I feel great. Hooray for the Black Panther of the Desert!
+c6_049_np_013	The land of Ghidona, you see, is ruled by the great merchant Urgit.
+c6_049_np_014	And that is why merchants strut about so high and mighty in this country.
+c6_049_np_015	The great merchant Urgit lives in a big mansion in Ghidonel.
+c6_049_np_016	Keeps all the wealth of the land to himself. A fine life he has, I must say.
+c6_049_np_017	I can't say this out loud, but Kandata has to bow and scrape to Urgit.
+c6_049_np_018	He throws his weight around in this town, but when it comes down to it, he's just a big fish in a small pond.
+c6_049_np_019	Every so often Kandata takes tribute to Ghidonel to get on Urgit's good side.
+c6_049_np_020	I'm sure that's where he's gone now.
+c6_049_np_021	Oh, a traveler.
+c6_049_np_022	It's odd for me to say so, living here and all, but this town is dangerous for travelers.
+c6_049_np_023	If you look the least bit suspicious, the soldiers arrest you and make you fight in the arena.
+c6_049_np_024	Take my advice and get out of a town like this as soon as you can.
+c6_049_np_025	With all this Black Panther fuss, the soldiers are dreadfully on edge.
+c6_049_np_026	Lately somebody called the Black Panther of the Desert, a friend of the common people, has been turning up around here.
+c6_049_np_027	They say it's a woman, but nobody's seen her face. How dashing! I hope she keeps it up.
+c6_049_np_028	Me?
+c6_049_np_029	I'm not the Black Panther of the Desert, you know.
+c6_049_np_030	I hear Kandata's house got blown sky-high.
+c6_049_np_031	Serves him right.
+c6_049_np_032	Always swaggering about and looking down his nose at us. That's what he gets for it. Ha!
+c6_049_np_033	Maybe now Kandata will learn his lesson, at least a little.
+c6_049_np_034	That's what you get when the people's anger boils over.
+c6_000_ev_001	We've got to hurry to Pholthia! I've got a bad feeling about this.
+c6_000_ev_002	{x14}Sandview Checkpoint
+c6_000_ev_003	{x14}Sandview Checkpoint
+c6_000_np_001	Go through here and you're in Ghidona.
+c6_000_np_002	Ghidona's a desert country.
+c6_000_np_003	It's hot.
+c6_000_np_004	Oh, you've done your paperwork already.
+c6_000_np_005	Then don't be shy. Walk right on through the building.
+c6_000_np_006	Once you're across this border, it's desert from there on.
+c6_000_np_007	There are no towns until you head north and reach Baraka, so take care as you go.
+c6_000_np_008	I'm a traveling weapons peddler.
+c6_000_np_009	Care to take a look at my wares?
+c6_000_np_010	Every last one of them comes highly recommended.
+c6_000_np_011	{ITEM}, is it? I'll sell you that for {PRECO}.
+c6_000_np_012	You'd better sell off anything you don't need. You tire out quicker in the heat.
+c6_000_np_013	{ITEM}, is it? In that case, I'll buy it from you for {MEIO_PRECO}.
+c6_000_np_014	The exchange rate is 16 pia to the goa. A pretty good price, I'd say.
+c6_000_np_015	That's {NUM} in all. Here you go, and don't drop it.
+c6_000_np_016	You've got no lapica. Come back when you've saved some up.
+c6_000_np_017	Anything else you need?
+c6_000_np_018	Much obliged to you.
+c6_000_np_019	Ah, you've already done your formalities.
+c6_000_np_020	Go right ahead, go right ahead.
+c6_000_np_021	It looks like your formalities are done. You may set off for Ghidona any time you like.
+c6_000_np_022	There's talk that a lot of soldiers are gathering at the Pholthia border.
+c6_000_np_023	They say you can practically smell the gunpowder down there.
+c6_000_np_024	Well done. You're free to pass.
+c6_000_np_025	It's your homeland, so I'm sure you're worried, but the talk of someone starting a war may be nothing but groundless rumor.
+c6_000_np_026	Best not to fret over it too much.
+c6_000_np_027	I was having a boxed lunch here.
+c6_000_np_028	This courtyard is a lovely place to take a rest.
+c6_000_np_029	We're on our way to Udor now.
+c6_000_np_030	I can't wait to go bathing in the forest air.
+c6_000_np_031	Ghidona has a harsh climate, you know. We thought we'd go somewhere with forests, like Udor, and start a new life, so here we are.
+c6_000_np_032	The children seem happy about it, too, and I'm glad we took the plunge and left Ghidona.
+c6_000_np_033	Udor is a lovely place.
+c6_000_np_034	Good luck with your new life.
+c6_000_np_035	Ah, thank you. We'll do our best.
+c6_000_np_036	I'm looking forward to life in Udor.
+c6_000_np_037	We're going to Udor.
+c6_000_np_038	There's lots and lots of forests in Udor, they say.
+c6_000_np_039	Yippeee!
+c6_053_ev01_001	Wh-What's happening...?
+c6_053_ev01_002	I don't get it at all...
+c6_053_ev01_003	Julio, are you there?
+c6_053_ev01_004	Chris...?
+c6_053_ev01_005	Hey, what's happened to us?
+c6_053_ev01_006	I don't know, but... it looks like we've been arrested.
+c6_053_ev01_007	My ears are still ringing.
+c6_053_ev01_008	I remember up to where the house suddenly blew up, but...
+c6_053_ev01_009	What is it?
+c6_053_ev01_010	This is the girl.
+c6_053_ev01_011	Hmmm...
+c6_053_ev01_012	This girl is the Black Panther?
+c6_053_ev01_013	She does look tough, but she's not quite what I pictured for the Black Panther.
+c6_053_ev01_014	Who says I look tough?
+c6_053_ev01_015	Then again, maybe she is.
+c6_053_ev01_016	These three were the only ones found lying at the scene when your house was destroyed. All we know about the Black Panther of the Desert is that it's a woman.
+c6_053_ev01_017	And of the three, this girl is the only female.
+c6_053_ev01_018	If she set the bomb and didn't get away in time, then this girl could well be the Black Panther.
+c6_053_ev01_019	Hey, what are you talking about?
+c6_053_ev01_020	What's a Black Panther of the Desert?
+c6_053_ev01_021	Quiet!
+c6_053_ev01_022	Keep your mouth shut.
+c6_053_ev01_023	That's not fair!
+c6_053_ev01_024	You could at least tell us what's going on!
+c6_053_ev01_025	In any case, get that girl out of the cell.
+c6_053_ev01_026	No matter.
+c6_053_ev01_027	If she isn't the Black Panther, well, then I can just take her to Master Urgit's.
+c6_053_ev01_028	Yes, sir.
+c6_053_ev01_029	Wh-What are you going to do to me?
+c6_053_ev01_030	You're coming out of there.
+c6_053_ev01_031	Come on.
+c6_053_ev01_032	No! I won't!
+c6_053_ev01_033	What are you going to do with Chris!?
+c6_053_ev01_034	You're noisy.
+c6_053_ev01_035	Shut up and behave yourself.
+c6_053_ev01_036	If you don't do as you're told, that boy is as good as dead.
+c6_053_ev01_037	Julio...
+c6_053_ev01_038	Chris!
+c6_053_ev01_039	Let's go.
+c6_053_ev01_040	Chris...
+c6_053_ev02_001	Listen, I'm going to take a break, so don't go raising a fuss.
+c6_053_ev02_002	That goes for you, too. Got it?
+c6_053_ev02_003	...
+c6_053_ev02_004	Chris...
+c6_053_ev02_005	...
+c6_053_ev02_006	...
+c6_053_ev02_007	Tsk...
+c6_053_ev02_008	All I did was happen to walk past that house.
+c6_053_ev02_009	Man, this whole Black Panther business is a real pain.
+c6_053_ev02_010	Hey. Julio, was it?
+c6_053_ev02_011	...Huh?
+c6_053_ev02_012	Is that girl the Black Panther?
+c6_053_ev02_013	No, it's a mistake.
+c6_053_ev02_014	We made the pilgrimage to Oldos, and now we're on our way back home.
+c6_053_ev02_015	Hmm. I see.
+c6_053_ev02_016	I should've said before, but I'm Badatt. I'm a martial artist out to be the Fighting King.
+c6_053_ev02_017	Fighting King?
+c6_053_ev02_018	Martial artist?
+c6_053_ev02_019	It means I fight bare-handed, no weapons and no magic.
+c6_053_ev02_020	If you ask me, fighting by leaning on magic and gadgets is just plain cheating.
+c6_053_ev02_021	Whoops. This is no time to be going on about that.
+c6_053_ev02_022	Hey, what is this Black Panther of the Desert, anyway?
+c6_053_ev02_023	Some hothead who's started turning up lately.
+c6_053_ev02_024	Doesn't really steal anything, but they say the Panther sneaks into rich people's houses and leaves warning letters.
+c6_053_ev02_025	And if you don't heed the warning, it's ka-boom, like this time. Blows your house to bits.
+c6_053_ev02_026	That's crazy...
+c6_053_ev02_027	Thing is, the houses the Black Panther goes after all belong to crooked rich men. Plenty of townsfolk are cheering.
+c6_053_ev02_028	Take that Kandata. He runs an item shop, but since he's got the great merchant Urgit's ear, he charges sky-high prices.
+c6_053_ev02_029	And they say he's up to worse things behind the scenes.
+c6_053_ev02_030	Oh!
+c6_053_ev02_031	That girl they just took away. She's in big trouble.
+c6_053_ev02_032	Wh-What do we do...?
+c6_053_ev02_033	Come to think of it, they said if she's not the Black Panther, they'd just take her to Urgit's.
+c6_053_ev02_034	So she's not coming back?
+c6_053_ev02_035	Probably not.
+c6_053_ev02_036	Won't the Ghidonan soldiers do something about it?
+c6_053_ev02_037	You saw those soldiers just now. Ghidona's a land run by the great merchant Urgit. Merchants come before everybody.
+c6_053_ev02_038	W-We've got to go rescue her...
+c6_053_ev02_039	What are you so easygoing about? Before you fret over somebody else, you'd better worry about yourself.
+c6_053_ev02_040	Do you even know where you are?
+c6_053_ev03_001	Where?
+c6_053_ev03_002	This is underneath the arena.
+c6_053_ev03_003	In Baraka they make criminals fight and put it on as a show.
+c6_053_ev03_004	Meaning you and me might end up fighting each other.
+c6_053_ev03_005	What? But that's...
+c6_053_ev03_006	You against me is no contest. It'd be way too dull a match.
+c6_053_ev03_007	If the guards see it that way and wait for some better-suited criminal to turn up, we won't have to fight.
+c6_053_ev03_008	But then we'd never get out of here... Chris will be taken away!
+c6_053_ev03_009	I know!
+c6_053_ev03_010	We get them to make us fight!
+c6_053_ev03_011	We put on a good enough act of fighting, then watch for an opening and dash out of the arena.
+c6_053_ev03_012	Hmm, I get it.
+c6_053_ev03_013	You're pretty sharp. That way we just might break out of here.
+c6_053_ev03_014	Have you been behaving?
+c6_053_ev03_015	You haven't been cooking up any escape plots, have you?
+c6_053_ev03_016	...
+c6_053_ev03_017	Listen, you behave. Once your opponents are settled, we'll let you out of here.
+c6_053_ev03_018	...?
+c6_053_ev03_019	So they are going to make us fight in the arena.
+c6_053_ev03_020	Hey, if we win, you let us out of here, right?
+c6_053_ev03_021	Yeah, that's the deal.
+c6_053_ev03_022	In that case, I'd like to take on that brat.
+c6_053_ev03_023	He's just a child.
+c6_053_ev03_024	He's no match for the likes of you.
+c6_053_ev03_025	Nobody wants to watch a bout like that.
+c6_053_ev03_026	Hey, you, old man!
+c6_053_ev03_027	You figure if you fight me, you'll win easily and get out of here! Well, you've got another think coming.
+c6_053_ev03_028	What was that, you little brat? You're telling me you can beat me? Don't flatter yourself!
+c6_053_ev03_029	Picking on a kid like me to get yourself out of here is pretty cheap. You're really just a coward!
+c6_053_ev03_030	Look who's talking! You were about to cry a minute ago!
+c6_053_ev03_031	I bet everybody calls you a crybaby or something!
+c6_053_ev03_032	{F24}Like Crybaby Julio!
+c6_053_ev03_033	{F32}You take that back!
+c6_053_ev03_034	Ha-ha. Hit a sore spot, did I?
+c6_053_ev03_035	I'll beat you to a pulp!
+c6_053_ev03_036	All right, all right. That's enough of that.
+c6_053_ev03_037	I can't stand the racket.
+c6_053_ev03_038	Still, a match between you two might be fun to watch.
+c6_053_ev03_039	I'll think it over.
+c6_053_ev04_001	That was some fine acting.
+c6_053_ev04_002	Perfect.
+c6_053_ev04_003	...
+c6_053_ev04_004	What's the matter?
+c6_053_ev04_005	...I'm not a crybaby.
+c6_053_ev04_006	S-Sorry. It was just an act.
+c6_053_ev04_007	You mean it?
+c6_053_ev04_008	Yeah, I mean it.
+c6_053_ev04_009	Now that guard's sure to think a bout between you and me would be fun.
+c6_053_ev04_010	Yeah.
+c6_053_ev04_011	Looks like it'll go according to plan.
+c6_053_ev04_012	Well, let's not rush. We'll bide our time. All that's left is to pray the match starts as soon as possible.
+c6_004_ev_001	{x14}{N}East: Sandview Checkpoint, 57 milo{N}West: Baraka, 955 milo
+c6_054_ev_001	Fwaaahhh...
+c6_054_ev_002	Slept like a log.
+c6_054_ev_003	I was so worried about Chris I couldn't sleep.
+c6_054_ev_004	Shh.
+c6_054_ev_005	We'll get your match going right away.
+c6_054_ev_006	Wait here.
+c6_054_ev_007	Hurry it up. My arm's getting rusty.
+c6_054_ev_008	You're in luck. Your first bout's against a kid.
+c6_054_ev_009	Tsk, that's no fun.
+c6_054_ev_010	(Wh-What does that mean...?)
+c6_054_ev_011	We caught Gajo and Gojo, a pair of highway robbers.
+c6_054_ev_012	The first match is Badatt against Gojo. The second is Gajo against you.
+c6_054_ev_013	Don't you worry. If you beat Gajo and Badatt beats Gojo, you'll get to fight Badatt at last.
+c6_054_ev_014	This is getting good.
+c6_054_ev_015	(What!? There goes the plan...)
+c6_054_ev_016	As soon as the arena's ready, we'll start the matches.
+c6_054_ev_017	The crowd's already worked up.
+c6_054_ev_018	Right, time for the first match.
+c6_054_ev_019	All right, out you go.
+c6_054_ev_020	Don't go losing before you get to fight me.
+c6_054_ev_021	...
+c6_055_ev_001	In the west corner, the roughneck, Badatt!
+c6_055_ev_002	In the east corner, the highway robber, Gojo!
+c6_055_ev_003	{x14}{N}The crowd roared all the louder as the referee called their names.
+c6_055_ev_004	Begin!
+c6_055_ev_005	Hey, pal. Don't tell me you're done already.
+c6_055_ev_006	Huff, huff... Took four hits right off the bat.
+c6_055_ev_007	About time I got serious.
+c6_055_ev_008	The first match goes to Badatt!
+c6_056_ev_001	That lout's going to be laid up for a good long while.
+c6_056_ev_002	(D-Don't talk to me...)
+c6_056_ev_003	(My heart's pounding right now...)
+c6_056_ev_004	All right, you're up next.
+c6_056_ev_005	Get out there. The crowd's getting tired of waiting.
+c6_056_ev_006	{x14}{LIMPA}Julio's heart was hammering.{N}He had fought monsters many times,{N}but never before had he fought a hardened villain.{N}And he had to do it all alone...
+c6_056_ev_007	The plan he had made with Badatt could not go ahead unless he won this match. No matter what, he had to win.
+c6_056_ev_008	Right!
+c6_056_ev_009	{x14}{LIMPA}{N}Julio forced himself to get fired up.
+c6_056_ev_010	Think he'll be all right?
+c6_057_ev_001	In the west corner, the mystery traveler, Julio!
+c6_057_ev_002	In the east corner, the highway robber, Gajo!
+c6_057_ev_003	{x14}{N}The crowd roared all the louder as the referee called their names.
+c6_057_ev_004	Begin!
+c6_057_ev_005	Try taking this!
+c6_057_ev_006	Urp... I-I'm feeling sick.
+c6_057_ev_007	Owww.
+c6_057_ev_008	Why, you... Now you've done it!
+c6_057_ev_009	Hah!
+c6_057_ev_010	The second match goes to Julio!
+c6_057_ev_011	{x14}{LIMPA}{N}Julio had beaten Gajo.
+c6_057_ev_012	Now, as soon as contestant Badatt is ready, we will go straight on to the third match.
+c6_057_ev_013	Contestant Julio, please wait in the west corner.
+c6_057_ev_014	(Whew...)
+c6_057_ev_015	(Badatt... I wonder if he'll keep his promise...)
+c6_008_ev_001	{x14}{N}South: Sandview Checkpoint, 949 milo{N}North: Baraka, 63 milo
+c6_008_ev_002	{x14}{N}Southeast: Tirasweel Public Corp.   Who knows how many milo
+c6_058_ev01_001	And now, today's main event!
+c6_058_ev01_002	In the west corner, the mystery traveler, Julio!
+c6_058_ev01_003	In the east corner, the roughneck, Badatt!
+c6_058_ev01_004	{x14}{N}At the referee's call, the crowd went wilder than ever.
+c6_058_ev01_005	Begiiin!
+c6_058_ev01_006	(Julio, where do you think you're swinging?)
+c6_058_ev01_007	(You're overdoing it. It looks fake.)
+c6_058_ev01_008	(Y-You think so?)
+c6_058_ev01_009	(Trust my skill.)
+c6_058_ev01_010	(Never mind that. What do we do?)
+c6_058_ev01_011	(Watch for an opening, then we dash out the north exit.)
+c6_058_ev01_012	(Yeah, got it.)
+c6_058_ev01_013	Yah!
+c6_058_ev01_014	(It's no good...)
+c6_058_ev01_015	(There's a soldier keeping watch...)
+c6_058_ev01_016	(Oww, that smarts.)
+c6_058_ev01_017	(You didn't have to hit me that hard.)
+c6_058_ev01_018	(That's not what you said a minute ago.)
+c6_058_ev01_019	(Never mind that. It doesn't look like we can get out.)
+c6_058_ev01_020	(It's no use. There's a soldier at the exit.)
+c6_058_ev01_021	(Guess we fake it a while longer and wait for our chance.)
+c6_058_ev01_022	(If the fight drags on, they'll get suspicious.)
+c6_058_ev01_023	(Then how about you lose to me?)
+c6_058_ev01_024	(No, I don't want to.)
+c6_058_ev01_025	(Then all we can do is wait and see.)
+c6_058_ev01_026	(Yeah.)
+c6_058_ev01_027	Yaaah!{N}{x18}Badatt{N}{x1F}Hiyaaah!
+c6_058_ev01_028	Ouch!
+c6_058_ev01_029	Julio's not half bad.
+c6_058_ev01_030	{x14}{N}Julio and Badatt grew more and more heated,
+c6_058_ev01_031	and the whole arena grew more excited right along with them.
+c6_058_ev01_032	But just then...
+c6_058_ev01_033	Huh?
+c6_058_ev01_034	Huh...?
+c6_058_ev01_035	Julio, now!
+c6_058_ev01_036	Here's our chance.
+c6_058_ev01_037	Yep, got it.
+c6_058_ev01_038	You two, this way.
+c6_058_ev01_039	Huh?
+c6_058_ev02_001	Looking like that, you'll be caught by your pursuers in no time. Come to my house for now.
+c6_058_ev02_002	Hurry!
+c6_059_ev_001	W-Well, hello, Nadje.
+c6_059_ev_002	Good day to you.
+c6_059_ev_003	Hello.
+c6_059_ev_004	Was there something you wanted with me?
+c6_059_ev_005	Yes.
+c6_059_ev_006	My friends want to go to Ghidonel, but they're in a fix. They're told nobody gets through until the Black Panther is caught.
+c6_059_ev_007	It's Kandata's order, isn't it? Even someone like you couldn't go against an order, I suppose...
+c6_059_ev_008	{x14}{LIMPA}{N}Nadje put on a troubled face.
+c6_059_ev_009	A-Aw, when you look so troubled, Nadje, it makes me sad, too...
+c6_059_ev_010	Cheer up. Why, what's the harm if a traveler or two gets through?
+c6_059_ev_011	Go right on through.
+c6_059_ev_012	Oh, really? You're so dependable... Thank you.
+c6_059_ev_013	Oh, not at all. Ha ha... ha ha...
+c6_059_ev_014	He says you may go through. Isn't that nice?
+c6_059_ev_015	Yeah. Thank you, Nadje.
+c6_059_ev_016	Take care.
+c6_059_ev_017	By Kandata's order, no traveler may come or go until the Black Panther of the Desert is caught.
+c6_059_ev_018	You'll be staying in this town for a while.
+c6_059_ev_019	Huh? Did you forget something?
+c6_059_ev_020	Didn't you go out a little while ago? And now you're back.
+c6_059_ev_021	Nadje went back home.
+c6_059_ev_022	Heh heh... She says I'm dependable.
+c6_059_ev_023	Sure, sure. Go through as much as you like.
+c6_059_ev_024	Dependable old me gave you permission.
+c6_059_ev_025	Don't mind a thing, just go on through.
+c6_059_ev_026	Travelers of unknown background may not come or go.
+c6_059_ev_027	You'll be staying in this town a while, until the Black Panther of the Desert is caught.
+c6_059_np_001	There are two roads from this town to Ghidonel.
+c6_059_np_002	One goes out to the north and through the ruins.
+c6_059_np_003	The other goes out to the west and takes the long way around.
+c6_059_np_004	There's not much to choose between them.
+c6_059_np_005	You might get lost on the north road through the ruins, but there aren't many monsters, and you might even find some treasure.
+c6_059_np_006	You may run into monsters on the western highway, but you won't lose your way.
+c6_059_np_007	I couldn't say which one I'd recommend.
+c6_059_np_008	I saw Kandata leaving town with a girl.
+c6_059_np_009	He's gone to Ghidonel, I'm sure of it.
+c6_059_np_010	Hm?
+c6_059_np_011	You two... I feel like I've seen you somewhere before...
+c6_059_np_012	You're imagining it.
+c6_059_np_013	Yeah. Must be my imagination.
+c6_059_np_014	A little while ago some fellows slipped out of the arena. If you were them, you wouldn't be strolling around bold as brass, now would you?
+c6_059_np_015	Still, you two...
+c6_059_np_016	I can't help thinking you look like the pair that ran off from here...
+c6_059_np_017	You're imagining it.
+c6_059_np_018	Yeah, you're right.
+c6_048_ev_001	So this is the town of Baraka.
+c6_048_ev_002	Even out in this harsh desert, people build their towns and make a sturdy life of it.
+c6_048_ev_003	It looks like a peaceful town.
+c6_048_ev_004	I wonder what they're all in such a hurry about.
+c6_063_ev01_001	Oh? Did you come through the ruins?
+c6_063_ev01_002	I'm surprised you didn't get lost.
+c6_063_ev01_003	We did get lost.
+c6_063_ev01_004	Thought so.
+c6_063_ev01_005	The paths in those ruins are a tangle.
+c6_063_ev01_006	Welcome. This is Ghidonel, the free-trade town.
+c6_063_ev01_007	This is Ghidonel, the free-trade town.
+c6_063_ev01_008	Well, take your time and enjoy your stay.
+c6_063_ev01_009	Head south from here, through the ruins, and you'll come to the town of Baraka.
+c6_063_ev01_010	Oh, I get it. If you come through the ruins, you end up here.
+c6_063_ev01_011	This is the road through the ruins to Baraka.
+c6_063_ev01_012	Well, do take your time and enjoy your stay.
+c6_063_ev01_013	Go out this way and the western highway will take you to Baraka.
+c6_063_ev01_014	So the western highway led here.
+c6_063_ev01_015	This is the western road to Baraka.
+c6_063_ev01_016	Even if we went back to Baraka this way, they wouldn't let us in.
+c6_063_ev01_017	We can't leave Ghidonel until we've rescued Chris.
+c6_063_ev01_018	What is it?
+c6_063_ev01_019	Master Urgit's residence lies ahead. The public is not admitted.
+c6_063_ev01_020	If you had some rare tribute, I might let you through, but Master Urgit isn't pleased by just any old thing.
+c6_063_ev01_021	You don't appear to have anything Master Urgit would be especially pleased with.
+c6_063_ev01_022	In that case, I can't give you permission to pass.
+c6_063_ev01_023	Go through if you like.
+c6_063_ev01_024	This is a land of free trade. Everyone may come and go as they please.
+c6_063_ev01_025	Step right up, step right up!
+c6_063_ev01_026	Come one, come all, come and have a look! Bargains galore!
+c6_063_ev01_027	Heeey, heeey, step right uuup!
+c6_063_ev01_028	From fresh fruit and vegetables to crockery, we've got it allll!
+c6_063_ev01_029	Now, now, now, now!
+c6_063_ev01_030	If you've no business pressing and nowhere to rush, step right up and have a look!
+c6_063_ev01_031	From southern-born mangoes to plump, bouncy, bouncy papayas, the fruits of the world, all in a row!
+c6_063_ev01_032	You there, mister, come have a look!
+c6_063_ev01_033	What you're dying to see is the ladies' bath!
+c6_063_ev01_034	What you're itching to climb is the bathhouse chimney, and there you have it!
+c6_063_ev01_035	They're awfully lively around here.
+c6_063_ev02_001	Welcome.
+c6_063_ev02_002	This is the item wholesaler run directly by the great merchant Urgit.
+c6_063_ev02_003	And which shop might you be with?
+c6_063_ev02_004	Huh? Shop...?
+c6_063_ev02_005	Oh, you're not with a shop? This is a wholesale house, where shops deal with shops. We don't sell retail.
+c6_063_ev02_006	Dear me, heh, heh, heh. You've made a mistake.
+c6_063_ev02_007	Then put up a sign saying so out front.
+c6_063_ev02_008	My, my. How very frightening...
+c6_063_ev02_009	We do not do business with anyone but retail shopkeepers.
+c6_063_ev02_010	If you want an item shop for ordinary folk, there is one in the northwest of town.
+c6_063_ev02_011	So very sorry.
+c6_063_ev02_012	Why, hello there.
+c6_063_ev02_013	You here to stock up, too?
+c6_063_ev02_014	If it's lodging you're after, there's one room free, so help yourselves.
+c6_063_ev02_015	What, it doesn't cost anything?
+c6_063_ev02_016	This inn and tavern here was set up for merchants on buying trips, see.
+c6_063_ev02_017	Stay for free if you like. It's no skin off my nose. I don't mind.
+c6_063_ev02_018	If it's lodging you're after, there's one room free, so help yourselves.
+c6_063_ev02_019	But we've got to hurry and save Chris.
+c6_063_ev02_020	Yeah, but we need a tribute to get inside.
+c6_063_ev02_021	For now, let's take it easy in the room and think about what to bring as tribute.
+c6_063_ev02_022	You're right.
+c6_063_ev02_023	Well then, we'll take you up on that.
+c6_063_ev02_024	But we've got to hurry and save Chris.
+c6_063_ev02_025	Yeah.
+c6_063_ev02_026	This is the Chapel. If any among you can use Chapel magic, I will grant it to you.
+c6_063_ev02_027	Whom shall I bestow it upon?
+c6_063_ev02_028	Which spell do you wish for?
+c6_063_ev02_029	{MAGIA}, is it?
+c6_063_ev02_030	May the blessing of Chapel magic be with you.
+c6_063_ev03_001	Yes, welcome.
+c6_063_ev03_002	Every weapon we sell is top quality.
+c6_063_ev03_003	No matter what desert monster jumps you, with a weapon from our shop in your hand, you've got nothing to worry about.
+c6_063_ev03_004	What is it you're after?
+c6_063_ev03_005	{ITEM}, eh? That'll be {PRECO}.
+c6_063_ev03_006	What can I take off your hands?
+c6_063_ev03_007	{ITEM}, is it? That'd be {MEIO_PRECO}, then.
+c6_063_ev03_008	The rate's 16 pia to the goa. All right by you?
+c6_063_ev03_009	That's {NUM} in all.
+c6_063_ev03_010	Bring me some lapica, would you?
+c6_063_ev03_011	Is there anything else I can do for you?
+c6_063_ev03_012	Come again, now.
+c6_063_ev03_013	Welcome.
+c6_063_ev03_014	This is the retail counter for the general public.
+c6_063_ev03_015	What may I get for you?
+c6_063_ev03_016	{ITEM}, is it? That will be {PRECO}.
+c6_063_ev03_017	What would you like us to take off your hands?
+c6_063_ev03_018	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c6_063_ev03_019	The exchange rate is 16 pia to the goa. Will that do?
+c6_063_ev03_020	That comes to {NUM} in all.
+c6_063_ev03_021	You have no lapica, I see. Once you have saved some, please come by any time.
+c6_063_ev03_022	Is there anything else I can do for you?
+c6_063_ev03_023	Thank you very much.
+c6_064_ev03_001	Yes, welcome.
+c6_064_ev03_002	Every weapon we sell is top quality.
+c6_064_ev03_003	No matter what desert monster jumps you, with a weapon from our shop in your hand, you've got nothing to worry about.
+c6_064_ev03_004	What is it you're after?
+c6_064_ev03_005	{ITEM}, eh? That'll be {PRECO}.
+c6_064_ev03_006	What can I take off your hands?
+c6_064_ev03_007	{ITEM}, is it? That'd be {MEIO_PRECO}, then.
+c6_064_ev03_008	The rate's 16 pia to the goa. All right by you?
+c6_064_ev03_009	That's {NUM} in all.
+c6_064_ev03_010	Bring me some lapica, would you?
+c6_064_ev03_011	Is there anything else I can do for you?
+c6_064_ev03_012	Come again, now.
+c6_064_ev03_013	Welcome.
+c6_064_ev03_014	This is the retail counter for the general public.
+c6_064_ev03_015	What may I get for you?
+c6_064_ev03_016	{ITEM}, is it? That will be {PRECO}.
+c6_064_ev03_017	What would you like us to take off your hands?
+c6_064_ev03_018	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c6_064_ev03_019	The exchange rate is 16 pia to the goa. Will that do?
+c6_064_ev03_020	That comes to {NUM} in all.
+c6_064_ev03_021	You have no lapica, I see. Once you have saved some, please come by any time.
+c6_064_ev03_022	Is there anything else I can do for you?
+c6_064_ev03_023	Thank you very much.
+c6_063_np_001	I am a proud gate guard, keeping watch over Master Urgit's residence.
+c6_063_np_002	The stalls in this town are always piled with goods. My eyes just don't know where to look.
+c6_063_np_003	What shall I make for supper...?
+c6_063_np_004	It's really something.
+c6_063_np_005	Ghidonel's a town in the middle of the desert, and it's always overflowing with things like this.
+c6_063_np_006	That Urgit's power is really something.
+c6_063_np_007	Take a walk through here and you'll find just about anything you need.
+c6_063_np_008	That's a free-trade town for you.
+c6_063_np_009	I wonder if anybody's selling something tasty...
+c6_063_np_010	I don't suppose there'd be any figs out on the stalls...
+c6_063_np_011	They're selling all sorts of things, but lately figs are the one thing you never see.
+c6_063_np_012	The crop must have been really bad.
+c6_063_np_013	Ahhh, I want a fig.
+c6_063_np_014	I hear some fellow named Kandata has come from Baraka to Urgit's mansion.
+c6_063_np_015	Plotting some dirty deed, I expect...
+c6_063_np_016	There aren't many good men among the rich.
+c6_063_np_017	You two watch yourselves.
+c6_063_np_018	You can't get into Urgit's mansion without some kind of tribute. What a greedy, nasty man.
+c6_063_np_019	Don't tell anyone I was bad-mouthing him.
+c6_063_np_020	There'd be real trouble if the soldiers found out.
+c6_063_np_021	Well, have you come to stock up, too?
+c6_063_np_022	Ghidonel has a thriving market. It makes buying goods so easy, and I'm truly grateful.
+c6_063_np_023	If you want advice on buying, I'm happy to help. I may not look it, but I've got a good eye.
+c6_063_np_024	I came here to stock up on tools.
+c6_063_np_025	This town has a wholesaler, which is a real help.
+c6_063_np_026	If only the wholesaler here would knock a bit more off the price, I'd have no complaints.
+c6_063_np_027	Huh? What is it?
+c6_063_np_028	Whoaaa...!
+c6_063_np_029	What's wrong with you?
+c6_063_np_030	Just now you stayed sitting down and spun right around to face us.
+c6_063_np_031	Oh, that.
+c6_063_np_032	Amazing...
+c6_063_np_033	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_063_np_034	Mmmh... Turning that fast has made me queasy. Sorry, leave me be for a bit.
+c6_064_ev01_001	Well, do take your time and enjoy your stay.
+c6_064_ev01_002	Go out this way and the western highway will take you to Baraka.
+c6_064_ev01_003	So the western highway led here.
+c6_064_ev01_004	This is the western road to Baraka.
+c6_064_ev01_005	That's right. Everyone staying here has come to buy goods, haven't they?
+c6_064_ev01_006	Then they might know of something rare enough to satisfy the gatekeeper at Urgit's.
+c6_064_ev01_007	That's true.
+c6_064_ev01_008	Let's go and ask the neighbors.
+c6_064_ev01_009	Hi there, what is it?
+c6_064_ev01_010	There's something we'd like you to tell us.
+c6_064_ev01_011	What's something so precious right now that anybody in this country would call it rare, no question?
+c6_064_ev01_012	Ah, you want some buying advice.
+c6_064_ev01_013	Let's see. There are plenty of valuable things in the world, but right now, without a doubt, it's figs.
+c6_064_ev01_014	Figs?
+c6_064_ev01_015	Those things?
+c6_064_ev01_016	Yes. Don't turn up your nose at them.
+c6_064_ev01_017	For some reason, it's only the figs that failed this year.
+c6_064_ev01_018	There simply aren't any on the market.
+c6_064_ev01_019	The people of Ghidona know what figs taste like. They'd give their right arm for one, no matter how much pia it cost.
+c6_064_ev01_020	Anyone would be overjoyed to get a fig.
+c6_064_ev01_021	If we show up with figs as a present, do you think even Urgit would let us into the mansion?
+c6_064_ev01_022	Why, of course. Rich people have refined palates. He'll be thrilled.
+c6_064_ev01_023	Even if we went back to Baraka this way, they wouldn't let us in.
+c6_064_ev01_024	We can't leave Ghidonel until we've rescued Chris.
+c6_064_ev01_025	This is Ghidonel, the free-trade town.
+c6_064_ev01_026	Well, take your time and enjoy your stay.
+c6_064_ev01_027	Head south from here, through the ruins, and you'll come to the town of Baraka.
+c6_064_ev01_028	Oh, I get it. If you come through the ruins, you end up here.
+c6_064_ev01_029	This is the road through the ruins to Baraka.
+c6_064_ev01_030	You don't appear to have anything Master Urgit would be especially pleased with.
+c6_064_ev01_031	In that case, I can't give you permission to pass.
+c6_064_ev01_032	Go through if you like.
+c6_064_ev01_033	This is a land of free trade. Everyone may come and go as they please.
+c6_049_ev01_001	{x14}Once out of the arena, Julio and Badatt let the mysterious woman lead the way and, for the time being, took shelter in her house.
+c6_049_ev01_002	I'm Nadje. You'll be safe inside this house.
+c6_049_ev01_003	Thank you.
+c6_049_ev01_004	Why did you help us out?
+c6_049_ev01_005	Because I know you're not the ones who destroyed Kandata's house.
+c6_049_ev01_006	I couldn't stand by while innocent people were held prisoner...
+c6_049_ev01_007	Hmm, I see. Much obliged.
+c6_049_ev01_008	Hey, Nadje, you don't happen to know a girl named Chris, do you?
+c6_049_ev01_009	Chris?
+c6_049_ev01_010	Her name's Christina. She got caught in the blast and was with us as far as the jail, but then a man called Kandata took her away.
+c6_049_ev01_011	Oh, no, Kandata...
+c6_049_ev01_012	That's terrible.
+c6_049_ev01_013	Kandata is a very bad man. I'm worried...
+c6_049_ev01_014	Now that you mention it, I've heard a rumor that Kandata is looking for a housemaid for Urgit, the great merchant in Ghidonel, the next town...
+c6_049_ev01_015	You don't suppose he took her to Ghidonel...
+c6_049_ev01_016	This is bad. We've got to find out the truth fast, and if that's how it is, rescue her in a hurry.
+c6_049_ev01_017	What? Badatt, you'll help us?
+c6_049_ev01_018	Of course I will. Now that I know all that, I can't just look the other way.
+c6_049_ev01_019	I don't train to fight just to get strong. I'm toughening myself up so I can get strong and help people. Leave it to me.
+c6_049_ev01_020	That's so neat.
+c6_049_ev01_021	Well, yeah.
+c6_049_ev01_022	{x14}{N}Badatt joined the party.
+c6_049_ev01_023	I know, put these on.
+c6_049_ev01_024	{x14}{LIMPA}{N}Nadje held out two veils.
+c6_049_ev01_025	If you hide your faces with these, you can move about town freely.
+c6_049_ev01_026	That's a big help.
+c6_049_ev01_027	Thank you.
+c6_049_ev01_028	{x14}{LIMPA}{N}Julio and Badatt tried on the veils.
+c6_049_ev01_029	They suit you both quite well.
+c6_049_ev01_030	Now you can walk the streets without worry.
+c6_049_ev01_031	Kandata's houses are the two just east of this one. One was destroyed by the Black Panther of the Desert, but the other is still an item shop.
+c6_049_ev01_032	You might hear some news of Chris at the shop.
+c6_049_ev01_033	Yeah. Thanks for everything, Nadje.
+c6_049_ev01_034	We'll go and check out Kandata's item shop right away.
+c6_049_ev01_035	Oh, it's you two.
+c6_049_ev01_036	What's up?
+c6_049_ev01_037	We just got a little homesick for town and came back, that's all.
+c6_049_ev01_038	We're not lost.
+c6_049_ev01_039	Well, that's all right, then.{N}
+c6_064_ev02_001	Hey, have you got any figs?
+c6_064_ev02_002	Figs?
+c6_064_ev02_003	No chance of that.
+c6_064_ev02_004	The fig crop failed this year. You can hardly get hold of one these days.
+c6_064_ev02_005	How about an apple, mister? They're good.
+c6_064_ev02_006	Julio, all this hunting for figs has left my throat kind of dry...
+c6_064_ev02_007	There's got to be a well around somewhere.
+c6_064_ev02_008	Let's get a drink of water.
+c6_064_ev02_009	Heeey, heeey, step right uuup!
+c6_064_ev02_010	From fresh fruit and vegetables to crockery, we've got it allll!
+c6_064_ev02_011	Got it all, have you?
+c6_064_ev02_012	So you don't sell figs?
+c6_064_ev02_013	Urk.
+c6_064_ev02_014	You did say you've got it all, didn't you?
+c6_064_ev02_015	Now you've got me there.
+c6_064_ev02_016	You don't sell them?
+c6_064_ev02_017	The fig crop failed.
+c6_064_ev02_018	This year even those of us in the trade aren't likely to get a taste.
+c6_064_ev02_019	Hey, hey, don't you sell any figs?
+c6_064_ev02_020	Figs?
+c6_064_ev02_021	Kid, that's asking the impossible.
+c6_064_ev02_022	Fig crop's bad this year. We're lucky if two or three a month make it to this town.
+c6_064_ev02_023	Figs, eh? That's a tall order for an old street peddler like yours truly.
+c6_064_ev02_024	Welcome.
+c6_064_ev02_025	This is the item wholesaler run directly by the great merchant Urgit.
+c6_064_ev02_026	And which shop might you be with?
+c6_064_ev02_027	Huh? Shop...?
+c6_064_ev02_028	Oh, you're not with a shop? This is a wholesale house, where shops deal with shops. We don't sell retail.
+c6_064_ev02_029	Dear me, heh, heh, heh. You've made a mistake.
+c6_064_ev02_030	Then put up a sign saying so out front.
+c6_064_ev02_031	My, my. How very frightening...
+c6_064_ev02_032	We do not do business with anyone but retail shopkeepers.
+c6_064_ev02_033	If you want an item shop for ordinary folk, there is one in the northwest of town.
+c6_064_ev02_034	So very sorry.
+c6_064_ev02_035	Well, make yourselves at home.
+c6_064_ev02_036	This is the Chapel. If any among you can use Chapel magic, I will grant it to you.
+c6_064_ev02_037	Whom shall I bestow it upon?
+c6_064_ev02_038	Which spell do you wish for?
+c6_064_ev02_039	{MAGIA}, is it?
+c6_064_ev02_040	May the blessing of Chapel magic be with you.
+c6_064_np_001	I am a proud gate guard, keeping watch over Master Urgit's residence.
+c6_064_np_002	The stalls in this town are always piled with goods. My eyes just don't know where to look.
+c6_064_np_003	What shall I make for supper...?
+c6_064_np_004	It's really something.
+c6_064_np_005	Ghidonel's a town in the middle of the desert, and it's always overflowing with things like this.
+c6_064_np_006	That Urgit's power is really something.
+c6_064_np_007	Take a walk through here and you'll find just about anything you need.
+c6_064_np_008	That's a free-trade town for you.
+c6_064_np_009	I wonder if anybody's selling something tasty...
+c6_064_np_010	I don't suppose there'd be any figs out on the stalls...
+c6_064_np_011	They're selling all sorts of things, but lately figs are the one thing you never see.
+c6_064_np_012	The crop must have been really bad.
+c6_064_np_013	Ahhh, I want a fig.
+c6_064_np_014	I hear some fellow named Kandata has come from Baraka to Urgit's mansion.
+c6_064_np_015	Plotting some dirty deed, I expect...
+c6_064_np_016	There aren't many good men among the rich.
+c6_064_np_017	You two watch yourselves.
+c6_064_np_018	You can't get into Urgit's mansion without some kind of tribute. What a greedy, nasty man.
+c6_064_np_019	Don't tell anyone I was bad-mouthing him.
+c6_064_np_020	There'd be real trouble if the soldiers found out.
+c6_064_np_021	I came here to stock up on tools.
+c6_064_np_022	This town has a wholesaler, which is a real help.
+c6_064_np_023	If only the wholesaler here would knock a bit more off the price, I'd have no complaints.
+c6_064_np_024	Huh? What is it?
+c6_064_np_025	Whoaaa...!
+c6_064_np_026	What's wrong with you?
+c6_064_np_027	Just now you stayed sitting down and spun right around to face us.
+c6_064_np_028	Oh, that.
+c6_064_np_029	Amazing...
+c6_064_np_030	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_064_np_031	Hm?
+c6_064_np_032	Ah, if you mean the most prized thing around here right now, that'd be figs, of course.
+c6_064_np_033	Anyone would be overjoyed to get a fig.
+c6_065_ev_001	Phewww.
+c6_065_ev_002	Ahh, that's good!
+c6_065_ev_003	But this is no time to be drinking water.
+c6_065_ev_004	We've got to hurry and find a fig, get into Urgit's mansion, and rescue Chris.
+c6_065_ev_005	Yeah, but we could look all we like for a fig and there might not be one.
+c6_065_ev_006	Wouldn't it be better to hunt for some other rare thing?
+c6_065_ev_007	Well, if there's some other rare thing, that'd be fine, too...
+c6_065_ev_008	Julio.
+c6_065_ev_009	Huh?
+c6_065_ev_010	I caught it without even thinking, but...?
+c6_065_ev_011	Could it be...? A-Another b-b-bomb!?
+c6_065_ev_012	What do I do, what do I do...?
+c6_065_ev_013	Chuck it down the well.
+c6_065_ev_014	Good idea.
+c6_065_ev_015	Wait.
+c6_065_ev_016	That's not a bomb.
+c6_065_ev_017	Huh?
+c6_065_ev_018	Nadje.
+c6_065_ev_019	Nadje? I was not-je expecting you!
+c6_065_ev_020	Was that a joke?
+c6_065_ev_021	We had the same idea, it seems.
+c6_065_ev_022	Take a good look at it.
+c6_065_ev_023	{x14}{LIMPA}{N}What they had taken for a bomb was a fig.
+c6_065_ev_024	All right! A fig!
+c6_065_ev_025	Good thing... I didn't throw it away.
+c6_065_ev_026	What are you doing here?
+c6_065_ev_027	There are too many eyes here. Let's go somewhere else.
+c6_065_ev_028	Yeah.
+c6_065_ev_029	Then let's go to our room at the inn.
+c6_066_ev01_001	Well, do take your time and enjoy your stay.
+c6_066_ev01_002	Go out this way and the western highway will take you to Baraka.
+c6_066_ev01_003	So the western highway led here.
+c6_066_ev01_004	This is the western road to Baraka.
+c6_066_ev01_005	I came after you.
+c6_066_ev01_006	Why?
+c6_066_ev01_007	It just worried me too much, sending the two of you off to Urgit alone...
+c6_066_ev01_008	Urgit is a villain through and through, you see.
+c6_066_ev01_009	When I thought about you two, I couldn't sit still, so I came chasing after you.
+c6_066_ev01_010	Aw, we'll be just fine. You might worry if it was only Julio, but he's got Badatt with him.
+c6_066_ev01_011	A villain or two? I'll flatten them in no time flat.
+c6_066_ev01_012	I can do it, too, in no time flat and a half!
+c6_066_ev01_013	My, how brave you are.
+c6_066_ev01_014	I had heard that Urgit won't see a guest who brings no tribute,
+c6_066_ev01_015	so I went looking for a fig, which they say is the rarest thing in Ghidona just now.
+c6_066_ev01_016	Then can we really have it?
+c6_066_ev01_017	Yes. Please use it to get Chris out of there, and quickly.
+c6_066_ev01_018	We owe you one.
+c6_066_ev01_019	I can't carry any more. I'll throw something away.
+c6_066_ev01_020	{x14}{LIMPA}{N}Julio got {ITEM}.
+c6_066_ev01_021	I'm amazed you found one.
+c6_066_ev01_022	The merchants' orchards had a poor crop, but one or two can still be found growing wild.
+c6_066_ev01_023	Now, let's go and rescue Chris.
+c6_066_ev01_024	You're coming with us, Nadje?
+c6_066_ev01_025	No.
+c6_066_ev01_026	This is Urgit we're talking about. There's no telling what dirty tricks he'll try.
+c6_066_ev01_027	He might put you in danger, Nadje, so absolutely not.
+c6_066_ev01_028	Yeah, you're right.
+c6_066_ev01_029	...
+c6_066_ev01_030	...All right.
+c6_066_ev01_031	Then I'll wait here in this room.
+c6_066_ev01_032	Yeah, that's best.
+c6_066_ev01_033	Well, Julio, shall we get going?
+c6_066_ev01_034	Yeah.
+c6_066_ev01_035	Thank you for the fig, Nadje. Now we can get into Urgit's mansion.
+c6_066_ev01_036	Urgit is a villain through and through. Please be careful.
+c6_066_ev01_037	The Pholthia border is out the north exit.
+c6_066_ev01_038	Even if we went back to Baraka this way, they wouldn't let us in.
+c6_066_ev01_039	We can't leave Ghidonel until we've rescued Chris.
+c6_066_ev01_040	Let's hurry. I'm worried about the Pholthia border.
+c6_066_ev02_001	This is Ghidonel, the free-trade town.
+c6_066_ev02_002	Well, take your time and enjoy your stay.
+c6_066_ev02_003	Head south from here, through the ruins, and you'll come to the town of Baraka.
+c6_066_ev02_004	Oh, I get it. If you come through the ruins, you end up here.
+c6_066_ev02_005	This is the road through the ruins to Baraka.
+c6_066_ev02_006	Oh, it's you. You're free to pass through here now.
+c6_066_ev02_007	Go right ahead. Pass through as you please.
+c6_066_ev02_008	Why, that's... Isn't that a fig!? I'm amazed you got hold of one.
+c6_066_ev02_009	Master Urgit will surely be pleased with that. Very well, you have permission to pass.
+c6_066_ev02_010	You two may pass.
+c6_066_ev02_011	Go through if you like.
+c6_066_ev02_012	This is a land of free trade. Everyone may come and go as they please.
+c6_066_ev02_013	Step right up, step right up!
+c6_066_ev02_014	Come one, come all, come and have a look! Bargains galore!
+c6_066_ev02_015	Heeey, heeey, step right uuup!
+c6_066_ev02_016	From fresh fruit and vegetables to crockery, if it's not a fig, we've got it allll!
+c6_066_ev02_017	Hey there, mister. Sorry to say we've no figs, but we've got all sorts of other things.
+c6_066_ev02_018	Do take a peek before you go.
+c6_066_ev02_019	We do not do business with anyone but retail shopkeepers.
+c6_066_ev02_020	If you want an item shop for ordinary folk, there is one in the northwest of town.
+c6_066_ev02_021	So very sorry.
+c6_066_ev02_022	Well, make yourselves at home.
+c6_066_ev02_023	This is the Chapel. If any among you can use Chapel magic, I will grant it to you.
+c6_066_ev02_024	Whom shall I bestow it upon?
+c6_066_ev02_025	Which spell do you wish for?
+c6_066_ev02_026	{MAGIA}, is it?
+c6_066_ev02_027	May the blessing of Chapel magic be with you.
+c6_066_ev02_028	Yes, welcome.
+c6_066_ev02_029	Every weapon we sell is top quality.
+c6_066_ev02_030	No matter what desert monster jumps you, with a weapon from our shop in your hand, you've got nothing to worry about.
+c6_066_ev02_031	What is it you're after?
+c6_066_ev02_032	{ITEM}, eh? That'll be {PRECO}.
+c6_066_ev02_033	What can I take off your hands?
+c6_066_ev02_034	{ITEM}, is it? That'd be {MEIO_PRECO}, then.
+c6_066_ev02_035	The rate's 16 pia to the goa. All right by you?
+c6_066_ev02_036	That's {NUM} in all.
+c6_066_ev02_037	Bring me some lapica, would you?
+c6_066_ev02_038	Is there anything else I can do for you?
+c6_066_ev02_039	Come again, now.
+c6_066_np_001	The stalls in this town are always piled with goods. My eyes just don't know where to look.
+c6_066_np_002	What shall I make for supper...?
+c6_066_np_003	It's really something.
+c6_066_np_004	Ghidonel's a town in the middle of the desert, and it's always overflowing with things like this.
+c6_066_np_005	That Urgit's power is really something.
+c6_066_np_006	Take a walk through here and you'll find just about anything you need.
+c6_066_np_007	That's a free-trade town for you.
+c6_066_np_008	What? You met Urgit?
+c6_066_np_009	He's turned over a new leaf? I find that a bit hard to believe.
+c6_066_np_010	If it's true, though, that would be just wonderful.
+c6_066_np_011	I'll wait and see for a while whether Urgit has really turned over a new leaf.
+c6_066_np_012	I hear some fellow named Kandata has come from Baraka to Urgit's mansion.
+c6_066_np_013	Plotting some dirty deed, I expect...
+c6_066_np_014	There aren't many good men among the rich.
+c6_066_np_015	You two watch yourselves.
+c6_066_np_016	I wish Master Urgit would think about us a little more.
+c6_066_np_017	You can't get into Urgit's mansion without some kind of tribute. What a greedy, nasty man.
+c6_066_np_018	Don't tell anyone I was bad-mouthing him.
+c6_066_np_019	There'd be real trouble if the soldiers found out.
+c6_066_np_020	If I could lay my hands on a lot of figs right now, I'd be a very rich man.
+c6_066_np_021	No, wait... If there were a lot of them, wouldn't the price drop?
+c6_066_np_022	Hmm.
+c6_066_np_023	That's the tricky part of buying.
+c6_066_np_024	I came here to stock up on tools.
+c6_066_np_025	This town has a wholesaler, which is a real help.
+c6_066_np_026	If only the wholesaler here would knock a bit more off the price, I'd have no complaints.
+c6_066_np_027	Huh? What is it?
+c6_066_np_028	Whoaaa...!
+c6_066_np_029	What's wrong with you?
+c6_066_np_030	Just now you stayed sitting down and spun right around to face us.
+c6_066_np_031	Oh, that.
+c6_066_np_032	Amazing...
+c6_066_np_033	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_066_np_034	Yes, if you mean the most prized thing around here right now, that'd be figs, of course.
+c6_066_np_035	Anyone would be overjoyed to get a fig.
+c6_021_ev_001	Once we're out of town, we don't need to hide our faces.
+c6_021_ev_002	Let's take these off.
+c6_021_ev_003	It'd be a nuisance if the soldiers came after us, so I'll leave my veil on.
+c6_021_ev_004	If we're going back into town, we'd better hide our faces.
+c6_021_ev_005	That'll do.
+c6_025_ev_001	Once we're out of town, we don't need to hide our faces.
+c6_025_ev_002	Let's take these off.
+c6_025_ev_003	It'd be a nuisance if the soldiers came after us, so I'll leave my veil on.
+c6_025_ev_004	If we're going back into town, we'd better hide our faces.
+c6_025_ev_005	That'll do.
+c6_070_ev_001	Kandata might be there, so we'd better keep our faces hidden.
+c6_070_ev_002	Yeah.
+c6_070_ev_003	Kandata won't be out in town, so we don't need to hide our faces.
+c6_070_ev_004	Let's take these off.
+c6_070_np_001	However awful Master Urgit may be, he never used to be as bad as he is now.
+c6_070_np_002	It's only in the last half year or so that Ghidona has come to this.
+c6_070_np_003	How in the world did things get this way?
+c6_070_np_004	Not that I can bad-mouth Master Urgit, but I hear he's got a girl Kandata brought from Baraka locked up in the northwest room.
+c6_070_np_005	That's just not right.
+c6_070_np_006	I bet they mean to teach her some tricks and make a dancing girl of her.
+c6_070_np_007	That northwest room is solid.
+c6_070_np_008	The back wall's stone, every bit of it.
+c6_070_np_009	Even those Black Panther bombs that are all the rage couldn't blow it down.
+c6_070_np_010	They say Kandata from Baraka town has been hanging around Master Urgit's mansion the whole time.
+c6_070_np_011	Cooking up something rotten again, no doubt.
+c6_070_np_012	He's the boss of all the merchants himself, so every spare moment he's dreaming up some new tax to line merchants' pockets.
+c6_070_np_013	I wish he'd give it a rest.
+c6_027_ev_001	I wonder what kind of town Ghidonel is.
+c6_027_ev_002	I've never been there either, but just look how bad things were even in Baraka.
+c6_027_ev_003	I bet it's a whole lot worse.
+c6_027_ev_004	We've got to hurry to Ghidonel.
+c6_027_ev_005	I'm worried about Chris.
+c6_075_ev01_001	One moment, please.
+c6_075_ev01_002	And what business might you have?
+c6_075_ev01_003	W-We got hold of something rare, so we thought we'd give it to Master Urgit.
+c6_075_ev01_004	Oh, is that so?
+c6_075_ev01_005	Master Urgit happens to be in just now.
+c6_075_ev01_006	You're in luck.
+c6_075_ev01_007	You may go in.
+c6_075_ev01_008	(What awful taste...)
+c6_075_ev01_009	(F-First I've got to find out if Chris is all right...)
+c6_075_ev01_010	H-Hello.
+c6_075_ev01_011	{x14}{LIMPA}{N}Urgit was munching away at something.
+c6_075_ev01_012	Well, what is it?
+c6_075_ev01_013	I'm a busy man. Put down your tribute and state your business.
+c6_075_ev01_014	Um, well...
+c6_075_ev01_015	(Julio... Look at the plate in front of him. What he's eating...)
+c6_075_ev01_016	{x14}{LIMPA}{N}The plate in front of Urgit was piled high with a mountain of figs.
+c6_075_ev01_017	They're figs...
+c6_075_ev01_018	Huh? Something wrong with figs?
+c6_075_ev01_019	Then what good is our one measly fig...?
+c6_075_ev01_020	Ha-haa.
+c6_075_ev01_021	You're wondering what all these figs are doing here, aren't you?
+c6_075_ev01_022	Well, now that you've seen them, I might as well tell you. It's a secret, though.
+c6_075_ev01_023	All that about a bad fig crop is a bald-faced lie. I bought them all up and hid them. Keep them hidden, and the price shoots sky-high.
+c6_075_ev01_024	Heh, heh, heh... I'm a genius at business, aren't I?
+c6_075_ev01_025	Hah, so that was it.
+c6_075_ev01_026	So, what have you brought me for tribute?
+c6_075_ev01_027	Come on, out with it.
+c6_075_ev01_028	(Aargh...)
+c6_075_ev01_029	(How are we supposed to hand him a fig now...?)
+c6_075_ev01_030	Master Urgit, what do you think we've brought?
+c6_075_ev01_031	Let me see... The way you're stringing me along, it must be something pretty rare.
+c6_075_ev01_032	Never mind that, just show me.
+c6_075_ev02_001	That's it.
+c6_075_ev02_002	What? You're joking, right?
+c6_075_ev02_003	{x14}{LIMPA}{N}Urgit picked up the fig Julio had set down.
+c6_075_ev02_004	It's just an ordinary fig.
+c6_075_ev02_005	No, it isn't.
+c6_075_ev02_006	It's... um...
+c6_075_ev02_007	Uhh... um...
+c6_075_ev02_008	I-I know.
+c6_075_ev02_009	It's a legendary fig that makes you ten years younger if you eat one.
+c6_075_ev02_010	What!?
+c6_075_ev02_011	Is that true...?
+c6_075_ev02_012	(Is it?)
+c6_075_ev02_013	(Let's say it is.)
+c6_075_ev02_014	(Good idea.)
+c6_075_ev02_015	Well then, don't mind if I do.
+c6_075_ev02_016	Gulp.
+c6_075_ev02_017	Mmm, tastes good.
+c6_075_ev02_018	It's working. It's working. It's working.
+c6_075_ev02_019	(Hey, hey, for real...?)
+c6_075_ev02_020	It's working!
+c6_075_ev02_021	...
+c6_075_ev02_022	Whew...
+c6_075_ev02_023	As if there could be any such thing.
+c6_075_ev02_024	Joking aside, hurry up and hand over your real tribute.
+c6_075_ev02_025	Aww...
+c6_075_ev02_026	Don't tell me you haven't got a single thing ready besides that fig?
+c6_075_ev02_027	Because if that's so, those heads of yours are coming off right here.
+c6_075_ev02_028	Eeek...
+c6_075_ev02_029	C-C-Come on, now. We were just kidding. Ha ha ha...
+c6_075_ev02_030	Yeah.
+c6_075_ev02_031	You knew that, right? Ah ha ha ha ha...
+c6_075_ev02_032	S-So, anyway, what is it you want most right now?
+c6_075_ev02_033	Let me see...
+c6_075_ev02_034	There's no use telling the likes of you, but I hear there's a jewel in Menarth called the Crimson Flame.
+c6_075_ev02_035	They say it can only be made from the peat of Tegra. A very rare jewel.
+c6_075_ev02_036	Oh...
+c6_075_ev02_037	What's the matter?
+c6_075_ev02_038	I've got one.
+c6_075_ev02_039	I've got one of those.
+c6_029_ev_001	Hey, Badatt.
+c6_029_ev_002	Hm, what is it?
+c6_029_ev_003	Isn't it scary, fighting with your bare hands?
+c6_029_ev_004	Well, I train all the time.
+c6_029_ev_005	You don't get to be like this without it.
+c6_029_ev_006	Julio, try giving me a jab.
+c6_029_ev_007	Huh? Are you sure?
+c6_029_ev_008	Yeah.
+c6_029_ev_009	{x14}Julio readied his sword.
+c6_029_ev_010	No, no. Hit me with your fist. Your fist!
+c6_029_ev_011	Even I wouldn't get off lightly taking a sword head-on.
+c6_029_ev_012	Oh, is that all.
+c6_029_ev_013	...You're something else.
+c6_029_ev_014	All right, here goes.
+c6_029_ev_015	Right, give it all you've got!
+c6_029_ev_016	Hah!
+c6_029_ev_017	{x14}Julio punched Badatt with all his might.
+c6_029_ev_018	Wow, your body's really hard. It's like armor.
+c6_029_ev_019	A man's got to fight with his own body, after all. If you're aiming to be the Fighting King, this much is only natural.
+c6_029_ev_020	Still, even with a weapon, you're pretty good yourself, Julio.
+c6_029_ev_021	Really?
+c6_029_ev_022	Yeah, you gave me a bit of a surprise back in the arena. Did somebody teach you the sword?
+c6_029_ev_023	Yeah. Just for a little while, on the journey.
+c6_029_ev_024	Huh, looks like there are still plenty of tough ones out in the world.

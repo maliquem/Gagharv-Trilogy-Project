@@ -1,0 +1,1496 @@
+[
+ {
+  "scene_id": "c5_087_ev01",
+  "summary": "Julio delivers Carrack's letter. Eneton, who had begun to suspect his brother, decides to send soldiers to rescue Queen Carly; Chris stops him and proposes that she and Julio sneak into the fort.",
+  "tone_profile": "warm comedy with one serious point",
+  "beats": [
+   {
+    "start_line_id": "c5_087_ev01_001",
+    "end_line_id": "c5_087_ev01_013",
+    "mood": "greeting, relief",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c5_087_ev01_014",
+    "end_line_id": "c5_087_ev01_019",
+    "mood": "worry turns to resolve",
+    "pacing_hint": "king confesses"
+   },
+   {
+    "start_line_id": "c5_087_ev01_020",
+    "end_line_id": "c5_087_ev01_040",
+    "mood": "comic planning",
+    "pacing_hint": "quick back and forth"
+   }
+  ],
+  "invariants": [
+   "Prophecies are warnings; effort can stop the bad thing",
+   "Berat is using the prophecy to set north against south",
+   "Soldiers against soldiers would shed innocent blood",
+   "Chris's plan has no method at all"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_087_ev01_003",
+    "resolved_subject": "",
+    "addressee": "Philly",
+    "register_level": "casual",
+    "idiom_or_pun": "フィリーちゃん from a king = just Philly",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev01_016",
+    "resolved_subject": "the White Witch's prophecy",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "here 警告 is the fixed word warning",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev01_033",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Chris brushes off the how",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev01_039",
+    "resolved_subject": "that plan",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "that is not a plan",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_087_ev02",
+  "summary": "Chris details the signal plan; Eneton dithers; Queen Pilia scolds him and backs the children.",
+  "tone_profile": "family comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_087_ev02_001",
+    "end_line_id": "c5_087_ev02_011",
+    "mood": "plan",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c5_087_ev02_012",
+    "end_line_id": "c5_087_ev02_030",
+    "mood": "king hesitates",
+    "pacing_hint": "worry against cheer"
+   },
+   {
+    "start_line_id": "c5_087_ev02_031",
+    "end_line_id": "c5_087_ev02_040",
+    "mood": "wife takes charge",
+    "pacing_hint": "crisp, then silence"
+   }
+  ],
+  "invariants": [
+   "Signal is Chris shouting, then both kings appear and shake hands",
+   "Chris means to burn the weapons",
+   "Pilia supports the plan because troops are more dangerous for Carly"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_087_ev02_003",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "こっちのもの = we have won",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev02_013",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "思うツボ = just what Berat wants",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev02_031",
+    "resolved_subject": "",
+    "addressee": "her husband",
+    "register_level": "casual",
+    "idiom_or_pun": "あなた = my dear",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev02_033",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "formal queen, no contractions",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_ev02_036",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "for the record, she sides with the children",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_087_ev03",
+  "summary": "Eneton agrees and leaves it all to the children; Philly will go to Holk. Julio reads the lake history and the Wildcat storybook.",
+  "tone_profile": "decision, then quiet reading",
+  "beats": [
+   {
+    "start_line_id": "c5_087_ev03_001",
+    "end_line_id": "c5_087_ev03_007",
+    "mood": "resolve",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c5_087_ev03_008",
+    "end_line_id": "c5_087_ev03_021",
+    "mood": "books",
+    "pacing_hint": "storyteller voice"
+   }
+  ],
+  "invariants": [
+   "Gerd's words about a mother sharing blood, fixed English",
+   "Wildcat is a kind outlaw in a children's book"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_087_ev03_004",
+    "resolved_subject": "Eneton",
+    "addressee": "the children",
+    "register_level": "casual",
+    "idiom_or_pun": "ゆだねる = leave it in their hands",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_087_np",
+  "summary": "Castle talk after the decision: the soldiers and maids worry about the king, the royals discuss Berat, Old Charis points to the book of prophecy.",
+  "tone_profile": "light, gossip",
+  "beats": [
+   {
+    "start_line_id": "c5_087_np_001",
+    "end_line_id": "c5_087_np_008",
+    "mood": "concern for the king",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c5_087_np_009",
+    "end_line_id": "c5_087_np_015",
+    "mood": "kings plan",
+    "pacing_hint": "grave"
+   },
+   {
+    "start_line_id": "c5_087_np_016",
+    "end_line_id": "c5_087_np_019",
+    "mood": "townsfolk",
+    "pacing_hint": "gossip"
+   }
+  ],
+  "invariants": [
+   "Eneton waits north of the fort",
+   "Berat means to take all Phenthe"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_087_np_005",
+    "resolved_subject": "the king",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_087_np_012",
+    "resolved_subject": "Berat",
+    "addressee": "",
+    "register_level": "formal queen",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_091_ev",
+  "summary": "Philly turns Julio back from wrong roads; Haizen magic and weapon shop formulas.",
+  "tone_profile": "shop formulas",
+  "beats": [
+   {
+    "start_line_id": "c5_091_ev_001",
+    "end_line_id": "c5_091_ev_023",
+    "mood": "service talk",
+    "pacing_hint": "identical to approved"
+   }
+  ],
+  "invariants": [
+   "Approved shop and Chapel formulas are reused"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_091_np",
+  "summary": "Haizen townsfolk greet Philly and praise her medicine; the bandits have left; talk of karataru.",
+  "tone_profile": "small town warmth",
+  "beats": [
+   {
+    "start_line_id": "c5_091_np_001",
+    "end_line_id": "c5_091_np_013",
+    "mood": "greetings",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c5_091_np_014",
+    "end_line_id": "c5_091_np_026",
+    "mood": "tavern and elders",
+    "pacing_hint": "chatty"
+   },
+   {
+    "start_line_id": "c5_091_np_027",
+    "end_line_id": "c5_091_np_036",
+    "mood": "shops and soldiers",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Liz is Philly's mother and apothecary",
+   "Bandits have left the area"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_091_np_013",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Philly's smile beats even Liz's medicine",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_091_np_036",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "soldier boasts, big laugh",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_032_ev",
+  "summary": "Two placeholder road signs.",
+  "tone_profile": "sign",
+  "beats": [
+   {
+    "start_line_id": "c5_032_ev_001",
+    "end_line_id": "c5_032_ev_002",
+    "mood": "neutral",
+    "pacing_hint": "list"
+   }
+  ],
+  "invariants": [
+   "Directions and 000 kept"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_036_ev01",
+  "summary": "Chris proposes crying bandit to lure the Holk guards off the North-South Road, and it works.",
+  "tone_profile": "mischief",
+  "beats": [
+   {
+    "start_line_id": "c5_036_ev01_001",
+    "end_line_id": "c5_036_ev01_023",
+    "mood": "planning",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c5_036_ev01_024",
+    "end_line_id": "c5_036_ev01_040",
+    "mood": "shouting and slipping through",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Shara beat the bandits when Julio was with her",
+   "The guards were fooled once before"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_036_ev01_012",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "I'm here, so of course I was all right",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_036_ev01_030",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "this time for real?: they tried this once",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_036_ev02",
+  "summary": "Caught at the roadblock and sent back; retry lines.",
+  "tone_profile": "retry",
+  "beats": [
+   {
+    "start_line_id": "c5_036_ev02_001",
+    "end_line_id": "c5_036_ev02_005",
+    "mood": "stopped",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Same approved roadblock formulas"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_036_np",
+  "summary": "Holk soldiers repeat that the road is closed.",
+  "tone_profile": "gruff duty",
+  "beats": [
+   {
+    "start_line_id": "c5_036_np_001",
+    "end_line_id": "c5_036_np_009",
+    "mood": "blockade",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Road work is the pretext"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_038_ev",
+  "summary": "Chris stops Julio from going back through the roadblock; Julio or Chris warns of capture.",
+  "tone_profile": "quick",
+  "beats": [
+   {
+    "start_line_id": "c5_038_ev_001",
+    "end_line_id": "c5_038_ev_002",
+    "mood": "urgent",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Going back means getting caught"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_038_ev_002",
+    "resolved_subject": "we",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "line is tagged Julio and addresses Chris",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_076_ev",
+  "summary": "Philly leaves to tell Carrack; Julio gives her the signal; reminders to go to the fort.",
+  "tone_profile": "parting",
+  "beats": [
+   {
+    "start_line_id": "c5_076_ev_001",
+    "end_line_id": "c5_076_ev_010",
+    "mood": "parting, then hurry",
+    "pacing_hint": "polite"
+   }
+  ],
+  "invariants": [
+   "Carrack must wait outside until Chris shouts",
+   "Philly goes to Holk"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_076_ev_008",
+    "resolved_subject": "fort soldiers",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "the other way surely has fort soldiers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_ev01",
+  "summary": "The children use a bandit scare to get into the fort; Chris plans to burn the weapons with Chapel magic, which has no fire spell.",
+  "tone_profile": "comic infiltration",
+  "beats": [
+   {
+    "start_line_id": "c5_103_ev01_001",
+    "end_line_id": "c5_103_ev01_017",
+    "mood": "ruse",
+    "pacing_hint": "noisy"
+   },
+   {
+    "start_line_id": "c5_103_ev01_018",
+    "end_line_id": "c5_103_ev01_037",
+    "mood": "armory",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Chapel magic has no fire spell",
+   "Magisa said Chris has talent",
+   "No flint"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_103_ev01_004",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "山賊作戦 = the bandit trick",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_103_ev01_015",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "child's breathless story",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_103_ev01_037",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "grunt of effort: Hup.",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_ev02",
+  "summary": "Chris's fire misfires at Julio, then burns the armory; a soldier smells smoke and raises the alarm; they run for the barracks.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c5_103_ev02_001",
+    "end_line_id": "c5_103_ev02_014",
+    "mood": "fire practice",
+    "pacing_hint": "banter"
+   },
+   {
+    "start_line_id": "c5_103_ev02_015",
+    "end_line_id": "c5_103_ev02_029",
+    "mood": "discovery",
+    "pacing_hint": "panic"
+   }
+  ],
+  "invariants": [
+   "The first try nearly burned Julio",
+   "The soldier found no bandits"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_103_ev02_004",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "you speak as if from experience",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_103_ev02_020",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "ドキ = gulp",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_ev03",
+  "summary": "Queen Carly did not know she was a hostage; Berat catches them and locks everyone up.",
+  "tone_profile": "comedy then menace",
+  "beats": [
+   {
+    "start_line_id": "c5_103_ev03_001",
+    "end_line_id": "c5_103_ev03_017",
+    "mood": "queen is oblivious",
+    "pacing_hint": "slow and placid"
+   },
+   {
+    "start_line_id": "c5_103_ev03_018",
+    "end_line_id": "c5_103_ev03_028",
+    "mood": "Berat",
+    "pacing_hint": "menace"
+   },
+   {
+    "start_line_id": "c5_103_ev03_029",
+    "end_line_id": "c5_103_ev03_039",
+    "mood": "guards and search",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Berat invited her to a new lake villa and will not let her out",
+   "She has no idea she is a hostage",
+   "Berat locks the queen up too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_103_ev03_009",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "placid queen",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_103_ev03_034",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "つけ火 = arson",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_103_ev03_035",
+    "resolved_subject": "no suspicious person",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_np",
+  "summary": "Fort soldiers look at the burnt armory and shoo the children.",
+  "tone_profile": "gruff, resigned",
+  "beats": [
+   {
+    "start_line_id": "c5_103_np_001",
+    "end_line_id": "c5_103_np_009",
+    "mood": "aftermath",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Wooden weapons are ruined"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_104_ev01",
+  "summary": "Locked up, the children wait; Berat decides to keep them as hostages; Goose, Shara and four bandits climb in clumsily.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_104_ev01_001",
+    "end_line_id": "c5_104_ev01_008",
+    "mood": "captivity",
+    "pacing_hint": "calm"
+   },
+   {
+    "start_line_id": "c5_104_ev01_009",
+    "end_line_id": "c5_104_ev01_026",
+    "mood": "clumsy entry",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "c5_104_ev01_027",
+    "end_line_id": "c5_104_ev01_040",
+    "mood": "the plan of the heist",
+    "pacing_hint": "swagger, then a fall"
+   }
+  ],
+  "invariants": [
+   "Carly is unbothered",
+   "Goose did his homework: storeroom is southwest",
+   "It is their first job (as a gang)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_104_ev01_004",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "なるようにしかならない = things turn out as they will",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_104_ev01_011",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "あねご = ma'am",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_104_ev01_015",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "Nula's clipped っち tic",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_104_ev01_032",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "アニキ = boss",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_104_ev02",
+  "summary": "Conta falls in front of the soldiers and runs; Goose uses him as a decoy.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c5_104_ev02_001",
+    "end_line_id": "c5_104_ev02_010",
+    "mood": "decoy",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Conta is fast on his feet",
+   "Shara compares him to Julio"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_105_ev01",
+  "summary": "The guard goes to look at the queen's order; the bandits find the armory burnt and ransack the fort.",
+  "tone_profile": "farce",
+  "beats": [
+   {
+    "start_line_id": "c5_105_ev01_001",
+    "end_line_id": "c5_105_ev01_014",
+    "mood": "queen bosses guard",
+    "pacing_hint": "placid pressure"
+   },
+   {
+    "start_line_id": "c5_105_ev01_015",
+    "end_line_id": "c5_105_ev01_029",
+    "mood": "bandits rage",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c5_105_ev01_030",
+    "end_line_id": "c5_105_ev01_038",
+    "mood": "chance to escape",
+    "pacing_hint": "urgent"
+   }
+  ],
+  "invariants": [
+   "Goose does not know who burnt it",
+   "The bandits will tie up the soldiers"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_105_ev01_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "がびーん = comic shock",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_105_ev01_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "struggling for a phrase, ん～ん",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_105_ev01_029",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "{F24} shout",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_103_ev04",
+  "summary": "The children find Berat's key in a cabinet.",
+  "tone_profile": "search",
+  "beats": [
+   {
+    "start_line_id": "c5_103_ev04_001",
+    "end_line_id": "c5_103_ev04_013",
+    "mood": "search",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Queen is a precious hostage; key in Berat's room"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_103_ev04_007",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "muttering while searching",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_105_ev03",
+  "summary": "Soldiers tied up, no bandits in sight.",
+  "tone_profile": "short",
+  "beats": [
+   {
+    "start_line_id": "c5_105_ev03_001",
+    "end_line_id": "c5_105_ev03_004",
+    "mood": "relief and worry",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Berat and bandits are both villains to Chris"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_105_np",
+  "summary": "Tied and dazed soldiers; Chris judges the bandits are soft-hearted.",
+  "tone_profile": "dry comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_105_np_001",
+    "end_line_id": "c5_105_np_016",
+    "mood": "finding soldiers",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c5_105_np_017",
+    "end_line_id": "c5_105_np_025",
+    "mood": "reasoning",
+    "pacing_hint": "banter"
+   }
+  ],
+  "invariants": [
+   "Soldiers were knocked out, not killed",
+   "Chris leaves them tied"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_105_np_019",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "バッサリ = cut down on the spot",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_105_np_025",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "placid queen",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_105_ev02",
+  "summary": "Berat holds the queen at the top of the watchtower and orders the children to carry a threat to Carrack; they refuse; Chris hooks a key with her staff.",
+  "tone_profile": "menace deflated",
+  "beats": [
+   {
+    "start_line_id": "c5_105_ev02_001",
+    "end_line_id": "c5_105_ev02_013",
+    "mood": "escape and search",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c5_105_ev02_014",
+    "end_line_id": "c5_105_ev02_026",
+    "mood": "threat",
+    "pacing_hint": "grand"
+   },
+   {
+    "start_line_id": "c5_105_ev02_027",
+    "end_line_id": "c5_105_ev02_040",
+    "mood": "refusal and key",
+    "pacing_hint": "deadpan"
+   }
+  ],
+  "invariants": [
+   "Berat planned to invade Haizen posing as the southern army",
+   "The fort was meant to be finished in secret",
+   "Chris uses her staff to drag the key"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_105_ev02_024",
+    "resolved_subject": "Berat",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "villain explains himself",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_106_ev01",
+  "summary": "The bandits arrive; Berat takes the children for gang members; Shara invents the name Daring Wildcat Gang.",
+  "tone_profile": "comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_106_ev01_001",
+    "end_line_id": "c5_106_ev01_020",
+    "mood": "recognition and whispers",
+    "pacing_hint": "snappy"
+   },
+   {
+    "start_line_id": "c5_106_ev01_021",
+    "end_line_id": "c5_106_ev01_030",
+    "mood": "naming",
+    "pacing_hint": "pompous against careless"
+   },
+   {
+    "start_line_id": "c5_106_ev01_031",
+    "end_line_id": "c5_106_ev01_040",
+    "mood": "who burnt it",
+    "pacing_hint": "shifty"
+   }
+  ],
+  "invariants": [
+   "Name is the Daring Wildcat Gang, taken from the book",
+   "Goose learns the kids burnt the armory",
+   "Chris cannot make flames (she is lying)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_106_ev01_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_106_ev01_021",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "pompous",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_106_ev01_037",
+    "resolved_subject": "Julio playing dumb",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_106_ev02",
+  "summary": "Kids and gang bicker while Berat is ignored; Julio's taunt that Goose can only throw stones is a signal that Shara and Goose catch.",
+  "tone_profile": "farce with a hidden signal",
+  "beats": [
+   {
+    "start_line_id": "c5_106_ev02_001",
+    "end_line_id": "c5_106_ev02_014",
+    "mood": "quarrel",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c5_106_ev02_015",
+    "end_line_id": "c5_106_ev02_027",
+    "mood": "silent signal",
+    "pacing_hint": "thought in parentheses"
+   },
+   {
+    "start_line_id": "c5_106_ev02_028",
+    "end_line_id": "c5_106_ev02_040",
+    "mood": "Berat ignored",
+    "pacing_hint": "build to the throw"
+   }
+  ],
+  "invariants": [
+   "The eye signal stays unexplained",
+   "Julio brings up rope throwing and stones",
+   "Berat whisper uses the fixed line"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_106_ev02_018",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Julio plants the idea of throwing a stone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_106_ev02_031",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "妙なマネ = funny business",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_106_ev02_036",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "fixed: ignored again",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_106_ev03",
+  "summary": "Goose's fastball knocks Berat out.",
+  "tone_profile": "punchline",
+  "beats": [
+   {
+    "start_line_id": "c5_106_ev03_001",
+    "end_line_id": "c5_106_ev03_003",
+    "mood": "impact",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "It is a stone throw, a fastball"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_107_ev01",
+  "summary": "Berat comes to, admits he meant to throw the world into confusion, is evasive about a boss, and vanishes.",
+  "tone_profile": "relief then ominous",
+  "beats": [
+   {
+    "start_line_id": "c5_107_ev01_001",
+    "end_line_id": "c5_107_ev01_016",
+    "mood": "aftermath",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c5_107_ev01_017",
+    "end_line_id": "c5_107_ev01_036",
+    "mood": "Berat flees",
+    "pacing_hint": "grave, then bright"
+   }
+  ],
+  "invariants": [
+   "A boss behind Berat is implied, never confirmed",
+   "He swears to repay the debt",
+   "He wanted to start with Phenthe and bring confusion to the world"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_107_ev01_021",
+    "resolved_subject": "Berat",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "さかなで = rub the wrong way, play on suspicion",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_107_ev01_025",
+    "resolved_subject": "",
+    "addressee": "Berat",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "judging from how you bungle",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_107_ev01_027",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "hit a nerve",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_107_ev02",
+  "summary": "Chris signals the kings; the bandits panic; Carly pays Goose with a necklace and echoes his own words.",
+  "tone_profile": "warm comedy",
+  "beats": [
+   {
+    "start_line_id": "c5_107_ev02_001",
+    "end_line_id": "c5_107_ev02_020",
+    "mood": "signal and panic",
+    "pacing_hint": "loud"
+   },
+   {
+    "start_line_id": "c5_107_ev02_021",
+    "end_line_id": "c5_107_ev02_037",
+    "mood": "retreat and thanks",
+    "pacing_hint": "quick then soft"
+   }
+  ],
+  "invariants": [
+   "Carly echoes Goose's 'money' line from c5_106_ev02_012",
+   "Goose's soft goodbye after silence"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_107_ev02_031",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "echo of Goose: cash, I say, cash",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_107_ev02_036",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "sincere, after bluster",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_108_ev",
+  "summary": "Twin kings reconcile and shake hands; Carly praises the Wildcats; narration closes the affair.",
+  "tone_profile": "warm, then narration",
+  "beats": [
+   {
+    "start_line_id": "c5_108_ev_001",
+    "end_line_id": "c5_108_ev_019",
+    "mood": "reconciliation",
+    "pacing_hint": "heartfelt"
+   },
+   {
+    "start_line_id": "c5_108_ev_020",
+    "end_line_id": "c5_108_ev_030",
+    "mood": "Carly and the Wildcat",
+    "pacing_hint": "comic"
+   },
+   {
+    "start_line_id": "c5_108_ev_031",
+    "end_line_id": "c5_108_ev_034",
+    "mood": "narration",
+    "pacing_hint": "storyteller past"
+   }
+  ],
+  "invariants": [
+   "Carrack listened to a drifter",
+   "Bandits are called chivalrous outlaws"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_108_ev_005",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "兄さん = Eneton, his elder brother",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_108_ev_027",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "遅れてる = behind the times",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_071_ev",
+  "summary": "Farewell at Carrack's mansion; the children must return to check on Pholthia; Philly will see them to the fork.",
+  "tone_profile": "gentle parting",
+  "beats": [
+   {
+    "start_line_id": "c5_071_ev_001",
+    "end_line_id": "c5_071_ev_013",
+    "mood": "thanks",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c5_071_ev_014",
+    "end_line_id": "c5_071_ev_028",
+    "mood": "leaving",
+    "pacing_hint": "quiet worry"
+   },
+   {
+    "start_line_id": "c5_071_ev_029",
+    "end_line_id": "c5_071_ev_033",
+    "mood": "handstand joke and farewell",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Chris has a bad feeling about Pholthia",
+   "Philly goes only to the western fork"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_071_ev_013",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "鬼に金棒 = that makes us unbeatable",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_071_ev_029",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "3 turns of the handstand: cannot manage",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_071_np",
+  "summary": "Mansion farewells; the soldier who owes a handstand; soldiers apologize; maids praise.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c5_071_np_001",
+    "end_line_id": "c5_071_np_009",
+    "mood": "handstand",
+    "pacing_hint": "teasing"
+   },
+   {
+    "start_line_id": "c5_071_np_010",
+    "end_line_id": "c5_071_np_027",
+    "mood": "thanks and apologies",
+    "pacing_hint": "varied"
+   }
+  ],
+  "invariants": [
+   "Envoys of Ambisch"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_071_np_003",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "逆立ちで3ベン = handstand, turn around three times",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_062_ev",
+  "summary": "Leaving Holk; innkeeper pleased; Chapel and weapon shop formulas.",
+  "tone_profile": "shop formulas",
+  "beats": [
+   {
+    "start_line_id": "c5_062_ev_001",
+    "end_line_id": "c5_062_ev_020",
+    "mood": "service",
+    "pacing_hint": "identical to approved"
+   }
+  ],
+  "invariants": [
+   "Approved formulas reused"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_062_np",
+  "summary": "Holk townsfolk talk about the kings; Item Seller formulas; soldiers to tear down the fort.",
+  "tone_profile": "chatty",
+  "beats": [
+   {
+    "start_line_id": "c5_062_np_001",
+    "end_line_id": "c5_062_np_016",
+    "mood": "shops",
+    "pacing_hint": "formulas"
+   },
+   {
+    "start_line_id": "c5_062_np_017",
+    "end_line_id": "c5_062_np_027",
+    "mood": "kings",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Twins; late queen divided the land"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_062_np_017",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "血は水よりも濃い = blood is thicker than water",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_064_ev",
+  "summary": "Cando Master formulas; Chris hurries Julio back toward Pholthia.",
+  "tone_profile": "urgency",
+  "beats": [
+   {
+    "start_line_id": "c5_064_ev_001",
+    "end_line_id": "c5_064_ev_007",
+    "mood": "formulas and hurry",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The other way leads to the fort"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_064_np",
+  "summary": "Old people recall the White Witch's words twenty years ago; townsfolk on Berat.",
+  "tone_profile": "quiet memory",
+  "beats": [
+   {
+    "start_line_id": "c5_064_np_001",
+    "end_line_id": "c5_064_np_007",
+    "mood": "memory of Gerd",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c5_064_np_008",
+    "end_line_id": "c5_064_np_017",
+    "mood": "relief",
+    "pacing_hint": "chatty"
+   }
+  ],
+  "invariants": [
+   "Fixed saying about mother sharing blood",
+   "About twenty years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_064_np_002",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "あの娘 = that girl (the witch)",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_047_ev01",
+  "summary": "At the Sandview Checkpoint they hear rumors that King Rudolf means to unite Tirasweel by force; chapter 5 closes with narration that the prophecy is a signpost.",
+  "tone_profile": "quiet dread, then storyteller narration",
+  "beats": [
+   {
+    "start_line_id": "c5_047_ev01_001",
+    "end_line_id": "c5_047_ev01_022",
+    "mood": "border talk",
+    "pacing_hint": "formal and simple"
+   },
+   {
+    "start_line_id": "c5_047_ev01_023",
+    "end_line_id": "c5_047_ev01_029",
+    "mood": "chapter narration",
+    "pacing_hint": "calm past tense"
+   },
+   {
+    "start_line_id": "c5_047_ev01_030",
+    "end_line_id": "c5_047_ev01_040",
+    "mood": "guards",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "It is only a rumor",
+   "Fixed line: a prophecy is not a future that cannot be changed, but a signpost",
+   "Denken told them to meet Durzel"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_047_ev01_013",
+    "resolved_subject": "King Rudolf",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_047_ev01_024",
+    "resolved_subject": "prophecy",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "thesis of the game",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_047_ev02",
+  "summary": "On toward Ghidona.",
+  "tone_profile": "anticipation",
+  "beats": [
+   {
+    "start_line_id": "c5_047_ev02_001",
+    "end_line_id": "c5_047_ev02_003",
+    "mood": "forward",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Pholthia lies beyond Ghidona"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c5_047_np01",
+  "summary": "Border soldiers, peddler, guide, officials; rumor of the Pholthian border being fortified; a traveling woman.",
+  "tone_profile": "border chatter",
+  "beats": [
+   {
+    "start_line_id": "c5_047_np01_001",
+    "end_line_id": "c5_047_np01_018",
+    "mood": "soldiers and peddler",
+    "pacing_hint": "formulas"
+   },
+   {
+    "start_line_id": "c5_047_np01_019",
+    "end_line_id": "c5_047_np01_033",
+    "mood": "officials and rumor",
+    "pacing_hint": "uneasy"
+   },
+   {
+    "start_line_id": "c5_047_np01_034",
+    "end_line_id": "c5_047_np01_037",
+    "mood": "travelers",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Pholthian border is being built up like a battlefield fort",
+   "No town until Baraka going north"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_047_np01_012",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "carrying less weight in the heat",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c5_047_np01_029",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "casual",
+    "idiom_or_pun": "キナ臭い = smells of trouble",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_047_np02",
+  "summary": "A family leaves harsh Ghidona for Udor's forests.",
+  "tone_profile": "hopeful",
+  "beats": [
+   {
+    "start_line_id": "c5_047_np02_001",
+    "end_line_id": "c5_047_np02_009",
+    "mood": "new life",
+    "pacing_hint": "simple"
+   }
+  ],
+  "invariants": [
+   "They come from Ghidona to Udor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c5_047_np02_007",
+    "resolved_subject": "",
+    "addressee": "",
+    "register_level": "small child",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

@@ -1,0 +1,413 @@
+[
+ {
+  "scene_id": "1_384_TN54100_02",
+  "approved": true,
+  "summary": "Alinhada e fiel; o plano de Michel segue sem ser dito. Linha de risco 1_384_TN54100_02_031: 'the bit of magic I picked up from the boss' mantém que Thomas sabe pouco e aprendeu com Gawain. 011 volta ao texto do 030.",
+  "issues": [
+   {
+    "line_id": "1_384_TN54100_02_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma frase do 030 com outro inglês. Sugestão: Leave the upkeep of the ship to me!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_040_TN42000_12",
+  "approved": true,
+  "summary": "Diana sem contrações, o estranhamento com Myle não é explicado e a canção usa os versos fixos. Linha de risco 1_040_TN42000_12_027: 'all the worthier to bear' guarda a ironia de ふさわしい. 031 passa a usar o termo do glossário.",
+  "issues": [
+   {
+    "line_id": "1_040_TN42000_12_031",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 楽士 é 'minstrel' no glossário. Sugestão: A minstrel who comes to hold a fine instrument can play no better than his own skill allows.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_301_TN48200_03",
+  "approved": true,
+  "summary": "Igual à cena gêmea 1_049_TN48100_07 onde o japonês repete; identidade do Keeper não aparece. Linha de risco 1_301_TN48200_03_020: 'Durga has been touched by waves of evil' mantém Durga como quem é afetada e Scotia como consequência.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_301_TN48200_04",
+  "approved": true,
+  "summary": "Alinhada; mesmas falas da gêmea 1_049_TN48100_08. Linha de risco 1_301_TN48200_04_002: 'one of the Four Spirits, changed past all knowing' dá o 変わり果てた sem revelar mais nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_03",
+  "approved": true,
+  "summary": "Sentido certo; as falas repetidas passam a ser as do 030 (1_043_TN46000_02). Linha de risco 1_043_TN46000_03_004: o pensamento de Lutice fica entre parênteses e só fala do próprio caminho.",
+  "issues": [
+   {
+    "line_id": "1_043_TN46000_03_007",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala repetida do 030 (Carion). Sugestão: Carion, who was in charge of medical matters, has gone off along with the warrior monks.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: So I am to work here in his place.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_009",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Which means my travels are on hold for a while.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: It's good of you to do it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_012",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Of course, so long as it's something I can answer.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_013",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: What is it that keeps you traveling, Doctor?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_014",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Oh... haven't I told you?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_019",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: But I'm not giving up. I will carry out my father's wish, no matter what.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_020",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Your father's last words, I believe, were not to search for the panacea flower, but to make it bloom?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Then you have already carried out his wish.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_023",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: The panacea of legend is said to be a flower that blooms in people's dreams, in their hearts.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_024",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: To the people you have saved, the panacea flower can be none other than you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_026",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: I... never so much as thought of such a thing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_043_TN46000_03_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês na mesma situação do 030; segue o aprovado. Sugestão: Hahaha, I had the honor of meeting your father, the first Dr. Bandol, on a number of occasions.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_093_TN50000_01",
+  "approved": true,
+  "summary": "Sussurros entre parênteses, aposta clara e notas de teste sem o sinal da equipe. Linha de risco 1_093_TN50000_01_026: 'I don't lose out' mantém que Douglas ganha com os dois resultados sem explicar o motivo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_093_TN50000_02",
+  "approved": true,
+  "summary": "Inscrição no inglês fixado e passado de Lutice dito sem enfeite. Linha de risco 1_093_TN50000_02_007: narração no passado, sem falar em Sacred Script antes de Douglas nomear.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_095_TN52000_01",
+  "approved": true,
+  "summary": "Borgade polido até 017, onde estoura; Lutice ainda diz Lord Belias. Linha de risco 1_095_TN52000_01_028: あの子 é a refém, e 'Rita' é o nome certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_095_TN52000_02",
+  "approved": true,
+  "summary": "Scotia sem contrações e perguntas sem resposta. Linha de risco 1_095_TN52000_02_032: お姉ちゃんたち virou 'everybody', natural na boca de Rita e sem parentesco.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_043_TN46000_09",
+  "approved": true,
+  "summary": "Aron formal e efusivo, sem saber que Avin é o modelo. Linha de risco 1_043_TN46000_09_033: 'the very image of how I picture Ravin' mantém a ironia sem ele perceber nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_272_TN45001_13",
+  "approved": true,
+  "summary": "Informação sobre os santuários correta e o problema de Zaal sem explicação. Linha de risco 1_272_TN45001_13_037: 'As two who have lost your way' inclui Avin, como 道に迷う同士.",
+  "issues": [
+   {
+    "line_id": "1_272_TN45001_13_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'to the very utmost' soa traduzido. Sugestão: ...It appears they mean to wring every evil use they can out of the Book of Life, where Durga's secret art is recorded.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_272_TN45001_13_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Fala fixada em lote anterior. Sugestão: Good. I leave it in your hands.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_352_CV14205_01",
+  "approved": true,
+  "summary": "Explicação de Gawain completa e sóbria. Linha de risco 2_352_CV14205_01_007: 'has surely broken it' mantém a suposição sobre Belias.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_331_CH06010_01",
+  "approved": true,
+  "summary": "Ordem de Gawain clara, com o último tesouro antes da barreira.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_091_RD28000_01",
+  "approved": true,
+  "summary": "Rivalidade e disputa de antiguidade preservadas; a brincadeira de duplo sentido é entre adultos. Linha de risco 1_091_RD28000_01_029: 'Make that senior pupil, and first' mantém a correção dupla de Lucias.",
+  "issues": [
+   {
+    "line_id": "1_091_RD28000_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that person' é decalque de あの人. Sugestão: Then who is that over there?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_091_RD28000_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Eco do decalque. Sugestão: Over there?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_091_RD28000_01_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Resposta dura a 'como tem passado'. Sugestão: I was fine until a moment ago.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_091_RD28000_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'more of a fine woman' soa traduzido. Sugestão: Haven't seen you in a while, and look at you. Lovelier than ever, aren't you?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_353_RD40005_01",
+  "approved": true,
+  "summary": "Baú da Sealed Land com um só item (259): obtido, mochila cheia e vazio, nos textos aprovados.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_354_RD40105_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_354_RD40105_01_008: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_355_RD40205_01",
+  "approved": true,
+  "summary": "Três linhas do item 489, sem variação em relação ao molde aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_091_RD28000_02",
+  "approved": true,
+  "summary": "Douglas desconversa sobre a espada e sobre Lucias, sem nada acrescentado. Linha de risco 1_091_RD28000_02_008: お兄さん é o próprio Douglas, e 'this poor fellow' diz isso.",
+  "issues": [
+   {
+    "line_id": "1_091_RD28000_02_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Placas aprovadas usam 'holy city Valkud'. Sugestão: {N}{C7}North: holy city Valkud{N}South: Brizack, 512 milo{C1}",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "2_356_RD41005_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_356_RD41005_01_005: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_357_RD41105_01",
+  "approved": true,
+  "summary": "Item 495: as três mensagens conferem com o japonês e mantêm os códigos.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_358_RD41205_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_358_RD41205_01_002: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_092_RD02100_01",
+  "approved": true,
+  "summary": "Placa com direção, destino e distância certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_359_RD42005_01",
+  "approved": true,
+  "summary": "Mesmo trio de avisos para o item 259 em outro baú; inglês idêntico ao das demais ocorrências.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_360_RD42105_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_360_RD42105_01_008: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_361_RD42205_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_361_RD42205_01_005: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_213_CV09000_01",
+  "approved": true,
+  "summary": "Sumiço de Jimmy e miasma à esquerda corretos. Linha de risco 1_213_CV09000_01_017: o deslize de Jimmy sobre o tesouro do mercador se mantém, cortado por 'Oops'.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_362_RD43005_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_362_RD43005_01_011: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "2_363_RD43105_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 2_363_RD43105_01_005: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_214_CV09100_01",
+  "approved": true,
+  "summary": "Bandol leve e precisa, sem repetir o que houve com Myle. Linha de risco 1_214_CV09100_01_031: 'that flower' continua sem explicação.",
+  "issues": [
+   {
+    "line_id": "1_214_CV09100_01_007",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Bandol chama ダグラスさん de 'Douglas' no aprovado (1_179); 'Mister Douglas' é fala de criança. Sugestão: Well! Avin, and Douglas too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_214_CV09100_01_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'I?' não se diz assim. Sugestão: Me?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_214_CV09100_02",
+  "approved": true,
+  "summary": "Ponto de pressão, mago e Jimmy corretos; 兄ちゃん não vira parentesco. Linha de risco 1_214_CV09100_02_021: o sujeito oculto é o mago, e 'He summoned' está certo.",
+  "issues": [
+   {
+    "line_id": "1_214_CV09100_02_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 死中に活 virou calque sem força. Sugestão: The way to live is straight through the jaws of death! We've got to try!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_214_CV09100_03",
+  "approved": true,
+  "summary": "Alinhada; a piada do saque que tilinta funciona. Linha de risco 1_214_CV09100_03_009: 'mighty rich-sounding tummy rumble' guarda 景気の良さそう e mostra que Lucias já sabe.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_214_CV09100_04",
+  "approved": true,
+  "summary": "Passado de Lutice fica vago e a dívida de Douglas sem explicação. Linha de risco 1_214_CV09100_04_011: a frase hesitante mantém o conselho de parar enquanto há tempo.",
+  "issues": [
+   {
+    "line_id": "1_214_CV09100_04_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Reticências duplicadas e sem sentido ao juntar a quebra. Sugestão: W-What's it to you... talking like you know all about it...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "1_214_CV09100_04_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'Woe is me' é antiquado para Douglas; 'Man, oh man' é o bordão dele. Sugestão: ...Man, oh man.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "1_299_CV09200_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 1_299_CV09200_01_005: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_094_TN51000_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado, códigos de item iguais ao original. Linha conferida 1_094_TN51000_01_005: o nome do item fica no código, então a frase serve para qualquer item.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_109_RD07100_01",
+  "approved": true,
+  "summary": "Mensagens de baú no formato já aprovado.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_110_RD07200_01",
+  "approved": true,
+  "summary": "Baú e placa certos: oeste Bornn, leste capital, 371 milo.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_01",
+  "approved": true,
+  "summary": "Balza antiquado e reflexivo, história da Igreja sem perda. Linha de risco 1_164_TN41100_01_014: deixa claro que o dinheiro sujo de Abaris reconstruiu a Igreja.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_02",
+  "approved": true,
+  "summary": "Falas soltas de Josh e Iona completas; a mãe de Lulu e o dono anterior sem acréscimo. Linha de risco 1_164_TN41100_02_015: 'nearly eight years' bate com o nascimento da filha e a queda da Cathedral.",
+  "issues": []
+ },
+ {
+  "scene_id": "1_164_TN41100_03",
+  "approved": true,
+  "summary": "Fala infantil simples, segredo do bosque mantido e sons de gato. Linha de risco 1_164_TN41100_03_006: マイマイ é caracol grande, e 'great big snail' está certo.",
+  "issues": []
+ }
+]

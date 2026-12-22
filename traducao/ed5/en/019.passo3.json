@@ -1,0 +1,241 @@
+[
+ {
+  "scene_id": "c3_m205_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m205_03_023: 恩を売る vira 'would owe him', com Zenon como quem solta e manda abater.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_06",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m103_06_014: a modéstia de McBain atribui a vitória à peça de Leone, como no original.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m104_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m104_01_015: quem pediu a vistoria é Palman e quem adiou o bloqueio é o prefeito.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_07",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m103_07_031: 草の根を分けても vira 'turn over every stone', ordem do homem do navio de guerra.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m109_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m109_01_024: おじさん dito por criança sobre os 25 anos vira 'middle-aged'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m109_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m109_02_010: o prefeito é quem repreende Riche, e Riche quem irrita a cidade.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m104_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m104_02_013: Matthew pede segredo do resgate; sujeito e pedido certos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m202_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m202_01_022: 店長 é o patrão da garçonete, ferido pelos wooden men.",
+  "issues": [
+   {
+    "line_id": "c3_m202_01_017",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 恩人 é benfeitora (dívida), não 'friend'. Sugestão: Right now, saving the woman who's done so much for Cavallo comes first.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m202_01_021",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 恩人 é benfeitora (dívida), não 'friend'. Sugestão: Now hurry and save the woman who's done so much for Cavallo. If you don't get a move on, it'll be too late.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m202_01_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'your troupe's act to draw a crowd came through' soa traduzido e perde a música. Sugestão: We heard you all playing to drum up a crowd, Mr. McBain. It came through loud and clear!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m103_08",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m103_08_014: 厄落し vira afastar o azar antes da turnê, retomado em 017.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m100_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m100_01_026: 槍投げ é arremessar como dardo, não fincar.",
+  "issues": [
+   {
+    "line_id": "c3_m100_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the one who teaches the art of baking' é decalque. Sugestão: Master Matthew is a real master when it comes to baking bread.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m100_01_013",
+    "kind": "addition",
+    "detail": "CORRIGIDO: アルトスたち não é 'Altos and his family'. Sugestão: Anyway, that aside. If you're folks who helped out Altos and the others, then I'd better pitch in for you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c3_m100_01_032",
+    "kind": "joke_lost",
+    "detail": "CORRIGIDO: Altos repete o 'than he looks' de Matthew, meio ofendido. Sugestão: (What's that supposed to mean, \"than he looks\"...?)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m201_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m201_03_023: a condicional sobre fazer ingressos só para o plano está no sentido certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m201_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m201_04_006: ピッチング é afinação no violino e 'pitch' diz isso; 009/010 já conferidas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m201_05",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m201_05_006: 仕込み vira 'preparations', sentido de armar o plano.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m201_06",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m201_06_013: prefeito e Melitos ficam à vista de Zenon, quem vê quem está certo.",
+  "issues": [
+   {
+    "line_id": "c3_m201_06_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Assunto pendurado no começo, decalque do は. Sugestão: Now, as for when to begin: don't start playing until you've made sure Commander Zenon is inside the theater.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m201_07",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m201_07_012: a saudade ansiosa dos arquivos mantém a repetição 'so worried'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m103_09",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c0_m103_09_033: o falso adestramento de Jan é disfarce e Forte fala com o cão.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m099_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_01_022: McBain pergunta se poderiam virar hostis conforme a resposta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m205_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m205_04_004: 変わって é render na guarda: 'Take over the watch'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m206_01",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m206_01_005: o soldado nota a ferida curada sem saber a causa, nada revelado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m206_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m206_02_008: o soldado se envaidece de ser chamado de herói.",
+  "issues": [
+   {
+    "line_id": "c3_m206_02_022",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de 027/028 com inglês diferente. Sugestão: A special performance of \"Stardust Cantata,\" huh.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m206_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m206_03_028: trocadilho fixado nas falas recorrentes, com o título certo em 029.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m206_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m206_04_030: ゼノン閣下 usa o termo fixado e a chegada é por ordem dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m206_05",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m206_05_023: 絶対いかねばなるまい vira o solene cômico 'I simply must attend'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m099_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_02_035: o tom de falsa leveza de McBain sobre a 'fada do santuário' se mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m204_02",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m204_02_019: o primeiro carimbo (Brodain) foi obtido em Retlad, ordem certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m204_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m204_03_005: いい気なもの é a queixa contra os homens que foram ao concerto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m099_03",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_03_010: さすがに elogia a barraca militar, comparada à estalagem.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m205_05",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m205_05_004: o primeiro anúncio é de propósito pregão de feira.",
+  "issues": [
+   {
+    "line_id": "c3_m205_05_028",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That, that's the thing!' soa traduzido. Sugestão: That's it! That's just the ticket!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_04",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m099_04_014: é Matthew quem usou o atiçador antes; McBain repete o que ouviu.",
+  "issues": []
+ },
+ {
+  "scene_id": "c3_m205_06",
+  "approved": true,
+  "summary": "Aprovada; alinhada id a id. Linha mais arriscada c3_m205_06_019: Palman usa o 'Zenon está no teatro' como pretexto para render o guarda.",
+  "issues": []
+ }
+]

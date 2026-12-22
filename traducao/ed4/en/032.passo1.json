@@ -1,0 +1,706 @@
+[
+{
+"scene_id": "1_164_TN41100_10",
+"summary": "Townspeople after the High Priest's fall: Barak laments his seized fortune, later gets it back; Ronald searches for his young lady; Patty and Old Joy chat; inn lines.",
+"tone_profile": "Comic merchant, childlike and devout voices.",
+"beats": [
+{
+"start_line_id": "1_164_TN41100_10_001",
+"end_line_id": "1_164_TN41100_10_040",
+"mood": "Comic merchant, childlike and devout voices.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Barak's own guilt is what ruined him; he blames a curse.",
+"Joy stays at the inn because monsters cut off the Holy City."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_164_TN41100_11",
+"summary": "Innkeeper farewell.",
+"tone_profile": "Cheerful service.",
+"beats": [
+{
+"start_line_id": "1_164_TN41100_11_001",
+"end_line_id": "1_164_TN41100_11_001",
+"mood": "Cheerful service.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_083_TN37100_01",
+"summary": "Inn lines, 100 roze.",
+"tone_profile": "Cheerful service.",
+"beats": [
+{
+"start_line_id": "1_083_TN37100_01_001",
+"end_line_id": "1_083_TN37100_01_005",
+"mood": "Cheerful service.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_192_RD17100_01",
+"summary": "Treasure chest messages.",
+"tone_profile": "System narration.",
+"beats": [
+{
+"start_line_id": "1_192_RD17100_01_001",
+"end_line_id": "1_192_RD17100_01_006",
+"mood": "System narration.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_207_RD28200_01",
+"summary": "Road signs; Gawain warns about the cave, Michel is eager to blast the ley line from Brizack, Gawain says there is no time.",
+"tone_profile": "Practical, with Michel's cheerful appetite for danger.",
+"beats": [
+{
+"start_line_id": "1_207_RD28200_01_001",
+"end_line_id": "1_207_RD28200_01_005",
+"mood": "Practical, with Michel's cheerful appetite for danger.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Aiton Cave lies east."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_219_RD30100_01",
+"summary": "Rain on the Road of Farewell, the way to Dominique's grave that Gawain visits every year.",
+"tone_profile": "Elegiac, restrained.",
+"beats": [
+{
+"start_line_id": "1_219_RD30100_01_001",
+"end_line_id": "1_219_RD30100_01_008",
+"mood": "Elegiac, restrained.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"It always rains when Gawain passes."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_389_CV13301_01",
+"summary": "Douglas and Lucias are overwhelmed by deathless masked apostles until Michel steps in; Alchem got away.",
+"tone_profile": "Desperate fight, banter, rescue.",
+"beats": [
+{
+"start_line_id": "1_389_CV13301_01_001",
+"end_line_id": "1_389_CV13301_01_025",
+"mood": "Desperate fight, banter, rescue.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Lucias finally sees why their master gave Douglas the sword.",
+"Alchem was helped to escape but may have been caught."
+],
+"cjk_notes": [
+{
+"line_id": "1_389_CV13301_01_008",
+"resolved_subject": "Lucias",
+"addressee": "Douglas",
+"register_level": "plain",
+"idiom_or_pun": "先生 = their master Castor",
+"subtext": "admission",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "2_256_CV14005_01",
+"summary": "Belias awaits; Lutice refuses to return and is cast out; Myle appears, controlled.",
+"tone_profile": "Cold ceremony, then heartfelt defiance.",
+"beats": [
+{
+"start_line_id": "2_256_CV14005_01_001",
+"end_line_id": "2_256_CV14005_01_038",
+"mood": "Cold ceremony, then heartfelt defiance.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Belias's reason stays hidden until the bottom level.",
+"Lutice still calls him Lord."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_256_CV14005_02",
+"summary": "Avin gives Lutice the sword and takes Myle's blows bare-handed to wake him.",
+"tone_profile": "Raw, desperate.",
+"beats": [
+{
+"start_line_id": "2_256_CV14005_02_001",
+"end_line_id": "2_256_CV14005_02_040",
+"mood": "Raw, desperate.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Myle's state comes from a forbidden art of the Book of Life.",
+"Avin thought Myle had died."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_256_CV14005_03",
+"summary": "Avin keeps taking the blows; the sound of the bell from Myle's father reaches him and Myle knows him again.",
+"tone_profile": "Climax, then quiet memory.",
+"beats": [
+{
+"start_line_id": "2_256_CV14005_03_001",
+"end_line_id": "2_256_CV14005_03_035",
+"mood": "Climax, then quiet memory.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"The bell was given to Myle by his father the morning they left Urt.",
+"Michel is nowhere to be seen at the end."
+],
+"cjk_notes": [
+{
+"line_id": "2_256_CV14005_03_029",
+"resolved_subject": "the bell",
+"addressee": "Myle",
+"register_level": "intimate",
+"idiom_or_pun": "親父さん is Myle's father",
+"subtext": "memory as a lifeline",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "1_220_RD35000_01",
+"summary": "After the quake Lutice slaps Avin for spending the Crimson Flame; Gawain defends him; they make peace and head for Brizack.",
+"tone_profile": "Sharp quarrel turning tender and teasing.",
+"beats": [
+{
+"start_line_id": "1_220_RD35000_01_001",
+"end_line_id": "1_220_RD35000_01_040",
+"mood": "Sharp quarrel turning tender and teasing.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Avin used the flame to save Lutice.",
+"Neither says more than worry."
+],
+"cjk_notes": [
+{
+"line_id": "1_220_RD35000_01_027",
+"resolved_subject": "Lutice should forgive Avin's recklessness",
+"addressee": "Lutice",
+"register_level": "gruff",
+"idiom_or_pun": "大目にみる = go easy",
+"subtext": "matchmaking",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "1_220_RD35000_02",
+"summary": "At Aiton Cave; the barred gate and chest.",
+"tone_profile": "Plain exploration.",
+"beats": [
+{
+"start_line_id": "1_220_RD35000_02_001",
+"end_line_id": "1_220_RD35000_02_007",
+"mood": "Plain exploration.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"The key was lent by the marchioness."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_215_CV17000_01",
+"summary": "A quake collapses rock between them and Lutice; Avin blows it open with the Crimson Flame despite her protests.",
+"tone_profile": "Urgent.",
+"beats": [
+{
+"start_line_id": "1_215_CV17000_01_001",
+"end_line_id": "1_215_CV17000_01_034",
+"mood": "Urgent.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Using the flame means they may not reach Canapia."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_215_CV17000_02",
+"summary": "Peat pools where Crimson Flame is grown; Michel mentions barren Negar Island in Tirasweel; signs warn of monsters and large stones.",
+"tone_profile": "Curious, reflective.",
+"beats": [
+{
+"start_line_id": "1_215_CV17000_02_001",
+"end_line_id": "1_215_CV17000_02_033",
+"mood": "Curious, reflective.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"A fist-sized stone explodes; an egg-sized one does not."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_336_CV17100_01",
+"summary": "They collect egg-sized stones for the marchioness, find a huge one guarded by a monster, and take it back to Brizack.",
+"tone_profile": "Light search, then a fight.",
+"beats": [
+{
+"start_line_id": "1_336_CV17100_01_001",
+"end_line_id": "1_336_CV17100_01_029",
+"mood": "Light search, then a fight.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Only the big one can explode."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_376_CV19005_01",
+"summary": "Warped space; Myle, restored, urges Avin on.",
+"tone_profile": "Eerie, encouraging.",
+"beats": [
+{
+"start_line_id": "2_376_CV19005_01_001",
+"end_line_id": "2_376_CV19005_01_013",
+"mood": "Eerie, encouraging.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Aimel lies beyond."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_377_CV19105_01",
+"summary": "Chest messages.",
+"tone_profile": "System narration.",
+"beats": [
+{
+"start_line_id": "2_377_CV19105_01_001",
+"end_line_id": "2_377_CV19105_01_009",
+"mood": "System narration.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_379_CV20005_01",
+"summary": "Lutice spots an entrance missed on the way in.",
+"tone_profile": "Curious.",
+"beats": [
+{
+"start_line_id": "2_379_CV20005_01_001",
+"end_line_id": "2_379_CV20005_01_006",
+"mood": "Curious.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_01",
+"summary": "Aboard the Planetos, Lutice recalls how the apostles feared it; Gawain gazes out, lost in thought about Canapia and Dominique.",
+"tone_profile": "Wonder, then quiet grief.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_01_001",
+"end_line_id": "1_165_EV03000_01_033",
+"mood": "Wonder, then quiet grief.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Dominique died on Canapia 15 years ago."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "2_378_CV19205_01",
+"summary": "Development menu labels and chest messages.",
+"tone_profile": "System text.",
+"beats": [
+{
+"start_line_id": "2_378_CV19205_01_001",
+"end_line_id": "2_378_CV19205_01_016",
+"mood": "System text.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_02",
+"summary": "Thomas tells of the Gagharv and his dream to cross it for his boss; the sea turns wrong; crew chatter.",
+"tone_profile": "Warm sea talk, then alarm.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_02_001",
+"end_line_id": "1_165_EV03000_02_040",
+"mood": "Warm sea talk, then alarm.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Nobody has crossed the Gagharv.",
+"Gawain was called Hero of the Seas."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_03",
+"summary": "Sailing to Canapia; Thomas learns of Avin's losses; waves rise and someone is seen drowning.",
+"tone_profile": "Hopeful, then urgent.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_03_001",
+"end_line_id": "1_165_EV03000_03_040",
+"mood": "Hopeful, then urgent.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"The waves are not natural."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_04",
+"summary": "The rescued man is Michel, met at the ruins.",
+"tone_profile": "Recognition.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_04_001",
+"end_line_id": "1_165_EV03000_04_015",
+"mood": "Recognition.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_05",
+"summary": "Michel's odd story and accent make Thomas suspicious; Gawain asks whether he is not born in El Phildin.",
+"tone_profile": "Comic interrogation turning serious.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_05_001",
+"end_line_id": "1_165_EV03000_05_040",
+"mood": "Comic interrogation turning serious.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Do not reveal his origin yet."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_06",
+"summary": "Michel names himself and Tirasweel beyond the Gagharv, then grows the Crimson Flame with Gawain's and Lutice's magic.",
+"tone_profile": "Revelation and ingenuity.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_06_001",
+"end_line_id": "1_165_EV03000_06_032",
+"mood": "Revelation and ingenuity.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Michel de Lap Heaven, from Tirasweel."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_165_EV03000_07",
+"summary": "Michel goes out in a boat with Thomas to drop the flame on the disturbed ley line; success.",
+"tone_profile": "Tense, quick.",
+"beats": [
+{
+"start_line_id": "1_165_EV03000_07_001",
+"end_line_id": "1_165_EV03000_07_012",
+"mood": "Tense, quick.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_166_EV04000_01",
+"summary": "Thomas steers through the storm while Michel detonates the flame; narration toward Canapia.",
+"tone_profile": "Action.",
+"beats": [
+{
+"start_line_id": "1_166_EV04000_01_001",
+"end_line_id": "1_166_EV04000_01_027",
+"mood": "Action.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Michel trusted Thomas's arm."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_171_TN3101Y_01",
+"summary": "Spirit Zaal recites the litany of the relics.",
+"tone_profile": "Solemn verse.",
+"beats": [
+{
+"start_line_id": "1_171_TN3101Y_01_001",
+"end_line_id": "1_171_TN3101Y_01_009",
+"mood": "Solemn verse.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Fixed wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_368_EV05100_04",
+"summary": "Belias, made inhuman by Octum, is beaten by the divine sword, then uses the Book of Life to fix the Gate of the Netherworld.",
+"tone_profile": "Grand, cold, desperate.",
+"beats": [
+{
+"start_line_id": "1_368_EV05100_04_001",
+"end_line_id": "1_368_EV05100_04_026",
+"mood": "Grand, cold, desperate.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Belias credits Baldus, not Avin.",
+"No hint of Myle's death."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_206_RD28100_01",
+"summary": "Fork on the Dios Approach; companions comment on which way to go.",
+"tone_profile": "Resolve.",
+"beats": [
+{
+"start_line_id": "1_206_RD28100_01_001",
+"end_line_id": "1_206_RD28100_01_010",
+"mood": "Resolve.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"The last Sacred Treasure is still missing in Gawain's variant."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_222_CV13000_01",
+"summary": "Ambush; Marty and Muse arrive, Muse having left the castle with only a note; Myle apologizes; chests.",
+"tone_profile": "Brisk, witty.",
+"beats": [
+{
+"start_line_id": "1_222_CV13000_01_001",
+"end_line_id": "1_222_CV13000_01_040",
+"mood": "Brisk, witty.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"King Milligan is Muse's father."
+],
+"cjk_notes": [
+{
+"line_id": "1_222_CV13000_01_028",
+"resolved_subject": "Muse, to an attacker",
+"addressee": "enemy",
+"register_level": "haughty",
+"idiom_or_pun": "甘くってよ = you underestimate me",
+"subtext": "fighting",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "1_222_CV13000_02",
+"summary": "View of the Sealed Land: lore of the war of light and dark and the path Belias built.",
+"tone_profile": "Ominous.",
+"beats": [
+{
+"start_line_id": "1_222_CV13000_02_001",
+"end_line_id": "1_222_CV13000_02_018",
+"mood": "Ominous.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Belias spent eight years on the path."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_225_CV13200_01",
+"summary": "Rael and Eleanor save the party; Rael gets chased and Eleanor summons Fenrir.",
+"tone_profile": "Comic rescue.",
+"beats": [
+{
+"start_line_id": "1_225_CV13200_01_001",
+"end_line_id": "1_225_CV13200_01_025",
+"mood": "Comic rescue.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Summoning verse is fixed."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_225_CV13200_02",
+"summary": "Eleanor and Rael stay behind; the College of Magic has sent others.",
+"tone_profile": "Warm, quick.",
+"beats": [
+{
+"start_line_id": "1_225_CV13200_02_001",
+"end_line_id": "1_225_CV13200_02_017",
+"mood": "Warm, quick.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_226_CV13300_01",
+"summary": "Chests; Rael asks Avin if he needs to pee.",
+"tone_profile": "Silly.",
+"beats": [
+{
+"start_line_id": "1_226_CV13300_01_001",
+"end_line_id": "1_226_CV13300_01_010",
+"mood": "Silly.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_227_CV13400_01",
+"summary": "Baron Conrod arrives with his axe, with Teresa's and the citizens' leave.",
+"tone_profile": "Hearty, heroic.",
+"beats": [
+{
+"start_line_id": "1_227_CV13400_01_001",
+"end_line_id": "1_227_CV13400_01_031",
+"mood": "Hearty, heroic.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Conrod adores his wife."
+],
+"cjk_notes": []
+},
+{
+"scene_id": "1_229_CV12000_01",
+"summary": "Avin is anxious for Aimel; Gawain teases him; Myle and Lutice whisper about him.",
+"tone_profile": "Tension turning gentle teasing.",
+"beats": [
+{
+"start_line_id": "1_229_CV12000_01_001",
+"end_line_id": "1_229_CV12000_01_031",
+"mood": "Tension turning gentle teasing.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Parenthesized lines are whispers Avin half hears."
+],
+"cjk_notes": [
+{
+"line_id": "1_229_CV12000_01_028",
+"resolved_subject": "Avin",
+"addressee": "Avin",
+"register_level": "teasing",
+"idiom_or_pun": "",
+"subtext": "guilty conscience",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "1_231_CV12200_01",
+"summary": "Treasure chest messages.",
+"tone_profile": "System narration.",
+"beats": [
+{
+"start_line_id": "1_231_CV12200_01_001",
+"end_line_id": "1_231_CV12200_01_003",
+"mood": "System narration.",
+"pacing_hint": "natural"
+}
+],
+"invariants": [
+"Keep item, shop and system lines identical to the approved wording."
+],
+"cjk_notes": []
+}
+]

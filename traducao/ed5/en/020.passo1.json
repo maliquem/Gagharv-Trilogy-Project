@@ -1,0 +1,1345 @@
+[
+ {
+  "scene_id": "c3_m099_05",
+  "summary": "Palman warns that brute force will not beat lightning; McBain decides to ask around in Cavallo. At the spot with the rusty poker, the troupe plans to use it as a lightning rod and Una shoots it into place with her bow.",
+  "tone_profile": "Practical and light, with a small triumph.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_05_001",
+    "end_line_id": "c3_m099_05_016",
+    "mood": "planning",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c3_m099_05_017",
+    "end_line_id": "c3_m099_05_037",
+    "mood": "teamwork",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "McBain means to probe what the Numeros Empire is up to",
+   "Palman is only known as a Numeros officer surveying whether a harbor can be built",
+   "There is no spare poker",
+   "The poker is a lightning rod; carrying it would draw lightning onto the bearer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_05_003",
+    "resolved_subject": "McBain",
+    "addressee": "Altos",
+    "register_level": "old man, sly",
+    "idiom_or_pun": "ちょいとばかり探る",
+    "subtext": "going on to the shrine while keeping an eye on the Empire",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_05_035",
+    "resolved_subject": "McBain",
+    "addressee": "narration",
+    "register_level": "narration",
+    "idiom_or_pun": "足元の石を拾う",
+    "subtext": "a stone from the ground",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_05_036",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "reassuring",
+    "idiom_or_pun": "大丈夫",
+    "subtext": "answers Forte's doubt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m205_07",
+  "summary": "The troupe and Palman get Aria out: the door is broken, the concert has just ended and soldiers are back, so Palman leads them through Madame Melitos's room up to the raised aqueduct.",
+  "tone_profile": "Quick, hushed, tense.",
+  "beats": [
+   {
+    "start_line_id": "c3_m205_07_001",
+    "end_line_id": "c3_m205_07_011",
+    "mood": "breakout",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m205_07_012",
+    "end_line_id": "c3_m205_07_018",
+    "mood": "escape route",
+    "pacing_hint": "brisk"
+   }
+  ],
+  "invariants": [
+   "The decoy concert has ended sooner than hoped",
+   "The route goes from the back of Madame Melitos's room to the raised aqueduct",
+   "Lines in parentheses are whispers or thoughts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m205_07_007",
+    "resolved_subject": "the concert",
+    "addressee": "self",
+    "register_level": "dismay",
+    "idiom_or_pun": "終わってしまった",
+    "subtext": "the concert they relied on is over",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m205_07_010",
+    "resolved_subject": "Zenon's men",
+    "addressee": "self",
+    "register_level": "wry",
+    "idiom_or_pun": "お帰り",
+    "subtext": "they are back early",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m104_08",
+  "summary": "Matthew promises to teach Altos the walnut bread when he returns and asks McBain to take him along. A waitress gushes about McBain's flattery (a granddaughter he does not have), Madame Melitos and the troupe; old Till cannot see the fuss about divas.",
+  "tone_profile": "Warm, comic town chatter.",
+  "beats": [
+   {
+    "start_line_id": "c0_m104_08_001",
+    "end_line_id": "c0_m104_08_008",
+    "mood": "a master's promise",
+    "pacing_hint": "hearty"
+   },
+   {
+    "start_line_id": "c0_m104_08_009",
+    "end_line_id": "c0_m104_08_025",
+    "mood": "tavern gossip",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Matthew is a man of his word",
+   "McBain told the waitress she looks just like his granddaughter back home, which Una knows is a line",
+   "The waitress quotes Madame Melitos: the troupe may be hundreds of times better than any Cavallo performer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m104_08_009",
+    "resolved_subject": "McBain",
+    "addressee": "Forte",
+    "register_level": "chatty",
+    "idiom_or_pun": "おじさま",
+    "subtext": "the older gentleman of your party",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m104_08_012",
+    "resolved_subject": "Una",
+    "addressee": "self",
+    "register_level": "fond exasperation",
+    "idiom_or_pun": "たら",
+    "subtext": "Old Mac at it again",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m104_08_022",
+    "resolved_subject": "a customer who left",
+    "addressee": "self",
+    "register_level": "casual",
+    "idiom_or_pun": "怖そう",
+    "subtext": "a scary-looking customer",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_06",
+  "summary": "At the Thunder Shrine a lightning beast attacks; afterwards they find a resonance stone of lightning, an attack stone. Forte mentions the stone Edgar gave him, which Altos never knew about. McBain hurries them back before the rod burns out. Last two lines are a debug warning.",
+  "tone_profile": "Awe, battle, curiosity.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_06_001",
+    "end_line_id": "c3_m099_06_008",
+    "mood": "ambush",
+    "pacing_hint": "short"
+   },
+   {
+    "start_line_id": "c3_m099_06_009",
+    "end_line_id": "c3_m099_06_023",
+    "mood": "the prize",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "The new stone casts lightning attacks and must be handled with care",
+   "Altos did not know Edgar had a resonance stone",
+   "If the lightning rod burns out they cannot get back",
+   "Debug text stays technical"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_06_013",
+    "resolved_subject": "McBain",
+    "addressee": "party",
+    "register_level": "explaining",
+    "idiom_or_pun": "や",
+    "subtext": "list continues in the next line",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m203_01",
+  "summary": "Townspeople during the decoy concert: Old Yuba praises the unheard-of street performance; Enora resents soldiers being invited first; Isha mocks her brother; Galand, Reiha and little Pina talk about the puppet attack and the soldiers who helped.",
+  "tone_profile": "A chorus of separate voices.",
+  "beats": [
+   {
+    "start_line_id": "c3_m203_01_001",
+    "end_line_id": "c3_m203_01_007",
+    "mood": "old connoisseur",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m203_01_008",
+    "end_line_id": "c3_m203_01_017",
+    "mood": "sour fan",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c3_m203_01_018",
+    "end_line_id": "c3_m203_01_038",
+    "mood": "mixed feelings",
+    "pacing_hint": "even"
+   }
+  ],
+  "invariants": [
+   "The girl with the extraordinary voice at the theater was arrested (Enora)",
+   "The flute part told Isha it was not the Cavallo Trio",
+   "Townspeople are grateful to Numeros for the rescue but dislike the occupation-like manner"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m203_01_002",
+    "resolved_subject": "her voice",
+    "addressee": "McBain",
+    "register_level": "old man",
+    "idiom_or_pun": "上手い下手",
+    "subtext": "beyond any question of skill",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m203_01_003",
+    "resolved_subject": "you",
+    "addressee": "McBain's party",
+    "register_level": "old man",
+    "idiom_or_pun": "宣伝演奏",
+    "subtext": "playing outside to drum up an audience",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m203_01_017",
+    "resolved_subject": "Enora",
+    "addressee": "self",
+    "register_level": "sulky",
+    "idiom_or_pun": "本当なら",
+    "subtext": "he should be in the audience",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m203_01_036",
+    "resolved_subject": "the music",
+    "addressee": "self",
+    "register_level": "curious",
+    "idiom_or_pun": "聴こえてきた",
+    "subtext": "the earlier performance",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_07",
+  "summary": "The troupe finds Palman's camp deserted and looks in the tent for a message.",
+  "tone_profile": "Uneasy, quiet.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_07_001",
+    "end_line_id": "c3_m099_07_004",
+    "mood": "empty camp",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Nobody at all is in the camp"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c3_m203_02",
+  "summary": "More townspeople: Pina liked one kind soldier but not the others and calls traveling performers by a garbled word; old Radd thinks of rescuing Aria now, which Una finds sharp; Granny Kuhn frets about fishing, the postponed concert and Wolf's injured arm.",
+  "tone_profile": "Homely chatter.",
+  "beats": [
+   {
+    "start_line_id": "c3_m203_02_001",
+    "end_line_id": "c3_m203_02_005",
+    "mood": "child's view",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c3_m203_02_006",
+    "end_line_id": "c3_m203_02_012",
+    "mood": "old angler",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c3_m203_02_013",
+    "end_line_id": "c3_m203_02_021",
+    "mood": "grumbling granny",
+    "pacing_hint": "rambling"
+   }
+  ],
+  "invariants": [
+   "Radd suggests rescuing Aria while the soldiers are shut in the theater; Una's aside is that he is on the mark",
+   "Wolf hurt his arm in the puppet attack",
+   "The public concert is postponed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m203_02_005",
+    "resolved_subject": "Pina",
+    "addressee": "troupe",
+    "register_level": "small child",
+    "idiom_or_pun": "タビゲーニン",
+    "subtext": "garbled 'traveling performers'",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m203_02_012",
+    "resolved_subject": "Radd's idea",
+    "addressee": "self",
+    "register_level": "thought",
+    "idiom_or_pun": "するどい",
+    "subtext": "he has guessed their plan",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m203_02_015",
+    "resolved_subject": "my husband",
+    "addressee": "self",
+    "register_level": "granny",
+    "idiom_or_pun": "爺さま",
+    "subtext": "her old man",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_08",
+  "summary": "On Palman's desk are a copy of his report on Aria asking Zenon to change his orders, and two operation orders, one torn with gaps, one new: joining the 7th Division in Cavallo to run the wooden soldier plan. Forte looks at them again.",
+  "tone_profile": "Cold official paper against plain, worried talk.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_08_001",
+    "end_line_id": "c3_m099_08_011",
+    "mood": "Palman's report",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m099_08_012",
+    "end_line_id": "c3_m099_08_026",
+    "mood": "Zenon's orders",
+    "pacing_hint": "tense"
+   },
+   {
+    "start_line_id": "c3_m099_08_027",
+    "end_line_id": "c3_m099_08_034",
+    "mood": "rereading",
+    "pacing_hint": "same text"
+   }
+  ],
+  "invariants": [
+   "Palman finds Aria no dangerous person and asks for the order to be changed",
+   "The torn order keeps its gaps: Melherose plan, Cavallo operation, exploiting the feud of Mayor Demir and President Melitos",
+   "The new order: meet the 7th Division in Cavallo and carry out the wooden soldier plan",
+   "Zenon signs as Commander-in-Chief",
+   "Forte saw Zenon on a Numeros warship at Polka"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_08_003",
+    "resolved_subject": "McBain",
+    "addressee": "party",
+    "register_level": "polite irony",
+    "idiom_or_pun": "拝見",
+    "subtext": "peeking with mock apology",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_08_008",
+    "resolved_subject": "Palman",
+    "addressee": "Zenon",
+    "register_level": "formal document",
+    "idiom_or_pun": "具申",
+    "subtext": "submits his opinion upward",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_08_027",
+    "resolved_subject": "Forte",
+    "addressee": "narration",
+    "register_level": "narration",
+    "idiom_or_pun": "見返した",
+    "subtext": "looks over again",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m204_01",
+  "summary": "After the puppet attack: Doza rejects Zenon's claims, Celine wants the mayor and Madame Melitos to act and is cheered by the music, young Kaite's grandfather was hurt and he wavers between soldier and musician.",
+  "tone_profile": "Town voices: angry, cheered, childish.",
+  "beats": [
+   {
+    "start_line_id": "c3_m204_01_001",
+    "end_line_id": "c3_m204_01_006",
+    "mood": "indignation",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c3_m204_01_007",
+    "end_line_id": "c3_m204_01_011",
+    "mood": "cheered",
+    "pacing_hint": "light"
+   },
+   {
+    "start_line_id": "c3_m204_01_012",
+    "end_line_id": "c3_m204_01_022",
+    "mood": "boy's worry",
+    "pacing_hint": "simple"
+   }
+  ],
+  "invariants": [
+   "The man who healed Doza's father's broken bone is said to be the one (Aria) accused of attacking Cavallo",
+   "Kaite's grandfather is being treated at the International Theater and is much better"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m204_01_001",
+    "resolved_subject": "the person who healed",
+    "addressee": "self",
+    "register_level": "indignant",
+    "idiom_or_pun": "人間",
+    "subtext": "gender left open",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m204_01_016",
+    "resolved_subject": "grandfather",
+    "addressee": "Kaite",
+    "register_level": "gentle",
+    "idiom_or_pun": "よくなった",
+    "subtext": "he is doing much better",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_09",
+  "summary": "Palman reads Zenon's answer: capture the girl, by force if need be. He dissolves his squad so he alone bears the desertion, meaning to protect Aria; the men follow him anyway. Dolk reports wooden soldiers filling the north marsh road and Palman leads the charge.",
+  "tone_profile": "Anger, resolve, loyalty, then alarm.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_09_001",
+    "end_line_id": "c3_m099_09_011",
+    "mood": "the answer",
+    "pacing_hint": "hot"
+   },
+   {
+    "start_line_id": "c3_m099_09_012",
+    "end_line_id": "c3_m099_09_030",
+    "mood": "the squad's choice",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c3_m099_09_031",
+    "end_line_id": "c3_m099_09_037",
+    "mood": "alarm",
+    "pacing_hint": "fast"
+   }
+  ],
+  "invariants": [
+   "'Protect', not capture: that is the turn of Palman's answer",
+   "Palman disbands the squad and leaves the men free; they choose to follow",
+   "Gray tears up the orders",
+   "Cavallo is in danger"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_09_005",
+    "resolved_subject": "Zenon",
+    "addressee": "Palman",
+    "register_level": "slangy",
+    "idiom_or_pun": "隊長さんよ",
+    "subtext": "Gray's cocky 'Cap'",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_09_015",
+    "resolved_subject": "Palman",
+    "addressee": "squad",
+    "register_level": "command",
+    "idiom_or_pun": "保護",
+    "subtext": "sounds like securing her; he means shelter",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_09_022",
+    "resolved_subject": "Palman",
+    "addressee": "squad",
+    "register_level": "formal",
+    "idiom_or_pun": "逃がす",
+    "subtext": "help her escape Zenon",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_10",
+  "summary": "The troupe follows onto the marsh road, littered with puppets like those at Edel, and finds Palman covered in wounds from shielding his men. He believes he is dying and confesses he deceived himself for his country. A song is heard.",
+  "tone_profile": "Grave, halting.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_10_001",
+    "end_line_id": "c3_m099_10_008",
+    "mood": "wreckage",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c3_m099_10_009",
+    "end_line_id": "c3_m099_10_033",
+    "mood": "a dying man's words",
+    "pacing_hint": "slow, broken"
+   }
+  ],
+  "invariants": [
+   "The puppets match those that struck Edel",
+   "Palman shielded his men with his own body",
+   "McBain cannot deny the wound is mortal",
+   "Palman calls it divine punishment for wrongs done in the name of his country"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_10_003",
+    "resolved_subject": "McBain",
+    "addressee": "party",
+    "register_level": "resolved",
+    "idiom_or_pun": "今の",
+    "subtext": "the Palman of now, who has broken with Zenon",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_10_010",
+    "resolved_subject": "Jan",
+    "addressee": "-",
+    "register_level": "bark",
+    "idiom_or_pun": "うぉん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_10_032",
+    "resolved_subject": "Palman",
+    "addressee": "self",
+    "register_level": "broken",
+    "idiom_or_pun": "天罰",
+    "subtext": "punishment from heaven",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_01",
+  "summary": "Concertgoers: Lina is thrilled about the joint concert; Carbo fled wooden puppets past Lake Wiolina; Old Yuba praises the depth of McBain's playing and recalls Leone and his own broken dream; Enora dislikes stuck-up theater players but loved the old man's playing and follows Wendy.",
+  "tone_profile": "Anecdote and reminiscence.",
+  "beats": [
+   {
+    "start_line_id": "c0_m107_01_001",
+    "end_line_id": "c0_m107_01_007",
+    "mood": "excited visitors",
+    "pacing_hint": "brisk"
+   },
+   {
+    "start_line_id": "c0_m107_01_008",
+    "end_line_id": "c0_m107_01_026",
+    "mood": "old musician",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m107_01_027",
+    "end_line_id": "c0_m107_01_035",
+    "mood": "fan",
+    "pacing_hint": "rough"
+   }
+  ],
+  "invariants": [
+   "Puppets like those that attacked Edel appeared past Lake Wiolina",
+   "Lightning has kept everyone from the shrine for years; Leone was active in Cavallo then",
+   "Leone composed the Stardust Cantata",
+   "Yuba once made his name as a performer"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m107_01_013",
+    "resolved_subject": "Thunder Shrine",
+    "addressee": "McBain",
+    "register_level": "old man",
+    "idiom_or_pun": "参拝者",
+    "subtext": "pilgrims used to come",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m107_01_026",
+    "resolved_subject": "gramps",
+    "addressee": "troupe",
+    "register_level": "rough",
+    "idiom_or_pun": "じいさま",
+    "subtext": "McBain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_11",
+  "summary": "Palman's wounds close as Aria's song sounds; she is near but already gone. Palman wonders why she would save even him.",
+  "tone_profile": "Hushed wonder.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_11_001",
+    "end_line_id": "c3_m099_11_008",
+    "mood": "healing",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m099_11_009",
+    "end_line_id": "c3_m099_11_010",
+    "mood": "thoughts",
+    "pacing_hint": "quiet"
+   }
+  ],
+  "invariants": [
+   "The song heals the deep wound",
+   "Aria is not seen",
+   "Palman's last two lines are thoughts"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_11_009",
+    "resolved_subject": "Palman",
+    "addressee": "self",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "only her name",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_02",
+  "summary": "Enora shudders at the marshland: as a child about ten years ago he was swept there and saved by someone he never thought to identify. Galand gossips about the mayor, Madame Melitos and soldiers; Reiha quizzes about Cavallo's three prides.",
+  "tone_profile": "Comic chatter with a small mystery.",
+  "beats": [
+   {
+    "start_line_id": "c0_m107_02_001",
+    "end_line_id": "c0_m107_02_019",
+    "mood": "old scare",
+    "pacing_hint": "lively"
+   },
+   {
+    "start_line_id": "c0_m107_02_020",
+    "end_line_id": "c0_m107_02_026",
+    "mood": "gossip",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m107_02_027",
+    "end_line_id": "c0_m107_02_033",
+    "mood": "quiz",
+    "pacing_hint": "playful"
+   }
+  ],
+  "invariants": [
+   "Enora still does not know who saved him",
+   "Reiha's three: the International Theater, the raised aqueduct, Matthew's Bakery",
+   "The pirates' kidnapping at Rytom failed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m107_02_008",
+    "resolved_subject": "you",
+    "addressee": "Enora",
+    "register_level": "polite",
+    "idiom_or_pun": "ですね？",
+    "subtext": "Una recognizes the story",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m107_02_026",
+    "resolved_subject": "soldiers",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "目つきが悪い",
+    "subtext": "nasty look in their eyes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_12",
+  "summary": "Palman explains Zenon's plan to turn Cavallo into a colony and staging ground, and that Aria is probably descended from the People of the Deep, whose power the Emperor wants as a weapon; the wooden soldiers are a partial revival of their craft. McBain takes over while Palman rests.",
+  "tone_profile": "Revelation, serious and clear.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_12_001",
+    "end_line_id": "c3_m099_12_006",
+    "mood": "the plot",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c3_m099_12_007",
+    "end_line_id": "c3_m099_12_021",
+    "mood": "People of the Deep",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c3_m099_12_022",
+    "end_line_id": "c3_m099_12_033",
+    "mood": "trust",
+    "pacing_hint": "softer"
+   }
+  ],
+  "invariants": [
+   "Aria is only 'probably' a descendant",
+   "Emperor Lausen wants the power as a weapon of war; Commander Zenon carries it out",
+   "The puppets at Edel were a detached unit under Zenon",
+   "Palman only suspects Zenon sent them to kill him",
+   "The stone resembling her song is left as {ITEM}"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_12_004",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "respectful",
+    "idiom_or_pun": "お見通し",
+    "subtext": "McBain already saw through it",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_12_027",
+    "resolved_subject": "his own side",
+    "addressee": "Palman",
+    "register_level": "surprised",
+    "idiom_or_pun": "味方",
+    "subtext": "but he is one of theirs",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_03",
+  "summary": "Townsfolk: Reiha cheers on the new apprentice baker; little Pina calls the troupe's clothes funny and garbles 'traveling performers', talks of a woman with black hair and the new boy at the bakery; old Radd saw armored troops; Granny Kuhn lends a book and waits on her angler husband; Isha on her brother.",
+  "tone_profile": "Small-town warmth.",
+  "beats": [
+   {
+    "start_line_id": "c0_m107_03_001",
+    "end_line_id": "c0_m107_03_007",
+    "mood": "apprentice",
+    "pacing_hint": "cheerful"
+   },
+   {
+    "start_line_id": "c0_m107_03_008",
+    "end_line_id": "c0_m107_03_019",
+    "mood": "child",
+    "pacing_hint": "bouncy"
+   },
+   {
+    "start_line_id": "c0_m107_03_020",
+    "end_line_id": "c0_m107_03_023",
+    "mood": "old angler",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m107_03_024",
+    "end_line_id": "c0_m107_03_034",
+    "mood": "granny",
+    "pacing_hint": "rambling"
+   },
+   {
+    "start_line_id": "c0_m107_03_035",
+    "end_line_id": "c0_m107_03_037",
+    "mood": "sister",
+    "pacing_hint": "plain"
+   }
+  ],
+  "invariants": [
+   "The woman with beautiful black hair Pina saw is not named",
+   "Armored troops came from the direction of Polka, not war so far",
+   "Lightning has struck near the shrine for some fifty years"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m107_03_010",
+    "resolved_subject": "Pina",
+    "addressee": "troupe",
+    "register_level": "small child",
+    "idiom_or_pun": "タビゲーニン",
+    "subtext": "garbled word again",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m107_03_018",
+    "resolved_subject": "Altos",
+    "addressee": "Pina",
+    "register_level": "friendly",
+    "idiom_or_pun": "やあ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m107_03_030",
+    "resolved_subject": "my husband",
+    "addressee": "self",
+    "register_level": "granny",
+    "idiom_or_pun": "シャク",
+    "subtext": "not letting him have all the fun",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_13",
+  "summary": "Variant lines at the camp: Palman offers a tent, warns about lightning and broods over what to do, asking them to manage in Cavallo until he can move; Gray warns about the marsh and vows to guard his captain.",
+  "tone_profile": "Calm with inner doubt.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_13_001",
+    "end_line_id": "c3_m099_13_015",
+    "mood": "Palman",
+    "pacing_hint": "polite, pauses"
+   },
+   {
+    "start_line_id": "c3_m099_13_016",
+    "end_line_id": "c3_m099_13_023",
+    "mood": "Gray",
+    "pacing_hint": "slangy"
+   }
+  ],
+  "invariants": [
+   "Palman is still unsure what to do",
+   "Palman will follow to Cavallo once he can move",
+   "Gray's men will guard Palman from Zenon"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_13_004",
+    "resolved_subject": "Palman",
+    "addressee": "self",
+    "register_level": "thought",
+    "idiom_or_pun": "どうするべき",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_13_020",
+    "resolved_subject": "Captain Palman",
+    "addressee": "troupe",
+    "register_level": "slangy",
+    "idiom_or_pun": "ツメが甘い",
+    "subtext": "sloppy at the finish",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m107_04",
+  "summary": "Isha loves the Cavallo Trio and wishes her brother cared about the music, recalls he got lost in the marsh when she was newborn, and tips when to buy walnut bread.",
+  "tone_profile": "Girlish chatter.",
+  "beats": [
+   {
+    "start_line_id": "c0_m107_04_001",
+    "end_line_id": "c0_m107_04_007",
+    "mood": "small talk",
+    "pacing_hint": "light"
+   }
+  ],
+  "invariants": [
+   "Balthazar is skilled, Wolf passionate, Theodora atmospheric",
+   "Her brother got lost when she was a newborn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m107_04_004",
+    "resolved_subject": "my brother",
+    "addressee": "troupe",
+    "register_level": "casual",
+    "idiom_or_pun": "歌姫さん",
+    "subtext": "the diva, Wendy",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_14",
+  "summary": "Squad members: Latel on Cavallo's splendor, camp life, a rusted iron spit and shame at having hunted Aria; Rocco apologizes for startling them and says only the captain can turn the Empire around.",
+  "tone_profile": "Young soldiers, candid.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_14_001",
+    "end_line_id": "c3_m099_14_014",
+    "mood": "Latel",
+    "pacing_hint": "polite"
+   },
+   {
+    "start_line_id": "c3_m099_14_015",
+    "end_line_id": "c3_m099_14_021",
+    "mood": "Rocco",
+    "pacing_hint": "military"
+   }
+  ],
+  "invariants": [
+   "Numeros is a poor country",
+   "The iron spit is the burnt poker in the marsh",
+   "Rocco calls Palman their star of hope; Zenon's hold on the army has rotted the Empire"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_14_003",
+    "resolved_subject": "the reason",
+    "addressee": "troupe",
+    "register_level": "sheepish",
+    "idiom_or_pun": "目立たない",
+    "subtext": "to avoid being noticed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_14_019",
+    "resolved_subject": "the captain",
+    "addressee": "troupe",
+    "register_level": "military",
+    "idiom_or_pun": "ツライ展開",
+    "subtext": "hard turn for the captain",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m108_01",
+  "summary": "Doza explains Melherose is a union of towns, not a kingdom, and talks of the theater, the marsh and his father; Celine worries about the leaking aqueduct, her child and the monsters; Kaito dreams of being a musician, then a traveling one.",
+  "tone_profile": "Informative, homely, boyish.",
+  "beats": [
+   {
+    "start_line_id": "c0_m108_01_001",
+    "end_line_id": "c0_m108_01_015",
+    "mood": "stagehand",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c0_m108_01_016",
+    "end_line_id": "c0_m108_01_024",
+    "mood": "mother",
+    "pacing_hint": "practical"
+   },
+   {
+    "start_line_id": "c0_m108_01_025",
+    "end_line_id": "c0_m108_01_032",
+    "mood": "boy",
+    "pacing_hint": "eager"
+   }
+  ],
+  "invariants": [
+   "Mayor Demir corresponds to the Grand Elder of Retlad",
+   "The aqueduct cannot be repaired without stopping the water",
+   "Celine supports the mayor"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m108_01_006",
+    "resolved_subject": "Mayor Demir",
+    "addressee": "troupe",
+    "register_level": "hesitant",
+    "idiom_or_pun": "偉い人",
+    "subtext": "is he really important?",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m108_01_019",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "practical",
+    "idiom_or_pun": "危険な場所",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m099_15",
+  "summary": "Dolk grumbles about lending civilians a tent and Palman's soft heart, yet calls Aria perhaps a lucky goddess; Forte finds a burnt iron spit stuck in the ground, a sign of a lightning strike.",
+  "tone_profile": "Dry grumbling, then observation.",
+  "beats": [
+   {
+    "start_line_id": "c3_m099_15_001",
+    "end_line_id": "c3_m099_15_011",
+    "mood": "Dolk",
+    "pacing_hint": "blunt"
+   },
+   {
+    "start_line_id": "c3_m099_15_012",
+    "end_line_id": "c3_m099_15_017",
+    "mood": "the spit",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Palman was well brought up (a hint Dolk does not mean to be a clue)",
+   "The soldiers survived a huge number of wooden soldiers",
+   "The spit is rusted by weather but the scorch shows a heavy strike"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m099_15_003",
+    "resolved_subject": "Palman",
+    "addressee": "self",
+    "register_level": "blunt",
+    "idiom_or_pun": "育ちがいい",
+    "subtext": "good upbringing; do not add more",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m099_15_009",
+    "resolved_subject": "Palman",
+    "addressee": "self",
+    "register_level": "resigned",
+    "idiom_or_pun": "仕方ないか",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m108_02",
+  "summary": "Kaito wants to be a pianist like Balthazar and tells of men going into the marsh and of the scary officer; McBain sends the children sightseeing; Jan sleeps; the bartender's lines change with progress.",
+  "tone_profile": "Easy chatter.",
+  "beats": [
+   {
+    "start_line_id": "c0_m108_02_001",
+    "end_line_id": "c0_m108_02_012",
+    "mood": "Kaito",
+    "pacing_hint": "eager"
+   },
+   {
+    "start_line_id": "c0_m108_02_013",
+    "end_line_id": "c0_m108_02_014",
+    "mood": "McBain and Jan",
+    "pacing_hint": "relaxed"
+   },
+   {
+    "start_line_id": "c0_m108_02_015",
+    "end_line_id": "c0_m108_02_026",
+    "mood": "bartender",
+    "pacing_hint": "courteous"
+   }
+  ],
+  "invariants": [
+   "Kaito secretly plays in the marsh",
+   "The music school in Graysur teaches piano",
+   "The troupe is said to have beaten Cavallo's diva and genius pianist"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m108_02_010",
+    "resolved_subject": "Kaito",
+    "addressee": "Forte",
+    "register_level": "whisper",
+    "idiom_or_pun": "内緒",
+    "subtext": "do not tell his mother",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m108_02_018",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "bartender",
+    "idiom_or_pun": "散々",
+    "subtext": "told over and over",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m100_04",
+  "summary": "Madame Melitos is troubled by wooden puppets on the highway; the troupe tells her of Edel and of the letters found in the Numeros camp; she promises to shelter Aria and later sends them to city hall, then hears of Zenon's visit.",
+  "tone_profile": "Brisk, sharp, businesslike.",
+  "beats": [
+   {
+    "start_line_id": "c3_m100_04_001",
+    "end_line_id": "c3_m100_04_011",
+    "mood": "trouble",
+    "pacing_hint": "even"
+   },
+   {
+    "start_line_id": "c3_m100_04_012",
+    "end_line_id": "c3_m100_04_024",
+    "mood": "the letters",
+    "pacing_hint": "measured"
+   },
+   {
+    "start_line_id": "c3_m100_04_025",
+    "end_line_id": "c3_m100_04_033",
+    "mood": "city hall",
+    "pacing_hint": "wry"
+   }
+  ],
+  "invariants": [
+   "The puppets threaten the concert's audience",
+   "Melitos wants the soldiers to clear the road for free but not to owe Numeros",
+   "McBain doubts Aria is suited to show business"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m100_04_017",
+    "resolved_subject": "Aria",
+    "addressee": "troupe",
+    "register_level": "refined",
+    "idiom_or_pun": "黒髪のアリアさん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m100_04_027",
+    "resolved_subject": "the troupe",
+    "addressee": "narration",
+    "register_level": "narration",
+    "idiom_or_pun": "話した",
+    "subtext": "subject omitted: they reported",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m100_04_030",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "refined",
+    "idiom_or_pun": "恩を売る",
+    "subtext": "be put in their debt",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_01",
+  "summary": "At rehearsal Balthazar praises Wendy and they greet the troupe; violinist Wolf sneers at children who beat them at Rytom and demands a piece; Theodora teases him and Balthazar smooths things over.",
+  "tone_profile": "Lively backstage banter.",
+  "beats": [
+   {
+    "start_line_id": "c0_m169_01_001",
+    "end_line_id": "c0_m169_01_013",
+    "mood": "reunion",
+    "pacing_hint": "warm"
+   },
+   {
+    "start_line_id": "c0_m169_01_014",
+    "end_line_id": "c0_m169_01_034",
+    "mood": "challenge",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c0_m169_01_035",
+    "end_line_id": "c0_m169_01_039",
+    "mood": "parting",
+    "pacing_hint": "gentle"
+   }
+  ],
+  "invariants": [
+   "The troupe beat Balthazar and Wendy at the Rytom Island audition",
+   "Wolf has never beaten Balthazar in a contest",
+   "Next year's main competition is held in this theater"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m169_01_019",
+    "resolved_subject": "the troupe that beat you",
+    "addressee": "Balthazar and Wendy",
+    "register_level": "rude",
+    "idiom_or_pun": "君たち",
+    "subtext": "'you' is the Cavallo players, not the children",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_01_033",
+    "resolved_subject": "Wolf",
+    "addressee": "troupe",
+    "register_level": "teasing",
+    "idiom_or_pun": "悔しかった",
+    "subtext": "sore that someone else beat his rival",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m169_01_034",
+    "resolved_subject": "Wolf",
+    "addressee": "Theodora",
+    "register_level": "flustered",
+    "idiom_or_pun": "うるさい",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m100_02",
+  "summary": "Zenon calls on Madame Melitos with silky flattery, denies any Ambassador Breger exists, offers to clear the puppets; she sends him to the mayor and then out.",
+  "tone_profile": "Over-polite menace against polite needling.",
+  "beats": [
+   {
+    "start_line_id": "c3_m100_02_001",
+    "end_line_id": "c3_m100_02_009",
+    "mood": "flattery",
+    "pacing_hint": "smooth"
+   },
+   {
+    "start_line_id": "c3_m100_02_010",
+    "end_line_id": "c3_m100_02_018",
+    "mood": "Rytom Island",
+    "pacing_hint": "sharp"
+   },
+   {
+    "start_line_id": "c3_m100_02_019",
+    "end_line_id": "c3_m100_02_032",
+    "mood": "refusal",
+    "pacing_hint": "cold"
+   }
+  ],
+  "invariants": [
+   "Zenon claims Breger never existed and Slade sent from Brodain was a fake too",
+   "The authority to accept help is Mayor Demir's",
+   "Zenon's parting words carry a threat",
+   "Forte is eavesdropping"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m100_02_012",
+    "resolved_subject": "I",
+    "addressee": "Zenon",
+    "register_level": "refined",
+    "idiom_or_pun": "お宅の",
+    "subtext": "your own ambassador",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m100_02_027",
+    "resolved_subject": "I",
+    "addressee": "Zenon",
+    "register_level": "refined",
+    "idiom_or_pun": "何が臭い",
+    "subtext": "can smell what is wrong",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m100_02_032",
+    "resolved_subject": "Zenon",
+    "addressee": "party",
+    "register_level": "whisper",
+    "idiom_or_pun": "出てくる",
+    "subtext": "he is about to come out",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m169_02",
+  "summary": "Small talk in the theater: Theodora recommends the roof, Balthazar and Wendy chat with McBain about Leone's Stardust Cantata; Wendy sings four lines.",
+  "tone_profile": "Graceful, friendly, then song.",
+  "beats": [
+   {
+    "start_line_id": "c0_m169_02_001",
+    "end_line_id": "c0_m169_02_015",
+    "mood": "greetings",
+    "pacing_hint": "easy"
+   },
+   {
+    "start_line_id": "c0_m169_02_016",
+    "end_line_id": "c0_m169_02_023",
+    "mood": "Wendy",
+    "pacing_hint": "airy"
+   },
+   {
+    "start_line_id": "c0_m169_02_024",
+    "end_line_id": "c0_m169_02_029",
+    "mood": "the song",
+    "pacing_hint": "verse"
+   }
+  ],
+  "invariants": [
+   "The four song lines use the fixed English",
+   "Wendy does not know of the Thunder Shrine",
+   "A woman with a wondrous voice visited Edel (unnamed)"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m169_02_019",
+    "resolved_subject": "you",
+    "addressee": "Wendy",
+    "register_level": "gallant",
+    "idiom_or_pun": "相変わらず",
+    "subtext": "as dazzling as ever",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c3_m100_03",
+  "summary": "McBain praises Melitos for the drawn first round; she guesses Zenon has worked on the mayor too and asks them to check city hall; she talks of her business, knows little of the shrine, and meets Altos.",
+  "tone_profile": "Wry and warm.",
+  "beats": [
+   {
+    "start_line_id": "c3_m100_03_001",
+    "end_line_id": "c3_m100_03_011",
+    "mood": "aftermath",
+    "pacing_hint": "quick"
+   },
+   {
+    "start_line_id": "c3_m100_03_012",
+    "end_line_id": "c3_m100_03_021",
+    "mood": "business",
+    "pacing_hint": "proud"
+   },
+   {
+    "start_line_id": "c3_m100_03_022",
+    "end_line_id": "c3_m100_03_031",
+    "mood": "Altos",
+    "pacing_hint": "friendly"
+   }
+  ],
+  "invariants": [
+   "Melitos Group runs the town's weapon and item shops and built the lakeside inn",
+   "She gave up on a bakery because of Matthew's",
+   "Altos is from Graysur, training at Matthew's Bakery"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c3_m100_03_003",
+    "resolved_subject": "you",
+    "addressee": "McBain's party",
+    "register_level": "refined",
+    "idiom_or_pun": "しょうがない人たち",
+    "subtext": "they eavesdropped",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c3_m100_03_028",
+    "resolved_subject": "you",
+    "addressee": "Altos",
+    "register_level": "encouraging",
+    "idiom_or_pun": "技を盗む",
+    "subtext": "learn by watching closely",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

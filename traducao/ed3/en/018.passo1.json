@@ -1,0 +1,783 @@
+[
+{
+"scene_id": "c6_049_ev02",
+"summary": "Julio and Badatt tell Nadje the guards will not let them leave; she offers to talk to the guard and asks which route. Then Kandata's wife's shop, the weapon seller, the gate guard and the Panther's warning sign.",
+"tone_profile": "Practical, with shop patter and a comic bit",
+"beats": [],
+"invariants": [
+"Chris was taken toward Ghidonel by Kandata",
+"Never hint that Nadje is the Black Panther",
+"Two routes: ruins to the north, western highway"
+],
+"cjk_notes": [
+{
+"line_id": "c6_049_ev02_008",
+"resolved_subject": "Nadje",
+"addressee": "Julio and Badatt",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "She will arrange it with the soldier",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_049_ev02_034",
+"resolved_subject": "the Panther",
+"addressee": "the townsfolk",
+"register_level": "",
+"idiom_or_pun": "rousing warning sign",
+"subtext": "Kandata is the target",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_049_np",
+"summary": "Townspeople after Kandata's house is blown up: his wife Mare, a gloating boy, old Rogal on Urgit, others on the Panther.",
+"tone_profile": "Gossip; rude shopkeeper",
+"beats": [],
+"invariants": [
+"Mare is Kandata's wife; he went to Ghidonel with a girl",
+"The Panther seems to be a woman, face unseen",
+"Arrested travelers are made to fight in the arena"
+],
+"cjk_notes": [
+{
+"line_id": "c6_049_np_006",
+"resolved_subject": "Kandata",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "uchi no shujin = my husband",
+"subtext": "She thinks he wants the back-room business",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_049_np_018",
+"resolved_subject": "Kandata",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "big frog in a small well",
+"subtext": "He is only big in this town",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_000_ev",
+"summary": "Chris urges them on to Pholthia; checkpoint sign.",
+"tone_profile": "Uneasy",
+"beats": [],
+"invariants": [
+"Chris has a bad feeling"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_000_np",
+"summary": "Sandview border: officers, the peddler Gran, a family moving to Udor, war rumors.",
+"tone_profile": "Everyday border talk",
+"beats": [],
+"invariants": [
+"Soldiers are rumored to be massing at the Pholthia border; it may be only a rumor"
+],
+"cjk_notes": [
+{
+"line_id": "c6_000_np_025",
+"resolved_subject": "the listener",
+"addressee": "pilgrims",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Pholthia is their homeland",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_053_ev01",
+"summary": "Julio and Chris wake in a cell; Kandata takes Chris away and threatens Julio's life to make her obey.",
+"tone_profile": "Confused, then tense",
+"beats": [],
+"invariants": [
+"Kandata suspects Chris is the Panther but doubts it",
+"If she is not, she goes to Urgit",
+"Three people were found: only one female"
+],
+"cjk_notes": [
+{
+"line_id": "c6_053_ev01_015",
+"resolved_subject": "Chris",
+"addressee": "himself",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Her snapping back proves she is fierce",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_053_ev01_026",
+"resolved_subject": "Kandata",
+"addressee": "soldier",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Either way he gets something out of her",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_053_ev01_036",
+"resolved_subject": "you",
+"addressee": "Chris",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Threat to Julio",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_053_ev02",
+"summary": "Julio meets Badatt, who explains the Black Panther and warns that Chris is in danger.",
+"tone_profile": "Frank, wry",
+"beats": [],
+"invariants": [
+"Badatt only happened to pass the house",
+"The Panther leaves warnings, then blows up houses of greedy rich people",
+"Ghidona's soldiers will not help"
+],
+"cjk_notes": [
+{
+"line_id": "c6_053_ev02_017",
+"resolved_subject": "Julio",
+"addressee": "Badatt",
+"register_level": "",
+"idiom_or_pun": "he repeats an unfamiliar word",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_053_ev02_031",
+"resolved_subject": "Chris",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "She is in danger",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_053_ev03",
+"summary": "Julio plans a staged quarrel so the guards match him with Badatt; the insults are acting, but crybaby Julio stings.",
+"tone_profile": "Comic, heated",
+"beats": [],
+"invariants": [
+"Winning a fight gets you let out",
+"Crybaby Julio is Badatt's lucky hit"
+],
+"cjk_notes": [
+{
+"line_id": "c6_053_ev03_024",
+"resolved_subject": "the boy",
+"addressee": "Badatt",
+"register_level": "",
+"idiom_or_pun": "yakubusoku misused",
+"subtext": "The boy is no match for him",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_053_ev03_032",
+"resolved_subject": "Julio",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "Crybaby Julio",
+"subtext": "Hits a sore spot",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_053_ev04",
+"summary": "Badatt praises the act; Julio insists he is no crybaby; they wait.",
+"tone_profile": "Sulky then hopeful",
+"beats": [],
+"invariants": [
+"The act was meant to fool the guard"
+],
+"cjk_notes": [
+{
+"line_id": "c6_053_ev04_005",
+"resolved_subject": "Julio",
+"addressee": "Badatt",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Hurt",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_004_ev",
+"summary": "Road sign.",
+"tone_profile": "Plain",
+"beats": [],
+"invariants": [
+"East Sandview 57 milo, west Baraka 955 milo"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_054_ev",
+"summary": "The bracket: Julio must first beat the highway robber Gajo before facing Badatt; the plan seems ruined.",
+"tone_profile": "Comic dismay",
+"beats": [],
+"invariants": [
+"Match one Badatt vs Gojo, match two Julio vs Gajo"
+],
+"cjk_notes": [
+{
+"line_id": "c6_054_ev_008",
+"resolved_subject": "Gajo",
+"addressee": "Gajo",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "The soldier is talking to Gajo about Julio",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_054_ev_013",
+"resolved_subject": "Julio",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Only if both win",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_055_ev",
+"summary": "Badatt beats Gojo.",
+"tone_profile": "Ring announcer",
+"beats": [],
+"invariants": [
+"Badatt wins"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_056_ev",
+"summary": "Julio nervous before his first fight against a criminal, alone; he must win.",
+"tone_profile": "Tense narration",
+"beats": [],
+"invariants": [
+"The plan needs Julio to win",
+"He had fought monsters often but never a villain"
+],
+"cjk_notes": [
+{
+"line_id": "c6_056_ev_001",
+"resolved_subject": "Gojo",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "hospital case",
+"subtext": "Gojo was badly beaten",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_057_ev",
+"summary": "Julio beats Gajo.",
+"tone_profile": "Ring action",
+"beats": [],
+"invariants": [
+"Julio wins; third match next"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_008_ev",
+"summary": "Road sign with a pun destination.",
+"tone_profile": "Joke sign",
+"beats": [],
+"invariants": [
+"Signpost pun: who knows how many milo"
+],
+"cjk_notes": [
+{
+"line_id": "c6_008_ev_002",
+"resolved_subject": "",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "itte miro + milo",
+"subtext": "Developers' joke room",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_058_ev01",
+"summary": "Julio and Badatt stage their fight, whispering; they get carried away; an unnamed woman calls them to flee.",
+"tone_profile": "Farce",
+"beats": [],
+"invariants": [
+"Parentheses are whispers",
+"Do not name the woman"
+],
+"cjk_notes": [
+{
+"line_id": "c6_058_ev01_006",
+"resolved_subject": "Julio",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Julio swings at nothing",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_058_ev01_023",
+"resolved_subject": "you",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Asks him to lose on purpose",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_058_ev02",
+"summary": "The woman takes them to her house.",
+"tone_profile": "Urgent",
+"beats": [],
+"invariants": [
+"She is unnamed here"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_059_ev",
+"summary": "Nadje sweet-talks the guard into letting them through; variants for leaving alone.",
+"tone_profile": "Coy act, comic",
+"beats": [],
+"invariants": [
+"The guard is proud to be called dependable",
+"The ban is Kandata's order"
+],
+"cjk_notes": [
+{
+"line_id": "c6_059_ev_012",
+"resolved_subject": "guard",
+"addressee": "guard",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Flattery, an act",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_059_np",
+"summary": "Nimos explains routes; a forgetful guard half recognizes the escapees.",
+"tone_profile": "Easygoing comedy",
+"beats": [],
+"invariants": [
+"North: ruins, few monsters, maybe treasure; west: monsters possible but no getting lost"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_048_ev",
+"summary": "Julio and Chris arrive in Baraka.",
+"tone_profile": "Light",
+"beats": [],
+"invariants": [
+"People live stoutly in the desert"
+],
+"cjk_notes": [
+{
+"line_id": "c6_048_ev_004",
+"resolved_subject": "the townspeople",
+"addressee": "Chris",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "People look busy",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_063_ev01",
+"summary": "Arrival at the free-trade town Ghidonel; guards per route; Urgit's mansion needs a tribute; barkers.",
+"tone_profile": "Lively market",
+"beats": [],
+"invariants": [
+"The mansion needs a rare tribute",
+"Pels's patter is slightly bawdy"
+],
+"cjk_notes": [
+{
+"line_id": "c6_063_ev01_031",
+"resolved_subject": "",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "boin boin",
+"subtext": "bawdy bounce",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_063_ev02",
+"summary": "Wholesaler turns them away; innkeeper Salty lends a free room; Chapel master.",
+"tone_profile": "Snobbish, then gruff kindness",
+"beats": [],
+"invariants": [
+"The wholesaler sells only to shops; public store is northwest",
+"The room is free"
+],
+"cjk_notes": [
+{
+"line_id": "c6_063_ev02_008",
+"resolved_subject": "Badatt",
+"addressee": "Badatt",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Mock fear",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_063_ev03",
+"summary": "Weapon and item shop formulas.",
+"tone_profile": "Shop talk",
+"beats": [],
+"invariants": [
+"Item store is the public retail counter"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_064_ev03",
+"summary": "Shop formulas repeated.",
+"tone_profile": "Shop talk",
+"beats": [],
+"invariants": [
+"Same as before"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_063_np",
+"summary": "Townspeople; figs are scarce; Barry spins on his chair.",
+"tone_profile": "Chatter",
+"beats": [],
+"invariants": [
+"Only figs are missing from the stalls",
+"A tribute is needed to enter Urgit's mansion"
+],
+"cjk_notes": [
+{
+"line_id": "c6_063_np_030",
+"resolved_subject": "Barry",
+"addressee": "Barry",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "He swiveled while seated",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_064_ev01",
+"summary": "The buyer Tonis says figs are the rarest tribute this year.",
+"tone_profile": "Helpful chat",
+"beats": [],
+"invariants": [
+"Figs failed this year; rich people will love one"
+],
+"cjk_notes": [
+{
+"line_id": "c6_064_ev01_019",
+"resolved_subject": "Ghidonans",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "hand out of the throat",
+"subtext": "They want it desperately",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_064_ev02",
+"summary": "Vendors admit they have no figs.",
+"tone_profile": "Deflated sales patter",
+"beats": [],
+"invariants": [
+"No figs to be had"
+],
+"cjk_notes": [
+{
+"line_id": "c6_064_ev02_023",
+"resolved_subject": "Pels",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Too much for a street peddler",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_064_np",
+"summary": "Townspeople; Barry names figs.",
+"tone_profile": "Chatter",
+"beats": [],
+"invariants": [
+"Figs are the most prized thing now"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_065_ev",
+"summary": "An unseen woman tosses Julio a fig he takes for a bomb; it is Nadje.",
+"tone_profile": "Panic then relief",
+"beats": [],
+"invariants": [
+"It was a fig",
+"Keep the pun on Nadje and why"
+],
+"cjk_notes": [
+{
+"line_id": "c6_065_ev_019",
+"resolved_subject": "Nadje",
+"addressee": "Nadje",
+"register_level": "",
+"idiom_or_pun": "nadje/naze pun",
+"subtext": "Surprise",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_065_ev_021",
+"resolved_subject": "we",
+"addressee": "Julio and Badatt",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Same idea",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_066_ev01",
+"summary": "Nadje gives the fig and offers to come; Badatt refuses for her safety. Stella lines about the border belong to later.",
+"tone_profile": "Warm, protective",
+"beats": [],
+"invariants": [
+"Nadje waits in the room",
+"Gardens for merchants failed; wild figs can be found"
+],
+"cjk_notes": [
+{
+"line_id": "c6_066_ev01_016",
+"resolved_subject": "we",
+"addressee": "Nadje",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "May we have it",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_066_ev01_027",
+"resolved_subject": "Badatt",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "He might put her in danger",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_066_ev02",
+"summary": "Guards and vendors react to the fig.",
+"tone_profile": "Surprise",
+"beats": [],
+"invariants": [
+"The fig gets them passage"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_066_np",
+"summary": "Townspeople, some after Urgit's change of heart.",
+"tone_profile": "Chatter, doubtful",
+"beats": [],
+"invariants": [
+"Juman is not sure Urgit has reformed"
+],
+"cjk_notes": [
+{
+"line_id": "c6_066_np_021",
+"resolved_subject": "prices",
+"addressee": "himself",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Trader's dilemma",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_021_ev",
+"summary": "Julio puts on or removes his veil.",
+"tone_profile": "Casual",
+"beats": [],
+"invariants": [
+"The veil hides his face from soldiers"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_025_ev",
+"summary": "Same veil lines.",
+"tone_profile": "Casual",
+"beats": [],
+"invariants": [
+"Same as before"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_070_ev",
+"summary": "Whether to hide their faces from Kandata.",
+"tone_profile": "Cautious",
+"beats": [],
+"invariants": [
+"Kandata may be in the mansion, not in town"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_070_np",
+"summary": "Urgit got much worse half a year ago; Chris is locked in the northwest room.",
+"tone_profile": "Gossip",
+"beats": [],
+"invariants": [
+"Change began about half a year ago",
+"Stone walls, bomb-proof"
+],
+"cjk_notes": [
+{
+"line_id": "c6_070_np_006",
+"resolved_subject": "they",
+"addressee": "",
+"register_level": "",
+"idiom_or_pun": "teach tricks, make a dancer",
+"subtext": "Speculation",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_027_ev",
+"summary": "On the road to Ghidonel.",
+"tone_profile": "Worried",
+"beats": [],
+"invariants": [
+"Julio worries about Chris"
+],
+"cjk_notes": []
+},
+{
+"scene_id": "c6_075_ev01",
+"summary": "Disguised audience; Urgit is eating a heap of figs he hoarded.",
+"tone_profile": "Comic dismay",
+"beats": [],
+"invariants": [
+"Urgit cornered the figs; the crop failure is a lie"
+],
+"cjk_notes": [
+{
+"line_id": "c6_075_ev01_022",
+"resolved_subject": "you",
+"addressee": "visitors",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "You saw, so I will tell",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_075_ev02",
+"summary": "Julio bluffs that the fig takes ten years off; Urgit is not fooled; then the Crimson Flame.",
+"tone_profile": "Farce",
+"beats": [],
+"invariants": [
+"Crimson Flame is made only from Tegra peat, in Menarth",
+"Julio has one"
+],
+"cjk_notes": [
+{
+"line_id": "c6_075_ev02_001",
+"resolved_subject": "it",
+"addressee": "Urgit",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "The tribute is that fig",
+"source_stiffness": "intentional_terse"
+},
+{
+"line_id": "c6_075_ev02_027",
+"resolved_subject": "your heads",
+"addressee": "both",
+"register_level": "",
+"idiom_or_pun": "chonpa",
+"subtext": "Beheading threat",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_029_ev",
+"summary": "Julio punches Badatt to test him; Badatt praises his sword work.",
+"tone_profile": "Friendly",
+"beats": [],
+"invariants": [
+"Julio learned the sword for a short time on the journey"
+],
+"cjk_notes": [
+{
+"line_id": "c6_029_ev_012",
+"resolved_subject": "Julio",
+"addressee": "Badatt",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "Relief that he need not stab",
+"source_stiffness": "intentional_terse"
+}
+]
+},
+{
+"scene_id": "c6_049_ev01",
+"summary": "After the arena escape Nadje shelters them; they learn Kandata may have taken Chris to Urgit; Badatt joins; veils.",
+"tone_profile": "Earnest",
+"beats": [],
+"invariants": [
+"Nadje says she knows they did not wreck the house: keep, do not hint why",
+"Kandata is looking for a maid for Urgit, a rumor",
+"Badatt trains to help people",
+"Second Kandata house, east, is an item shop"
+],
+"cjk_notes": [
+{
+"line_id": "c6_049_ev01_019",
+"resolved_subject": "I",
+"addressee": "Julio",
+"register_level": "",
+"idiom_or_pun": "",
+"subtext": "",
+"source_stiffness": "intentional_terse"
+}
+]
+}
+]
