@@ -1,0 +1,417 @@
+[
+ {
+  "scene_id": "s_livro_06_01",
+  "summary": "Princess Tia asks the Azure Knight, really a puppet worked by Pedro, to guard her for the two weeks until her coronation, because the royal guard obeys her corrupt uncle Duke Gaston. Pedro, posing as the knight's squire, is trapped into accepting.",
+  "tone_profile": "Storybook narration, past tense, plain and gentle; dialogue lively and in character.",
+  "beats": [],
+  "invariants": [
+   "Tia speaks to the knight, not to Pedro",
+   "The knight's archaic courtly speech is Pedro's ventriloquism",
+   "Pedro hides his name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "s_livro_06_01_012",
+    "resolved_subject": "Tia",
+    "addressee": "the squire (Pedro)",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "s_livro_06_01_013",
+    "resolved_subject": "Pedro",
+    "addressee": "Tia",
+    "register_level": "",
+    "idiom_or_pun": "stock dodge: not worth naming",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_07_01",
+  "summary": "Guarding Tia proves hard; she warms to the squire. At the workshop Capri reads Pedro's vague message and hopes this duty will awaken human feeling in his puppet-obsessed apprentice.",
+  "tone_profile": "Storybook narration, past tense, plain and gentle; dialogue lively and in character.",
+  "beats": [],
+  "invariants": [
+   "Pedro fears the knight's true nature being found out",
+   "Capri's concern is fatherly"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_08_01",
+  "summary": "Duke Gaston, furious that Tia survives, meets the assassin his aide hired: Harlequin, a puppeteer who speaks like a playful boy and hunts for sport with a huge demon puppet.",
+  "tone_profile": "Dark, theatrical.",
+  "beats": [],
+  "invariants": [
+   "Harlequin's figure is at first an inhuman shadow",
+   "Harlequin uses a childish 'boku' voice, eerie"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_09_01",
+  "summary": "Afternoon tea: Pedro works the knight to drink (tea poured into a leather bag in its throat) while Tia complains the knight never looks pleased; she is sad that the pair will leave after the coronation.",
+  "tone_profile": "Storybook narration, past tense, plain and gentle; dialogue lively and in character.",
+  "beats": [],
+  "invariants": [
+   "Tia shows no sign of doubting the knight",
+   "The squire clearly enjoys the tea"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_10_01",
+  "summary": "Pedro's heart aches: Tia relies on the knight, not the squire; he decides to leave. Harlequin descends on a giant demon puppet and ruins the tea.",
+  "tone_profile": "Storybook narration, past tense, plain and gentle; dialogue lively and in character.",
+  "beats": [],
+  "invariants": [
+   "Pedro's choice to flee his own pain even if it saddens her",
+   "Harlequin's mocking boyish invitation to play"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_11_01",
+  "summary": "Pedro fights the crimson demon with the knight; Harlequin realizes Pedro is the puppeteer, offers to keep it secret, then rages that such a spineless spirit cannot beat his Calamity.",
+  "tone_profile": "Action, tense.",
+  "beats": [],
+  "invariants": [
+   "Pedro keeps up the act",
+   "Harlequin addresses Pedro, not the knight"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_12_01",
+  "summary": "Calamity wrecks the Azure Knight and hurls it into Pedro; Tia offers herself to stop the violence.",
+  "tone_profile": "Action, brutal.",
+  "beats": [],
+  "invariants": [
+   "Pedro's delay came from hiding the secret from Tia",
+   "The puppet is his first, lovingly made"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_13_01",
+  "summary": "Tia reveals she knew the secret and only pretended not to; she is carried off, thanking Pedro, who passes out.",
+  "tone_profile": "Tender, sorrowful.",
+  "beats": [],
+  "invariants": [
+   "Pedro drops the ventriloquism and speaks as himself ('boku')",
+   "Tia knew all along"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_14_01",
+  "summary": "Back in the workshop, Pedro blames his lack of talent; Capri says what he lacks is in the heart.",
+  "tone_profile": "Quiet, then stern.",
+  "beats": [],
+  "invariants": [
+   "Capri carried them out with the Black Priest",
+   "Three memory images of Tia: eyes, smile, fingers"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_15_01",
+  "summary": "Pedro understands why Tia pretended, asks Capri to help repair the knight and fight Harlequin. Coronation eve; the palace is in uproar over the missing princess.",
+  "tone_profile": "Storybook narration, past tense, plain and gentle; dialogue lively and in character.",
+  "beats": [],
+  "invariants": [
+   "The two remembered lines must match books 13 wording",
+   "Capri calls Tia 'Her Highness'"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_16_01",
+  "summary": "At his villa Duke Gaston gloats over the bound Tia: she will miss the coronation and be married to the Empire's second prince so he can take the throne. The window bursts in.",
+  "tone_profile": "Villainous, formal.",
+  "beats": [],
+  "invariants": [
+   "Gaston is second in line",
+   "The marriage makes his accession a fait accompli"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_17_01",
+  "summary": "Pedro and the knight rescue Tia; the aide is slapped out cold, the Duke flees, Harlequin and Calamity block the way.",
+  "tone_profile": "Heroic and comic.",
+  "beats": [],
+  "invariants": [
+   "Pedro says sorry for being a bit late",
+   "The kissing-distance gaze is innocent; the Duke interrupts"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_18_01",
+  "summary": "The knight now slightly outmatches Calamity; Harlequin hints at history with Capri; Pedro shears off the demon's right wing.",
+  "tone_profile": "Fast action.",
+  "beats": [],
+  "invariants": [
+   "Pedro learns Harlequin knows his master",
+   "Three attacks, three counters"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_19_01",
+  "summary": "Harlequin unleashes a fireball; Pedro cannot dodge because Tia is behind him; a blue whirlwind bursts out of the flames.",
+  "tone_profile": "Action.",
+  "beats": [],
+  "invariants": [
+   "No smell of burning flesh or steel: they survived"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_20_01",
+  "summary": "The knight, with a great two-handed sword, splits Calamity's head; Pedro grieves at having killed, but Harlequin's voice says he lives and withdraws.",
+  "tone_profile": "Climax, then relief.",
+  "beats": [],
+  "invariants": [
+   "Pedro feels guilt over taking a life",
+   "Harlequin's survival"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_21_01",
+  "summary": "Capri meets the fleeing Harlequin: he had lent the Black Priest's arms to repair the knight as a handicap. Harlequin mentions the Thirteen Workshops, which alarms Capri.",
+  "tone_profile": "Sly, then somber.",
+  "beats": [],
+  "invariants": [
+   "The Black Priest has no arms because its parts repaired the knight",
+   "Thirteen Workshops stays ominous and unexplained"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_22_01",
+  "summary": "Finale: tea with the new queen; the Duke fled to the Empire, where the prince finds him a nuisance; Pedro resolves to improve the knight; Tia gently teases him. The end.",
+  "tone_profile": "Warm, peaceful.",
+  "beats": [],
+  "invariants": [
+   "Two cups now; the knight never speaks",
+   "Tia is now Her Majesty"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_26_01",
+  "summary": "Froude introduces himself: conjurer, not swindler; dreams for the good, nightmares for the wicked; black hair, blue eyes, silver monocle.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "Conjurer versus swindler is up to the reader",
+   "Sometimes disguised"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_27_01",
+  "summary": "Drinking rum in a dive after losing a bet, Froude sees two hairy brutes drag off a beautiful lady and steps in, insisting he only wanted someone to vent on.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "His denial that he was showing off"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_28_01",
+  "summary": "Froude chases the brutes off with his floating stick and charms the frightened lady with a rose, a dove and compliments.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "'No strings, no trick props' stage patter"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_29_01",
+  "summary": "The lady, Camellia, shows an old parchment treasure map; Froude reads it as a limestone cave.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "Her name matches her camellia-red lips",
+   "She asks for the treasure's location"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_30_01",
+  "summary": "Camellia has vanished; General Magnolia, a tall woman and Froude's nemesis, kicks down the door to arrest him with a heavy crossbow.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "Magnolia is a woman",
+   "She destroys a chair"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_31_01",
+  "summary": "On a noble's rooftop Froude smarts at being used by Camellia and decides to find out why.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "He deciphered the map for her last night"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_32_01",
+  "summary": "Froude hangs by one arm from a cliff; Camellia says he should have let himself be arrested; he quips, then falls.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "Cliffhanger: he falls"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_33_01",
+  "summary": "Froude survived; Camellia's diary shows she seeks the treasure to free her father, inventor of the explosive Nitro, imprisoned by Emperor Rusalk II. Magnolia mourns the supposedly dead Froude.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "Nitro is the explosive",
+   "Magnolia secretly grieves"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_34_01",
+  "summary": "At the harp-marked door Froude reappears, turns her knife into a dove and offers to side with her; a voice says their job is done.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "The emperor may not keep his word",
+   "Someone interrupts: soldiers"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_35_01",
+  "summary": "Bairodyne soldiers turn on them; Froude throws a smoke ball, escapes with Camellia and asks Magnolia for help in the name of justice.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "He had warned her of the emperor's true intent"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_36_01",
+  "summary": "Driven to the cliff edge, Camellia offers her life for her father's; the soldiers laugh that he died in prison long ago.",
+  "tone_profile": "First person, vain, florid, comic raconteur; refers to himself as a gentleman magician.",
+  "beats": [],
+  "invariants": [
+   "The order is to kill all involved",
+   "Her promise was broken"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_37_01",
+  "summary": "Camellia throws the Nitro; the blast takes her, the soldiers, the cave. Magnolia saves Froude, arrests him; he throws a red camellia on the water. The Tragedy of the Camellia, the end.",
+  "tone_profile": "Comic voice turning quietly elegiac.",
+  "beats": [],
+  "invariants": [
+   "Camellia 'became mist'",
+   "The flower is an offering; title closes the arc"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_40_01",
+  "summary": "Leone's Melody of the Deep preface: the 24 phrases, the Phantom Melody, the resonance stones and the magic map.",
+  "tone_profile": "Sober document prose.",
+  "beats": [],
+  "invariants": [
+   "Same words as the approved text of this book",
+   "The 24 themes in order"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_41_01",
+  "summary": "A damaged record on the Dark Sun, relic of the People of the Deep, sealed in a crystal orb.",
+  "tone_profile": "Sober document prose.",
+  "beats": [],
+  "invariants": [
+   "Lacunae stay; nothing is completed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_42_01",
+  "summary": "Natural history note on Psemata carnicos, the mud lake crustacean.",
+  "tone_profile": "Sober document prose.",
+  "beats": [],
+  "invariants": [
+   "Common nicknames as approved"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_livro_43_01",
+  "summary": "A research note: magical shock waves could fuse living things into new creatures.",
+  "tone_profile": "Sober document prose.",
+  "beats": [],
+  "invariants": [
+   "Stated as a possibility"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_lugares_01",
+  "summary": "Arrival place names, towns, ships and roads.",
+  "tone_profile": "Short on-screen place labels.",
+  "beats": [],
+  "invariants": [
+   "Use the fixed glossary names"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_lugares_02",
+  "summary": "Arrival place names, roads, caves and regions.",
+  "tone_profile": "Short on-screen place labels.",
+  "beats": [],
+  "invariants": [
+   "Use the fixed labels"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_lugares_03",
+  "summary": "Arrival place names, dungeons and castle areas.",
+  "tone_profile": "Short on-screen place labels.",
+  "beats": [],
+  "invariants": [
+   "Use the fixed labels"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_magias_01",
+  "summary": "Resonance magic names and descriptions, including placeholder entries for unused spells.",
+  "tone_profile": "Terse system text, no contractions.",
+  "beats": [],
+  "invariants": [
+   "Stone names match the glossary",
+   "Placeholders stay placeholders"
+  ],
+  "cjk_notes": []
+ }
+]

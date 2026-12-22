@@ -1,0 +1,147 @@
+imagem	bloco	x	y	largura	altura	japonês	inglês	tipo	notas
+ED3_DT13.DAT 0212	1	26	21	392	97	この物語は、{N}ガガーブの先に世界はなく、{N}大蛇の背骨の果てにも世界はないと信じられていた時代の{N}最後の物語である。	This is the last tale of an age{N}when people believed no world lay{N}beyond Gagharv, or past the far end{N}of the Great Serpent's Backbone.	narracao	cena-chave; o epílogo (DT14/0052) retoma a frase
+ED3_DT13.DAT 0224	1	30	4	382	123	その頃、{N}この地方はティラスイールと呼ばれ、{N}フォルティア、メナート、チャノム、アンビッシュ、ウドル、{N}オルドス、フュエンテ、ギドナという、{N}８つの国があった。	In those days{N}this land was called Tirasweel,{N}and it held eight nations: Pholthia,{N}Menarth, Chanom, Ambisch, Udor,{N}Oldos, Phenthe, and Ghidona.	narracao	
+ED3_DT13.DAT 0236	1	80	18	282	96	いくつかの国は{N}問題の種を抱えていたが、{N}人々は各々の地で、ささやかな繁栄を築き、{N}日々の生活に勤しんでいた。	Some of those nations{N}harbored the seeds of trouble,{N}yet each people built a modest prosperity{N}and went about its daily life.	narracao	
+ED3_DT13.DAT 0248	1	73	33	293	69	神話、英雄伝、寓話……。{N}人々の暮らしがあれば、{N}時代の裏に霞みそうな伝承もいくつかある。	Myths, heroes' sagas, fables...{N}Wherever people make their lives, a few old tales{N}all but vanish into the haze of history.	narracao	
+ED3_DT13.DAT 0260	1	91	32	262	69	20年前に諸国を巡礼したと伝えられる{N}白き魔女の物語も、{N}そんな伝承のひとつだった。	The story of the White Witch, said to have{N}made a pilgrimage through the nations{N}twenty years before, was one such tale.	narracao	
+ED3_DT13.DAT 0290	1	30	10	392	52	The Legend of Heroes Ⅲ	The Legend of Heroes III	logo	já em inglês; latino: igual
+ED3_DT13.DAT 0310	1	70	10	296	56	英雄伝説Ⅲ	The Legend of Heroes III	logo	quadros 0276-0324 transformam o logotipo
+ED3_DT13.DAT 0355	1	20	20	330	128	白き魔女	The White Witch	logo	quadros 0325-0355
+ED3_DT13.DAT 0641	1	120	14	400	164	白き魔女	The White Witch	logo	tela de título
+ED3_DT13.DAT 0641	2	207	194	205	24	THE LEGEND OF HEROES Ⅲ	THE LEGEND OF HEROES III	logo	latino: igual
+ED3_DT13.DAT 0641	3	172	224	300	14	新・英雄伝説Ⅲ　白き魔女　©1994-1999 Nihon Falcom Corp.	The Legend of Heroes III: The White Witch  ©1994-1999 Nihon Falcom Corp.	logo	新・ ("novo", a versão refeita) omitido para não soar como outro jogo; decisão da dona se quiser "New"
+ED3_DT13.DAT 1093	1	12	8	328	138	白き魔女	The White Witch	logo	quadros 1057-1093, sobre a floresta
+ED3_DT13.DAT 1093	2	72	152	208	20	THE LEGEND OF HEROES Ⅲ	THE LEGEND OF HEROES III	logo	latino: igual
+ED3_DT13.DAT 1094	1	2	1	300	14	新・英雄伝説Ⅲ　白き魔女　©1994-1999 Nihon Falcom Corp.	The Legend of Heroes III: The White Witch  ©1994-1999 Nihon Falcom Corp.	logo	mesma linha de 0641
+ED3_DT13.DAT 0487	1	1	2	255	144	わずかに紫がかった銀色の髪は、{N}月夜でも、{N}朝日に映えるススキの穂のように{N}美しく輝き、青みを帯びた瞳は泉よりも{N}澄んでいたという。	Her silver hair held a hint of violet.{N}Even under the moon it shone{N}like pampas plumes in the morning sun,{N}and her blue-tinged eyes, they say,{N}were clearer than any spring.	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	2	1	197	255	111	雪の夜、月の夜、風の夜、{N}昼夜を問わずして{N}ともしびをつむぐような巡礼の旅は{N}人知れず続いた。	Through nights of snow, of moon, of wind,{N}by dark and by daylight alike,{N}her pilgrimage went on unseen,{N}a little flame spun thread by thread.	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	3	1	359	255	79	気がつくと町には彼女がいた。{N}見た目には{N}ただの娘にしか見えなかった……。	People would find her suddenly in their town.{N}To look at, she seemed{N}no more than an ordinary girl...	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	4	1	489	255	143	もの静かで、{N}いつも淋しげな表情をした娘は{N}町から町へと旅を続け、{N}通り過ぎた町に{N}さまざまな言葉を残した。	Quiet, with a face{N}that always seemed a little sad,{N}the girl traveled from town to town,{N}and in every town she passed through{N}she left behind many words.	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	5	1	683	255	79	彼女は人々に明日への警鐘を説いた。{N}進むべき道。{N}心掛けるべき、いくつかの事柄。	She warned people of the days to come:{N}of the road they ought to take,{N}and of things they should keep in mind.	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	6	1	813	255	46	災いの波が、さざ波のうちに。{N}危惧が脅威へと変わる前に……。	While calamity was still only a ripple,{N}before misgiving could swell into menace...	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0487	7	1	910	255	46	それが自分の使命であるかのように{N}彼女は巡礼の旅を続けた。	As though it were her appointed task,{N}she went on with her pilgrimage.	narracao	texto que rola; coluna de 256 pontos
+ED3_DT13.DAT 0564	1	1	3	266	46	娘は未来を知る力を持っていた。{N}彼女は生まれついての魔女だった。	The girl had the power to see the future.{N}She had been born a witch.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	2	1	99	266	79	良い予言が当たれば人々は彼女を賛美し{N}悪い予言が当たれば{N}魔女の呪いとののしった。	A happy foretelling won her praise,{N}but when a dark one came true,{N}people cried that a witch had cursed them.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	3	1	230	266	78	白き魔女。{N}いつの頃からか、{N}人々は彼女のことをそう呼んだ。	The White Witch.{N}At some point, no one knew just when,{N}that became their name for her.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	4	1	359	266	111	それは今から20年ほど昔……。{N}まだ世界にはカンドもチャッペルもなく{N}魔法があまり{N}知られていない時代のことだった。	All this was some twenty years ago...{N}There were no Cando or Chapels yet,{N}in an age when magic{N}was still little known.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	5	1	521	266	46	魔女が畏怖と恐怖の存在であった頃の{N}ことである。	It was a time when witches{N}were figures of awe and dread.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	6	1	618	266	144	やがて、{N}白き魔女は人々の前から姿を消した。{N}今では消息を知る者もなく、{N}ただ、言い伝えのひとつとして{N}語られるに過ぎない。	In time,{N}the White Witch vanished from sight.{N}Now no one knows what became of her,{N}and she lives on only{N}as one more tale handed down.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	7	1	813	266	46	昔、白き魔女と呼ばれる娘が{N}ティラスイールを旅した。	Long ago, a girl called the White Witch{N}traveled through Tirasweel.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT13.DAT 0564	8	1	910	266	46	様々な言葉を残し、{N}白き魔女は姿を消した。	She left behind many words,{N}and then the White Witch was gone.	narracao	texto que rola; coluna de 268 pontos
+ED3_DT14.DAT 0027	1	4	4	170	20	ゲルドの心のように……。	Like Gerd's own heart...	narracao	quadros 0015-0027; retoma ゲルドの心のようにな (c8_130_ev_022, "Like Gerd's heart.")
+ED3_DT14.DAT 0040	1	8	6	356	98	ふたつの旅があった。{N}昔、白き魔女と呼ばれる娘がティラスイールを旅した。{N}異界から来た魔女は孤独な巡礼を続け、{N}一筋の希望の道を残した。	There were two journeys.{N}Long ago, a girl called the White Witch traveled through Tirasweel.{N}A witch from the Otherworld, she walked a lonely pilgrimage{N}and left behind a single road of hope.	narracao	quadros 0028-0040; linhas 2-4 mais longas que o japonês: letra estreita
+ED3_DT14.DAT 0052	1	10	6	304	98	ガガーブの先に世界はなく、{N}大蛇の背骨の果てにも{N}世界はないと信じられていた時代の終わりに、{N}ジュリオとクリスは巡礼の旅をした。	At the close of an age when people believed{N}that no world lay beyond Gagharv,{N}or past the far end of the Great Serpent's Backbone,{N}Julio and Chris made their pilgrimage.	narracao	quadros 0041-0064
+ED3_DT14.DAT 0081	1	0	36	76	18	ルを旅した。		narracao	pedaço do fim da linha 2 de 0040 (quadros 0065-0101, pássaros passando): redesenhar com o mesmo inglês de 0040
+ED3_DT14.DAT 0118	1	4	3	316	18	2人は白き魔女の残した希望の道を通ってきた。	The two had walked the road of hope the White Witch left behind.	narracao	quadros 0106-0119; mesma ideia de c8_026_ev03_009
+ED3_DT14.DAT 0132	1	4	3	292	16	道は20年の歳月を隔てた今もそこにあった。	Twenty years had passed, and still the road was there.	narracao	quadros 0120-0133
+ED3_DT14.DAT 0146	1	4	3	184	18	最大の災いラウアールの波。	The greatest calamity of all: the Wave of Raual.	narracao	quadros 0134-0147
+ED3_DT14.DAT 0160	1	4	3	296	46	2つの巡礼の旅は多くの人々の力に支えられ{N}災いの波から2つの世界を救った。	Borne up by the strength of many, the two pilgrimages{N}saved two worlds from the wave of calamity.	narracao	quadros 0148-0161
+ED3_DT14.DAT 0174	1	4	3	316	70	ときにガガーブ歴992年。{N}ティラスイールに新世紀の足音が聞こえ始める、{N}冬のことだった。	It was Year 992 of the Gagharv Calendar,{N}a winter when Tirasweel first began to hear{N}the footsteps of a new century.	narracao	quadros 0162-0175
+ED3_DT14.DAT 0575	1	4	3	350	18	白き魔女と呼ばれる娘がティラスイールを旅した。	A girl called the White Witch traveled through Tirasweel.	narracao	quadros 0558-0575; mesmas palavras do prólogo
+ED3_DT14.DAT 0593	1	86	3	196	18	魔女の名はゲルドと言った。	The witch's name was Gerd.	narracao	quadros 0576-0593
+ED3_DT14.DAT 0317	1	90	12	132	64	白き魔女	The White Witch	logo	logotipo no topo
+ED3_DT14.DAT 0317	2	127	163	60	16	田中宏幸	Hiroyuki Tanaka	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	3	128	214	58	38	早川正{N}小川勝弘	Tadashi Hayakawa{N}Katsuhiro Ogawa	credito	leitura incerta: Katsuhiro Ogawa
+ED3_DT14.DAT 0317	4	127	286	60	16	近藤季洋	Toshihiro Kondoh	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	5	70	342	76	90	長友誠一郎{N}田村いずみ{N}野田香純{N}新津誠	Seiichiro Nagatomo{N}Izumi Tamura{N}Kasumi Noda{N}Makoto Niitsu	credito	leitura incerta: Seiichiro Nagatomo
+ED3_DT14.DAT 0317	6	173	341	76	90	笠原真佐枝{N}小林慶久{N}尾添弘{N}吉田麻衣子	Masae Kasahara{N}Yoshihisa Kobayashi{N}Hiroshi Ozoe{N}Maiko Yoshida	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	7	73	496	58	59	松岡博文{N}中島勝{N}松村弘和	Hirofumi Matsuoka{N}Masaru Nakajima{N}Hirokazu Matsumura	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	8	177	496	60	59	白川篤史{N}園田隼人{N}石橋渡	Atsushi Shirakawa{N}Hayato Sonoda{N}Wataru Ishibashi	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	9	127	602	60	16	福谷洋一	Yoichi Fukutani	credito	leitura incerta; o ed4 imprime 福屋洋一 YOICHI FUKUYA, provável a mesma pessoa
+ED3_DT14.DAT 0317	10	127	634	60	59	下枝孝夫{N}綱島貴博{N}日置伸宏	Takao Shimoeda{N}Takahiro Tsunashima{N}Nobuhiro Hioki	credito	leitura incerta: Shimoeda (ou Shitaeda), Takahiro Tsunashima
+ED3_DT14.DAT 0317	11	120	732	74	58	石川三恵子{N}吉田麻衣子{N}小林慶久	Mieko Ishikawa{N}Maiko Yoshida{N}Yoshihisa Kobayashi	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	12	73	832	74	58	石川三恵子{N}新津誠{N}近藤季洋	Mieko Ishikawa{N}Makoto Niitsu{N}Toshihiro Kondoh	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	13	177	832	60	37	稲屋秀文{N}星野淳史	Hidefumi Inaya{N}Atsushi Hoshino	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	14	72	903	178	14	株式会社 池田印刷	Ikeda Print Corporation	logo	a imagem já traz IKEDA Print Corporation
+ED3_DT14.DAT 0317	15	78	922	160	36	株式会社 音研	Onken Co., Ltd.	logo	a imagem já traz ONKEN
+ED3_DT14.DAT 0317	16	128	1001	52	37	中原嘉伸{N}小野郁	Yoshinobu Nakahara{N}Kaoru Ono	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	17	128	1072	59	37	中野貴司{N}吉村知己	Takashi Nakano{N}Tomomi Yoshimura	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	18	18	1154	85	173	今井浩之{N}小野聡子{N}村上星児{N}梶谷幸人{N}軽澤誉{N}竹入久喜{N}伊藤千光{N}津嘉山あずさ	Hiroyuki Imai{N}Satoko Ono{N}Seiji Murakami{N}Yukito Kajitani{N}Homare Karusawa{N}Hisayoshi Takeiri{N}Chihiro Itoh{N}Azusa Tsukayama	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá
+ED3_DT14.DAT 0317	19	128	1154	72	173	酒井朋子{N}山田淳{N}山中綾子{N}黒坂敦{N}矢吹浩之{N}長尾一樹{N}奥山はるか{N}鈴木規夫	Tomoko Sakai{N}Jun Yamada{N}Ayako Yamanaka{N}Atsushi Kurosaka{N}Hiroyuki Yabuki{N}Kazuki Nagao{N}Haruka Okuyama{N}Norio Suzuki	credito	leitura incerta: Jun Yamada, Atsushi Kurosaka, Norio Suzuki
+ED3_DT14.DAT 0317	20	222	1154	78	173	草野孝之{N}伊藤慎一{N}荒木健{N}田中英登{N}遠藤徹{N}酒井美知代{N}高居淳{N}岩崎美奈子	Takayuki Kusano{N}Shinichi Itoh{N}Takeshi Araki{N}Hidenori Tanaka{N}Toru Endoh{N}Michiyo Sakai{N}Atsushi Takai{N}Minako Iwasaki	credito	leitura incerta: Minako Iwasaki (Iwasaki/Iwazaki); demais como no ed4
+ED3_DT14.DAT 0317	21	6	1347	301	15	PC-9801版オリジナル「白き魔女」開発メンバー一同	All the developers of the original PC-9801 "The White Witch"	credito	
+ED3_DT14.DAT 0317	22	127	1494	60	16	加藤正幸	Masayuki Kato	credito	DIRECTOR (cargo já em inglês)
+ED3_DT14.DAT 0317	23	127	1548	60	16	藤井大介	Daisuke Fujii	credito	COORDINATOR; leitura incerta
+ED3_DT14.DAT 0317	24	127	1603	60	16	山崎伸治	Shinji Yamazaki	credito	SUPERVISOR
+ED3_DT14.DAT 0317	25	127	1668	60	16	加藤正幸	Masayuki Kato	credito	PRODUCER
+ED3_DT14.DAT 0317	26	4	1800	304	220			outro	prólogo já em inglês (texto da Falcom), sem japonês; latino: igual. Difere do inglês novo de DT13/0212-0260: decisão da dona se alinha
+ED3_DT14.DAT 0317	27	78	2042	162	16	新・英雄伝説Ⅲ「白き魔女」	The Legend of Heroes III: The White Witch	titulo	fim dos créditos
+ED3_DT21.DAT 0000	1	540	225	140	260	つかれちゃったー。	I'm all tuckered out.	outro	desenho da equipe; texto vertical manuscrito
+ED3_DT21.DAT 0001	1	598	140	66	240	マップ作成中	Map under construction	placa	desenho da equipe
+ED3_DT21.DAT 0001	2	30	215	125	65	そのブロック{N}あっちね	That block{N}goes over there	outro	
+ED3_DT21.DAT 0001	3	320	408	40	25	あっ	Whoa!	outro	
+ED3_DT21.DAT 0002	1	215	40	440	95	ふっくらねずみ	Plump Mice	titulo	desenho da equipe (vários ratos)
+ED3_DT00.DAT 0093+0099+0100	1	480	348	130	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT00.DAT 0093+0099+0100	2	304	416	64	16	ラグーナ	Laguna	mapa	
+ED3_DT00.DAT 0093+0099+0100	3	624	416	48	16	アルデ	Arude	mapa	
+ED3_DT00.DAT 0093+0099+0100	4	368	448	64	16	ディーネ	Deane	mapa	
+ED3_DT00.DAT 0093+0099+0100	5	512	448	48	16	ニーリ	Neeri	mapa	
+ED3_DT00.DAT 0093+0099+0100	6	736	464	48	16	テグラ	Tegra	mapa	
+ED3_DT00.DAT 0093+0099+0100	7	352	544	80	16	ラグピック	Ragpick	mapa	o PNG repete pedaços (ィーネ, ニーリ, ピック) no canto superior direito: outra vista das mesmas peças
+ED3_DT01.DAT 0105+0108+0109	1	498	348	130	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT01.DAT 0105+0108+0109	2	640	400	48	16	テグラ	Tegra	mapa	
+ED3_DT01.DAT 0105+0108+0109	3	720	464	64	16	ネルバ城	Nelva Castle	mapa	o PNG mostra 城 (castelo), não 島 como diz ed3_imagens.tsv; repete no canto superior direito
+ED3_DT01.DAT 0105+0108+0109	4	544	480	48	16	チッタ	Citta	mapa	
+ED3_DT01.DAT 0105+0108+0109	5	496	544	80	16	テュエール	Tyuyell	mapa	
+ED3_DT01.DAT 0105+0108+0109	6	720	560	64	16	ロップ島	Lop Island	mapa	
+ED3_DT02.DAT 0105+0106+0107	1	478	348	130	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT02.DAT 0105+0106+0107	2	304	432	48	16	ダイス	Dice	mapa	
+ED3_DT02.DAT 0105+0106+0107	3	400	464	48	16	ダーツ	Darts	mapa	
+ED3_DT02.DAT 0105+0106+0107	4	656	528	48	16	ボルト	Bolt	mapa	o desenho ao lado é um ícone, não letra
+ED3_DT03.DAT 0100+0101+0102	1	478	348	130	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT03.DAT 0100+0101+0102	2	624	448	48	16	ボルト	Bolt	mapa	repete no canto superior direito
+ED3_DT03.DAT 0100+0101+0102	3	736	512	64	16	イグニス	Ignis	mapa	
+ED3_DT03.DAT 0100+0101+0102	4	608	560	64	16	アンデラ	Amdera	mapa	
+ED3_DT04.DAT 0119+0120+0121	1	478	348	135	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT04.DAT 0119+0120+0121	2	496	416	64	16	トネリコ	Ashwood	mapa	
+ED3_DT04.DAT 0119+0120+0121	3	448	464	64	16	シフール	Sifur	mapa	
+ED3_DT04.DAT 0119+0120+0121	4	320	496	64	16	ハイゼン	Haizen	mapa	
+ED3_DT04.DAT 0119+0120+0121	5	736	496	64	16	オルドス	Oldos	mapa	
+ED3_DT04.DAT 0119+0120+0121	6	288	544	64	16	リズの家	Liz's House	mapa	
+ED3_DT05.DAT 0113+0114+0115	1	448	348	135	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT05.DAT 0113+0114+0115	2	304	384	64	16	ハイゼン	Haizen	mapa	
+ED3_DT05.DAT 0113+0114+0115	3	736	384	64	16	オルドス	Oldos	mapa	
+ED3_DT05.DAT 0113+0114+0115	4	288	432	64	16	リズの家	Liz's House	mapa	
+ED3_DT05.DAT 0113+0114+0115	5	384	544	48	16	ホルク	Holk	mapa	
+ED3_DT06.DAT 0102+0103+0104	1	440	348	145	32	Tirasweel	Tirasweel	mapa	latino: igual; faixa do topo do pergaminho
+ED3_DT06.DAT 0102+0103+0104	2	528	432	64	16	ギドネル	Ghidonel	mapa	repete em peças soltas fora do mapa
+ED3_DT06.DAT 0102+0103+0104	3	464	512	48	16	バラカ	Baraka	mapa	idem
+ED3_DT15.DAT 0009	1	130	57	48	13	ROUDO	Rood	mapa	latino: trocar
+ED3_DT15.DAT 0009	2	160	78	54	13	RAGUNA	Laguna	mapa	latino: trocar
+ED3_DT15.DAT 0009	3	317	101	42	13	DEANE	Deane	mapa	latino: igual
+ED3_DT15.DAT 0009	4	220	133	52	13	RUDERA	Rudera	mapa	latino: igual
+ED3_DT15.DAT 0009	5	274	181	62	13	RAGPICK	Ragpick	mapa	latino: igual
+ED3_DT15.DAT 0009	6	99	179	46	13	AROZA	Aroza	mapa	latino: igual
+ED3_DT15.DAT 0009	7	274	228	60	13	DORUFES	Dolphes	mapa	latino: trocar
+ED3_DT15.DAT 0009	8	135	136	70	18	Pholthia	Pholthia	mapa	latino: igual
+ED3_DT15.DAT 0009	9	398	58	42	13	NEERI	Neeri	mapa	latino: igual
+ED3_DT15.DAT 0009	10	451	89	42	13	ARUDE	Arude	mapa	latino: igual
+ED3_DT15.DAT 0009	11	541	53	128	16	NEGAR ISLAND	Negar Island	mapa	latino: igual
+ED3_DT15.DAT 0009	12	591	94	50	13	TEGURA	Tegra	mapa	latino: trocar
+ED3_DT15.DAT 0009	13	633	136	44	13	NELVA	Nelva	mapa	latino: igual
+ED3_DT15.DAT 0009	14	478	146	46	13	TITUTA	Citta	mapa	latino: trocar
+ED3_DT15.DAT 0009	15	438	167	74	18	Menarth	Menarth	mapa	latino: igual
+ED3_DT15.DAT 0009	16	532	219	100	13	ROTPHE ISLAND	Lop Island	mapa	latino: trocar; a ilha a leste é ロップ島 nas falas; a tabela tem também ロトフェ島 = Rotphe Island: conferir
+ED3_DT15.DAT 0009	17	322	129	82	50	WITCH'S{N}INLAND{N}SEA	Witches' Sea	mapa	latino: trocar; 魔女の海; caber em 2 ou 3 linhas
+ED3_DT15.DAT 0009	18	541	254	70	34	SILENT{N}SEA	Silent Sea	mapa	latino: igual
+ED3_DT15.DAT 0009	19	28	281	22	142	GAGHARV	Gagharv	mapa	latino: igual
+ED3_DT15.DAT 0009	20	227	266	56	13	SHIFOOL	Sifur	mapa	latino: trocar
+ED3_DT15.DAT 0009	21	98	281	70	18	Ghidona	Ghidona	mapa	latino: igual
+ED3_DT15.DAT 0009	22	288	298	40	18	Udor	Udor	mapa	latino: igual
+ED3_DT15.DAT 0009	23	393	258	30	13	DICE	Dice	mapa	latino: igual
+ED3_DT15.DAT 0009	24	370	287	68	18	Chanom	Chanom	mapa	latino: igual
+ED3_DT15.DAT 0009	25	398	311	44	13	DARTU	Darts	mapa	latino: trocar
+ED3_DT15.DAT 0009	26	507	274	54	13	TYUYELL	Tyuyell	mapa	latino: igual
+ED3_DT15.DAT 0009	27	150	320	62	13	GHIDONEL	Ghidonel	mapa	latino: igual
+ED3_DT15.DAT 0009	28	240	323	46	13	HAIZEN	Haizen	mapa	latino: igual
+ED3_DT15.DAT 0009	29	359	347	50	18	Oldos	Oldos	mapa	latino: igual
+ED3_DT15.DAT 0009	30	526	333	36	13	BOLT	Bolt	mapa	latino: igual
+ED3_DT15.DAT 0009	31	137	368	54	13	BARAKA	Baraka	mapa	latino: igual
+ED3_DT15.DAT 0009	32	259	382	70	18	Phenthe	Phenthe	mapa	latino: igual
+ED3_DT15.DAT 0009	33	483	369	72	18	Ambisch	Ambisch	mapa	latino: igual
+ED3_DT15.DAT 0009	34	577	379	44	13	IGUNIS	Ignis	mapa	latino: trocar
+ED3_DT15.DAT 0009	35	297	411	92	11	LAKE RUPINAS	Lake Lupinus	mapa	latino: trocar
+ED3_DT15.DAT 0009	36	455	430	52	13	AMDERA	Amdera	mapa	latino: igual
+ED3_DT15.DAT 0009	37	233	443	54	13	HORUKU	Holk	mapa	latino: trocar
+ED3_DT15.DAT 0009	38	564	444	72	11	GIANT TRACKS	Giant Tracks	mapa	latino: igual; sem nome na tabela nem nas falas conferidas; mantido
+ED3_DT15.DAT 0009	39	298	446	196	62	Tirasweel	Tirasweel	mapa	latino: igual

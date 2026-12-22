@@ -1,0 +1,420 @@
+[
+ {
+  "scene_id": "s_livro_06_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_06_01_012 é a linha de risco: o pedido é ao escudeiro (Pedro), e 'good squire' guarda o disfarce; o resto mantém quem pede a quem.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_07_01",
+  "approved": true,
+  "summary": "Aprovada após corrigir 010. s_livro_07_01_006 é a mais delicada: Capri deduz pelo bilhete vago, e o inglês diz isso sem acrescentar nada.",
+  "issues": [
+   {
+    "line_id": "s_livro_07_01_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"awesome\" está na lista do que nunca escrever. Sugestão: Guarding Her Highness was a daunting honor, but if only it would open the boy's eyes to human feeling... So Capri wished, as a father might.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_08_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_08_01_015 pode ser do Duque ou de Harlequin; o inglês é formal e não atribui falante, serve aos dois.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_09_01",
+  "approved": true,
+  "summary": "Aprovada após 015 (datas). s_livro_09_01_008: o chá vai para a bolsa de couro na garganta do boneco, certo; a primeira frase ecoa a do 22.",
+  "issues": [
+   {
+    "line_id": "s_livro_09_01_015",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: A coroação é depois de amanhã; a frase confundia os dias. Sugestão: \"Tomorrow will be the last of these happy afternoons. Once the coronation is over the following day, the two of you will be leaving the capital...\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_10_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_10_01_008 é a de risco: Pedro foge da própria dor mesmo que ela sofra, e o inglês mantém a escolha dele.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_11_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_11_01_008 mantém que Harlequin fala com Pedro e não com o cavaleiro, a virada da cena.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_12_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_12_01_002: a demora de Pedro vem de esconder o segredo da princesa, e o inglês diz isso.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_13_01",
+  "approved": true,
+  "summary": "Aprovada após título, voz em 003 e sujeito em 006. s_livro_13_01_010 repete as palavras que o 15 cita.",
+  "issues": [
+   {
+    "line_id": "s_livro_13_01_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Título do volume 13 mudou na tabela. Sugestão: {C14}[Puppet Knight 13: Words of Farewell]{C15}{N}\"I shall give myself into your hands. In return, I will permit no further outrage!\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_13_01_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"one's\" formal não é a voz infantil de Harlequin. Sugestão: {N}\"You'd shield a mere bodyguard with your own body? Ooh, what a princess. You'll have me in tears.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_13_01_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 平気です é sobre Pedro, o mestre do \"escudeiro\", não sobre quem fala. Sugestão: {N}\"My master... Pedro will be all right. Leave things to him... and run, quickly...\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_14_01",
+  "approved": true,
+  "summary": "Aprovada após 003. s_livro_14_01_007: Capri os tirou com o 'Black Priest', sujeito certo.",
+  "issues": [
+   {
+    "line_id": "s_livro_14_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"Oh, and\" soa como mudança de assunto. Sugestão: {N}\"Ah, you're awake. How are you feeling?\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_15_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_15_01_004 e 005 citam exatamente as falas de s_livro_13_01_007 e 010.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_16_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_16_01_011 é a de risco: a lógica da sucessão (ela é a primeira, ele o segundo) está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_17_01",
+  "approved": true,
+  "summary": "Aprovada após 019. s_livro_17_01_001 e 002 partem uma frase em duas páginas e o inglês encaixa.",
+  "issues": [
+   {
+    "line_id": "s_livro_17_01_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: A frase dizia que o tom era o titereiro. Sugestão: The tone was far too merry for a man at work. It was the masked puppeteer, Harlequin, and the crimson devil puppet \"Calamity.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_18_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_18_01_012: direção dos fios e do golpe aparado para cima conferem.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_19_01",
+  "approved": true,
+  "summary": "Aprovada após 009 e 015. s_livro_19_01_008: o motivo de não desviar (a princesa atrás) está claro.",
+  "issues": [
+   {
+    "line_id": "s_livro_19_01_009",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de 後悔するんだな. Sugestão: {N}\"You can be sorry in the next wooorld!\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_19_01_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: まさか não é \"It can't be\". Sugestão: {N}\"Don't tell me...!?\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_20_01",
+  "approved": true,
+  "summary": "Aprovada após título e 003. s_livro_20_01_014: あいつ virou 'he', é Harlequin, certo.",
+  "issues": [
+   {
+    "line_id": "s_livro_20_01_001",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Título do volume 20 mudou na tabela. Sugestão: {C14}[Puppet Knight 20: The Fight to the Finish]{C15}{N}The Azure Knight rose from the flames. Over his shoulder peeped Pedro and the princess, safe and sound.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_20_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"he\" sem antecedente claro. Sugestão: As the broad blade whirled like a windmill, butterflies of flame scattered above the Azure Knight's head.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_21_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_21_01_006 e 007: os braços do Black Priest consertaram o boneco azul, como handicap; sem troca de quem fez.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_22_01",
+  "approved": true,
+  "summary": "Aprovada após o tratamento em 012. s_livro_22_01_001 ecoa o 09; s_livro_22_01_003 guarda que o cavaleiro nunca fala.",
+  "issues": [
+   {
+    "line_id": "s_livro_22_01_012",
+    "kind": "address",
+    "detail": "CORRIGIDO: Depois da coroação ela é rainha; ティーア様 não é \"Princess\". Sugestão: {N}\"You don't need to feel sorry for him. Honestly, Your Majesty, you're too kind.\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_26_01",
+  "approved": true,
+  "summary": "Aprovada após 006. s_livro_26_01_004 mantém que mágico ou vigarista depende de quem olha.",
+  "issues": [
+   {
+    "line_id": "s_livro_26_01_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"think of him as me\" é calque de 吾輩と思ってくれたまえ. Sugestão: Hair black as a moonless night, eyes holding the blue of Sirius. Should you spy a beautiful young man in a silver monocle... you may take it that you have found me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_27_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_27_01_010 é a piada da negação vaidosa e funciona.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_28_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_28_01_004: o bordão de palco virou 'No strings, no trapdoors', natural.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_29_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_29_01_001 liga o nome Camellia aos lábios da cor da flor.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_30_01",
+  "approved": true,
+  "summary": "Aprovada após 005. s_livro_30_01_007: o blefe e a Magnolia mulher estão certos.",
+  "issues": [
+   {
+    "line_id": "s_livro_30_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"a dreadful head\" é britanismo e a piada travava. Sugestão: Long jet-black hair, chocolate eyes, and lips that looked sweet as brandied cherries, and liable to give a man a wicked hangover.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_31_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_31_01_006: ele decifrou o mapa ontem à noite e ela o usou, sujeito certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_32_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_32_01_007: a réplica é dele, a ironia sobre o rosto dela se mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_33_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_33_01_012: monólogo da general, quem deveria capturar quem está certo.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_34_01",
+  "approved": true,
+  "summary": "Aprovada após 001. s_livro_34_01_008: pergunta dela e resposta vaidosa dele, separadas pelas aspas.",
+  "issues": [
+   {
+    "line_id": "s_livro_34_01_001",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Faltou やっと. Sugestão: {C14}[Froude the Swindler's Splendid Adventures, Vol. 9]{C15}{N}Deep in the cave, Camellia traced a harp emblem. At last she had found her way to the treasure.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_35_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_35_01_002: a fala é dos soldados e a ação seguinte é de Froude.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_36_01",
+  "approved": true,
+  "summary": "Aprovada após 005. s_livro_36_01_004: o 'General, I don't worry about' guarda a piada.",
+  "issues": [
+   {
+    "line_id": "s_livro_36_01_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"crosstalk\" é britanismo (interferência em inglês americano). Sugestão: {N}As we savored one last round of comic patter, the soldiers came edging in upon us.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_37_01",
+  "approved": true,
+  "summary": "Aprovada após 008. s_livro_37_01_012: o jogo com 'toward' explica o 辺り do original.",
+  "issues": [
+   {
+    "line_id": "s_livro_37_01_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"clotheslined\" é gíria moderna de luta livre e destoa. Sugestão: {N}Like a wrestler felled at the neck, I was flung flat on my back.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_40_01",
+  "approved": true,
+  "summary": "Aprovada. s_livro_40_01_003 traz a lista aprovada na mesma ordem; 'Their themes are:' não cabe na página de 4x48.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_livro_41_01",
+  "approved": true,
+  "summary": "Aprovada com o texto de c5_m125_10. s_livro_41_01_005 mantém a lacuna e 'Se.bar.' sem entregar o nome.",
+  "issues": [
+   {
+    "line_id": "s_livro_41_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_015. Sugestão: {C14}Dark Sun{C15}{N}The \"Dark Sun\" is a relic that holds tremendous power.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_41_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_016. Sugestão: It may be called a lingering trace of the magical civilization left behind by those known as the \"People of the Deep.\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_41_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_017. Sugestão: It is said that the \"People of the Deep\" made free use of ... and attained a rich prosperity.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_41_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_018. Sugestão: ... (missing) ...{N}In time it was ... carried off to the Otherworld ...{N}... and sealed away.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_41_01_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_019. Sugestão: The \"Dark Sun\" is a residue of ... used ... when ... was transported ...{N}...rk Sun\" was sealed ... in the land of Se.bar. ...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_41_01_006",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_020. Sugestão: Sealed ... within a crystal orb ...{N}... it remains stable.{N}It ... must ... not ... be taken ... out ...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_42_01",
+  "approved": true,
+  "summary": "Aprovada com o texto de c5_m125_10; 004 já era igual.",
+  "issues": [
+   {
+    "line_id": "s_livro_42_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_025. Sugestão: {C14}Native Life of the Mud Lake{C15}{N}...On the native organism Psemata carnicos. A species of primitive crustacean found only in the mud lake south of Pukasas.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_42_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_026. Sugestão: Even full-grown, its body is small enough to sit in a human hand. Jaws make up most of its head, and its whole body is covered in spiny scales.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_42_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_027. Sugestão: It is fierce by nature, forms swarms, and will sometimes attack creatures larger than itself.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_livro_43_01",
+  "approved": true,
+  "summary": "Aprovada com o texto de c5_m125_10; segue como possibilidade, não como fato.",
+  "issues": [
+   {
+    "line_id": "s_livro_43_01_001",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_032. Sugestão: {C14}Study of Chimeras{C15}{N}...By the techniques of magical science, the synthesis of living things is considered possible in the future.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_43_01_002",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_033. Sugestão: It has been confirmed that a certain kind of magical shock wave has the effect of binding separate organisms together.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_43_01_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_034. Sugestão: For example, countless creatures large and small live in the soil and in the water.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "s_livro_43_01_004",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Texto já aprovado em c5_m125_10_035. Sugestão: If a magical shock wave were directed at one such spot, it would be possible to bind every creature within its range and bring a new life form into being.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "s_lugares_01",
+  "approved": true,
+  "summary": "Aprovada. Rótulos conferidos por script contra nomes.tsv e rotulos.tsv, sem divergência; o mais arriscado, s_lugares_01_001, segue a tabela.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_lugares_02",
+  "approved": true,
+  "summary": "Aprovada. Rótulos conferidos por script contra nomes.tsv e rotulos.tsv, sem divergência; o mais arriscado, s_lugares_02_001, segue a tabela.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_lugares_03",
+  "approved": true,
+  "summary": "Aprovada. Rótulos conferidos por script contra nomes.tsv e rotulos.tsv, sem divergência; o mais arriscado, s_lugares_03_001, segue a tabela.",
+  "issues": []
+ },
+ {
+  "scene_id": "s_magias_01",
+  "approved": true,
+  "summary": "Aprovada. Nomes de magia batem com nomes.tsv; s_magias_01_037 (全回復, saúde cheia) está distinto do 036.",
+  "issues": []
+ }
+]

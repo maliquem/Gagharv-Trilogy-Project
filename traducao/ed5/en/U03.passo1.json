@@ -1,0 +1,643 @@
+[
+ {
+  "scene_id": "s_magias_02",
+  "summary": "Descriptions of the buff and debuff stone spells (Power through Doubt), then unused placeholder slots (M_057 to M_080, element crosses).",
+  "tone_profile": "short lively spell descriptions",
+  "beats": [],
+  "invariants": [
+   "Each entry keeps its target, effect and stone or school.",
+   "Unused slots stay obviously unused."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_magias_03",
+  "summary": "El Phildin magic (attack, healing, status; several marked unused) followed by sword skills and fist skills, with dummy slots.",
+  "tone_profile": "short lively spell descriptions",
+  "beats": [],
+  "invariants": [
+   "Each entry keeps its target, effect and stone or school.",
+   "Unused slots stay obviously unused."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_magias_04",
+  "summary": "Archery, striking, Life, Ablution and Love songs, throwing, charm, spear, Aida's puppet orders, Lick healing, the animals' moves and Myle's All Attack.",
+  "tone_profile": "short lively spell descriptions",
+  "beats": [],
+  "invariants": [
+   "Each entry keeps its target, effect and stone or school.",
+   "Unused slots stay obviously unused."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_magias_05",
+  "summary": "Only unused placeholder spell slots 170 to 199, each with a dummy name and dummy text.",
+  "tone_profile": "short lively spell descriptions",
+  "beats": [],
+  "invariants": [
+   "Each entry keeps its target, effect and stone or school.",
+   "Unused slots stay obviously unused."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "s_monstros_01",
+  "summary": "Bestiary names in a 12-byte field: critters, wooden soldiers, Swing Gang, the element slabs and a mage type.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_cfg_ui_01",
+  "summary": "Windows config tool: sound source and drawing quality options, window title, two error messages and control captions.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_batalha_01",
+  "summary": "Battle notices: formation failure, enemies appearing, EXP and spoils, victory or retreat, and the battle command menu.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_habilidade_01",
+  "summary": "Menu names of skills from All Attack back to Cure Poison, padded in the original.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_habilidade_02",
+  "summary": "Menu names of healing and El Phildin magic, then stone spells labeled with their stone, spirit summons and two monster arts.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_habilidade_03",
+  "summary": "Elemental art names (Dark, Thunder, Wind, Fire, Water, Earth) and their monster-only M variants.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_01",
+  "summary": "Dummy item, numbered empty slots and the volume lists of Froude the Swindler and Puppet Knight.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_02",
+  "summary": "Puppet Knight volumes 8 to 1, empty slots, elemental armors, endgame bows and weapons, maps and books.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_03",
+  "summary": "Books, keys, reports and quest objects such as Clotho's thread and the florlet cage.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_04",
+  "summary": "Quest goods, fish and bait, gems, and empty slots.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_05",
+  "summary": "Empty slots, throwing bombs, food, medicines, discarded items and healing vials.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_06",
+  "summary": "Charms, accessories, rings, hats and clothing, then the first passport stamps.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_07",
+  "summary": "Passport stamps, elemental armor, special bows and knuckles, elemental swords and sheet music titles.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_08",
+  "summary": "One last score, empty slots, the 24 Resonance Stone names, a fan and the first shields.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_09",
+  "summary": "Shields, body armor from heavy plate down to the traveling performer's clothes, and rods.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_10",
+  "summary": "Rods, throwing rings and boomerangs, bows and hammers.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_11",
+  "summary": "Hammers, spears and lances, and daggers.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_12",
+  "summary": "Daggers, combat gloves and swords.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_item_13",
+  "summary": "The last swords and knives, ending with the troupe's bamboo stage blade.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_nome_01",
+  "summary": "Two character names held in the executable: Froude and Pebble.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_sistema_01",
+  "summary": "Engine error messages, window title, disc prompt and the developers' debug menu with its jokey begging entries.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_sistema_02",
+  "summary": "Debug and error strings: route search, corrupt save data, user name and startup folder, log header.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_ui_01",
+  "summary": "Options values, two exit confirmations, save loading, number steppers and digits.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_ui_02",
+  "summary": "Sound and drawing options, the status window, title menu and field menu.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_ui_03",
+  "summary": "Field options with ON/OFF columns, battle tactics, currencies, disk space and suspended data notices, shop commands.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_exe_ui_04",
+  "summary": "Shop windows: price, money on hand, valuables, status comparison and the lil exchange rate.",
+  "tone_profile": "plain interface and engine wording",
+  "beats": [],
+  "invariants": [
+   "Format codes, placeholders and column structure stay as in the original."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_inimigos_01",
+  "summary": "Enemy group names shown when a battle starts: early beasts, the Swing Gang, sailors, pirates and Breger.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_inimigos_02",
+  "summary": "Enemy group names from the middle of the journey: ruffians, wooden soldiers, cacti, golems and Numeros troops.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_inimigos_03",
+  "summary": "Six spirits, echo and fake soldiers, the three assassins and the machines of the later areas.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_inimigos_04",
+  "summary": "Last enemy groups: Stigma and its arms, bone parts and giant creatures.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_01",
+  "summary": "Speaker labels: villagers of the opening towns, Forte's and Una's parents, shop labels and a few effect names.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_02",
+  "summary": "Speaker labels around the Grand Elder's mansion, embassy staff, inn people and small townsfolk.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_03",
+  "summary": "Speaker labels for townspeople, sailors, checkpoint clerks, mayors and principals.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_04",
+  "summary": "Speaker labels for the voyage and pirate chapters: Roland, Thomas, Breger, Riche and the troupe's friends.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_05",
+  "summary": "Speaker labels for McBain, Forte and a crowd of one-line townsfolk and children.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_06",
+  "summary": "Speaker labels for the Swing Gang, music teachers, audience members and posse.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_07",
+  "summary": "Speaker labels for Bozar and the quarry, including the cheering sprites of the battle of stonemasons.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_08",
+  "summary": "Speaker labels for voices, officials, musicians, Peninsola court and deckhands.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_09",
+  "summary": "Speaker labels for the Grumble voyage and the party crowd: crew, performers and pirates.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_10",
+  "summary": "Speaker labels for desert and border figures, grannies, old men and the young captain's troopers.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_11",
+  "summary": "Speaker labels for the hidden village and its people.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_12",
+  "summary": "Speaker labels for desert merchants, Numeros officers and Aida's circle.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_13",
+  "summary": "Speaker labels for Sidol's people, market vendors and Kishka's family.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_14",
+  "summary": "Speaker labels for Mena's household, the wooden men and Palman.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_15",
+  "summary": "Speaker labels for soldiers, Aria, the emperor and effect objects such as tornadoes.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_16",
+  "summary": "Speaker labels for the Otherworld, Duor, the officials and the numbered wooden men.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_17",
+  "summary": "Speaker labels for the Levases, the queen's court, assassins, beasts and visual effect objects.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_18",
+  "summary": "Developer labels: card hands, input devices, effect objects and numbered character entries.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_19",
+  "summary": "Numbered character test entries: named cast and generic townspeople, villagers and desert folk.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_20",
+  "summary": "Numbered generic roles (sailors, pirates, soldiers, shopkeepers) and a few named characters.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_21",
+  "summary": "Speaker labels for pirate pair, crowd voices, the staff placeholders and discharge effects.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_22",
+  "summary": "Effect and staging objects (lightning, moon, wind) and the newspaper office staff.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_23",
+  "summary": "Speaker labels for late townsfolk, spirits, stage parts and body and head sprites.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_24",
+  "summary": "Sprite part labels: bodies, shadows, horns, arms and scenery clouds.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "a_nomes_25",
+  "summary": "Last labels: background clouds, gate guards and the title of the Melody of the Deep.",
+  "tone_profile": "list labels",
+  "beats": [],
+  "invariants": [
+   "Names match the glossary and the approved dialogue.",
+   "Hidden identities are not revealed by a label."
+  ],
+  "cjk_notes": []
+ }
+]

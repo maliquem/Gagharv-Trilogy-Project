@@ -1,0 +1,194 @@
+imagem	bloco	x	y	largura	altura	japonês	inglês	tipo	notas
+LIB/CHR.DAT 808	1	62	10	380	46	まるで、夢を見ているように{N}少年時代は瞬く間に過ぎ去っていった。	As if in a dream,{N}his boyhood slipped by in the blink of an eye.	narracao	
+LIB/CHR.DAT 808	2	60	105	380	47	カテドラールから連れてこられた少年は{N}師と友に見守られて、健やかに成長する。	The boy brought from the Cathedral grew up strong{N}under the watchful eyes of his teacher and his friend.	narracao	
+LIB/CHR.DAT 808	3	86	202	334	78	穏やかで満ち足りた日々・・・{N}しかし、少年の胸の奥には{N}消えることのない想いが燻っていた。	Peaceful, contented days...{N}And yet, deep in the boy's heart,{N}a longing smoldered that would not die.	narracao	
+LIB/CHR.DAT 808	4	92	330	309	46	ガガーブ暦936年――{N}アヴィンは、17歳の春を迎えた。	Year 936 of the Gagharv Calendar--{N}Avin greeted the spring of his seventeenth year.	narracao	
+LIB/CHR.DAT 808	5	123	415	267	28	第1部 王都の冒険者	Part One: Adventurers of Phildin	titulo	inglês aprovado (exe_ed4_xp_080/085)
+LIB/CHR.DAT 809	1	52	42	407	334	賢者の館を訪れたアヴィンとマイルは{N}創世から続く、光と闇の争いと{N}アイメルに課せられた過酷な運命を知った。{N}ドゥルガーの娘――精霊神の巫女たる存在。{N}その運命の下に生まれたアイメルは{N}8年前、カテドラールを襲撃した{N}『オクトゥムの使徒』に狙われているという。{N}アイメルとの再会を望むことは{N}アイメルを運命から守ることでもある。{N}アヴィンとマイルは、決意も新たに{N}エル・フィルディンを巡る旅を再開した。	At the Sage's Manor, Avin and Myle learned{N}of the strife of light and darkness, unbroken{N}since creation, and of Aimel's cruel fate.{N}The Daughter of Durga: priestess of the Spirit Goddess.{N}Aimel, born to that destiny, was being hunted,{N}they were told, by the Apostles of Octum,{N}who had stormed the Cathedral eight years before.{N}To hope to see Aimel again{N}was also to guard her from that fate.{N}With new resolve, Avin and Myle set out{N}once more on their journey across El Phildin.	narracao	
+LIB/CHR.DAT 544	1	57	10	392	398	友を失い、妹を奪われたアヴィンは{N}深い失意と絶望の果てに{N}古代の遺跡が眠る『真実の島』を訪れた。{N}そこでアヴィンが見たものは{N}バルドゥスの神宝のありかを示した映像と{N}白銀の光を放つ剣の幻影だった。{N}それが何を意味するのかは判らない。{N}だが、残りの神宝を全て集めたら{N}断たれた絆を取り戻せるかもしれない。{N}・・・島から戻る途中、小舟に揺られながら{N}アヴィンはマイルが遺した鈴を取り出した。{N}涼しげな音色が、アヴィンを包み込んで{N}青い海原の彼方に溶けていった。	His friend lost, his sister torn from him,{N}Avin, sunk deep in grief and despair,{N}came to the Isle of Truth and its ancient ruins.{N}There he was shown a vision{N}of where the Sacred Treasures of Baldus lay,{N}and the phantom of a sword shining silver-white.{N}What it all meant, he could not tell.{N}But if he gathered the remaining Treasures,{N}he might yet win back the bond that was broken...{N}On the way back, rocked in a little boat,{N}Avin took out the bell that Myle had left him.{N}Its cool, clear chime wrapped itself around him{N}and melted away beyond the blue sea.	narracao	
+LIB/CHR.DAT 810	1	45	8	421	494	修羅の道をゆく男の犠牲によって{N}アヴィンはついに、全ての神宝を手に入れた。{N}人の手による剣は、精霊の炎に鍛えられ{N}バルドゥスの御魂を宿して{N}闇を払う、神剣エリュシオンと化す。{N}思えば、長くて苦しい旅路だった。{N}多くの人々の助け無くしては{N}剣が完成することはなかっただろう。{N}剣の重みは、神の力の証であり{N}人々から託された想いの証でもあった。{N}傍らには、力の賢者と、異界の魔道師、{N}そして同じ道を歩んできた少女の姿がある。{N}もはや、迷うことはない。{N}かけがえのない、愛しい人々を助けるため{N}アヴィンの心はすでに{N}闇に閉ざされたカテドラールに向かっていた。	Through the sacrifice of a man who walked the road of carnage,{N}Avin at last held every one of the Sacred Treasures.{N}A sword made by human hands, tempered in spirit fire,{N}now housed the very soul of Baldus and became{N}Elysion, the Divine Sword that banishes darkness.{N}It had been a long and bitter road.{N}Without the help of so many people,{N}the sword would never have been made whole.{N}Its weight was proof of a god's power,{N}and of all the hopes that had been placed in his hands.{N}At his side were the Sage of Strength, a mage from the Otherworld,{N}and the girl who had walked the same road.{N}He would waver no longer.{N}To save those he loved, who could never be replaced,{N}Avin's heart was already racing{N}toward the Cathedral, sealed in darkness.	narracao	
+LIB/CHR.DAT 645	1	104	8	309	249	神々が消えた時代。{N}巣立ちを迎えた人々は{N}夜明け前の暗がりに迷っていた。{N}道を照らすのはただひとつ。{N}胸の奥で輝く、朱紅い雫。{N}たとえ小さな雫でも{N}想いと想いを重ねれば・・・{N}奇跡を起こす流れとなる。	It was an age when the gods were gone.{N}Humankind, come to the season of leaving the nest,{N}wandered lost in the dark before the dawn.{N}One thing alone could light the way:{N}the vermilion tear that glimmered deep in the heart.{N}Small though each tear might be,{N}when heart was laid upon heart...{N}it became a stream that could work miracles.	narracao	retoma 0_061_OP02000_02_036 a 03_003, passado
+LIB/CHR.DAT 645	2	78	283	357	207	それから・・・{N}季節はめぐり、しばらくの時が流れた。{N}バルドゥス教会によって発表された{N}神々の時代の終わりと、人の時代の始まり・・・{N}それによってもたらされた衝撃から{N}エル・フィルディンは徐々に立ち直りつつあった。	And then...{N}The seasons turned, and some time went by.{N}The Church of Baldus had made it known:{N}the age of the gods was over, and the age of humankind begun...{N}From the shock of those tidings{N}El Phildin was slowly finding its feet.	narracao	
+LIB/CHR.DAT 645	3	123	473	260	17	『希望を拓くもの』という意味です。	It means "the one who opens the way to hope."	outro	sobra provável de outra fala (nome Esperancer, EP00005); confirmar se aparece na tela
+LIB/CHR.DAT 660	1	8	15	245	28	第1部 王都の冒険者	Part One: Adventurers of Phildin	titulo	inglês aprovado (exe_ed4_xp_077-085); 者 cortado, pedaço em baixo
+LIB/CHR.DAT 660	2	8	63	240	28	第2部 遠い面影を求めて	Part Two: In Search of a Lost Face	titulo	inglês aprovado (exe_ed4_xp_077-085); 求めて cortado, pedaço em baixo
+LIB/CHR.DAT 660	3	8	111	208	28	第3部 絆の行方	Part Three: Where the Bond Leads	titulo	inglês aprovado (exe_ed4_xp_077-085)
+LIB/CHR.DAT 660	4	8	159	210	28	第4部 朱紅い雫	Part Four: The Vermilion Tear	titulo	inglês aprovado (exe_ed4_xp_077-085)
+LIB/CHR.DAT 660	5	0	224	113	27	者 / 求めて		outro	sobra dos títulos 1 e 2: redesenhar junto
+LIB/ED4OP1.avi 59 s	1	180	153	188	17	始めに光と闇があった。	In the beginning there were light and darkness.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 69 s	1	141	120	274	83	光のバルドゥスと、闇のオクトゥム。{N}相反しながらも不可分の存在。{N}その永き相克の果て{N}大地と精霊ドゥルガーが現れた。	Baldus of the light and Octum of the dark:{N}opposed, yet never to be parted.{N}At the end of their long struggle,{N}the earth and the Spirit Durga appeared.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 81 s	1	152	120	238	82	精霊は大地に命を吹き込み{N}最後に人を創った。{N}光と闇、そして精霊の加護の下{N}人は繁栄を続けていった。	The Spirit breathed life into the earth{N}and last of all created humankind.{N}Watched over by light, dark, and spirit,{N}humankind went on to flourish.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 93 s	1	94	118	357	84	しかし、人は幼く不完全な存在。{N}自らの益を求め、過度に大きくなるその営みは{N}大地に混沌をもたらし{N}神々の秩序をも歪めてしまった。	But humankind was young and imperfect.{N}Seeking its own gain, it grew beyond all measure,{N}brought chaos upon the earth,{N}and warped even the order of the gods.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 108 s	1	73	118	399	87	光は世界の維持を望み、{N}闇は破壊と再生を求めた。{N}そして、精霊の調停も空しく両神は相争い{N}バルドゥスがオクトゥムを封じることで決着をみた。	The light wished to preserve the world;{N}the dark sought to destroy it and bring it forth anew.{N}The Spirit pleaded in vain, and the two gods warred{N}until Baldus sealed Octum away.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 123 s	1	96	130	355	62	しかし、光と闇は不可分の存在、{N}半身を封じたことでバルドゥスの軀は砕け散り{N}やがてドゥルガーの眷族も眠りについた。	But light and dark could not be parted.{N}Having sealed away his other half, Baldus was shattered,{N}and in time the kin of Durga, too, fell asleep.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 134 s	1	200	148	165	15	それから幾星霜・・・	Countless years went by...	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 141 s	1	116	112	332	88	神々の眠る地 エル・フィルディンにおいて{N}争いを続ける二つの勢力があった。{N}光を奉じるバルドゥス教会、{N}闇を崇めるオクトゥムの使徒。	In El Phildin, the land where the gods slept,{N}two powers were locked in endless strife:{N}the Church of Baldus, which upheld the light,{N}and the Apostles of Octum, who revered the dark.	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 148 s	1	117	138	315	42	人は未だ巣立ちを迎えることなく{N}神々という名の運命に囚われ続けていた。	Humankind had yet to leave the nest{N}and remained captive to a fate named "the gods."	narracao	texto queimado no filme; quadro 544x320
+LIB/ED4OP1.avi 159 s	1	136	140	270	38	これは、ガガーブの彼方で綴られた{N}人と神々をめぐる物語である。	This is a tale of humankind and the gods,{N}set down on the far side of the Gagharv.	narracao	texto queimado no filme; quadro 544x320
+LIB/SYSTEM.DAT 4	1	38	35	255	98	朱紅い雫	A Tear of Vermilion	logo	título oficial da série; o mesmo desenho no topo dos créditos e no ED4OP2.avi; nas falas é "vermilion tear"
+LIB/SYSTEM.DAT 4	2	92	116	122	12	THE LEGEND OF HEROES Ⅳ	THE LEGEND OF HEROES IV	logo	latino: igual
+LIB/SYSTEM.DAT 4	3	265	235	110	28	Continue	Continue	botao	latino: igual; variantes acesas em SYSTEM 52 e 53
+LIB/SYSTEM.DAT 4	4	265	267	110	28	Load	Load	botao	latino: igual; variantes acesas em SYSTEM 52 e 53
+LIB/SYSTEM.DAT 4	5	265	298	110	28	New Game	New Game	botao	latino: igual; variantes acesas em SYSTEM 52 e 53
+LIB/SYSTEM.DAT 4	6	265	330	110	28	Option	Option	botao	latino: igual; variantes acesas em SYSTEM 52 e 53
+LIB/SYSTEM.DAT 4	7	265	362	110	28	Exit	Exit	botao	latino: igual; variantes acesas em SYSTEM 52 e 53
+LIB/EFFECT.DAT 44	1	220	8	185	78	朱紅い雫	A Tear of Vermilion	logo	topo dos créditos
+LIB/EFFECT.DAT 44	2	330	195	78	25	伊藤千光	Chihiro Itoh	credito	PROGRAMMING; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	3	330	289	80	56	竹入久喜{N}小野聡子	Hisayoshi Takeiri{N}Satoko Ono	credito	SCENARIO; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	4	330	411	78	26	田中宏幸	Hiroyuki Tanaka	credito	BATTLE PROGRAMMING; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	5	330	504	80	55	近藤季洋{N}奥山はるか	Toshihiro Kondoh{N}Haruka Okuyama	credito	SCENARIO ASSISTANCE; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	6	330	627	80	58	草野孝之{N}遠藤徹	Takayuki Kusano{N}Toru Endoh	credito	SCENARIO PROGRAMMING; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	7	228	752	80	276	梶谷幸人{N}津嘉山あずさ{N}村上星児{N}田中英登{N}長尾一樹{N}高居淳{N}田村いずみ{N}佐藤寛子	Yukito Kajitani{N}Azusa Tsukayama{N}Seiji Murakami{N}Hidenori Tanaka{N}Kazuki Nagao{N}Atsushi Takai{N}Izumi Tamura{N}Hiroko Satoh	credito	ART and GRAPHICS, coluna esquerda; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	8	330	752	80	276	笠原真佐枝{N}福田奈央{N}酒井朋子{N}矢吹浩之{N}酒井美知代{N}野田香純{N}吉田麻衣子{N}岡田弘巳	Masae Kasahara{N}Nao Fukuta{N}Tomoko Sakai{N}Hiroyuki Yabuki{N}Michiyo Sakai{N}Kasumi Noda{N}Maiko Yoshida{N}Hiromi Okada	credito	ART and GRAPHICS, coluna direita; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	9	330	1094	80	180	松岡博文{N}白川篤史{N}園田隼人{N}松村弘和{N}石橋渡{N}服部麻衣子	Hirofumi Matsuoka{N}Atsushi Shirakawa{N}Hayato Sonoda{N}Hirokazu Matsumura{N}Wataru Ishibashi{N}Maiko Hattori	credito	MUSIC; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	10	330	1342	80	56	山田秀樹{N}山中綾子	Hideki Yamada{N}Ayako Yamanaka	credito	OPENING ART and GRAPHICS; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	11	330	1497	80	25	草野孝之	Takayuki Kusano	credito	TECHNICAL SUPPORT; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	12	330	1590	80	56	近藤季洋{N}尾添弘	Toshihiro Kondoh{N}Hiroshi Ozoe	credito	QUALITY ASSURANCE; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	13	330	1714	80	117	石川三恵子{N}稲屋秀文{N}新津誠{N}星野淳史	Mieko Ishikawa{N}Hidefumi Inaya{N}Makoto Niitsu{N}Atsushi Hoshino	credito	DOCUMENTATIONS and PUBLICITY; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	14	330	1897	80	58	中原嘉伸{N}小野郁	Yoshinobu Nakahara{N}Kaoru Ono	credito	SALES and MARKETING; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	15	330	2022	80	87	中野貴司{N}吉村知己{N}福田奈央	Takashi Nakano{N}Tomomi Yoshimura{N}Nao Fukuta	credito	USER SUPPORT; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	16	228	2176	80	246	伊藤慎一{N}荒木健{N}小林慶久{N}村上剛{N}吉村友彰{N}幡野鮎美{N}今井浩之{N}中島勝	Shinichi Itoh{N}Takeshi Araki{N}Yoshihisa Kobayashi{N}Tsuyoshi Murakami{N}Tomoaki Yoshimura{N}Ayumi Hatano{N}Hiroyuki Imai{N}Masaru Nakajima	credito	SPECIAL THANKS, coluna esquerda; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	17	330	2176	80	212	福屋洋一{N}軽澤誉{N}日置伸宏{N}川孝平{N}西谷秀司{N}早川正	Yoichi Fukuya{N}Homare Karusawa{N}Nobuhiro Hioki{N}Kohei Kawa{N}Shuji Nishitani{N}Tadashi Hayakawa	credito	SPECIAL THANKS, coluna direita; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	18	330	2581	80	25	加藤正幸	Masayuki Kato	credito	DIRECTOR; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	19	330	2675	80	25	山崎伸治	Shinji Yamazaki	credito	SUPERVISOR; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	20	330	2767	80	25	加藤正幸	Masayuki Kato	credito	PRODUCER; grafia latina da própria Falcom, já no desenho
+LIB/EFFECT.DAT 44	21	232	2437	173	48	PC-9801版オリジナル{N}「朱紅い雫」開発メンバー一同	All the developers of the original{N}PC-9801 "A Tear of Vermilion"	credito	
+LIB/EFFECT.DAT 44	22	20	3129	217	14	Gagharv trilogy a chronological table	Gagharv Trilogy: A Chronology	titulo	latino: trocar (inglês torto)
+LIB/EFFECT.DAT 44	23	18	3188	602	110	B.G.以前：バルドゥス神とオクトゥム神が戦い、オクトゥム神が封印の地に封じられる。{N}この頃は、ティラスイール、エル・フィルディン、ヴェルトルーナという3世界の区分けは存在しなかった。{N}神々が眠りについた後、『青の民』の魔法文明が、後のヴェルトルーナに出現。{N}エル・フィルディンやティラスイールにも、転位門を建造するなどして影響を与える。	Before G.C. 0: The god Baldus and the god Octum do battle, and Octum is sealed in the Sealed Land.{N}The three worlds of Tirasweel, El Phildin, and Weltluna are not yet divided.{N}After the gods fall asleep, the Blue People's magical civilization arises in what will become Weltluna.{N}It reaches El Phildin and Tirasweel too, building transfer gates among other works.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais; o desenho traz a era como B.G.: trocado por G.C. (tabela); decisão da dona. Os anos sem prefixo seguem o da linha acima
+LIB/EFFECT.DAT 44	24	18	3298	602	154	B.G.0年：『青の民』の魔法文明の崩壊が原因で、大断層『ガガーブ』が生まれる。{N}大地がティラスイール、エル・フィルディン、ヴェルトルーナの3世界に分断される。{N}同時期、エル・フィルディン東部の騎馬民族『赤の部族』がティラスイール襲来を試みるが、ガガーブの出現によって未遂に終わる。	G.C. 0: The collapse of the Blue People's magical civilization gives birth to the great rift, the Gagharv.{N}The land is split into three worlds: Tirasweel, El Phildin, and Weltluna.{N}The Red Tribe, horsemen of eastern El Phildin, attempt to invade Tirasweel, but the rift thwarts them.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais; o desenho traz a era como B.G.: trocado por G.C. (tabela); decisão da dona. Os anos sem prefixo seguem o da linha acima
+LIB/EFFECT.DAT 44	25	18	3386	602	44	52年：ガガーブ出現で混乱の極みにあったエル・フィルディンに、バルドゥス教会誕生。{N}総本山は、オクトゥムが封じられた封印の地に定められ、カテドラールが建立される。	52: Amid the turmoil left by the Gagharv, the Church of Baldus is born in El Phildin.{N}Its seat is set in the Sealed Land, where Octum lies, and the Cathedral is raised.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	26	18	3430	602	22	117年：デュシス地方南部の不毛の荒野にて『オクトゥムの使徒』が結成。	117: The Apostles of Octum form in the barren wastes of the southern Dusis Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	27	18	3452	602	44	200年：この頃、妖術師テンペストの陰謀によって、赤の部族内の対立が激化。{N}エル・フィルディン全土が戦乱の渦に巻き込まれる。	200: The plots of the sorcerer Tempest inflame strife within the Red Tribe.{N}All El Phildin is swept into war.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	28	18	3497	602	22	251年：戦士ミリガンと、騎竜アルブレヒトによって、テンペストが倒される。	251: The warrior Milligan and his dragon steed Albrecht bring Tempest down.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	29	18	3519	602	66	258年：戦士ミリガン、抗争を続ける赤の部族を統合して連合王国を創建。{N}教会の支持を受け、初代国王として即位し、後に『火焔王』と呼ばれる。{N}この時から、ガガーブの西側が、エル・フィルディンと呼ばれるようになる。	258: Milligan unites the feuding Red Tribe and founds the United Kingdom.{N}With the Church behind him he is crowned its first king, later called the Flame King.{N}From this time the lands west of the Gagharv are known as El Phildin.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	30	18	3585	602	22	417年：ボレアス地方北部にて、氷漬けのドゥルガー神殿が発見される。	417: A temple of Durga, locked in ice, is found in the northern Boreas Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	31	18	3607	602	44	502年：ヴァルクドの大聖堂が落成し、以後、バルドゥス教会の総本山となる。{N}カテドラールは、神官が修行するための聖地として扱われるようになる。	502: The Grand Basilica of Valkud is completed and becomes the seat of the Church of Baldus.{N}The Cathedral comes to be held as holy ground where priests train.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	32	18	3652	602	44	703年：ベイル船長によって南方航路が発見され、ガガーブが発見される。{N}以後、数多の船乗りがガガーブに挑戦するが、ことごとく失敗に終わる。	703: Captain Vail discovers the southern sea route, and with it the Gagharv.{N}Many sailors challenge the rift thereafter; every one of them fails.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	33	18	3696	602	44	802年：王家の援助を受けて、魔法大学校が創立される。{N}以降、エル・フィルディンにおける魔法体系が急速に発展する。	802: The College of Magic is founded with royal support.{N}The system of magic in El Phildin advances rapidly from then on.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	34	18	3740	602	44	898年：賢者レミュラス、教会の顧問役をディナーケンに引き継ぐ。{N}同年、ノトス連峰中腹に見晴らし小屋を建てて隠棲する。	898: Sage Remulas passes his post as adviser to the Church on to Dinarken.{N}That year he builds the Lookout Cabin on the slopes of the Notos range and retires there.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	35	18	3784	602	22	908年：ティラスイールの地でミッシェル誕生。	908: Michel is born in Tirasweel.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	36	18	3806	602	22	909年：デュシス地方東部でトーマス誕生。	909: Thomas is born in the eastern Dusis Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	37	18	3828	602	22	913年：7年間の遊歴の旅を経て、ミリガン16世が即位する。	913: After seven years of wandering, Milligan XVI takes the throne.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	38	18	3850	602	44	915年：海の英雄ガウェイン、王家と教会から賢者の称号を贈られる。{N}同年、ディナーケンに代わって教会の顧問に就任する。	915: Gawain, Hero of the Seas, is named a sage by the crown and the Church.{N}That year he succeeds Dinarken as adviser to the Church.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	39	18	3895	602	22	916年：神官ベリアス、真実の島で啓示を受け、バルドゥス教会を脱退する。	916: The priest Belias receives a revelation on the Isle of Truth and leaves the Church of Baldus.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	40	18	3916	602	44	918年：ノトス地方南部でマイル誕生。{N}王家の援助を受けて、冒険者ギルドが設立される。	918: Myle is born in the southern Notos Region.{N}The Adventurers' Guild is established with royal support.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	41	18	3961	602	22	919年：デュシス地方西部でアヴィン誕生。	919: Avin is born in the western Dusis Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	42	18	3983	602	22	920年：デュシス地方南部の開拓村でルティス誕生。	920: Lutice is born in a frontier village in the southern Dusis Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	43	18	4005	602	44	921年：カナピア島が、オクトゥムの使徒によって襲撃される。{N}デュシス地方西部でアイメル誕生。	921: The Apostles of Octum attack Canapia Island.{N}Aimel is born in the western Dusis Region.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	44	18	4050	602	44	924年：アヴィンとアイメル、両親を亡くして孤児となる。{N}最高導師エスペリウスに拾われ、カテドラールでの生活を始める。	924: Avin and Aimel lose their parents and are orphaned.{N}High Mentor Esperius takes them in, and they begin life at the Cathedral.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	45	18	4094	602	44	929年：カテドラールがオクトゥムの使徒によって襲撃される。{N}同年、闇の結界がカテドラールを覆い、聖地は禁断の地と化す。	929: The Apostles of Octum attack the Cathedral.{N}That year a barrier of darkness covers it, and the holy ground becomes forbidden land.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	46	18	4138	602	22	937年：アヴィンとその仲間たち、約1年の旅の果てに人類の巣立ちを見る。	937: At the end of a journey of about a year, Avin and his companions see humankind leave the nest.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	47	18	4182	602	22	940年：エメラルド海にてキャプテン・トーマスと海賊王ラモンが大海戦を行う。	940: Captain Thomas and Ramon the Pirate King fight a great battle on the Emerald Sea.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais; o desenho repete o rótulo B.G. antes de 940: usar G.C.
+LIB/EFFECT.DAT 44	48	18	4204	602	22	943年：新生マクベイン一座によるヴェルトルーナ巡業の旅。（英雄伝説Ⅴ「海の檻歌」）	943: The new McBain Troupe tours Weltluna. (The Legend of Heroes V: Cagesong of the Ocean)	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	49	18	4226	602	22	958年：ミッシェルがティラスイールで賢者の都オルドスを開く。	958: Michel founds Oldos, city of sages, in Tirasweel.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	50	18	4248	602	22	964年：デュルゼルがフォルティアの宮廷剣士となる。	964: Durzel becomes court swordsman of Pholthia.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	51	18	4271	602	22	971年：白き魔女が予言を残しながらティラスイールを旅する。	971: The White Witch travels through Tirasweel, leaving prophecies behind.	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	52	18	4292	602	22	992年：ラグピック村の少年少女によるティラスイール巡礼の旅。（英雄伝説Ⅲ「白き魔女」）	992: A boy and a girl of Ragpick make their pilgrimage through Tirasweel. (The Legend of Heroes III: The White Witch)	outro	cronologia; rola; uma linha japonesa pode quebrar em mais
+LIB/EFFECT.DAT 44	53	152	4512	297	18	Thankyou for your playing Gagharv trilogy.	Thank you for playing the Gagharv Trilogy.	outro	latino: trocar (inglês torto da Falcom)
+LIB/EFFECT.DAT 44	54	222	4697	161	17	英雄伝説Ⅳ「朱紅い雫」	The Legend of Heroes IV: A Tear of Vermilion	titulo	
+LIB/BATTLE.DAT 380	1	1	1	93	15	通常ダメージ	Damage	outro	número de dano na batalha; os algarismos ficam à direita
+LIB/BATTLE.DAT 380	2	1	17	93	15	追加ダメージ	Bonus Damage	outro	número de dano na batalha; os algarismos ficam à direita
+LIB/BATTLE.DAT 380	3	1	33	93	15	ダメージ合計	Total Damage	outro	número de dano na batalha; os algarismos ficam à direita
+LIB/BATTLE.DAT 380	4	1	48	93	15	ダメージ％ ％	Damage % %	outro	número de dano na batalha; os algarismos ficam à direita
+LIB/BATTLE.DAT 778	1	1	240	30	30	攻撃	Attack	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	2	33	240	30	30	道具	Item	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	3	65	240	30	30	黒魔	Black	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	4	97	240	30	30	自動	Auto	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	5	129	240	30	30	白魔	White	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	6	161	240	30	30	防御	Guard	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	7	193	240	30	30	精霊	Spirit	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta
+LIB/BATTLE.DAT 778	8	225	240	30	30	消滅	Dismiss	botao	aro pequeno (2 kanji em 30 pontos): desenhar miúdo ou só a palavra curta; 消滅 = dispensar o espírito (exe_ed4_xp_009)
+LIB/CHR.DAT 434	1	14	73	34	13	スコティア	Scotia	outro	nota de desenvolvimento; uso na tela não medido
+LIB/CHR.DAT 434	2	72	73	38	13	ネフティス	Nephthys	outro	nota de desenvolvimento; uso na tela não medido
+LIB/CHR.DAT 434	3	139	73	38	13	イドゥン	Idun	outro	nota de desenvolvimento; uso na tela não medido
+LIB/CHR.DAT 434	4	207	73	30	13	サル	Zaal	outro	nota de desenvolvimento; uso na tela não medido; lê-se サ_ル, traço/dakuten falhado: é o quarto espírito, ザール
+LIB/BATTLE.DAT 563	1	226	56	26	26	攻	attack	outro	nota de desenvolvimento, não traduzir no jogo; inglês só de referência
+LIB/BATTLE.DAT 563	2	224	136	24	24	歩	walk	outro	nota de desenvolvimento, não traduzir no jogo; inglês só de referência
+LIB/EFFECT.DAT 14	1	204	2	50	14	パーティクル集	Particle set	outro	nota de desenvolvimento, não traduzir no jogo; inglês só de referência
+LIB/EFFECT.DAT 17	1	0	32	254	46	下2dotを切りつめ、縦に2dot縮小、上下反転{N}濃度のみ、濃度に比例、Rate40でマスクを9回{N}重ねる。あ、縮小するときは補正なしでやること。	Trim the bottom 2 dots, shrink 2 dots vertically, flip.{N}Density only, proportional; mask 9 times at Rate 40.{N}Oh, and shrink without correction.	outro	nota de desenvolvimento, não traduzir no jogo; inglês só de referência; manuscrito
+LIB/MAP.DAT 58	1	97	130	30	12	ミロポスト	Milepost	outro	marca de editor, não traduzir; inglês só de referência; repetida no PNG e em 268, 308, 330, 398, 429, 506; ao lado há outra etiqueta de 2 sinais ilegível
+LIB/MAP.DAT 59	1	176	112	32	13	はさみうち	Pincer attack	outro	marca de editor, não traduzir; inglês só de referência; repetida em 395, 461, 465, 472, 473, 486-489, 495, 505
+LIB/MAP.DAT 59	2	192	128	32	13	ミロポスト	Milepost	outro	marca de editor, não traduzir; inglês só de referência
+LIB/MAP.DAT 490	1	17	499	196	12	←つかっています。消さないでポン	<- In use. Don't delete, please!	outro	marca de editor, não traduzir; inglês só de referência
+LIB/SYSTEM.DAT 6	1	118	55	120	18	Simula Salim	Simula Salim	mapa	latino: igual; mar, sem nome na tabela
+LIB/SYSTEM.DAT 6	2	233	97	54	13	Verusisla	Isle of Truth	mapa	latino: trocar; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	3	177	150	32	13	Dorx	Dawkes	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	4	41	173	104	20	Untrodden	Untrodden	mapa	latino: igual; região, sem nome na tabela
+LIB/SYSTEM.DAT 6	5	65	218	96	36	Dusis	Dusis	mapa	latino: igual
+LIB/SYSTEM.DAT 6	6	198	204	32	13	Theta	Theta	mapa	latino: igual
+LIB/SYSTEM.DAT 6	7	109	307	28	13	Quitt	Kito	mapa	latino: trocar; leitura do desenho: Quitt (ou Quilt); identificado como キト, provável
+LIB/SYSTEM.DAT 6	8	179	307	34	13	Valkd	Valkud	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	9	256	312	126	20	Medium Mare	Medium Mare	mapa	latino: igual; mar interior (内海), sem nome próprio na tabela
+LIB/SYSTEM.DAT 6	10	43	374	92	18	Moss Lake	Moss Lake	mapa	latino: igual
+LIB/SYSTEM.DAT 6	11	105	442	50	13	Cathedral	Cathedral	mapa	latino: igual
+LIB/SYSTEM.DAT 6	12	248	419	42	13	Brizahc	Brizack	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	13	146	508	66	13	Cera Locuss	Sealed Land	mapa	latino: trocar; latim; identificado como 封印の地, provável; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	14	110	582	94	20	Prohibide	Prohibide	mapa	latino: igual; região proibida, sem nome na tabela
+LIB/SYSTEM.DAT 6	15	264	531	48	13	Kanaphia	Canapia	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	16	245	583	58	13	Sepulcrum	Graveyard	mapa	latino: trocar; latim; 墓地 da ilha Canapia, provável; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	17	266	692	82	20	Vastitas	Vastitas	mapa	latino: igual; sem nome na tabela
+LIB/SYSTEM.DAT 6	18	364	636	114	18	Anger Salum	Anger Salum	mapa	latino: igual; mar, sem nome na tabela
+LIB/SYSTEM.DAT 6	19	449	62	66	13	Lacie Sacra	Lacie Sacra	mapa	latino: igual; ponto junto de Corna; correspondência japonesa não encontrada
+LIB/SYSTEM.DAT 6	20	557	62	114	32	Boreas	Boreas	mapa	latino: igual
+LIB/SYSTEM.DAT 6	21	504	84	40	13	Koruna	Corna	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	22	438	155	30	13	Guia	Gear	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	23	490	143	68	22	Canyon	Great Canyon	mapa	latino: trocar; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	24	583	141	70	13	Garden Hill	Garden Hill	mapa	latino: igual
+LIB/SYSTEM.DAT 6	25	443	197	46	13	Academy	College of Magic	mapa	latino: trocar; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona; espaço curto
+LIB/SYSTEM.DAT 6	26	418	238	54	13	Benequia	Benequia	mapa	latino: igual
+LIB/SYSTEM.DAT 6	27	350	259	38	13	Balloa	Baloa	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	28	465	259	72	13	New Bornn	New Bornn	mapa	latino: igual
+LIB/SYSTEM.DAT 6	29	565	285	40	13	Bornn	Bornn	mapa	latino: igual
+LIB/SYSTEM.DAT 6	30	621	257	120	20	Prayerwoods	Prayerwood	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	31	636	312	30	13	Tibri	Tibri	mapa	latino: igual
+LIB/SYSTEM.DAT 6	32	595	362	40	13	Phildin	Phildin	mapa	latino: igual
+LIB/SYSTEM.DAT 6	33	610	405	70	13	Culmen Casa	Lookout Cabin	mapa	latino: trocar; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	34	555	438	26	13	Ourt	Urt	mapa	latino: trocar
+LIB/SYSTEM.DAT 6	35	610	437	102	18	Notos Silva	Notos Forest	mapa	latino: trocar; rótulo em latim da Falcom; trocar pelo nome da tabela é decisão da dona
+LIB/SYSTEM.DAT 6	36	470	500	92	30	Notos	Notos	mapa	latino: igual
+LIB/SYSTEM.DAT 6	37	497	643	182	30	EL.PHILDIN	El Phildin	mapa	latino: igual
+LIB/SYSTEM.DAT 6	38	622	708	74	16	Gagharv	Gagharv	mapa	latino: igual
+LIB/SYSTEM.DAT 0	1	584	397	26	10	ROSE	ROZE	outro	latino: trocar; mostrador de dinheiro (falas: roze)
+LIB/SYSTEM.DAT 0	2	578	427	31	10	PISCA	PISCA	outro	latino: igual
+LIB/SYSTEM.DAT 0	3	138	343	277	16	THE LEGEND OF HEROES IV	THE LEGEND OF HEROES IV	logo	latino: igual; moldura
+LIB/SYSTEM.DAT 3	1	23	27	27	11	ROSE	ROZE	outro	latino: trocar; recorte do mesmo mostrador
+LIB/SYSTEM.DAT 3	2	18	57	32	11	PISCA	PISCA	outro	latino: igual
+LIB/SYSTEM.DAT 12	1	4	3	136	26	Magic	Magic	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 12	2	4	35	136	26	Item	Item	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 12	3	4	67	136	26	Equipment	Equipment	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 12	4	4	99	136	26	Battle	Battle	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 12	5	4	131	136	26	File	File	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 12	6	4	163	136	26	Option	Option	botao	latino: igual; menu; variante acesa em SYSTEM 13
+LIB/SYSTEM.DAT 29	1	2	3	60	26	Buy	Buy	botao	latino: igual; loja; variante acesa em SYSTEM 30
+LIB/SYSTEM.DAT 29	2	2	35	60	26	Sell	Sell	botao	latino: igual; loja; variante acesa em SYSTEM 30
+LIB/SYSTEM.DAT 29	3	2	67	60	26	Equip	Equip	botao	latino: igual; loja; variante acesa em SYSTEM 30
+LIB/SYSTEM.DAT 29	4	2	99	60	26	Cash	Cash	botao	latino: igual; loja; variante acesa em SYSTEM 30; Cash = trocar pisca por dinheiro, sentido não conferido no jogo
+LIB/SYSTEM.DAT 16	1	58	2	52	18	Use	Use	botao	latino: igual; variante em SYSTEM 17
+LIB/SYSTEM.DAT 16	2	150	2	52	18	Erase	Erase	botao	latino: igual; variante em SYSTEM 17
+LIB/SYSTEM.DAT 20	1	50	2	46	18	Save	Save	botao	latino: igual; variante em SYSTEM 21
+LIB/SYSTEM.DAT 20	2	108	2	46	18	Load	Load	botao	latino: igual; variante em SYSTEM 21
+LIB/SYSTEM.DAT 20	3	170	2	46	18	Erase	Erase	botao	latino: igual; variante em SYSTEM 21
+LIB/SYSTEM.DAT 20	4	112	23	46	18	Exit	Exit	botao	latino: igual; variante em SYSTEM 21
+LIB/SYSTEM.DAT 22	1	8	6	80	18	Formation	Formation	botao	latino: igual; variante em SYSTEM 23
+LIB/SYSTEM.DAT 22	2	8	113	80	18	Command	Command	botao	latino: igual; variante em SYSTEM 23
+LIB/SYSTEM.DAT 24	1	16	2	108	18	ScreenMode	ScreenMode	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	2	16	34	108	18	Surface	Surface	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	3	16	66	108	18	FrameRate	FrameRate	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	4	16	98	108	18	Direct3D	Direct3D	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	5	16	130	108	18	MessageSpeed	MessageSpeed	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	6	16	162	108	18	BGMDevice	BGMDevice	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	7	16	194	108	18	BGMVolume	BGMVolume	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	8	16	226	108	18	S.E.Volume	S.E.Volume	botao	latino: igual; opções; variante em SYSTEM 25
+LIB/SYSTEM.DAT 24	9	136	2	100	18	Full / Win	Full / Win	botao	latino: igual
+LIB/SYSTEM.DAT 24	10	138	34	96	18	Video / System	Video / System	botao	latino: igual
+LIB/SYSTEM.DAT 24	11	138	66	94	18	x1 x2 x4 Fix	x1 x2 x4 Fix	botao	latino: igual
+LIB/SYSTEM.DAT 24	12	138	98	74	18	On / Off	On / Off	botao	latino: igual
+LIB/SYSTEM.DAT 24	13	130	142	110	14	Slow / Fast	Slow / Fast	botao	latino: igual
+LIB/SYSTEM.DAT 24	14	136	162	110	18	Wave Midi Silent	Wave Midi Silent	botao	latino: igual
+LIB/SYSTEM.DAT 24	15	132	194	108	14	Min / Max	Min / Max	botao	latino: igual; repete em S.E.Volume
+LIB/SYSTEM.DAT 26	1	18	3	34	16	Page	Page	botao	latino: igual; números 1 a 10 ao lado
+LIB/SYSTEM.DAT 49	1	16	5	32	14	SAVE	SAVE	botao	latino: igual; três estados
+LIB/SYSTEM.DAT 49	2	54	5	32	14	LOAD	LOAD	botao	latino: igual; três estados
+LIB/SYSTEM.DAT 49	3	94	5	32	14	EXIT	EXIT	botao	latino: igual; três estados
+LIB/SYSTEM.DAT 2	1	0	11	90	10	HP MP AT Lv BP	HP MP AT Lv BP	botao	latino: igual; fonte de números
+LIB/SYSTEM.DAT 47	1	16	54	120	8	UP!! DOWN	UP!! DOWN	botao	latino: igual; selos sob os retratos; letra miúda

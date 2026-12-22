@@ -1,0 +1,2083 @@
+s_magias_02_001	{C14}Status Heal 4{N}{C15}Magic{N}description.
+s_magias_02_002	{C14}Status Heal 5{N}{C15}Magic{N}description.
+s_magias_02_003	{C14}Status Heal 6{N}{C15}Magic{N}description.
+s_magias_02_004	{C14}Fortissimo{N}{C15}From the "Power" Resonance Stone's phrase.{N}Raises one ally's attack.
+s_magias_02_005	{C14}Target{N}{C15}From the "Mark" Resonance Stone's phrase.{N}Draws out one ally's utmost attack.
+s_magias_02_006	{C14}Guard Up{N}{C15}From the "Endurance" Resonance Stone's phrase.{N}Raises one ally's defense.
+s_magias_02_007	{C14}Dodge Up{N}{C15}From the "Skill" Resonance Stone's phrase.{N}Raises one ally's evasion.
+s_magias_02_008	{C14}Allegro{N}{C15}From the "March" Resonance Stone's phrase.{N}Raises one ally's speed.
+s_magias_02_009	{C14}Adagio{N}{C15}From the "Mire" Resonance Stone's phrase.{N}Lowers one enemy's speed.
+s_magias_02_010	{C14}Reflex{N}{C15}From the "Mirror" Resonance Stone's phrase.{N}Reflects magic damage aimed at one ally.
+s_magias_02_011	{C14}Transpar{N}{C15}From the "Hermit" Resonance Stone's phrase.{N}Turns one ally invisible.
+s_magias_02_012	{C14}Mind Eyes{N}{C15}From the "Mind's Eye" Resonance Stone's phrase.{N}Exposes one invisible enemy.
+s_magias_02_013	{C14}Lullaby{N}{C15}From the "Lullaby" Resonance Stone's phrase.{N}Lulls one enemy to sleep.
+s_magias_02_014	{C14}Bind{N}{C15}From the "Binding" Resonance Stone's phrase.{N}Stops one enemy from moving.
+s_magias_02_015	{C14}Time Stop{N}{C15}From the "Time" Resonance Stone's phrase.{N}Freezes everyone but the caster.
+s_magias_02_016	{C14}Hurry Up{N}{C15}From the "Doubt" Resonance Stone's phrase.{N}Confuses one enemy.
+s_magias_02_017	{C14}M_057{N}{C15}Magic{N}description.
+s_magias_02_018	{C14}M_058{N}{C15}Magic{N}description.
+s_magias_02_019	{C14}M_059{N}{C15}Magic{N}description.
+s_magias_02_020	{C14}M_060{N}{C15}Magic{N}description.
+s_magias_02_021	{C14}Earth x Water{N}{C15}Magic{N}description.
+s_magias_02_022	{C14}Earth x Fire{N}{C15}Magic{N}description.
+s_magias_02_023	{C14}Earth x Wind{N}{C15}Magic{N}description.
+s_magias_02_024	{C14}Earth x Thunder{N}{C15}Magic{N}description.
+s_magias_02_025	{C14}Earth x Dark{N}{C15}Magic{N}description.
+s_magias_02_026	{C14}Water x Fire{N}{C15}Magic{N}description.
+s_magias_02_027	{C14}Water x Wind{N}{C15}Magic{N}description.
+s_magias_02_028	{C14}Water x Thunder{N}{C15}Magic{N}description.
+s_magias_02_029	{C14}Water x Dark{N}{C15}Magic{N}description.
+s_magias_02_030	{C14}Fire x Wind{N}{C15}Magic{N}description.
+s_magias_02_031	{C14}Fire x Thunder{N}{C15}Magic{N}description.
+s_magias_02_032	{C14}Fire x Dark{N}{C15}Magic{N}description.
+s_magias_02_033	{C14}Wind x Thunder{N}{C15}Magic{N}description.
+s_magias_02_034	{C14}Wind x Dark{N}{C15}Magic{N}description.
+s_magias_02_035	{C14}Thunder x Dark{N}{C15}Magic{N}description.
+s_magias_02_036	{C14}M_076{N}{C15}Magic{N}description.
+s_magias_02_037	{C14}M_077{N}{C15}Magic{N}description.
+s_magias_02_038	{C14}M_078{N}{C15}Magic{N}description.
+s_magias_02_039	{C14}M_079{N}{C15}Magic{N}description.
+s_magias_02_040	{C14}M_080{N}{C15}Magic{N}description.
+s_magias_03_001	{C14}Stone Blast{N}{C15}A magic of El Phildin.{N}Hurls rocks to damage one enemy.
+s_magias_03_002	{C14}Aqua Rip{N}{C15}A magic of El Phildin.{N}Hurls a water sphere to damage one enemy.
+s_magias_03_003	{C14}Fireball{N}{C15}A magic of El Phildin.{N}Hurls a ball of flame to damage one enemy.
+s_magias_03_004	{C14}Airgulate{N}{C15}A magic of El Phildin.{N}A ground-scouring tornado hits one enemy.
+s_magias_03_005	{C14}Shine Bread{N}{C15}A magic of El Phildin.{N}Shining bullets rain down, damaging one enemy.
+s_magias_03_006	{C14}Oxide Ring{N}{C15}A magic of El Phildin.{N}Traps one enemy in another space to damage it.
+s_magias_03_007	{C14}Rhea{N}{C15}A magic of El Phildin.{N}Restores a little health to one ally.
+s_magias_03_008	{C14}Prea{N}{C15}A magic of El Phildin.{N}Fully restores one ally's health.
+s_magias_03_009	{C14}Preala{N}{C15}A magic of El Phildin.{N}Restores moderate health to all allies.
+s_magias_03_010	{C14}Cure Poison{N}{C15}A magic of El Phildin.{N}Removes one ally's poison.
+s_magias_03_011	{C14}Cure Paralyze{N}{C15}A magic of El Phildin.{N}Cures one ally's paralysis.
+s_magias_03_012	{C14}Restore{N}{C15}A magic of El Phildin.{N}Revives one ally who is knocked out.
+s_magias_03_013	{C14}Dummy{N}{C15}Unused{N}Unused
+s_magias_03_014	{C14}Dash{N}{C15}Unused{N}Unused
+s_magias_03_015	{C14}Confusion{N}{C15}A magic of El Phildin.{N}Confuses one enemy.
+s_magias_03_016	{C14}Anti-Magic{N}{C15}Unused{N}Unused
+s_magias_03_017	{C14}Haze{N}{C15}A magic of El Phildin.{N}Raises one ally's speed.
+s_magias_03_018	{C14}Bind{N}{C15}A magic of El Phildin.{N}Stops one enemy from moving.
+s_magias_03_019	{C14}Teleport{N}{C15}Unused{N}Unused
+s_magias_03_020	{C14}Magic Shield{N}{C15}Unused{N}Unused
+s_magias_03_021	{C14}Silence{N}{C15}Unused{N}Unused
+s_magias_03_022	{C14}Mist{N}{C15}Unused{N}Unused
+s_magias_03_023	{C14}Sleep{N}{C15}Unused{N}Unused
+s_magias_03_024	{C14}M_104{N}{C15}Magic{N}description.
+s_magias_03_025	{C14}M_105{N}{C15}Magic{N}description.
+s_magias_03_026	{C14}M_106{N}{C15}Magic{N}description.
+s_magias_03_027	{C14}M_107{N}{C15}Magic{N}description.
+s_magias_03_028	{C14}M_108{N}{C15}Magic{N}description.
+s_magias_03_029	{C14}M_109{N}{C15}Magic{N}description.
+s_magias_03_030	{C14}M_110{N}{C15}Magic{N}description.
+s_magias_03_031	{C14}Double Strike{N}{C15}A sword skill.{N}Leaps high and slashes an enemy twice.
+s_magias_03_032	{C14}-{N}{C15}Magic{N}description.
+s_magias_03_033	{C14}Jump Rush{N}{C15}A sword skill.{N}A running leap adds force to the blow.
+s_magias_03_034	{C14}Quarter Hit{N}{C15}A sword skill.{N}Gathers strength in an instant and slashes.
+s_magias_03_035	{C14}Step Rush{N}{C15}A sword skill.{N}Closes on the foe in a flash and slashes.
+s_magias_03_036	{C14}Line Rush{N}{C15}A sword skill.{N}Charges straight through enemies to damage them.
+s_magias_03_037	{C14}Round Rush{N}{C15}The pinnacle of sword skills.{N}A raging assault on all enemies.
+s_magias_03_038	{C14}Rock Rush{N}{C15}A fist skill.{N}Force to shatter rock, just as good in battle.
+s_magias_03_039	{C14}Uppercut{N}{C15}A fist skill.{N}A flurry on one enemy, finished with an uppercut.
+s_magias_03_040	{C14}Earthquake{N}{C15}The pinnacle of fist skills.{N}Punches the ground and quakes all enemies.
+s_magias_04_001	{C14}Double Shot{N}{C15}An archery skill.{N}Looses a wild volley with nimble string work.
+s_magias_04_002	{C14}Long Shot{N}{C15}An archery skill.{N}Draws the bow further to cover long range.
+s_magias_04_003	{C14}Rain Shot{N}{C15}The pinnacle of archery.{N}Arrows pour like rain on all enemies.
+s_magias_04_004	{C14}Song of Life: Heal{N}{C15}Magic born of the "Life" phrase.{N}Restores moderate health to one ally.
+s_magias_04_005	{C14}Homer{N}{C15}A striking skill.{N}A bigger swing than usual for more damage.
+s_magias_04_006	{C14}Megaton Hammer{N}{C15}A striking skill.{N}A running leap adds force to the blow.
+s_magias_04_007	{C14}Song of Life: Heal All{N}{C15}Magic born of the "Life" phrase.{N}Restores moderate health to all allies.
+s_magias_04_008	{C14}Song of Life: Full Heal{N}{C15}Magic born of the "Life" phrase.{N}Fully restores one ally's health.
+s_magias_04_009	{C14}Ablution Song: Contelect{N}{C15}Magic born of the "Ablution" phrase.{N}Removes one ally's poison.
+s_magias_04_010	{C14}Double Shot{N}{C15}A throwing skill.{N}Flings knives faster than the eye can see.
+s_magias_04_011	{C14}Cheer Voice{N}{C15}A charm skill.{N}Restores a little health to one ally.
+s_magias_04_012	{C14}Ablution Song: Recovery{N}{C15}Magic born of the "Ablution" phrase.{N}Clears one ally's ailments, except{N}poison and sleep.
+s_magias_04_013	{C14}Song of Love: Awakening{N}{C15}Magic born of the "Love" phrase.{N}Revives one ally who is knocked out.
+s_magias_04_014	{C14}Song of Love: Miracle{N}{C15}Magic born of the "Love" phrase.{N}Revives a knocked-out ally at full health.
+s_magias_04_015	{C14}Double Strike{N}{C15}A spear skill.{N}Quick thrusts that deal damage twice.
+s_magias_04_016	{C14}Chest!{N}{C15}A spear skill.{N}Gathers strength in an instant and thrusts.
+s_magias_04_017	{C14}Valkyrie{N}{C15}A spear skill.{N}Charges straight through enemies to damage them.
+s_magias_04_018	{C14}Grand Slam{N}{C15}A spear skill.{N}Charges straight through enemies to damage them.
+s_magias_04_019	{C14}Puppet, Go!{N}{C15}Aida's puppetry.{N}Brings out a pouched puppet in an instant.
+s_magias_04_020	{C14}Puppet, Return!{N}{C15}Aida's puppetry.{N}Tucks her puppet back in the pouch at once.
+s_magias_04_021	{C14}Lick Cure{N}{C15}A healing art.{N}One quick lick, a little healing.
+s_magias_04_022	{C14}Lick-Lick Cure{N}{C15}A healing art.{N}Lick, lick, and a fair bit of healing.
+s_magias_04_023	{C14}Big Lick Cure{N}{C15}A healing art.{N}One great big slurp, lots of healing.
+s_magias_04_024	{C14}Strike Head{N}{C15}Jan's give-it-all move.{N}A mighty headbutt to one enemy.
+s_magias_04_025	{C14}Rick Boomerang{N}{C15}Rick's give-it-all move.{N}Spins into one enemy like a boomerang.
+s_magias_04_026	{C14}Rush Dash{N}{C15}Jan's do-or-die move.{N}Dashes headlong at one enemy.
+s_magias_04_027	{C14}M_156{N}{C15}Magic{N}description.
+s_magias_04_028	{C14}M_157{N}{C15}Magic{N}description.
+s_magias_04_029	{C14}M_158{N}{C15}Magic{N}description.
+s_magias_04_030	{C14}All Attack{N}{C15}Myle's one and only godlike skill.{N}The boomerang strikes all enemies as if alive.
+s_magias_04_031	{C14}M_160{N}{C15}Magic{N}description.
+s_magias_04_032	{C14}M_161{N}{C15}Magic{N}description.
+s_magias_04_033	{C14}M_162{N}{C15}Magic{N}description.
+s_magias_04_034	{C14}M_163{N}{C15}Magic{N}description.
+s_magias_04_035	{C14}M_164{N}{C15}Magic{N}description.
+s_magias_04_036	{C14}M_165{N}{C15}Magic{N}description.
+s_magias_04_037	{C14}M_166{N}{C15}Magic{N}description.
+s_magias_04_038	{C14}M_167{N}{C15}Magic{N}description.
+s_magias_04_039	{C14}M_168{N}{C15}Magic{N}description.
+s_magias_04_040	{C14}M_169{N}{C15}Magic{N}description.
+s_magias_05_001	{C14}M_170{N}{C15}Magic{N}description.
+s_magias_05_002	{C14}M_171{N}{C15}Magic{N}description.
+s_magias_05_003	{C14}M_172{N}{C15}Magic{N}description.
+s_magias_05_004	{C14}M_173{N}{C15}Magic{N}description.
+s_magias_05_005	{C14}M_174{N}{C15}Magic{N}description.
+s_magias_05_006	{C14}M_175{N}{C15}Magic{N}description.
+s_magias_05_007	{C14}M_176{N}{C15}Magic{N}description.
+s_magias_05_008	{C14}M_177{N}{C15}Magic{N}description.
+s_magias_05_009	{C14}M_178{N}{C15}Magic{N}description.
+s_magias_05_010	{C14}M_179{N}{C15}Magic{N}description.
+s_magias_05_011	{C14}M_180{N}{C15}Magic{N}description.
+s_magias_05_012	{C14}M_181{N}{C15}Magic{N}description.
+s_magias_05_013	{C14}M_182{N}{C15}Magic{N}description.
+s_magias_05_014	{C14}M_183{N}{C15}Magic{N}description.
+s_magias_05_015	{C14}M_184{N}{C15}Magic{N}description.
+s_magias_05_016	{C14}M_185{N}{C15}Magic{N}description.
+s_magias_05_017	{C14}M_186{N}{C15}Magic{N}description.
+s_magias_05_018	{C14}M_187{N}{C15}Magic{N}description.
+s_magias_05_019	{C14}M_188{N}{C15}Magic{N}description.
+s_magias_05_020	{C14}M_189{N}{C15}Magic{N}description.
+s_magias_05_021	{C14}M_190{N}{C15}Magic{N}description.
+s_magias_05_022	{C14}M_191{N}{C15}Magic{N}description.
+s_magias_05_023	{C14}M_192{N}{C15}Magic{N}description.
+s_magias_05_024	{C14}M_193{N}{C15}Magic{N}description.
+s_magias_05_025	{C14}M_194{N}{C15}Magic{N}description.
+s_magias_05_026	{C14}M_195{N}{C15}Magic{N}description.
+s_magias_05_027	{C14}M_196{N}{C15}Magic{N}description.
+s_magias_05_028	{C14}M_197{N}{C15}Magic{N}description.
+s_magias_05_029	{C14}M_198{N}{C15}Magic{N}description.
+s_magias_05_030	{C14}M_199{N}{C15}Magic{N}description.
+s_monstros_01_001	Clabby
+s_monstros_01_002	Hop Squirrel
+s_monstros_01_003	Maul
+s_monstros_01_004	Rotflesh
+s_monstros_01_005	Scissor Tail
+s_monstros_01_006	Unused
+s_monstros_01_007	Desert Cat
+s_monstros_01_008	Old Soldier
+s_monstros_01_009	Muddon
+s_monstros_01_010	Flyer
+s_monstros_01_011	Swing Chief
+s_monstros_01_012	Swing Thug
+s_monstros_01_013	Capri
+s_monstros_01_014	Slab
+s_monstros_01_015	Slab
+s_monstros_01_016	Slab
+s_monstros_01_017	Slab
+s_monstros_01_018	Slab
+s_monstros_01_019	Slab
+s_monstros_01_020	Draconas
+s_monstros_01_021	Pukasas Mage
+x_cfg_ui_01_001	None,WAVE,MIDI
+x_cfg_ui_01_002	Normal,Fair,Rough
+x_cfg_ui_01_003	The Legend of Heroes V for Windows Settings
+x_cfg_ui_01_004	The dialog is not defined.
+x_cfg_ui_01_005	Failed to access the registry.
+x_cfg_ui_01_006	Detail(&F)
+x_cfg_ui_01_007	Music(&Y)
+x_cfg_ui_01_008	SFX Volume(&Z)
+x_cfg_ui_01_009	Defaults(&R)
+x_cfg_ui_01_010	Cancel
+x_cfg_ui_01_011	SFX(&K)
+x_cfg_ui_01_012	Joystick(&J)
+x_cfg_ui_01_013	Fixed Speed(&D)
+x_cfg_ui_01_014	Auto
+x_cfg_ui_01_015	Sync
+x_cfg_ui_01_016	None
+x_cfg_ui_01_017	Auto Setup
+x_cfg_ui_01_018	Normal
+x_cfg_ui_01_019	Fair
+x_cfg_ui_01_020	Rough
+x_exe_batalha_01_001	{N}{C14}Cannot form up. Retreating.
+x_exe_batalha_01_002	%$14%s{N}%$14%s{N}%$14%s appeared.
+x_exe_batalha_01_003	%$14%s{N}%$14%s appeared.
+x_exe_batalha_01_004	%$14%s appeared.
+x_exe_batalha_01_005	%-14s%5dp/%5dp%(next %4dp)%c
+x_exe_batalha_01_006	%cBattle EXP earned%c%c
+x_exe_batalha_01_007	%cNew Special Move%c%c
+x_exe_batalha_01_008	%cLevel Up!%c%c
+x_exe_batalha_01_009	Lil     %4dR%c
+x_exe_batalha_01_010	%cSpoils%c%c
+x_exe_batalha_01_011	Battle won
+x_exe_batalha_01_012	Retreated
+x_exe_batalha_01_013	Wiped out
+x_exe_batalha_01_014	Battle route search overflow
+x_exe_batalha_01_015	Tactics
+x_exe_batalha_01_016	Auto
+x_exe_batalha_01_017	Move
+x_exe_batalha_01_018	Attack
+x_exe_batalha_01_019	Items
+x_exe_batalha_01_020	Skills
+x_exe_batalha_01_021	- Retreat -
+x_exe_batalha_01_022	Lose
+x_exe_batalha_01_023	Win
+x_exe_batalha_01_024	{C14}Retreat?
+x_exe_habilidade_01_001	All Attack
+x_exe_habilidade_01_002	Rush Dash
+x_exe_habilidade_01_003	Rick Boomerang
+x_exe_habilidade_01_004	Strike Head
+x_exe_habilidade_01_005	Big Lick Cure
+x_exe_habilidade_01_006	Lick-Lick Cure
+x_exe_habilidade_01_007	Lick Cure
+x_exe_habilidade_01_008	Puppet, Return!
+x_exe_habilidade_01_009	Puppet, Go!
+x_exe_habilidade_01_010	Grand Slam
+x_exe_habilidade_01_011	Valkyrie
+x_exe_habilidade_01_012	Chest!
+x_exe_habilidade_01_013	Love Song: Miracle
+x_exe_habilidade_01_014	Love Song: Awakening
+x_exe_habilidade_01_015	Ablution: Recovery
+x_exe_habilidade_01_016	Cheer Voice
+x_exe_habilidade_01_017	Ablution: Contelect
+x_exe_habilidade_01_018	Life Song: Full Heal
+x_exe_habilidade_01_019	Life Song: Heal All
+x_exe_habilidade_01_020	Megaton Hammer
+x_exe_habilidade_01_021	Homer
+x_exe_habilidade_01_022	Life Song: Heal
+x_exe_habilidade_01_023	Rain Shot
+x_exe_habilidade_01_024	Long Shot
+x_exe_habilidade_01_025	Double Shot
+x_exe_habilidade_01_026	Earthquake
+x_exe_habilidade_01_027	Uppercut
+x_exe_habilidade_01_028	Rock Rush
+x_exe_habilidade_01_029	Round Rush
+x_exe_habilidade_01_030	Line Rush
+x_exe_habilidade_01_031	Step Rush
+x_exe_habilidade_01_032	Quarter Hit
+x_exe_habilidade_01_033	Jump Rush
+x_exe_habilidade_01_034	Double Strike
+x_exe_habilidade_01_035	Bind
+x_exe_habilidade_01_036	Haze
+x_exe_habilidade_01_037	Confusion
+x_exe_habilidade_01_038	Restore
+x_exe_habilidade_01_039	Cure Paralyze
+x_exe_habilidade_01_040	Cure Poison
+x_exe_habilidade_02_001	Preala
+x_exe_habilidade_02_002	Prea
+x_exe_habilidade_02_003	Rhea
+x_exe_habilidade_02_004	Oxide Ring
+x_exe_habilidade_02_005	Shine Bread
+x_exe_habilidade_02_006	Airgulate
+x_exe_habilidade_02_007	Fireball
+x_exe_habilidade_02_008	Aqua Rip
+x_exe_habilidade_02_009	Stone Blast
+x_exe_habilidade_02_010	Doubt: Hurry Up
+x_exe_habilidade_02_011	Time: Time Stop
+x_exe_habilidade_02_012	Binding: Bind
+x_exe_habilidade_02_013	Lullaby: Lullaby
+x_exe_habilidade_02_014	Mind's Eye
+x_exe_habilidade_02_015	Hermit: Transpar
+x_exe_habilidade_02_016	Mirror: Reflex
+x_exe_habilidade_02_017	Mire: Adagio
+x_exe_habilidade_02_018	March: Allegro
+x_exe_habilidade_02_019	Skill: Dodge Up
+x_exe_habilidade_02_020	Endurance: Guard Up
+x_exe_habilidade_02_021	Mark: Target
+x_exe_habilidade_02_022	Power: Fortissimo
+x_exe_habilidade_02_023	Ablution: Recovery
+x_exe_habilidade_02_024	Ablution: Contelect
+x_exe_habilidade_02_025	Love: Miracle
+x_exe_habilidade_02_026	Love: Revival
+x_exe_habilidade_02_027	Love: Awakening
+x_exe_habilidade_02_028	Life: Full Heal
+x_exe_habilidade_02_029	Life: Heal All
+x_exe_habilidade_02_030	Life: Heal II
+x_exe_habilidade_02_031	Life: Heal I
+x_exe_habilidade_02_032	Dark: Erebonius
+x_exe_habilidade_02_033	Thunder: Lumiere
+x_exe_habilidade_02_034	Wind: Raphalia
+x_exe_habilidade_02_035	Fire: Alimage
+x_exe_habilidade_02_036	Water: Neraidia
+x_exe_habilidade_02_037	Earth: Grantis
+x_exe_habilidade_02_038	M Dark Orb Blast
+x_exe_habilidade_02_039	M Dark Art
+x_exe_habilidade_02_040	Dark: Darkness
+x_exe_habilidade_03_001	Dark: Brocken
+x_exe_habilidade_03_002	M Mini Thunder
+x_exe_habilidade_03_003	M Jellyfishra
+x_exe_habilidade_03_004	Thunder: Shinin
+x_exe_habilidade_03_005	Thunder: Thunderan
+x_exe_habilidade_03_006	M Burst Wind
+x_exe_habilidade_03_007	M Wind Art
+x_exe_habilidade_03_008	Wind: Cyclone
+x_exe_habilidade_03_009	Wind: Hurricane
+x_exe_habilidade_03_010	M Fireball Blast
+x_exe_habilidade_03_011	M Fire Art 1
+x_exe_habilidade_03_012	Fire: La Flame
+x_exe_habilidade_03_013	Fire: Fire
+x_exe_habilidade_03_014	M Water Orb
+x_exe_habilidade_03_015	M Blizzard
+x_exe_habilidade_03_016	Water: Rayrain
+x_exe_habilidade_03_017	Water: Spash
+x_exe_habilidade_03_018	M Rockfall
+x_exe_habilidade_03_019	M Earth Art
+x_exe_habilidade_03_020	Earth: Grandol
+x_exe_habilidade_03_021	Earth: Landbull
+x_exe_item_01_001	** Dummy **
+x_exe_item_01_002	-- 499 --
+x_exe_item_01_003	-- 498 --
+x_exe_item_01_004	-- 497 --
+x_exe_item_01_005	-- 496 --
+x_exe_item_01_006	-- 495 --
+x_exe_item_01_007	-- 494 --
+x_exe_item_01_008	-- 493 --
+x_exe_item_01_009	-- 492 --
+x_exe_item_01_010	-- 491 --
+x_exe_item_01_011	-- 490 --
+x_exe_item_01_012	-- 488 --
+x_exe_item_01_013	Froude Vol. 12
+x_exe_item_01_014	Froude Vol. 11
+x_exe_item_01_015	Froude Vol. 10
+x_exe_item_01_016	Froude Vol. 9
+x_exe_item_01_017	Froude Vol. 8
+x_exe_item_01_018	Froude Vol. 7
+x_exe_item_01_019	Froude Vol. 6
+x_exe_item_01_020	Froude Vol. 5
+x_exe_item_01_021	Froude Vol. 4
+x_exe_item_01_022	Froude Vol. 3
+x_exe_item_01_023	Froude Vol. 2
+x_exe_item_01_024	Froude Vol. 1
+x_exe_item_01_025	-- 474 --
+x_exe_item_01_026	-- 473 --
+x_exe_item_01_027	Puppet Knight 22
+x_exe_item_01_028	Puppet Knight 21
+x_exe_item_01_029	Puppet Knight 20
+x_exe_item_01_030	Puppet Knight 19
+x_exe_item_01_031	Puppet Knight 18
+x_exe_item_01_032	Puppet Knight 17
+x_exe_item_01_033	Puppet Knight 16
+x_exe_item_01_034	Puppet Knight 15
+x_exe_item_01_035	Puppet Knight 14
+x_exe_item_01_036	Puppet Knight 13
+x_exe_item_01_037	Puppet Knight 12
+x_exe_item_01_038	Puppet Knight 11
+x_exe_item_01_039	Puppet Knight 10
+x_exe_item_01_040	Puppet Knight 9
+x_exe_item_02_001	Puppet Knight 8
+x_exe_item_02_002	Puppet Knight 7
+x_exe_item_02_003	Puppet Knight 6
+x_exe_item_02_004	Puppet Knight 5
+x_exe_item_02_005	Puppet Knight 4
+x_exe_item_02_006	Puppet Knight 3
+x_exe_item_02_007	Puppet Knight 2
+x_exe_item_02_008	Puppet Knight 1
+x_exe_item_02_009	-- 449 --
+x_exe_item_02_010	-- 448 --
+x_exe_item_02_011	-- 447 --
+x_exe_item_02_012	-- 446 --
+x_exe_item_02_013	-- 445 --
+x_exe_item_02_014	-- 444 --
+x_exe_item_02_015	-- 443 --
+x_exe_item_02_016	-- 442 --
+x_exe_item_02_017	-- 441 --
+x_exe_item_02_018	-- 440 --
+x_exe_item_02_019	Genie Armor
+x_exe_item_02_020	Pyra Armor
+x_exe_item_02_021	Cyana Armor
+x_exe_item_02_022	Gnome Armor
+x_exe_item_02_023	Leap Armor
+x_exe_item_02_024	-- 434 --
+x_exe_item_02_025	Melusine Bow
+x_exe_item_02_026	Angelic Bow
+x_exe_item_02_027	Euphoria
+x_exe_item_02_028	Colbrand
+x_exe_item_02_029	Magic Map
+x_exe_item_02_030	Music Book
+x_exe_item_02_031	Passport Booklet
+x_exe_item_02_032	Deep Melody
+x_exe_item_02_033	-- 425 --
+x_exe_item_02_034	-- 424 --
+x_exe_item_02_035	-- 423 --
+x_exe_item_02_036	-- 422 --
+x_exe_item_02_037	-- 421 --
+x_exe_item_02_038	-- 420 --
+x_exe_item_02_039	Dev Room Key
+x_exe_item_02_040	-- 418 --
+x_exe_item_03_001	-- 417 --
+x_exe_item_03_002	-- 416 --
+x_exe_item_03_003	Like the Sun
+x_exe_item_03_004	Yoko's Yo
+x_exe_item_03_005	-- 413 --
+x_exe_item_03_006	-- 412 --
+x_exe_item_03_007	-- 411 --
+x_exe_item_03_008	-- 410 --
+x_exe_item_03_009	-- 409 --
+x_exe_item_03_010	-- 408 --
+x_exe_item_03_011	Beast Log
+x_exe_item_03_012	Chimera Study
+x_exe_item_03_013	Mud Lake Life
+x_exe_item_03_014	Dark Sun
+x_exe_item_03_015	Meal
+x_exe_item_03_016	Cellar Key
+x_exe_item_03_017	Wedge
+x_exe_item_03_018	Rock Pillar Key
+x_exe_item_03_019	Swindler Froude
+x_exe_item_03_020	Puppet Knight
+x_exe_item_03_021	Lighthouse Key
+x_exe_item_03_022	Teddy Bear
+x_exe_item_03_023	Thread Payment
+x_exe_item_03_024	Warehouse Key
+x_exe_item_03_025	Invitations
+x_exe_item_03_026	1F Report
+x_exe_item_03_027	Parts Report
+x_exe_item_03_028	Fuel Room Report
+x_exe_item_03_029	Assembly Report
+x_exe_item_03_030	Royal Herb
+x_exe_item_03_031	Iron Fire Poker
+x_exe_item_03_032	Spoon Set
+x_exe_item_03_033	Invitation
+x_exe_item_03_034	Resona Stone
+x_exe_item_03_035	Iron Key
+x_exe_item_03_036	Florlet Bug Cage
+x_exe_item_03_037	Bug Cage
+x_exe_item_03_038	Poster
+x_exe_item_03_039	Clotho's Thread
+x_exe_item_03_040	Memo
+x_exe_item_04_001	Shrine Key
+x_exe_item_04_002	Sweets
+x_exe_item_04_003	Singing Stone
+x_exe_item_04_004	Red Pepper
+x_exe_item_04_005	Big Bag of Bread
+x_exe_item_04_006	Velvet Pouch
+x_exe_item_04_007	To the Duke
+x_exe_item_04_008	Viscount Letter
+x_exe_item_04_009	Bucket
+x_exe_item_04_010	Old Key
+x_exe_item_04_011	Delivery Slip
+x_exe_item_04_012	Magic Map
+x_exe_item_04_013	Dye Payment
+x_exe_item_04_014	Spare Key
+x_exe_item_04_015	Music Book
+x_exe_item_04_016	Boarding Ticket
+x_exe_item_04_017	Passport Booklet
+x_exe_item_04_018	Sack of Dye
+x_exe_item_04_019	Glass Eel
+x_exe_item_04_020	Char
+x_exe_item_04_021	Cherry Trout
+x_exe_item_04_022	Golden Carp
+x_exe_item_04_023	Sweetfish
+x_exe_item_04_024	Rainbow Trout
+x_exe_item_04_025	Black Bass
+x_exe_item_04_026	Opaleye
+x_exe_item_04_027	Salamander
+x_exe_item_04_028	Black Porgy
+x_exe_item_04_029	Bait 9
+x_exe_item_04_030	Bait 8
+x_exe_item_04_031	Blue Diamond
+x_exe_item_04_032	Star Sapphire
+x_exe_item_04_033	Ruby
+x_exe_item_04_034	Cat's Eye
+x_exe_item_04_035	Emerald
+x_exe_item_04_036	Lapis Lazuli
+x_exe_item_04_037	Pearl
+x_exe_item_04_038	Amethyst
+x_exe_item_04_039	-- 339-
+x_exe_item_04_040	-- 338-
+x_exe_item_05_001	-- 337-
+x_exe_item_05_002	-- 336-
+x_exe_item_05_003	-- 335-
+x_exe_item_05_004	-- 334-
+x_exe_item_05_005	-- 333-
+x_exe_item_05_006	-- 332-
+x_exe_item_05_007	-- 331-
+x_exe_item_05_008	-- 330-
+x_exe_item_05_009	-- 329-
+x_exe_item_05_010	-- 328-
+x_exe_item_05_011	-- 327-
+x_exe_item_05_012	-- 326-
+x_exe_item_05_013	-- 325-
+x_exe_item_05_014	Marble
+x_exe_item_05_015	Water Bomb
+x_exe_item_05_016	Fire Bomb
+x_exe_item_05_017	Tarp
+x_exe_item_05_018	Singing Shard
+x_exe_item_05_019	Rytom Pie
+x_exe_item_05_020	Pig Sable Cookie
+x_exe_item_05_021	Fresh Bread
+x_exe_item_05_022	Mint Candy
+x_exe_item_05_023	Revive Medicine
+x_exe_item_05_024	Panacea Medicine
+x_exe_item_05_025	Tranqui Medicine
+x_exe_item_05_026	Restore Medicine
+x_exe_item_05_027	Rakity Medicine
+x_exe_item_05_028	Purify Medicine
+x_exe_item_05_029	Fresh Bread
+x_exe_item_05_030	Mint Candy
+x_exe_item_05_031	Fishing Rod
+x_exe_item_05_032	Marble
+x_exe_item_05_033	Large Resh Vial
+x_exe_item_05_034	Medium Resh Vial
+x_exe_item_05_035	Small Resh Vial
+x_exe_item_05_036	Large Cure Vial
+x_exe_item_05_037	Medium Cure Vial
+x_exe_item_05_038	Small Cure Vial
+x_exe_item_05_039	-- 253-
+x_exe_item_05_040	-- 252-
+x_exe_item_06_001	-- 251-
+x_exe_item_06_002	-- 250-
+x_exe_item_06_003	-- 249-
+x_exe_item_06_004	Reviving Charm
+x_exe_item_06_005	Purifying Charm
+x_exe_item_06_006	Bunny Ears
+x_exe_item_06_007	Crimson Claw
+x_exe_item_06_008	Memorial Coin
+x_exe_item_06_009	Riche Doll
+x_exe_item_06_010	Bless Ring
+x_exe_item_06_011	Chanting Tiara
+x_exe_item_06_012	Energy Ring
+x_exe_item_06_013	Economy Ring
+x_exe_item_06_014	Resurrect Ring
+x_exe_item_06_015	Noise Bell
+x_exe_item_06_016	Call Bell
+x_exe_item_06_017	Magnet Necklace
+x_exe_item_06_018	Lucky Holder
+x_exe_item_06_019	Happy Holder
+x_exe_item_06_020	Jolly Holder
+x_exe_item_06_021	Pointed Hat
+x_exe_item_06_022	Shell Hairpin
+x_exe_item_06_023	Polka-Dot Ribbon
+x_exe_item_06_024	Silver Ring
+x_exe_item_06_025	White Ring
+x_exe_item_06_026	Cobalt Ring
+x_exe_item_06_027	Guard Jacket
+x_exe_item_06_028	Flip Cloak
+x_exe_item_06_029	Block Coat
+x_exe_item_06_030	Horned Helm
+x_exe_item_06_031	Crimson Bandana
+x_exe_item_06_032	Spirit Headband
+x_exe_item_06_033	-- 259-
+x_exe_item_06_034	-- 258-
+x_exe_item_06_035	-- 257-
+x_exe_item_06_036	-- 256-
+x_exe_item_06_037	-- 255-
+x_exe_item_06_038	-- 254-
+x_exe_item_06_039	Brodain Exit
+x_exe_item_06_040	Brodain Entry
+x_exe_item_07_001	Numeros Exit
+x_exe_item_07_002	Numeros Entry
+x_exe_item_07_003	Austan Exit
+x_exe_item_07_004	Austan Entry
+x_exe_item_07_005	Melherose Exit
+x_exe_item_07_006	Melherose Entry
+x_exe_item_07_007	Peninsola Exit
+x_exe_item_07_008	Peninsola Entry
+x_exe_item_07_009	Graysur Exit
+x_exe_item_07_010	Graysur Entry
+x_exe_item_07_011	Retlad Exit
+x_exe_item_07_012	Retlad Entry
+x_exe_item_07_013	Air Armor
+x_exe_item_07_014	Fire Armor
+x_exe_item_07_015	Water Armor
+x_exe_item_07_016	Earth Armor
+x_exe_item_07_017	Telepo Armor
+x_exe_item_07_018	-SpBow5 234-
+x_exe_item_07_019	-SpBow4 233-
+x_exe_item_07_020	Air Bow
+x_exe_item_07_021	Knock Bow
+x_exe_item_07_022	Sleep Bow
+x_exe_item_07_023	-SpFist5 229-
+x_exe_item_07_024	Knock Knuckle
+x_exe_item_07_025	Resh Knuckle
+x_exe_item_07_026	Thunder Knuckle
+x_exe_item_07_027	Confuse Knuckle
+x_exe_item_07_028	Two-Edged Sword
+x_exe_item_07_029	Knock Sword
+x_exe_item_07_030	Cure Sword
+x_exe_item_07_031	Flame Sword
+x_exe_item_07_032	Freeze Sword
+x_exe_item_07_033	Forest & Sea
+x_exe_item_07_034	Etude
+x_exe_item_07_035	Open Your Heart
+x_exe_item_07_036	Dance With Me
+x_exe_item_07_037	Merry Traveler
+x_exe_item_07_038	Travel Prelude
+x_exe_item_07_039	Merry Birdie
+x_exe_item_07_040	Dappled Sunlight
+x_exe_item_08_001	Behold My Vigor!
+x_exe_item_08_002	Dummy
+x_exe_item_08_003	-- unused209-
+x_exe_item_08_004	-- unused208-
+x_exe_item_08_005	-- unused207-
+x_exe_item_08_006	-- unused206-
+x_exe_item_08_007	-- unused205-
+x_exe_item_08_008	-- unused204-
+x_exe_item_08_009	Birth
+x_exe_item_08_010	Hermit
+x_exe_item_08_011	Time
+x_exe_item_08_012	Love
+x_exe_item_08_013	Mirror
+x_exe_item_08_014	Mire
+x_exe_item_08_015	Doubt
+x_exe_item_08_016	Flame
+x_exe_item_08_017	Spirits
+x_exe_item_08_018	Wind
+x_exe_item_08_019	Darkness
+x_exe_item_08_020	Power
+x_exe_item_08_021	March
+x_exe_item_08_022	Light
+x_exe_item_08_023	Mark
+x_exe_item_08_024	Binding
+x_exe_item_08_025	Skill
+x_exe_item_08_026	Endurance
+x_exe_item_08_027	Lullaby
+x_exe_item_08_028	Earth
+x_exe_item_08_029	Life
+x_exe_item_08_030	Water
+x_exe_item_08_031	Mind's Eye
+x_exe_item_08_032	Ablution
+x_exe_item_08_033	-- unused179-
+x_exe_item_08_034	-- unused178-
+x_exe_item_08_035	-- unused177-
+x_exe_item_08_036	Paper Fan
+x_exe_item_08_037	Guardian Shield
+x_exe_item_08_038	Ironwall Shield
+x_exe_item_08_039	Assault Shield
+x_exe_item_08_040	Knight's Shield
+x_exe_item_09_001	Iron Shield
+x_exe_item_09_002	Large Shield
+x_exe_item_09_003	Fencer's Shield
+x_exe_item_09_004	Kite Shield
+x_exe_item_09_005	Medium Shield
+x_exe_item_09_006	Warrior's Shield
+x_exe_item_09_007	Pirate Shield
+x_exe_item_09_008	Round Shield
+x_exe_item_09_009	Rattan Shield
+x_exe_item_09_010	Small Shield
+x_exe_item_09_011	Canvas Shield
+x_exe_item_09_012	Minstrel Shield
+x_exe_item_09_013	-- unused159-
+x_exe_item_09_014	-- unused158-
+x_exe_item_09_015	Miniskirt
+x_exe_item_09_016	Heavy Armor
+x_exe_item_09_017	Miracle Armor
+x_exe_item_09_018	Trooper Mail
+x_exe_item_09_019	Berserker Pelt
+x_exe_item_09_020	Knight's Armor
+x_exe_item_09_021	Plate Armor
+x_exe_item_09_022	Chain Mail
+x_exe_item_09_023	Fencer's Armor
+x_exe_item_09_024	Ring Mail
+x_exe_item_09_025	Breastplate
+x_exe_item_09_026	Warrior's Armor
+x_exe_item_09_027	Studded Armor
+x_exe_item_09_028	Hardened Leather
+x_exe_item_09_029	Tanned Armor
+x_exe_item_09_030	Leather Armor
+x_exe_item_09_031	Fur Pelt
+x_exe_item_09_032	Minstrel's Garb
+x_exe_item_09_033	-- unused139-
+x_exe_item_09_034	-- unused138-
+x_exe_item_09_035	Oak Rod
+x_exe_item_09_036	Rankle Cane
+x_exe_item_09_037	Ashwood Rod
+x_exe_item_09_038	Elm Rod
+x_exe_item_09_039	Fair Rod
+x_exe_item_09_040	Rosebay Rod
+x_exe_item_10_001	Mulberry Rod
+x_exe_item_10_002	Hazel Rod
+x_exe_item_10_003	-- unused129-
+x_exe_item_10_004	-- unused128-
+x_exe_item_10_005	Whale Wind
+x_exe_item_10_006	Jaeger
+x_exe_item_10_007	Spin Saucer
+x_exe_item_10_008	High Gayla
+x_exe_item_10_009	High Chakram
+x_exe_item_10_010	Chakram
+x_exe_item_10_011	High Boomerang
+x_exe_item_10_012	Boomerang
+x_exe_item_10_013	-- unused119-
+x_exe_item_10_014	-- unused118-
+x_exe_item_10_015	-- unused117-
+x_exe_item_10_016	Magnolia Arblast
+x_exe_item_10_017	Earth Bow
+x_exe_item_10_018	Ashwood Bow
+x_exe_item_10_019	Fairy Bow
+x_exe_item_10_020	Cross Bow
+x_exe_item_10_021	Helmsplit Bow
+x_exe_item_10_022	Holly Bow
+x_exe_item_10_023	Thunderclap Bow
+x_exe_item_10_024	Sniper's Bow
+x_exe_item_10_025	Yew Bow
+x_exe_item_10_026	Blizzard Bow
+x_exe_item_10_027	Hunter's Bow
+x_exe_item_10_028	Maple Bow
+x_exe_item_10_029	Whirlwind Bow
+x_exe_item_10_030	Herdsman's Bow
+x_exe_item_10_031	Yuzu Bow
+x_exe_item_10_032	Target Bow
+x_exe_item_10_033	-- unused 99-
+x_exe_item_10_034	-- unused 98-
+x_exe_item_10_035	-- unused 97-
+x_exe_item_10_036	-- unused 96-
+x_exe_item_10_037	Burst Hammer
+x_exe_item_10_038	Whale Hammer
+x_exe_item_10_039	Hyper Hammer
+x_exe_item_10_040	War Hammer
+x_exe_item_11_001	Orca Hammer
+x_exe_item_11_002	Break Hammer
+x_exe_item_11_003	Heavy Hammer
+x_exe_item_11_004	Flail Hammer
+x_exe_item_11_005	Shark Hammer
+x_exe_item_11_006	Middle Hammer
+x_exe_item_11_007	Nail Hammer
+x_exe_item_11_008	Long Hammer
+x_exe_item_11_009	Beetle Hammer
+x_exe_item_11_010	Thorn Hammer
+x_exe_item_11_011	Light Hammer
+x_exe_item_11_012	Take Hammer
+x_exe_item_11_013	-- unused 79-
+x_exe_item_11_014	-- unused 78-
+x_exe_item_11_015	-- unused 77-
+x_exe_item_11_016	-- unused 76-
+x_exe_item_11_017	Dragoon Lance
+x_exe_item_11_018	Valkyrie Spear
+x_exe_item_11_019	Thunder Spear
+x_exe_item_11_020	Phoenix Spear
+x_exe_item_11_021	Charger's Lance
+x_exe_item_11_022	Piercing Spear
+x_exe_item_11_023	Bluedragon Spear
+x_exe_item_11_024	Intercept Spear
+x_exe_item_11_025	Flash Spear
+x_exe_item_11_026	Trident
+x_exe_item_11_027	Cavalry Lance
+x_exe_item_11_028	Serpent Spear
+x_exe_item_11_029	Soldier's Spear
+x_exe_item_11_030	Long Spear
+x_exe_item_11_031	Bident
+x_exe_item_11_032	Short Spear
+x_exe_item_11_033	-- unused 59-
+x_exe_item_11_034	-- unused 58-
+x_exe_item_11_035	-- unused 57-
+x_exe_item_11_036	-- unused 56-
+x_exe_item_11_037	Full Moon Dagger
+x_exe_item_11_038	Shout Dagger
+x_exe_item_11_039	Beat Dagger
+x_exe_item_11_040	Blast Dagger
+x_exe_item_12_001	Eagle Dagger
+x_exe_item_12_002	Chase Dagger
+x_exe_item_12_003	Crescent Dagger
+x_exe_item_12_004	Hurricane Dagger
+x_exe_item_12_005	Condor Dagger
+x_exe_item_12_006	Shadow Dagger
+x_exe_item_12_007	Flash Dagger
+x_exe_item_12_008	Swallow Dagger
+x_exe_item_12_009	Shot Dagger
+x_exe_item_12_010	Lark Dagger
+x_exe_item_12_011	Needle Dagger
+x_exe_item_12_012	Throwing Dagger
+x_exe_item_12_013	-- unused 39-
+x_exe_item_12_014	-- unused 38-
+x_exe_item_12_015	Baseball Glove
+x_exe_item_12_016	Black Gauntlets
+x_exe_item_12_017	Conquest Gloves
+x_exe_item_12_018	Dragon Gloves
+x_exe_item_12_019	Champion Gloves
+x_exe_item_12_020	Iron Will Gloves
+x_exe_item_12_021	Bear Claw Gloves
+x_exe_item_12_022	Victor's Gloves
+x_exe_item_12_023	Roaring Gloves
+x_exe_item_12_024	Tiger Gloves
+x_exe_item_12_025	Fighter's Gloves
+x_exe_item_12_026	Shadow Gloves
+x_exe_item_12_027	Wolf Claw Gloves
+x_exe_item_12_028	Iron Gloves
+x_exe_item_12_029	Studded Gloves
+x_exe_item_12_030	Thick Gloves
+x_exe_item_12_031	Leather Gloves
+x_exe_item_12_032	Thin Gloves
+x_exe_item_12_033	Azure Sword
+x_exe_item_12_034	Wooden Sword
+x_exe_item_12_035	Resona Blade
+x_exe_item_12_036	Stardust Sword
+x_exe_item_12_037	Veteran's Sword
+x_exe_item_12_038	New Moon Blade
+x_exe_item_12_039	Knight's Sword
+x_exe_item_12_040	Broadsword
+x_exe_item_13_001	Serpentine Blade
+x_exe_item_13_002	Fencer's Sword
+x_exe_item_13_003	Slim Sword
+x_exe_item_13_004	Ripper Sword
+x_exe_item_13_005	Warrior's Sword
+x_exe_item_13_006	Officer's Saber
+x_exe_item_13_007	Sailor's Cutlass
+x_exe_item_13_008	Steel Sword
+x_exe_item_13_009	Bandit Blade
+x_exe_item_13_010	Guard Knife
+x_exe_item_13_011	Stage Sword
+x_exe_nome_01_001	Froude
+x_exe_nome_01_002	Pebble
+x_exe_sistema_01_001	{S20}Chunk error:
+x_exe_sistema_01_002	Failed to create the secondary buffer
+x_exe_sistema_01_003	Bad buffer lock position
+x_exe_sistema_01_004	Bad size
+x_exe_sistema_01_005	Bad m_dwWaveCount
+x_exe_sistema_01_006	No free spline work area!
+x_exe_sistema_01_007	DIRECT SOUND initialization failed.
+x_exe_sistema_01_008	Memory alloc [%8d][%8d]{S20}
+x_exe_sistema_01_009	The Legend of Heroes V
+x_exe_sistema_01_010	Refresh rate={S20}
+x_exe_sistema_01_011	Failed to set the refresh rate.{S20}
+x_exe_sistema_01_012	Please insert the Legend of Heroes V game disc.
+x_exe_sistema_01_013	Legend of Heroes V Startup Error
+x_exe_sistema_01_014	This program cannot be run from a CD-ROM.
+x_exe_sistema_01_015	Magic target error!!! Call a coder!! ( %d : %d )
+x_exe_sistema_01_016	Map Select
+x_exe_sistema_01_017	Actor Hit  ON
+x_exe_sistema_01_018	Scenery Hit  ON
+x_exe_sistema_01_019	Coordinates  ON
+x_exe_sistema_01_020	Follow  ON
+x_exe_sistema_01_021	Battle  ON
+x_exe_sistema_01_022	Edit Party
+x_exe_sistema_01_023	Item  Gimme!
+x_exe_sistema_01_024	Item  Toss
+x_exe_sistema_01_025	Route Map
+x_exe_sistema_01_026	Set Flags
+x_exe_sistema_01_027	Palette
+x_exe_sistema_01_028	Battle Map
+x_exe_sistema_01_029	M-Money, please!
+x_exe_sistema_01_030	Gimme lil!
+x_exe_sistema_01_031	Fill Item List
+x_exe_sistema_01_032	Change BGM
+x_exe_sistema_01_033	Sound Test
+x_exe_sistema_01_034	Level Up
+x_exe_sistema_01_035	Damage
+x_exe_sistema_01_036	Multi-draw  [    ]
+x_exe_sistema_01_037	Failure 2
+x_exe_sistema_01_038	Script load failed{S20}
+x_exe_sistema_01_039	It crashed
+x_exe_sistema_01_040	Up! DEBUG
+x_exe_sistema_02_001	Route search overflow
+x_exe_sistema_02_002	{C12}Cannot load: the data is corrupt{C15}
+x_exe_sistema_02_003	Route search failed
+x_exe_sistema_02_005	Force continue
+x_exe_sistema_02_006	Force quit
+x_exe_sistema_02_007	User name[%s]{S20}{S20}
+x_exe_sistema_02_008	Start folder[%s]{S20}
+x_exe_sistema_02_009	Legend of Heroes V for Win{S20}Debug output file{S20}{S20}
+x_exe_sistema_02_010	Frame rate =
+x_exe_ui_01_001	Force
+x_exe_ui_01_002	Evade
+x_exe_ui_01_003	Normal
+x_exe_ui_01_004	Normal
+x_exe_ui_01_005	Fast
+x_exe_ui_01_006	OFF
+x_exe_ui_01_007	ON
+x_exe_ui_01_008	Auto-Sort Items
+x_exe_ui_01_009	Lineup
+x_exe_ui_01_010	Actions
+x_exe_ui_01_011	{C14}Exiting game
+x_exe_ui_01_012	{C14}Back to title
+x_exe_ui_01_013	Clear
+x_exe_ui_01_014	Opaque
+x_exe_ui_01_015	Main
+x_exe_ui_01_016	Video
+x_exe_ui_01_017	{C14}Loading from RAM
+x_exe_ui_01_018	-1
+x_exe_ui_01_019	-10
+x_exe_ui_01_020	-100
+x_exe_ui_01_021	-1000
+x_exe_ui_01_022	+1
+x_exe_ui_01_023	+10
+x_exe_ui_01_024	+100
+x_exe_ui_01_025	+1000
+x_exe_ui_01_026	%. %d6G{N} %d6R
+x_exe_ui_01_027	Delete
+x_exe_ui_01_028	-5
+x_exe_ui_01_029	+5
+x_exe_ui_01_030	9
+x_exe_ui_01_031	8
+x_exe_ui_01_032	7
+x_exe_ui_01_033	6
+x_exe_ui_01_034	5
+x_exe_ui_01_035	4
+x_exe_ui_01_036	3
+x_exe_ui_01_037	2
+x_exe_ui_01_038	1
+x_exe_ui_01_039	0
+x_exe_ui_01_040	MIDI
+x_exe_ui_02_001	WAVE
+x_exe_ui_02_002	O F F
+x_exe_ui_02_003	Don't use
+x_exe_ui_02_004	Use
+x_exe_ui_02_005	SFX             < >
+x_exe_ui_02_006	SFX
+x_exe_ui_02_007	Sync
+x_exe_ui_02_008	Auto
+x_exe_ui_02_009	Rough
+x_exe_ui_02_010	Fair
+x_exe_ui_02_011	Normal
+x_exe_ui_02_012	Joystick
+x_exe_ui_02_013	Detail
+x_exe_ui_02_014	Volume
+x_exe_ui_02_015	SFX
+x_exe_ui_02_016	BGM
+x_exe_ui_02_017	EXP        %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Next       %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Attack     %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Defense    %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Speed      %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Magic      %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Resist     %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Luck       %5d%c
+x_exe_ui_02_018	%c   Status%c%c
+x_exe_ui_02_019	EXP        %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Next       %5d%c{NUM}{NUM}{NUM}{NUM}{NUM}Attack  %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Defense %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Speed   %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Magic   %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Resist  %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Luck    %3d%s%c%3d%c%c
+x_exe_ui_02_020	Unequip
+x_exe_ui_02_021	Memory free[%8d][%8d]{S20}
+x_exe_ui_02_022	Fi
+x_exe_ui_02_023	Ea
+x_exe_ui_02_024	Quit
+x_exe_ui_02_025	Settings
+x_exe_ui_02_026	New Game
+x_exe_ui_02_027	Continue
+x_exe_ui_02_028	{C14}Page{C15}
+x_exe_ui_02_029	Skills
+x_exe_ui_02_030	Equip
+x_exe_ui_02_031	Items
+x_exe_ui_02_032	Stones
+x_exe_ui_02_033	Tactics
+x_exe_ui_02_034	Other
+x_exe_ui_02_035	Debug
+x_exe_ui_02_037	Save
+x_exe_ui_02_038	Load
+x_exe_ui_02_039	System
+x_exe_ui_02_040	Leader
+x_exe_ui_03_001	BGM
+x_exe_ui_03_002	Volume
+x_exe_ui_03_003	Detail
+x_exe_ui_03_004	Title
+x_exe_ui_03_005	Quit
+x_exe_ui_03_006	Auto Move  ON
+x_exe_ui_03_007	SFX  ON
+x_exe_ui_03_008	HP Bar  ON
+x_exe_ui_03_009	Messages  Fast
+x_exe_ui_03_010	Menu  Clear
+x_exe_ui_03_011	VRAM
+x_exe_ui_03_012	Fixed Speed  ON
+x_exe_ui_03_016	Battle Area  Full
+x_exe_ui_03_017	Attack Style  Both
+x_exe_ui_03_018	Heal Magic  Use
+x_exe_ui_03_019	Same for All
+x_exe_ui_03_024	Use Both
+x_exe_ui_03_025	Cast 1st
+x_exe_ui_03_026	No Magic
+x_exe_ui_03_027	Rear
+x_exe_ui_03_028	Middle
+x_exe_ui_03_029	Full
+x_exe_ui_03_030	Never
+x_exe_ui_03_031	Use
+x_exe_ui_03_032	%w lil
+x_exe_ui_03_033	%w gent
+x_exe_ui_03_034	{N}{C14}Not enough free disk space.{N}Please delete some data.{02}{C15}
+x_exe_ui_03_035	There is suspended data.{N}Resume?
+x_exe_ui_03_036	Toss
+x_exe_ui_03_037	Use
+x_exe_ui_03_038	Trade
+x_exe_ui_03_039	Buy
+x_exe_ui_03_040	Sell
+x_exe_ui_04_001	Cash
+x_exe_ui_04_002	Price%.{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}{N}{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Money{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Valuables{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}
+x_exe_ui_04_003	{C14}   Status{C15}%c{NUM}{NUM}{NUM}{NUM}{NUM}Attack  %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Defense %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Speed   %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Magic   %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Resist  %3d%s%c%3d%c%c{NUM}{NUM}{NUM}{NUM}{NUM}Luck    %3d%s%c%3d%c%c
+x_exe_ui_04_004	{C14}   Status{C15}%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Attack  %3d%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Defense %3d%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Speed   %3d%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Magic   %3d%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Resist  %3d%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Luck    %3d%c
+x_exe_ui_04_005	Count%.: %b{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Price{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Money{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Valuables{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}
+x_exe_ui_04_006	Price%.{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}{N}{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Money{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Valuables{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}
+x_exe_ui_04_007	Count%.  %d2{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Price{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Money{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Valuables{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}
+x_exe_ui_04_008	Money%.{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6G{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Valuables{N}{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}  %d6R{N}
+x_exe_ui_04_009	Cash%c %4dR%s%5dG
+x_exe_ui_04_010	Rate 10R : %1d0G%c%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Exchange all%c{NUM}{NUM}{NUM}{NUM}{NUM}{NUM}Exchange some
+a_inimigos_01_001	Monki
+a_inimigos_01_002	Armadiron
+a_inimigos_01_003	Clabby
+a_inimigos_01_004	Penpen
+a_inimigos_01_005	Poison Bug
+a_inimigos_01_006	Dug
+a_inimigos_01_007	Jiri
+a_inimigos_01_008	Zab
+a_inimigos_01_009	Woodon
+a_inimigos_01_010	Rafflesia
+a_inimigos_01_011	Hop Squirrel
+a_inimigos_01_012	Turton
+a_inimigos_01_013	Phantom
+a_inimigos_01_014	Chest
+a_inimigos_01_015	Kamono
+a_inimigos_01_016	Monchi
+a_inimigos_01_017	Hornsquirrel
+a_inimigos_01_018	Tusk Boar
+a_inimigos_01_019	Rock Wolf
+a_inimigos_01_020	Rock Monchi
+a_inimigos_01_021	Leech
+a_inimigos_01_022	Dealer
+a_inimigos_01_023	Boss
+a_inimigos_01_024	Sting Rat
+a_inimigos_01_025	Hop Bug
+a_inimigos_01_026	Killer Bear
+a_inimigos_01_027	Clay Gel
+a_inimigos_01_028	Zombie
+a_inimigos_01_029	Ringleader
+a_inimigos_01_030	Swing Gang
+a_inimigos_01_031	Elise
+a_inimigos_01_032	Scissor Claw
+a_inimigos_01_033	Deckhand
+a_inimigos_01_034	Pirate
+a_inimigos_01_035	Pirate Ramon
+a_inimigos_01_036	Breger
+a_inimigos_01_037	Riche
+a_inimigos_01_038	Octy
+a_inimigos_01_039	Blue Gel
+a_inimigos_01_040	Mad Eye
+a_inimigos_02_001	Mist Eye
+a_inimigos_02_002	Egul
+a_inimigos_02_003	Ruffian
+a_inimigos_02_004	Wood Soldier
+a_inimigos_02_005	Crawler
+a_inimigos_02_006	Bloodsucker
+a_inimigos_02_007	Mosquito
+a_inimigos_02_008	Nue
+a_inimigos_02_009	Thunder Imp
+a_inimigos_02_010	Smog
+a_inimigos_02_011	Thorn Rat
+a_inimigos_02_012	Death Boar
+a_inimigos_02_013	Shell Snail
+a_inimigos_02_014	Venom Snail
+a_inimigos_02_015	Freezon
+a_inimigos_02_016	Hydro Leech
+a_inimigos_02_017	Death Flower
+a_inimigos_02_018	Kill Kamono
+a_inimigos_02_019	Jellyfishra
+a_inimigos_02_020	Running Wolf
+a_inimigos_02_021	Fly Squirrel
+a_inimigos_02_022	Metal Crab
+a_inimigos_02_023	Flame Tree
+a_inimigos_02_024	Bomb Turtle
+a_inimigos_02_025	Killer Claw
+a_inimigos_02_026	Hard Shell
+a_inimigos_02_027	NumerosGuard
+a_inimigos_02_028	Breger
+a_inimigos_02_029	Necros
+a_inimigos_02_030	Octoplus
+a_inimigos_02_031	Fat Man
+a_inimigos_02_032	Cactus
+a_inimigos_02_033	Karakarun
+a_inimigos_02_034	Sand Turtle
+a_inimigos_02_035	Frost Cactus
+a_inimigos_02_036	Swift Cactus
+a_inimigos_02_037	Golem
+a_inimigos_02_038	Hellhound
+a_inimigos_02_039	Blood Leech
+a_inimigos_02_040	Stone Slab
+a_inimigos_03_001	Grantis
+a_inimigos_03_002	Neraidia
+a_inimigos_03_003	Alimage
+a_inimigos_03_004	Raphalia
+a_inimigos_03_005	Lumiere
+a_inimigos_03_006	Erebonius
+a_inimigos_03_007	Ice Gel
+a_inimigos_03_008	Hedron
+a_inimigos_03_009	Echo Soldier
+a_inimigos_03_010	Mirage
+a_inimigos_03_011	Ice Imp
+a_inimigos_03_012	Kill Needle
+a_inimigos_03_013	Fake Soldier
+a_inimigos_03_014	Carnicos
+a_inimigos_03_015	Eyeball
+a_inimigos_03_016	Poison
+a_inimigos_03_017	Huge Soldier
+a_inimigos_03_018	Ghost
+a_inimigos_03_019	Old Soldier
+a_inimigos_03_020	Nove
+a_inimigos_03_021	Zwell
+a_inimigos_03_022	Quat
+a_inimigos_03_023	Anti Shell
+a_inimigos_03_024	Umbrella
+a_inimigos_03_025	Floater
+a_inimigos_03_026	Shell
+a_inimigos_03_027	Fang
+a_inimigos_03_028	Guard Core
+a_inimigos_03_029	Soul Core
+a_inimigos_03_030	Scissor Hell
+a_inimigos_03_031	Gatekeeper
+a_inimigos_03_032	Float Eye
+a_inimigos_03_033	Octo Mage
+a_inimigos_03_034	Guardian
+a_inimigos_03_035	Heavy Arm
+a_inimigos_03_036	Blaze Orb
+a_inimigos_03_037	Spore Ball
+a_inimigos_03_038	Armed
+a_inimigos_03_039	Bone Fly
+a_inimigos_03_040	Cancer
+a_inimigos_04_001	Shadow
+a_inimigos_04_002	Volcanon
+a_inimigos_04_003	High Volger
+a_inimigos_04_004	Stigma
+a_inimigos_04_005	Dark Light
+a_inimigos_04_006	Right Arm
+a_inimigos_04_007	Left Arm
+a_inimigos_04_008	Dogma
+a_inimigos_04_009	Bone Claw
+a_inimigos_04_010	Bone Rod
+a_inimigos_04_011	Turn Claw
+a_inimigos_04_012	Giant Bug
+a_inimigos_04_013	Horn Gyai
+a_inimigos_04_014	Lobster
+a_nomes_01_001	Grandma Shera
+a_nomes_01_002	Una's Father
+a_nomes_01_003	Una's Mother
+a_nomes_01_004	Kyle
+a_nomes_01_005	Bote
+a_nomes_01_006	Kel
+a_nomes_01_007	Old Ridd
+a_nomes_01_008	Granny Ooa
+a_nomes_01_009	Lucille
+a_nomes_01_010	Pado
+a_nomes_01_011	Regle
+a_nomes_01_012	Forte's Father
+a_nomes_01_013	Forte's Mother
+a_nomes_01_014	Jump
+a_nomes_01_015	Blau
+a_nomes_01_016	Sil
+a_nomes_01_017	Dummy
+a_nomes_01_018	Grandma Capero
+a_nomes_01_019	Okul
+a_nomes_01_020	Poupla
+a_nomes_01_021	Brepa
+a_nomes_01_022	Hester
+a_nomes_01_023	Neris
+a_nomes_01_024	Fren
+a_nomes_01_025	Secha
+a_nomes_01_026	Gena
+a_nomes_01_027	Mund
+a_nomes_01_028	Old Skuld
+a_nomes_01_029	Granny Zira
+a_nomes_01_030	Poison
+a_nomes_01_031	Weapon Shop Girl
+a_nomes_01_032	Forte & Una
+a_nomes_01_033	People of Clanca
+a_nomes_01_034	Weapon Seller
+a_nomes_01_035	Penguin
+a_nomes_01_036	Armadillo
+a_nomes_01_037	Fire Bomb
+a_nomes_01_038	Fire Blast
+a_nomes_01_039	Dummy
+a_nomes_01_040	Woman's Scream
+a_nomes_02_001	Woman
+a_nomes_02_002	Woman?
+a_nomes_02_003	Forte, Una & McBain
+a_nomes_02_004	Soup
+a_nomes_02_005	Luli
+a_nomes_02_006	Tang
+a_nomes_02_007	Purge
+a_nomes_02_008	Pibin
+a_nomes_02_009	Lip
+a_nomes_02_010	Cheek
+a_nomes_02_011	Blum
+a_nomes_02_012	Epol
+a_nomes_02_013	Boosh
+a_nomes_02_014	Pareia
+a_nomes_02_015	Grand Elder Lang
+a_nomes_02_016	Torine
+a_nomes_02_017	Grand Elder's Gate Guard
+a_nomes_02_018	Ambassador Galenno
+a_nomes_02_019	Butler
+a_nomes_02_020	Embassy Guard
+a_nomes_02_021	Housemaid
+a_nomes_02_022	Ambassador Bios
+a_nomes_02_023	Duck
+a_nomes_02_024	Jiri
+a_nomes_02_025	Zab
+a_nomes_02_026	Innkeeper
+a_nomes_02_027	Inn Servant
+a_nomes_02_028	Anka
+a_nomes_02_029	Old Grato
+a_nomes_02_030	Nera
+a_nomes_02_031	Ketty
+a_nomes_02_032	Pry
+a_nomes_02_033	Mathie
+a_nomes_02_034	Chiria
+a_nomes_02_035	Plet
+a_nomes_02_036	Dooley
+a_nomes_02_037	Milo
+a_nomes_02_038	Lapica
+a_nomes_02_039	Goa
+a_nomes_02_040	Girl's Voice
+a_nomes_03_001	Bartender
+a_nomes_03_002	Marthe
+a_nomes_03_003	Gorge
+a_nomes_03_004	Arlene
+a_nomes_03_005	Granny Rochka
+a_nomes_03_006	Adam
+a_nomes_03_007	Pomo
+a_nomes_03_008	Cecil
+a_nomes_03_009	Rucco
+a_nomes_03_010	Mundy
+a_nomes_03_011	Tusk
+a_nomes_03_012	Ellen
+a_nomes_03_013	Harris
+a_nomes_03_014	Yugul
+a_nomes_03_015	Crane
+a_nomes_03_016	Receptionist
+a_nomes_03_017	Gate Clerk
+a_nomes_03_018	Angler
+a_nomes_03_019	Ian
+a_nomes_03_020	Zuban
+a_nomes_03_021	Buffy
+a_nomes_03_022	Bella
+a_nomes_03_023	Retlad Soldier
+a_nomes_03_024	Captain
+a_nomes_03_025	Sailor
+a_nomes_03_026	Galenno
+a_nomes_03_027	To Master
+a_nomes_03_028	Trader
+a_nomes_03_029	Altos
+a_nomes_03_030	Altos's Mother
+a_nomes_03_031	Mayu
+a_nomes_03_032	Mayu's Sister
+a_nomes_03_033	Mayor Demir
+a_nomes_03_034	Madame Lupusha
+a_nomes_03_035	Principal Forgen
+a_nomes_03_036	Brion
+a_nomes_03_037	Mayor Holst
+a_nomes_03_038	Madame Melitos
+a_nomes_03_039	Eaton
+a_nomes_03_040	Elise
+a_nomes_04_001	Roland
+a_nomes_04_002	Helmsman
+a_nomes_04_003	Emcee
+a_nomes_04_004	Apprentice Cook
+a_nomes_04_005	Riche the Tycoon
+a_nomes_04_006	Pirate Ramon
+a_nomes_04_007	Breger
+a_nomes_04_008	Thomas
+a_nomes_04_009	Water Column Top
+a_nomes_04_010	Water Column Bottom
+a_nomes_04_011	Abin
+a_nomes_04_012	Myle
+a_nomes_04_013	Michel
+a_nomes_04_014	Line
+a_nomes_04_015	Luca
+a_nomes_04_016	Whole Crew
+a_nomes_04_017	Man in Bandanna
+a_nomes_04_018	Blond Man
+a_nomes_04_019	Pirate
+a_nomes_04_020	Riche
+a_nomes_04_021	Pirates
+a_nomes_04_022	Dorso
+a_nomes_04_023	Boss
+a_nomes_04_024	Men's Voices
+a_nomes_04_025	Mystery Man
+a_nomes_04_026	Mystery Lady
+a_nomes_04_027	Voice
+a_nomes_04_028	Item Seller
+a_nomes_04_029	Landlady
+a_nomes_04_030	Soldier
+a_nomes_04_031	Koo
+a_nomes_04_032	Cammy
+a_nomes_04_033	Lin
+a_nomes_04_034	Bella
+a_nomes_04_035	Gary
+a_nomes_04_036	Kaz
+a_nomes_04_037	Shao
+a_nomes_04_038	Rachel
+a_nomes_04_039	Bruce the Promoter
+a_nomes_04_040	Una
+a_nomes_05_001	McBain
+a_nomes_05_002	Shiema
+a_nomes_05_003	Pat
+a_nomes_05_004	Keet
+a_nomes_05_005	Dim
+a_nomes_05_006	Luba
+a_nomes_05_007	Drunkard
+a_nomes_05_008	Captain Nemo
+a_nomes_05_009	Muckn
+a_nomes_05_010	Old Man Z
+a_nomes_05_011	Mr. Chiba
+a_nomes_05_012	Jump
+a_nomes_05_013	Seagull
+a_nomes_05_014	Monster
+a_nomes_05_015	Chest
+a_nomes_05_016	Child's Voice
+a_nomes_05_017	Rick
+a_nomes_05_018	Shopkeeper
+a_nomes_05_019	Flying Squirrel
+a_nomes_05_020	Forte
+a_nomes_05_021	Grasino
+a_nomes_05_022	Gilia
+a_nomes_05_023	Donna
+a_nomes_05_024	Anessa
+a_nomes_05_025	Vanessa
+a_nomes_05_026	Memul the Seamstress
+a_nomes_05_027	Deck
+a_nomes_05_028	Carona
+a_nomes_05_029	Zais
+a_nomes_05_030	Raum
+a_nomes_05_031	Relph
+a_nomes_05_032	Carat
+a_nomes_05_033	Wel
+a_nomes_05_034	Stalet
+a_nomes_05_035	Zoblin
+a_nomes_05_036	Slinter
+a_nomes_05_037	Sezes
+a_nomes_05_038	Reno
+a_nomes_05_039	Marin
+a_nomes_05_040	Person
+a_nomes_06_001	Jan
+a_nomes_06_002	Swing Gang Boss
+a_nomes_06_003	Swing Gang
+a_nomes_06_004	Swing Gang Underling
+a_nomes_06_005	Emotion Set
+a_nomes_06_006	Deep Voice
+a_nomes_06_007	Schubel
+a_nomes_06_008	Mr. Mussor
+a_nomes_06_009	Mr. Balza
+a_nomes_06_010	Mr. Bizea
+a_nomes_06_011	Granny Jump
+a_nomes_06_012	Pepper Bomb
+a_nomes_06_013	Bomb
+a_nomes_06_014	Amadi
+a_nomes_06_015	Nadi
+a_nomes_06_016	Berle
+a_nomes_06_017	Chaiko
+a_nomes_06_018	Mr. Romko
+a_nomes_06_019	Levis
+a_nomes_06_020	Preo
+a_nomes_06_021	Spectator
+a_nomes_06_022	Oggi
+a_nomes_06_023	Chad
+a_nomes_06_024	Yvonne
+a_nomes_06_025	Waitress
+a_nomes_06_026	Old Reisen
+a_nomes_06_027	Tassel
+a_nomes_06_028	Koln
+a_nomes_06_029	Altos's Father
+a_nomes_06_030	Captain
+a_nomes_06_031	Posse Member
+a_nomes_06_032	Eye
+a_nomes_06_033	Seron
+a_nomes_06_034	Nortre
+a_nomes_06_035	Porton
+a_nomes_06_036	Jab
+a_nomes_06_037	Part-Timer
+a_nomes_06_038	Chase
+a_nomes_06_039	Grand
+a_nomes_06_040	Pris
+a_nomes_07_001	Exy
+a_nomes_07_002	Creston
+a_nomes_07_003	Bisda
+a_nomes_07_004	Hardop
+a_nomes_07_005	Cynthia
+a_nomes_07_006	Solara
+a_nomes_07_007	Caba
+a_nomes_07_008	Avalon
+a_nomes_07_009	Udam
+a_nomes_07_010	Sufra
+a_nomes_07_011	Mark
+a_nomes_07_012	Karimun
+a_nomes_07_013	Gracia
+a_nomes_07_014	Segata Sanshiro
+a_nomes_07_015	Nicon
+a_nomes_07_016	Nicon's Mother
+a_nomes_07_017	Emar
+a_nomes_07_018	Mouse
+a_nomes_07_019	Peninsola Ambassador
+a_nomes_07_020	Bakery Clerk
+a_nomes_07_021	Baker
+a_nomes_07_022	Old Woman's Voice
+a_nomes_07_023	A
+a_nomes_07_024	B
+a_nomes_07_025	Lodger
+a_nomes_07_026	Kasa Jizo
+a_nomes_07_027	Crane Operator
+a_nomes_07_028	Overseer
+a_nomes_07_029	Master Danke
+a_nomes_07_030	Bucket
+a_nomes_07_031	Stonemason
+a_nomes_07_032	Apprentice Stonemason
+a_nomes_07_033	Cheering Forte
+a_nomes_07_034	Cheering McBain
+a_nomes_07_035	Cheering Una
+a_nomes_07_036	Cheering Jan
+a_nomes_07_037	Senior Mason's Voice
+a_nomes_07_038	Steam
+a_nomes_07_039	Ex-Swing Gang Boss
+a_nomes_07_040	Ex-Swing Gang
+a_nomes_08_001	Ex-Swing Gang Underling
+a_nomes_08_002	Animal's Cry
+a_nomes_08_003	Man's Voice
+a_nomes_08_004	Lady's Voice
+a_nomes_08_005	Gentleman
+a_nomes_08_006	Egul
+a_nomes_08_007	Immigration Officer
+a_nomes_08_008	Guard Captain
+a_nomes_08_009	Minstrel Tidel
+a_nomes_08_010	Donk
+a_nomes_08_011	Lattina
+a_nomes_08_012	Old Riemann
+a_nomes_08_013	Granny Tiana
+a_nomes_08_014	Beck
+a_nomes_08_015	Lumina
+a_nomes_08_016	Yuto
+a_nomes_08_017	Yuto's Voice
+a_nomes_08_018	Gatekeeper
+a_nomes_08_019	Gate Guard
+a_nomes_08_020	Kanak
+a_nomes_08_021	Old Raparo
+a_nomes_08_022	Runca
+a_nomes_08_023	Shenka
+a_nomes_08_024	Beckett
+a_nomes_08_025	Granny Daria
+a_nomes_08_026	Rig
+a_nomes_08_027	Serena
+a_nomes_08_028	Lana
+a_nomes_08_029	Matia
+a_nomes_08_030	Fran
+a_nomes_08_031	Edgar
+a_nomes_08_032	Duke Peninsola
+a_nomes_08_033	Chamberlain
+a_nomes_08_034	Captain of the Guard
+a_nomes_08_035	Clerk
+a_nomes_08_036	Deckhand Dan
+a_nomes_08_037	Sera
+a_nomes_08_038	Milka
+a_nomes_08_039	Nasty Deckhand
+a_nomes_08_040	Rough Deckhand
+a_nomes_09_001	Cyrano the Minstrel
+a_nomes_09_002	Old Gossec
+a_nomes_09_003	Charme
+a_nomes_09_004	Ryan the Sailor
+a_nomes_09_005	Pao the Sailor
+a_nomes_09_006	Peninsola Soldier
+a_nomes_09_007	Crewman
+a_nomes_09_008	Couplet
+a_nomes_09_009	Rabbit
+a_nomes_09_010	Troy
+a_nomes_09_011	Osga
+a_nomes_09_012	Lina
+a_nomes_09_013	Passengers & Guests
+a_nomes_09_014	Man's Voice
+a_nomes_09_015	Captain of the Grumble
+a_nomes_09_016	Deckhand
+a_nomes_09_017	Argus
+a_nomes_09_018	Katua
+a_nomes_09_019	Wendy the Diva
+a_nomes_09_020	Balthazar
+a_nomes_09_021	Alanna
+a_nomes_09_022	Guard
+a_nomes_09_023	Head Chef
+a_nomes_09_024	Dealer
+a_nomes_09_025	Bunny
+a_nomes_09_026	Jet
+a_nomes_09_027	Fake Helmsman
+a_nomes_09_028	Ryan the Pirate
+a_nomes_09_029	Sea 04
+a_nomes_09_030	Sea 05
+a_nomes_09_031	Sea 06
+a_nomes_09_032	Rough Pirate
+a_nomes_09_033	Roland's Voice
+a_nomes_09_034	First Mate Luca
+a_nomes_09_035	Elise & Roland
+a_nomes_09_036	Commerce the Trader
+a_nomes_09_037	Biana
+a_nomes_09_038	Rico
+a_nomes_09_039	Envoy Slade
+a_nomes_09_040	Granny Sarina
+a_nomes_10_001	Plump Gentleman
+a_nomes_10_002	Ruffian
+a_nomes_10_003	Trooper
+a_nomes_10_004	Scream
+a_nomes_10_005	Trie
+a_nomes_10_006	Jig
+a_nomes_10_007	Granny Mabel
+a_nomes_10_008	Dino
+a_nomes_10_009	Lena
+a_nomes_10_010	Old Bosco
+a_nomes_10_011	Carbo
+a_nomes_10_012	Woman's Voice
+a_nomes_10_013	Young Captain
+a_nomes_10_014	Troopers
+a_nomes_10_015	Wiley the Innkeeper
+a_nomes_10_016	Old Radd
+a_nomes_10_017	Private Gray
+a_nomes_10_018	Private Latel
+a_nomes_10_019	Muny
+a_nomes_10_020	Rosalia
+a_nomes_10_021	Secretary
+a_nomes_10_022	Diplomat
+a_nomes_10_023	Archivist
+a_nomes_10_024	City Administrator
+a_nomes_10_025	Master Matthew
+a_nomes_10_026	Old Till
+a_nomes_10_027	Granny Rina
+a_nomes_10_028	Old Yuba
+a_nomes_10_029	Enora
+a_nomes_10_030	Galand
+a_nomes_10_031	Reiha
+a_nomes_10_032	Pina
+a_nomes_10_033	Granny Kuhn
+a_nomes_10_034	Isha
+a_nomes_10_035	Doza
+a_nomes_10_036	Celine
+a_nomes_10_037	Kaito
+a_nomes_10_038	Embassy Officer
+a_nomes_10_039	Guard
+a_nomes_10_040	Commander Zenon
+a_nomes_11_001	Escort Soldier
+a_nomes_11_002	Robin
+a_nomes_11_003	Seneca
+a_nomes_11_004	Kurin
+a_nomes_11_005	Malva
+a_nomes_11_006	Wyatt
+a_nomes_11_007	Holly
+a_nomes_11_008	Yuke
+a_nomes_11_009	Tilus
+a_nomes_11_010	Laurana
+a_nomes_11_011	East
+a_nomes_11_012	Cassiel
+a_nomes_11_013	Chel
+a_nomes_11_014	Stanley
+a_nomes_11_015	Thomson
+a_nomes_11_016	Granny Clotho
+a_nomes_11_017	Gil
+a_nomes_11_018	Sancho
+a_nomes_11_019	Old Wayan
+a_nomes_11_020	Garan
+a_nomes_11_021	Kasek
+a_nomes_11_022	Lun
+a_nomes_11_023	Shen
+a_nomes_11_024	Girl's Voice
+a_nomes_11_025	Everyone
+a_nomes_11_026	Oratorio
+a_nomes_11_027	Village Man
+a_nomes_11_028	Village Woman
+a_nomes_11_029	Old Village Woman
+a_nomes_11_030	Village Girl
+a_nomes_11_031	Village Elder
+a_nomes_11_032	Village Boy
+a_nomes_11_033	Mayor's Wife
+a_nomes_11_034	Caliber
+a_nomes_11_035	Natella
+a_nomes_11_036	Tabby
+a_nomes_11_037	Corx
+a_nomes_11_038	Clam
+a_nomes_11_039	Mel
+a_nomes_11_040	Manon
+a_nomes_12_001	Desert Merchant
+a_nomes_12_002	Barkas the Fisherman
+a_nomes_12_003	Tack
+a_nomes_12_004	Marl
+a_nomes_12_005	Misha
+a_nomes_12_006	Dagray
+a_nomes_12_007	Necros
+a_nomes_12_008	Numeros Guard
+a_nomes_12_009	Traveler
+a_nomes_12_010	Private Rocco
+a_nomes_12_011	Private Dolk
+a_nomes_12_012	Mussor
+a_nomes_12_013	Rozet
+a_nomes_12_014	Young Man's Voice
+a_nomes_12_015	Capri
+a_nomes_12_016	Zenon
+a_nomes_12_017	Captain Gazelle
+a_nomes_12_018	Saul
+a_nomes_12_019	Shin
+a_nomes_12_020	Ferril
+a_nomes_12_021	Lakshi
+a_nomes_12_022	Grace
+a_nomes_12_023	Colette
+a_nomes_12_024	Tasso
+a_nomes_12_025	Ahinoam
+a_nomes_12_026	Hicks
+a_nomes_12_027	Domigo
+a_nomes_12_028	Darin
+a_nomes_12_029	Guide
+a_nomes_12_030	Una & Aida
+a_nomes_12_031	Old Ricamo
+a_nomes_12_032	Granny Topica
+a_nomes_12_033	Mellar
+a_nomes_12_034	Nashe
+a_nomes_12_035	Tardo
+a_nomes_12_036	Shena
+a_nomes_12_037	Fulio the Shoeshine
+a_nomes_12_038	Ricardo
+a_nomes_12_039	Basel
+a_nomes_12_040	Old Zeinel
+a_nomes_13_001	Fin
+a_nomes_13_002	Sirel
+a_nomes_13_003	Lulu
+a_nomes_13_004	Jane
+a_nomes_13_005	Leah
+a_nomes_13_006	Loic
+a_nomes_13_007	Ilya
+a_nomes_13_008	Arnas
+a_nomes_13_009	Chief Odessa
+a_nomes_13_010	Sidol the Warrior
+a_nomes_13_011	Carion
+a_nomes_13_012	Mariel
+a_nomes_13_013	Sharin
+a_nomes_13_014	Hugo
+a_nomes_13_015	Tam
+a_nomes_13_016	Old Basil
+a_nomes_13_017	Elma
+a_nomes_13_018	Nanai
+a_nomes_13_019	Adan
+a_nomes_13_020	Zain
+a_nomes_13_021	Pedro
+a_nomes_13_022	Garton
+a_nomes_13_023	Yuni
+a_nomes_13_024	Peddler
+a_nomes_13_025	Merchant
+a_nomes_13_026	Antique Dealer
+a_nomes_13_027	Fruit Seller
+a_nomes_13_028	Grocer
+a_nomes_13_029	Jeweler
+a_nomes_13_030	Draper
+a_nomes_13_031	Fortune Teller
+a_nomes_13_032	Basara
+a_nomes_13_033	Schume
+a_nomes_13_034	Carilla
+a_nomes_13_035	Palena
+a_nomes_13_036	Boss
+a_nomes_13_037	Ship
+a_nomes_13_038	Kishka
+a_nomes_13_039	Kishka's Father
+a_nomes_13_040	Kishka's Mother
+a_nomes_14_001	Elder
+a_nomes_14_002	Granny Raccoon
+a_nomes_14_003	Mena
+a_nomes_14_004	Lirol
+a_nomes_14_005	Grandpa Lunald
+a_nomes_14_006	Numeros Soldier
+a_nomes_14_007	Aida
+a_nomes_14_008	Sweat
+a_nomes_14_009	Wooden Man
+a_nomes_14_010	Wooden Man 1
+a_nomes_14_011	Wooden Man 2
+a_nomes_14_012	Wooden Man 3
+a_nomes_14_013	Wooden Man 11
+a_nomes_14_014	Wooden Man 12
+a_nomes_14_015	Wooden Man 13
+a_nomes_14_016	Wooden Man 14
+a_nomes_14_017	Wooden Man 15
+a_nomes_14_018	Lunald's Son
+a_nomes_14_019	Shirin
+a_nomes_14_020	Mena's Mother
+a_nomes_14_021	Lirol's Mother
+a_nomes_14_022	Lirol's Father
+a_nomes_14_023	Mena's Father
+a_nomes_14_024	Takt
+a_nomes_14_025	Woman
+a_nomes_14_026	Maekawa
+a_nomes_14_027	Pedro Afterimage 1
+a_nomes_14_028	Pedro Afterimage 2
+a_nomes_14_029	Juuump
+a_nomes_14_030	Gimel
+a_nomes_14_031	Bain
+a_nomes_14_032	Koltz
+a_nomes_14_033	Lizi
+a_nomes_14_034	Palman
+a_nomes_14_035	Batty
+a_nomes_14_036	Foreman
+a_nomes_14_037	Fake Wooden Soldier
+a_nomes_14_038	Resonance Wooden Soldier
+a_nomes_14_039	Captain Naresa
+a_nomes_14_040	Emotions
+a_nomes_15_001	Senior Soldier
+a_nomes_15_002	Ruin
+a_nomes_15_003	Shinori
+a_nomes_15_004	Emperor Lausen
+a_nomes_15_005	Aria
+a_nomes_15_006	Messenger
+a_nomes_15_007	Soldiers
+a_nomes_15_008	Researcher
+a_nomes_15_009	Crane Top
+a_nomes_15_010	Wire
+a_nomes_15_011	Crane Bottom
+a_nomes_15_012	Bubble
+a_nomes_15_013	Tornado Base
+a_nomes_15_014	Tornado Top
+a_nomes_15_015	Tornado
+a_nomes_15_016	Lightning
+a_nomes_15_017	Impact
+a_nomes_15_018	Researchers
+a_nomes_15_019	Death
+a_nomes_15_020	Yadge
+a_nomes_15_021	North
+a_nomes_15_022	Wooden Man B1-1
+a_nomes_15_023	Wooden Man B1-2
+a_nomes_15_024	Wooden Man B1-3
+a_nomes_15_025	Wooden Man B1-4
+a_nomes_15_026	Brodain Soldier
+a_nomes_15_027	Soldier's Voice
+a_nomes_15_028	Sieben
+a_nomes_15_029	Mirya
+a_nomes_15_030	Sonny
+a_nomes_15_031	Eins
+a_nomes_15_032	Acht
+a_nomes_15_033	Neu
+a_nomes_15_034	Vier
+a_nomes_15_035	Dayo
+a_nomes_15_036	Stigma
+a_nomes_15_037	Slade's Wife
+a_nomes_15_038	Acil
+a_nomes_15_039	Ruby
+a_nomes_15_040	Kayla
+a_nomes_16_001	Granny Erim
+a_nomes_16_002	Lasker
+a_nomes_16_003	Juan
+a_nomes_16_004	Roca
+a_nomes_16_005	Dolnar
+a_nomes_16_006	Fallen Soldier Dummy
+a_nomes_16_007	Familiar Voice
+a_nomes_16_008	Official
+a_nomes_16_009	Zwolf
+a_nomes_16_010	Sext
+a_nomes_16_011	Elb
+a_nomes_16_012	Maid
+a_nomes_16_013	Librarian
+a_nomes_16_014	Avin
+a_nomes_16_015	Duor
+a_nomes_16_016	Stigma's Voice
+a_nomes_16_017	Prince Duor
+a_nomes_16_018	Wooden Man A11
+a_nomes_16_019	Wooden Man A12
+a_nomes_16_020	Wooden Man A13
+a_nomes_16_021	Wooden Man A21
+a_nomes_16_022	Wooden Man A22
+a_nomes_16_023	Wooden Man A23
+a_nomes_16_024	Wooden Man B11
+a_nomes_16_025	Wooden Man B12
+a_nomes_16_026	Wooden Man B13
+a_nomes_16_027	Wooden Man B21
+a_nomes_16_028	Wooden Man B22
+a_nomes_16_029	Wooden Man B23
+a_nomes_16_030	Wooden Man D11
+a_nomes_16_031	Wooden Man D12
+a_nomes_16_032	Wooden Man D13
+a_nomes_16_033	Wooden Man Boss
+a_nomes_16_034	War Cry
+a_nomes_16_035	Otherworld Boy
+a_nomes_16_036	Otherworld Old Man
+a_nomes_16_037	Otherworld Girl
+a_nomes_16_038	Otherworld Woman
+a_nomes_16_039	Otherworld Villager
+a_nomes_16_040	Otherworld Old Woman
+a_nomes_17_001	Levas XIII
+a_nomes_17_002	Levas XIV
+a_nomes_17_003	Fire
+a_nomes_17_004	Harmful Frequency
+a_nomes_17_005	Otherworld Villager's Voice
+a_nomes_17_006	Otherworld Man
+a_nomes_17_007	Otherworld Child
+a_nomes_17_008	Nove
+a_nomes_17_009	Zwell
+a_nomes_17_010	Quat
+a_nomes_17_011	Beast 1
+a_nomes_17_012	Beast 2
+a_nomes_17_013	Beast 3
+a_nomes_17_014	Beast 4
+a_nomes_17_015	Beast 5
+a_nomes_17_016	Beast 6
+a_nomes_17_017	Beast 7
+a_nomes_17_018	Beast 8
+a_nomes_17_019	Beast 9
+a_nomes_17_020	Beast 10
+a_nomes_17_021	Florlet
+a_nomes_17_022	Otherworld Townsman
+a_nomes_17_023	Palace Guard
+a_nomes_17_024	Lord Chamberlain
+a_nomes_17_025	Queen Melvir
+a_nomes_17_026	Lady-in-Waiting
+a_nomes_17_027	Jan's Yawn
+a_nomes_17_028	Leone
+a_nomes_17_029	Isabel
+a_nomes_17_030	Florlet Cage
+a_nomes_17_031	Flashback Haze
+a_nomes_17_032	Clash
+a_nomes_17_033	Silver-Haired Girl
+a_nomes_17_034	Nove Afterimage
+a_nomes_17_035	Zwell Afterimage
+a_nomes_17_036	Quat Afterimage
+a_nomes_17_037	Boo
+a_nomes_17_038	Shadow
+a_nomes_17_039	Magic Light
+a_nomes_17_040	Staff Light
+a_nomes_18_001	Barrier
+a_nomes_18_002	To
+a_nomes_18_003	Singing Stone
+a_nomes_18_004	Nasca
+a_nomes_18_005	Riey
+a_nomes_18_006	Rerere Girl
+a_nomes_18_007	Shady Old Man
+a_nomes_18_008	Old Man
+a_nomes_18_009	Nora
+a_nomes_18_010	Green
+a_nomes_18_011	Luc
+a_nomes_18_012	Picard
+a_nomes_18_013	Babu 1
+a_nomes_18_014	Babu 2
+a_nomes_18_015	Babu 3
+a_nomes_18_016	Babu 4
+a_nomes_18_017	Babu 5
+a_nomes_18_018	Dust Cloud
+a_nomes_18_019	Kisara
+a_nomes_18_020	Guest 1
+a_nomes_18_021	Guest 2
+a_nomes_18_022	Royal Straight Flush
+a_nomes_18_023	Straight Flush
+a_nomes_18_024	Four of a Kind
+a_nomes_18_025	Full House
+a_nomes_18_026	Flush
+a_nomes_18_027	Straight
+a_nomes_18_028	Three of a Kind
+a_nomes_18_029	Card Rank
+a_nomes_18_030	Mouse
+a_nomes_18_031	Keyboard
+a_nomes_18_032	Gamepad
+a_nomes_18_033	Sergeant
+a_nomes_18_034	Instructor
+a_nomes_18_035	0100 Forte's Father
+a_nomes_18_036	0101 Forte's Mother
+a_nomes_18_037	0102 Una's Father
+a_nomes_18_038	0103 Elder
+a_nomes_18_039	0104 Ambassador Galenno
+a_nomes_18_040	0105 Child Levas
+a_nomes_19_001	0106 Stigma
+a_nomes_19_002	0107 Principal & Chamberlain
+a_nomes_19_003	0108 Richter
+a_nomes_19_004	0109 Lausen
+a_nomes_19_005	0110 Zenon
+a_nomes_19_006	0112 Peninsola
+a_nomes_19_007	0113 Ramon
+a_nomes_19_008	0114 Campbell
+a_nomes_19_009	0115 Luca
+a_nomes_19_010	0116 Breger
+a_nomes_19_011	0117 Parent Levas
+a_nomes_19_012	0118 Man in Black
+a_nomes_19_013	0119 Rozet
+a_nomes_19_014	0122 Altos's Father
+a_nomes_19_015	0123 Altos's Mother
+a_nomes_19_016	0125 Necros
+a_nomes_19_017	0126 Una's Mother
+a_nomes_19_018	0127 Duck
+a_nomes_19_019	0130 Broom Testa
+a_nomes_19_020	0131 Grato
+a_nomes_19_021	0132 Trumpet Man
+a_nomes_19_022	0133 Regular Testa
+a_nomes_19_023	0134 Boss
+a_nomes_19_024	0135 Swing Gang A
+a_nomes_19_025	0136 Swing Gang B
+a_nomes_19_026	0139 Egul
+a_nomes_19_027	0158 Schubel
+a_nomes_19_028	0300 Town Old Man
+a_nomes_19_029	0301 Town Old Woman
+a_nomes_19_030	0302 Town Man
+a_nomes_19_031	0303 Town Woman
+a_nomes_19_032	0304 Town Boy
+a_nomes_19_033	0305 Town Girl
+a_nomes_19_034	0306 Village Old Man
+a_nomes_19_035	0307 Village Old Woman
+a_nomes_19_036	0308 Village Man
+a_nomes_19_037	0309 Village Woman
+a_nomes_19_038	0310 Village Boy
+a_nomes_19_039	0311 Village Girl
+a_nomes_19_040	0312 Desert Old Man
+a_nomes_20_001	0313 Desert Old Woman
+a_nomes_20_002	0314 Desert Man
+a_nomes_20_003	0315 Desert Woman
+a_nomes_20_004	0316 Desert Boy
+a_nomes_20_005	0317 Desert Girl
+a_nomes_20_006	0318 Male Performer
+a_nomes_20_007	0319 Female Performer A
+a_nomes_20_008	0320 Priest
+a_nomes_20_009	0321 Bartender
+a_nomes_20_010	0322 Captain
+a_nomes_20_011	0323 Crewman A
+a_nomes_20_012	0324 Crewman B
+a_nomes_20_013	0325 Planetos Sailor
+a_nomes_20_014	0326 Pirate Captain
+a_nomes_20_015	0327 Pirate Underling
+a_nomes_20_016	0328 Pirate Tavern Keeper
+a_nomes_20_017	0329 Pirate Tavern Waitress
+a_nomes_20_018	0330 Rich Man
+a_nomes_20_019	0331 Rich Woman
+a_nomes_20_020	0332 Imperial Guard
+a_nomes_20_021	0333 Soldier A
+a_nomes_20_022	0334 Soldier B
+a_nomes_20_023	0335 Soldier C
+a_nomes_20_024	0336 Butler
+a_nomes_20_025	0337 Anti-Ebene Faction
+a_nomes_20_026	0338 Hero Candidate A
+a_nomes_20_027	0339 Hero Candidate B
+a_nomes_20_028	0340 Ambassador
+a_nomes_20_029	0341 Female Performer B
+a_nomes_20_030	0342 Researcher
+a_nomes_20_031	0347 Weapon Seller
+a_nomes_20_032	0348 Item Seller
+a_nomes_20_033	0349 Innkeeper
+a_nomes_20_034	0350 Trader
+a_nomes_20_035	Wolf
+a_nomes_20_036	Theodora
+a_nomes_20_037	Blanc
+a_nomes_20_038	Noir
+a_nomes_20_039	Rouge
+a_nomes_20_040	Slade
+a_nomes_21_001	Pao the Pirate
+a_nomes_21_002	Dan the Pirate
+a_nomes_21_003	Pao & Dan
+a_nomes_21_004	Sailors
+a_nomes_21_005	Mystery Gentleman
+a_nomes_21_006	Work A
+a_nomes_21_007	Work B
+a_nomes_21_008	Work C
+a_nomes_21_009	Work D
+a_nomes_21_010	Work E
+a_nomes_21_011	Work F
+a_nomes_21_012	Mena & Lirol
+a_nomes_21_013	Seamen
+a_nomes_21_014	Text
+a_nomes_21_015	Batty
+a_nomes_21_016	Bain
+a_nomes_21_017	Discharge
+a_nomes_21_018	Thunder
+a_nomes_21_019	Man
+a_nomes_21_020	Men
+a_nomes_21_021	Subordinate
+a_nomes_21_022	Pedro Afterimage 2
+a_nomes_21_023	Pedro Afterimage 1
+a_nomes_21_024	Capri's Head
+a_nomes_21_025	Afterimage
+a_nomes_21_026	Hit
+a_nomes_21_027	Robed Man
+a_nomes_21_028	Necros's Laughter
+a_nomes_21_029	Audience
+a_nomes_21_030	Passing Man
+a_nomes_21_031	Passing Lady
+a_nomes_21_032	Old Man in Black
+a_nomes_21_033	Villagers
+a_nomes_21_034	Bambam (Tabby)
+a_nomes_21_035	Rachel & Una
+a_nomes_21_036	Una & Rachel
+a_nomes_21_037	Cheery Recruit
+a_nomes_21_038	Discharge 1
+a_nomes_21_039	Discharge 2
+a_nomes_21_040	Discharge 3
+a_nomes_22_001	Discharge 4
+a_nomes_22_002	For Effects
+a_nomes_22_003	Lightning Upper Left
+a_nomes_22_004	Lightning Upper Right
+a_nomes_22_005	Lightning Lower Left
+a_nomes_22_006	Lightning Lower Right
+a_nomes_22_007	Otherworld Moon
+a_nomes_22_008	Moon Shadow
+a_nomes_22_009	Jake
+a_nomes_22_010	Mister
+a_nomes_22_011	Desk Chief
+a_nomes_22_012	Editor
+a_nomes_22_013	Woman
+a_nomes_22_014	Toride
+a_nomes_22_015	Minami
+a_nomes_22_016	Aoki
+a_nomes_22_017	Sawabe
+a_nomes_22_018	All Three
+a_nomes_22_019	Pirate Underling
+a_nomes_22_020	Ramon
+a_nomes_22_021	Crewman 1
+a_nomes_22_022	Crewman 2
+a_nomes_22_023	Crewman 3
+a_nomes_22_024	Relief
+a_nomes_22_025	Light
+a_nomes_22_026	Wind Back
+a_nomes_22_027	Wind
+a_nomes_22_028	Trash
+a_nomes_22_029	White Duor
+a_nomes_22_030	Duor Cover
+a_nomes_22_031	Debug Boy
+a_nomes_22_032	Moon
+a_nomes_22_033	Moon 2
+a_nomes_22_034	Otherworld
+a_nomes_22_035	This World
+a_nomes_22_036	Bridge
+a_nomes_22_037	Husky
+a_nomes_22_038	Owen
+a_nomes_22_039	Blitz
+a_nomes_22_040	Roth
+a_nomes_23_001	Mippi
+a_nomes_23_002	Sura
+a_nomes_23_003	Slane
+a_nomes_23_004	Yunis
+a_nomes_23_005	Sylvia
+a_nomes_23_006	Dix
+a_nomes_23_007	Alenti
+a_nomes_23_008	Shand
+a_nomes_23_009	Calco
+a_nomes_23_010	Lyell
+a_nomes_23_011	Mariana
+a_nomes_23_012	Pasha
+a_nomes_23_013	Rasharon
+a_nomes_23_014	Boy
+a_nomes_23_015	Screen Center
+a_nomes_23_016	Young Man
+a_nomes_23_017	Fake Slade
+a_nomes_23_018	Men in Black
+a_nomes_23_019	Jan & Rick
+a_nomes_23_020	Cook
+a_nomes_23_021	Emotion
+a_nomes_23_022	Rubble
+a_nomes_23_023	Pirate Ship
+a_nomes_23_024	Sparkle
+a_nomes_23_025	Mr. Scenario Skipper
+a_nomes_23_026	Grantis
+a_nomes_23_027	Lumiere
+a_nomes_23_028	Neraidia
+a_nomes_23_029	Alimage
+a_nomes_23_030	Raphalia
+a_nomes_23_031	Erebonius
+a_nomes_23_032	Monster 1
+a_nomes_23_033	Stairs
+a_nomes_23_034	Breger
+a_nomes_23_035	Planetos II
+a_nomes_23_036	Black Dragon
+a_nomes_23_037	Emcee
+a_nomes_23_038	Head 1
+a_nomes_23_039	Head 2
+a_nomes_23_040	Body 11
+a_nomes_24_001	Body 12
+a_nomes_24_002	Body 13
+a_nomes_24_003	Body 14
+a_nomes_24_004	Body 21
+a_nomes_24_005	Body 22
+a_nomes_24_006	Body 23
+a_nomes_24_007	Body 24
+a_nomes_24_008	Shadow 11
+a_nomes_24_009	Shadow 12
+a_nomes_24_010	Shadow 13
+a_nomes_24_011	Shadow 14
+a_nomes_24_012	Shadow 21
+a_nomes_24_013	Shadow 22
+a_nomes_24_014	Shadow 23
+a_nomes_24_015	Shadow 24
+a_nomes_24_016	Horn 11
+a_nomes_24_017	Horn 12
+a_nomes_24_018	Horn 13
+a_nomes_24_019	Horn 21
+a_nomes_24_020	Horn 22
+a_nomes_24_021	Horn 23
+a_nomes_24_022	Monster SFX
+a_nomes_24_023	Teleport
+a_nomes_24_024	Right Arm
+a_nomes_24_025	Left Arm
+a_nomes_24_026	Head
+a_nomes_24_027	Claw
+a_nomes_24_028	Whip
+a_nomes_24_029	Right Arm Base
+a_nomes_24_030	Left Arm Base
+a_nomes_24_031	Spin
+a_nomes_24_032	Rod
+a_nomes_24_033	Result
+a_nomes_24_034	Viola's Letters
+a_nomes_24_035	Viola's Star
+a_nomes_24_036	Singing Aria
+a_nomes_24_037	Heart
+a_nomes_24_038	Sun
+a_nomes_24_039	Layered Clouds
+a_nomes_24_040	Cloud A
+a_nomes_25_001	Cloud B
+a_nomes_25_002	Mid Background Cloud
+a_nomes_25_003	Dummy
+a_nomes_25_004	Spray
+a_nomes_25_005	Pepeka
+a_nomes_25_006	Retlad Gate Guard
+a_nomes_25_007	Brodain Gate Guard
+a_nomes_25_008	Graysur Gate Guard
+a_nomes_25_009	Melody of the Deep
