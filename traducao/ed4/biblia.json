@@ -11362,6 +11362,20 @@
    "notes": "ed4; outro,titulo,título; gênero f; ed4"
   },
   {
+   "source": "ドゥルガーの理",
+   "aliases": [],
+   "en": "the law of Durga",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
+   "source": "ドゥルガー様",
+   "aliases": [],
+   "en": "Lady Durga",
+   "category": "concept",
+   "notes": "ed4; tratamento"
+  },
+  {
    "source": "ドゥルガー神域",
    "aliases": [],
    "en": "Durga's Sanctuary",
@@ -11521,6 +11535,13 @@
    "en": "Shrine of Nephthys",
    "category": "location",
    "notes": "lugar; ed4"
+  },
+  {
+   "source": "ネフティス様",
+   "aliases": [],
+   "en": "Lady Nephthys",
+   "category": "concept",
+   "notes": "ed4; tratamento"
   },
   {
    "source": "ネレイド",
@@ -14393,6 +14414,13 @@
    "notes": "ed4; outro,título; ed4"
   },
   {
+   "source": "上級官吏登用試験",
+   "aliases": [],
+   "en": "Senior Civil Service Examination",
+   "category": "concept",
+   "notes": "ed4; termo"
+  },
+  {
    "source": "下卑た声",
    "aliases": [],
    "en": "Coarse Voice",
@@ -15833,6 +15861,13 @@
    "en": "Homemade Boxed Lunch",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "手配魔獣",
+   "aliases": [],
+   "en": "bounty monster",
+   "category": "concept",
+   "notes": "ed4; termo; the Guild has a bounty on it"
   },
   {
    "source": "技",
