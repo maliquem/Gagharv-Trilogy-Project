@@ -1,0 +1,283 @@
+[
+ {
+  "scene_id": "c5_m189_09",
+  "approved": true,
+  "summary": "Veredito: Lunald, Kishka e o Ancião nas vozes certas. Linha de risco c5_m189_09_021: \"chicken-hearted old man\" é a bravata de Kishka sobre o Ancião.",
+  "issues": [
+   {
+    "line_id": "c5_m189_09_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c5_m189_08_038 (027). Sugestão: Back when I used to fish, I had thread aplenty. But now we can't get out of the village, so I even threw my fishing line away.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m189_09_038",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome puro (sem \"Miss\"). Sugestão: I hear Aida's grandfather is a puppet maker.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m189_09_039",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome puro (sem \"Miss\"). Sugestão: So Aida has inherited his craft, then.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_10",
+  "approved": true,
+  "summary": "Veredito: vila gentil e soldado bêbado. Linha de risco c5_m189_10_023: McBain dá a lição fingindo falar às crianças.",
+  "issues": [
+   {
+    "line_id": "c5_m189_10_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 悪いことは言いません é \"siga meu conselho\". Sugestão: Take my advice. Get far away from here, and soon, before you're caught up in it.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_11",
+  "approved": true,
+  "summary": "Veredito: a graça de que ele também está bêbado fica no fim da fala.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_01",
+  "approved": true,
+  "summary": "Veredito: disfarce e suborno tensos, Man sem pista. Linha de risco c5_m218_01_028: 監督不行き届き virou \"not keeping them in line\", ameaça inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_11",
+  "approved": true,
+  "summary": "Veredito: avisos e placas certos. Linha de risco c5_m218_11_011: aviso de que entrar por ali os expõe.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m119_01",
+  "approved": true,
+  "summary": "Veredito: toque de recolher e queixas. Linha de risco c5_m119_01_008: a queixa das compras mantém o \"por causa daquela gente\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m196_03",
+  "approved": true,
+  "summary": "Veredito: revelação contida. Linha de risco c5_m196_03_017: o nascimento é admitido e posto de lado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m196_04",
+  "approved": true,
+  "summary": "Veredito: plano claro e firme. Linha de risco c5_m196_04_006: luta porque Aria não abandonaria ninguém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_05",
+  "approved": true,
+  "summary": "Veredito: ordens secas e operários aflitos. Linha de risco c5_m218_05_034: combustível extraído do Sol Negro, muito perigoso.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_09",
+  "approved": true,
+  "summary": "Veredito: urgência com comédia. Linha de risco c5_m218_09_025: a lista de desculpas do guarda segue como piada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_10",
+  "approved": true,
+  "summary": "Veredito: recados e operários exaustos. Linha de risco c5_m218_10_018: a preocupação com a filha deixada em Gezalg.",
+  "issues": [
+   {
+    "line_id": "c5_m218_10_024",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Narração da troupe é na terceira pessoa, como nas vizinhas. Sugestão: {C13}Forte handed over {ITEM}.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m218_04",
+  "approved": true,
+  "summary": "Veredito: decisão rápida e fim de turno. Linha de risco c5_m218_04_008: a armadilha para desentocá-los.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m196_05",
+  "approved": true,
+  "summary": "Veredito: aventura com pastelão. Linha de risco c5_m196_05_025: a dor do soco na máquina.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m122_01",
+  "approved": true,
+  "summary": "Veredito: comédia do ajudante falso. Linha de risco c5_m122_01_013: o soco vem disfarçado de demonstração.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m123_01",
+  "approved": true,
+  "summary": "Veredito: provação estranha e enigma no verso fixo. Linha de risco c5_m123_01_013: direita, esquerda, letras viradas e união estão todas.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_02",
+  "approved": true,
+  "summary": "Veredito: armadilha e lealdade. Linha de risco c5_m218_02_023: informante sem gênero nem posto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_03",
+  "approved": true,
+  "summary": "Veredito: virada. Linha de risco c5_m218_03_007: エクトルさん dito aos operários, que o conhecem assim; \"Ector\" segue o japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m196_01",
+  "approved": true,
+  "summary": "Veredito: revés e confiança. Linha de risco c5_m196_01_016: o caminho a oeste do Trader, camuflado na cerca.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m196_02",
+  "approved": true,
+  "summary": "Veredito: remorso e promessa. Linha de risco c5_m196_02_011: vergonha de encarar Lord Ector.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m197_01",
+  "approved": true,
+  "summary": "Veredito: horror contido. Linha de risco c5_m197_01_021: com a cabeça ele não vê humanos como inimigos.",
+  "issues": [
+   {
+    "line_id": "c5_m197_01_025",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"show it to you without fail\" é decalque de 必ず...ご覧入れます. Sugestão: My deepest apologies, sir. You have my word, we will deliver you the most powerful wooden soldier there is.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m197_02",
+  "approved": true,
+  "summary": "Veredito: fim de Breger e Capri refeito. Linha de risco c5_m197_02_021: o presente de despedida e a ameaça no inferno.",
+  "issues": [
+   {
+    "line_id": "c5_m197_02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: まさか como \"It can't be\" é decalque proibido. Sugestão: ...No... How could this body be beaten...?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m197_03",
+  "approved": true,
+  "summary": "Veredito: falas curtas e partidas. Linha de risco c5_m197_03_033: a narração só diz que pareceu a Aida.",
+  "issues": [
+   {
+    "line_id": "c5_m197_03_015",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Grito em caixa alta. Sugestão: {S28}Pedroooooooo!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m196_06",
+  "approved": true,
+  "summary": "Veredito: plano sob luto. Linha de risco c5_m196_06_022: só Forte passaria, mentindo a idade.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m120_01",
+  "approved": true,
+  "summary": "Veredito: consolo e reflexão. Linha de risco c5_m120_01_010: Capri como irmão caçula esperado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m218_06",
+  "approved": true,
+  "summary": "Veredito: alívio e luto quieto. Linha de risco c5_m218_06_034: o Ancião agora se dirige a Aida.",
+  "issues": [
+   {
+    "line_id": "c5_m218_06_024",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうか aqui é satisfação, não resignação. Sugestão: Good.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m218_06_033",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: そうじゃな concorda com o desejo dela; \"That we can\" não responde a nada. Sugestão: Of course you do.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m218_06_034",
+    "kind": "address",
+    "detail": "CORRIGIDO: O Ancião fala com a própria Aida (035 responde a ela). Sugestão: By rights, you must want to mend Capri and Pedro before anything else, instead of making a fake wooden soldier...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m218_08",
+  "approved": true,
+  "summary": "Veredito: ânimo corajoso. Linha de risco c5_m218_08_012: ninguém copia a técnica do avô.",
+  "issues": [
+   {
+    "line_id": "c5_m218_08_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that Aria person\" é o decalque \"that person\". Sugestão: What are you doing coming back to a place like this? Did you find this Aria of yours?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m218_08_038",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"that Aria person\" é o decalque \"that person\". Sugestão: We're praying your Aria is safe, too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m196_07",
+  "approved": true,
+  "summary": "Veredito: alegria quebradiça. Linha de risco c5_m196_07_017: a pergunta de Forte que a faz vacilar.",
+  "issues": [
+   {
+    "line_id": "c5_m196_07_003",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: まいっちゃったなー é sem jeito com o cuidado dos outros. Sugestão: Gee, this is awkward.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m218_07",
+  "approved": true,
+  "summary": "Veredito: despedida e guardas. Linha de risco c5_m218_07_014: o soldado falso deve ser derrubado na entrada de Pukasas.",
+  "issues": [
+   {
+    "line_id": "c5_m218_07_006",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Aye\" só na boca do McBain. Sugestão: Yes, leave it to me.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m119_04",
+  "approved": true,
+  "summary": "Veredito: inquietação e recapitulação. Linha de risco c5_m119_04_012: o ataque como isca e o vazamento dos planos.",
+  "issues": [
+   {
+    "line_id": "c5_m119_04_003",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome puro (sem \"Miss\"). Sugestão: What's become of Aria?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

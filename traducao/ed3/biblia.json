@@ -280,7 +280,7 @@
     "Even I laugh now and then.",
     "No. There is never only one hope."
    ],
-   "notes": "Elderly (age not stated), once court swordsman of Ludo Castle, prisoner in the tower of Dolphes for three years. He took Gerd in and could not save her. Calls her 'that girl' (あの娘) as often as by name. Lines tagged '-' in c8_103_ev and the label 《追伸》 in c8_107_ev are his letter: fuller, fatherly, same man. Dry humor surfaces after c8_010. In c8_014_ev01_008 ブリッド is a typo for ブリット: write Britt. Lines: c7_023_ev02_022, c8_014_ev01_003, c8_010_ev01_022, c8_107_ev_018.",
+   "notes": "Elderly (age not stated), once court swordsman of Rood Castle, prisoner in the tower of Dolphes for three years. He took Gerd in and could not save her. Calls her 'that girl' (あの娘) as often as by name. Lines tagged '-' in c8_103_ev and the label 《追伸》 in c8_107_ev are his letter: fuller, fatherly, same man. Dry humor surfaces after c8_010. In c8_014_ev01_008 ブリッド is a typo for ブリット: write Britt. Lines: c7_023_ev02_022, c8_014_ev01_003, c8_010_ev01_022, c8_107_ev_018.",
    "grammatical_gender": "masculine"
   },
   {
@@ -907,7 +907,7 @@
     "Lord Durzel. It has been a long time.",
     "They do as they are told, and feel neither fear nor pity."
    ],
-   "notes": "Captain of the guard of Ludo Castle, once trained under Durzel. Loyal to him, not to Levas. Lines: c8_014_ev01_006-007, c8_014_ev01_024.",
+   "notes": "Captain of the guard of Rood Castle, once trained under Durzel. Loyal to him, not to Levas. Lines: c8_014_ev01_006-007, c8_014_ev01_024.",
    "grammatical_gender": "masculine"
   },
   {
@@ -1002,7 +1002,7 @@
    "uses_en_contractions": true,
    "signature_lines_en": [
     "Lap, you've got to tell better lies than that.",
-    "A messenger came from Ludo Castle yesterday to say you were on your way, so I was up all night getting the party ready!"
+    "A messenger came from Rood Castle yesterday to say you were on your way, so I was up all night getting the party ready!"
    ],
    "notes": "A few years older than the pair (age not stated), the village handyman; made the pilgrimage alone and brags about it. Signature in every guest book. Jokes about Old Lap. Found 'dead' asleep in c8_120. Lines: c0_006_ev_028, c8_120_ev02_027.",
    "grammatical_gender": "masculine"
@@ -6088,7 +6088,7 @@
     "Even I laugh now and then.",
     "No. There is never only one hope."
    ],
-   "notes": "Elderly (age not stated), once court swordsman of Ludo Castle, prisoner in the tower of Dolphes for three years. He took Gerd in and could not save her. Calls her 'that girl' (あの娘) as often as by name. Lines tagged '-' in c8_103_ev and the label 《追伸》 in c8_107_ev are his letter: fuller, fatherly, same man. Dry humor surfaces after c8_010. In c8_014_ev01_008 ブリッド is a typo for ブリット: write Britt. Lines: c7_023_ev02_022, c8_014_ev01_003, c8_010_ev01_022, c8_107_ev_018.",
+   "notes": "Elderly (age not stated), once court swordsman of Rood Castle, prisoner in the tower of Dolphes for three years. He took Gerd in and could not save her. Calls her 'that girl' (あの娘) as often as by name. Lines tagged '-' in c8_103_ev and the label 《追伸》 in c8_107_ev are his letter: fuller, fatherly, same man. Dry humor surfaces after c8_010. In c8_014_ev01_008 ブリッド is a typo for ブリット: write Britt. Lines: c7_023_ev02_022, c8_014_ev01_003, c8_010_ev01_022, c8_107_ev_018.",
    "grammatical_gender": "masculine",
    "display_name_en": "\"Postscript\""
   },
@@ -6310,7 +6310,7 @@
     "Best of all, this is where King Rudolf and Queen Isabel first met.",
     "Being a woman, I find that part far more interesting."
    ],
-   "notes": "Woman in the tavern of Dolphes (c7_012_np02_012-015 and copies). Dolphes was built as a palace of Ludo Castle; King Rudolf and Queen Isabel first met here. She only knows the romantic side.",
+   "notes": "Woman in the tavern of Dolphes (c7_012_np02_012-015 and copies). Dolphes was built as a palace of Rood Castle; King Rudolf and Queen Isabel first met here. She only knows the romantic side.",
    "grammatical_gender": "feminine",
    "display_name_en": "Leano"
   }
@@ -10052,6 +10052,13 @@
    "notes": "pessoa/lenda; gênero m; ed3"
   },
   {
+   "source": "キャラ",
+   "aliases": [],
+   "en": "Woman",
+   "category": "item",
+   "notes": "ed5; moradora de c5_m119; o original ficou com o nome provisório da equipe"
+  },
+  {
    "source": "キャラックの親書",
    "aliases": [],
    "en": "Carrack's Letter",
@@ -10449,6 +10456,13 @@
    "en": "Old Kevin",
    "category": "character",
    "notes": "pessoa; gênero m; ed3"
+  },
+  {
+   "source": "ケモノ道",
+   "aliases": [],
+   "en": "animal trail",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "ケルケドル",
@@ -10915,9 +10929,9 @@
   {
    "source": "シューベル",
    "aliases": [],
-   "en": "Schubel",
+   "en": "Shubel",
    "category": "character",
-   "notes": "pessoa; gênero m; ed3"
+   "notes": "ed3; não é o Schubel (シュベール) do V; pessoa; gênero m; ed3"
   },
   {
    "source": "シラフ",
@@ -13419,6 +13433,13 @@
    "notes": "pessoa (figurante); ed3"
   },
   {
+   "source": "ベール",
+   "aliases": [],
+   "en": "veil",
+   "category": "concept",
+   "notes": "ed3"
+  },
+  {
    "source": "ペギー",
    "aliases": [],
    "en": "Peggy",
@@ -14103,6 +14124,13 @@
    "en": "Maul",
    "category": "character",
    "notes": "item,monstro,pessoa; gênero f; ed3,ed4,ed5"
+  },
+  {
+   "source": "ヤグラ",
+   "aliases": [],
+   "en": "watchtower",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "ユウミ",
@@ -15073,7 +15101,7 @@
   {
    "source": "元締め",
    "aliases": [],
-   "en": "Ringleader",
+   "en": "Boss",
    "category": "character",
    "notes": "pessoa; ed5"
   },
@@ -15181,6 +15209,13 @@
    "en": "Vice Commander",
    "category": "character",
    "notes": "pessoa; gênero m; ed3"
+  },
+  {
+   "source": "副都",
+   "aliases": [],
+   "en": "second capital",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "力",
@@ -16240,6 +16275,13 @@
    "notes": "pessoa; ed4"
   },
   {
+   "source": "村長",
+   "aliases": [],
+   "en": "mayor",
+   "category": "concept",
+   "notes": "ed3,ed4,ed5; mesma palavra nos três jogos"
+  },
+  {
    "source": "松村",
    "aliases": [],
    "en": "Matsumura",
@@ -16259,6 +16301,13 @@
    "en": "Plate Armor",
    "category": "item",
    "notes": "item; ed3"
+  },
+  {
+   "source": "格闘王",
+   "aliases": [],
+   "en": "Fighting King",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "案内係",
@@ -16674,6 +16723,13 @@
    "notes": "lugar; ed3"
   },
   {
+   "source": "渡し橋",
+   "aliases": [],
+   "en": "drawbridge",
+   "category": "concept",
+   "notes": "ed3"
+  },
+  {
    "source": "漁師",
    "aliases": [],
    "en": "Fisherman",
@@ -16784,6 +16840,13 @@
    "en": "Her Father's Sword",
    "category": "title",
    "notes": "obra; ed3"
+  },
+  {
+   "source": "牢名主",
+   "aliases": [],
+   "en": "cell boss",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "牢屋の鍵",
@@ -17080,6 +17143,13 @@
    "notes": "ed3; alcunha,pessoa; gênero f; ed3"
   },
   {
+   "source": "砦",
+   "aliases": [],
+   "en": "fort",
+   "category": "concept",
+   "notes": "ed3"
+  },
+  {
    "source": "社長",
    "aliases": [],
    "en": "Company President",
@@ -17141,6 +17211,13 @@
    "en": "Voice of Chief Priest Raison",
    "category": "character",
    "notes": "pessoa; ed3"
+  },
+  {
+   "source": "秘薬",
+   "aliases": [],
+   "en": "secret remedy",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "笠原",
@@ -17211,6 +17288,13 @@
    "en": "Shepherd Mouton",
    "category": "character",
    "notes": "pessoa; ed3"
+  },
+  {
+   "source": "義賊",
+   "aliases": [],
+   "en": "noble outlaw",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "腕の傷",
@@ -17827,6 +17911,13 @@
    "en": "Shadow Bind",
    "category": "skill",
    "notes": "magia; ed3"
+  },
+  {
+   "source": "闘技場",
+   "aliases": [],
+   "en": "arena",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "陸生ペンギン",

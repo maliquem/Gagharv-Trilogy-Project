@@ -1,0 +1,413 @@
+[
+ {
+  "scene_id": "c4_m265_01",
+  "approved": true,
+  "summary": "Veredito: seis placas em verso fixo e conversa leve; as caudas partidas foram refeitas. Linha de risco c4_m265_01_031: agora fecha tanto 029 quanto 030 numa frase inteira.",
+  "issues": [
+   {
+    "line_id": "c4_m265_01_029",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: Once we have the resonance stones of \"Flame\" and \"Darkness\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_030",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: Once we have the resonance stone of \"Darkness\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_031",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: in hand, we'll come back for this one.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_033",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: So the stone here has to wait",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_034",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: until we've found the resonance stones of \"Flame\" and \"Darkness\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_035",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: until we've found the resonance stone of \"Darkness\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_036",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: first, then.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_01_038",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: Once we've found the resonance stones of \"Flame\" and \"Darkness,\"",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m265_02",
+  "approved": true,
+  "summary": "Veredito: retorno às pedras e texto de guia claros. Linha de risco c4_m265_02_002: completa 038 e 001 sem sobra.",
+  "issues": [
+   {
+    "line_id": "c4_m265_02_001",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: Once we've found the resonance stone of \"Darkness,\"",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m265_02_002",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Cauda partida: a junção com as variantes não formava frase inglesa. Sugestão: let's come back and try again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m277_01",
+  "approved": true,
+  "summary": "Veredito: litania solene sem contrações contra o susto do grupo. Linha de risco c4_m277_01_012: \"And win\" completa a frase de Forte como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m266_01",
+  "approved": true,
+  "summary": "Veredito: invocação dos espíritos e explicação do ensemble certas. Linha de risco c4_m266_01_003: \"the way I work Pedro\" deixa 操る no idioma dela.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m098_03",
+  "approved": true,
+  "summary": "Veredito: guardas tagarelas e aliviados. Linha de risco c4_m098_03_012: sujeito é o próprio guarda, marcando ritmo junto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m115_01",
+  "approved": true,
+  "summary": "Veredito: provocação que vira pressa. Linha de risco c4_m115_01_021: para em \"or could it be...\" sem nomear o Sol Negro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_06",
+  "approved": true,
+  "summary": "Veredito: notícia urgente com graça. Linha de risco c4_m117_06_017: a imagem de navio de 乗りかかった船 fica sem sublinhar quem é Froude.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_08",
+  "approved": true,
+  "summary": "Veredito: aviso de Yuni e preocupação não dita. Linha de risco c4_m117_08_021: a frase morre em \"up against\" sem declarar afeto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m251_04",
+  "approved": true,
+  "summary": "Veredito: bravata de combate, Sidol sem contrações. Linha de risco c4_m251_04_018: a pergunta vai aos soldados sobre a avó, e a resposta 019 confirma.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m251_05",
+  "approved": true,
+  "summary": "Veredito: ação e sequela cômica. Linha de risco c4_m251_05_023: a língua mordida aparece na própria grafia.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m259_01",
+  "approved": true,
+  "summary": "Veredito: confronto com Necros e Zenon nas vozes certas. Linha de risco c4_m259_01_034: mantém que até a vilania por lucro tem limite.",
+  "issues": [
+   {
+    "line_id": "c4_m259_01_005",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 木人 é \"wooden man\", não \"wooden soldier\" (木人兵). Sugestão: A wooden man!?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m259_02",
+  "approved": true,
+  "summary": "Veredito: selo rompido e refém claros. Linha de risco c4_m259_02_030: o presente é a própria Aria, que \"voltou\".",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m259_03",
+  "approved": true,
+  "summary": "Veredito: resgate seco e cômico. Linha de risco c4_m259_03_013: Sidol formal, sem contração.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m261_01",
+  "approved": true,
+  "summary": "Veredito: ordem de perseguição e brincadeira curta. Linha de risco c4_m261_01_005: \"scaring people\" é o 脅えさせて.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m117_01",
+  "approved": true,
+  "summary": "Veredito: busca, lojas e placas práticas. Linha de risco c4_m117_01_019: o vendedor tímido mantém o motivo e o pedido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m252_03",
+  "approved": true,
+  "summary": "Veredito: resolução grave e clara. Linha de risco c4_m252_03_016: o envolvimento com o Povo do Fundo e a responsabilidade pelo Sol Negro seguem os dois.",
+  "issues": [
+   {
+    "line_id": "c4_m252_03_016",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"starting with the resonance stones\" é decalque de きっかけとして. Sugestão: Chief, what began with the resonance stones has already tangled us far too deeply with the People of the Deep. We're answerable for the \"Dark Sun,\" too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_17",
+  "approved": true,
+  "summary": "Veredito: oráculos nos versos fixos. Linha de risco c4_m117_17_024: três versos, poder que dorme trazido à luz.",
+  "issues": [
+   {
+    "line_id": "c4_m117_17_008",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fórmula do vidente aprovada no 026. Sugestão: You may come again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_17_018",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fórmula do vidente aprovada no 026. Sugestão: You may come again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_17_027",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fórmula do vidente aprovada no 026. Sugestão: You may come again.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_17_036",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fórmula do vidente aprovada no 026. Sugestão: You may come again.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m117_18",
+  "approved": true,
+  "summary": "Veredito: último oráculo e tagarelice; Fulio unificado. Linha de risco c4_m117_18_008: あの子 virou \"that boy\" falando de um garoto, natural.",
+  "issues": [
+   {
+    "line_id": "c4_m117_18_007",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ é \"Fulio\" (fixado). Sugestão: Fulio the shoeshine boy is a really admirable lad.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_18_009",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ é \"Fulio\" (fixado). Sugestão: If Fulio's here, I'll get my shoes shined again today.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_18_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ é \"Fulio\" (fixado). Sugestão: See, Fulio just shined my shoes. Sparkly, aren't they?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m117_18_014",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ é \"Fulio\" (fixado). Sugestão: I'll have Fulio shine them. I wonder if he's here today.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m114_02",
+  "approved": true,
+  "summary": "Veredito: porto ocupado, tensão de rua. Linha de risco c4_m114_02_018: parêntese de pensamento decidindo não brigar ali.",
+  "issues": [
+   {
+    "line_id": "c4_m114_02_005",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: フリオ é \"Fulio\" (fixado). Sugestão: My friend Fulio went all the way to the bazaar to buy a present for his little sister.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m114_03",
+  "approved": true,
+  "summary": "Veredito: combate com raiva por Capri. Linha de risco c4_m114_03_021: diz que o modelo novo usa a técnica de Capri.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m193_01",
+  "approved": true,
+  "summary": "Veredito: desespero e resgate. Linha de risco c4_m193_01_028: \"There you are at last\" mostra que Froude esperava o navio.",
+  "issues": [
+   {
+    "line_id": "c4_m193_01_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"What a number!\" não se diz. Sugestão: L-Look how many there are!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_m193_01_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: \"rounded them up\" é capturar. Sugestão: Wow... that's quite a turnout.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m193_02",
+  "approved": true,
+  "summary": "Veredito: desmascaramento teatral e boas-vindas. Linha de risco c4_m193_02_025: a cadeia Slade, falso Slade, Froude está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m269_01",
+  "approved": true,
+  "summary": "Veredito: relatório e perseguição. Linha de risco c4_m269_01_006: rota por terra via Kulda certa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_m269_02",
+  "approved": true,
+  "summary": "Veredito: plano e revelação. Linha de risco c4_m269_02_036: só Thomas chama Michel de Lap e corrige em seguida.",
+  "issues": [
+   {
+    "line_id": "c4_m269_02_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: さっきの木人兵 são os que acabaram de enfrentar, não \"made just now\". Sugestão: So they took Capri there and made those wooden soldiers we just fought.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_m269_03",
+  "approved": true,
+  "summary": "Veredito: plano e despedida calorosa. Linha de risco c4_m269_03_003: três equipes, como no japonês.",
+  "issues": [
+   {
+    "line_id": "c4_m269_03_012",
+    "kind": "voice",
+    "detail": "CORRIGIDO: \"Aye\" só na boca do McBain velho. Sugestão: Yes, sir!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_01",
+  "approved": true,
+  "summary": "Veredito: desembarque tenso, vozes de criança simples. Linha de risco c5_m189_01_023: suborno do ancião dito sem enfeite.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m189_02",
+  "approved": true,
+  "summary": "Veredito: ancião servil e amargo. Linha de risco c5_m189_02_012: súplica junto com o suborno narrado em 013.",
+  "issues": [
+   {
+    "line_id": "c5_m189_02_012",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: このとおり ao entregar o suborno é súplica. Sugestão: ...Here, please. I'm begging you, I'm begging you...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m189_02_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: \"See you teach\" soa britânico/torto. Sugestão: Heh heh, so long as you understand. So long as you understand. Make sure you teach those brats some manners.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_03",
+  "approved": true,
+  "summary": "Veredito: história do golpe e show de Aida. Linha de risco c5_m189_03_033: marca do fantoche (maiúsculas, sem artigo) mantida.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m189_04",
+  "approved": true,
+  "summary": "Veredito: ternura e ameaça dos reféns. Linha de risco c5_m189_04_022: Aida obedece o próprio boneco e só então protesta.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m189_05",
+  "approved": true,
+  "summary": "Veredito: plano e alarme. Linha de risco c5_m189_05_004: \"not even a mouse\" com Rick, que é esquilo voador.",
+  "issues": [
+   {
+    "line_id": "c5_m189_05_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome puro (sem \"Miss\"). Sugestão: Aida has told me all about you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c5_m189_05_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: さん cai para o nome puro (sem \"Miss\"). Sugestão: Aida tells me you folks are quite handy in a fight.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m130_01",
+  "approved": true,
+  "summary": "Veredito: espetáculo do soldado falso. Linha de risco c5_m130_01_020: os aldeões não levam a culpa, motivo inteiro.",
+  "issues": []
+ },
+ {
+  "scene_id": "c5_m189_06",
+  "approved": true,
+  "summary": "Veredito: relatório, resgate e fuga falsa. Linha de risco c5_m189_06_031: diz que o truque foi virado contra eles e Kulda corre perigo.",
+  "issues": [
+   {
+    "line_id": "c5_m189_06_032",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ブレガーめ é sobre Breger, não dirigido a ele. Sugestão: That Breger... A crafty bit of strategy, I'll give him that. Anyway, we're going straight back to Kulda.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_07",
+  "approved": true,
+  "summary": "Veredito: portão, taverna e Mena. Linha de risco c5_m189_07_034: agora é Aida quem ensinou o \"Yoo-hoo\".",
+  "issues": [
+   {
+    "line_id": "c5_m189_07_034",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: アイーダに教えてもらった: foi Aida quem ensinou; não é dizer \"Yoo-hoo\" a ela. Sugestão: 'Cause Aida taught me that if you say \"Yoo-hoo!\" you get all cheered up.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c5_m189_08",
+  "approved": true,
+  "summary": "Veredito: Lirol e Lunald rústico. Linha de risco c5_m189_08_013: a Royal Herb é para todos os trabalhadores exaustos.",
+  "issues": [
+   {
+    "line_id": "c5_m189_08_038",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c5_m189_09_003; 糸 é linha/thread. Sugestão: Back when I used to fish, I had thread aplenty. But now we can't get out of the village, so I even threw my fishing line away.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

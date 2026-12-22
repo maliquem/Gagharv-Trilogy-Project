@@ -1165,7 +1165,7 @@
   },
   {
    "speaker_id": "詩人ロラン",
-   "display_name_en": "Roland the Poet",
+   "display_name_en": "Rolan the Poet",
    "formality": "foppish poet",
    "vocabulary": "",
    "cadence": "florid overblown verse, then petty whining",
@@ -2702,7 +2702,7 @@
   },
   {
    "speaker_id": "エリス",
-   "display_name_en": "Elise",
+   "display_name_en": "Ellis",
    "formality": "Prize clerk",
    "vocabulary": "",
    "cadence": "Polite",
@@ -7970,6 +7970,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "かすみの道",
+   "aliases": [],
+   "en": "Misty Path",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "かんしゃく玉",
    "aliases": [],
    "en": "Cracker Ball",
@@ -8241,6 +8248,13 @@
    "en": "Adan",
    "category": "character",
    "notes": "pessoa; ed4"
+  },
+  {
+   "source": "アッザム",
+   "aliases": [],
+   "en": "Azzam",
+   "category": "concept",
+   "notes": "ed4"
   },
   {
    "source": "アナベル女史",
@@ -8684,6 +8698,13 @@
    "notes": "lugar; ed4"
   },
   {
+   "source": "ウルト山道",
+   "aliases": [],
+   "en": "Urt Trail",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "ウルト村",
    "aliases": [],
    "en": "Urt",
@@ -8826,9 +8847,9 @@
   {
    "source": "エリス",
    "aliases": [],
-   "en": "Elise",
+   "en": "Ellis",
    "category": "character",
-   "notes": "pessoa; gênero f; ed4"
+   "notes": "ed4; não é a Elise (エリーゼ) do V; pessoa; gênero f; ed4"
   },
   {
    "source": "エリュシオン",
@@ -11351,6 +11372,13 @@
    "notes": "pessoa; gênero f; ed4,ed5"
   },
   {
+   "source": "トルカス山道",
+   "aliases": [],
+   "en": "Torcas Trail",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "トルカス廃道",
    "aliases": [],
    "en": "Abandoned Torcas Road",
@@ -11510,6 +11538,13 @@
    "en": "Dawkes",
    "category": "location",
    "notes": "ed4; cidade,lugar; ed4"
+  },
+  {
+   "source": "ドークス街道",
+   "aliases": [],
+   "en": "Dawkes Road",
+   "category": "location",
+   "notes": "ed4; lugar"
   },
   {
    "source": "ナイトシールド",
@@ -13367,6 +13402,13 @@
    "notes": "rótulo; ed4"
   },
   {
+   "source": "ミーファの森",
+   "aliases": [],
+   "en": "Meefa Forest",
+   "category": "location",
+   "notes": "ed4; lugar"
+  },
+  {
    "source": "ミーファの毛皮",
    "aliases": [],
    "en": "Meefa Pelt",
@@ -14426,9 +14468,9 @@
   {
    "source": "ロラン",
    "aliases": [],
-   "en": "Roland",
+   "en": "Rolan",
    "category": "character",
-   "notes": "pessoa; gênero m; ed4"
+   "notes": "ed4; poeta; não é o Roland (ローランド) do V; pessoa; gênero m; ed4"
   },
   {
    "source": "ロレッタ",
@@ -15304,6 +15346,13 @@
    "en": "Sewers",
    "category": "location",
    "notes": "lugar; ed4"
+  },
+  {
+   "source": "地下神殿",
+   "aliases": [],
+   "en": "underground temple",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "地脈",
@@ -17406,6 +17455,13 @@
    "notes": "ed4; termo"
   },
   {
+   "source": "砦",
+   "aliases": [],
+   "en": "fort",
+   "category": "concept",
+   "notes": "ed3"
+  },
+  {
    "source": "破魔の呪符",
    "aliases": [],
    "en": "Spellbreak Ofuda",
@@ -17898,9 +17954,9 @@
   {
    "source": "精霊神の巫女",
    "aliases": [],
-   "en": "priestess of the spirit goddess",
+   "en": "priestess of the Spirit Goddess",
    "category": "title",
-   "notes": "título; gênero f; ed4"
+   "notes": "ed4; título; gênero f; ed4"
   },
   {
    "source": "精霊神概説",
@@ -18013,6 +18069,13 @@
    "en": "Holy Shield Eclair",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "聖都",
+   "aliases": [],
+   "en": "holy city",
+   "category": "concept",
+   "notes": "ed4; minúscula; só a estrada é Holy City Road"
   },
   {
    "source": "聖都街道",
@@ -18311,9 +18374,9 @@
   {
    "source": "詩人ロラン",
    "aliases": [],
-   "en": "Roland the Poet",
+   "en": "Rolan the Poet",
    "category": "character",
-   "notes": "pessoa; gênero m; ed4"
+   "notes": "ed4; pessoa; gênero m; ed4"
   },
   {
    "source": "誕生",
@@ -18720,6 +18783,13 @@
    "en": "Breath of Darkness",
    "category": "skill",
    "notes": "magia/golpe; ed4"
+  },
+  {
+   "source": "闘技場",
+   "aliases": [],
+   "en": "arena",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "陽炎カリメ",
