@@ -3117,7 +3117,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 小型の剣	Small Sword	item; ed3
 小型の盾	Small Shield	item; ed3,ed5
 小太りの紳士	Plump Gentleman	pessoa; ed5
-小川	Ogawa	meta; ed5
+小川	Ogawa	ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5
 小林	Kobayashi	equipe Falcom; ed3
 小林＆田村	Kobayashi & Tamura	pessoa; ed3
 小柄な少年	Small Boy	pessoa; gênero m; ed4
@@ -3992,6 +3992,7 @@ ed5:ジル	Jill	mulher; no ed3 ジル é Gil
 道具屋トリノ	Torino the Shopkeeper	rótulo; ed4
 達人の剣	Expert's Sword	item; ed3
 遠い声	Distant Voice	rótulo; ed4
+遠藤	Endo	ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira
 遺跡	Ruins	lugar; ed3
 邪僧兵	Dark Monk	rótulo; ed4
 邪怨刀	Grudge Blade	magia/golpe; ed4
