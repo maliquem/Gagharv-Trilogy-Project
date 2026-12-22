@@ -1,0 +1,347 @@
+[
+ {
+  "scene_id": "c4_086_np01",
+  "approved": true,
+  "summary": "Faithful and homely. Riskiest c4_086_np01_033: Charis's teasing that Shara is Liz's hidden child stays clear, and the running 'that gorgeous lady' is kept.",
+  "issues": [
+   {
+    "line_id": "c4_086_np01_032",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: eco fixo 'that gorgeous lady' quebrado. Sugestão: Oh ho? You've got that gorgeous lady along today, too.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_086_np01_033",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: eco fixo 'that gorgeous lady' quebrado. Sugestão: Now where's that gorgeous lady from? Don't tell me she's your real sister, some secret child Liz has been hiding.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_086_np02",
+  "approved": true,
+  "summary": "Maid gossip reads naturally. Riskiest c4_086_np02_002: the joke that worrying is the king's hobby survives intact.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_057_ev",
+  "approved": true,
+  "summary": "Sound. Riskiest c4_057_ev_006: Shara's advice about haste and the wrong road keeps its sense and her bluntness.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_047_ev02",
+  "approved": true,
+  "summary": "Accurate, repeated lines consistent. Riskiest c4_047_ev02_022: curse, illusionist and Sharine stay in causal order.",
+  "issues": [
+   {
+    "line_id": "c4_047_ev02_012",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: じいさん como parte do nome = Old Pester. Sugestão: Old Pester, you wouldn't happen to know, would you?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_047_np02",
+  "approved": true,
+  "summary": "Sage voice is right and the poem uses the fixed wording. Riskiest c4_047_np02_007: recurring line matches exactly.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_049_ev",
+  "approved": true,
+  "summary": "Shop and inn formulas are clean. Riskiest c4_049_ev_009: the goa to pia rate is in the right direction.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_050_ev02",
+  "approved": true,
+  "summary": "Identical to the c4_049_ev inn lines. Riskiest c4_050_ev02_002: getting lost and ending up here is asked as a guess, as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_049_np01",
+  "approved": true,
+  "summary": "Reunion and village history are accurate. Riskiest c4_049_np01_007: it correctly says neither Pad nor Joy had to enlist.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_049_np02",
+  "approved": true,
+  "summary": "Child and teacher voices work. Riskiest c4_049_np02_010: the child addresses the travelers without calling Julio a lady.",
+  "issues": [
+   {
+    "line_id": "c4_049_np02_010",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'You ladies' chama Julio de moça. Sugestão: Miss, you should all quit traveling and live here too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_050_ev01",
+  "approved": true,
+  "summary": "Sound; c4_050_ev01_016 is Pad's line under Julio's label and reads as Pad's urging, identical to _001 as in Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_050_np01",
+  "approved": true,
+  "summary": "Matches the first Ashwood pass. Riskiest c4_050_np01_027: the letter from Laguna and the meeting with Joy are kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_050_np02",
+  "approved": true,
+  "summary": "Grave then homely, as intended. Riskiest c4_050_np02_013: the name pun on the Lost Woods is carried.",
+  "issues": [
+   {
+    "line_id": "c4_050_np02_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Ho ho' soa como riso. Sugestão: Well, now. I can see you're in a fix.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_050_np02_036",
+    "kind": "address",
+    "detail": "CORRIGIDO: 'You fellows' chama as moças de rapazes. Sugestão: Hey, mister, you should all quit traveling and live here too.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_012_ev",
+  "approved": true,
+  "summary": "Wonder and hints are preserved without naming who sent the warning. Riskiest c4_012_ev_019: the unnamed subject leaves Shara's question open.",
+  "issues": [
+   {
+    "line_id": "c4_012_ev_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: o japonês não diz que foi o espelho; assim a pergunta 'quem?' de Shara fica sem sentido. Sugestão: Someone must have known you and your friends were going to need an Algres horn, and told you through the magic mirror.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_014_np",
+  "approved": true,
+  "summary": "Stele wording matches the fixed line and keeps the front/back clue.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_016_np",
+  "approved": true,
+  "summary": "Riskiest c4_016_np_003: only the last line flips from back to front, as the puzzle needs.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_018_ev",
+  "approved": true,
+  "summary": "Gentle and accurate. Riskiest c4_018_ev_009: Algres offers its horn by lowering its head, which is what the narration says.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_051_ev",
+  "approved": true,
+  "summary": "Mayor's revelation and closing narration are complete. Riskiest c4_051_ev_015: Gerd made the barrier to protect forest and beasts.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_095_ev01",
+  "approved": true,
+  "summary": "Healing scene reads well. Riskiest c4_095_ev01_018: Goose's waking surprise at seeing Shara is kept.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_095_ev02",
+  "approved": true,
+  "summary": "Farewell banter keeps each voice. Riskiest c4_095_ev02_023: the model-of-a-thief compliment reads as dry praise.",
+  "issues": [
+   {
+    "line_id": "c4_095_ev02_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 他人 é 'os outros'; 'a stranger' chama Chris de estranha. Sugestão: Cut it out. I can't remember doing one thing in my life that anybody had to thank me for.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_095_ev02_023",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Spoken like a true model of a thief' soa duro. Sugestão: You are truly an example to thieves everywhere.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_095_ev02_033",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'We're out of here' é gíria de hoje. Sugestão: Well, that's the way of it. We're off.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_095_ev03",
+  "approved": true,
+  "summary": "Accurate, Raual is withheld and the Alf slip works. Riskiest c4_095_ev03_024: the self-correction to King Alfred is clear.",
+  "issues": [
+   {
+    "line_id": "c4_095_ev03_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'reaches its crowning stage' é decalque de 大詰. Sugestão: And with that, your pilgrimage is all but complete.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_095_np",
+  "approved": true,
+  "summary": "Calm send-off. Riskiest c4_095_np_002: Morrison's courtesy is kept without contractions.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_097_np01",
+  "approved": true,
+  "summary": "Maxims use the fixed wording. Riskiest c4_097_np01_004: the High Priest before last is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_097_np02",
+  "approved": true,
+  "summary": "Test and retries are correct and menu spacing kept. Riskiest c4_097_np02_019: uses 'warning' as the Bible requires.",
+  "issues": [
+   {
+    "line_id": "c4_097_np02_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Is that so? I understand.' é decalque. Sugestão: I see. Very well.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_099_ev",
+  "approved": true,
+  "summary": "Single line, accurate.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_099_np",
+  "approved": true,
+  "summary": "Worshippers' voices are measured. Riskiest c4_099_np_019: the housecleaning image must not suggest confessing.",
+  "issues": [
+   {
+    "line_id": "c4_099_np_002",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 善し悪し é o mérito de quem recebe. Sugestão: But even that message may come to nothing, depending on the worth of the one who receives it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_099_np_019",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'come clean' quer dizer confessar. Sugestão: If you tidy things away one at a time, without rushing, sooner or later everything is bound to be spick and span.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_103_ev",
+  "approved": true,
+  "summary": "Sermon stays formal and complete. Riskiest c4_103_ev_003: Ortega, first High Priest and archmage, is correct.",
+  "issues": []
+ },
+ {
+  "scene_id": "c4_103_np",
+  "approved": true,
+  "summary": "Four verses match the fixed English. Riskiest c4_103_np_008: the trailing question stays a musing over a text.",
+  "issues": [
+   {
+    "line_id": "c4_103_np_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'the justice all share' não se entende. Sugestão: Is sound order, then, a justice common to all...? The books here really do teach one so much.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_107_ev",
+  "approved": true,
+  "summary": "Ceremonial register holds. Riskiest c4_107_ev_020: the hymn line matches the recurring wording.",
+  "issues": [
+   {
+    "line_id": "c4_107_ev_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'at once' não é intuição. Sugestão: I, too, knew it by instinct.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_107_ev_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: fragmento preso à frase anterior soa solto. Sugestão: That you are the ones.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_107_np",
+  "approved": true,
+  "summary": "Organist is formal and Nanchi is rustic. Riskiest c4_107_np_013: country voice by short frank speech, no dialect spelling.",
+  "issues": [
+   {
+    "line_id": "c4_107_np_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: grafia de dialeto é proibida. Sugestão: Gosh... I sure don't belong in a place like this...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_107_np_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: grafia de dialeto é proibida. Sugestão: It's all so grand... Feels like I'm up in heaven.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_109_ev01",
+  "approved": true,
+  "summary": "Nervous kids and grave High Priest contrast well. Riskiest c4_109_ev01_014: he knew someone would come, not who.",
+  "issues": [
+   {
+    "line_id": "c4_109_ev01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: オドオド é nervosismo, não remexer. Sugestão: Julio, quit being so jumpy.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_109_ev02",
+  "approved": true,
+  "summary": "Omens and the chosen-heroes correction are intact. Riskiest c4_109_ev02_009: the combined answer of the four mirrors is clear.",
+  "issues": [
+   {
+    "line_id": "c4_109_ev02_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'prepare our countermeasures' é burocrático. Sugestão: Indeed. Then we shall know what is coming, and can make ready to meet it.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c4_109_ev02_028",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: parêntese partido em dois, com minúscula. Sugestão: (Chris sure does get all fired up at times like this...)",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_109_ev03",
+  "approved": true,
+  "summary": "Mirror vision is faithful, nothing revealed early. Riskiest c4_109_ev03_010: Rood Castle is asked as a guess.",
+  "issues": [
+   {
+    "line_id": "c4_109_ev03_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'More than that' é decalque de それより. Sugestão: I have no idea. But never mind that. Did you see... that crest?",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,1570 @@
+[
+ {
+  "scene_id": "c0_m072_01",
+  "summary": "The Duke summons the troupe to play, recognizes them, and McBain refuses with mock humility, plays, then tries to leave until the Duke apologizes.",
+  "tone_profile": "comic standoff",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_01_001",
+    "end_line_id": "c0_m072_01_009",
+    "mood": "pompous welcome",
+    "pacing_hint": "Duke grand, McBain innocent"
+   },
+   {
+    "start_line_id": "c0_m072_01_010",
+    "end_line_id": "c0_m072_01_022",
+    "mood": "mock humility",
+    "pacing_hint": "stiff courtesy, family joins in"
+   },
+   {
+    "start_line_id": "c0_m072_01_023",
+    "end_line_id": "c0_m072_01_033",
+    "mood": "reversal",
+    "pacing_hint": "play, exit, plea"
+   }
+  ],
+  "invariants": [
+   "The Duke knows them from before and is flustered",
+   "McBain's humility is a needle, not real",
+   "The Duke ends up apologizing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_01_004",
+    "resolved_subject": "the troupe",
+    "addressee": "the troupe",
+    "register_level": "startled",
+    "idiom_or_pun": "",
+    "subtext": "he met them in an earlier incident",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_01_014",
+    "resolved_subject": "we",
+    "addressee": "Duke",
+    "register_level": "exaggerated humble",
+    "idiom_or_pun": "手前ども",
+    "subtext": "deliberately overdone",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_01_017",
+    "resolved_subject": "the leader (McBain)",
+    "addressee": "Duke",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Forte and Una pile on McBain's excuses",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_01_029",
+    "resolved_subject": "the troupe",
+    "addressee": "Duke",
+    "register_level": "sly",
+    "idiom_or_pun": "御祝儀",
+    "subtext": "if you mean to tip us, send it to the bakery",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m163_07",
+  "summary": "First night on Rytom: resolve to win the audition, supper, McBain's casino plan seen through, narration into day two.",
+  "tone_profile": "cozy comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_07_001",
+    "end_line_id": "c2_m163_07_015",
+    "mood": "eager",
+    "pacing_hint": "chatter about rivals"
+   },
+   {
+    "start_line_id": "c2_m163_07_016",
+    "end_line_id": "c2_m163_07_032",
+    "mood": "teasing",
+    "pacing_hint": "McBain caught"
+   },
+   {
+    "start_line_id": "c2_m163_07_033",
+    "end_line_id": "c2_m163_07_040",
+    "mood": "storybook",
+    "pacing_hint": "narration and next morning"
+   }
+  ],
+  "invariants": [
+   "Forte wants to win as a present for Elise and Roland",
+   "The other contestants' list is almost the Cavallo theater program",
+   "McBain meant to sneak to the casino",
+   "Two nights: day 1 ends quietly, day 2 begins"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m163_07_010",
+    "resolved_subject": "the contestants",
+    "addressee": "Forte",
+    "register_level": "old man",
+    "idiom_or_pun": "折り紙つき",
+    "subtext": "each vouched for by notables",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m163_07_021",
+    "resolved_subject": "children",
+    "addressee": "Forte",
+    "register_level": "proverb",
+    "idiom_or_pun": "",
+    "subtext": "fixed line",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m163_07_028",
+    "resolved_subject": "Forte",
+    "addressee": "Una",
+    "register_level": "mock wounded",
+    "idiom_or_pun": "お前の幼なじみ",
+    "subtext": "your childhood friend",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m163_07_030",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "gentle",
+    "idiom_or_pun": "",
+    "subtext": "she was about to say the same thing",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_02",
+  "summary": "The Duke offers to sponsor them for the audition, is refused because Galenno already did, and tries to buy them while sneering at Brodain.",
+  "tone_profile": "arrogance",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_02_001",
+    "end_line_id": "c0_m072_02_009",
+    "mood": "offer refused",
+    "pacing_hint": "quick volley"
+   },
+   {
+    "start_line_id": "c0_m072_02_010",
+    "end_line_id": "c0_m072_02_016",
+    "mood": "bribe",
+    "pacing_hint": "Duke gloats alone"
+   }
+  ],
+  "invariants": [
+   "Galenno of Brodain already recommended them",
+   "Duke offers a reward equal to the prize",
+   "Silence before the storm: Forte says nothing"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_02_003",
+    "resolved_subject": "performers",
+    "addressee": "Duke",
+    "register_level": "shrewd",
+    "idiom_or_pun": "",
+    "subtext": "he wants to confirm",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_02_008",
+    "resolved_subject": "you",
+    "addressee": "Duke",
+    "register_level": "teasing",
+    "idiom_or_pun": "残念でした",
+    "subtext": "too bad for you",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_01",
+  "summary": "Guests before the opening: Galenno waits for Envoy Slade, Mayor Demir confesses his love of gambling, Lupusha sniffs at the decor, Principal Forgen ponders the forest in the piece's title.",
+  "tone_profile": "mingling",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_01_001",
+    "end_line_id": "c2_m160_01_011",
+    "mood": "friendly, a little worried",
+    "pacing_hint": "Galenno"
+   },
+   {
+    "start_line_id": "c2_m160_01_012",
+    "end_line_id": "c2_m160_01_021",
+    "mood": "comic obsession",
+    "pacing_hint": "Demir"
+   },
+   {
+    "start_line_id": "c2_m160_01_022",
+    "end_line_id": "c2_m160_01_023",
+    "mood": "snooty",
+    "pacing_hint": "Lupusha"
+   },
+   {
+    "start_line_id": "c2_m160_01_024",
+    "end_line_id": "c2_m160_01_035",
+    "mood": "wistful",
+    "pacing_hint": "Forgen"
+   }
+  ],
+  "invariants": [
+   "Slade is late; nothing may hint at anything",
+   "Riche once tried to buy the Cavallo theater, so the citizens dislike him",
+   "Red and black is roulette, 21 is blackjack",
+   "The island was green until three years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_01_009",
+    "resolved_subject": "all of you",
+    "addressee": "troupe",
+    "register_level": "warm",
+    "idiom_or_pun": "",
+    "subtext": "I believe you will win",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_01_016",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "sheepish",
+    "idiom_or_pun": "赤と黒の誘惑",
+    "subtext": "roulette",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_01_023",
+    "resolved_subject": "decor",
+    "addressee": "troupe",
+    "register_level": "over-refined",
+    "idiom_or_pun": "ロコツ",
+    "subtext": "gaudy",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_01_026",
+    "resolved_subject": "the forest in the title",
+    "addressee": "troupe",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "the title of the piece speaks of forest and sea",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_02",
+  "summary": "Brion, Mayor Holst of Ecul, Madame Melitos and Rachel chat.",
+  "tone_profile": "introductions",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_02_001",
+    "end_line_id": "c2_m160_02_005",
+    "mood": "pleased",
+    "pacing_hint": "Brion"
+   },
+   {
+    "start_line_id": "c2_m160_02_006",
+    "end_line_id": "c2_m160_02_017",
+    "mood": "folksy",
+    "pacing_hint": "Holst and Rozet"
+   },
+   {
+    "start_line_id": "c2_m160_02_018",
+    "end_line_id": "c2_m160_02_027",
+    "mood": "business",
+    "pacing_hint": "Melitos"
+   },
+   {
+    "start_line_id": "c2_m160_02_028",
+    "end_line_id": "c2_m160_02_035",
+    "mood": "family gripe",
+    "pacing_hint": "Rachel"
+   }
+  ],
+  "invariants": [
+   "Rozet, McBain's old friend, makes the Ecul dolls from ancient cedar",
+   "Melitos admits Riche's business sense while disliking him",
+   "Shao slipped away again"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_02_011",
+    "resolved_subject": "an old friend of mine",
+    "addressee": "Forte",
+    "register_level": "proud",
+    "idiom_or_pun": "何を隠そう",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_02_029",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "did you catch my father",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_02_035",
+    "resolved_subject": "Shao",
+    "addressee": "Forte",
+    "register_level": "sharp",
+    "idiom_or_pun": "指先 / 口先",
+    "subtext": "clever with his tongue, not his fingers",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_03",
+  "summary": "Argus and Katua Shanoon and Wendy the Diva introduce themselves; McBain flirts.",
+  "tone_profile": "introductions, comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_03_001",
+    "end_line_id": "c2_m160_03_012",
+    "mood": "dry, uneasy by the sea",
+    "pacing_hint": "Argus"
+   },
+   {
+    "start_line_id": "c2_m160_03_013",
+    "end_line_id": "c2_m160_03_021",
+    "mood": "bubbly",
+    "pacing_hint": "Katua"
+   },
+   {
+    "start_line_id": "c2_m160_03_022",
+    "end_line_id": "c2_m160_03_038",
+    "mood": "demure then comic",
+    "pacing_hint": "Wendy"
+   }
+  ],
+  "invariants": [
+   "Shanoon perform with dance and music",
+   "They came via Ecul's mayor on their granny's orders",
+   "Demir and Melitos quarrel is famous",
+   "Wendy takes McBain for a comedian and relaxes"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_03_005",
+    "resolved_subject": "our art",
+    "addressee": "troupe",
+    "register_level": "terse",
+    "idiom_or_pun": "舞いと調べ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_03_018",
+    "resolved_subject": "audition",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "バーサマ",
+    "subtext": "granny",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_03_032",
+    "resolved_subject": "I",
+    "addressee": "Wendy",
+    "register_level": "gallant",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_03_037",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "sweet",
+    "idiom_or_pun": "お笑い芸人",
+    "subtext": "innocent sting",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_04",
+  "summary": "Balthazar confides he has lost sight of why he plays; Cyrano brags; Elise calls everyone to the opening.",
+  "tone_profile": "doubt then bluster",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_04_001",
+    "end_line_id": "c2_m160_04_017",
+    "mood": "inward",
+    "pacing_hint": "Balthazar"
+   },
+   {
+    "start_line_id": "c2_m160_04_018",
+    "end_line_id": "c2_m160_04_030",
+    "mood": "puffed up",
+    "pacing_hint": "Cyrano"
+   },
+   {
+    "start_line_id": "c2_m160_04_031",
+    "end_line_id": "c2_m160_04_033",
+    "mood": "courteous",
+    "pacing_hint": "Elise"
+   }
+  ],
+  "invariants": [
+   "Demir brought Balthazar to counter Wendy",
+   "Cyrano is the minstrel who boarded the ferry first and had thought them fakes",
+   "Forte and Una have never heard of him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_04_009",
+    "resolved_subject": "my playing",
+    "addressee": "troupe",
+    "register_level": "refined",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_04_019",
+    "resolved_subject": "you",
+    "addressee": "Cyrano to troupe",
+    "register_level": "cocky",
+    "idiom_or_pun": "",
+    "subtext": "the troupe had boarded late as suspected fakes",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_05",
+  "summary": "After Riche's speech, Elise sends them to practice; later she returns to the desk.",
+  "tone_profile": "wry",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_05_001",
+    "end_line_id": "c2_m160_05_006",
+    "mood": "wry",
+    "pacing_hint": "desk"
+   },
+   {
+    "start_line_id": "c2_m160_05_007",
+    "end_line_id": "c2_m160_05_011",
+    "mood": "small mix-up",
+    "pacing_hint": "return"
+   }
+  ],
+  "invariants": [
+   "The troupe found Riche unbearable",
+   "Elise was away checking the list"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_05_002",
+    "resolved_subject": "Riche",
+    "addressee": "Elise",
+    "register_level": "blunt",
+    "idiom_or_pun": "煮ても焼いても喰えん",
+    "subtext": "impossible to stomach",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_05_009",
+    "resolved_subject": "you two",
+    "addressee": "Elise and a colleague",
+    "register_level": "relieved",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_03",
+  "summary": "McBain, Forte and Una lay the harm before the Duke; he defends his policy; McBain warns he will lose everything; the Duke calls the guard.",
+  "tone_profile": "confrontation",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_03_001",
+    "end_line_id": "c0_m072_03_018",
+    "mood": "grievances",
+    "pacing_hint": "measured, one by one"
+   },
+   {
+    "start_line_id": "c0_m072_03_019",
+    "end_line_id": "c0_m072_03_030",
+    "mood": "clash",
+    "pacing_hint": "policy against principle"
+   },
+   {
+    "start_line_id": "c0_m072_03_031",
+    "end_line_id": "c0_m072_03_037",
+    "mood": "arrest",
+    "pacing_hint": "shouts and growls"
+   }
+  ],
+  "invariants": [
+   "Riche's men seized the ferry, flour went to the island, checkpoint guards went too",
+   "Egul is the Duke's childhood friend",
+   "McBain warns he may lose his country and even his life",
+   "Fixed saying about evil"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_03_015",
+    "resolved_subject": "Egul",
+    "addressee": "to himself",
+    "register_level": "curt",
+    "idiom_or_pun": "",
+    "subtext": "assumes Egul sent them to complain",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_03_024",
+    "resolved_subject": "those who live by evil",
+    "addressee": "Duke",
+    "register_level": "solemn",
+    "idiom_or_pun": "",
+    "subtext": "fixed line",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_03_029",
+    "resolved_subject": "you",
+    "addressee": "Duke",
+    "register_level": "polite menace",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_03_030",
+    "resolved_subject": "guards",
+    "addressee": "guards",
+    "register_level": "imperious",
+    "idiom_or_pun": "であえ",
+    "subtext": "call to the guard",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_06",
+  "summary": "Roland's list reaches Elise; food taken from Peninsola never arrived; Elise speaks of the lost forest and bitterly blames the chief who sold the island.",
+  "tone_profile": "light, then bitter",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_06_001",
+    "end_line_id": "c2_m160_06_020",
+    "mood": "pleasant, a puzzle",
+    "pacing_hint": "delivery"
+   },
+   {
+    "start_line_id": "c2_m160_06_021",
+    "end_line_id": "c2_m160_06_034",
+    "mood": "bitter",
+    "pacing_hint": "short plain sentences"
+   }
+  ],
+  "invariants": [
+   "Elise does not yet say the chief was her father",
+   "Something is wrong with the food shipments",
+   "The chief gave in to a pirate raid, sold the island and died"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_06_006",
+    "resolved_subject": "Roland",
+    "addressee": "troupe",
+    "register_level": "fond scold",
+    "idiom_or_pun": "しょうがない人",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_06_026",
+    "resolved_subject": "someone else",
+    "addressee": "Forte",
+    "register_level": "cold",
+    "idiom_or_pun": "本当の罪人",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_06_031",
+    "resolved_subject": "the chief",
+    "addressee": "Una",
+    "register_level": "cold",
+    "idiom_or_pun": "さっさと",
+    "subtext": "hurt, not contempt only",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_07",
+  "summary": "Elise admits the chief was her father; Alanna chatters; the butler guards the private floor.",
+  "tone_profile": "hurt, then comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m160_07_001",
+    "end_line_id": "c2_m160_07_008",
+    "mood": "painful",
+    "pacing_hint": "Elise closes the subject"
+   },
+   {
+    "start_line_id": "c2_m160_07_009",
+    "end_line_id": "c2_m160_07_012",
+    "mood": "chatter",
+    "pacing_hint": "variants"
+   },
+   {
+    "start_line_id": "c2_m160_07_013",
+    "end_line_id": "c2_m160_07_027",
+    "mood": "comic scolding",
+    "pacing_hint": "Alanna and Elise"
+   },
+   {
+    "start_line_id": "c2_m160_07_028",
+    "end_line_id": "c2_m160_07_030",
+    "mood": "formal",
+    "pacing_hint": "butler"
+   }
+  ],
+  "invariants": [
+   "Her father was the last chief",
+   "Peninsola soldiers went home",
+   "Elise has brightened since Roland became head chef; she hushes Alanna"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m160_07_014",
+    "resolved_subject": "Riche",
+    "addressee": "Alanna",
+    "register_level": "senior",
+    "idiom_or_pun": "呼び捨て",
+    "subtext": "Alanna called him by bare name",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_07_016",
+    "resolved_subject": "we",
+    "addressee": "Alanna",
+    "register_level": "",
+    "idiom_or_pun": "当主",
+    "subtext": "the master",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m160_07_026",
+    "resolved_subject": "his cooking",
+    "addressee": "troupe",
+    "register_level": "gushing",
+    "idiom_or_pun": "ほっぺが落ちる",
+    "subtext": "melt in your mouth",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_04",
+  "summary": "The troupe beats the guard; Forte hands the Duke the marble Egul entrusted to them.",
+  "tone_profile": "battle, then grave",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_04_001",
+    "end_line_id": "c0_m072_04_010",
+    "mood": "rout",
+    "pacing_hint": "shouts"
+   },
+   {
+    "start_line_id": "c0_m072_04_011",
+    "end_line_id": "c0_m072_04_026",
+    "mood": "grave",
+    "pacing_hint": "McBain and Forte break through"
+   }
+  ],
+  "invariants": [
+   "Egul was badly hurt fighting monsters alone",
+   "It is Egul who worries about the Duke",
+   "If the marble does not wake him, Peninsola is finished"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_04_009",
+    "resolved_subject": "McBain",
+    "addressee": "guards",
+    "register_level": "battle cry",
+    "idiom_or_pun": "喝",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_04_019",
+    "resolved_subject": "Egul",
+    "addressee": "Duke",
+    "register_level": "pointed",
+    "idiom_or_pun": "心配しておるのは",
+    "subtext": "the worried one is Egul",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_04_025",
+    "resolved_subject": "the letter",
+    "addressee": "Duke",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "he would not accept Egul's letter",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m165_01",
+  "summary": "Guests chat before the audition: Lupusha, Forgen, Brion, his butler, Holst, Eaton.",
+  "tone_profile": "mingling",
+  "beats": [
+   {
+    "start_line_id": "c2_m165_01_001",
+    "end_line_id": "c2_m165_01_013",
+    "mood": "friendly",
+    "pacing_hint": "Lupusha, Forgen, Brion"
+   },
+   {
+    "start_line_id": "c2_m165_01_014",
+    "end_line_id": "c2_m165_01_017",
+    "mood": "impeccable",
+    "pacing_hint": "butler"
+   },
+   {
+    "start_line_id": "c2_m165_01_018",
+    "end_line_id": "c2_m165_01_021",
+    "mood": "proud",
+    "pacing_hint": "Holst"
+   },
+   {
+    "start_line_id": "c2_m165_01_022",
+    "end_line_id": "c2_m165_01_027",
+    "mood": "apologetic",
+    "pacing_hint": "Eaton"
+   }
+  ],
+  "invariants": [
+   "Lupusha preaches willpower",
+   "Holst recommended the Shanoon siblings",
+   "Eaton boarded the ferry while the troupe was left behind"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m165_01_004",
+    "resolved_subject": "martial arts and music",
+    "addressee": "troupe",
+    "register_level": "ornate",
+    "idiom_or_pun": "気合い",
+    "subtext": "willpower",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m165_01_010",
+    "resolved_subject": "you",
+    "addressee": "Brion",
+    "register_level": "polite",
+    "idiom_or_pun": "峠の関所",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m165_01_022",
+    "resolved_subject": "you",
+    "addressee": "Forte",
+    "register_level": "genial",
+    "idiom_or_pun": "楽士くん",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_05",
+  "summary": "The Duke recalls cheating at marbles against the baker's son and being beaten by an angry Egul; he repents and drops Riche.",
+  "tone_profile": "confession",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_05_001",
+    "end_line_id": "c0_m072_05_011",
+    "mood": "memory and shame",
+    "pacing_hint": "slow"
+   },
+   {
+    "start_line_id": "c0_m072_05_012",
+    "end_line_id": "c0_m072_05_028",
+    "mood": "Egul's anger",
+    "pacing_hint": "plain"
+   },
+   {
+    "start_line_id": "c0_m072_05_029",
+    "end_line_id": "c0_m072_05_037",
+    "mood": "decision",
+    "pacing_hint": "crisp orders"
+   }
+  ],
+  "invariants": [
+   "The baker's son is not named yet",
+   "Egul: a future ruler must not break rules",
+   "The Duke breaks with Riche, recalls troops and polices Riche's men at Mousse"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_05_003",
+    "resolved_subject": "I",
+    "addressee": "Forte",
+    "register_level": "plain nobility",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_05_011",
+    "resolved_subject": "that",
+    "addressee": "self",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_05_024",
+    "resolved_subject": "Egul giving up on me",
+    "addressee": "troupe",
+    "register_level": "humble",
+    "idiom_or_pun": "愛想をつかされる",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m068_01",
+  "summary": "A guard turns them away from Riche's private rooms.",
+  "tone_profile": "brush-off",
+  "beats": [
+   {
+    "start_line_id": "c2_m068_01_001",
+    "end_line_id": "c2_m068_01_009",
+    "mood": "stiff",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The rooms are private",
+   "The guard is gloomy and will not say why"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m069_01",
+  "summary": "The head chef (Roland) talks seafood; later he sends the memo to Elise and announces the menu.",
+  "tone_profile": "hearty",
+  "beats": [
+   {
+    "start_line_id": "c2_m069_01_001",
+    "end_line_id": "c2_m069_01_012",
+    "mood": "cooking talk",
+    "pacing_hint": "rough and friendly"
+   },
+   {
+    "start_line_id": "c2_m069_01_013",
+    "end_line_id": "c2_m069_01_021",
+    "mood": "busy",
+    "pacing_hint": "menu"
+   }
+  ],
+  "invariants": [
+   "Seafood course; sole stock",
+   "Menu: special shrimp and mushroom salad; braised shark fin Ened style"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m069_01_008",
+    "resolved_subject": "you",
+    "addressee": "Una",
+    "register_level": "rough",
+    "idiom_or_pun": "嬢ちゃん",
+    "subtext": "little miss",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m069_01_014",
+    "resolved_subject": "the memo",
+    "addressee": "troupe",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "hand it to Elise",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m069_02",
+  "summary": "An apprentice cook chatters while making stock.",
+  "tone_profile": "cheerful bustle",
+  "beats": [
+   {
+    "start_line_id": "c2_m069_02_001",
+    "end_line_id": "c2_m069_02_013",
+    "mood": "busy",
+    "pacing_hint": "chatter"
+   }
+  ],
+  "invariants": [
+   "The head chef is a temporary hire",
+   "Flour and butter run out after tonight"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m070_01",
+  "summary": "Casino: Brion on food, Demir loses at roulette, Melitos scorns him.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m070_01_001",
+    "end_line_id": "c2_m070_01_005",
+    "mood": "gourmet",
+    "pacing_hint": "Brion"
+   },
+   {
+    "start_line_id": "c2_m070_01_006",
+    "end_line_id": "c2_m070_01_017",
+    "mood": "swoon and crash",
+    "pacing_hint": "Demir"
+   },
+   {
+    "start_line_id": "c2_m070_01_018",
+    "end_line_id": "c2_m070_01_025",
+    "mood": "scorn",
+    "pacing_hint": "Melitos"
+   }
+  ],
+  "invariants": [
+   "Demir bets 50 on rouge and it comes up noir 17",
+   "The mayor and the Melitos Group fight over control of the theater"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m070_01_016",
+    "resolved_subject": "Melitos",
+    "addressee": "troupe",
+    "register_level": "wry",
+    "idiom_or_pun": "リッシュの女性版",
+    "subtext": "a female Riche",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m070_01_020",
+    "resolved_subject": "he",
+    "addressee": "troupe",
+    "register_level": "sharp",
+    "idiom_or_pun": "芸術の都",
+    "subtext": "City of Art",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m070_02",
+  "summary": "Deckhand Dan apologizes with casino coins; the bartender offers drinks and dishes.",
+  "tone_profile": "easy",
+  "beats": [
+   {
+    "start_line_id": "c2_m070_02_001",
+    "end_line_id": "c2_m070_02_016",
+    "mood": "making amends",
+    "pacing_hint": "Dan"
+   },
+   {
+    "start_line_id": "c2_m070_02_017",
+    "end_line_id": "c2_m070_02_025",
+    "mood": "service",
+    "pacing_hint": "bar"
+   }
+  ],
+  "invariants": [
+   "Dan must go fetch mates arrested in Mousse",
+   "McBain accepts the coins too readily",
+   "Some liquor may be what was seized in Embolin"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m070_02_003",
+    "resolved_subject": "suspicion of you",
+    "addressee": "troupe",
+    "register_level": "loose",
+    "idiom_or_pun": "ニセモノ疑惑",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m070_02_020",
+    "resolved_subject": "some bottles",
+    "addressee": "McBain",
+    "register_level": "dry",
+    "idiom_or_pun": "奪ってきた",
+    "subtext": "taken from the Embolin tavern",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m070_02_021",
+    "resolved_subject": "liquor",
+    "addressee": "Una",
+    "register_level": "old man",
+    "idiom_or_pun": "酒に罪はない",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m070_03",
+  "summary": "Dealers, a warning from Jet, coin counts and bunny girls.",
+  "tone_profile": "casino calls",
+  "beats": [
+   {
+    "start_line_id": "c2_m070_03_001",
+    "end_line_id": "c2_m070_03_012",
+    "mood": "service",
+    "pacing_hint": "formulas"
+   }
+  ],
+  "invariants": [
+   "Set formulas; numbers kept"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m070_03_003",
+    "resolved_subject": "you",
+    "addressee": "a player",
+    "register_level": "gruff",
+    "idiom_or_pun": "目が良すぎる",
+    "subtext": "sharp eyes could get him in trouble",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_06",
+  "summary": "Forte calls off Jan; the Duke and McBain reconcile.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_06_001",
+    "end_line_id": "c0_m072_06_009",
+    "mood": "quiet",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Duke thanks the troupe and Egul"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_06_007",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "humbled",
+    "idiom_or_pun": "",
+    "subtext": "asks for reassurance",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m066_01",
+  "summary": "Annex upstairs: Shao and Rachel not there, naps, and a notice about guard crabs.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c2_m066_01_001",
+    "end_line_id": "c2_m066_01_013",
+    "mood": "lazy",
+    "pacing_hint": "rest"
+   },
+   {
+    "start_line_id": "c2_m066_01_014",
+    "end_line_id": "c2_m066_01_014",
+    "mood": "sign",
+    "pacing_hint": "notice"
+   }
+  ],
+  "invariants": [
+   "McBain means to scold Shao",
+   "Crabs serve as watchdogs"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m066_01_003",
+    "resolved_subject": "Shao",
+    "addressee": "troupe",
+    "register_level": "old man",
+    "idiom_or_pun": "灸をすえる",
+    "subtext": "teach him a lesson",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m067_01",
+  "summary": "McBain has lost Shao on the rocks; Forte reminds him of the appointment with Elise.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m067_01_001",
+    "end_line_id": "c2_m067_01_008",
+    "mood": "chase and reminder",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "Shao vanished where there is nothing to hide behind"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m072_07",
+  "summary": "The Duke tips them and gives a Leone score from Rytom Island.",
+  "tone_profile": "warm",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_07_001",
+    "end_line_id": "c0_m072_07_011",
+    "mood": "thanks and money",
+    "pacing_hint": "narration then talk"
+   },
+   {
+    "start_line_id": "c0_m072_07_012",
+    "end_line_id": "c0_m072_07_030",
+    "mood": "discovery",
+    "pacing_hint": "delight"
+   },
+   {
+    "start_line_id": "c0_m072_07_031",
+    "end_line_id": "c0_m072_07_039",
+    "mood": "anticipation",
+    "pacing_hint": "exit, Una sighs"
+   }
+  ],
+  "invariants": [
+   "The Duke meant to give ten times more",
+   "The duke's house has no resonance stone",
+   "The score was handed down on Rytom, Riche's private land for about three years"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_07_010",
+    "resolved_subject": "I",
+    "addressee": "McBain",
+    "register_level": "rueful",
+    "idiom_or_pun": "一喝",
+    "subtext": "another dressing-down",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_07_015",
+    "resolved_subject": "the score",
+    "addressee": "McBain",
+    "register_level": "",
+    "idiom_or_pun": "宝の持ち腐れ",
+    "subtext": "wasted treasure",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_08",
+  "summary": "Edgar reveals he was the baker's son, gives the Skill stone with Leone's words, explains the test and will not say how he knows.",
+  "tone_profile": "quiet revelation",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_08_001",
+    "end_line_id": "c0_m072_08_016",
+    "mood": "homecoming",
+    "pacing_hint": "bread and news"
+   },
+   {
+    "start_line_id": "c0_m072_08_017",
+    "end_line_id": "c0_m072_08_031",
+    "mood": "the stone",
+    "pacing_hint": "explanation"
+   },
+   {
+    "start_line_id": "c0_m072_08_032",
+    "end_line_id": "c0_m072_08_039",
+    "mood": "restraint",
+    "pacing_hint": "leave it unsaid"
+   }
+  ],
+  "invariants": [
+   "Fixed saying on heart and Skill",
+   "Leone entrusted the words to Edgar's father",
+   "Leone's stones are double-edged",
+   "Edgar's tie to Leone stays unexplained"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m072_08_013",
+    "resolved_subject": "His Grace",
+    "addressee": "troupe",
+    "register_level": "respectful",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_08_033",
+    "resolved_subject": "I",
+    "addressee": "troupe",
+    "register_level": "relieved",
+    "idiom_or_pun": "悪いことしないで",
+    "subtext": "good thing we did nothing bad",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c0_m072_08_037",
+    "resolved_subject": "the truth",
+    "addressee": "troupe",
+    "register_level": "careful",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_09",
+  "summary": "Farewell; McBain half guesses a link and keeps it to himself.",
+  "tone_profile": "musing",
+  "beats": [
+   {
+    "start_line_id": "c0_m072_09_001",
+    "end_line_id": "c0_m072_09_012",
+    "mood": "riddle and joke",
+    "pacing_hint": "circles back"
+   }
+  ],
+  "invariants": [
+   "McBain does not state his guess"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m172_01",
+  "summary": "The audition opens; Cyrano flops, Balthazar plays.",
+  "tone_profile": "showtime",
+  "beats": [
+   {
+    "start_line_id": "c2_m172_01_001",
+    "end_line_id": "c2_m172_01_015",
+    "mood": "excitement",
+    "pacing_hint": "Shao embarrasses"
+   },
+   {
+    "start_line_id": "c2_m172_01_016",
+    "end_line_id": "c2_m172_01_028",
+    "mood": "Cyrano",
+    "pacing_hint": "swagger and flop"
+   },
+   {
+    "start_line_id": "c2_m172_01_029",
+    "end_line_id": "c2_m172_01_037",
+    "mood": "Balthazar",
+    "pacing_hint": "admiration"
+   }
+  ],
+  "invariants": [
+   "Prize: the ship party slot and 10,000 gent",
+   "Cyrano was all pose"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m172_01_012",
+    "resolved_subject": "Forte and the others",
+    "addressee": "narration",
+    "register_level": "",
+    "idiom_or_pun": "",
+    "subtext": "everyone staring",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_01_027",
+    "resolved_subject": "Cyrano",
+    "addressee": "others",
+    "register_level": "blunt",
+    "idiom_or_pun": "カッコつけてただけ",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_01_033",
+    "resolved_subject": "you",
+    "addressee": "Wendy",
+    "register_level": "courteous",
+    "idiom_or_pun": "貴女",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_02",
+  "summary": "Wendy, then the Shanoon siblings; McBain once trained with the Shanoon.",
+  "tone_profile": "backstage talk",
+  "beats": [
+   {
+    "start_line_id": "c2_m172_02_001",
+    "end_line_id": "c2_m172_02_021",
+    "mood": "judging",
+    "pacing_hint": "Balthazar and Wendy"
+   },
+   {
+    "start_line_id": "c2_m172_02_022",
+    "end_line_id": "c2_m172_02_033",
+    "mood": "the Shanoon",
+    "pacing_hint": "McBain's habit of study"
+   }
+  ],
+  "invariants": [
+   "McBain hears doubt in Balthazar's playing",
+   "McBain apprentices himself to anyone with a new rhythm"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m172_02_009",
+    "resolved_subject": "that heart",
+    "addressee": "Shao",
+    "register_level": "dry",
+    "idiom_or_pun": "真っ黒",
+    "subtext": "pitch black against pure white",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_02_021",
+    "resolved_subject": "you",
+    "addressee": "Una",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_03",
+  "summary": "Shao and Rachel play, then McBain's troupe; Rachel roots for them.",
+  "tone_profile": "tension",
+  "beats": [
+   {
+    "start_line_id": "c2_m172_03_001",
+    "end_line_id": "c2_m172_03_021",
+    "mood": "performances",
+    "pacing_hint": "emcee flourishes"
+   },
+   {
+    "start_line_id": "c2_m172_03_022",
+    "end_line_id": "c2_m172_03_036",
+    "mood": "assessment",
+    "pacing_hint": "candid"
+   }
+  ],
+  "invariants": [
+   "If Shao wins the debt for using McBain's name is wiped",
+   "Forte feels he and Una are still learning"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m172_03_006",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "wheedling",
+    "idiom_or_pun": "チャラ",
+    "subtext": "call it even",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_03_027",
+    "resolved_subject": "they",
+    "addressee": "troupe",
+    "register_level": "plain",
+    "idiom_or_pun": "",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_03_032",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "frank",
+    "idiom_or_pun": "いけるかも",
+    "subtext": "you might win",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m171_01",
+  "summary": "Contestants comment afterwards.",
+  "tone_profile": "collegial",
+  "beats": [
+   {
+    "start_line_id": "c2_m171_01_001",
+    "end_line_id": "c2_m171_01_007",
+    "mood": "rivals",
+    "pacing_hint": "Rachel and Shao"
+   },
+   {
+    "start_line_id": "c2_m171_01_008",
+    "end_line_id": "c2_m171_01_019",
+    "mood": "admiration",
+    "pacing_hint": "Argus, Katua, Wendy"
+   }
+  ],
+  "invariants": [
+   "Argus hears Shanoon style in McBain's lyre",
+   "Wendy discovers singing under the sun"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m171_01_001",
+    "resolved_subject": "you",
+    "addressee": "troupe",
+    "register_level": "bossy",
+    "idiom_or_pun": "",
+    "subtext": "do not exit that way",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m171_01_010",
+    "resolved_subject": "you",
+    "addressee": "McBain",
+    "register_level": "terse",
+    "idiom_or_pun": "手琴",
+    "subtext": "lyre",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m171_02",
+  "summary": "Balthazar and Cyrano are stunned by the troupe's Leone piece.",
+  "tone_profile": "shock",
+  "beats": [
+   {
+    "start_line_id": "c2_m171_02_001",
+    "end_line_id": "c2_m171_02_008",
+    "mood": "awe and stammer",
+    "pacing_hint": "short"
+   }
+  ],
+  "invariants": [
+   "The piece is Leone's, handed down on Rytom"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m172_04",
+  "summary": "Elise and Roland thank them; Una urges Elise to leave with Roland; results: the troupe wins.",
+  "tone_profile": "moving, then suspense",
+  "beats": [
+   {
+    "start_line_id": "c2_m172_04_001",
+    "end_line_id": "c2_m172_04_020",
+    "mood": "feeling",
+    "pacing_hint": "quiet"
+   },
+   {
+    "start_line_id": "c2_m172_04_021",
+    "end_line_id": "c2_m172_04_035",
+    "mood": "results",
+    "pacing_hint": "big buildup"
+   }
+  ],
+  "invariants": [
+   "Una tells Elise to live free with someone who shares her memories",
+   "Elise does not answer",
+   "Four other entrants tie for second"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m172_04_014",
+    "resolved_subject": "you",
+    "addressee": "Elise",
+    "register_level": "earnest",
+    "idiom_or_pun": "同じ思い出を持っている人",
+    "subtext": "Roland, unnamed",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_04_027",
+    "resolved_subject": "second place",
+    "addressee": "audience",
+    "register_level": "showman",
+    "idiom_or_pun": "",
+    "subtext": "all four tied in second",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_05",
+  "summary": "The troupe wins; McBain's speech; Riche names the piece the island anthem, an insult to those who knew the old island.",
+  "tone_profile": "triumph turned sour",
+  "beats": [
+   {
+    "start_line_id": "c2_m172_05_001",
+    "end_line_id": "c2_m172_05_018",
+    "mood": "joy and speech",
+    "pacing_hint": "McBain sincere"
+   },
+   {
+    "start_line_id": "c2_m172_05_019",
+    "end_line_id": "c2_m172_05_031",
+    "mood": "Riche",
+    "pacing_hint": "oily gloating"
+   },
+   {
+    "start_line_id": "c2_m172_05_032",
+    "end_line_id": "c2_m172_05_036",
+    "mood": "wrap",
+    "pacing_hint": "narration heavy"
+   }
+  ],
+  "invariants": [
+   "Leone wrote the piece 50 years ago praising the island",
+   "Riche misses the point and vows more development",
+   "Prize paid after the ship party",
+   "Elise is deeply hurt"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m172_05_028",
+    "resolved_subject": "the island",
+    "addressee": "aside",
+    "register_level": "thought",
+    "idiom_or_pun": "国歌",
+    "subtext": "since when is it a country",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c2_m172_05_035",
+    "resolved_subject": "Riche's words",
+    "addressee": "narration",
+    "register_level": "",
+    "idiom_or_pun": "暴言",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]

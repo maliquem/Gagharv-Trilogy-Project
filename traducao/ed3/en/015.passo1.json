@@ -1,0 +1,687 @@
+[
+ {
+  "scene_id": "c4_086_np01",
+  "summary": "At Haizen Castle King Eneton frets about his younger brother in Holk; Philly cheers him, Queen Pilia shrugs off his worrying, old Charis flirts and scolds Shara's speech.",
+  "tone_profile": "homely, comic",
+  "beats": [
+   {
+    "start_line_id": "c4_086_np01_001",
+    "end_line_id": "c4_086_np01_038",
+    "mood": "homely, comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Two capitals: the king fears what his brother Carrack is thinking",
+   "Charis jokes Shara might be Liz's secret child"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_086_np01_033",
+    "resolved_subject": "Shara",
+    "addressee": "Philly",
+    "register_level": "old man, teasing",
+    "idiom_or_pun": "",
+    "subtext": "Is she your real sister, Liz's hidden child?",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_086_np01_012",
+    "resolved_subject": "Carrack",
+    "addressee": "himself",
+    "register_level": "musing",
+    "idiom_or_pun": "",
+    "subtext": "Carrack is the brother",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_086_np02",
+  "summary": "Maids gossip that worrying is the king's hobby and praise Philly's dress.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c4_086_np02_001",
+    "end_line_id": "c4_086_np02_006",
+    "mood": "light",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Philly's mother made the dress"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_057_ev",
+  "summary": "On the way back to Udor, Julio is impatient; Shara tells him haste leads astray and backs Philly's plan to ask in Sifur.",
+  "tone_profile": "urgent but steadying",
+  "beats": [
+   {
+    "start_line_id": "c4_057_ev_001",
+    "end_line_id": "c4_057_ev_008",
+    "mood": "urgent but steadying",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "They will ask about the Lost Woods in Sifur first"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_047_ev02",
+  "summary": "In Sifur Julio asks about the Lost Woods; barkeep, Pester and Eika do not know. Julio tells Eika the kids are cursed.",
+  "tone_profile": "friendly, anxious",
+  "beats": [
+   {
+    "start_line_id": "c4_047_ev02_001",
+    "end_line_id": "c4_047_ev02_025",
+    "mood": "friendly, anxious",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Curse came from the illusionist fought at the Sharine; cure needs Algres's horn",
+   "Herbal tea, not liquor"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_047_np02",
+  "summary": "The true Sage of Sifur quotes Gerd's poem about the Lost Woods and vows to tend the Sharine himself.",
+  "tone_profile": "mild, grateful",
+  "beats": [
+   {
+    "start_line_id": "c4_047_np02_001",
+    "end_line_id": "c4_047_np02_011",
+    "mood": "mild, grateful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Poem line is fixed",
+   "White Witch once sang it"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_049_ev",
+  "summary": "Ashwood shops and inn: weaponsmith reluctant to sell, Chapel instructor, free inn.",
+  "tone_profile": "cordial",
+  "beats": [
+   {
+    "start_line_id": "c4_049_ev_001",
+    "end_line_id": "c4_049_ev_028",
+    "mood": "cordial",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Village values nature; inn is free",
+   "1 goa is about 13 pia"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_050_ev02",
+  "summary": "Innkeeper's greeting repeated.",
+  "tone_profile": "cordial",
+  "beats": [
+   {
+    "start_line_id": "c4_050_ev02_001",
+    "end_line_id": "c4_050_ev02_005",
+    "mood": "cordial",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Same English as c4_049_ev"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_049_np01",
+  "summary": "Ashwood: Joy greets Julio and Chris, explains his escape from the army via the Laguna weaponsmith; villagers, Miria, the village's founding.",
+  "tone_profile": "warm reunion",
+  "beats": [
+   {
+    "start_line_id": "c4_049_np01_001",
+    "end_line_id": "c4_049_np01_039",
+    "mood": "warm reunion",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Joy and Pad avoided being drafted",
+   "Village founded at the White Witch's call 20 years ago"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_049_np02",
+  "summary": "Pad, Barney and Chapel Master Crane in Ashwood.",
+  "tone_profile": "friendly",
+  "beats": [
+   {
+    "start_line_id": "c4_049_np02_001",
+    "end_line_id": "c4_049_np02_012",
+    "mood": "friendly",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Joy is on the lookout tower on the other side"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_050_ev01",
+  "summary": "Pad greets Julio without Chris, offers to ask Mayor Raber for help; shop lines repeat.",
+  "tone_profile": "helpful",
+  "beats": [
+   {
+    "start_line_id": "c4_050_ev01_001",
+    "end_line_id": "c4_050_ev01_040",
+    "mood": "helpful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Mayor agrees to listen",
+   "Shop lines identical to c4_049_ev"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_050_ev01_016",
+    "resolved_subject": "Pad",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "Listed as Julio but it is Pad urging Julio to go to the mayor",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_050_np01",
+  "summary": "Joy and Miria are reunited and grateful; villagers praise the village founded by the White Witch.",
+  "tone_profile": "grateful, proud",
+  "beats": [
+   {
+    "start_line_id": "c4_050_np01_001",
+    "end_line_id": "c4_050_np01_029",
+    "mood": "grateful, proud",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gastel is proud of the pedigree but does not know why the Witch founded the village"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_050_np02",
+  "summary": "Mayor Raber hears the request, warns of the Lost Woods, opens the gate; villagers chat.",
+  "tone_profile": "grave then homely",
+  "beats": [
+   {
+    "start_line_id": "c4_050_np02_001",
+    "end_line_id": "c4_050_np02_038",
+    "mood": "grave then homely",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio and Philly only want a little horn, not to capture Algres",
+   "Forest of Lost Woods deceives the eyes; no guarantee of return",
+   "Raber says they moved together at the White Witch's call 20 years ago"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_050_np02_013",
+    "resolved_subject": "the forest",
+    "addressee": "Julio",
+    "register_level": "old man",
+    "idiom_or_pun": "迷いの森 name pun",
+    "subtext": "Name pun: 'Lost Woods' as its name says",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_012_ev",
+  "summary": "In the Lost Woods Julio recalls seeing this butterfly and an ox-like beast in the Sifur mirror; Philly infers it was a warning from spirits.",
+  "tone_profile": "hushed wonder",
+  "beats": [
+   {
+    "start_line_id": "c4_012_ev_001",
+    "end_line_id": "c4_012_ev_024",
+    "mood": "hushed wonder",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Julio guesses the White Witch but does not know",
+   "Chris was in the mirror image too"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_014_np",
+  "summary": "A stele says the forest has two sides and now the back is alive.",
+  "tone_profile": "riddle",
+  "beats": [
+   {
+    "start_line_id": "c4_014_np_001",
+    "end_line_id": "c4_014_np_002",
+    "mood": "riddle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Front and back wording fixed"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_016_np",
+  "summary": "Stele variants; only the last line changes between back and front.",
+  "tone_profile": "riddle",
+  "beats": [
+   {
+    "start_line_id": "c4_016_np_001",
+    "end_line_id": "c4_016_np_003",
+    "mood": "riddle",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Last line must flip between back and front"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_018_ev",
+  "summary": "Philly and Julio ask Algres for a little horn; it bows; they shave some and thank it.",
+  "tone_profile": "gentle, reverent",
+  "beats": [
+   {
+    "start_line_id": "c4_018_ev_001",
+    "end_line_id": "c4_018_ev_021",
+    "mood": "gentle, reverent",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Only a tiny bit is taken",
+   "Something startles them at the end"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_051_ev",
+  "summary": "Gate opens; on return the mayor reveals Gerd made the barrier to protect the forest and beasts. Narration closes: they race to Oldos.",
+  "tone_profile": "quiet revelation",
+  "beats": [
+   {
+    "start_line_id": "c4_051_ev_001",
+    "end_line_id": "c4_051_ev_030",
+    "mood": "quiet revelation",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Gerd founded Ashwood to watch over the forest",
+   "The cure is for Chris and Goose, cursed by Kazim"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_095_ev01",
+  "summary": "Philly mixes the medicine; Goose and Chris recover.",
+  "tone_profile": "relief",
+  "beats": [
+   {
+    "start_line_id": "c4_095_ev01_001",
+    "end_line_id": "c4_095_ev01_029",
+    "mood": "relief",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Philly came in her mother Liz's place",
+   "Medicine is milky white"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_095_ev01_018",
+    "resolved_subject": "Goose",
+    "addressee": "Shara",
+    "register_level": "rough",
+    "idiom_or_pun": "",
+    "subtext": "Surprised to see her",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_095_ev02",
+  "summary": "Goose and Shara leave; Chris wanted to thank Shara; Morrison asks Goose to steal outside Ambisch; Dr. Philo wonders how a thief got in.",
+  "tone_profile": "bittersweet banter",
+  "beats": [
+   {
+    "start_line_id": "c4_095_ev02_001",
+    "end_line_id": "c4_095_ev02_040",
+    "mood": "bittersweet banter",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Barrier keeps bad people out of Oldos",
+   "Goose never once managed to steal",
+   "Morrison does not want to arrest him"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_095_ev02_023",
+    "resolved_subject": "Goose",
+    "addressee": "Morrison",
+    "register_level": "formal",
+    "idiom_or_pun": "鏡 = model",
+    "subtext": "盗賊の鏡: model thief",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_095_ev02_032",
+    "resolved_subject": "Shara",
+    "addressee": "all",
+    "register_level": "gruff",
+    "idiom_or_pun": "",
+    "subtext": "Embarrassed by praise",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_095_ev03",
+  "summary": "After they leave, Philo goes back to hospital; Morrison will wait and then return to Ambisch; after the Basilica visit Julio reports; Philly asks to travel together. Raual is kept from Morrison.",
+  "tone_profile": "winding down, warm",
+  "beats": [
+   {
+    "start_line_id": "c4_095_ev03_001",
+    "end_line_id": "c4_095_ev03_034",
+    "mood": "winding down, warm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Morrison trained at the Basilica",
+   "Julio nearly says Alf, corrects to King Alfred",
+   "Raual is not mentioned to Morrison",
+   "Chris thinks Julio is being smooth"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_095_ev03_005",
+    "resolved_subject": "Ubi",
+    "addressee": "Chris",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Faking patient",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "c4_095_ev03_031",
+    "resolved_subject": "Julio",
+    "addressee": "herself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "Jealous jab, unspoken",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_095_np",
+  "summary": "Before the last mirror: Philly plans the way home, Morrison sends them off.",
+  "tone_profile": "calm",
+  "beats": [
+   {
+    "start_line_id": "c4_095_np_001",
+    "end_line_id": "c4_095_np_002",
+    "mood": "calm",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Return is by the western route"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_097_np01",
+  "summary": "Oldos residents: a distant relative of priests; two High Priest maxims.",
+  "tone_profile": "placid",
+  "beats": [
+   {
+    "start_line_id": "c4_097_np01_001",
+    "end_line_id": "c4_097_np01_005",
+    "mood": "placid",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Maxims fixed wording"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_097_np02",
+  "summary": "Warrior/priest guard gives a five-question test before the Basilica; Log passed it too.",
+  "tone_profile": "ceremonial with comedy",
+  "beats": [
+   {
+    "start_line_id": "c4_097_np02_001",
+    "end_line_id": "c4_097_np02_036",
+    "mood": "ceremonial with comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Elements: Deane water, Tegra earth, Ignis fire, Sifur wind",
+   "Mirrors do not only show truth; prophecies are warnings"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_097_np02_028",
+    "resolved_subject": "Log",
+    "addressee": "Julio",
+    "register_level": "casual",
+    "idiom_or_pun": "",
+    "subtext": "Even Log managed it",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_099_ev",
+  "summary": "Warrior monk: a single visit; it is up to you how you take the message.",
+  "tone_profile": "solemn",
+  "beats": [
+   {
+    "start_line_id": "c4_099_ev_001",
+    "end_line_id": "c4_099_ev_001",
+    "mood": "solemn",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Visit allowed once"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_099_np",
+  "summary": "Basilica district worshippers speak of the mirrors and messages; warrior monks' set phrases.",
+  "tone_profile": "measured",
+  "beats": [
+   {
+    "start_line_id": "c4_099_np_001",
+    "end_line_id": "c4_099_np_038",
+    "mood": "measured",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "What matters is what you do after the message"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_099_np_026",
+    "resolved_subject": "Froy",
+    "addressee": "Julio",
+    "register_level": "polite",
+    "idiom_or_pun": "",
+    "subtext": "Cando from his family home",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_103_ev",
+  "summary": "Head Priest Raison sermon: Chapel and Cando were once one; Ortega split them for balance; kids barely follow.",
+  "tone_profile": "sermon then comic",
+  "beats": [
+   {
+    "start_line_id": "c4_103_ev_001",
+    "end_line_id": "c4_103_ev_036",
+    "mood": "sermon then comic",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Ortega was an archmage and first High Priest",
+   "Split to prevent an all-powerful arrogant user"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_103_np",
+  "summary": "Scholars and priests read the four element verses; kids told to hush and sit.",
+  "tone_profile": "studious",
+  "beats": [
+   {
+    "start_line_id": "c4_103_np_001",
+    "end_line_id": "c4_103_np_030",
+    "mood": "studious",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Four verses fixed",
+   "Tegra restoration and Negar Island"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_107_ev",
+  "summary": "Priest Pneuma says the High Priest foretold someone who would understand; the children show the dagger; Forte plays the Hymn.",
+  "tone_profile": "ceremonial",
+  "beats": [
+   {
+    "start_line_id": "c4_107_ev_001",
+    "end_line_id": "c4_107_ev_024",
+    "mood": "ceremonial",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Something that shakes the world is beginning",
+   "The hymn feels written for them"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_107_np",
+  "summary": "Organist Forte explains the pipe organ; visitors; Nanchi the country man is overawed.",
+  "tone_profile": "cheerful",
+  "beats": [
+   {
+    "start_line_id": "c4_107_np_001",
+    "end_line_id": "c4_107_np_016",
+    "mood": "cheerful",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Nanchi speaks country speech"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_109_ev01",
+  "summary": "The kids, nervous, meet High Priest Denken who was waiting for someone, not knowing who.",
+  "tone_profile": "nervous, grave",
+  "beats": [
+   {
+    "start_line_id": "c4_109_ev01_001",
+    "end_line_id": "c4_109_ev01_023",
+    "mood": "nervous, grave",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "He did not know who would come, only that someone would today"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c4_109_ev02",
+  "summary": "Denken describes dark omens and asks them to read the mirror; Julio likes being a chosen hero, Denken gently corrects.",
+  "tone_profile": "grave with comedy",
+  "beats": [
+   {
+    "start_line_id": "c4_109_ev02_001",
+    "end_line_id": "c4_109_ev02_029",
+    "mood": "grave with comedy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Omens: swirling darkness, Galga attack, man in black devouring stars",
+   "Only those who walked the path get the answer",
+   "Chris burns with resolve"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c4_109_ev02_028",
+    "resolved_subject": "Chris",
+    "addressee": "himself",
+    "register_level": "thought",
+    "idiom_or_pun": "",
+    "subtext": "She always fires up at times like this",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c4_109_ev03",
+  "summary": "The sky mirror: they hear Raual, see Pholthia's crest, Rood Castle, soldiers, a sorcerer-like figure.",
+  "tone_profile": "uneasy",
+  "beats": [
+   {
+    "start_line_id": "c4_109_ev03_001",
+    "end_line_id": "c4_109_ev03_017",
+    "mood": "uneasy",
+    "pacing_hint": "natural"
+   }
+  ],
+  "invariants": [
+   "Word heard: Ra-u-a-l",
+   "Army gathering at Rood Castle"
+  ],
+  "cjk_notes": []
+ }
+]

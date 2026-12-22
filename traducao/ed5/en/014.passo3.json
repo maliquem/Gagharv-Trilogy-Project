@@ -1,0 +1,405 @@
+[
+ {
+  "scene_id": "c0_m072_01",
+  "approved": true,
+  "summary": "Audiência com o Duque e a falsa humildade. c0_m072_01_029 é a mais arriscada: 御祝儀 vira gorjeta a mandar para a padaria, com a alfinetada de McBain inteira.",
+  "issues": [
+   {
+    "line_id": "c0_m072_01_004",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'those people from before' é decalque de あの時の. Sugestão: Y-You... you are the ones from before!?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m072_01_017",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'makes children play' soa como mandar brincar e perde o なんか. Sugestão: And he has mere children doing the playing.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m163_07",
+  "approved": true,
+  "summary": "Primeira noite e narração para o dia dois. c2_m163_07_028 é a mais arriscada: McBain reclama de Forte para Una chamando-o de amigo de infância dela, sujeito certo.",
+  "issues": [
+   {
+    "line_id": "c2_m163_07_020",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: それがいい é 'boa ideia' (ir dormir), não 'That's the spirit'. Sugestão: That's the idea. That's just the idea.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_02",
+  "approved": true,
+  "summary": "O Duque tenta comprar a trupe. c0_m072_02_012 é a mais arriscada: o desprezo pelo nobre pobre de Brodain e o convite interesseiro estão inteiros.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m160_01",
+  "approved": true,
+  "summary": "Convidados antes da abertura. c2_m160_01_016 com 018 é a mais arriscada: 'red and black' e 'twenty-one' guardam roleta e blackjack sem explicar.",
+  "issues": [
+   {
+    "line_id": "c2_m160_01_011",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'do your best' está em 'Never write' para がんばれ. Sugestão: Good luck at the audition tomorrow.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_02",
+  "approved": true,
+  "summary": "Brion, Holst, Melitos e Rachel. c2_m160_02_035 com 040-041 é a mais arriscada: a piada de dedos contra boca fica clara em 'Not with his fingers, though. With his mouth.'",
+  "issues": [
+   {
+    "line_id": "c2_m160_02_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'keeping well' é britânico. Sugestão: I am indeed. Is Rozet doing well?",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_03",
+  "approved": true,
+  "summary": "Os Shanoon e Wendy. c2_m160_03_037 é a mais arriscada: a alfinetada inocente de chamar McBain de comediante se mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m160_04",
+  "approved": true,
+  "summary": "Balthazar, Cyrano e a chamada de Elise. c2_m160_04_024 é a mais arriscada: o aparte diz que nunca ouviram o nome em Graysur; 'minstrel' segue o rótulo do glossário.",
+  "issues": [
+   {
+    "line_id": "c2_m160_04_028",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 指をくわえて眺める é olhar com inveja; 'chew your nails' é nervosismo. Sugestão: The rest of you may stand by and watch with envy.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_05",
+  "approved": true,
+  "summary": "Elise na recepção. c2_m160_05_002 com 003 é a mais arriscada: 煮ても焼いても喰えん vira o trocadilho de comer Riche, e a resposta de Forte sobre dor de barriga casa.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m072_03",
+  "approved": true,
+  "summary": "Confronto e ordem de prisão. c0_m072_03_024 é a mais arriscada: usa a frase fixada sobre o mal e completa com quem perdeu a noção do que é o mal.",
+  "issues": [
+   {
+    "line_id": "c0_m072_03_027",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Frase torta. Sugestão: I bet you won't be able to think this is all right for much longer.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_06",
+  "approved": true,
+  "summary": "Elise e o chefe que vendeu a ilha. c2_m160_06_026 é a mais arriscada: 'The real culprit is someone else' não revela que é o pai.",
+  "issues": [
+   {
+    "line_id": "c2_m160_06_014",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: Elise fala com Una, uma menina: 'Sir' está errado. Sugestão: Pardon...?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m160_06_031",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'lost no time in dying' soa cômico numa fala de mágoa. Sugestão: A man who sold the island, and then just up and died.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m160_07",
+  "approved": true,
+  "summary": "Elise admite o pai; Alanna e o mordomo. c2_m160_07_014 é a mais arriscada: a bronca é por chamar Riche só pelo nome, ligada a 012 pelo contexto.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m072_04",
+  "approved": true,
+  "summary": "Luta e a bola de gude. c0_m072_04_019 é a mais arriscada: quem está preocupado é Egul, com o Duque, e o inglês mantém o sujeito.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m165_01",
+  "approved": true,
+  "summary": "Conversas dos convidados. c2_m165_01_010 é a mais arriscada: agradecimento pelo posto do passo, fato de outra cena mantido sem acréscimo.",
+  "issues": [
+   {
+    "line_id": "c2_m165_01_017",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 'Riche the Tycoon' é o nome fixado. Sugestão: One would expect no less of Riche the Tycoon. The cooks in his employ are first-rate as well.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m165_01_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'I dare say' e 'come off second best' são britânicos. Sugestão: The musicians from Cavallo are splendid, but I'd wager the Shanoon siblings can hold their own.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_05",
+  "approved": true,
+  "summary": "Lembrança da trapaça e arrependimento. c0_m072_05_024 é a mais arriscada: é Egul quem desistiu do Duque, e o inglês diz isso.",
+  "issues": [
+   {
+    "line_id": "c0_m072_05_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'No way' está em 'Never write'. Sugestão: That's awful... That's breaking the rules about as badly as you can!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m072_05_018",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: ルールを破ってどうするのだ é repreensão a ele, não 'what would become of us'. Sugestão: He asked how one who must someday govern Peninsola could go about breaking the rules.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m068_01",
+  "approved": true,
+  "summary": "Guarda barra a ala privada. c2_m068_01_005 é a mais arriscada: resmungo do guarda sobre intrusos, sem sujeito inventado.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m069_01",
+  "approved": true,
+  "summary": "Cozinha e cardápio de Roland. c2_m069_01_015 com 016 é a mais arriscada: nomes dos pratos completos e a voz rude preservada nas vizinhas.",
+  "issues": [
+   {
+    "line_id": "c2_m069_01_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'So it is food from the sea' é decalque; やっぱり. Sugestão: So it's all seafood after all.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m069_02",
+  "approved": true,
+  "summary": "Aprendiz de cozinha. c2_m069_02_009 é a mais arriscada: farinha e manteiga acabam depois do jantar de hoje, fato exato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m070_01",
+  "approved": true,
+  "summary": "Cassino com Brion, Demir e Melitos. c2_m070_01_011 é a mais arriscada: 'Seventeen, noir' contra a aposta em rouge mantém a derrota.",
+  "issues": [
+   {
+    "line_id": "c2_m070_01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: O rabicho ', she is' é britânico. Sugestão: She's like a female Riche. I never dreamed she'd be at this party.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m070_02",
+  "approved": true,
+  "summary": "Dan no bar e o cardápio. c2_m070_02_021 é a mais arriscada: 酒に罪はない vira 'The drink's done nothing wrong', resposta direta à suspeita de Una.",
+  "issues": [
+   {
+    "line_id": "c2_m070_02_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'our lot' é britanismo. Sugestão: Some of our boys got nabbed by soldiers in Mousse, and I'm stuck going to fetch them.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m070_03",
+  "approved": true,
+  "summary": "Frases do cassino. c2_m070_03_003 é a mais arriscada: aviso a um jogador de olho bom demais; 'too sharp for your own good' não inventa trapaça.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m072_06",
+  "approved": true,
+  "summary": "Reconciliação. c0_m072_06_007 é a mais arriscada: o Duque pede a garantia de que ficará contente por ter decidido agora, e McBain responde que logo.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m066_01",
+  "approved": true,
+  "summary": "Descanso no anexo e placa dos caranguejos. c2_m066_01_012 é a mais arriscada: うつ伏せ é dormir de barriga para baixo, dito assim.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m067_01",
+  "approved": true,
+  "summary": "McBain perde Shao nas rochas. c2_m067_01_006 é a mais arriscada: a descrença é na esperteza de Shao para um truque, sentido mantido.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m072_07",
+  "approved": true,
+  "summary": "Gorjeta e partitura de Leone. c0_m072_07_024 é a mais arriscada: 宝の持ち腐れ vira 'a treasure gathering dust', com o motivo na fala seguinte.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m072_08",
+  "approved": true,
+  "summary": "Edgar e a pedra Skill. c0_m072_08_022 é a mais arriscada: verso fixado, um por linha, repetido em 024.",
+  "issues": [
+   {
+    "line_id": "c0_m072_08_002",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'You were so long' é britânico. Sugestão: You were taking so long that I got worried and came to find you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m072_08_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think...' é decalque proibido. Sugestão: No resonance stone at the castle at all... We were completely off the mark.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m072_08_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'to think that' é decalque proibido. Sugestão: Still, I never imagined His Grace would remember that day.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m072_09",
+  "approved": true,
+  "summary": "Despedida e a suspeita não dita. c0_m072_09_007 é a mais arriscada: 'You don't think...' deixa o palpite sem dizer.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m172_01",
+  "approved": true,
+  "summary": "Abertura, Cyrano e Balthazar. c2_m172_01_033 é a mais arriscada: Balthazar, formal, não quer ficar atrás de Wendy.",
+  "issues": [
+   {
+    "line_id": "c2_m172_01_032",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Do your very best' está em 'Never write' para がんばれ. Sugestão: Balthazar. Good luck out there.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_02",
+  "approved": true,
+  "summary": "Wendy e os Shanoon. c2_m172_02_009 é a mais arriscada: o coração 'pitch-black' responde ao branco de neve de Shao e a piada se mantém.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m172_03",
+  "approved": true,
+  "summary": "Shao e Rachel, depois a trupe. c2_m172_03_005 com 006 era a mais arriscada: agora a dívida é por usar o nome de McBain.",
+  "issues": [
+   {
+    "line_id": "c2_m172_03_006",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: A dívida é por Shao ter usado o nome de McBain: 'our name' inverte o dono. Sugestão: that debt for borrowing your name is all wiped clean, riiight?",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m172_03_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'do your best' está em 'Never write' para がんばれ. Sugestão: Go on, then, and good luck.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m171_01",
+  "approved": true,
+  "summary": "Comentários dos outros concorrentes. c2_m171_01_010 é a mais arriscada: Argus reconhece o estilo Shanoon na lira, sem afirmar que McBain estudou.",
+  "issues": [
+   {
+    "line_id": "c2_m171_01_011",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'proper' é britanismo. Sugestão: I never thought I'd get to hear a real performance like yours out here on Rytom Island.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m171_01_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think...' é decalque proibido. Sugestão: I never dreamed I'd get to hear so many amazing performances...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m171_01_019",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To be able to have an experience like this' é decalque. Sugestão: What a wonderful thing to experience... I'm so glad I came to Rytom Island.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m171_02",
+  "approved": true,
+  "summary": "Espanto de Balthazar e Cyrano. c2_m171_02_003 é a mais arriscada: a peça é a que se transmite em Rytom, fato mantido.",
+  "issues": [
+   {
+    "line_id": "c2_m171_02_005",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'that there could be playing like that' é decalque. Sugestão: No... I never knew anyone could play like that.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_04",
+  "approved": true,
+  "summary": "Elise, o conselho de Una e o resultado. c2_m172_04_032 é a mais arriscada: os quatro anunciados em 028-031 empatam em número de votos, logo depois de 'second place'.",
+  "issues": [
+   {
+    "line_id": "c2_m172_04_008",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Particípio americano é 'gotten'. Sugestão: ...First time in ages something's gotten to me like that.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m172_04_013",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'being all alone ... is just too lonely' é redundante. Sugestão: Then staying all alone on an island with nothing left on it... that's just too sad.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m172_05",
+  "approved": true,
+  "summary": "Vitória, discurso e o hino. c2_m172_05_035 é a mais arriscada: a ofensa atinge Elise e quem conheceu a ilha antiga, na narração no passado.",
+  "issues": [
+   {
+    "line_id": "c2_m172_05_020",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'sure enough' não diz o さすがに. Sugestão: My, my, I too have been listening the whole time, and what else should one expect of musicians you yourselves recommended? Every single performance was simply superb!",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m172_05_022",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'To think that' é decalque proibido. Sugestão: I never dreamed that a piece by the great Leone still survived here on Rytom Island...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m172_05_024",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'develop into an island more and more beautiful still' está torto. Sugestão: I give you my promise. This beautiful Rytom Island that Leone once praised -- I shall develop it into an island more beautiful still!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

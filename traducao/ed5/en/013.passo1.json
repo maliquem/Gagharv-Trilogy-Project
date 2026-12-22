@@ -1,0 +1,589 @@
+[
+ {
+  "scene_id": "c2_m064_06",
+  "summary": "Sailors are faced down; Viscount Egul, recovered, has them arrested.",
+  "tone_profile": "comic comeuppance",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_06_001",
+    "end_line_id": "c2_m064_06_027",
+    "mood": "comic comeuppance",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Sailors claim Riche backs them",
+   "Egul is healed; the Duke has rallied",
+   "Peninsola is reborn"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_06_019",
+    "resolved_subject": "the Duke",
+    "addressee": "the troupe",
+    "register_level": "polite",
+    "idiom_or_pun": "\u3084\u308b\u6c17\u3092\u51fa\u3057\u305f",
+    "subtext": "Egul cannot keep resting now",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_07",
+  "summary": "Egul thanks the troupe and quotes Leone; Altos says goodbye.",
+  "tone_profile": "warm farewell",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_07_001",
+    "end_line_id": "c2_m064_07_031",
+    "mood": "warm farewell",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Leone maxim uses fixed English",
+   "Altos stays to train as a baker"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m064_07_029",
+    "resolved_subject": "crewman",
+    "addressee": "crewman",
+    "register_level": "old man",
+    "idiom_or_pun": "\u624b\u4e0b",
+    "subtext": "McBain sizes him up",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m064_08",
+  "summary": "Altos farewell and the ship leaves; exit permit at the counter.",
+  "tone_profile": "farewell, then comic",
+  "beats": [
+   {
+    "start_line_id": "c2_m064_08_001",
+    "end_line_id": "c2_m064_08_034",
+    "mood": "farewell, then comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Contest is in Cavallo",
+   "McBain has no granddaughter; Una and Forte notice"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m065_02",
+  "summary": "Eaton tells of a white ghost ship.",
+  "tone_profile": "hushed tall tale",
+  "beats": [
+   {
+    "start_line_id": "c2_m065_02_001",
+    "end_line_id": "c2_m065_02_008",
+    "mood": "hushed tall tale",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The ship is never named"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_11",
+  "summary": "Shao quit the publicity job to go to the Rytom audition; McBain takes it over free.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_11_001",
+    "end_line_id": "c0_m054_11_029",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Shao took an advance and barely worked",
+   "No fee"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_11_009",
+    "resolved_subject": "Shao and Rachel",
+    "addressee": "Altos",
+    "register_level": "casual",
+    "idiom_or_pun": "\u307e\u305f\u653e\u308a\u51fa\u3057",
+    "subtext": "they have dropped jobs before",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m065_01",
+  "summary": "The captain lands the troupe, tells the sailor his mates were arrested; goodbyes.",
+  "tone_profile": "comic then tender",
+  "beats": [
+   {
+    "start_line_id": "c2_m065_01_001",
+    "end_line_id": "c2_m065_01_030",
+    "mood": "comic then tender",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Captain is Roland's brother; wants him to quit Riche"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_12",
+  "summary": "Alternate version of m054_11; Forte proposes the show.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_12_001",
+    "end_line_id": "c0_m054_12_027",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Same facts as m054_11"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m062_02",
+  "summary": "Una hands bread.",
+  "tone_profile": "light",
+  "beats": [
+   {
+    "start_line_id": "c0_m062_02_001",
+    "end_line_id": "c0_m062_02_003",
+    "mood": "light",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Shop is busy"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m062_01",
+  "summary": "Signs, inn line and bread handout prompts.",
+  "tone_profile": "game prompts",
+  "beats": [
+   {
+    "start_line_id": "c0_m062_01_001",
+    "end_line_id": "c0_m062_01_028",
+    "mood": "game prompts",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Directions and distances exact",
+   "Forte judges how much bread to hand out"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_13",
+  "summary": "Bread parade and concert with showman patter.",
+  "tone_profile": "festive",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_13_001",
+    "end_line_id": "c0_m054_13_039",
+    "mood": "festive",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Fun over skill",
+   "Bakery reopened",
+   "Success"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c0_m054_13_032",
+    "resolved_subject": "the earlier players (Shao)",
+    "addressee": "McBain",
+    "register_level": "drunk",
+    "idiom_or_pun": "",
+    "subtext": "townsfolk distrust",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_01",
+  "summary": "Arrival on Rytom: Alanna and guide Elise; McBain flirts.",
+  "tone_profile": "comic, polite",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_01_001",
+    "end_line_id": "c2_m159_01_037",
+    "mood": "comic, polite",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Elise is formal guide",
+   "McBain wants the casino kept quiet"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_14",
+  "summary": "Waiting for the castle to notice.",
+  "tone_profile": "playful",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_14_001",
+    "end_line_id": "c0_m054_14_014",
+    "mood": "playful",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Goal is to draw a summons from the Duke"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_02",
+  "summary": "Tour: Pig Nose and Pig Tail, the only untouched parts.",
+  "tone_profile": "light over sorrow",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_02_001",
+    "end_line_id": "c2_m159_02_039",
+    "mood": "light over sorrow",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Elise does not say she is from here",
+   "Island shaped like a piglet on its side"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_15",
+  "summary": "Edgar rewards them; idea of bread for Mousse port; McBain plans.",
+  "tone_profile": "warm, scheming",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_15_001",
+    "end_line_id": "c0_m054_15_036",
+    "mood": "warm, scheming",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Seeing the facts will matter at court"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_03",
+  "summary": "Stage and room; Elise hints ties to island; Leone crest on a rock.",
+  "tone_profile": "wistful, then excited",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_03_001",
+    "end_line_id": "c2_m159_03_038",
+    "mood": "wistful, then excited",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Elise only says she had ties here",
+   "Audition is secondary"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_04",
+  "summary": "McBain catches Shao who used their name; Shao flees.",
+  "tone_profile": "slapstick",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_04_001",
+    "end_line_id": "c2_m159_04_028",
+    "mood": "slapstick",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Shao borrowed their name to get in"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m159_04_024",
+    "resolved_subject": "saying",
+    "addressee": "McBain",
+    "register_level": "patter",
+    "idiom_or_pun": "\u7b11\u3046\u89d2\u306b\u306f\u798f\u6765\u305f\u308b",
+    "subtext": "dodging blame",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_08",
+  "summary": "Rachel coaches Una in whispers.",
+  "tone_profile": "shy comedy",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_08_001",
+    "end_line_id": "c2_m159_08_028",
+    "mood": "shy comedy",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Una has not confessed; Forte notices nothing"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_05",
+  "summary": "Rachel explains; crab attacks Elise; rock with crest.",
+  "tone_profile": "comedy, action",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_05_001",
+    "end_line_id": "c2_m159_05_037",
+    "mood": "comedy, action",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Crabs were brought by Riche as guards"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_06",
+  "summary": "Elise lets them break the rock; stone found.",
+  "tone_profile": "solemn then joyful",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_06_001",
+    "end_line_id": "c2_m159_06_021",
+    "mood": "solemn then joyful",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Mansion would swallow the rock anyway"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m159_07",
+  "summary": "McBain asks an islander for leave; Elise asks them to play the piece.",
+  "tone_profile": "moving",
+  "beats": [
+   {
+    "start_line_id": "c2_m159_07_001",
+    "end_line_id": "c2_m159_07_023",
+    "mood": "moving",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Stone belongs to those with memories",
+   "Opening ceremony next"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_01",
+  "summary": "Guests bicker; Riche's unctuous speech.",
+  "tone_profile": "satire",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_01_001",
+    "end_line_id": "c2_m163_01_035",
+    "mood": "satire",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Riche proudly calls himself a wicked merchant",
+   "Galenno has a concern"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_16",
+  "summary": "Rough deckhand asks the way; guard captain summons the troupe.",
+  "tone_profile": "comic",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_16_001",
+    "end_line_id": "c0_m054_16_029",
+    "mood": "comic",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "The deckhands are pirates in disguise (not stated here)",
+   "The Duke took the bait"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_02",
+  "summary": "Galenno invites McBain; Breger greets him.",
+  "tone_profile": "social, faint unease",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_02_001",
+    "end_line_id": "c2_m163_02_034",
+    "mood": "social, faint unease",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Do not reveal Breger or Slade",
+   "Neither has met Slade"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c0_m054_17",
+  "summary": "Before the audience; sailors turn up in castle.",
+  "tone_profile": "resolve",
+  "beats": [
+   {
+    "start_line_id": "c0_m054_17_001",
+    "end_line_id": "c0_m054_17_028",
+    "mood": "resolve",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "McBain wants to convey the Viscount's feelings"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_03",
+  "summary": "Galenno lists oddities: vanished soldiers, Numeros arming, guest list.",
+  "tone_profile": "mystery",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_03_001",
+    "end_line_id": "c2_m163_03_038",
+    "mood": "mystery",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Una only speculates about Slade"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_04",
+  "summary": "Short leave-taking.",
+  "tone_profile": "polite",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_04_001",
+    "end_line_id": "c2_m163_04_006",
+    "mood": "polite",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "They have an errand at reception"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_05",
+  "summary": "Practice; Roland introduces himself.",
+  "tone_profile": "warm, then bitter",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_05_001",
+    "end_line_id": "c2_m163_05_040",
+    "mood": "warm, then bitter",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Roland is island-born, brother of the captain",
+   "He and Elise are childhood friends"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m163_06",
+  "summary": "Roland's note; missing flour; to the basement bar.",
+  "tone_profile": "puzzle",
+  "beats": [
+   {
+    "start_line_id": "c2_m163_06_001",
+    "end_line_id": "c2_m163_06_037",
+    "mood": "puzzle",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Flour never arrived despite looting"
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "c2_m168_01",
+  "summary": "Food shipped out by Riche; Elise is the daughter of the chief who sold the island.",
+  "tone_profile": "confession of history",
+  "beats": [
+   {
+    "start_line_id": "c2_m168_01_001",
+    "end_line_id": "c2_m168_01_040",
+    "mood": "confession of history",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "Pirates forced the sale",
+   "Chief died last year"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "c2_m168_01_027",
+    "resolved_subject": "Elise",
+    "addressee": "Roland",
+    "register_level": "plain",
+    "idiom_or_pun": "\u8a31\u305b\u306a\u3044",
+    "subtext": "she condemns her own father",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m168_02",
+  "summary": "Roland admits he loves Elise.",
+  "tone_profile": "shy, earnest",
+  "beats": [
+   {
+    "start_line_id": "c2_m168_02_001",
+    "end_line_id": "c2_m168_02_024",
+    "mood": "shy, earnest",
+    "pacing_hint": "follow the exchange"
+   }
+  ],
+  "invariants": [
+   "He wants to take her off the island"
+  ],
+  "cjk_notes": []
+ }
+]

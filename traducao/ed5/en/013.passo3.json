@@ -1,0 +1,355 @@
+[
+ {
+  "scene_id": "c2_m064_06",
+  "approved": true,
+  "summary": "Marinheiros enfrentados e presos por Egul. Linha de maior risco c2_m064_06_019: やる気を出した é o Duque, e 'now that His Grace has found his spirit again' mantém o sujeito certo, com Egul falando de si.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_07",
+  "approved": true,
+  "summary": "Agradecimento, máxima de Leone e despedida. c2_m064_07_017 é a mais arriscada: usa o verso fixado, um verso por linha com {N}.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m064_08",
+  "approved": true,
+  "summary": "Adeus de Altos, partida do navio e balcão de saída. c2_m064_08_032 é a mais arriscada: a neta inventada fica clara e prepara o aparte de Una.",
+  "issues": [
+   {
+    "line_id": "c2_m064_08_013",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: ポルカ港 é 'Polka Harbor', como no lote 012. Sugestão: Welcome. This is the boarding point for the ferry to Polka Harbor in the Kingdom of Melherose, by way of Rytom Island.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m065_02",
+  "approved": true,
+  "summary": "Eaton conta do navio fantasma sem dar nome. c2_m065_02_008 é a mais arriscada: 'dark grudges wander' guarda o 怨念 sem revelar nada.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_11",
+  "approved": true,
+  "summary": "Shao largou o contrato e McBain assume de graça. c0_m054_11_019 é a mais arriscada: 'pocketed an advance and hardly did a lick of work' mantém quem recebeu o adiantamento.",
+  "issues": [
+   {
+    "line_id": "c0_m054_11_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma fala de c0_m054_12_012, mesma situação: igualar. Sugestão: Yes. That's just perfect.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m065_01",
+  "approved": true,
+  "summary": "Chegada a Rytom e despedidas no cais. c2_m065_01_025 é a mais arriscada: o recado é para Roland largar o emprego com Riche e voltar, como no japonês.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_12",
+  "approved": true,
+  "summary": "Versão alternativa da volta à padaria. c0_m054_12_015 era a mais arriscada: agora diz que se poupa o trabalho de achar Shao para pedir licença.",
+  "issues": [
+   {
+    "line_id": "c0_m054_12_015",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'tracking down Shao and his botched show' não se entende. Sugestão: It saves us the bother of hunting down Shao, who made a mess of the job, to ask their leave.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m062_02",
+  "approved": true,
+  "summary": "Três falas curtas na padaria movimentada, sujeito e tom corretos.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m062_01",
+  "approved": true,
+  "summary": "Placas, estalagem e avisos da entrega de pães. c0_m062_01_017 é a mais arriscada: １つも配ってない vira 'haven't handed out a single loaf', sem perder a bronca.",
+  "issues": [
+   {
+    "line_id": "c0_m062_01_013",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'I expect' soa britânico. Sugestão: Um, I bet Edgar's wondering about us, so I'd like to stop by his shop once...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m062_01_016",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'we've got to' está na lista de britanismos do pedido. Sugestão: Right, we have to go to Dogana and see the Viscount.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m062_01_018",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'I fancy' é britanismo. Sugestão: I'd say we could stand to hand out a bit more, but I did leave it to your judgment.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m062_01_020",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'a fair bit' é britanismo. Sugestão: We've handed out a good amount of bread.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_13",
+  "approved": true,
+  "summary": "Desfile do pão e pregão de McBain. c0_m054_13_021 é a mais arriscada: diversão acima de técnica na propaganda, dito com clareza em 'fun matters more than skill'.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m159_01",
+  "approved": true,
+  "summary": "Chegada, Alanna e Elise. c2_m159_01_032 é a mais arriscada: o segredo de McBain é querer brincar sem os meninos, e o inglês mantém essa lógica infantil de Forte.",
+  "issues": [
+   {
+    "line_id": "c2_m159_01_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'we're at yours' é decalque de こちらこそ e não é inglês. Sugestão: Th-the pleasure's ours... how very kind of you to say so.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_14",
+  "approved": true,
+  "summary": "Espera pelo chamado do castelo. c0_m054_14_004 é a mais arriscada: Forte esqueceu o objetivo, e 'what we're after' deixa a piada intacta.",
+  "issues": [
+   {
+    "line_id": "c0_m054_14_006",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'It's whether we stand out' é decalque. Sugestão: The point is whether our playing gets us noticed",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c0_m054_14_007",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Fecha a frase de 006 em inglês natural. Sugestão: and whether the castle sends for us or not.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_02",
+  "approved": true,
+  "summary": "Passeio por Pig Nose e Pig Tail. c2_m159_02_034 é a mais arriscada: 'quite the opposite' diz que essas duas pontas são o que não foi alterado, sem revelar a origem de Elise.",
+  "issues": []
+ },
+ {
+  "scene_id": "c0_m054_15",
+  "approved": true,
+  "summary": "Gratificação e ideia de levar pão a Mousse. c0_m054_15_032 é a mais arriscada: a razão de McBain (ver a realidade antes de ir à corte) está inteira.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m159_03",
+  "approved": true,
+  "summary": "Palco, quarto e brasão de Leone. c2_m159_03_011 é a mais arriscada: 'I had ties here' não entrega que Elise nasceu na ilha.",
+  "issues": [
+   {
+    "line_id": "c2_m159_03_030",
+    "kind": "voice",
+    "detail": "CORRIGIDO: Aqui nada foi feito ainda: やった é alegria, não 'We did it'. Sugestão: All right!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_04",
+  "approved": true,
+  "summary": "McBain pega Shao. c2_m159_04_024 é a mais arriscada: o provérbio vira 'Good fortune comes knocking where folks smile', na voz de Shao fugindo da bronca.",
+  "issues": [
+   {
+    "line_id": "c2_m159_04_001",
+    "kind": "voice",
+    "detail": "CORRIGIDO: やったね pela sorte de achar a pedra, não por um feito. Sugestão: Isn't this great!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_08",
+  "approved": true,
+  "summary": "Rachel incentiva Una em sussurros. c2_m159_08_010 é a mais arriscada: usa o bordão fixado 'leave it to me, kid', sem acrescentar romance.",
+  "issues": [
+   {
+    "line_id": "c2_m159_08_026",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to'. Sugestão: Come on, we have to catch up with Grandpa.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_05",
+  "approved": true,
+  "summary": "Caranguejo e rocha com o brasão. c2_m159_05_029 é a mais arriscada: Una diz que Elise é da ilha, como o japonês, depois do comentário de Forte.",
+  "issues": [
+   {
+    "line_id": "c2_m159_05_008",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'properly' está na lista de britanismos. Sugestão: But then on the ship we ran smack into Mr. Brion, and he's going to give us a real recommendation.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m159_05_023",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to'. Sugestão: This time we have to save her!",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_06",
+  "approved": true,
+  "summary": "Elise permite quebrar a rocha. c2_m159_06_013 é a mais arriscada: preferir ser útil a vê-la destruída para os ricos, com o motivo inteiro.",
+  "issues": [
+   {
+    "line_id": "c2_m159_06_005",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'properly'. Sugestão: Aye, forgive me. I never explained it all to you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m159_06_009",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 'No, please...' soa como súplica para não quebrar e contradiz a fala seguinte. Sugestão: No, not at all...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m159_06_014",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Is that how it is' é decalque de そうか. Sugestão: So that's how you feel...",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m159_07",
+  "approved": true,
+  "summary": "Elise cede a pedra e pede a peça. c2_m159_07_005 é a mais arriscada: o direito é de quem guarda lembranças, não de quem comprou a ilha.",
+  "issues": [
+   {
+    "line_id": "c2_m159_07_003",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: Decalque de 私なんかに聞かれても. Sugestão: What? It is hardly for someone like me to say...",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m159_07_008",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'If it is people like all of you' é decalque. Sugestão: With people like you, I am sure Leone himself would be glad. Please, take it with you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "c2_m159_07_017",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to'. Sugestão: That said, we haven't mastered the piece yet, so we need to practice hard.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m163_01",
+  "approved": true,
+  "summary": "Discursos e bate-boca no saguão. c2_m163_01_005 é a mais arriscada: a grosseria do prefeito é proposital e a resposta 'How very vulgar' continua fazendo sentido.",
+  "issues": [
+   {
+    "line_id": "c2_m163_01_018",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 生き馬の目を抜く traduzido ao pé da letra. Sugestão: Dear me, dear me. The world of trade is a cutthroat one, where they'd steal the teeth right out of your head.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_16",
+  "approved": true,
+  "summary": "Marinheiro pede caminho e o capitão convoca a trupe. c0_m054_16_029 é a mais arriscada: 'He's swallowed the bait' diz que o plano pegou o Duque.",
+  "issues": [
+   {
+    "line_id": "c0_m054_16_014",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to'. Sugestão: Bread it is, then. We have to get it to them quickly, or it's just too cruel.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m163_02",
+  "approved": true,
+  "summary": "Convite de Galenno e saudação de Breger. c2_m163_02_026 é a mais arriscada: Breger diz não conhecer Slade, sem sugerir nada além.",
+  "issues": [
+   {
+    "line_id": "c2_m163_02_010",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to' e 'properly'. Sugestão: We promised Miss Elise we'd play \"{ITEM}.\" We have to practice it until we have it down.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c0_m054_17",
+  "approved": true,
+  "summary": "Antes da audiência, marinheiros no castelo. c0_m054_17_005 é a mais arriscada: o sujeito é oculto e 'That's the furthest thing from my mind' não inventa quem sabe o quê.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m163_03",
+  "approved": true,
+  "summary": "Galenno lista as estranhezas. c2_m163_03_028 com 029 é a mais arriscada: a hipótese de Una fica marcada como hipótese ('Maybe').",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m163_04",
+  "approved": true,
+  "summary": "Despedida curta do embaixador. c2_m163_04_003 é a mais arriscada: o recado é alheio e leva à recepção, sentido mantido; as demais repetem 163_03.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m163_05",
+  "approved": true,
+  "summary": "Ensaio e apresentação de Roland. c2_m163_05_009 é a mais arriscada: a canção ouvida como acalanto está clara e a voz rude não perde o fato.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m163_06",
+  "approved": true,
+  "summary": "Bilhete de Roland e a farinha sumida. c2_m163_06_012 é a mais arriscada: a padaria que fechou porque levaram tudo, ligação certa com o lote anterior.",
+  "issues": [
+   {
+    "line_id": "c2_m163_06_019",
+    "kind": "voice",
+    "detail": "CORRIGIDO: 'got to'. Sugestão: Anyway, let's find Miss Elise. We have to give her the note.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "c2_m168_01",
+  "approved": true,
+  "summary": "Comida desviada e o pai de Elise. c2_m168_01_027 é a mais arriscada: ela diz não perdoar o chefe, que é o próprio pai, e a fala seguinte sustenta a revelação.",
+  "issues": []
+ },
+ {
+  "scene_id": "c2_m168_02",
+  "approved": true,
+  "summary": "Roland admite amar Elise. c2_m168_02_012 com 013 é a mais arriscada: ele quer dizer que ela não tem culpa e tirá-la da ilha, sem afirmar que já disse.",
+  "issues": [
+   {
+    "line_id": "c2_m168_02_010",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'That girl, see' para アイツ soa como 'aquela pessoa'. Sugestão: See, she loved Rytom's woods and sea more than anybody!",
+    "blocks_approval": false
+   }
+  ]
+ }
+]
