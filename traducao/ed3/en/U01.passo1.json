@@ -1,0 +1,482 @@
+[
+ {
+  "scene_id": "w_004_tx01",
+  "summary": "Huck's notebook index, the equipment type lines shown under an item name, and key item descriptions up to the lentils.",
+  "tone_profile": "terse item text",
+  "beats": [],
+  "invariants": [
+   "The goods descriptions keep their facts: 10,000th party, Raspa to the mayor of Arude, Julio's marble."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_004_tx02",
+  "summary": "Descriptions of the late key items (Ethos's medicine, Carrack's letter, jail key, fig) and one line for every spell.",
+  "tone_profile": "terse item text",
+  "beats": [],
+  "invariants": [
+   "Each spell says exactly its effect and target; HP and VP stay."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_batalha",
+  "summary": "Retreat question, forced retreat, enemy appearance formats and the win or loss lines.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "The %s and %c codes stay in order."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_capitulos",
+  "summary": "Nine chapter headers, listed from the last to the prologue, number and title on two short lines.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Titles stay in two lines of twelve letters."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_itens01",
+  "summary": "Key items and books: the Saphy volumes, the sword primers, keys, letters and the top rings.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Rings of one family share one mold with Roman numerals."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_itens02",
+  "summary": "Armor side of the inventory: rings, shields, cloaks, robes, armor and clothes.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Different Japanese names stay different in English."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_itens03",
+  "summary": "Weapon names, from the gold pendant to the plain dagger.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Names match the series table and the short labels."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_magias",
+  "summary": "The twenty-seven spell names as they appear in the list.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Heal I, Heal II and Heal All stay distinct."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_menu01",
+  "summary": "Battle action help boxes, settings labels and the main menu words.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Help text says which zone or side each action touches."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_menu02",
+  "summary": "Window and speed options, sound and graphics settings, title menu and shop verbs.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Format codes stay; every label fits its box."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_nomes",
+  "summary": "Names of the nine people who can join the party.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Same names as in the dialogue."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_paises",
+  "summary": "The eight country labels on the world map.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Falcom spellings of the nations."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_sistema",
+  "summary": "Game title, Windows error boxes and save data messages.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Plain technical English with codes kept."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_status01",
+  "summary": "Stat names, equipment category headings, remove commands and level up line.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Stat columns keep their positions."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "x_status02",
+  "summary": "Stat change lines, battle results and the six letter column headers.",
+  "tone_profile": "terse interface",
+  "beats": [],
+  "invariants": [
+   "Numbers stay aligned after the labels."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_mapas01",
+  "summary": "Place labels of the first stretch: Ragpick, Crystal Lake, Laguna, the ships, Neeri, Arude and Negar Island.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Two part names keep place on top and spot below."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_mapas02",
+  "summary": "Labels from Citta through Nelva, Tyuyell, Dice, Darts, Bolt and Amdera to Sifur.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Sharine labels keep the element name first."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_mapas03",
+  "summary": "Labels of Phenthe, Oldos and Ghidona: Haizen, the Holy City quarters, Holk, the desert, Baraka and Ghidonel.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Forts, checkpoints and floors stay distinct."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_mapas04",
+  "summary": "Rood and its castle, Isabel's Tower, and the single line names of the travel map.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Underground passage and maze stay different places."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_mapas05",
+  "summary": "The rest of the travel map names, with one unknown entry shown as a question mark.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Travel map names equal the area labels."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_monstros01",
+  "summary": "First list of monster names, field beasts and coined creatures.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "One English name per monster."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_monstros02",
+  "summary": "Second list of monster names, sea and desert creatures and the undead.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "One English name per monster."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_monstros03",
+  "summary": "Last enemies: imps, Levas, Queen Isabel, Astabel and the Death Wraith.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Levas and Queen Isabel keep their dialogue names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes01",
+  "summary": "Speaker labels for Ragpick villagers and the first people on the road to the Sharine of Deane.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Mayor Torta has one spelling despite the typo in one label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes02",
+  "summary": "Speaker labels for the voyage people, sailors, passengers and merchants.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Job plus name keeps one mold."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes03",
+  "summary": "Speaker labels around Neeri, Negar and the road on, with Goose and Shara by name.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Titles such as Sailor, Fisherman and Old stay consistent."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes04",
+  "summary": "Speaker labels of Menarth: miners, villagers, soldiers and court figures.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Miners share one mold."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes05",
+  "summary": "Speaker labels further along the pilgrimage, including book titles that act as speakers.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Book titles use the dialogue wording in double angle brackets."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes06",
+  "summary": "Speaker labels for Bolt and its casino, townsfolk and staff.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Casino jobs stay distinct."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes07",
+  "summary": "Speaker labels for bridge keepers, guides and townsfolk on the Three Capitals Bridge side.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Bridge keepers share one mold."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes08",
+  "summary": "Speaker labels including voices heard off screen and fishermen and masters.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "A voice label names the same person as the body label."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes09",
+  "summary": "Speaker labels for the Udor stretch and the Lost Woods, with Kazim and the bandits.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Identities hidden in the story are not revealed by labels."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes10",
+  "summary": "Speaker labels for Phenthe: royals, masters, shopkeepers and soldiers.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Royal titles as in the dialogue."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes11",
+  "summary": "Speaker labels for late townsfolk, nurses, doctors and innkeepers.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Job plus name keeps one mold."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes12",
+  "summary": "Speaker labels for Oldos priests, officials and border people.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Priest and Chief Priest stay distinct."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes13",
+  "summary": "Speaker labels for Ghidona: merchants, arena people and the masked panther.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Black Panther label does not name Stella."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes14",
+  "summary": "Speaker labels for the arena and the combined labels of the party.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Combined labels list the same names."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes15",
+  "summary": "Speaker labels for the late game, voices, snoring and someone stirring.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Voice labels match their owners."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes16",
+  "summary": "Developer room staff names and joke speakers.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Staff surnames are romanized plainly."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "y_nomes17",
+  "summary": "The last few speaker labels, shopkeepers and masters of the closing areas.",
+  "tone_profile": "name labels",
+  "beats": [],
+  "invariants": [
+   "Same molds as earlier lists."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_103_tx",
+  "summary": "Three volumes of a breezy, self-important sword manual by Bunkerhook IV, who hedges his own promise.",
+  "tone_profile": "breezy boastful manual",
+  "beats": [],
+  "invariants": [
+   "The comic hedging and the repeated closing formula stay."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_104_tx",
+  "summary": "Opening of the Saphy serial: who she is, her rival Brad and the duel between two noble houses.",
+  "tone_profile": "storybook romance narration",
+  "beats": [],
+  "invariants": [
+   "The first line and the recurring praise sentences use the approved English."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_105_tx",
+  "summary": "The duel ends with a hidden crossbowman, Brad saves her, and Saphy goes home to Amethys and a recurring nightmare.",
+  "tone_profile": "storybook romance narration",
+  "beats": [],
+  "invariants": [
+   "Amethys is a little boy; the nightmare is her childhood memory of a death."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_106_tx",
+  "summary": "Saphy wakes, gets a summons to the king's tournament and beats Brad with a patient feint.",
+  "tone_profile": "storybook romance narration",
+  "beats": [],
+  "invariants": [
+   "She hides her father's sword; the reason is not said yet."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_107_tx",
+  "summary": "Saphy holds the sword to King Topaz, who ordered her father's death, and gives up revenge.",
+  "tone_profile": "storybook romance narration",
+  "beats": [],
+  "invariants": [
+   "Sylphing is the sword name; Brad's warning is repeated word for word."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_108_tx",
+  "summary": "Huck's notebook: country index in his scrawl, essays on the Sharines, witch places, the Crimson Flame and a debt list.",
+  "tone_profile": "scholarly but personal notes",
+  "beats": [],
+  "invariants": [
+   "Creditor names Gotch, Dotch and Atch are a rhyming joke."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_109_tx",
+  "summary": "Gerd's prophecies by country with Huck's earnest comments and the book about her.",
+  "tone_profile": "earnest notes around solemn verse",
+  "beats": [],
+  "invariants": [
+   "Prophecy verses use the fixed English; the mountain stays literal."
+  ],
+  "cjk_notes": []
+ },
+ {
+  "scene_id": "w_110_tx",
+  "summary": "Remaining countries, the Lupinus book and the last prophecy.",
+  "tone_profile": "earnest notes around solemn verse",
+  "beats": [],
+  "invariants": [
+   "Last prophecy and the shared blood line are word for word; nobody is identified."
+  ],
+  "cjk_notes": []
+ }
+]

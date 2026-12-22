@@ -1,0 +1,369 @@
+[
+ {
+  "scene_id": "w_004_tx01",
+  "approved": true,
+  "summary": "Item text is faithful and short; type labels match the status screen. Riskiest is w_004_tx01_032: 通過者１万組目 is the 10,000th party, not person, and the English keeps that.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_004_tx02",
+  "approved": true,
+  "summary": "Every spell line states effect and target. Riskiest is w_004_tx02_017: 最低ＨＰの仲間を後方に脱出させる moves the weakest ally to the rear, and 'Gets the companion with the least HP safely to the rear' says exactly that.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_batalha",
+  "approved": true,
+  "summary": "Codes in order, short lines. Riskiest is x_batalha_004: two names joined by the %c%s pair still read correctly before 'appeared'.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_capitulos",
+  "approved": true,
+  "summary": "Titles fit twelve letters; only chapter 4 lost the sacred beast of the glossary. Riskiest is x_capitulos_006: 幻影 over the Three Capitals Bridge as 'Phantom Span' keeps illusion and bridge.",
+  "issues": [
+   {
+    "line_id": "x_capitulos_005",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: 聖獣の住む森: o glossário fixa 'sacred beast' para o título do capítulo 4, e a fera sumiu; 12 letras exatas. Sugestão: Chapter 4 {F16}Sacred Beast",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "x_itens01",
+  "approved": true,
+  "summary": "Names match the series table and short labels. Riskiest is x_itens01_012: 'Sword Primer 3' is shorter than the book title because 'Swordsman's Primer 3' does not fit 16 columns.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_itens02",
+  "approved": true,
+  "summary": "All equipment names match the series table, rings share one mold. Riskiest is x_itens02_014: 'Patience Shield' is the mandatory short label for 忍耐の盾.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_itens03",
+  "approved": true,
+  "summary": "Weapon names match the series table. Riskiest is x_itens03_016: 'White-Silver Rod' is the mandatory list form of 白銀の杖.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_magias",
+  "approved": true,
+  "summary": "Spell names match the series table and stay distinct. Riskiest is x_magias_002: ＶＰ消費 as 'VP Drain' is the enemy-side effect described in w_004_tx02_026.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_menu01",
+  "approved": true,
+  "summary": "Help boxes say which zone or side each action touches. Riskiest is x_menu01_005: the three effects of guarding (less damage, no knock back) are all there.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_menu02",
+  "approved": true,
+  "summary": "Options and shop verbs are short and aligned id by id, including x_menu02_014 flagged as possibly shifted: it is 普通 = Normal.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_nomes",
+  "approved": true,
+  "summary": "Names equal the dialogue. Riskiest is x_nomes_001: アルフレッド stays Alfred, distinct from Alf in x_nomes_009.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_paises",
+  "approved": true,
+  "summary": "Falcom spellings. Riskiest is x_paises_005: フュエンテ is Phenthe, as in the dialogue.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_sistema",
+  "approved": true,
+  "summary": "Plain technical English with codes kept. Riskiest is x_sistema_014: ハングアップの痕跡 is a trace of a previous hang, and the message asks whether to resume.",
+  "issues": []
+ },
+ {
+  "scene_id": "x_status01",
+  "approved": true,
+  "summary": "Stat and category names match the item screens; x_status01_015 flagged as shifted is correct (装飾品 = Accessory). Riskiest is x_status01_031, where the magic kind is filled in by %s.",
+  "issues": [
+   {
+    "line_id": "x_status01_031",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 種別: %s魔法 é o mesmo rótulo de w_004_tx02, que escreve 'Type: Attack Magic' com maiúscula. Sugestão: %c%c<<%s>>%c  Type: %s Magic%c%s",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "x_status02",
+  "approved": true,
+  "summary": "Columns consistent; Guard in x_status02_020 is forced by six columns (Defense has seven). Riskiest is x_status02_015: 魔防御 as 'Resist' is the only six-column word that does not collide with Magic.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_mapas01",
+  "approved": true,
+  "summary": "Labels follow the series places. Riskiest is y_mapas01_008: the road and the Rudera gate keep one line each.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_mapas02",
+  "approved": true,
+  "summary": "Sharine labels keep the element first and castle floors are distinct. Riskiest is y_mapas02_026: 'Serpent's Backbone' is the mandatory short label.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_mapas03",
+  "approved": true,
+  "summary": "Forts, floors and checkpoints are distinct; the Oldos quarters and Urgit's house needed alignment. Riskiest is y_mapas03_024: キャラック邸 as 'Carrack Hall' fits twelve letters.",
+  "issues": [
+   {
+    "line_id": "y_mapas03_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 町区画: as falas aprovadas dizem 'districts' (c4_090_np01_037), não 'ward'. Sugestão: Town{N}District",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "y_mapas03_011",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: 神官区画: as falas aprovadas dizem sempre 'priests' district'. Sugestão: Priests'{N}District",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "y_mapas03_036",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ウルギット邸 e キャラック邸 (y_mapas03_024, 'Carrack Hall') são a mesma coleção; 'Carrack Manor' não cabe. Sugestão: Ghidonel{N}Urgit Hall",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "y_mapas04",
+  "approved": true,
+  "summary": "Rood and tower labels are distinct. Riskiest is y_mapas04_015: 天儀室 is 'Orrery Room' because 'Orrery Chamber' has 14 letters and the limit is 12.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_mapas05",
+  "approved": true,
+  "summary": "Travel map names equal the area labels. Riskiest is y_mapas05_016: the unknown entry stays a question mark.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_monstros01",
+  "approved": true,
+  "summary": "Monster names match the series table. Riskiest is y_monstros01_018: 'Monkey Family' is the mandatory short label for 親子ザル.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_monstros02",
+  "approved": true,
+  "summary": "Monster names match the series table. Riskiest is y_monstros02_016: 'Giant Hermit' is the mandatory short label.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_monstros03",
+  "approved": true,
+  "summary": "Boss names equal the dialogue names. Riskiest is y_monstros03_004: イザベル王妃 is Queen Isabel as spoken.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes01",
+  "approved": true,
+  "summary": "Labels match the series list. Riskiest is y_nomes01_004: トリタ is the original's typo for トルタ, so Mayor Torta is right.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes02",
+  "approved": true,
+  "summary": "Job-plus-name mold holds. Riskiest is y_nomes02_029: この場のみんな as 'Everyone' is what the label means.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes03",
+  "approved": true,
+  "summary": "Matches the series list. Riskiest is y_nomes03_001: ジーン is 'Gene' as already approved in c0_102_ev_008, distinct from the label Granny Gene.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes04",
+  "approved": true,
+  "summary": "Miners and court titles consistent. Riskiest is y_nomes04_019: the book label drops 'The' so that the title in <<>> fits 45 columns.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes05",
+  "approved": true,
+  "summary": "Matches the series list. Riskiest is y_nomes05_028: the plural soldiers label stays plural.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes06",
+  "approved": true,
+  "summary": "Casino and town labels match the series list. Riskiest is y_nomes06_021: ひつじ is the animal speaking, 'Sheep'.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes07",
+  "approved": true,
+  "summary": "Matches the series list. Riskiest is y_nomes07_015: ボーイ in the Dice casino is a waiter, not a boy.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes08",
+  "approved": true,
+  "summary": "Voice labels name the same people as body labels. Riskiest is y_nomes08_033: ローディの声 is Lodi's Voice.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes09",
+  "approved": true,
+  "summary": "Hidden identities are not revealed. Riskiest is y_nomes09_039: the label is plain Kazim, as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes10",
+  "approved": true,
+  "summary": "Royals and masters match the dialogue. Riskiest is y_nomes10_001: the voice label keeps the full illusionist title.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes11",
+  "approved": true,
+  "summary": "Matches the series list; book labels use the dialogue titles. Riskiest is y_nomes11_012: 'The Daring Wildcat' is the title the dialogue shows.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes12",
+  "approved": true,
+  "summary": "Priest and Chief Priest stay distinct. Riskiest is y_nomes12_013: the voice label keeps Chief Priest Raison.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes13",
+  "approved": true,
+  "summary": "Black Panther label does not name Stella; matches the series list. Riskiest is y_nomes13_036: ナジェ stays Nadje.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes14",
+  "approved": true,
+  "summary": "Combined labels list the same names. Riskiest is y_nomes14_032: 砂漠の黒豹 is the alias only, no identity leak.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes15",
+  "approved": true,
+  "summary": "Staff surnames plain, matches the series list. Riskiest is y_nomes15_006: 男の気配 as 'Someone Stirring' is the approved series wording.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes16",
+  "approved": true,
+  "summary": "Matches the series list. Riskiest is y_nomes16_023: ゲルド is Gerd, as in the books.",
+  "issues": []
+ },
+ {
+  "scene_id": "y_nomes17",
+  "approved": true,
+  "summary": "Late labels match the series list. Riskiest is y_nomes17_015: the Rite title equals the one the narration quotes in c8_064_ev_004.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_103_tx",
+  "approved": true,
+  "summary": "The boastful, self-hedging manual voice and the repeated closing formula survive. Riskiest is w_103_tx_001: まちがいはないと思う、多分 keeps the comic double hedge.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_104_tx",
+  "approved": true,
+  "summary": "Storybook narration; lines quoted in the approved dialogue must be word for word, and one was not. Riskiest is w_104_tx_017: the star and Milky Way image is in the Japanese and is kept without extra ornament.",
+  "issues": [
+   {
+    "line_id": "w_104_tx_003",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c0_057_ev_032, já aprovado. Sugestão: {LIMPA}Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "w_104_tx_008",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 新月の晩 com 月夜 em w_104_tx_013 e 月光 em 014: 'no moon' cria contradição; aqui é a lua nova em fio. Sugestão: {x18}-- A Certain Duel --{x1F}{N}Saphy and Brad first met on a bitterly cold night beneath a thin new moon.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "w_105_tx",
+  "approved": true,
+  "summary": "Duel, homecoming and nightmare read as a told story; Amethys is a little boy. Riskiest is w_105_tx_007: who shot, who stopped Saphy and who loses his title are all in the right hands.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_106_tx",
+  "approved": true,
+  "summary": "Summons and rematch are clear. Riskiest is w_106_tx_013: the feint and the conditioned response are explained as in the Japanese.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_107_tx",
+  "approved": true,
+  "summary": "Revenge renounced, sword named Sylphing, Brad's warning repeated word for word. Riskiest is w_107_tx_003: the king, not the swordsman, gives the order, and the English says so.",
+  "issues": []
+ },
+ {
+  "scene_id": "w_108_tx",
+  "approved": true,
+  "summary": "Private notes with rhyming creditors; the Sharine list must echo the approved book in c0_044. Riskiest is w_108_tx_019: アコヤ貝の養殖 in the peat pool as pearl oysters is what the text says.",
+  "issues": [
+   {
+    "line_id": "w_108_tx_010",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesma frase do livro aprovado em c0_044_ev01_037-038. Sugestão: Deane, which governs water; Tegra, the pillar of the earth; Ignis, guardian of flame; Sifur, master of the wind. And Oldos of the sky, which rules over the other four Sharines.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "w_109_tx",
+  "approved": true,
+  "summary": "Prophecy verses use the fixed English; Huck copies the book approved in c3_061, so those three paragraphs must match it. Riskiest is w_109_tx_009: the age arithmetic (18 then, 38 now) is kept as written.",
+  "issues": [
+   {
+    "line_id": "w_109_tx_015",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_061_ev01_038, já aprovado. Sugestão: \"The mountain of woe shall rise from the sea and turn the capital to rubble.\" These words of Gerd's survive along the east coast of Menarth and all across Ambisch. Scholars take the mountain that rises from the sea to mean a new island thrown up by an earthquake.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "w_109_tx_016",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_061_ev01_039, já aprovado. Sugestão: \"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo.\" These words survive throughout nearly all of Menarth. Here, too, a mountain is named as the source of the evil, but unlike the former mountain, this one defies interpretation.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "w_109_tx_017",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: Mesmo japonês de c3_061_ev01_040, já aprovado. Sugestão: There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "w_110_tx",
+  "approved": true,
+  "summary": "Last prophecy is word for word and nobody is identified. Riskiest is w_110_tx_006: the shared-blood sentence equals c4_086_ev_006.",
+  "issues": [
+   {
+    "line_id": "w_110_tx_005",
+    "kind": "continuity",
+    "detail": "CORRIGIDO: ２人の王の力による、新しい国造りを願ったのだ é a mesma frase de c4_086_ev_005. Sugestão: At first the land was ruled from its capital, the castle of Haizen in the north, but when twin princes were born, a residence was built in Holk as well and the land was parted. It was hoped that the power of two kings would build a new kind of country.",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

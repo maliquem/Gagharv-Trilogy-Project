@@ -797,7 +797,7 @@
 | `c8_122_ev` | `c8_122_ev.json` | dialogo | - | 9 | 100 | revisado |
 | `c8_126_ev` | `c8_126_ev.json` | dialogo | - | 32 | 584 | revisado |
 | `c8_130_ev` | `c8_130_ev.json` | dialogo | - | 22 | 560 | revisado |
-| `w_004_tx01` | `w_004_tx01.json` | dialogo | - | 40 | 927 | lint_ok |
+| `w_004_tx01` | `w_004_tx01.json` | dialogo | - | 40 | 927 | revisado |
 | `w_004_tx02` | `w_004_tx02.json` | dialogo | - | 27 | 420 | lint_ok |
 | `w_103_tx` | `w_103_tx.json` | dialogo | - | 8 | 661 | lint_ok |
 | `w_104_tx` | `w_104_tx.json` | dialogo | - | 19 | 1046 | lint_ok |

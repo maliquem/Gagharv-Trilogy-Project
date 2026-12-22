@@ -1,0 +1,1434 @@
+w_004_tx01_001	Read{N}
+w_004_tx01_002	Use{N}
+w_004_tx01_003	The White Witch
+w_004_tx01_004	The Sharines
+w_004_tx01_005	Witch Places
+w_004_tx01_006	The Crimson Flame
+w_004_tx01_007	Other Notes
+w_004_tx01_008	View{N}
+w_004_tx01_009	{x18}<<{ITEM}>>{x1F}  Type: Dagger{N}
+w_004_tx01_010	{x18}<<{ITEM}>>{x1F}  Type: Longsword{N}
+w_004_tx01_011	{N}A rusted sword, transformed by the power of{N}the silver dagger. It can unleash lightning.
+w_004_tx01_012	{x18}<<{ITEM}>>{x1F}  Type: Staff{N}
+w_004_tx01_013	{N}Lap's staff, transformed by the power of the{N}silver dagger. It can use Purify Magic.
+w_004_tx01_014	{x18}<<{ITEM}>>{x1F}  Type: Rod{N}
+w_004_tx01_015	{x18}<<{ITEM}>>{x1F}  Type: Spear{N}
+w_004_tx01_016	{x18}<<{ITEM}>>{x1F}  Type: Bow{N}
+w_004_tx01_017	{x18}<<{ITEM}>>{x1F}  Type: Knuckles{N}
+w_004_tx01_018	{x18}<<{ITEM}>>{x1F}  Type: Pendant{N}
+w_004_tx01_019	{x18}<<{ITEM}>>{x1F}  Type: Light Armor{N}
+w_004_tx01_020	{x18}<<{ITEM}>>{x1F}  Type: Heavy Armor{N}
+w_004_tx01_021	{x18}<<{ITEM}>>{x1F}  Type: Robe{N}
+w_004_tx01_022	{x18}<<{ITEM}>>{x1F}  Type: Cloak{N}
+w_004_tx01_023	{x18}<<{ITEM}>>{x1F}  Type: Shield{N}
+w_004_tx01_024	{x18}<<{ITEM}>>{x1F}  Type: Gauntlet{N}
+w_004_tx01_025	{x18}<<{ITEM}>>{x1F}  Type: Ring{N}
+w_004_tx01_026	{x18}<<{ITEM}>>{x1F}  Type: Accessory{N}
+w_004_tx01_027	{x18}<<{ITEM}>>{x1F}  Type: Other Gear{N}
+w_004_tx01_028	{x18}<<{ITEM}>>{x1F}{N}You can't use this here.
+w_004_tx01_029	{x18}<<{ITEM}>>{x1F}{N}
+w_004_tx01_030	A dagger, the proof of a pilgrimage.{N}It also serves as a travel pass.
+w_004_tx01_031	A pretty ball of glass.{N}(Julio's treasure.)
+w_004_tx01_032	A prize for being the 10,000th party to cross{N}the Three Capitals Bridge. Use unknown.
+w_004_tx01_033	A medicine that cures any cold on the spot.
+w_004_tx01_034	A letter from Mayor Raspa of Neeri to the{N}mayor of Arude.
+w_004_tx01_035	Food for seals. It seems to be made from{N}fish and shellfish.
+w_004_tx01_036	Works wonders on seasickness. Always kept{N}aboard the Hawk's Talon.
+w_004_tx01_037	A red jewel that is grown in peat.
+w_004_tx01_038	Wheat boiled once and then dried.{N}It keeps well and makes good travel rations.
+w_004_tx01_039	An old ring bearing the crest of Ambisch.
+w_004_tx01_040	Lentils that grow even in barren soil.{N}You can eat them, too.
+w_004_tx02_001	Medicine that Old Ethos prepared for Lodi.
+w_004_tx02_002	A letter Carrack wrote to make peace with his{N}elder brother.
+w_004_tx02_003	The key to the cell where the queen is held.
+w_004_tx02_004	A rare, wild-grown fig.
+w_004_tx02_005	{x18}<<{MAGIA}>>{x1F}  Type: Attack Magic{N}
+w_004_tx02_006	Calls up bees to attack the target.
+w_004_tx02_007	Sends blades of vacuum flying at an enemy.
+w_004_tx02_008	{x18}<<{MAGIA}>>{x1F}  Type: Support Magic{N}
+w_004_tx02_009	Puts an enemy to sleep.
+w_004_tx02_010	Leaves an enemy unable to act.
+w_004_tx02_011	{x18}<<{MAGIA}>>{x1F}  Type: Healing Magic{N}
+w_004_tx02_012	Restores one ally's HP.
+w_004_tx02_013	Restores a great deal of one ally's HP.
+w_004_tx02_014	Restores HP to every ally.
+w_004_tx02_015	Revives a companion who has fallen in battle.
+w_004_tx02_016	Restores VP to full.
+w_004_tx02_017	Gets the companion with the least HP safely{N}to the rear.
+w_004_tx02_018	Turns the one it is cast on invisible.
+w_004_tx02_019	Attacks every enemy with fire.
+w_004_tx02_020	Attacks one enemy with fire.
+w_004_tx02_021	Raises a mist that confuses the enemy.
+w_004_tx02_022	Lessens the damage taken.
+w_004_tx02_023	Raises attack power and magic power.
+w_004_tx02_024	Stops time for everyone but the caster.
+w_004_tx02_025	Damages enemies with ice.
+w_004_tx02_026	Doubles the VP the enemy uses.
+w_004_tx02_027	Halves the VP your allies use.
+x_batalha_001	Retreat?
+x_batalha_002	Can't form up.{N}Retreating.
+x_batalha_003	%s%c%s appeared.
+x_batalha_004	%s%c%s%c%s appeared.
+x_batalha_005	You won the fight.
+x_batalha_006	You were defeated.
+x_capitulos_001	Last Chapter {F16}Gentle Witch
+x_capitulos_002	Chapter 7 {F16}Pilgrim Path
+x_capitulos_003	Chapter 6 {F16}Omens Stir
+x_capitulos_004	Chapter 5 {F16}Divided Lake
+x_capitulos_005	Chapter 4 {F16}Sacred Beast
+x_capitulos_006	Chapter 3 {F16}Phantom Span
+x_capitulos_007	Chapter 2 {F16}Bolt Battle
+x_capitulos_008	Chapter 1 {F16}Tegra's Gems
+x_capitulos_009	Prologue {F16}Kid Pilgrims
+x_itens01_001	Invalid
+x_itens01_002	None
+x_itens01_003	Saphy Volume 9
+x_itens01_004	Saphy Volume 8
+x_itens01_005	Saphy Volume 7
+x_itens01_006	Saphy Volume 6
+x_itens01_007	Saphy Volume 5
+x_itens01_008	Saphy Volume 4
+x_itens01_009	Saphy Volume 3
+x_itens01_010	Saphy Volume 2
+x_itens01_011	Saphy Volume 1
+x_itens01_012	Sword Primer 3
+x_itens01_013	Sword Primer 2
+x_itens01_014	Sword Primer 1
+x_itens01_015	Huck's Notebook
+x_itens01_016	Copper Key
+x_itens01_017	Steel Key
+x_itens01_018	Iron Key
+x_itens01_019	Fig
+x_itens01_020	Jail Key
+x_itens01_021	Carrack's Letter
+x_itens01_022	Ethos's Medicine
+x_itens01_023	Soap Gift Set
+x_itens01_024	Lentil Seeds
+x_itens01_025	Alf's Ring
+x_itens01_026	Seal Food
+x_itens01_027	Raspa's Letter
+x_itens01_028	Dried Wheat
+x_itens01_029	Crimson Flame
+x_itens01_030	Seasick Medicine
+x_itens01_031	Cold Medicine
+x_itens01_032	Marble
+x_itens01_033	Silver Dagger
+x_itens01_034	Resist Ring III
+x_itens01_035	Agility Ring III
+x_itens01_036	Luck Ring III
+x_itens01_037	Resist Ring II
+x_itens01_038	Faith Charm
+x_itens01_039	Guard Ring
+x_itens01_040	Thomas's Medal
+x_itens02_001	Hairband
+x_itens02_002	Luck Ring II
+x_itens02_003	Magic Ring
+x_itens02_004	Wisdom Ring II
+x_itens02_005	Agility Ring II
+x_itens02_006	Luck Ring I
+x_itens02_007	Resist Ring I
+x_itens02_008	Agility Ring I
+x_itens02_009	Wisdom Ring I
+x_itens02_010	White Stone
+x_itens02_011	Gauntlet
+x_itens02_012	Restraint Shield
+x_itens02_013	Master's Shield
+x_itens02_014	Patience Shield
+x_itens02_015	Large Shield
+x_itens02_016	Small Shield
+x_itens02_017	Wooden Shield
+x_itens02_018	Hero's Cloak
+x_itens02_019	Sagittarius Cape
+x_itens02_020	Crest Cloak
+x_itens02_021	Veteran's Cloak
+x_itens02_022	Hemp Cloak
+x_itens02_023	Shield Robe
+x_itens02_024	Robe of Wisdom
+x_itens02_025	Evasion Robe
+x_itens02_026	Moonlight Robe
+x_itens02_027	Silk Robe
+x_itens02_028	Cotton Robe
+x_itens02_029	Master's Armor
+x_itens02_030	Chain Shirt
+x_itens02_031	Heat Haze Armor
+x_itens02_032	Plate Armor
+x_itens02_033	Martial Uniform
+x_itens02_034	Bronze Armor
+x_itens02_035	Leather Shirt
+x_itens02_036	Scale Armor
+x_itens02_037	Chain Armor
+x_itens02_038	Leather Armor
+x_itens02_039	Lucky Clothes
+x_itens02_040	Cloth Clothes
+x_itens03_001	Gold Pendant
+x_itens03_002	Steel Knuckles
+x_itens03_003	Wooden Bow
+x_itens03_004	Frost Spear
+x_itens03_005	Good-Evil Spear
+x_itens03_006	Meteor Spear
+x_itens03_007	Gale Spear
+x_itens03_008	Steel Spear
+x_itens03_009	Heaven's Rod
+x_itens03_010	Blue Pearl Rod
+x_itens03_011	Crystal Rod
+x_itens03_012	Oak Rod
+x_itens03_013	Gerd's Staff
+x_itens03_014	Mage's Staff
+x_itens03_015	Radiant Staff
+x_itens03_016	White-Silver Rod
+x_itens03_017	Ruby Staff
+x_itens03_018	Lap's Staff
+x_itens03_019	Wooden Staff
+x_itens03_020	Esperancer
+x_itens03_021	King's Cutlass
+x_itens03_022	Sylphing
+x_itens03_023	Vacuum Sword
+x_itens03_024	Ancient Sword
+x_itens03_025	Spider Knife
+x_itens03_026	Expert's Sword
+x_itens03_027	Sever Sword
+x_itens03_028	Dream Sword
+x_itens03_029	Broadsword
+x_itens03_030	Master Knife
+x_itens03_031	Summoning Knife
+x_itens03_032	Steel Sword
+x_itens03_033	Quickhand Dagger
+x_itens03_034	Iron Sword
+x_itens03_035	Flame Dagger
+x_itens03_036	Small Sword
+x_itens03_037	Sailor's Knife
+x_itens03_038	Flash Dagger
+x_itens03_039	Dagger
+x_magias_001	Saving
+x_magias_002	VP Drain
+x_magias_003	Time Stop
+x_magias_004	Force Up
+x_magias_005	Mist
+x_magias_006	Bomb
+x_magias_007	Flame
+x_magias_008	Invisibility
+x_magias_009	Teleport
+x_magias_010	Restore VP
+x_magias_011	Revive
+x_magias_012	Heal All
+x_magias_013	Heal II
+x_magias_014	Heal I
+x_magias_015	Paralyze
+x_magias_016	Purify Magic
+x_magias_017	Shield Circle
+x_magias_018	Purify
+x_magias_019	Fire
+x_magias_020	Bee Swarm
+x_magias_021	Sleep
+x_magias_022	Wind Sickle
+x_magias_023	Thunder
+x_magias_024	Shadow Bind
+x_magias_025	Warp
+x_magias_026	Spider Web
+x_magias_027	Freeze
+x_menu01_001	{LIMPA}Act against characters in the front third of the battlefield.
+x_menu01_002	{LIMPA}Act against characters anywhere on the battlefield.
+x_menu01_003	{LIMPA}Use support magic on foes or allies.{N}If none is needed, wait.
+x_menu01_004	{LIMPA}Use healing magic on allies.{N}If none is needed, wait.
+x_menu01_005	{LIMPA}Shore up your defense.{N}Take less damage,{N}and don't get knocked back.
+x_menu01_006	{LIMPA}Attack the enemy.
+x_menu01_007	{LIMPA}Choose actions automatically.
+x_menu01_008	Effects
+x_menu01_009	Clear
+x_menu01_010	Normal
+x_menu01_011	Fixed Speed
+x_menu01_012	Background
+x_menu01_013	HP Bar
+x_menu01_014	Messages
+x_menu01_015	Sound Effects
+x_menu01_016	Auto Move
+x_menu01_017	Quit
+x_menu01_018	Detail
+x_menu01_019	Volume
+x_menu01_020	Leader
+x_menu01_021	System
+x_menu01_022	Load
+x_menu01_023	Save
+x_menu01_024	Movement
+x_menu01_025	Rear
+x_menu01_026	All
+x_menu01_027	Assist
+x_menu01_028	Heal
+x_menu01_029	Guard
+x_menu01_030	Attack
+x_menu01_031	Auto
+x_menu01_032	Lineup
+x_menu01_033	Actions
+x_menu01_034	Other
+x_menu01_035	Magic
+x_menu01_036	Items
+x_menu01_037	Map
+x_menu01_038	Equip
+x_menu01_039	Tactics
+x_menu01_040	Suspend the game?
+x_menu02_001	Clear
+x_menu02_002	Design
+x_menu02_003	Normal
+x_menu02_004	Fast
+x_menu02_005	Load the RAM data?
+x_menu02_006	pia %6d%cgoa %6d
+x_menu02_007	Don't use
+x_menu02_008	Use
+x_menu02_009	Sound Effects < >
+x_menu02_010	Sound OFF
+x_menu02_011	Sound ON
+x_menu02_012	Rough
+x_menu02_013	Fair
+x_menu02_014	Normal
+x_menu02_015	Smooth
+x_menu02_016	Joystick
+x_menu02_017	Detail
+x_menu02_018	Volume
+x_menu02_019	Sound Effects
+x_menu02_020	New Game
+x_menu02_021	Continue
+x_menu02_022	{x16}Page{x17}
+x_menu02_023	%w pia
+x_menu02_024	Toss
+x_menu02_025	Yes
+x_menu02_026	Cancel
+x_menu02_027	Accept
+x_menu02_028	Exchange
+x_menu02_029	Sell
+x_menu02_030	Buy
+x_nomes_001	Alfred
+x_nomes_002	Durzel
+x_nomes_003	Joanna
+x_nomes_004	Stella
+x_nomes_005	Philly
+x_nomes_006	Morrison
+x_nomes_007	Roulet
+x_nomes_008	Lodi
+x_nomes_009	Alf
+x_paises_001	Ghidona
+x_paises_002	Oldos
+x_paises_003	Udor
+x_paises_004	Ambisch
+x_paises_005	Phenthe
+x_paises_006	Chanom
+x_paises_007	Menarth
+x_paises_008	Pholthia
+x_sistema_001	Cannot open file. Exiting.%c%s
+x_sistema_002	Legend of Heroes III: The White Witch
+x_sistema_003	Please insert the Legend of Heroes III game disc.
+x_sistema_004	Legend of Heroes III: Startup Error
+x_sistema_005	Global memory: %d{F16}
+x_sistema_006	Failed to initialize DirectInput
+x_sistema_007	Failed to initialize DirectDraw
+x_sistema_008	Could not allocate memory
+x_sistema_009	Error
+x_sistema_010	Frame rate = %d{F16}
+x_sistema_011	{x12}Bad data. Cannot load.{x17}
+x_sistema_012	{x12}Disk write failed.{x17}
+x_sistema_013	{x12}Not enough disk space.{x17}
+x_sistema_014	The game appears to have hung.{N}Resume?
+x_status01_001	Magic Def
+x_status01_002	Magic
+x_status01_003	Wisdom
+x_status01_004	Speed
+x_status01_005	Luck
+x_status01_006	Defense
+x_status01_007	Attack
+x_status01_008	None
+x_status01_009	%cMagic:
+x_status01_010	%cGear:
+x_status01_011	%c<<%s>>%c  Type: %s%c
+x_status01_012	Item
+x_status01_013	Book
+x_status01_014	Other Gear
+x_status01_015	Accessory
+x_status01_016	Ring
+x_status01_017	Gauntlet
+x_status01_018	Shield
+x_status01_019	Cloak
+x_status01_020	Robe
+x_status01_021	Heavy Armor
+x_status01_022	Light Armor
+x_status01_023	Pendant
+x_status01_024	Knuckles
+x_status01_025	Bow
+x_status01_026	Spear
+x_status01_027	Rod
+x_status01_028	Staff
+x_status01_029	Longsword
+x_status01_030	Effect:
+x_status01_031	%c%c<<%s>>%c  Type: %s Magic%c%s
+x_status01_032	Healing
+x_status01_033	Support
+x_status01_034	Attack
+x_status01_035	Remove Item
+x_status01_036	Remove Armor
+x_status01_037	Remove Weapon
+x_status01_038	%s leveled up!
+x_status01_039	Magic Def  +%2d%c
+x_status01_040	Wisdom     +%2d%c
+x_status02_001	Speed      +%2d%c
+x_status02_002	Luck       +%2d%c
+x_status02_003	Defense    +%2d%c
+x_status02_004	Level       %2d%c
+x_status02_005	Magic      ---%c
+x_status02_006	Attack     +%2d%c
+x_status02_007	Magic      +%2d%c
+x_status02_008	Attack     ---%c
+x_status02_009	%cBattle EXP earned%c%c
+x_status02_010	%cSpoils%c     %cLapica %5d Goa
+x_status02_011	Magic    ---{N}
+x_status02_012	Attack    ---{N}
+x_status02_013	Next
+x_status02_014	EXP
+x_status02_015	Resist
+x_status02_016	Magic
+x_status02_017	Wisdom
+x_status02_018	Speed
+x_status02_019	Luck
+x_status02_020	Guard
+x_status02_021	Attack
+x_status02_022	Quit
+x_status02_023	Settings
+y_mapas01_001	Ragpick{N}
+y_mapas01_002	Ragpick{N}Village Edge
+y_mapas01_003	Ragpick{N}West Field
+y_mapas01_004	Green{N}Highlands
+y_mapas01_005	Terrace Pass{N}
+y_mapas01_006	Terrace Pass{N}Fork
+y_mapas01_007	Crystal Lake{N}Path
+y_mapas01_008	Royal Road{N}Rudera Gate
+y_mapas01_009	Crystal Lake{N}Rope Bridge
+y_mapas01_010	Crystal Lake{N}
+y_mapas01_011	Gaza Cave{N}
+y_mapas01_012	Deane{N}Sharine
+y_mapas01_013	Ripple Beach{N}
+y_mapas01_014	Laguna{N}
+y_mapas01_015	Hawk's Talon{N}
+y_mapas01_016	Thalatta{N}Deck
+y_mapas01_017	Thalatta{N}Below Deck
+y_mapas01_018	{N}
+y_mapas01_019	Neeri{N}
+y_mapas01_020	Neeri{N}
+y_mapas01_021	Laguna{N}Landing
+y_mapas01_022	Neeri{N}Landing
+y_mapas01_023	Arude{N}Landing
+y_mapas01_024	Surfsound{N}Road
+y_mapas01_025	Arude{N}
+y_mapas01_026	Fir Tree{N}Plain
+y_mapas01_027	Dolphes{N}
+y_mapas01_028	Witch Coast{N}
+y_mapas01_029	Rood Castle{N}Throne Room
+y_mapas01_030	Thalatta{N}Deck
+y_mapas01_031	Thalatta{N}Below Deck
+y_mapas01_032	Tegra{N}Landing
+y_mapas01_033	Tegra{N}
+y_mapas01_034	Tegra{N}
+y_mapas01_035	Tegra{N}Sharine
+y_mapas01_036	Negar Island{N}
+y_mapas01_037	Tegra Mine{N}Basement 1
+y_mapas01_038	Tegra Mine{N}Basement 2
+y_mapas01_039	Tegra Mine{N}Basement 3
+y_mapas01_040	Pointed Cape{N}
+y_mapas02_001	Citta{N}
+y_mapas02_002	Jewel Road{N}
+y_mapas02_003	Nelva{N}Castle Town
+y_mapas02_004	Nelva{N}Castle Town
+y_mapas02_005	Nelva{N}Nelva Castle
+y_mapas02_006	Jade Road{N}
+y_mapas02_007	Twin Dragon{N}Valley
+y_mapas02_008	Topaz Coast{N}
+y_mapas02_009	Lapis Road{N}
+y_mapas02_010	Tyuyell{N}
+y_mapas02_011	Twin Dragon{N}Checkpoint
+y_mapas02_012	Tyuyell{N}Waiting Room
+y_mapas02_013	Tyuyell{N}Landing
+y_mapas02_014	Torz Road{N}
+y_mapas02_015	Dreaming{N}Road
+y_mapas02_016	Dice{N}
+y_mapas02_017	Dice{N}
+y_mapas02_018	Poison Marsh{N}
+y_mapas02_019	Darts{N}
+y_mapas02_020	Tri-Capital{N}Bridge
+y_mapas02_021	Fort Dotta{N}
+y_mapas02_022	Elsa Coast{N}
+y_mapas02_023	Bolt{N}
+y_mapas02_024	Bolt{N}
+y_mapas02_025	Bolt{N}
+y_mapas02_026	Serpent's{N}Backbone
+y_mapas02_027	Ignis{N}Sharine
+y_mapas02_028	Ignis{N}Sharine
+y_mapas02_029	Serpent's{N}Foothills
+y_mapas02_030	Amdera{N}Castle Town
+y_mapas02_031	Amdera{N}Castle 1F
+y_mapas02_032	Amdera{N}Castle 2F
+y_mapas02_033	Amdera{N}Castle B1
+y_mapas02_034	Amdera Road{N}
+y_mapas02_035	Windvale{N}Checkpoint
+y_mapas02_036	Silent{N}Forest
+y_mapas02_037	Lost Woods{N}
+y_mapas02_038	Sifur{N}Sharine
+y_mapas02_039	Angora Path{N}
+y_mapas02_040	North Heats{N}Road
+y_mapas03_001	Trif{N}Checkpoint
+y_mapas03_002	Sifur Castle{N}
+y_mapas03_003	Sifur{N}
+y_mapas03_004	Ashwood{N}
+y_mapas03_005	Grace{N}Highlands
+y_mapas03_006	Liz's House{N}
+y_mapas03_007	Haizen{N}Castle Town
+y_mapas03_008	Haizen{N}Castle 1F
+y_mapas03_009	Haizen{N}Castle 2F
+y_mapas03_010	Town{N}District
+y_mapas03_011	Priests'{N}District
+y_mapas03_012	Grand{N}Basilica
+y_mapas03_013	Basilica{N}Sharine
+y_mapas03_014	Great Holy{N}Gate
+y_mapas03_015	Great Holy{N}Gate
+y_mapas03_016	Oldos{N}
+y_mapas03_017	South Heats{N}Road
+y_mapas03_018	Heads Road{N}
+y_mapas03_019	Animal Trail{N}
+y_mapas03_020	North-South{N}Road
+y_mapas03_021	Luiz{N}Checkpoint
+y_mapas03_022	Sandview{N}Checkpoint
+y_mapas03_023	Holk{N}
+y_mapas03_024	Holk{N}Carrack Hall
+y_mapas03_025	Fort Holk{N}
+y_mapas03_026	Desert of{N}Thirst
+y_mapas03_027	Guile Road{N}
+y_mapas03_028	Desert of{N}Thirst
+y_mapas03_029	Ruins{N}
+y_mapas03_030	Ruins{N}Basement 1
+y_mapas03_031	Ruins{N}Basement 2
+y_mapas03_032	Baraka{N}
+y_mapas03_033	Baraka{N}Jail
+y_mapas03_034	Baraka{N}Arena
+y_mapas03_035	Ghidonel{N}
+y_mapas03_036	Ghidonel{N}Urgit Hall
+y_mapas03_037	Dirt{N}Checkpoint
+y_mapas03_038	Falcom{N}Dev Room
+y_mapas03_039	Dolphes{N}Tower
+y_mapas03_040	Solstice{N}Path
+y_mapas04_001	Aroza{N}
+y_mapas04_002	Gerd's Hill{N}
+y_mapas04_003	Gerd's Hill{N}
+y_mapas04_004	Unforgotten{N}Road
+y_mapas04_005	Rood{N}Castle Town
+y_mapas04_006	Rood{N}Castle Town
+y_mapas04_007	Rood Castle{N}Courtyard
+y_mapas04_008	Rood Castle{N}2nd Floor
+y_mapas04_009	Rood Castle{N}Inner Halls
+y_mapas04_010	Rood Castle{N}Passageway
+y_mapas04_011	Rood Castle{N}Dungeon Maze
+y_mapas04_012	Isabel's{N}Tower
+y_mapas04_013	Rood Castle{N}Basement
+y_mapas04_014	Isabel Tower{N}Rooftop
+y_mapas04_015	Isabel Tower{N}Orrery Room
+y_mapas04_016	Royal Road{N}
+y_mapas04_017	Green{N}Highlands
+y_mapas04_018	Ragpick{N}Village Edge
+y_mapas04_019	Ragpick{N}West Field
+y_mapas04_020	Ragpick{N}West Field
+y_mapas04_021	Rood
+y_mapas04_022	Laguna
+y_mapas04_023	Rudera
+y_mapas04_024	Aroza
+y_mapas04_025	Deane
+y_mapas04_026	Ragpick
+y_mapas04_027	Dolphes
+y_mapas04_028	Dirt Checkpoint
+y_mapas04_029	Ghidonel
+y_mapas04_030	Baraka
+y_mapas04_031	Sandview Checkpoint
+y_mapas04_032	Liz's House
+y_mapas04_033	Haizen
+y_mapas04_034	Holk
+y_mapas04_035	Fort Holk
+y_mapas04_036	Luiz Checkpoint
+y_mapas04_037	Trif Checkpoint
+y_mapas04_038	Oldos
+y_mapas04_039	Sifur
+y_mapas04_040	Ashwood
+y_mapas05_001	Windvale Checkpoint
+y_mapas05_002	Tri-Capital Bridge
+y_mapas05_003	Amdera
+y_mapas05_004	Ignis
+y_mapas05_005	Bolt
+y_mapas05_006	Darts
+y_mapas05_007	Dice
+y_mapas05_008	Twin Dragon Checkpoint
+y_mapas05_009	Tyuyell
+y_mapas05_010	Nelva
+y_mapas05_011	Citta
+y_mapas05_012	Tegra
+y_mapas05_013	Tegra Mine
+y_mapas05_014	Arude
+y_mapas05_015	Neeri
+y_mapas05_016	?
+y_mapas05_017	Dolphes Tower
+y_mapas05_018	Gerd's Hill
+y_monstros01_001	Boar
+y_monstros01_002	Giant Boar
+y_monstros01_003	Deathcargot
+y_monstros01_004	Armor Ant
+y_monstros01_005	Giant Slug
+y_monstros01_006	Strisk
+y_monstros01_007	Net Spider
+y_monstros01_008	Big Rat
+y_monstros01_009	Little Rat
+y_monstros01_010	Heavy Boa
+y_monstros01_011	Dive Eagle
+y_monstros01_012	Cordic
+y_monstros01_013	Fang Wolf
+y_monstros01_014	Quarrel
+y_monstros01_015	Land Penguin
+y_monstros01_016	Earth Attar
+y_monstros01_017	Vacuum Bear
+y_monstros01_018	Monkey Family
+y_monstros01_019	Burniner
+y_monstros01_020	Mongal
+y_monstros01_021	Dome Toad
+y_monstros01_022	Cryo Seal
+y_monstros01_023	Beetler
+y_monstros01_024	Horn Salas
+y_monstros01_025	Bazeller
+y_monstros01_026	Baze Minion
+y_monstros01_027	Poisonceps
+y_monstros01_028	Big Moth
+y_monstros01_029	Puppy Drago
+y_monstros01_030	Kerkedol
+y_monstros01_031	Gal Tiger
+y_monstros01_032	Kazim
+y_monstros01_033	Gil Bazeller
+y_monstros01_034	Heliofly
+y_monstros01_035	Floating Fish
+y_monstros01_036	Gibdeer
+y_monstros01_037	Ryukop
+y_monstros01_038	Heatbeak
+y_monstros01_039	Calmerion
+y_monstros01_040	Porcuin
+y_monstros02_001	Claw Panda
+y_monstros02_002	Floater
+y_monstros02_003	Twin Tail
+y_monstros02_004	Fuzz Bat
+y_monstros02_005	Ferricon
+y_monstros02_006	Killer Bull
+y_monstros02_007	Bubble Shrimp
+y_monstros02_008	Cure Crab
+y_monstros02_009	Lifant
+y_monstros02_010	Killer Giraffe
+y_monstros02_011	Dark Chiras
+y_monstros02_012	Hiera Crow
+y_monstros02_013	Anglar
+y_monstros02_014	Brachamel
+y_monstros02_015	High Lizard
+y_monstros02_016	Giant Hermit
+y_monstros02_017	Venom Puffer
+y_monstros02_018	Scorpinger
+y_monstros02_019	Vulture
+y_monstros02_020	Berat
+y_monstros02_021	Wooden Puppet
+y_monstros02_022	Shrimpus
+y_monstros02_023	Giant Spider
+y_monstros02_024	Curse
+y_monstros02_025	Ice Doll
+y_monstros02_026	Gal Shark
+y_monstros02_027	Tentacles
+y_monstros02_028	Galva
+y_monstros02_029	Large Curse
+y_monstros02_030	Archelon
+y_monstros02_031	Hell Gator
+y_monstros02_032	Puppet Man
+y_monstros02_033	Dark Knight
+y_monstros02_034	Lich
+y_monstros02_035	Gust Bone
+y_monstros02_036	Spirits
+y_monstros03_001	Devil Imp
+y_monstros03_002	Evil Eye
+y_monstros03_003	Levas
+y_monstros03_004	Queen Isabel
+y_monstros03_005	Astabel
+y_monstros03_006	Death Wraith
+y_nomes01_001	Julio's Father
+y_nomes01_002	Julio's Mother
+y_nomes01_003	Chris's Mother
+y_nomes01_004	Mayor Torta
+y_nomes01_005	Chris's Father
+y_nomes01_006	Mrs. Perna
+y_nomes01_007	Log
+y_nomes01_008	Item Seller Terno
+y_nomes01_009	Skoll
+y_nomes01_010	Tiana
+y_nomes01_011	Pick
+y_nomes01_012	Mayor Torta
+y_nomes01_013	Traveler
+y_nomes01_014	Minstrel
+y_nomes01_015	Julio & Chris
+y_nomes01_016	Killy
+y_nomes01_017	Old Lap
+y_nomes01_018	Shinon
+y_nomes01_019	Ciara
+y_nomes01_020	Elpo
+y_nomes01_021	Sank
+y_nomes01_022	Alto
+y_nomes01_023	Captain Morgan
+y_nomes01_024	Fam
+y_nomes01_025	Blue
+y_nomes01_026	Pholthian Soldier
+y_nomes01_027	Eelin
+y_nomes01_028	Chris
+y_nomes01_029	Sage of Deane
+y_nomes01_030	Librarian Lutos
+y_nomes01_031	Peddler Colette
+y_nomes01_032	Bashka
+y_nomes01_033	Hoze
+y_nomes01_034	Guide Grige
+y_nomes01_035	Cando Master Nuru
+y_nomes01_036	Apothecary Lina
+y_nomes01_037	Tavern Keeper Jarte
+y_nomes01_038	Cheryl
+y_nomes01_039	Captain Borol
+y_nomes01_040	Tetoh
+y_nomes02_001	Gavotte
+y_nomes02_002	Gomeri
+y_nomes02_003	Regen
+y_nomes02_004	Old Korba
+y_nomes02_005	Jupe
+y_nomes02_006	Krum
+y_nomes02_007	Roger
+y_nomes02_008	Tess
+y_nomes02_009	Tenor
+y_nomes02_010	Tumble
+y_nomes02_011	Kirill
+y_nomes02_012	Pad
+y_nomes02_013	Weaponsmith Daron
+y_nomes02_014	Mrs. Nera
+y_nomes02_015	Mayor Kariga
+y_nomes02_016	Annette
+y_nomes02_017	Lero
+y_nomes02_018	Joy
+y_nomes02_019	Gotch
+y_nomes02_020	Huck
+y_nomes02_021	Bosley
+y_nomes02_022	Tonja
+y_nomes02_023	Garton
+y_nomes02_024	Head Cook
+y_nomes02_025	Captain Silva
+y_nomes02_026	Bruto
+y_nomes02_027	Roger & Tess
+y_nomes02_028	Heston
+y_nomes02_029	Everyone
+y_nomes02_030	Heston
+y_nomes02_031	Fisherman Tobai
+y_nomes02_032	Marsha
+y_nomes02_033	Barkeep Neuro
+y_nomes02_034	Nadel
+y_nomes02_035	Gancho
+y_nomes02_036	Peddler Treda
+y_nomes02_037	Kai
+y_nomes02_038	Weaponsmith Cario
+y_nomes02_039	Dantel
+y_nomes02_040	Bolet
+y_nomes03_001	Gene
+y_nomes03_002	Balu
+y_nomes03_003	Lana
+y_nomes03_004	Thred
+y_nomes03_005	Mayor Raspa
+y_nomes03_006	Mrs. Pinika
+y_nomes03_007	Hem
+y_nomes03_008	Sumira
+y_nomes03_009	Kilma
+y_nomes03_010	Eel
+y_nomes03_011	Luna
+y_nomes03_012	Cup
+y_nomes03_013	Saji
+y_nomes03_014	Sona
+y_nomes03_015	Fisherman
+y_nomes03_016	Sailor Jim
+y_nomes03_017	Goose
+y_nomes03_018	Shara
+y_nomes03_019	Zealous Soldier
+y_nomes03_020	Flighty Soldier
+y_nomes03_021	Weaponsmith Verone
+y_nomes03_022	Cando Master Misa
+y_nomes03_023	Fisherman Yutta
+y_nomes03_024	Innkeeper Denta
+y_nomes03_025	Minke
+y_nomes03_026	Mira
+y_nomes03_027	Raima
+y_nomes03_028	Mayor Nadal
+y_nomes03_029	Mrs. Bell
+y_nomes03_030	Caretaker Palo
+y_nomes03_031	Fisherman Raba
+y_nomes03_032	Sarina
+y_nomes03_033	Havon
+y_nomes03_034	Fisherman Rick
+y_nomes03_035	Ross
+y_nomes03_036	Old Miguel
+y_nomes03_037	Boy's Voice
+y_nomes03_038	Peddler Polbe
+y_nomes04_001	Commander of the Royal Guard
+y_nomes04_002	Soldier
+y_nomes04_003	King Rudolf
+y_nomes04_004	Vice Commander
+y_nomes04_005	Emena
+y_nomes04_006	Inta
+y_nomes04_007	Warehouse Keeper Viano
+y_nomes04_008	Rim
+y_nomes04_009	Nick
+y_nomes04_010	Jessica
+y_nomes04_011	Kitero
+y_nomes04_012	Old Kevin
+y_nomes04_013	Pyle
+y_nomes04_014	Chapel Master Maul
+y_nomes04_015	Weaponsmith Jack
+y_nomes04_016	Item Seller Coil
+y_nomes04_017	Mayor Elek
+y_nomes04_018	Mrs. Scala
+y_nomes04_019	<<Hidden Treasure of Ramon the Pirate King>>
+y_nomes04_020	Sage of Tegra
+y_nomes04_021	Paste
+y_nomes04_022	Hofka
+y_nomes04_023	Miner Ben
+y_nomes04_024	Miner Mock
+y_nomes04_025	Miner Rob
+y_nomes04_026	Miner Zeil
+y_nomes04_027	Miner Siraf
+y_nomes04_028	Miner Ted
+y_nomes04_029	Miner Bolly
+y_nomes04_030	Miner Ail
+y_nomes04_031	Lobet
+y_nomes04_032	Egg
+y_nomes04_033	Yumi
+y_nomes04_034	Jinga
+y_nomes04_035	Gredo
+y_nomes04_036	Talos
+y_nomes04_037	Matari
+y_nomes04_038	Pablo
+y_nomes04_039	Mozuk
+y_nomes04_040	Goroga
+y_nomes05_001	Mayor Pogoli
+y_nomes05_002	Mrs. Canna
+y_nomes05_003	Dorim
+y_nomes05_004	Hibana
+y_nomes05_005	Toby
+y_nomes05_006	Namul
+y_nomes05_007	Old Dorito
+y_nomes05_008	Proprietress Julia
+y_nomes05_009	Menarthian Soldier
+y_nomes05_010	Auntie Susie
+y_nomes05_011	Girol
+y_nomes05_012	Bande
+y_nomes05_013	Rabad
+y_nomes05_014	Mrs. Lil
+y_nomes05_015	Urab
+y_nomes05_016	Olivia
+y_nomes05_017	Weaponsmith Atley
+y_nomes05_018	Mrs. Saliba
+y_nomes05_019	Godal
+y_nomes05_020	Chapel Master Lint
+y_nomes05_021	Monit
+y_nomes05_022	Carlo
+y_nomes05_023	Maybe
+y_nomes05_024	Tail
+y_nomes05_025	Granny Nova
+y_nomes05_026	Naple
+y_nomes05_027	Capi
+y_nomes05_028	Menarthian Soldiers
+y_nomes05_029	Bill
+y_nomes05_030	Granny Manon
+y_nomes05_031	Captain Dunk
+y_nomes05_032	Penne
+y_nomes05_033	Basil
+y_nomes05_034	Cando Master Garad
+y_nomes05_035	Mrs. Shimera
+y_nomes05_036	Bud
+y_nomes05_037	Kol
+y_nomes05_038	Old Ugana
+y_nomes05_039	Peddler Polka
+y_nomes05_040	Cordic
+y_nomes06_001	Item Seller Elsa
+y_nomes06_002	Epo
+y_nomes06_003	Persia
+y_nomes06_004	Sion
+y_nomes06_005	Charis
+y_nomes06_006	Onnes
+y_nomes06_007	Weaponsmith Torue
+y_nomes06_008	Apoka
+y_nomes06_009	Innkeeper Holly
+y_nomes06_010	Guard Captain Latre
+y_nomes06_011	Granny Gene
+y_nomes06_012	Red
+y_nomes06_013	Checkpoint Soldier
+y_nomes06_014	Fisherman Bibul
+y_nomes06_015	Fisherman Elno
+y_nomes06_016	Guide Sothis
+y_nomes06_017	Travel Writer Joseph
+y_nomes06_018	Santos
+y_nomes06_019	Woody
+y_nomes06_020	Shepherd Mouton
+y_nomes06_021	Sheep
+y_nomes06_022	Angie
+y_nomes06_023	Baron
+y_nomes06_024	Sunny
+y_nomes06_025	Gaspar
+y_nomes06_026	Item Seller Tran
+y_nomes06_027	Blume
+y_nomes06_028	Celeb
+y_nomes06_029	Miser
+y_nomes06_030	Weaponsmith Marquis
+y_nomes06_031	Baet
+y_nomes06_032	Molle
+y_nomes06_033	Milis
+y_nomes06_034	Glark
+y_nomes06_035	Adel
+y_nomes06_036	Camil
+y_nomes06_037	Chance
+y_nomes06_038	Lent
+y_nomes06_039	Duke
+y_nomes06_040	Jogol
+y_nomes07_001	Fugato
+y_nomes07_002	Rich
+y_nomes07_003	Lottery
+y_nomes07_004	Tip
+y_nomes07_005	Cando Master Osten
+y_nomes07_006	Honneur
+y_nomes07_007	Chapel Master Grace
+y_nomes07_008	Remio
+y_nomes07_009	Kratan
+y_nomes07_010	Innkeeper Polare
+y_nomes07_011	Grema
+y_nomes07_012	Dealer Kiddy
+y_nomes07_013	Gazenal
+y_nomes07_014	Money Changer Manny
+y_nomes07_015	Waiter
+y_nomes07_016	Manager Ribale
+y_nomes07_017	Meyer
+y_nomes07_018	Glanz
+y_nomes07_019	Bouncer
+y_nomes07_020	Chanom Soldier
+y_nomes07_021	Chisel
+y_nomes07_022	Tonica
+y_nomes07_023	Tobac
+y_nomes07_024	Shubel
+y_nomes07_025	Seran
+y_nomes07_026	Miller
+y_nomes07_027	Dibel
+y_nomes07_028	Kithara Player Troba
+y_nomes07_029	Man's Voice
+y_nomes07_030	Pappy
+y_nomes07_031	Granny Croix
+y_nomes07_032	Mayor Nap
+y_nomes07_033	Citra
+y_nomes07_034	Plain
+y_nomes07_035	Rigret
+y_nomes07_036	Basle
+y_nomes07_037	Poliche
+y_nomes07_038	Jeanne
+y_nomes07_039	Siquette
+y_nomes07_040	Blacksmith Gil
+y_nomes08_001	Kiddy
+y_nomes08_002	Bridgekeeper Ponte
+y_nomes08_003	Bridgekeeper Most
+y_nomes08_004	Saito
+y_nomes08_005	Iter
+y_nomes08_006	Guide Ex
+y_nomes08_007	Reise
+y_nomes08_008	Bridgekeeper Brio
+y_nomes08_009	Marl
+y_nomes08_010	Passin
+y_nomes08_011	Trekke
+y_nomes08_012	Perco
+y_nomes08_013	Lizmo
+y_nomes08_014	Pooch
+y_nomes08_015	Enny
+y_nomes08_016	Bridgekeeper Vario
+y_nomes08_017	Ambisch Soldier
+y_nomes08_018	Peddler Comel
+y_nomes08_019	Billie
+y_nomes08_020	Ticket
+y_nomes08_021	Weaponsmith Weiss
+y_nomes08_022	Shera
+y_nomes08_023	Old Gimlet
+y_nomes08_024	Fisherman Pesca
+y_nomes08_025	Piara
+y_nomes08_026	Chapel Master Morato
+y_nomes08_027	Fisherman Roa
+y_nomes08_028	Item Seller Elegare
+y_nomes08_029	Fisherman Morsa
+y_nomes08_030	Mrs. Frise
+y_nomes08_031	Magisa
+y_nomes08_032	Cando Master Etoff
+y_nomes08_033	Lodi's Voice
+y_nomes08_034	Chris's Voice
+y_nomes08_035	Alf's Voice
+y_nomes08_036	Sage of Ignis
+y_nomes08_037	Ragu
+y_nomes08_038	Perna
+y_nomes08_039	Yugum
+y_nomes08_040	Peddler Quatre
+y_nomes09_001	Toria
+y_nomes09_002	Bongo
+y_nomes09_003	Mickey
+y_nomes09_004	Anne
+y_nomes09_005	Chapel Master Paula
+y_nomes09_006	Marthe
+y_nomes09_007	Gouda
+y_nomes09_008	Pierre
+y_nomes09_009	Iver
+y_nomes09_010	Verne
+y_nomes09_011	Judy
+y_nomes09_012	Knox
+y_nomes09_013	Granny Trina
+y_nomes09_014	Rio
+y_nomes09_015	Rene
+y_nomes09_016	Weaponsmith Madere
+y_nomes09_017	Tavern Keeper Domingo
+y_nomes09_018	Esther
+y_nomes09_019	Mona
+y_nomes09_020	Noia
+y_nomes09_021	Karan
+y_nomes09_022	Ethos
+y_nomes09_023	Sabbat
+y_nomes09_024	Coles
+y_nomes09_025	Giorno
+y_nomes09_026	Lady-in-Waiting
+y_nomes09_027	Queen Jolina
+y_nomes09_028	Crowd
+y_nomes09_029	Goose & Shara
+y_nomes09_030	Jolina
+y_nomes09_031	Old Slav
+y_nomes09_032	Udor Soldier
+y_nomes09_033	Receptionist Call
+y_nomes09_034	Gana
+y_nomes09_035	Udor Immigration Officer
+y_nomes09_036	Testa
+y_nomes09_037	Kimberly
+y_nomes09_038	Liza
+y_nomes09_039	Kazim
+y_nomes09_040	Bridgekeeper Land
+y_nomes10_001	Voice of Kazim the Illusionist
+y_nomes10_002	Sage of Sifur
+y_nomes10_003	Kazim the Illusionist
+y_nomes10_004	Bandit Apego
+y_nomes10_005	Bandit Gness
+y_nomes10_006	Bandit Nula
+y_nomes10_007	Bandit Conta
+y_nomes10_008	Holk Soldier
+y_nomes10_009	Cando Master Epol
+y_nomes10_010	Ulba
+y_nomes10_011	King Stock
+y_nomes10_012	Cook Pugno
+y_nomes10_013	Queen Ateri
+y_nomes10_014	Cando Master Olk
+y_nomes10_015	Pebra
+y_nomes10_016	Lupad
+y_nomes10_017	Lucille
+y_nomes10_018	Chapel Master Vaine
+y_nomes10_019	Dorsey
+y_nomes10_020	Nerf
+y_nomes10_021	Rick
+y_nomes10_022	Eika
+y_nomes10_023	Barkeep Parda
+y_nomes10_024	Pester
+y_nomes10_025	Item Seller Loren
+y_nomes10_026	Weaponsmith Hals
+y_nomes10_027	Tavern Keeper Kilim
+y_nomes10_028	Gastel
+y_nomes10_029	Anka
+y_nomes10_030	Miria
+y_nomes10_031	Mayor Raber
+y_nomes10_032	Weaponsmith Haar
+y_nomes10_033	Mrs. Capella
+y_nomes10_034	Barney
+y_nomes10_035	Chapel Master Crane
+y_nomes10_036	Liz
+y_nomes10_037	Haizen Soldier
+y_nomes10_038	Cando Master Concha
+y_nomes10_039	Chapel Master Ing
+y_nomes10_040	Corte
+y_nomes11_001	Thiman
+y_nomes11_002	Flatta
+y_nomes11_003	Barkeep Ronder
+y_nomes11_004	Old Euro
+y_nomes11_005	Granny Greer
+y_nomes11_006	Weaponsmith Dunk
+y_nomes11_007	Rieta
+y_nomes11_008	Granny Melia
+y_nomes11_009	Hippo
+y_nomes11_010	Reverie
+y_nomes11_011	<<On the Shores of Lake Lupinus>>
+y_nomes11_012	<<The Daring Wildcat>>
+y_nomes11_013	King Eneton
+y_nomes11_014	Queen Pilia
+y_nomes11_015	Old Charis
+y_nomes11_016	Ubi
+y_nomes11_017	Palen
+y_nomes11_018	Meia
+y_nomes11_019	Ozui
+y_nomes11_020	Nurse Epine
+y_nomes11_021	Dr. Philo
+y_nomes11_022	Bisio
+y_nomes11_023	Cando Master Larme
+y_nomes11_024	Ronk
+y_nomes11_025	Haima
+y_nomes11_026	Encia
+y_nomes11_027	Niesen
+y_nomes11_028	Tina
+y_nomes11_029	Item Seller Lakis
+y_nomes11_030	Granny Kale
+y_nomes11_031	Palma
+y_nomes11_032	Port
+y_nomes11_033	Lunel
+y_nomes11_034	Innkeeper Kraft
+y_nomes11_035	Desiree
+y_nomes11_036	Peggy
+y_nomes11_037	Auder
+y_nomes11_038	Spiel
+y_nomes11_039	Stoba
+y_nomes11_040	Pancha
+y_nomes12_001	Def
+y_nomes12_002	Chapel Master Schuller
+y_nomes12_003	Priest of Oldos
+y_nomes12_004	Lung
+y_nomes12_005	Glick
+y_nomes12_006	Joie
+y_nomes12_007	Berch
+y_nomes12_008	Floy
+y_nomes12_009	Warrior Monk
+y_nomes12_010	Anello
+y_nomes12_011	Socie
+y_nomes12_012	Cheney
+y_nomes12_013	Voice of Chief Priest Raison
+y_nomes12_014	Latel
+y_nomes12_015	Father Buena
+y_nomes12_016	Granny Pieta
+y_nomes12_017	Priest Cuore
+y_nomes12_018	Priest Anteri
+y_nomes12_019	Priest Morse
+y_nomes12_020	Chief Priest Raison
+y_nomes12_021	Priest Pneuma
+y_nomes12_022	Priest Forte
+y_nomes12_023	Father Erte
+y_nomes12_024	Nanchi
+y_nomes12_025	High Priest Denken
+y_nomes12_026	Weaponsmith Robos
+y_nomes12_027	Weaponsmith Aurey
+y_nomes12_028	Naris
+y_nomes12_029	Lookout
+y_nomes12_030	Immigration Officer
+y_nomes12_031	Mochica
+y_nomes12_032	Manton
+y_nomes12_033	Lisbe
+y_nomes12_034	Lunel's Voice
+y_nomes12_035	Chapel Master Rapport
+y_nomes12_036	Phenthe Soldier
+y_nomes12_037	Immigration Officer
+y_nomes12_038	Guide Danny
+y_nomes12_039	Adlay
+y_nomes12_040	Ghidonan Soldier
+y_nomes13_001	Peddler Gran
+y_nomes13_002	Guide Comun
+y_nomes13_003	Perse
+y_nomes13_004	Fal
+y_nomes13_005	Ruco
+y_nomes13_006	Innkeeper Monses
+y_nomes13_007	Chapel Master Pania
+y_nomes13_008	Sione
+y_nomes13_009	Item Seller Sia
+y_nomes13_010	Weaponsmith Grad
+y_nomes13_011	Barkeep Berd
+y_nomes13_012	Lark
+y_nomes13_013	Unio
+y_nomes13_014	Ritika
+y_nomes13_015	Ruconne
+y_nomes13_016	Granny Enny
+y_nomes13_017	Elder Magio
+y_nomes13_018	Cando Master Jean
+y_nomes13_019	Schno
+y_nomes13_020	Sana
+y_nomes13_021	Atti
+y_nomes13_022	King Carrack
+y_nomes13_023	Butler Oppel
+y_nomes13_024	Queen Carly
+y_nomes13_025	Banban
+y_nomes13_026	Berat
+y_nomes13_027	Holk Soldier's Voice
+y_nomes13_028	Bandits
+y_nomes13_029	Desert Merchant
+y_nomes13_030	Gonro
+y_nomes13_031	Renji
+y_nomes13_032	Grill
+y_nomes13_033	Renji's Voice
+y_nomes13_034	Gonro & Renji
+y_nomes13_035	Grill's Voice
+y_nomes13_036	Nadje
+y_nomes13_037	Woman
+y_nomes13_038	Lergo
+y_nomes13_039	Mare
+y_nomes13_040	Milt
+y_nomes14_001	Rogal
+y_nomes14_002	Domachi
+y_nomes14_003	Prica
+y_nomes14_004	Marche
+y_nomes14_005	Capile
+y_nomes14_006	Kandata
+y_nomes14_007	Gojo
+y_nomes14_008	Gajo
+y_nomes14_009	Referee
+y_nomes14_010	Nimos
+y_nomes14_011	Tarsa
+y_nomes14_012	Razm
+y_nomes14_013	Offle
+y_nomes14_014	Pels
+y_nomes14_015	Wholesaler Sergio
+y_nomes14_016	Salty
+y_nomes14_017	Chapel Master Ebal
+y_nomes14_018	Weaponsmith Boule
+y_nomes14_019	Item Seller Isli
+y_nomes14_020	Panima
+y_nomes14_021	Pelta
+y_nomes14_022	Tener
+y_nomes14_023	Juman
+y_nomes14_024	Fallen
+y_nomes14_025	Tonis
+y_nomes14_026	Latika
+y_nomes14_027	Barry
+y_nomes14_028	Woman's Voice
+y_nomes14_029	Elga
+y_nomes14_030	Lamba
+y_nomes14_031	Tandor
+y_nomes14_032	Black Panther of the Desert
+y_nomes14_033	Pasha
+y_nomes14_034	Urgit
+y_nomes14_035	Julio & Badatt
+y_nomes14_036	Kandata's Voice
+y_nomes14_037	Vivian
+y_nomes14_038	Isolde
+y_nomes15_001	Pools
+y_nomes15_002	Auf
+y_nomes15_003	Julio, Chris & Badatt
+y_nomes15_004	Captain Ukos
+y_nomes15_005	Snoring Man
+y_nomes15_006	Someone Stirring
+y_nomes15_007	Badatt & Stella
+y_nomes15_008	Troop Commander
+y_nomes15_009	Bridgekeeper Lang
+y_nomes15_010	Ishibashi
+y_nomes15_011	Matsumura
+y_nomes15_012	Matsumura & Ishibashi
+y_nomes15_013	Nakano
+y_nomes15_014	Julio
+y_nomes15_015	Time Card Machine
+y_nomes15_016	Vending Machine
+y_nomes15_017	Mona
+y_nomes15_018	Kobayashi & Tamura
+y_nomes15_019	Hayakawa
+y_nomes15_020	Noda
+y_nomes15_021	Kasahara
+y_nomes15_022	Niitsu
+y_nomes15_023	Yoshida
+y_nomes15_024	Kondo
+y_nomes15_025	Nagatomo
+y_nomes15_026	Tanaka
+y_nomes15_027	Kobayashi
+y_nomes15_028	Tamura
+y_nomes15_029	Ozoe
+y_nomes15_030	Shirakawa
+y_nomes15_031	Chubby Mouse
+y_nomes15_032	All Staff
+y_nomes15_033	Ishikawa
+y_nomes15_034	Company President
+y_nomes15_035	Yamazaki
+y_nomes15_036	Sonoda
+y_nomes15_037	Weaponsmith Lloyd
+y_nomes15_038	Item Seller Merenda
+y_nomes15_039	Cando Master Mecken
+y_nomes15_040	Chica
+y_nomes16_001	Sapere
+y_nomes16_002	Xenon
+y_nomes16_003	Repert
+y_nomes16_004	Chapel Master Domina
+y_nomes16_005	Alice
+y_nomes16_006	Delpo
+y_nomes16_007	Vida
+y_nomes16_008	Hocker
+y_nomes16_009	Ginif
+y_nomes16_010	Spatch
+y_nomes16_011	O'Neil
+y_nomes16_012	Barkeep Lysen
+y_nomes16_013	Parel
+y_nomes16_014	Bofi
+y_nomes16_015	Leano
+y_nomes16_016	Sally
+y_nomes16_017	Dick
+y_nomes16_018	Selent
+y_nomes16_019	Innkeeper Pigel
+y_nomes16_020	Innkeeper Anon
+y_nomes16_021	Rico
+y_nomes16_022	Bene
+y_nomes16_023	Gerd
+y_nomes16_024	Innkeeper Sampe
+y_nomes16_025	Granny Nera
+y_nomes16_026	Old Guden
+y_nomes16_027	Weaponsmith Bango
+y_nomes16_028	Beretta
+y_nomes16_029	Leche
+y_nomes16_030	Old Lake
+y_nomes16_031	Cherry
+y_nomes16_032	Raku
+y_nomes16_033	Granny Elma
+y_nomes16_034	Coachman
+y_nomes16_035	Old Vinci
+y_nomes16_036	Barkeep Cigaro
+y_nomes16_037	Captain Britt
+y_nomes16_038	Dorina
+y_nomes16_039	Chapel Master Perio
+y_nomes16_040	Old Lahr
+y_nomes17_001	Moscos
+y_nomes17_002	Item Seller Lelia
+y_nomes17_003	Bolan
+y_nomes17_004	Fumar
+y_nomes17_005	Cando Master Orem
+y_nomes17_006	Granny Miasa
+y_nomes17_007	Louis
+y_nomes17_008	Apego
+y_nomes17_009	Gness
+y_nomes17_010	Nula
+y_nomes17_011	Conta
+y_nomes17_012	Levas
+y_nomes17_013	Gregory
+y_nomes17_014	Hooded Man
+y_nomes17_015	<<The Rite of Summoning the Black Wave>>
+y_nomes17_016	Goose's Voice
+y_nomes17_017	Alfred's Voice
+y_nomes17_018	Huck's Voice
+y_nomes17_019	Morrison's Voice
+y_nomes17_020	Badatt's Voice
+y_nomes17_021	Levas's Voice
+y_nomes17_022	Badatt
+y_nomes17_023	Queen Isabel
+y_nomes17_024	Stella & Durzel
+y_nomes17_025	<<Postscript>>
+w_103_tx_001	{x18}<<{ITEM}>>{x1F}{N}With this book in your hands, you too can become a first-class swordsman! I, the author, Bunkerhook IV, say so, so there's no mistake about it, I think, probably.
+w_103_tx_002	{LIMPA}Now, we begin with the very basics of basics: the cut. The trick is to bring your sword down without letting your upper body lose its form, and in that instant shift your weight to the foot on your sword-arm side. That's all there is to it. Pick up the knack of it in actual combat.
+w_103_tx_003	Now, in Volume 2, I shall teach you the deadly thrust. Until then, let each of you train diligently. Well then, we meet again in <<Swordsman's Primer, Volume 2>>.
+w_103_tx_004	{LIMPA}Now, this time we take up the deadly thrust. The trick is to hold your sword straight and deliver quick little thrusts, as if driving from low on your opponent upward. That's all there is to it. Pick up the knack of it in actual combat.
+w_103_tx_005	Now, in Volume 3, I shall teach you the ultimate sweep. Until then, let each of you train diligently. Well then, we meet again in <<Swordsman's Primer, Volume 3>>.
+w_103_tx_006	{LIMPA}Now, this time we take up the ultimate sweep. The trick is, first, to watch your opponent's movements closely, and to have the strength to catch his sword and push it back. That's all there is to it. Pick up the knack of it in actual combat.
+w_103_tx_007	Now, sad to say, this book too comes to its end with this volume. You who have read to the last are already a first-class swordsman!! But you must never neglect your training. What matters is to pick up the knack of it in actual combat.
+w_103_tx_008	{N}By "the Mightiest and Unbeatable Swordsman," Bunkerhook IV
+w_104_tx_001	{x18}<<{ITEM}>>
+w_104_tx_002	{x18}-- Two Swordsmen --{x1F}{N}Few know why she is called Saphy.
+w_104_tx_003	{LIMPA}Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.
+w_104_tx_004	{N}Her rapier was harder to catch than the wind, and more certain than the sun itself.
+w_104_tx_005	Even among men who lived by the sword, her skill did not pale. Far from it: it seemed to shine all the brighter.
+w_104_tx_006	There was only one whom Saphy the Swordswoman acknowledged as her worthy rival: Brad, swordsman of Valhalla.
+w_104_tx_007	The fame of these two reached even the ears of royalty, and their swords knew no fear. Until the day they met...
+w_104_tx_008	{x18}-- A Certain Duel --{x1F}{N}Saphy and Brad first met on a bitterly cold night beneath a thin new moon.
+w_104_tx_009	{LIMPA}Saphy had been hired by Viscount Tourmaline to take part in a certain duel. His opponent was Garnet, eldest son of the House of Baron Jade, a man known to everyone in society.
+w_104_tx_010	Garnet's conduct had passed all bounds, and Viscount Tourmaline could not swallow the insult that had fallen upon him.
+w_104_tx_011	In those days it was the custom for nobles who dueled to name champions to fight in their place. The House of Tourmaline chose Saphy, and the House of Jade chose Brad.
+w_104_tx_012	With their patrons standing behind them, the two fighters faced each other. Saphy and Brad needed no signal to begin.
+w_104_tx_013	{N}When the will to kill took hold in each other's eyes, the sharp ring of drawn swords echoed through the moonlit night.
+w_104_tx_014	{x18}-- Drifting Smoke --{x1F}{N}Saphy's rapier caught the moonlight and traced an arc. Brad's cutlass met it, moving in straight lines as though to master the curve.
+w_104_tx_015	{LIMPA}For the first time, Saphy felt awe for the man whose blade crossed hers. Indeed, Brad was the first who had ever stopped every one of her swift thrusts.
+w_104_tx_016	Brad, too, was more than a little surprised by her natural suppleness. And most of all, by the fact that her strength sprang from a hatred aimed at someone.
+w_104_tx_017	{N}Steel on steel made stars in the dark. The quick breaths of the two became clouds of the Milky Way.
+w_104_tx_018	Viscount Tourmaline forgot even his enmity toward Baron Garnet, spellbound by the swordplay of a slight young woman standing up to a sturdy swordsman in his prime.
+w_104_tx_019	Baron Garnet, for his part, calmly puffed on his pipe. Neither Saphy nor Brad could know what that smoke meant.
+w_105_tx_001	{x18}-- Wounded Arm --{x1F}{N}The struggle between the two, which seemed as if it would go on forever, came to an end no one had foreseen.
+w_105_tx_002	{N}It happened just as Saphy was about to loose her favorite stroke at Brad, the reversing cut.
+w_105_tx_003	A fierce pain shot through her left arm. Brad was not one to let such an opening pass. With an ear-splitting clang of metal, his cutlass sent Saphy's rapier flying.
+w_105_tx_004	Saphy stumbled, and Brad's final blow bore down on her. She shut her eyes tight and waited for the blade of death.
+w_105_tx_005	But Brad spun on his heel and hurled his cutlass into the thicket. A moment later, with a dull thud, a man holding a crossbow toppled to the ground.
+w_105_tx_006	Saphy drew out the bolt buried deep in her left arm and got to her feet, her eyes alight with rage at Garnet, who had brought a third party into the fight.
+w_105_tx_007	It was Brad who stopped Saphy, who was out for blood. Baron Garnet, who had had a man shoot from the cover of darkness, would be stripped of his title for breaking the code of the duel. The swordsmen's part was already over.
+w_105_tx_008	{x18}-- Graytown --{x1F}{N}Dawn was near. Nursing her wounded left arm, Saphy made her way through the narrow alleys of Graytown.
+w_105_tx_009	{LIMPA}The kingdom's refuse heap, the slum, the den of the lawless. Few call Graytown by its proper name. In that place she had lived ever since she took the name of Sapphire.
+w_105_tx_010	A crumbling old mansion came into view, a corner where people of no clear trade had settled as they pleased. The room Saphy shared with Amethys was there.
+w_105_tx_011	All that those who live here lack is a few gold coins and the barest kindness. A handful of nobles snatch the bread from them. And for bread, people sell their conscience...
+w_105_tx_012	"It suits me well enough, as I am now..." The thought, and the pain in her arm, drew a wry smile from Saphy. Just now she longed for her shabby bed with its stuffing spilling out.
+w_105_tx_013	Amethys, who had only just turned eight, came to welcome her. At the sight of that unsullied smile, Saphy felt her senses slipping away.
+w_105_tx_014	{x18}-- Nightmare --{x1F}{N}A shadow wavering in candlelight. The glint of a dagger with an eerie curve. A nightmare that had returned night after night.
+w_105_tx_015	{N}She knew it was a dream. She knew, too, that she could not look away from a sight she could not bear.
+w_105_tx_016	The shadow raised the blade of madness high. "Run!" Words repeated over and over.
+w_105_tx_017	Crimson spray across the wall. The life of someone dear draining away with the flow of blood. Herself as a little girl, standing dazed before the body.
+w_105_tx_018	Something Brad said after the duel came back to her: "The hatred you hide in your sword will eat you alive." The little girl turned into Saphy, holding a bloodstained sword.
+w_105_tx_019	Lips pressed tight, brunette hair tied back. And cold blue eyes that made all who saw them tremble. "No!" Saphy's own scream set her free of the nightmare.
+w_106_tx_001	{x18}-- Her Father's Sword --{x1F}{N}Cold sweat ran down her cheek. Amethys was gazing at her with worry. After the duel, she had slept for four whole days.
+w_106_tx_002	{LIMPA}Saphy gave Amethys a smile. The little boy had bravely nursed her without a wink of sleep.
+w_106_tx_003	Before he dropped off to sleep, relieved at last, Amethys handed Saphy a small leather pouch and a sealed scroll of parchment. They had been delivered, he said, while she slept.
+w_106_tx_004	In the pouch lay a splendidly polished sapphire: Viscount Tourmaline's tasteful reward. Then she carelessly opened the parchment.
+w_106_tx_005	As her eyes followed the carefully written letters, Saphy could barely still her quickening heart. A summons to a tournament before the throne. The moment she had waited and waited for had come at last.
+w_106_tx_006	She took out a sword she had kept hidden between the wall boards, and whispered to Amethys's peaceful sleeping face, "This sword will put an end to everything..."
+w_106_tx_007	{x18}-- Time for a Rematch --{x1F}{N}The pick of the swordsmen from all across the land were gathered for King Topaz's tournament.
+w_106_tx_008	{N}Brad and Saphy above all drew every eye. There was no one who had not heard of their recent duel.
+w_106_tx_009	Beneath the gaze of nobles hungry for blood and dazzling skill, neither Brad nor Saphy knew how to bend the knee, and at last the time came for their swords to cross once more.
+w_106_tx_010	The winner of this bout would be granted the title of Swordsman of the First Rank. But to Saphy, a title was worth nothing at all. With her eyes fixed on Brad, she steadied her breathing. Once she had beaten the man before her, her life with the sword would be over.
+w_106_tx_011	Saphy drew her well-worn saber and attacked like a gale, overwhelming Brad: two thrusts at the head, one sweep at the flank, as regular as could be, without a hair's difference.
+w_106_tx_012	Brad, pressed back at first, began to counter as Saphy kept up her swift but unvarying attack. All Saphy did was repeat the same moves whenever she saw an opening. The match seemed decided.
+w_106_tx_013	Saphy launched the same attack again, like a last desperate struggle. But on the final sweep, she twisted her wrist and cut back at his head. Even knowing it was a feint, Brad's body could not help answering as her stubborn attacks had taught it to.
+w_106_tx_014	With the saber at his brow, Brad flung down his cutlass without a word. A swordswoman had bested the swordsmen of the land.
+w_107_tx_001	{x18}-- Blade of Vengeance --{x1F}{N}Saphy did not move a muscle, waiting for King Topaz to come down from his throne.
+w_107_tx_002	{LIMPA}"Had you been a man, you might have been a court swordsman." The king drew near with a friendly air, but when he saw the sword at Saphy's side, he murmured weakly, "...Sylphing..."
+w_107_tx_003	There had once been a swordsman who wielded this famous blade at will. So able was he that he came to know the secrets of the royal house, and met the death that was bound to follow. The one who gave that order was King Topaz.
+w_107_tx_004	Swifter than the soldiers who saw something amiss with the king and came running, the point of her saber was pressed to the king's throat. Saphy's eyes were now jewels burning cold: sapphires that burned on, fed by hatred.
+w_107_tx_005	One step forward, and she could end the life of the man who had killed her father. But when she saw herself in the king's aged eyes, Saphy remembered Brad's words: "The hatred you hide in your sword will eat you alive."
+w_107_tx_006	Hatred calls up new hatred. What Saphy had been fighting all along was the hatred that went on burning blue within herself.
+w_107_tx_007	Quietly she slid Sylphing back into its sheath and slowly walked away. Not a soul tried to move, and little by little the fire in her eyes turned to the stillness of a lake.
+w_107_tx_008	{N}Saphy the Swordswoman -- The End
+w_108_tx_001	Menarth
+w_108_tx_002	Chanom
+w_108_tx_003	Ambisch
+w_108_tx_004	Udor
+w_108_tx_005	Oldos
+w_108_tx_006	Phenthe
+w_108_tx_007	Ghidona
+w_108_tx_008	Pholthia
+w_108_tx_009	{x14}<<The Sharines>>{x1F}{N}Since ancient times, there have been five shrines in Tirasweel called Sharines.
+w_108_tx_010	Deane, which governs water; Tegra, the pillar of the earth; Ignis, guardian of flame; Sifur, master of the wind. And Oldos of the sky, which rules over the other four Sharines.
+w_108_tx_011	{N}A magic mirror is enshrined in each, and they are places of pilgrimage for the coming-of-age rite that survives in a few parts, such as Ragpick Village.
+w_108_tx_012	The magic mirrors have been there since far-off times, but it seems that witches and sorcerers first used them as places for passing on magic.
+w_108_tx_013	Nowadays they no longer come. Why did they stop visiting the Sharines? Could it be because people began to use magic as mere spells, without understanding what it truly is?
+w_108_tx_014	{N}Be that as it may, the five Sharines scattered across Tirasweel surely have a deep connection with them.
+w_108_tx_015	{x14}<<Witch Places>>{x1F}{N}All across Tirasweel, there are three large and notable places that bear the witches' name: the Witches' Sea, the Witches' Isle and the Witch's Stepping Stone.
+w_108_tx_016	{x18}Witches' Sea{x1F}{N}The inland sea bordering the coasts of Pholthia, Menarth, Chanom, Udor and Ghidona. It takes its name from the many witch legends that begin on this sea.
+w_108_tx_017	{x18}Witches' Isle{x1F}{N}The Witches' Isle is said to lie somewhere in the Witches' Sea. It seems the only human ever to go there and come back safe was Ortega, founder of Oldos.
+w_108_tx_018	{x18}Witch's Stepping Stone{x1F}{N}The islet at the Three Capitals Bridge is called the Witch's Stepping Stone. The name comes from a witch who, before the bridge was built, used the islet as a stepping stone to cross from the Chanom side to the Ambisch side.
+w_108_tx_019	{x14}<<The Crimson Flame>>{x1F}{N}A jewel found only on Negar Island in Menarth. It is made by raising pearl oysters in the peat pools deep inside the Tegra coal mine on Negar Island.
+w_108_tx_020	It is quite conceivable that the White Witch had a hand in passing on the method. The jewel is of very great value, and not a few are bewitched by its glow. Yet it has a double nature: miss the time to harvest it, and it grows into an explosive.
+w_108_tx_021	According to one theory, the secret of the Crimson Flame's beauty is that the jewel itself has a purifying effect upon the spirit, and so captures the heart of all who behold it.
+w_108_tx_022	{x14}<<Other Notes>>{x1F}{N}What I set down here is my conscience. If you should pick up this notebook, please give it back without looking.
+w_108_tx_023	{x18}List of Debts{x1F}{N}Gotch: 5,000 pia{N}Dotch: 3,400 pia{N}Atch: 4,600 pia
+w_108_tx_024	I do mean to pay it back. For now, let's try not to think about the guilt. Yes. That's best.
+w_109_tx_001	{x18}-- Menarth --{x1F}{N}"When the land forgets its harvest,{N}the mountain shall cross the sea, and the cries of the people shall echo."
+w_109_tx_002	{N}They say the White Witch left these words when she stopped at the Sharine of Tegra some twenty years ago.
+w_109_tx_003	It seems it was also the White Witch who taught them that peat could be had in the caves of Tegra. Until then the islanders had lived by fishing alone, but once they learned they could get peat, they could make a living by other means too.
+w_109_tx_004	Some in Menarth say the poor harvests are the witch's curse. Yet on Negar Island, in that same Menarth, they are grateful to her for teaching them how to dig peat. A mystery.
+w_109_tx_005	{N}The same saying survives in Nelva. Does it hint that one and the same event is to occur?
+w_109_tx_006	In Nelva I found one more saying: "The mountain of woe shall rise from the sea and turn the capital to rubble." The same words of the White Witch also survive over in the land of Ambisch.
+w_109_tx_007	In Tyuyell an old woman told me the White Witch's name. I have learned that the White Witch was called Gerd. Gerd... What a sorrowful ring it has.
+w_109_tx_008	{x18}-- Chanom --{x1F}{N}There is a poison marsh by a poor village near Dice, and some say it formed because of the White Witch's curse. Was the White Witch a wicked witch...?
+w_109_tx_009	An old woman in the slums told me how old Gerd looked. She seems to have been about eighteen. Supposing she was eighteen, would she be thirty-eight now? Hmm, I should dearly love to meet her.
+w_109_tx_010	{x18}-- Ambisch --{x1F}{N}They say that Cando Master Magisa met Gerd at the age of five and was taught the right way to use magic, how to deal with people, how to take prophecies, and more.
+w_109_tx_011	{N}It seems Gerd was, if anything, better at magic of the Chapel school.
+w_109_tx_012	{N}In Ambisch there is a book written about the White Witch.
+w_109_tx_013	{x18}<<Words of the White Witch>>{x1F}{N}It is a nuisance, but I shall copy out the whole text here.
+w_109_tx_014	Her name was Gerd. She walked the length and breadth of Tirasweel, left behind words of ill omen, and vanished. She was young, a girl not yet twenty, and because of her silver-white hair, people in time came to call her the White Witch.
+w_109_tx_015	"The mountain of woe shall rise from the sea and turn the capital to rubble." These words of Gerd's survive along the east coast of Menarth and all across Ambisch. Scholars take the mountain that rises from the sea to mean a new island thrown up by an earthquake.
+w_109_tx_016	"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is named as the source of the evil, but unlike the former mountain, this one defies interpretation.
+w_109_tx_017	There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.
+w_109_tx_018	{x18}-- Udor --{x1F}{N}I have yet to confirm any message of the White Witch in the region of Udor. But Udor has the Sharine of Sifur. She is sure to have left something there.
+w_109_tx_019	Addendum. Information obtained in Sifur.{N}"The Lost Woods sway their boughs in the wind of Sifur."{N}It seems the White Witch said so in Sifur.
+w_110_tx_001	{x18}-- Oldos --{x1F}{N}It appears the White Witch left no words in Oldos. Further inquiry is needed.
+w_110_tx_002	{x18}-- Phenthe --{x1F}{N}In Phenthe there is a record in which a traveling witch appears, who seems to be the White Witch.
+w_110_tx_003	{x18}<<On the Shores of Lake Lupinus>>{x1F}{N}It is a nuisance, but I shall copy out the whole text here.
+w_110_tx_004	The land of Phenthe, which spreads along the shores of Lake Lupinus, is divided into two regions, north and south. The north is ruled by the elder brother, King Eneton, and the south by the younger, Carrack.
+w_110_tx_005	At first the land was ruled from its capital, the castle of Haizen in the north, but when twin princes were born, a residence was built in Holk as well and the land was parted. It was hoped that the power of two kings would build a new kind of country.
+w_110_tx_006	Did a traveling witch see in this act a cause for grief? Here are the words she left behind:{N}"When a mother shares her blood, it is not to divide a nation."{N}They can be read as words of fear for the future of Phenthe.
+w_110_tx_007	{x18}-- Ghidona --{x1F}{N}Ghidona unconfirmed. Further inquiry is needed.
+w_110_tx_008	{x18}-- Pholthia --{x1F}{N}From Joanna's account, which she had secondhand from her grandfather Durzel.
+w_110_tx_009	"When soldiers without expression cross the border,{N}the king in bonds shall have lost his power,{N}and sea and mountain alike shall in time all die. To the woman of the Otherworld{N}and the man who commands the stars, the wave of woe shall be drawn."
+w_110_tx_010	What an ominous prophecy. So this is the last prophecy of the White Witch, Gerd. Further inquiry is needed.

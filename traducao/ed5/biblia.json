@@ -2977,7 +2977,7 @@
   },
   {
    "speaker_id": "靴磨きのフリオ",
-   "display_name_en": "Julio the Shoeshine",
+   "display_name_en": "Fulio the Shoeshine",
    "formality": "Street-smart shoeshine boy, devoted brother",
    "vocabulary": "",
    "cadence": "Kid patter; calls Forte \"mister\"",
@@ -3440,7 +3440,7 @@
   {
    "speaker_id": "ルナルドじいさん",
    "display_name_en": "Grandpa Lunald",
-   "formality": "Renard: rustic herb maker; his son: earnest worker",
+   "formality": "Lunald: rustic herb maker; his son: earnest worker",
    "vocabulary": "",
    "cadence": "\"yer\" rustic old-timer (light)",
    "verbal_tics": [],
@@ -4873,7 +4873,7 @@
   {
    "speaker_id": "ルナルドの息子",
    "display_name_en": "Lunald's Son",
-   "formality": "Renard: rustic herb maker; his son: earnest worker",
+   "formality": "Lunald: rustic herb maker; his son: earnest worker",
    "vocabulary": "",
    "cadence": "\"yer\" rustic old-timer (light)",
    "verbal_tics": [],
@@ -6725,7 +6725,7 @@
   },
   {
    "speaker_id": "元締め",
-   "display_name_en": "Ringleader",
+   "display_name_en": "Boss",
    "formality": "Peddlers' boss at the Oasis bazaar, blunt and worldly",
    "vocabulary": "",
    "cadence": "Short, businesslike; \"so, who are these?\"",
@@ -9859,7 +9859,7 @@
    ],
    "origin_scene_id": "c4_m277_01",
    "canonical_en": "You who bear the fierce powers...",
-   "notes": "First line of c4_m277_01_002-014: 'We have long awaited your coming... / We are of the line of the Spirit God... / We dwell beside mankind and watch the flow of things... / By the covenant, we shall put you to the test... / Show us the power of your fierce melody... / Here we make a new covenant with you... / We grant you the power of the spirits...'"
+   "notes": "First line of c4_m277_01_002-014: 'We have long awaited your coming... / We are of the line of the Spirit Goddess... / We dwell beside mankind and watch the flow of things... / By the covenant, we shall put you to the test... / Show us the power of your fierce melody... / Here we make a new covenant with you... / We grant you the power of the spirits...'"
   },
   {
    "id": "cb_storybook_open",
@@ -12565,6 +12565,13 @@
    "notes": "lenda,pessoa; gênero m; ed3,ed5"
   },
   {
+   "source": "キャラ",
+   "aliases": [],
+   "en": "Woman",
+   "category": "item",
+   "notes": "ed5; moradora de c5_m119; o original ficou com o nome provisório da equipe"
+  },
+  {
    "source": "キャリバー",
    "aliases": [],
    "en": "Caliber",
@@ -14224,6 +14231,13 @@
    "notes": "pessoa; gênero f; ed5"
   },
   {
+   "source": "タビゲーニン",
+   "aliases": [],
+   "en": "travelformers",
+   "category": "concept",
+   "notes": "ed5; palavra inventada da Pina"
+  },
+  {
    "source": "タム",
    "aliases": [],
    "en": "Tam",
@@ -15834,6 +15848,13 @@
    "notes": "pessoa; gênero m; ed5"
   },
   {
+   "source": "フリオ",
+   "aliases": [],
+   "en": "Fulio",
+   "category": "concept",
+   "notes": "ed5; engraxate; não é o Julio (ジュリオ) do III"
+  },
+  {
    "source": "フリップマント",
    "aliases": [],
    "en": "Flip Cloak",
@@ -17199,6 +17220,13 @@
    "notes": "pessoa; gênero f; ed5"
   },
   {
+   "source": "メルヴィール年譜",
+   "aliases": [],
+   "en": "Melvir Chronicle",
+   "category": "title",
+   "notes": "ed5; obra"
+  },
+  {
    "source": "モスキート",
    "aliases": [],
    "en": "Mosquito",
@@ -17922,9 +17950,9 @@
   {
    "source": "ルナルド",
    "aliases": [],
-   "en": "Renard",
+   "en": "Lunald",
    "category": "character",
-   "notes": "pessoa; gênero m; ed5"
+   "notes": "ed5; pessoa; gênero m; ed5"
   },
   {
    "source": "ルナルドじいさん",
@@ -19091,7 +19119,7 @@
   {
    "source": "元締め",
    "aliases": [],
-   "en": "Ringleader",
+   "en": "Boss",
    "category": "character",
    "notes": "pessoa; ed5"
   },
@@ -19187,6 +19215,13 @@
    "notes": "conceito,item,objeto; ed5"
   },
   {
+   "source": "共鳴石探索本部",
+   "aliases": [],
+   "en": "Resonance Stone Search Headquarters",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "共鳴魔法",
    "aliases": [],
    "en": "resonance magic",
@@ -19220,6 +19255,13 @@
    "en": "Soldier's Spear",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "兵士駐屯所",
+   "aliases": [],
+   "en": "Garrison Post",
+   "category": "location",
+   "notes": "ed5; lugar"
   },
   {
    "source": "内海",
@@ -19362,6 +19404,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "化石の森",
+   "aliases": [],
+   "en": "Fossil Forest",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "化石樹の森",
    "aliases": [],
    "en": "Fossil Tree Forest",
@@ -19388,6 +19437,13 @@
    "en": "Mr. Chiba",
    "category": "character",
    "notes": "pessoa; gênero m; ed5"
+  },
+  {
+   "source": "千里眼",
+   "aliases": [],
+   "en": "second sight",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "南",
@@ -19472,6 +19528,13 @@
    "en": "Antique Dealer",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "史実会",
+   "aliases": [],
+   "en": "Historical Society",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "司令長官",
@@ -19628,6 +19691,13 @@
    "notes": "lugar; ed4"
   },
   {
+   "source": "地下神殿",
+   "aliases": [],
+   "en": "underground temple",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "地下遺跡",
    "aliases": [],
    "en": "Underground Ruins",
@@ -19668,6 +19738,13 @@
    "en": "Butler",
    "category": "concept",
    "notes": "rótulo; ed5"
+  },
+  {
+   "source": "士官詰め所",
+   "aliases": [],
+   "en": "officers' room",
+   "category": "location",
+   "notes": "ed5; lugar"
   },
   {
    "source": "声",
@@ -19735,16 +19812,16 @@
   {
    "source": "大老",
    "aliases": [],
-   "en": "Elder",
+   "en": "Grand Elder",
    "category": "title",
-   "notes": "título; gênero m; ed5"
+   "notes": "ed5; título; gênero m; ed5"
   },
   {
    "source": "大老邸門衛",
    "aliases": [],
-   "en": "Elder's Gate Guard",
+   "en": "Grand Elder's Gate Guard",
    "category": "character",
-   "notes": "pessoa; ed5"
+   "notes": "ed5; pessoa"
   },
   {
    "source": "大蛇の背骨",
@@ -19859,6 +19936,13 @@
    "notes": "rótulo; gênero f; ed5"
   },
   {
+   "source": "女王宮",
+   "aliases": [],
+   "en": "Queen's Palace",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "女王宮の衛兵",
    "aliases": [],
    "en": "Palace Guard",
@@ -19950,6 +20034,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "安らぎの女神",
+   "aliases": [],
+   "en": "Goddess of Peace",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "宝石商",
    "aliases": [],
    "en": "Jeweler",
@@ -19962,6 +20053,13 @@
    "en": "Chest",
    "category": "creature",
    "notes": "monstro; ed5"
+  },
+  {
+   "source": "実験施設",
+   "aliases": [],
+   "en": "experiment facility",
+   "category": "location",
+   "notes": "ed5; lugar"
   },
   {
    "source": "害周波",
@@ -20489,6 +20587,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "族長",
+   "aliases": [],
+   "en": "Chief",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "旧型木人兵",
    "aliases": [],
    "en": "Old Soldier",
@@ -20557,6 +20662,13 @@
    "en": "wooden soldier",
    "category": "creature",
    "notes": "ed5; criatura,monstro; ed5"
+  },
+  {
+   "source": "木人兵計画",
+   "aliases": [],
+   "en": "Wooden Soldier Plan",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "木刀",
@@ -20951,6 +21063,13 @@
    "notes": "magia; ed5"
   },
   {
+   "source": "水路管制室",
+   "aliases": [],
+   "en": "waterway control room",
+   "category": "location",
+   "notes": "ed5; lugar"
+  },
+  {
    "source": "水門小屋",
    "aliases": [],
    "en": "Sluice Gate Hut",
@@ -21035,6 +21154,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "海に消えた古代人",
+   "aliases": [],
+   "en": "The Ancients Lost to the Sea",
+   "category": "title",
+   "notes": "ed5; obra"
+  },
+  {
    "source": "海の白鷲",
    "aliases": [],
    "en": "White Eagle of the Sea",
@@ -21103,6 +21229,13 @@
    "en": "Pirate Ship",
    "category": "location",
    "notes": "lugar; ed5"
+  },
+  {
+   "source": "渡し橋",
+   "aliases": [],
+   "en": "drawbridge",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "渡航客＆招待客",
@@ -21747,6 +21880,13 @@
    "en": "Researchers",
    "category": "character",
    "notes": "pessoa; ed5"
+  },
+  {
+   "source": "砦",
+   "aliases": [],
+   "en": "fort",
+   "category": "concept",
+   "notes": "ed3"
   },
   {
    "source": "磁気ネックレス",
@@ -22456,6 +22596,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "誕生祭",
+   "aliases": [],
+   "en": "Birth Festival",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "語り部",
    "aliases": [],
    "en": "lorekeeper",
@@ -22468,6 +22615,13 @@
    "en": "Double-Edged Sword",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "謁見室",
+   "aliases": [],
+   "en": "audience chamber",
+   "category": "location",
+   "notes": "ed5; lugar"
   },
   {
    "source": "謎のおじさん",
@@ -22890,6 +23044,13 @@
    "notes": "título; ed5"
   },
   {
+   "source": "鍾乳洞",
+   "aliases": [],
+   "en": "limestone cave",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "鎖かたびら",
    "aliases": [],
    "en": "Chain Mail",
@@ -22965,6 +23126,13 @@
    "en": "Flash Spear",
    "category": "item",
    "notes": "item; ed5"
+  },
+  {
+   "source": "開かずの間",
+   "aliases": [],
+   "en": "sealed chamber",
+   "category": "location",
+   "notes": "ed5; lugar"
   },
   {
    "source": "開発室の鍵",
@@ -23072,6 +23240,13 @@
    "notes": "pessoa; ed5"
   },
   {
+   "source": "隠れ里",
+   "aliases": [],
+   "en": "hidden village",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "隠者",
    "aliases": [],
    "en": "Hermit",
@@ -23126,6 +23301,13 @@
    "en": "Thunder Shrine",
    "category": "location",
    "notes": "lugar; ed5"
+  },
+  {
+   "source": "雷地帯",
+   "aliases": [],
+   "en": "lightning zone",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "雷撃槍",
@@ -23242,9 +23424,9 @@
   {
    "source": "靴磨きのフリオ",
    "aliases": [],
-   "en": "Julio the Shoeshine",
+   "en": "Fulio the Shoeshine",
    "category": "character",
-   "notes": "pessoa; ed5"
+   "notes": "não é o Julio do III; pessoa; ed5"
   },
   {
    "source": "頭目",
@@ -23380,6 +23562,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "高架水路",
+   "aliases": [],
+   "en": "elevated aqueduct",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "高速サボテン",
    "aliases": [],
    "en": "Swift Cactus",
@@ -23429,6 +23618,13 @@
    "notes": "item; ed5"
   },
   {
+   "source": "魔法禁止令",
+   "aliases": [],
+   "en": "Edict Banning Magic",
+   "category": "concept",
+   "notes": "ed5"
+  },
+  {
    "source": "魔獣",
    "aliases": [],
    "en": "monsters",
@@ -23441,6 +23637,13 @@
    "en": "Beast Horn",
    "category": "item",
    "notes": "item; ed4"
+  },
+  {
+   "source": "魔獣対策本部",
+   "aliases": [],
+   "en": "Monster Response Headquarters",
+   "category": "concept",
+   "notes": "ed5"
   },
   {
    "source": "魔獣観察手帳",
@@ -23546,6 +23749,13 @@
    "en": "A",
    "category": "concept",
    "notes": "rótulo; ed5"
+  },
+  {
+   "source": "ＨＦ６号型改",
+   "aliases": [],
+   "en": "HF-6 Modified",
+   "category": "concept",
+   "notes": "ed5; invenção"
   }
  ],
  "duvidas": [

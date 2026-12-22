@@ -275,7 +275,7 @@ def confere(j, lote, passo):
 
 
 def partes(J, c):
-    L = J.cenas[c]
+    L = [x for x in J.cenas[c] if x["source"].strip()]   # o banco não guarda linha em branco e corta depois de tirá-la
     if len(L) <= PARTE: return [(c, L)]
     # mesma regra de corte do gametrans (scanner.rs, make_chunked_flat_scenes)
     out, ini = [], 0
@@ -310,7 +310,6 @@ def envia(j, lote, passo):
     ok, falha, lint = 0, [], []
     for c in cenas:
         for pid, L in partes(J, c):
-            L = [x for x in L if x["source"].strip()]   # o banco não guarda linha em branco
             meus = {x["id"] for x in L}
             if passo == "1":
                 x = dado[c]
@@ -423,6 +422,8 @@ def teste():
     assert confere_ingles("あ{X0D}", "one two{P}three{N}", (7, 1)) == ([], [])
     assert abre({"source": "{M0}[マイル]{M1}{N} 行こう。", "speaker": "マイル"}) == ("{M0}", "マイル", "{M1}{N}", "行こう。")
     J = object.__new__(Jogo); J.lim = {"item": [20, 1], "item_descricao": [39, 1]}
+    J.cenas = {"c": [{"id": str(k), "source": "" if k == 5 else "あ。"} for k in range(42)]}
+    assert [len(L) for _, L in partes(J, "c")] == [40, 1]
     lim = lambda n: J.limite({"notes": n})
     assert lim("cat=item | nome") == [20, 1] and lim("cat=item | descrição") == [39, 1] and lim("cat=nome | max_bytes=10") == [10, 1] and lim("cat=item | max_bytes=9") == [9, 1]
     assert abre({"source": "[ルカ]を追え", "speaker": "マイル"})[3] == "[ルカ]を追え"
