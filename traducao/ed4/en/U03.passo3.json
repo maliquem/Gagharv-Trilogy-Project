@@ -1,0 +1,138 @@
+[
+ {
+  "scene_id": "lugares",
+  "approved": true,
+  "summary": "Fiel; direções, anos e ligações conferem. Linha mais arriscada lugares_020: 'Alchem's Place' é a mesma forma da fala aprovada 1_177_RD12000_03_035 e se entende como fala de criança. Santuários: 'Shrine of' (Idun, Zaal); Nephthys e Scotia não cabem em 15 e usam o rótulo da tabela.",
+  "issues": [
+   {
+    "line_id": "lugares_040",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'on nearby seas' não é inglês. Sugestão: {N}A north Dusis region village fishing coastal waters, famed for its fish sauce of small salted fish.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "lugares_054",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: Em texto corrido, nome inteiro como nas falas (Road of Farewell). Sugestão: A bleak graveyard past the Road of Farewell. Countless grave markers stand forlorn among dead trees like wasted arms.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "lugares_098",
+    "kind": "omission",
+    "detail": "CORRIGIDO: 数万冊 (dezenas de milhares de livros) perdido. Sugestão: The capital, heart of El Phildin's rule and trade, thrives as never before under Milligan XVI. Its Royal Library holds tens of thousands of books.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "lugares_140",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'as far as one sees' soa traduzido. Sugestão: {N}Broadleaf forest blankets the mountains of the southwest Notos region. In fall everything in sight turns gold.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "lutadores",
+  "approved": true,
+  "summary": "Nomes iguais à tabela. Linha mais arriscada lutadores_117: não está na tabela; 'Magic's Left Hand' cabe em 17 (Left Hand of Magic tem 18).",
+  "issues": [
+   {
+    "line_id": "lutadores_060",
+    "kind": "glossary",
+    "detail": "CORRIGIDO: A tabela mudou. Sugestão: Giant Hamakages",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "magias",
+  "approved": true,
+  "summary": "Efeitos, alvos e AT conferem. Linha mais arriscada magias_183: 'Glad Tidings' com 'Grants All and Takes All Away' é solene sem usar formas em -eth.",
+  "issues": [
+   {
+    "line_id": "magias_084",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'No enemy targets you briefly' torto. Sugestão: High magic that bends light to hide you. Briefly, no foe can target you.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_105",
+    "kind": "grammar",
+    "detail": "CORRIGIDO: Falta artigo. Sugestão: A baleful, evil-eyed, sharp-clawed serpent. Its magic reaches wide.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_117",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdeu 'dragões que cochilam'. Sugestão: King of dozing dragons in the dark deep. Wide attacks and healing.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_127",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdeu 'invocado' e 'spirit beast'. Sugestão: A fabled otherworld spirit beast. Peerless magic and might.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_133",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: É dragão do vento, não do trovão. Sugestão: Long-necked lightning wind dragon. Great attack, defense and HP.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_181",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'a Creator' solto; 創造神ガ一柱 = um dos deuses criadores. Sugestão: - Divine Punishment -{N}Dark God, One of the Creators: A Feast of Ruin and Rebirth",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_255",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'sweep the torso' telegráfico. Sugestão: Sword Saint's secret art: glide in, rain cuts, then slice the waist.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_269",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Efeito (dormir) pouco claro. Sugestão: Alchem's heartfelt lullaby. Its sweet rhythm lulls foes to sleep.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_279",
+    "kind": "mistranslation",
+    "detail": "CORRIGIDO: 紫電 é relâmpago violeta, não 'violet-lit'. Sugestão: The Sword Saint's secret art: violet lightning blades rain on the foe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_299",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdeu golpe mais forte e esmagar. Sugestão: The Sage of Strength's finest move: meteor-like blows crush the foe.",
+    "blocks_approval": false
+   },
+   {
+    "line_id": "magias_303",
+    "kind": "omission",
+    "detail": "CORRIGIDO: Perdeu as imagens residuais. Sugestão: A black-magic boomerang. Black wings and afterimages strike in turn.",
+    "blocks_approval": false
+   }
+  ]
+ },
+ {
+  "scene_id": "nomes",
+  "approved": true,
+  "summary": "Rótulos iguais à tabela e às falas; vozes anônimas seguem anônimas. Linha mais arriscada nomes_348: ミーファたち = 'Meefa' é a forma da tabela, plural igual ao singular.",
+  "issues": []
+ },
+ {
+  "scene_id": "taticas",
+  "approved": true,
+  "summary": "Ações permitidas e proibidas exatas. Linha mais arriscada taticas_008: 'No white magic or attacks' mantém a proibição dupla.",
+  "issues": [
+   {
+    "line_id": "taticas_012",
+    "kind": "stiff",
+    "detail": "CORRIGIDO: 'Only attacks normally' ambíguo. Sugestão: Falls back and waits. Only makes normal attacks",
+    "blocks_approval": false
+   }
+  ]
+ }
+]

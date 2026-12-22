@@ -1,0 +1,206 @@
+[
+ {
+  "scene_id": "lugares",
+  "summary": "World map entries for El Phildin: place names with short gazetteer blurbs on where each road leads and what each town lives on.",
+  "tone_profile": "Guidebook voice, plain and a little warm; past events stated as fact.",
+  "beats": [
+   {
+    "start_line_id": "lugares_001",
+    "end_line_id": "lugares_141",
+    "mood": "informative",
+    "pacing_hint": "short sentences, one fact each"
+   }
+  ],
+  "invariants": [
+   "Directions, years (8 and 15 years ago, 1000-year trees) and rulers stay exact",
+   "Road links between towns stay exact",
+   "The Cathedral attackers remain an unknown group; Canapia's attackers too"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "lugares_020",
+    "resolved_subject": "the house itself",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "アルチェムんち is child speech for Alchem's home",
+    "subtext": "label under the forest house",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "lugares_038",
+    "resolved_subject": "ドミナス橋",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "no description follows",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "lugares_123",
+    "resolved_subject": "bridge between Gear and Baloa",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "～ marks a between, not a direction",
+    "subtext": "",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "lutadores",
+  "summary": "Battle name labels for party members and monsters.",
+  "tone_profile": "Bare names.",
+  "beats": [
+   {
+    "start_line_id": "lutadores_001",
+    "end_line_id": "lutadores_136",
+    "mood": "labels",
+    "pacing_hint": "none"
+   }
+  ],
+  "invariants": [
+   "Party names match the dialogue",
+   "Each different Japanese monster name gets a different English name"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "lutadores_112",
+    "resolved_subject": "Myle as an enemy",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "same name as the party member",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "lutadores_117",
+    "resolved_subject": "boss part",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "司る = governs",
+    "subtext": "pairs with 武力を司る右",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "magias",
+  "summary": "Spell and skill names with two-line effect descriptions, boss technique banners, and leftover developer labels.",
+  "tone_profile": "Item-like descriptions without contractions; boss moves solemn; developer labels plain technical.",
+  "beats": [
+   {
+    "start_line_id": "magias_001",
+    "end_line_id": "magias_378",
+    "mood": "instructive, solemn for bosses",
+    "pacing_hint": "two short sentences"
+   }
+  ],
+  "invariants": [
+   "Effects, targets (one enemy or area), hit counts and AT costs stay exact",
+   "Katakana-and-kanji boss phrases read as archaic proclamations",
+   "Upgraded spells name their base spell"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "magias_073",
+    "resolved_subject": "a hardening technique",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "boss body move",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "magias_148",
+    "resolved_subject": "scatter fire attack",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "description of the move above",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "magias_181",
+    "resolved_subject": "the Dark God",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "昏キ神 is one of the creator gods",
+    "subtext": "boss banner",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "magias_372",
+    "resolved_subject": "developer label",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "没 = scrapped",
+    "subtext": "unused data",
+    "source_stiffness": "intentional_terse"
+   },
+   {
+    "line_id": "magias_377",
+    "resolved_subject": "the void",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "boss banner",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "nomes",
+  "summary": "Speaker name labels shown above dialogue, plus a few developer leftovers.",
+  "tone_profile": "Bare labels.",
+  "beats": [
+   {
+    "start_line_id": "nomes_001",
+    "end_line_id": "nomes_443",
+    "mood": "labels",
+    "pacing_hint": "none"
+   }
+  ],
+  "invariants": [
+   "Labels match the names used in the approved dialogue",
+   "Unnamed voices stay unnamed: no identity is revealed"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "nomes_275",
+    "resolved_subject": "developer comment line",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "kept as is",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ },
+ {
+  "scene_id": "taticas",
+  "summary": "Six battle tactic options and what each one does.",
+  "tone_profile": "Terse menu English.",
+  "beats": [
+   {
+    "start_line_id": "taticas_001",
+    "end_line_id": "taticas_012",
+    "mood": "menu",
+    "pacing_hint": "one short sentence each"
+   }
+  ],
+  "invariants": [
+   "Which actions each tactic allows or forbids stays exact"
+  ],
+  "cjk_notes": [
+   {
+    "line_id": "taticas_012",
+    "resolved_subject": "the character",
+    "addressee": "player",
+    "register_level": "ui",
+    "idiom_or_pun": "",
+    "subtext": "hangs back and only attacks",
+    "source_stiffness": "intentional_terse"
+   }
+  ]
+ }
+]
