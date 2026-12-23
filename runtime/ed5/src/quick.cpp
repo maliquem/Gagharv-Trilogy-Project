@@ -22,6 +22,7 @@ constexpr uint32_t kState = 0x6ADC78, kLoaded = 0x6A6CEC; // where the state is;
 constexpr uint32_t kFieldTurn = 0x47C440, kFieldTurnEntry = 0x4C02E0; // the player walks, talks or opens the menu: 1A in the scripts of the maps
 constexpr uint32_t kRemember = 0x47A410;                 // for "back to the last point"; 1: also in the file that "Continue" offers
 constexpr uint32_t kThrow = 0x4A0021, kThrowCall = 0x415ACE;
+constexpr uint32_t kRepeats = 0x4D15FC, kEnded = 0x404940; // from where each piece of music repeats, -1: it does not; whether the one that plays has ended
 constexpr uint32_t kMapReady = 0x480380, kMapReadyCall = 0x480BF7; // the last step of getting to a map
 
 } // namespace
@@ -116,12 +117,19 @@ void __cdecl field_turn(void* script) {
     fn<void(__cdecl*)(void*)>(kFieldTurn)(script);
 }
 
+// A piece that does not repeat is playing: the scene was made to go along with it, and waits for its end.
+bool performing() {
+    if (!(var<uint8_t>(0x6A6FA0) & 2) || !var<int>(0x4D03B8)) return false; // no music: the game counts the time instead
+    const int piece = var<int*>(0x4D03A8)[1];
+    return piece >= 0 && piece < 130 && var<int>(kRepeats + piece * 12) == -1 && !fn<bool (__cdecl*)()>(kEnded)();
+}
+
 } // namespace
 
 bool may_hurry() {
     constexpr int kField = 1, kBattle = 2, kScene = 3, kPlain = 0x10, kTalk = 0x12; // others: the title and the games of cards; lists and questions
     const int screen = var<int>(0x6BB038), mode = var<int>(0x6BB03C);
-    if (mode != kPlain && mode != kTalk) return false;
+    if ((mode != kPlain && mode != kTalk) || performing()) return false;
     if (screen == kBattle || screen == kScene || (screen == kField && mode == kTalk)) return true;
     const ULONGLONG free = g_free;                       // before the clock: another thread may be moving it
     return screen == kField && GetTickCount64() - free > 600; // a step to the next square ends well before this
@@ -130,6 +138,7 @@ bool may_hurry() {
 bool quick_matches() {
     return var<uint32_t>(kFieldTurnEntry) == kFieldTurn && has_bytes(kFieldTurn, {0xA1, 0xBC, 0x9A, 0x6B, 0x00, 0x83, 0xEC, 0x08}) && has_bytes(0x47A510, {0x81, 0xEC, 0x20, 0x01, 0x00, 0x00}) &&
            is_call(0x415A3D, 0x4977D0) && is_call(0x415A48, 0x49D810) && is_call(0x415A4D, 0x41F060) && is_call(0x415A59, 0x4049E0) && is_call(0x415A62, 0x424F80) && is_call(0x415A67, 0x426300) && is_call(0x415AAE, kRemember) && is_call(kThrowCall, kThrow) && is_call(kMapReadyCall, kMapReady) &&
+           has_bytes(kEnded, {0xF6, 0x05, 0xA0, 0x6F, 0x6A, 0x00, 0x02}) && has_bytes(0x401604, {0x83, 0xB9, 0xFC, 0x15, 0x4D, 0x00, 0xFF}) && has_bytes(0x401910, {0x8B, 0x41, 0x6C, 0xC3}) &&
            has_bytes(0x4977D4, {0xA3, 0x38, 0xB0, 0x6B, 0x00}) && has_bytes(0x4977F9, {0x89, 0x15, 0x3C, 0xB0, 0x6B, 0x00}) && has_bytes(0x47A80D, {0xA1, 0x74, 0x65, 0x4D, 0x00});
 }
 
