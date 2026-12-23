@@ -9,12 +9,14 @@
 #include <iterator>
 #include <list>
 #include <map>
+#include <ranges>
 #include <tuple>
 
 namespace gag::hd {
 namespace {
 
-constexpr int kW = 640, kH = 480, kMost = 16;           // the largest letter, in points
+constexpr int kW = 640, kH = 480, kMost = 24;           // the largest letter, in points
+constexpr float kUsual = 16;                            // the letters a Look is for; others are larger or smaller in proportion
 constexpr int kRef = 1000;                              // widths are measured at this size: the same proportions at any resolution
 constexpr float kMargin = 3;                            // the last word of a line may always go this much past its columns
 constexpr wchar_t kDash = 0x2013, kJoined = 0x3000;     // kJoined: a space that the large text leaves out
@@ -22,7 +24,7 @@ constexpr int kSteps = 32;                              // of the squeeze
 constexpr size_t kMaxLetters = 3000, kMaxSprites = 1500;
 
 struct Letter {
-    int x, y, w, h;
+    int x, y, w, h, step;
     wchar_t code;
     unsigned line;                                      // the letters of one line of a text
     Align align;
@@ -31,19 +33,24 @@ struct Letter {
     uint16_t before[kMost * kMost], after[kMost * kMost];
     int ink;                                            // points it changed
     uint16_t color;                                     // of them
+    Ramp ramp;                                          // both 0: they have one color
+    bool shadow;                                        // some of it shows
 };
 // Never freed, like the presenter: the sprites hold textures.
 std::list<Letter>& g_letters = *new std::list<Letter>;
 struct Drawn { std::shared_ptr<Sprite> sprite; int left, top; unsigned used; };
-std::map<std::tuple<wchar_t, int, int>, Drawn>& g_sprites = *new std::map<std::tuple<wchar_t, int, int>, Drawn>;
-unsigned g_frame = 0, g_line = 0;
+using Kind = std::tuple<wchar_t, int, int, uint32_t, uint32_t>;
+std::map<Kind, Drawn>& g_sprites = *new std::map<Kind, Drawn>;
+unsigned g_frame = 0, g_lines = 0;
 
 Look g_look;
 Align g_align = Align::Columns;
 std::wstring g_ahead;
 float g_right = 0;
+bool g_whole = false;
 std::vector<Letter> g_text;                             // between begin and end
-Pen g_pen;
+Pen g_pen;                                              // of the sentence that comes in parts
+unsigned g_line = 0;                                    // the one it writes
 int g_penX = 0, g_penY = 0;                             // the column after the last letter of the sentence
 
 HDC memory_dc() {
@@ -96,8 +103,9 @@ float width(wchar_t c) {
     return it->second * g_look.em;
 }
 
-const Drawn& sprite_of(wchar_t c, int px, int squeeze) {
-    Drawn& d = g_sprites[{c, px, squeeze}];
+// top, bottom: its colors, white when only the overlay has one.
+const Drawn& sprite_of(wchar_t c, int px, int squeeze, uint32_t top = 0xFFFFFFFF, uint32_t bottom = 0xFFFFFFFF) {
+    Drawn& d = g_sprites[{c, px, squeeze, top, bottom}];
     d.used = g_frame;
     if (d.sprite) return d;
     const int side = px / 3 + 1, up = px + px / 8;
@@ -122,7 +130,13 @@ const Drawn& sprite_of(wchar_t c, int px, int squeeze) {
             for (int i = 0; i < 256; ++i) w[i] = static_cast<uint32_t>(std::lround(255 * std::pow(i / 255.0f, 0.75f)));
             return w;
         }();
-        for (size_t i = 0; i < s->bgra.size(); ++i) s->bgra[i] = weight[static_cast<const uint32_t*>(bits)[i] & 255] << 24 | 0xFFFFFF;
+        const float first = up - g_look.baseline / g_look.em * px, tall = kUsual / g_look.em * px; // the place of the small letter
+        for (int y = 0; y < s->h; ++y) {
+            const int down = static_cast<int>(std::lround(std::clamp((y - first) / tall, 0.0f, 1.0f) * 256));
+            uint32_t color = 0;
+            for (int shift = 0; shift < 24; shift += 8) color |= ((top >> shift & 255) * (256 - down) + (bottom >> shift & 255) * down) / 256 << shift;
+            for (int x = 0; x < s->w; ++x) s->bgra[y * s->w + x] = weight[static_cast<const uint32_t*>(bits)[y * s->w + x] & 255] << 24 | color;
+        }
         SelectObject(dc, oldFont);
         SelectObject(dc, oldBmp);
         DeleteObject(bmp);
@@ -143,8 +157,9 @@ void place_line(const std::vector<Letter*>& letters, Pen& pen, const std::wstrin
     std::wstring line;
     std::vector<int> cells;
     for (const Letter* l : letters) line += l->code, cells.push_back(l->x);
-    cells.push_back(letters.back()->x + letters.back()->w);
-    const std::vector<Spot> spots = place(line, cells, letters[0]->align, width, pen, ahead, right);
+    cells.push_back(letters.back()->x + letters.back()->step);
+    const float size = letters[0]->h / kUsual;
+    const std::vector<Spot> spots = place(line, cells, letters[0]->align, [size](wchar_t c) { return width(c) * size; }, pen, ahead, right);
     for (size_t i = 0; i < letters.size(); ++i) letters[i]->spot = spots[i];
 }
 
@@ -230,25 +245,27 @@ bool has_letter(wchar_t c) {
     return it->second;
 }
 
-void begin(Align align, const std::wstring& ahead, float right) {
+void begin(Align align, const std::wstring& ahead, float right, bool whole) {
     g_align = align;
     g_right = right;
     g_ahead = ahead;
+    g_whole = whole;
     g_text.clear();
 }
 
-void before(const Picture& p, int x, int y, int w, int h) {
-    g_text.push_back({x, y, w, h, 0, 0, g_align, g_right, {}, {}, {}, 0, 0});
+void before(const Picture& p, int x, int y, int w, int h, int step) {
+    g_text.push_back({x, y, w, h, step ? step : w, 0, 0, g_align, g_right, {}, {}, {}, 0, 0, {}, false});
     if (x < 0 || y < 0 || w > kMost || h > kMost || x + w > kW || y + h > kH) { g_text.pop_back(); return; }
     copy(p, g_text.back(), g_text.back().before);
 }
 
-void after(const Picture& p, wchar_t letter) {
+void after(const Picture& p, wchar_t letter, const Ramp* ramp) {
     if (g_text.empty() || g_text.back().code) return;
     Letter& l = g_text.back();
     l.code = letter;
     copy(p, l, l.after);
     for (int i = 0; i < l.w * l.h; ++i) if (l.after[i] != l.before[i]) ++l.ink, l.color = l.after[i];
+    if (ramp) l.ramp = *ramp, l.color = ramp->top, l.shadow = std::ranges::any_of(std::views::iota(0, l.w * l.h), [&](int i) { return l.after[i] == 0 && l.before[i]; });
 }
 
 void forget(int x, int y, int w, int h) {
@@ -256,15 +273,20 @@ void forget(int x, int y, int w, int h) {
 }
 
 void end() {
+    Pen own;
+    unsigned ownLine = 0;
+    Pen& pen = g_whole ? own : g_pen;
+    unsigned& number = g_whole ? ownLine : g_line;
     for (size_t i = 0; i < g_text.size();) {
         std::vector<Letter*> line{&g_text[i]};
-        while (++i < g_text.size() && g_text[i].y == line[0]->y && g_text[i].x == line.back()->x + line.back()->w) line.push_back(&g_text[i]);
-        if (g_align != Align::Flow || line[0]->x != g_penX || line[0]->y != g_penY) g_pen = {}, ++g_line;
-        for (Letter* l : line) l->line = g_line;
+        while (++i < g_text.size() && g_text[i].y == line[0]->y && g_text[i].x == line.back()->x + line.back()->step) line.push_back(&g_text[i]);
+        if (g_whole || g_align != Align::Flow || line[0]->x != g_penX || line[0]->y != g_penY) pen = {}, number = ++g_lines;
+        for (Letter* l : line) l->line = number;
         // Lines of dashes stand for something missing: longer ones, that nearly touch as in the game.
         if (g_align != Align::Flow) for (size_t k = 1; k < line.size(); ++k) if (line[k]->code == L'-' && (line[k - 1]->code == L'-' || line[k - 1]->code == kDash)) line[k - 1]->code = line[k]->code = kDash;
-        place_line(line, g_pen, i == g_text.size() ? g_ahead : L"", g_right);
-        g_penX = line.back()->x + line.back()->w;
+        place_line(line, pen, i == g_text.size() ? g_ahead : L"", g_right);
+        if (g_whole) continue;
+        g_penX = line.back()->x + line.back()->step;
         g_penY = line[0]->y;
     }
     for (Letter& l : g_text) {
@@ -310,7 +332,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
             left += ink && p == l.after[i];
             back += ink && p == l.before[i];
             alike += !ink && l.ink && p == l.color;
-            over += taken[place_of(l, i)];
+            over += i % l.w < l.step && taken[place_of(l, i)];
         }
         const bool whole = left == l.ink;
         if ((left * 2 >= l.ink && same * 2 >= all) || (l.ink && whole && !over && alike * 4 <= all - l.ink)) {
@@ -366,12 +388,19 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         if (!hidden[y * kW + edge]) continue;
         for (int x = edge + step; x >= 0 && x < kW && std::abs(x - edge) <= l->w; x += step) if (!taken[y * kW + x]) hidden[y * kW + x] = 1;
     }
-    const int px = std::max(1, static_cast<int>(std::lround(g_look.em * scale)));
+    std::vector<Overlay> shadows;                        // under all the letters: one never darkens the letter before it
     for (const Letter* l : there) {
         if (!l->ink) continue;
-        const Drawn& d = sprite_of(l->code, px, std::clamp(static_cast<int>(std::floor(l->spot.squeeze * kSteps + 0.01f)), kSteps / 4, kSteps));
-        out.push_back({d.sprite, static_cast<int>(std::lround(l->spot.x * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline) * scale)) - d.top, color(l->color)});
+        const float size = l->h / kUsual;
+        const int px = std::max(1, static_cast<int>(std::lround(g_look.em * size * scale))), squeeze = std::clamp(static_cast<int>(std::floor(l->spot.squeeze * kSteps + 0.01f)), kSteps / 4, kSteps);
+        const bool ramp = l->ramp.top || l->ramp.bottom;
+        const auto put = [&](std::vector<Overlay>& to, const Drawn& d, float off, uint32_t ink) {
+            to.push_back({d.sprite, static_cast<int>(std::lround((l->spot.x + off) * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline * size + off) * scale)) - d.top, ink});
+        };
+        if (l->shadow) put(shadows, sprite_of(l->code, px, squeeze), 1, 0xFF000000);
+        put(out, ramp ? sprite_of(l->code, px, squeeze, color(l->ramp.top), color(l->ramp.bottom)) : sprite_of(l->code, px, squeeze), 0, ramp ? 0xFFFFFFFF : color(l->color));
     }
+    out.insert(out.begin(), shadows.begin(), shadows.end());
     if (g_sprites.size() > kMaxSprites) std::erase_if(g_sprites, [](const auto& s) { return s.second.used != g_frame; });
     return out;
 }
