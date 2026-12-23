@@ -38,6 +38,16 @@ inline std::string wide_to_utf8(const std::wstring& ws) {
     return out;
 }
 
+// The clock of the game, in milliseconds. It may run faster for a while, and never goes back.
+struct GameClock {
+    uint32_t last, shown = last;
+    uint32_t at(uint32_t now, uint32_t times) {
+        shown += (now - last) * times;
+        last = now;
+        return shown;
+    }
+};
+
 constexpr std::array<uint32_t, 256> make_crc32_table() {
     std::array<uint32_t, 256> table{};
     for (uint32_t i = 0; i < 256u; ++i) {

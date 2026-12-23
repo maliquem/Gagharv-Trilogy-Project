@@ -32,12 +32,12 @@ ED3_DT14.DAT 0027	1	4	4	170	20	ゲルドの心のように……。	Like Gerd's 
 ED3_DT14.DAT 0040	1	8	6	356	98	ふたつの旅があった。{N}昔、白き魔女と呼ばれる娘がティラスイールを旅した。{N}異界から来た魔女は孤独な巡礼を続け、{N}一筋の希望の道を残した。	There were two journeys.{N}Long ago, a girl called the White Witch traveled through Tirasweel.{N}A witch from the Otherworld, she walked a lonely pilgrimage{N}and left behind a single road of hope.	narracao	quadros 0028-0040; linhas 2-4 mais longas que o japonês: letra estreita
 ED3_DT14.DAT 0052	1	10	6	304	98	ガガーブの先に世界はなく、{N}大蛇の背骨の果てにも{N}世界はないと信じられていた時代の終わりに、{N}ジュリオとクリスは巡礼の旅をした。	At the close of an age when people believed{N}that no world lay beyond the Gagharv,{N}or past the far end of the Great Serpent's Backbone,{N}Julio and Chris made their pilgrimage.	narracao	quadros 0041-0064
 ED3_DT14.DAT 0081	1	0	36	76	18	ルを旅した。		narracao	pedaço do fim da linha 2 de 0040 (quadros 0065-0101, pássaros passando): redesenhar com o mesmo inglês de 0040
-ED3_DT14.DAT 0118	1	4	3	316	18	2人は白き魔女の残した希望の道を通ってきた。	The two had walked the road of hope the White Witch left behind.	narracao	quadros 0106-0119; mesma ideia de c8_026_ev03_009
-ED3_DT14.DAT 0132	1	4	3	292	16	道は20年の歳月を隔てた今もそこにあった。	Twenty years had passed, and still the road was there.	narracao	quadros 0120-0133
-ED3_DT14.DAT 0146	1	4	3	184	18	最大の災いラウアールの波。	The greatest calamity of all: the Wave of Raual.	narracao	quadros 0134-0147
+ED3_DT14.DAT 0118	1	4	3	316	18	2人は白き魔女の残した希望の道を通ってきた。	They walked the Witch's road of hope.	narracao	quadros 0106-0119; mesma ideia de c8_026_ev03_009; frase curta: limite de largura na imagem
+ED3_DT14.DAT 0132	1	4	3	292	16	道は20年の歳月を隔てた今もそこにあった。	Twenty years on, the road remained.	narracao	quadros 0120-0133; frase curta: limite de largura na imagem
+ED3_DT14.DAT 0146	1	4	3	184	18	最大の災いラウアールの波。	The Wave of Raual.	narracao	quadros 0134-0147; frase curta: limite de largura na imagem
 ED3_DT14.DAT 0160	1	4	3	296	46	2つの巡礼の旅は多くの人々の力に支えられ{N}災いの波から2つの世界を救った。	Borne up by the strength of many, the two pilgrimages{N}saved two worlds from the wave of calamity.	narracao	quadros 0148-0161
 ED3_DT14.DAT 0174	1	4	3	316	70	ときにガガーブ歴992年。{N}ティラスイールに新世紀の足音が聞こえ始める、{N}冬のことだった。	It was Year 992 of the Gagharv Calendar,{N}a winter when Tirasweel first began to hear{N}the footsteps of a new century.	narracao	quadros 0162-0175
-ED3_DT14.DAT 0575	1	4	3	350	18	白き魔女と呼ばれる娘がティラスイールを旅した。	A girl called the White Witch traveled through Tirasweel.	narracao	quadros 0558-0575; mesmas palavras do prólogo
+ED3_DT14.DAT 0575	1	4	3	350	18	白き魔女と呼ばれる娘がティラスイールを旅した。	A girl called the White Witch crossed Tirasweel.	narracao	quadros 0558-0575; mesmas palavras do prólogo; frase curta: limite de largura na imagem
 ED3_DT14.DAT 0593	1	86	3	196	18	魔女の名はゲルドと言った。	The witch's name was Gerd.	narracao	quadros 0576-0593
 ED3_DT14.DAT 0317	1	90	12	132	64	白き魔女	The White Witch	logo	logotipo no topo
 ED3_DT14.DAT 0317	2	127	163	60	16	田中宏幸	Hiroyuki Tanaka	credito	ordem ocidental; grafias dos créditos latinos do ed4 quando a pessoa aparece lá

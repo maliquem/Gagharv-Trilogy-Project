@@ -4,6 +4,7 @@
 #include "layers.h"
 #include "quick.h"
 #include "text.h"
+#include "theme.h"
 
 namespace gag {
 
@@ -23,6 +24,11 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
+    .labels = draw_labels,
+    .may_hurry = may_hurry,
+    .without_interface = without_interface,
+    .theme = menu_theme,
+    .save_folder = save_folder,
     .history = true,
 };
 

@@ -118,7 +118,7 @@ float3 Mask(float2 p) {
     float3 stripe = uPitch.x * float3(0.0, 1.0, 2.0) / 3.0;
     float x = fmod(p.x, uPitch.x);
     float3 c = Cover(x - stripe, uPitch.x / 3.0, uPitch.x);
-    if (uCrt == 1) c = lerp(c, Cover(x + uPitch.x * 0.5 - stripe, uPitch.x / 3.0, uPitch.x), Cover(fmod(p.y, uPitch.y) - uPitch.y * 0.5, uPitch.y * 0.5, uPitch.y).x);
+    if (uCrt != 2) c = lerp(c, Cover(x + uPitch.x * 0.5 - stripe, uPitch.x / 3.0, uPitch.x), Cover(fmod(p.y, uPitch.y) - uPitch.y * 0.5, uPitch.y * 0.5, uPitch.y).x);
     return lerp(1.0 - uMask * 0.6, 1.0 + uMask * 1.2, c);
 }
 
@@ -427,7 +427,7 @@ void Presenter::resize(int w, int h) {
     draw();
 }
 
-void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts, const uint8_t* hidden) {
+void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts, const uint8_t* hidden, bool show) {
     if (w > kTexW || !ready()) return;
     m_gpu->texts = std::move(texts);
     auto& g = *m_gpu;
@@ -444,7 +444,7 @@ void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> tex
     for (int y = 0; y < kTexH; ++y) std::copy_n(bgra + y * w, w, m_bgra.data() + y * kTexW);
     const D3D11_BOX box{0, 0, 0, static_cast<UINT>(w), kTexH, 1};
     m_gpu->ctx->UpdateSubresource(m_gpu->image.Get(), 0, &box, m_bgra.data(), kTexW * 4, 0);
-    draw();
+    if (show) draw();
 }
 
 void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty) {
@@ -518,7 +518,7 @@ void Presenter::draw(bool show) {
     c.crt = static_cast<int>(m_cfg.crt);
     c.nearest = m_cfg.filter != Filter::Sharp;
     // At 1080 lines the dots are 1 point wide on a monitor and 2 on a TV; whole points for each group of three, or bands show up.
-    c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::ShadowMask ? 6 : 3) * p.h / 1080));
+    c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::Aperture ? 3 : 6) * p.h / 1080));
     c.pitchY = std::max(2.0f, std::round(2 * p.h / 1080));
     c.light = m_cfg.light;
     c.contrast = m_cfg.contrast;
@@ -668,6 +668,31 @@ bool Presenter::capture(std::vector<uint8_t>& bgra, int& w, int& h) {
     for (int y = 0; y < h; ++y) std::memcpy(&bgra[static_cast<size_t>(y) * w * 4], static_cast<const uint8_t*>(map.pData) + static_cast<size_t>(y) * map.RowPitch, static_cast<size_t>(w) * 4);
     g.ctx->Unmap(copy.Get(), 0);
     return true;
+}
+
+std::function<bool(std::vector<uint8_t>&)> Presenter::copy(std::recursive_mutex& drawing) {
+    ComPtr<ID3D11Texture2D> texture;
+    const int w = m_outW, h = m_outH;
+    if (m_gpu && m_gpu->target) {
+        draw(false);
+        const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1, 0, D3D11_USAGE_STAGING, D3D11_CPU_ACCESS_READ);
+        if (SUCCEEDED(m_gpu->device->CreateTexture2D(&td, nullptr, &texture))) m_gpu->ctx->CopyResource(texture.Get(), m_gpu->target.Get()), m_gpu->ctx->Flush();
+    }
+    return [&drawing, texture, w, h, ctx = m_gpu ? m_gpu->ctx : nullptr](std::vector<uint8_t>& bgra) { // it goes on even if the device is replaced
+        if (!texture) return false;
+        D3D11_MAPPED_SUBRESOURCE map{};
+        for (HRESULT r = DXGI_ERROR_WAS_STILL_DRAWING; r == DXGI_ERROR_WAS_STILL_DRAWING;) {
+            Sleep(4);
+            const std::lock_guard lock(drawing);
+            if (r = ctx->Map(texture.Get(), 0, D3D11_MAP_READ, D3D11_MAP_FLAG_DO_NOT_WAIT, &map); FAILED(r) && r != DXGI_ERROR_WAS_STILL_DRAWING) return false;
+        }
+        const size_t row = static_cast<size_t>(w) * 4;
+        bgra.resize(row * h);
+        for (int y = 0; y < h; ++y) std::memcpy(&bgra[y * row], static_cast<const uint8_t*>(map.pData) + static_cast<size_t>(y) * map.RowPitch, row);
+        const std::lock_guard lock(drawing);
+        ctx->Unmap(texture.Get(), 0);
+        return true;
+    };
 }
 
 } // namespace gag
