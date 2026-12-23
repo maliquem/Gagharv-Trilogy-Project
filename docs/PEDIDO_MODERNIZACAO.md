@@ -83,7 +83,7 @@ Estado (2026-12-23): prontos no ed3 (`docs/modernizacao_ed3.md`, seções 2.6 a 
 
 Acelerar:
 - `actions.h`: ação `speed` (ed3: Tab e RB). Conferir se o jogo não usa a tecla.
-- `Game.may_hurry()`: verdadeiro só em batalha, fala e cena. Falso em andar, menu, lista e escolha.
+- `Game.may_hurry()`: verdadeiro só em batalha e fala (decisão dela, D4: "sem mexer em história, vídeo e música"). Falso em cena sem fala, andar, menu, lista e escolha.
 - A base acelera `timeGetTime`. Conferir com que relógio o jogo anda e com que relógio toca a música; se for o mesmo, este método não serve.
 - Direção segurada pode pular o laço de sempre: medir andando com a tecla presa (no ed3 chegou a 2,5x).
 - Prova: comparar o relógio do jogo com o de parede em cada tela.
