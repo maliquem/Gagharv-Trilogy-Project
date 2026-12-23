@@ -5,6 +5,7 @@
 #include "code_patch.h"
 #include "ddraw_com.h"
 #include "hd_text.h"
+#include "host.h"
 #include "layers.h"
 #include "pointers.h"
 
@@ -14,6 +15,7 @@
 #include <cstring>
 #include <string>
 #include <string_view>
+#include <utility>
 
 namespace gag {
 namespace {
@@ -37,6 +39,7 @@ constexpr uint32_t kLetter = 0x456810, kLetterCalls[] = {0x456CA8, 0x456D07, 0x4
 constexpr uint32_t kOne = 0x4571A0, kSpokenCall = 0x46781E; // the next letter of a text; of what is said, which shows bit by bit
 constexpr uint32_t kCaption = 0x4577D0, kCaptionCalls[] = {0x466E20, 0x466E84}; // a line that fades in
 
+constexpr uint32_t kBox = 0x6B9820;                      // the window of what is said
 constexpr uint32_t kNames[] = {0x467B42, 0x467CB7}, kInserts[] = {0x467675, 0x4676DC}; // where kText goes back to: who says it; a name or a number inside it
 
 constexpr int kRaise = 3;
@@ -86,13 +89,56 @@ template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w
     return end;
 }
 
+// The letters of a text of the game, without its codes and small pictures.
+std::wstring plain(const uint8_t* p, int kana = kHiragana, bool one = false) {
+    std::wstring out;
+    for (; *p; ++p) {
+        uint8_t pair[2] = {p[0], p[1]};
+        if (*p == 0xA2) kana = kKatakana;
+        else if (*p == 0xA3) kana = kHiragana;
+        else if (*p >= ' ' && *p < 0x7F && *p != '|' && *p != '@') out += *p;
+        else if (*p >= 0x80 && (!pairs(*p) || p[1])) {
+            if (pairs(*p)) ++p;
+            else std::memcpy(pair, at(kana == kKatakana ? 0x4BFB0C : 0x4BFB88) + (*p - 0xA1) * 2, 2);
+            wchar_t c = 0;
+            MultiByteToWideChar(932, 0, reinterpret_cast<const char*>(pair), 2, &c, 1);
+            out += c == 0x3000 ? L' ' : c;
+        }
+        if (one) break;
+    }
+    return out;
+}
+
+std::wstring g_name;                                     // of who speaks; empty: nobody in particular
+bool g_named = false;                                    // the name was written, and what is said comes next
+bool g_inserting = false;
+std::wstring g_inserted;                                 // a name or a number in the middle of what is said
+
+void remember(const Pen* pen, const uint8_t* to, int pitch, const uint8_t* text) {
+    static const uint8_t* last = nullptr;
+    static int lastX = 0, lastY = 0;
+    int x = 0, y = 0;
+    if (!on_surface(to, pitch, x, y)) return;
+    const bool goes_on = last && text > last && text - last < 64 && !std::memchr(last, 0, text - last);
+    const bool first = x == var<int>(kBox + 0x68) && y == var<int>(kBox + 0x6C); // under a name there is another place
+    if (first && !g_named && (!goes_on || !g_name.empty())) said_by(g_name = L"");
+    if (y != lastY || x < lastX) said(L" ");
+    g_named = false;
+    last = text;
+    lastX = x;
+    lastY = y;
+    said(std::exchange(g_inserted, L"") + (pen->kana == kRaw && *text >= 0x7F ? L"" : plain(text, pen->kana, true)));
+}
+
 uint8_t* __fastcall draw_letter(Pen* pen, void*, uint8_t* to, int pitch, int c, int color) {
     c &= 0xFF;
+    if (g_inserting && c < 0x7F) g_inserted += static_cast<wchar_t>(c);
     const bool small = pen->kana == kSmall;              // only the life of the enemies: as large as the rest, where it is
     return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? c : 0, 8, small ? kRaise : 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
 }
 
 template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* c, int color) {
+    if (g_inserting) g_inserted += plain(c, kHiragana, true);
     constexpr int kWidths[] = {16, 24, 32, 12};
     return write(to, pitch, g_western && !pen->size ? narrow(c) : 0, kWidths[pen->size & 3], 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(Addr)(pen, to, pitch, c, color); });
 }
@@ -117,9 +163,13 @@ template <size_t N> bool has(const uint32_t (&all)[N], uint32_t one) { return st
 
 uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text) {
     const uint32_t from = static_cast<uint32_t>(static_cast<uint8_t*>(__builtin_return_address(0)) - at(0));
-    start(to, pitch, text, has(kNames, from) || has(kInserts, from) ? Align::Flow : Align::Columns);
+    const bool named = has(kNames, from);
+    g_inserting = has(kInserts, from);
+    if (named) said_by(g_name = plain(text)), g_named = true;
+    start(to, pitch, text, named || g_inserting ? Align::Flow : Align::Columns);
     uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*)>(kText)(pen, to, pitch, text);
     hd::end();
+    g_inserting = false;
     return end;
 }
 
@@ -131,6 +181,7 @@ uint8_t* __fastcall draw_caption(Pen* pen, void*, uint8_t* to, int pitch, const 
 }
 
 uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t** text) {
+    remember(pen, to, pitch, *text);
     std::wstring ahead;                                  // of this line; 0A to 1F only change the size or the color
     for (const uint8_t* p = *text + 1; *p >= 0x0A && *p != 0x0D && *p < 0x7F && *p != '|' && *p != '@'; ++p) if (*p >= ' ') ahead += *p;
     g_western = false;
