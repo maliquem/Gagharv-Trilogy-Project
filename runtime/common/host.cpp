@@ -258,7 +258,7 @@ constexpr int kQuickKeys[] = {0, action_key("quick_save"), action_key("quick_loa
 constexpr int kFastKey = action_key("speed");
 bool g_fastOn = false;                // by a press, when the key does not have to be held
 
-bool fast_asked() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn); }
+bool hurrying() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn) && kGame.may_hurry(); }
 
 enum class Photo { None, Screen, Clean }; // Clean: without the interface
 constexpr int kPhotoKeys[] = {0, action_key("photo"), action_key("photo_clean")};
@@ -850,7 +850,7 @@ DWORD WINAPI Hook_timeGetTime() {
     static const auto real = winmm<DWORD(WINAPI*)()>("timeGetTime");
     static std::mutex one;
     static GameClock clock{(winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real())};
-    const DWORD times = g_speed * (fast_asked() && kGame.may_hurry() ? g_cfg.fastSpeed : 1);
+    const DWORD times = g_speed * (hurrying() ? g_cfg.fastSpeed : 1);
     const std::lock_guard lock(one);
     return clock.at(real(), times);
 }
@@ -859,9 +859,7 @@ DWORD WINAPI Hook_timeGetTime() {
 MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
     static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
     if (g_headless) return MMSYSERR_NODRIVER;
-    const MMRESULT r = real(out, device, n, callback, data, flags);
-    if (r == MMSYSERR_NOERROR && kGame.music) sound::watch_midi(*out);
-    return r;
+    return real(out, device, n, callback, data, flags);
 }
 
 HRESULT WINAPI Hook_DirectSoundCreate(GUID* device, IDirectSound** out, IUnknown* outer) { return sound::create(device, out, outer, kGame.music); }
@@ -882,26 +880,29 @@ MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, 
     if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
     auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
     const LPCSTR asked = open->lpstrElementName;
+    if (kGame.music) sound::watch_midi();
+    const std::wstring file = disc::real_path(asked);
     char path[MAX_PATH] = {};
-    WideCharToMultiByte(CP_ACP, 0, disc::real_path(asked).c_str(), -1, path, sizeof(path), nullptr, nullptr);
+    WideCharToMultiByte(CP_ACP, 0, file.c_str(), -1, path, sizeof(path), nullptr, nullptr);
     open->lpstrElementName = path;
     const MCIERROR r = real(id, msg, flags, p);
     open->lpstrElementName = asked;
-    RuntimeLogger::instance().logf("MCI: %s -> %lu", path, static_cast<unsigned long>(r));
+    RuntimeLogger::instance().logf("MCI: %s -> %lu", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
 
 HRESULT WINAPI Hook_AVIFileOpenA(void** out, LPCSTR name, UINT mode, LPCLSID handler) {
     static const auto real = reinterpret_cast<HRESULT(WINAPI*)(void**, LPCWSTR, UINT, LPCLSID)>(reinterpret_cast<void*>(GetProcAddress(LoadLibraryW(L"avifil32.dll"), "AVIFileOpenW")));
-    const HRESULT r = real(out, disc::real_path(name).c_str(), mode, handler);
-    RuntimeLogger::instance().logf("AVI: %s -> 0x%08lX", name, static_cast<unsigned long>(r));
+    const std::wstring file = disc::real_path(name);
+    const HRESULT r = real(out, file.c_str(), mode, handler);
+    RuntimeLogger::instance().logf("AVI: %s -> 0x%08lX", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
 
 HANDLE WINAPI Hook_CreateFileA(LPCSTR path, DWORD access, DWORD share, LPSECURITY_ATTRIBUTES sa, DWORD how, DWORD flags, HANDLE model) {
     const HANDLE h = disc::OpenFile(path, access, share, sa, how, flags, model);
-    if (g_headless && (access & GENERIC_WRITE)) RuntimeLogger::instance().logf("Writes: %s", path); // the tests check nothing goes outside the folder
-    if (g_headless && h == INVALID_HANDLE_VALUE) RuntimeLogger::instance().logf("Not found: %s", path);
+    if (g_headless && (access & GENERIC_WRITE)) RuntimeLogger::instance().logf("Writes: %s", wide_to_utf8(disc::real_path(path)).c_str()); // the tests check nothing goes outside the folder
+    if (g_headless && h == INVALID_HANDLE_VALUE) RuntimeLogger::instance().logf("Not found: %s", wide_to_utf8(disc::real_path(path)).c_str());
     return h;
 }
 
@@ -1039,7 +1040,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         RuntimeLogger::instance().alive();
         if (g_skipFrame) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = fast_asked(); fast != g_fastShown) {
+        if (const bool fast = hurrying(); fast != g_fastShown) {
             g_fastShown = fast;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
