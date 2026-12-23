@@ -1,5 +1,5 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), perfis (D10), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
 Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
@@ -262,13 +262,13 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
 | D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
-| D10 | não | perfis não feitos | baixa |
+| D10 | sim | "Picture profile" no menu: Original, Recommended e Light, da base; visto em foto (2026-12-23): passa a "Your own" ao mudar um filtro e volta a "Light" ao desfazer; ela ainda aprova o filtro do Recommended | baixa |
 | D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
 | E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.12); letra fora da página de código do Windows não testada | média |
-| E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
+| E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744) e na montagem atual nenhum comando muda de posição (comando 05): em 2026-12-23, dois saves do exe japonês (começo do jogo) abriram na montagem inglesa, com andar, entrar na casa, trocar de mapa ida e volta, automático, F5 e F9; save japonês do meio da história: não há um para testar | alta |
 | E5 | sim | código 0 no X da janela, no "Exit" do título e no Alt+F4, também durante um salvamento (seção 2.12) | baixa |
 | E6 | sim | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5) | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
