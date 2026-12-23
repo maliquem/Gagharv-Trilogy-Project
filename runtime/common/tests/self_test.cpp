@@ -129,6 +129,10 @@ void check_text_presence() {
     fill(98, 100, 4, 16, kOther);                        // something over a part of another: the large letter does not go over it
     text = shown();
     CHECK(text.size() == 2 && hidden[108 * kW + 99] == 1 && hidden[108 * kW + 90] == 0 && frame[108 * kW + 99] == kOther);
+    fill(0, 0, kW, kH, kGround);
+    write(80);
+    fill(99, 90, 40, 40, kOther);                        // a window over most of the last one: what shows of it is large too, and nothing goes over the window
+    CHECK(shown().size() == 3 && frame[108 * kW + 98] == kGround && !hidden[108 * kW + 98] && hidden[108 * kW + 99] && hidden[108 * kW + 106] && !hidden[108 * kW + 94]);
     fill(0, 0, kW, kH, kOther);                          // another screen
     CHECK(shown().empty());
     fill(0, 0, kW, kH, kGround);

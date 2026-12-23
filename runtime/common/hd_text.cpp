@@ -1,5 +1,7 @@
 #include "hd_text.h"
 
+#include <usp10.h>
+
 #include <algorithm>
 #include <array>
 #include <cmath>
@@ -65,6 +67,18 @@ HFONT gdi_font(int px, int squeeze) {
     return h = make(std::max(1L, std::lround(static_cast<float>(m.tmAveCharWidth) * squeeze / kSteps)));
 }
 
+// In the font now in memory_dc(). Digits all of the same height, when the font has them: in Constantia and Sitka the usual ones go up and down.
+WORD glyph_of(wchar_t c) {
+    WORD glyph = 0, even = 0;
+    GetGlyphIndicesW(memory_dc(), &c, 1, &glyph, 0);
+    if (c < L'0' || c > L'9') return glyph;
+    constexpr auto tag = [](const char (&s)[5]) { return static_cast<OPENTYPE_TAG>(s[0] | s[1] << 8 | s[2] << 16 | s[3] << 24); };
+    SCRIPT_CACHE cache = nullptr;
+    const bool found = SUCCEEDED(ScriptSubstituteSingleGlyph(memory_dc(), &cache, nullptr, tag("latn"), 0, tag("lnum"), 1, glyph, &even)) && even;
+    ScriptFreeCache(&cache);
+    return found ? even : glyph;
+}
+
 float width(wchar_t c) {
     if (c == kJoined) return 0;
     static std::map<wchar_t, float> known;
@@ -74,7 +88,8 @@ float width(wchar_t c) {
     if (fresh) {
         INT w = 0;
         const HGDIOBJ old = SelectObject(memory_dc(), gdi_font(kRef, kSteps));
-        GetCharWidth32W(memory_dc(), c, c, &w);
+        WORD glyph = glyph_of(c);
+        GetCharWidthI(memory_dc(), 0, 1, &glyph, &w);
         SelectObject(memory_dc(), old);
         it->second = static_cast<float>(w) / kRef;
     }
@@ -99,7 +114,8 @@ const Drawn& sprite_of(wchar_t c, int px, int squeeze) {
         SetBkMode(dc, TRANSPARENT);
         SetTextAlign(dc, TA_BASELINE | TA_LEFT);
         SetTextColor(dc, RGB(255, 255, 255));
-        TextOutW(dc, side, up, &c, 1);
+        const wchar_t glyph = glyph_of(c);
+        ExtTextOutW(dc, side, up, ETO_GLYPH_INDEX, nullptr, &glyph, 1, nullptr);
         GdiFlush();
         static const auto weight = [] { // light letters over a dark ground look thinner than they are
             std::array<uint32_t, 256> w{};
@@ -330,7 +346,25 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
     for (const Letter* l : under) {
         if (!std::binary_search(lines.begin(), lines.end(), l->line)) continue;
         there.push_back(l);
-        for (int i = 0; i < l->w * l->h; ++i) hidden[place_of(*l, i)] = 1;
+        // What still shows of it, beside or above the thing that covers it: whole columns and rows.
+        const int all = l->w * l->h;
+        bool rows[kMost], columns[kMost], seen = false;
+        std::fill_n(rows, kMost, true);
+        std::fill_n(columns, kMost, true);
+        const auto clear = [&](int i) { return rows[i / l->w] || columns[i % l->w]; };
+        for (int i = 0; i < all; ++i) if (points[place_of(*l, i)] != l->after[i]) rows[i / l->w] = columns[i % l->w] = false;
+        for (int i = 0; i < all; ++i) seen |= clear(i) && l->after[i] != l->before[i];
+        for (int i = 0; i < all; ++i) {
+            const int at = place_of(*l, i);
+            taken[at] = 1;
+            if (!seen || !clear(i)) hidden[at] = 1;
+            else if (l->after[i] != l->before[i]) points[at] = l->before[i], frame[at] = color(l->before[i]);
+        }
+    }
+    // The large letter may reach out of the place of the small one: what covers its edge goes on there.
+    for (const Letter* l : there) for (int y = l->y; y < l->y + l->h; ++y) for (const auto& [edge, step] : {std::pair{l->x, -1}, std::pair{l->x + l->w - 1, 1}}) {
+        if (!hidden[y * kW + edge]) continue;
+        for (int x = edge + step; x >= 0 && x < kW && std::abs(x - edge) <= l->w; x += step) if (!taken[y * kW + x]) hidden[y * kW + x] = 1;
     }
     const int px = std::max(1, static_cast<int>(std::lround(g_look.em * scale)));
     for (const Letter* l : there) {
