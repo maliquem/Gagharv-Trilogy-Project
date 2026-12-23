@@ -1,0 +1,79 @@
+THE LEGEND OF HEROES III, IV E V - VERSÃO EM INGLÊS PARA PCs MODERNOS
+(English: README.txt)
+
+III: The White Witch     IV: A Tear of Vermilion     V: Cagesong of the Ocean
+
+VOCÊ PRECISA DE
+Um ou mais dos três jogos, na edição para Windows que a Falcom vendeu em DVD em 2007: o jogo instalado, o disco, ou os dois.
+O disco pode ser o DVD ou uma imagem ISO dele. Este pacote não traz nenhum arquivo dos jogos: só a tradução, as imagens novas,
+as partes novas do programa e as diferenças em relação aos arquivos originais.
+
+INSTALAR
+1. Feche os jogos.
+2. Abra %SETUP% e marque os jogos que você quer.
+3. Em "Pasta do jogo", escolha onde está cada jogo. Se você só tem o disco, escolha onde o jogo vai ficar.
+4. Em "ISO ou DVD", escolha o arquivo ISO ou a unidade de DVD. Se os ISOs dos três jogos estão juntos, basta uma escolha.
+5. Aperte "Instalar / Atualizar" e espere. Cada jogo precisa de até 4,5 GB livres, porque os dados do DVD são copiados para o HD.
+6. Abra o jogo: Ed3_win.exe (III), ED4_XP.EXE (IV) ou Ed5_xp.exe (V), na pasta do jogo.
+Sem o ISO ou o DVD, um jogo já instalado também passa para o inglês, mas continua pedindo o DVD.
+
+O QUE O INSTALADOR FAZ
+- Confere todos os arquivos antes. Se um não é o original da versão que ele conhece, para e não muda nada.
+- Guarda os arquivos originais na pasta gagharv_patch, dentro da pasta do jogo. Não apague essa pasta.
+- Se o computador desligar no meio, abra de novo: "Instalar / Atualizar" termina, e "Remover" desfaz.
+- Para atualizar, abra a versão nova e aperte "Instalar / Atualizar". O disco não é pedido de novo.
+- "Conferir" lê todos os arquivos de novo e diz se algum está diferente.
+
+REMOVER
+Aperte "Remover". Os arquivos originais voltam exatamente como eram, e os dados copiados do DVD saem.
+Se o próprio jogo foi instalado por este programa, ele fica, em japonês. Para apagá-lo, apague a pasta dele depois.
+Se há saves automáticos, saves rápidos ou ajustes do menu, o programa pergunta se deve apagá-los. A resposta normal
+é não. Os saves do jogo e as fotos sempre ficam.
+
+TECLAS
+Setas             andar, escolher            Enter ou Espaço  falar, confirmar
+Esc               cancelar, menu do jogo     Mouse            botão esquerdo anda e confirma, botão direito cancela
+Home              menu de ajustes desta versão
+F1                o mesmo menu (@secondMenuKey@)
+F11, Alt+Enter    janela ou tela cheia
+F5, F9            save rápido, carregar o save rápido (@quick_save@)
+Tab               segurar para acelerar batalhas e falas (@may_hurry@)
+F12               foto da tela (@photo@)
+F8                foto sem as janelas (@photo_clean@)
+Todas podem ser trocadas no menu, na página "Controls", menos as do menu e as da tela cheia.
+
+CONTROLE (Xbox, DualShock 4 ou DualSense)
+Analógico esquerdo ou direcional   andar     A ou Cruz        falar, confirmar
+Analógico direito     ponteiro               B ou Círculo     cancelar, menu do jogo
+RT ou R2, LT ou L2    botões do mouse        Back+Start, ou Share+Options: menu de ajustes
+RB ou R1              acelerar, como o Tab (@may_hurry@)
+
+MENU DE AJUSTES
+Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
+- Text: letras grandes, a fonte e o tamanho delas (@text@).
+- Dialogue: o que foi dito desde que o jogo abriu (@history@).
+- Saves: os cinco últimos saves automáticos (@save_folder@).
+
+SEUS SAVES
+- Não ficam na pasta do jogo, e sim na sua pasta de usuário: AppData\Roaming\FALCOM. O instalador nunca toca neles.
+- Os saves da versão japonesa abrem na versão em inglês. Alguns nomes dentro deles podem continuar em japonês.
+- O save rápido tem um lugar só: cada um substitui o anterior. Funciona enquanto você pode andar, não em falas, batalhas ou menus.
+- O save automático acontece quando você vai para outro mapa, em cinco arquivos que se revezam (@save_folder@).
+- As fotos ficam na sua pasta Imagens, numa pasta com o nome do jogo.
+
+PROBLEMAS COMUNS
+- "O Windows não deixa este programa mudar esta pasta": em "Arquivos de Programas" só um administrador muda arquivos. O melhor é
+  ter o jogo em outra pasta, como C:\Jogos, porque o jogo também guarda os ajustes ao lado dele. Ou clique no instalador com o
+  botão direito e escolha "Executar como administrador".
+- "O arquivo não é o original": outra modificação mexeu nele. Ponha o arquivo original de volta, ou instale o jogo de novo.
+- O jogo pede o DVD: abra o instalador de novo e escolha o arquivo ISO ou o DVD.
+- Algo errado na imagem ou nas teclas: feche o jogo e apague gagharv_runtime.ini da pasta do jogo.
+- O jogo fechou sozinho: gagharv_runtime.log, na pasta do jogo, diz o que aconteceu.
+- Para desinstalar com o programa original da Falcom: aperte "Remover" aqui antes.
+
+SEM JANELA (para scripts)
+%SETUP% /install /quiet /game ed3 /disc "arquivo ISO, unidade ou pasta" "pasta do jogo"
+Também: /verify, /remove; /purge (com /remove, apaga também saves automáticos, saves rápidos e ajustes); /lang en ou pt.
+Termina com 0 se deu tudo certo e 1 se não, e diz por quê.
+
+As licenças dos códigos de outros autores estão em LICENSES.txt.
