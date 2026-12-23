@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), som (D11), foto (D12) e perfis (D10). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended; a tradução quebrar as 4 falas longas (seção 2.13); ver a hospedagem e jogar um trecho contínuo com 3 lutas que travaram nos atalhos (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
+Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended, e decidir B5 (seção 2.12); jogar um trecho contínuo (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -44,7 +44,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Imagem de fábrica: igual ponto a ponto à da DLL anterior no menu do título, em 1920x1080; na caverna e no menu sobre ela, só diferem pontos que já se mexem sozinhos na DLL anterior (água e luz).
 - Com os dois filtros em "Same as picture" (de fábrica) ou com o CRT ligado, o mapa é desenhado uma vez só e nada é anotado.
 - Custo dos filtros em tempo de quadro: não medido. O mapa desenhado duas vezes entra nessa conta.
-- Batalha chamada fora do lugar certo, ou sem o roteiro de entrada do mapa, trava em 0x4086BC (caminho do inimigo). Visto só com o atalho de teste, e igual na DLL anterior.
+- Batalha chamada fora do lugar certo, ou sem o roteiro de entrada do mapa, trava em 0x4086BC (caminho do inimigo). Visto só com o atalho de teste, e igual na DLL anterior. Causa: seção 2.13.
 
 ## 2.2 Texto em HD (`runtime/ed5/src/text.cpp`, `runtime/common/hd_text.*`)
 - Mesmo método do ed3: o jogo continua desenhando a sua letra; a DLL anota os pontos, tira a letra da imagem final e desenha a mesma em alta resolução.
@@ -72,7 +72,8 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Corrigido na base em 2026-12-23: passadas 3000 letras novas, o nome, o HP e o MP do painel voltavam à letra original. Ao encher (`kMaxLetters`), sai primeiro a letra que não está à vista.
 - Corrigido na base em 2026-12-23: letra solta de um texto antigo aparecia ao lado da fala seguinte. Causa: letras da mesma fonte no mesmo lugar batem em mais da metade dos pontos, e a letra velha debaixo da nova contava como vista. Agora só conta o que nenhuma letra mais nova ocupa, e a linha precisa ter 1/8 da tinta à vista.
 - Conferido com um detector (letra em HD onde o quadro do jogo não tem letra) em todas as fotos do percurso: só a cena c3_6 tinha o defeito; refeita, zero.
-- Sobra do próprio jogo, igual com `hd_text=0`: "ter" e "on." na moldura depois da fala c3_m217_04_022/023, que passa da janela. Acaba com a quebra de linha na tradução (seção 2.13).
+- "ter" e "on." na moldura depois da fala c3_m217_04_022/023: erro nosso em `tools/ed5/insert.py` (`seguidas`), corrigido em `main`; não era do jogo nem da DLL.
+- "Cash" azul-escuro na loja sem objeto de valor, e HP 0 em azul-escuro no painel: cores do próprio jogo, iguais com `hd_text=0`, em foto. Ficam como estão.
 - Custo por quadro: não medido.
 
 ## 2.3 Histórico de falas
@@ -87,6 +88,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Conteúdo: os 0x7070 bytes de 0x6A6BD0, os mesmos do save do jogo, sem a cifra, e uma soma de 4 bytes. Tamanho e soma são conferidos antes de carregar.
 - Momento seguro: a vez do jogador no campo (comando 1A do roteiro, 0x47C440, ponteiro em 0x4C02E0), parado numa casa. É onde o jogo abre o menu dele.
 - Fora disso, em 500 ms: "You cannot save right now" ou "You cannot load right now".
+- F9 sem arquivo: "No quick save yet". Arquivo que existe e não abre: "The quick save could not be read". Os dois em foto.
 - Carregar: a mesma sequência do "Load" do jogo (0x415A3B a 0x415ACE), que recomeça o mapa com a exceção 0x4A0021.
 - Gravação: arquivo `.tmp` novo, descarregado no disco, e só então a troca. Se falhar, o anterior fica.
 - Conferido: save do menu e save rápido no mesmo lugar diferem em 6 bytes de 28784 (0x6A6C28, 0x6A6C48, 0x6A6C4C, 0x6A6F9C, 0x6A6FA4, 0x6A7BFC); 0x6A6FA4 é a vaga escolhida, os outros não foram identificados.
@@ -102,15 +104,21 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Sem esse passo: 6 linhas, sem "Debug", em foto na vila e na caverna. A DLL não mexe no byte: na edição final a opção não aparece.
 
 ## 2.7 Acelerar (D4)
-- Tab ou RB: segura ou liga/desliga, 2x ou 3x (página "Game"). De fábrica: segurar, 2x. Aviso "» 2x" no canto enquanto a tecla está ligada, mesmo onde o jogo não acelera.
+- Tab ou RB: segura ou liga/desliga, 2x ou 3x (página "Game"). De fábrica: segurar, 2x. Aviso "» 2x" no canto só enquanto o jogo acelera de verdade.
 - O jogo não usa Tab no campo; Tab, Ins, Del, F6 a F8 e F11 só com a depuração ligada.
 - O relógio que anda mais depressa é o `timeGetTime` (marca em 0x6BB5F4 a 0x6BB60C). Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: enquanto toca música que não se repete (`performing` em `quick.cpp`), porque o roteiro espera o fim dela (comando 1C); nem andar, menus, listas, escolhas, título, jogo de cartas e telas 4 e 8 (`may_hurry` em `quick.cpp`). Os créditos são cena (tela 3): com a tecla ligada, aceleram.
+- Decisão dela (D4): só em batalhas e falas, sem mexer em história, vídeo e música.
+- Vale: batalha, e fala aberta no campo, na batalha ou em cena (`may_hurry` em `quick.cpp`).
+- Não vale: cena sem fala, créditos, andar, menus, listas, escolhas, título, jogo de cartas, telas 4 e 8, nem enquanto toca música que não se repete (`performing`), porque o roteiro espera o fim dela (comando 1C).
 - [0x6BB038] diz a tela: 0 título, 1 campo, 2 batalha, 3 cena, 4 e 8 final, 5 abertura, 6 cartas. [0x6BB03C]: 0x10 livre, 0x11 lista, 0x12 fala, 0xFF pergunta.
 - RB segurado, em 2x, numa fala: 2,00x; solto: 1,01x.
-- Cena presa à música, com 3x ligado: canto da Aria (capítulo 8), audição em Rytom (capítulo 2) e recital de Pinsel (prólogo) seguem a música. A tela preta de 40 s da Aria caiu para uns 4 s.
+- Cena presa à música, com 3x ligado: canto da Aria (capítulo 8), audição em Rytom (capítulo 2) e recital de Pinsel (prólogo) seguem a música. Medido antes de a cena sem fala voltar a 1x; hoje só a fala aberta acelera nelas.
 - Por isso as músicas de ressonância na batalha tocam em 1x mesmo com a tecla ligada.
-- Medido pelo relógio do jogo: fala 3,00x; batalha 3,08x; parado, andando, menu, loja e sem Tab 1,00x.
+- Medido pelo relógio do jogo, em 3x ligado, amostra a cada 20 ms: fala 3,00x (51,6 s), batalha 3,01x (50,1 s), campo e cena sem fala 1,00x (41,8 s), lista 1,00x.
+- A lógica também acompanha (`wait_from` em `quick.cpp`): o jogo contava cada espera a partir de quando a pedia e perdia o atraso da anterior. Com a tecla ligada, a espera conta do fim da outra. Em 1x nada muda.
+- Passos da lógica por segundo na batalha ([0x6A6C48], mediana de janelas de 0,5 s): 1x 59; 2x de 110 para 117; 3x de 164 para 176.
+- Letras da fala, em pontos por segundo ([0x6B9890], amostra de 20 ms, medida grosseira): 1x 400; 2x de 672 para 926; 3x de 741 para 1361.
+- Medido escondido, a 1280x960, com outras tarefas no PC. Em 4K e com filtros: não medido.
 - Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável. Não ouvida.
 
 ## 2.8 Salvamento automático (D9)
@@ -124,7 +132,8 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Pasta: `Imagens\The Legend of Heroes V`. Nos testes: `photos` ao lado do jogo.
 - Sem interface: a DLL guarda o mapa com personagens antes das janelas, dos nomes e dos números (`keep_whole` em `layers.cpp`).
 - Visto em foto: campo, fala, menu, loja e batalha, sem janela e sem ponteiro.
-- Fora do campo e da batalha, F8 não tem mapa para mostrar.
+- Tela inteira sem mapa (título, abertura): F8 fotografa a tela toda e tira só o ponteiro (`take_pointer_out` em `layers.cpp`). O jogo guarda o que está debaixo do ponteiro (0x465C10).
+- O ponteiro só é tirado se o desenho dele estiver mesmo na tela, ponto a ponto. Visto em foto: título com ponteiro, abertura sem ponteiro.
 
 ## 2.10 Tema do menu (D5, `runtime/ed5/src/theme.cpp`)
 - Moldura: [0x4D62AC], 48x48 pontos. Ponteiro: a mão nº 8 de [0x4D6570]. Cores: a paleta do jogo.
@@ -138,18 +147,26 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Medido pela memória, andando: um passo do jogo a cada 17 ms, todos desenhados; câmera [0x6A6BE8] e [0x6A6BEC] anda 2 pontos em cada um. Uma casa de 16 pontos = 8 passos iguais.
 - É o que a opção "Smooth motion" do ed3 produz. O método de `runtime/ed3/src/motion.cpp` não se aplica, e não há o que acrescentar nesse ritmo.
 - "Detail" do menu Other ([0x4D152C]): Fair e Rough só pulam desenhos (0x4245D0, 0x424669). Em Normal não pula.
-- Acima de 60 quadros por segundo: não estudado.
+- A 60 Hz não há ganho: cada passo já ocupa uma tela. A 144 Hz cada passo fica 2 ou 3 telas (13,9 ou 20,8 ms): conta, não medida em tela de 144 Hz.
+- Para ganhar acima de 60 Hz, a DLL teria de desenhar posições intermediárias do mapa e dos personagens. Não estudado; decisão dela.
 
 ## 2.13 Percurso em inglês
 - Saltos pelo menu de teste do próprio jogo (mapa 152), em cópia com o roteiro trocado. Prova de tela, não de jogo contínuo.
 - Vistos: falas e mapas dos capítulos 1 a 8, fim do capítulo 4, final inteiro até "Fin" e a conversa depois dele.
 - Batalhas vistas, pelos atalhos de teste: Poison Bug e Dug/Jiri/Zab (prólogo), Dealer/Boss e Swing Gang (1), Mist Eye e Mad Eye (2), Nue (3), Numeros 214 (4), Mirage 123 (5), Armed 237 (6), Nove/Zwell/Quat (7) e Dogma, o chefe final (8). O capítulo de cada mapa vem da lista de pontos de teste do jogo; nos mapas 214 e 237 é dedução pelo número.
-- Três lutas travam ao abrir pelo atalho: Pirate Ramon (76), Numeros (114) e Fang/Umbrella (142). O jogo fica preso em 0x4086BC a 0x408701, o achador de caminho dele. Igual com `hd_text=0`. A causa provável é o ponto de chegada inventado pelo atalho; não provado: ver no jogo normal.
+- Pirate Ramon (76), Numeros (114) e Fang/Umbrella (142) travavam só pelo atalho. Pelo gatilho do roteiro, no mapa e com o grupo do ponto de teste daquele capítulo, não travam: derrota com o grupo do jogo, e vitória com o mesmo grupo no nível 50, com a cena depois dela e a volta a andar.
+- Causa: a luta usa como inimigos os personagens do mapa, e é a cena que os põe no lugar. Sem a cena eles ficam em (0,0), fora da janela de 37x23 casas do achador de caminho (0x4085C0), que não confere o limite e não acaba (0x4086BC a 0x408701).
+- No mapa 76 são duas lutas: Pirate (1e 02) e o próprio Ramon com Breger (1e 0c), jogadas em sequência, sem atalho entre elas: primeira vitória, cena com Slade, andar até a escada, segunda vitória, cenas até o navio fugir.
+- Pular para a segunda (marcando 0x6DE à mão) trava quando alguém mira o Breger: a cena pulada (0x693 a 0x6AB) é a que o põe ao lado do Ramon; sem ela ele fica 18 linhas abaixo, fora da janela. Na ordem do jogo ele está em (2949,5570), no lugar.
+- Sem a DLL não foi rodado: o jogo original mudaria a resolução da tela dela. O roteiro foi lido nos arquivos.
 - As outras 37 lutas da lista não foram vistas. Soldier (129) não abre pelo atalho.
-- Hospedagem: só a cortina e a música de dormir. A cena com o hospedeiro não abre pelo atalho (duas tentativas).
+- Mapa 148: os 5 cães iguais em fila são do jogo (personagens 15 a 19, mesmos dados no original em japonês). O mapa sai igual ponto a ponto com `hd_text=1` e `0`. Quadrado branco: não apareceu nas fotos novas desse mapa.
+- Descanso: visto inteiro no mapa 18 (cama do Dorso), pelo gatilho do roteiro: pergunta, "Yes", tela escurece, acorda, fala. HP já estava cheio: a cura não foi provada.
+- O que antes se chamou aqui de "cena de dormir" (comandos 57 a 59, mapas 1, 2, 18, 98 e 325) é a apresentação de música, não hospedagem.
+- Hospedagem paga, com hospedeiro: nenhuma achada na busca por palavras do texto e pelo comando 8C (descanso); a busca não prova que não existe.
 - Títulos dos capítulos 1 a 7 e do final, fins de capítulo, placas e nomes de música: vistos.
 - Atalhos e como abrir cada um: `work/tmp/runtime/ed5_texto/saves_imagens/LEIA.txt`.
-- Defeito de tradução: 4 falas sem quebra passam da janela e sobem na moldura: c3_m217_04_022 e 023 (68 colunas), c3_m217_04_008 (51), c3_m201_04_014 (53).
+- As falas que passavam da janela no mapa 217 eram do erro do `insert.py` acima; corrigido em `main` (9 falas). Não refeitas em foto neste branch.
 - Japonês que sobra, sempre imagem: logotipo e título de capítulo (menu e abertura), texto da abertura, narração de fim de capítulo e do final, nome da música no palco, nomes nos créditos, ícones de ação da batalha.
 - O salto "Lect Island after the collapse" trava em 0x421F3D, também na DLL anterior ao texto em HD. A mesma cena, vinda do ponto anterior, passa: é do atalho.
 - Fim do jogo pelo menu Other, Quit: o processo sai com código 13, igual na DLL anterior.
@@ -161,7 +178,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Medido no nível de saída do Windows, com o jogo mudo: música em 30% dá um terço do nível de 100%; em 0, zero; sem foco, zero; com foco, volta.
 - Volume de efeitos e música em MIDI: não medidos.
 - Pastas `Coleção\ED5` e `José`, com `DISC\` dentro: título, carga, F5, F9, foto e menu, sem mudança no código.
-- `gagharv_crash.log`: não ligado. No IV é código do jogo (`keep_crash` em `runtime/ed4/src/game.cpp`), não uma opção da base.
+- `gagharv_crash.log`: da base (`runtime/common/runtime_util.h`), ligado nos três jogos, com autoteste. A queda da partida anterior é guardada quando o jogo abre de novo.
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
@@ -201,7 +218,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não se aplica ao método do ed3 | o jogo já anda em 8 passos iguais por casa, um a cada 17 ms; seção 2.12 | alta |
+| B5 | aguarda ela | uma casa = 8 passos iguais de 2 pontos, um a cada 17 ms, todos desenhados; a 60 Hz não há o que ganhar; a 144 Hz cada passo dura 2 ou 3 telas, e melhorar exige desenhar posições intermediárias; seção 2.12 | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | não provado | controle simulado em todas as telas da seção 2.14; falta um controle de verdade | média |
@@ -213,7 +230,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | D1 | sim | menu em inglês, com teclado, controle e mouse; seção 2.14 | baixa |
 | D2 | sim | arquivo com lixo e arquivo cortado: o jogo abre e o menu funciona, em foto | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo fora de 6 bytes; falha e arquivo estragado vistos; seção 2.4 | alta |
-| D4 | sim | fala 3,00x, batalha 3,08x; andar, menus e loja 1,00x; seção 2.7 | média |
+| D4 | sim | fala 3,00x, batalha 3,01x; cena sem fala, andar e listas 1,00x; seção 2.7 | média |
 | D5 | não provado, falta a aprovação dela | moldura, ponteiro e cores do jogo, vistos nas 9 telas de A1; seção 2.10 | média |
 | D6 | não provado | Home abre o menu; F1 não, porque o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |
@@ -229,7 +246,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | E5 | sim | X da janela e Alt+F4: código 0; Quit do menu do jogo fecha sem falha no registro, com o código 13 do próprio jogo | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e caixas de aviso da base (queda, exe desconhecido, Direct3D que não abre, pasta sem escrita), provocadas só no ed3; aqui, falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não provado | abertura, falas, menus, itens, livros, loja, batalha em todos os capítulos, chefe final, derrota e final vistos; faltam hospedagem, 3 lutas que travam no atalho e jogo contínuo; seção 2.13 | média |
+| F1 | não provado | abertura, falas, menus, itens, livros, loja, batalha em todos os capítulos, chefe final, derrota e final vistos; falta jogo contínuo; seção 2.13 | média |
 | F2 | não provado | 8 capítulos vistos por salto de teste, sem saves reais de meio e fim; seção 2.13 | média |
 | F3 | não provado | abertura e final tocam inteiros; os textos deles ainda são imagem em japonês | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |

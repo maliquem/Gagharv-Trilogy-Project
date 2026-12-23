@@ -256,7 +256,7 @@ bool layers_match() {
            is_call(kEffectsCall, kEffects) && is_call(kNumbersCall, kNumbers) && is_call(kMarkCall, kMark) && has_bytes(kFieldMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x83, 0xEC, 0x28}) &&
            has_bytes(kBattleMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x81, 0xEC, 0xE8}) && has_bytes(kWindow, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x10, 0xA0}) &&
            has_bytes(kFieldFigures, {0xA1, 0xE0, 0xB5, 0x6B, 0x00}) && has_bytes(kBattleFigures, {0x8B, 0x0D, 0xBC, 0x6C, 0x6A, 0x00}) && has_bytes(kEffects, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00}) &&
-           has_bytes(kNumbers, {0xB9, 0x58, 0x0C, 0x4D, 0x00}) && has_bytes(kMark, {0xA0, 0xD0, 0x07, 0x4D, 0x00}) && has_bytes(0x423E44, {0, 0, 0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 0});
+           has_bytes(kNumbers, {0xB9, 0x58, 0x0C, 0x4D, 0x00}) && has_bytes(kMark, {0xA0, 0xD0, 0x07, 0x4D, 0x00}) && has_bytes(0x49B6A0, {0xA1, 0x30, 0x15, 0x4D, 0x00}) && has_bytes(0x465C2F, {0x8B, 0x3D, 0x28, 0xB7, 0x6B, 0x00}) && has_bytes(0x465D86, {0xA1, 0x70, 0x65, 0x4D, 0x00}) && has_bytes(0x423E44, {0, 0, 0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 0});
 }
 
 Span window_span(int x, int y) {
@@ -278,10 +278,33 @@ void watch_layers() {
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
 }
 
+// The game keeps what is under its pointer for each of its two pictures (0x465C10). It works on 0x6BB728, and shows a copy of it, or the other one when they take turns.
+// Nothing tells whether the picture on screen has a pointer (an opening does not): it does when all the points of one of its drawings are there.
+static void take_pointer_out(uint32_t* bgra, const SurfacePoints& front) {
+    struct Saved { int inPlace, w, h, skips[2], fromX, fromY, x, y, shift; };
+    const bool turns = var<uint8_t>(0x4BECF9) && var<uint8_t>(0x4BECFC) && !var<int>(0x4D1530);
+    const uint32_t side = var<uint32_t>(0x6BB728) ^ (turns ? 1 : 0);
+    const uint8_t* const sheet = var<uint8_t*>(0x4D6570);
+    if (side > 1 || !sheet) return;
+    const Saved p = var<std::array<Saved, 2>>(0x609EEC)[side];
+    if (p.x < 0 || p.y < 0 || p.w <= 0 || p.h <= 0 || p.x + p.w > kW || p.y + p.h > kH || p.fromX < 0 || p.fromY < 0 || p.fromX + p.w > 36 || p.fromY + p.h > 32 || p.shift < 0 || p.shift > 3) return;
+    const auto drawing = [&](int n, int x, int y) { return sheet[((n * 32 + p.fromY + y) * 36) + p.fromX + x]; };
+    const auto points = [&](int n, auto&& each) {
+        for (int y = 0; y < p.h; ++y) for (int x = 0; x < p.w; ++x) if (drawing(n, x, y) != 0x10 && !each(x, y)) return false;
+        return true;
+    };
+    for (int n = p.shift * 40; n < p.shift * 40 + 40; ++n) {
+        int count = 0;
+        if (!points(n, [&](int x, int y) { return ++count, front.at[(p.y + y) * front.pitch + p.x + x] == drawing(n, x, y); }) || !count) continue;
+        points(n, [&](int x, int y) { return bgra[(p.y + y) * kW + p.x + x] = g_frameColors[drawing(160 + side, x, y)], true; });
+        return;
+    }
+}
+
 bool without_interface(uint32_t* bgra, RECT& part) {
     const SurfacePoints front = surface_points(var<void*>(0x4D694C));
     if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
-    if (!frame_there(front.at, front.pitch)) return false; // a picture that fills the screen, or a scene with none of the map
+    if (!frame_there(front.at, front.pitch)) return take_pointer_out(bgra, front), true; // a picture that fills the screen, or a scene with none of the map
     part = kView;
     for (int y = 0; y < kViewH; ++y) for (int x = 0; x < kViewW; ++x) bgra[(y + kView.top) * kW + x + kView.left] = g_frameColors[g_map.whole[y][x]];
     return true;

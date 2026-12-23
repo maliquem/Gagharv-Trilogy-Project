@@ -144,8 +144,12 @@ void ensure_config() {
 
 void start_timer(UINT_PTR which, UINT ms) { PostMessageA(g_hwnd, WM_GAG_TIMER, which, ms); } // only the thread of the window can
 
+bool g_lookAsked = false;              // from another thread: the look of the game is read with its next picture
+
 void size_menu() {
     const std::lock_guard lock(g_screen);
+    if (!in_game_thread()) g_lookAsked = true;
+    else if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t)); // the notices wear it too
     const RealPixels real;
     RECT client{0, 0, g_testW, g_testH};
     if (!g_testW) GetClientRect(g_hwnd, &client);
@@ -246,10 +250,7 @@ void toggle_menu(bool waited = false) {
     }
     g_menuAsked = false;
     size_menu();
-    if (!g_menu.is_open() && in_game_thread()) {     // if no picture came, they stay as they were
-        if (MenuTheme t; kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t));
-        if (kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
-    }
+    if (!g_menu.is_open() && in_game_thread() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
     g_menu.toggle();
     release_keys();
     refresh_menu();
@@ -1111,8 +1112,8 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         g_gameThread = GetCurrentThreadId();
         if (std::exchange(g_skipFrame, false)) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = hurrying(); fast != g_fastShown) {
-            g_fastShown = fast;
+        if (const bool fast = hurrying(); fast != g_fastShown || g_lookAsked) {
+            g_fastShown = fast, g_lookAsked = false;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         show_frame(bgra);

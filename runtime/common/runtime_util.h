@@ -13,6 +13,7 @@
 #include <cstdio>
 #include <cwchar>
 #include <fstream>
+#include <iterator>
 #include <mutex>
 #include <string>
 
@@ -99,7 +100,7 @@ public:
         std::wmemcpy(s_crashLogPath, path.data(), copyLen);
         s_crashLogPath[copyLen] = L'\0';
         if (m_path.empty()) return false;
-        MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING); // what went wrong last time
+        if (MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING)) keep_crash(path); // what went wrong last time
         return std::ofstream(m_path.c_str(), std::ios::binary | std::ios::trunc).good();
     }
 
@@ -232,6 +233,14 @@ private:
     static inline LPTOP_LEVEL_EXCEPTION_FILTER s_prevFilter = nullptr;
     static inline wchar_t s_crashLogPath[1024] = {};
     static inline wchar_t s_crashText[512] = {};
+
+    // The record lasts two runs: one that ended in a crash is kept.
+    static void keep_crash(const std::wstring& path) {
+        std::ifstream in((path + L".old").c_str(), std::ios::binary);
+        const std::string text{std::istreambuf_iterator<char>(in), {}};
+        if (text.find("UNHANDLED EXCEPTION") == std::string::npos) return;
+        std::ofstream((path.substr(0, path.find_last_of(L'\\') + 1) + L"gagharv_crash.log").c_str(), std::ios::binary | std::ios::app) << text << "\n";
+    }
 
     static LONG WINAPI unhandled_filter(EXCEPTION_POINTERS* ep) {
         if (g_gameQuitting.load()) TerminateProcess(GetCurrentProcess(), 0); // old games crash freeing things after their window closes
