@@ -192,7 +192,7 @@ Gerar: `tools/desenha_logo.py A|B|C` (versão ainda não escolhida); fundos sem 
 - Troca de tela limitada a uma a cada 16 ms (0x440A37 a 0x440A7A). Mensagens do Windows em 0x41F5F0.
 - FRAME=4 no INI: efeito exato não descoberto. Função única do laço principal: não descoberta.
 - Entrada: DirectInput e joyGetPosEx (0x4209BD). Som: DirectSound.
-- Música: `WAVE\ED3xxxDA.WAV` (PCM 44,1 kHz) ou `MIDI\ED3xxxGM.MID` por midiStream (0x401F7D). mciSendCommand: uso não descoberto.
+- Música: `WAVE\ED3xxxDA.WAV` (PCM 44,1 kHz) ou `MIDI\ED3xxxGM.MID` por MCI (mciSendCommand; volume medido pela DLL, `docs/modernizacao_ed3.md`).
 - Opções: `SAVEDATA\ED3_CFG.INI`. Saves: `SAVEDATA\ED3SD000.DAT` ou `Application Data\FALCOM` via `fsetup.dll`.
 - Disco: 0x438840 procura `ED3_XP\ED3_DT22.DAT` no início. Nada foi removido.
 
