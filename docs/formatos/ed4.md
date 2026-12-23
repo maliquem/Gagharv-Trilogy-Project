@@ -153,6 +153,15 @@
 - LOGO 200x200, 5 s. OP1 544x320, 170 s: 10 textos queimados (no TSV). OP2 544x320, 123 s: só o logotipo.
 - Fala ou canto nos filmes: não verificado (som não foi ouvido). OP1 e OP2 tocam em sequência (0x42A2E5).
 
+## Janelas da narração (CHR 544, 645, 660, 808, 809, 810)
+- O script (cena 268) não tem largura por linha: `3C ator 04 quadro` (`60 ator campo expressão` no desmonte) liga 8 atores a 8 quadros por meia linha; campos 0 e 1 = posição (x 33, 37, ... 61).
+- A largura vem da tabela de quadros, outra entrada do CHR: 544→554, 645→695, 660→710, 808→818, 809→819, 810→820.
+- Tabela: 8 u16 por quadro (2 colunas de 4 peças, de baixo para cima; FFFF = peça não desenhada). Narração: 16 quadros por linha (8 da metade esquerda, 8 da direita), 32 pontos de alto. 660: títulos de 48 pontos.
+- A tabela original lista só as peças com japonês. Medido em 1920x1080 (cena 268): linha 1 em x 96 a 448 da tela de 640 = peças 4 a 25; folha inteira pintada não muda a janela.
+- Peça = linha*16 + coluna, mais 512 na metade direita. A tela é o ponto do PNG mais 32; área do mapa: x 16 a 528.
+- `images.py` (`JANELAS`, `alarga`) acrescenta à tabela as peças do desenho novo e recusa desenho fora delas; `desenha.py` (`encaixa`) põe cada linha dentro da sua janela.
+- Visto no jogo sem corte: cenas 268 (CHR 544) e 266 (CHR 809).
+
 ## Vídeo ED4OP1
 Estudo de 2026-12-23. Nada gravado no jogo.
 - Próximo passo: decisão da dona sobre regravar; depois, limpar o japonês quadro a quadro.

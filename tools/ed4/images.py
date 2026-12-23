@@ -18,11 +18,14 @@ GAME = ROOT / "work" / "game" / "ed4"
 LIB = GAME / "LIB"
 # o que está em work/img/ed4; CHR em duas metades lado a lado, EFFECT 17 só o trecho com o desenho
 LISTA = {f"{p}_{n:04}": (f"LIB/{p}.DAT", (f"LIB/{p}.DAT", n)) for p, ns in (
-    ("SYSTEM", [4]), ("EFFECT", [14, 17, 44]), ("CHR", [434, 544, 645, 660, 808, 809, 810]),
+    ("SYSTEM", [4, 6]), ("EFFECT", [14, 17, 44]), ("CHR", [434, 544, 645, 660, 808, 809, 810]),
     ("BATTLE", [380, 563, 778]), ("MAP", [58, 59, 490])) for n in ns}
 EXTRAS = {}
 HALVES = {("LIB/CHR.DAT", n) for n in (544, 645, 808, 809, 810)}
 CROP = {("LIB/EFFECT.DAT", 17): slice(560, 650)}
+# narração e títulos: o jogo só desenha as peças que a tabela de quadros (outra entrada do CHR) lista -> docs/formatos/ed4.md
+JANELAS = {("LIB/CHR.DAT", n): t for n, t in ((544, 554), (645, 695), (660, 710), (808, 818), (809, 819), (810, 820))}
+TITULOS = ((3, 12, 7), (18, 29, 37), (36, 43, 73), (52, 59, 105))  # CHR 660: primeiro e último quadro de cada título e o que tirar de 2*quadro
 
 
 def rgb(b, alpha=None):
@@ -96,6 +99,59 @@ def places(d):
     return color, alpha, 255
 
 
+def vagas(tab, key):
+    """Tabela de quadros (8 u16 por quadro: 2 colunas de 4 peças, de baixo para cima) -> ({posição na tabela: peça que cabe ali},
+    [(y do alto, y de baixo) de cada linha de texto])."""
+    q = np.frombuffer(tab, "<u2").reshape(-1, 8).astype(int)
+    out, linhas = {}, []
+    if key[1] == 660:
+        for k, (a, z, c) in enumerate(TITULOS):
+            for f in range(a, z + 1):
+                for j in (j for j in range(8) if j % 4 < 3 and 0 <= 2 * f + j // 4 - c < 16):
+                    out[8 * f + j] = (3 * k + 2 - j % 4) * 16 + 2 * f + j // 4 - c
+            linhas.append((48 * k, 48 * k + 48))
+        return out, linhas
+    for g in range(len(q) // 16):
+        usados = [(f, j) for f in range(16 * g, 16 * g + 16) for j in range(8) if q[f, j] != 0xFFFF]
+        if not usados:
+            continue
+        baixo, h = {(q[f, j] % 512) // 16 + j % 4 for f, j in usados}, max(j % 4 for _, j in usados) + 1
+        assert len(baixo) == 1, (key, g, baixo)
+        b = baixo.pop()
+        for f in range(16 * g, 16 * g + 16):
+            for j in (j for j in range(8) if j % 4 < h):
+                out[8 * f + j] = (b - j % 4) * 16 + (f % 8) * 2 + j // 4 + 512 * (f % 16 // 8)
+        linhas.append((16 * (b - h + 1), 16 * (b + 1)))
+    return out, linhas
+
+
+def blocos(data, key):
+    """[(y do alto, y de baixo)] de cada janela de texto da imagem."""
+    return [(int(a), int(z)) for a, z in vagas(lbdat.unpack(imagens.entradas(data)[JANELAS[key]])[0], key)[1]]
+
+
+def alarga(data, key, old, new):
+    """Põe na tabela de quadros as peças que o desenho novo passou a usar; erro se algo desenhado ficar fora das janelas."""
+    t = JANELAS[key]
+    e = imagens.entradas(data)[t]
+    d, end = lbdat.unpack(e)
+    tab = np.frombuffer(d, "<u2").copy()
+    lugares, _ = vagas(d, key)
+    a, b = (np.frombuffer(x, np.uint8).reshape(-1, 832) for x in (old, new))
+    cheia = b[:, -256:].any(1)
+    if key[1] == 645:  # fundo preto opaco: peça toda preta não é desenho
+        cheia &= (b[:, :576].reshape(-1, 16, 36)[..., 4:] & np.tile((255, 127), 16).astype(np.uint8)).any((1, 2))
+    mudou = set(np.flatnonzero((a != b).any(1) & cheia).tolist())
+    if fora := sorted(mudou - set(lugares.values()) - set(tab[tab != 0xFFFF].tolist())):
+        raise ValueError(f"CHR {key[1]}: desenho fora da janela nas peças {fora[:8]} ({len(fora)})")
+    for i, peca in lugares.items():
+        if peca in mudou:
+            tab[i] = peca
+    if (tab.tobytes()) == d:
+        return data
+    return imagens.troca(data, t, lbdat.squeeze(tab.tobytes()) + e[end:])
+
+
 def view(a, key):
     """Matriz de decode -> como o PNG de work/img a mostra."""
     if key in HALVES:
@@ -116,6 +172,13 @@ def mascaras(old, out):
         linha = depois[k, r]
         bits = sum(1 << 15 - i for i in range(16) if linha[i] == 0)
         struct.pack_into("<I", out, int(k) * 832 + 36 * int(r), bits | (0x80000000 if ((linha > 0) & (linha < 255)).any() else 0))
+
+
+def area(data, key, m):
+    """Onde o --check pinta o retângulo: na narração, dentro da primeira janela (o topo da folha não é desenhado)."""
+    if key not in JANELAS or key[1] == 660:
+        return m
+    return np.roll(m, blocos(data, key)[0][0], 0)
 
 
 def poe(data, key, new, tudo):
@@ -146,7 +209,8 @@ def poe(data, key, new, tudo):
             print(f"aviso: {name}: {int((err > 0).sum())} pontos arredondados (cor de 15 bits, alfa), maior erro {err.max()}")
     if not tudo and out == d:
         return data
-    return imagens.troca(data, key[1], lbdat.squeeze(bytes(out)) + e[end:])
+    novo = imagens.troca(data, key[1], lbdat.squeeze(bytes(out)) + e[end:])
+    return alarga(novo, key, d, bytes(out)) if key in JANELAS else novo
 
 
 def load(pack, entry):

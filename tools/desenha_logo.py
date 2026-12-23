@@ -13,24 +13,24 @@ import desenha
 ROOT = Path(__file__).resolve().parent.parent
 FONTES = "C:/Windows/Fonts/"
 # versão: (nome, fonte, inclinação, aspereza do pincel, engrossa)
-VERSOES = [("A: Palatino pincel", "palabi.ttf", 0, 1.0, 1),
-           ("B: Segoe Script", "segoescb.ttf", 0, .7, 0),
-           ("C: Gabriola", "Gabriola.ttf", .12, .4, 1)]
+VERSOES = [("A: Palatino", "palabi.ttf", 0, 0, 1),
+           ("B: Segoe Script", "segoescb.ttf", 0, 0, 0),
+           ("C: Gabriola", "Gabriola.ttf", .12, 0, 1)]
 # jogo: (nome, [(imagem, caixa do logotipo, critério da tinta, fundo limpo ou None, raio do contorno)])
 JOGOS = {
     "ed3": (["The White", "Witch"], [
-        ("DT13_0641", (120, 12, 520, 180), lambda a: (a[..., 2] - a[..., 0] > 40) & (a[..., 2] > 150), "branco", 3),
-        ("DT13_0355", (20, 12, 350, 156), lambda a: a.min(-1) > 205, "DT13_0325", 3),
-        ("DT13_1093", (12, 6, 340, 148), lambda a: a.min(-1) > 236, None, 3)]),
+        ("DT13_0641", (90, 6, 550, 191), lambda a: (a[..., 2] - a[..., 0] > 40) & (a[..., 2] > 150), "branco", 0, dict(liso=True)),
+        ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, "DT13_0325", 3),
+        ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, "remendo", 3)]),
     "ed4": (["A Tear of", "Vermilion"], [
         ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "preto", 2,
          dict(preserva=(93, 100, 197, 113), gradiente=True, eco=(40, -4, .2), ate=101)),
         ("EFFECT_0044", (220, 6, 405, 90), lambda a: (a[..., 0] > 110) & (a[..., 2] < 90), "preto", 4,
          dict(preserva=(270, 66, 367, 79), gradiente=True, ate=67))]),
     "ed5": (["Cagesong", "of the Ocean"], [
-        ("ED5_DT07_sc03_bg2_bmp", (45, 115, 595, 300), lambda a: (a[..., 0] - a[..., 2] > 30) & (a[..., 1] < 60), None, 1),
-        ("ED5_DT09_0041", (400, 8, 612, 96), lambda a: a.min(-1) > 130, None, 2),
-        ("ED5_DT02_0526", (14, 86, 184, 150), lambda a: a.min(-1) > 200, None, 5)]),
+        ("ED5_DT07_sc03_bg2_bmp", (40, 108, 600, 300), lambda a: (a[..., 0] - a[..., 2] > 30) & (a[..., 1] < 60), "remendo", 1),
+        ("ED5_DT09_0041", (400, 8, 612, 96), lambda a: a.min(-1) > 130, "remendo", 2),
+        ("ED5_DT02_0526", (14, 86, 184, 150), lambda a: a.min(-1) > 200, "chapado", 5)]),
 }
 
 
@@ -55,6 +55,34 @@ def espalha(cor, sabe):
     return cor
 
 
+REMENDOS = {}
+
+
+def remenda(a, falta, lado=11):
+    """Preenche os pontos de `falta` com pedaços da própria imagem, da borda para dentro (textura, não borrão)."""
+    r = lado // 2
+    im = np.pad(a.astype(np.float32), ((r, r), (r, r), (0, 0)), "reflect")
+    falta = np.pad(falta, r)
+    sabe = ~falta
+    ys, xs = np.nonzero(np.asarray(Image.fromarray(sabe).filter(ImageFilter.MinFilter(lado))))
+    ok = (ys >= r) & (ys < im.shape[0] - r) & (xs >= r) & (xs < im.shape[1] - r)
+    ys, xs = ys[ok], xs[ok]
+    d = np.arange(-r, r + 1)
+    fontes = np.random.default_rng(7).permutation(len(ys))[:12000]
+    pecas = im[ys[fontes, None, None] + d[:, None], xs[fontes, None, None] + d]
+    onde = np.stack([ys[fontes], xs[fontes]], 1)
+    while falta.any():
+        conhece = np.asarray(Image.fromarray(np.uint8(~falta) * 255).filter(ImageFilter.BoxBlur(r)), np.float32)
+        y, x = np.unravel_index(np.argmax(np.where(falta, conhece, -1)), falta.shape)
+        janela = np.s_[y - r:y + r + 1, x - r:x + r + 1]
+        k = ~falta[janela]
+        erro = ((pecas[:, k] - im[janela][k]) ** 2).sum((1, 2)) + ((onde - (y, x)) ** 2).sum(1) * .02 * k.sum()
+        novo = falta[janela].copy()
+        im[janela][novo] = pecas[erro.argmin()][novo]
+        falta[janela] = False
+    return im[r:-r, r:-r]
+
+
 def letras(linhas, w, h, versao):
     """Máscara w x h do nome, no maior corpo que cabe."""
     _, fonte, inclina, aspereza, grosso = versao
@@ -64,7 +92,7 @@ def letras(linhas, w, h, versao):
         f = ImageFont.truetype(FONTES + fonte, size)
         caixas = [f.getbbox(s) for s in linhas]
         alt = [b[3] - b[1] for b in caixas]
-        passo = max(alt) * .92
+        passo = max(alt) + size * .07                    # uma linha não encosta na outra
         total = alt[0] + passo * (len(linhas) - 1)
         if max(b[2] - b[0] for b in caixas) * (1 + inclina / 3) <= W * .95 and total <= H * .94:
             break
@@ -99,7 +127,15 @@ def aplica(jogo, item, linhas, versao):
         m[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = False
     assert m.any(), nome
     fora = ~dilata(m, raio + 2)
-    if limpo == "preto":
+    if limpo == "remendo":
+        if nome not in REMENDOS:                         # o mesmo fundo serve às três versões
+            buraco = np.zeros(im.shape[:2], bool)
+            buraco[y0:y1, x0:x1] = dilata(m, raio + 4)
+            REMENDOS[nome] = remenda(im, buraco)[y0:y1, x0:x1]
+        fundo = REMENDOS[nome]
+    elif limpo == "chapado":                             # cartão sobre fundo de uma cor só
+        fundo = np.where(dilata(m, raio + 4)[..., None], np.median(a[~dilata(m, raio + 4)], 0), a).astype(np.float32)
+    elif limpo == "preto":
         fundo = np.zeros(a.shape, np.float32)
     elif limpo == "branco":
         fundo = np.full(a.shape, 255, np.float32)
@@ -107,21 +143,21 @@ def aplica(jogo, item, linhas, versao):
         mod = desenha.modulo(jogo)                      # quadro do próprio jogo, sem o logotipo
         arq, chave = (mod.LISTA | mod.EXTRAS)[limpo]
         fundo = np.asarray(Image.fromarray(mod.ver((mod.GAME / arq).read_bytes(), chave)).convert("RGB"))[y0:y1, x0:x1].astype(np.float32)
-    else:                                                # desfocado só onde havia japonês, senão fica em blocos
-        liso = np.asarray(Image.fromarray(espalha(a, fora).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3)))
-        fundo = np.where(fora[..., None], a, liso).astype(np.float32)
     paint = espalha(a, m & ~dilata(~m, 1) if (m & ~dilata(~m, 1)).sum() > 50 else m)
     c = np.zeros(m.shape, np.float32)
     alto = op.get("ate", y1) - y0                        # o nome não passa por cima do subtítulo
     c[:alto] = letras(linhas, x1 - x0, alto, versao)
+    if op.get("liso"):                                   # cor cheia única: sem os brancos da animação original
+        paint = np.zeros(a.shape, np.float32) + np.median(a[m], 0)
     if op.get("gradiente"):                              # degradê de cima para baixo, medido linha a linha
         vivo = m & ~dilata(~m, 1)
         linhas_y = [y for y in range(a.shape[0]) if vivo[y].sum() > 3]
         cor = np.array([np.median(a[y][vivo[y]], 0) for y in linhas_y])
         tem = np.flatnonzero((c > .4).any(1))
-        t = np.linspace(linhas_y[0], linhas_y[-1], len(tem))
         paint = np.zeros(a.shape, np.float32)
-        paint[tem] = np.stack([np.interp(t, linhas_y, cor[:, k]) for k in range(3)], -1)[:, None]
+        for linha in np.split(tem, np.flatnonzero(np.diff(tem) > 1) + 1):    # o degradê inteiro em cada linha
+            t = np.linspace(linhas_y[0], linhas_y[len(linhas_y) * 2 // 3], len(linha))
+            paint[linha] = np.stack([np.interp(t, linhas_y, cor[:, k]) for k in range(3)], -1)[:, None]
         paint = espalha(paint, paint.any(-1))
     out, dentro = fundo.copy(), c > .4
     for r in range(raio, 0, -1):                         # contorno e brilho: a cor mediana do original a cada distância
@@ -166,6 +202,7 @@ def main():
                 y += alto + 18
             x += c[0][1].width + 16
         saida = ROOT / "docs" / "fotos_fonte" / jogo / "logotipo.png"
+        folha = folha.resize((folha.width * 2, folha.height * 2), Image.LANCZOS)     # em 2x para ela enxergar
         folha.save(saida)
         print(saida, folha.size)
 

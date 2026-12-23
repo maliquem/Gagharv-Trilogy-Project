@@ -498,7 +498,9 @@ def tarefas(jogo, mod, tsv):
                             quadros={f"{n}_q{i:03}": x for i, x in enumerate(fr) if i in faixa}, cores=np.unique(np.concatenate([x.reshape(-1, 3)[::1] for x in fr]), axis=0)))
         else:
             im = ver(n)
-            out.append(dict(nome=n, paginas={n: im}, fundo=None, quadros=None,
+            f, k = todos[n]
+            janelas = mod.blocos(dados[f], k) if k in getattr(mod, "JANELAS", {}) and k[1] != 660 else None
+            out.append(dict(nome=n, paginas={n: im}, fundo=None, quadros=None, janelas=janelas,
                             folha=n.startswith("ED5_DT02") or n in ("CHR_0660",) or n.startswith("ED5_DT09_003")))
     return out
 
@@ -646,6 +648,8 @@ def prepara(t, tsv, path):
                 if "est" in q:
                     q["est"] = planos[0]["est"]
         arruma(path, n, planos, W, H)
+        if t.get("janelas"):
+            encaixa(path, n, planos, t["janelas"])
         t["info"][pn] = dict(F=F, B=B, planos=planos, mascara=mascara, C=C)
     return ruins
 
@@ -662,6 +666,24 @@ def junta_curtas(linhas):
             out[i:i + 2] = [tudo] if len(tudo) <= 46 or not corte else [" ".join(palavras[:corte]), " ".join(palavras[corte:])]
         i += 1
     return out
+
+
+def encaixa(path, n, planos, janelas):
+    """ED4: cada linha inteira dentro da janela de texto que o jogo desenha; o corpo, se preciso, desce por igual."""
+    qs = [q for q in planos if "p" in q]
+    def mede(size):
+        f = fonte(path, size)
+        return altura(f), f.getbbox("gjpqy", anchor="ls")[3]
+    donas = [[min(janelas, key=lambda j: abs((j[0] + j[1]) / 2 - y)) for y in q["meios"]] for q in qs]
+    usadas = [j for d in donas for j in d]
+    assert len(usadas) == len(set(usadas)), (n, "duas linhas na mesma janela", usadas)
+    corta = 0
+    while any(sum(mede(q["size"] - corta)) > y1 - y0 - 6 for q, d in zip(qs, donas) for y0, y1 in d):
+        corta += 1
+    for q, d in zip(qs, donas):
+        q["size"] -= corta
+        h, desce = mede(q["size"])
+        q["meios"] = [y0 + (y1 - y0 - h - desce) // 2 + h / 2 for y0, y1 in d]
 
 
 def arruma(path, n, planos, W, H):

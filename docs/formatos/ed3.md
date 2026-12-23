@@ -124,6 +124,11 @@
 ## Nome do jogador
 - Não há tela de digitar nome: nenhum comando achado. Nomes fixos na tabela 0x452B20.
 
+## Nomes nos mapas de capítulo
+- Mapa: entrada de u16 (128 colunas): combinação = valor>>6 (>= 256), 6 bits baixos são marcas. Combinação: 16 bytes de peças em camadas; peça 16x16; cor 31 = transparente.
+- O nome está na peça de cima de cada célula; as sílabas japonesas são repartidas entre nomes. O jogo mostra só x 1024..2047, y 640..1279 (rolo em cima, mapa aberto embaixo).
+- `images.py` (`nomes`, `poe_nomes`): uma faixa de 16 pontos por nome; dá peça e combinação próprias a cada célula e leva junto as cópias do rolo. Desenho: `tools/desenha_mapa.py`.
+
 ## Imagens
 - DT13 e DT14: paleta de 1024 bytes (R, G, B, marca); imagem = u32 largura, u32 altura, 1 byte por ponto.
 - DT15/0009: mapa-múndi 768×512, paleta 0010. Já traz nomes em letras latinas da própria Falcom.
