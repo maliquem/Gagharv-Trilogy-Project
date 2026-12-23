@@ -202,7 +202,7 @@ uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const u
 
 void __cdecl draw_labels(int left, int top) {
     struct Label { const wchar_t* text; int x, y; int8_t cuts[4]; }; // where each letter starts, and the last one ends
-    constexpr Label kAll[] = {{L"LV.", 0x74, 0, {4, 11, 18, 22}}, {L"HP.", -8, 16, {4, 12, 20, 24}}, {L"MP.", 0x48, 16, {3, 13, 21, 25}}};
+    constexpr Label kAll[] = {{L"LV.", 0x74, 0, {4, 10, 16, 19}}, {L"HP.", -8, 16, {4, 12, 20, 24}}, {L"MP.", 0x48, 16, {3, 13, 21, 25}}};
     constexpr int kW = 32, kH = 16, kFrom = 4, kSmall = 11; // the letters are small ones, at the foot of a line of 16
     const int pitch = var<int>(0x6BB708);
     uint8_t* const surface = var<uint8_t*>(0x6BB76C);
