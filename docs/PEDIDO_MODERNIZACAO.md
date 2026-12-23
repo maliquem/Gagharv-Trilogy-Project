@@ -103,5 +103,14 @@ Tema:
 - Falso quando a imagem não está pronta ou a tela está escura.
 - Fotografar em 640x480, 1920x1080 e 3840x2160, com todas as páginas.
 
+Som (volumes e silêncio atrás de outras janelas):
+- Código em `runtime/common/sound.cpp`: responde a `DirectSoundCreate`, `CreateSoundBuffer`, `DuplicateSoundBuffer` e `SetVolume`. O jogo continua lendo o volume que ele mesmo pediu.
+- `Game.music(flags, bytes)`: diz se um buffer do DirectSound é música. Vazio = sem página "Sound" e o som passa direto.
+- ed3: música = buffer sem DSBCAPS_STATIC. Conferir no registro: tem de haver uma linha "Sound: music" por música, não uma por efeito.
+- ed5 (não ligado): importa `DirectSoundCreate` no exe, então basta `Game.music`. Lido no exe: 0x4256BA e 0x425BB2 pedem flags 0xE2 (efeito) e 0x4016F6 pede 0x100E0 (fluxo); a regra do ed3 deve servir. A música em MIDI (`midiStreamOpen`) já segue o volume.
+- ed4 (não ligado): o DirectSound vem de `DXSDEV.DLL`, importado por número; `hook_imports` já o alcança. Lá um buffer pede flags 0x180, sem DSBCAPS_STATIC: a regra do ed3 não serve, usar o tamanho ou outro sinal. A música em MIDI sai por `mciSendCommand` (`MIDIDEV.DLL`) e não segue o volume: usar o BGMVolume do jogo.
+- Faixa de CD e vídeo por `mciSendCommand` não seguem o volume em nenhum jogo.
+- `skip_frame(true)`: o próximo quadro não é mostrado, porque outro vem logo atrás. Usado pelo Smooth motion do ed3.
+
 Rótulos que são imagem:
 - `Game.labels(...)`: só com texto em HD. Tira do quadro e devolve a letra nova. Conferir ponto a ponto se o rótulo está mesmo na tela antes de apagar.
