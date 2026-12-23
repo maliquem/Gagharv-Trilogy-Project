@@ -38,7 +38,7 @@ public:
     const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
 
     // Each returns true when the configuration changed.
-    bool on_key(uint16_t vk, bool shift);
+    bool on_key(uint16_t vk, bool shift, bool repeated = false); // repeated: by Windows, with the key still held
     bool on_nav(gag_common::PadNavEvent ev);
     bool on_pad_button(PadButton b);
     bool on_mouse_move(int x, int y, bool leftDown);

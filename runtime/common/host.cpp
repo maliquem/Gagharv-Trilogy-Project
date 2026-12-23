@@ -677,7 +677,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                 return 0;
             }
             if (g_menu.is_open()) {
-                if (first || !g_menu.capturing_key()) use_menu([&] { return g_menu.on_key(static_cast<uint16_t>(wp), GetKeyState(VK_SHIFT) < 0); });
+                use_menu([&] { return g_menu.on_key(static_cast<uint16_t>(wp), GetKeyState(VK_SHIFT) < 0, !first); });
                 return 0;
             }
             if (first) set_key(wp, lp, true);

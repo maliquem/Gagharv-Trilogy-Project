@@ -440,7 +440,8 @@ bool Menu::on_pad_button(PadButton b) {
     return true;
 }
 
-bool Menu::on_key(uint16_t vk, bool shift) {
+bool Menu::on_key(uint16_t vk, bool shift, bool repeated) {
+    if (repeated && (m_captureCol >= 0 || !((vk >= VK_LEFT && vk <= VK_DOWN) || vk == VK_PRIOR || vk == VK_NEXT))) return false; // a held Enter would load a save
     m_takenFrom = -1;
     if (m_captureCol >= 0) {
         const bool bindsEsc = capturing_key() && kActions[m_row].origVk == VK_ESCAPE;

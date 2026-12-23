@@ -6,6 +6,7 @@
 #include "disc.h"
 #include "hd_text.h"
 #include "input_mapper.h"
+#include "menu.h"
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
@@ -531,6 +532,31 @@ void check_pad_menu() {
     CHECK(game(poll(kB, false), PadButton::B));
 }
 
+// A save is loaded by two presses of Enter, and not by holding it. The arrows go on while they are held.
+void check_menu_keys() {
+    Config c;
+    Menu m(c);
+    m.set_features({.saves = true});
+    m.set_screen(1280, 720, 1920, 1080);
+    m.set_saves({Autosave{}, Autosave{}});
+    m.toggle();
+    m.on_key(VK_PRIOR, false);                           // from the first page to the last: the saves
+    m.on_key(VK_DOWN, false);
+    m.on_key(VK_RETURN, false);
+    for (int i = 0; i < 5; ++i) m.on_key(VK_RETURN, false, true);
+    CHECK(!m.take_chosen());
+    m.on_key(VK_RETURN, false);
+    CHECK(m.take_chosen());
+    m.on_key(VK_NEXT, false);                            // the first page
+    m.on_key(VK_DOWN, false);
+    CHECK(!m.on_key(VK_RETURN, false, true) && c.fullscreen && m.on_key(VK_RETURN, false) && !c.fullscreen);
+    m.on_key(VK_UP, false, true);
+    m.on_key(VK_DOWN, false, true);
+    CHECK(m.on_key(VK_RIGHT, false, true) && c.fullscreen);
+    m.on_key(VK_ESCAPE, false, true);
+    CHECK(m.is_open());
+}
+
 int main(int argc, char** argv) {
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
@@ -538,6 +564,7 @@ int main(int argc, char** argv) {
     }
     check_clock();
     check_pad_menu();
+    check_menu_keys();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
