@@ -3,6 +3,7 @@
 #include "code_patch.h"
 #include "disc.h"
 #include "layers.h"
+#include "movie_words.h"
 #include "runtime_util.h"
 
 #include <dshow.h>
@@ -14,6 +15,9 @@
 #include <cmath>
 #include <condition_variable>
 #include <cstring>
+#include <filesystem>
+#include <fstream>
+#include <iterator>
 #include <mutex>
 #include <string>
 #include <vector>
@@ -27,6 +31,8 @@ constexpr uint32_t kCreate = 0x1D24F50, kRelease = 0x1D24F54, kRender = 0x1D24F5
 constexpr uint32_t kFade = 0x45CD50;     // called at each step of the darkening, when the player skips a video
 constexpr uint32_t kVolume = 0x1D22C34;  // of the music, chosen in the game: 0 to 65536
 
+constexpr int kPerSecond = 30;           // pictures; the header of the files says 60
+
 constexpr GUID kNullRenderer = {0xC1F400A4, 0x3F08, 0x11D3, {0x9F, 0x0B, 0x00, 0x60, 0x08, 0x03, 0x9E, 0x37}}; // not in the headers
 
 struct Picture {
@@ -36,6 +42,7 @@ struct Picture {
 int g_w = 0, g_h = 0;                    // the width is the one of the decoder, a multiple of 16: the logo of 200 comes with 8 black columns
 bool g_bottomUp = true;
 float g_light = 1;
+MovieWords g_words;
 Picture g_shown;                         // of the thread of the game, as everything outside g_lock
 std::mutex g_lock;                       // DirectShow hands the pictures in a thread of its own, a little before their time
 std::condition_variable g_came;
@@ -146,6 +153,7 @@ void close() {
     g_events.Reset();
     g_control.Reset();
     g_graph.Reset();
+    g_words.clear();
     g_shown.points.clear();
     g_hasComing = g_hasDue = false;
     g_pictures = g_skipped = 0;
@@ -173,6 +181,8 @@ void next_picture(int waitMs) {
             }
             g_sum += now - g_shown.time;
             g_most = std::max(g_most, now - g_shown.time);
+            lock.unlock();               // g_shown is of this thread
+            g_words.draw(g_shown.points.data(), static_cast<int>(std::lround(g_shown.time * kPerSecond)));
             return;
         }
         auto wait = duration_cast<microseconds>(until - steady_clock::now());
@@ -192,6 +202,18 @@ bool playing() {
     return true;
 }
 
+// The English is a file beside the video in the folder of the game, also when the video comes from the disc: LIB\ED4OP1.ovl.
+void load_words(std::wstring beside, const std::wstring& video) {
+    beside.replace(beside.find_last_of(L'.'), std::wstring::npos, L".ovl");
+    std::ifstream in(std::filesystem::path(beside), std::ios::binary);
+    if (!in) return;
+    std::error_code none;
+    std::vector<uint8_t> file;
+    if (std::filesystem::file_size(beside, none) <= 16 << 20) file.assign(std::istreambuf_iterator<char>(in), {}); // ours has 1 MB
+    const bool good = g_words.load(file, std::filesystem::file_size(video, none), g_w, g_h);
+    RuntimeLogger::instance().logf("Video words %s: %s", wide_to_utf8(beside).c_str(), good ? "drawn" : "broken or for another video, left out");
+}
+
 // ---------------------------------------------------------------- what the game calls, in the place of the functions of its DLL
 
 void* __cdecl create(const Screen*, const char* file, bool) {
@@ -200,7 +222,10 @@ void* __cdecl create(const Screen*, const char* file, bool) {
         if (GetFileAttributesW(path.c_str()) == INVALID_FILE_ATTRIBUTES) continue;
         const HRESULT hr = build(path.c_str());
         RuntimeLogger::instance().logf("Video %s: %dx%d, 0x%08lX", wide_to_utf8(path).c_str(), g_w, g_h, static_cast<unsigned long>(hr));
-        if (SUCCEEDED(hr)) return &g_grabbed;    // the game only checks it is not null
+        if (SUCCEEDED(hr)) {
+            load_words(disc::real_path(file), path);
+            return &g_grabbed;           // the game only checks it is not null
+        }
         close();
     }
     RuntimeLogger::instance().logf("Video %s: not shown", file);

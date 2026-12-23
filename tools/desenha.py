@@ -22,7 +22,7 @@ import desenha_extra as extra
 ROOT = Path(__file__).resolve().parent.parent
 FONTE = "C:/Windows/Fonts/pala.ttf"
 TIPOS = ("narracao", "titulo", "cancao")
-AVISOS = ("botao", "placa", "outro")    # segunda leva; o que a nota manda não traduzir fica de fora
+AVISOS = ("botao", "placa", "outro", "musica")    # segunda leva; o que a nota manda não traduzir fica de fora
 # parada sobre desenho, com letra escura (soma de R, G e B abaixo do valor): sai só o traço que não sai do retângulo, e o inglês fica nele
 DESENHO = {"DT14_0081": 330}
 NOTA = "C:/Windows/Fonts/seguisym.ttf"

@@ -92,7 +92,14 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 
 ## 2.6 Vídeos (`runtime/ed4/src/movie.cpp`)
 - São três, em `LIB`: `LOGO.avi` ao abrir; `ED4OP1.avi` e `ED4OP2.avi` em "New Game", um depois do outro.
-- Vídeo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, mesmo nome e lugar do original. A DLL procura primeiro ali e depois em `ED4_XP\LIB\` do disco.
+- O filme é sempre o original: primeiro o de `LIB\` na pasta do jogo, depois o de `ED4_XP\LIB\` do disco.
+- O inglês é `LIB\ED4OP1.ovl` na pasta do jogo, também quando o filme vem do disco. A DLL o desenha em cada imagem, antes de mostrar.
+- Dentro do `.ovl`, por texto: quadro inicial e final, retângulo, furo (onde há letra japonesa), cobertura e tinta do inglês. Formato em `runtime/ed4/src/movie_words.h`.
+- O texto japonês não se mexe: um furo por texto basta, e a DLL o enche com a cor dos pontos em volta em cada imagem. Quadro pulado não atrapalha.
+- O inglês surge junto com o original e no ritmo dele (tabela `SURGE` do gerador). O vídeo refeito por `tools/desenha_filme.py` deixa ver o japonês de 0,8 a 2,2 s antes de cada texto, porque o `QUANDO` dele começa tarde.
+- Conferidos ao ler: tamanho até 16 MB, tamanho do filme, retângulos, tempos e fim exato. Arquivo ruim: filme sem o inglês e linha "Video words ...: broken" no registro.
+- Gerador: `tools/legenda_filme.py`, com a fonte e os lugares de `tools/desenha_filme.py`. Hoje em Palatino, como prova; ela ainda não escolheu a fonte.
+- ED4OP2 (logotipo): o mesmo formato serve; `LIB\ED4OP2.ovl` sai do gerador com a letra da versão. Fora do pacote até ela escolher.
 - O jogo chama seis funções da DLL de desenho pela tabela 0x1D24F50 a 0x1D24F64 (criar, soltar, desenhar, tocar, parar, volume). A DLL põe as dela no lugar; o laço do jogo (0x45CBD0) continua o mesmo.
 - Decodificação: DirectShow do Windows (SampleGrabber e Null Renderer). Nada foi instalado nem baixado.
 - Ritmo: "desenhar" espera a próxima imagem na hora dela, pelo relógio do som; espera no máximo 50 ms, então o jogo nunca fica preso ali.
@@ -104,11 +111,17 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Volume: o da música do jogo (0x1D22C34), em decibéis como no original.
 - Vídeo ausente ou estragado: linha "Video ...: not shown" no registro, e o jogo segue sem ele.
 - Registro ao fechar cada vídeo: imagens mostradas e perdidas, segundos de vídeo e de relógio, atraso da imagem em relação ao som.
-- Medido em 1920x1080, vídeos inteiros: LOGO 5,27 s em 5,31 s; OP1 170,00 s em 170,04 s; OP2 123,27 s em 123,30 s. Atraso médio de 1,0 a 2,3 ms, máximo de 33,3 ms. São 30 imagens por segundo.
+- Com o `.ovl`, no jogo a 544x408 (um ponto do filme por ponto da tela): OP1 inteiro com 5099 imagens, 0 perdidas, 169,93 s em 169,96 s, atraso médio de 0,5 ms e máximo de 27,1 ms.
+- Foto dos dez textos contra o mesmo quadro do vídeo refeito, já com a suavização do desenho na tela: diferença média na área do texto de 3,2 a 4,9 em 255 sobre pintura e 0,9 no fundo preto. O próprio vídeo refeito, fotografado no jogo, dá de 0,8 a 4,2 contra si mesmo.
+- A maior diferença é no texto 6 (4,9): o enchimento do fundo sob as letras é outro. A olho, sem japonês à vista nos dez.
+- ED4OP2 com o logotipo B: visto; sobra uma mancha cinza pequena à esquerda do subtítulo e restos na passagem do anel. Acertar quando ela escolher o logotipo.
+- Sem o `.ovl`, ou com ele cortado: o filme toca em japonês e o jogo segue. Com o filme só no disco e o `.ovl` na pasta: inglês. Os três vistos em 1920x1080.
+- Medido em 1920x1080, vídeos inteiros, antes do `.ovl`: LOGO 5,27 s em 5,31 s; OP1 170,00 s em 170,04 s; OP2 123,27 s em 123,30 s. Atraso médio de 1,0 a 2,3 ms, máximo de 33,3 ms. São 30 imagens por segundo.
 - Esse atraso não inclui o da placa de som nem o do desenho na tela.
 - Visto em foto: 1920x1080, 2560x1440, 3840x2160 e 1024x768 (simuladas); inglês nos textos do OP1; menu do mod aberto, perda de foco e F11 no meio; X da janela no meio (saiu com código 0).
 - Pular visto com Enter, Espaço, Esc, clique e controle simulado (A no LOGO e no OP1, B no OP2).
 - Imagens perdidas: 0 a 5 por vídeo fora do escurecimento, estimado de uma rodada sem fotos no meio; cerca de 17 no escurecimento, em que o jogo só dá 32 passos. Atraso máximo nessa rodada: 60,4 ms.
+- Autoteste: `check_movie_words` em `runtime/common/tests/self_test.cpp` (furo, tempos, surgir e sumir, arquivo cortado em cada tamanho, campos errados).
 - Não visto: som ouvido por alguém, janela visível, controle real, filtros e TV antiga por cima do vídeo, volume mudado no jogo.
 - Acelerar não muda o vídeo: Tab segurado por 20 s e 30 s no OP1, 170,00 s de vídeo em 170,03 s. Durante um vídeo `may_hurry` responde não.
 - F12 fotografa o quadro do vídeo. F8 recusa com "No photo without the interface right now": ali não há mapa. O menu abre por cima e o vídeo segue.

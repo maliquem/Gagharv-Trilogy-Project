@@ -304,6 +304,7 @@ def check():
 def main():
     if sys.argv[1:] == ["--check"]:
         check()
+        images.confere_lote()
         return imagens.confere(images, "ed5")
     texts, out = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]).resolve()
     if out == GAME.resolve() or GAME.resolve() in out.parents:
@@ -322,6 +323,7 @@ def main():
         (out / name).write_bytes(d)
         print(name, len(d))
     imagens.grava(images, "ed5", out, list(files))
+    images.deitados(out)
     if big:
         print("memória do roteiro aumentada no exe por causa de:", *(f"{p}/{i}" for p, i in big))
 

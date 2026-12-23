@@ -187,7 +187,7 @@ template <typename Input> void use_menu(Input input) {
             lock.lock();
         }
         apply_sound();
-        save_config(ini_path(), g_cfg);
+        g_menu.set_saved(save_config(ini_path(), g_cfg));
     }
     if (const Autosave* s = g_menu.take_chosen()) {
         g_chosen = *s;

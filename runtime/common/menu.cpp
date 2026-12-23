@@ -805,6 +805,7 @@ const std::vector<uint32_t>& Menu::render() {
     else if (capturing_pad()) help = L"Press the new gamepad button   \u2022   Delete: leave empty   \u2022   Esc: give up";
     else if (m_sure > 0) help = L"What was not saved will be lost. Once more to load it";
     else if (m_takenFrom >= 0) help = L"It was also used by \u201C" + label(m_takenFrom) + L"\u201D, which lost it";
+    else if (!m_saved) help = L"The choices work now, but could not be saved: the folder of the game does not allow it";
     else {
         const std::wstring ok = m_sony ? L"Cross" : L"A", back = m_sony ? L"Circle" : L"B", clear = m_sony ? L"Square" : L"X";
         const std::wstring menu = m_sony ? L"Share + Options" : L"Back + Start", page = m_sony ? L"L1, R1" : L"LB, RB";
@@ -813,7 +814,7 @@ const std::vector<uint32_t>& Menu::render() {
         else if (m_tab == Saves) help = L"Enter / " + ok + L": load, twice   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close   \u2022   The saves of the game stay as they are";
         else help = L"Arrows: choose and change   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close   \u2022   Saved automatically";
     }
-    text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 || m_sure > 0 ? look.notice : look.dim, DT_CENTER);
+    text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 || m_sure > 0 || !m_saved ? look.notice : look.dim, DT_CENTER);
 
     GdiFlush();
     m_pixels.assign(points, points + static_cast<size_t>(w) * h);
