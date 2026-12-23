@@ -16,6 +16,8 @@
 ## Montar
 - Um jogo: `python -X utf8 tools/pacote.py ed3` pela fila. Sem nome: os três. Precisa de `runtime/<jogo>/build` compilado.
 - `--pronto`: usa `work/teste/<jogo>_saida` como está, sem rodar `tools/junta.py`.
+- `tools/junta.py` esvazia `<jogo>_saida` antes de gravar (menos `.ovl` e `.avi`) e para se houver ligação do Windows no caminho ou dentro.
+- O pacote não sai se há linha sem tradução ou recusada, se falta o programa do jogo, ou se `<jogo>_saida` tem arquivo que o original não tem (fora os `.ovl`).
 - O programa sai com todos os jogos que já têm `work/tmp/instalador/<jogo>.zip`. A janela mostra só esses.
 - Conteúdo novo não pede mudança de código: o empacotador compara a saída com `work/game/<jogo>`.
 

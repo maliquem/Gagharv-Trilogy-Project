@@ -28,6 +28,7 @@ GAMES = {  # título, executável, pasta no disco, arquivo que só o disco tem, 
     "ed4": ("The Legend of Heroes IV: A Tear of Vermilion", "ED4_XP.EXE", "ED4_XP", "ED4_XP/LIB/PICTURE.DAT", "winmm.dll", "ED4_XP/SaveData", "QUICK.DAT|QSV.TMP|" + AUTO),
     "ed5": ("The Legend of Heroes V: Cagesong of the Ocean", "Ed5_xp.exe", "ED5_XP", "ED5_XP/ED5_DT11.DAT", "ddraw.dll", "ED5_XP", "ED5QUICK.DAT|" + AUTO),
 }
+SO_NOSSOS = {"LIB/ED4OP1.ovl", "LIB/ED4OP2.ovl"}          # o que <jogo>_saida pode ter sem existir no original
 sha = lambda b: hashlib.sha256(b).hexdigest()
 win = lambda p: str(p).replace("/", "\\")
 
@@ -177,12 +178,15 @@ def pack(game, join):
         for args in [("ED4OP1.ovl",)] + [("ED4OP2.ovl", logo)] * bool(logo):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/legenda_filme.py"), str(new / "LIB" / args[0]), *args[1:]], check=True, stdout=subprocess.DEVNULL)
     paths = {p.relative_to(orig).as_posix().lower(): p for p in orig.rglob("*") if p.is_file()}
+    made = {p.relative_to(new).as_posix() for p in new.rglob("*") if p.is_file() and p.suffix.lower() != ".avi"}      # o filme fica o da pessoa; o inglês vai no .ovl
+    if exe not in made:
+        raise SystemExit(f"{new}: falta {exe}; rodar tools/junta.py {game}")
+    if odd := sorted(r for r in made - SO_NOSSOS if r.lower() not in paths):
+        raise SystemExit(f"{new}: não é do jogo nem está em SO_NOSSOS: {', '.join(odd)}")
     lines = [("G", k, win(v)) for k, v in (("title", title), ("exe", exe), ("folder", folder), ("saves", saves), ("modsaves", modsaves))]
     buf, total, fresh, count, arte = io.BytesIO(), 0, 0, 0, []
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for f in [*sorted(p for p in new.rglob("*") if p.is_file()), *ours(game)]:
-            if f.suffix.lower() == ".avi":               # o filme fica o da pessoa; o inglês vai no .ovl
-                continue
+        for f in [*(new / r for r in sorted(made)), *ours(game)]:
             rel = f.relative_to(new if new in f.parents else f.parent).as_posix()
             src, data = paths.get(rel.lower()), f.read_bytes()
             old = src.read_bytes() if src else b""
