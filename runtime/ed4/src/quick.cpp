@@ -5,6 +5,7 @@
 #include "config.h"
 #include "host.h"
 #include "movie.h"
+#include "runtime_util.h"
 
 #include <algorithm>
 #include <cstdio>
@@ -134,6 +135,7 @@ bool __fastcall buttons(void* panel) {
 }
 
 void __fastcall new_map(void* world, void*, int map, int entry) {
+    RuntimeLogger::instance().logf("Map %d, entry %d", map & 0xFFF, entry); // so a crash tells where it was
     fn<void(__thiscall*)(void*, int, int)>(kNewMap)(world, map, entry);
     g_arriving = true;
 }
