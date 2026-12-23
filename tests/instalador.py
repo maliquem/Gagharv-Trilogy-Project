@@ -1,6 +1,6 @@
 """Testa o instalador de dist/ sobre cópias dos jogos, numa pasta com acento e espaço. Pela fila, depois de tools/pacote.py.
 
-python -X utf8 tests/instalador.py ed3|ed4|ed5 [parte ...]      partes: basico recusa quebra leitura disco; sem nome: todas
+python -X utf8 tests/instalador.py ed3|ed4|ed5 [parte ...]      partes: basico recusa quebra leitura disco janela; sem nome: todas
 As cópias ficam em work/tmp/instalador/teste e são apagadas no fim; o que o instalador não troca é ligação física do original (até 9 GB novos).
 A pasta de saves da pessoa é outra, de mentira: nada toca em AppData.
 """
@@ -159,7 +159,7 @@ def basico(clean):
     assert all(k.read_bytes() == v for k, v in {**game_saves, **mod}.items())
     say("remove: idêntico ao original (tudo relido); saves, ajustes e foto ficaram")
     text = setup("/install")
-    assert "ainda pede o DVD" in text, text
+    assert "ainda pede o DVD" in text and ("não abre de uma pasta" in text) == (GAME == "ed4"), text        # a pasta do teste tem acento
     same({**installed(clean), **kept, **installed(clean), "gagharv_runtime.ini": pacote.sha(b"ajuste"), "gagharv_options.ini": pacote.sha(b"opcao")}, "sem disco", ours=True)
     setup("/remove", "/purge")
     same(kept, "removido com /purge")
@@ -205,9 +205,18 @@ def recusa(clean):
     with open(BASE / "ruim" / ONLY, "wb") as f:
         f.truncate((OPEN / ONLY).stat().st_size)
     text = setup("/install", "/disc", BASE / "ruim", ok=False)
-    shutil.rmtree(BASE / "ruim")
     same(clean, "disco estragado")
-    say("dado do disco estragado: " + text)
+    setup("/install")
+    setup("/install", "/disc", BASE / "ruim", ok=False)
+    shutil.rmtree(BASE / "ruim")
+    assert "Tudo certo" in setup("/verify")
+    other_version()
+    (DIR / "gag_novo/novo.txt").mkdir(parents=True)
+    assert "voltou ao original" in setup("/install", exe=OTHER, ok=False)
+    (DIR / "gag_novo/novo.txt").rmdir()
+    (DIR / "gag_novo").rmdir()
+    same(clean, "atualização que falha")
+    say("dado do disco estragado: " + text + " Já instalado: a tradução continua. Atualização que falha: volta ao original.")
     assert setup("/install", "/game", GAME, ok=False, where=BASE) and setup("/verify", ok=False) and setup("/remove", ok=False)
     (DIR / DLL).write_bytes(b"de outro programa")
     setup("/install")
@@ -320,6 +329,27 @@ def disco(clean):
     say("da pasta com os arquivos do disco: igual; encerrado no meio e desfeito")
 
 
+def janela(clean):
+    """Os mesmos trabalhos pela janela, escondida."""
+    exe = BASE / "janela.exe"
+    pacote.compile(exe, "/main:Shots", str(ROOT / "tests/instalador_fotos.cs"))
+
+    def act(what, disc=""):
+        r = subprocess.run([str(exe), "roda", GAME, what, str(DIR), str(disc)], capture_output=True, env=env(), timeout=300)
+        assert r.returncode == 0, r.stderr.decode("utf-8", "replace")
+        return r.stdout.decode("cp850", "replace").strip()
+    act("install", ISO)
+    same(installed(clean, True), "pela janela", ours=True)
+    good = act("verify")
+    (DIR / DLL).write_bytes(b"?")
+    bad = act("verify")
+    assert not good.startswith("erro") and bad.startswith("erro") and DLL in bad, (good, bad)
+    act("remove")
+    same({**clean, "gagharv_patch": "pasta", "gagharv_patch/changed": "pasta", "gagharv_patch/changed/" + DLL: pacote.sha(b"?")}, "removido pela janela")
+    shutil.rmtree(DIR / "gagharv_patch")
+    say("pela janela: instala com o ISO, confere, acusa o arquivo mudado e remove")
+
+
 def copy_game(where):
     """O que o instalador troca é cópia; o resto, ligação física, que não ocupa espaço."""
     changed = {x[1].replace("\\", "/") for x in LINES if x[0] == "F"}
@@ -334,7 +364,7 @@ def copy_game(where):
 
 if __name__ == "__main__":
     START = time.time()
-    parts = sys.argv[2:] or ["basico", "recusa", "quebra", "leitura", "disco"]
+    parts = sys.argv[2:] or ["basico", "recusa", "quebra", "leitura", "disco", "janela"]
     print(GAME, " ".join(parts), flush=True)
     assert not BASE.exists(), f"sobrou {BASE}: apagar antes"
     try:

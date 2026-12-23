@@ -24,6 +24,7 @@ static class Shots
     static void Main(string[] a)
     {
         Application.EnableVisualStyles();
+        if (a[0] == "roda") { Act(a[1], a[2], a[3], a[4]); return; }
         float scale = float.Parse(a[2], System.Globalization.CultureInfo.InvariantCulture);
         foreach (var state in states)
             foreach (string lang in new[] { "en", "pt" })
@@ -31,6 +32,25 @@ static class Shots
                 T.Pt = lang == "pt";
                 using (var w = new Window(scale)) Shoot(w, state, a, scale, Path.Combine(a[0], state[0] + "_" + lang + "_" + a[5] + ".png"));
             }
+    }
+
+    // Fotos.exe roda jogo install|verify|remove pasta disco : o que os botões fazem, pela janela, sem mostrá-la
+    static void Act(string game, string what, string dir, string disc)
+    {
+        T.Pt = true;
+        using (var w = new Window(1))
+        {
+            var force = w.Handle;
+            var c = w.Cards.Find(x => x.Game.Id == game);
+            c.Dir.Text = dir;
+            if (disc != "") w.TakeDisc(c, disc, disc);
+            c.On.Checked = true;
+            c.Look();
+            w.Words();
+            w.Run(what, false);
+            while (w.busy) { Application.DoEvents(); System.Threading.Thread.Sleep(10); }
+            Console.WriteLine((c.Failed ? "erro: " : "") + c.Text.Replace("\r\n", " ") + " [" + c.Status + "]");
+        }
     }
 
     static string Say(string key, string dir, Game g)
