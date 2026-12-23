@@ -66,6 +66,8 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 ### Rótulos, números e títulos (`runtime/ed4/src/labels.cpp`)
 - Em HD: "Lv.", HP, MP, AT e seus números, "ROZE", "PISCA" e os títulos dos menus, com o degradê e a sombra das letras do jogo.
 - "ROSE" virou "ROZE", a grafia da tradução. Com `hd_text=0` o disco do painel ainda diz ROSE (é imagem); o preço da loja diz ROZE.
+- Perguntas de sim ou não do programa (0x491570, 8 chamadas, um só cálculo em 0x4911E0): com a tradução, a caixa das respostas tem uma letra a mais (byte 0x49127A). "Yes" mede 27 pontos em Sitka e 29 em Verdana; cabiam 24.
+- Aberto, da base: com o cursor em "Yes", dois pontos escuros acima do "Y". A linha do brilho do cursor encosta na letra do jogo, e `ground()` em `runtime/common/hd_text.cpp` toma o brilho por fundo.
 - "----" sai com traços separados em Palatino Linotype.
 - Título aceso do menu: branco, como no original; a luz ao lado da palavra acompanha.
 - Visto em 1920x1080: painel, menu, Save/Load, loja, título do jogo e trocas de tela.
