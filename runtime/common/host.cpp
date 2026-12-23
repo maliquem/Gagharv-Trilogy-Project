@@ -656,9 +656,11 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             return 0;
         case WM_CLOSE:
             if (!g_headless && !ask_to_quit()) return 0;
-            g_gameQuitting = true;
             DestroyWindow(hwnd); // their WM_DESTROY ends the main loop
             return 0;
+        case WM_DESTROY: // from here, or from the Quit of their menus
+            closing();
+            break;
         case WM_DISPLAYCHANGE:
         case WM_DPICHANGED:
         case WM_EXITSIZEMOVE:
@@ -1006,6 +1008,11 @@ void said_by(const std::wstring& who) {
 void said(const std::wstring& text) {
     const std::lock_guard lock(g_screen);
     g_menu.said(text);
+}
+
+void closing() {
+    g_gameQuitting = true;
+    RuntimeLogger::instance().logf("Closing");
 }
 
 bool smooth_motion() { return g_cfg.smooth; }

@@ -64,6 +64,7 @@ void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
 bool smooth_motion();
 void skip_frame(bool skip);            // the next one is not shown: another comes right after it
+void closing();                        // the game has begun to end: these fail when they free their things, and the player does not have to know
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game

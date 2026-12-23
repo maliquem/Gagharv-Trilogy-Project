@@ -106,7 +106,7 @@ inline bool is_readable_memory_range(const void* ptr, size_t bytes) {
     return true;
 }
 
-inline std::atomic<bool> g_gameQuitting{false}; // set when the game posts WM_QUIT
+inline std::atomic<bool> g_gameQuitting{false}; // see closing() in host.h
 
 class RuntimeLogger {
 public:
