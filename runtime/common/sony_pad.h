@@ -8,6 +8,7 @@
 
 #include <algorithm>
 #include <cstdint>
+#include <mutex>
 #include <vector>
 
 namespace gag_common {
@@ -44,19 +45,32 @@ inline bool read_sony_report(SonyModel model, const uint8_t* r, size_t n, XInput
     return true;
 }
 
-// Every call in the thread of the window.
-struct SonyPads {
+// The window tells it what arrives; the game asks for the states, maybe in another thread.
+class SonyPads {
     struct Pad { HANDLE device; SonyModel model; XInputGamepadData state; };
     std::vector<Pad> pads;
+    std::mutex mutex;
+
+public:
+    std::vector<XInputGamepadData> states() {
+        const std::lock_guard lock(mutex);
+        std::vector<XInputGamepadData> out;
+        for (const Pad& p : pads) out.push_back(p.state);
+        return out;
+    }
 
     void listen(HWND hwnd) {
         const RAWINPUTDEVICE want{1, 5, RIDEV_DEVNOTIFY, hwnd}; // gamepads; the ones already connected are announced too
         RegisterRawInputDevices(&want, 1, sizeof(want));
     }
 
-    void release() { for (Pad& p : pads) p.state = {}; } // without focus no report comes
+    void release() { // without focus no report comes
+        const std::lock_guard lock(mutex);
+        for (Pad& p : pads) p.state = {};
+    }
 
     void on_message(UINT msg, WPARAM wp, LPARAM lp) {
+        const std::lock_guard lock(mutex);
         if (msg == WM_INPUT_DEVICE_CHANGE) {
             const auto device = reinterpret_cast<HANDLE>(lp);
             std::erase_if(pads, [&](const Pad& p) { return p.device == device; });

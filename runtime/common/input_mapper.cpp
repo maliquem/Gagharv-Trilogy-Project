@@ -471,7 +471,7 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
     XInputPollOutput out{};
     ensure_loaded();
     const FnXInputGetState getState = m_testGetState ? m_testGetState : m_getState;
-    const auto& sony = sony_pads().pads;
+    const auto sony = sony_pads().states();
 
     // The gamepad in use stays, until a button of another one is pressed.
     XInputStateData st{};
@@ -482,7 +482,7 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
         XInputStateData probe{};
         if (slot >= 4) {
             if (static_cast<size_t>(slot - 4) >= sony.size()) continue;
-            probe.gamepad = sony[slot - 4].state;
+            probe.gamepad = sony[slot - 4];
         } else {
             if (!getState || nowMs < m_nextProbeMs[slot]) continue; // asking for an absent one is slow
             if (getState(static_cast<DWORD>(slot), &probe) != kErrSuccess) {
