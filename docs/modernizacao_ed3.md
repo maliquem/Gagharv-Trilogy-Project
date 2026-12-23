@@ -167,6 +167,10 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Atrasou uma imagem inteira: ela não é mostrada (`skip_frame`); a última de cada movimento sempre é.
 - "Detail" em 1 ou 2 passos: 64 ms por casa também (a espera do jogo, de 56 ou 24 ms, arredondada como a tela fazia): medido, 64,1 ms. Em 8 passos sem Smooth motion: 128 ms, medido; a 60 Hz o original também dobra (8 imagens).
 - "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 8 ms; a mesma casa em 64 ms.
+- Só o andar troca o número de passos (`choose_steps`). Desligar o Smooth motion no meio de uma batalha ou cena deixa 8 passos até a pessoa andar; eles continuam em 8 ms cada (`short_steps` em `runtime/ed3/src/pace.h`).
+- Defeito nosso, consertado em 2026-12-23: nesse caso cada passo durava 16 ms. Medido na mesma luta de 4014, ligado, desligado e ligado no meio, 97 movimentos por trecho: antes 64,0, 128,0 e 64,0 ms por movimento; depois 64,0 nos três. Na ordem contrária: 64,0 sempre.
+- Numa cena o defeito não foi medido: o laço dela (0x41A250) usa a mesma conta que o da batalha (0x41A320), lido no executável.
+- A conta do ritmo fica em `pace.h`, sem o jogo, e `check_pace` do autoteste a confere. Com a regra antiga o teste falha.
 - Nada é inventado nem misturado: são as posições que o jogo já sabe desenhar. Sem borrão e sem atraso a mais.
 - Medido no campo em 2026-12-23, PC cheio, 24 a 26 casas em cada caso, em 1x, pela memória do jogo: 64,0 ms nos quatro casos ("Fixed Speed" ligado e desligado, Smooth motion ligado e desligado), entre 61,5 e 65,9. Com o acelerar em 3x: 64,0 e 64,1, porque andar não acelera.
 - Medido na batalha 4014, a mesma luta reposta na memória: 1200 movimentos em 76,8 s nos quatro casos de 1x; 38,4 s em 2x; 25,6 s em 3x. Com 300 movimentos, os 12 casos em duas voltas: 19,2, 9,6 e 6,4 s. Prova de que é a mesma: depois de 900 movimentos (57,6, 28,8 e 19,2 s) a vida do grupo e dos inimigos é igual em sete casos.
@@ -216,6 +220,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Desligar e ligar o controle no meio: o teclado segue e o controle volta.
 - Placa de vídeo perdida de propósito, no campo e com o menu aberto: imagem volta igual, com letras em HD (autoteste e jogo).
 - Pasta `José coração`: abre, grava, carrega e fotografa. Pasta sem permissão de escrita: joga e salva; o menu avisa que as escolhas não puderam ser gravadas.
+- O registro diz o mapa a cada começo de mapa ("Map 4014", em hexadecimal), para uma queda dizer o lugar. Gancho em 0x43ECE1, e não em `new_map`: por ali não passam F9, "Continue" nem as trocas dentro de cena. Visto em 2026-12-23: "Continue", F9 e porta de 0009 para 0000.
 - Falha provocada: linha "UNHANDLED EXCEPTION" com endereço e registradores em `gagharv_runtime.log`. O aviso na tela não aparece no modo escondido.
 - Exe com um byte trocado: a DLL não muda nada no jogo e as funções do Windows seguem as originais; só cria o registro e avisa numa caixa (2026-12-23).
 
