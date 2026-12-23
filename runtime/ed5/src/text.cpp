@@ -193,7 +193,8 @@ uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const u
     for (const uint8_t* p = *text + 1; *p >= 0x0A && *p != 0x0D && *p < 0x7F && *p != '|' && *p != '@'; ++p) if (*p >= ' ') ahead += *p;
     g_western = false;
     int x = 0;
-    hd::begin(Align::Flow, ahead, static_cast<float>(span(to, pitch, x).right));
+    const int mark = var<int>(kBox + 0x68) + 48 * 8 - 5; // the sign of the end of the page comes after 48 letters
+    hd::begin(Align::Flow, ahead, static_cast<float>(std::min<int>(span(to, pitch, x).right, mark)));
     uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t**)>(kOne)(pen, to, pitch, text);
     hd::end();
     return end;
