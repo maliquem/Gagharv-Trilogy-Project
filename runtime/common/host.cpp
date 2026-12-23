@@ -1037,6 +1037,7 @@ void closing() {
     RuntimeLogger::instance().logf("Closing");
 }
 
+bool autosave_on() { return g_cfg.autosave; }
 bool smooth_motion() { return g_cfg.smooth; }
 void skip_frame(bool skip) { g_skipFrame = skip; }
 
