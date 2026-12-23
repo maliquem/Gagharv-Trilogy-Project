@@ -1054,7 +1054,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
         g_gameThread = GetCurrentThreadId();
-        if (g_skipFrame) return;
+        if (std::exchange(g_skipFrame, false)) return;
         const std::lock_guard lock(g_screen);
         if (const bool fast = hurrying(); fast != g_fastShown) {
             g_fastShown = fast;
