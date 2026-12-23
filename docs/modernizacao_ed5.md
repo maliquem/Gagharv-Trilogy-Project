@@ -62,7 +62,9 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Tamanhos vistos: 1920x1080, 2560x1440 e 3840x2160 (simulados), com e sem filtros.
 - `hd_text=0`: 11 telas comparadas com a DLL anterior em 1920x1080; nenhum ponto diferente fora dos que o próprio jogo mudou (água, moradores).
 - Continuam na letra original: números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
-- Limite: letra de uma fala coberta por outra janela, com texto novo por cima, aparece na letra original. Visto só com roteiro de teste; nos do jogo a escolha abre longe da fala.
+- Limite: letra de uma fala coberta por outra janela, com texto novo por cima, aparece na letra original. A janela da escolha 3B abre sempre no centro, em y = 32 (0x47DA34), por cima da fala. A pergunta de descanso do mapa 18 abre longe.
+- Acontece na história nos mapas 132 (2 escolhas) e 142 (3 perguntas), e no 148 (2), porque a linha em inglês passa do começo da janela; em japonês quase não passa. Com `hd_text=0` também cobre.
+- Conserto proposto, na tradução: quebrar a linha da pergunta. Provado em foto, em 2026-12-23, com "Take whichever/one you like." (132) e "Pick up one/of the stones?" (142). Falta aplicar em `traducao/ed5`: decisão da sessão principal.
 - Cor: o degradê de 16 linhas do jogo (tabelas 0x4BFA3C, 0x4BFA7C, 0x4BFABC), por `hd::Ramp`.
 - Fala e painel comparados com as amostras em `docs/fotos_fonte/ed5/`: só diferem os pontos que o próprio jogo mexe.
 - Rótulos "LV.", "HP." e "MP." do painel: imagem no jogo (0x4970A0), escritos por cima em HD (`draw_labels`).
@@ -176,7 +178,11 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Pular para a segunda (marcando 0x6DE à mão) trava quando alguém mira o Breger: a cena pulada (0x693 a 0x6AB) é a que o põe ao lado do Ramon; sem ela ele fica 18 linhas abaixo, fora da janela. Na ordem do jogo ele está em (2949,5570), no lugar.
 - Sem a DLL não foi rodado: o jogo original mudaria a resolução da tela dela. O roteiro foi lido nos arquivos.
 - As outras 37 lutas da lista não foram vistas. Soldier (129) não abre pelo atalho.
-- Mapa 148: os 5 cães iguais em fila são do jogo (personagens 15 a 19, mesmos dados no original em japonês). O mapa sai igual ponto a ponto com `hd_text=1` e `0`. Quadrado branco: não apareceu nas fotos novas desse mapa.
+- Mapa 148: os 5 cães iguais em fila são do jogo (personagens 15 a 19, mesmos dados no original em japonês). O mapa sai igual ponto a ponto com `hd_text=1` e `0`.
+- Mapa 148, faixas marrons ao lado dos muros, quadrados creme e pedaços laranja: são do jogo original. O mapa desenhado sem o jogo, só com os arquivos japoneses, tem os mesmos no mesmo lugar (`docs/fotos_teste/ed5_5.png`).
+- Não são sobra do teleporte: esse desenho usa só as peças do próprio 148. Nenhum comando 14 leva ao 148; chegar por porta não foi testado.
+- Arquivos de mapa comparados com os originais em 2026-12-23, sem abrir o jogo: DT04, DT05 e DT06 iguais byte a byte; DT01 igual em 393 de 400 entradas, e nas outras 7 só mudam as peças das placas traduzidas.
+- DT00: cabeçalho de peças, ligações, personagens e gatilhos iguais nos 284 mapas que `load_map` lê. A sequência de comandos não foi comparada.
 - Descanso: visto inteiro no mapa 18 (cama do Dorso), pelo gatilho do roteiro: pergunta, "Yes", tela escurece, acorda, fala. HP já estava cheio: a cura não foi provada.
 - O que antes se chamou aqui de "cena de dormir" (comandos 57 a 59, mapas 1, 2, 18, 98 e 325) é a apresentação de música, não hospedagem.
 - Hospedagem paga, com hospedeiro: nenhuma achada na busca por palavras do texto e pelo comando 8C (descanso); a busca não prova que não existe.
