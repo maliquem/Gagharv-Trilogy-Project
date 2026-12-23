@@ -119,6 +119,15 @@ def other_version():
     return other_version.answer
 
 
+def estraga(path):
+    """Um byte trocado no meio, no mesmo tamanho."""
+    with open(path, "r+b") as f:
+        f.seek(path.stat().st_size // 2)
+        b = f.read(1)
+        f.seek(-1, 1)
+        f.write(bytes([b[0] ^ 1]))
+
+
 def put(files):
     for k, v in files.items():
         k.parent.mkdir(parents=True, exist_ok=True)
@@ -139,10 +148,12 @@ def basico(clean):
     (DIR / DLL).write_bytes(good[:-1] + b"?")
     assert DLL in setup("/verify", ok=False)
     setup("/install")
-    assert (DIR / DLL).read_bytes() == good and (DIR / "gagharv_patch/changed" / DLL).read_bytes() == good[:-1] + b"?"
+    (DIR / DLL).write_bytes(b"outra vez")
+    setup("/install")
+    assert (DIR / DLL).read_bytes() == good and [(DIR / "gagharv_patch/changed" / (DLL + n)).read_bytes() for n in ("", ".2")] == [good[:-1] + b"?", b"outra vez"]
     shutil.rmtree(DIR / "gagharv_patch/changed")
     same(want, "consertado", ours=True)
-    say("confere: acusa um byte mudado, e instalar de novo conserta e guarda o que estava lá")
+    say("confere: acusa um byte mudado, e instalar de novo conserta e guarda o que estava lá, também na segunda vez")
 
     gone, sum_ = other_version()
     setup("/install", exe=OTHER)
@@ -152,7 +163,7 @@ def basico(clean):
     same(want, "de volta à primeira", ours=True)
     say("atualiza por cima sem pedir o disco, e volta: cada versão exata, sem sobra da outra")
 
-    put({**mod, DIR / "gagharv_runtime.log": b"log", DIR / "photos/foto.png": b"foto"})
+    put({**mod, DIR / "gagharv_runtime.log": b"log", DIR / "gagharv_crash.log": b"queda", DIR / "photos/foto.png": b"foto"})
     setup("/remove")
     kept = with_dirs({**clean, "photos/foto.png": pacote.sha(b"foto")})
     same({**kept, "gagharv_runtime.ini": pacote.sha(b"ajuste"), "gagharv_options.ini": pacote.sha(b"opcao")}, "removido", fresh=True)
@@ -308,9 +319,24 @@ def disco(clean):
     setup("/remove", "/game", GAME, where=NEW)
     assert not list(NEW.rglob("*")), list(NEW.rglob("*"))[:5]
     say("pasta nova, encerrado no meio da cópia: Remover deixa a pasta vazia")
+    stop("disc", "/install", "/game", GAME, "/disc", ISO, where=NEW)
+    (NEW / "README.txt").mkdir()                                                    # a troca falha no meio
+    text = setup("/install", "/game", GAME, "/disc", ISO, ok=False, where=NEW)
+    (NEW / "README.txt").rmdir()
+    assert "como era antes" in text and not list(NEW.rglob("*")), (text, list(NEW.rglob("*"))[:5])
+    say("pasta nova, retomada que falha: a pasta volta a ficar vazia. " + text)
     stop("copy", "/install", "/game", GAME, "/disc", ISO, where=NEW)
     assert "não está instalado" in setup("/install", "/game", GAME, ok=False, where=NEW)
+    other, journal, before = next(g for g in pacote.GAMES if g != GAME), NEW / "gagharv_patch/journal.txt", tree(NEW)
+    for what in ("/install", "/verify", "/remove"):
+        assert "outro jogo" in setup(what, "/game", other, "/disc", ISO, ok=False, where=NEW)
+    assert tree(NEW) == before
+    state, rest = journal.read_bytes().split(b"\r\n", 1)
+    assert state.endswith(b"\t" + GAME.encode()), state
+    journal.write_bytes(state.rsplit(b"\t", 1)[0] + b"\r\n" + rest)                  # como os instaladores de antes anotavam
+    say("pasta de um jogo pela metade: o outro jogo não instala, não confere e não remove ali; anotação sem o nome do jogo continua valendo")
     stop("disc", "/install", "/game", GAME, "/disc", ISO, where=NEW)
+    assert journal.read_bytes().split(b"\r\n", 1)[0] == state
     stop("swap", "/install", "/game", GAME, "/disc", ISO, where=NEW)
     text = setup("/install", "/game", GAME, where=NEW)
     same(want, "do ISO", ours=True, where=NEW)
@@ -324,6 +350,15 @@ def disco(clean):
     same(clean, "desfeito no meio do dado do disco")
     setup("/install", "/disc", OPEN)
     same(want, "da pasta de disco", ours=True)
+    estraga(DIR / "DISC" / ONLY)
+    text = setup("/verify", ok=False)
+    assert ONLY.replace("/", "\\") in text and "Escolha o arquivo ISO" in text, text
+    text = setup("/install")
+    assert "está estragado. Escolha o arquivo ISO" in text, text
+    setup("/install", "/disc", OPEN)
+    same(want, "dado do disco copiado de novo", ours=True)
+    assert "Tudo certo" in setup("/verify")
+    say("dado do disco estragado no mesmo tamanho: conferir acusa, instalar pede o disco, e com ele conserta")
     setup("/remove")
     same(clean, "removido com o disco")
     say("da pasta com os arquivos do disco: igual; encerrado no meio e desfeito")
@@ -406,7 +441,11 @@ def cliques(clean):
 
         assert "está instalada" in faz("Instalar / Atualizar"), w.disse(TITLE)
         same(installed(clean, True), "pelos cliques", ours=True)
-        assert "Tudo certo" in faz("Conferir")
+        assert "Tudo certo" in faz("Conferir") and not w.ativo("ISO...", TITLE)
+        estraga(DIR / "DISC" / ONLY)
+        assert "Escolha o arquivo ISO" in faz("Conferir") and w.ativo("ISO...", TITLE) and w.ativo("DVD...", TITLE), w.disse(TITLE)
+        assert "está instalada" in faz("Instalar / Atualizar") and not w.ativo("ISO...", TITLE), w.disse(TITLE)
+        same(installed(clean, True), "consertado pelos cliques", ours=True)
         put(mod)
         faz("Remover", "cancelar")
         assert w.ativo("Remover")
@@ -419,7 +458,7 @@ def cliques(clean):
         same(clean, "removido apagando", fresh=True)
         assert not any(k.exists() for k in mod) and all(k.read_bytes() == v for k, v in mine.items())
         assert not w.ativo("Remover")
-        say("cliques: Instalar, Conferir e Remover; Cancelar não faz nada, Não guarda os saves do mod, Sim apaga; os saves do jogo ficam nos dois")
+        say("cliques: Instalar, Conferir e Remover; dado do disco estragado libera ISO e DVD e se conserta; Cancelar não faz nada, Não guarda os saves do mod, Sim apaga; os saves do jogo ficam nos dois")
         w.fecha()
         assert w.saiu(20) == 0
         say("cliques: fechar parado sai com código 0")
