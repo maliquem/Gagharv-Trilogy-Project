@@ -75,3 +75,33 @@ Salvamento rápido (`runtime/common/host.h`):
 - Avisar com `show_notice()`, em inglês e curto.
 - Carregar pela mesma sequência do menu do jogo. Se ela terminar em exceção, não deixar objeto C++ vivo na função.
 - Prova: comparar com um save feito pelo menu no mesmo lugar.
+
+## 7. Fase 2: acelerar, salvamento automático, foto, tema e perfis
+Estado (2026-12-23): prontos no ed3 (`docs/modernizacao_ed3.md`, seções 2.6 a 2.11). Próximo passo: ed4 e ed5.
+- Tudo é campo opcional de `Game` (`runtime/common/host.h`). Vazio = o menu não mostra a opção e o jogo fica como está.
+- Já valem nos três, sem código do jogo: perfis, tubos de CRT e ajustes de cor.
+
+Acelerar:
+- `actions.h`: ação `speed` (ed3: Tab e RB). Conferir se o jogo não usa a tecla.
+- `Game.may_hurry()`: verdadeiro só em batalha, fala e cena. Falso em andar, menu, lista e escolha.
+- A base acelera `timeGetTime`. Conferir com que relógio o jogo anda e com que relógio toca a música; se for o mesmo, este método não serve.
+- Direção segurada pode pular o laço de sempre: medir andando com a tecla presa (no ed3 chegou a 2,5x).
+- Prova: comparar o relógio do jogo com o de parede em cada tela.
+
+Salvamento automático:
+- `Game.save_folder`: a pasta dos saves, com barra no fim.
+- Na troca de mapa, no ponto em que o jogo permite gravar: `autosave(lugar, estado, tamanho)`. A gravação corre em outra linha.
+- Carregar: `ask_quick` avisa com `Quick::Auto`; usar a mesma rotina do carregamento rápido.
+- Conferir que o jogo não lista nem abre `GAGAUTO*.DAT`.
+
+Foto:
+- `actions.h`: ações `photo` e `photo_clean`. A primeira não precisa de mais nada.
+- `Game.without_interface(bgra, parte)`: preenche 640x480 com mapa e personagens e diz que parte vale. Falso quando não souber. Depende das camadas (seção 5).
+
+Tema:
+- `Game.theme(MenuTheme&)`: chamado a cada abertura do menu. Imagens lidas da memória ou dos arquivos instalados do jogo, nunca do repositório.
+- Falso quando a imagem não está pronta ou a tela está escura.
+- Fotografar em 640x480, 1920x1080 e 3840x2160, com todas as páginas.
+
+Rótulos que são imagem:
+- `Game.labels(...)`: só com texto em HD. Tira do quadro e devolve a letra nova. Conferir ponto a ponto se o rótulo está mesmo na tela antes de apagar.
