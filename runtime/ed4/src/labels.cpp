@@ -4,6 +4,7 @@
 #include "code_patch.h"
 
 #include <algorithm>
+#include <cwctype>
 #include <iterator>
 #include <map>
 #include <span>
@@ -26,7 +27,7 @@ struct Word { const wchar_t* text; int16_t x, y, w, h, base; float em; }; // bas
 constexpr Word kMenu[] = {{L"Magic", 38, 2, 67, 30, 22, 1.4f}, {L"Item", 44, 34, 54, 30, 54, 1.4f}, {L"Equipment", 16, 66, 112, 30, 86, 1.4f}, {L"Battle", 35, 98, 69, 30, 118, 1.4f}, {L"File", 46, 130, 51, 30, 150, 1.4f}, {L"Option", 33, 162, 75, 30, 182, 1.4f}};
 constexpr Word kUse[] = {{L"Use", 59, 2, 34, 19, 18, 1.08f}, {L"Erase", 149, 2, 49, 19, 18, 1.08f}};
 constexpr Word kFile[] = {{L"Save", 48, 2, 42, 19, 17, 1.08f}, {L"Load", 107, 2, 46, 20, 17, 1.08f}, {L"Erase", 168, 2, 50, 19, 17, 1.08f}, {L"Exit", 109, 23, 38, 19, 38, 1.08f}};
-constexpr Word kBattle[] = {{L"Formation", 5, 7, 80, 19, 21, 1.05f}, {L"Command", 7, 114, 78, 19, 128, 1.05f}};
+constexpr Word kBattle[] = {{L"Formation", 4, 7, 81, 19, 21, 1.05f}, {L"Command", 7, 114, 78, 19, 128, 1.05f}};
 constexpr Word kOption[] = {
     {L"Screen Mode", 13, 0, 98, 21, 16, 1}, {L"Surface", 13, 32, 63, 24, 48, 1}, {L"Frame Rate", 13, 64, 89, 21, 80, 1}, {L"Direct3D", 13, 96, 76, 20, 112, 1},
     {L"Message Speed", 13, 128, 113, 24, 144, 1}, {L"BGM Device", 13, 160, 96, 21, 176, 1}, {L"BGM Volume", 13, 192, 99, 21, 208, 1}, {L"S.E. Volume", 13, 224, 89, 21, 240, 1},
@@ -107,7 +108,7 @@ void tell(int id, const Image* image, const Locked& to, int x, int y, RECT clip)
             RECT place{x + w.x, y + w.y, x + w.x + w.w, y + w.y + w.h};
             if (place.left < 0 || place.top < 0 || place.right > to.w || place.bottom > to.h) continue;
             OffsetRect(&place, corner.x, corner.y);
-            hd::title(before, now, place, {w.text, w.em, static_cast<float>(w.base - w.y), e.edge, e.ink, e.italic, e.bold, e.streak});
+            hd::title(before, now, place, {w.text, w.em, static_cast<float>(w.base - w.y), e.edge, e.ink, e.italic, e.bold, e.streak, !e.bold && std::iswalpha(w.text[0])}); // the game goes around the small ones with a box
         }
     }
 }

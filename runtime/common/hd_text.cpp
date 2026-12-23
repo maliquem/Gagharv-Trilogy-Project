@@ -9,6 +9,7 @@
 #include <iterator>
 #include <list>
 #include <map>
+#include <optional>
 #include <ranges>
 #include <tuple>
 
@@ -29,7 +30,7 @@ struct Letter {
     unsigned line;                                      // the letters of one line of a text
     Align align;
     float right;
-    Spot spot;
+    Spot spot;                                          // of a title: where its room starts, and its width
     std::vector<uint16_t> before, after;
     int ink;                                            // points it changed
     uint16_t color;                                     // of them
@@ -180,8 +181,8 @@ std::vector<float> softened(const std::vector<uint8_t>& from, int w, int h, int 
     return a;
 }
 
-// No wider than its place, w.
-const Drawn& sprite_of(const Title& t, int w, float scale, uint32_t top, uint32_t bottom) {
+// No wider than its room, w.
+const Drawn& sprite_of(const Title& t, float w, float scale, uint32_t top, uint32_t bottom) {
     const int px = std::max(1, static_cast<int>(std::lround(g_look.em * t.em * scale))), room = static_cast<int>(w * scale), reach = static_cast<int>(std::ceil(3 * scale));
     Drawn& d = g_titles[{t.text, px, room, static_cast<int>(t.edge), t.italic | t.bold << 1, t.ink, top, bottom}];
     d.used = g_frame;
@@ -197,7 +198,7 @@ const Drawn& sprite_of(const Title& t, int w, float scale, uint32_t top, uint32_
     };
     const HGDIOBJ old = GetCurrentObject(dc, OBJ_FONT);
     measure(kSteps);
-    if (size.cx > room) measure(std::max<int>(kSteps / 2, kSteps * room / size.cx));
+    for (int squeeze = kSteps; size.cx > room && squeeze > kSteps / 2;) measure(--squeeze); // the widths of a font go in steps
     auto s = std::make_shared<Sprite>();
     const int up = px + reach, wide = std::max<int>(room, size.cx);
     s->w = wide + 2 * reach;
@@ -309,7 +310,7 @@ std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells,
             const float own = cell(e) - cell(i);
             int next = e;
             while (next < most && all[next] == L' ') ++next;
-            const float room = (next < most ? cell(next) - width(L' ') : right < 0 ? cell(next) + right : std::max(cell(next) + kMargin, right)) - cell(i);
+            const float room = (next < most ? cell(next) - width(L' ') : right < 0 ? cell(next) + right : std::max(cell(next) + kMargin, align == Align::Flow ? right : 0)) - cell(i);
             pen = {cell(i), std::min(1.0f, room / w), true};
             if (align == Align::Center) pen.x += (own - w * pen.squeeze) / 2;
         }
@@ -402,18 +403,21 @@ void title(const Picture& from, const Picture& to, const RECT& place, const Titl
         }
     }
     for (int i = 0; i < w * h; ++i) l.ink += l.after[i] != l.before[i];
+    int left = w, end = -1;                              // of the letters, without the edge
     // The mean of the lighter points of some lines; the others are of the edge.
     const auto lighter = [&](float first, float last) {
         const auto light = [](uint16_t p) { return (p >> 11) * 2 + (p >> 5 & 63) + (p & 31) * 2; };
         int most = 0, sum[3] = {}, count = 0;
         const auto each = [&](auto use) {
-            for (int i = 0; i < w * h; ++i) if (const float down = (i / w - t.base) / (g_look.em * t.em); down >= first && down < last && l.after[i] != l.before[i]) use(l.after[i]);
+            for (int i = 0; i < w * h; ++i) if (const float down = (i / w - t.base) / (g_look.em * t.em); down >= first && down < last && l.after[i] != l.before[i]) use(l.after[i], i % w);
         };
-        each([&](uint16_t p) { most = std::max(most, light(p)); });
-        each([&](uint16_t p) { if (light(p) * 5 >= most * 3) sum[0] += p >> 11, sum[1] += p >> 5 & 63, sum[2] += p & 31, ++count; });
+        each([&](uint16_t p, int) { most = std::max(most, light(p)); });
+        each([&](uint16_t p, int x) { if (light(p) * 5 >= most * 3) sum[0] += p >> 11, sum[1] += p >> 5 & 63, sum[2] += p & 31, ++count, left = std::min(left, x), end = std::max(end, x); });
         return static_cast<uint16_t>(count ? sum[0] / count << 11 | sum[1] / count << 5 | sum[2] / count : 0);
     };
     l.ramp = {lighter(-1, -0.4f), lighter(-0.3f, 0)};    // the letters go from -0.7 to 0
+    l.spot = {static_cast<float>(l.x), static_cast<float>(w)};
+    if (t.snug && left <= end) l.spot = {static_cast<float>(l.x + left - 1), static_cast<float>(end - left + 3)};
     if (l.ink) keep(l);
 }
 
@@ -425,6 +429,21 @@ void read(const Picture& p, const RECT& place, std::vector<uint16_t>& points) {
         const uint8_t* const from = p.at + y * p.pitch + x * p.bytes;
         points[y * kW + x] = p.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
     }
+}
+
+// The ground with the light that turned the letter into p, as the one around the box of a chosen word; nothing if it is something else.
+std::optional<uint16_t> lit(uint16_t ground, uint16_t letter, uint16_t p, float strongest = 0.6f) {
+    float most = 0, part = 0;
+    int out = 0;
+    const auto each = [&](auto use) { for (const auto [shift, white] : {std::pair{11, 31}, {5, 63}, {0, 31}}) use(shift, white, letter >> shift & white, p >> shift & white); };
+    each([&](int, int white, int from, int to) { if (const float dark = 1 - static_cast<float>(from) / white; dark > most) most = dark, part = static_cast<float>(to - from) / (white - from); });
+    if (part < 0 || part > strongest) return {};
+    each([&](int shift, int white, int from, int to) {
+        const int g = ground >> shift & white;
+        if (std::abs(from + (white - from) * part - to) > white / 10.0f) out = -1;
+        if (out >= 0) out |= static_cast<int>(std::lround(g + (white - g) * part)) << shift;
+    });
+    return out < 0 ? std::nullopt : std::optional{static_cast<uint16_t>(out)};
 }
 
 // Takes the letters of points out of it and of frame.
@@ -481,7 +500,8 @@ std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame
                 for (int reach = 1; reach < 4; ++reach) for (const auto& [dx, dy] : {std::pair{-reach, 0}, std::pair{reach, 0}, std::pair{0, -reach}, std::pair{0, reach}}) {
                     const int x = i % l.w + dx, y = i / l.w + dy, n = y * l.w + x;
                     if (x < 0 || y < 0 || x >= l.w || y >= l.h || l.after[n] != l.before[n]) continue;
-                    return points[place_of(l, n)] == l.after[n] ? l.before[i] : points[place_of(l, n)];
+                    const uint16_t p = points[place_of(l, n)];
+                    return p == l.after[n] || (l.title && lit(p, l.after[n], p, 1)) ? l.before[i] : p; // the box is not the ground
                 }
                 return l.before[i];
             };
@@ -490,7 +510,11 @@ std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame
             for (int i = 0; i < all; ++i) {
                 const int at = place_of(l, i);
                 taken[at] = 1;
-                if (points[at] != l.after[i]) { if (!whole) hidden[at] = 1; }
+                if (points[at] != l.after[i]) {
+                    if (whole) continue;
+                    if (const auto p = l.title ? lit(l.before[i], l.after[i], points[at]) : std::nullopt) points[at] = *p, frame[at] = color(*p);
+                    else hidden[at] = 1;
+                }
                 else if (l.after[i] != l.before[i]) points[at] = under_it[i], frame[at] = color(under_it[i]);
             }
         } else if (!m.over && (!l.ink || m.back * 2 < l.ink)) under.push_back(&l);
@@ -542,8 +566,8 @@ std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame
             to.push_back({d.sprite, static_cast<int>(std::lround((l->spot.x + off) * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline * size + off) * scale)) - d.top, ink});
         };
         if (l->title) {
-            put(out, sprite_of(*l->title, l->w, scale, color(l->ramp.top), color(l->ramp.bottom)), 0, 0xFFFFFFFF);
-            out.back().x = static_cast<int>(std::lround(l->x * scale)) - (out.back().sprite->w - static_cast<int>(l->w * scale)) / 2;
+            put(out, sprite_of(*l->title, l->spot.squeeze, scale, color(l->ramp.top), color(l->ramp.bottom)), 0, 0xFFFFFFFF);
+            out.back().x = static_cast<int>(std::lround(l->spot.x * scale)) - (out.back().sprite->w - static_cast<int>(l->spot.squeeze * scale)) / 2;
             out.back().y += static_cast<int>(std::lround((l->title->base - g_look.baseline) * scale));
             continue;
         }
