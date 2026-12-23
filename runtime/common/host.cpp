@@ -613,8 +613,9 @@ void on_mouse(UINT msg, WPARAM wp, int mx, int my) {
 
 LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
-        case WM_GAG_SHOT: { // the next frame saves it, or the timer when the game stands still
+        case WM_GAG_SHOT: { // the next frame saves it, or the timer when the game stands still. wp 1: the video card is lost before that
             const std::lock_guard lock(g_screen);
+            if (g_headless && wp) g_presenter.lose_device_for_tests();
             g_shotAsked = true;
             SetTimer(hwnd, kShotTimer, 700, nullptr);
             return 0;
