@@ -17,11 +17,14 @@
 #include <fstream>
 #include <iterator>
 #include <string>
+#include <utility>
 #include <vector>
 
 #define CHECK(x) do { if (!(x)) { std::printf("FAILED line %d: %s\n", __LINE__, #x); std::exit(1); } } while (0)
 
 using namespace gag;
+
+constexpr size_t kKilledSize = 1 << 20;
 
 // A made-up frame: scenery only with green, figures only with red and windows only with blue. A color out of its place is a leak.
 void check_filters() {
@@ -185,7 +188,46 @@ void check_clock() {
     CHECK(c.at(0x20, 3) == 0x40 && c.at(0x20, 1) == 0x40 && c.at(0x25, 1) == 0x45); // back to normal: it goes on from where it was
 }
 
-int main() {
+// The program dies while it writes, many times: what is on the disc is always one of the whole files, the old or the new.
+void check_killed_writes(const std::wstring& folder) {
+    const std::wstring path = folder + L"\\killed.dat";
+    wchar_t self[MAX_PATH] = {};
+    GetModuleFileNameW(nullptr, self, MAX_PATH);
+    CHECK(replace_file(path, std::string(kKilledSize, 'a').data(), kKilledSize));
+    char last = 'a';
+    int changed = 0;
+    for (int i = 0; i < 40; ++i) {
+        std::wstring line = L"\"" + std::wstring(self) + L"\" write \"" + path + L"\"";
+        STARTUPINFOW si{};
+        si.cb = sizeof(si);
+        PROCESS_INFORMATION pi{};
+        const auto written = [&] { WIN32_FILE_ATTRIBUTE_DATA d{}; GetFileAttributesExW(path.c_str(), GetFileExInfoStandard, &d); return d.ftLastWriteTime; };
+        const FILETIME before = written();
+        CHECK(CreateProcessW(nullptr, line.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW, nullptr, nullptr, &si, &pi));
+        for (int wait = 0; wait < 5000; ++wait) {        // until it has begun
+            if (const FILETIME now = written(); CompareFileTime(&now, &before)) break;
+            Sleep(1);
+        }
+        Sleep(i * 7 % 40);
+        TerminateProcess(pi.hProcess, 1);
+        WaitForSingleObject(pi.hProcess, INFINITE);
+        CloseHandle(pi.hThread);
+        CloseHandle(pi.hProcess);
+        std::ifstream in(std::filesystem::path(path), std::ios::binary);
+        const std::string all{std::istreambuf_iterator<char>(in), {}};
+        CHECK(all.size() == kKilledSize && all.find_first_not_of(all[0]) == std::string::npos);
+        changed += std::exchange(last, all[0]) != all[0];
+    }
+    CHECK(changed > 10);                                 // it was really writing
+    DeleteFileW(path.c_str());
+    DeleteFileW((path + L".tmp").c_str());
+}
+
+int main(int argc, char** argv) {
+    if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
+        const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
+        replace_file(std::filesystem::path(argv[2]).wstring(), all.data(), all.size());
+    }
     check_clock();
     std::vector<uint32_t> shown;
     int frames = 0;
@@ -258,6 +300,7 @@ int main() {
     DeleteFileW((folder + L"\\file.dat").c_str());
     check_replacing(folder);
     check_autosaves(folder);
+    check_killed_writes(folder);
     RemoveDirectoryW(folder.c_str());
 
     Config c;
@@ -267,6 +310,8 @@ int main() {
     c.interfaceFilter = LayerFilter::Fsr;
     CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);
     CHECK(parse_config("interface_filter=bilinear").interfaceFilter == LayerFilter::Same && parse_config("").textures == LayerFilter::Same);
+    const Config odd = parse_config(std::string("\0\xFF=\x01\nfullscreen=perhaps\nwindow_width=-9\ntext_size=nan\ncrt=99\n=\nact_ok_keys=,,,\n[scr", 83));
+    CHECK(odd.fullscreen == Config{}.fullscreen && odd.windowW == 640 && odd.textSize == 1 && odd.crt == Crt::Off);
     check_text_places();
     check_text_presence();
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
