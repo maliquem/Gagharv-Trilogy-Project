@@ -232,7 +232,7 @@ def deitado(b, linhas, size, corpo, fundo):
     luz = [np.percentile(pal[np.frombuffer(f, np.uint8).reshape(h0, w0)[h0 // 4:]].mean(-1), 99.5) for f in movie(b)]
     cor = pal[1 + int(pal[1:].sum(-1).argmax())]
     im = Image.new("L", size)
-    dr, f = ImageDraw.Draw(im), ImageFont.truetype("C:/Windows/Fonts/pala.ttf", corpo)
+    dr, f = ImageDraw.Draw(im), ImageFont.truetype(imagens.fonte("C:/Windows/Fonts/pala.ttf"), corpo)
     for k, s in enumerate(linhas):
         assert dr.textlength(s, f) <= w - 4, s
         dr.text((w / 2, h / len(linhas) * (k + .5)), s, 255, f, anchor="mm")
@@ -326,13 +326,37 @@ def ver(data, key):
     return np.asarray(frames[key[2]].convert("RGB") if key[0] == "frame" else sharpest(frames))
 
 
+MUSICAS = {f"{n:04}" for n in range(565, 586)}
+JANELAS = [("ED5_DT02.DAT", n + 30) for n in range(565, 586)]      # entradas que mudam junto (imagens.confere conta)
+
+
+def montagem(data, i, pontos, pal):
+    """O jogo mostra do nome de música i só as células da montagem i + 30 (16 colunas de 8 vagas; as 4 primeiras são as
+    linhas 3 a 0): põe, em cada linha, da primeira à última célula com desenho. 16 é a cor do fundo."""
+    cores = np.asarray(pal).reshape(-1, 3)
+    tinta = (cores[np.frombuffer(bytes(pontos[:64 * 256]), np.uint8)] != cores[16]).any(-1).reshape(64, 256).any(1)
+    e = imagens.entradas(data)[i + 30]
+    d, end = lbdat.unpack(e)
+    tab = np.frombuffer(d, "<u2").copy()
+    for r in range(4):
+        cheias = np.flatnonzero(tinta[16 * r:16 * r + 16])
+        for c in range(16):
+            tab[8 * c + 3 - r] = r * 16 + c if len(cheias) and cheias[0] <= c <= cheias[-1] else 0x7FF
+    return imagens.troca(data, i + 30, lbdat.squeeze(tab.tobytes()) + e[end:])
+
+
 def poe(data, key, new, tudo):
     name = f"{key[1]} {key[2:] or ''}".strip()
     if key[0] not in ("mmv", "frame"):
         buf, src, pal, close = abre(data, key)
         old = bytes(buf)
         imagens.pinta(buf, src, pal, new, name)
-        return close(bytes(buf)) if tudo or bytes(buf) != old else data
+        if not tudo and bytes(buf) == old:
+            return data
+        out = close(bytes(buf))
+        if key[0] == "tiles" and key[1] in MUSICAS and bytes(buf) != old:      # nomes de música do DT02
+            out = montagem(out, int(key[1]), buf, pal)
+        return out
     b = dict(index(data))[key[1]]
     w, h = struct.unpack_from("<2H", b, 2)
     pal, frames = rgb(colors(b[6:0x406])), list(movie(b))

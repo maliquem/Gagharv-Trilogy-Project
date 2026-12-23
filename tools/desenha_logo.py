@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import desenha
+import desenha_creditos
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTES = "C:/Windows/Fonts/"
@@ -24,17 +25,19 @@ JOGOS = {
     "ed3": (["The White", "Witch"], [
         ("DT13_0641", (90, 6, 550, 191), lambda a: (a[..., 2] - a[..., 0] > 40) & (a[..., 2] > 150), "branco", 0, dict(liso=True)),
         ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, ("DT13_0275", 128, 104), 3),
-        ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, ("DT13_1055", 136, 6), 3)]),
+        ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, ("DT13_1055", 136, 6), 3),
+        ("DT14_0317", (86, 8, 232, 66), lambda a: np.abs(a - (225, 181, 141)).sum(-1) > 60, "chapado", 1)]),
     "ed4": (["A Tear of", "Vermilion"], [
-        ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "preto", 2,
+        ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "esmaece", 2,
          dict(preserva=(93, 100, 197, 113), gradiente=True, eco=(40, -4, .2), ate=101)),
-        ("EFFECT_0044", (220, 6, 405, 90), lambda a: (a[..., 0] > 110) & (a[..., 2] < 90), "preto", 4,
+        ("EFFECT_0044", (220, 6, 405, 90), lambda a: (a[..., 0] > 110) & (a[..., 2] < 90), "esmaece", 4,
          dict(preserva=(270, 66, 367, 79), gradiente=True, ate=67))]),
     "ed5": (["Cagesong", "of the Ocean"], [
         ("ED5_DT07_sc03_bg2_bmp", (40, 108, 600, 300), lambda a: (a[..., 0] - a[..., 2] > 30) & (a[..., 1] < 60), "suave", 1),
         ("ED5_DT09_0041", (400, 8, 612, 96), lambda a: a.min(-1) > 130, ("ED5_DT09_0016",), 2,
          dict(preserva=(456, 82, 560, 95), ate=82)),
         ("ED5_DT02_0526", (14, 86, 192, 150), lambda a: a.min(-1) > 200, "chapado", 5),
+        ("ED5_DT09_0013", (184, 1, 330, 57), lambda a: a.min(-1) > 190, "chapado", 1, dict(nome=["The White", "Witch"])),
         ("ED5_DT07_sc03_07_mmv_q000", (30, 120, 600, 340), lambda a: a.max(-1) > 40, "preto", 1,
          dict(preserva=(150, 303, 470, 342), ate=303))]),
 }
@@ -112,7 +115,13 @@ def fundo_limpo(jogo, k):
     caixa = np.s_[y0:y1, x0:x1]
     m = np.zeros(im.shape[:2], bool)
     m[caixa] = tinta(im[caixa].astype(np.int16))
-    if limpo == "preto":
+    if limpo == "esmaece":                               # preto só em volta das letras e da segunda (eco), com borda macia
+        m[caixa] = (im[caixa][..., 0] > 70) & (im[caixa][..., 2] < 90)    # também as pontas escuras dos traços
+        if eco := (extra[0].get("eco") if extra else None):
+            m = m | np.roll(m, (eco[1], eco[0]), (0, 1))
+        w = Image.fromarray(dilata(m, raio + 7)).convert("L").filter(ImageFilter.GaussianBlur(4))
+        out *= 1 - np.maximum(np.asarray(w, np.float32) / 255, dilata(m, raio + 2))[..., None]
+    elif limpo == "preto":
         out[caixa] = 0
     elif limpo == "branco":
         out[caixa] = 255
@@ -177,7 +186,7 @@ def aplica(jogo, k, versao):
     paint = espalha(a, m & ~dilata(~m, 1) if (m & ~dilata(~m, 1)).sum() > 50 else m)
     c = np.zeros(m.shape, np.float32)
     alto = op.get("ate", y1) - y0                        # o nome não passa por cima do subtítulo
-    c[:alto] = letras(linhas, x1 - x0, alto, versao)
+    c[:alto] = letras(op.get("nome", linhas), x1 - x0, alto, versao)
     if op.get("liso"):                                   # cor cheia única: sem os brancos da animação original
         paint = np.zeros(a.shape, np.float32) + np.median(a[m], 0)
     if op.get("gradiente"):                              # degradê de cima para baixo, medido linha a linha
@@ -205,7 +214,7 @@ def aplica(jogo, k, versao):
     out = out * (1 - c[..., None]) + paint * c[..., None]
     if "preserva" in op:
         out[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = a[py0 - y0:py1 - y0, px0 - x0:px1 - x0]
-    r = im.copy()
+    r = np.uint8(fundo_limpo(jogo, k) + .5) if limpo == "esmaece" else im.copy()    # a borda macia passa da caixa
     r[y0:y1, x0:x1] = np.clip(out + .5, 0, 255)
     return r.astype(np.uint8)
 
@@ -290,9 +299,26 @@ def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo)
             dif = (saidas["ED5_DT09_0041"].astype(int) != quadro(jogo, "ED5_DT09_0041")).any(-1)
             tela[dif] = saidas["ED5_DT09_0041"][dif]
             saidas["ED5_DT09_0042"] = tela
+            for n in ("ED5_DT09_0041", "ED5_DT09_0042"):
+                saidas[n] = desenha_creditos.sem_artigo_no_desenho(saidas[n], desenha_creditos.RODAPE_TELA)
             saidas |= brilho(saidas.pop("ED5_DT07_sc03_07_mmv_q000"))
         for nome, x in saidas.items():
-            Image.fromarray(x).save(pasta / f"{nome}.png")
+            p = pasta / f"{nome}.png"
+            if nome in ("ED5_DT02_0526", "EFFECT_0044", "DT14_0317", "ED5_DT09_0013") and p.exists():   # o resto da imagem (título, créditos) o desenha.py já fez
+                mudou = (x != quadro(jogo, nome)).any(-1)
+                base = np.array(Image.open(p).convert(Image.fromarray(x).mode))
+                base[mudou] = x[mudou]
+                x = base
+            Image.fromarray(x).save(p)
+        if jogo == "ed5":                                # as folhas dos capítulos repetem o logotipo pequeno da 0526
+            a, novo = quadro(jogo, "ED5_DT02_0526"), saidas["ED5_DT02_0526"]
+            mudou = (novo != a).any(-1)
+            mudou[:80] = False                           # em cima vai o título de cada uma
+            for n in (527, 535, 536, 537, 538, 539, 545, 546):
+                p, c = pasta / f"ED5_DT02_{n:04}.png", quadro(jogo, f"ED5_DT02_{n:04}")
+                base = np.array(Image.open(p).convert(Image.fromarray(c).mode)) if p.exists() else c.copy()
+                base[mudou] = novo[mudou]
+                Image.fromarray(base).save(p)
         print(jogo, len(saidas), "imagens")
 
 

@@ -64,10 +64,11 @@ def compose(mp, tiles, combos):
 
 GAME = F.GAME
 # quadros que aparecem e somem (abertura no DT13, narração do final no DT14): (pacote, primeiro, último, paleta). Exporta só com --quadros
-QUADROS = [(13, 202, 274, 5), (13, 275, 275, 7), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 7), (13, 1057, 1092, 37), (14, 15, 64, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
+QUADROS = [(13, 202, 274, 5), (13, 275, 275, 7), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 7), (13, 1057, 1092, 37), (14, 15, 64, 0), (14, 65, 101, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
 NAMES = {f"DT{k:02}_{n:04}": (f"ED3_DT{k:02}.DAT", ("pic", n, p, k)) for k, n, p in PICS}
 LISTA = NAMES | {f"DT{k:02}_{a:04}_mapa": (f"ED3_DT{k:02}.DAT", ("mapa", a, b, c)) for k, a, b, c in CHAPTERS}
 LISTA |= {"DT15_0009": ("ED3_DT15.DAT", ("cru", 9, 10)), "falcom": ("falcom.bmp", ("bmp", None))}
+LISTA |= {"DT02_0061": ("ED3_DT02.DAT", ("pecas", 61))}          # peças 16x16 do vinte-e-um: a 1 é o 枚
 LISTA |= {f"DT21_{n:04}": ("ED3_DT21.DAT", ("bmp", n)) for n in range(3)}
 EXTRAS = {f"DT{k:02}_{n:04}": (f"ED3_DT{k:02}.DAT", ("pic", n, p, k)) for k, a, z, p in QUADROS for n in range(a, z + 1) if f"DT{k:02}_{n:04}" not in NAMES}
 # nomes dos mapas de capítulo: uma faixa de 16 pontos por nome, na ordem do TSV. A cor 31 (magenta) deixa ver o terreno.
@@ -126,6 +127,8 @@ def abre(data, key):
         return imagens.troca(data, n, F.lbdat.squeeze(x) + es[n][end:])
     if kind == "mapa":
         return bytearray(d), fontes(one(key[1]), d, one(key[3])), GRAY, close
+    if kind == "pecas":
+        return bytearray(d), np.arange(len(d)).reshape(-1, 16), GRAY, close
     if kind == "cru":
         return bytearray(d), np.arange(768 * 512).reshape(512, 768), palette(one(key[2])), close
     w, h = struct.unpack_from("<2I", d)
@@ -270,7 +273,7 @@ def letreiro(texto, largura, miudo=False):
     """Faixa de fim de capítulo -> matriz largura x 48 (os 32 pontos de baixo são a faixa; os 16 de cima, folga):
     letra na cor 25, relevo na 26, 31 transparente. O pergaminho vai do ponto 10 ao 41; abaixo é a borda rasgada."""
     def fonte(c):
-        return ImageFont.truetype(r"C:\Windows\Fonts\palab.ttf", c)
+        return ImageFont.truetype(imagens.fonte(r"C:\Windows\Fonts\palab.ttf"), c)
     cabe = largura - 6
     linhas, centros = [texto], (32,)
     corpo = next((c for c in (19, 18, 17, 16, 15, 14, 13, 12)[4 * miudo:] if fonte(c).getlength(texto) <= cabe), None)
@@ -369,4 +372,5 @@ if __name__ == "__main__":
     for n in range(3):
         Image.open(io.BytesIO(pack(21)[n])).save(dst / f"DT21_{n:04}.png")
     Image.open(F.GAME / "falcom.bmp").save(dst / "falcom.png")
+    Image.fromarray(ver((F.GAME / "ED3_DT02.DAT").read_bytes(), ("pecas", 61))).save(dst / "DT02_0061.png")
     print(len(list(dst.glob("*.png"))), "imagens em", dst)

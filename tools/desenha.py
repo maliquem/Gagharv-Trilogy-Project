@@ -47,7 +47,7 @@ FAIXA = {"sc00_ggv": range(58, 131)}
 PARAGRAFOS = {
     "ED5_DT07_sc01_t_a_mmv": ([(0, 2), (2, 4), (4, 5), (5, 7)], .5, 12, 18, True),
     "ED5_DT07_sc01_t_b_mmv": ([(0, 3), (3, 5), (5, 7)], .5, 12, 19, True),
-    "ED5_DT07_sc02tx2_mmv": ([(0, 1), (1, 2), (2, 3)], .35, 12, 18, True),
+    "ED5_DT07_sc02tx2_mmv": ([(0, 1), (1, 2), (2, 3)], 0, 12, 18, True),
     "ED5_DT08_text05_mmv": ([(0, 2)], 0, 11, 16, False),
     "ED5_DT08_text06_mmv": ([(0, 2)], 0, 11, 16, False),
 }
@@ -80,18 +80,27 @@ def nome(jogo, imagem):
     return re.sub(r"[.:]", "_", imagem)
 
 
+def le_tsv_de(jogo, imagem):
+    """Os blocos de uma imagem só, de qualquer tipo."""
+    return blocos_tsv(jogo)[imagem]
+
+
 def le_tsv(jogo):
     """{nome do PNG: [blocos]} só das imagens que têm narração, título ou canção."""
+    return {k: v for k, v in blocos_tsv(jogo).items() if any(b["tipo"] in TIPOS + AVISOS and not b["igual"] for b in v)}
+
+
+def blocos_tsv(jogo):
     rows = csv.DictReader((ROOT / "traducao" / jogo / "imagens.tsv").open(encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE)
     out = {}
     for r in rows:
         b = dict(nome=nome(jogo, r["imagem"]), tipo=r["tipo"], x=int(r["x"]), y=int(r["y"]), w=int(r["largura"]), h=int(r["altura"]),
                  n=r["bloco"], linhas=[s.strip().replace("--", "—") for s in r["inglês"].split("{N}")] if r["inglês"] else [])
-        b["igual"] = r["japonês"] == r["inglês"] or not re.search("[぀-ヿ一-鿿]", r["japonês"])   # já latino: não mexe
+        b["igual"] = r["japonês"] == r["inglês"] or b["nome"] not in extra.LATINOS and not re.search("[぀-ヿ一-鿿]", r["japonês"])   # já latino: não mexe
         if b["tipo"] in AVISOS and re.search("não traduzir|desenvolvimento|marca de editor|sobra", r["notas"]) and not b["nome"].startswith("CHR_06"):
             b["igual"] = True
         out.setdefault(b["nome"], []).append(b)
-    return {k: v for k, v in out.items() if any(b["tipo"] in TIPOS + AVISOS and not b["igual"] for b in v)}
+    return out
 
 
 # ---- pontos
@@ -269,12 +278,12 @@ def altura(f):
     return -f.getbbox("H", anchor="ls")[1]
 
 
-def cabe(path, linhas, largura, avanco, maxh, teto=48):
+def cabe(path, linhas, largura, avanco, maxh, teto=48, minimo=MIN_H):
     """Maior corpo em que as linhas cabem (largura, passo entre linhas, altura de maiúscula), ou 0."""
     for size in range(teto, 7, -1):
         f = fonte(path, size)
         h = altura(f)
-        if h < MIN_H:
+        if h < minimo:
             return 0
         desce = f.getbbox("gjpqy", anchor="ls")[3]
         if h <= maxh and all(f.getlength(s) <= largura for s in linhas) and h + desce <= avanco:
@@ -310,13 +319,13 @@ def parte(f, texto, largura):
     return out
 
 
-def requebra(path, linhas, largura, passo, maxh, kmax=99, teto=48):
+def requebra(path, linhas, largura, passo, maxh, kmax=99, teto=48, minimo=MIN_H):
     """Para o que não cabe como está: maior corpo em que o texto cabe quebrado de outro jeito -> (corpo, linhas) ou (0, None).
     Primeiro parte só as linhas compridas; se não der, junta tudo e quebra de novo. passo(k): entrelinha possível com k linhas."""
     for size in range(teto, 7, -1):
         f = fonte(path, size)
         h = altura(f)
-        if h < MIN_H:
+        if h < minimo:
             break
         if h > maxh:
             continue
@@ -380,10 +389,11 @@ def plano(b, ls, W, H, topo, base, folha):
 def tamanho(path, b, p):
     """(corpo, giro, linhas, meio de cada linha) que cabem no plano."""
     linhas, n = b["linhas"], len(b["linhas"])
+    minimo = p.get("minimo", MIN_H)
     if not p["vertical"]:
-        if all(6 <= y <= p["H"] - 6 for y in p["meios"]) and (s := cabe(path, linhas, p["largura"], p["avanco"], p["maxh"], p.get("teto", 48))):
+        if all(6 <= y <= p["H"] - 6 for y in p["meios"]) and (s := cabe(path, linhas, p["largura"], p["avanco"], p["maxh"], p.get("teto", 48), minimo)):
             return s, False, linhas, p["meios"]
-        s, ls = requebra(path, linhas, p["largura"], lambda k: reparte(p, k)[0], p["maxh"], teto=p.get("teto", 48))
+        s, ls = requebra(path, linhas, p["largura"], lambda k: reparte(p, k)[0], p["maxh"], p.get("kmax", 99), p.get("teto", 48), minimo)
         return s, False, ls, ls and reparte(p, len(ls))[1]
     largo = 2 * min(p["cx"], p["W"] - p["cx"]) - 6
     # deitado, centrado na coluna japonesa; girado, o comprimento vai na altura da imagem
@@ -636,12 +646,21 @@ def prepara(t, tsv, path):
                 p.update(esquerda=True, x0=max(min(p["x0"], int(W - longa - 4)), 2))
                 p.update(largura=W - p["x0"] - 2, topo=b["y"], base=min(b["y"] + b["h"], H), mid=b["y"] + b["h"] / 2)
                 p["avanco"], p["meios"] = reparte(p, len(texto))
+            if t.get("janelas"):                          # uma janela do jogo por linha: não pode quebrar em mais
+                p["kmax"] = len(b["linhas"])
             size, giro, linhas, meios = tamanho(path, b, p)
+            for menor in (MIN_H - 1, MIN_H - 2):         # fonte larga (Sitka): antes letra menor do que imagem sem sair
+                if size:
+                    break
+                p["minimo"] = menor
+                size, giro, linhas, meios = tamanho(path, b, p)
             if not size:
                 ruins.append((n, b["n"], f"não cabe com maiúscula de {MIN_H} px ({b['tipo']}, {int(p.get('largura', p['H']))} x {int(p.get('base', p['W']) - p.get('topo', 0))}): " + " / ".join(b["linhas"])))
                 continue
             jh = p["maxh"]
             fam = (n if n.startswith("CHR") else "DT13_02" if n.startswith("DT13_02") else re.sub(r"\d*(_mmv|_bmp)?$", "", n), "narracao" if b["tipo"] == "outro" and n.startswith("CHR") else b["tipo"], 0 if n.startswith(("CHR", "DT13_02", "EFFECT_0044")) or jh < 18 else 1 if jh < 24 else 2)
+            if "minimo" in p and not t.get("janelas"):   # a letra menor de um bloco não encolhe os outros
+                fam = (n, b["n"])
             planos.append(dict(b=b, m=m, p=p, size=size, giro=giro, linhas=linhas, meios=meios, fam=fam, est=(np.full(C, 255, np.float32), None, []) if n == "EFFECT_0044" and b["tipo"] == "outro" else BRANCO_PRETO if n.startswith("ED5_DT08") else estilo(F, B, m, bool((B - B[0, 0]).any()))))   # tabela: branco, sem contorno
         if n == "CHR_0660" and planos:                    # o japonês sai cortado nas linhas 1 e 2: um estilo só, o da primeira
             for q in planos[1:]:
@@ -706,6 +725,9 @@ def arruma(path, n, planos, W, H):
         poe(q, linhas, [cy + (i - (len(linhas) - 1) / 2) * passo * size for i in range(len(linhas))], size, False, cx, 0)
         if n.endswith("ggv_mmv"):                        # sombra suave sobre a rocha clara
             q["est"] = (q["est"][0], np.zeros_like(q["est"][0]), [.75, .5, .25])
+        if n.endswith("01t_mmv"):                        # a letra fina some perto do traço grosso do japonês: engrossa e clareia
+            fill = np.minimum(q["est"][0] * 1.25, 255)
+            q["est"] = (fill, fill, [.4])
         return
     if n in PARAGRAFOS or n in ESTROFES:
         if n in PARAGRAFOS:

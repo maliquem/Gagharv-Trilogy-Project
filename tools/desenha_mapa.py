@@ -89,7 +89,7 @@ def mapa_ed3(k):
 def troca(a, b, fonte):
     """Um nome: caixa do TSV em a; b traz o inglês. Muda a no lugar."""
     if b["japonês"].isascii():
-        return latino(a, b, fonte, "timesbd" not in fonte)
+        return latino(a, b, fonte, not b["imagem"].startswith("ED3"))     # pelo jogo: a fonte é a da escolha
     x, y, w, h = (int(b[k]) for k in ("x", "y", "largura", "altura"))
     H, W = a.shape[:2]
     x0, y0, x1, y1 = max(x - 12, 0), max(y - 12, 0), min(x + w + 12, W), min(y + h + 12, H)
@@ -174,10 +174,16 @@ def latino(a, b, fonte, liso):
     escuro, fundo = np.percentile(lum[caixa], 6), np.median(lum[caixa])
     tinta = np.median(F[caixa & (lum <= escuro)], 0)
     perto = (lum < escuro + (fundo - escuro) * (.55 if liso else .4))
+    if not liso:                                                          # III: aguada com manchas escuras; a letra é o que fica
+        local = np.asarray(Image.fromarray((lum // 3).astype(np.uint8)).filter(ImageFilter.MedianFilter(9)), int) * 3
+        perto = (lum < escuro + 30) & (local - lum > 8)                       # a tinta é quase preta, e mais escura que o que está em volta
+        tinta = np.median(F[caixa & perto], 0)
     m = np.zeros(F.shape[:2], bool)
     for p in pedacos(perto):
         if len(p) > 2 and sum(caixa[q] for q in p) > .8 * len(p):
             m[tuple(np.array(p).T)] = True
+    if not liso and m.sum() < .6 * (perto & caixa).sum():
+        m = perto & caixa                                                 # letra encostada em estrada não passa no filtro acima
     if m.sum() < 8:
         return False
     soma = m.sum(1)
@@ -196,6 +202,16 @@ def latino(a, b, fonte, liso):
     apaga = D.dilata(m, 2 if liso else 1) & ~(perto & ~m)                  # ícone e costa ficam
     rng, B, falta = np.random.default_rng(7), F.copy(), apaga.copy()
     bom = ~apaga & ~perto & (lum < fundo + (fundo - escuro) * .9)          # estrada clara não vira fundo; os pontos claros do pontilhado ficam
+    if not liso:                                                          # III: média em volta e o pontilhado de 4 em 4 ao lado
+        B = D.recompoe(F.astype(np.float32), apaga)
+        grao = F - D.borra(F.astype(np.float32), 1.5)
+        grao = np.clip(grao, -(teto := np.percentile(np.abs(grao[~apaga]), 70)), teto)
+        resta = apaga.copy()
+        for d in (16, -16, 24, -24, 32, -32):
+            limpo = resta & ~np.roll(apaga, d, 0)
+            B[limpo] += np.roll(grao, d, 0)[limpo]
+            resta = resta & ~limpo
+        B, falta = np.clip(B + .5, 0, 255).astype(int), falta & False
     while falta.any():
         antes = bom.copy()
         for i, j in zip(*np.nonzero(falta)):
@@ -252,6 +268,7 @@ def latino(a, b, fonte, liso):
 def main(destino=lambda jogo: SAIDA.parent / jogo):
     """destino(jogo): a pasta que o gravador lê; as folhas de conferência vão sempre para SAIDA."""
     SAIDA.mkdir(parents=True, exist_ok=True)
+    ruins = []
     for jogo in ("ed3", "ed4", "ed5"):
         linhas = csv.DictReader((D.ROOT / "traducao" / jogo / "imagens.tsv").open(encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE)
         grupos = {}
@@ -285,6 +302,7 @@ def main(destino=lambda jogo: SAIDA.parent / jogo):
                 blocos = [dict(b, x=int(int(b["x"]) * 640 / 820), largura=int(int(b["largura"]) * 640 / 820),
                                y=int(int(b["y"]) * 480 / 576), altura=int(int(b["altura"]) * 480 / 576)) for b in blocos]
             falhas = [b["inglês"] for b in blocos if not troca(a, b, FONTE[jogo])]
+            ruins += [f"{arq}: mapa sem tinta para {f}" for f in falhas]
             Image.fromarray(a).save(SAIDA / f"{arq}.png")
             destino(jogo).mkdir(parents=True, exist_ok=True)
             Image.fromarray(a).save(destino(jogo) / f"{arq}.png")
@@ -296,6 +314,7 @@ def main(destino=lambda jogo: SAIDA.parent / jogo):
                 x, y, w, h = (int(b[k]) for k in ("x", "y", "largura", "altura"))
                 mudou[max(y - 14, 0):y + h + 14, max(x - w // 2 - 14, 0):x + w * 3 // 2 + 14] = False
             print(arq, len(blocos), "nomes", "sem tinta: " + ", ".join(falhas) if falhas else "", "| pontos mudados longe dos nomes:", int(mudou.sum()))
+    return ruins
 
 
 if __name__ == "__main__":

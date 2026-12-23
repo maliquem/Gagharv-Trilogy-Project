@@ -18,7 +18,7 @@ GAME = ROOT / "work" / "game" / "ed4"
 LIB = GAME / "LIB"
 # o que está em work/img/ed4; CHR em duas metades lado a lado, EFFECT 17 só o trecho com o desenho
 LISTA = {f"{p}_{n:04}": (f"LIB/{p}.DAT", (f"LIB/{p}.DAT", n)) for p, ns in (
-    ("SYSTEM", [4, 6]), ("EFFECT", [14, 17, 44]), ("CHR", [434, 544, 645, 660, 808, 809, 810]),
+    ("SYSTEM", [0, 3, 4, 6]), ("EFFECT", [14, 17, 44]), ("CHR", [434, 544, 645, 660, 808, 809, 810]),
     ("BATTLE", [380, 563, 778]), ("MAP", [58, 59, 490])) for n in ns}
 EXTRAS = {}
 HALVES = {("LIB/CHR.DAT", n) for n in (544, 645, 808, 809, 810)}

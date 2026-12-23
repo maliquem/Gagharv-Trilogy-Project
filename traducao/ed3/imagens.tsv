@@ -159,3 +159,4 @@ ED3_DT05.DAT 0112	1	144	300	320	32	第五章「わかたれた湖」おわり	Ch
 ED3_DT05.DAT 0112	2	176	300	256	32	次章「動きだす予言」	Next: The Prophecy Stirs	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
 ED3_DT06.DAT 0101	1	144	300	320	32	第六章「動きだす予言」おわり	Chapter 6: The Prophecy Stirs -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
 ED3_DT06.DAT 0101	2	176	300	256	32	次章「巡礼者の軌跡」	Next: Path of the Pilgrims	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT02.DAT 0061	1	0	16	16	16	枚	c	outro	peça 1 (16x16) depois do número no vinte-e-um; "c" de coins

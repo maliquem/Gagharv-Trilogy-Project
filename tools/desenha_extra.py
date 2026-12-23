@@ -111,12 +111,13 @@ def dano(F, blocos):
     out = F.copy()
     for k, b in enumerate(blocos):
         y, fim = b["y"], 63 if k == 3 else 93
+        ate = 65 if k == 3 else 96                       # o brilho do japonês passa um pouco da caixa
         meio = F[y:y + 15, 1:fim]
         forte = meio[meio[..., 3] > 200]
         luz = forte[..., :3].astype(int).sum(-1)
         cor = comum(forte[luz >= np.percentile(luz, 80)])[:3]
         brilho = (cor * .3).astype(np.uint8)
-        out[max(y - 1, 0):y + 16, :fim] = 0
+        out[max(y - 1, 0):y + 16, :ate] = 0
         t = b["linhas"][0].replace(" %", "")
         g = pixels(t)
         m = np.zeros(out.shape[:2], bool)
@@ -253,8 +254,9 @@ def musica(F, blocos, path):
     borda, letra = ordem[0], ordem[2 if blocos[0]["nome"] == "ED5_DT02_0585" else 1]          # pela quantidade: o exportador pode usar outra paleta, sem brilho confiável
     faixa[:] = fundo
     for b in blocos:
-        texto, direita = b["linhas"][0], b["x"] + b["w"]
-        size = maior(path, texto, b["w"] - 7, b["h"] - 5, 22)   # o jogo só mostra o retângulo do japonês
+        texto, direita = b["linhas"][0], min(b["x"] + b["w"], 252)
+        # a montagem (tools/ed5/images.py) alarga o que o jogo mostra até a imagem inteira: o limite é ela, não o japonês
+        size = maior(path, texto, 236 - 22 * (texto[0] in "♪♫"), b["h"] - 5, 22)
         im = Image.new("L", (F.shape[1], F.shape[0]))
         base = b["y"] + b["h"] - 5
         f, d = ImageFont.truetype(path, size), ImageDraw.Draw(im)
@@ -307,8 +309,48 @@ def desenho(F, blocos, nome, dilata, recompoe):
     return np.clip(out + .5, 0, 255).astype(np.uint8)
 
 
+# o Z do mostrador de dinheiro do ed4, no lugar do S de ROSE ('#' letra, '.' sombra)
+Z = ("#####", "#..##", "...##", "..##.", "..##.", ".##..", "##...", "##..#", "#####")
+
+
+LATINOS = ("SYSTEM_0000", "SYSTEM_0003", "ED5_DT09_0013")     # o tsv manda trocar o texto que já é latino
+
+
+def roze(F, x, y):
+    """x, y: canto do S. Cada linha copia o degradê da haste do E (x + 6); o resto é a sombra."""
+    out = F.copy()
+    o = F[y:y + 9, x - 6:x - 1].reshape(-1, F.shape[2])       # a sombra de dentro do O, sem preto chapado
+    sombra = np.median(o[np.argsort(o[:, :3].astype(int).sum(-1))[:len(o) // 3]], 0)
+    out[y:y + 9, x - 1:x + 6] = sombra                        # o S começa uma coluna antes do Z
+    for r, linha in enumerate(Z):
+        for c, ponto in enumerate(linha):
+            out[y + r, x + c] = F[y + r, x + 6] if ponto == "#" else sombra
+    return out
+
+
+def moeda(F, blocos, fonte):
+    """DT02 0061 peça 1: o 枚 depois do número de moedas vira "c", nos mesmos tons do preto ao claro."""
+    out, velho = F.copy(), F[16:32, :16]
+    tons = np.unique(velho.reshape(-1, velho.shape[2]), axis=0)
+    tons = tons[np.argsort(tons[:, :3].astype(int).sum(-1))]
+    m = Image.new("L", (16, 16))
+    ImageDraw.Draw(m).text((1, 13), blocos[0]["linhas"][0], 255, ImageFont.truetype(fonte, 17), anchor="ls")
+    out[16:32, :16] = tons[np.rint(np.asarray(m) / 255 * (len(tons) - 1)).astype(int)]
+    return out
+
+
 def especial(nome):
     """A função (F, blocos, fonte, dilata, recompoe) que desenha esta imagem, ou None se o desenha.py dá conta."""
+    if nome == "EFFECT_0044":
+        import desenha_creditos                          # ele importa este módulo
+        return lambda F, blocos, path, *_: desenha_creditos.ed4(F, blocos, path)
+    if nome == "DT02_0061":
+        return lambda F, blocos, path, *_: moeda(F, blocos, path)
+    if nome == "DT14_0317":
+        import desenha_creditos
+        return lambda F, blocos, path, *_: desenha_creditos.ed3(F, blocos, path)
+    if nome in LATINOS and nome.startswith("SYSTEM"):
+        return lambda F, *_: roze(F, *((598, 397) if nome == "SYSTEM_0000" else (38, 29)))
     if nome in ("ED5_DT02_0000", "ED5_DT09_0002"):
         return lambda F, blocos, *_: baloes(F, blocos)
     if nome.startswith("ED5_DT01_"):

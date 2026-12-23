@@ -139,6 +139,7 @@
 - DT09/10 a 42 (quase todas): 1º bloco 256 cores, 2º bloco u32 largura, u32 altura, pontos de 8 bits.
 - DT02 e DT04: células de 16 x 16, 16 por linha; entradas que começam com o u16 0x7FF são a montagem. Cores 96 a 255 vêm de DT09/16.
 - DT01: 80 cores (R, G, B, 1) soltas, cores 16 a 95, e depois 2048 células de 16 x 16. A entrada par do mapa é a montagem (24 u16 por peça).
+- Nome de música (DT02/565 a 585): o jogo mostra só as células 16x16 listadas na montagem DT02/595 a 615 (imagem + 30), 16 colunas de 8 vagas, as 4 primeiras = linhas 3 a 0. Lista vinda do exe (0x4B3384 imagem, 0x4B3488 montagem, por faixa). `images.montagem` a refaz conforme o desenho (256 pontos disponíveis); visto no jogo em 2026-12-23.
 - Traduzir desenhando: títulos de capítulo, nomes de música, balões e ícones da batalha, resumos de capítulo, créditos, abertura e final.
 - Ícones de estado (眠 毒 乱 縛 凍) têm 16 x 16: não cabe palavra em inglês.
 - Placas de mapa: 釣 (várias), 具 (mapa 148), 武 具 宿 酒 (mapa 167).

@@ -2,6 +2,7 @@
 Cada tools/<jogo>/images.py dá: GAME; LISTA {nome exportado: (arquivo, chave)}; EXTRAS (idem, quadros que só se exportam com --quadros);
 ver(dados do arquivo, chave) -> matriz do PNG; poe(dados, chave, matriz, tudo) -> dados novos (os mesmos se nada mudou).
 """
+import json
 import struct
 from pathlib import Path
 
@@ -57,6 +58,12 @@ def folha(tamanho):
     for i in range(n):
         src[i // 16 * 16:i // 16 * 16 + 16, i % 16 * 16:i % 16 * 16 + 16] = i * 256 + np.arange(256).reshape(16, 16)
     return src
+
+
+def fonte(padrao):
+    """A fonte de narração escolhida no imagens_finais.py (traducao/escolha.json), para o que os insert.py desenham."""
+    escolha = ROOT / "traducao" / "escolha.json"
+    return json.loads(escolha.read_text(encoding="utf-8"))["narracao"] if escolha.exists() else padrao
 
 
 def cores(buf, src, pal):
