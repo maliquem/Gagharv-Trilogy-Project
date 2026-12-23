@@ -124,8 +124,8 @@ bool performing() {
     return piece >= 0 && piece < 130 && var<int>(kRepeats + piece * 12) == -1 && !fn<bool (__cdecl*)()>(kEnded)();
 }
 
-// The game counts each of its waits from the moment it asks for it, so what was late in one is lost. With the clock at 3 times that is a
-// third of the speed: then the next wait counts from the end of the last one.
+// The game counts each of its waits from the moment it asks for it, so what was late in one is lost. With the clock at 3 times a talk
+// lost almost half of its speed that way: then the next wait counts from the end of the last one.
 bool g_hurried = false;                                  // may_hurry() is asked by the clock itself, and only while the key is on
 
 template <uint32_t kFrom, uint32_t kLong> DWORD WINAPI wait_from() {
