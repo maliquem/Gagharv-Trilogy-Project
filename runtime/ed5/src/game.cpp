@@ -6,6 +6,10 @@
 #include "text.h"
 #include "theme.h"
 
+#include <windows.h>
+#include <mmsystem.h>
+#include <dsound.h>
+
 namespace gag {
 
 const hd::Look kText{L"", 16.5f, 12.4f};                 // between the lines of the box around a chosen item
@@ -25,6 +29,7 @@ const Game kGame = {
     .owners = find_owners,
     .text = &kText,
     .may_hurry = may_hurry,
+    .music = [](DWORD flags, DWORD) { return !(flags & DSBCAPS_STATIC); }, // the effects are whole in memory; the music comes in pieces
     .without_interface = without_interface,
     .theme = menu_theme,
     .save_folder = save_folder,
