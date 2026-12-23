@@ -224,7 +224,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | A10 | sim | neutra: só muda onde há gente animada; brilho e gama mudam a imagem, em foto | baixa |
 | A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
 | A12 | sim | dois seletores no menu (Scenery filter, Interface filter) e três modos de ampliar; casa, vila, fala, menus e batalha com 0 pontos de sprite alterados; autoteste com quadro sintético cobre todas as combinações; não vistos: loja, magias, mapas de meio e fim de jogo | alta |
-| A13 | não | a base não tem saída HDR | média |
+| A13 | não provado, falta monitor HDR | "HDR output" e "White of the game in HDR" (80 a 480 nits, de fábrica 200), na página "Colors"; desligada de fábrica e só oferecida com o HDR do Windows ligado no monitor da janela. Autoteste: preto, branco, cinza e milhares de pontos com a luz certa (erro abaixo de 0,5%); sem HDR ou desligada, nenhum ponto muda; a foto é sempre a mesma. No jogo, quadros iguais aos da DLL de antes (2026-12-23). A imagem em HDR não foi vista | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |

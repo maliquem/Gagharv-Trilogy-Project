@@ -20,6 +20,8 @@ struct Config {
     bool hdText = true;          // letters in the resolution of the screen, where the game says what it writes
     std::string textFont = "Palatino Linotype"; // one of Windows
     float textSize = 1.0f;       // times the usual size
+    bool hdr = false;            // for a monitor with HDR on, where the game has its colors and hdrWhite says how bright its white is
+    float hdrWhite = 200;        // candelas per square meter
     bool blurSides = false;      // what fills the sides of a 4:3 picture; false = black
 
     Crt crt = Crt::Off;

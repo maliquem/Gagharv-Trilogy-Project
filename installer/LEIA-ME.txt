@@ -50,7 +50,8 @@ RB ou R1              acelerar, como o Tab (@may_hurry@)
 
 MENU DE AJUSTES
 Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
-- Text: letras grandes, a fonte e o tamanho delas (@text@).
+- Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
+- Text: letras grandes e o tamanho delas (@text@). A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
 - Sound: volume da música e dos efeitos, e se o jogo fica mudo atrás de outras janelas (@music@).
 - Dialogue: o que foi dito desde que o jogo abriu (@history@).
 - Saves: os cinco últimos saves automáticos (@save_folder@).

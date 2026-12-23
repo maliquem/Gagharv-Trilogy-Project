@@ -510,6 +510,60 @@ void check_sound() {
     plain->Release();
 }
 
+// In HDR the screen gets light instead of colors: 1 is 80 candelas, and the white of the game is as bright as asked. Without a screen in HDR,
+// or with the option off, not a bit of the picture changes, and a photo never does.
+void check_hdr() {
+    std::vector<uint32_t> frame(640 * 480), menu(100 * 50, 0xEC204060);
+    for (size_t i = 0; i < frame.size(); ++i) frame[i] = 0xFF000000u | static_cast<uint32_t>(i * 2654435761u) >> 8;
+    constexpr uint32_t kKnown[] = {0xFF000000, 0xFFFFFFFF, 0xFF808080, 0xFF0A0A0A, 0xFFFF0000};
+    std::copy(std::begin(kKnown), std::end(kKnown), frame.begin());
+    Config c;
+    std::vector<uint8_t> usual, now, light;
+    int w = 0, h = 0;
+    for (const bool graded : {false, true}) {
+        c.saturation = graded ? 1.3f : 1.0f;
+        c.hdr = false;
+        Presenter p(c);
+        CHECK(p.init(nullptr, 640, 480));
+        p.set_menu(&menu, 300, 200, 100, 50);
+        p.submit(frame.data(), 640);
+        CHECK(p.capture(usual, w, h));
+        c.hdr = true;                                    // this screen has none
+        CHECK(p.capture(now, w, h) && now == usual && !p.in_hdr() && !p.capture_hdr_for_tests(light));
+        p.set_hdr_screen(true);
+        for (const float white : {80.0f, 200.0f, 480.0f}) {
+            c.hdrWhite = white;
+            CHECK(p.capture(now, w, h) && now == usual && p.in_hdr() && p.capture_hdr_for_tests(light) && light.size() == 640 * 480 * 8);
+            const auto* const half = reinterpret_cast<const uint16_t*>(light.data());
+            const auto value = [&](int point, int color) { const int v = half[point * 4 + color], e = v >> 10 & 31; return e ? std::ldexp((v & 1023) + 1024.0f, e - 25) : std::ldexp(v & 1023, -24); };
+            const auto near_to = [&](float a, float b) { return std::abs(a - b * white / 80) <= b * white / 80 * 0.005f; };
+            if (!graded) CHECK(value(0, 0) == 0 && near_to(value(1, 0), 1) && near_to(value(1, 2), 1) && near_to(value(2, 1), 0.21586f) && near_to(value(3, 1), 0.0030353f) && near_to(value(4, 0), 1) && value(4, 1) == 0);
+            for (int i = 0; i < 640 * 480; i += 97) for (int k = 0; k < 3; ++k) { // any point: the light of what the photo has
+                const float s = usual[i * 4 + 2 - k] / 255.0f;
+                CHECK(near_to(value(i, k), s <= 0.04045f ? s / 12.92f : std::pow((s + 0.055f) / 1.055f, 2.4f)));
+            }
+        }
+        c.hdr = false;
+        CHECK(p.capture(now, w, h) && now == usual && !p.in_hdr());
+    }
+    const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr); // nobody sees it
+    Presenter p(c);
+    CHECK(p.init(hwnd, 640, 480));
+    p.set_hdr_screen(true);
+    for (const bool on : {true, false, true}) {
+        c.hdr = on;
+        p.submit(frame.data(), 640);
+        CHECK(p.in_hdr() == on && p.capture(now, w, h));
+    }
+    c.hdr = false;
+    c.saturation = 1;
+    CHECK(p.capture(now, w, h));
+    Presenter memory(c);
+    CHECK(memory.init(nullptr, 640, 480));
+    memory.submit(frame.data(), 640);
+    CHECK(memory.capture(usual, w, h) && now == usual);
+}
+
 // The same window gets a new swap chain each time the card is lost. Nobody sees this window.
 void check_same_window() {
     const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
@@ -718,5 +772,6 @@ int main(int argc, char** argv) {
 #endif
     check_lost_card();
     check_same_window();
+    check_hdr();
     std::puts("ok");
 }

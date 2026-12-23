@@ -187,7 +187,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | A10 | sim | brilho e gama vistos em foto | baixa |
 | A11 | sim | CRT com o mesmo desenho em 1080, 1440 e 2160 linhas, em foto | baixa |
 | A12 | sim | camadas vistas em foto: vila, casa, estrada, caverna, navio, fala, menus, equipamento, itens, gravar, loja e batalha; seção 2.1; não vistos: magias, mapa de rota, mapas de meio e fim de jogo | alta |
-| A13 | não | a base não tem saída HDR | média |
+| A13 | não provado, falta monitor HDR | "HDR output" e "White of the game in HDR" (80 a 480 nits, de fábrica 200), na página "Colors"; desligada de fábrica e só oferecida com o HDR do Windows ligado no monitor da janela. Autoteste: preto, branco, cinza e milhares de pontos com a luz certa (erro abaixo de 0,5%); sem HDR ou desligada, nenhum ponto muda; a foto é sempre a mesma. Da base, vista só no ed3. A imagem em HDR não foi vista | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |

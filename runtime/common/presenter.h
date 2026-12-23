@@ -21,6 +21,7 @@ Placement place_picture(int frameW, int outW, int outH, bool whole = false); // 
 
 // The size of the picture of a video of w x h points with the black around it that gives it this shape. A small one, as a logo, stays small.
 SIZE film_size(int w, int h, float aspect);
+bool hdr_on(HWND hwnd); // in Windows, for the monitor of this window. It takes some milliseconds
 POINT to_picture(const Placement& p, int x, int y); // the point of the picture under a point of the window, which may be outside it
 
 // Draws the game's picture with Direct3D 11: sharp pixels, the sides, the old-TV effect and the settings menu on top.
@@ -44,11 +45,15 @@ public:
     bool wants_owners() const { return m_cfg.crt == Crt::Off && (m_cfg.textures != LayerFilter::Same || m_cfg.interfaceFilter != LayerFilter::Same); }
     void set_owners(const uint8_t* owner, int w, const uint32_t* scenery = nullptr);
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
+    // The screen has HDR on, now: only then does Config::hdr do something. Without it, the picture goes as it always did.
+    void set_hdr_screen(bool on) { m_hdrScreen = on; }
+    bool in_hdr() const { return m_hdr; }
     void draw(bool show = true);
+    bool capture_hdr_for_tests(std::vector<uint8_t>& rgba); // what goes to the screen: 4 numbers of 16 bits for each point
     void lose_device_for_tests() { m_lost = true; }
     int failures() const { return m_failures; } // tries in a row, one each second, without a Direct3D device
     bool flips() const;                      // the window gets whole frames without a copy, as in Windows 10 and later
-    bool capture(std::vector<uint8_t>& bgra, int& w, int& h);
+    bool capture(std::vector<uint8_t>& bgra, int& w, int& h); // always as without HDR
     // The same for another thread, without the game waiting: call the answer there, once. drawing: held by whoever draws. False: it failed.
     std::function<bool(std::vector<uint8_t>&)> copy(std::recursive_mutex& drawing);
     SIZE size() const { return {m_outW, m_outH}; }
@@ -58,12 +63,14 @@ public:
 private:
     struct Gpu;
     bool create_target();
+    bool set_target(bool hdr);
+    bool read(bool light, std::vector<uint8_t>& out); // light: as it goes to a screen in HDR
     bool ready();                            // false while there is no Direct3D device; asks for a new one now and then
 
     const Config& m_cfg;
     Gpu* m_gpu = nullptr;                    // never freed: releasing Direct3D while Windows unloads the DLL can hang
     HWND m_hwnd = nullptr;
-    bool m_wanted = false, m_lost = false;
+    bool m_wanted = false, m_lost = false, m_hdrScreen = false, m_hdr = false;
     ULONGLONG m_nextTry = 0;
     int m_failures = 0;
     int m_outW = 0, m_outH = 0, m_frameW = 640;

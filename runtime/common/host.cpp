@@ -155,11 +155,25 @@ void size_menu() {
 
 void apply_window() { if (!g_hidden && g_hwnd) place_window(g_hwnd, g_cfg); }
 
+Menu::Features g_can;
+
+// Whether the monitor of the window has HDR on. Not while the window is being dragged: it takes a while.
+void follow_hdr() {
+    const bool on = g_hidden ? GetEnvironmentVariableA("GAG_HDR", nullptr, 0) != 0 : hdr_on(g_hwnd); // the tests have no monitor
+    const std::lock_guard lock(g_screen);
+    if (on != g_can.hdr) RuntimeLogger::instance().logf("HDR of the monitor: %s", on ? "on" : "off");
+    g_can.hdr = on;
+    g_menu.set_features(g_can);
+    g_presenter.set_hdr_screen(on);
+    if (g_presenting) g_presenter.draw();                // here, in the thread of the window: it may change what the window is made of
+}
+
 void ensure_presenter() {
     if (g_presenting || !g_hwnd || (g_hidden && !g_testW)) return;
     const RealPixels real;
     RECT rc{0, 0, g_testW, g_testH};
     if (!g_hidden) GetClientRect(g_hwnd, &rc);
+    follow_hdr();
     g_presenter.init(g_hidden ? nullptr : g_hwnd, std::max<int>(1, rc.right), std::max<int>(1, rc.bottom)); // if it fails, it keeps trying
     g_presenting = true;
 }
@@ -683,7 +697,12 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_DPICHANGED:
         case WM_EXITSIZEMOVE:
         case WM_MOVE:
-            if (!g_hidden) follow_monitor(hwnd, g_cfg);
+            if (g_hidden) return 0;
+            follow_monitor(hwnd, g_cfg);
+            if (static HMONITOR last = nullptr; g_presenting && (std::exchange(last, MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST)) != MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST) || msg == WM_DISPLAYCHANGE)) {
+                follow_hdr();
+                if (g_menu.is_open()) refresh_menu();
+            }
             return 0;
         case WM_INPUT_DEVICE_CHANGE:
         case WM_INPUT:
@@ -1019,7 +1038,8 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr});
+    g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr};
+    g_menu.set_features(g_can);
     hook_imports(g_code);
 }
 
