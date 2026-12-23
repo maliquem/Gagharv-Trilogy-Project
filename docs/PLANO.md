@@ -1,8 +1,8 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-23): texto dos três jogos 100% traduzido, auditado e inserido. Camadas, texto em HD, histórico e salvamento rápido prontos nos três. ed3 tem também acelerar, automático, foto, tema e perfis (`docs/modernizacao_ed{3,4,5}.md`). Imagens com letra em inglês: 100 de 110 desenhadas em cópia de teste, nenhuma final ainda.
-Em curso: ed3 percurso em inglês e movimento suave (`main`); ed4 e ed5 seção 7 do guia e percurso (`work/wt/ed4`, `work/wt/ed5`); imagens: narração cortada do ed4, mapas, logotipos (`tools/desenha*.py`).
-Próximo passo: 1) ela escolher a fonte (amostras em `docs/fotos_fonte/<jogo>/`, recomendado Sitka em falas e menus, Palatino nas narrações); 2) gravar as imagens finais em `traducao/<jogo>/imagens/` e rodar `tools/junta.py`; 3) juntar os branches; 4) vídeos, controle, instalador, manuais PT e EN, `/analise`, medição de desempenho com o OK dela.
-Falta sem dono: títulos inteiros de capítulo no painel do ed3 com texto em HD (seção 4, `x_capitulos`), depois da fonte; causa das duas quedas antigas do ed4 (não se repetiram em 80 aberturas).
+Estado (2026-12-23): texto dos três jogos 100% traduzido e inserido. As DLLs dos três, o instalador (`docs/instalador.md`) e a abertura do IV em inglês estão em `main` (a23b189), compilados e com autoteste ok; fichas em `docs/modernizacao_ed{3,4,5}.md`. Percurso em inglês feito por saves montados e atalhos, não em partida corrida.
+Em curso: `/analise` em três partes; imagens (créditos, mapa do III, 11 defeitos das folhas de `work/tmp/op1/folhas/`); III (volume em MIDI, abertura longa); V (lutas de Ramon 76, Numeros 114 e Fang 142, que travam pelo atalho; registro de queda na base).
+Próximo passo: 1) corrigir o que a `/analise` confirmar; 2) ela escolher a fonte e o logotipo; 3) `python -X utf8 tools/imagens_finais.py NARRACAO.ttf PAINEL.ttf A|B|C`, `tools/junta.py`, `tools/pacote.py`; 4) build de teste com roteiro curto para ela; 5) medir desempenho e abrir janela visível, com o OK dela.
+Falta sem dono: títulos inteiros de capítulo no painel do ed3 com texto em HD (seção 4, `x_capitulos`), depois da fonte; causa das duas quedas antigas do ed4 (não se repetiram em 80 aberturas); controle real, som ouvido e DVD real.
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."
