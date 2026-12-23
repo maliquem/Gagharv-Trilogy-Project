@@ -22,6 +22,7 @@
 
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -40,7 +41,7 @@ namespace {
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
 constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
-constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704;
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704, kMenuTimer = 0x47414705;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
@@ -67,6 +68,9 @@ std::vector<uint32_t> g_lastFrame;
 int g_shotCount = 0;
 bool g_shotAsked = false;
 bool g_skipFrame = false;             // only of the thread that draws
+std::atomic<DWORD> g_gameThread{0};   // that thread. Only it may read the memory of the game or call its code
+
+bool in_game_thread() { return GetCurrentThreadId() == g_gameThread; }
 
 gag_common::XInputGamepad g_pad;
 std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
@@ -198,11 +202,20 @@ template <typename Input> void use_menu(Input input) {
     refresh_menu();
 }
 
-void toggle_menu() {
+bool g_menuAsked = false;              // from the thread of the window: it opens with the next picture of the game, which gives its look and the saves
+
+void toggle_menu(bool waited = false) {
     const std::lock_guard lock(g_screen);
+    if (!g_menu.is_open() && !in_game_thread() && !waited) {
+        g_menuAsked = true;
+        return start_timer(kMenuTimer, 200);
+    }
+    g_menuAsked = false;
     size_menu();
-    if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t));
-    if (!g_menu.is_open() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
+    if (!g_menu.is_open() && in_game_thread()) {     // if no picture came, they stay as they were
+        if (MenuTheme t; kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t));
+        if (kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
+    }
     g_menu.toggle();
     release_keys();
     refresh_menu();
@@ -550,7 +563,7 @@ void take_photo() {
     RECT part{0, 0, kW, kH};
     const bool clean = asked == Photo::Clean;
     if (clean) {
-        if (!kGame.without_interface || !kGame.without_interface(frame.data(), part)) return show_notice(L"No photo without the interface right now");
+        if (!in_game_thread() || !kGame.without_interface || !kGame.without_interface(frame.data(), part)) return show_notice(L"No photo without the interface right now");
         if (kGame.owners && g_presenter.wants_owners()) {
             static uint8_t owner[kW * kH];
             static uint32_t scenery[kW * kH];
@@ -685,13 +698,15 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             break;
         }
         case WM_TIMER: {
-            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer) break;
+            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer && wp != kMenuTimer) break;
             KillTimer(hwnd, wp);
             const std::lock_guard lock(g_screen);
             if (wp == kShotTimer) {
                 if (g_shotAsked) save_shot();
             } else if (wp == kPhotoTimer) {
                 take_photo();
+            } else if (wp == kMenuTimer) {
+                if (g_menuAsked) toggle_menu(true);
             } else if (wp == kNoticeTimer) {
                 g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();
@@ -1038,6 +1053,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
     cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
+        g_gameThread = GetCurrentThreadId();
         if (g_skipFrame) return;
         const std::lock_guard lock(g_screen);
         if (const bool fast = hurrying(); fast != g_fastShown) {
@@ -1045,6 +1061,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         show_frame(bgra);
+        if (g_menuAsked) toggle_menu();
         if (g_photo != Photo::None) take_photo();
         if (g_shotAsked) save_shot();
     };
