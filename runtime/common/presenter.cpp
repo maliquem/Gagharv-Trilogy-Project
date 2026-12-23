@@ -410,10 +410,21 @@ bool Presenter::flips() const {
 
 bool Presenter::lost() const { return m_lost || (m_gpu && FAILED(m_gpu->device->GetDeviceRemovedReason())); }
 
+bool Presenter::may_remake() {
+    if (!m_window || GetCurrentThreadId() == GetWindowThreadProcessId(m_window, nullptr)) return true;
+    if (!m_asked) m_asked = PostMessageW(m_window, m_message, 0, 0);
+    return false;
+}
+
+void Presenter::remake() {
+    m_asked = false;
+    if (ready()) draw();
+}
+
 bool Presenter::ready() {
     const bool gone = lost();
     if (m_gpu && m_gpu->targetView && !gone) return true;
-    if (!m_wanted || GetTickCount64() < m_nextTry) return false;
+    if (!m_wanted || GetTickCount64() < m_nextTry || !may_remake()) return false;
     RuntimeLogger::instance().logf("Direct3D 11: new device (the last one %s)", gone ? "was lost" : "failed");
     return init(m_hwnd, m_outW, m_outH);
 }
@@ -553,7 +564,7 @@ void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w,
 
 void Presenter::draw(bool show) {
     if (!m_gpu || !m_gpu->targetView) return;
-    if (m_hdr != (m_cfg.hdr && m_hdrScreen) && !create_target()) return;
+    if (m_hdr != (m_cfg.hdr && m_hdrScreen) && may_remake() && !create_target()) return; // until the window does it, the picture goes on as it was
     auto& g = *m_gpu;
     auto* ctx = g.ctx.Get();
     ID3D11RenderTargetView* const whole = m_hdr ? g.ready.target.Get() : g.targetView.Get();

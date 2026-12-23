@@ -40,6 +40,7 @@ namespace {
 
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
 constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
+constexpr UINT WM_GAG_REMAKE = WM_APP + 0x79; // Presenter::remake()
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
 constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704, kMenuTimer = 0x47414705;
 constexpr int kW = 640, kH = 480;
@@ -163,7 +164,7 @@ Menu::Features g_can;
 
 // Whether the monitor of the window has HDR on. Not while the window is being dragged: it takes a while.
 void follow_hdr() {
-    const bool on = g_hidden ? GetEnvironmentVariableA("GAG_HDR", nullptr, 0) != 0 : hdr_on(g_hwnd); // the tests have no monitor
+    const bool on = g_headless ? GetEnvironmentVariableA("GAG_HDR", nullptr, 0) != 0 : hdr_on(g_hwnd); // the tests have no monitor
     const std::lock_guard lock(g_screen);
     if (on != g_can.hdr) RuntimeLogger::instance().logf("HDR of the monitor: %s", on ? "on" : "off");
     g_can.hdr = on;
@@ -178,6 +179,7 @@ void ensure_presenter() {
     RECT rc{0, 0, g_testW, g_testH};
     if (!g_hidden) GetClientRect(g_hwnd, &rc);
     follow_hdr();
+    g_presenter.set_window(g_hwnd, WM_GAG_REMAKE);
     g_presenter.init(g_hidden ? nullptr : g_hwnd, std::max<int>(1, rc.right), std::max<int>(1, rc.bottom)); // if it fails, it keeps trying
     g_presenting = true;
 }
@@ -673,6 +675,11 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             return 0;
         }
         case WM_GAG_TIMER: SetTimer(hwnd, wp, static_cast<UINT>(lp), nullptr); return 0;
+        case WM_GAG_REMAKE: {
+            const std::lock_guard lock(g_screen);
+            g_presenter.remake();
+            return 0;
+        }
         case WM_ERASEBKGND: return 1;
         case WM_SETCURSOR:
             if (LOWORD(lp) != HTCLIENT) return DefWindowProcA(hwnd, msg, wp, lp);

@@ -49,6 +49,10 @@ public:
     void set_hdr_screen(bool on) { m_hdrScreen = on; }
     bool in_hdr() const { return m_hdr; }
     void draw(bool show = true);
+    // For a game that draws in another thread than the one of its window: making or changing what the window shows sends messages to the window,
+    // which may be waiting for whoever draws. So the window gets this message, once, and there remake() does it.
+    void set_window(HWND window, UINT message) { m_window = window; m_message = message; }
+    void remake();
     bool capture_hdr_for_tests(std::vector<uint8_t>& rgba); // what goes to the screen: 4 numbers of 16 bits for each point
     void lose_device_for_tests() { m_lost = true; }
     int failures() const { return m_failures; } // tries in a row, one each second, without a Direct3D device
@@ -67,11 +71,15 @@ private:
     bool read(bool light, std::vector<uint8_t>& out); // light: as it goes to a screen in HDR
     bool ready();                            // false while there is no Direct3D device; asks for a new one now and then
     bool lost() const;
+    bool may_remake();                       // here, in this thread. False: the window was asked to
 
     const Config& m_cfg;
     Gpu* m_gpu = nullptr;                    // never freed: releasing Direct3D while Windows unloads the DLL can hang
     HWND m_hwnd = nullptr;
     bool m_wanted = false, m_lost = false, m_hdrScreen = false, m_hdr = false;
+    HWND m_window = nullptr;
+    UINT m_message = 0;
+    bool m_asked = false;
     ULONGLONG m_nextTry = 0;
     int m_failures = 0;
     int m_outW = 0, m_outH = 0, m_frameW = 640;

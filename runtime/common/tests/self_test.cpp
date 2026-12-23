@@ -30,6 +30,7 @@
 #include <fstream>
 #include <iterator>
 #include <string>
+#include <thread>
 #include <utility>
 #include <vector>
 
@@ -600,7 +601,8 @@ void check_hdr() {
     CHECK(memory.capture(usual, w, h) && now == usual);
 }
 
-// With the card lost, the screen still has HDR: the picture comes back in it.
+// With the card lost, the screen still has HDR: the picture comes back in it. And another thread than the one of the window never changes what
+// the window is made of: it asks once, and goes on with the picture as it was.
 void check_remake() {
     const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
     const std::vector<uint32_t> frame(640 * 480, 0xFF204060);
@@ -608,12 +610,35 @@ void check_remake() {
     c.hdr = true;
     Presenter p(c);
     p.set_hdr_screen(true);
+    p.set_window(hwnd, WM_APP);
     CHECK(p.init(hwnd, 640, 480) && p.in_hdr());
     p.lose_device_for_tests();
     p.resize(800, 600);
     Sleep(1100);
     p.submit(frame.data(), 640);
     CHECK(p.in_hdr());
+
+    std::vector<uint8_t> bgra;
+    int w = 0, h = 0;
+    const auto elsewhere = [&] {
+        std::thread([&] { for (int i = 0; i < 3; ++i) p.submit(frame.data(), 640); }).join();
+        MSG m;
+        int asked = 0;
+        while (PeekMessageW(&m, hwnd, WM_APP, WM_APP, PM_REMOVE)) ++asked;
+        return asked;
+    };
+    CHECK(elsewhere() == 0);
+    for (const bool on : {false, true, false}) {
+        c.hdr = on;
+        CHECK(elsewhere() == 1 && p.in_hdr() == !on);
+        p.remake();
+        CHECK(p.in_hdr() == on && elsewhere() == 0);
+    }
+    p.lose_device_for_tests();
+    Sleep(1100);
+    CHECK(elsewhere() == 1);
+    p.remake();
+    CHECK(elsewhere() == 0 && p.capture(bgra, w, h) && w == 800);
 }
 
 // The same window gets a new swap chain each time the card is lost. Nobody sees this window.
