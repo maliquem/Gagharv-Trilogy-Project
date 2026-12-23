@@ -77,10 +77,15 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - F5 grava, F9 carrega; trocam-se na página "Controls". O jogo usa F1, F2, F3 e F10 (tabela de teclas em 0x1D228C0).
 - Arquivo: `SaveData\QUICK.DAT`, ao lado dos saves; o jogo nunca abre esse nome. Conteúdo: 12 bytes (marca, tamanho, soma) e o save que o próprio jogo escreve.
 - Gravar: o jogo grava em `QSV.TMP` (0x4930A0, pelo comando 0x469E20 do roteiro, que segura o erro); a DLL confere, junta a soma e troca o arquivo de uma vez.
+- O jogo não olha o erro do último pedaço, gravado no fechamento (0x40FE46): a DLL olha (sinal de erro do arquivo e resposta do fechamento) e desiste se falhou. Desiste também com menos de 1 MB livre na pasta dos saves.
 - Carregar: soma conferida, e a mesma sequência do "Load" do menu (0x430E07).
+- Antes de esvaziar o mundo, a DLL abre `QSV.TMP` (até 5 tentativas de 50 ms) e o mantém aberto até o jogo ler: `kLoad` fecha o jogo se não o abrir. Se não der, "The save could not be read" e o mundo fica como estava.
+- "No quick save yet" só quando o arquivo não existe; existe e não abre: "The quick save could not be read".
+- Selar e conferir o selo: `runtime/ed4/src/seal.h`, com autoteste (`check_seal`: inteiro, 1 byte a menos, 1 byte trocado, zeros no fim).
 - Momento seguro: a pergunta de 0x46DC8E, a mesma que aceita F1. O jogo só chega ali com o personagem solto no campo. A gravação acontece em 0x4A08E2, na linha do jogo.
 - Fora dali: "You cannot save right now" ou "You cannot load right now", e nada muda.
 - Visto: gravar, andar, carregar, gravar de novo; recusa em fala, loja, menu, batalha e título; sem arquivo; 1 byte trocado; arquivo travado; pasta que não deixa gravar. O arquivo anterior ficou intacto nas falhas.
+- Visto em 2026-12-23, com falha provocada numa DLL de teste: último pedaço cortado no F5 e no automático, e disco dado como cheio: aviso, `QUICK.DAT` anterior intacto e carregado depois. `QUICK.DAT` e `QSV.TMP` presos por outro programa: aviso, e a pessoa segue andando. Disco cheio de verdade: não testado.
 - Não visto: recusa no meio de uma cena da história e no mapa-múndi.
 
 ## 2.5 Linhas de execução e o teste da queda
@@ -143,6 +148,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Ao trocar de mapa (0x42D9F8), assim que a pessoa pode andar. O save é o que o próprio jogo escreve, como no F5.
 - Arquivos: `SaveData\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio, da base. O jogo abre saves pelo número e não lista a pasta (lido no executável).
 - O save do jogo tem tamanho variável (8 a 20 KB); a DLL completa com zeros até 128 KB, porque a base pede tamanho fixo.
+- Se não gravar: aviso "Automatic save failed", também no registro. Com o automático desligado no menu a gravação ainda é tentada, então o aviso pode aparecer; falta a base dizer que está desligado.
 - O jogo já tem o seu: em algumas trocas de mapa grava no lugar 0. A DLL não mexe nele.
 
 ## 2.9 Foto (D12)

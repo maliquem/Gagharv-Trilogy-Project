@@ -9,6 +9,9 @@
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
+#if __has_include("seal.h")
+#include "seal.h"
+#endif
 #if __has_include("movie_words.h")
 #include "movie_words.h"
 #endif
@@ -74,6 +77,26 @@ void check_lost_card() {
     p.submit(frame.data(), 640);
     CHECK(p.capture(after, w, h) && after == before);
 }
+
+#if __has_include("seal.h")
+void check_seal() {
+    const std::vector<char> save{'E', 'D', '4', 'C', 0, 7, 0};
+    const auto opens = [&](std::vector<char> file) { return unseal(file) && file == save; };
+    const std::vector<char> whole = sealed(save);
+    CHECK(opens(whole));
+    CHECK(!opens({whole.begin(), whole.end() - 1}) && !opens({whole.begin(), whole.begin() + sizeof(Seal)}) && !opens({}));
+    for (size_t i = 0; i < whole.size(); ++i) {
+        std::vector<char> changed = whole;
+        changed[i] ^= 1;
+        CHECK(!opens(changed));
+    }
+    std::vector<char> longer = whole;
+    longer.resize(100);
+    CHECK(opens(longer));
+    longer.back() = 1;
+    CHECK(!opens(longer));
+}
+#endif
 
 #if __has_include("movie_words.h")
 // The English over a video: the old letters give place to what is around them, the new ones come and go, and a broken file draws nothing.
@@ -630,6 +653,9 @@ int main(int argc, char** argv) {
     check_sound();
     check_filters();
     check_films();
+#if __has_include("seal.h")
+    check_seal();
+#endif
 #if __has_include("movie_words.h")
     check_movie_words();
 #endif

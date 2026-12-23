@@ -6,8 +6,10 @@
 #include "host.h"
 #include "movie.h"
 #include "runtime_util.h"
+#include "seal.h"
 
 #include <algorithm>
+#include <cerrno>
 #include <cstdio>
 #include <cstring>
 #include <iterator>
@@ -23,25 +25,18 @@ constexpr uint32_t kButtons = 0x47A3B0, kButtonsCall = 0x46DC8E; // are Save, Lo
 constexpr uint32_t kFieldMenu = 0x42E5F0, kFieldMenuCall = 0x4A08E2; // opens the menu when it was asked for, once the scripts have had their turn
 constexpr uint32_t kSaveCommand = 0x469E20;              // of the scripts: saves, and catches what the game throws when it cannot
 constexpr uint32_t kSave = 0x4930A0, kSaveCall = 0x469E69;
+constexpr uint32_t kCloseFile = 0x4A4064, kCloseCall = 0x40FE46; // of a file it was writing or reading: it does not look at whether the last part got to the disc
 constexpr uint32_t kPath = 0x492F30, kSavePath = 0x4930D2, kLoadPath = 0x4973E4; // the name of the file of a save
 constexpr uint32_t kLoad = 0x4979D0, kEmpty = 0x42CD30, kFadeMusic = 0x45CF00;
 constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8, kTitle = 0x424160, kTitleCall = 0x42D835;
 constexpr uint32_t kLists = 0x4E26A0;                    // the windows of the game: how many wait for a choice, at +0x18
 constexpr size_t kAutoSize = 0x20000;                    // of an automatic save, with zeros after ours: those of the game have all sizes, up to some 20000 bytes
 
-struct Seal { char name[4] = {'E', 'D', '4', 'Q'}; uint32_t size = 0, sum = 0; }; // before the save, in our file
-
 Quick g_asked = Quick::None;
 bool g_arriving = false, g_save = false;                 // the player came to another map; and now can walk there
 bool g_inMenu = false, g_inTitle = false;
 ULONGLONG g_free = 0;                                    // when the player last could walk
-bool g_ours = false, g_saved = false;                    // the next file is ours; the game got to the end of it
-
-uint32_t sum_of(const std::vector<char>& data) {
-    uint32_t sum = 2166136261u;                          // FNV-1a
-    for (const char c : data) sum = (sum ^ static_cast<uint8_t>(c)) * 16777619u;
-    return sum;
-}
+bool g_ours = false, g_saved = false, g_whole = false;   // the next file is ours; the game got to the end of it; all of it is on the disc
 
 void __fastcall path_of(void* world, void*, char* path, int number) {
     fn<void(__thiscall*)(void*, char*, int)>(kPath)(world, path, number);
@@ -50,11 +45,14 @@ void __fastcall path_of(void* world, void*, char* path, int number) {
 
 std::wstring file_path(const wchar_t* name) { return save_folder() + name; }
 
+// Empty when it cannot be read, or not all of it; errno tells why.
 std::vector<char> contents(const std::wstring& path) {
     std::vector<char> out;
+    errno = 0;
     if (FILE* const f = _wfopen(path.c_str(), L"rb")) {
         char part[4096];
         while (const size_t n = std::fread(part, 1, sizeof part, f)) out.insert(out.end(), part, part + n);
+        if (std::ferror(f)) out.clear();
         std::fclose(f);
     }
     return out;
@@ -65,20 +63,27 @@ void __fastcall write_save(void* world, void*, int number, void* state) {
     g_saved = true;                                      // not reached when it throws
 }
 
+int __cdecl close_file(void* file) {
+    constexpr int kFailed = 0x20;                        // a part of it did not go
+    const bool failed = static_cast<const int*>(file)[3] & kFailed;
+    const int r = fn<int(__cdecl*)(void*)>(kCloseFile)(file);
+    if (g_ours) g_whole = !failed && r == 0;
+    return r;
+}
+
 std::vector<char> game_save() {
+    ULARGE_INTEGER room{};
+    if (GetDiskFreeSpaceExW(save_folder().c_str(), &room, nullptr, nullptr) && room.QuadPart < 1 << 20) return {};
     const std::wstring temp = file_path(L"QSV.TMP");
     int command[2] = {}, script[3] = {};                 // where it is, for the game to go on from
     g_ours = true;
-    g_saved = false;
+    g_saved = g_whole = false;
     fn<bool(__thiscall*)(void*, void*)>(kSaveCommand)(command, script);
     g_ours = false;
     const std::vector<char> data = contents(temp);
     DeleteFileW(temp.c_str());
-    if (!g_saved || data.empty()) return {};
-    const Seal seal{.size = static_cast<uint32_t>(data.size()), .sum = sum_of(data)};
-    std::vector<char> file(reinterpret_cast<const char*>(&seal), reinterpret_cast<const char*>(&seal + 1));
-    file.insert(file.end(), data.begin(), data.end());
-    return file;
+    if (!g_saved || !g_whole || data.empty()) return {};
+    return sealed(data);
 }
 
 void save() {
@@ -88,7 +93,7 @@ void save() {
 
 void save_arrival() {
     std::vector<char> file = game_save();
-    if (file.empty() || file.size() > kAutoSize) return;
+    if (file.empty() || file.size() > kAutoSize) return show_notice(L"Automatic save failed");
     const std::string first(file.begin() + sizeof(Seal), std::find(file.begin() + sizeof(Seal), file.end(), '\n')); // ED4C 1 "Phildin"
     const size_t from = first.find('"'), to = first.rfind('"');
     wchar_t place[48] = {};
@@ -102,17 +107,18 @@ void load(void* world, bool automatic) {
     std::vector<char> data(kAutoSize);
     if (!automatic) data = contents(file_path(L"QUICK.DAT"));
     else if (!autosave_asked(data.data(), data.size())) data.assign(1, 0);
-    if (data.empty()) return show_notice(L"No quick save yet");
-    Seal seal;
-    const bool sealed = data.size() > sizeof seal && !std::memcmp(data.data(), seal.name, sizeof seal.name);
-    if (sealed) {
-        std::memcpy(&seal, data.data(), sizeof seal);
-        data.erase(data.begin(), data.begin() + sizeof seal);
-        if (automatic) data.resize(std::min<size_t>(data.size(), seal.size));
-    }
-    if (!sealed || seal.size != data.size() || seal.sum != sum_of(data)) return show_notice(automatic ? L"The automatic save is damaged" : L"The quick save is damaged");
+    if (data.empty() && errno) return show_notice(errno == ENOENT ? L"No quick save yet" : L"The quick save could not be read");
+    if (!unseal(data)) return show_notice(automatic ? L"The automatic save is damaged" : L"The quick save is damaged");
     const std::wstring temp = file_path(L"QSV.TMP");
-    if (!replace_file(temp, data.data(), data.size())) return show_notice(L"The save could not be read");
+    // Open until the end, so that nobody can keep the game from opening it: once the world is empty, there is no way back.
+    HANDLE held = INVALID_HANDLE_VALUE;
+    if (replace_file(temp, data.data(), data.size())) {
+        for (int i = 0; i < 5 && held == INVALID_HANDLE_VALUE; ++i) {
+            if (i) Sleep(50);
+            held = CreateFileW(temp.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
+        }
+    }
+    if (held == INVALID_HANDLE_VALUE) return DeleteFileW(temp.c_str()), show_notice(L"The save could not be read");
     show_notice(automatic ? L"Automatic save loaded" : L"Quick save loaded");
     g_arriving = g_save = false;
     fn<void(__thiscall*)(void*, int)>(kEmpty)(world, 1);
@@ -121,6 +127,7 @@ void load(void* world, bool automatic) {
     fn<void(__thiscall*)(void*, int, int)>(kLoad)(world, 0, 1);
     g_ours = false;
     var<bool>(0x1D229C3) = false;
+    CloseHandle(held);
     DeleteFileW(temp.c_str());
 }
 
@@ -175,8 +182,9 @@ bool may_hurry() {
 }
 
 bool quick_matches() {
-    return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) &&
-           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) && has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
+    return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
+           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
+           has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
 }
 
 void watch_field() {
@@ -185,6 +193,7 @@ void watch_field() {
     patch_call(kSaveCall, write_save);
     patch_call(kSavePath, path_of);
     patch_call(kLoadPath, path_of);
+    patch_call(kCloseCall, close_file);
     patch_call(kNewMapCall, new_map);
     patch_call(kTitleCall, title);
 }
