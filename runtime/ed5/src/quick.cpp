@@ -9,6 +9,7 @@
 #include "text.h"
 
 #include <array>
+#include <cerrno>
 #include <cstdio>
 #include <string>
 #include <utility>
@@ -63,7 +64,7 @@ void save() {
 
 bool read(Save& s) {
     FILE* f = _wfopen(file_path().c_str(), L"rb");
-    if (!f) return show_notice(L"No quick save yet"), false;
+    if (!f) return show_notice(errno == ENOENT ? L"No quick save yet" : L"The quick save could not be read"), false;
     const bool whole = std::fread(&s, 1, sizeof(s), f) == sizeof(s) && std::fgetc(f) == EOF;
     std::fclose(f);
     if (whole && intact(s)) return true;
