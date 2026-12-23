@@ -38,6 +38,20 @@ inline std::string wide_to_utf8(const std::wstring& ws) {
     return out;
 }
 
+// For what only takes the letters of the code page of Windows. A path with others gives its short name; empty: it has none.
+inline std::string ansi_path(const std::wstring& path) {
+    wchar_t brief[MAX_PATH] = {};
+    GetShortPathNameW(path.c_str(), brief, MAX_PATH);
+    for (const std::wstring& p : {path, std::wstring(brief)}) {
+        char out[MAX_PATH] = {};
+        wchar_t back[MAX_PATH] = {};
+        WideCharToMultiByte(CP_ACP, 0, p.c_str(), -1, out, MAX_PATH - 1, nullptr, nullptr);
+        MultiByteToWideChar(CP_ACP, 0, out, -1, back, MAX_PATH - 1);
+        if (p == back) return out;
+    }
+    return {};
+}
+
 // The clock of the game, in milliseconds. It may run faster for a while, and never goes back.
 struct GameClock {
     uint32_t last, shown = last;

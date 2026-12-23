@@ -657,6 +657,11 @@ int main(int argc, char** argv) {
     CHECK(disc::OpenFile((root + "file.dat").c_str(), GENERIC_WRITE, 0, nullptr, OPEN_EXISTING, 0, nullptr) == INVALID_HANDLE_VALUE);
     CHECK(disc::real_path("C:\\x.dat") == L"C:\\x.dat");
     DeleteFileW((folder + L"\\file.dat").c_str());
+    const std::wstring far_ = folder + L"\\\u0416\u6F22\u05D0";
+    CreateDirectoryW(far_.c_str(), nullptr);
+    CHECK(ansi_path(L"C:\\Windows") == "C:\\Windows");
+    CHECK(ansi_path(far_).empty() || GetFileAttributesA(ansi_path(far_).c_str()) != INVALID_FILE_ATTRIBUTES); // never a name with "?"
+    RemoveDirectoryW(far_.c_str());
     check_replacing(folder);
     check_autosaves(folder);
     check_killed_writes(folder);

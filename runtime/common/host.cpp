@@ -782,14 +782,15 @@ int WINAPI Hook_MessageBoxA(HWND owner, LPCSTR text, LPCSTR title, UINT type) {
 // nothing has to be installed. The games add \Application Data\FALCOM\<game> to it.
 } // namespace
 extern "C" int __cdecl GetUserPath(const char*, char* out) {
-    std::wstring folder = g_dirW + L"\\user";
-    if (!g_headless) {
-        folder = env_text(L"USERPROFILE");
-    } else {
-        CreateDirectoryW(folder.c_str(), nullptr);
-        CreateDirectoryW((folder + L"\\Application Data").c_str(), nullptr);
+    std::string folder = g_headless ? "" : ansi_path(env_text(L"USERPROFILE"));
+    if (folder.empty()) { // a test, or a name that the game cannot write
+        const std::wstring own = g_dirW + L"\\user";
+        CreateDirectoryW(own.c_str(), nullptr);
+        CreateDirectoryW((own + L"\\Application Data").c_str(), nullptr);
+        folder = ansi_path(own);
     }
-    return WideCharToMultiByte(CP_ACP, 0, folder.c_str(), -1, out, MAX_PATH, nullptr, nullptr);
+    lstrcpynA(out, folder.c_str(), MAX_PATH);
+    return static_cast<int>(folder.size()) + 1;
 }
 namespace {
 
@@ -892,16 +893,21 @@ HMMIO WINAPI Hook_mmioOpenA(LPSTR name, LPMMIOINFO info, DWORD flags) {
 // Videos and music tracks of the disc.
 MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR p) {
     static const auto real = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandA");
+    static const auto realW = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandW"); // the folder may have letters of any language
     if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
     auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
-    const LPCSTR asked = open->lpstrElementName;
+    const MCI_OPEN_PARMSA asked = *open;
     if (kGame.music) sound::watch_midi();
-    const std::wstring file = disc::real_path(asked);
-    char path[MAX_PATH] = {};
-    WideCharToMultiByte(CP_ACP, 0, file.c_str(), -1, path, sizeof(path), nullptr, nullptr);
-    open->lpstrElementName = path;
-    const MCIERROR r = real(id, msg, flags, p);
-    open->lpstrElementName = asked;
+    const std::wstring file = disc::real_path(asked.lpstrElementName);
+    std::wstring type, alias;
+    const auto widen = [](LPCSTR& s, std::wstring& w) { w = utf8_to_wstring(s); s = reinterpret_cast<LPCSTR>(w.c_str()); };
+    open->lpstrElementName = reinterpret_cast<LPCSTR>(file.c_str());
+    if ((flags & (MCI_OPEN_TYPE | MCI_OPEN_TYPE_ID)) == MCI_OPEN_TYPE) widen(open->lpstrDeviceType, type);
+    if (flags & MCI_OPEN_ALIAS) widen(open->lpstrAlias, alias);
+    const MCIERROR r = realW(id, msg, flags, p);
+    open->lpstrDeviceType = asked.lpstrDeviceType;
+    open->lpstrElementName = asked.lpstrElementName;
+    open->lpstrAlias = asked.lpstrAlias;
     RuntimeLogger::instance().logf("MCI: %s -> %lu", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
