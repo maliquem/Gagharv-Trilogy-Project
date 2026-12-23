@@ -21,6 +21,7 @@ constexpr uint32_t kState = 0x4C43AC;
 constexpr uint32_t kFieldMenu = 0x411010, kFieldMenuCalls[] = {0x439C50, 0x43B2B0};
 constexpr struct { uint32_t call, to; } kWalks[] = {{0x439C7E, 0x4364C0}, {0x43B2CE, 0x436790}}; // the same two places, a little later: with a direction held they skip the menu
 
+constexpr uint32_t kSongEnd = 0x402050, kSongEndCall = 0x401C2F; // where a battle waits for the music of the map to end; no other wait for music is in a battle or a talk
 constexpr uint32_t kGameSave = 0x437730, kNewMapCall = 0x439A61; // the game itself saves when the map changes, except on the way through a scene
 
 } // namespace
@@ -94,8 +95,6 @@ void __cdecl new_map(int how) {
     fn<void(__cdecl*)(int)>(kGameSave)(how);
 }
 
-ULONGLONG g_free = 0; // when the player last could walk or open the menu
-
 uint8_t __cdecl field_menu(uint32_t flags) {
     const Quick asked = quick_asked();
     if (asked == Quick::Save) save();
@@ -104,16 +103,19 @@ uint8_t __cdecl field_menu(uint32_t flags) {
         const State s = now();
         autosave(text_of(var<uint8_t*>(0x4CA52C) + *var<uint16_t*>(0x4CA540)), s.data(), s.size());
     }
-    g_free = ~0ull;
-    const uint8_t used = fn<uint8_t(__cdecl*)(uint32_t)>(kFieldMenu)(flags); // "Load" throws; g_free is right again at the next step
-    g_free = GetTickCount64();
-    return used;
+    return fn<uint8_t(__cdecl*)(uint32_t)>(kFieldMenu)(flags);
 }
 
 template <int N> int __cdecl walk(void* person) {
-    g_free = GetTickCount64();
     choose_steps(static_cast<uint8_t*>(person));
     return fn<int(__cdecl*)(void*)>(kWalks[N].to)(person);
+}
+
+bool g_songEnd = false;
+void __cdecl wait_song_end() {
+    g_songEnd = true;
+    fn<void(__cdecl*)()>(kSongEnd)();
+    g_songEnd = false;
 }
 
 } // namespace
@@ -121,14 +123,11 @@ template <int N> int __cdecl walk(void* person) {
 bool may_hurry() {
     constexpr uint32_t kField = 1, kBattle = 2, kList = 1, kTalk = 2, kNumber = 4;
     const uint32_t screen = var<uint32_t>(0x4CAEF8), mode = var<uint32_t>(0x4CAEFC);
-    if (mode == kList || mode == kNumber) return false;
-    if (screen == kBattle || (screen == kField && mode == kTalk)) return true;
-    const ULONGLONG free = g_free, now = GetTickCount64(); // a step to the next square ends well before this
-    return screen == kField && free < now && now - free > 600;
+    return !g_songEnd && ((screen == kBattle && mode != kList && mode != kNumber) || (screen == kField && mode == kTalk));
 }
 
 bool quick_matches() {
-    return is_call(kWalks[0].call, kWalks[0].to) && is_call(kWalks[1].call, kWalks[1].to) && is_call(kFieldMenuCalls[0], kFieldMenu) && is_call(kFieldMenuCalls[1], kFieldMenu) && is_call(kNewMapCall, kGameSave) && is_call(0x410EC5, 0x43D8A0) && is_call(0x410EDC, 0x442CD3) && is_call(0x410E91, 0x402030) &&
+    return is_call(kWalks[0].call, kWalks[0].to) && is_call(kWalks[1].call, kWalks[1].to) && is_call(kFieldMenuCalls[0], kFieldMenu) && is_call(kFieldMenuCalls[1], kFieldMenu) && is_call(kNewMapCall, kGameSave) && is_call(kSongEndCall, kSongEnd) && is_call(0x410EC5, 0x43D8A0) && is_call(0x410EDC, 0x442CD3) && is_call(0x410E91, 0x402030) &&
            has_bytes(0x4375E0, {0x81, 0xEC, 0x2C, 0x02, 0x00, 0x00}) && has_bytes(0x437550, {0x53, 0x56, 0x8B, 0x74, 0x24, 0x0C}) &&
            has_bytes(0x43E6E4, {0xA3, 0xF8, 0xAE, 0x4C, 0x00}) && has_bytes(0x43E709, {0x89, 0x15, 0xFC, 0xAE, 0x4C, 0x00});
 }
@@ -136,6 +135,7 @@ bool quick_matches() {
 void watch_field() {
     for (const uint32_t call : kFieldMenuCalls) patch_call(call, &field_menu);
     patch_call(kNewMapCall, &new_map);
+    patch_call(kSongEndCall, &wait_song_end);
     patch_call(kWalks[0].call, &walk<0>);
     patch_call(kWalks[1].call, &walk<1>);
 }

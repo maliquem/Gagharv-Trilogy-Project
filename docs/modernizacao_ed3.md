@@ -93,9 +93,10 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - Aviso na tela: "» 2x" no canto, só quando está valendo.
 - O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta (`GameClock` em `runtime_util.h`). Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menus, listas e escolhas (`may_hurry` em `quick.cpp`).
+- Vale: batalha e fala, e só (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menus, listas, escolhas e abertura (`may_hurry` em `quick.cpp`).
+- Espera pelo fim de uma música: só há uma dentro de batalha ou fala, na entrada da batalha (0x401C2F); nela o relógio volta a 1x. Os comandos 1B e 1C do roteiro correm sempre com a fala fechada: o modo de fala só existe dentro de 0x42C650.
+- Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; fala e batalha no texto abaixo.
 - Medido pelo relógio do jogo: fala 3,00x; batalha 3,0x; lista, escolha e andar 1,0x; RB segurado 2,0x.
-- Resto conhecido: 0,3 a 0,4 s da troca de mapa também aceleram; a pessoa não controla nada nesse trecho.
 - Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. Não ouvida. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
 
 ## 2.7 Salvamento automático (D9)
