@@ -119,6 +119,8 @@ void check_text_places() {
     CHECK(s[0].squeeze < 1 && s[3].x + 12 * s[3].squeeze <= 80 + 48 - 4 + 0.01f && s[6].x == 80 + 48);
     s = put(L"WWWW", Align::Columns, 120);               // up to the frame of the window, and not past it
     CHECK(s[3].x + 12 * s[3].squeeze <= 120.01f);
+    s = put(L"WWWW", Align::Columns, -1);                // an icon comes next
+    CHECK(s[3].x + 12 * s[3].squeeze <= 80 + 32 - 1 + 0.01f);
     s = put(L"  ab  ", Align::Center);
     CHECK(s[2].x == 80 + 16 + 2 && s[3].x == s[2].x + 6);
 }
@@ -163,6 +165,24 @@ void check_text_presence() {
     write(80);
     forget(96, 100, 16, 16);                             // a letter that stays as the game drew it takes the place of the last one
     CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
+    fill(0, 0, kW, kH, kGround);
+    begin(Align::Flow);                                  // a sentence with a dot at the end
+    for (int i = 0; i < 6; ++i) before(picture, 80 + 8 * i, 100, 8, 16), fill(82 + 8 * i, 104, i < 5 ? 3 : 1, i < 5 ? 8 : 2, kInk), after(picture, i < 5 ? L'a' : L'.');
+    end();
+    fill(0, 0, kW, kH, kOther);
+    fill(122, 104, 1, 2, kInk);                          // another screen, that has the color of the text where the dot was
+    CHECK(shown().empty());
+    fill(0, 0, kW, kH, kGround);
+    write(80);
+    CHECK(shown().size() == 3);
+    for (int i = 0; i < 4000; ++i) {                     // a clock that never stops, below a name written once
+        begin(Align::Flow, {}, 0, true);
+        before(picture, 80 + i % 50 * 8, 200 + i / 50 % 10 * 16, 8, 16);
+        fill(80 + i % 50 * 8, 200 + i / 50 % 10 * 16, 8, 16, static_cast<uint8_t>(20 + i % 200)), after(picture, static_cast<wchar_t>(L'a' + i % 26));
+        end();
+    }
+    fill(0, 200, kW, 160, kGround);
+    CHECK(shown().size() == 3);
 }
 
 // The new file takes the place of the old one whole, or the old one stays as it was.

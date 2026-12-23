@@ -47,7 +47,7 @@ struct Pen { float x = 0, squeeze = 1; bool on = false; }; // where the last let
 
 // The letters of one line. cells: the left of the column of each one, and the end of the last. What is too wide for the columns of its own
 // words, and the spaces after them, gets narrower letters. ahead: what the game will still write in this line. right: how far its last word
-// may go, when there is room after its columns.
+// may go, when there is room after its columns; below 0: how much before their end.
 std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells, Align align, const std::function<float(wchar_t)>& width, Pen& pen, const std::wstring& ahead = {}, float right = 0);
 
 // ---------------------------------------------------------------- what the game writes

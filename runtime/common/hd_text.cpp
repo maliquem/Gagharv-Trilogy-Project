@@ -35,6 +35,7 @@ struct Letter {
     uint16_t color;                                     // of them
     Ramp ramp;                                          // both 0: they have one color
     bool shadow;                                        // some of it shows
+    mutable bool seen;                                  // in the last picture
 };
 // Never freed, like the presenter: the sprites hold textures.
 std::list<Letter>& g_letters = *new std::list<Letter>;
@@ -220,7 +221,7 @@ std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells,
             const float own = cell(e) - cell(i);
             int next = e;
             while (next < most && all[next] == L' ') ++next;
-            const float room = (next < most ? cell(next) - width(L' ') : std::max(cell(next) + kMargin, right)) - cell(i);
+            const float room = (next < most ? cell(next) - width(L' ') : right < 0 ? cell(next) + right : std::max(cell(next) + kMargin, right)) - cell(i);
             pen = {cell(i), std::min(1.0f, room / w), true};
             if (align == Align::Center) pen.x += (own - w * pen.squeeze) / 2;
         }
@@ -254,7 +255,7 @@ void begin(Align align, const std::wstring& ahead, float right, bool whole) {
 }
 
 void before(const Picture& p, int x, int y, int w, int h, int step) {
-    g_text.push_back({x, y, w, h, step ? step : w, 0, 0, g_align, g_right, {}, {}, {}, 0, 0, {}, false});
+    g_text.push_back({x, y, w, h, step ? step : w, 0, 0, g_align, g_right, {}, {}, {}, 0, 0, {}, false, false});
     if (x < 0 || y < 0 || w > kMost || h > kMost || x + w > kW || y + h > kH) { g_text.pop_back(); return; }
     copy(p, g_text.back(), g_text.back().before);
 }
@@ -299,7 +300,10 @@ void end() {
         }
         g_letters.push_back(l);
     }
-    while (g_letters.size() > kMaxLetters) g_letters.pop_front();
+    while (g_letters.size() > kMaxLetters) {             // what is written once and stays, as the names of the group, is not the first to go
+        const auto old = std::ranges::find(g_letters, false, &Letter::seen);
+        g_letters.erase(old == g_letters.end() ? g_letters.begin() : old);
+    }
     g_text.clear();
 }
 
@@ -321,26 +325,43 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
     static std::vector<uint8_t> taken;
     taken.assign(kW * kH, 0);
     const auto place_of = [](const Letter& l, int i) { return (l.y + i / l.w) * kW + l.x + i % l.w; };
+    struct Match { int same = 0, left = 0, back = 0, over = 0, alike = 0; };
+    const auto match = [&](const Letter& l) {
+        Match m;
+        for (int i = 0; i < l.w * l.h; ++i) {
+            const uint16_t p = points[place_of(l, i)];
+            const bool ink = l.after[i] != l.before[i];
+            m.same += p == l.after[i];
+            m.left += ink && p == l.after[i];
+            m.back += ink && p == l.before[i];
+            m.alike += !ink && l.ink && p == l.color;
+            m.over += i % l.w < l.step && taken[place_of(l, i)];
+        }
+        return m;
+    };
+    const auto stands = [](const Letter& l, const Match& m) {
+        const int all = l.w * l.h;
+        return (m.left * 2 >= l.ink && m.same * 2 >= all) || (l.ink && m.left == l.ink && !m.over && m.alike * 4 <= all - l.ink);
+    };
+    std::map<unsigned, std::pair<int, int>> inks;        // of each line, what stands and all: a dot of an old text may match the picture by chance
+    for (const Letter& l : g_letters) {
+        auto& [standing, all] = inks[l.line];
+        all += l.ink;
+        if (stands(l, match(l))) standing += l.ink;
+    }
     for (auto it = g_letters.rbegin(); it != g_letters.rend(); ++it) { // the last one written is on top
         const Letter& l = *it;
         const int all = l.w * l.h;
-        int same = 0, left = 0, back = 0, over = 0, alike = 0;
-        for (int i = 0; i < all; ++i) {
-            const uint16_t p = points[place_of(l, i)];
-            const bool ink = l.after[i] != l.before[i];
-            same += p == l.after[i];
-            left += ink && p == l.after[i];
-            back += ink && p == l.before[i];
-            alike += !ink && l.ink && p == l.color;
-            over += i % l.w < l.step && taken[place_of(l, i)];
-        }
-        const bool whole = left == l.ink;
-        if ((left * 2 >= l.ink && same * 2 >= all) || (l.ink && whole && !over && alike * 4 <= all - l.ink)) {
+        const Match m = match(l);
+        const bool whole = m.left == l.ink;
+        const auto& [standing, line] = inks[l.line];
+        l.seen = standing * 8 >= line && stands(l, m);
+        if (l.seen) {
             there.push_back(&l);
             if (l.ink) (whole ? lines : touched).push_back(l.line);
             // Where the ground moved, a point under the letter becomes like the nearest one beside it.
             const auto ground = [&](int i) {
-                if (same == all) return l.before[i];
+                if (m.same == all) return l.before[i];
                 for (int reach = 1; reach < 4; ++reach) for (const auto& [dx, dy] : {std::pair{-reach, 0}, std::pair{reach, 0}, std::pair{0, -reach}, std::pair{0, reach}}) {
                     const int x = i % l.w + dx, y = i / l.w + dy, n = y * l.w + x;
                     if (x < 0 || y < 0 || x >= l.w || y >= l.h || l.after[n] != l.before[n]) continue;
@@ -356,7 +377,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
                 if (points[at] != l.after[i]) { if (!whole) hidden[at] = 1; }
                 else if (l.after[i] != l.before[i]) points[at] = under_it[i], frame[at] = color(under_it[i]);
             }
-        } else if (!over && (!l.ink || back * 2 < l.ink)) under.push_back(&l);
+        } else if (!m.over && (!l.ink || m.back * 2 < l.ink)) under.push_back(&l);
     }
     lines.insert(lines.end(), touched.begin(), touched.end());
     std::sort(lines.begin(), lines.end());
