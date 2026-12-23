@@ -118,7 +118,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Com o `.ovl`, no jogo a 544x408 (um ponto do filme por ponto da tela): OP1 inteiro com 5099 imagens, 0 perdidas, 169,93 s em 169,96 s, atraso médio de 0,5 ms e máximo de 27,1 ms.
 - Foto dos dez textos contra o mesmo quadro do vídeo refeito, já com a suavização do desenho na tela: diferença média na área do texto de 3,2 a 4,9 em 255 sobre pintura e 0,9 no fundo preto. O próprio vídeo refeito, fotografado no jogo, dá de 0,8 a 4,2 contra si mesmo.
 - A maior diferença é no texto 6 (4,9): o enchimento do fundo sob as letras é outro. A olho, sem japonês à vista nos dez.
-- ED4OP2 com A e com B, comparado com o filme original na passagem do anel e dos pássaros (628 a 674, desenhado fora do jogo): sem mancha nem resto do logotipo japonês. No meio do pássaro, a forma dele fica borrada onde havia letra.
+- ED4OP2 com A e com B, comparado com o filme original na passagem do anel e dos pássaros (628 a 674, desenhado fora do jogo): sem mancha nem resto do logotipo japonês. No meio do pássaro, a forma dele fica borrada onde havia letra. No jogo, a 544x408: as duas vistas em foto; atraso médio de 0,8 e 1,4 ms, máximo de 32,8 ms, 17 e 19 imagens perdidas, com o escurecimento de pular dentro da conta.
 - Sem o `.ovl`, ou com ele cortado: o filme toca em japonês e o jogo segue. Com o filme só no disco e o `.ovl` na pasta: inglês. Os três vistos em 1920x1080.
 - Medido em 1920x1080, vídeos inteiros, antes do `.ovl`: LOGO 5,27 s em 5,31 s; OP1 170,00 s em 170,04 s; OP2 123,27 s em 123,30 s. Atraso médio de 1,0 a 2,3 ms, máximo de 33,3 ms. São 30 imagens por segundo.
 - Esse atraso não inclui o da placa de som nem o do desenho na tela.
