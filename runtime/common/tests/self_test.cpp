@@ -50,6 +50,27 @@ void check_films() {
     }
 }
 
+// A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
+void check_lost_card() {
+    const Config c;
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1280, 720));
+    std::vector<uint32_t> frame(640 * 480), layer(1280 * 960), menu(200 * 100, 0xFF3060C0);
+    for (size_t i = 0; i < frame.size(); ++i) frame[i] = 0xFF000000u | static_cast<uint32_t>(i * 2654435761u) >> 8;
+    for (size_t i = 0; i < layer.size(); ++i) layer[i] = i % 1280 < 300 ? 0xFF20C040 : 0;
+    p.set_menu(&menu, 500, 300, 200, 100);
+    std::vector<uint8_t> before, after;
+    int w = 0, h = 0;
+    p.set_layer(layer.data(), 1280, 960, {0, 0, 1280, 960});
+    p.submit(frame.data(), 640);
+    CHECK(p.capture(before, w, h));
+    p.lose_device_for_tests();
+    Sleep(1100);                                         // it asks for a new one once a second
+    p.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
+    p.submit(frame.data(), 640);
+    CHECK(p.capture(after, w, h) && after == before);
+}
+
 // A made-up frame: scenery only with green, figures only with red and windows only with blue. A color out of its place is a leak.
 void check_filters() {
     constexpr int kW = 640, kH = 480;
@@ -381,5 +402,6 @@ int main(int argc, char** argv) {
     check_sound();
     check_filters();
     check_films();
+    check_lost_card();
     std::puts("ok");
 }
