@@ -14,6 +14,7 @@
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sony_pad.h"
+#include "sound.h"
 
 #include <mmsystem.h>
 #include <shlobj.h>
@@ -94,6 +95,8 @@ std::wstring env_text(const wchar_t* name) {
     return GetEnvironmentVariableW(name, v, MAX_PATH) < MAX_PATH ? v : L"";
 }
 
+void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind); }
+
 void ensure_config() {
     std::call_once(g_configOnce, [] {
         RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
@@ -103,6 +106,7 @@ void ensure_config() {
         else g_cfg = load_config(ini_path());
         if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in gagharv_runtime.log, in the folder of the game.");
         if (fresh) save_config(ini_path(), g_cfg);
+        apply_sound();
         char size[32] = {};
         if (g_hidden && GetEnvironmentVariableA("GAG_OUT", size, sizeof(size))) std::sscanf(size, "%dx%d", &g_testW, &g_testH);
         std::wstring folder = g_headless ? env_text(L"GAG_DISC") : L"";
@@ -182,6 +186,7 @@ template <typename Input> void use_menu(Input input) {
             apply_window();
             lock.lock();
         }
+        apply_sound();
         save_config(ini_path(), g_cfg);
     }
     if (const Autosave* s = g_menu.take_chosen()) {
@@ -651,6 +656,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_NCACTIVATE: // the third game darkens its picture on this one, even before it has a picture
         case WM_ACTIVATE:
         case WM_ACTIVATEAPP: // the games stop reading the keyboard when Windows says they are not in front; they get only the first "you are"
+            if (msg == WM_ACTIVATEAPP && lp != kFirstActivation) sound::set_front(wp);
             if (msg == WM_ACTIVATEAPP && wp && lp == kFirstActivation) break;
             return DefWindowProcA(hwnd, msg, wp, lp);
         case WM_KEYDOWN:
@@ -847,8 +853,13 @@ DWORD WINAPI Hook_timeGetTime() {
 // Tests: the MIDI synthesizer of Windows may play outside the sound session of the game, where tools/mute.py does not reach.
 MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
     static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
-    return g_headless ? MMSYSERR_NODRIVER : real(out, device, n, callback, data, flags);
+    if (g_headless) return MMSYSERR_NODRIVER;
+    const MMRESULT r = real(out, device, n, callback, data, flags);
+    if (r == MMSYSERR_NOERROR && kGame.music) sound::watch_midi(*out);
+    return r;
 }
+
+HRESULT WINAPI Hook_DirectSoundCreate(GUID* device, IDirectSound** out, IUnknown* outer) { return sound::create(device, out, outer, kGame.music); }
 
 MMRESULT WINAPI Hook_auxSetVolume(UINT, DWORD) { return MMSYSERR_NOERROR; } // the volume of the CD drive, for all of Windows
 
@@ -939,6 +950,7 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("WINMM.dll", mciSendCommandA);
     GAG_HOOK("AVIFIL32.dll", AVIFileOpenA);
     GAG_HOOK("DINPUT.dll", DirectInputCreateA);
+    GAG_HOOK("DSOUND.dll", DirectSoundCreate);
     GAG_HOOK("DDRAW.dll", DirectDrawCreate);
 #undef GAG_HOOK
 }
@@ -957,7 +969,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth});
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr});
     hook_imports(g_code);
 }
 

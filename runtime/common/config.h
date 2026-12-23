@@ -34,6 +34,8 @@ struct Config {
     bool fastHold = true;        // while the key is held; false: each press turns it on or off
     bool smooth = false;         // the figures and the map move in small, even steps, where the game says it can
     bool autosave = true;        // when the player comes to another map, where the game offers it
+    float musicVolume = 1.0f, effectsVolume = 1.0f; // over the ones of the game, where the game says which sound is which
+    bool soundBehind = false;    // also heard while another window is in front
     std::string discFolder;      // with the files of the DVD; relative to the game. Empty: DISC
     InputBindings controls = default_controls();
 };
