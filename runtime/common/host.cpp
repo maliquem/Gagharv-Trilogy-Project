@@ -945,7 +945,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr});
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth});
     hook_imports(g_code);
 }
 
@@ -957,6 +957,8 @@ void said(const std::wstring& text) {
     const std::lock_guard lock(g_screen);
     g_menu.said(text);
 }
+
+bool smooth_motion() { return g_cfg.smooth; }
 
 Quick quick_asked() {
     const std::lock_guard lock(g_screen);

@@ -314,6 +314,7 @@ int main(int argc, char** argv) {
     CHECK(odd.fullscreen == Config{}.fullscreen && odd.windowW == 640 && odd.textSize == 1 && odd.crt == Crt::Off);
     check_text_places();
     check_text_presence();
+    CHECK(!parse_config("").smooth && parse_config("smooth_motion=1").smooth);
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     check_filters();
     std::puts("ok");

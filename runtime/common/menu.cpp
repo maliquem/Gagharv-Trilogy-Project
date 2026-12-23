@@ -33,10 +33,10 @@ constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
 constexpr int kLayerRow = 7;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
 // Only what changes the picture of the game. A setting changed later leaves the others alone.
-constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText; } kProfiles[] = {
-    {L"Original", LayerFilter::Same, LayerFilter::Same, false},
-    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true},
-    {L"Light", LayerFilter::Same, LayerFilter::Same, true},
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText, smooth; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
+    {L"Light", LayerFilter::Same, LayerFilter::Same, true, false},
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
@@ -65,7 +65,7 @@ constexpr const wchar_t* kOldTv[] = {
     L"Reset this page",
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
-constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key"};
+constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key", L"Smooth motion"};
 constexpr const wchar_t* kAutosave = L"Automatic save when you change maps";
 constexpr const wchar_t* kResetControls = L"Reset the controls";
 
@@ -158,7 +158,7 @@ int Menu::row_count() const {
         case Color: return static_cast<int>(std::size(kColor));
         case OldTv: return static_cast<int>(std::size(kOldTv));
         case Text: return static_cast<int>(std::size(kText));
-        case Play: return static_cast<int>(std::size(kPlay));
+        case Play: return static_cast<int>(std::size(kPlay)) - !m_can.smooth;
         case Saves: return 1 + static_cast<int>(m_saves.size());
         case History: return 1;
         default: return kActionCount + 1;
@@ -262,7 +262,7 @@ int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
     if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
-    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && m_cfg.hdText == kProfiles[i].hdText) return i;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && m_cfg.hdText == kProfiles[i].hdText && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth)) return i;
     return -1;
 }
 
@@ -292,7 +292,7 @@ std::wstring Menu::value(int row) const {
     if (m_tab == Color && row == 0) return on(m_cfg.color);
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
-    if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : m_cfg.fastHold ? L"While held" : L"On and off";
+    if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : row == 2 ? on(m_cfg.smooth) : m_cfg.fastHold ? L"While held" : L"On and off";
     if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : kTubes[static_cast<int>(m_cfg.crt) - 1].name;
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
@@ -334,6 +334,7 @@ bool Menu::step(int row, int dir) {
     }
     if (m_tab == Play) {
         if (row == 0) m_cfg.fastSpeed = 5 - m_cfg.fastSpeed;
+        else if (row == 2) m_cfg.smooth = !m_cfg.smooth;
         else m_cfg.fastHold = !m_cfg.fastHold;
         return true;
     }
@@ -353,6 +354,7 @@ bool Menu::step(int row, int dir) {
             const Config fresh;
             m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
             m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter; m_cfg.hdText = p.hdText;
+            if (m_can.smooth) m_cfg.smooth = p.smooth;
             break;
         }
         case 1: m_cfg.fullscreen = !m_cfg.fullscreen; break;
