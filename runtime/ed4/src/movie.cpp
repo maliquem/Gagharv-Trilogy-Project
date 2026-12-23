@@ -228,7 +228,7 @@ void* __cdecl create(const Screen*, const char* file, bool) {
         }
         close();
     }
-    RuntimeLogger::instance().logf("Video %s: not shown", file);
+    RuntimeLogger::instance().logf("Video %s: not shown", wide_to_utf8(disc::real_path(file)).c_str());
     return nullptr;                      // the game goes on without it
 }
 

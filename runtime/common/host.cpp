@@ -882,26 +882,28 @@ MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, 
     if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
     auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
     const LPCSTR asked = open->lpstrElementName;
+    const std::wstring file = disc::real_path(asked);
     char path[MAX_PATH] = {};
-    WideCharToMultiByte(CP_ACP, 0, disc::real_path(asked).c_str(), -1, path, sizeof(path), nullptr, nullptr);
+    WideCharToMultiByte(CP_ACP, 0, file.c_str(), -1, path, sizeof(path), nullptr, nullptr);
     open->lpstrElementName = path;
     const MCIERROR r = real(id, msg, flags, p);
     open->lpstrElementName = asked;
-    RuntimeLogger::instance().logf("MCI: %s -> %lu", path, static_cast<unsigned long>(r));
+    RuntimeLogger::instance().logf("MCI: %s -> %lu", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
 
 HRESULT WINAPI Hook_AVIFileOpenA(void** out, LPCSTR name, UINT mode, LPCLSID handler) {
     static const auto real = reinterpret_cast<HRESULT(WINAPI*)(void**, LPCWSTR, UINT, LPCLSID)>(reinterpret_cast<void*>(GetProcAddress(LoadLibraryW(L"avifil32.dll"), "AVIFileOpenW")));
-    const HRESULT r = real(out, disc::real_path(name).c_str(), mode, handler);
-    RuntimeLogger::instance().logf("AVI: %s -> 0x%08lX", name, static_cast<unsigned long>(r));
+    const std::wstring file = disc::real_path(name);
+    const HRESULT r = real(out, file.c_str(), mode, handler);
+    RuntimeLogger::instance().logf("AVI: %s -> 0x%08lX", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
 
 HANDLE WINAPI Hook_CreateFileA(LPCSTR path, DWORD access, DWORD share, LPSECURITY_ATTRIBUTES sa, DWORD how, DWORD flags, HANDLE model) {
     const HANDLE h = disc::OpenFile(path, access, share, sa, how, flags, model);
-    if (g_headless && (access & GENERIC_WRITE)) RuntimeLogger::instance().logf("Writes: %s", path); // the tests check nothing goes outside the folder
-    if (g_headless && h == INVALID_HANDLE_VALUE) RuntimeLogger::instance().logf("Not found: %s", path);
+    if (g_headless && (access & GENERIC_WRITE)) RuntimeLogger::instance().logf("Writes: %s", wide_to_utf8(disc::real_path(path)).c_str()); // the tests check nothing goes outside the folder
+    if (g_headless && h == INVALID_HANDLE_VALUE) RuntimeLogger::instance().logf("Not found: %s", wide_to_utf8(disc::real_path(path)).c_str());
     return h;
 }
 
