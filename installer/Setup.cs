@@ -26,7 +26,7 @@ class Entry { public char Kind; public string Path, Old = "-", New = "-"; }
 
 class Journal
 {
-    public string State = "", Version = "";          // "installing", "installed" ou "" (nada nosso aqui)
+    public string State = "", Version = "", Game = "";          // State: "installing", "installed" ou "" (nada nosso aqui). Game vazio: anotado antes de haver este campo
     public List<Entry> All = new List<Entry>();
     readonly string file;
 
@@ -38,12 +38,13 @@ class Journal
         foreach (var line in File.ReadAllLines(file))
         {
             var f = line.Split('\t');
-            if (f.Length == 3 && f[0] == "state") { State = f[1]; Version = f[2]; continue; }
+            if ((f.Length == 3 || f.Length == 4) && f[0] == "state") { State = f[1]; Version = f[2]; Game = f.Length == 4 ? f[3] : ""; continue; }
             if (f.Length != 5 || f[4] != "." || f[0].Length != 1 || f[1].Contains("..") || Path.IsPathRooted(f[1])) continue;   // linha cortada
             All.Add(new Entry { Kind = f[0][0], Path = f[1], Old = f[2], New = f[3] });
         }
     }
 
+    public bool Alien(string id) { return Game != "" && Game != id; }
     public IEnumerable<Entry> Of(string kinds) { return All.Where(e => kinds.IndexOf(e.Kind) >= 0); }
 
     static string Line(Entry e) { return e.Kind + "\t" + e.Path + "\t" + e.Old + "\t" + e.New + "\t.\r\n"; }
@@ -53,7 +54,7 @@ class Journal
     {
         using (var f = new FileStream(file + ".new", FileMode.Create))
         {
-            var b = Encoding.UTF8.GetBytes("state\t" + State + "\t" + Version + "\r\n" + string.Concat(All.Select(Line)));
+            var b = Encoding.UTF8.GetBytes("state\t" + State + "\t" + Version + (Game == "" ? "" : "\t" + Game) + "\r\n" + string.Concat(All.Select(Line)));
             f.Write(b, 0, b.Length);
             f.Flush(true);
         }
@@ -352,11 +353,12 @@ class Game
 
     // ---------------------------------------------------------------- situação
     // "none": nenhuma pasta escolhida. "fresh": pasta vazia, o jogo sai do disco. "missing": outra coisa ali. "version", "original", "interrupted",
-    // "other" (outra versão da tradução) ou "installed".
+    // "other" (outra versão da tradução), "alien" (outro jogo da trilogia) ou "installed".
     public string Status(string dir)
     {
         if (dir == "") return "none";
         var j = new Journal(dir);
+        if (j.Alien(Id)) return "alien";
         if (j.State == "installing") return "interrupted";
         if (!File.Exists(Files.At(dir, exe)))
             return j.State == "" && (!Directory.Exists(dir) || Directory.EnumerateFileSystemEntries(dir).All(p => Path.GetFileName(p) == Files.Home)) ? "fresh" : "missing";
@@ -398,6 +400,7 @@ class Game
     {
         var bad = new List<string>();
         var j = new Journal(dir);
+        if (j.Alien(Id)) throw new PatchError("alien");
         if (j.State != "installed") throw new PatchError(j.State == "" ? "nothing" : "interrupted");
         int k = 0;
         foreach (var e in j.All)
@@ -494,7 +497,7 @@ class Game
         dir = Path.GetFullPath(dir);
         Notes.Clear();
         string status = Status(dir);
-        if (status == "missing" || status == "version") throw new PatchError(status, exe);
+        if (status == "missing" || status == "version" || status == "alien") throw new PatchError(status, exe);
         bool made = !Directory.Exists(dir);
         try { using (Lock(dir)) InstallLocked(dir, disc, status == "fresh"); }
         finally
@@ -516,6 +519,7 @@ class Game
         Files.DeleteDir(Path.Combine(dir, Files.Home, "new"));
         var j = new Journal(dir);
         bool first = j.State == "";
+        j.Game = Id;
         var known = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         var import = new List<string[]>();                                           // B e D: caminho, caminho no disco, soma, tamanho
         if (fresh || j.Of("B").Any()) import.AddRange(Of("B").Where(i => !File.Exists(Files.At(dir, i[1])) && !File.Exists(Files.Backup(dir, i[1]))));
@@ -708,6 +712,7 @@ class Game
         dir = Path.GetFullPath(dir);
         Notes.Clear();
         if (!HasPatch(dir)) throw new PatchError("nothing");
+        if (new Journal(dir).Alien(Id)) throw new PatchError("alien");
         try
         {
             using (Lock(dir))
@@ -868,6 +873,7 @@ static class T
         { "missing", new[] { "This folder has other things in it, but not {0}. Choose the folder of the game, or an empty one.",
                              "Esta pasta tem outras coisas, mas não tem {0}. Escolha a pasta do jogo, ou uma vazia." } },
         { "version", new[] { "This version of the game is not known to the installer. Nothing was changed.", "O instalador não conhece esta versão do jogo. Nada foi alterado." } },
+        { "alien", new[] { "This folder is of another game of the trilogy. Choose the folder of this one.", "Esta pasta é de outro jogo da trilogia. Escolha a pasta deste." } },
         { "original", new[] { "Original game, ready to install. With the ISO file or the DVD, the game no longer asks for the disc.",
                               "Jogo original, pronto para instalar. Com o arquivo ISO ou o DVD, o jogo para de pedir o disco." } },
         { "installed", new[] { "The English version is installed.", "A versão em inglês está instalada." } },
@@ -933,8 +939,8 @@ class Card
     public bool Can(string what)
     {
         if (!On.Checked) return false;
-        if (what == "install") return Status == "fresh" ? Disc != "" : Status != "none" && Status != "missing" && Status != "version";
-        return Game.HasPatch(Dir.Text) && (what == "remove" || Status != "interrupted");       // remover, mesmo que outro programa tenha trocado o jogo depois
+        if (what == "install") return Status == "fresh" ? Disc != "" : Status != "none" && Status != "missing" && Status != "version" && Status != "alien";
+        return Game.HasPatch(Dir.Text) && Status != "alien" && (what == "remove" || Status != "interrupted");       // remover, mesmo que outro programa tenha trocado o jogo depois
     }
 
     public void Look() { try { Status = Game.Status(Dir.Text); } catch (Exception e) { Status = "missing"; Text = Game.Reason(e); Failed = true; } }

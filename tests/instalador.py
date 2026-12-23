@@ -318,7 +318,16 @@ def disco(clean):
     say("pasta nova, retomada que falha: a pasta volta a ficar vazia. " + text)
     stop("copy", "/install", "/game", GAME, "/disc", ISO, where=NEW)
     assert "não está instalado" in setup("/install", "/game", GAME, ok=False, where=NEW)
+    other, journal, before = next(g for g in pacote.GAMES if g != GAME), NEW / "gagharv_patch/journal.txt", tree(NEW)
+    for what in ("/install", "/verify", "/remove"):
+        assert "outro jogo" in setup(what, "/game", other, "/disc", ISO, ok=False, where=NEW)
+    assert tree(NEW) == before
+    state, rest = journal.read_bytes().split(b"\r\n", 1)
+    assert state.endswith(b"\t" + GAME.encode()), state
+    journal.write_bytes(state.rsplit(b"\t", 1)[0] + b"\r\n" + rest)                  # como os instaladores de antes anotavam
+    say("pasta de um jogo pela metade: o outro jogo não instala, não confere e não remove ali; anotação sem o nome do jogo continua valendo")
     stop("disc", "/install", "/game", GAME, "/disc", ISO, where=NEW)
+    assert journal.read_bytes().split(b"\r\n", 1)[0] == state
     stop("swap", "/install", "/game", GAME, "/disc", ISO, where=NEW)
     text = setup("/install", "/game", GAME, where=NEW)
     same(want, "do ISO", ours=True, where=NEW)
