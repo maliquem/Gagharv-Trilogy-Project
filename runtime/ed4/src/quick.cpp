@@ -9,6 +9,7 @@
 #include "seal.h"
 
 #include <algorithm>
+#include <atomic>
 #include <cerrno>
 #include <cstdio>
 #include <cstring>
@@ -36,6 +37,7 @@ constexpr size_t kAutoSize = 0x20000;                    // of an automatic save
 Quick g_asked = Quick::None;
 bool g_arriving = false, g_save = false;                 // the player came to another map; and now can walk there
 bool g_inMenu = false, g_inTitle = false;
+std::atomic<bool> g_hurry = false;                       // the window's thread asks too, when it draws again a picture of the game
 bool g_ours = false, g_saved = false, g_whole = false;   // the next file is ours; the game got to the end of it; all of it is on the disc
 
 void __fastcall path_of(void* world, void*, char* path, int number) {
@@ -148,6 +150,7 @@ void __fastcall new_map(void* world, void*, int map, int entry) {
 
 void __fastcall title(void* screen) {
     g_inTitle = true;
+    g_hurry = false;                                     // the title does not ask in_time() of motion.cpp
     fn<void(__thiscall*)(void*)>(kTitle)(screen);
     g_inTitle = false;
 }
@@ -174,12 +177,14 @@ std::wstring save_folder() {
 }
 
 // In a battle, or while something said is in the box of the talks. No scene here waits for a piece of music to end.
-bool may_hurry() {
+void note_hurry() {
     const uint8_t* const lists = var<uint8_t*>(kLists), * const world = var<uint8_t*>(kWorld);
-    if (movie_showing() || g_inMenu || g_inTitle || !lists || !world || *reinterpret_cast<const int*>(lists + 0x18) > 0) return false;
+    if (g_inMenu || g_inTitle || !lists || !world || *reinterpret_cast<const int*>(lists + 0x18) > 0) return void(g_hurry = false);
     const uint8_t* const box = *reinterpret_cast<const uint8_t* const*>(world + 0x3CA0);
-    return var<void*>(kBattle) || (box && *reinterpret_cast<const int*>(box + 4) == 1 && *reinterpret_cast<void* const*>(box + 0x178));
+    g_hurry = var<void*>(kBattle) || (box && *reinterpret_cast<const int*>(box + 4) == 1 && *reinterpret_cast<void* const*>(box + 0x178));
 }
+
+bool may_hurry() { return g_hurry && !movie_showing(); }
 
 bool quick_matches() {
     return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&

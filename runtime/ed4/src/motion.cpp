@@ -7,6 +7,7 @@
 #include "code_patch.h"
 #include "host.h"
 #include "pace.h"
+#include "quick.h"
 
 #include <windows.h>
 
@@ -44,6 +45,7 @@ int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) 
 }
 
 int __cdecl in_time(void*, DWORD, uint32_t time, uint32_t, bool) {
+    note_hurry();
     return g_pace.in_time(now(), time);
 }
 
