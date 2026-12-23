@@ -89,7 +89,7 @@ Config parse_config(const std::string& text) {
 
 std::string config_text(const Config& c) {
     std::ostringstream o;
-    o << "; " << kGameTitle << ". Everything here is in the settings menu of the game (Home" << (gag_common::g_secondMenuKey ? " or F1" : "") << ").\n\n"
+    o << "; " << kGameTitle << ". The settings menu of the game (Home" << (gag_common::g_secondMenuKey ? " or F1" : "") << ") changes all of this but the font and the folder of the disc.\n\n"
       << "[screen]\n"
       << "fullscreen=" << c.fullscreen << "\nwindow_width=" << c.windowW << "\nwindow_height=" << c.windowH
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
