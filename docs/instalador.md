@@ -37,7 +37,7 @@
 - Falha ou janela fechada no meio: desfaz. Programa encerrado: Instalar termina, Remover desfaz.
 - Atualização que falha: volta ao jogo original em japonês, não à versão anterior.
 - Remover: devolve os originais e tira o dado do disco. O jogo instalado a partir do disco fica, em japonês.
-- Remover pergunta de saves automáticos, rápidos e ajustes; normal é "não". Registro (`gagharv_runtime.log`) sai sempre. Saves do jogo e fotos nunca saem.
+- Remover pergunta de saves automáticos, rápidos e ajustes; normal é "não". Registros (`gagharv_runtime.log`, `gagharv_crash.log`) saem sempre. Saves do jogo e fotos nunca saem.
 - Administrador: o programa não pede. Se a pasta não deixa, avisa e nada muda.
 
 ## Vídeo do ed4

@@ -716,7 +716,7 @@ class Game
                 j.State = "installing";
                 j.Write();
                 if (purge) foreach (var f in ModFiles(dir).ToList()) Files.Delete(f);
-                foreach (var f in new[] { "gagharv_runtime.log", "gagharv_runtime.log.old" }) Files.Delete(Files.At(dir, f));   // só registro
+                foreach (var f in new[] { "gagharv_runtime.log", "gagharv_runtime.log.old", "gagharv_crash.log" }) Files.Delete(Files.At(dir, f));   // só registro
                 Undo(dir, j);
             }
         }

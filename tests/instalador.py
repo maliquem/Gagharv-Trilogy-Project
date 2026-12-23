@@ -152,7 +152,7 @@ def basico(clean):
     same(want, "de volta à primeira", ours=True)
     say("atualiza por cima sem pedir o disco, e volta: cada versão exata, sem sobra da outra")
 
-    put({**mod, DIR / "gagharv_runtime.log": b"log", DIR / "photos/foto.png": b"foto"})
+    put({**mod, DIR / "gagharv_runtime.log": b"log", DIR / "gagharv_crash.log": b"queda", DIR / "photos/foto.png": b"foto"})
     setup("/remove")
     kept = with_dirs({**clean, "photos/foto.png": pacote.sha(b"foto")})
     same({**kept, "gagharv_runtime.ini": pacote.sha(b"ajuste"), "gagharv_options.ini": pacote.sha(b"opcao")}, "removido", fresh=True)
