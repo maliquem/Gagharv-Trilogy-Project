@@ -13,6 +13,7 @@
 #include <cstddef>
 #include <cstdlib>
 #include <cstring>
+#include <iterator>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -37,12 +38,14 @@ constexpr uint32_t kText = 0x456B20, kTextEntries[] = {0x4AD92C, 0x4AD934}, kTex
 constexpr uint32_t kJapanese = 0x456570, kFading = 0x457570; // one Japanese letter; the same, bit by bit. Each after its kTextEntries
 constexpr uint32_t kLetter = 0x456810, kLetterCalls[] = {0x456CA8, 0x456D07, 0x456D66, 0x456DC9, 0x456E2D, 0x456E8A, 0x456EBC, 0x456F78, 0x456FEC, 0x45725B, 0x4572C1};
 constexpr uint32_t kOne = 0x4571A0, kSpokenCall = 0x46781E; // the next letter of a text; of what is said, which shows bit by bit
+constexpr uint32_t kLabels = 0x4970A0, kLabelsCalls[] = {0x497403, 0x49766C}; // "LV.", "HP." and "MP." of one person of the panel, which are pictures
 constexpr uint32_t kCaption = 0x4577D0, kCaptionCalls[] = {0x466E20, 0x466E84}; // a line that fades in
 
 constexpr uint32_t kBox = 0x6B9820;                      // the window of what is said
 constexpr uint32_t kNames[] = {0x467B42, 0x467CB7}, kInserts[] = {0x467675, 0x4676DC}; // where kText goes back to: who says it; a name or a number inside it
 
 constexpr int kRaise = 3;
+constexpr wchar_t kHyphen = 0x2010;                      // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
 
 bool g_western = false;                                  // the text being written has no Japanese
 
@@ -137,7 +140,8 @@ uint8_t* __fastcall draw_letter(Pen* pen, void*, uint8_t* to, int pitch, int c, 
     c &= 0xFF;
     if (g_inserting && c < 0x7F) g_inserted += static_cast<wchar_t>(c);
     const bool small = pen->kana == kSmall;              // only the life of the enemies: as large as the rest, where it is
-    return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? c : 0, 8, small ? kRaise : 0, color, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
+    const wchar_t letter = c == '-' && hd::has_letter(kHyphen) ? kHyphen : c;
+    return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? letter : 0, 8, small ? kRaise : 0, color, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
 }
 
 template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* c, int color) {
@@ -195,13 +199,44 @@ uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const u
     return end;
 }
 
+void __cdecl draw_labels(int left, int top) {
+    struct Label { const wchar_t* text; int x, y; int8_t cuts[4]; }; // where each letter starts, and the last one ends
+    constexpr Label kAll[] = {{L"LV.", 0x74, 0, {4, 11, 18, 22}}, {L"HP.", -8, 16, {4, 12, 20, 24}}, {L"MP.", 0x48, 16, {3, 13, 21, 25}}};
+    constexpr int kW = 32, kH = 16, kFrom = 4, kSmall = 11; // the letters are small ones, at the foot of a line of 16
+    const int pitch = var<int>(0x6BB708);
+    uint8_t* const surface = var<uint8_t*>(0x6BB76C);
+    const auto draw = [&] { fn<void(__cdecl*)(int, int)>(kLabels)(left, top); };
+    int x = 0, y = 0;
+    if (!surface || !on_surface(surface + top * pitch + left, pitch, x, y)) return draw();
+    static uint8_t cells[std::size(kAll)][2][kH][kW];    // before and after
+    const auto rows = [&](const Label& l, auto each) { for (int i = 0; i < kH; ++i) each(i, surface + (top + l.y + i) * pitch + left + l.x); };
+    for (size_t n = 0; n < std::size(kAll); ++n) rows(kAll[n], [&](int i, uint8_t* row) { std::memcpy(cells[n][0][i], row, kW); });
+    draw();
+    for (size_t n = 0; n < std::size(kAll); ++n) rows(kAll[n], [&](int i, uint8_t* row) { std::memcpy(cells[n][1][i], row, kW), std::memcpy(row, cells[n][0][i], kW); });
+    for (size_t n = 0; n < std::size(kAll); ++n) {
+        const Label& l = kAll[n];
+        if (!std::memcmp(cells[n][0], cells[n][1], sizeof(cells[n][0]))) continue; // it was already there
+        hd::begin(Align::Columns);
+        for (int k = 0; k < 3; ++k) {
+            const int from = l.cuts[k], w = l.cuts[k + 1] - from;
+            hd::before({surface, pitch, 1}, left + l.x + from, top + l.y + kFrom, w, kSmall);
+            rows(l, [&](int i, uint8_t* row) { std::memcpy(row + from, cells[n][1][i] + from, w); });
+            hd::after({surface, pitch, 1}, l.text[k]);
+        }
+        hd::end();
+    }
+}
+
 } // namespace
+
+std::wstring text_of(const uint8_t* text) { return plain(text); }
 
 bool text_matches() {
     for (const uint32_t entry : kTextEntries) if (var<uint32_t>(entry) != kText) return false;
     for (const uint32_t call : kTextCalls) if (!is_call(call, kText)) return false;
     for (const uint32_t call : kLetterCalls) if (!is_call(call, kLetter)) return false;
     for (const uint32_t call : kCaptionCalls) if (!is_call(call, kCaption)) return false;
+    for (const uint32_t call : kLabelsCalls) if (!is_call(call, kLabels)) return false;
     return var<uint32_t>(kTextEntries[0] + 4) == kJapanese && var<uint32_t>(kTextEntries[1] + 4) == kFading && is_call(kSpokenCall, kOne) && has_bytes(kNames[0] - 2, {0xFF, 0x12}) && has_bytes(kNames[1] - 2, {0xFF, 0x12}) && has_bytes(kInserts[0] - 2, {0xFF, 0x10}) && has_bytes(kInserts[1] - 2, {0xFF, 0x12}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56}) && has_bytes(kLetter, {0x55, 0x8B, 0xEC, 0x51, 0x8B, 0x51}) &&
            has_bytes(kOne, {0x83, 0xEC, 0x08, 0x8B, 0x41, 0x0C}) && has_bytes(kCaption, {0x53, 0x56, 0x8B, 0xF1, 0x8B, 0x44}) && has_bytes(kJapanese, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x60}) && has_bytes(kFading, {0x83, 0xEC, 0x7C, 0x53, 0x55});
 }
@@ -213,6 +248,7 @@ void watch_text() {
     for (const uint32_t call : kTextCalls) patch_call(call, draw_text);
     for (const uint32_t call : kLetterCalls) patch_call(call, draw_letter);
     for (const uint32_t call : kCaptionCalls) patch_call(call, draw_caption);
+    for (const uint32_t call : kLabelsCalls) patch_call(call, draw_labels);
     patch_call(kSpokenCall, draw_spoken);
 }
 
