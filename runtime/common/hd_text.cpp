@@ -41,14 +41,16 @@ std::list<Letter>& g_letters = *new std::list<Letter>;
 struct Drawn { std::shared_ptr<Sprite> sprite; int left, top; unsigned used; };
 using Kind = std::tuple<wchar_t, int, int, uint32_t, uint32_t>;
 std::map<Kind, Drawn>& g_sprites = *new std::map<Kind, Drawn>;
-unsigned g_frame = 0, g_line = 0;
+unsigned g_frame = 0, g_lines = 0;
 
 Look g_look;
 Align g_align = Align::Columns;
 std::wstring g_ahead;
 float g_right = 0;
+bool g_whole = false;
 std::vector<Letter> g_text;                             // between begin and end
-Pen g_pen;
+Pen g_pen;                                              // of the sentence that comes in parts
+unsigned g_line = 0;                                    // the one it writes
 int g_penX = 0, g_penY = 0;                             // the column after the last letter of the sentence
 
 HDC memory_dc() {
@@ -243,10 +245,11 @@ bool has_letter(wchar_t c) {
     return it->second;
 }
 
-void begin(Align align, const std::wstring& ahead, float right) {
+void begin(Align align, const std::wstring& ahead, float right, bool whole) {
     g_align = align;
     g_right = right;
     g_ahead = ahead;
+    g_whole = whole;
     g_text.clear();
 }
 
@@ -270,14 +273,19 @@ void forget(int x, int y, int w, int h) {
 }
 
 void end() {
+    Pen own;
+    unsigned ownLine = 0;
+    Pen& pen = g_whole ? own : g_pen;
+    unsigned& number = g_whole ? ownLine : g_line;
     for (size_t i = 0; i < g_text.size();) {
         std::vector<Letter*> line{&g_text[i]};
         while (++i < g_text.size() && g_text[i].y == line[0]->y && g_text[i].x == line.back()->x + line.back()->step) line.push_back(&g_text[i]);
-        if (g_align != Align::Flow || line[0]->x != g_penX || line[0]->y != g_penY) g_pen = {}, ++g_line;
-        for (Letter* l : line) l->line = g_line;
+        if (g_whole || g_align != Align::Flow || line[0]->x != g_penX || line[0]->y != g_penY) pen = {}, number = ++g_lines;
+        for (Letter* l : line) l->line = number;
         // Lines of dashes stand for something missing: longer ones, that nearly touch as in the game.
         if (g_align != Align::Flow) for (size_t k = 1; k < line.size(); ++k) if (line[k]->code == L'-' && (line[k - 1]->code == L'-' || line[k - 1]->code == kDash)) line[k - 1]->code = line[k]->code = kDash;
-        place_line(line, g_pen, i == g_text.size() ? g_ahead : L"", g_right);
+        place_line(line, pen, i == g_text.size() ? g_ahead : L"", g_right);
+        if (g_whole) continue;
         g_penX = line.back()->x + line.back()->step;
         g_penY = line[0]->y;
     }

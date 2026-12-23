@@ -88,7 +88,7 @@ void __fastcall draw_letter(Font* font, void*, const Locked* to, int x, int y, i
 }
 
 template <Align kAlign> void __fastcall draw_plain(Font* font, void*, const Locked* to, int x, int y, int color, const uint8_t* text) {
-    hd::begin(kAlign, {}, room(kAlign, *to, x, y));
+    hd::begin(kAlign, {}, room(kAlign, *to, x, y), true);
     while (*text) {
         const int code = take(text);
         draw_letter(font, nullptr, to, x, y, color, code);
@@ -109,7 +109,7 @@ const uint8_t* __fastcall step(Pen* pen, void*, const Locked* to, const uint8_t*
 }
 
 template <Align kAlign, bool kNext = false> void __fastcall draw_whole(Pen* pen, void*, const Locked* to, const uint8_t* text) {
-    hd::begin(kAlign, kNext ? L"0" : L"", room(kAlign, *to, pen->x, pen->y));
+    hd::begin(kAlign, kNext ? L"0" : L"", room(kAlign, *to, pen->x, pen->y), true);
     fn<void(__thiscall*)(Pen*, const Locked*, const uint8_t*)>(kWhole)(pen, to, text);
     hd::end();
 }

@@ -57,7 +57,8 @@ struct Ramp { uint16_t top, bottom; };                  // letters that go from 
 
 // begin, then before and after for each letter (spaces too), then end. The letters of a text that is not on the picture, or that the font does
 // not have, are not to be told: they stay as the game draws them. step: how far the next letter is, when its place starts inside this one.
-void begin(Align align, const std::wstring& ahead = {}, float right = 0);
+// whole: it is not a part of the sentence that comes letter by letter, which goes on after it as if it were not there.
+void begin(Align align, const std::wstring& ahead = {}, float right = 0, bool whole = false);
 void before(const Picture& p, int x, int y, int w, int h, int step = 0);
 void after(const Picture& p, wchar_t letter, const Ramp* ramp = nullptr);
 void forget(int x, int y, int w, int h);                // the game wrote there something that stays as it is
