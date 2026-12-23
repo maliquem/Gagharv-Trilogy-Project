@@ -313,6 +313,12 @@ Placement place_picture(int frameW, int outW, int outH, bool whole, SIZE points,
     return p;
 }
 
+SIZE film_size(int w, int h, float aspect) {
+    const int tall = h < 240 ? 480 : h;
+    const SIZE s{std::max<LONG>(w, std::lround(tall * aspect)), std::max<LONG>(tall, std::lround(w / aspect))};
+    return s;
+}
+
 POINT to_picture(const Placement& p, int x, int y) { // from the middle of the window's point
     return {static_cast<LONG>(std::floor((x + 0.5f - p.x) / p.w * p.srcW + p.srcX)), static_cast<LONG>(std::floor((y + 0.5f - p.y) / p.h * 480))};
 }
@@ -452,7 +458,9 @@ void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty)
     if (!m_gpu || dirty.right <= dirty.left) return;
     auto& g = *m_gpu;
     RECT part = dirty;
-    if (!g.layer) {
+    if (!g.layer || w != m_layerW || h != m_layerH) {
+        g.layerView.Reset();
+        g.layer.Reset();
         const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
         if (FAILED(g.device->CreateTexture2D(&td, nullptr, &g.layer)) || FAILED(g.device->CreateShaderResourceView(g.layer.Get(), nullptr, &g.layerView))) return;
         part = {0, 0, w, h};

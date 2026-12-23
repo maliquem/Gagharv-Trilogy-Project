@@ -1,5 +1,5 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7), histórico de falas (D7) e salvamento rápido (D3). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7), histórico de falas (D7), salvamento rápido (D3) e vídeos (F3). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
 Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; depois o 4º item da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
@@ -13,8 +13,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - Título, narração, primeira fala, controle do personagem, casa, menu, gravação e carregamento: vistos em foto no original.
 - Vila e saída do mapa: vistas na cópia com texto trocado. Loja, campo (Sheep Road) e batalha: vistos na cópia em inglês.
 - 640x480, 16 bits (RGB565). O jogo confere os bits da área de trabalho em 0x4A20E8; a DLL responde.
-- DirectDraw vem de import normal de `DLLDV\WIN565.DLL`. `CoCreateInstance` só serve aos vídeos (AMMultiMediaStream).
-- Os vídeos são recusados pela DLL nesta fase: o jogo pula e segue.
+- DirectDraw vem de import normal de `DLLDV\WIN565.DLL`. `CoCreateInstance` só serve aos vídeos (AMMultiMediaStream), que a DLL substitui (seção 2.6).
 - Trava de velocidade: `Flip` espera por timeGetTime; `FrameRate` do registro em 1/256 de 1/60 s.
 - Mapa: anel de 33 x 21 blocos de 16 px (528x336), laço em 0x485360, um bloco em 0x485060.
 - Cenário além da tela: 1 bloco de 16 px em cada direção, só para rolar. Em volta da janela há moldura pintada.
@@ -82,13 +81,35 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - Teste de 2026-12-23, filtros FSR 1 no cenário e na interface e texto em HD: a loja aberta e fechada 40 vezes por rodada, com foto na abertura, ao fechar e na abertura seguinte (120 fotos).
 - Resultado: 2 rodadas, 80 aberturas e 240 fotos, nenhuma queda e nenhuma foto com filtro saindo sem filtro. A causa das 2 quedas continua sem prova; a troca da foto para a linha do desenho é a explicação provável.
 
+## 2.6 Vídeos (`runtime/ed4/src/movie.cpp`)
+- São três, em `LIB`: `LOGO.avi` ao abrir; `ED4OP1.avi` e `ED4OP2.avi` em "New Game", um depois do outro.
+- Vídeo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, mesmo nome e lugar do original. A DLL procura primeiro ali e depois em `ED4_XP\LIB\` do disco.
+- O jogo chama seis funções da DLL de desenho pela tabela 0x1D24F50 a 0x1D24F64 (criar, soltar, desenhar, tocar, parar, volume). A DLL põe as dela no lugar; o laço do jogo (0x45CBD0) continua o mesmo.
+- Decodificação: DirectShow do Windows (SampleGrabber e Null Renderer). Nada foi instalado nem baixado.
+- Ritmo: "desenhar" espera a próxima imagem na hora dela, pelo relógio do som; espera no máximo 50 ms, então o jogo nunca fica preso ali.
+- Imagem: entra no lugar do quadro do jogo, na altura da tela e na proporção dela, com preto em volta. O original a punha em 544x320 no meio de 640x480.
+- Vídeo com menos de 240 linhas (LOGO) fica pequeno no meio, como no original.
+- LOGO sai com 208 colunas em vez de 200: é a largura do decodificador, e as 8 a mais são pretas.
+- Pular: as mesmas teclas do jogo ([0x1D22874], bit 2): Enter, Espaço, Esc, Shift, 0 e Enter do teclado numérico, e os botões do mouse. Cada toque pula um vídeo.
+- Ao pular, o jogo escurece em 32 passos (0x45CD50); a DLL escurece a imagem e abaixa o som juntos.
+- Volume: o da música do jogo (0x1D22C34), em decibéis como no original.
+- Vídeo ausente ou estragado: linha "Video ...: not shown" no registro, e o jogo segue sem ele.
+- Registro ao fechar cada vídeo: imagens mostradas e perdidas, segundos de vídeo e de relógio, atraso da imagem em relação ao som.
+- Medido em 1920x1080, vídeos inteiros: LOGO 5,27 s em 5,31 s; OP1 170,00 s em 170,04 s; OP2 123,27 s em 123,30 s. Atraso médio de 1,0 a 2,3 ms, máximo de 33,3 ms. São 30 imagens por segundo.
+- Esse atraso não inclui o da placa de som nem o do desenho na tela.
+- Visto em foto: 1920x1080, 2560x1440, 3840x2160 e 1024x768 (simuladas); inglês nos textos do OP1; menu do mod aberto, perda de foco e F11 no meio; X da janela no meio (saiu com código 0).
+- Pular visto com Enter, Espaço, Esc, clique e controle simulado (A no LOGO e no OP1, B no OP2).
+- Imagens perdidas: 0 a 5 por vídeo fora do escurecimento, estimado de uma rodada sem fotos no meio; cerca de 17 no escurecimento, em que o jogo só dá 32 passos. Atraso máximo nessa rodada: 60,4 ms.
+- Não visto: som ouvido por alguém, janela visível, controle real, filtros e TV antiga por cima do vídeo, volume mudado no jogo.
+- III e V: os vídeos do V (`.mmv`) são desenhados pelo próprio jogo e aparecem com o mod (visto o começo da abertura); o III não tem arquivo de vídeo. Nada a consertar neles.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-23. D9 e os testes de percurso (F2) dependem dele.
 - 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; falta a escolha da fonte por ela.
 - 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
 - Tela larga: o anel de 33 x 21 blocos tem de crescer (limites em 0x485360) junto com a imagem do mapa. A moldura e o painel têm de ser reposicionados.
-- Vídeos: tocar por outro caminho e desenhar no quadro da DLL.
+- Vídeos (F3): feito em 2026-12-23.
 - Por último: controle real, menu com a cara do jogo (D5), manual.
 
 ## 4. Régua (`C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`)
@@ -147,9 +168,9 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 | E5 | não provado | o X da janela encerrou com código 0, com o menu do mod aberto ou fechado; Alt+F4 e saída pelo menu do jogo não testados | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; loja e batalha abertas; falta vídeo (recusado) | alta |
+| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; loja e batalha abertas; os três vídeos inteiros, até a primeira fala da história | alta |
 | F2 | não | sem saves de meio e fim | média |
-| F3 | não | vídeos recusados pela DLL; precisam de outro caminho | alta |
+| F3 | não provado | os três vídeos tocam inteiros, no tempo certo, e podem ser pulados (seção 2.6); falta ouvir o som, janela visível e controle real | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
 | G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
 | G3 | não | manual não escrito | baixa |

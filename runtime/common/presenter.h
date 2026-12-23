@@ -23,6 +23,8 @@ Placement place_picture(int frameW, int outW, int outH, bool whole = false, SIZE
 // pixel: width of a point of the picture divided by its height. 1 for square ones; 320x200 on a 4:3 screen has 5/6: all points
 // stay equal, and the shape is the nearest one can get (320x200: 5x6 is exact, 4x5 at 1080 lines is 4% narrow).
 SIZE whole_steps(int w, int h, int outW, int outH, float pixel = 1);
+// The size of the picture of a video of w x h points with the black around it that gives it this shape. A small one, as a logo, stays small.
+SIZE film_size(int w, int h, float aspect);
 POINT to_picture(const Placement& p, int x, int y); // the point of the picture under a point of the window, which may be outside it
 
 // Draws the game's picture with Direct3D 11: sharp pixels, the sides, the old-TV effect and the settings menu on top.
