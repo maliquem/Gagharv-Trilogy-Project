@@ -31,7 +31,7 @@ struct Overlay {
 
 struct Look {
     std::wstring face = L"Palatino Linotype";
-    float em = 17, baseline = 13.5f;    // size of the letters, and where they stand from the top of the game's own; in points of the game
+    float em = 17, baseline = 13.5f;    // size of the letters, and where they stand from the top of the game's own; in points of the game, for letters of 16
     bool operator==(const Look&) const = default;
 };
 void set_look(const Look& look);
@@ -53,12 +53,13 @@ std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells,
 // ---------------------------------------------------------------- what the game writes
 
 struct Picture { const uint8_t* at; int pitch, bytes; }; // where it writes: 640x480 points of 1 or 2 bytes
+struct Ramp { uint16_t top, bottom; };                  // letters that go from one color to another, with a black shadow one point down and right
 
 // begin, then before and after for each letter (spaces too), then end. The letters of a text that is not on the picture, or that the font does
-// not have, are not to be told: they stay as the game draws them.
+// not have, are not to be told: they stay as the game draws them. step: how far the next letter is, when its place starts inside this one.
 void begin(Align align, const std::wstring& ahead = {}, float right = 0);
-void before(const Picture& p, int x, int y, int w, int h);
-void after(const Picture& p, wchar_t letter);
+void before(const Picture& p, int x, int y, int w, int h, int step = 0);
+void after(const Picture& p, wchar_t letter, const Ramp* ramp = nullptr);
 void forget(int x, int y, int w, int h);                // the game wrote there something that stays as it is
 void end();
 bool has_letter(wchar_t c);
