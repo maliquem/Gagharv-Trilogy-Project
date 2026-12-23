@@ -8,6 +8,9 @@
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
+#if __has_include("movie_words.h")
+#include "movie_words.h"
+#endif
 
 #include <windows.h>
 #include <mmsystem.h>
@@ -70,6 +73,57 @@ void check_lost_card() {
     p.submit(frame.data(), 640);
     CHECK(p.capture(after, w, h) && after == before);
 }
+
+#if __has_include("movie_words.h")
+// The English over a video: the old letters give place to what is around them, the new ones come and go, and a broken file draws nothing.
+void check_movie_words() {
+    constexpr int kW = 16, kH = 8;
+    constexpr uint32_t kGround = 0x204060, kOld = 0xFFFFFF;
+    std::vector<uint8_t> file;
+    const auto put = [&](const auto& v) { file.insert(file.end(), reinterpret_cast<const uint8_t*>(&v), reinterpret_cast<const uint8_t*>(&v) + sizeof(v)); };
+    const auto make = [&](MovieWords::Head head, MovieWords::Text t) {
+        file.clear();
+        put(head), put(t);
+        const size_t n = static_cast<size_t>(t.w) * t.h;
+        file.resize(file.size() + n, 1);                 // all of it is a hole
+        std::vector<uint8_t> cover(n * t.channels), ink(n * t.channels);
+        cover[0] = 255, ink[0] = 200;
+        file.insert(file.end(), cover.begin(), cover.end());
+        file.insert(file.end(), ink.begin(), ink.end());
+    };
+    const MovieWords::Head head{{'G', 'A', 'G', 'W', 'O', 'R', 'D', '1'}, 1000, kW, kH, 1};
+    const MovieWords::Text text{10, 20, 4, 4, 11, 2, 5, 6, 1, 0}; // it touches the right and the bottom
+    MovieWords words;
+    const auto drawn = [&](int number) {
+        std::vector<uint32_t> p(kW * kH, kGround);
+        for (int y = 2; y < 8; ++y) std::fill_n(p.begin() + y * kW + 11, 5, kOld);
+        words.draw(p.data(), number);
+        return p;
+    };
+    make(head, text);
+    CHECK(words.load(file, 1000, kW, kH));
+    CHECK(drawn(9)[2 * kW + 11] == kOld && drawn(20)[2 * kW + 11] == kOld);
+    CHECK(drawn(10) == std::vector<uint32_t>(kW * kH, kGround));  // the first one: no old letters, and none of the new yet
+    CHECK(drawn(14)[2 * kW + 11] == 0xC8C8C8 && drawn(16)[2 * kW + 11] == 0xC8C8C8 && drawn(14)[7 * kW + 15] == kGround);
+    CHECK((drawn(12)[2 * kW + 11] & 255) == (0x60 + 200) / 2 && drawn(12) == drawn(18));
+    const std::vector<uint8_t> whole = file;
+    for (size_t size = 0; size < whole.size(); ++size) CHECK(!words.load({whole.begin(), whole.begin() + size}, 1000, kW, kH));
+    CHECK(drawn(14)[2 * kW + 11] == kOld);               // what was loaded before is gone
+    file.push_back(0);
+    CHECK(!words.load(file, 1000, kW, kH) && !words.load(whole, 1001, kW, kH) && !words.load(whole, 1000, kH, kW));
+    const auto refused = [&](auto change) {
+        MovieWords::Head h = head;
+        MovieWords::Text t = text;
+        change(h, t);
+        make(h, t);
+        return !words.load(file, 1000, kW, kH);
+    };
+    CHECK(refused([](auto& h, auto&) { h.count = 0xFFFFFFFF; }) && refused([](auto& h, auto&) { h.mark[0] = 0; }) && refused([](auto&, auto& t) { t.x = 12; }));
+    CHECK(refused([](auto&, auto& t) { t.y = 65535; }) && refused([](auto&, auto& t) { t.last = 10; }) && refused([](auto&, auto& t) { t.channels = 2; }));
+    CHECK(!refused([](auto&, auto& t) { t.channels = 3; }) && drawn(14)[2 * kW + 11] == (200u << 16 | (kGround & 0xFFFF)));
+    CHECK(!refused([](auto&, auto& t) { t = {10, 20, 0, 0, 0, 0, kW, kH, 1, 0}; }) && drawn(10)[7 * kW + 15] == kOld); // a hole with nothing around
+}
+#endif
 
 // A made-up frame: scenery only with green, figures only with red and windows only with blue. A color out of its place is a leak.
 void check_filters() {
@@ -402,6 +456,9 @@ int main(int argc, char** argv) {
     check_sound();
     check_filters();
     check_films();
+#if __has_include("movie_words.h")
+    check_movie_words();
+#endif
     check_lost_card();
     std::puts("ok");
 }
