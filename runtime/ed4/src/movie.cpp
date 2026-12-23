@@ -11,6 +11,7 @@
 #include <wrl/client.h>
 
 #include <algorithm>
+#include <atomic>
 #include <chrono>
 #include <cmath>
 #include <condition_variable>
@@ -44,6 +45,7 @@ bool g_bottomUp = true;
 float g_light = 1;
 MovieWords g_words;
 Picture g_shown;                         // of the thread of the game, as everything outside g_lock
+std::atomic<bool> g_showing = false;     // it has a picture: for any thread
 std::mutex g_lock;                       // DirectShow hands the pictures in a thread of its own, a little before their time
 std::condition_variable g_came;
 Picture g_coming, g_due;
@@ -154,6 +156,7 @@ void close() {
     g_control.Reset();
     g_graph.Reset();
     g_words.clear();
+    g_showing = false;
     g_shown.points.clear();
     g_hasComing = g_hasDue = false;
     g_pictures = g_skipped = 0;
@@ -182,6 +185,7 @@ void next_picture(int waitMs) {
             g_sum += now - g_shown.time;
             g_most = std::max(g_most, now - g_shown.time);
             lock.unlock();               // g_shown is of this thread
+            g_showing = true;
             g_words.draw(g_shown.points.data(), static_cast<int>(std::lround(g_shown.time * kPerSecond)));
             return;
         }
@@ -268,6 +272,8 @@ void take_movies() {
     var<decltype(&set_volume)>(kSetVolume) = set_volume;
     patch_jump(kFade, {0x8B, 0x54, 0x24, 0x04}, &fade);
 }
+
+bool movie_showing() { return g_showing; }
 
 bool movie_film(Film& f) {
     if (g_shown.points.empty()) return false;
