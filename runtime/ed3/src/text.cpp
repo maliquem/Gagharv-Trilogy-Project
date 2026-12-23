@@ -196,14 +196,21 @@ void watch_text() {
     patch_call(kSpokenCall, draw_spoken);
 }
 
-// A few letters in one sprite, which ends at their base line.
-std::shared_ptr<hd::Sprite> line_sprite(const wchar_t* text, const std::wstring& face, float em) {
+// A few letters in one sprite, which ends at their base line. Never wider than `most`: they get narrower.
+std::shared_ptr<hd::Sprite> line_sprite(const wchar_t* text, const std::wstring& face, float em, int most) {
     const auto s = std::make_shared<hd::Sprite>();
     const HDC dc = CreateCompatibleDC(nullptr);
-    const HFONT font = CreateFontW(-std::max<int>(1, std::lround(em)), 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, face.c_str());
+    const auto font_of = [&](int width) { return CreateFontW(-std::max<int>(1, std::lround(em)), width, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, face.c_str()); };
+    HFONT font = font_of(0);
     const HGDIOBJ oldFont = SelectObject(dc, font);
+    TEXTMETRICW m{};
+    GetTextMetricsW(dc, &m);
     SIZE size{};
-    GetTextExtentPoint32W(dc, text, lstrlenW(text), &size);
+    for (int width = m.tmAveCharWidth; GetTextExtentPoint32W(dc, text, lstrlenW(text), &size) && size.cx > most && width > 1;) {
+        const HFONT narrower = font_of(--width);
+        SelectObject(dc, narrower);
+        DeleteObject(std::exchange(font, narrower));
+    }
     s->w = size.cx;
     s->h = std::lround(em);
     BITMAPINFO bi{};
@@ -232,7 +239,7 @@ void draw_labels(uint32_t* frame, float scale, const hd::Look& look, std::vector
     struct Label { const wchar_t* text; int x, y, w; };
     constexpr Label kLabels[] = {{L"HP.", 4, 436, 18}, {L"Lv.", 4, 456, 16}, {L"VP.", 39, 456, 18}};
     constexpr int kPeople[] = {20, 153, 298, 431}, kH = 9;
-    constexpr float kEm = 0.74f, kLeft = 1;              // as tall as in the picture; a little to the left, for "VP." to fit before three digits
+    constexpr float kEm = 0.74f, kLeft = 1;              // as tall as in the picture; a little to the left, for the period to show before three digits
     static std::shared_ptr<hd::Sprite> made[std::size(kLabels)];
     static std::pair<float, hd::Look> madeFor;
     const uint8_t* const picture = var<uint8_t*>(0x4B2488);
@@ -250,7 +257,7 @@ void draw_labels(uint32_t* frame, float scale, const hd::Look& look, std::vector
         bool there = picture[first - 640] != ink;        // or it is not a letter
         each([&](int p) { there = there && (picture[p] == ink) == (frame[p] == color); });
         if (!there) continue;                            // nobody there, or something is over it
-        if (!made[i]) made[i] = line_sprite(l.text, look.face, look.em * kEm * scale);
+        if (!made[i]) made[i] = line_sprite(l.text, look.face, look.em * kEm * scale, static_cast<int>(l.w * scale));
         if (!made[i]) return;
         each([&](int p) { if (picture[p] == ink) frame[p] = frame[p - 640]; }); // lines run down this picture
         out.push_back({made[i], static_cast<int>(std::lround((left - kLeft) * scale)), 0, color});
