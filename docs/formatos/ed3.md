@@ -124,6 +124,16 @@
 ## Nome do jogador
 - Não há tela de digitar nome: nenhum comando achado. Nomes fixos na tabela 0x452B20.
 
+## Faixas de fim de capítulo
+- Cena: mapa de capítulo (005c, 1068, 2068, 3063, 4076, 5070, 6065); abre ao carregar um save nele.
+- "…おわり" = 5 bonecos de 64×32; "次章…" = 4. Todos em y=58, x de 4 em 4 (linha 1 começa em 0x49, linha 2 em 0x4b). Boneco: +4 quadro, +5 vaga da folha.
+- Listas de imagem do cabeçalho: 1ª = folhas de peças, 2ª = tabelas de quadros; registro (vaga, tamanho, DT<<12 | entrada).
+- Quadro global = 8 × vaga da tabela + registro. Registro de 16 bytes: 4 colunas × 4 peças, de baixo para cima; valor = peça da folha + 1; 0 = vazio.
+- Peça 16×16: cor 25 = letra, 26 = relevo, 31 = transparente. `images.faixas` (chamado por `insert.py`) redesenha as linhas `faixa` do `imagens.tsv`.
+- Faixa visível até o ponto 26 dos 32 (borda rasgada embaixo).
+- Texto: uma linha em inglês; se não couber, letra miúda numa fileira de peças (relevo só para baixo até corpo 13); só o fim do capítulo 3 usa duas linhas, usando os 16 pontos de folga acima. Orçamento de peças: 16 × vagas da folha. Altura do boneco (+2, +6 a +9) não muda a posição na tela.
+- Bonecos do mapa de capítulo usam peças soltas da folha de peças (pontos vermelhos, nuvens): só reusar peça vazia ao trocar nomes.
+
 ## Nomes nos mapas de capítulo
 - Mapa: entrada de u16 (128 colunas): combinação = valor>>6 (>= 256), 6 bits baixos são marcas. Combinação: 16 bytes de peças em camadas; peça 16x16; cor 31 = transparente.
 - O nome está na peça de cima de cada célula; as sílabas japonesas são repartidas entre nomes. O jogo mostra só x 1024..2047, y 640..1279 (rolo em cima, mapa aberto embaixo).

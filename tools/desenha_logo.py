@@ -271,10 +271,10 @@ def brilho(novo):
         yield f"ED5_DT07_sc03_07_mmv_q{i:03}", np.uint8(np.clip(out, 0, 255) + .5)
 
 
-def grava(versao):
+def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo):
     v = VERSOES["ABC".index(versao)]
     for jogo, (_, itens) in JOGOS.items():
-        pasta = ROOT / "work" / "tmp" / "desenha" / jogo
+        pasta = destino(jogo)
         pasta.mkdir(parents=True, exist_ok=True)
         saidas = {item[0]: aplica(jogo, k, v) for k, item in enumerate(itens)}
         if jogo == "ed3":

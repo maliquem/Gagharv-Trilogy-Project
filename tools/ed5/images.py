@@ -7,13 +7,14 @@ import io
 import struct
 import sys
 from functools import lru_cache
+from itertools import groupby
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from game import GAME, ROOT, lbdat  # noqa: E402
 import imagens  # noqa: E402
 import numpy as np  # noqa: E402
-from PIL import Image, ImageFilter, ImageStat  # noqa: E402
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageStat  # noqa: E402
 
 TSV = ROOT / "docs" / "formatos" / "ed5_imagens.tsv"
 
@@ -214,6 +215,65 @@ def swap(data, name, b):
     return bytes(out)
 
 
+# textos verticais da abertura: viram deitados. item: (largura, altura, x, y na tela 640x480, corpo, canto do recorte de sc00_bg.bmp).
+# O lugar fica no roteiro de tempo .M/.W. O vídeo é opaco (índice 0 sai preto): sobre desenho leva o próprio fundo, parado nos quadros do texto
+# (tela = sc00_bg deslocado de 32, -656, medido ponto a ponto); sem canto, o fundo é preto.
+DEITADOS = {"sc00_tx1.mmv": (416, 40, 112, 220, 20, None), "sc00_tx2.mmv": (296, 56, 32, 400, 18, (0, 1056))}
+
+
+def deitado(b, linhas, size, corpo, fundo):
+    """`.mmv` de texto vertical -> novo, deitado: um quadro por quadro original, com a mesma força de entrada e saída.
+    fundo: índices (h, w) que ficam atrás do texto. O jogo ignora a paleta do .mmv: cada ponto é índice da paleta
+    da cena (as 176 primeiras cores são iguais nas duas), por isso ela não muda."""
+    w, h = size
+    w0, h0 = struct.unpack_from("<2H", b, 2)
+    pal = rgb(colors(b[6:0x406]))[:176].astype(int)
+    # força do quadro = o claro do texto; o topo do sc00_tx2 tem um pedaço de rocha e fica de fora
+    luz = [np.percentile(pal[np.frombuffer(f, np.uint8).reshape(h0, w0)[h0 // 4:]].mean(-1), 99.5) for f in movie(b)]
+    cor = pal[1 + int(pal[1:].sum(-1).argmax())]
+    im = Image.new("L", size)
+    dr, f = ImageDraw.Draw(im), ImageFont.truetype("C:/Windows/Fonts/pala.ttf", corpo)
+    for k, s in enumerate(linhas):
+        assert dr.textlength(s, f) <= w - 4, s
+        dr.text((w / 2, h / len(linhas) * (k + .5)), s, 255, f, anchor="mm")
+    cob = np.asarray(im) / 255
+    out, antes = bytearray(b[:0x406]), bytearray(w * h)
+    struct.pack_into("<2H", out, 2, w, h)
+    for v in luz:
+        alfa = cob * v / max(luz)
+        px = fundo.copy()
+        m = alfa > .02
+        want = pal[fundo[m]] + (cor - pal[fundo[m]]) * alfa[m][:, None]
+        px[m] = 1 + ((want[:, None] - pal[None, 1:]) ** 2).sum(-1).argmin(-1)
+        px = px.tobytes()
+        c = encode(antes, px)
+        out += struct.pack("<I", len(c)) + c
+        antes = bytearray(px)
+    return bytes(out)
+
+
+def deitados(out):
+    """Depois das imagens: troca os textos verticais no DT07 de `out` e põe o lugar novo nos .M/.W."""
+    tsv = {r[0]: r[7] for r in (x.split("\t") for x in (ROOT / "traducao/ed5/imagens.tsv").read_text(encoding="utf-8").splitlines()) if len(r) > 7}
+    dat = Path(out) / "ED5_DT07.DAT"
+    data = (dat if dat.exists() else GAME / dat.name).read_bytes()
+    itens, orig = [n for n, _ in index(data)], dict(index((GAME / dat.name).read_bytes()))
+    bg = np.asarray(Image.open(io.BytesIO(orig["sc00_bg.bmp"])))     # os índices, não as cores
+    for n, (w, h, _, _, corpo, canto) in DEITADOS.items():
+        fundo = np.full((h, w), 1, np.uint8) if canto is None else bg[canto[1]:canto[1] + h, canto[0]:canto[0] + w]
+        data = swap(data, n, deitado(orig[n], tsv[f"ED5_DT07:{n}"].replace("--", "\u2014").split("{N}"), (w, h), corpo, fundo))
+    dat.write_bytes(data)
+    for ext in "MW":
+        d = bytearray((GAME / f"ED5_DT07.{ext}").read_bytes())
+        for n, (_, _, x, y, _, _) in DEITADOS.items():
+            nome = b"%05d.\0" % itens.index(n)
+            assert d.count(nome) == 1, n
+            p = d.index(nome) + len(nome)
+            assert struct.unpack_from("<i", d, p)[0] == 12, n     # chave de posição: início, fim, x0, y0, x1, y1
+            struct.pack_into("<4i", d, p + 12, x, y, x, y)
+        (Path(out) / f"ED5_DT07.{ext}").write_bytes(d)
+
+
 def pack_entry(data, i, e):
     """Troca a entrada i de um `LB DAT`. O motor lê até 0x40000 bytes por entrada."""
     if len(e) > max(0x40000, len(imagens.entradas(data)[i])):
@@ -303,6 +363,60 @@ def poe(data, key, new, tudo):
     if not tudo and out == frames:
         return data
     return swap(data, key[1], rebuild(b, out, tudo))
+
+
+def poe_quadros(data, item, novos):
+    """Vários quadros [(número, imagem)] do mesmo `.mmv`, com os mesmos bytes de um `poe` por quadro: lá cada um regravava o
+    vídeo e o pacote inteiros; aqui só se refaz o pedaço do quadro pintado e o do seguinte, e o pacote é escrito uma vez."""
+    b = dict(index(data))[item]
+    w, h = struct.unpack_from("<2H", b, 2)
+    pal, frames = rgb(colors(b[6:0x406])), list(movie(b))
+    pedacos, fim = [], 0x406
+    for (p, c), _ in zip(chunks(b), frames):
+        pedacos.append(c)
+        fim = p + 4 + struct.unpack_from("<I", b, p)[0]
+    src = np.arange(w * h).reshape(h, w)
+    contagem = np.bincount(np.frombuffer(b"".join(frames), np.uint8), minlength=256)
+    mudou = False
+    for i, new in novos:
+        buf = bytearray(frames[i])
+        imagens.pinta(buf, src, pal, new, f"{item} {(i,)} quadro {i}", contagem=contagem)
+        if buf == frames[i]:
+            continue
+        contagem += np.bincount(buf, minlength=256) - np.bincount(np.frombuffer(frames[i], np.uint8), minlength=256)
+        frames[i], mudou = bytes(buf), True
+        for j in range(i, min(i + 2, len(frames))):
+            antes = frames[j - 1] if j else bytes(w * h)
+            got = bytearray(antes)
+            frame(got, pedacos[j])
+            if got != frames[j]:
+                pedacos[j] = encode(antes, frames[j])
+    if not mudou:
+        return data
+    return swap(data, item, b[:0x406] + b"".join(struct.pack("<I", len(c)) + c for c in pedacos) + b[fim:])
+
+
+def confere_lote():
+    """Três quadros seguidos de um vídeo: juntos saem com os mesmos bytes de um a um."""
+    arq, (_, item) = next(v for n, v in LISTA.items() if v[1][0] == "mmv" and v[0] == "ED5_DT07.DAT")
+    data = um = (GAME / arq).read_bytes()
+    novos = []
+    for i in range(3):
+        key = ("frame", item, i + 5)
+        novos.append((i + 5, imagens.marca(sys.modules[__name__], data, key, ver(data, key))))
+        um = poe(um, key, novos[-1][1], False)
+    assert um != data and poe_quadros(data, item, novos) == um, item
+
+
+def poe_lote(data, itens):
+    """[(chave, PNG)] de um arquivo, na ordem dos nomes; os quadros seguidos de um mesmo vídeo entram juntos."""
+    for grupo, xs in groupby(itens, key=lambda x: x[0][:2] if x[0][0] == "frame" else x[0]):
+        if grupo[0] == "frame":
+            data = poe_quadros(data, grupo[1], [(k[2], imagens.le(p, 3)) for k, p in xs])
+        else:
+            for k, p in xs:
+                data = poe(data, k, imagens.le(p, 3), False)
+    return data
 
 
 def confere_marca(old, new, key, marked):

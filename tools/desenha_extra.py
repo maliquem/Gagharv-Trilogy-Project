@@ -243,6 +243,35 @@ def enfeitado(F, blocos, path):
     return out
 
 
+def musica(F, blocos, path):
+    """DT02/0565 a 0585: nome da música e quem toca, em itálico com contorno, encostados à direita como o japonês."""
+    out = F.copy()
+    fundo = F[0, 0]
+    faixa = out[:64]
+    cores, n = np.unique(faixa[(faixa != fundo).any(-1)], axis=0, return_counts=True)
+    ordem = cores[n.argsort()[::-1]]
+    borda, letra = ordem[0], ordem[2 if blocos[0]["nome"] == "ED5_DT02_0585" else 1]          # pela quantidade: o exportador pode usar outra paleta, sem brilho confiável
+    faixa[:] = fundo
+    for b in blocos:
+        texto, direita = b["linhas"][0], b["x"] + b["w"]
+        size = maior(path, texto, b["w"] - 7, b["h"] - 5, 22)   # o jogo só mostra o retângulo do japonês
+        im = Image.new("L", (F.shape[1], F.shape[0]))
+        base = b["y"] + b["h"] - 5
+        f, d = ImageFont.truetype(path, size), ImageDraw.Draw(im)
+        x = direita - 3 - f.getlength(texto)
+        if texto[0] in "♪♫":                              # a nota do Palatino vira uma bolinha e a ♫ do Symbol é mais larga
+            nota = ImageFont.truetype("C:/Windows/Fonts/seguisym.ttf", size)
+            x = direita - 3 - f.getlength(texto[1:]) - nota.getlength(texto[0]) - 1
+            d.text((x, base), texto[0], 255, nota, anchor="ls")
+            x, texto = x + nota.getlength(texto[0]) + 1, texto[1:]
+        d.text((x, base), texto, 255, f, anchor="ls")
+        im = im.transform(im.size, Image.AFFINE, (1, .2, -.2 * base, 0, 1, 0), Image.BICUBIC)    # o itálico
+        m = np.asarray(im) > 110
+        out[disco(m, 2) & ~m] = borda
+        out[m] = letra
+    return out
+
+
 # ---- desenhos à mão do ed3 (DT21)
 
 MAO = "C:/Windows/Fonts/segoepr.ttf"
@@ -290,6 +319,9 @@ def especial(nome):
         return lambda F, blocos, *_: aros(F, blocos)
     if nome.startswith(("ED5_DT02_052", "ED5_DT02_053", "ED5_DT02_054")):
         return lambda F, blocos, path, *_: fita(F, blocos, path)
+    if nome.startswith(("ED5_DT02_056", "ED5_DT02_057", "ED5_DT02_0580", "ED5_DT02_0581", "ED5_DT02_0582", "ED5_DT02_0583",
+                        "ED5_DT02_0584", "ED5_DT02_0585")):
+        return lambda F, blocos, path, *_: musica(F, blocos, path)
     if nome.startswith(("ED5_DT02_047", "ED5_DT02_048", "ED5_DT02_049", "ED5_DT02_0179")):
         return lambda F, blocos, path, *_: enfeitado(F, blocos, path)
     if nome in DESENHOS:
