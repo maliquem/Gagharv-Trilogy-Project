@@ -20,6 +20,7 @@ public:
     explicit Menu(Config& cfg) : m_cfg(cfg) {}
 
     bool is_open() const { return m_open; }
+    void set_saved(bool saved) { m_saved = saved; }
     bool capturing_key() const { return m_captureCol >= 0 && m_captureCol < 2; }
     bool capturing_pad() const { return m_captureCol >= 2; }
     void toggle();
@@ -81,6 +82,7 @@ private:
     RECT m_card{}, m_close{}, m_tabs[TabCount]{};
     struct Row { RECT all{}, less{}, more{}, track{}, slots[4]{}; };
     std::vector<Row> m_rows;
+    bool m_saved = true;                     // false: the last choice did not reach the file
     int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
     struct Speech { std::wstring who, text; };
     std::deque<Speech> m_speeches;           // the newest last
