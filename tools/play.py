@@ -51,6 +51,13 @@ def windows(desk, pid):
     return sorted(out, key=lambda x: (x[6] and x[2] > 100, x[0]), reverse=True)   # a visível na frente
 
 
+def keep(src, dst):                                  # a DLL grava sem compressão: 8 MB por foto em 1080p
+    with Image.open(src) as im:
+        im.save(dst, compress_level=1)
+    src.unlink()
+    return dst
+
+
 def shot(h, w, hh, path):
     dc = u.GetWindowDC(h)
     mem = g.CreateCompatibleDC(C.c_void_p(dc))
@@ -140,10 +147,10 @@ def main(slug, outdir, *steps):
                 for _ in range(20):                      # em 4K a gravação demora mais
                     time.sleep(0.5)
                     try:
-                        print(s, shutil.move(next(shots.glob("frame_*.png")).rename(shots / "pronto.png"), out / (s[7:] + ".png")))   # rename falha enquanto a DLL grava; o move copiaria pela metade
+                        print(s, keep(next(shots.glob("frame_*.png")).rename(shots / "pronto.png"), out / (s[7:] + ".png")))   # rename falha enquanto a DLL grava; sem ele, leria pela metade
                         for f in ("raw", "layers", "scenery", "plain") if "GAG_LAYERS" in os.environ else ():
                             if (shots / (f + ".png")).exists():
-                                shutil.move(shots / (f + ".png"), out / f"{s[7:]}.{f}.png")
+                                keep(shots / (f + ".png"), out / f"{s[7:]}.{f}.png")
                         break
                     except (StopIteration, PermissionError):
                         pass
