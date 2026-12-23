@@ -1,8 +1,11 @@
-"""Rascunhos dos logotipos em inglês, com a cor, a textura e o contorno do original.
+"""Logotipos em inglês, com a cor, a textura e o contorno do original.
 
-py -X utf8 tools/desenha_logo.py  ->  docs/fotos_fonte/<jogo>/logotipo.png (original e 3 versões, em cada tamanho)
-Lê work/img/<jogo>; não grava nada no jogo.
+py -X utf8 tools/desenha_logo.py     ->  docs/fotos_fonte/<jogo>/logotipo.png (original e 3 versões, em cada tamanho)
+py -X utf8 tools/desenha_logo.py B   ->  PNGs de todos os lugares, na versão B, em work/tmp/desenha/<jogo> (o gravador lê de lá)
+Fundos sem letra em work/tmp/desenha/fundos (arte do jogo: fora do git). Não grava nada no jogo.
 """
+import sys
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -20,17 +23,20 @@ VERSOES = [("A: Palatino", "palabi.ttf", 0, 0, 1),
 JOGOS = {
     "ed3": (["The White", "Witch"], [
         ("DT13_0641", (90, 6, 550, 191), lambda a: (a[..., 2] - a[..., 0] > 40) & (a[..., 2] > 150), "branco", 0, dict(liso=True)),
-        ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, "DT13_0325", 3),
-        ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, "remendo", 3)]),
+        ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, ("DT13_0325",), 3),
+        ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, ("DT13_1055", 136, 6), 3)]),
     "ed4": (["A Tear of", "Vermilion"], [
         ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "preto", 2,
          dict(preserva=(93, 100, 197, 113), gradiente=True, eco=(40, -4, .2), ate=101)),
         ("EFFECT_0044", (220, 6, 405, 90), lambda a: (a[..., 0] > 110) & (a[..., 2] < 90), "preto", 4,
          dict(preserva=(270, 66, 367, 79), gradiente=True, ate=67))]),
     "ed5": (["Cagesong", "of the Ocean"], [
-        ("ED5_DT07_sc03_bg2_bmp", (40, 108, 600, 300), lambda a: (a[..., 0] - a[..., 2] > 30) & (a[..., 1] < 60), "remendo", 1),
-        ("ED5_DT09_0041", (400, 8, 612, 96), lambda a: a.min(-1) > 130, "remendo", 2),
-        ("ED5_DT02_0526", (14, 86, 184, 150), lambda a: a.min(-1) > 200, "chapado", 5)]),
+        ("ED5_DT07_sc03_bg2_bmp", (40, 108, 600, 300), lambda a: (a[..., 0] - a[..., 2] > 30) & (a[..., 1] < 60), "suave", 1),
+        ("ED5_DT09_0041", (400, 8, 612, 96), lambda a: a.min(-1) > 130, ("ED5_DT09_0016",), 2,
+         dict(preserva=(456, 82, 560, 95), ate=82)),
+        ("ED5_DT02_0526", (14, 86, 192, 150), lambda a: a.min(-1) > 200, "chapado", 5),
+        ("ED5_DT07_sc03_07_mmv_q000", (30, 120, 600, 340), lambda a: a.max(-1) > 40, "preto", 1,
+         dict(preserva=(150, 303, 470, 342), ate=303))]),
 }
 
 
@@ -55,32 +61,73 @@ def espalha(cor, sabe):
     return cor
 
 
-REMENDOS = {}
+@lru_cache(None)
+def quadro(jogo, nome):
+    """Imagem do jogo (RGB), exportada ou não."""
+    mod = desenha.modulo(jogo)
+    todos = mod.LISTA | getattr(mod, "EXTRAS", {})
+    if nome.startswith("DT13_") and nome not in todos:   # quadro fora da lista: a paleta é a do último da animação
+        todos[nome] = ("ED3_DT13.DAT", ("pic", int(nome[5:]), 37, 13))
+    if nome.startswith("ED5_DT09_") and nome not in todos:  # telas sem logotipo, fora da lista de texto
+        todos[nome] = ("ED5_DT09.DAT", ("menu", nome[-4:]))
+    arq, chave = todos[nome]
+    return np.asarray(Image.fromarray(mod.ver((mod.GAME / arq).read_bytes(), chave)).convert("RGB"))
 
 
-def remenda(a, falta, lado=11):
-    """Preenche os pontos de `falta` com pedaços da própria imagem, da borda para dentro (textura, não borrão)."""
-    r = lado // 2
-    im = np.pad(a.astype(np.float32), ((r, r), (r, r), (0, 0)), "reflect")
-    falta = np.pad(falta, r)
-    sabe = ~falta
-    ys, xs = np.nonzero(np.asarray(Image.fromarray(sabe).filter(ImageFilter.MinFilter(lado))))
-    ok = (ys >= r) & (ys < im.shape[0] - r) & (xs >= r) & (xs < im.shape[1] - r)
-    ys, xs = ys[ok], xs[ok]
-    d = np.arange(-r, r + 1)
-    fontes = np.random.default_rng(7).permutation(len(ys))[:12000]
-    pecas = im[ys[fontes, None, None] + d[:, None], xs[fontes, None, None] + d]
-    onde = np.stack([ys[fontes], xs[fontes]], 1)
-    while falta.any():
-        conhece = np.asarray(Image.fromarray(np.uint8(~falta) * 255).filter(ImageFilter.BoxBlur(r)), np.float32)
-        y, x = np.unravel_index(np.argmax(np.where(falta, conhece, -1)), falta.shape)
-        janela = np.s_[y - r:y + r + 1, x - r:x + r + 1]
-        k = ~falta[janela]
-        erro = ((pecas[:, k] - im[janela][k]) ** 2).sum((1, 2)) + ((onde - (y, x)) ** 2).sum(1) * .02 * k.sum()
-        novo = falta[janela].copy()
-        im[janela][novo] = pecas[erro.argmin()][novo]
-        falta[janela] = False
-    return im[r:-r, r:-r]
+def suave(a, falta, y0, y1):
+    """Fundo sem quadro limpo: a cor vem de um borrão largo dos vizinhos e a textura, da faixa de cima e da de baixo
+    refletidas, misturadas aos poucos. Sem blocos. y0, y1: o logotipo vai de uma linha a outra."""
+    def borra(x, peso, r):
+        g = np.exp(-.5 * (np.arange(-2 * r, 2 * r + 1) / r) ** 2)
+
+        def f(c):                                        # o Pillow não borra números reais
+            for eixo in (0, 1):
+                c = np.apply_along_axis(lambda v: np.convolve(np.pad(v, 2 * r, "reflect"), g / g.sum(), "valid"), eixo, c)
+            return c
+        n = f(peso)
+        return np.stack([f(x[..., k] * peso) for k in range(3)], -1) / np.maximum(n, 1e-3)[..., None]
+    a = a.astype(np.float32)
+    cheio = np.ones(falta.shape, np.float32)
+    grao = a - borra(a, cheio, 6)
+    y = np.arange(y0, y1)
+    cima = np.clip(2 * y0 - y - 1, 0, y0 - 1)
+    baixo = np.clip(2 * (y1 + 40) - y - 1, y1 + 40, len(a) - 1)          # pula o subtítulo, logo abaixo
+    t = ((y - y0) / (y1 - y0))[:, None, None]
+    t = t * t * (3 - 2 * t)
+    textura = np.zeros_like(a)
+    textura[y0:y1] = (1 - t) * grao[cima] + t * grao[baixo]
+    liso = borra(a, (~falta).astype(np.float32), 22)
+    mistura = np.asarray(Image.fromarray(falta).filter(ImageFilter.MaxFilter(9)).convert("L").filter(ImageFilter.GaussianBlur(4)),
+                         np.float32)[..., None] / 255
+    mistura = np.maximum(mistura, falta[..., None])
+    return np.clip(a * (1 - mistura) + (liso + textura) * mistura, 0, 255)
+
+
+@lru_cache(None)
+def fundo_limpo(jogo, k):
+    """Imagem inteira do item k sem o logotipo."""
+    nome, (x0, y0, x1, y1), tinta, limpo, raio, *extra = JOGOS[jogo][1][k]
+    im = quadro(jogo, nome)
+    out = im.astype(np.float32).copy()
+    caixa = np.s_[y0:y1, x0:x1]
+    m = np.zeros(im.shape[:2], bool)
+    m[caixa] = tinta(im[caixa].astype(np.int16))
+    if limpo == "preto":
+        out[caixa] = 0
+    elif limpo == "branco":
+        out[caixa] = 255
+    elif limpo == "chapado":                             # cartão sobre fundo de uma cor só
+        furo = dilata(m, raio + 4)
+        out[furo] = np.median(im[caixa][~furo[caixa]], 0)
+    elif limpo == "suave":
+        out = suave(im, dilata(m, raio + 5), y0, y1)
+    else:                                                # quadro do próprio jogo, sem o logotipo
+        bg, dx, dy = (*limpo, 0, 0)[:3]
+        out = quadro(jogo, bg)[dy:dy + im.shape[0], dx:dx + im.shape[1]].astype(np.float32)
+    pasta = ROOT / "work" / "tmp" / "desenha" / "fundos"
+    pasta.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(np.uint8(out + .5)).save(pasta / f"{jogo}_{nome}.png")
+    return out
 
 
 def letras(linhas, w, h, versao):
@@ -114,11 +161,11 @@ def letras(linhas, w, h, versao):
     return np.asarray(im.resize((w, h), Image.LANCZOS), np.float32) / 255
 
 
-def aplica(jogo, item, linhas, versao):
-    nome, (x0, y0, x1, y1), tinta, limpo, raio, *extra = item
+def aplica(jogo, k, versao):
+    linhas, itens = JOGOS[jogo]
+    nome, (x0, y0, x1, y1), tinta, limpo, raio, *extra = itens[k]
     op = extra[0] if extra else {}
-    pasta = ROOT / "work" / "img" / jogo
-    im = np.asarray(Image.open(pasta / f"{nome}.png").convert("RGB")).astype(np.int16)
+    im = quadro(jogo, nome).astype(np.int16)
     a = im[y0:y1, x0:x1]
     m = tinta(a)
     if "preserva" in op:                                 # o subtítulo latino fica como está
@@ -126,23 +173,7 @@ def aplica(jogo, item, linhas, versao):
         m = m.copy()
         m[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = False
     assert m.any(), nome
-    fora = ~dilata(m, raio + 2)
-    if limpo == "remendo":
-        if nome not in REMENDOS:                         # o mesmo fundo serve às três versões
-            buraco = np.zeros(im.shape[:2], bool)
-            buraco[y0:y1, x0:x1] = dilata(m, raio + 4)
-            REMENDOS[nome] = remenda(im, buraco)[y0:y1, x0:x1]
-        fundo = REMENDOS[nome]
-    elif limpo == "chapado":                             # cartão sobre fundo de uma cor só
-        fundo = np.where(dilata(m, raio + 4)[..., None], np.median(a[~dilata(m, raio + 4)], 0), a).astype(np.float32)
-    elif limpo == "preto":
-        fundo = np.zeros(a.shape, np.float32)
-    elif limpo == "branco":
-        fundo = np.full(a.shape, 255, np.float32)
-    elif limpo:
-        mod = desenha.modulo(jogo)                      # quadro do próprio jogo, sem o logotipo
-        arq, chave = (mod.LISTA | mod.EXTRAS)[limpo]
-        fundo = np.asarray(Image.fromarray(mod.ver((mod.GAME / arq).read_bytes(), chave)).convert("RGB"))[y0:y1, x0:x1].astype(np.float32)
+    fundo = fundo_limpo(jogo, k)[y0:y1, x0:x1]
     paint = espalha(a, m & ~dilata(~m, 1) if (m & ~dilata(~m, 1)).sum() > 50 else m)
     c = np.zeros(m.shape, np.float32)
     alto = op.get("ate", y1) - y0                        # o nome não passa por cima do subtítulo
@@ -179,15 +210,82 @@ def aplica(jogo, item, linhas, versao):
     return r.astype(np.uint8)
 
 
+def credito(img, caixa, texto):
+    """Linha de copyright: serifa como a original, na cor dela, espremida só na largura se precisar."""
+    x0, y0, x1, y1 = caixa
+    a = img[y0:y1, x0:x1].astype(np.float32)
+    fundo = np.median(a.reshape(-1, 3), 0)
+    longe = np.abs(a - fundo).sum(-1)
+    cor = a[longe > longe.max() * .8].mean(0)
+    f = ImageFont.truetype(FONTES + "times.ttf", (y1 - y0) * 4)
+    l, t, r, b = f.getbbox(texto)
+    cov = Image.new("L", (r - l, (y1 - y0) * 4))
+    ImageDraw.Draw(cov).text((-l, ((y1 - y0) * 4 - (b - t)) / 2 - t), texto, 255, f)
+    largo = min(cov.width // 4, x1 - x0)
+    cov = np.asarray(cov.resize((largo, y1 - y0), Image.LANCZOS), np.float32)[..., None] / 255
+    out = img.copy()
+    out[y0:y1, x0:x1] = fundo.astype(np.uint8)
+    e = x0 + (x1 - x0 - largo) // 2
+    out[y0:y1, e:e + largo] = np.uint8(fundo + (cor - fundo) * cov + .5)
+    return out
+
+
+CREDITO = "The Legend of Heroes III: The White Witch  \u00a91994-1999 Nihon Falcom Corp."
+
+
+def anima(jogo, nomes, k, versao):
+    """Quadros em que o logotipo aparece aos poucos: o inglês entra com a mesma força (e o mesmo desfoque) do japonês."""
+    nome, (x0, y0, x1, y1), tinta = JOGOS[jogo][1][k][:3]
+    bg = fundo_limpo(jogo, k)
+    orig = quadro(jogo, nome).astype(np.float32)
+    novo = aplica(jogo, k, versao).astype(np.float32)
+    m = np.zeros(orig.shape[:2], bool)
+    m[y0:y1, x0:x1] = tinta(orig[y0:y1, x0:x1].astype(np.int16))
+    cheio = (orig - bg)[m]
+    for n in nomes:
+        forca = float(np.clip(((quadro(jogo, n) - bg)[m] * cheio).sum() / (cheio ** 2).sum(), 0, 1))
+        cam = Image.fromarray(np.uint8(np.clip(novo - bg + 255, 0, 510) / 2 + .5))
+        cam = cam.filter(ImageFilter.GaussianBlur((1 - forca) * 3))
+        yield n, np.uint8(np.clip(bg + (np.asarray(cam, np.float32) * 2 - 255) * forca, 0, 255) + .5)
+
+
+def grava(versao):
+    v = VERSOES["ABC".index(versao)]
+    for jogo, (_, itens) in JOGOS.items():
+        pasta = ROOT / "work" / "tmp" / "desenha" / jogo
+        pasta.mkdir(parents=True, exist_ok=True)
+        saidas = {item[0]: aplica(jogo, k, v) for k, item in enumerate(itens)}
+        if jogo == "ed3":
+            saidas["DT13_0641"] = credito(saidas["DT13_0641"], (120, 224, 520, 238), CREDITO)
+            saidas["DT13_1094"] = credito(quadro(jogo, "DT13_1094"), (0, 1, 304, 15), CREDITO)
+            saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(325, 355)], 1, v)
+            saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(1057, 1093)], 2, v)
+            # "英雄伝説Ⅲ" (0296-0324): fica o título em latim que a animação já mostra e ele sai pela entrada ao contrário
+            saidas |= {f"DT13_{n:04}": quadro(jogo, f"DT13_{290 if n <= 310 else 600 - n:04}") for n in range(296, 325)}
+        if jogo == "ed5":                                # 0042: a mesma tela com a moldura do menu
+            x0, y0, x1, y1 = itens[1][1]
+            tela = quadro(jogo, "ED5_DT09_0042").copy()
+            dif = (saidas["ED5_DT09_0041"].astype(int) != quadro(jogo, "ED5_DT09_0041")).any(-1)
+            tela[dif] = saidas["ED5_DT09_0041"][dif]
+            saidas["ED5_DT09_0042"] = tela
+            filme = quadro(jogo, "ED5_DT07_sc03_07_mmv").copy()  # o brilho que corre no japonês não volta: logotipo parado
+            logo = saidas.pop("ED5_DT07_sc03_07_mmv_q000")
+            filme[:len(logo)] = filme[len(logo) + 4:] = logo
+            saidas["ED5_DT07_sc03_07_mmv"] = filme
+        for nome, x in saidas.items():
+            Image.fromarray(x).save(pasta / f"{nome}.png")
+        print(jogo, len(saidas), "imagens")
+
+
 def main():
-    for jogo, (linhas, itens) in JOGOS.items():
+    for jogo, (_, itens) in JOGOS.items():
         colunas = []
-        for item in itens:
+        for k, item in enumerate(itens):
             nome, (x0, y0, x1, y1) = item[0], item[1]
-            antes = Image.open(ROOT / "work" / "img" / jogo / f"{nome}.png").convert("RGB")
+            antes = Image.fromarray(quadro(jogo, nome))
             corte = (max(x0 - 8, 0), max(y0 - 8, 0), min(x1 + 8, antes.width), min(y1 + 8, antes.height))
             colunas.append([("original " + nome, antes.crop(corte))] +
-                           [(v[0], Image.fromarray(aplica(jogo, item, linhas, v)).crop(corte)) for v in VERSOES])
+                           [(v[0], Image.fromarray(aplica(jogo, k, v)).crop(corte)) for v in VERSOES])
         W = sum(c[0][1].width + 16 for c in colunas)
         H = sum(x[1].height + 18 for x in colunas[0])
         folha = Image.new("RGB", (W, H), (110, 0, 110))
@@ -209,4 +307,4 @@ def main():
 
 if __name__ == "__main__":
     assert letras(["Ab"], 60, 30, VERSOES[0]).max() > .9
-    main()
+    grava(sys.argv[1].upper()) if sys.argv[1:] else main()

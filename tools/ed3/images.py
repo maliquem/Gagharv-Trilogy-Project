@@ -64,7 +64,7 @@ def compose(mp, tiles, combos):
 
 GAME = F.GAME
 # quadros que aparecem e somem (abertura no DT13, narração do final no DT14): (pacote, primeiro, último, paleta). Exporta só com --quadros
-QUADROS = [(13, 202, 274, 5), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 8), (14, 15, 64, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
+QUADROS = [(13, 202, 274, 5), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 8), (13, 1057, 1092, 37), (14, 15, 64, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
 NAMES = {f"DT{k:02}_{n:04}": (f"ED3_DT{k:02}.DAT", ("pic", n, p, k)) for k, n, p in PICS}
 LISTA = NAMES | {f"DT{k:02}_{a:04}_mapa": (f"ED3_DT{k:02}.DAT", ("mapa", a, b, c)) for k, a, b, c in CHAPTERS}
 LISTA |= {"DT15_0009": ("ED3_DT15.DAT", ("cru", 9, 10)), "falcom": ("falcom.bmp", ("bmp", None))}

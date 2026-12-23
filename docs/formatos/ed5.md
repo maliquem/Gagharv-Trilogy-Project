@@ -148,6 +148,22 @@
 - `.mmv` quadro a quadro: `images.py --quadros` exporta `<nome>_qNNN.png`; o que for posto na pasta vale só para aquele quadro.
 - DT02 de cor emprestada: as cores do PNG são falsas; pintar com elas. Entrada comprimida: até 0x40000 bytes.
 
+### Logotipos (onde aparecem)
+Gerar: `tools/desenha_logo.py A|B|C`; fundos sem letra em `work/tmp/desenha/fundos`.
+
+| Lugar | Tamanho | Animação | No desenhador |
+|---|---|---|---|
+| DT07/sc03_bg2 | 640x480 | fundo da abertura, logotipo vermelho | fundo reconstruído (não há quadro limpo) |
+| DT07/sc03_07.mmv | 2 telas 608x480 por quadro, 91 quadros | logotipo no preto, com brilho que corre | logotipo parado nos 91 quadros (brilho perdido) |
+| DT07/sc03_08.mmv | 320x84 | faixa de créditos, sem o logotipo | não muda |
+| DT09/0041 | 640 de largura | tela de título; fundo limpo em 0016 | logotipo; subtítulo latino fica |
+| DT09/0042 | idem, com moldura do menu; limpo em 0017 | parada | mesmo desenho do 0041 |
+| DT09/0013 | 512x400 | faixa 白き魔女 na tela "49 anos depois" | não feito: é texto do III, sai pelo desenho de imagens |
+| DT02/0526 | 256x256 (folha) | logotipo pequeno com contorno azul | logotipo |
+| `ED5_XP.EXE` (ícone) | 32x32 | "EDV" em latim | não muda |
+
+Cenas do final: logotipo não procurado nelas.
+
 ## Vídeos
 - Não há AVI no jogo, embora o exe importe AVIFIL32. Abertura, final e logotipo são `.mmv` e `.bmp`.
 - `.M` e `.W` (começam com `BI`): roteiro de tempo de abertura, final e logotipo. Só 2 bytes mudam entre os dois (nenhum no logotipo). Formato interno não descoberto.

@@ -148,8 +148,20 @@
 - Mesmo tamanho do PNG exportado (CHR em duas metades lado a lado; EFFECT 17 é só o trecho 256x90).
 - Entrada volta comprimida (`lbdat.squeeze`), até 30% maior que a original; EFFECT 44 (créditos) com 1,2 MB não foi visto no jogo.
 
+### Logotipos (onde aparecem)
+Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` (ED4OP2).
+
+| Lugar | Tamanho | Animação | No desenhador |
+|---|---|---|---|
+| SYSTEM/4 | 640x480 | tela de título, subtítulo latino por baixo | logotipo; subtítulo fica |
+| EFFECT/44 | 640x4800 (folha) | topo dos créditos | logotipo |
+| ED4OP2.avi | 544x320, 18,6 s a 22,8 s | surge no branco; anel e pássaro passam por cima na saída | cartão refeito, anel e subtítulo por cima |
+| ED4OP1.avi | 544x320 | sem logotipo (10 textos, abaixo) | |
+| LOGO.avi | 200x200 | marca da Falcom, em latim | não muda |
+| `ED4_XP.EXE` (ícone) | 32x32 | "EDIV" em latim | não muda |
+
 ## Filmes
-- `LOGO.avi`, `ED4OP1.avi`, `ED4OP2.avi`: MPEG-1 com som MP2 44,1 kHz, 60 quadros/s, apesar da extensão.
+- `LOGO.avi`, `ED4OP1.avi`, `ED4OP2.avi`: MPEG-1 com som MP2 44,1 kHz, 30 quadros/s (o cabeçalho diz 60), apesar da extensão.
 - LOGO 200x200, 5 s. OP1 544x320, 170 s: 10 textos queimados (no TSV). OP2 544x320, 123 s: só o logotipo.
 - Fala ou canto nos filmes: não verificado (som não foi ouvido). OP1 e OP2 tocam em sequência (0x42A2E5).
 
@@ -163,18 +175,11 @@
 - Visto no jogo sem corte: cenas 268 (CHR 544) e 266 (CHR 809).
 
 ## Vídeo ED4OP1
-Estudo de 2026-12-23. Nada gravado no jogo.
-- Próximo passo: decisão da dona sobre regravar; depois, limpar o japonês quadro a quadro.
-- Arquivo: MPEG-1 (programa), 544x320, 60 quadros/s, 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
-- Ferramenta: ffmpeg 9.1 já instalado. Regravar com `-c:v mpeg1video -q:v 1 -qmin 1 -c:a copy`.
-- Medido em 10 s (90 a 100 s), `-q:v 1`: PSNR médio 39,7 dB (pior quadro 32,9), 6 Mbps. Não é sem perda; a olho não foi comparado.
-- `-c:a copy` a partir do original: testado. A partir de um trecho já cortado com `-c copy`: falha.
-- O japonês é claro, fino, sem caixa, e entra e sai com distorção (cerca de 146 s).
-- Fundo parado não há. Em movimento: textos de 59, 69, 81, 93, 108 e 123 s (pintura deslizando, com brilhos por cima).
-- Fundo preto: textos de 134, 141, 148 e 159 s. Apagar é pintar de preto.
-- A DLL de `runtime/ed4` hoje não toca nenhum filme (`Hook_CoCreateInstance` em `runtime/common/host.cpp`).
-- Recomendado: regravar o vídeo. O inglês fica igual com ou sem a DLL, e o japonês sai do próprio quadro.
-- DLL desenhando por cima: depende do tocador de filmes que ainda não existe e tapa a pintura com caixa nos 6 textos com fundo.
+- Gravador (2026-12-23): `tools/desenha_filme.py saida.avi`; apaga o japonês quadro a quadro e escreve o inglês do TSV. Com a letra A/B/C, faz o logotipo do ED4OP2.
+- Próximo passo: o tocador de filmes na DLL; sem ele o jogo não mostra nenhum (`Hook_CoCreateInstance` em `runtime/common/host.cpp`).
+- Arquivo: MPEG-1 (programa), 544x320, 30 quadros/s (o cabeçalho diz 60), 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
+- Regravação: `-c:v mpeg1video -q:v 2 -qmin 1 -c:a copy`. Não é sem perda; a olho não foi comparado em movimento.
+- Fundo preto (textos de 134, 141, 148 e 159 s): a caixa é pintada de preto. Nos outros 6, os traços claros e finos são preenchidos pela vizinhança.
 - Não verificado: se o jogo original toca o arquivo regravado; se há voz no som.
 
 ## Modernização (só descrição)

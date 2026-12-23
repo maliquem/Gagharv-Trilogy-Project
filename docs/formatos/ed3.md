@@ -146,6 +146,19 @@
 - Mapas: só se pinta onde há peça. Peça repetida tem de ser pintada igual em todos os lugares; as reduções das peças não são refeitas.
 - DT21 e `falcom.bmp`: bitmap sem compressão. As demais entradas voltam comprimidas (`lbdat.squeeze`).
 
+### Logotipos (onde aparecem)
+Gerar: `tools/desenha_logo.py A|B|C` (versão ainda não escolhida); fundos sem letra em `work/tmp/desenha/fundos`.
+
+| Lugar | Tamanho | Animação | No desenhador |
+|---|---|---|---|
+| DT13/0276-0295 | 452x72 | "The Legend of Heroes III" entra com brilho azul (já em latim) | não muda |
+| DT13/0296-0324 | 452x72 | vira 英雄伝説Ⅲ e apaga sobre o relógio | título em latim parado; sai pela entrada ao contrário |
+| DT13/0325-0355 | 364x168 | 白き魔女 surge sobre o relógio (0325 sem logotipo) | logotipo com a força e o desfoque de cada quadro |
+| DT13/0641 | 640x240 | tela de título; 3ª linha é o copyright | logotipo e copyright |
+| DT13/1057-1093 | 352x180 | logotipo surge sobre a floresta (fundo limpo: recorte de 1055 em 136,6) | igual ao 0325-0355; sem os brilhos do original |
+| DT13/1094 | 304x16 | linha de copyright, branca no preto | copyright em inglês |
+| `Ed3_win.exe` (ícone) | 32x32 | "ED3" em latim | não muda |
+
 ## Vídeos e animações
 - Nenhum arquivo de vídeo na cópia do jogo. Abertura e final são quadros de imagem (DT13 e DT14).
 - DT16 a DT20: 300/533/606/772/688 quadros de 256×149, comprimidos um a um. Cerca de 10 por arquivo vistos: sem texto.
