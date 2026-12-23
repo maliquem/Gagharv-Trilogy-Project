@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), som (D11), foto (D12) e perfis (D10). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended, e decidir B5 (seção 2.12); jogar um trecho contínuo (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), som (D11), foto (D12), perfis (D10) e movimento suave (B5). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended, e dizer se o Smooth motion agrada (seção 2.12); jogar um trecho contínuo (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -143,12 +143,21 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 ## 2.11 Perfis (D10)
 - Vêm da base: Original, Recommended, Maximum (`docs/modernizacao_ed3.md`, seção 2.10).
 
-## 2.12 Movimento suave (B5)
-- Medido pela memória, andando: um passo do jogo a cada 17 ms, todos desenhados; câmera [0x6A6BE8] e [0x6A6BEC] anda 2 pontos em cada um. Uma casa de 16 pontos = 8 passos iguais.
-- É o que a opção "Smooth motion" do ed3 produz. O método de `runtime/ed3/src/motion.cpp` não se aplica, e não há o que acrescentar nesse ritmo.
-- "Detail" do menu Other ([0x4D152C]): Fair e Rough só pulam desenhos (0x4245D0, 0x424669). Em Normal não pula.
-- A 60 Hz não há ganho: cada passo já ocupa uma tela. A 144 Hz cada passo fica 2 ou 3 telas (13,9 ou 20,8 ms): conta, não medida em tela de 144 Hz.
-- Para ganhar acima de 60 Hz, a DLL teria de desenhar posições intermediárias do mapa e dos personagens. Não estudado; decisão dela.
+## 2.12 Movimento suave (B5, `runtime/ed5/src/motion.cpp`)
+- Feito em 2026-12-23. "Smooth motion" na página "Game" do menu do mod. De fábrica desligado; ligado nos perfis Recommended e Maximum.
+- O jogo dá um passo a cada 17 ms e desenha todos. Quem anda vai 2 pontos por passo (mouse perto do Forte) ou 4 (teclado: corre).
+- Com o item, cada passo de 2 pontos ou mais ganha uma imagem no meio: 58 imagens por segundo passam a 115. Quem anda 1 ponto por passo (parte da batalha e das cenas) não tem meio e fica igual.
+- Como: em 0x4246FE a DLL põe câmera, camada 2 e pessoas no meio do caminho, chama o desenho do próprio jogo, mostra (0x49B4A0), repõe os valores e só então deixa sair o desenho normal. Lógica e ritmo não mudam.
+- Medido, casa de 16 pontos: andando, 135,5 a 137,6 ms com o item e 135,9 a 138,1 sem; correndo, 68,2 a 68,7 com e 68,2 a 68,5 sem. Igual com Recommended e Maximum em 3840x2160.
+- Quatro imagens por passo não cabem: mostrar cada uma custa cerca de 2 ms, o passo seguinte começa atrasado e o jogo pula o desenho dele (de 25% a 50% dos passos, medido).
+- Com uma no meio, o jogo ainda pula de 0 a 3% dos desenhos, com outros trabalhos rodando na máquina. A posição continua certa.
+- Prova: rajadas de 400 imagens seguidas da tela do jogo. Cada imagem é a anterior deslocada pelo que a câmera andou; só diferem os pontos das pessoas e do mar, nada na borda nem na interface.
+- Fica sem imagem no meio: troca de mapa, pulo de mais de 8 pontos, tremor, clima, efeito de batalha (estes três só lidos no código), fala aberta (o mapa não anda) e Tab na batalha (já são 176 passos por segundo).
+- A luz da tocha (camada 2 tipo 2, [0x6A6C20]) treme 0 ou 2 pontos ao acaso e não entra na conta: no meio, a trama dela mudava de brilho.
+- Defeito achado e consertado: na saída da vila a posição continua de um mapa para o outro, mas a parte do mapa na memória muda ([0x4D6898], [0x6A6BFC], [0x6A6C00]); a câmera no meio lia fora dela e o jogo caía em 0x420575.
+- Limite: só com a opção do jogo que copia a imagem para a tela ([0x4D1530] = 1), ligada de fábrica (fica na tela do "Detail", lido no código). Desligada, o item não faz nada: não testado.
+- Seguidores: vistos em rajada na cena e na saída para a batalha; andando livre com eles, só foto solta.
+- "Detail" do menu Other ([0x4D152C]): Fair e Rough só pulam desenhos (0x424669). Em Normal não pula.
 
 ## 2.13 Percurso em inglês
 - Saltos pelo menu de teste do próprio jogo (mapa 152), em cópia com o roteiro trocado. Prova de tela, não de jogo contínuo.
@@ -218,7 +227,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | aguarda ela | uma casa = 8 passos iguais de 2 pontos, um a cada 17 ms, todos desenhados; a 60 Hz não há o que ganhar; a 144 Hz cada passo dura 2 ou 3 telas, e melhorar exige desenhar posições intermediárias; seção 2.12 | alta |
+| B5 | feito 2026-12-23 | uma imagem no meio de cada passo: 115 por segundo andando, casa no mesmo tempo; seção 2.12 | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | não provado | controle simulado em todas as telas da seção 2.14; falta um controle de verdade | média |
