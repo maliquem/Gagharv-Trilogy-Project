@@ -251,7 +251,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D5 | sim | seção 2.10; as 8 páginas em foto em 1920x1080, 640x480, 3840x2160 e 2560x1080 (simuladas); aprovação dela pendente | média |
 | D6 | não provado | Home (menu; F1 não abre, é do jogo), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
-| D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
+| D8 | não, a letra maior não refaz linhas nem páginas | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo. Hoje a quebra vem pronta de `tools/ed4/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (4131 de 35673 linhas de fala, até 83% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 10 páginas pediriam uma página a mais | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
 | D10 | sim | Original, Recommended e Maximum, da base (`docs/modernizacao_ed3.md`, seção 2.10), em foto; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |

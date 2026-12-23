@@ -217,7 +217,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | D5 | não provado, falta a aprovação dela | moldura, ponteiro e cores do jogo, vistos nas 9 telas de A1; seção 2.10 | média |
 | D6 | não provado | Home abre o menu; F1 não, porque o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |
-| D8 | sim | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo | alta |
+| D8 | não, a letra maior não refaz linhas nem páginas | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo. Hoje a quebra vem pronta de `tools/ed5/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (3472 de 46750 linhas de fala, até 76% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 198 páginas pediriam uma página a mais | alta |
 | D9 | sim | grava ao mudar de mapa e carrega pela página "Saves", em foto; seção 2.8 | alta |
 | D10 | sim | Original, Recommended e Maximum, da base; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | volume de música e silêncio fora da janela medidos; volume de efeitos ligado, não medido; seção 2.14 | média |
