@@ -204,10 +204,6 @@ InputBindings make_default_input_bindings(const ActionDef* defs, size_t defCount
     return b;
 }
 
-void reset_input_bindings_to_defaults(InputBindings& bindings, const ActionDef* defs, size_t defCount) {
-    bindings = make_default_input_bindings(defs, defCount);
-}
-
 uint16_t normalize_bind_vk(uint16_t vk) {
     switch (vk) {
         case VK_LCONTROL:
@@ -226,11 +222,6 @@ uint16_t normalize_bind_vk(uint16_t vk) {
 
 bool is_reserved_system_key(uint16_t vk) {
     return vk == VK_HOME || vk == VK_F11 || (vk && vk == g_secondMenuKey);
-}
-
-bool is_mouse_button_vk(uint16_t vk) {
-    return vk == VK_LBUTTON || vk == VK_RBUTTON || vk == VK_MBUTTON ||
-           vk == VK_XBUTTON1 || vk == VK_XBUTTON2;
 }
 
 const char* key_token_name(uint16_t vk, char* scratchBuf, size_t scratchLen) {
@@ -498,9 +489,6 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
 
     if (foundSlot < 0) {
         if (m_connected) {
-            for (size_t b = 1; b < static_cast<size_t>(PadButton::Count); ++b) {
-                out.released[b] = m_prevDown[b];
-            }
             m_prevDown.fill(false);
             m_withheld.fill(false);
             m_prevLt = m_prevRt = m_prevChord = m_chordSuppressActive = false;
@@ -560,7 +548,6 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
     const bool chordNow = startDown && backDown;
     if (chordNow && !m_prevChord) {
         out.toggleMenuChord = true;
-        push_nav(out, PadNavEvent::ToggleMenu);
         m_chordSuppressActive = true;
     } else if (!startDown && !backDown) {
         m_chordSuppressActive = false;
@@ -569,7 +556,6 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
 
     for (size_t b = 1; b < static_cast<size_t>(PadButton::Count); ++b) {
         out.pressed[b] = out.down[b] && !m_prevDown[b];
-        out.released[b] = !out.down[b] && m_prevDown[b];
         if (!m_chordSuppressActive && out.pressed[b] && out.firstCaptureButton == PadButton::None) {
             out.firstCaptureButton = static_cast<PadButton>(b);
         }

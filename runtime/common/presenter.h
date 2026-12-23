@@ -17,12 +17,8 @@ struct Placement {
     float srcX = 0, srcW = 640;              // in the picture, 480 lines high
     float x = 0, y = 0, w = 640, h = 480;    // in the window
 };
-Placement place_picture(int frameW, int outW, int outH, bool whole = false, SIZE points = {640, 480}, float pixel = 1);
+Placement place_picture(int frameW, int outW, int outH, bool whole = false); // whole: the same number of points of the window for each of its own, when one fits
 
-// The largest whole number of points of the window for each point of a picture, across and down; {0, 0} if not even one fits.
-// pixel: width of a point of the picture divided by its height. 1 for square ones; 320x200 on a 4:3 screen has 5/6: all points
-// stay equal, and the shape is the nearest one can get (320x200: 5x6 is exact, 4x5 at 1080 lines is 4% narrow).
-SIZE whole_steps(int w, int h, int outW, int outH, float pixel = 1);
 // The size of the picture of a video of w x h points with the black around it that gives it this shape. A small one, as a logo, stays small.
 SIZE film_size(int w, int h, float aspect);
 POINT to_picture(const Placement& p, int x, int y); // the point of the picture under a point of the window, which may be outside it
@@ -57,10 +53,7 @@ public:
     std::function<bool(std::vector<uint8_t>&)> copy(std::recursive_mutex& drawing);
     SIZE size() const { return {m_outW, m_outH}; }
     float aspect() const { return m_outH ? static_cast<float>(m_outW) / m_outH : 4 / 3.0f; } // of the window
-    Placement placement() const { return place_picture(m_frameW, m_outW, m_outH, m_cfg.filter == Filter::Integer, m_points, m_pixel); }
-    // A game whose picture is not 640x480 points: Integer enlarges these ones. The picture itself is still handed in as 640x480,
-    // so in that mode the points have to go in the layer, made with the size of placement().
-    void set_points(int w, int h, float pixel) { m_points = {w, h}; m_pixel = pixel; }
+    Placement placement() const { return place_picture(m_frameW, m_outW, m_outH, m_cfg.filter == Filter::Integer); }
 
 private:
     struct Gpu;
@@ -74,8 +67,6 @@ private:
     ULONGLONG m_nextTry = 0;
     int m_failures = 0;
     int m_outW = 0, m_outH = 0, m_frameW = 640;
-    SIZE m_points{640, 480};
-    float m_pixel = 1;
     std::vector<uint32_t> m_bgra;
     bool m_hidden = false;
     RECT m_menuRect{};

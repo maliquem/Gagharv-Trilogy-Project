@@ -22,15 +22,4 @@ inline std::string lower_ascii(std::string s) {
     return s;
 }
 
-inline std::wstring utf8_to_wstring(const std::string& utf8) {
-    if (utf8.empty()) return {};
-    const int needed = MultiByteToWideChar(CP_UTF8, 0, utf8.c_str(), static_cast<int>(utf8.size()), nullptr, 0);
-    if (needed <= 0) {
-        return std::wstring(utf8.begin(), utf8.end());
-    }
-    std::wstring out(static_cast<size_t>(needed), L'\0');
-    MultiByteToWideChar(CP_UTF8, 0, utf8.c_str(), static_cast<int>(utf8.size()), out.data(), needed);
-    return out;
-}
-
 } // namespace gag_common

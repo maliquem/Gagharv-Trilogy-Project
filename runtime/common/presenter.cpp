@@ -281,24 +281,15 @@ struct Presenter::Gpu {
     unsigned number = 0;
 };
 
-SIZE whole_steps(int w, int h, int outW, int outH, float pixel) {
-    for (int down = outH / h; down > 0; --down) {
-        const int across = std::max(1L, std::lround(down * pixel));
-        if (across * w <= outW) return {across, down};
-    }
-    return {};
-}
-
-Placement place_picture(int frameW, int outW, int outH, bool whole, SIZE points, float pixel) {
+Placement place_picture(int frameW, int outW, int outH, bool whole) {
     Placement p;
     if (outW <= 0 || outH <= 0) return p;
-    if (const SIZE k = whole ? whole_steps(points.cx, points.cy, outW, outH, pixel) : SIZE{}; k.cx) { // a window smaller than the picture: as usual
-        const float step = static_cast<float>(k.cx * points.cx) / 640;     // for each point of the frame
-        const int w = std::min(std::max(640, frameW), static_cast<int>(outW / step));
+    if (const int k = whole ? std::min(outW / 640, outH / 480) : 0) { // a window smaller than the picture: as usual
+        const int w = std::min(std::max(640, frameW), outW / k);
         p.srcW = static_cast<float>(w);
         p.srcX = static_cast<float>((frameW - w) / 2);
-        p.w = std::floor(w * step);
-        p.h = static_cast<float>(points.cy * k.cy);
+        p.w = static_cast<float>(w * k);
+        p.h = static_cast<float>(480 * k);
         p.x = std::floor((outW - p.w) / 2);
         p.y = std::floor((outH - p.h) / 2);
         return p;

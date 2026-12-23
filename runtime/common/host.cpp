@@ -505,22 +505,22 @@ void paint_layers(const uint32_t* bgra, const uint8_t* owner, const uint32_t* sc
 
 void save_shot() {
     g_shotAsked = false;
-    const std::string dir = wide_to_utf8(env_text(L"GAG_SHOT_DIR"));
+    const std::wstring dir = env_text(L"GAG_SHOT_DIR");
     if (g_lastFrame.empty() || dir.empty()) return;
-    write_bgra8_png(dir + "\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
-    if (!g_layerShot[0].empty()) write_bgra8_png(dir + "\\layers.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[0].data()));
-    if (!g_layerShot[1].empty()) write_bgra8_png(dir + "\\scenery.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[1].data()));
+    save_png(dir + L"\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
+    if (!g_layerShot[0].empty()) save_png(dir + L"\\layers.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[0].data()));
+    if (!g_layerShot[1].empty()) save_png(dir + L"\\scenery.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[1].data()));
     if (g_showLayers && g_presenting) {
         std::vector<uint8_t> plain;
         int w = 0, h = 0;
         const auto on = std::pair{std::exchange(g_cfg.textures, LayerFilter::Same), std::exchange(g_cfg.interfaceFilter, LayerFilter::Same)};
-        if (g_presenter.capture(plain, w, h)) write_bgra8_png(dir + "\\plain.png", w, h, plain.data());
+        if (g_presenter.capture(plain, w, h)) save_png(dir + L"\\plain.png", w, h, plain.data());
         std::tie(g_cfg.textures, g_cfg.interfaceFilter) = on;
     }
     std::vector<uint8_t> bgra(reinterpret_cast<const uint8_t*>(g_lastFrame.data()), reinterpret_cast<const uint8_t*>(g_lastFrame.data() + g_lastFrame.size()));
     int w = kW, h = kH;
     if (g_presenting) g_presenter.capture(bgra, w, h);
-    write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
+    save_png(dir + L"\\frame_" + std::to_wstring(g_shotCount++) + L".png", w, h, bgra.data());
 }
 
 void show_film(const Film& f) {

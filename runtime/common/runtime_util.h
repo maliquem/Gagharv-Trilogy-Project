@@ -83,29 +83,6 @@ inline uint32_t crc32_bytes(const uint8_t* data, size_t len) {
     return c ^ 0xFFFFFFFFu;
 }
 
-inline bool is_readable_memory_range(const void* ptr, size_t bytes) {
-    if (!ptr || bytes == 0u) return false;
-    const uintptr_t start = reinterpret_cast<uintptr_t>(ptr);
-    size_t pos = 0;
-    while (pos < bytes) {
-        MEMORY_BASIC_INFORMATION mbi{};
-        if (VirtualQuery(reinterpret_cast<const void*>(start + pos), &mbi, sizeof(mbi)) == 0 ||
-            mbi.State != MEM_COMMIT) {
-            return false;
-        }
-        const DWORD prot = mbi.Protect & 0xFFu;
-        const bool readable = (prot == PAGE_READONLY || prot == PAGE_READWRITE || prot == PAGE_WRITECOPY ||
-                               prot == PAGE_EXECUTE_READ || prot == PAGE_EXECUTE_READWRITE || prot == PAGE_EXECUTE_WRITECOPY);
-        if (!readable || (mbi.Protect & PAGE_GUARD) != 0) {
-            return false;
-        }
-        const uintptr_t regionEnd = reinterpret_cast<uintptr_t>(mbi.BaseAddress) + mbi.RegionSize;
-        const size_t avail = static_cast<size_t>(regionEnd - (start + pos));
-        pos += std::min(bytes - pos, avail);
-    }
-    return true;
-}
-
 inline std::atomic<bool> g_gameQuitting{false}; // see closing() in host.h
 
 class RuntimeLogger {
@@ -175,10 +152,8 @@ public:
                 std::snprintf(modName, sizeof(modName), "%s", base);
             }
         }
-        int len = 0;
-#if defined(_M_IX86)
         const CONTEXT* c = ep->ContextRecord;
-        len = std::snprintf(
+        const int len = std::snprintf(
             line, sizeof(line),
             "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX "
             "EAX=%08lX EBX=%08lX ECX=%08lX EDX=%08lX ESI=%08lX EDI=%08lX EBP=%08lX ESP=%08lX EIP=%08lX\r\n",
@@ -193,36 +168,10 @@ public:
             c ? static_cast<unsigned long>(c->Ebp) : 0ul,
             c ? static_cast<unsigned long>(c->Esp) : 0ul,
             c ? static_cast<unsigned long>(c->Eip) : 0ul);
-#elif defined(_M_X64)
-        const CONTEXT* c = ep->ContextRecord;
-        len = std::snprintf(
-            line, sizeof(line),
-            "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX "
-            "RAX=%016llX RBX=%016llX RCX=%016llX RDX=%016llX RSI=%016llX RDI=%016llX RBP=%016llX RSP=%016llX RIP=%016llX\r\n",
-            static_cast<unsigned long>(ep->ExceptionRecord->ExceptionCode), faultAddr, modName,
-            static_cast<unsigned long>(rva),
-            c ? static_cast<unsigned long long>(c->Rax) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rbx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rcx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rdx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rsi) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rdi) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rbp) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rsp) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rip) : 0ull);
-#else
-        len = std::snprintf(
-            line, sizeof(line),
-            "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX\r\n",
-            static_cast<unsigned long>(ep->ExceptionRecord->ExceptionCode), faultAddr, modName,
-            static_cast<unsigned long>(rva));
-#endif
         if (len > 0) {
             DWORD written = 0;
             WriteFile(h, line, static_cast<DWORD>(std::min<int>(len, static_cast<int>(sizeof(line) - 1))), &written, nullptr);
-#if defined(_M_IX86)
             write_stack(h, c ? reinterpret_cast<const uint32_t*>(c->Esp) : nullptr, reinterpret_cast<const uint32_t*>(reinterpret_cast<const NT_TIB*>(NtCurrentTeb())->StackBase));
-#endif
             FlushFileBuffers(h);
         }
         CloseHandle(h);
@@ -294,24 +243,5 @@ private:
     std::mutex m_mutex;
     std::wstring m_path;
 };
-
-#if defined(_MSC_VER)
-inline bool call_seh_thunk(void (*thunk)(void*), void* ctx) {
-    __try {
-        thunk(ctx);
-        return true;
-    } __except (EXCEPTION_EXECUTE_HANDLER) {
-        return false;
-    }
-}
-
-template <typename Fn>
-inline bool run_seh(Fn&& fn) {
-    auto thunk = [](void* ctx) {
-        (*static_cast<Fn*>(ctx))();
-    };
-    return call_seh_thunk(thunk, &fn);
-}
-#endif
 
 } // namespace gag

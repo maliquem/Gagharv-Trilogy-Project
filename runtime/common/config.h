@@ -7,7 +7,7 @@
 namespace gag {
 
 enum class Crt : int { Off, ShadowMask, Aperture, Arcade };
-enum class Filter : int { Sharp, Nearest, Integer, Pixels = Sharp }; // how the picture grows; Integer: whole times, black around
+enum class Filter : int { Sharp, Nearest, Integer }; // how the picture grows; Integer: whole times, black around
 
 // How one layer of the picture grows, when not like the rest. The sprites never get one of these.
 enum class LayerFilter : int { Same, Nearest, Sharp, Bicubic, Fsr, Bilinear };

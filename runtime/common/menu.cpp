@@ -1,6 +1,6 @@
 #include "menu.h"
 
-#include "common_str.h"
+#include "runtime_util.h"
 
 #include <algorithm>
 #include <cmath>
@@ -11,7 +11,6 @@ namespace gag {
 namespace {
 
 using gag_common::PadNavEvent;
-using gag_common::utf8_to_wstring;
 
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
