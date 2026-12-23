@@ -23,6 +23,7 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
+    .may_hurry = may_hurry,
     .history = true,
 };
 
