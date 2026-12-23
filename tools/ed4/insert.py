@@ -156,7 +156,7 @@ def put_script(file, entry, d, texts, far):
         head = d[i.at:i.texts[0][0]]
         if i.op == MENU:  # coluna, linha, largura em letras, opções
             x, y, w, *rest = struct.unpack_from("<5H", head, 1)
-            w += max(len(p[0]) for p in new) - max(b - a for a, b in i.texts)
+            w += max(len(p[0]) for p in new) - max(b - a for a, b in i.texts) + 1  # a letra da remasterização passa um pouco da conta de 8 pontos
             head = head[:1] + struct.pack("<5H", min(x, (MENU_COLS - w) // 2), y, w, *rest)
             body = head + b"".join(p[0] + b"\0" for p in new) + b"\0"
         else:

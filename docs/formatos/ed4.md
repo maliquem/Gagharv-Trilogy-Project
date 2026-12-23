@@ -92,6 +92,8 @@
 - Narração que começa na segunda linha no original continua assim.
 - Livro: 368 pontos (46 letras), 14 linhas; medido no código, não visto na tela.
 - Opção de menu: uma linha de até 58 letras; `insert.py` recalcula a largura da moldura.
+- Janela de escolha (comando 1E): abre sobre o mapa, no alto ou no meio; das 187, a mais baixa acaba no ponto 284 de 480 e a caixa da fala começa no 368, então nunca cobre a fala (`insert.py --check`, item c; visto em 1920x1080 e 640x480).
+- Largura da janela de escolha: no japonês é a do texto, sem folga; a tradução leva uma letra a mais, porque "Yes" em Sitka encostava na moldura do cursor.
 - Texto por pessoa do grupo (comando 85): uma página, até 255 bytes.
 - Falante no original tem `{C2}` (dourado). Quem traduz mantém a etiqueta; sem ela o nome sai branco.
 
