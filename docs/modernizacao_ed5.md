@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
-Estado (2026-12-22): fase 1 feita. A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: fase 2, na ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-22): fase 1 feita; da fase 2, camadas e filtros por camada (A6, A12) feitos. A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Próximo passo: salvamento rápido (D3), depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -8,10 +8,11 @@ Próximo passo: fase 2, na ordem da seção 3. B1 a B4, B6 e janela visível: s�
 - Abrir, teclar e fotografar: `py -3 tools/play.py ed5 PASTA passos`. `GAG_OUT=2560x1440` simula a tela; `GAG_GAME_DIR` troca a cópia.
 - Jogo já aberto: passo `vivo:ARQUIVO` e `tools/live.sh`.
 - Autoteste sem jogo: `runtime/ed5/build/self_test.exe`.
+- Camadas: `GAG_LAYERS=1` no `play.py`; cada `quadro:nome` deixa também `nome.layers.png` (verde = cenário, vermelho = sprite ou desconhecido, azul = interface), `.scenery.png` (mapa sem personagens), `.raw.png` (quadro do jogo) e `.plain.png` (mesma imagem sem os filtros).
 
 ## 2. Medido
 - Título, abertura, primeira fala, controle do personagem, menu, gravação e carregamento: vistos em foto no original.
-- Entrar em casa e falar com morador: vistos na cópia de prova com texto trocado. Batalha, loja e vídeo: não abertos.
+- Entrar em casa e falar com morador: vistos na cópia de prova com texto trocado. Loja e batalha (começo, turnos e derrota): vistas em cópia de prova com o roteiro trocado. Vídeo: não aberto.
 - 640x480, 8 bits com paleta, 60 Hz.
 - Trava de velocidade: múltiplos de 16 ms por quadro (0x498F80).
 - Mapa: janela de 576x352 em (32,16), 72 x 44 blocos de 8 px. Mapa de origem com 320 blocos de largura.
@@ -22,8 +23,30 @@ Próximo passo: fase 2, na ordem da seção 3. B1 a B4, B6 e janela visível: s�
 - Saves e registro: o registro da DLL (`gagharv_runtime.log`, linhas "Writes:") só mostra a pasta da cópia.
 - A DLL confere os bytes dos endereços antes de mexer; se não baterem, não toca em nada.
 
+## 2.1 Camadas (`runtime/ed5/src/layers.cpp`)
+- Imagens do jogo: [0x4D694C] = tela, [0x4D6950] = próxima tela. Trava 0x49B840: [0x6BB76C] = pontos, [0x6BB708] = passo da linha.
+- Quem desenha o mapa: ponteiro [0x4D5298], posto em 0x428B59 (campo, 0x423380) e em 0x40FF5A (batalha, 0x423FD0). A DLL troca os dois valores.
+- Com filtro ligado, a DLL manda desenhar o mapa duas vezes: primeiro sem personagens, para guardar o cenário, depois normal.
+- Na vez sem personagens não rodam: 0x420180 (0x4235E1) e 0x4202E0 (0x4243B1), que põem personagens; 0x442510 (efeitos), 0x40CC20 (números) e 0x40CC80 (marca), só da batalha; e o efeito [0x4D52C0].
+- Contadores guardados e devolvidos entre as duas vezes: [0x4D6924], tremores [0x6A6C2C] e [0x6A6C6C].
+- [0x6A6FA0] com 0x2000 ou 0x400: o mapa não é redesenhado, e a DLL não repete.
+- Casas do mapa: 37x23 de 16 pontos, em anel. Camada 0 em [0x4D6374], camada 1 em [0x4D6378]. De 0xC00 em diante, a casa é feita de peças.
+- Peças de 28 bytes em [0x4D52B0], começo da lista em 0x4D4A68. Peça de 0xE00 em diante = personagem, monstro ou objeto móvel.
+- Cor não separa sprite de mapa: os dois usam 16 a 87. Por isso a marca do personagem sai das peças.
+- Janelas: 0x451060, 32 chamadas. A DLL guarda os cantos de cada uma e só a conta enquanto os cantos continuam na tela.
+- Nome e vida dos inimigos: 0x451AB0, chamado pela tabela da classe em 0x4ACABC.
+- Moldura: os pontos em volta do mapa, comparados com os do último desenho (90% ou mais iguais).
+- Cenário = ponto da tela igual ao mapa sem personagens e fora da marca de personagem. O filtro do cenário lê só esse mapa.
+- Interface = moldura, painel de baixo, janelas, nomes, números e marca de vez da batalha. Personagem visto através de janela continua sprite.
+- Desconhecido = sprite, sem filtro: efeitos, transições, fundo do título, logotipo e capítulo no menu, ponteiro sobre o mapa, telas inteiras sem mapa.
+- Ponteiro sobre a moldura ou sobre janela, ícones de item e ícones de ação no painel: contam como interface.
+- Imagem de fábrica: igual ponto a ponto à da DLL anterior no menu do título, em 1920x1080; na caverna e no menu sobre ela, só diferem pontos que já se mexem sozinhos na DLL anterior (água e luz).
+- Com os dois filtros em "Same as picture" (de fábrica) ou com o CRT ligado, o mapa é desenhado uma vez só e nada é anotado.
+- Custo dos filtros em tempo de quadro: não medido. O mapa desenhado duas vezes entra nessa conta.
+- Batalha chamada fora do lugar certo, ou sem o roteiro de entrada do mapa, trava em 0x4086BC (caminho do inimigo). Visto só com o atalho de teste, e igual na DLL anterior.
+
 ## 3. Plano da fase 2
-- 1º: separar mapa, sprites e interface (A12). Filtros, zoom e modo foto dependem disso.
+- 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3), porque D9 e os testes de percurso (F2) dependem dele.
 - 3º: texto em HD (A7, D7, D8), junto com a fonte ocidental, que ela aprova por foto.
 - 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
@@ -39,12 +62,12 @@ Próximo passo: fase 2, na ordem da seção 3. B1 a B4, B6 e janela visível: s�
 | A3 | não provado | menu do mod muda janela e tela cheia com o jogo aberto; não fotografado | baixa |
 | A4 | não | medido: nada além da janela de 576x352; o mapa de origem tem 2560 px, então há cenário para mostrar, mas a janela e a moldura precisam mudar | alta |
 | A5 | não provado | preto liso de fábrica; o desfoque opcional vem da base | baixa |
-| A6 | não provado | filtro só no cenário depende de separar camadas (A12) | alta |
+| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em vila, loja e batalha: só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
 | A7 | não | as letras são desenhadas pelo jogo em 640x480; letra em HD é da fase 2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
 | A10 | não provado | passo de cor pronto na base; sem foto neste jogo | baixa |
 | A11 | não provado | CRT Lottes pronto na base; sem foto neste jogo | baixa |
-| A12 | não | mapa em imagens próprias e falas por cima; ordem de desenho dos sprites ainda não mapeada | alta |
+| A12 | sim | camadas vistas em foto: vila, casa, estrada, caverna, navio, fala, menus, equipamento, itens, gravar, loja e batalha; seção 2.1; não vistos: magias, mapa de rota, mapas de meio e fim de jogo | alta |
 | A13 | não | a base não tem saída HDR | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -87,7 +110,7 @@ Próximo passo: fase 2, na ordem da seção 3. B1 a B4, B6 e janela visível: s�
 | E5 | não provado | o X da janela encerrou com código 0, com o menu do mod aberto ou fechado; Alt+F4 e saída pelo menu do jogo não testados | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; faltam loja, batalha e vídeo | média |
+| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; loja e batalha só em cópia de prova; falta vídeo | média |
 | F2 | não | sem saves de meio e fim | média |
 | F3 | não | vídeos e finais não abertos; legendas são da tradução | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
