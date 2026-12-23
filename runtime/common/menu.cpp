@@ -16,7 +16,7 @@ using gag_common::utf8_to_wstring;
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
 
-constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Dialogue"};
+constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Game", L"Dialogue"};
 constexpr const wchar_t* kGeneral[] = {
     L"Full screen (F11)",
     L"Window size",
@@ -51,6 +51,7 @@ constexpr const wchar_t* kOldTv[] = {
     L"Reset this page",
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
+constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key"};
 constexpr const wchar_t* kResetControls = L"Reset the controls";
 constexpr const wchar_t* kColumns[] = {L"Key 1", L"Key 2", L"Gamepad 1", L"Gamepad 2"};
 
@@ -126,8 +127,15 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 } // namespace
 
 int Menu::row_count() const {
-    if (m_tab == History) return 1;
-    return m_tab == General ? (m_layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow) : m_tab == Color ? static_cast<int>(std::size(kColor)) : m_tab == OldTv ? static_cast<int>(std::size(kOldTv)) : m_tab == Text ? static_cast<int>(std::size(kText)) : kActionCount + 1;
+    switch (m_tab) {
+        case General: return m_can.layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow;
+        case Color: return static_cast<int>(std::size(kColor));
+        case OldTv: return static_cast<int>(std::size(kOldTv));
+        case Text: return static_cast<int>(std::size(kText));
+        case Play: return static_cast<int>(std::size(kPlay));
+        case History: return 1;
+        default: return kActionCount + 1;
+    }
 }
 
 void Menu::toggle() {
@@ -175,7 +183,10 @@ void Menu::layout() {
     const int w = px(static_cast<float>(kCardW + in.left + in.right)), h = px(static_cast<float>(kCardH + in.top + in.bottom));
     m_card = {(m_w - w) / 2, (m_h - h) / 2, (m_w - w) / 2 + w, (m_h - h) / 2 + h};
     m_close = box(kCardW - 24 - 34, 14, 34, 32);
-    for (int t = 0; t < TabCount; ++t) m_tabs[t] = t < tab_count() ? box(24 + t * (m_text ? 122.0f : 142.0f), 60, m_text ? 114 : 134, 34) : RECT{};
+    int tabs = 0, place = 0;
+    for (int t = 0; t < TabCount; ++t) tabs += has(t);
+    const float wide = std::min(142.0f, (kCardW - 48 + 6) / static_cast<float>(tabs));
+    for (int t = 0; t < TabCount; ++t) m_tabs[t] = has(t) ? box(24 + place++ * wide, 60, wide - 6, 34) : RECT{};
     m_rows.assign(row_count(), {});
     if (m_tab == History) return;
     for (int i = 0; i < row_count(); ++i) {
@@ -194,7 +205,7 @@ void Menu::layout() {
 }
 
 float* Menu::slider(int row, float& lo, float& hi) const {
-    if (m_tab == Controls || m_tab == History) return nullptr;
+    if (m_tab == Controls || m_tab == Play || m_tab == History) return nullptr;
     const auto range = [&](float& v, float a, float b) { lo = a; hi = b; return &v; };
     if (m_tab == General) return row == 4 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 5 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
     if (m_tab == Text) return row == 1 ? range(m_cfg.textSize, 0.8f, 1.1f) : nullptr;
@@ -222,6 +233,7 @@ std::wstring Menu::label(int row) const {
     if (m_tab == Color) return kColor[row];
     if (m_tab == OldTv) return kOldTv[row];
     if (m_tab == Text) return kText[row];
+    if (m_tab == Play) return kPlay[row];
     return row == kActionCount ? kResetControls : utf8_to_wstring(kActions[row].label);
 }
 
@@ -239,6 +251,7 @@ std::wstring Menu::value(int row) const {
     }
     if (m_tab == Color && row == 0) return on(m_cfg.color);
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
+    if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : m_cfg.fastHold ? L"While held" : L"On and off";
     if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : m_cfg.crt == Crt::ShadowMask ? L"TV" : L"Monitor";
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
@@ -263,6 +276,11 @@ bool Menu::step(int row, int dir) {
         return row == 0;
     }
     if (m_tab == Text) return m_cfg.hdText = !m_cfg.hdText, true;
+    if (m_tab == Play) {
+        if (row == 0) m_cfg.fastSpeed = 5 - m_cfg.fastSpeed;
+        else m_cfg.fastHold = !m_cfg.fastHold;
+        return true;
+    }
     if (m_tab != General) return false;
     if (row >= kLayerRow) {
         if (m_cfg.crt != Crt::Off) return false;
@@ -393,8 +411,7 @@ bool Menu::on_nav(PadNavEvent ev) {
         case PadNavEvent::Cancel: toggle(); return false;
         case PadNavEvent::PrevTab:
         case PadNavEvent::NextTab:
-            open_tab((m_tab + (ev == PadNavEvent::NextTab ? 1 : tab_count() - 1)) % tab_count());
-            return false;
+            for (int t = m_tab;;) if (has(t = (t + (ev == PadNavEvent::NextTab ? 1 : TabCount - 1)) % TabCount)) return open_tab(t), false;
         default: return false;
     }
 }
@@ -435,7 +452,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
     }
     if (vk != VK_LBUTTON) return false;
     if (inside(m_close, x, y)) { toggle(); return false; }
-    for (int t = 0; t < tab_count(); ++t) {
+    for (int t = 0; t < TabCount; ++t) {
         if (!inside(m_tabs[t], x, y)) continue;
         open_tab(t);
         return false;
@@ -591,11 +608,12 @@ const std::vector<uint32_t>& Menu::render() {
         button(m_close, false, CLR_INVALID);
         text(m_close, L"X", normal, look.text, DT_CENTER);
     }
-    for (int t = 0; t < tab_count(); ++t) {
+    for (int t = 0; t < TabCount; ++t) {
+        if (!has(t)) continue;
         button(m_tabs[t], t == m_tab, look.rowBack);
         text(m_tabs[t], kTabNames[t], normal, t == m_tab ? look.tabChosen : look.tab, DT_CENTER);
     }
-    text(row_box(600, 60, 296, 34), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
+    text(row_box(560, 12, 288, 36), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
 
     if (m_tab == Controls) {
         for (int c = 0; c < 4; ++c) {

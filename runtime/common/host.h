@@ -23,6 +23,9 @@ struct Game {
     // Size and place of the large letters over the game's own; the face is the player's choice. The game tells hd_text.h each letter it
     // writes. Null: it does not, and the menu does not offer them.
     const hd::Look* text = nullptr;
+    // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
+    // Called often, and by any thread. Null: the menu does not offer it.
+    bool (*may_hurry)() = nullptr;
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
 };
 extern const Game kGame;

@@ -5,6 +5,7 @@
 #include "disc.h"
 #include "hd_text.h"
 #include "presenter.h"
+#include "runtime_util.h"
 
 #include <algorithm>
 #include <cmath>
@@ -160,7 +161,14 @@ void check_replacing(const std::wstring& folder) {
     DeleteFileW(path.c_str());
 }
 
+void check_clock() {
+    GameClock c{0xFFFFFFF0u};
+    CHECK(c.at(0xFFFFFFF0u, 3) == 0xFFFFFFF0u && c.at(0x10, 1) == 0x10);      // Windows starts again from 0 every 49 days
+    CHECK(c.at(0x20, 3) == 0x40 && c.at(0x20, 1) == 0x40 && c.at(0x25, 1) == 0x45); // back to normal: it goes on from where it was
+}
+
 int main() {
+    check_clock();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;

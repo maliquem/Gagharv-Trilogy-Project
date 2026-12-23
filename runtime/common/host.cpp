@@ -136,11 +136,20 @@ void ensure_presenter() {
 
 // ---------------------------------------------------------------- settings menu (Home, or Back+Start)
 
+std::wstring g_notice;                // a short line, for a moment
+bool g_fastShown = false;
+
 void refresh_menu() {
     if (!g_presenting) return;
     const std::lock_guard lock(g_screen);
     const RECT c = g_menu.card();
-    g_presenter.set_menu(g_menu.is_open() ? &g_menu.render() : nullptr, c.left, c.top, c.right - c.left, c.bottom - c.top);
+    if (g_menu.is_open()) g_presenter.set_menu(&g_menu.render(), c.left, c.top, c.right - c.left, c.bottom - c.top);
+    else if (!g_notice.empty() || g_fastShown) {
+        SIZE size{};
+        const auto& pixels = g_menu.render_note(!g_notice.empty() ? g_notice : L"\u00BB " + std::to_wstring(g_cfg.fastSpeed) + L"x", size);
+        const int left = !g_notice.empty() ? (c.left + c.right - size.cx) / 2 : c.left + c.right - size.cx - c.left / 8 - 8;
+        g_presenter.set_menu(&pixels, left, std::max<int>(8, (c.top + c.bottom) / 40), size.cx, size.cy);
+    } else g_presenter.set_menu(nullptr, 0, 0, 0, 0);
     g_presenter.draw();
 }
 
@@ -212,17 +221,30 @@ void set_key(WPARAM wp, LPARAM lp, bool down) {
     g_dik.set(static_cast<uint8_t>((lp >> 16 & 0x7F) | (lp & (1 << 24) ? 0x80 : 0)), down);
 }
 
-constexpr int quick_key(std::string_view id) {
+constexpr int action_key(std::string_view id) {
     for (const auto& a : kActions) if (id == a.id) return a.origVk;
     return 0;
 }
-constexpr int kQuickKeys[] = {0, quick_key("quick_save"), quick_key("quick_load")}; // by Quick
+constexpr int kQuickKeys[] = {0, action_key("quick_save"), action_key("quick_load")}; // by Quick
 constexpr ULONGLONG kQuickMs = 500;   // a step to the next square ends well before this
 Quick g_quick = Quick::None;
 ULONGLONG g_quickSince = 0;
 
+constexpr int kFastKey = action_key("speed");
+bool g_fastOn = false;                // by a press, when the key does not have to be held
+
+bool fast_asked() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn); }
+
+void watch_fast() {
+    static bool was = false;
+    const bool now = kFastKey && !g_menu.is_open() && action_down(kFastKey);
+    if (now && !was) g_fastOn = !g_fastOn;
+    was = now;
+}
+
 void watch_quick() {
     const std::lock_guard lock(g_screen);
+    watch_fast();
     static bool was[std::size(kQuickKeys)];
     for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
         const bool now = kQuickKeys[q] && !g_menu.is_open() && action_down(kQuickKeys[q]);
@@ -523,6 +545,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             if (wp == kShotTimer) {
                 if (g_shotAsked) save_shot();
             } else if (wp == kNoticeTimer) {
+                g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();
             } else if (const Quick q = std::exchange(g_quick, Quick::None); q != Quick::None) {
                 show_notice(q == Quick::Save ? L"You cannot save right now" : L"You cannot load right now");
@@ -677,8 +700,11 @@ DWORD g_speed = 1; // tests: GAG_SPEED=n runs the game n times faster
 
 DWORD WINAPI Hook_timeGetTime() {
     static const auto real = winmm<DWORD(WINAPI*)()>("timeGetTime");
-    static const DWORD from = (winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real());
-    return from + (real() - from) * g_speed;
+    static std::mutex one;
+    static GameClock clock{(winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real())};
+    const DWORD times = g_speed * (fast_asked() && kGame.may_hurry() ? g_cfg.fastSpeed : 1);
+    const std::lock_guard lock(one);
+    return clock.at(real(), times);
 }
 
 // Tests: the MIDI synthesizer of Windows may play outside the sound session of the game, where tools/mute.py does not reach.
@@ -802,7 +828,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features(kGame.owners != nullptr, kGame.text != nullptr, kGame.history);
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey});
     hook_imports(g_code);
 }
 
@@ -825,12 +851,8 @@ void show_notice(const wchar_t* text) {
     const std::lock_guard lock(g_screen);
     if (!g_presenting || g_menu.is_open()) return;
     size_menu();
-    SIZE size{};
-    const auto& pixels = g_menu.render_note(text, size);
-    if (pixels.empty()) return;
-    const auto [left, top, right, bottom] = g_menu.card();
-    g_presenter.set_menu(&pixels, (left + right - size.cx) / 2, std::max<int>(8, (top + bottom) / 40), size.cx, size.cy);
-    g_presenter.draw();
+    g_notice = text;
+    refresh_menu();
     start_timer(kNoticeTimer, 2000);
 }
 
@@ -864,6 +886,10 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
         const std::lock_guard lock(g_screen);
+        if (const bool fast = fast_asked(); fast != g_fastShown) {
+            g_fastShown = fast;
+            if (!g_menu.is_open()) size_menu(), refresh_menu();
+        }
         show_frame(bgra);
         if (g_shotAsked) save_shot();
     };
