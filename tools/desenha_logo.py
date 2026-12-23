@@ -28,8 +28,9 @@ JOGOS = {
         ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, ("DT13_1055", 136, 6), 3),
         ("DT14_0317", (86, 8, 232, 66), lambda a: np.abs(a - (225, 181, 141)).sum(-1) > 60, "chapado", 1)]),
     "ed4": (["A Tear of", "Vermilion"], [
+        # eco: o original tem uma cópia escura a 40 pontos; em latim lê-se "of of", então só é apagada
         ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "esmaece", 2,
-         dict(preserva=(93, 100, 197, 113), gradiente=True, eco=(40, -4, .2), ate=101)),
+         dict(preserva=(93, 100, 197, 113), gradiente=True, eco=(40, -4), ate=101)),
         ("EFFECT_0044", (220, 6, 405, 90), lambda a: (a[..., 0] > 110) & (a[..., 2] < 90), "esmaece", 4,
          dict(preserva=(270, 66, 367, 79), gradiente=True, ate=67))]),
     "ed5": (["Cagesong", "of the Ocean"], [
@@ -115,10 +116,10 @@ def fundo_limpo(jogo, k):
     caixa = np.s_[y0:y1, x0:x1]
     m = np.zeros(im.shape[:2], bool)
     m[caixa] = tinta(im[caixa].astype(np.int16))
-    if limpo == "esmaece":                               # preto só em volta das letras e da segunda (eco), com borda macia
+    if limpo == "esmaece":                               # preto só em volta das letras e da cópia de trás (eco), com borda macia
         m[caixa] = (im[caixa][..., 0] > 70) & (im[caixa][..., 2] < 90)    # também as pontas escuras dos traços
         if eco := (extra[0].get("eco") if extra else None):
-            m = m | np.roll(m, (eco[1], eco[0]), (0, 1))
+            m = m | dilata(np.roll(m, (eco[1], eco[0]), (0, 1)), 5)     # as pontas da cópia são mais escuras que o corte
         w = Image.fromarray(dilata(m, raio + 7)).convert("L").filter(ImageFilter.GaussianBlur(4))
         out *= 1 - np.maximum(np.asarray(w, np.float32) / 255, dilata(m, raio + 2))[..., None]
     elif limpo == "preto":
@@ -207,10 +208,6 @@ def aplica(jogo, k, versao):
         dif = np.median((a - fundo)[anel], 0)
         novo = dilata(dentro, r) & ~dilata(dentro, r - 1)
         out[novo] = np.clip(fundo[novo] + dif, 0, 255)
-    if "eco" in op:                                      # a segunda letra apagada, deslocada, do original
-        dx, dy, forca = op["eco"]
-        e = np.roll(c, (dy, dx), (0, 1))[..., None] * forca
-        out = out * (1 - e) + paint * e
     out = out * (1 - c[..., None]) + paint * c[..., None]
     if "preserva" in op:
         out[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = a[py0 - y0:py1 - y0, px0 - x0:px1 - x0]
