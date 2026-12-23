@@ -42,7 +42,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Com os filtros desligados, a conta dos donos, a cópia do mapa sem personagens e a anotação das peças não rodam (`wanted`: um filtro perguntou há menos de 1 s). Fica uma cópia da área do mapa por quadro, que o F8 usa. Custo em tempo de quadro: não medido.
 - Visto em 2026-12-23, a 1280x960: F8 com os filtros desligados; filtros ligados pelo menu com o jogo aberto e valendo ao fechar o menu, andando e no menu do jogo, com os personagens sem filtro; F8 de novo depois de desligar.
 - Imagem de fábrica: com os filtros desligados, 0 pontos diferentes da DLL anterior fora do que o próprio jogo animou entre as duas fotos; loja, fala, menus e rua em 1920x1080 e 2560x1440; em 3840x2160 a comparação da mesma cena vale só para a rua e o menu dela (a loja saiu fora de passo entre as duas DLLs). Batalha não comparada com a DLL anterior.
-- Quedas 0xC0000005 de 2026-12-22 e 2026-12-23: duas com causa provada, uma sem registro. Ver a seção 2.5.
+- Quedas 0xC0000005 de 2026-12-22 e 2026-12-23: a do mapa 5 com causa provada, uma com causa provável, uma sem registro. Ver a seção 2.5.
 - Ferramenta de foto: desde o commit 0be555e a foto sai na linha do desenho, e a com filtro sai com filtro (seção 2.5).
 
 ## 2.2 Texto em HD (`runtime/ed4/src/text.cpp`, `runtime/common/hd_text.*`)
@@ -101,7 +101,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Quantas entradas um mapa tem: (u16 em 0x2C do roteiro - 0x1C) / 26. Vale nos 376 mapas das duas versões.
 - As 1300 trocas de mapa da história usam entradas que existem: jogando, não acontece.
 - Proteção: `load_map` de `quick.cpp` (0x42D478, por onde passam a troca de mapa, o jogo novo e o save) usa a entrada 0 e escreve "Map N has no entry N" no registro. Conta em `entries.h`, teste em `entries_test.h`.
-- Queda de 2026-12-22, 13:35: save do original aberto na tradução daquele dia, que mudava comandos de lugar; o jogo executou o comando 0xC1, que não existe. Hoje nenhum dos 92450 comandos conferidos muda de lugar (`insert.py` garante).
+- Queda de 2026-12-22, 13:35 (causa provável, não refeita): save do original aberto na tradução daquele dia, que mudava comandos de lugar; o jogo executou o comando 0xC1, que não existe. Hoje nenhum dos 92450 comandos conferidos muda de lugar (`insert.py` garante).
 - Queda de 2026-12-22 na loja com foto: sem registro e sem prova. Era uma DLL de desenvolvimento, com a foto fora da linha do desenho; isso mudou no commit 0be555e.
 - Guarda de memória (2026-12-23, DLL só de teste, fora do git): cada bloco pedido ao Windows pelo jogo, pelas DLLs dele e pela nossa fica em páginas próprias; escrever fora, ou depois de liberado, para na hora com endereço e pilha.
 - Rodado com o mod em inglês, 18 rodadas, guarda no fim e no começo do bloco: 291 mapas (142 com a guarda no fim, 176 no começo), 253 salvamentos automáticos, F5/F9, loja com foto, compra, falas, menus, luta. Única escrita errada: a do mapa 5, entrada 4. Com a proteção, a mesma troca não escreve nada fora.
