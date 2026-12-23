@@ -117,7 +117,8 @@ def seguidas(s):
     out = defaultdict(list)
     for p, op in s.ops.items():
         q, n = s.ends[p], 0
-        while op == 0x0F and s.d[q - 2:q - 1] != b"\2" and q in s.ops and n < 40 and s.ops[q] not in (0x10, 0x11, 0x2B, 0x12, 0x13, 0x15, 0, 3, 0x3B, 0x85):
+        wait = s.d[q - 2:q - 1] == b"\2"  # só no fim da mensagem: 02 também é argumento de comando (16 xx 02)
+        while op == 0x0F and not wait and q in s.ops and n < 40 and s.ops[q] not in (0x10, 0x11, 0x2B, 0x12, 0x13, 0x15, 0, 3, 0x3B, 0x85):
             if s.ops[q] == 0x0F:
                 out[q + 1].append(p + 1)
                 break
@@ -298,6 +299,7 @@ def check():
         except ValueError:
             continue
         raise AssertionError(s)
+    assert seguidas(objs["ED5_DT00", 201])[10193] == [10180]  # "ヴォルフ。" e, depois de 16 08 02, o resto na mesma linha
     print("c) quebra entre palavras, página, título, linha em branco e colunas do menu: certo")
 
 

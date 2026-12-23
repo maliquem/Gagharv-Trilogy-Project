@@ -34,7 +34,8 @@ Autosave read(const std::wstring& path) {
     const auto h = std::vector<Header>(1, *reinterpret_cast<const Header*>(bytes)); // too large for the stack of a game
     if (h[0].check != crc32_bytes(bytes + kChecked, all.size() - kChecked)) return s;
     s.when = h[0].when;
-    s.place.assign(h[0].place, std::find(h[0].place, std::end(h[0].place), L'\0'));
+    const wchar_t* const end = std::find(h[0].place, std::end(h[0].place), L'\0');
+    s.place.assign(std::find_if(h[0].place, end, [](wchar_t c) { return c != L' '; }), end); // early files kept the spaces that center the name
     s.picture.assign(h[0].picture, h[0].picture + kPoints);
     s.state.assign(bytes + sizeof(Header), bytes + all.size());
     return s;

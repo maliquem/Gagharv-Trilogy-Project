@@ -394,7 +394,7 @@ void check_replacing(const std::wstring& folder) {
 
 void check_autosaves(const std::wstring& folder) {
     const auto path = [&](int i) { return folder + L"\\GAGAUTO" + std::to_wstring(i) + L".DAT"; };
-    const auto put = [&](uint32_t n) { return write_autosave(folder + L"\\", {{n, 0}, L"Place " + std::to_wstring(n), std::vector<uint32_t>(160 * 120, n), std::vector<uint8_t>(2560, static_cast<uint8_t>(n))}); };
+    const auto put = [&](uint32_t n) { return write_autosave(folder + L"\\", {{n, 0}, L"  Place " + std::to_wstring(n), std::vector<uint32_t>(160 * 120, n), std::vector<uint8_t>(2560, static_cast<uint8_t>(n))}); };
     const auto newest = [&] { std::wstring s; for (const Autosave& a : read_autosaves(folder + L"\\")) s += a.place.substr(6) + L" "; return s; };
     CHECK(newest().empty());
     for (uint32_t n = 1; n <= 7; ++n) CHECK(put(n));
@@ -593,7 +593,7 @@ int main(int argc, char** argv) {
     CHECK(!disc::letter());
     wchar_t temp[MAX_PATH] = {};
     GetTempPathW(MAX_PATH, temp);
-    const std::wstring folder = std::wstring(temp) + L"gag_self_test";
+    const std::wstring folder = std::wstring(temp) + L"gag_self_test_" + std::to_wstring(GetCurrentProcessId()); // two may run at the same time
     CreateDirectoryW(folder.c_str(), nullptr);
     disc::mount(folder, "ED3_DVD", L"file.dat");
     CHECK(!disc::letter()); // the file is missing: no disc
