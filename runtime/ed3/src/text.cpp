@@ -8,7 +8,10 @@
 #include "host.h"
 #include "layers.h"
 
+#include <cmath>
 #include <cstddef>
+#include <iterator>
+#include <memory>
 #include <utility>
 
 namespace gag {
@@ -41,6 +44,7 @@ struct { uint32_t call; Align align; } constexpr kTexts[] = {
     {0x43DE70, Align::Columns}, {0x43DE87, Align::Columns}, {0x43E0E6, Align::Columns}, {0x43E2D6, Align::Columns}, {0x43E5FB, Align::Columns},
 };
 
+constexpr wchar_t kHyphen = 0x2010;                      // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
 bool g_western = false;                                  // the text being written has no Japanese
 
 const uint8_t* surface() { return var<uint8_t*>(0x4CB0B4); } // the one it has open
@@ -81,6 +85,7 @@ template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w
 uint8_t* __fastcall draw_letter(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t** text) {
     const uint8_t c = **text;
     const wchar_t wide = g_western && pen->kana != 2 && pen->size == 0 ? narrow(*text) : 0;
+    if (c == '-' && hd::has_letter(kHyphen)) return write(to, pitch, kHyphen, 8, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t**)>(kLetter)(pen, to, pitch, text); });
     return write(to, pitch, wide ? wide : c < 0x7F && c != '|' ? c : 0, wide ? 16 : c < ' ' || c == '|' || c == 0xA2 || c == 0xA3 ? 0 : c < 0x80 || pen->kana == 2 ? 8 : 16 + 8 * pen->size, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t**)>(kLetter)(pen, to, pitch, text); });
 }
 
@@ -189,6 +194,68 @@ void watch_text() {
     for (const uint32_t call : kDigitCalls) patch_call(call, draw_digit);
     patch_call(kNumberCall, draw_number);
     patch_call(kSpokenCall, draw_spoken);
+}
+
+// A few letters in one sprite, which ends at their base line.
+std::shared_ptr<hd::Sprite> line_sprite(const wchar_t* text, const std::wstring& face, float em) {
+    const auto s = std::make_shared<hd::Sprite>();
+    const HDC dc = CreateCompatibleDC(nullptr);
+    const HFONT font = CreateFontW(-std::max<int>(1, std::lround(em)), 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, face.c_str());
+    const HGDIOBJ oldFont = SelectObject(dc, font);
+    SIZE size{};
+    GetTextExtentPoint32W(dc, text, lstrlenW(text), &size);
+    s->w = size.cx;
+    s->h = std::lround(em);
+    BITMAPINFO bi{};
+    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), s->w, -s->h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
+    void* bits = nullptr;
+    if (const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0)) {
+        const HGDIOBJ oldBmp = SelectObject(dc, bmp);
+        SetBkMode(dc, TRANSPARENT);
+        SetTextAlign(dc, TA_BASELINE | TA_LEFT);
+        SetTextColor(dc, RGB(255, 255, 255));
+        ExtTextOutW(dc, 0, s->h, 0, nullptr, text, lstrlenW(text), nullptr);
+        GdiFlush();
+        const auto* const from = static_cast<const uint32_t*>(bits);
+        for (int i = 0; i < s->w * s->h; ++i) s->bgra.push_back(static_cast<uint32_t>(std::lround(255 * std::pow((from[i] & 255) / 255.0f, 0.75f))) << 24 | 0xFFFFFF); // as hd_text.cpp does
+        SelectObject(dc, oldBmp);
+        DeleteObject(bmp);
+    }
+    SelectObject(dc, oldFont);
+    DeleteObject(font);
+    DeleteDC(dc);
+    return s->bgra.empty() ? nullptr : s;
+}
+
+// "HP.", "Lv." and "VP." are part of the picture of the panel, one for each person, in a single color.
+void draw_labels(uint32_t* frame, float scale, const hd::Look& look, std::vector<hd::Overlay>& out) {
+    struct Label { const wchar_t* text; int x, y, w; };
+    constexpr Label kLabels[] = {{L"HP.", 4, 436, 18}, {L"Lv.", 4, 456, 16}, {L"VP.", 39, 456, 18}};
+    constexpr int kPeople[] = {20, 153, 298, 431}, kH = 9;
+    constexpr float kEm = 0.74f, kLeft = 1;              // as tall as in the picture; a little to the left, for "VP." to fit before three digits
+    static std::shared_ptr<hd::Sprite> made[std::size(kLabels)];
+    static std::pair<float, hd::Look> madeFor;
+    const uint8_t* const picture = var<uint8_t*>(0x4B2488);
+    if (!picture) return;
+    if (madeFor != std::pair{scale, look}) {
+        madeFor = {scale, look};
+        for (auto& m : made) m = nullptr;
+    }
+    for (const int person : kPeople) for (size_t i = 0; i < std::size(kLabels); ++i) {
+        const Label& l = kLabels[i];
+        const int left = person + l.x, first = l.y * 640 + left;
+        const uint8_t ink = picture[first];
+        const uint32_t color = frame[first];
+        const auto each = [&](auto use) { for (int y = 0; y < kH; ++y) for (int x = 0; x < l.w; ++x) use(first + y * 640 + x); };
+        bool there = picture[first - 640] != ink;        // or it is not a letter
+        each([&](int p) { there = there && (picture[p] == ink) == (frame[p] == color); });
+        if (!there) continue;                            // nobody there, or something is over it
+        if (!made[i]) made[i] = line_sprite(l.text, look.face, look.em * kEm * scale);
+        if (!made[i]) return;
+        each([&](int p) { if (picture[p] == ink) frame[p] = frame[p - 640]; }); // lines run down this picture
+        out.push_back({made[i], static_cast<int>(std::lround((left - kLeft) * scale)), 0, color});
+        out.back().y = static_cast<int>(std::lround((l.y + kH) * scale)) - out.back().sprite->h;
+    }
 }
 
 std::wstring text_of(const uint8_t* p) {

@@ -499,6 +499,7 @@ void show_frame(const uint32_t* bgra) {
     hd::set_look(look);
     auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
     g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
+    if (kGame.labels) kGame.labels(frame.data(), g_presenter.text_scale(), look, texts);
 }
 
 std::wstring photo_folder() {

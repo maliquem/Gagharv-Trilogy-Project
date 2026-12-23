@@ -24,6 +24,8 @@ struct Game {
     // writes. Null: it does not, and the menu does not offer them.
     const hd::Look* text = nullptr;
     // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
+    // The letters that belong to a picture of the game: takes them out of the frame and adds large ones. Called while the large letters are on.
+    void (*labels)(uint32_t* frame, float scale, const hd::Look& look, std::vector<hd::Overlay>& out) = nullptr;
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
     // Takes the windows and the pointer out of the 640x480 frame being shown, and tells what part of it is then worth a photo: the key
