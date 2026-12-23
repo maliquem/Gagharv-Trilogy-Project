@@ -5,6 +5,7 @@
 #include "code_patch.h"
 #include "hd_text.h"
 #include "host.h"
+#include "labels.h"
 #include "layers.h"
 
 #include <algorithm>
@@ -73,7 +74,8 @@ void __fastcall draw_letter(Font* font, void*, const Locked* to, int x, int y, i
     const int size = font->size, step = code > 255 ? size : size / 2, wide = std::max(step, 8); // the shadow of a narrow one may fall in the next place
     POINT corner;
     if (!corner_of(*to, corner) || x < 0 || y < 0 || x + wide > to->w || y + size > to->h) return draw();
-    const wchar_t c = letter_of(code);
+    constexpr wchar_t kHyphen = 0x2010;                  // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
+    const wchar_t c = code == '-' && hd::has_letter(kHyphen) ? kHyphen : letter_of(code);
     if (!hd::has_letter(c)) {
         hd::forget(x + corner.x, y + corner.y, step, size);
         return draw();
@@ -172,9 +174,6 @@ template <bool kSaid> void __fastcall start_speech(Speech* box, void*, const uin
 
 // A change of screen: each step mixes a copy of the old picture with one of the new, or makes one of them darker or lighter.
 constexpr uint32_t kMix = 0x4320C0, kMixCall = 0x431FAD, kShade = 0x45F9C0, kShadeCalls[] = {0x4315F4, 0x4317C2, 0x432553};
-struct Image { int w, h; const uint16_t* points; const uint8_t* clear; int way; uint16_t color; }; // way: 1 adds its color, 2 takes it away
-
-hd::Picture on_screen(const uint16_t* points, int pitch, int left, int top) { return {reinterpret_cast<const uint8_t*>(points - top * pitch - left), pitch * 2, 2}; }
 
 // parts: how much of the new one there is at each corner, of 256.
 void __cdecl draw_mix(const Locked* from, const Locked* to, const RECT* a, const int* parts, const RECT* b, const RECT* clip, bool mix, bool blur) {
@@ -194,6 +193,7 @@ void __fastcall draw_shaded(const Image* image, void*, const Locked* to, int x, 
 // Places counted for the short words of Japanese.
 constexpr uint32_t kQuantity = 0x429946, kQuantityBox = 0x429C44; // the text before the numbers of a sale; the first box around one of them
 constexpr uint32_t kStatNames = 0x4DB46C, kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4; // "Attack 30 > 45", in two columns, with letters of 6
+constexpr uint32_t kPrice = 0x4DA7E4;                    // "%6dROSE"
 constexpr char kNearer[] = "%s %3d  \x03%c%3d\x01";    // a space less than in the game: the two columns fit in the window
 
 void write_byte(uint32_t addr, size_t value) {
@@ -207,6 +207,7 @@ void make_room() {
     write_byte(kQuantityBox + 3, std::strlen(var<const char*>(kQuantity + 1)) * 8 + 4);
     const size_t name = std::strlen(*var<const char*[8]>(kStatNames));
     if (name <= 4) return;                               // the Japanese ones
+    write_byte(kPrice + 5, 'Z');                         // "ROZE", as in the rest of the text
     static const char* const nearer = kNearer;
     DWORD old = 0;
     if (!VirtualProtect(at(kStatChange + 1), 4, PAGE_EXECUTE_READWRITE, &old)) return;
@@ -224,7 +225,7 @@ bool text_matches() {
     for (const auto& t : kSpeeches) if (!is_call(t.call, kSpeech)) return false;
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
     for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
-    return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) &&
+    return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kPrice, {'%', '6', 'd', 'R', 'O', 'S', 'E', 0}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) &&
            has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
            has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }

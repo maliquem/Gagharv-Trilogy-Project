@@ -200,6 +200,19 @@ void check_text_changes() {
     text = shown();
     CHECK(text.size() == 6 && text[5].color >> 24 == 255 && (text[5].color & 255) < 200 && (text[5].color & 255) > 150);
     forget(0, 0, kW, kH);
+
+    points.assign(kW * kH, kGround);
+    const std::vector<uint16_t> ground = points;
+    for (int y = 300; y < 309; ++y) for (int x = 52; x < 98; x += 2) points[y * kW + x] = y < 305 ? 0xF800 : 0x001F; // a word drawn as a picture, red to blue
+    title(of(ground), of(points), {50, 298, 100, 314}, {L"Item", 0.7f, 11});
+    text = shown();
+    CHECK(text.size() == 1 && std::count(frame.begin(), frame.end(), color(kGround)) == kW * kH);
+    CHECK(text[0].x < 100 && text[0].x + text[0].sprite->w > 200 && std::abs(2 * text[0].x + text[0].sprite->w - 300) <= 2); // in the middle of its place
+    uint32_t first = 0, last = 0;
+    for (const uint32_t p : text[0].sprite->bgra) if (p >> 24 == 255 && p & 0xFFFFFF) first = first ? first : p, last = p;
+    CHECK((first & 255) < 90 && (first >> 16 & 255) > 150 && (last & 255) > 150 && (last >> 16 & 255) < 90);
+    points = ground;
+    CHECK(shown().empty());
 }
 
 // The new file takes the place of the old one whole, or the old one stays as it was.

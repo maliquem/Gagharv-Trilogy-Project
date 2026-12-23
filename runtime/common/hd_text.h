@@ -65,6 +65,18 @@ void forget(int x, int y, int w, int h);                // the game wrote there 
 void end();
 bool has_letter(wchar_t c);
 
+// A few words that the game keeps as a picture, or a number of a picture font. em: times the one of the Look. base: from the top of its place to the
+// line the letters stand on. ink: of the edge. The colors of the letters come from the ones the game draws.
+struct Title {
+    std::wstring text;
+    float em = 1, base = 12;
+    enum class Edge { Shadow, Outline, Glow } edge = Edge::Shadow;
+    uint32_t ink = 0;
+    bool italic = false, bold = false, streak = false;   // streak: a light that comes in at one side of the place and goes out at the other
+};
+// from, to: before and after the game draws it.
+void title(const Picture& from, const Picture& to, const RECT& place, const Title& t);
+
 // The next picture shown is made by the game out of others, a step of a change of screen: the text is looked for in those. In place, it is `from`
 // with part/256 of `to`, when there is one, and then shade (-255 to 255) more light. at: where the corner of the screen would be.
 void change(const Picture& from, const Picture& to, const RECT& place, int part, int shade);
