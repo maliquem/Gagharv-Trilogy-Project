@@ -30,10 +30,7 @@ constexpr uint32_t kGameSave = 0x437730, kNewMapCall = 0x439A61; // the game its
 std::wstring save_folder() {
     char own[MAX_PATH] = {};
     fn<void(__cdecl*)(char*, int, int)>(0x4375E0)(own, 20, 0); // ...\SAVEDATA\ED3SD200.DAT
-    wchar_t path[MAX_PATH] = {};
-    MultiByteToWideChar(CP_ACP, 0, own, -1, path, MAX_PATH - 1);
-    const std::wstring p = path;
-    return p.substr(0, p.find_last_of(L'\\') + 1);
+    return folder_of(own);
 }
 
 namespace {

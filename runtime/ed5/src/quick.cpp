@@ -33,10 +33,7 @@ constexpr uint32_t kMapReady = 0x480380, kMapReadyCall = 0x480BF7; // the last s
 std::wstring save_folder() {
     char own[MAX_PATH] = {};
     fn<void(__cdecl*)(char*, int, int)>(0x47A510)(own, 20, 0); // ...\ED5_XP\ED5SD200.DAT
-    wchar_t path[MAX_PATH] = {};
-    MultiByteToWideChar(CP_ACP, 0, own, -1, path, MAX_PATH - 1);
-    const std::wstring p = path;
-    return p.substr(0, p.find_last_of(L'\\') + 1);
+    return folder_of(own);
 }
 
 namespace {

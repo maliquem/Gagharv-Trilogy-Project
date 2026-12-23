@@ -1,6 +1,7 @@
 #pragma once
 
 #include "input_mapper.h"
+#include "title.h" // of each game
 
 #include <iterator>
 
@@ -9,10 +10,9 @@ namespace gag {
 using gag_common::InputBindings;
 using gag_common::PadButton;
 
-constexpr char kGameTitle[] = "The Legend of Heroes V";
 constexpr bool kLeftStickPoints = false; // the left stick walks, the right one moves the pointer
 
-// The keys the game asks for.
+// The keys the games ask for: the same in the three.
 constexpr gag_common::ActionDef kActions[] = {
     {"up", "Up", VK_UP, {{VK_UP, 0}, {PadButton::DPadUp, PadButton::LStickUp}}},
     {"down", "Down", VK_DOWN, {{VK_DOWN, 0}, {PadButton::DPadDown, PadButton::LStickDown}}},
@@ -26,7 +26,7 @@ constexpr gag_common::ActionDef kActions[] = {
     {"speed", "Fast forward", VK_TAB, {{VK_TAB, 0}, {PadButton::RB, PadButton::None}}},
     {"photo", "Photo", VK_F12, {{VK_F12, 0}, {PadButton::None, PadButton::None}}},
     {"photo_clean", "Photo without the interface", VK_F8, {{VK_F8, 0}, {PadButton::None, PadButton::None}}},
-    {"quick_save", "Quick save", VK_F5, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for the last five
+    {"quick_save", "Quick save", VK_F5, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the games have no use for the last five
     {"quick_load", "Quick load", VK_F9, {{VK_F9, 0}, {PadButton::None, PadButton::None}}},
 };
 constexpr int kActionCount = static_cast<int>(std::size(kActions));

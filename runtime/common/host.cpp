@@ -1100,6 +1100,13 @@ bool autosave_asked(void* state, size_t size) {
     return true;
 }
 
+std::wstring folder_of(const char* file) {
+    wchar_t path[MAX_PATH] = {};
+    MultiByteToWideChar(CP_ACP, 0, file, -1, path, MAX_PATH - 1);
+    const std::wstring p = path;
+    return p.substr(0, p.find_last_of(L'\\') + 1);
+}
+
 void show_notice(const wchar_t* text) {
     RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());
     const std::lock_guard lock(g_screen);

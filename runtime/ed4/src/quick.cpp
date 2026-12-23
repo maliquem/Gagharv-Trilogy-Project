@@ -167,10 +167,7 @@ void __fastcall field_menu(void* world) {
 std::wstring save_folder() {
     char own[MAX_PATH] = {};
     fn<void(__thiscall*)(void*, char*, int)>(kPath)(var<void*>(kWorld), own, 0);
-    wchar_t path[MAX_PATH] = {};
-    MultiByteToWideChar(CP_ACP, 0, own, -1, path, MAX_PATH - 1);
-    const std::wstring p = path;
-    return p.substr(0, p.find_last_of(L'\\') + 1);
+    return folder_of(own);
 }
 
 // In a battle, or while something said is in the box of the talks. No scene here waits for a piece of music to end.
