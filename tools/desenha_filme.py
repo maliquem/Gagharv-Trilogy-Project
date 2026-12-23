@@ -1,9 +1,10 @@
 """Filmes do IV: no ED4OP1, o inglês do TSV no lugar dos 10 textos queimados; no ED4OP2, o logotipo.
 
-py -X utf8 tools/desenha_filme.py SAIDA.avi      ED4OP1 (precisa do ffmpeg; o som é copiado)
+py -X utf8 tools/desenha_filme.py SAIDA.avi      ED4OP1 (precisa do ffmpeg; o som é copiado); a fonte é a de traducao/escolha.json
 py -X utf8 tools/desenha_filme.py SAIDA.avi B    ED4OP2 com o logotipo na versão A, B ou C
 """
 import csv
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -11,32 +12,42 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import desenha
 from desenha_logo import JOGOS, VERSOES, dilata, espalha, letras
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "work" / "game" / "ed4" / "LIB"
 W, H, FPS = 544, 320, 30                  # 30 de verdade: o r_frame_rate do arquivo diz 60
-# segundos em que cada texto está na tela, medidos quadro a quadro (mesma ordem do TSV)
-QUANDO = [(56.8, 64.3), (67.2, 74.7), (77.7, 85), (89, 100), (103.7, 114.5), (117.7, 128.2), (133.2, 137.5), (140, 145.5), (147.2, 153), (156.2, 164)]
-PRETO = 133                                              # daqui em diante o fundo é preto: apagar é pintar
+# quadros em que cada texto japonês começa a surgir, em que fica nítido e em que já sumiu, medidos (mesma ordem do TSV)
+QUANDO = [(1678, 1712, 1929), (1974, 2022, 2241), (2264, 2319, 2550), (2646, 2684, 3000), (3060, 3121, 3435), (3500, 3544, 3846), (3954, 3986, 4125),
+          (4146, 4189, 4365), (4367, 4429, 4590), (4632, 4703, 4920)]
+PRETO = 3950                                             # daqui em diante o fundo é preto: apagar é pintar
 
 
-def textos():
+def escolha():
+    """Fontes e logotipo escolhidos, gravados por tools/imagens_finais.py: narracao, painel e logo. Vazio antes da escolha."""
+    p = ROOT / "traducao" / "escolha.json"
+    return json.loads(p.read_text("utf-8")) if p.exists() else {}
+
+
+def textos(fonte=None):
+    """(surge, nítido, some, caixa, letra, sombra) de cada texto."""
     with (ROOT / "traducao" / "ed4" / "imagens.tsv").open(encoding="utf-8") as f:
         rows = [r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if r["imagem"].startswith("LIB/ED4OP1")]
     assert len(rows) == len(QUANDO)
-    fonte = ImageFont.truetype("C:/Windows/Fonts/pala.ttf", 17)
-    for (a, z), r in zip(QUANDO, rows):
+    fonte = fonte or escolha().get("narracao", desenha.FONTE)
+    todas = [s for r in rows for s in r["inglês"].split("{N}")]
+    fonte = next(f for f in (ImageFont.truetype(fonte, k) for k in range(17, 9, -1)) if max(map(f.getlength, todas)) <= W - 8)
+    for quando, r in zip(QUANDO, rows):
         x, y, w, h = (int(r[k]) for k in ("x", "y", "largura", "altura"))
         linhas = r["inglês"].split("{N}")
         cov = Image.new("L", (W, H))
         d = ImageDraw.Draw(cov)
         for i, s in enumerate(linhas):
-            assert fonte.getlength(s) <= W - 8, s
             d.text((W / 2, y + h / 2 + (i - (len(linhas) - 1) / 2) * 22), s, 255, fonte, anchor="mm")
         sombra = np.asarray(cov.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1)), np.float32)[..., None] / 255
         caixa = np.s_[max(y - 14, 0):y + h + 14, max(x - 24, 0):x + w + 24]
-        yield a, z, caixa, np.asarray(cov, np.float32)[..., None] / 255, sombra
+        yield *quando, caixa, np.asarray(cov, np.float32)[..., None] / 255, sombra
 
 
 def limpa(q, caixa, preto):
@@ -53,7 +64,7 @@ def limpa(q, caixa, preto):
 
 
 def troca_quadros(nome, saida, quadro):
-    """Recodifica o filme: quadro(t, rgb) devolve o quadro novo, ou None para deixar como está."""
+    """Recodifica o filme: quadro(n, rgb) devolve o quadro novo, ou None para deixar como está."""
     filme = LIB / nome
     le = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(filme), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     grava = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -61,7 +72,7 @@ def troca_quadros(nome, saida, quadro):
                               "-c:a", "copy", "-f", "mpeg", str(saida)], stdin=subprocess.PIPE)
     n = 0
     while len(b := le.stdout.read(W * H * 3)) == W * H * 3:
-        novo = quadro(n / FPS, np.frombuffer(b, np.uint8).reshape(H, W, 3))
+        novo = quadro(n, np.frombuffer(b, np.uint8).reshape(H, W, 3))
         grava.stdin.write(b if novo is None else np.uint8(novo + .5).tobytes())
         n += 1
     grava.stdin.close()
@@ -73,11 +84,11 @@ def op1(saida):
     tudo = list(textos())
 
     def quadro(t, orig):
-        for a, z, caixa, cov, sombra in tudo:
+        for a, nitido, z, caixa, cov, sombra in tudo:
             if a <= t < z:
                 q = orig.copy()
                 limpa(q, caixa, a >= PRETO)
-                forca = min(1, (t - a) / .8, (z - t) / .8)
+                forca = min(1, (t - a) / (nitido - a), (z - t) / 24)
                 out = q * (1 - sombra * forca * .7)
                 return out + (245 - out) * cov * forca
     troca_quadros("ED4OP1.avi", saida, quadro)
@@ -102,7 +113,8 @@ def op2(saida, versao):
     sub = np.s_[216:262, 167:425]                        # o subtítulo latino, copiado do original
     legenda = np.where((np.ptp(ref[sub], axis=-1) < 40)[..., None], ref[sub], 250)
 
-    def quadro(t, orig):
+    def quadro(n, orig):
+        t = n / FPS
         if 18.6 <= t < 22.8:
             forca = min(1, (t - 18.6) / .9, (22.8 - t) / .6)
             out = 250 + (logo - 250) * forca
