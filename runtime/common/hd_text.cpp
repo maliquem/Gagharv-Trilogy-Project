@@ -295,6 +295,8 @@ void end() {
         int kept = 0;
         for (auto old = g_letters.rbegin(); old != g_letters.rend() && kept < 4; ++old) {
             if (old->x != l.x || old->y != l.y || old->code != l.code) continue;
+            // Written over itself it changes nothing: it is the same letter, now of this line.
+            if (!l.ink && old->ink && std::equal(l.after, l.after + l.w * l.h, old->after)) std::copy_n(old->before, l.w * l.h, l.before), l.ink = old->ink, l.color = old->color, l.shadow = old->shadow;
             const bool equal = std::equal(l.after, l.after + l.w * l.h, old->after) && std::equal(l.before, l.before + l.w * l.h, old->before);
             if (equal || ++kept == 4) { g_letters.erase(std::next(old).base()); break; }
         }
@@ -343,9 +345,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         const int all = l.w * l.h;
         return (m.left * 2 >= l.ink && m.same * 2 >= all) || (l.ink && m.left == l.ink && !m.over && m.alike * 4 <= all - l.ink);
     };
-    // Of each line, what stands and all. A little of it is not the line: a dot of an old text matches the picture by chance, and the end of a line
-    // that passes the window stays on the frame when the rest goes. That stays as the game drew it.
-    std::map<unsigned, std::pair<int, int>> inks;
+    std::map<unsigned, std::pair<int, int>> inks;        // of each line, what stands and all: a dot of an old text may match the picture by chance
     for (const Letter& l : g_letters) {
         auto& [standing, all] = inks[l.line];
         all += l.ink;
@@ -357,7 +357,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         const Match m = match(l);
         const bool whole = m.left == l.ink;
         const auto& [standing, line] = inks[l.line];
-        l.seen = standing * 4 >= line && stands(l, m);
+        l.seen = standing * 8 >= line && stands(l, m);
         if (l.seen) {
             there.push_back(&l);
             if (l.ink) (whole ? lines : touched).push_back(l.line);
