@@ -49,6 +49,7 @@ std::wstring g_ahead;
 float g_right = 0;
 bool g_whole = false;
 std::vector<Letter> g_text;                             // between begin and end
+struct { std::vector<uint16_t> pictures[2]; RECT place; int part, shade; bool on; } g_change;
 Pen g_pen;                                              // of the sentence that comes in parts
 unsigned g_line = 0;                                    // the one it writes
 int g_penX = 0, g_penY = 0;                             // the column after the last letter of the sentence
@@ -303,17 +304,19 @@ void end() {
     g_text.clear();
 }
 
-std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden) {
-    std::vector<Overlay> out;
-    hidden.assign(kW * kH, 0);
-    if (g_letters.empty()) return out;
-    ++g_frame;
-    static std::vector<uint16_t> points;
+namespace {
+
+void read(const Picture& p, const RECT& place, std::vector<uint16_t>& points) {
     points.resize(kW * kH);
-    for (int y = 0; y < kH; ++y) for (int x = 0; x < kW; ++x) {
-        const uint8_t* const from = now.at + y * now.pitch + x * now.bytes;
-        points[y * kW + x] = now.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
+    for (int y = place.top; y < place.bottom; ++y) for (int x = place.left; x < place.right; ++x) {
+        const uint8_t* const from = p.at + y * p.pitch + x * p.bytes;
+        points[y * kW + x] = p.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
     }
+}
+
+// Takes the letters of points out of it and of frame.
+std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden, int shade = 0) {
+    std::vector<Overlay> out;
     // A letter is there while most of it is. Under it the ground may move, as figures of the map do behind a window half seen through; then all
     // of the letter is there, and stands out. One that is under something is there too, if others of its line are.
     std::vector<const Letter*> there, under;
@@ -395,6 +398,11 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         const int px = std::max(1, static_cast<int>(std::lround(g_look.em * size * scale))), squeeze = std::clamp(static_cast<int>(std::floor(l->spot.squeeze * kSteps + 0.01f)), kSteps / 4, kSteps);
         const bool ramp = l->ramp.top || l->ramp.bottom;
         const auto put = [&](std::vector<Overlay>& to, const Drawn& d, float off, uint32_t ink) {
+            if (shade > 0 && PtInRect(&g_change.place, {l->x, l->y})) ink = (ink & 0xFFFFFF) | static_cast<uint32_t>(255 - shade) << 24;
+            if (shade < 0 && PtInRect(&g_change.place, {l->x, l->y})) for (int shift = 0; shift < 24; shift += 8) {
+                const int own = ramp ? static_cast<int>((color(l->ramp.top) >> shift & 255) + (color(l->ramp.bottom) >> shift & 255)) / 2 : 255, c = static_cast<int>(ink >> shift & 255);
+                ink = (ink & ~(255u << shift)) | static_cast<uint32_t>(own ? std::max(0, ramp ? c * (own + shade) / own : c + shade) : 0) << shift;
+            }
             to.push_back({d.sprite, static_cast<int>(std::lround((l->spot.x + off) * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline * size + off) * scale)) - d.top, ink});
         };
         if (l->shadow) put(shadows, sprite_of(l->code, px, squeeze), 1, 0xFF000000);
@@ -402,6 +410,66 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
     }
     out.insert(out.begin(), shadows.begin(), shadows.end());
     if (g_sprites.size() > kMaxSprites) std::erase_if(g_sprites, [](const auto& s) { return s.second.used != g_frame; });
+    return out;
+}
+
+} // namespace
+
+void change(const Picture& from, const Picture& to, const RECT& place, int part, int shade) {
+    g_change.place = place;
+    g_change.part = part;
+    g_change.shade = shade;
+    g_change.on = true;
+    read(from, place, g_change.pictures[0]);
+    g_change.pictures[1].clear();
+    if (to.at) read(to, place, g_change.pictures[1]);
+}
+
+std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden) {
+    hidden.assign(kW * kH, 0);
+    const bool changing = std::exchange(g_change.on, false);
+    if (g_letters.empty()) return {};
+    ++g_frame;
+    static std::vector<uint16_t> points;
+    read(now, {0, 0, kW, kH}, points);
+    if (!changing) return take_letters(points, frame, scale, color, hidden);
+
+    struct Side { std::vector<uint16_t> points; std::vector<uint32_t> plain, frame; std::vector<uint8_t> hidden; std::vector<Overlay> text; };
+    static Side sides[2];
+    const auto& [pictures, place, part, shade, on] = g_change;
+    const int count = pictures[1].empty() ? 1 : 2;
+    const auto in_place = [&](auto use) { for (int y = place.top; y < place.bottom; ++y) for (int x = place.left; x < place.right; ++x) use(y * kW + x); };
+    for (int i = 0; i < count; ++i) {
+        Side& s = sides[i];
+        s.points = points;
+        s.frame.assign(frame, frame + kW * kH);
+        in_place([&](int p) { s.points[p] = pictures[i][p], s.frame[p] = color(pictures[i][p]); });
+        s.plain = s.frame;
+        s.hidden.assign(kW * kH, 0);
+        s.text = take_letters(s.points, s.frame.data(), scale, color, s.hidden, shade);
+        for (int p = 0; p < kW * kH; ++p) hidden[p] |= s.hidden[p];
+    }
+    const Side& from = sides[0], & to = sides[count - 1];
+    const auto mixed = [&](uint32_t a, uint32_t b, int shift) { return std::clamp((static_cast<int>(a >> shift & 255) * (256 - part) + static_cast<int>(b >> shift & 255) * part) / 256 + shade, 0, 255); };
+    std::vector<uint32_t> shown(frame, frame + kW * kH);
+    std::copy(from.frame.begin(), from.frame.end(), frame);
+    in_place([&](int p) {
+        frame[p] = shown[p];
+        if (from.frame[p] == from.plain[p] && to.frame[p] == to.plain[p]) return;
+        uint32_t c = shown[p] & 0xFF000000;
+        bool other = false;                              // something the game drew over the change, as the pointer
+        for (int shift = 0; shift < 24; shift += 8) {
+            other |= std::abs(mixed(from.plain[p], to.plain[p], shift) - static_cast<int>(shown[p] >> shift & 255)) > 24; // colors of 5 bits, cut at each step
+            c |= static_cast<uint32_t>(mixed(from.frame[p], to.frame[p], shift)) << shift;
+        }
+        if (other) hidden[p] = 1; else frame[p] = c;
+    });
+    std::vector<Overlay> out = from.text;
+    if (count == 1) return out;
+    const auto same = [](const Overlay& a, const Overlay& b) { return a.sprite == b.sprite && a.x == b.x && a.y == b.y && a.color == b.color; };
+    const auto fade = [](Overlay& o, int much) { o.color = (o.color & 0xFFFFFF) | static_cast<uint32_t>(255 * much / 256) << 24; };
+    for (Overlay& o : out) if (std::ranges::none_of(to.text, [&](const Overlay& b) { return same(o, b); })) fade(o, 256 - part);
+    for (Overlay o : to.text) if (std::ranges::none_of(from.text, [&](const Overlay& a) { return same(a, o); })) fade(o, part), out.push_back(o);
     return out;
 }
 

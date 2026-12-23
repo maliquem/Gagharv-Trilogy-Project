@@ -65,6 +65,10 @@ void forget(int x, int y, int w, int h);                // the game wrote there 
 void end();
 bool has_letter(wchar_t c);
 
+// The next picture shown is made by the game out of others, a step of a change of screen: the text is looked for in those. In place, it is `from`
+// with part/256 of `to`, when there is one, and then shade (-255 to 255) more light. at: where the corner of the screen would be.
+void change(const Picture& from, const Picture& to, const RECT& place, int part, int shade);
+
 // now: the points about to be shown; frame: the same in colors, which loses the small letters that go in the list as large ones.
 // hidden: 1 for each point where something is over the text. scale: points of the window for each one of the game.
 std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden);

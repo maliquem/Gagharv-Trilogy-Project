@@ -146,6 +146,62 @@ void check_text_presence() {
     CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
 }
 
+// Letters of 16 bits with a gradient and a shadow, a list written in the middle of a sentence, and a change of screen.
+void check_text_changes() {
+    using namespace gag::hd;
+    constexpr int kW = 640, kH = 480;
+    constexpr uint16_t kGround = 0x3186, kNew = 0x8410, kInk = 0xFFFF;
+    constexpr Ramp kRamp{0xFFFF, 0x8410};
+    std::vector<uint16_t> points(kW * kH, kGround);
+    std::vector<uint32_t> frame;
+    std::vector<uint8_t> hidden;
+    const auto of = [](const std::vector<uint16_t>& p) { return Picture{reinterpret_cast<const uint8_t*>(p.data()), kW * 2, 2}; };
+    const auto color = [](uint16_t p) { return 0xFF000000u | (p >> 11) << 19 | (p >> 5 & 63) << 10 | (p & 31) << 3; };
+    const auto shown = [&] {
+        frame.clear();
+        for (const uint16_t p : points) frame.push_back(color(p));
+        return compose(of(points), frame.data(), 2, color, hidden);
+    };
+    const auto letter = [&](int x, int y, wchar_t c) {
+        before(of(points), x, y, 8, 16);
+        for (int j = y + 4; j < y + 12; ++j) std::fill_n(points.begin() + j * kW + x + 2, 3, kInk), points[j * kW + x + 5] = 0;
+        after(of(points), c, &kRamp);
+    };
+    const auto say = [&](int x, wchar_t c) { begin(Align::Flow, L""), letter(x, 200, c), end(); };
+    say(80, L'W');
+    begin(Align::Columns, {}, 0, true), letter(300, 100, L'x'), end(); // a list, before the sentence goes on
+    say(88, L'i');
+    auto text = shown();                                 // three shadows, then the letters
+    CHECK(text.size() == 6 && text[0].color == 0xFF000000 && text[5].color == 0xFFFFFFFF);
+    const auto left = [&](wchar_t c) { return std::ranges::max(text, {}, [&](const Overlay& o) { return o.y > 300 ? (c == L'i' ? o.x : -o.x) : -100000; }).x; };
+    CHECK(left(L'i') - left(L'W') > 2 * 9);              // W is wider than its column: what comes next goes right after it, and not to its own column
+    CHECK(std::count(frame.begin(), frame.end(), color(kGround)) == kW * kH);
+
+    const std::vector<uint16_t> old = points, next(kW * kH, kNew);
+    const RECT all{0, 0, kW, kH};
+    const auto mix = [&](int part) {
+        for (int i = 0; i < kW * kH; ++i) {
+            const auto channel = [&](int shift, int mask) { return ((old[i] >> shift & mask) * (256 - part) + (next[i] >> shift & mask) * part) / 256 << shift; };
+            points[i] = static_cast<uint16_t>(channel(11, 31) | channel(5, 63) | channel(0, 31));
+        }
+        points[206 * kW + 82] = 0xF800;                  // the pointer, over a letter
+        change(of(old), of(next), all, part, 0);
+        return shown();
+    };
+    text = mix(64);
+    CHECK(text.size() == 6 && text[5].color >> 24 == 255 * 192 / 256);
+    CHECK(frame[206 * kW + 83] == frame[0] || std::abs(static_cast<int>(frame[206 * kW + 83] & 255) - static_cast<int>(frame[0] & 255)) <= 8); // the small letter is not in the mixture
+    CHECK(hidden[206 * kW + 82] == 1 && frame[206 * kW + 82] == color(0xF800) && std::count(hidden.begin(), hidden.end(), 1) == 1);
+    CHECK(shown().empty());                              // a change is for one picture only
+
+    points = old;
+    for (uint16_t& p : points) p = static_cast<uint16_t>(std::max(0, (p >> 11) - 8) << 11 | std::max(0, (p >> 5 & 63) - 16) << 5 | std::max(0, (p & 31) - 8)); // darker
+    change(of(old), {}, all, 0, -66);
+    text = shown();
+    CHECK(text.size() == 6 && text[5].color >> 24 == 255 && (text[5].color & 255) < 200 && (text[5].color & 255) > 150);
+    forget(0, 0, kW, kH);
+}
+
 // The new file takes the place of the old one whole, or the old one stays as it was.
 void check_replacing(const std::wstring& folder) {
     const std::wstring path = folder + L"\\save.dat", temp = path + L".tmp";
@@ -314,6 +370,7 @@ int main(int argc, char** argv) {
     CHECK(odd.fullscreen == Config{}.fullscreen && odd.windowW == 640 && odd.textSize == 1 && odd.crt == Crt::Off);
     check_text_places();
     check_text_presence();
+    check_text_changes();
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     check_filters();
     std::puts("ok");

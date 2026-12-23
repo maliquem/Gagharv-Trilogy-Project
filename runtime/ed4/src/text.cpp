@@ -170,6 +170,27 @@ template <bool kSaid> void __fastcall start_speech(Speech* box, void*, const uin
     fn<void(__thiscall*)(Speech*, const uint8_t*)>(kSpeech)(box, text);
 }
 
+// A change of screen: each step mixes a copy of the old picture with one of the new, or makes one of them darker or lighter.
+constexpr uint32_t kMix = 0x4320C0, kMixCall = 0x431FAD, kShade = 0x45F9C0, kShadeCalls[] = {0x4315F4, 0x4317C2, 0x432553};
+struct Image { int w, h; const uint16_t* points; const uint8_t* clear; int way; uint16_t color; }; // way: 1 adds its color, 2 takes it away
+
+hd::Picture on_screen(const uint16_t* points, int pitch, int left, int top) { return {reinterpret_cast<const uint8_t*>(points - top * pitch - left), pitch * 2, 2}; }
+
+// parts: how much of the new one there is at each corner, of 256.
+void __cdecl draw_mix(const Locked* from, const Locked* to, const RECT* a, const int* parts, const RECT* b, const RECT* clip, bool mix, bool blur) {
+    fn<void(__cdecl*)(const Locked*, const Locked*, const RECT*, const int*, const RECT*, const RECT*, bool, bool)>(kMix)(from, to, a, parts, b, clip, mix, blur);
+    const RECT& view = var<RECT>(0x4DC570);
+    if (std::count(parts, parts + 4, parts[0]) == 4 && from->w == view.right - view.left && from->h == view.bottom - view.top)
+        hd::change(on_screen(from->points, from->pitch, view.left, view.top), on_screen(to->points, to->pitch, view.left, view.top), view, std::clamp(parts[0], 0, 256), 0);
+}
+
+void __fastcall draw_shaded(const Image* image, void*, const Locked* to, int x, int y) {
+    fn<void(__thiscall*)(const Image*, const Locked*, int, int)>(kShade)(image, to, x, y);
+    const RECT place{x, y, x + image->w, y + image->h};
+    const int light = (image->color & 31) << 3 | (image->color & 31) >> 2;
+    if ((image->way == 1 || image->way == 2) && x >= 0 && y >= 0 && place.right <= 640 && place.bottom <= 480) hd::change(on_screen(image->points, image->w, x, y), {}, place, 0, image->way == 1 ? light : -light);
+}
+
 } // namespace
 
 bool text_matches() {
@@ -177,7 +198,8 @@ bool text_matches() {
     for (const auto& t : kWholes) if (!is_call(t.call, kWhole)) return false;
     for (const auto& t : kSpeeches) if (!is_call(t.call, kSpeech)) return false;
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
-    return is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
+    for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
+    return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
            has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }
 
@@ -195,6 +217,8 @@ void watch_text() {
         if (t.said) patch_call(t.call, start_speech<true>);
         else patch_call(t.call, start_speech<false>);
     }
+    for (const uint32_t call : kShadeCalls) patch_call(call, draw_shaded);
+    patch_call(kMixCall, draw_mix);
     patch_call(kWholeStep, step);
     patch_call(kPenLetter, draw_letter);
     patch_call(kSpoken, draw_spoken);
