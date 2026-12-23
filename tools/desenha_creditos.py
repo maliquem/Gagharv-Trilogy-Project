@@ -113,11 +113,15 @@ def rodape_sc03(f, fundo):
 
 
 def rodape_titulo(f):
-    """sc01_ttl: 'A Cagesong of the Ocean' sobre preto, o terceiro texto."""
+    """sc01_ttl: 'A Cagesong of the Ocean' sobre preto, o terceiro texto. Sai o "A" e a frase anda 8 pontos para o centro."""
     out = f.copy()
-    # shortcut: a frase fica 8 pontos à direita do centro; mexer nela deixa buracos na elipse que passa por trás
+    if max(f[110:132, 66:74].max(), f[110:132, 256:266].max()) <= 40:     # a elipse já abriu: só a frase anda
+        out[110:132, 74:257] = 0
+        out[110:132, 83:249] = f[110:132, 91:257]
+        return out
     t = np.linspace(0, 1, 17)[:, None]                  # só o "A": os arcos são quase deitados, cada linha refaz o que ele cobria
     out[111:131, 74:91] = np.rint(f[111:131, 73:74] * (1 - t) + f[111:131, 88:93].min(1, keepdims=True) * t)
+    out[92:150, :-8] = out[92:150, 8:]                  # abrindo, a elipse passa por trás das letras: anda junto com a frase
     return out
 
 
@@ -270,6 +274,55 @@ def onde(texto, quadro):
     return (dx, dy, igual) if certo else None
 
 
+PASSARO = (52, 58, 55)                                  # o cinza do corpo; a letra é preta
+
+
+def manchas(m):
+    """Os grupos de pontos encostados de uma máscara, um por vez."""
+    m = m.copy()
+    for y, x in zip(*np.nonzero(m)):
+        if not m[y, x]:
+            continue
+        pilha, pts, m[y, x] = [(y, x)], [], False
+        while pilha:
+            a, b = pilha.pop()
+            pts.append((a, b))
+            for u in range(max(a - 1, 0), min(a + 2, m.shape[0])):
+                for v in range(max(b - 1, 0), min(b + 2, m.shape[1])):
+                    if m[u, v]:
+                        m[u, v] = False
+                        pilha.append((u, v))
+        out = np.zeros(m.shape, bool)
+        out[tuple(np.transpose(pts))] = True
+        yield out
+
+
+def corpo_de_passaro(q):
+    return np.abs(q[..., :3].astype(int) - PASSARO).sum(-1) < 60
+
+
+def inteiro(alvo, perto, corpo, modelos):
+    """O pássaro completo que melhor explica o pedaço visível (alvo): -> (máscara, cores) no quadro."""
+    h, w = alvo.shape
+    S = (h + 48, w + 48)
+    ft = lambda m: np.fft.rfft2(m.astype(float), S)
+    a, fora = ft(alvo), ft(~corpo & ~perto)
+    melhor = None
+    for t, cores in modelos:
+        c = np.conj(ft(t))
+        nota = np.fft.irfft2((2 * a - fora) * c, S)          # cobre o que se vê, sem sujar o céu à vista
+        i, j = np.unravel_index(nota.argmax(), S)
+        if melhor is None or nota[i, j] > melhor[0]:
+            melhor = (nota[i, j], int(i if i < h else i - S[0]), int(j if j < w else j - S[1]), t, cores)
+    _, y, x, t, cores = melhor
+    m, px = np.zeros((h, w), bool), np.zeros((h, w, cores.shape[2]), cores.dtype)
+    y0, y1, x0, x1 = max(y, 0), min(y + t.shape[0], h), max(x, 0), min(x + t.shape[1], w)
+    pinta = desenha.dilata(np.pad(t, 1), 1)[1:-1, 1:-1] & (cores[..., :3].astype(int).sum(-1) < 520)   # corpo e a borda azulada
+    m[y0:y1, x0:x1] = pinta[y0 - y:y1 - y, x0 - x:x1 - x]
+    px[y0:y1, x0:x1] = cores[y0 - y:y1 - y, x0 - x:x1 - x]
+    return m, px
+
+
 def passaros(destino):
     """DT14 0065 a 0101: os pássaros passam sobre a narração de 0040 e cada quadrinho redesenha o pedaço dela; vai o inglês."""
     mod = desenha.modulo("ed3")
@@ -280,10 +333,10 @@ def passaros(destino):
     velho = np.asarray(ver(40)).astype(int)
     novo = np.asarray(Image.open(destino("ed3") / "DT14_0040.png").convert("RGBA"))
     feitos = []
-    for n in range(65, 102):
+    def le(n):
         q = np.array(ver(n))
         if not (achou := onde(velho[..., :3], q[..., :3].astype(int))):
-            continue
+            return q, None
         dx, dy, igual = achou
         (h, w), (H, W) = igual.shape, velho.shape[:2]
         caixa = np.s_[max(dy, 0):min(dy + h, H), max(dx, 0):min(dx + w, W)]
@@ -293,14 +346,42 @@ def passaros(destino):
         dentro = np.zeros((h, w), bool)
         dentro[aqui] = True
         letra = desenha.dilata(dentro & (v.sum(-1) < 150), 1) & dentro      # o japonês, que está por cima dos pássaros
-        passaro = dentro & ~igual & ~letra
-        sobre = letra & desenha.dilata(passaro, 2)
-        limpo = desenha.recompoe(q[..., :3].astype(np.float32), sobre)
-        q[sobre, :3] = limpo[sobre].astype(np.uint8)
-        q[igual | letra & ~sobre] = ing[igual | letra & ~sobre]
+        return q, (igual, ing, dentro, letra)
+
+    quadros = {n: le(n) for n in range(65, 102)}
+    modelos = {}                                         # os pássaros que aparecem inteiros em algum quadro
+    for q, achou in quadros.values():
+        perto = desenha.dilata(achou[3], 3) if achou else np.zeros(q.shape[:2], bool)
+        corpo = corpo_de_passaro(q)
+        for m in manchas(desenha.dilata(corpo, 2)):         # asas e corpo do mesmo pássaro juntos
+            m &= corpo
+            y, x = np.nonzero(m)
+            if len(y) < 60 or y.min() == 0 or x.min() == 0 or y.max() == q.shape[0] - 1 or x.max() == q.shape[1] - 1 or (m & perto).any():
+                continue
+            corte = np.s_[y.min() - 1:y.max() + 2, x.min() - 1:x.max() + 2]
+            modelos[m[corte].tobytes() + bytes(m[corte].shape)] = (m[corte], q[corte].copy())
+    for n, (q, achou) in quadros.items():
+        if not achou:
+            continue
+        igual, ing, dentro, letra = achou
+        corpo = corpo_de_passaro(q) & dentro
+        out = q.copy()
+        out[dentro] = ing[dentro]                           # o céu com o inglês; os pássaros voltam por cima
+        for grupo in manchas(desenha.dilata(corpo & ~letra, 3)):
+            alvo = grupo & corpo & ~letra
+            if alvo.sum() < 8:                               # borda de letra japonesa, não é pássaro
+                continue
+            if (desenha.dilata(alvo, 2) & letra).any():      # a letra comeu parte dele: entra o pássaro inteiro mais parecido
+                m, px = inteiro(alvo, letra, corpo, modelos.values())
+                m &= dentro
+                out[m] = px[m]
+            else:
+                m = desenha.dilata(alvo, 2) & ~igual & (q[..., :3].astype(int).sum(-1) < 520)
+                out[m] = q[m]
+        out[~dentro] = q[~dentro]
         tinta = dentro & (ing[..., :3].astype(int).sum(-1) < 150)           # o inglês por cima, como o original
-        q[tinta] = ing[tinta]
-        Image.fromarray(q).save(destino("ed3") / f"DT14_{n:04}.png")
+        out[tinta] = ing[tinta]
+        Image.fromarray(out).save(destino("ed3") / f"DT14_{n:04}.png")
         feitos.append(n)
     return feitos
 
@@ -325,7 +406,7 @@ def grava(destino, fonte):
         quadros = [np.asarray(f.convert("RGB")) for f in mod.mmv(dict(mod.index((mod.GAME / arq).read_bytes()))[item])]
         fundo = quadros[0].astype(int)                   # o quadro 0 não tem texto: é o fundo
         for i, f in enumerate(quadros):
-            novo = muda(f, fundo) if muda else rodape_titulo(f) if 146 <= i < 184 else f
+            novo = muda(f, fundo) if muda else rodape_titulo(f) if i >= 146 else f
             if (novo != f).any():
                 salva(f"{video}_q{i:03}", novo)
         if video == "ED5_DT08_text14_mmv":
