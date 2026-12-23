@@ -93,6 +93,9 @@ void check_lost_card() {
 #if __has_include("pace_test.h")
 #include "pace_test.h" // of each game: void check_pace()
 #endif
+#if __has_include("stats_test.h")
+#include "stats_test.h"
+#endif
 
 #if __has_include("seal.h")
 void check_seal() {
@@ -870,6 +873,9 @@ int main(int argc, char** argv) {
 #endif
 #if __has_include("pace_test.h")
     check_pace();
+#endif
+#if __has_include("stats_test.h")
+    check_stats();
 #endif
 #if __has_include("movie_words.h")
     check_movie_words();
