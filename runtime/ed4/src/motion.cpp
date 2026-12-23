@@ -6,10 +6,10 @@
 
 #include "code_patch.h"
 #include "host.h"
+#include "pace.h"
 
 #include <windows.h>
 
-#include <algorithm>
 #include <utility>
 
 namespace gag {
@@ -23,29 +23,19 @@ constexpr int kFinest = 4;
 using Flip = int(__cdecl*)(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool sync); // time: that a picture takes, in 1/256 of a 60th of a second
 using InTime = int(__cdecl*)(void* screen, DWORD took, uint32_t time, uint32_t rate, bool sync);
 Flip g_flip;
-DWORD g_due = 0;                                         // when the next picture is to be seen, by the clock of the game, and
-uint32_t g_rest = 0;                                     // what is left of a millisecond, in 1/15360
+Pace g_pace;
 bool g_smooth = false;
-int g_tired = 0;                                          // grows with each picture there was no time for, more than it shrinks with each of the others
 
-int late() { return static_cast<int>(var<DWORD(WINAPI*)()>(0x4C6254)() - g_due); }
-
-void next(uint32_t time) {                               // from the last one, not from now: what the drawing took does not add up
-    g_rest += time * 1000;
-    g_due += g_rest / 15360;
-    g_rest %= 15360;
-}
+DWORD now() { return var<DWORD(WINAPI*)()>(0x4C6254)(); } // by the clock of the game
 
 int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) {
-    if (time) {
-        next(time);
-        if (const int by = late(); by > 100 || by < -100) g_due += by; // it was loading, or in another pace
-        while (late() < 0) Sleep(1);
-    }
+    if (!time) return g_flip(screen, last, 0, rate, false); // the window's thread too comes here
+    g_pace.show(now(), time);
+    while (g_pace.late(now()) < 0) Sleep(1);
     const int ok = g_flip(screen, last, 0, rate, false);
     if (smooth_motion()) {
         g_smooth = var<bool>(kSync) = true;
-        var<int>(kRate) = g_tired < 60 ? kFinest : 1;
+        var<int>(kRate) = g_pace.finest(now()) ? kFinest : 1;
     } else if (std::exchange(g_smooth, false)) {
         var<bool>(kSync) = var<bool>(kSyncAsked);
         var<int>(kRate) = var<int>(kRateAsked);
@@ -54,10 +44,7 @@ int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) 
 }
 
 int __cdecl in_time(void*, DWORD, uint32_t time, uint32_t, bool) {
-    const bool yes = late() * 15360 < static_cast<int>(time * 1000);
-    g_tired = std::clamp(g_tired + (yes ? -1 : 8), 0, 600);
-    if (!yes) next(time);                                // the game goes through it without drawing
-    return yes;
+    return g_pace.in_time(now(), time);
 }
 
 } // namespace
