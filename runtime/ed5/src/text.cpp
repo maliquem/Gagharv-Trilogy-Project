@@ -165,7 +165,7 @@ void start(uint8_t* to, int pitch, const uint8_t* text, Align align, bool follow
     const std::string_view line(reinterpret_cast<const char*>(text));
     const int head = static_cast<int>(line.find_first_not_of(' ')), end = static_cast<int>(line.find_last_not_of(' ')) + 1;
     if (align == Align::Columns && head > 0 && line.find("  ", head) >= static_cast<size_t>(end) && line.find('\1') == line.npos && std::abs(x * 2 + (head + end) * 8 - window.left - window.right) <= 16) align = Align::Center;
-    hd::begin(align, {}, followed ? 0 : static_cast<float>(window.right));
+    hd::begin(align, {}, followed ? -1 : static_cast<float>(window.right));
 }
 
 template <size_t N> bool has(const uint32_t (&all)[N], uint32_t one) { return std::find(all, all + N, one) != all + N; }
