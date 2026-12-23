@@ -1,6 +1,6 @@
 # Modernização: ed3 (III, The White Witch)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5), perfis (D10), volumes e silêncio (D11) e Smooth motion (B5, falta ela aprovar a velocidade). Percurso em inglês dos capítulos 0 a 8 e do final por saves montados: sem travar (seção 2.15). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended, e dizer se o andar do Smooth motion agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended, e dizer se o andar em 64 ms por casa agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed3`, sempre pela fila. Sai `runtime/ed3/build/ddraw.dll`.
@@ -92,11 +92,12 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.6 Acelerar (D4)
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - Aviso na tela: "» 2x" no canto, só quando está valendo.
-- O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta (`GameClock` em `runtime_util.h`). Nenhum quadro de lógica é pulado.
+- O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta (`GameClock` em `runtime_util.h`). Nenhum passo da lógica é pulado; imagem sem tempo de aparecer não é mostrada (seção 2.14).
 - Vale: batalha e fala, e só (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menus, listas, escolhas e abertura (`may_hurry` em `quick.cpp`).
 - Espera pelo fim de uma música: só há uma dentro de batalha ou fala, na entrada da batalha (0x401C2F); nela o relógio volta a 1x. Os comandos 1B e 1C do roteiro correm sempre com a fala fechada: o modo de fala só existe dentro de 0x42C650.
-- Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; fala e batalha no texto abaixo.
-- Medido pelo relógio do jogo: fala 3,00x; batalha 3,0x; lista, escolha e andar 1,0x; RB segurado 2,0x.
+- Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; lista, escolha e andar 1,0x.
+- Medido pela lógica em 2026-12-23: fala 48,1, 24,1 e 16,1 ms por letra em 1x, 2x e 3x; batalha 64,0, 32,0 e 21,3 ms por movimento (seção 2.14).
+- Defeito consertado em 2026-12-23: o relógio ia a 3x, mas a batalha não. Com "Fixed Speed" ligado, 43,5, 23,4 e 17,9 ms por passo (1,9x e 2,4x); com ele desligado, quase nenhuma diferença.
 - Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. Não ouvida. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
 
 ## 2.7 Salvamento automático (D9)
@@ -158,16 +159,22 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 
 ## 2.14 Smooth motion (B5)
 - O jogo desenha cada casa de 16 pontos em 1, 2, 4 ou 8 passos: opção "Detail" dele (Rough, Fair, Normal, Smooth), valor em [0x4C439C]. De fábrica: 4.
-- A espera entre passos (0x43EBC0, tabela 0x4594F8 x 16 ms) só existe com 1 (56 ms) e 2 passos (24 ms). Com 4 e 8 é zero: o andar vai tão depressa quanto o computador desenha, e desigual.
-- "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 4 ms do relógio do jogo; casa em 32 ms (pedido do coordenador, 2026-12-23: a média do que se media sem ele). Código em `runtime/ed3/src/motion.cpp`.
-- Cada passo tem o seu momento, contado do anterior e não de agora. Atrasou um passo inteiro: a imagem dele não é mostrada (`skip_frame`), e o último de cada casa sempre é.
+- Ritmo do original, lido no executável: depois de cada imagem o jogo troca a página (`Flip`, 0x440B79) e espera a tela terminar (`GetFlipStatus`, 0x440C2A). A 60 Hz são 16,7 ms por imagem, 4 imagens por casa: 67 ms.
+- "Fixed Speed" (Other > System; bit 2 de [[0x4C4388]], ligado = bit apagado) troca essa espera por 16 ms do relógio do jogo (próxima hora em 0x4CB0BC), só no campo e na batalha: 64 ms por casa.
+- Defeito nosso, consertado em 2026-12-23: a DLL responde ao `Flip` na hora. Com "Fixed Speed" desligado, campo e batalha corriam tão depressa quanto o computador desenhava.
+- Os números antigos estavam errados por isso: 9,5 a 37 ms por casa sem Smooth motion eram o tempo do desenho, e os 32 ms do Smooth motion eram a média deles. Nenhum era a velocidade do jogo.
+- Hoje (`runtime/ed3/src/motion.cpp`): cada imagem dura 16 ms do relógio do jogo em todas as telas, com "Fixed Speed" ligado ou desligado. A hora é contada da anterior, então o tempo do desenho é descontado.
+- Atrasou uma imagem inteira: ela não é mostrada (`skip_frame`); a última de cada movimento sempre é.
+- "Detail" em 1 ou 2 passos: 64 ms por casa também (a espera do jogo, de 56 ou 24 ms, arredondada como a tela fazia): medido, 64,1 ms. Em 8 passos sem Smooth motion: 128 ms, medido; a 60 Hz o original também dobra (8 imagens).
+- "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 8 ms; a mesma casa em 64 ms.
 - Nada é inventado nem misturado: são as posições que o jogo já sabe desenhar. Sem borrão e sem atraso a mais.
-- Medido andando no campo em 2026-12-23, PC cheio, quatro voltas alternadas, hora de cada quadro tirada na própria DLL:
-- Ligado: casa em 32,0 e 32,1 ms, em todos os trechos (31,9 a 32,4). A 60 Hz, 6 a 10 pontos por imagem em 91% e 70% das imagens (certo seria 8,3); a 144 Hz, 2 a 4 pontos em 83% e 64%.
-- Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
-- Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
-- O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
-- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só, em `step()`.
+- Medido no campo em 2026-12-23, PC cheio, 24 a 26 casas em cada caso, em 1x, pela memória do jogo: 64,0 ms nos quatro casos ("Fixed Speed" ligado e desligado, Smooth motion ligado e desligado), entre 61,5 e 65,9. Com o acelerar em 3x: 64,0 e 64,1, porque andar não acelera.
+- Medido na batalha 4014, a mesma luta reposta na memória: 1200 movimentos em 76,8 s nos quatro casos de 1x; 38,4 s em 2x; 25,6 s em 3x. Com 300 movimentos, os 12 casos em duas voltas: 19,2, 9,6 e 6,4 s. Prova de que é a mesma: depois de 900 movimentos (57,6, 28,8 e 19,2 s) a vida do grupo e dos inimigos é igual em sete casos.
+- Outras telas que trocavam por `Flip`: título e abertura (telas 3 e 4), que não têm a espera do "Fixed Speed"; os créditos também são tela 3. Agora esperam 16 ms também, mas quem manda nelas é a espera do próprio jogo: título 48,0 ms por imagem, abertura 73,3 a 73,6 ms e 57,4 ms. A abertura inteira continua em 7 min 29 s.
+- Menu do campo e fala: 48,0 ms por imagem; campo parado: 16,0 ms. Créditos não medidos.
+- `WaitForVerticalBlank` (sete chamadas) só acompanha escurecer e clarear, que têm hora própria (0x43EB40): nada a consertar.
+- **A decidir por ela:** se o andar em 64 ms por casa agrada. É a velocidade do original a 60 Hz; outro tempo é um número só, `kPicture`.
+- Não conferido: o jogo sem a DLL não foi aberto, porque mudaria o modo do monitor dela; a velocidade do original foi lida no executável.
 - Desligada em Original; ligada em Recommended e Maximum. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
@@ -240,7 +247,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não provado, aguarda ela | passos iguais, casa sempre em 32 ms (seção 2.14); sem ele o andar varia de 9,5 a 37 ms conforme o computador, então não há uma velocidade só para igualar; janela visível não medida | alta |
+| B5 | não provado, aguarda ela | passos iguais, casa em 64 ms com e sem Smooth motion, como o original a 60 Hz (seção 2.14); janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | sim | controle simulado: título, novo jogo, fala, loja (compra e saída), menus, gravar, lista de carregar, "Continue", batalha e menu do mod (seção 2.17); comprar até o fim e carregar pela lista sem teste | média |
@@ -252,7 +259,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | D1 | sim | todas as páginas por teclado, controle simulado e mouse (seção 2.17); controle real não ligado | baixa |
 | D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta; autoteste | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo byte a byte fora do que muda sozinho; falha e arquivo estragado vistos; autoteste da troca de arquivo | alta |
-| D4 | sim | seção 2.6; velocidade medida pelo relógio do jogo; música não ouvida | média |
+| D4 | sim | seção 2.6; velocidade medida pela lógica: 2,0x e 3,0x na fala e na batalha; música não ouvida | média |
 | D5 | sim | seção 2.9; ao lado das janelas do jogo em foto; aprovação dela pendente | média |
 | D6 | sim | Home, F1 e Back+Start abrem e fecham; sem a DLL usar F1, a tecla não muda um ponto no título, no campo e no menu (fotos comparadas, 2026-12-23) | baixa |
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
