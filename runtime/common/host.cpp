@@ -65,6 +65,7 @@ int g_testW = 0, g_testH = 0;
 std::vector<uint32_t> g_lastFrame;
 int g_shotCount = 0;
 bool g_shotAsked = false;
+bool g_skipFrame = false;             // only of the thread that draws
 
 gag_common::XInputGamepad g_pad;
 std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
@@ -970,6 +971,7 @@ void said(const std::wstring& text) {
 }
 
 bool smooth_motion() { return g_cfg.smooth; }
+void skip_frame(bool skip) { g_skipFrame = skip; }
 
 Quick quick_asked() {
     const std::lock_guard lock(g_screen);
@@ -1018,6 +1020,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
     cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
+        if (g_skipFrame) return;
         const std::lock_guard lock(g_screen);
         if (const bool fast = fast_asked(); fast != g_fastShown) {
             g_fastShown = fast;
