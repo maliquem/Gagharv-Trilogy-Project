@@ -177,7 +177,7 @@ Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` 
 ## Vídeo ED4OP1
 - Gravador (2026-12-23): `tools/desenha_filme.py saida.avi`; apaga o japonês quadro a quadro e escreve o inglês do TSV. Com a letra A/B/C, faz o logotipo do ED4OP2.
 - Tocador na DLL: pronto (2026-12-23), em `runtime/ed4/src/movie.cpp`; ver a seção 2.6 de `docs/modernizacao_ed4.md`.
-- Onde pôr o arquivo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, no lugar do original.
+- No jogo vai só `LIB\ED4OP1.ovl` (`tools/legenda_filme.py`), desenhado por cima do original; o vídeo refeito serve de comparação.
 - Visto no jogo com o mod: o arquivo regravado toca inteiro e o inglês aparece no lugar certo.
 - Arquivo: MPEG-1 (programa), 544x320, 30 quadros/s (o cabeçalho diz 60), 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
 - Regravação: `-c:v mpeg1video -q:v 2 -qmin 1 -c:a copy`. Não é sem perda; a olho não foi comparado em movimento.

@@ -8,7 +8,7 @@
 ## Pendências de outras áreas
 - Pasta com letras fora da tabela do Windows (medido, Windows em português): o ed4 não abre com acento ("Failed to initialize DirectDraw"), e nenhum dos três abre com japonês. Pasta com espaço abre; ed3 e ed5 abrem com acento. Não foi medido se o jogo sem a DLL também falha.
 - Causa provável no ed4: `Japanese()` em `runtime/ed4/src/game.cpp` faz o jogo ler o caminho como japonês. Conserto possível: a DLL entregar o caminho curto (8.3). Até lá o instalador avisa (`Game.Opens`).
-- Vídeo de abertura do ed4 em inglês: fora do pacote. Ver "Vídeo do ed4".
+- Segundo vídeo do ed4 (logotipo japonês do ED4OP2): fora do pacote até ela escolher a versão do logotipo. Ver "Vídeo do ed4".
 - `tools/junta.py ed5` com 1195 imagens leva 21 min (medido em 2026-12-23): `imagens.grava` refaz o arquivo inteiro a cada imagem. Passa do limite de 10 min da fila.
 - Manual: a lista de jogos de cada recurso (`@quick_save@` e afins em `installer/README.txt`) é lida de `runtime/<jogo>/src` ao empacotar. Recurso que nenhum jogo tem some do manual.
 - Hoje no manual: F5/F9, Text e Dialogue no III e IV; Tab, F12, F8 e Saves só no III. A página Sound do III entra ao juntar com `main` (`71c9ac8`), e o resto do IV e do V entra sozinho quando `ed4-camadas` e `ed5-camadas` forem juntados.
@@ -42,11 +42,14 @@
 - Administrador: o programa não pede. Se a pasta não deixa, avisa e nada muda.
 
 ## Vídeo do ed4
-- Lugar: `LIB\ED4OP1.avi`. Original 58,2 MB; em inglês 32,0 MB (`tools/desenha_filme.py`, precisa de ffmpeg).
-- Diferença binária medida: 27,5 MB de bytes novos. Não serve: é quase o vídeo inteiro, com a arte da Falcom.
-- Só os grupos de quadros com texto: 199 de 422 no original; no inglês, 19,9 MB. Também leva arte da Falcom.
-- Recomendado: a DLL desenha os dez textos sobre o vídeo original durante a execução (`runtime/ed4/src/movie.cpp`). Leva poucos KB nossos. Falta provar que o texto japonês pode ser coberto.
-- Se ela aceitar levar o vídeo: pôr o arquivo em `work/teste/ed4_saida/LIB/ED4OP1.avi` antes de empacotar com `--pronto`. Não testado.
+- O pacote leva só `LIB\ED4OP1.ovl`: 0,82 MB, 126 KB comprimido. O filme fica o original da pessoa.
+- A DLL desenha os dez textos sobre o filme durante a execução. Formato e conta: `runtime/ed4/src/movie_words.h` e seção 2.6 de `docs/modernizacao_ed4.md`.
+- Gerador: `python -X utf8 tools/legenda_filme.py SAIDA.ovl` (precisa de ffmpeg). `tools/pacote.py` roda sozinho, depois de `tools/junta.py`; com `--pronto`, usa o que estiver em `work/teste/ed4_saida/LIB/`.
+- Fonte, textos e lugares: os de `tools/desenha_filme.py`. Trocar a fonte lá e empacotar de novo basta.
+- Arquivo `.avi` em `work/teste/ed4_saida` nunca entra no pacote.
+- O `.ovl` guarda o tamanho do filme original (58,2 MB). Com outro filme no lugar, a DLL não desenha nada e anota no registro.
+- ED4OP2 (logotipo): o gerador faz com a letra da versão (`SAIDA.ovl B`): 2,41 MB, 229 KB comprimido. Depois da escolha dela, falta só chamar em `tools/pacote.py`.
+- Caminhos recusados: o filme inteiro em inglês dava 27,5 MB de diferença; guardar o fundo limpo quadro a quadro dava 22 MB (medido, 6 textos sobre pintura).
 
 ## Testes
 - `tests/instalador.py ed3|ed4|ed5 [parte ...]`: instalar, conferir, atualizar, remover, recusas, 5 pontos de parada na instalação, 4 na atualização, 3 na instalação do disco, 1 na remoção, só leitura, sem permissão, ISO e pasta de disco. Até 5 min por jogo.
