@@ -24,9 +24,6 @@ constexpr uint32_t kFrame = 0x45F9C0, kFrameCall = 0x42FD0F;     // draws the pa
 constexpr uint32_t kDrawChip = 0x1D24E88;                        // 16 functions of that table: a piece of 16x16 points, in every way
 constexpr uint32_t kFigures = 0x41C9A0, kFiguresEnd = 0x41DB60;  // the code that calls them for figures; icons and windows have their own
 
-// What the game keeps of each picture it draws on, and what its Lock gives back.
-struct Screen { int unused[2]; void* surface; };
-struct Locked { const Screen* screen; int w, h, pitch; uint16_t* points; }; // pitch in points
 const Screen* picture() { return var<Screen*>(0x1D24F90); }
 const Screen* windows() { return var<Screen*>(0x1D24F98); }      // where the windows are put together, before they go to the picture
 
@@ -41,9 +38,11 @@ struct Window {
     uint8_t unused5[0x414 - 60];
 };
 static_assert(sizeof(Window) == 0x414 && offsetof(Window, next) == 0x40 - 0x34 && offsetof(Window, at) == 0x60 - 0x34);
+struct Memory { int w, h; const uint16_t* points; };
 struct Windows {
     bool unused0[2], still;                              // still: a menu fills the view, over a dark copy of the picture
-    int unused1[3], first, unused2[4];
+    int unused1[3], first, unused2[3];
+    const Memory* dark;                                  // that copy, which a menu also writes on
     RECT place;
     Window all[64];
 };
@@ -159,7 +158,32 @@ bool frame_there(const SurfacePoints& screen) {
     return same * 10 >= kAll * 9 && plain * 2 < kAll;    // the pointer may be over it
 }
 
+// The topmost window with this point inside.
+const Window* window_at(int x, int y) {
+    const Windows* const list = var<Windows*>(0x4E26A0);
+    const Window* found = nullptr;
+    for (int i = list ? list->first : -1, n = 0; i >= 0 && i < 64 && n < 64; i = list->all[i].next, ++n) {
+        const Window& w = list->all[i];
+        if (!w.closed && PtInRect(&w.at, {x - list->place.left, y - list->place.top})) found = &w;
+    }
+    return found;
+}
+
 } // namespace
+
+bool corner_of(const Locked& to, POINT& corner) {
+    corner = {};
+    if (to.screen == picture()) return true;
+    const Windows* const list = var<Windows*>(0x4E26A0);
+    if (!list || (to.screen != windows() && !(list->dark && !to.screen && to.points == list->dark->points))) return false;
+    corner = {list->place.left, list->place.top};
+    return true;
+}
+
+int window_right(int x, int y) {
+    const Window* const w = window_at(x, y);
+    return w ? w->at.right + var<Windows*>(0x4E26A0)->place.left : 0;
+}
 
 bool layers_match() {
     return is_call(kLoadCall, kLoad) && is_call(kMapCall, kMap) && is_call(kEffectsCall, kEffects) && is_call(kFrameCall, kFrame) &&

@@ -3,6 +3,7 @@
 #include "host.h"
 #include "iat_hook.h"
 #include "layers.h"
+#include "text.h"
 
 namespace gag {
 
@@ -10,18 +11,22 @@ namespace gag {
 // shortcut: a folder with an accent may confuse its path functions, move to a check of our own if a test shows it.
 static UINT WINAPI Japanese() { return 932; }
 
+const hd::Look kText{L"", 17, 14};
+
 const Game kGame = {
     .discLabel = "ED4_DVD",
     .discFile = "ED4_XP\\LIB\\PICTURE.DAT",
     .registryKey = "SOFTWARE\\FALCOM\\ED4_XP",
     .recognize = [] {
-        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && layers_match();
+        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && layers_match() && text_matches();
     },
     .install = [] {
         patch_module_iat(GetModuleHandleW(nullptr), "KERNEL32.dll", "GetACP", reinterpret_cast<void*>(&Japanese), nullptr);
         watch_layers();
+        watch_text();
     },
     .owners = find_owners,
+    .text = &kText,
 };
 
 } // namespace gag
