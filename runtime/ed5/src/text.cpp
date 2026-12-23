@@ -69,7 +69,7 @@ wchar_t narrow(const uint8_t* c) {
 }
 
 // up: rows over the ones the game draws in, for a letter of 8x8.
-template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w, int up, Draw draw) {
+template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w, int up, int color, Draw draw) {
     constexpr int kH = 16;
     int x = 0, y = 0;
     uint8_t* const from = to - up * pitch;
@@ -85,7 +85,10 @@ template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w
     for (int i = 0; same && i < kH; ++i) same = !std::memcmp(old + i * w, from + i * pitch, w);
     if (same) return end;                                // some windows of the battle are drawn twice: the letter told before is still there
     hd::before({old - y * w - x, w, 1}, x, y, w, kH);
-    hd::after({var<uint8_t*>(0x6BB76C), pitch, 1}, c);
+    // Three colors stand for 16, one for each row.
+    const uint32_t rows = color == 0xF5 ? 0x4BFA3C : color == 0xF4 ? 0x4BFA7C : color == 0xF3 ? 0x4BFABC : 0;
+    const hd::Ramp ramp = rows ? hd::Ramp{var<uint8_t>(rows), var<uint8_t>(rows + 15 * 4)} : hd::Ramp{};
+    hd::after({var<uint8_t*>(0x6BB76C), pitch, 1}, c, rows ? &ramp : nullptr);
     return end;
 }
 
@@ -134,13 +137,13 @@ uint8_t* __fastcall draw_letter(Pen* pen, void*, uint8_t* to, int pitch, int c, 
     c &= 0xFF;
     if (g_inserting && c < 0x7F) g_inserted += static_cast<wchar_t>(c);
     const bool small = pen->kana == kSmall;              // only the life of the enemies: as large as the rest, where it is
-    return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? c : 0, 8, small ? kRaise : 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
+    return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? c : 0, 8, small ? kRaise : 0, color, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
 }
 
 template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* c, int color) {
     if (g_inserting) g_inserted += plain(c, kHiragana, true);
     constexpr int kWidths[] = {16, 24, 32, 12};
-    return write(to, pitch, g_western && !pen->size ? narrow(c) : 0, kWidths[pen->size & 3], 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(Addr)(pen, to, pitch, c, color); });
+    return write(to, pitch, g_western && !pen->size ? narrow(c) : 0, kWidths[pen->size & 3], 0, 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(Addr)(pen, to, pitch, c, color); });
 }
 
 void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
