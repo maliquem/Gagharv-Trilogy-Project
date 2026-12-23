@@ -154,11 +154,11 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Saltos pelo menu de teste do próprio jogo (mapa 152), em cópia com o roteiro trocado. Prova de tela, não de jogo contínuo.
 - Vistos: falas e mapas dos capítulos 1 a 8, fim do capítulo 4, final inteiro até "Fin" e a conversa depois dele.
 - Batalhas vistas, pelos atalhos de teste: Poison Bug e Dug/Jiri/Zab (prólogo), Dealer/Boss e Swing Gang (1), Mist Eye e Mad Eye (2), Nue (3), Numeros 214 (4), Mirage 123 (5), Armed 237 (6), Nove/Zwell/Quat (7) e Dogma, o chefe final (8). O capítulo de cada mapa vem da lista de pontos de teste do jogo; nos mapas 214 e 237 é dedução pelo número.
-- Pirate Ramon (76), Numeros (114) e Fang/Umbrella (142) travavam só pelo atalho. Pelo gatilho do roteiro, no mapa e com o grupo do ponto de teste daquele capítulo, abrem e vão até a derrota sem travar.
+- Pirate Ramon (76), Numeros (114) e Fang/Umbrella (142) travavam só pelo atalho. Pelo gatilho do roteiro, no mapa e com o grupo do ponto de teste daquele capítulo, não travam: derrota com o grupo do jogo, e vitória com o mesmo grupo no nível 50, com a cena depois dela e a volta a andar.
 - Causa: a luta usa como inimigos os personagens do mapa, e é a cena que os põe no lugar. Sem a cena eles ficam em (0,0), fora da janela de 37x23 casas do achador de caminho (0x4085C0), que não confere o limite e não acaba (0x4086BC a 0x408701).
-- No mapa 76 são duas lutas: Pirate (1e 02) e o próprio Ramon com Breger (1e 0c), as duas vistas. A cena entre elas, depois da vitória, não foi vista: chegando pelo atalho com a vitória já marcada, ela fica esperando um personagem que só a luta de verdade deixa pronto.
+- No mapa 76 são duas lutas: Pirate (1e 02) e o próprio Ramon com Breger (1e 0c), jogadas em sequência, sem atalho entre elas: primeira vitória, cena com Slade, andar até a escada, segunda vitória, cenas até o navio fugir.
+- Pular para a segunda (marcando 0x6DE à mão) trava quando alguém mira o Breger: a cena pulada (0x693 a 0x6AB) é a que o põe ao lado do Ramon; sem ela ele fica 18 linhas abaixo, fora da janela. Na ordem do jogo ele está em (2949,5570), no lugar.
 - Sem a DLL não foi rodado: o jogo original mudaria a resolução da tela dela. O roteiro foi lido nos arquivos.
-- Vitória nessas lutas: não vista (o grupo de teste é fraco).
 - As outras 37 lutas da lista não foram vistas. Soldier (129) não abre pelo atalho.
 - Mapa 148: os 5 cães iguais em fila são do jogo (personagens 15 a 19, mesmos dados no original em japonês). O mapa sai igual ponto a ponto com `hd_text=1` e `0`. Quadrado branco: não apareceu nas fotos novas desse mapa.
 - Descanso: visto inteiro no mapa 18 (cama do Dorso), pelo gatilho do roteiro: pergunta, "Yes", tela escurece, acorda, fala. HP já estava cheio: a cura não foi provada.
