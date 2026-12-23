@@ -25,6 +25,7 @@ TURN = {SPEAK: bytes([WAIT, CLEAR]), BOOK: bytes([NEXT])}  # o que o próprio jo
 FONTS = {12: 45, 14: 50, 16: 46}  # letra pronta de 0x20 a 0x7F: tamanho -> entrada do SYSTEM
 TALK_BOX, BOOK_BOX = (480, 3), (368, 14)  # pontos de largura, linhas; fala sem nome tem uma linha a mais
 MENU_COLS = 62  # colunas de 8 pontos até a moldura direita
+TALK_TOP = 368  # ponto da tela em que a caixa da fala começa
 MEMBER_TEXT = 255  # o comando 85 copia o texto para 256 bytes (0x4706DD)
 PACKS = ("SCENARIO.DAT", "SYSTEM.DAT", "BATTLE.DAT")
 SCRIPTS = {("SYSTEM.DAT", 36), ("SYSTEM.DAT", 40), ("BATTLE.DAT", 361)}
@@ -155,7 +156,7 @@ def put_script(file, entry, d, texts, far):
         head = d[i.at:i.texts[0][0]]
         if i.op == MENU:  # coluna, linha, largura em letras, opções
             x, y, w, *rest = struct.unpack_from("<5H", head, 1)
-            w += max(len(p[0]) for p in new) - max(b - a for a, b in i.texts)
+            w += max(len(p[0]) for p in new) - max(b - a for a, b in i.texts) + 1  # a letra da remasterização passa um pouco da conta de 8 pontos
             head = head[:1] + struct.pack("<5H", min(x, (MENU_COLS - w) // 2), y, w, *rest)
             body = head + b"".join(p[0] + b"\0" for p in new) + b"\0"
         else:
@@ -482,6 +483,18 @@ def check_pages():
     raise AssertionError("palavra maior que a caixa passou")
 
 
+def check_menus():
+    """Janela de escolha: presa ao mapa pela linha e pela altura do comando 1E (0x470B34), que a tradução não muda. Devolve o ponto mais baixo."""
+    low = []
+    for f in PACKS:
+        for e, raw in enumerate(lbdat.read(GAME / "LIB" / f)):
+            if raw and (f == PACKS[0] or (f, e) in SCRIPTS):
+                d = lbdat.unpack(raw)[0]
+                low += [(16 * u16(d, i.at + 3) + 20 * u16(d, i.at + 7) + 32, f, e, hex(i.at)) for i in code(f, e, d)[1] if i.op == MENU]  # 32: canto do mapa e moldura
+    assert max(low)[0] <= TALK_TOP, f"escolha cobre a fala: {max(low)}"
+    return len(low), max(low)[0]
+
+
 def check():
     check_pages()
     places, src, lim = manifest()["texts"], sources(), limits()
@@ -492,6 +505,7 @@ def check():
     texts = {i: longer(r, lim) for i, r in src.items()}
     bad, jumps, reads, fars, turns = read_back(build(texts), texts)
     print("b) texto maior:", f"FALHOU {len(bad)} {bad[:5]}" if bad else f"{reads} leituras iguais, todo comando na mesma posição, {fars} comandos 05, {turns} páginas a mais, {jumps} ponteiros de tabela")
+    print("c) janela de escolha: %d, a mais baixa acaba no ponto %d da tela; a fala começa no %d" % (*check_menus(), TALK_TOP))
     imagens.confere(images, "ed4")
     return not diff and not bad
 
