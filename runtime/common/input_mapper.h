@@ -190,6 +190,7 @@ private:
     bool m_prevRt = false;
     bool m_prevChord = false;
     bool m_chordSuppressActive = false;
+    std::array<bool, static_cast<size_t>(PadButton::Count)> m_withheld{}; // pressed while the menu was open: not for the game until let go
 
     float m_cursorAccumX = 0.0f;
     float m_cursorAccumY = 0.0f;

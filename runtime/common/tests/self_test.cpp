@@ -5,6 +5,7 @@
 #include "ddraw_com.h"
 #include "disc.h"
 #include "hd_text.h"
+#include "input_mapper.h"
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
@@ -381,12 +382,51 @@ void check_sound() {
     plain->Release();
 }
 
+// What the menu of the mod hears from the gamepad never reaches the game, not even when the button is still held as the menu closes.
+void check_pad_menu() {
+    using gag_common::PadButton;
+    static WORD held = 0;
+    static bool there = true;
+    constexpr WORD kUp = 0x1, kStart = 0x10, kBack = 0x20, kA = 0x1000, kB = 0x2000;
+    gag_common::XInputGamepad pad;
+    struct Fake {
+        static DWORD WINAPI state(DWORD slot, gag_common::XInputStateData* s) {
+            s->gamepad.wButtons = held;
+            return slot == 0 && there ? ERROR_SUCCESS : ERROR_DEVICE_NOT_CONNECTED;
+        }
+    };
+    pad.set_get_state_fn_for_tests(&Fake::state);
+    uint64_t now = 0;
+    const auto poll = [&](WORD buttons, bool menu) { held = buttons; return pad.poll(now += 16, 0.016f, menu); };
+    const auto game = [](const gag_common::XInputPollOutput& o, PadButton b) { return o.down[static_cast<size_t>(b)]; };
+    const auto none = [](const gag_common::XInputPollOutput& o) { return std::find(o.down.begin(), o.down.end(), true) == o.down.end(); };
+    CHECK(game(poll(kUp, false), PadButton::DPadUp));
+    auto o = poll(kStart | kBack, false); // opens it
+    CHECK(o.toggleMenuChord && none(o) && none(poll(kStart | kBack, true)) && none(poll(0, true)));
+    o = poll(kB, true); // closes it, and stays held
+    CHECK(o.navCount == 1 && none(o) && none(poll(kB, false)));
+    o = poll(kB | kA, false); // another button is already the game's
+    CHECK(game(o, PadButton::A) && !game(o, PadButton::B));
+    CHECK(none(poll(0, false)) && game(poll(kB, false), PadButton::B) && none(poll(0, false)));
+    CHECK(none(poll(kUp, true)) && none(poll(kUp, false)) && none(poll(0, false)) && game(poll(kUp, false), PadButton::DPadUp)); // a direction held as it closes
+    CHECK(none(poll(0, true)));
+    o = poll(kStart | kBack, true); // closes it with the buttons that open it
+    CHECK(o.toggleMenuChord && none(o) && none(poll(kStart | kBack, false)) && none(poll(kStart, false)) && none(poll(0, false)) && game(poll(kStart, false), PadButton::Start));
+    CHECK(none(poll(kB, true)));
+    there = false; // goes away with the menu open and a button held
+    CHECK(!poll(kB, true).connected && none(poll(kB, false)));
+    there = true;
+    now += 60000;
+    CHECK(game(poll(kB, false), PadButton::B));
+}
+
 int main(int argc, char** argv) {
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
         replace_file(std::filesystem::path(argv[2]).wstring(), all.data(), all.size());
     }
     check_clock();
+    check_pad_menu();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
