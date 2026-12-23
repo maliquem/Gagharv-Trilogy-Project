@@ -578,6 +578,15 @@ void check_menu_keys() {
     CHECK(m.on_key(VK_RIGHT, false, true) && c.fullscreen);
     m.on_key(VK_ESCAPE, false, true);
     CHECK(m.is_open());
+    m.set_features({.layers = true, .text = true, .smooth = true});
+    m.on_key(VK_UP, false);                              // the profiles
+    c.fastSpeed = 3;
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth);
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Fsr && c.interfaceFilter == LayerFilter::Fsr && c.hdText && c.smooth && c.filter == Filter::Sharp);
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
 }
 
 int main(int argc, char** argv) {

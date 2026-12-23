@@ -253,7 +253,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
 | D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
-| D10 | não | perfis não feitos | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base (`docs/modernizacao_ed3.md`, seção 2.10), em foto; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |

@@ -122,12 +122,12 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Visto em foto: título, campo e fala; 640x480, 1024x768, 1280x720, 1920x1080, 1920x1200, 2560x1080, 3840x1080 e 3840x2160; tecla em espera, saves e histórico.
 
 ## 2.10 Perfis (D10)
-- Primeira linha da página "General": Original, Recommended, Light. "Your own" quando os ajustes não batem com nenhum.
+- Primeira linha da página "General": Original, Recommended, Maximum. "Your own" quando os ajustes não batem com nenhum.
 - Original: sem texto em HD, sem filtro, laterais pretas, sem CRT, sem cor.
 - Recommended: texto em HD e cenário em "Sharp pixels"; interface igual à imagem. O filtro é provisório: **a decidir por ela**.
-- Light: texto em HD, sem filtro.
+- Maximum: texto em HD, Smooth motion, "FSR 1" no cenário e na interface; sprites sem filtro. **A aprovar por ela**, 2026-12-23.
 - Trocar de perfil só mexe na imagem e no Smooth motion. Teclas, janela, velocidade e saves ficam.
-- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em Light.
+- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em "Your own": texto em HD, sem filtro por camada, sem Smooth motion. **A decidir por ela**: abrir já em Recommended.
 
 ## 2.11 Rótulos do painel
 - "HP.", "Lv." e "VP." são parte da imagem [0x4B2488]. Com texto em HD, a DLL apaga os pontos e escreve por cima (`draw_labels` em `text.cpp`).
@@ -166,7 +166,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
 - O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
 - **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
-- Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
+- Desligada em Original; ligada em Recommended e Maximum. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
 ## 2.15 Percurso em inglês com texto em HD (F1, F2), 2026-12-23
@@ -256,7 +256,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
 | D8 | sim | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido | alta |
 | D9 | sim | seção 2.7 | alta |
-| D10 | sim | seção 2.10; o filtro do Recommended é decisão dela | baixa |
+| D10 | sim | seção 2.10; Original, Recommended e Maximum em foto; ela ainda aprova o que cada um leva | baixa |
 | D11 | não provado, falta ela ouvir | seção 2.16 | média |
 | D12 | sim | seção 2.8 | média |
 | E1 | sim | seção 2.17 | média |

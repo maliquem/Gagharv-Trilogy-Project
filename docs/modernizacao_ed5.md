@@ -132,7 +132,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Fonte Palatino Linotype.
 
 ## 2.11 Perfis (D10)
-- Vêm da base: Original, Recommended, Light (`docs/modernizacao_ed3.md`, seção 2.10).
+- Vêm da base: Original, Recommended, Maximum (`docs/modernizacao_ed3.md`, seção 2.10).
 
 ## 2.12 Movimento suave (B5)
 - Medido pela memória, andando: um passo do jogo a cada 17 ms, todos desenhados; câmera [0x6A6BE8] e [0x6A6BEC] anda 2 pontos em cada um. Uma casa de 16 pontos = 8 passos iguais.
@@ -219,7 +219,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |
 | D8 | sim | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo | alta |
 | D9 | sim | grava ao mudar de mapa e carrega pela página "Saves", em foto; seção 2.8 | alta |
-| D10 | sim | Original, Recommended e Light, da base; ela ainda aprova o filtro do Recommended | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | volume de música e silêncio fora da janela medidos; volume de efeitos ligado, não medido; seção 2.14 | média |
 | D12 | sim | com e sem interface, em campo, fala, menu, loja e batalha; seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |

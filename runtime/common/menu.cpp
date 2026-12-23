@@ -36,7 +36,7 @@ constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sha
 constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText, smooth; } kProfiles[] = {
     {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
     {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
-    {L"Light", LayerFilter::Same, LayerFilter::Same, true, false},
+    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true}, // the scenery and the interface only: the sprites have no filter of their own
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
