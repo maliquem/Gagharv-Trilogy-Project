@@ -42,7 +42,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Com os filtros desligados, a conta dos donos, a cópia do mapa sem personagens e a anotação das peças não rodam (`wanted`: um filtro perguntou há menos de 1 s). Fica uma cópia da área do mapa por quadro, que o F8 usa. Custo em tempo de quadro: não medido.
 - Visto em 2026-12-23, a 1280x960: F8 com os filtros desligados; filtros ligados pelo menu com o jogo aberto e valendo ao fechar o menu, andando e no menu do jogo, com os personagens sem filtro; F8 de novo depois de desligar.
 - Imagem de fábrica: com os filtros desligados, 0 pontos diferentes da DLL anterior fora do que o próprio jogo animou entre as duas fotos; loja, fala, menus e rua em 1920x1080 e 2560x1440; em 3840x2160 a comparação da mesma cena vale só para a rua e o menu dela (a loja saiu fora de passo entre as duas DLLs). Batalha não comparada com a DLL anterior.
-- Queda sem causa provada: 0xC0000005, 2 vezes em 2026-12-22, uma delas ao abrir a loja com foto pedida no mesmo instante. Não voltou: ver a seção 2.5.
+- Quedas 0xC0000005 de 2026-12-22 e 2026-12-23: duas com causa provada, uma sem registro. Ver a seção 2.5.
 - Ferramenta de foto: desde o commit 0be555e a foto sai na linha do desenho, e a com filtro sai com filtro (seção 2.5).
 
 ## 2.2 Texto em HD (`runtime/ed4/src/text.cpp`, `runtime/common/hd_text.*`)
@@ -92,9 +92,23 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 ## 2.5 Linhas de execução e o teste da queda
 - A janela e o desenho do jogo são linhas de execução separadas (0x4A2351 cria a do jogo). A DLL só chama funções do jogo pela linha dele.
 - Teste de 2026-12-23, filtros FSR 1 no cenário e na interface e texto em HD: a loja aberta e fechada 40 vezes por rodada, com foto na abertura, ao fechar e na abertura seguinte (120 fotos).
-- Resultado: 2 rodadas, 80 aberturas e 240 fotos, nenhuma queda e nenhuma foto com filtro saindo sem filtro. A causa das 2 quedas continua sem prova; a troca da foto para a linha do desenho é a explicação provável.
+- Resultado: 2 rodadas, 80 aberturas e 240 fotos, nenhuma queda e nenhuma foto com filtro saindo sem filtro.
 - Registro de queda: a linha "UNHANDLED EXCEPTION" traz endereço e módulo, e a linha "Map N, entry N" diz a cena. Ao abrir de novo, o registro que tem uma queda é juntado a `gagharv_crash.log`, ao lado do ini.
 - Provado com queda provocada na cópia de teste (lista de pessoas apontada para o nada, mapa 214): endereço 0x42D6C3, `ED4_XP.EXE`, mapa 214, guardado na abertura seguinte.
+- Queda de 2026-12-23 (mapa 5, entrada 4): o mapa 5 só tem a entrada 0. Causa: o teste pediu uma entrada que não existe (4 é a passagem, o 3º número de `mapa:`).
+- O jogo não confere a entrada (0x467427): lê outro trecho do roteiro como lista de figuras e descomprime uma figura por cima do heap do Windows. A queda vem depois, em qualquer lugar.
+- O original sem o mod e em japonês faz a mesma escrita, nos mesmos endereços do jogo (visto com a guarda).
+- Quantas entradas um mapa tem: (u16 em 0x2C do roteiro - 0x1C) / 26. Vale nos 376 mapas das duas versões.
+- As 1300 trocas de mapa da história usam entradas que existem: jogando, não acontece.
+- Proteção: `load_map` de `quick.cpp` (0x42D478, por onde passam a troca de mapa, o jogo novo e o save) usa a entrada 0 e escreve "Map N has no entry N" no registro. Conta em `entries.h`, teste em `entries_test.h`.
+- Queda de 2026-12-22, 13:35: save do original aberto na tradução daquele dia, que mudava comandos de lugar; o jogo executou o comando 0xC1, que não existe. Hoje nenhum dos 92450 comandos conferidos muda de lugar (`insert.py` garante).
+- Queda de 2026-12-22 na loja com foto: sem registro e sem prova. Era uma DLL de desenvolvimento, com a foto fora da linha do desenho; isso mudou no commit 0be555e.
+- Guarda de memória (2026-12-23, DLL só de teste, fora do git): cada bloco pedido ao Windows pelo jogo, pelas DLLs dele e pela nossa fica em páginas próprias; escrever fora, ou depois de liberado, para na hora com endereço e pilha.
+- Rodado com o mod em inglês, 18 rodadas, guarda no fim e no começo do bloco: 291 mapas (142 com a guarda no fim, 176 no começo), 253 salvamentos automáticos, F5/F9, loja com foto, compra, falas, menus, luta. Única escrita errada: a do mapa 5, entrada 4. Com a proteção, a mesma troca não escreve nada fora.
+- Rodado no original sem o mod e em japonês: loja com foto, falas, menus, luta e 13 trocas de mapa. Também só a do mapa 5, entrada 4.
+- Com a guarda no começo aparece sempre uma escrita em ntdll+0x930DB, dentro de HeapCreate: é o Windows marcando o próprio cabeçalho, efeito da guarda.
+- A guarda não vê: a memória própria do jogo (24 MB em 0x4E2848), pilha e variáveis fixas, o espaço antes das superfícies de imagem, escrita feita pelo núcleo do Windows.
+- Não rodado com a guarda: modo janela (o jogo recusa sem tela de 16 bits), 85 mapas, nome maior que os da tradução, capítulos jogados em sequência.
 
 ## 2.6 Vídeos (`runtime/ed4/src/movie.cpp`)
 - São três, em `LIB`: `LOGO.avi` ao abrir; `ED4OP1.avi` e `ED4OP2.avi` em "New Game", um depois do outro.
