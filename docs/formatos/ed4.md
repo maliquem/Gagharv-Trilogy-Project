@@ -176,14 +176,16 @@ Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` 
 
 ## Vídeo ED4OP1
 - Gravador (2026-12-23): `tools/desenha_filme.py saida.avi`; apaga o japonês quadro a quadro e escreve o inglês do TSV. Com a letra A/B/C, faz o logotipo do ED4OP2.
-- Próximo passo: o tocador de filmes na DLL; sem ele o jogo não mostra nenhum (`Hook_CoCreateInstance` em `runtime/common/host.cpp`).
+- Tocador na DLL: pronto (2026-12-23), em `runtime/ed4/src/movie.cpp`; ver a seção 2.6 de `docs/modernizacao_ed4.md`.
+- Onde pôr o arquivo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, no lugar do original.
+- Visto no jogo com o mod: o arquivo regravado toca inteiro e o inglês aparece no lugar certo.
 - Arquivo: MPEG-1 (programa), 544x320, 30 quadros/s (o cabeçalho diz 60), 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
 - Regravação: `-c:v mpeg1video -q:v 2 -qmin 1 -c:a copy`. Não é sem perda; a olho não foi comparado em movimento.
 - Fundo preto (textos de 134, 141, 148 e 159 s): a caixa é pintada de preto. Nos outros 6, os traços claros e finos são preenchidos pela vizinhança.
-- Não verificado: se o jogo original toca o arquivo regravado; se há voz no som.
+- Não verificado: se o jogo original, sem o mod, toca o arquivo regravado; se há voz no som.
 
 ## Modernização (só descrição)
-- Vídeo: DirectDraw com interfaces DirectDraw2 e Direct3D2 nas DLLs WIN565/555 (janela) e FULL565/555 (tela cheia). Filme por DirectShow (CoCreateInstance).
+- Vídeo: DirectDraw com interfaces DirectDraw2 e Direct3D2 nas DLLs WIN565/555 (janela) e FULL565/555 (tela cheia). Filme por DirectShow (AMMultiMediaStream), pelas funções `CreateMovie`, `RenderMovie` e outras da DLL de desenho (tabela 0x1D24F50 a 0x1D24F64).
 - Tela 640x480, 16 bpp. Área de mapa: 512x320, recorte 16,16,528,336 (0x4DC570). O resto é moldura (SYSTEM 0).
 - Mapa: peças (MAP 0 a 73 e outras), tabela de blocos de 30.720 bytes e grade `MAP3` de 145.416 bytes com células de 10 bytes, provavelmente 128 por linha. Número de camadas: não descoberto.
 - Ritmo: `Flip` (WIN565 0x10001020) espera com `Sleep` até o tempo do quadro; unidade de 1/15360 s, ou seja, base de 60 quadros/s. Opção FrameRate: x1, x2, x4, Fix.
