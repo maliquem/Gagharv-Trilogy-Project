@@ -53,7 +53,8 @@
 - A pasta dos testes tem espaço e acento. Saves de mentira, em `USERPROFILE` próprio.
 - `GAG_SETUP_STOP=ponto` para o programa ali; `GAG_SETUP_FREE=bytes` finge pouco espaço.
 - `tests/instalador_fotos.py`: a janela escondida nos dois idiomas, 100%, 150%, 200% e larga; acusa texto cortado, sobreposto ou fora. Fotos em `work/tmp/instalador/fotos`.
-- Jogos abertos depois de instalados do ISO, escondidos e sem disco: título e falas em inglês nos três.
+- Jogos abertos depois de instalados do ISO, escondidos e sem disco: ed4 título e falas em inglês; ed5 menu e falas em inglês; ed3 menu, narração e logotipo da abertura em inglês, sem chegar à primeira fala (a abertura passa de 6 min).
+- Fotos: `work/tmp/instalador/jogos_*.png`.
 - `janela` (parte de `tests/instalador.py`): os mesmos trabalhos pela janela escondida, sem clique.
 - Não testado: unidade de DVD real, Windows em outro idioma, usuário sem administrador, leitor de tela, clique de verdade nos botões e nas janelas de escolher pasta.
 
