@@ -258,7 +258,7 @@ constexpr int kQuickKeys[] = {0, action_key("quick_save"), action_key("quick_loa
 constexpr int kFastKey = action_key("speed");
 bool g_fastOn = false;                // by a press, when the key does not have to be held
 
-bool fast_asked() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn); }
+bool hurrying() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn) && kGame.may_hurry(); }
 
 enum class Photo { None, Screen, Clean }; // Clean: without the interface
 constexpr int kPhotoKeys[] = {0, action_key("photo"), action_key("photo_clean")};
@@ -850,7 +850,7 @@ DWORD WINAPI Hook_timeGetTime() {
     static const auto real = winmm<DWORD(WINAPI*)()>("timeGetTime");
     static std::mutex one;
     static GameClock clock{(winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real())};
-    const DWORD times = g_speed * (fast_asked() && kGame.may_hurry() ? g_cfg.fastSpeed : 1);
+    const DWORD times = g_speed * (hurrying() ? g_cfg.fastSpeed : 1);
     const std::lock_guard lock(one);
     return clock.at(real(), times);
 }
@@ -1039,7 +1039,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         RuntimeLogger::instance().alive();
         if (g_skipFrame) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = fast_asked(); fast != g_fastShown) {
+        if (const bool fast = hurrying(); fast != g_fastShown) {
             g_fastShown = fast;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
