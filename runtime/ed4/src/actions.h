@@ -23,8 +23,10 @@ constexpr gag_common::ActionDef kActions[] = {
     {"cancel", "Cancel / Menu", VK_ESCAPE, 0, {{VK_ESCAPE, 0}, {PadButton::B, PadButton::None}}},
     {"lclick", "Click / Walk", VK_LBUTTON, 0, {{VK_LBUTTON, 0}, {PadButton::RT, PadButton::None}}},
     {"rclick", "Right click / Cancel", VK_RBUTTON, 0, {{VK_RBUTTON, 0}, {PadButton::LT, PadButton::None}}},
-    {"quick_save", "Quick save", VK_F5, 0, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for these two
+    {"quick_save", "Quick save", VK_F5, 0, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for these
     {"quick_load", "Quick load", VK_F9, 0, {{VK_F9, 0}, {PadButton::None, PadButton::None}}},
+    {"photo", "Photo", VK_F12, 0, {{VK_F12, 0}, {PadButton::None, PadButton::None}}},
+    {"photo_clean", "Photo without the interface", VK_F8, 0, {{VK_F8, 0}, {PadButton::None, PadButton::None}}},
 };
 constexpr int kActionCount = static_cast<int>(std::size(kActions));
 static_assert(kActionCount <= static_cast<int>(gag_common::kMaxControlActions));

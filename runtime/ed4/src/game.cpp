@@ -31,6 +31,7 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
+    .without_interface = without_interface,
     .history = true,
 };
 
