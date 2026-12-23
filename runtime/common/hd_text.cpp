@@ -295,8 +295,6 @@ void end() {
         int kept = 0;
         for (auto old = g_letters.rbegin(); old != g_letters.rend() && kept < 4; ++old) {
             if (old->x != l.x || old->y != l.y || old->code != l.code) continue;
-            // Written over itself it changes nothing: it is the same letter, now of this line.
-            if (!l.ink && old->ink && std::equal(l.after, l.after + l.w * l.h, old->after)) std::copy_n(old->before, l.w * l.h, l.before), l.ink = old->ink, l.color = old->color, l.shadow = old->shadow;
             const bool equal = std::equal(l.after, l.after + l.w * l.h, old->after) && std::equal(l.before, l.before + l.w * l.h, old->before);
             if (equal || ++kept == 4) { g_letters.erase(std::next(old).base()); break; }
         }
@@ -346,11 +344,15 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         return (m.left * 2 >= l.ink && m.same * 2 >= all) || (l.ink && m.left == l.ink && !m.over && m.alike * 4 <= all - l.ink);
     };
     std::map<unsigned, std::pair<int, int>> inks;        // of each line, what stands and all: a dot of an old text may match the picture by chance
-    for (const Letter& l : g_letters) {
-        auto& [standing, all] = inks[l.line];
-        all += l.ink;
-        if (stands(l, match(l))) standing += l.ink;
+    for (auto it = g_letters.rbegin(); it != g_letters.rend(); ++it) { // where a new letter is, the old one only looks like it
+        auto& [standing, all] = inks[it->line];
+        all += it->ink;
+        const Match m = match(*it);
+        if (m.over || !stands(*it, m)) continue;
+        standing += it->ink;
+        for (int i = 0; i < it->w * it->h; ++i) taken[place_of(*it, i)] = 1;
     }
+    std::ranges::fill(taken, 0);
     for (auto it = g_letters.rbegin(); it != g_letters.rend(); ++it) { // the last one written is on top
         const Letter& l = *it;
         const int all = l.w * l.h;

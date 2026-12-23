@@ -173,17 +173,16 @@ void check_text_presence() {
     fill(122, 104, 1, 2, kInk);                          // another screen, that has the color of the text where the dot was
     CHECK(shown().empty());
     fill(0, 0, kW, kH, kGround);
-    const auto sentence = [&] {
+    const auto sentence = [&](int count, wchar_t letter, int tall) {
         begin(Align::Flow);
-        for (int i = 0; i < 30; ++i) before(picture, 80 + 8 * i, 100, 8, 16), fill(82 + 8 * i, 104, 3, 8, kInk), after(picture, L'a');
+        for (int i = 0; i < count; ++i) before(picture, 80 + 8 * i, 100, 8, 16), fill(82 + 8 * i, 104, 3, tall, kInk), after(picture, letter);
         end();
     };
-    sentence();                                          // a line that passes the window: the game writes it again, over its own end, that nothing cleans
-    fill(80, 100, 27 * 8, 16, kGround);
-    sentence();
+    sentence(30, L'a', 8);                               // a line that passes the window: its end stays, below the next line, of letters much like its own
     CHECK(shown().size() == 30);
-    fill(80, 100, 27 * 8, 16, kOther);
-    CHECK(shown().empty() && frame[108 * kW + 80 + 28 * 8 + 3] == kInk);
+    fill(80, 100, 27 * 8, 16, kGround);
+    sentence(20, L'b', 7);
+    CHECK(shown().size() == 20 && frame[108 * kW + 80 + 28 * 8 + 3] == kInk);
     fill(0, 0, kW, kH, kGround);
     write(80);
     CHECK(shown().size() == 3);
