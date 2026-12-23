@@ -20,21 +20,17 @@ constexpr GUID kIID_IDirectDraw =
     {0x6C14DB80u, 0xA733u, 0x11CEu, {0xA5u, 0x21u, 0x00u, 0x20u, 0xAFu, 0x0Bu, 0xE5u, 0x60u}};
 constexpr GUID kIID_IDirectDraw2 =
     {0xB3A6F3E0u, 0x2B43u, 0x11CFu, {0xA2u, 0xDEu, 0x00u, 0xAAu, 0x00u, 0xB9u, 0x33u, 0x56u}};
-constexpr GUID kIID_IDirectDraw4 =
-    {0x9C59509Au, 0x39BDu, 0x11D1u, {0x8Cu, 0x4Au, 0x00u, 0xC0u, 0x4Fu, 0xD9u, 0x30u, 0xC5u}};
 constexpr GUID kIID_IDirectDrawSurface =
     {0x6C14DB81u, 0xA733u, 0x11CEu, {0xA5u, 0x21u, 0x00u, 0x20u, 0xAFu, 0x0Bu, 0xE5u, 0x60u}};
 constexpr GUID kIID_IDirectDrawSurface2 =
     {0x57805885u, 0x6EECu, 0x11CFu, {0x94u, 0x41u, 0xA8u, 0x23u, 0x03u, 0xC1u, 0x0Eu, 0x27u}};
 constexpr GUID kIID_IDirectDrawSurface3 =
     {0xDA044E00u, 0x69B2u, 0x11D0u, {0xA1u, 0xD5u, 0x00u, 0xAAu, 0x00u, 0xB8u, 0xDFu, 0xBBu}};
-constexpr GUID kIID_IDirectDrawSurface4 =
-    {0x0B2B8630u, 0xAD35u, 0x11D0u, {0x8Eu, 0xA6u, 0x00u, 0x60u, 0x97u, 0x97u, 0xEAu, 0x5Bu}};
 constexpr GUID kIID_IDirectDrawClipper =
     {0x6C14DB85u, 0xA733u, 0x11CEu, {0xA5u, 0x21u, 0x00u, 0x20u, 0xAFu, 0x0Bu, 0xE5u, 0x60u}};
 constexpr GUID kIID_IDirectDrawPalette =
     {0x6C14DB84u, 0xA733u, 0x11CEu, {0xA5u, 0x21u, 0x00u, 0x20u, 0xAFu, 0x0Bu, 0xE5u, 0x60u}};
-// Private internal IID for recovering SurfaceState* safely across IDirectDrawSurface / IDirectDrawSurface4.
+// Private internal IID for recovering SurfaceState* safely across the versions of IDirectDrawSurface.
 constexpr GUID kIID_SurfaceInternal =
     {0x48534A32u, 0x4C53u, 0x5552u, {0x46u, 0x49u, 0x4Eu, 0x54u, 0x00u, 0x01u, 0x20u, 0x01u}};
 
@@ -45,8 +41,6 @@ bool guid_eq(REFIID a, const GUID& b) {
 struct DeviceState {
     DirectDrawCallbacks callbacks;
     std::mutex mutex;
-    HWND coopHwnd = nullptr;
-    DWORD coopFlags = 0;
     int displayWidth = 640;
     int displayHeight = 480;
     int displayBpp = 16;
@@ -157,32 +151,6 @@ struct SurfaceState {
         if (palette) {
             palette->Release();
             palette = nullptr;
-        }
-    }
-
-    void fill_desc2(DDSURFACEDESC2& ddsd, bool includeSurfacePtr) const {
-        const DWORD origSize = ddsd.dwSize;
-        std::memset(&ddsd, 0, sizeof(DDSURFACEDESC2));
-        ddsd.dwSize = (origSize == sizeof(DDSURFACEDESC) || origSize == sizeof(DDSURFACEDESC2))
-                          ? origSize
-                          : sizeof(DDSURFACEDESC2);
-        ddsd.dwFlags = DDSD_CAPS | DDSD_HEIGHT | DDSD_WIDTH | DDSD_PITCH | DDSD_PIXELFORMAT;
-        if (backBufferCount > 0) ddsd.dwFlags |= DDSD_BACKBUFFERCOUNT;
-        if (includeSurfacePtr) ddsd.dwFlags |= DDSD_LPSURFACE;
-        ddsd.dwWidth = static_cast<DWORD>(width);
-        ddsd.dwHeight = static_cast<DWORD>(height);
-        ddsd.lPitch = pitch;
-        ddsd.dwBackBufferCount = backBufferCount;
-        ddsd.lpSurface = includeSurfacePtr ? dib->data() : nullptr;
-        device->fill_pixel_format(ddsd.ddpfPixelFormat);
-        ddsd.ddsCaps.dwCaps = caps;
-        if (hasSrcColorKey) {
-            ddsd.dwFlags |= DDSD_CKSRCBLT;
-            ddsd.ddckCKSrcBlt = srcColorKey;
-        }
-        if (hasDstColorKey) {
-            ddsd.dwFlags |= DDSD_CKDESTBLT;
-            ddsd.ddckCKDestBlt = dstColorKey;
         }
     }
 
@@ -443,9 +411,7 @@ struct SurfaceState {
 // Forward declarations
 class DirectDraw1Impl;
 class DirectDraw2Impl;
-class DirectDraw4Impl;
 class DirectDrawSurface1Impl;
-class DirectDrawSurface4Impl;
 
 SurfaceState* unwrap_surface(IUnknown* unk) {
     if (!unk) return nullptr;
@@ -553,181 +519,6 @@ private:
     std::weak_ptr<SurfaceState> m_primary;
 };
 
-class DirectDrawSurface4Impl final : public IDirectDrawSurface4 {
-public:
-    explicit DirectDrawSurface4Impl(std::shared_ptr<SurfaceState> st) : m_state(std::move(st)) {}
-
-    HRESULT STDMETHODCALLTYPE QueryInterface(REFIID riid, LPVOID* ppvObj) override;
-    ULONG STDMETHODCALLTYPE AddRef() override { return static_cast<ULONG>(++m_ref); }
-    ULONG STDMETHODCALLTYPE Release() override {
-        const LONG r = --m_ref;
-        if (r == 0) delete this;
-        return static_cast<ULONG>(r);
-    }
-
-    HRESULT STDMETHODCALLTYPE AddAttachedSurface(LPDIRECTDRAWSURFACE4 lpDDSAttachedSurface) override {
-        if (!unwrap_surface(lpDDSAttachedSurface)) return DDERR_INVALIDPARAMS;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE AddOverlayDirtyRect(LPRECT) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE Blt(LPRECT lpDestRect, LPDIRECTDRAWSURFACE4 lpDDSrcSurface, LPRECT lpSrcRect, DWORD dwFlags, LPDDBLTFX lpDDBltFx) override {
-        SurfaceState* src = unwrap_surface(lpDDSrcSurface);
-        return m_state->do_blt(lpDestRect, src, lpSrcRect, dwFlags, lpDDBltFx);
-    }
-    HRESULT STDMETHODCALLTYPE BltBatch(LPDDBLTBATCH, DWORD, DWORD) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE BltFast(DWORD dwX, DWORD dwY, LPDIRECTDRAWSURFACE4 lpDDSrcSurface, LPRECT lpSrcRect, DWORD dwTrans) override {
-        SurfaceState* src = unwrap_surface(lpDDSrcSurface);
-        return m_state->do_blt_fast(dwX, dwY, src, lpSrcRect, dwTrans);
-    }
-    HRESULT STDMETHODCALLTYPE DeleteAttachedSurface(DWORD, LPDIRECTDRAWSURFACE4) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE EnumAttachedSurfaces(LPVOID, LPDDENUMSURFACESCALLBACK2) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE EnumOverlayZOrders(DWORD, LPVOID, LPDDENUMSURFACESCALLBACK2) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE Flip(LPDIRECTDRAWSURFACE4, DWORD) override {
-        return m_state->do_flip();
-    }
-    HRESULT STDMETHODCALLTYPE GetAttachedSurface(LPDDSCAPS2 lpDDSCaps, LPDIRECTDRAWSURFACE4* lplpDDAttachedSurface) override {
-        if (!lpDDSCaps || !lplpDDAttachedSurface) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if (!m_state->backBuffer) {
-            m_state->backBuffer = std::make_shared<SurfaceState>(
-                m_state->device, m_state->width, m_state->height, DDSCAPS_BACKBUFFER | DDSCAPS_OFFSCREENPLAIN);
-        }
-        *lplpDDAttachedSurface = new DirectDrawSurface4Impl(m_state->backBuffer);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetBltStatus(DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetCaps(LPDDSCAPS2 lpDDSCaps) override {
-        if (!lpDDSCaps) return DDERR_INVALIDPARAMS;
-        std::memset(lpDDSCaps, 0, sizeof(DDSCAPS2));
-        lpDDSCaps->dwCaps = m_state->caps;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetClipper(LPDIRECTDRAWCLIPPER* lplpDDClipper) override {
-        if (!lplpDDClipper) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if (!m_state->clipper) {
-            *lplpDDClipper = nullptr;
-            return DDERR_NOCLIPPERATTACHED;
-        }
-        m_state->clipper->AddRef();
-        *lplpDDClipper = m_state->clipper;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetColorKey(DWORD dwFlags, LPDDCOLORKEY lpDDColorKey) override {
-        if (!lpDDColorKey) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if ((dwFlags & DDCKEY_SRCBLT) != 0 && m_state->hasSrcColorKey) {
-            *lpDDColorKey = m_state->srcColorKey;
-            return DD_OK;
-        }
-        if ((dwFlags & DDCKEY_DESTBLT) != 0 && m_state->hasDstColorKey) {
-            *lpDDColorKey = m_state->dstColorKey;
-            return DD_OK;
-        }
-        return DDERR_NOCOLORKEY;
-    }
-    HRESULT STDMETHODCALLTYPE GetDC(HDC* lphDC) override { return m_state->do_get_dc(lphDC); }
-    HRESULT STDMETHODCALLTYPE GetFlipStatus(DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetOverlayPosition(LPLONG, LPLONG) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE GetPalette(LPDIRECTDRAWPALETTE* lplpDDPalette) override {
-        if (!lplpDDPalette) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if (!m_state->palette) {
-            *lplpDDPalette = nullptr;
-            return DDERR_NOPALETTEATTACHED;
-        }
-        m_state->palette->AddRef();
-        *lplpDDPalette = m_state->palette;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetPixelFormat(LPDDPIXELFORMAT lpDDPixelFormat) override {
-        if (!lpDDPixelFormat) return DDERR_INVALIDPARAMS;
-        m_state->device->fill_pixel_format(*lpDDPixelFormat);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetSurfaceDesc(LPDDSURFACEDESC2 lpDDSurfaceDesc) override {
-        if (!lpDDSurfaceDesc) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        m_state->fill_desc2(*lpDDSurfaceDesc, false);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE Initialize(LPDIRECTDRAW, LPDDSURFACEDESC2) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE IsLost() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE Lock(LPRECT lpDestRect, LPDDSURFACEDESC2 lpDDSurfaceDesc, DWORD, HANDLE) override {
-        if (!lpDDSurfaceDesc) return DDERR_INVALIDPARAMS;
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        m_state->fill_desc2(*lpDDSurfaceDesc, true);
-        if (lpDestRect) {
-            const int x = std::clamp<int>(lpDestRect->left, 0, m_state->width - 1);
-            const int y = std::clamp<int>(lpDestRect->top, 0, m_state->height - 1);
-            lpDDSurfaceDesc->lpSurface = m_state->dib->data() + static_cast<size_t>(y) * m_state->pitch + static_cast<size_t>(x) * m_state->point;
-        }
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE ReleaseDC(HDC hDC) override { return m_state->do_release_dc(hDC); }
-    HRESULT STDMETHODCALLTYPE Restore() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetClipper(LPDIRECTDRAWCLIPPER lpDDClipper) override {
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if (lpDDClipper) lpDDClipper->AddRef();
-        if (m_state->clipper) m_state->clipper->Release();
-        m_state->clipper = lpDDClipper;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE SetColorKey(DWORD dwFlags, LPDDCOLORKEY lpDDColorKey) override {
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if ((dwFlags & DDCKEY_SRCBLT) != 0) {
-            if (lpDDColorKey) {
-                m_state->srcColorKey = *lpDDColorKey;
-                m_state->hasSrcColorKey = true;
-            } else {
-                m_state->hasSrcColorKey = false;
-            }
-        }
-        if ((dwFlags & DDCKEY_DESTBLT) != 0) {
-            if (lpDDColorKey) {
-                m_state->dstColorKey = *lpDDColorKey;
-                m_state->hasDstColorKey = true;
-            } else {
-                m_state->hasDstColorKey = false;
-            }
-        }
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE SetOverlayPosition(LONG, LONG) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE SetPalette(LPDIRECTDRAWPALETTE lpDDPalette) override {
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        if (lpDDPalette) lpDDPalette->AddRef();
-        if (m_state->palette) m_state->palette->Release();
-        m_state->palette = lpDDPalette;
-        if (lpDDPalette && m_state->isPrimary) static_cast<DirectDrawPaletteImpl*>(lpDDPalette)->show_on(m_state);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE Unlock(LPRECT) override {
-        std::lock_guard<std::mutex> lk(m_state->mutex);
-        m_state->notify_if_primary_locked();
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE UpdateOverlay(LPRECT, LPDIRECTDRAWSURFACE4, LPRECT, DWORD, LPDDOVERLAYFX) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE UpdateOverlayDisplay(DWORD) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE UpdateOverlayZOrder(DWORD, LPDIRECTDRAWSURFACE4) override { return DDERR_UNSUPPORTED; }
-    HRESULT STDMETHODCALLTYPE GetDDInterface(LPVOID* lplpDD) override;
-    HRESULT STDMETHODCALLTYPE PageLock(DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE PageUnlock(DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetSurfaceDesc(LPDDSURFACEDESC2, DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetPrivateData(REFGUID, LPVOID, DWORD, DWORD) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetPrivateData(REFGUID, LPVOID, LPDWORD) override { return DDERR_NOTFOUND; }
-    HRESULT STDMETHODCALLTYPE FreePrivateData(REFGUID) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetUniquenessValue(LPDWORD lpValue) override {
-        if (lpValue) *lpValue = 1u;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE ChangeUniquenessValue() override { return DD_OK; }
-
-private:
-    std::atomic<LONG> m_ref{1};
-    std::shared_ptr<SurfaceState> m_state;
-};
-
 class DirectDrawSurface1Impl final : public IDirectDrawSurface3 {
 public:
     explicit DirectDrawSurface1Impl(std::shared_ptr<SurfaceState> st) : m_state(std::move(st)) {}
@@ -741,10 +532,6 @@ public:
         if (guid_eq(riid, kIID_IUnknown) || guid_eq(riid, kIID_IDirectDrawSurface) || guid_eq(riid, kIID_IDirectDrawSurface2) || guid_eq(riid, kIID_IDirectDrawSurface3)) {
             *ppvObj = this; // each version only adds functions after those of the one before
             AddRef();
-            return S_OK;
-        }
-        if (guid_eq(riid, kIID_IDirectDrawSurface4)) {
-            *ppvObj = new DirectDrawSurface4Impl(m_state);
             return S_OK;
         }
         *ppvObj = nullptr;
@@ -947,130 +734,6 @@ void fill_default_ddcaps(LPDDCAPS lpDriverCaps, LPDDCAPS lpHelCaps) {
     fill_one(lpHelCaps);
 }
 
-class DirectDraw4Impl final : public IDirectDraw4 {
-public:
-    explicit DirectDraw4Impl(std::shared_ptr<DeviceState> st) : m_state(std::move(st)) {}
-
-    HRESULT STDMETHODCALLTYPE QueryInterface(REFIID riid, LPVOID* ppvObj) override;
-    ULONG STDMETHODCALLTYPE AddRef() override { return static_cast<ULONG>(++m_ref); }
-    ULONG STDMETHODCALLTYPE Release() override {
-        const LONG r = --m_ref;
-        if (r == 0) delete this;
-        return static_cast<ULONG>(r);
-    }
-
-    HRESULT STDMETHODCALLTYPE Compact() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE CreateClipper(DWORD, LPDIRECTDRAWCLIPPER* lplpDDClipper, IUnknown*) override {
-        if (!lplpDDClipper) return DDERR_INVALIDPARAMS;
-        *lplpDDClipper = new DirectDrawClipperImpl();
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE CreatePalette(DWORD dwFlags, LPPALETTEENTRY lpDDColorArray, LPDIRECTDRAWPALETTE* lplpDDPalette, IUnknown*) override {
-        if (!lplpDDPalette) return DDERR_INVALIDPARAMS;
-        *lplpDDPalette = new DirectDrawPaletteImpl(dwFlags, lpDDColorArray);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE CreateSurface(LPDDSURFACEDESC2 lpDDSurfaceDesc, LPDIRECTDRAWSURFACE4* lplpDDSurface, IUnknown*) override {
-        if (!lpDDSurfaceDesc || !lplpDDSurface) return DDERR_INVALIDPARAMS;
-        auto st = create_surface_state(
-            m_state, lpDDSurfaceDesc->dwFlags, lpDDSurfaceDesc->dwWidth, lpDDSurfaceDesc->dwHeight,
-            lpDDSurfaceDesc->dwBackBufferCount, lpDDSurfaceDesc->ddsCaps.dwCaps);
-        if (!st) return DDERR_OUTOFMEMORY;
-        *lplpDDSurface = new DirectDrawSurface4Impl(std::move(st));
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE DuplicateSurface(LPDIRECTDRAWSURFACE4 lpDDSurface, LPDIRECTDRAWSURFACE4* lplpDupDDSurface) override {
-        if (!lpDDSurface || !lplpDupDDSurface) return DDERR_INVALIDPARAMS;
-        lpDDSurface->AddRef();
-        *lplpDupDDSurface = lpDDSurface;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE EnumDisplayModes(DWORD, LPDDSURFACEDESC2, LPVOID lpContext, LPDDENUMMODESCALLBACK2 lpEnumModesCallback) override {
-        if (!lpEnumModesCallback) return DDERR_INVALIDPARAMS;
-        DDSURFACEDESC2 mode{};
-        mode.dwSize = sizeof(DDSURFACEDESC2);
-        mode.dwFlags = DDSD_WIDTH | DDSD_HEIGHT | DDSD_PIXELFORMAT | DDSD_PITCH;
-        mode.dwWidth = 640;
-        mode.dwHeight = 480;
-        mode.lPitch = 1280;
-        m_state->fill_pixel_format(mode.ddpfPixelFormat);
-        lpEnumModesCallback(&mode, lpContext);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE EnumSurfaces(DWORD, LPDDSURFACEDESC2, LPVOID, LPDDENUMSURFACESCALLBACK2) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE FlipToGDISurface() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetCaps(LPDDCAPS lpDDDriverCaps, LPDDCAPS lpDDHELCaps) override {
-        fill_default_ddcaps(lpDDDriverCaps, lpDDHELCaps);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetDisplayMode(LPDDSURFACEDESC2 lpDDSurfaceDesc) override {
-        if (!lpDDSurfaceDesc) return DDERR_INVALIDPARAMS;
-        std::memset(lpDDSurfaceDesc, 0, sizeof(DDSURFACEDESC2));
-        lpDDSurfaceDesc->dwSize = sizeof(DDSURFACEDESC2);
-        lpDDSurfaceDesc->dwFlags = DDSD_WIDTH | DDSD_HEIGHT | DDSD_PIXELFORMAT | DDSD_PITCH;
-        lpDDSurfaceDesc->dwWidth = static_cast<DWORD>(m_state->displayWidth);
-        lpDDSurfaceDesc->dwHeight = static_cast<DWORD>(m_state->displayHeight);
-        lpDDSurfaceDesc->lPitch = m_state->displayWidth * m_state->displayBpp / 8;
-        m_state->fill_pixel_format(lpDDSurfaceDesc->ddpfPixelFormat);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetFourCCCodes(LPDWORD lpNumCodes, LPDWORD) override {
-        if (lpNumCodes) *lpNumCodes = 0;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetGDISurface(LPDIRECTDRAWSURFACE4*) override { return DDERR_NOTFOUND; }
-    HRESULT STDMETHODCALLTYPE GetMonitorFrequency(LPDWORD lpdwFrequency) override {
-        if (lpdwFrequency) *lpdwFrequency = 60u;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetScanLine(LPDWORD lpdwScanLine) override {
-        if (lpdwScanLine) *lpdwScanLine = 0u;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetVerticalBlankStatus(LPBOOL lpbIsInVB) override {
-        if (lpbIsInVB) *lpbIsInVB = TRUE;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE Initialize(GUID*) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE RestoreDisplayMode() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetCooperativeLevel(HWND hWnd, DWORD dwFlags) override {
-        m_state->coopHwnd = hWnd;
-        m_state->coopFlags = dwFlags;
-        RuntimeLogger::instance().logf("IDirectDraw4::SetCooperativeLevel hwnd=%p flags=0x%08X", hWnd, dwFlags);
-        if (m_state->callbacks.onCooperativeHwnd && hWnd) {
-            m_state->callbacks.onCooperativeHwnd(hWnd);
-        }
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE SetDisplayMode(DWORD dwWidth, DWORD dwHeight, DWORD dwBPP, DWORD, DWORD) override {
-        m_state->displayWidth = (dwWidth > 0) ? static_cast<int>(dwWidth) : 640;
-        m_state->displayHeight = (dwHeight > 0) ? static_cast<int>(dwHeight) : 480;
-        g_displayBits = m_state->displayBpp = (dwBPP > 0) ? static_cast<int>(dwBPP) : 16;
-        RuntimeLogger::instance().logf("IDirectDraw4::SetDisplayMode %dx%dx%d", m_state->displayWidth, m_state->displayHeight, m_state->displayBpp);
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE WaitForVerticalBlank(DWORD, HANDLE) override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetAvailableVidMem(LPDDSCAPS2, LPDWORD lpdwTotal, LPDWORD lpdwFree) override {
-        if (lpdwTotal) *lpdwTotal = 64u * 1024u * 1024u;
-        if (lpdwFree) *lpdwFree = 64u * 1024u * 1024u;
-        return DD_OK;
-    }
-    HRESULT STDMETHODCALLTYPE GetSurfaceFromDC(HDC, LPDIRECTDRAWSURFACE4*) override { return DDERR_NOTFOUND; }
-    HRESULT STDMETHODCALLTYPE RestoreAllSurfaces() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE TestCooperativeLevel() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE GetDeviceIdentifier(LPDDDEVICEIDENTIFIER lpdddi, DWORD) override {
-        if (!lpdddi) return DDERR_INVALIDPARAMS;
-        std::memset(lpdddi, 0, sizeof(DDDEVICEIDENTIFIER));
-        std::strncpy(lpdddi->szDriver, "ddraw.dll", sizeof(lpdddi->szDriver) - 1);
-        std::strncpy(lpdddi->szDescription, "DirectDraw on Direct3D 11", sizeof(lpdddi->szDescription) - 1);
-        return DD_OK;
-    }
-
-private:
-    std::atomic<LONG> m_ref{1};
-    std::shared_ptr<DeviceState> m_state;
-};
-
 class DirectDraw2Impl final : public IDirectDraw2 {
 public:
     explicit DirectDraw2Impl(std::shared_ptr<DeviceState> st) : m_state(std::move(st)) {}
@@ -1157,9 +820,7 @@ public:
     }
     HRESULT STDMETHODCALLTYPE Initialize(GUID*) override { return DD_OK; }
     HRESULT STDMETHODCALLTYPE RestoreDisplayMode() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetCooperativeLevel(HWND hWnd, DWORD dwFlags) override {
-        m_state->coopHwnd = hWnd;
-        m_state->coopFlags = dwFlags;
+    HRESULT STDMETHODCALLTYPE SetCooperativeLevel(HWND hWnd, DWORD) override {
         if (m_state->callbacks.onCooperativeHwnd && hWnd) m_state->callbacks.onCooperativeHwnd(hWnd);
         return DD_OK;
     }
@@ -1267,9 +928,7 @@ public:
     }
     HRESULT STDMETHODCALLTYPE Initialize(GUID*) override { return DD_OK; }
     HRESULT STDMETHODCALLTYPE RestoreDisplayMode() override { return DD_OK; }
-    HRESULT STDMETHODCALLTYPE SetCooperativeLevel(HWND hWnd, DWORD dwFlags) override {
-        m_state->coopHwnd = hWnd;
-        m_state->coopFlags = dwFlags;
+    HRESULT STDMETHODCALLTYPE SetCooperativeLevel(HWND hWnd, DWORD) override {
         if (m_state->callbacks.onCooperativeHwnd && hWnd) m_state->callbacks.onCooperativeHwnd(hWnd);
         return DD_OK;
     }
@@ -1285,31 +944,6 @@ private:
     std::atomic<LONG> m_ref{1};
     std::shared_ptr<DeviceState> m_state;
 };
-
-HRESULT STDMETHODCALLTYPE DirectDrawSurface4Impl::QueryInterface(REFIID riid, LPVOID* ppvObj) {
-    if (!ppvObj) return E_POINTER;
-    if (guid_eq(riid, kIID_SurfaceInternal)) {
-        *ppvObj = m_state.get();
-        return S_OK;
-    }
-    if (guid_eq(riid, kIID_IUnknown) || guid_eq(riid, kIID_IDirectDrawSurface4)) {
-        *ppvObj = static_cast<IDirectDrawSurface4*>(this);
-        AddRef();
-        return S_OK;
-    }
-    if (guid_eq(riid, kIID_IDirectDrawSurface) || guid_eq(riid, kIID_IDirectDrawSurface2) || guid_eq(riid, kIID_IDirectDrawSurface3)) {
-        *ppvObj = new DirectDrawSurface1Impl(m_state);
-        return S_OK;
-    }
-    *ppvObj = nullptr;
-    return E_NOINTERFACE;
-}
-
-HRESULT STDMETHODCALLTYPE DirectDrawSurface4Impl::GetDDInterface(LPVOID* lplpDD) {
-    if (!lplpDD) return DDERR_INVALIDPARAMS;
-    *lplpDD = new DirectDraw4Impl(m_state->device);
-    return DD_OK;
-}
 
 HRESULT STDMETHODCALLTYPE DirectDrawSurface1Impl::GetDDInterface(LPVOID* lplpDD) {
     if (!lplpDD) return DDERR_INVALIDPARAMS;
@@ -1328,11 +962,6 @@ HRESULT STDMETHODCALLTYPE DirectDraw1Impl::QueryInterface(REFIID riid, LPVOID* p
         *ppvObj = new DirectDraw2Impl(m_state);
         return S_OK;
     }
-    if (guid_eq(riid, kIID_IDirectDraw4)) {
-        RuntimeLogger::instance().logf("IDirectDraw::QueryInterface(IID_IDirectDraw4) -> OK");
-        *ppvObj = new DirectDraw4Impl(m_state);
-        return S_OK;
-    }
     *ppvObj = nullptr;
     return E_NOINTERFACE;
 }
@@ -1346,29 +975,6 @@ HRESULT STDMETHODCALLTYPE DirectDraw2Impl::QueryInterface(REFIID riid, LPVOID* p
     }
     if (guid_eq(riid, kIID_IDirectDraw)) {
         *ppvObj = new DirectDraw1Impl(m_state);
-        return S_OK;
-    }
-    if (guid_eq(riid, kIID_IDirectDraw4)) {
-        *ppvObj = new DirectDraw4Impl(m_state);
-        return S_OK;
-    }
-    *ppvObj = nullptr;
-    return E_NOINTERFACE;
-}
-
-HRESULT STDMETHODCALLTYPE DirectDraw4Impl::QueryInterface(REFIID riid, LPVOID* ppvObj) {
-    if (!ppvObj) return E_POINTER;
-    if (guid_eq(riid, kIID_IUnknown) || guid_eq(riid, kIID_IDirectDraw4)) {
-        *ppvObj = static_cast<IDirectDraw4*>(this);
-        AddRef();
-        return S_OK;
-    }
-    if (guid_eq(riid, kIID_IDirectDraw)) {
-        *ppvObj = new DirectDraw1Impl(m_state);
-        return S_OK;
-    }
-    if (guid_eq(riid, kIID_IDirectDraw2)) {
-        *ppvObj = new DirectDraw2Impl(m_state);
         return S_OK;
     }
     *ppvObj = nullptr;
@@ -1399,17 +1005,6 @@ HRESULT create_ddraw_proxy(const DirectDrawCallbacks& callbacks, void** outDirec
     dev->callbacks = callbacks;
     *outDirectDraw = static_cast<IDirectDraw*>(new DirectDraw1Impl(std::move(dev)));
     return DD_OK;
-}
-
-HRESULT create_ddraw_proxy_ex(const DirectDrawCallbacks& callbacks, REFIID iid, void** outDirectDraw) {
-    if (!outDirectDraw) return DDERR_INVALIDPARAMS;
-    void* dd1 = nullptr;
-    const HRESULT hr = create_ddraw_proxy(callbacks, &dd1);
-    if (FAILED(hr) || !dd1) return hr;
-    auto* unk = static_cast<IDirectDraw*>(dd1);
-    const HRESULT qhr = unk->QueryInterface(iid, outDirectDraw);
-    unk->Release();
-    return qhr;
 }
 
 } // namespace gag

@@ -19,12 +19,9 @@ struct DirectDrawCallbacks {
     CooperativeHwndCallback onCooperativeHwnd;
 };
 
-// Creates a COM IDirectDraw proxy (supporting QueryInterface to IDirectDraw2 and IDirectDraw4,
+// Creates a COM IDirectDraw proxy (supporting QueryInterface to IDirectDraw2,
 // surfaces with a palette or RGB565, as the display mode asks, Flip/Blt/BltFast/Lock/Unlock/GetDC/ReleaseDC/Clipper/Palette).
 HRESULT create_ddraw_proxy(const DirectDrawCallbacks& callbacks, void** outDirectDraw);
-
-// Creates a COM IDirectDraw interface for DirectDrawCreateEx (supports IID_IDirectDraw / 2 / 4).
-HRESULT create_ddraw_proxy_ex(const DirectDrawCallbacks& callbacks, REFIID iid, void** outDirectDraw);
 
 // A surface wider than the picture in use (widescreen): a Blt that asks for all of it means these first columns. 0: all.
 struct FullBlt { int surface = 0, shown = 0; };
