@@ -144,6 +144,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Batalha: [0x4E1218] diferente de 0 (posto em 0x4011ED, zerado em 0x401CC4 e 0x402297).
 - Fala: caixa em [mundo+0x3CA0], com +4 igual a 1 (aberta; 2 é a do mapa-múndi) e +0x178 diferente de 0 (há texto nela).
 - Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x (a lógica também: seção 2.13); lista de comandos da batalha, andar, menu e título 1x.
+- Quem olha a memória é a linha do jogo, a cada quadro (`note_hurry`), e a resposta fica guardada: em janela, a linha da janela também pede a hora quando redesenha a imagem (WM_PAINT, 0x4A2863).
 - Fim de música: nenhum comando do jogo espera uma música acabar (as funções da DLL de som em 0x1D230A0 a 0x1D230B8 só tocam, param e mudam o volume; o comando 2A mede tempo pelo relógio). Por isso não há aqui o `performing()` do V.
 - Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
 
@@ -151,7 +152,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Ao trocar de mapa (0x42D9F8), assim que a pessoa pode andar. O save é o que o próprio jogo escreve, como no F5.
 - Arquivos: `SaveData\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio, da base. O jogo abre saves pelo número e não lista a pasta (lido no executável).
 - O save do jogo tem tamanho variável (8 a 20 KB); a DLL completa com zeros até 128 KB, porque a base pede tamanho fixo.
-- Se não gravar: aviso "Automatic save failed", também no registro. Com o automático desligado no menu a gravação ainda é tentada, então o aviso pode aparecer; falta a base dizer que está desligado.
+- Se não gravar: aviso "Automatic save failed", também no registro. Desligado no menu: nada é gravado e não há aviso (`autosave_on()`).
 - O jogo já tem o seu: em algumas trocas de mapa grava no lugar 0. A DLL não mexe nele.
 
 ## 2.9 Foto (D12)
@@ -210,9 +211,10 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - O jogo põe mapa e pessoas pelo relógio dele (0x42DF10: posição entre duas casas, em pontos). A opção "Frame Rate" (x1, x2, x4, Fix) diz quantas imagens faz em cada 1/60 s: [0x1D22C24] agora, [0x1D22C28] a escolhida; [0x1D22C08] e [0x1D22C09] dizem se espera a tela.
 - De fábrica ("Fix"): 60 imagens por segundo, 4 pontos por imagem, casa de 16 pontos em 67 ms.
 - "Smooth motion", na página "Game": sempre x4, 240 imagens por segundo, 1 ponto por imagem, a mesma casa em 67 ms. Desligar devolve a opção da pessoa. É do próprio jogo: nada é inventado nem misturado.
-- Desligada em Original e Light, ligada em Recommended. De fábrica: desligada.
+- Desligada em Original, ligada em Recommended e Maximum. De fábrica: desligada.
 - O ritmo é da DLL em todos os casos: funções `Flip` (0x1D24E44) e "dá tempo?" (0x1D24E48) da tabela. Cada imagem tem a sua hora, contada da anterior. Atrasou uma inteira: a seguinte não é desenhada, e o jogo passa por ela (já era assim).
-- Se não der tempo muitas vezes (PC lento, ou o jogo acelerado), Smooth motion cai para 60 imagens por segundo e tenta de novo depois.
+- Se não der tempo cerca de 25 vezes seguidas (PC lento, ou o jogo acelerado; um tranco só, de até 100 ms, não basta), Smooth motion cai para 60 imagens por segundo e só tenta as 240 de novo 10 s depois, pelo relógio do jogo (3,3 s com 3x). Imagem que o jogo pede "sem espera" (tempo 0: 0x432A7A e 0x432AC1, uma cena de 4 s) não conta como atraso.
+- A conta do ritmo está em `runtime/ed4/src/pace.h`, com autoteste (`check_pace`).
 - Defeito consertado: em tela cheia, x1, x2 e x4 esperavam a varredura do monitor, que a DLL responde na hora; a casa saía em 6 a 29 ms em vez de 67. Só acontecia com quem trocasse a opção.
 - Defeito consertado: com "3x", o relógio corria 3x, mas a lógica ia a 2,4x na fala e 1,2x a 1,8x na batalha, porque a espera do jogo não encurtava. Agora 3,0x na fala e 2,8x a 3,0x na batalha, com e sem Smooth motion ([mundo+0x34], contador da lógica).
 - Medido em 2026-12-23 no campo, pela memória do jogo, a 1280x960, com outras tarefas no PC. Tempo entre duas posições:
