@@ -1,7 +1,7 @@
 """Monta dist/: o instalador (installer/Setup.cs) com o que é nosso e só as diferenças dos arquivos do jogo. Pela fila.
 
 python -X utf8 tools/pacote.py [--pronto] [ed3|ed4|ed5 ...]     sem nome: os três. Refaz a parte desses jogos e remonta o programa com as que já existirem
-Antes de cada jogo roda tools/junta.py, a não ser com --pronto (usa work/teste/<jogo>_saida como está): entram o texto de traducao/<jogo>/en e os PNGs de traducao/<jogo>/imagens. A DLL é a de runtime/<jogo>/build.
+Antes de cada jogo roda tools/junta.py e, no ed4, tools/legenda_filme.py (o inglês do filme de abertura), a não ser com --pronto (usa work/teste/<jogo>_saida como está): entram o texto de traducao/<jogo>/en e os PNGs de traducao/<jogo>/imagens. A DLL é a de runtime/<jogo>/build.
 O jogo original sai de work/game e work/discs, só para leitura. Nada do jogo vai no pacote: ver docs/instalador.md.
 """
 import hashlib
@@ -170,11 +170,15 @@ def pack(game, join):
     if join:
         subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/junta.py"), game], check=True, stdout=subprocess.DEVNULL)
     new, orig, disc = ROOT / f"work/teste/{game}_saida", ROOT / "work/game" / game, ROOT / "work/discs" / game
+    if join and game == "ed4":
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/legenda_filme.py"), str(new / "LIB/ED4OP1.ovl")], check=True, stdout=subprocess.DEVNULL)
     paths = {p.relative_to(orig).as_posix().lower(): p for p in orig.rglob("*") if p.is_file()}
     lines = [("G", k, win(v)) for k, v in (("title", title), ("exe", exe), ("folder", folder), ("saves", saves), ("modsaves", modsaves))]
     buf, total, fresh, count, arte = io.BytesIO(), 0, 0, 0, []
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for f in [*sorted(p for p in new.rglob("*") if p.is_file()), *ours(game)]:
+            if f.suffix.lower() == ".avi":               # o filme fica o da pessoa; o inglês vai no .ovl
+                continue
             rel = f.relative_to(new if new in f.parents else f.parent).as_posix()
             src, data = paths.get(rel.lower()), f.read_bytes()
             old = src.read_bytes() if src else b""
