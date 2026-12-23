@@ -1,6 +1,6 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7), histórico de falas (D7), salvamento rápido (D3) e vídeos (F3). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; depois o 4º item da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
+Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed4`, sempre pela fila. Sai `runtime/ed4/build/winmm.dll`.
@@ -59,7 +59,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - `hd_text=0`: quadro do jogo igual ponto a ponto à DLL anterior fora do que o jogo anima (pessoas, água, contorno que pisca, título aceso); casa, rua, loja, fala, menus, saves, campo e batalha em 1920x1080.
 - Loja e comparação de equipamento: a DLL põe o contorno da quantidade no número e afasta os números de "Magic", "Resist" e "Speed" (commit 7c40327). Vale também com `hd_text=0`.
 - Troca de tela e abertura do menu (mistura de 0,2 s): a letra já aparece em HD e acompanha a mistura (commit cc8b06a). Visto em foto a cada passo. Escurecimento da tela inteira: não fotografado.
-- Não vistos: livro aberto, subida de nível, fim de batalha, título de capítulo e mapa-múndi.
+- Não vistos: ver o fim da seção 2.11.
 - Custo por quadro: não medido.
 
 ### Rótulos, números e títulos (`runtime/ed4/src/labels.cpp`)
@@ -129,35 +129,49 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 ## 2.9 Foto (D12)
 - F12: a imagem como está na tela. F8: só o mapa e os personagens (1152x720 em tela de 1080 linhas), sem janelas, painel e ponteiro.
 - Pasta: `Imagens\The Legend of Heroes IV`. Nos testes: `photos` ao lado do jogo.
-- Tela sem mapa (título, abertura): F8 só tira o ponteiro.
+- Título: F8 só tira o ponteiro. Vídeo: F8 recusa, porque ali não há mapa.
 
 ## 2.10 Tema do menu (D5, `runtime/ed4/src/theme.cpp`)
 - Moldura: as 8 peças de 16x16 das janelas do jogo. Ponteiro: o nº 8 da tabela [0x1D22868]+0x1F0. Cores: tiradas do menu do jogo.
 - Tudo é lido da memória do jogo ao abrir o menu; nada do jogo está no repositório.
 - Fonte Palatino Linotype. Imagem ainda não lida: fica o tema simples.
 
+## 2.11 Percurso em inglês (F1, F2)
+- Feito por roteiro, em cópias de `work/tmp/runtime/ed4_texto`: o jogo é levado ao mapa pedido, a conversa é aberta e cada passo vira foto. Não é uma partida jogada do começo ao fim.
+- Mapas: cerca de 60, do prólogo ao fim (números 2 a 380). Nenhuma letra cortada, fora da caixa ou original onde devia ser HD.
+- Lojas: mapas 2, 40, 46 e 125. Hospedagens: 7 e 55. Guilda: 3. Livro: "Saphy the Swordswoman, Volume 1", na biblioteca do mapa 5, só o começo. Mapa-múndi: aberto pelo item, visto inteiro.
+- Batalhas: Sheep Road até a vitória e "Level Up!"; caverna do mapa 203 com 6 técnicas; chefe Belias (368); mapa 336. Derrota: "You lost the battle" e volta ao último save.
+- Título de parte e narração: mapas 50, 266, 268 e 270. Encerramento: mapa 61, créditos e cronologia até o fim, epílogo no navio (307, entrada 2, com o sinal que o comando 87 liga).
+- Letra em HD solta depois que a fala fecha (defeito visto no ed5): busca automática em cerca de 640 pares de foto e quadro do jogo, com os maiores casos conferidos a olho; nenhuma.
+- Japonês que sobrou, todo em imagem e já em `traducao/ed4/imagens.tsv`: comandos do anel de batalha (LIB/BATTLE.DAT 778), títulos de parte (LIB/CHR.DAT 809 e 544, CHR.DAT 808), créditos e cronologia (EFFECT.DAT 44).
+- Loja: o lugar do aviso "Not enough roze." fica mais escuro depois que ele fecha. É do jogo: igual com a DLL antiga e `hd_text=0`.
+- Queda causada pelo teste, não pelo mod: a barra de vida tem largura vida x 47 / máximo, sem limite (0x479770). Vida posta à mão acima do máximo derruba o jogo quando o nível sobe e o máximo é recalculado (0x45ED50). Com vida normal, a mesma luta termina bem.
+- Queda causada pelo teste: batalha chamada por fora do roteiro repete o comando 20 dentro da própria batalha até acabar a memória. Zerar a linha do roteiro ao carregar resolve.
+- Não vistos: páginas seguintes dos livros, descrição de lugar no mapa-múndi, chefe final, batalha em todas as regiões e a história jogada em ordem. Em 247, 45 e 113 o grupo não coube ("Cannot form up. Retreating."); em 274, 214 e 93 a luta travou nas posições forçadas.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
-- 2º: salvamento rápido (D3): feito em 2026-12-23. D9 e os testes de percurso (F2) dependem dele.
+- 2º: salvamento rápido (D3) e automático (D9): feitos em 2026-12-23.
 - 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; falta a escolha da fonte por ela.
 - 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
 - Tela larga: o anel de 33 x 21 blocos tem de crescer (limites em 0x485360) junto com a imagem do mapa. A moldura e o painel têm de ser reposicionados.
 - Vídeos (F3): feito em 2026-12-23.
-- Por último: controle real, menu com a cara do jogo (D5), manual.
+- Acelerar (D4), foto (D12) e tema do menu (D5): feitos em 2026-12-23; falta a aprovação do tema por ela.
+- Por último: controle real e manual.
 
 ## 4. Régua (`C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`)
 | item | estado | prova ou motivo | dificuldade |
 |---|---|---|---|
-| A1 | não provado | fotos do quadro final em 1920x1080, 2560x1440 e 3840x2160 (simuladas), imagem inteira e sem esticar; faltam 720p, 16:10, 21:9, 32:9 e 4:3 | baixa |
+| A1 | sim | imagem inteira e sem esticar em 1280x720, 1920x1080, 1920x1200, 2560x1080, 2560x1440, 3840x1080, 3840x2160 e 1024x768 (simuladas), com e sem menu | baixa |
 | A2 | não provado | código vem da base (`game_window.h`: DPI, sem borda, Alt+Enter, segundo monitor); não aberto em janela visível | baixa |
 | A3 | não provado | menu do mod muda janela e tela cheia com o jogo aberto; não fotografado | baixa |
 | A4 | não | medido: só 1 bloco de 16 px além da janela de 512x320; exige aumentar o anel de blocos e refazer a moldura | alta |
-| A5 | não provado | preto liso de fábrica; o desfoque opcional vem da base | baixa |
+| A5 | sim | preto de fábrica e desfoque como opção, em foto | baixa |
 | A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela em fala, loja, menus, equipamento, itens, saves, batalha, painel e narração do início, em 1920x1080; loja e menus também em 1280x720 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed4/`; limites na seção 2.2 | média |
+| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela em fala, loja, menus, equipamento, itens, saves, batalha, painel, rótulos, títulos de menu, narração do início, epílogo e subida de nível, em 1920x1080; loja e menus também em 1280x720 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed4/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
-| A10 | não provado | passo de cor pronto na base; sem foto neste jogo | baixa |
-| A11 | não provado | CRT Lottes pronto na base; sem foto neste jogo | baixa |
+| A10 | sim | neutra: 0 pontos diferentes em 1920x1080 (em 3840x2160 só a gente animada); brilho e gama mudam a imagem, em foto | baixa |
+| A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
 | A12 | sim | loja, fala, menu, formação, equipamento, itens, magias, rua, campo, batalha e início da história com 0 pontos de sprite alterados; cada filtro visto em pelo menos um tamanho; não vistos: mapa-múndi (pede um item), efeito de magia e as duas cenas com a área deslocada | alta |
 | A13 | não | a base não tem saída HDR | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -183,26 +197,26 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 | C6 | não provado | zona morta e velocidade do ponteiro no menu; o jogo não usa vibração | baixa |
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | D1 | não provado | menu em inglês aberto em foto com 4 páginas (General, Colors, Old TV, Controls); controle e mouse não testados | baixa |
-| D2 | não provado | ajustes guardados pelo menu, visto em foto; falta abrir o jogo com arquivo estragado | baixa |
+| D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; falha e arquivo estragado vistos (seção 2.4); o automático ao trocar de área é o D9 | alta |
-| D4 | não | espera em `Flip` e `FrameRate` achados; falta acelerar só batalha e fala | média |
-| D5 | não | falta o tema com as figuras do jogo (`menu_theme.h`) | média |
-| D6 | não provado | Home reservada para o menu; o jogo usa F1, F2, F3 e F10, e a DLL não toca nelas | baixa |
+| D4 | sim | seção 2.7; velocidade medida pelo relógio do jogo; música não ouvida | média |
+| D5 | sim | seção 2.10; as 8 páginas em foto em 1920x1080, 640x480, 3840x2160 e 2560x1080 (simuladas); aprovação dela pendente | média |
+| D6 | não provado | Home (menu), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
 | D7 | não provado | página "Dialogue" no menu do mod (seção 2.3); roda do mouse, controle real e conversa longa sem teste | média |
 | D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
-| D9 | não | o D3, de que ele depende, está pronto | alta |
+| D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
 | D10 | não | perfis não feitos | baixa |
 | D11 | não provado | o jogo tem BGMVolume e SEVolume próprios; menu de som e silêncio fora da janela não conferidos | média |
-| D12 | não provado | foto do quadro existe para teste; falta tirar a interface | média |
+| D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
 | E3 | não provado | os testes rodam em pasta com espaços; acento é risco conhecido, por causa do `GetACP` 932 | média |
-| E4 | não provado | gravou e carregou nas cópias; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
-| E5 | não provado | o X da janela encerrou com código 0, com o menu do mod aberto ou fechado; Alt+F4 e saída pelo menu do jogo não testados | baixa |
+| E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
+| E5 | sim | código 0 no X da janela (menu do mod aberto ou fechado) e no "Exit" do título; Alt+F4 não testado | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; loja e batalha abertas; os três vídeos inteiros, até a primeira fala da história | alta |
-| F2 | não | sem saves de meio e fim | média |
+| F1 | não | percurso em inglês por roteiro (seção 2.11): cerca de 60 mapas, lojas, hospedagens, guilda, livro, mapa-múndi, batalhas com técnica, vitória, subida de nível, derrota, encerramento e créditos, sem defeito do mod; os três vídeos inteiros; falta jogar a história em ordem | alta |
+| F2 | não | mapas do meio e do fim abertos por roteiro a partir de um save do começo; sem saves verdadeiros de meio e fim | média |
 | F3 | não provado | os três vídeos tocam inteiros, no tempo certo, e podem ser pulados (seção 2.6); falta ouvir o som, janela visível e controle real | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
 | G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
