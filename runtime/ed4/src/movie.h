@@ -9,5 +9,6 @@ namespace gag {
 bool movies_match();                     // the code of the game that movie.cpp needs is where it should be
 void take_movies();                      // after the game has filled its table with the functions of WIN565.DLL or FULL565.DLL
 bool movie_film(Film& f);                // Game::film
+bool movie_showing();                    // the same, for any thread
 
 } // namespace gag

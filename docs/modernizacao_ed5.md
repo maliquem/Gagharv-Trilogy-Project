@@ -141,7 +141,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Fonte Palatino Linotype.
 
 ## 2.11 Perfis (D10)
-- Vêm da base: Original, Recommended, Light (`docs/modernizacao_ed3.md`, seção 2.10).
+- Vêm da base: Original, Recommended, Maximum (`docs/modernizacao_ed3.md`, seção 2.10).
 
 ## 2.12 Movimento suave (B5)
 - Medido pela memória, andando: um passo do jogo a cada 17 ms, todos desenhados; câmera [0x6A6BE8] e [0x6A6BEC] anda 2 pontos em cada um. Uma casa de 16 pontos = 8 passos iguais.
@@ -204,7 +204,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | A10 | sim | brilho e gama vistos em foto | baixa |
 | A11 | sim | CRT com o mesmo desenho em 1080, 1440 e 2160 linhas, em foto | baixa |
 | A12 | sim | camadas vistas em foto: vila, casa, estrada, caverna, navio, fala, menus, equipamento, itens, gravar, loja e batalha; seção 2.1; não vistos: magias, mapa de rota, mapas de meio e fim de jogo | alta |
-| A13 | não | a base não tem saída HDR | média |
+| A13 | não provado, falta monitor HDR | "HDR output" e "White of the game in HDR" (80 a 480 nits, de fábrica 200), na página "Colors"; desligada de fábrica e só oferecida com o HDR do Windows ligado no monitor da janela. Autoteste: preto, branco, cinza e milhares de pontos com a luz certa (erro abaixo de 0,5%); sem HDR ou desligada, nenhum ponto muda; a foto é sempre a mesma. Da base, vista só no ed3. A imagem em HDR não foi vista | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -232,11 +232,11 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo fora de 6 bytes; falha e arquivo estragado vistos; seção 2.4 | alta |
 | D4 | sim | fala 3,00x, batalha 3,01x; cena sem fala, andar e listas 1,00x; seção 2.7 | média |
 | D5 | não provado, falta a aprovação dela | moldura, ponteiro e cores do jogo, vistos nas 9 telas de A1; seção 2.10 | média |
-| D6 | não provado | Home reservada para o menu; F1 apertada no campo, sem efeito visível em foto; o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
+| D6 | não provado | Home abre o menu; F1 não, porque o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |
-| D8 | sim | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo | alta |
+| D8 | não, a letra maior não refaz linhas nem páginas | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo. Hoje a quebra vem pronta de `tools/ed5/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (3472 de 46750 linhas de fala, até 76% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 198 páginas pediriam uma página a mais | alta |
 | D9 | sim | grava ao mudar de mapa e carrega pela página "Saves", em foto; seção 2.8 | alta |
-| D10 | sim | Original, Recommended e Light, da base; ela ainda aprova o filtro do Recommended | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | volume de música e silêncio fora da janela medidos; volume de efeitos ligado, não medido; seção 2.14 | média |
 | D12 | sim | com e sem interface, em campo, fala, menu, loja e batalha; seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
@@ -244,7 +244,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.14); letra fora da página de código do Windows não testada | média |
 | E4 | sim | 3 encerramentos forçados durante F5 seguidos: `ED5QUICK.DAT` inteiro em todos; saves reais dela não usados | média |
 | E5 | sim | X da janela e Alt+F4: código 0; Quit do menu do jogo fecha sem falha no registro, com o código 13 do próprio jogo | baixa |
-| E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
+| E6 | não provado | registro em `gagharv_runtime.log` e caixas de aviso da base (queda, exe desconhecido, Direct3D que não abre, pasta sem escrita), provocadas só no ed3; aqui, falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não provado | abertura, falas, menus, itens, livros, loja, batalha em todos os capítulos, chefe final, derrota e final vistos; falta jogo contínuo; seção 2.13 | média |
 | F2 | não provado | 8 capítulos vistos por salto de teste, sem saves reais de meio e fim; seção 2.13 | média |

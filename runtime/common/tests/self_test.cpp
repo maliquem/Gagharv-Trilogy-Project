@@ -6,9 +6,13 @@
 #include "disc.h"
 #include "hd_text.h"
 #include "input_mapper.h"
+#include "menu.h"
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
+#if __has_include("seal.h")
+#include "seal.h"
+#endif
 #if __has_include("movie_words.h")
 #include "movie_words.h"
 #endif
@@ -73,7 +77,37 @@ void check_lost_card() {
     p.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
     p.submit(frame.data(), 640);
     CHECK(p.capture(after, w, h) && after == before);
+    Presenter late(c);                                   // the layer given while there is no card is there when it comes
+    late.set_layer(layer.data(), 1280, 960, {0, 0, 1280, 960});
+    CHECK(late.init(nullptr, 1280, 720));
+    late.set_menu(&menu, 500, 300, 200, 100);
+    late.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
+    late.submit(frame.data(), 640);
+    CHECK(late.capture(after, w, h) && after == before);
+    CHECK(late.failures() == 0);
+    CHECK(!late.init(nullptr, 20000, 20000) && !late.init(nullptr, 20000, 20000) && late.failures() == 2); // no card has pictures so large
+    CHECK(late.init(nullptr, 1280, 720) && late.failures() == 0);
 }
+
+#if __has_include("seal.h")
+void check_seal() {
+    const std::vector<char> save{'E', 'D', '4', 'C', 0, 7, 0};
+    const auto opens = [&](std::vector<char> file) { return unseal(file) && file == save; };
+    const std::vector<char> whole = sealed(save);
+    CHECK(opens(whole));
+    CHECK(!opens({whole.begin(), whole.end() - 1}) && !opens({whole.begin(), whole.begin() + sizeof(Seal)}) && !opens({}));
+    for (size_t i = 0; i < whole.size(); ++i) {
+        std::vector<char> changed = whole;
+        changed[i] ^= 1;
+        CHECK(!opens(changed));
+    }
+    std::vector<char> longer = whole;
+    longer.resize(100);
+    CHECK(opens(longer));
+    longer.back() = 1;
+    CHECK(!opens(longer));
+}
+#endif
 
 #if __has_include("movie_words.h")
 // The English over a video: the old letters give place to what is around them, the new ones come and go, and a broken file draws nothing.
@@ -428,6 +462,12 @@ void check_clock() {
     CHECK(c.at(0x20, 3) == 0x40 && c.at(0x20, 1) == 0x40 && c.at(0x25, 1) == 0x45); // back to normal: it goes on from where it was
 }
 
+void check_log(const std::wstring& folder) {
+    CHECK(RuntimeLogger::instance().set_log_path(folder + L"\\log.txt"));
+    CHECK(!RuntimeLogger::instance().set_log_path(folder + L"\\no such folder\\log.txt"));
+    RuntimeLogger::instance().set_log_path(L"");
+}
+
 // The program dies while it writes, many times: what is on the disc is always one of the whole files, the old or the new.
 void check_killed_writes(const std::wstring& folder) {
     const std::wstring path = folder + L"\\killed.dat";
@@ -506,6 +546,76 @@ void check_sound() {
     plain->Release();
 }
 
+// In HDR the screen gets light instead of colors: 1 is 80 candelas, and the white of the game is as bright as asked. Without a screen in HDR,
+// or with the option off, not a bit of the picture changes, and a photo never does.
+void check_hdr() {
+    std::vector<uint32_t> frame(640 * 480), menu(100 * 50, 0xEC204060);
+    for (size_t i = 0; i < frame.size(); ++i) frame[i] = 0xFF000000u | static_cast<uint32_t>(i * 2654435761u) >> 8;
+    constexpr uint32_t kKnown[] = {0xFF000000, 0xFFFFFFFF, 0xFF808080, 0xFF0A0A0A, 0xFFFF0000};
+    std::copy(std::begin(kKnown), std::end(kKnown), frame.begin());
+    Config c;
+    std::vector<uint8_t> usual, now, light;
+    int w = 0, h = 0;
+    for (const bool graded : {false, true}) {
+        c.saturation = graded ? 1.3f : 1.0f;
+        c.hdr = false;
+        Presenter p(c);
+        CHECK(p.init(nullptr, 640, 480));
+        p.set_menu(&menu, 300, 200, 100, 50);
+        p.submit(frame.data(), 640);
+        CHECK(p.capture(usual, w, h));
+        c.hdr = true;                                    // this screen has none
+        CHECK(p.capture(now, w, h) && now == usual && !p.in_hdr() && !p.capture_hdr_for_tests(light));
+        p.set_hdr_screen(true);
+        for (const float white : {80.0f, 200.0f, 480.0f}) {
+            c.hdrWhite = white;
+            CHECK(p.capture(now, w, h) && now == usual && p.in_hdr() && p.capture_hdr_for_tests(light) && light.size() == 640 * 480 * 8);
+            const auto* const half = reinterpret_cast<const uint16_t*>(light.data());
+            const auto value = [&](int point, int color) { const int v = half[point * 4 + color], e = v >> 10 & 31; return e ? std::ldexp((v & 1023) + 1024.0f, e - 25) : std::ldexp(v & 1023, -24); };
+            const auto near_to = [&](float a, float b) { return std::abs(a - b * white / 80) <= b * white / 80 * 0.005f; };
+            if (!graded) CHECK(value(0, 0) == 0 && near_to(value(1, 0), 1) && near_to(value(1, 2), 1) && near_to(value(2, 1), 0.21586f) && near_to(value(3, 1), 0.0030353f) && near_to(value(4, 0), 1) && value(4, 1) == 0);
+            for (int i = 0; i < 640 * 480; i += 97) for (int k = 0; k < 3; ++k) { // any point: the light of what the photo has
+                const float s = usual[i * 4 + 2 - k] / 255.0f;
+                CHECK(near_to(value(i, k), s <= 0.04045f ? s / 12.92f : std::pow((s + 0.055f) / 1.055f, 2.4f)));
+            }
+        }
+        c.hdr = false;
+        CHECK(p.capture(now, w, h) && now == usual && !p.in_hdr());
+    }
+    const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr); // nobody sees it
+    Presenter p(c);
+    CHECK(p.init(hwnd, 640, 480));
+    p.set_hdr_screen(true);
+    for (const bool on : {true, false, true}) {
+        c.hdr = on;
+        p.submit(frame.data(), 640);
+        CHECK(p.in_hdr() == on && p.capture(now, w, h));
+    }
+    c.hdr = false;
+    c.saturation = 1;
+    CHECK(p.capture(now, w, h));
+    Presenter memory(c);
+    CHECK(memory.init(nullptr, 640, 480));
+    memory.submit(frame.data(), 640);
+    CHECK(memory.capture(usual, w, h) && now == usual);
+}
+
+// The same window gets a new swap chain each time the card is lost. Nobody sees this window.
+void check_same_window() {
+    const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
+    const Config c;
+    Presenter p(c);
+    const std::vector<uint32_t> frame(640 * 480, 0xFF204060);
+    std::recursive_mutex drawing;
+    std::function<bool(std::vector<uint8_t>&)> photo;    // still being written: it keeps the old card
+    for (int i = 0; i < 4; ++i) {
+        CHECK(p.init(hwnd, 640, 480));
+        CHECK(p.flips());                                // and not the slower way of old Windows, that comes when the first fails
+        p.submit(frame.data(), 640);
+        photo = p.copy(drawing);
+    }
+}
+
 // What the menu of the mod hears from the gamepad never reaches the game, not even when the button is still held as the menu closes.
 void check_pad_menu() {
     using gag_common::PadButton;
@@ -544,6 +654,40 @@ void check_pad_menu() {
     CHECK(game(poll(kB, false), PadButton::B));
 }
 
+// A save is loaded by two presses of Enter, and not by holding it. The arrows go on while they are held.
+void check_menu_keys() {
+    Config c;
+    Menu m(c);
+    m.set_features({.saves = true});
+    m.set_screen(1280, 720, 1920, 1080);
+    m.set_saves({Autosave{}, Autosave{}});
+    m.toggle();
+    m.on_key(VK_PRIOR, false);                           // from the first page to the last: the saves
+    m.on_key(VK_DOWN, false);
+    m.on_key(VK_RETURN, false);
+    for (int i = 0; i < 5; ++i) m.on_key(VK_RETURN, false, true);
+    CHECK(!m.take_chosen());
+    m.on_key(VK_RETURN, false);
+    CHECK(m.take_chosen());
+    m.on_key(VK_NEXT, false);                            // the first page
+    m.on_key(VK_DOWN, false);
+    CHECK(!m.on_key(VK_RETURN, false, true) && c.fullscreen && m.on_key(VK_RETURN, false) && !c.fullscreen);
+    m.on_key(VK_UP, false, true);
+    m.on_key(VK_DOWN, false, true);
+    CHECK(m.on_key(VK_RIGHT, false, true) && c.fullscreen);
+    m.on_key(VK_ESCAPE, false, true);
+    CHECK(m.is_open());
+    m.set_features({.layers = true, .text = true, .smooth = true});
+    m.on_key(VK_UP, false);                              // the profiles
+    c.fastSpeed = 3;
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth);
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Fsr && c.interfaceFilter == LayerFilter::Fsr && c.hdText && c.smooth && c.filter == Filter::Sharp);
+    m.on_key(VK_RIGHT, false);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
+}
+
 int main(int argc, char** argv) {
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
@@ -551,6 +695,7 @@ int main(int argc, char** argv) {
     }
     check_clock();
     check_pad_menu();
+    check_menu_keys();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
@@ -620,15 +765,30 @@ int main(int argc, char** argv) {
     CHECK(disc::OpenFile((root + "file.dat").c_str(), GENERIC_WRITE, 0, nullptr, OPEN_EXISTING, 0, nullptr) == INVALID_HANDLE_VALUE);
     CHECK(disc::real_path("C:\\x.dat") == L"C:\\x.dat");
     DeleteFileW((folder + L"\\file.dat").c_str());
+    const std::wstring far_ = folder + L"\\\u0416\u6F22\u05D0";
+    CreateDirectoryW(far_.c_str(), nullptr);
+    CHECK(ansi_path(L"C:\\Windows") == "C:\\Windows");
+    CHECK(ansi_path(far_).empty() || GetFileAttributesA(ansi_path(far_).c_str()) != INVALID_FILE_ATTRIBUTES); // never a name with "?"
+    RemoveDirectoryW(far_.c_str());
     check_replacing(folder);
     check_autosaves(folder);
     check_crash_record(folder);
+    check_log(folder);
     check_killed_writes(folder);
     RemoveDirectoryW(folder.c_str());
 
     Config c;
     c.discFolder = "D:\\Discs\\ED3";
     CHECK(parse_config(config_text(c)).discFolder == c.discFolder && parse_config("").discFolder.empty());
+    c.discFolder = "D:\\Discs; old\\ED3";
+    CHECK(parse_config(config_text(c)).discFolder == c.discFolder);
+    for (int vk = 1; vk < 256; ++vk) {                   // each key is the same after the game opens again
+        const uint16_t key = gag_common::normalize_bind_vk(static_cast<uint16_t>(vk));
+        if (gag_common::is_reserved_system_key(key)) continue;
+        c.controls.slots[0].keys[0] = key;
+        CHECK(parse_config(config_text(c)).controls.slots[0].keys[0] == key);
+    }
+    c.controls = default_controls();
     c.textures = LayerFilter::Bilinear;
     c.interfaceFilter = LayerFilter::Fsr;
     CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);
@@ -644,9 +804,14 @@ int main(int argc, char** argv) {
     check_sound();
     check_filters();
     check_films();
+#if __has_include("seal.h")
+    check_seal();
+#endif
 #if __has_include("movie_words.h")
     check_movie_words();
 #endif
     check_lost_card();
+    check_same_window();
+    check_hdr();
     std::puts("ok");
 }

@@ -18097,7 +18097,7 @@
   {
    "source": "黒き波を召喚する法",
    "aliases": [],
-   "en": "Art of Summoning the Black Wave",
+   "en": "The Rite of Summoning the Black Wave",
    "category": "title",
    "notes": "obra; ed3"
   },
@@ -18226,6 +18226,20 @@
    "en": "man who commands the stars",
    "category": "concept",
    "notes": "Last prophecy: Levas."
+  },
+  {
+   "source": "謁見室",
+   "aliases": [],
+   "en": "audience chamber",
+   "category": "location",
+   "notes": "nome comum da trilogia (nomes.tsv)"
+  },
+  {
+   "source": "魔防",
+   "aliases": [],
+   "en": "Resist",
+   "category": "concept",
+   "notes": "nome comum da trilogia (nomes.tsv)"
   }
  ],
  "duvidas": [

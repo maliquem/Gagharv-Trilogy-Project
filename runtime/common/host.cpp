@@ -22,6 +22,7 @@
 
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -40,7 +41,7 @@ namespace {
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
 constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
-constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704;
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704, kMenuTimer = 0x47414705;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
@@ -67,6 +68,9 @@ std::vector<uint32_t> g_lastFrame;
 int g_shotCount = 0;
 bool g_shotAsked = false;
 bool g_skipFrame = false;             // only of the thread that draws
+std::atomic<DWORD> g_gameThread{0};   // that thread. Only it may read the memory of the game or call its code
+
+bool in_game_thread() { return GetCurrentThreadId() == g_gameThread; }
 
 gag_common::XInputGamepad g_pad;
 std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
@@ -95,16 +99,34 @@ std::wstring env_text(const wchar_t* name) {
     return GetEnvironmentVariableW(name, v, MAX_PATH) < MAX_PATH ? v : L"";
 }
 
+// A window of Windows, in its own thread: the game goes on, and this may be called while Windows still loads the DLL. text: a constant.
+void tell(const wchar_t* text) {
+    RuntimeLogger::instance().logf("Message: %s", wide_to_utf8(text).c_str());
+    if (g_headless) return;
+    std::thread([text] { MessageBoxW(nullptr, text, utf8_to_wstring(kGameTitle).c_str(), MB_ICONWARNING | MB_SETFOREGROUND | MB_TOPMOST); }).detach();
+}
+
+void open_log() {
+    constexpr wchar_t name[] = L"\\gagharv_runtime.log";
+    if (RuntimeLogger::instance().set_log_path(g_dirW + name)) return;
+    const std::wstring own = env_text(L"LOCALAPPDATA") + L"\\" + utf8_to_wstring(kGameTitle);
+    const bool told = GetFileAttributesW((own + name).c_str()) != INVALID_FILE_ATTRIBUTES; // once is enough
+    CreateDirectoryW(own.c_str(), nullptr);
+    RuntimeLogger::instance().set_log_path(own + name);
+    if (!told) tell(L"Windows does not let the game write in its own folder. You can play, but what you choose in the settings menu is lost when you close the game.\n\nTo keep it, move the game to another folder, such as C:\\Games.");
+}
+
 void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind); }
 
 void ensure_config() {
     std::call_once(g_configOnce, [] {
-        RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
+        gag_common::g_secondMenuKey = kGame.secondMenuKey;
+        open_log();
         RuntimeLogger::instance().install_crash_logger();
         const bool fresh = GetFileAttributesW(ini_path().c_str()) == INVALID_FILE_ATTRIBUTES;
         if (fresh) size_first_window(g_cfg);
         else g_cfg = load_config(ini_path());
-        if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in gagharv_runtime.log, in the folder of the game.");
+        if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in " + RuntimeLogger::instance().log_path());
         if (fresh) save_config(ini_path(), g_cfg);
         apply_sound();
         char size[32] = {};
@@ -122,9 +144,12 @@ void ensure_config() {
 
 void start_timer(UINT_PTR which, UINT ms) { PostMessageA(g_hwnd, WM_GAG_TIMER, which, ms); } // only the thread of the window can
 
+bool g_lookAsked = false;              // from another thread: the look of the game is read with its next picture
+
 void size_menu() {
     const std::lock_guard lock(g_screen);
-    if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t)); // the notices wear it too
+    if (!in_game_thread()) g_lookAsked = true;
+    else if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t)); // the notices wear it too
     const RealPixels real;
     RECT client{0, 0, g_testW, g_testH};
     if (!g_testW) GetClientRect(g_hwnd, &client);
@@ -134,16 +159,30 @@ void size_menu() {
 
 void apply_window() { if (!g_hidden && g_hwnd) place_window(g_hwnd, g_cfg); }
 
+Menu::Features g_can;
+
+// Whether the monitor of the window has HDR on. Not while the window is being dragged: it takes a while.
+void follow_hdr() {
+    const bool on = g_hidden ? GetEnvironmentVariableA("GAG_HDR", nullptr, 0) != 0 : hdr_on(g_hwnd); // the tests have no monitor
+    const std::lock_guard lock(g_screen);
+    if (on != g_can.hdr) RuntimeLogger::instance().logf("HDR of the monitor: %s", on ? "on" : "off");
+    g_can.hdr = on;
+    g_menu.set_features(g_can);
+    g_presenter.set_hdr_screen(on);
+    if (g_presenting) g_presenter.draw();                // here, in the thread of the window: it may change what the window is made of
+}
+
 void ensure_presenter() {
     if (g_presenting || !g_hwnd || (g_hidden && !g_testW)) return;
     const RealPixels real;
     RECT rc{0, 0, g_testW, g_testH};
     if (!g_hidden) GetClientRect(g_hwnd, &rc);
+    follow_hdr();
     g_presenter.init(g_hidden ? nullptr : g_hwnd, std::max<int>(1, rc.right), std::max<int>(1, rc.bottom)); // if it fails, it keeps trying
     g_presenting = true;
 }
 
-// ---------------------------------------------------------------- settings menu (Home, or Back+Start)
+// ---------------------------------------------------------------- settings menu (Home, F1 in some games, or Back+Start)
 
 std::wstring g_notice;                // a short line, for a moment
 bool g_fastShown = false;
@@ -188,7 +227,9 @@ template <typename Input> void use_menu(Input input) {
             lock.lock();
         }
         apply_sound();
-        g_menu.set_saved(save_config(ini_path(), g_cfg));
+        const bool saved = save_config(ini_path(), g_cfg);
+        g_menu.set_saved(saved);
+        if (!saved) show_notice(L"The choice could not be saved: the folder of the game does not allow it"); // the menu says it by itself
     }
     if (const Autosave* s = g_menu.take_chosen()) {
         g_chosen = *s;
@@ -199,10 +240,17 @@ template <typename Input> void use_menu(Input input) {
     refresh_menu();
 }
 
-void toggle_menu() {
+bool g_menuAsked = false;              // from the thread of the window: it opens with the next picture of the game, which gives its look and the saves
+
+void toggle_menu(bool waited = false) {
     const std::lock_guard lock(g_screen);
+    if (!g_menu.is_open() && !in_game_thread() && !waited) {
+        g_menuAsked = true;
+        return start_timer(kMenuTimer, 200);
+    }
+    g_menuAsked = false;
     size_menu();
-    if (!g_menu.is_open() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
+    if (!g_menu.is_open() && in_game_thread() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
     g_menu.toggle();
     release_keys();
     refresh_menu();
@@ -472,22 +520,22 @@ void paint_layers(const uint32_t* bgra, const uint8_t* owner, const uint32_t* sc
 
 void save_shot() {
     g_shotAsked = false;
-    const std::string dir = wide_to_utf8(env_text(L"GAG_SHOT_DIR"));
+    const std::wstring dir = env_text(L"GAG_SHOT_DIR");
     if (g_lastFrame.empty() || dir.empty()) return;
-    write_bgra8_png(dir + "\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
-    if (!g_layerShot[0].empty()) write_bgra8_png(dir + "\\layers.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[0].data()));
-    if (!g_layerShot[1].empty()) write_bgra8_png(dir + "\\scenery.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[1].data()));
+    save_png(dir + L"\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
+    if (!g_layerShot[0].empty()) save_png(dir + L"\\layers.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[0].data()));
+    if (!g_layerShot[1].empty()) save_png(dir + L"\\scenery.png", kW, kH, reinterpret_cast<const uint8_t*>(g_layerShot[1].data()));
     if (g_showLayers && g_presenting) {
         std::vector<uint8_t> plain;
         int w = 0, h = 0;
         const auto on = std::pair{std::exchange(g_cfg.textures, LayerFilter::Same), std::exchange(g_cfg.interfaceFilter, LayerFilter::Same)};
-        if (g_presenter.capture(plain, w, h)) write_bgra8_png(dir + "\\plain.png", w, h, plain.data());
+        if (g_presenter.capture(plain, w, h)) save_png(dir + L"\\plain.png", w, h, plain.data());
         std::tie(g_cfg.textures, g_cfg.interfaceFilter) = on;
     }
     std::vector<uint8_t> bgra(reinterpret_cast<const uint8_t*>(g_lastFrame.data()), reinterpret_cast<const uint8_t*>(g_lastFrame.data() + g_lastFrame.size()));
     int w = kW, h = kH;
     if (g_presenting) g_presenter.capture(bgra, w, h);
-    write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
+    save_png(dir + L"\\frame_" + std::to_wstring(g_shotCount++) + L".png", w, h, bgra.data());
 }
 
 void show_film(const Film& f) {
@@ -550,7 +598,7 @@ void take_photo() {
     RECT part{0, 0, kW, kH};
     const bool clean = asked == Photo::Clean;
     if (clean) {
-        if (!kGame.without_interface || !kGame.without_interface(frame.data(), part)) return show_notice(L"No photo without the interface right now");
+        if (!in_game_thread() || !kGame.without_interface || !kGame.without_interface(frame.data(), part)) return show_notice(L"No photo without the interface right now");
         if (kGame.owners && g_presenter.wants_owners()) {
             static uint8_t owner[kW * kH];
             static uint32_t scenery[kW * kH];
@@ -641,14 +689,21 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             return 0;
         case WM_CLOSE:
             if (!g_headless && !ask_to_quit()) return 0;
-            g_gameQuitting = true;
             DestroyWindow(hwnd); // their WM_DESTROY ends the main loop
             return 0;
+        case WM_DESTROY: // from here, or from the Quit of their menus
+            closing();
+            break;
         case WM_DISPLAYCHANGE:
         case WM_DPICHANGED:
         case WM_EXITSIZEMOVE:
         case WM_MOVE:
-            if (!g_hidden) follow_monitor(hwnd, g_cfg);
+            if (g_hidden) return 0;
+            follow_monitor(hwnd, g_cfg);
+            if (static HMONITOR last = nullptr; g_presenting && (std::exchange(last, MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST)) != MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST) || msg == WM_DISPLAYCHANGE)) {
+                follow_hdr();
+                if (g_menu.is_open()) refresh_menu();
+            }
             return 0;
         case WM_INPUT_DEVICE_CHANGE:
         case WM_INPUT:
@@ -668,16 +723,13 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_SYSKEYDOWN: {
             if (msg == WM_SYSKEYDOWN && wp == VK_F4) return DefWindowProcA(hwnd, msg, wp, lp);
             const bool first = !(lp & (1 << 30));
-            if (first && wp == VK_HOME) { toggle_menu(); return 0; }
+            if (first && (wp == VK_HOME || (kGame.secondMenuKey && wp == kGame.secondMenuKey))) { toggle_menu(); return 0; }
             if (first && (wp == VK_F11 || (msg == WM_SYSKEYDOWN && wp == VK_RETURN))) {
-                g_cfg.fullscreen = !g_cfg.fullscreen;
-                apply_window();
-                save_config(ini_path(), g_cfg);
-                refresh_menu();
+                use_menu([] { return g_cfg.fullscreen = !g_cfg.fullscreen, true; });
                 return 0;
             }
             if (g_menu.is_open()) {
-                if (first || !g_menu.capturing_key()) use_menu([&] { return g_menu.on_key(static_cast<uint16_t>(wp), GetKeyState(VK_SHIFT) < 0); });
+                use_menu([&] { return g_menu.on_key(static_cast<uint16_t>(wp), GetKeyState(VK_SHIFT) < 0, !first); });
                 return 0;
             }
             if (first) set_key(wp, lp, true);
@@ -685,13 +737,15 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             break;
         }
         case WM_TIMER: {
-            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer) break;
+            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer && wp != kMenuTimer) break;
             KillTimer(hwnd, wp);
             const std::lock_guard lock(g_screen);
             if (wp == kShotTimer) {
                 if (g_shotAsked) save_shot();
             } else if (wp == kPhotoTimer) {
                 take_photo();
+            } else if (wp == kMenuTimer) {
+                if (g_menuAsked) toggle_menu(true);
             } else if (wp == kNoticeTimer) {
                 g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();
@@ -767,14 +821,15 @@ int WINAPI Hook_MessageBoxA(HWND owner, LPCSTR text, LPCSTR title, UINT type) {
 // nothing has to be installed. The games add \Application Data\FALCOM\<game> to it.
 } // namespace
 extern "C" int __cdecl GetUserPath(const char*, char* out) {
-    std::wstring folder = g_dirW + L"\\user";
-    if (!g_headless) {
-        folder = env_text(L"USERPROFILE");
-    } else {
-        CreateDirectoryW(folder.c_str(), nullptr);
-        CreateDirectoryW((folder + L"\\Application Data").c_str(), nullptr);
+    std::string folder = g_headless ? "" : ansi_path(env_text(L"USERPROFILE"));
+    if (folder.empty()) { // a test, or a name that the game cannot write
+        const std::wstring own = g_dirW + L"\\user";
+        CreateDirectoryW(own.c_str(), nullptr);
+        CreateDirectoryW((own + L"\\Application Data").c_str(), nullptr);
+        folder = ansi_path(own);
     }
-    return WideCharToMultiByte(CP_ACP, 0, folder.c_str(), -1, out, MAX_PATH, nullptr, nullptr);
+    lstrcpynA(out, folder.c_str(), MAX_PATH);
+    return static_cast<int>(folder.size()) + 1;
 }
 namespace {
 
@@ -877,16 +932,21 @@ HMMIO WINAPI Hook_mmioOpenA(LPSTR name, LPMMIOINFO info, DWORD flags) {
 // Videos and music tracks of the disc.
 MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR p) {
     static const auto real = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandA");
+    static const auto realW = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandW"); // the folder may have letters of any language
     if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
     auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
-    const LPCSTR asked = open->lpstrElementName;
+    const MCI_OPEN_PARMSA asked = *open;
     if (kGame.music) sound::watch_midi();
-    const std::wstring file = disc::real_path(asked);
-    char path[MAX_PATH] = {};
-    WideCharToMultiByte(CP_ACP, 0, file.c_str(), -1, path, sizeof(path), nullptr, nullptr);
-    open->lpstrElementName = path;
-    const MCIERROR r = real(id, msg, flags, p);
-    open->lpstrElementName = asked;
+    const std::wstring file = disc::real_path(asked.lpstrElementName);
+    std::wstring type, alias;
+    const auto widen = [](LPCSTR& s, std::wstring& w) { w = utf8_to_wstring(s); s = reinterpret_cast<LPCSTR>(w.c_str()); };
+    open->lpstrElementName = reinterpret_cast<LPCSTR>(file.c_str());
+    if ((flags & (MCI_OPEN_TYPE | MCI_OPEN_TYPE_ID)) == MCI_OPEN_TYPE) widen(open->lpstrDeviceType, type);
+    if (flags & MCI_OPEN_ALIAS) widen(open->lpstrAlias, alias);
+    const MCIERROR r = realW(id, msg, flags, p);
+    open->lpstrDeviceType = asked.lpstrDeviceType;
+    open->lpstrElementName = asked.lpstrElementName;
+    open->lpstrAlias = asked.lpstrAlias;
     RuntimeLogger::instance().logf("MCI: %s -> %lu", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
     return r;
 }
@@ -965,17 +1025,22 @@ void install_runtime_hooks(HMODULE selfDll) {
     g_self = selfDll;
     g_code = GetModuleHandleW(nullptr);
     g_codeBase = 0x400000;
-    if (!kGame.recognize()) return; // unknown version: everything goes on to Windows
-    g_isHost = true;
     wchar_t path[MAX_PATH] = {};
     GetModuleFileNameW(g_code, path, MAX_PATH);
     g_dirW = path;
     g_dirW.resize(g_dirW.find_last_of(L'\\'));
+    if (!kGame.recognize()) { // everything goes on to Windows
+        open_log();
+        tell(L"This is not a version of the game that the modernization knows, so it stays off and the game runs as it was made.\n\nInstall the modernization again over the original game.");
+        return;
+    }
+    g_isHost = true;
     ensure_config();
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr});
+    g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr};
+    g_menu.set_features(g_can);
     hook_imports(g_code);
 }
 
@@ -988,6 +1053,12 @@ void said(const std::wstring& text) {
     g_menu.said(text);
 }
 
+void closing() {
+    g_gameQuitting = true;
+    RuntimeLogger::instance().logf("Closing");
+}
+
+bool autosave_on() { return g_cfg.autosave; }
 bool smooth_motion() { return g_cfg.smooth; }
 void skip_frame(bool skip) { g_skipFrame = skip; }
 
@@ -1038,13 +1109,17 @@ DirectDrawCallbacks get_ddraw_callbacks() {
     cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
-        if (g_skipFrame) return;
+        g_gameThread = GetCurrentThreadId();
+        if (std::exchange(g_skipFrame, false)) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = hurrying(); fast != g_fastShown) {
-            g_fastShown = fast;
+        if (const bool fast = hurrying(); fast != g_fastShown || g_lookAsked) {
+            g_fastShown = fast, g_lookAsked = false;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         show_frame(bgra);
+        if (static bool told = false; g_presenter.failures() >= 5 && !std::exchange(told, true)) // not a card that is only coming back
+            tell(L"The picture of the game cannot be shown: Direct3D 11 does not open on this computer.\n\nUpdate the driver of the video card, and close the other programs that use it.");
+        if (g_menuAsked) toggle_menu();
         if (g_photo != Photo::None) take_photo();
         if (g_shotAsked) save_shot();
     };

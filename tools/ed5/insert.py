@@ -116,13 +116,20 @@ def seguidas(s):
     """{fala: [falas de antes que deixam a linha aberta]}: entre duas mensagens sem espera, sem nome e sem fechar, a 2ª continua onde a 1ª parou."""
     out = defaultdict(list)
     for p, op in s.ops.items():
-        q, n = s.ends[p], 0
-        wait = s.d[q - 2:q - 1] == b"\2"  # só no fim da mensagem: 02 também é argumento de comando (16 xx 02)
-        while op == 0x0F and not wait and q in s.ops and n < 40 and s.ops[q] not in (0x10, 0x11, 0x2B, 0x12, 0x13, 0x15, 0, 3, 0x3B, 0x85):
-            if s.ops[q] == 0x0F:
+        end = s.ends[p]
+        # espera só no fim da mensagem: 02 também é argumento de comando (16 xx 02)
+        todo, seen = [end] if op == 0x0F and s.d[end - 2] != 2 else [], set()
+        while todo:
+            q = todo.pop()
+            c = s.ops.get(q)
+            if q in seen or c in (None, 0x10, 0x11, 0x2B, 0x12, 0x13, 0x15, 0, 0x3B, 0x85):
+                continue
+            seen.add(q)
+            if c == 0x0F:
                 out[q + 1].append(p + 1)
-                break
-            q, n = s.refs[q + 1] if s.ops[q] == 2 else s.ends[q], n + 1
+                continue
+            todo += [s.ends[q]] if c not in (2, 3) else []
+            todo += [s.refs[r] for r in range(q + 1, s.ends[q]) if r in s.refs] if c in (1, 2, 3) else []
     return out
 
 
@@ -300,6 +307,8 @@ def check():
             continue
         raise AssertionError(s)
     assert seguidas(objs["ED5_DT00", 201])[10193] == [10180]  # "ヴォルフ。" e, depois de 16 08 02, o resto na mesma linha
+    after = seguidas(objs["ED5_DT00", 330])
+    assert len(after[0x65AD]) == 3 and after[0x658E] == after[0x6598] == after[0x65A7] != []  # um de três nomes, pela escolha por valor (03)
     print("c) quebra entre palavras, página, título, linha em branco e colunas do menu: certo")
 
 

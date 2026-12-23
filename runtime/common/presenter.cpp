@@ -4,7 +4,7 @@
 
 #include <d3d11.h>
 #include <d3dcompiler.h>
-#include <dxgi1_2.h>
+#include <dxgi1_6.h>
 #include <wrl/client.h>
 
 #include <algorithm>
@@ -156,6 +156,9 @@ float4 PSColor(V i) : SV_Target {
     return float4(pow(saturate(c), 1.0 / uGamma), 1.0);
 }
 
+// For a screen in HDR: light itself, where 1 is 80 candelas per square meter. uInk.x: the white of the game.
+float4 PSLight(V i) : SV_Target { return float4(ToLinear(uImage.Load(int3(i.pos.xy, 0)).rgb) * uInk.x, 1.0); }
+
 // Everything below is only compiled when a filter of a layer is turned on: without one, the picture is drawn by the code above, as always.
 #ifdef LAYERS
 Texture2D<uint> uOwner : register(t2);
@@ -265,7 +268,7 @@ struct Canvas { // somewhere to draw that is drawn again later
 };
 
 struct Presenter::Gpu {
-    Canvas words, scene, layers;      // the sharp letters for the old TV; the picture before the color correction; what FSR 1 enlarged, before PSSharpen
+    Canvas words, scene, layers, ready; // the sharp letters for the old TV; the picture before the color correction; what FSR 1 enlarged, before PSSharpen; the finished picture, when the screen gets it in HDR
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> ctx;
     ComPtr<IDXGISwapChain1> swap;
@@ -273,7 +276,7 @@ struct Presenter::Gpu {
     ComPtr<ID3D11RenderTargetView> targetView;
     ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView, ownerView, sceneryView, hiddenView;
     ComPtr<ID3D11VertexShader> vs;
-    ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, layersPs, sharpen;
+    ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, light, layersPs, sharpen;
     ComPtr<ID3D11Buffer> constants;
     ComPtr<ID3D11SamplerState> linear, point;
     ComPtr<ID3D11BlendState> alpha;
@@ -281,24 +284,15 @@ struct Presenter::Gpu {
     unsigned number = 0;
 };
 
-SIZE whole_steps(int w, int h, int outW, int outH, float pixel) {
-    for (int down = outH / h; down > 0; --down) {
-        const int across = std::max(1L, std::lround(down * pixel));
-        if (across * w <= outW) return {across, down};
-    }
-    return {};
-}
-
-Placement place_picture(int frameW, int outW, int outH, bool whole, SIZE points, float pixel) {
+Placement place_picture(int frameW, int outW, int outH, bool whole) {
     Placement p;
     if (outW <= 0 || outH <= 0) return p;
-    if (const SIZE k = whole ? whole_steps(points.cx, points.cy, outW, outH, pixel) : SIZE{}; k.cx) { // a window smaller than the picture: as usual
-        const float step = static_cast<float>(k.cx * points.cx) / 640;     // for each point of the frame
-        const int w = std::min(std::max(640, frameW), static_cast<int>(outW / step));
+    if (const int k = whole ? std::min(outW / 640, outH / 480) : 0) { // a window smaller than the picture: as usual
+        const int w = std::min(std::max(640, frameW), outW / k);
         p.srcW = static_cast<float>(w);
         p.srcX = static_cast<float>((frameW - w) / 2);
-        p.w = std::floor(w * step);
-        p.h = static_cast<float>(points.cy * k.cy);
+        p.w = static_cast<float>(w * k);
+        p.h = static_cast<float>(480 * k);
         p.x = std::floor((outW - p.w) / 2);
         p.y = std::floor((outH - p.h) / 2);
         return p;
@@ -324,8 +318,12 @@ POINT to_picture(const Placement& p, int x, int y) { // from the middle of the w
 }
 
 bool Presenter::init(HWND hwnd, int w, int h) {
-    delete m_gpu; // one swap chain per window
-    m_gpu = nullptr;
+    if (m_gpu) { // a window has one swap chain at a time, and the context keeps the last one while a photo is still being written
+        const ComPtr<ID3D11DeviceContext> old = m_gpu->ctx;
+        old->ClearState();
+        delete std::exchange(m_gpu, nullptr);
+        old->Flush();                                    // only now it is really gone
+    }
     auto gpu = std::make_unique<Gpu>();
     m_hwnd = hwnd;
     m_outW = w;
@@ -333,6 +331,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     m_wanted = true;
     m_lost = false;
     m_nextTry = GetTickCount64() + 1000;
+    ++m_failures;                                       // until the end of this
     HRESULT hr = E_FAIL;
     for (const D3D_DRIVER_TYPE type : {D3D_DRIVER_TYPE_HARDWARE, D3D_DRIVER_TYPE_WARP}) {
         hr = D3D11CreateDevice(nullptr, type, nullptr, D3D11_CREATE_DEVICE_BGRA_SUPPORT, nullptr, 0, D3D11_SDK_VERSION, &gpu->device, nullptr, &gpu->ctx);
@@ -352,7 +351,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
         return SUCCEEDED(hr);
     };
     if (!compile("VSMain", "vs_4_0") || FAILED(hr = gpu->device->CreateVertexShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, &gpu->vs))) return fail("vertex shader", hr);
-    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}}) {
+    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}, std::pair{"PSLight", gpu->light.GetAddressOf()}}) {
         if (!compile(entry, "ps_4_0") || FAILED(hr = gpu->device->CreatePixelShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, ps))) return fail(entry, hr);
     }
 
@@ -399,7 +398,14 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     if (!m_bgra.empty()) m_gpu->ctx->UpdateSubresource(m_gpu->image.Get(), 0, nullptr, m_bgra.data(), kTexW * 4, 0);
     if (m_layer) set_layer(m_layer, m_layerW, m_layerH, {0, 0, m_layerW, m_layerH});
     if (m_menu) set_menu(m_menu, m_menuRect.left, m_menuRect.top, m_menuRect.right - m_menuRect.left, m_menuRect.bottom - m_menuRect.top);
-    return create_target();
+    if (!create_target()) return fail("target", E_FAIL);
+    m_failures = 0;
+    return true;
+}
+
+bool Presenter::flips() const {
+    DXGI_SWAP_CHAIN_DESC1 sc{};
+    return m_gpu && m_gpu->swap && SUCCEEDED(m_gpu->swap->GetDesc1(&sc)) && sc.SwapEffect == DXGI_SWAP_EFFECT_FLIP_DISCARD;
 }
 
 bool Presenter::ready() {
@@ -410,16 +416,47 @@ bool Presenter::ready() {
     return init(m_hwnd, m_outW, m_outH);
 }
 
+bool hdr_on(HWND hwnd) {
+    const HMONITOR here = MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST);
+    ComPtr<IDXGIFactory1> factory;                       // a new one: the others go on with what was true when they were made
+    ComPtr<IDXGIAdapter1> adapter;
+    if (FAILED(CreateDXGIFactory1(IID_PPV_ARGS(&factory)))) return false;
+    for (UINT a = 0; SUCCEEDED(factory->EnumAdapters1(a, &adapter)); ++a) {
+        ComPtr<IDXGIOutput> output;
+        for (UINT o = 0; SUCCEEDED(adapter->EnumOutputs(o, &output)); ++o) {
+            ComPtr<IDXGIOutput6> known;                  // none before Windows 10
+            DXGI_OUTPUT_DESC1 desc{};
+            if (SUCCEEDED(output.As(&known)) && SUCCEEDED(known->GetDesc1(&desc)) && desc.Monitor == here) return desc.ColorSpace == DXGI_COLOR_SPACE_RGB_FULL_G2084_NONE_P2020;
+        }
+    }
+    return false;
+}
+
 bool Presenter::create_target() {
+    const bool want = m_cfg.hdr && m_hdrScreen;
+    if (set_target(want)) return true;
+    if (!want) return false;
+    RuntimeLogger::instance().logf("Direct3D 11: no HDR on this window");
+    m_hdrScreen = false;
+    return set_target(false);
+}
+
+bool Presenter::set_target(bool hdr) {
     auto& g = *m_gpu;
+    const bool was = std::exchange(m_hdr, hdr);
+    const DXGI_FORMAT format = hdr ? DXGI_FORMAT_R16G16B16A16_FLOAT : DXGI_FORMAT_B8G8R8A8_UNORM;
     g.targetView.Reset();
     g.target.Reset();
+    if (hdr && !g.ready.fit(g.device.Get(), m_outW, m_outH)) return false;
     if (g.swap) {
         g.ctx->ClearState();
-        g.swap->ResizeBuffers(0, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), DXGI_FORMAT_UNKNOWN, 0);
+        if (FAILED(g.swap->ResizeBuffers(0, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), format, 0))) return false;
+        if (ComPtr<IDXGISwapChain3> colors; hdr || was) {
+            if ((FAILED(g.swap.As(&colors)) || FAILED(colors->SetColorSpace1(hdr ? DXGI_COLOR_SPACE_RGB_FULL_G10_NONE_P709 : DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709))) && hdr) return false;
+        }
         g.swap->GetBuffer(0, IID_PPV_ARGS(&g.target));
     } else {
-        const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), 1, 1, D3D11_BIND_RENDER_TARGET);
+        const CD3D11_TEXTURE2D_DESC td(format, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), 1, 1, D3D11_BIND_RENDER_TARGET);
         g.device->CreateTexture2D(&td, nullptr, &g.target);
     }
     return g.target && SUCCEEDED(g.device->CreateRenderTargetView(g.target.Get(), nullptr, &g.targetView));
@@ -455,19 +492,21 @@ void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> tex
 
 void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty) {
     m_layerNew = true;
-    if (!m_gpu || dirty.right <= dirty.left) return;
+    const bool same = w == m_layerW && h == m_layerH;
+    m_layer = bgra;                                      // before anything fails: init() reads it, and the last one may be gone
+    m_layerW = w;
+    m_layerH = h;
+    if (!m_gpu) return;
     auto& g = *m_gpu;
     RECT part = dirty;
-    if (!g.layer || w != m_layerW || h != m_layerH) {
+    if (!g.layerView || !same) {
         g.layerView.Reset();
         g.layer.Reset();
         const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
         if (FAILED(g.device->CreateTexture2D(&td, nullptr, &g.layer)) || FAILED(g.device->CreateShaderResourceView(g.layer.Get(), nullptr, &g.layerView))) return;
         part = {0, 0, w, h};
     }
-    m_layer = bgra;
-    m_layerW = w;
-    m_layerH = h;
+    if (part.right <= part.left) return;
     const D3D11_BOX box{static_cast<UINT>(part.left), static_cast<UINT>(part.top), 0, static_cast<UINT>(part.right), static_cast<UINT>(part.bottom), 1};
     g.ctx->UpdateSubresource(g.layer.Get(), 0, &box, bgra + static_cast<size_t>(part.top) * w + part.left, static_cast<UINT>(w * 4), 0);
 }
@@ -511,8 +550,10 @@ void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w,
 
 void Presenter::draw(bool show) {
     if (!m_gpu || !m_gpu->targetView) return;
+    if (m_hdr != (m_cfg.hdr && m_hdrScreen) && !create_target()) return;
     auto& g = *m_gpu;
     auto* ctx = g.ctx.Get();
+    ID3D11RenderTargetView* const whole = m_hdr ? g.ready.target.Get() : g.targetView.Get();
     const Placement p = placement();
     Constants c{};
     c.texSize[0] = kTexW;
@@ -535,7 +576,7 @@ void Presenter::draw(bool show) {
     c.warmth = m_cfg.warmth;
     const bool neutral = !m_cfg.color || (c.light == 1 && c.contrast == 1 && c.saturation == 1 && c.gamma == 1 && c.warmth == 0);
     const bool graded = !neutral && g.scene.fit(g.device.Get(), m_outW, m_outH);
-    ID3D11RenderTargetView* const canvas = graded ? g.scene.target.Get() : g.targetView.Get();
+    ID3D11RenderTargetView* const canvas = graded ? g.scene.target.Get() : whole;
 
     const float black[4] = {0, 0, 0, 1};
     ctx->OMSetRenderTargets(1, &canvas, nullptr);
@@ -644,8 +685,8 @@ void Presenter::draw(bool show) {
     if (graded) {
         ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
         ctx->PSSetShaderResources(0, 1, none);
-        ctx->OMSetRenderTargets(1, g.targetView.GetAddressOf(), nullptr);
-        ctx->ClearRenderTargetView(g.targetView.Get(), black);
+        ctx->OMSetRenderTargets(1, &whole, nullptr);
+        ctx->ClearRenderTargetView(whole, black);
         ctx->PSSetShaderResources(0, 1, g.scene.view.GetAddressOf());
         if (m_cfg.blurSides) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
         else pass(g.color.Get(), p.x, p.y, p.w, p.h);                        // black sides stay black
@@ -657,25 +698,44 @@ void Presenter::draw(bool show) {
         pass(g.menuPs.Get(), static_cast<float>(m_menuRect.left), static_cast<float>(m_menuRect.top),
              static_cast<float>(m_menuRect.right - m_menuRect.left), static_cast<float>(m_menuRect.bottom - m_menuRect.top));
     }
+    if (m_hdr) {
+        c.ink[0] = m_cfg.hdrWhite / 80;
+        source(0, 0, 0, 0);
+        ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
+        ctx->OMSetRenderTargets(1, g.targetView.GetAddressOf(), nullptr);
+        ctx->PSSetShaderResources(0, 1, g.ready.view.GetAddressOf());
+        pass(g.light.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
+        ctx->PSSetShaderResources(0, 1, none);
+    }
     if (g.swap && show) g.swap->Present(0, 0); // the game sets the pace; Windows shows whole frames
+}
+
+bool Presenter::read(bool light, std::vector<uint8_t>& out) {
+    auto& g = *m_gpu;
+    const CD3D11_TEXTURE2D_DESC td(light ? DXGI_FORMAT_R16G16B16A16_FLOAT : DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), 1, 1, 0, D3D11_USAGE_STAGING, D3D11_CPU_ACCESS_READ);
+    ComPtr<ID3D11Texture2D> copy;
+    D3D11_MAPPED_SUBRESOURCE map{};
+    if (FAILED(g.device->CreateTexture2D(&td, nullptr, &copy))) return false;
+    g.ctx->CopyResource(copy.Get(), m_hdr && !light ? g.ready.texture.Get() : g.target.Get());
+    if (FAILED(g.ctx->Map(copy.Get(), 0, D3D11_MAP_READ, 0, &map))) return false;
+    const size_t row = static_cast<size_t>(m_outW) * (light ? 8 : 4);
+    out.resize(row * m_outH);
+    for (int y = 0; y < m_outH; ++y) std::memcpy(&out[y * row], static_cast<const uint8_t*>(map.pData) + static_cast<size_t>(y) * map.RowPitch, row);
+    g.ctx->Unmap(copy.Get(), 0);
+    return true;
 }
 
 bool Presenter::capture(std::vector<uint8_t>& bgra, int& w, int& h) {
     if (!m_gpu || !m_gpu->target) return false;
     draw(false); // what was shown is no longer in the buffer
-    auto& g = *m_gpu;
-    const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), 1, 1, 0, D3D11_USAGE_STAGING, D3D11_CPU_ACCESS_READ);
-    ComPtr<ID3D11Texture2D> copy;
-    D3D11_MAPPED_SUBRESOURCE map{};
-    if (FAILED(g.device->CreateTexture2D(&td, nullptr, &copy))) return false;
-    g.ctx->CopyResource(copy.Get(), g.target.Get());
-    if (FAILED(g.ctx->Map(copy.Get(), 0, D3D11_MAP_READ, 0, &map))) return false;
     w = m_outW;
     h = m_outH;
-    bgra.resize(static_cast<size_t>(w) * h * 4);
-    for (int y = 0; y < h; ++y) std::memcpy(&bgra[static_cast<size_t>(y) * w * 4], static_cast<const uint8_t*>(map.pData) + static_cast<size_t>(y) * map.RowPitch, static_cast<size_t>(w) * 4);
-    g.ctx->Unmap(copy.Get(), 0);
-    return true;
+    return m_gpu->target && read(false, bgra);
+}
+
+bool Presenter::capture_hdr_for_tests(std::vector<uint8_t>& rgba) {
+    draw(false);
+    return m_hdr && read(true, rgba);
 }
 
 std::function<bool(std::vector<uint8_t>&)> Presenter::copy(std::recursive_mutex& drawing) {
@@ -684,7 +744,7 @@ std::function<bool(std::vector<uint8_t>&)> Presenter::copy(std::recursive_mutex&
     if (m_gpu && m_gpu->target) {
         draw(false);
         const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1, 0, D3D11_USAGE_STAGING, D3D11_CPU_ACCESS_READ);
-        if (SUCCEEDED(m_gpu->device->CreateTexture2D(&td, nullptr, &texture))) m_gpu->ctx->CopyResource(texture.Get(), m_gpu->target.Get()), m_gpu->ctx->Flush();
+        if (SUCCEEDED(m_gpu->device->CreateTexture2D(&td, nullptr, &texture))) m_gpu->ctx->CopyResource(texture.Get(), m_hdr ? m_gpu->ready.texture.Get() : m_gpu->target.Get()), m_gpu->ctx->Flush();
     }
     return [&drawing, texture, w, h, ctx = m_gpu ? m_gpu->ctx : nullptr](std::vector<uint8_t>& bgra) { // it goes on even if the device is replaced
         if (!texture) return false;

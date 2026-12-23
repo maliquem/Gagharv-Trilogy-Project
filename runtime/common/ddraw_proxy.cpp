@@ -55,11 +55,8 @@ extern "C" HRESULT WINAPI Proxy_DirectDrawCreate(GUID* lpGUID, void** lplpDD, IU
 }
 
 extern "C" HRESULT WINAPI Proxy_DirectDrawCreateEx(GUID* lpGuid, void** lplpDD, REFIID iid, IUnknown* pUnkOuter) {
-    (void)lpGuid;
     if (pUnkOuter != nullptr) return CLASS_E_NOAGGREGATION;
-    if (gag::is_host_process()) {
-        return gag::create_ddraw_proxy_ex(gag::get_ddraw_callbacks(), iid, lplpDD);
-    }
+    if (gag::is_host_process()) return E_NOINTERFACE;    // the games never ask for it, and what else asks wants DirectDraw 7
     load_real_ddraw();
     return g_pDirectDrawCreateEx ? g_pDirectDrawCreateEx(lpGuid, lplpDD, iid, pUnkOuter) : E_FAIL;
 }

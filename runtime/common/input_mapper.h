@@ -68,7 +68,6 @@ struct ActionDef {
     const char* id = "";
     const char* label = "";
     uint16_t origVk = 0;
-    uint16_t aliasVk = 0;
     ActionBinding defaults{};
 };
 
@@ -90,7 +89,6 @@ enum class PadNavEvent : uint8_t {
     PrevTab,
     NextTab,
     Clear,
-    ToggleMenu,
 };
 
 struct XInputPollOutput {
@@ -100,7 +98,6 @@ struct XInputPollOutput {
     bool toggleMenuChord = false;
     std::array<bool, static_cast<size_t>(PadButton::Count)> down{};
     std::array<bool, static_cast<size_t>(PadButton::Count)> pressed{};
-    std::array<bool, static_cast<size_t>(PadButton::Count)> released{};
     float cursorDx = 0.0f;
     float cursorDy = 0.0f;
     std::array<PadNavEvent, 8> navEvents{};
@@ -109,12 +106,10 @@ struct XInputPollOutput {
 };
 
 InputBindings make_default_input_bindings(const ActionDef* defs, size_t defCount);
-void reset_input_bindings_to_defaults(InputBindings& bindings, const ActionDef* defs, size_t defCount);
 
 uint16_t normalize_bind_vk(uint16_t vk);
-inline uint16_t g_secondMenuKey = 0; // Home opens the menu in all games; VK_F1 too in the ones that do not use that key
+inline uint16_t g_secondMenuKey = 0; // the one of Game in host.h; Home opens the menu in all games
 bool is_reserved_system_key(uint16_t vk);
-bool is_mouse_button_vk(uint16_t vk);
 
 const char* key_token_name(uint16_t vk, char* scratchBuf, size_t scratchLen);
 std::string format_key_name(uint16_t vk);
@@ -165,9 +160,6 @@ public:
     void set_stick(float deadzone, float speed) { m_deadzone = deadzone; m_speed = speed; }
     XInputPollOutput poll(uint64_t nowMs, float dtSec, bool menuOpen);
 
-    bool is_connected() const { return m_connected; }
-    int active_slot() const { return m_activeSlot; }
-    const std::array<bool, static_cast<size_t>(PadButton::Count)>& down_state() const { return m_prevDown; }
 
     void reset_state();
 

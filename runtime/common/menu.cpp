@@ -1,6 +1,6 @@
 #include "menu.h"
 
-#include "common_str.h"
+#include "runtime_util.h"
 
 #include <algorithm>
 #include <cmath>
@@ -11,7 +11,6 @@ namespace gag {
 namespace {
 
 using gag_common::PadNavEvent;
-using gag_common::utf8_to_wstring;
 
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
@@ -36,7 +35,7 @@ constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sha
 constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText, smooth; } kProfiles[] = {
     {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
     {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
-    {L"Light", LayerFilter::Same, LayerFilter::Same, true, false},
+    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true}, // the scenery and the interface only: the sprites have no filter of their own
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
@@ -46,7 +45,10 @@ constexpr const wchar_t* kColor[] = {
     L"Gamma",
     L"Temperature (cold \u2013 warm)",
     L"Reset this page",
+    L"HDR output",
+    L"White of the game in HDR",
 };
+constexpr int kHdrRow = 7;
 // How each tube comes: dark lines, dots, glow, sharpness, curve, light. The first is the TV of a new Config.
 constexpr float Config::* kTubeKeys[] = {&Config::scanlines, &Config::mask, &Config::bloom, &Config::sharpness, &Config::curvature, &Config::brightness};
 constexpr struct { const wchar_t* name; float is[std::size(kTubeKeys)]; } kTubes[] = {
@@ -156,7 +158,7 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 int Menu::row_count() const {
     switch (m_tab) {
         case General: return m_can.layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow;
-        case Color: return static_cast<int>(std::size(kColor));
+        case Color: return m_can.hdr ? static_cast<int>(std::size(kColor)) : kHdrRow;
         case OldTv: return static_cast<int>(std::size(kOldTv));
         case Text: return static_cast<int>(std::size(kText));
         case Sound: return static_cast<int>(std::size(kSound));
@@ -166,6 +168,8 @@ int Menu::row_count() const {
         default: return kActionCount + 1;
     }
 }
+
+bool Menu::is_reset(int row) const { return m_tab == Color ? row == kHdrRow - 1 : m_tab == OldTv && row == row_count() - 1; }
 
 void Menu::toggle() {
     m_open = !m_open;
@@ -248,6 +252,7 @@ float* Menu::slider(int row, float& lo, float& hi) const {
         case 3: return range(m_cfg.saturation, 0, 2);
         case 4: return range(m_cfg.gamma, 0.5f, 1.5f);
         case 5: return range(m_cfg.warmth, -1, 1);
+        case kHdrRow + 1: return range(m_cfg.hdrWhite, 80, 480);
         default: return nullptr;
     }
     switch (row) {
@@ -293,7 +298,7 @@ std::wstring Menu::value(int row) const {
             default: return std::to_wstring(std::lround((row == 5 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
         }
     }
-    if (m_tab == Color && row == 0) return on(m_cfg.color);
+    if (m_tab == Color && (row == 0 || row == kHdrRow)) return on(row ? m_cfg.hdr : m_cfg.color);
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
     if (m_tab == Sound && row == 2) return m_cfg.soundBehind ? L"Still heard" : L"Silent";
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
@@ -302,6 +307,7 @@ std::wstring Menu::value(int row) const {
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
     if (!v) return L"";
+    if (v == &m_cfg.hdrWhite) return std::to_wstring(std::lround(*v)) + L" nits";
     if (v == &m_cfg.warmth) return (*v > 0.005f ? L"+" : L"") + std::to_wstring(std::lround(*v * 100));
     return std::to_wstring(std::lround((m_tab == Color || v == &m_cfg.brightness ? *v : (*v - lo) / (hi - lo)) * 100)) + L"%";
 }
@@ -329,8 +335,10 @@ bool Menu::step(int row, int dir) {
         return true;
     }
     if (m_tab == Color) {
-        if (row == 0) m_cfg.color = !m_cfg.color;
-        return row == 0;
+        if (row != 0 && row != kHdrRow) return false;
+        bool& what = row ? m_cfg.hdr : m_cfg.color;
+        what = !what;
+        return true;
     }
     if (m_tab == Text) return m_cfg.hdText = !m_cfg.hdText, true;
     if (m_tab == Sound) return m_cfg.soundBehind = !m_cfg.soundBehind, true;
@@ -392,7 +400,7 @@ bool Menu::activate() {
         if (std::exchange(m_sure, m_row) == m_row) m_chosen = m_row - 1;
         return false;
     }
-    const bool reset = m_row == row_count() - 1;
+    const bool reset = is_reset(m_row);
     const Config fresh;
     if (m_tab == Color && reset) {
         m_cfg.light = fresh.light; m_cfg.contrast = fresh.contrast; m_cfg.saturation = fresh.saturation;
@@ -440,7 +448,8 @@ bool Menu::on_pad_button(PadButton b) {
     return true;
 }
 
-bool Menu::on_key(uint16_t vk, bool shift) {
+bool Menu::on_key(uint16_t vk, bool shift, bool repeated) {
+    if (repeated && (m_captureCol >= 0 || !((vk >= VK_LEFT && vk <= VK_DOWN) || vk == VK_PRIOR || vk == VK_NEXT))) return false; // a held Enter would load a save
     m_takenFrom = -1;
     if (m_captureCol >= 0) {
         const bool bindsEsc = capturing_key() && kActions[m_row].origVk == VK_ESCAPE;
@@ -775,7 +784,7 @@ const std::vector<uint32_t>& Menu::render() {
             text({right, r.all.top, r.all.right - px(16), r.all.bottom}, value(i), normal, m_sure == i ? look.notice : look.value, DT_RIGHT);
             continue;
         }
-        if (r.less.right == 0 || ((m_tab == OldTv || m_tab == Color) && i == row_count() - 1)) { // a button
+        if (r.less.right == 0 || is_reset(i)) { // a button
             if (!focus && !pictured) frame(r.all, look.line);
             text(r.all, label(i), normal, focus ? look.textChosen : look.text, DT_CENTER);
             continue;

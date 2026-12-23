@@ -19,15 +19,15 @@ ThemePicture picture(const uint8_t* from, int pitch, int w, int h) {
     return p;
 }
 
-int light(uint32_t c) { return static_cast<int>((c & 255) + (c >> 8 & 255) + (c >> 16 & 255)); }
+// The colors of the windows of the game: a video brings its own, and a dark screen has none.
+bool interface_colors() { return (g_frameColors[0xF7] & 0xFFFFFF) == 0x885C3E && (g_frameColors[0xFA] & 0xFFFFFF) == 0xC09E73; }
 
 } // namespace
 
 bool menu_theme(MenuTheme& t) {
     const uint8_t* const frame = at(kFrame), * const hand = var<uint8_t*>(kPointer);
-    if (!frame[0] || !hand) return false;                // not read from the disc yet
+    if (!frame[0] || !hand || !interface_colors()) return false; // the first two: not read from the disc yet
     ThemePicture whole = picture(frame, 24, 24, 28);
-    if (std::none_of(whole.bgra.begin(), whole.bgra.end(), [](uint32_t c) { return light(c) > 260; })) return false; // the screen is dark, and the colors with it
     for (int y = 12; y < 16; ++y) std::fill_n(whole.bgra.begin() + y * 24 + 8, 8, kGround);
     t = {};
     t.card = {std::move(whole), 8, 12, 8, 12, true};

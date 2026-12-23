@@ -50,13 +50,15 @@ RB or R1              faster, like Tab (@may_hurry@)
 
 SETTINGS MENU
 Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
-- Text: large letters, their font and size (@text@).
+- Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
+- Text: large letters and their size (@text@). Their font is the line text_font of gagharv_runtime.ini, in the game folder.
 - Sound: volume of the music and of the effects, and whether the game goes silent behind other windows (@music@).
 - Dialogue: what was said since the game was opened (@history@).
 - Saves: the last five automatic saves (@save_folder@).
 
 YOUR SAVES
 - They are not in the game folder, but in your user folder: AppData\Roaming\FALCOM. The installer never touches them.
+  If the name of that folder has letters that your Windows does not use, they are in the folder "user", inside the game folder.
 - Saves of the Japanese version open in the English one. Some names inside them may stay in Japanese.
 - Quick save has one place only: each one replaces the last. It works while you can walk, not in talks, battles or menus.
 - Automatic save happens when you go to another map, in five files that take turns (@save_folder@).
@@ -73,6 +75,7 @@ COMMON PROBLEMS
   nothing has to be installed again.
 - Something is wrong with the picture or the keys: close the game and delete gagharv_runtime.ini from the game folder.
 - The game closed by itself: gagharv_runtime.log, in the game folder, says what happened.
+  If Windows does not let the game write there, the file is in %LOCALAPPDATA%, in the folder with the name of the game.
 - Uninstalling with the original program of Falcom: press "Remove" here first.
 
 WITHOUT A WINDOW (for scripts)

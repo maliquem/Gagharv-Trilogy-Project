@@ -93,14 +93,16 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - Aviso na tela: "» 2x" no canto, só quando está valendo.
 - O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta (`GameClock` em `runtime_util.h`). Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menus, listas e escolhas (`may_hurry` em `quick.cpp`).
+- Vale: batalha e fala, e só (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menus, listas, escolhas e abertura (`may_hurry` em `quick.cpp`).
+- Espera pelo fim de uma música: só há uma dentro de batalha ou fala, na entrada da batalha (0x401C2F); nela o relógio volta a 1x. Os comandos 1B e 1C do roteiro correm sempre com a fala fechada: o modo de fala só existe dentro de 0x42C650.
+- Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; fala e batalha no texto abaixo.
 - Medido pelo relógio do jogo: fala 3,00x; batalha 3,0x; lista, escolha e andar 1,0x; RB segurado 2,0x.
-- Resto conhecido: 0,3 a 0,4 s da troca de mapa também aceleram; a pessoa não controla nada nesse trecho.
 - Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. Não ouvida. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
 
 ## 2.7 Salvamento automático (D9)
 - Ao trocar de mapa, na mesma hora em que o jogo grava o dele (chamada 0x439A61).
 - Arquivos: `SAVEDATA\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio; o mais velho ou estragado sai. O jogo nunca abre esses nomes.
+- F9 aceito na chegada a um mapa: o automático daquela chegada não é gravado (antes gravava o estado recém-carregado e tirava o mais antigo). Provado no jogo em 2026-12-23, pedido posto na memória da DLL: 3 de 3.
 - Conteúdo: marca, soma, data, lugar, foto de 160x120 e os 0xA00 bytes do estado.
 - Gravado em outra linha de execução, por `.tmp` e troca.
 - Página "Saves": liga, desliga e carrega (Enter duas vezes). Mesmas condições do F9; do título não carrega.
@@ -117,17 +119,17 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.9 Tema do menu (D5, `runtime/ed3/src/theme.cpp`)
 - Moldura: 24x28 pontos em 0x4B3234. Ponteiro: a mão nº 8 da tabela 0x4B35C0. Cores: a paleta do momento.
 - Tudo é lido da memória do jogo ao abrir o menu; nada do jogo está no repositório.
-- Tela escura (transição) ou imagem ainda não lida: fica o tema anterior, ou o simples.
+- Só vale a paleta da interface (cores 0xF7 e 0xFA conferidas; iguais no título, campo, menu e batalha). Vídeo da abertura, tela escura ou imagem ainda não lida: fica o tema anterior, ou o simples.
 - Fonte Palatino Linotype. O fundo deixa ver um pouco do jogo, como as janelas dele.
 - Visto em foto: título, campo e fala; 640x480, 1024x768, 1280x720, 1920x1080, 1920x1200, 2560x1080, 3840x1080 e 3840x2160; tecla em espera, saves e histórico.
 
 ## 2.10 Perfis (D10)
-- Primeira linha da página "General": Original, Recommended, Light. "Your own" quando os ajustes não batem com nenhum.
+- Primeira linha da página "General": Original, Recommended, Maximum. "Your own" quando os ajustes não batem com nenhum.
 - Original: sem texto em HD, sem filtro, laterais pretas, sem CRT, sem cor.
 - Recommended: texto em HD e cenário em "Sharp pixels"; interface igual à imagem. O filtro é provisório: **a decidir por ela**.
-- Light: texto em HD, sem filtro.
+- Maximum: texto em HD, Smooth motion, "FSR 1" no cenário e na interface; sprites sem filtro. **A aprovar por ela**, 2026-12-23.
 - Trocar de perfil só mexe na imagem e no Smooth motion. Teclas, janela, velocidade e saves ficam.
-- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em Light.
+- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em "Your own": texto em HD, sem filtro por camada, sem Smooth motion. **A decidir por ela**: abrir já em Recommended.
 
 ## 2.11 Rótulos do painel
 - "HP.", "Lv." e "VP." são parte da imagem [0x4B2488]. Com texto em HD, a DLL apaga os pontos e escreve por cima (`draw_labels` em `text.cpp`).
@@ -165,8 +167,8 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
 - Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
 - O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
-- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
-- Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
+- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só, em `step()`.
+- Desligada em Original; ligada em Recommended e Maximum. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
 ## 2.15 Percurso em inglês com texto em HD (F1, F2), 2026-12-23
@@ -201,7 +203,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Placa de vídeo perdida de propósito, no campo e com o menu aberto: imagem volta igual, com letras em HD (autoteste e jogo).
 - Pasta `José coração`: abre, grava, carrega e fotografa. Pasta sem permissão de escrita: joga e salva; o menu avisa que as escolhas não puderam ser gravadas.
 - Falha provocada: linha "UNHANDLED EXCEPTION" com endereço e registradores em `gagharv_runtime.log`. O aviso na tela não aparece no modo escondido.
-- Exe com um byte trocado: a DLL não muda nada, nem cria arquivos; as funções do Windows seguem as originais.
+- Exe com um byte trocado: a DLL não muda nada no jogo e as funções do Windows seguem as originais; só cria o registro e avisa numa caixa (2026-12-23).
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
@@ -224,7 +226,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | A10 | sim | neutra: só muda onde há gente animada; brilho e gama mudam a imagem, em foto | baixa |
 | A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
 | A12 | sim | dois seletores no menu (Scenery filter, Interface filter) e três modos de ampliar; casa, vila, fala, menus e batalha com 0 pontos de sprite alterados; autoteste com quadro sintético cobre todas as combinações; não vistos: loja, magias, mapas de meio e fim de jogo | alta |
-| A13 | não | a base não tem saída HDR | média |
+| A13 | não provado, falta monitor HDR | "HDR output" e "White of the game in HDR" (80 a 480 nits, de fábrica 200), na página "Colors"; desligada de fábrica e só oferecida com o HDR do Windows ligado no monitor da janela. Autoteste: preto, branco, cinza e milhares de pontos com a luz certa (erro abaixo de 0,5%); sem HDR ou desligada, nenhum ponto muda; a foto é sempre a mesma. No jogo, quadros iguais aos da DLL de antes (2026-12-23). A imagem em HDR não foi vista | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -252,11 +254,11 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo byte a byte fora do que muda sozinho; falha e arquivo estragado vistos; autoteste da troca de arquivo | alta |
 | D4 | sim | seção 2.6; velocidade medida pelo relógio do jogo; música não ouvida | média |
 | D5 | sim | seção 2.9; ao lado das janelas do jogo em foto; aprovação dela pendente | média |
-| D6 | sim | Home e Back+Start abrem e fecham; F1 livre no campo, visto em foto | baixa |
+| D6 | sim | Home, F1 e Back+Start abrem e fecham; sem a DLL usar F1, a tecla não muda um ponto no título, no campo e no menu (fotos comparadas, 2026-12-23) | baixa |
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
-| D8 | sim | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido | alta |
+| D8 | não, a letra maior não refaz linhas nem páginas | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido. Hoje a quebra vem pronta de `tools/ed3/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (1917 de 28168 linhas de fala, até 85% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 207 páginas pediriam uma página a mais | alta |
 | D9 | sim | seção 2.7 | alta |
-| D10 | sim | seção 2.10; o filtro do Recommended é decisão dela | baixa |
+| D10 | sim | seção 2.10; Original, Recommended e Maximum em foto; ela ainda aprova o que cada um leva | baixa |
 | D11 | não provado, falta ela ouvir | seção 2.16 | média |
 | D12 | sim | seção 2.8 | média |
 | E1 | sim | seção 2.17 | média |
@@ -264,7 +266,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | E3 | não provado | acento e pasta sem escrita vistos (seção 2.17); outros idiomas do Windows sem teste | média |
 | E4 | sim | autoteste: 40 processos mortos durante a gravação, sempre um arquivo inteiro; no jogo, 3 mortes com F5 repetido, save íntegro; saves reais dela não usados | média |
 | E5 | sim | X da janela, "Quit" do título e Alt+F4 encerram com código 0 | baixa |
-| E6 | sim | falha provocada e registrada (seção 2.17); aviso na tela só na janela visível, não visto | baixa |
+| E6 | não provado, falta ver a caixa | registro visto em 4 falhas provocadas no jogo escondido: queda (seção 2.17), exe com um byte trocado, Direct3D que não abre e pasta sem escrita (registro em `%LOCALAPPDATA%\The Legend of Heroes III`); cada uma tem uma caixa em inglês, que no teste escondido só vai para o registro | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não | título, fala, menus, loja, livro, mapa, gravar, carregar, batalha até o fim, lista de magia e subida de nível vistos por roteiro; faltam os vídeos e um roteiro único do começo ao fim | média |
 | F2 | sim | seção 2.15: áreas, batalhas comuns e todos os chefes da história, por saves montados; vitória dos chefes provocada pela memória | média |

@@ -4,6 +4,7 @@
 #include "iat_hook.h"
 #include "labels.h"
 #include "layers.h"
+#include "motion.h"
 #include "movie.h"
 #include "quick.h"
 #include "text.h"
@@ -30,7 +31,7 @@ const Game kGame = {
     .discFile = "ED4_XP\\LIB\\PICTURE.DAT",
     .registryKey = "SOFTWARE\\FALCOM\\ED4_XP",
     .recognize = [] {
-        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && is_call(kLastSlashCall, kLastSlash) && layers_match() && text_matches() && labels_match() && quick_matches() && movies_match();
+        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && is_call(kLastSlashCall, kLastSlash) && layers_match() && text_matches() && labels_match() && quick_matches() && movies_match() && motion_matches();
     },
     .install = [] {
         patch_module_iat(GetModuleHandleW(nullptr), "KERNEL32.dll", "GetACP", reinterpret_cast<void*>(&Japanese), nullptr);
@@ -43,6 +44,7 @@ const Game kGame = {
     .owners = find_owners,
     .text = &kText,
     .may_hurry = may_hurry,
+    .smooth = true,
     .music = [](DWORD flags, DWORD bytes) { return flags != 0x180 || bytes == 0x80000; }, // the game asks for one buffer for the music and one, smaller, for all the effects; other flags are the sound of a video
     .without_interface = without_interface,
     .theme = menu_theme,

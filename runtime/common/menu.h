@@ -31,14 +31,14 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false, sound = false; }; // what this game can do; the rest is not shown
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false, sound = false, hdr = false; }; // what this game can do; the rest is not shown
     void set_features(const Features& f) { m_can = f; layout(); }
 
     void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first
     const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
 
     // Each returns true when the configuration changed.
-    bool on_key(uint16_t vk, bool shift);
+    bool on_key(uint16_t vk, bool shift, bool repeated = false); // repeated: by Windows, with the key still held
     bool on_nav(gag_common::PadNavEvent ev);
     bool on_pad_button(PadButton b);
     bool on_mouse_move(int x, int y, bool leftDown);
@@ -51,13 +51,13 @@ public:
     const std::vector<uint32_t>& render();   // BGRA, opaque text on a slightly transparent card
     const std::vector<uint32_t>& render_note(const std::wstring& s, SIZE& size); // one short line on a card of its own; the menu is closed
     RECT card() const { return m_card; }
-    static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
     enum Tab { General, Color, OldTv, Controls, Text, Sound, Play, Saves, History, TabCount };
     bool has(int tab) const { return tab == Text ? m_can.text : tab == Sound ? m_can.sound : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
     void open_tab(int tab);
     int row_count() const;
+    bool is_reset(int row) const;            // the button of the colors and of the old TV
     void layout();
     bool step(int row, int dir);
     bool activate();

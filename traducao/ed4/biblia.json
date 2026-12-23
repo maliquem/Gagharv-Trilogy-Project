@@ -8994,7 +8994,7 @@
   {
    "source": "オオハマカゲス",
    "aliases": [],
-   "en": "Giant Shorekages",
+   "en": "Giant Hamakages",
    "category": "creature",
    "notes": "monstro; ed4"
   },
@@ -10177,7 +10177,7 @@
   {
    "source": "シャインブレッド",
    "aliases": [],
-   "en": "Shine Bread",
+   "en": "Shine Bullet",
    "category": "skill",
    "notes": "magia; ed4,ed5"
   },
@@ -18367,7 +18367,7 @@
   {
    "source": "詠唱のティアラ",
    "aliases": [],
-   "en": "Tiara of Chanting",
+   "en": "Chanting Tiara",
    "category": "item",
    "notes": "item; ed4,ed5"
   },
@@ -19511,6 +19511,27 @@
    "en": "puppet",
    "category": "concept",
    "notes": "Lutice's image for herself."
+  },
+  {
+   "source": "海に消えた古代人",
+   "aliases": [],
+   "en": "The Ancients Lost to the Sea",
+   "category": "title",
+   "notes": "nome comum da trilogia (nomes.tsv)"
+  },
+  {
+   "source": "魔力を司る左",
+   "aliases": [],
+   "en": "Magic's Left Hand",
+   "category": "skill",
+   "notes": "nome comum da trilogia (nomes.tsv)"
+  },
+  {
+   "source": "魔防",
+   "aliases": [],
+   "en": "Resist",
+   "category": "concept",
+   "notes": "nome comum da trilogia (nomes.tsv)"
   }
  ],
  "duvidas": [

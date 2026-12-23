@@ -13477,7 +13477,7 @@
   {
    "source": "シャインブレッド",
    "aliases": [],
-   "en": "Shine Bread",
+   "en": "Shine Bullet",
    "category": "skill",
    "notes": "magia; ed4,ed5"
   },
@@ -17789,7 +17789,7 @@
   {
    "source": "リュトムパイ",
    "aliases": [],
-   "en": "Lytom Pie",
+   "en": "Rytom Pie",
    "category": "item",
    "notes": "item; ed5"
   },
@@ -18909,7 +18909,7 @@
   {
    "source": "人形の騎士・第１３巻　別れの挨拶",
    "aliases": [],
-   "en": "Puppet Knight, Vol. 13: A Parting Farewell",
+   "en": "Puppet Knight, Vol. 13: Words of Farewell",
    "category": "title",
    "notes": "livro; ed5"
   },
@@ -18965,7 +18965,7 @@
   {
    "source": "人形の騎士・第２０巻　死闘の行方",
    "aliases": [],
-   "en": "Puppet Knight, Vol. 20: Outcome of the Death Match",
+   "en": "Puppet Knight, Vol. 20: The Fight to the Finish",
    "category": "title",
    "notes": "livro; ed5"
   },
@@ -21016,7 +21016,7 @@
   {
    "source": "水法　スパッシュ",
    "aliases": [],
-   "en": "Water: Spash",
+   "en": "Water: Splash",
    "category": "skill",
    "notes": "magia; ed5"
   },
@@ -22577,7 +22577,7 @@
   {
    "source": "詠唱のティアラ",
    "aliases": [],
-   "en": "Tiara of Chanting",
+   "en": "Chanting Tiara",
    "category": "item",
    "notes": "item; ed4,ed5"
   },
@@ -23756,6 +23756,13 @@
    "en": "HF-6 Modified",
    "category": "concept",
    "notes": "ed5; invenção"
+  },
+  {
+   "source": "魔防",
+   "aliases": [],
+   "en": "Resist",
+   "category": "concept",
+   "notes": "nome comum da trilogia (nomes.tsv)"
   }
  ],
  "duvidas": [

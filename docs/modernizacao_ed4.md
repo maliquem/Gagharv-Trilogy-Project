@@ -1,5 +1,5 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), perfis (D10), Smooth motion (B5, falta ela ver), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
 Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
@@ -14,7 +14,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Vila e saída do mapa: vistas na cópia com texto trocado. Loja, campo (Sheep Road) e batalha: vistos na cópia em inglês.
 - 640x480, 16 bits (RGB565). O jogo confere os bits da área de trabalho em 0x4A20E8; a DLL responde.
 - DirectDraw vem de import normal de `DLLDV\WIN565.DLL`. `CoCreateInstance` só serve aos vídeos (AMMultiMediaStream), que a DLL substitui (seção 2.6).
-- Trava de velocidade: `Flip` espera por timeGetTime; `FrameRate` do registro em 1/256 de 1/60 s.
+- Trava de velocidade: `Flip` espera por timeGetTime; `FrameRate` do registro em 1/256 de 1/60 s. O ritmo hoje é da DLL (seção 2.13).
 - Mapa: anel de 33 x 21 blocos de 16 px (528x336), laço em 0x485360, um bloco em 0x485060.
 - Cenário além da tela: 1 bloco de 16 px em cada direção, só para rolar. Em volta da janela há moldura pintada.
 - Texto: `GetACP` do exe responde 932; sem isso o japonês sai embaralhado.
@@ -39,7 +39,8 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Personagem visto através de janela translúcida continua sprite. Letra ou ícone em cima dele também fica sem filtro nesses pontos.
 - Desconhecido = sprite, sem filtro: transições, mapa-múndi (0x490C20) e ponteiro sobre o mapa.
 - Se algum byte conferido não bater, a DLL não toca em nada (`layers_match`).
-- Com os filtros desligados, a conta dos donos não roda; ficam a cópia da área do mapa (duas por quadro) e a anotação das peças. Custo em tempo de quadro: não medido.
+- Com os filtros desligados, a conta dos donos, a cópia do mapa sem personagens e a anotação das peças não rodam (`wanted`: um filtro perguntou há menos de 1 s). Fica uma cópia da área do mapa por quadro, que o F8 usa. Custo em tempo de quadro: não medido.
+- Visto em 2026-12-23, a 1280x960: F8 com os filtros desligados; filtros ligados pelo menu com o jogo aberto e valendo ao fechar o menu, andando e no menu do jogo, com os personagens sem filtro; F8 de novo depois de desligar.
 - Imagem de fábrica: com os filtros desligados, 0 pontos diferentes da DLL anterior fora do que o próprio jogo animou entre as duas fotos; loja, fala, menus e rua em 1920x1080 e 2560x1440; em 3840x2160 a comparação da mesma cena vale só para a rua e o menu dela (a loja saiu fora de passo entre as duas DLLs). Batalha não comparada com a DLL anterior.
 - Queda sem causa provada: 0xC0000005, 2 vezes em 2026-12-22, uma delas ao abrir a loja com foto pedida no mesmo instante. Não voltou: ver a seção 2.5.
 - Ferramenta de foto: desde o commit 0be555e a foto sai na linha do desenho, e a com filtro sai com filtro (seção 2.5).
@@ -77,10 +78,15 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - F5 grava, F9 carrega; trocam-se na página "Controls". O jogo usa F1, F2, F3 e F10 (tabela de teclas em 0x1D228C0).
 - Arquivo: `SaveData\QUICK.DAT`, ao lado dos saves; o jogo nunca abre esse nome. Conteúdo: 12 bytes (marca, tamanho, soma) e o save que o próprio jogo escreve.
 - Gravar: o jogo grava em `QSV.TMP` (0x4930A0, pelo comando 0x469E20 do roteiro, que segura o erro); a DLL confere, junta a soma e troca o arquivo de uma vez.
+- O jogo não olha o erro do último pedaço, gravado no fechamento (0x40FE46): a DLL olha (sinal de erro do arquivo e resposta do fechamento) e desiste se falhou. Desiste também com menos de 1 MB livre na pasta dos saves.
 - Carregar: soma conferida, e a mesma sequência do "Load" do menu (0x430E07).
+- Antes de esvaziar o mundo, a DLL abre `QSV.TMP` (até 5 tentativas de 50 ms) e o mantém aberto até o jogo ler: `kLoad` fecha o jogo se não o abrir. Se não der, "The save could not be read" e o mundo fica como estava.
+- "No quick save yet" só quando o arquivo não existe; existe e não abre: "The quick save could not be read".
+- Selar e conferir o selo: `runtime/ed4/src/seal.h`, com autoteste (`check_seal`: inteiro, 1 byte a menos, 1 byte trocado, zeros no fim).
 - Momento seguro: a pergunta de 0x46DC8E, a mesma que aceita F1. O jogo só chega ali com o personagem solto no campo. A gravação acontece em 0x4A08E2, na linha do jogo.
 - Fora dali: "You cannot save right now" ou "You cannot load right now", e nada muda.
 - Visto: gravar, andar, carregar, gravar de novo; recusa em fala, loja, menu, batalha e título; sem arquivo; 1 byte trocado; arquivo travado; pasta que não deixa gravar. O arquivo anterior ficou intacto nas falhas.
+- Visto em 2026-12-23, com falha provocada numa DLL de teste: último pedaço cortado no F5 e no automático, e disco dado como cheio: aviso, `QUICK.DAT` anterior intacto e carregado depois. `QUICK.DAT` e `QSV.TMP` presos por outro programa: aviso, e a pessoa segue andando. Disco cheio de verdade: não testado.
 - Não visto: recusa no meio de uma cena da história e no mapa-múndi.
 
 ## 2.5 Linhas de execução e o teste da queda
@@ -134,15 +140,18 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 ## 2.7 Acelerar (D4, `may_hurry` em `runtime/ed4/src/quick.cpp`)
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta. Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
-- Volta a valer 600 ms depois da última vez que a pessoa pôde andar; um passo dura bem menos.
-- Medido pelo relógio do jogo, 3x ligado: fala 3,0x; batalha 3,0x; andar, título, saves, menu e lista de magias da batalha 1,0x.
+- Vale: batalha e fala (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
+- Batalha: [0x4E1218] diferente de 0 (posto em 0x4011ED, zerado em 0x401CC4 e 0x402297).
+- Fala: caixa em [mundo+0x3CA0], com +4 igual a 1 (aberta; 2 é a do mapa-múndi) e +0x178 diferente de 0 (há texto nela).
+- Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x (a lógica também: seção 2.13); lista de comandos da batalha, andar, menu e título 1x.
+- Fim de música: nenhum comando do jogo espera uma música acabar (as funções da DLL de som em 0x1D230A0 a 0x1D230B8 só tocam, param e mudam o volume; o comando 2A mede tempo pelo relógio). Por isso não há aqui o `performing()` do V.
 - Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
 
 ## 2.8 Salvamento automático (D9)
 - Ao trocar de mapa (0x42D9F8), assim que a pessoa pode andar. O save é o que o próprio jogo escreve, como no F5.
 - Arquivos: `SaveData\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio, da base. O jogo abre saves pelo número e não lista a pasta (lido no executável).
 - O save do jogo tem tamanho variável (8 a 20 KB); a DLL completa com zeros até 128 KB, porque a base pede tamanho fixo.
+- Se não gravar: aviso "Automatic save failed", também no registro. Com o automático desligado no menu a gravação ainda é tentada, então o aviso pode aparecer; falta a base dizer que está desligado.
 - O jogo já tem o seu: em algumas trocas de mapa grava no lugar 0. A DLL não mexe nele.
 
 ## 2.9 Foto (D12)
@@ -197,11 +206,28 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Mouse no menu do mod: setas, barra, abas e X; a roda rola a página "Dialogue", a única que rola.
 - Alt+F4: no campo, na fala, no menu do jogo, no menu do mod, no escurecimento e de 0 a 100 ms depois do F5: sempre código 0, `QUICK.DAT` inteiro, nenhum resto.
 
+## 2.13 Smooth motion e ritmo (B5, `runtime/ed4/src/motion.cpp`)
+- O jogo põe mapa e pessoas pelo relógio dele (0x42DF10: posição entre duas casas, em pontos). A opção "Frame Rate" (x1, x2, x4, Fix) diz quantas imagens faz em cada 1/60 s: [0x1D22C24] agora, [0x1D22C28] a escolhida; [0x1D22C08] e [0x1D22C09] dizem se espera a tela.
+- De fábrica ("Fix"): 60 imagens por segundo, 4 pontos por imagem, casa de 16 pontos em 67 ms.
+- "Smooth motion", na página "Game": sempre x4, 240 imagens por segundo, 1 ponto por imagem, a mesma casa em 67 ms. Desligar devolve a opção da pessoa. É do próprio jogo: nada é inventado nem misturado.
+- Desligada em Original e Light, ligada em Recommended. De fábrica: desligada.
+- O ritmo é da DLL em todos os casos: funções `Flip` (0x1D24E44) e "dá tempo?" (0x1D24E48) da tabela. Cada imagem tem a sua hora, contada da anterior. Atrasou uma inteira: a seguinte não é desenhada, e o jogo passa por ela (já era assim).
+- Se não der tempo muitas vezes (PC lento, ou o jogo acelerado), Smooth motion cai para 60 imagens por segundo e tenta de novo depois.
+- Defeito consertado: em tela cheia, x1, x2 e x4 esperavam a varredura do monitor, que a DLL responde na hora; a casa saía em 6 a 29 ms em vez de 67. Só acontecia com quem trocasse a opção.
+- Defeito consertado: com "3x", o relógio corria 3x, mas a lógica ia a 2,4x na fala e 1,2x a 1,8x na batalha, porque a espera do jogo não encurtava. Agora 3,0x na fala e 2,8x a 3,0x na batalha, com e sem Smooth motion ([mundo+0x34], contador da lógica).
+- Medido em 2026-12-23 no campo, pela memória do jogo, a 1280x960, com outras tarefas no PC. Tempo entre duas posições:
+- Ligado: 4,2 ms em média (90% entre 2,1 e 6,4), 1 ponto em 98% das mudanças no caminho reto.
+- Desligado: 16,7 ms (14,9 a 18,3); antes deste ritmo, 17,5 ms (15,0 a 20,5).
+- x1, x2 e x4 escolhidos: 16,7, 8,3 e 4,2 ms.
+- Visto: ligar e desligar no menu com o jogo aberto; fala, batalha, menu, cenas 313 a 320 seguidas; LOGO no tempo certo.
+- O comando 8E do roteiro (só na cena 313) pede "Fix" dali em diante; com Smooth motion ligado ele não vale. Nenhum defeito visto, mas o trecho exato não foi fotografado.
+- Não medido: janela visível, tela de 120 Hz ou mais, desempenho.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3) e automático (D9): feitos em 2026-12-23.
 - 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; falta a escolha da fonte por ela.
-- 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
+- 4º: mais cenário nas laterais (A4): o item mais difícil deste jogo. Smooth motion (B5): feito em 2026-12-23.
 - Tela larga: o anel de 33 x 21 blocos tem de crescer (limites em 0x485360) junto com a imagem do mapa. A moldura e o painel têm de ser reposicionados.
 - Vídeos (F3): feito em 2026-12-23.
 - Acelerar (D4), foto (D12) e tema do menu (D5): feitos em 2026-12-23; falta a aprovação do tema por ela.
@@ -221,7 +247,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | A10 | sim | neutra: 0 pontos diferentes em 1920x1080 (em 3840x2160 só a gente animada); brilho e gama mudam a imagem, em foto | baixa |
 | A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
 | A12 | sim | loja, fala, menu, formação, equipamento, itens, magias, rua, campo, batalha e início da história com 0 pontos de sprite alterados; cada filtro visto em pelo menos um tamanho; não vistos: mapa-múndi (pede um item), efeito de magia e as duas cenas com a área deslocada | alta |
-| A13 | não | a base não tem saída HDR | média |
+| A13 | não provado, falta monitor HDR | "HDR output" e "White of the game in HDR" (80 a 480 nits, de fábrica 200), na página "Colors"; desligada de fábrica e só oferecida com o HDR do Windows ligado no monitor da janela. Autoteste: preto, branco, cinza e milhares de pontos com a luz certa (erro abaixo de 0,5%); sem HDR ou desligada, nenhum ponto muda; a foto é sempre a mesma. Da base, vista só no ed3. A imagem em HDR não foi vista | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A15 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -235,7 +261,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não | falta achar a lista de posições dos objetos | alta |
+| B5 | não provado, aguarda ela | 1 ponto por imagem, 240 por segundo, na mesma velocidade de andar (seção 2.13); janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; só controle simulado (seção 2.12); falta o real | baixa |
 | C2 | não provado | título, fala, menus, loja, batalha e menu do mod percorridos com controle simulado (seção 2.12); falta o real | média |
@@ -249,19 +275,19 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D3 | sim | F5 e F9, arquivo separado, só no campo; falha e arquivo estragado vistos (seção 2.4); o automático ao trocar de área é o D9 | alta |
 | D4 | sim | seção 2.7; velocidade medida pelo relógio do jogo; música não ouvida | média |
 | D5 | sim | seção 2.10; as 8 páginas em foto em 1920x1080, 640x480, 3840x2160 e 2560x1080 (simuladas); aprovação dela pendente | média |
-| D6 | não provado | Home (menu), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
+| D6 | não provado | Home (menu; F1 não abre, é do jogo), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
-| D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
+| D8 | não, a letra maior não refaz linhas nem páginas | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo. Hoje a quebra vem pronta de `tools/ed4/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (4131 de 35673 linhas de fala, até 83% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 10 páginas pediriam uma página a mais | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
-| D10 | não | perfis não feitos | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base (`docs/modernizacao_ed3.md`, seção 2.10), em foto; passa a "Your own" ao mudar um filtro; ela ainda aprova o que cada um leva | baixa |
 | D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
 | E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.12); letra fora da página de código do Windows não testada | média |
-| E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
+| E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744) e na montagem atual nenhum comando muda de posição (comando 05): em 2026-12-23, dois saves do exe japonês (começo do jogo) abriram na montagem inglesa, com andar, entrar na casa, trocar de mapa ida e volta, automático, F5 e F9; save japonês do meio da história: não há um para testar | alta |
 | E5 | sim | código 0 no X da janela, no "Exit" do título e no Alt+F4, também durante um salvamento (seção 2.12) | baixa |
-| E6 | sim | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5) | baixa |
+| E6 | não provado, falta ver a caixa | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5); caixa em inglês para exe desconhecido, Direct3D que não abre e pasta sem escrita: da base, provocadas só no ed3 e só vistas no registro | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não | percurso em inglês por roteiro (seção 2.11): cerca de 60 mapas, lojas, hospedagens, guilda, 16 livros, mapa-múndi, batalhas com técnica, vitória, subida de nível, derrota, encerramento e créditos, sem defeito do mod; os três vídeos inteiros; falta jogar a história em ordem | alta |
 | F2 | não | saves de meio e de fim montados, gravados e carregados (seção 2.11); faltam saves de partida jogada | média |

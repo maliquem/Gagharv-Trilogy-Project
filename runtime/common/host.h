@@ -43,6 +43,7 @@ struct Game {
     // Where the automatic saves go: the folder of the saves of the game, with a \ at the end. Null: the game has none, and the menu no page
     // for them.
     std::wstring (*save_folder)() = nullptr;
+    uint16_t secondMenuKey = 0;    // opens the menu too, besides Home: VK_F1 in a game that has no use for it
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
     bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
 };
@@ -62,8 +63,10 @@ Quick quick_asked();
 // The file is written by another thread.
 void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
+bool autosave_on();                    // the player wants them: ask it before making the bytes for autosave()
 bool smooth_motion();
 void skip_frame(bool skip);            // the next one is not shown: another comes right after it
+void closing();                        // the game has begun to end: these fail when they free their things, and the player does not have to know
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game

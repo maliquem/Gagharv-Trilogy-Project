@@ -39,6 +39,20 @@ inline std::string wide_to_utf8(const std::wstring& ws) {
     return out;
 }
 
+// For what only takes the letters of the code page of Windows. A path with others gives its short name; empty: it has none.
+inline std::string ansi_path(const std::wstring& path) {
+    wchar_t brief[MAX_PATH] = {};
+    GetShortPathNameW(path.c_str(), brief, MAX_PATH);
+    for (const std::wstring& p : {path, std::wstring(brief)}) {
+        char out[MAX_PATH] = {};
+        wchar_t back[MAX_PATH] = {};
+        WideCharToMultiByte(CP_ACP, 0, p.c_str(), -1, out, MAX_PATH - 1, nullptr, nullptr);
+        MultiByteToWideChar(CP_ACP, 0, out, -1, back, MAX_PATH - 1);
+        if (p == back) return out;
+    }
+    return {};
+}
+
 // The clock of the game, in milliseconds. It may run faster for a while, and never goes back.
 struct GameClock {
     uint32_t last, shown = last;
@@ -70,30 +84,7 @@ inline uint32_t crc32_bytes(const uint8_t* data, size_t len) {
     return c ^ 0xFFFFFFFFu;
 }
 
-inline bool is_readable_memory_range(const void* ptr, size_t bytes) {
-    if (!ptr || bytes == 0u) return false;
-    const uintptr_t start = reinterpret_cast<uintptr_t>(ptr);
-    size_t pos = 0;
-    while (pos < bytes) {
-        MEMORY_BASIC_INFORMATION mbi{};
-        if (VirtualQuery(reinterpret_cast<const void*>(start + pos), &mbi, sizeof(mbi)) == 0 ||
-            mbi.State != MEM_COMMIT) {
-            return false;
-        }
-        const DWORD prot = mbi.Protect & 0xFFu;
-        const bool readable = (prot == PAGE_READONLY || prot == PAGE_READWRITE || prot == PAGE_WRITECOPY ||
-                               prot == PAGE_EXECUTE_READ || prot == PAGE_EXECUTE_READWRITE || prot == PAGE_EXECUTE_WRITECOPY);
-        if (!readable || (mbi.Protect & PAGE_GUARD) != 0) {
-            return false;
-        }
-        const uintptr_t regionEnd = reinterpret_cast<uintptr_t>(mbi.BaseAddress) + mbi.RegionSize;
-        const size_t avail = static_cast<size_t>(regionEnd - (start + pos));
-        pos += std::min(bytes - pos, avail);
-    }
-    return true;
-}
-
-inline std::atomic<bool> g_gameQuitting{false}; // set when the game posts WM_QUIT
+inline std::atomic<bool> g_gameQuitting{false}; // see closing() in host.h
 
 class RuntimeLogger {
 public:
@@ -102,16 +93,15 @@ public:
         return *inst;
     }
 
-    void set_log_path(const std::wstring& path) {
+    bool set_log_path(const std::wstring& path) { // false: it cannot be written there
         std::lock_guard<std::mutex> lk(m_mutex);
         m_path = path;
         const size_t copyLen = std::min(path.size(), std::size(s_crashLogPath) - 1u);
         std::wmemcpy(s_crashLogPath, path.data(), copyLen);
         s_crashLogPath[copyLen] = L'\0';
-        if (!m_path.empty()) {
-            if (MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING)) keep_crash(path); // what went wrong last time
-            std::ofstream ofs(m_path.c_str(), std::ios::binary | std::ios::trunc);
-        }
+        if (m_path.empty()) return false;
+        if (MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING)) keep_crash(path); // what went wrong last time
+        return std::ofstream(m_path.c_str(), std::ios::binary | std::ios::trunc).good();
     }
 
     void logf(const char* fmt, ...) {
@@ -128,6 +118,8 @@ public:
             ofs << "[gag] " << buf << "\n";
         }
     }
+
+    const std::wstring& log_path() const { return m_path; }
 
     void install_crash_logger() {
         static std::atomic<bool> s_installed{false};
@@ -161,10 +153,8 @@ public:
                 std::snprintf(modName, sizeof(modName), "%s", base);
             }
         }
-        int len = 0;
-#if defined(_M_IX86)
         const CONTEXT* c = ep->ContextRecord;
-        len = std::snprintf(
+        const int len = std::snprintf(
             line, sizeof(line),
             "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX "
             "EAX=%08lX EBX=%08lX ECX=%08lX EDX=%08lX ESI=%08lX EDI=%08lX EBP=%08lX ESP=%08lX EIP=%08lX\r\n",
@@ -179,36 +169,10 @@ public:
             c ? static_cast<unsigned long>(c->Ebp) : 0ul,
             c ? static_cast<unsigned long>(c->Esp) : 0ul,
             c ? static_cast<unsigned long>(c->Eip) : 0ul);
-#elif defined(_M_X64)
-        const CONTEXT* c = ep->ContextRecord;
-        len = std::snprintf(
-            line, sizeof(line),
-            "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX "
-            "RAX=%016llX RBX=%016llX RCX=%016llX RDX=%016llX RSI=%016llX RDI=%016llX RBP=%016llX RSP=%016llX RIP=%016llX\r\n",
-            static_cast<unsigned long>(ep->ExceptionRecord->ExceptionCode), faultAddr, modName,
-            static_cast<unsigned long>(rva),
-            c ? static_cast<unsigned long long>(c->Rax) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rbx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rcx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rdx) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rsi) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rdi) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rbp) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rsp) : 0ull,
-            c ? static_cast<unsigned long long>(c->Rip) : 0ull);
-#else
-        len = std::snprintf(
-            line, sizeof(line),
-            "[gag] UNHANDLED EXCEPTION code=0x%08lX addr=%p mod=%s+0x%08lX\r\n",
-            static_cast<unsigned long>(ep->ExceptionRecord->ExceptionCode), faultAddr, modName,
-            static_cast<unsigned long>(rva));
-#endif
         if (len > 0) {
             DWORD written = 0;
             WriteFile(h, line, static_cast<DWORD>(std::min<int>(len, static_cast<int>(sizeof(line) - 1))), &written, nullptr);
-#if defined(_M_IX86)
             write_stack(h, c ? reinterpret_cast<const uint32_t*>(c->Esp) : nullptr, reinterpret_cast<const uint32_t*>(reinterpret_cast<const NT_TIB*>(NtCurrentTeb())->StackBase));
-#endif
             FlushFileBuffers(h);
         }
         CloseHandle(h);
@@ -288,24 +252,5 @@ private:
     std::mutex m_mutex;
     std::wstring m_path;
 };
-
-#if defined(_MSC_VER)
-inline bool call_seh_thunk(void (*thunk)(void*), void* ctx) {
-    __try {
-        thunk(ctx);
-        return true;
-    } __except (EXCEPTION_EXECUTE_HANDLER) {
-        return false;
-    }
-}
-
-template <typename Fn>
-inline bool run_seh(Fn&& fn) {
-    auto thunk = [](void* ctx) {
-        (*static_cast<Fn*>(ctx))();
-    };
-    return call_seh_thunk(thunk, &fn);
-}
-#endif
 
 } // namespace gag
