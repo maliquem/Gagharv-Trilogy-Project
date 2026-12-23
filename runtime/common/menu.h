@@ -38,6 +38,7 @@ public:
     bool on_mouse_button(uint16_t vk, int x, int y);
 
     const std::vector<uint32_t>& render();   // BGRA, opaque text on a slightly transparent card
+    const std::vector<uint32_t>& render_note(const std::wstring& s, SIZE& size); // one short line on a card of its own; the menu is closed
     RECT card() const { return m_card; }
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 

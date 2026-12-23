@@ -464,6 +464,41 @@ HCURSOR Menu::pointer() {
     return m_pointer ? m_pointer : LoadCursorW(nullptr, reinterpret_cast<LPCWSTR>(IDC_ARROW));
 }
 
+const std::vector<uint32_t>& Menu::render_note(const std::wstring& s, SIZE& size) {
+    const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
+    const HDC dc = CreateCompatibleDC(nullptr);
+    const HFONT font = CreateFontW(-std::max(px(17 * m_look.letter), 11), 0, 0, 0, m_look.weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_SWISS, m_look.font);
+    const HGDIOBJ oldFont = SelectObject(dc, font);
+    GetTextExtentPoint32W(dc, s.c_str(), static_cast<int>(s.size()), &size);
+    size.cx += px(36);
+    size.cy += px(16);
+    BITMAPINFO bi{};
+    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), size.cx, -size.cy, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
+    void* bits = nullptr;
+    m_pixels.clear();
+    if (const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0)) {
+        const HGDIOBJ oldBmp = SelectObject(dc, bmp);
+        RECT all{0, 0, size.cx, size.cy};
+        SetDCBrushColor(dc, m_look.back);
+        FillRect(dc, &all, static_cast<HBRUSH>(GetStockObject(DC_BRUSH)));
+        SetDCBrushColor(dc, m_look.lineChosen);
+        FrameRect(dc, &all, static_cast<HBRUSH>(GetStockObject(DC_BRUSH)));
+        SetBkMode(dc, TRANSPARENT);
+        SetTextColor(dc, m_look.text);
+        DrawTextW(dc, s.c_str(), -1, &all, DT_CENTER | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX);
+        GdiFlush();
+        const auto* points = static_cast<const uint32_t*>(bits);
+        m_pixels.assign(points, points + size.cx * size.cy);
+        for (uint32_t& p : m_pixels) p |= 0xFF000000u;
+        SelectObject(dc, oldBmp);
+        DeleteObject(bmp);
+    }
+    SelectObject(dc, oldFont);
+    DeleteObject(font);
+    DeleteDC(dc);
+    return m_pixels;
+}
+
 const std::vector<uint32_t>& Menu::render() {
     const int w = m_card.right - m_card.left, h = m_card.bottom - m_card.top;
     const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };

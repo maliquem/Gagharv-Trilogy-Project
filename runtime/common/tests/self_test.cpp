@@ -11,6 +11,9 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <filesystem>
+#include <fstream>
+#include <iterator>
 #include <string>
 #include <vector>
 
@@ -134,6 +137,25 @@ void check_text_presence() {
     CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
 }
 
+// The new file takes the place of the old one whole, or the old one stays as it was.
+void check_replacing(const std::wstring& folder) {
+    const std::wstring path = folder + L"\\save.dat", temp = path + L".tmp";
+    const auto now = [&] {
+        std::ifstream in(std::filesystem::path(path), std::ios::binary);
+        return std::string(std::istreambuf_iterator<char>(in), {});
+    };
+    const auto put = [&](const std::string& s) { return replace_file(path, s.data(), s.size()); };
+    CHECK(put(std::string(2560, 'a')) && now() == std::string(2560, 'a'));
+    CHECK(put("short") && now() == "short" && GetFileAttributesW(temp.c_str()) == INVALID_FILE_ATTRIBUTES);
+    CreateDirectoryW(temp.c_str(), nullptr); // the new file cannot be made
+    CHECK(!put("lost") && now() == "short");
+    RemoveDirectoryW(temp.c_str());
+    const HANDLE busy = CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr); // it is made, and cannot take the place
+    CHECK(!put("lost") && now() == "short" && GetFileAttributesW(temp.c_str()) == INVALID_FILE_ATTRIBUTES);
+    CloseHandle(busy);
+    DeleteFileW(path.c_str());
+}
+
 int main() {
     std::vector<uint32_t> shown;
     int frames = 0;
@@ -204,6 +226,7 @@ int main() {
     CHECK(disc::OpenFile((root + "file.dat").c_str(), GENERIC_WRITE, 0, nullptr, OPEN_EXISTING, 0, nullptr) == INVALID_HANDLE_VALUE);
     CHECK(disc::real_path("C:\\x.dat") == L"C:\\x.dat");
     DeleteFileW((folder + L"\\file.dat").c_str());
+    check_replacing(folder);
     RemoveDirectoryW(folder.c_str());
 
     Config c;

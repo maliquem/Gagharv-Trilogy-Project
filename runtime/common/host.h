@@ -25,6 +25,12 @@ struct Game {
 };
 extern const Game kGame;
 
+// Quick save and quick load. A game has them when its actions.h has "quick_save" and "quick_load", and it calls quick_asked() wherever
+// both are safe: the answer is what the player has just asked for, once. Asked anywhere else, the player reads that it cannot be done now.
+enum class Quick { None, Save, Load };
+Quick quick_asked();
+void show_notice(const wchar_t* text); // a short line over the picture, for a moment
+
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game
 
 } // namespace gag

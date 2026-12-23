@@ -102,14 +102,21 @@ Config load_config(const std::wstring& path) {
     return parse_config({std::istreambuf_iterator<char>(in), {}});
 }
 
-bool save_config(const std::wstring& path, const Config& cfg) {
+bool replace_file(const std::wstring& path, const void* data, size_t size) {
     const std::wstring temp = path + L".tmp";
-    {
-        std::ofstream out(std::filesystem::path(temp), std::ios::binary | std::ios::trunc);
-        out << config_text(cfg);
-        if (!out.flush()) return false;
-    }
-    return MoveFileExW(temp.c_str(), path.c_str(), MOVEFILE_REPLACE_EXISTING) != 0;
+    const HANDLE f = CreateFileW(temp.c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (f == INVALID_HANDLE_VALUE) return false;
+    DWORD done = 0;
+    const bool written = WriteFile(f, data, static_cast<DWORD>(size), &done, nullptr) && done == size && FlushFileBuffers(f);
+    CloseHandle(f);
+    if (written && MoveFileExW(temp.c_str(), path.c_str(), MOVEFILE_REPLACE_EXISTING | MOVEFILE_WRITE_THROUGH)) return true;
+    DeleteFileW(temp.c_str());
+    return false;
+}
+
+bool save_config(const std::wstring& path, const Config& cfg) {
+    const std::string text = config_text(cfg);
+    return replace_file(path, text.data(), text.size());
 }
 
 } // namespace gag

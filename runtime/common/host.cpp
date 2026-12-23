@@ -25,6 +25,7 @@
 #include <cstring>
 #include <mutex>
 #include <string>
+#include <string_view>
 #include <tuple>
 #include <utility>
 #include <vector>
@@ -34,6 +35,7 @@ namespace {
 
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
@@ -195,6 +197,28 @@ void set_key(WPARAM wp, LPARAM lp, bool down) {
     g_dik.set(static_cast<uint8_t>((lp >> 16 & 0x7F) | (lp & (1 << 24) ? 0x80 : 0)), down);
 }
 
+constexpr int quick_key(std::string_view id) {
+    for (const auto& a : kActions) if (id == a.id) return a.origVk;
+    return 0;
+}
+constexpr int kQuickKeys[] = {0, quick_key("quick_save"), quick_key("quick_load")}; // by Quick
+constexpr ULONGLONG kQuickMs = 500;   // a step to the next square ends well before this
+Quick g_quick = Quick::None;
+ULONGLONG g_quickSince = 0;
+
+void watch_quick() {
+    static bool was[std::size(kQuickKeys)];
+    for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
+        const bool now = kQuickKeys[q] && !g_menu.is_open() && action_down(kQuickKeys[q]);
+        if (now && !was[q]) {
+            g_quick = static_cast<Quick>(q);
+            g_quickSince = GetTickCount64();
+            SetTimer(g_hwnd, kQuickTimer, kQuickMs, nullptr);
+        }
+        was[q] = now;
+    }
+}
+
 void move_pointer(int x, int y) {
     g_mouseX = std::clamp(x, 0, kW - 1);
     g_mouseY = std::clamp(y, 0, kH - 1);
@@ -217,6 +241,7 @@ DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
 }
 
 void poll_pad() {
+    watch_quick();
     static const bool active = [] {
         if (g_headless && !GetEnvironmentVariableA("GAG_PAD", nullptr, 0)) return false;
         if (g_headless) g_pad.set_get_state_fn_for_tests(&Test_GetPad);
@@ -461,8 +486,18 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                 return 0;
             }
             if (first) set_key(wp, lp, true);
+            watch_quick();
             break;
         }
+        case WM_TIMER:
+            if (wp != kQuickTimer && wp != kNoticeTimer) break;
+            KillTimer(hwnd, wp);
+            if (wp == kNoticeTimer) {
+                if (!g_menu.is_open()) refresh_menu();
+            } else if (const Quick q = std::exchange(g_quick, Quick::None); q != Quick::None) {
+                show_notice(q == Quick::Save ? L"You cannot save right now" : L"You cannot load right now");
+            }
+            return 0;
         case WM_KEYUP:
         case WM_SYSKEYUP:
             set_key(wp, lp, false);
@@ -736,6 +771,23 @@ void install_runtime_hooks(HMODULE selfDll) {
     kGame.install();
     g_menu.set_features(kGame.owners != nullptr, kGame.text != nullptr);
     hook_imports(g_code);
+}
+
+Quick quick_asked() {
+    return GetTickCount64() - g_quickSince <= kQuickMs ? std::exchange(g_quick, Quick::None) : Quick::None; // too late: the player reads that it was not done
+}
+
+void show_notice(const wchar_t* text) {
+    RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());
+    if (!g_presenting || g_menu.is_open()) return;
+    size_menu();
+    SIZE size{};
+    const auto& pixels = g_menu.render_note(text, size);
+    if (pixels.empty()) return;
+    const auto [left, top, right, bottom] = g_menu.card();
+    g_presenter.set_menu(&pixels, (left + right - size.cx) / 2, std::max<int>(8, (top + bottom) / 40), size.cx, size.cy);
+    g_presenter.draw();
+    SetTimer(g_hwnd, kNoticeTimer, 2000, nullptr);
 }
 
 DirectDrawCallbacks get_ddraw_callbacks() {

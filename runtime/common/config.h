@@ -37,6 +37,7 @@ struct Config {
 Config parse_config(const std::string& text);
 std::string config_text(const Config& cfg);
 Config load_config(const std::wstring& path);
+bool replace_file(const std::wstring& path, const void* data, size_t size); // whole or not at all: the old file stays if anything fails
 bool save_config(const std::wstring& path, const Config& cfg);
 
 } // namespace gag
