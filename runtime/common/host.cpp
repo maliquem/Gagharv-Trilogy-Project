@@ -779,9 +779,9 @@ HMODULE WINAPI Hook_LoadLibraryA(LPCSTR name) {
     file = file ? file + 1 : name;
     if (file && _stricmp(file, "fsetup.dll") == 0) return g_self;
     const HMODULE m = LoadLibraryA(name);
-    char path[MAX_PATH] = {};
-    const std::string dir = m && GetModuleFileNameA(m, path, sizeof(path)) ? wide_to_utf8(g_dirW) + "\\" : "";
-    if (m != g_self && !dir.empty() && _strnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
+    wchar_t path[MAX_PATH] = {};
+    const std::wstring dir = g_dirW + L"\\";
+    if (m && m != g_self && GetModuleFileNameW(m, path, MAX_PATH) && _wcsnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
     return m;
 }
 
