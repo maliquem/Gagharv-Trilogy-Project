@@ -327,12 +327,12 @@ x_sistema_011	{x12}Bad data. Cannot load.{x17}
 x_sistema_012	{x12}Disk write failed.{x17}
 x_sistema_013	{x12}Not enough disk space.{x17}
 x_sistema_014	It seems the game crashed.{N}Resume?
-x_status01_001	Magic Def
+x_status01_001	Resist
 x_status01_002	Magic
 x_status01_003	Wisdom
 x_status01_004	Speed
 x_status01_005	Luck
-x_status01_006	Defense
+x_status01_006	Guard
 x_status01_007	Attack
 x_status01_008	None
 x_status01_009	%cMagic:
@@ -365,18 +365,18 @@ x_status01_035	Remove Item
 x_status01_036	Remove Armor
 x_status01_037	Remove Weapon
 x_status01_038	%s leveled up!
-x_status01_039	Magic Def  +%2d%c
+x_status01_039	Resist     +%2d%c
 x_status01_040	Wisdom     +%2d%c
 x_status02_001	Speed      +%2d%c
 x_status02_002	Luck       +%2d%c
-x_status02_003	Defense    +%2d%c
+x_status02_003	Guard      +%2d%c
 x_status02_004	Level       %2d%c
 x_status02_005	Magic      ---%c
 x_status02_006	Attack     +%2d%c
 x_status02_007	Magic      +%2d%c
 x_status02_008	Attack     ---%c
 x_status02_009	%cBattle EXP earned%c%c
-x_status02_010	%cSpoils%c     %cLapica %5d Goa
+x_status02_010	%cSpoils%c     %cLapica %5d goa
 x_status02_011	Magic    ---{N}
 x_status02_012	Attack    ---{N}
 x_status02_013	Next
