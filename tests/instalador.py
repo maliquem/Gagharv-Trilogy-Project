@@ -310,6 +310,12 @@ def disco(clean):
     setup("/remove", "/game", GAME, where=NEW)
     assert not list(NEW.rglob("*")), list(NEW.rglob("*"))[:5]
     say("pasta nova, encerrado no meio da cópia: Remover deixa a pasta vazia")
+    stop("disc", "/install", "/game", GAME, "/disc", ISO, where=NEW)
+    (NEW / "README.txt").mkdir()                                                    # a troca falha no meio
+    text = setup("/install", "/game", GAME, "/disc", ISO, ok=False, where=NEW)
+    (NEW / "README.txt").rmdir()
+    assert "como era antes" in text and not list(NEW.rglob("*")), (text, list(NEW.rglob("*"))[:5])
+    say("pasta nova, retomada que falha: a pasta volta a ficar vazia. " + text)
     stop("copy", "/install", "/game", GAME, "/disc", ISO, where=NEW)
     assert "não está instalado" in setup("/install", "/game", GAME, ok=False, where=NEW)
     stop("disc", "/install", "/game", GAME, "/disc", ISO, where=NEW)

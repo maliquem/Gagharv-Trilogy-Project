@@ -615,8 +615,9 @@ class Game
                 if (j.All.RemoveAll(x => x.Kind == 'X' && !File.Exists(Files.At(dir, x.Path))) > 0) j.Write();     // o jogo segue como estava, só sem o dado do disco
                 throw;
             }
-            Undo(dir, new Journal(dir));
-            throw new PatchError(first ? "undone" : "reverted", Reason(e));
+            var plan = new Journal(dir);
+            Undo(dir, plan);
+            throw new PatchError(first || plan.Of("B").Any() ? "undone" : "reverted", Reason(e));       // B: o jogo inteiro veio do disco, e a pasta volta a ficar vazia
         }
         if (!HasDisc(dir)) Notes.Add(T.S("stilldvd"));
         if (!Opens(dir)) Notes.Add(T.S("letters"));
