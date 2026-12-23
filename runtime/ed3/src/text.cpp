@@ -37,6 +37,7 @@ constexpr uint32_t kText = 0x429350;                     // a whole text, with i
 constexpr uint32_t kLetter = 0x429AF0, kLetterCalls[] = {0x429421, 0x4294A5}, kSpokenCall = 0x42CF46; // one letter: of a text; of what is said, which shows bit by bit
 constexpr uint32_t kDigit = 0x4292F0, kDigitCalls[] = {0x42951E, 0x429579, 0x4295D4, 0x429633, 0x429693, 0x4296F0, 0x4297EB, 0x429853};
 constexpr uint32_t kNumber = 0x429970, kNumberText = 0x429A40, kNumberCall = 0x429899; // digits of a number; writes them
+constexpr uint32_t kMapBox = 0x425510, kMapBoxCall = 0x4256E8;
 struct { uint32_t call; Align align; } constexpr kTexts[] = {
     {0x41F211, Align::Flow}, {0x425710, Align::Columns}, {0x4265D2, Align::Columns}, {0x4268F2, Align::Columns}, {0x427685, Align::Columns}, {0x427718, Align::Columns}, {0x428D05, Align::Columns},
     {0x42CE63, Align::Flow}, {0x42D0A0, Align::Flow}, {0x42D185, Align::Flow},                                 // inside what is said; the name of who says it
@@ -173,13 +174,18 @@ uint8_t* __fastcall draw_inserted(Pen* pen, void*, uint8_t* to, int pitch, const
     return draw_text<Align::Flow, false>(pen, nullptr, to, pitch, text, more);
 }
 
+// The box of a name in the map of the world is made of pieces of two letters: with an odd number of them, one piece was missing.
+void __cdecl draw_map_box(uint8_t* to, int pitch, const uint8_t* pieces, int letters) {
+    fn<void(__cdecl*)(uint8_t*, int, const uint8_t*, int)>(kMapBox)(to, pitch, pieces, letters + letters % 2);
+}
+
 } // namespace
 
 bool text_matches() {
     for (const auto& t : kTexts) if (!is_call(t.call, kText)) return false;
     for (const uint32_t call : kLetterCalls) if (!is_call(call, kLetter)) return false;
     for (const uint32_t call : kDigitCalls) if (!is_call(call, kDigit)) return false;
-    return is_call(kSpokenCall, kLetter) && is_call(kNumberCall, kNumberText) && has_bytes(kNumber, {0x83, 0xEC, 0x10, 0x33, 0xC0}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x10, 0x56, 0x57}) && has_bytes(kLetter, {0x51, 0x53, 0x55, 0x8B, 0x69, 0x08}) && has_bytes(kDigit, {0x53, 0x55, 0x56, 0x57, 0x8B, 0x7C});
+    return is_call(kSpokenCall, kLetter) && is_call(kMapBoxCall, kMapBox) && has_bytes(kMapBox, {0x53, 0x8B, 0x5C, 0x24, 0x08, 0x56}) && is_call(kNumberCall, kNumberText) && has_bytes(kNumber, {0x83, 0xEC, 0x10, 0x33, 0xC0}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x10, 0x56, 0x57}) && has_bytes(kLetter, {0x51, 0x53, 0x55, 0x8B, 0x69, 0x08}) && has_bytes(kDigit, {0x53, 0x55, 0x56, 0x57, 0x8B, 0x7C});
 }
 
 void watch_text() {
@@ -194,6 +200,7 @@ void watch_text() {
     for (const uint32_t call : kDigitCalls) patch_call(call, draw_digit);
     patch_call(kNumberCall, draw_number);
     patch_call(kSpokenCall, draw_spoken);
+    patch_call(kMapBoxCall, draw_map_box);
 }
 
 // A few letters in one sprite, which ends at their base line. Never wider than `most`: they get narrower.
@@ -242,24 +249,28 @@ void draw_labels(uint32_t* frame, float scale, const hd::Look& look, std::vector
     constexpr float kEm = 0.74f, kLeft = 1;              // as tall as in the picture; a little to the left, for the period to show before three digits
     static std::shared_ptr<hd::Sprite> made[std::size(kLabels)];
     static std::pair<float, hd::Look> madeFor;
+    static std::vector<bool> inks[std::size(kPeople)][std::size(kLabels)]; // kept: the map of the world takes the place of the picture
     const uint8_t* const picture = var<uint8_t*>(0x4B2488);
-    if (!picture) return;
     if (madeFor != std::pair{scale, look}) {
         madeFor = {scale, look};
         for (auto& m : made) m = nullptr;
     }
-    for (const int person : kPeople) for (size_t i = 0; i < std::size(kLabels); ++i) {
+    for (size_t person = 0; person < std::size(kPeople); ++person) for (size_t i = 0; i < std::size(kLabels); ++i) {
         const Label& l = kLabels[i];
-        const int left = person + l.x, first = l.y * 640 + left;
-        const uint8_t ink = picture[first];
+        const int left = kPeople[person] + l.x, first = l.y * 640 + left;
         const uint32_t color = frame[first];
         const auto each = [&](auto use) { for (int y = 0; y < kH; ++y) for (int x = 0; x < l.w; ++x) use(first + y * 640 + x); };
-        bool there = picture[first - 640] != ink;        // or it is not a letter
-        each([&](int p) { there = there && (picture[p] == ink) == (frame[p] == color); });
-        if (!there) continue;                            // nobody there, or something is over it
+        std::vector<bool> seen, drawn;
+        each([&](int p) { seen.push_back(frame[p] == color); });
+        std::vector<bool>& ink = inks[person][i];
+        if (ink.empty() && picture && picture[first - 640] != picture[first]) { // or it is not a letter
+            each([&](int p) { drawn.push_back(picture[p] == picture[first]); });
+            if (drawn == seen) ink = seen;
+        }
+        if (ink != seen || frame[first - 640] == color) continue; // nobody there, or something is over it
         if (!made[i]) made[i] = line_sprite(l.text, look.face, look.em * kEm * scale, static_cast<int>(l.w * scale));
         if (!made[i]) return;
-        each([&](int p) { if (picture[p] == ink) frame[p] = frame[p - 640]; }); // lines run down this picture
+        each([&](int p) { if (frame[p] == color) frame[p] = frame[p - 640]; }); // lines run down this picture
         out.push_back({made[i], static_cast<int>(std::lround((left - kLeft) * scale)), 0, color});
         out.back().y = static_cast<int>(std::lround((l.y + kH) * scale)) - out.back().sprite->h;
     }
