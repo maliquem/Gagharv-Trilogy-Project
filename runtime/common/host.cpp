@@ -34,14 +34,18 @@ namespace gag {
 namespace {
 
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
+constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
-constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702;
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
 Config g_cfg;
 Menu g_menu(g_cfg);
 Presenter g_presenter(g_cfg);
+// The games may draw in one thread and get the messages of the window in another; the menu and the picture belong to both. Never
+// held while the window changes size: it answers in its own thread.
+std::recursive_mutex g_screen;
 bool g_presenting = false;
 bool g_isHost = false;
 HMODULE g_self = nullptr;
@@ -57,6 +61,7 @@ const bool g_hidden = g_headless && !GetEnvironmentVariableA("GAG_WINDOW", nullp
 int g_testW = 0, g_testH = 0;
 std::vector<uint32_t> g_lastFrame;
 int g_shotCount = 0;
+bool g_shotAsked = false;
 
 gag_common::XInputGamepad g_pad;
 std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
@@ -107,7 +112,10 @@ void ensure_config() {
 
 // ---------------------------------------------------------------- window
 
+void start_timer(UINT_PTR which, UINT ms) { PostMessageA(g_hwnd, WM_GAG_TIMER, which, ms); } // only the thread of the window can
+
 void size_menu() {
+    const std::lock_guard lock(g_screen);
     const RealPixels real;
     RECT client{0, 0, g_testW, g_testH};
     if (!g_testW) GetClientRect(g_hwnd, &client);
@@ -130,15 +138,21 @@ void ensure_presenter() {
 
 void refresh_menu() {
     if (!g_presenting) return;
+    const std::lock_guard lock(g_screen);
     const RECT c = g_menu.card();
     g_presenter.set_menu(g_menu.is_open() ? &g_menu.render() : nullptr, c.left, c.top, c.right - c.left, c.bottom - c.top);
     g_presenter.draw();
 }
 
 template <typename Input> void use_menu(Input input) {
+    std::unique_lock lock(g_screen);
     const auto before = std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH};
     if (input()) {
-        if (before != std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH}) apply_window();
+        if (before != std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH}) {
+            lock.unlock();
+            apply_window();
+            lock.lock();
+        }
         save_config(ini_path(), g_cfg);
     }
     refresh_menu();
@@ -150,6 +164,7 @@ void release_keys() {
 }
 
 void toggle_menu() {
+    const std::lock_guard lock(g_screen);
     size_menu();
     g_menu.toggle();
     release_keys();
@@ -207,13 +222,14 @@ Quick g_quick = Quick::None;
 ULONGLONG g_quickSince = 0;
 
 void watch_quick() {
+    const std::lock_guard lock(g_screen);
     static bool was[std::size(kQuickKeys)];
     for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
         const bool now = kQuickKeys[q] && !g_menu.is_open() && action_down(kQuickKeys[q]);
         if (now && !was[q]) {
             g_quick = static_cast<Quick>(q);
             g_quickSince = GetTickCount64();
-            SetTimer(g_hwnd, kQuickTimer, kQuickMs, nullptr);
+            start_timer(kQuickTimer, kQuickMs);
         }
         was[q] = now;
     }
@@ -344,7 +360,7 @@ BOOL WINAPI Hook_SetCursorPos(int x, int y) {
     move_pointer(x, y);
     if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
     const RealPixels real;
-    const Placement p = g_presenter.placement();
+    const Placement p = [] { const std::lock_guard lock(g_screen); return g_presenter.placement(); }();
     POINT at{std::lround(p.x + (g_mouseX + 0.5f - p.srcX) * p.w / p.srcW), std::lround(p.y + (g_mouseY + 0.5f) * p.h / kH)};
     g_clientX = at.x; // the move it causes is not hers
     g_clientY = at.y;
@@ -390,6 +406,7 @@ void paint_layers(const uint32_t* bgra, const uint8_t* owner, const uint32_t* sc
 }
 
 void save_shot() {
+    g_shotAsked = false;
     const std::string dir = wide_to_utf8(env_text(L"GAG_SHOT_DIR"));
     if (g_lastFrame.empty() || dir.empty()) return;
     write_bgra8_png(dir + "\\raw.png", kW, kH, reinterpret_cast<const uint8_t*>(g_lastFrame.data())); // what the game drew, to compare
@@ -425,6 +442,7 @@ void on_mouse(UINT msg, WPARAM wp, int mx, int my) {
     if (mx != g_clientX || my != g_clientY) { // Windows also sends moves when nothing moved
         g_clientX = mx;
         g_clientY = my;
+        const std::lock_guard lock(g_screen);
         const POINT at = g_presenting ? to_picture(g_presenter.placement(), mx, my) : POINT{mx, my};
         move_pointer(at.x, at.y);
     }
@@ -433,7 +451,13 @@ void on_mouse(UINT msg, WPARAM wp, int mx, int my) {
 
 LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
-        case WM_GAG_SHOT: save_shot(); return 0;
+        case WM_GAG_SHOT: { // the next frame saves it, or the timer when the game stands still
+            const std::lock_guard lock(g_screen);
+            g_shotAsked = true;
+            SetTimer(hwnd, kShotTimer, 700, nullptr);
+            return 0;
+        }
+        case WM_GAG_TIMER: SetTimer(hwnd, wp, static_cast<UINT>(lp), nullptr); return 0;
         case WM_ERASEBKGND: return 1;
         case WM_SETCURSOR:
             if (LOWORD(lp) != HTCLIENT) return DefWindowProcA(hwnd, msg, wp, lp);
@@ -441,9 +465,12 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             return TRUE;
         case WM_SIZE:
             if (g_hidden || wp == SIZE_MINIMIZED || !LOWORD(lp) || !HIWORD(lp)) return 0;
-            size_menu();
-            if (g_presenting) g_presenter.resize(LOWORD(lp), HIWORD(lp));
-            if (g_menu.is_open()) refresh_menu();
+            {
+                const std::lock_guard lock(g_screen);
+                size_menu();
+                if (g_presenting) g_presenter.resize(LOWORD(lp), HIWORD(lp));
+                if (g_menu.is_open()) refresh_menu();
+            }
             return 0;
         case WM_CLOSE:
             if (!g_headless && !ask_to_quit()) return 0;
@@ -489,15 +516,19 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             watch_quick();
             break;
         }
-        case WM_TIMER:
-            if (wp != kQuickTimer && wp != kNoticeTimer) break;
+        case WM_TIMER: {
+            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer) break;
             KillTimer(hwnd, wp);
-            if (wp == kNoticeTimer) {
+            const std::lock_guard lock(g_screen);
+            if (wp == kShotTimer) {
+                if (g_shotAsked) save_shot();
+            } else if (wp == kNoticeTimer) {
                 if (!g_menu.is_open()) refresh_menu();
             } else if (const Quick q = std::exchange(g_quick, Quick::None); q != Quick::None) {
                 show_notice(q == Quick::Save ? L"You cannot save right now" : L"You cannot load right now");
             }
             return 0;
+        }
         case WM_KEYUP:
         case WM_SYSKEYUP:
             set_key(wp, lp, false);
@@ -774,11 +805,13 @@ void install_runtime_hooks(HMODULE selfDll) {
 }
 
 Quick quick_asked() {
+    const std::lock_guard lock(g_screen);
     return GetTickCount64() - g_quickSince <= kQuickMs ? std::exchange(g_quick, Quick::None) : Quick::None; // too late: the player reads that it was not done
 }
 
 void show_notice(const wchar_t* text) {
     RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());
+    const std::lock_guard lock(g_screen);
     if (!g_presenting || g_menu.is_open()) return;
     size_menu();
     SIZE size{};
@@ -787,7 +820,30 @@ void show_notice(const wchar_t* text) {
     const auto [left, top, right, bottom] = g_menu.card();
     g_presenter.set_menu(&pixels, (left + right - size.cx) / 2, std::max<int>(8, (top + bottom) / 40), size.cx, size.cy);
     g_presenter.draw();
-    SetTimer(g_hwnd, kNoticeTimer, 2000, nullptr);
+    start_timer(kNoticeTimer, 2000);
+}
+
+static void show_frame(const uint32_t* bgra) {
+    if (g_headless) g_lastFrame.assign(bgra, bgra + kW * kH);
+    if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
+        static uint8_t owner[kW * kH];
+        static uint32_t scenery[kW * kH];
+        const bool known = kGame.owners(owner, scenery);
+        if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
+        if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
+    }
+    if (!g_presenting) return;
+    if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
+    static std::vector<uint32_t> frame;
+    static std::vector<uint8_t> hidden;
+    frame.assign(bgra, bgra + kW * kH);
+    hd::Look look = *kGame.text;
+    look.face = utf8_to_wstring(g_cfg.textFont);
+    look.baseline += (g_cfg.textSize - 1) * look.em * 0.35f; // grows up and down
+    look.em *= g_cfg.textSize;
+    hd::set_look(look);
+    auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
+    g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
 }
 
 DirectDrawCallbacks get_ddraw_callbacks() {
@@ -796,26 +852,9 @@ DirectDrawCallbacks get_ddraw_callbacks() {
     cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
-        if (g_headless) g_lastFrame.assign(bgra, bgra + kW * kH);
-        if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
-            static uint8_t owner[kW * kH];
-            static uint32_t scenery[kW * kH];
-            const bool known = kGame.owners(owner, scenery);
-            if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
-            if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
-        }
-        if (!g_presenting) return;
-        if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
-        static std::vector<uint32_t> frame;
-        static std::vector<uint8_t> hidden;
-        frame.assign(bgra, bgra + kW * kH);
-        hd::Look look = *kGame.text;
-        look.face = utf8_to_wstring(g_cfg.textFont);
-        look.baseline += (g_cfg.textSize - 1) * look.em * 0.35f; // grows up and down
-        look.em *= g_cfg.textSize;
-        hd::set_look(look);
-        auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
-        g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
+        const std::lock_guard lock(g_screen);
+        show_frame(bgra);
+        if (g_shotAsked) save_shot();
     };
     return cb;
 }
