@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
-Estado (2026-12-22): fase 1 feita; da fase 2, camadas e filtros por camada (A6, A12) feitos. A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: salvamento rápido (D3), depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7) e salvamento rápido (D3). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`; ligar o degradê das letras quando a base tiver `hd::Ramp` (seção 2.2); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -45,10 +45,57 @@ Próximo passo: salvamento rápido (D3), depois a ordem da seção 3. B1 a B4, B
 - Custo dos filtros em tempo de quadro: não medido. O mapa desenhado duas vezes entra nessa conta.
 - Batalha chamada fora do lugar certo, ou sem o roteiro de entrada do mapa, trava em 0x4086BC (caminho do inimigo). Visto só com o atalho de teste, e igual na DLL anterior.
 
+## 2.2 Texto em HD (`runtime/ed5/src/text.cpp`, `runtime/common/hd_text.*`)
+- Mesmo método do ed3: o jogo continua desenhando a sua letra; a DLL anota os pontos, tira a letra da imagem final e desenha a mesma em alta resolução.
+- Objeto que escreve: 0x456530. Texto inteiro: 0x456B20, pelas tabelas 0x4AD92C e 0x4AD934 e por 3 chamadas diretas. Letra 8x16 e 8x8: 0x456810 (11 chamadas). Letra japonesa: 0x456570 e 0x457570.
+- Fala letra a letra: 0x4571A0, chamada em 0x46781E. Legenda que surge aos poucos: 0x4577D0.
+- Nome de quem fala e nome no meio da fala chegam em 0x456B20; a DLL separa pelo endereço de volta: 0x467B42 e 0x467CB7 (nome), 0x467675 e 0x4676DC (item, GENT, RIL).
+- Superfície aberta: 0x6BB76C, largura da linha 0x6BB708. Só conta o que vai para a próxima tela ([0x6BB764] = [0x4D6950]).
+- Com filtro ligado o mapa é desenhado duas vezes: na vez sem personagens nenhuma letra é anotada.
+- Janelas da batalha ("... appeared.", "Wiped out") são desenhadas duas vezes, uma sobre a outra: letra que não muda ponto nenhum não é anotada de novo.
+- Vida dos inimigos: letra 8x8 no jogo, tamanho normal em HD, no mesmo lugar.
+- Uma linha só, com espaços na frente e no meio da janela (menu do título, nome do lugar): centralizada.
+- Vistos em HD, em foto: título, pergunta de dados suspensos, fala, escolha, narração sem nome, legenda, menus, equipamento, itens, livro de música, pedras e magias vazias, táticas, sistema, gravação, loja, painel, nome de lugar e batalha.
+- Fala com item no meio, escolha e legenda: vistas com roteiro de teste (`work/tmp/runtime/ed5_texto/fala.py` e `fala2.py`).
+- Tamanhos vistos: 1920x1080, 2560x1440 e 3840x2160 (simulados), com e sem filtros.
+- `hd_text=0`: 11 telas comparadas com a DLL anterior em 1920x1080; nenhum ponto diferente fora dos que o próprio jogo mudou (água, moradores).
+- Continuam na letra original: "HP.", "LV." e "MP." do painel e números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
+- Limite: letra de uma fala coberta por outra janela, com texto novo por cima, aparece na letra original. Visto só com roteiro de teste; nos do jogo a escolha abre longe da fala.
+- Cor: o jogo usa um degradê de 16 linhas nas cores F5, F4 e F3 (tabelas 0x4BFA3C, 0x4BFA7C, 0x4BFABC). A base de hoje pega só a linha mais escura, e a letra sai mais apagada que a original. `hd::Ramp`, feito no ed4, resolve; a troca no ed5 está em `work/tmp/runtime/ed5_texto/rampa.py`.
+- As amostras em `docs/fotos_fonte/ed5/` (`fala`, `menu`, `painel`) já usam esse degradê.
+- Não vistos em HD: lista de magias e pedras cheias, subida de nível, vitória, caderno de monstros, passos do meio da legenda que surge.
+- Custo por quadro: não medido.
+
+## 2.3 Histórico de falas
+- Página "Dialogue" do menu do mod, da base. Fala nova: quando o jogo escreve um nome, ou quando a caixa recomeça sem nome.
+- Visto em foto: morador com duas páginas, nome no meio da fala, narração sem nome, troca de falante.
+- Explicação de item e texto de loja não entram; fala do vendedor (mesma janela 0x6B9820) entra. Lido no código, sem foto.
+
+## 2.4 Salvamento rápido (`runtime/ed5/src/quick.cpp`)
+- F5 grava, F9 carrega. Trocam-se na página "Controls". O jogo não usa F5; F9 só com a depuração dele ligada (seção 2.6).
+- O jogo usa F10 no campo: pergunta se volta ao último ponto. F1 a F3 trocam o "Detail" do menu Other: Normal, Fair, Rough ([0x4D152C], 0x41D5A0).
+- Arquivo: `ED5QUICK.DAT`, na pasta dos saves; o jogo nunca abre esse nome. "Suspend data" (`ED5SD200.DAT`) não é lido nem gravado.
+- Conteúdo: os 0x7070 bytes de 0x6A6BD0, os mesmos do save do jogo, sem a cifra, e uma soma de 4 bytes. Tamanho e soma são conferidos antes de carregar.
+- Momento seguro: a vez do jogador no campo (comando 1A do roteiro, 0x47C440, ponteiro em 0x4C02E0), parado numa casa. É onde o jogo abre o menu dele.
+- Fora disso, em 500 ms: "You cannot save right now" ou "You cannot load right now".
+- Carregar: a mesma sequência do "Load" do jogo (0x415A3B a 0x415ACE), que recomeça o mapa com a exceção 0x4A0021.
+- Gravação: arquivo `.tmp` novo, descarregado no disco, e só então a troca. Se falhar, o anterior fica.
+- Conferido: save do menu e save rápido no mesmo lugar diferem em 6 bytes de 28784 (0x6A6C28, 0x6A6C48, 0x6A6C4C, 0x6A6F9C, 0x6A6FA4, 0x6A7BFC); 0x6A6FA4 é a vaga escolhida, os outros não foram identificados.
+- Visto em foto ou no registro: gravar, andar, carregar; carregar depois de mudar de mapa; recusa em fala, loja, menu, batalha e título; byte trocado, a mais e a menos; gravação que falha; `ED5SD200.DAT` igual antes e depois de F5 e F9.
+
+## 2.5 Linhas de execução
+- Janela e desenho: a mesma linha, medido (número da linha em 0x456B20 igual ao da linha dona da janela, em duas partidas).
+
+## 2.6 Opção "Debug" no menu do campo
+- É do jogo original: 0x418034 e 0x455EA3 põem a 7ª linha quando o byte 0x4D692C não é zero.
+- O exe só lê esse byte, nunca grava. Ele fica fora da área dos saves, então nenhum save liga a opção.
+- Quem ligava: o passo `liga:d692c,1` de `tools/play.py`, usado pelo roteiro `ed5_camadas/c.sh`. Daí aparecer com um save e não com outro.
+- Sem esse passo: 6 linhas, sem "Debug", em foto na vila e na caverna. A DLL não mexe no byte: na edição final a opção não aparece.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
-- 2º: salvamento rápido (D3), porque D9 e os testes de percurso (F2) dependem dele.
-- 3º: texto em HD (A7, D7, D8), junto com a fonte ocidental, que ela aprova por foto.
+- 2º: salvamento rápido (D3): feito em 2026-12-23.
+- 3º: texto em HD (A7, D7, D8): feito em 2026-12-23; falta ela aprovar a fonte.
 - 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
 - Tela larga: a janela de 576 px pode crescer, porque o mapa de origem tem 320 blocos (2560 px); falta provar que o motor aceita outro tamanho.
 - A moldura e o painel de baixo têm de ser reposicionados.
@@ -63,7 +110,7 @@ Próximo passo: salvamento rápido (D3), depois a ordem da seção 3. B1 a B4, B
 | A4 | não | medido: nada além da janela de 576x352; o mapa de origem tem 2560 px, então há cenário para mostrar, mas a janela e a moldura precisam mudar | alta |
 | A5 | não provado | preto liso de fábrica; o desfoque opcional vem da base | baixa |
 | A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em vila, loja e batalha: só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não | as letras são desenhadas pelo jogo em 640x480; letra em HD é da fase 2 | média |
+| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista em 1920x1080, 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed5/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
 | A10 | não provado | passo de cor pronto na base; sem foto neste jogo | baixa |
 | A11 | não provado | CRT Lottes pronto na base; sem foto neste jogo | baixa |
@@ -93,13 +140,13 @@ Próximo passo: salvamento rápido (D3), depois a ordem da seção 3. B1 a B4, B
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | D1 | não provado | menu em inglês aberto em foto com 4 páginas (General, Colors, Old TV, Controls); controle e mouse não testados | baixa |
 | D2 | não provado | ajustes guardados pelo menu, visto em foto; falta abrir o jogo com arquivo estragado | baixa |
-| D3 | não | precisa achar o estado do jogo na memória ou chamar a gravação do próprio jogo | alta |
+| D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo fora de 6 bytes; falha e arquivo estragado vistos; seção 2.4 | alta |
 | D4 | não | trava em 0x498F80 (n x 16 ms) achada; falta acelerar só batalha e fala | média |
 | D5 | não | falta o tema com as figuras do jogo (`menu_theme.h`) | média |
-| D6 | não provado | Home reservada para o menu; falta conferir se o jogo usa F1 | baixa |
-| D7 | não | precisa do gancho no texto das falas | média |
-| D8 | não | velocidade do texto existe no jogo; tamanho da letra depende do texto em HD | alta |
-| D9 | não | depende do D3 | alta |
+| D6 | não provado | Home reservada para o menu; F1 apertada no campo, sem efeito visível em foto; o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
+| D7 | não provado | página "Dialogue" vista em 1920x1080 com falas, nome no meio e narração; rolagem, roda do mouse e controle sem teste neste jogo | média |
+| D8 | não provado | tamanho de 80% a 110% no menu, da base, sem foto neste jogo; velocidade do texto é a do menu System do jogo | alta |
+| D9 | não | o D3, de que ele depende, está pronto | alta |
 | D10 | não | perfis não feitos | baixa |
 | D11 | não provado | o jogo já tem BGM e volume no menu Outros; volumes separados e silêncio fora da janela não conferidos | média |
 | D12 | não provado | foto do quadro existe para teste; falta tirar a interface | média |
