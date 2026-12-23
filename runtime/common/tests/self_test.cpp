@@ -200,6 +200,7 @@ void check_filters() {
     for (const auto& [outW, outH] : {std::pair{1920, 1080}, std::pair{2560, 1440}, std::pair{3840, 2160}, std::pair{1001, 777}}) for (const Filter grow : {Filter::Sharp, Filter::Nearest, Filter::Integer}) {
         Config c;
         c.filter = grow;
+        c.textures = c.interfaceFilter = LayerFilter::Same;
         Presenter p(c);
         CHECK(p.init(nullptr, outW, outH));
         const auto draw = [&](bool alone) {
@@ -747,12 +748,13 @@ void check_menu_keys() {
     m.set_features({.layers = true, .text = true, .smooth = true});
     m.on_key(VK_UP, false);                              // the profiles
     c.fastSpeed = 3;
+    m.on_key(VK_RIGHT, false);                           // from Maximum, as the game comes. None of them touches the letters
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
+    c.hdText = true;
     m.on_key(VK_RIGHT, false);
     CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth);
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == LayerFilter::Fsr && c.interfaceFilter == LayerFilter::Fsr && c.hdText && c.smooth && c.filter == Filter::Sharp);
-    m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
+    CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.filter == Filter::Sharp);
 }
 
 int main(int argc, char** argv) {
@@ -859,14 +861,14 @@ int main(int argc, char** argv) {
     c.textures = LayerFilter::Bilinear;
     c.interfaceFilter = LayerFilter::Fsr;
     CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);
-    CHECK(parse_config("interface_filter=bilinear").interfaceFilter == LayerFilter::Same && parse_config("").textures == LayerFilter::Same);
+    CHECK(parse_config("interface_filter=bilinear").interfaceFilter == LayerFilter::Fsr && parse_config("").textures == LayerFilter::Fsr);
     const Config odd = parse_config(std::string("\0\xFF=\x01\nfullscreen=perhaps\nwindow_width=-9\ntext_size=nan\ncrt=99\n=\nact_ok_keys=,,,\n[scr", 83));
     CHECK(odd.fullscreen == Config{}.fullscreen && odd.windowW == 640 && odd.textSize == 1 && odd.crt == Crt::Off);
     check_text_places();
     check_text_presence();
     check_text_changes();
-    CHECK(!parse_config("").smooth && parse_config("smooth_motion=1").smooth);
-    CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
+    CHECK(parse_config("").smooth && !parse_config("smooth_motion=0").smooth);
+    CHECK(!parse_config("").hdText && parse_config("hd_text=1").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     CHECK(parse_config("").musicVolume == 1 && !parse_config("").soundBehind && parse_config("music_volume=0.5\neffects_volume=7\nsound_behind_windows=1").musicVolume == 0.5f);
     check_sound();
     check_filters();
