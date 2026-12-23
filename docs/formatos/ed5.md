@@ -154,7 +154,7 @@ Gerar: `tools/desenha_logo.py A|B|C`; fundos sem letra em `work/tmp/desenha/fund
 | Lugar | Tamanho | Animação | No desenhador |
 |---|---|---|---|
 | DT07/sc03_bg2 | 640x480 | fundo da abertura, logotipo vermelho | fundo reconstruído (não há quadro limpo) |
-| DT07/sc03_07.mmv | 2 telas 608x480 por quadro, 91 quadros | logotipo no preto, com brilho que corre | logotipo parado nos 91 quadros (brilho perdido) |
+| DT07/sc03_07.mmv | 2 telas 608x480 por quadro, 91 quadros | logotipo no preto, com brilho que corre | logotipo inglês com o brilho, os anéis e o triângulo de cada quadro (`desenha_logo.py`, função `brilho`) |
 | DT07/sc03_08.mmv | 320x84 | faixa de créditos, sem o logotipo | não muda |
 | DT09/0041 | 640 de largura | tela de título; fundo limpo em 0016 | logotipo; subtítulo latino fica |
 | DT09/0042 | idem, com moldura do menu; limpo em 0017 | parada | mesmo desenho do 0041 |

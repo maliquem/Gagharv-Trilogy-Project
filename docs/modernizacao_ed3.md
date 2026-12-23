@@ -1,6 +1,6 @@
 # Modernização: ed3 (III, The White Witch)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5) e perfis (D10). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended; depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5), perfis (D10) e Smooth motion (B5, falta ela aprovar a velocidade). Percurso em inglês dos capítulos 0 a 8 e do final por saves montados: sem travar (seção 2.15). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended, e dizer se o andar do Smooth motion agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed3`, sempre pela fila. Sai `runtime/ed3/build/ddraw.dll`.
@@ -126,16 +126,19 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Original: sem texto em HD, sem filtro, laterais pretas, sem CRT, sem cor.
 - Recommended: texto em HD e cenário em "Sharp pixels"; interface igual à imagem. O filtro é provisório: **a decidir por ela**.
 - Light: texto em HD, sem filtro.
-- Trocar de perfil só mexe na imagem. Teclas, janela, velocidade e saves ficam.
+- Trocar de perfil só mexe na imagem e no Smooth motion. Teclas, janela, velocidade e saves ficam.
 - O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em Light.
 
 ## 2.11 Rótulos do painel
 - "HP.", "Lv." e "VP." são parte da imagem [0x4B2488]. Com texto em HD, a DLL apaga os pontos e escreve por cima (`draw_labels` em `text.cpp`).
 - Começo de cada pessoa: x = 20, 153, 298 e 431.
+- O ponto aparece nos três: se a letra não cabe nos pontos da imagem, a DLL a estreita.
+- No mapa do mundo a imagem do painel dá lugar à do mapa; a DLL guarda o desenho dos rótulos da primeira vez que os vê.
+- Caixa do nome no mapa do mundo (0x425510): feita de peças de 2 letras; com número ímpar ("Ragpick") faltava uma peça. A DLL arredonda para cima.
 - "---" sai com três traços separados.
 
 ## 2.12 Molduras (A19) e zoom (A20): não feitos
-- A20, afastar: a imagem do mapa tem 528x336 e a janela mostra 512x320. Só há 16 pontos a mais; é o mesmo trabalho do A4.
+- A20, afastar: a imagem do mapa tem 528x336 e a janela mostra 512x320. Só há 16 pontos a mais; exigiria aumentar a imagem do mapa e refazer a moldura.
 - A20, aproximar: a imagem existe, mas cliques, letras em HD, janelas e ponteiro teriam de ser convertidos à parte. Não é pequeno.
 - A19: a moldura do jogo já ocupa a tela 4:3 inteira e não há imagem dele para as laterais. Precisa de arte nova, aprovada por ela. O desfoque já existe como opção.
 
@@ -143,15 +146,43 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Pessoa n (0 a 3), a partir de 0x950 + 0x20n: +2 e +4 vida, +7 nível, +0xE magias sabidas (bits), +0x10 experiência, +0x14 lista de magia (0x10 ou 0x20; 0 = sem magia).
 - 0x90C arma, 0x910 roupa, 0x914 acessório, 0x918 MP: 1 byte por pessoa. Número que não existe: o ataque nunca acerta.
 - Experiência para o nível seguinte: tabela 0x456DFC (20, 50, 87, 134...).
-- `ED3SD200.DAT` de teste: no campo aberto e na batalha seguinte, Julio some em parte do terreno. Igual com a DLL de antes das camadas, então não vem delas; causa não achada, jogo sem a DLL não conferido.
+- O save é a memória 0x4C43AC a 0x4C4DAB: +0x0E mapa, +0x10 capítulo (0 a 8), +0x11 país (0 Pholthia, 1 Menarth, 2 Chanom, 3 Ambisch, 4 Udor, 5 Oldos, 6 e 7 Phenthe, 8 Ghidona), +0x1A 0 = chegada nova (o roteiro de entrada do mapa roda), +0x830 flags, 1 bit cada.
+- Flags 0 a 63 são do mapa ou da cena e zeram na entrada; as da história começam em 128.
+- Altura do chão: casa do mapa (u16, 128 por linha, entrada da 1ª palavra do cabeçalho) & 63, mais 1. Vai em +2 e +6 a +9 da pessoa. Conferido com as pessoas de todos os mapas.
+- Julio some em parte do terreno (item fechado em 2026-12-23): é o relevo do original. A casa ao sul é mais alta (0x0B contra 6) e o desenho dela cobre quem está atrás; o capim alto faz o mesmo. Igual com a DLL anterior às camadas e chegando a pé pela vila. Não é defeito.
+- `ED3QUICK.DAT` não é cifrado: os mesmos 0xA00 bytes, com soma e xor no fim. Trocar o arquivo e apertar F9 leva a qualquer mapa sem reabrir o jogo.
+- Pessoa no grupo: byte 0x950 + 0x20n = 0x10 + n. Sem o 0x10 em Chris e nos outros, o jogo não redesenha os números deles na batalha (0x43E613); erro do save montado, não do jogo nem da DLL.
+- Montador e percurso: `work/tmp/runtime/ed3_texto/viagem.py PASTA LISTA MINUTOS` (retoma por `feitas.txt`).
+
+## 2.14 Smooth motion (B5)
+- O jogo desenha cada casa de 16 pontos em 1, 2, 4 ou 8 passos: opção "Detail" dele (Rough, Fair, Normal, Smooth), valor em [0x4C439C]. De fábrica: 4.
+- A espera entre passos (0x43EBC0, tabela 0x4594F8 x 16 ms) só existe com 1 (56 ms) e 2 passos (24 ms). Com 4 e 8 é zero: o andar vai tão depressa quanto o computador desenha, e desigual.
+- "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 4 ms do relógio do jogo; casa em 32 ms (pedido do coordenador, 2026-12-23: a média do que se media sem ele). Código em `runtime/ed3/src/motion.cpp`.
+- Cada passo tem o seu momento, contado do anterior e não de agora. Atrasou um passo inteiro: a imagem dele não é mostrada (`skip_frame`), e o último de cada casa sempre é.
+- Nada é inventado nem misturado: são as posições que o jogo já sabe desenhar. Sem borrão e sem atraso a mais.
+- Medido andando no campo em 2026-12-23, PC cheio, quatro voltas alternadas, hora de cada quadro tirada na própria DLL:
+- Ligado: casa em 32,0 e 32,1 ms, em todos os trechos (31,9 a 32,4). A 60 Hz, 6 a 10 pontos por imagem em 91% e 70% das imagens (certo seria 8,3); a 144 Hz, 2 a 4 pontos em 83% e 64%.
+- Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
+- Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
+- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
+- Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
+- Não medido: desempenho real e janela visível.
+
+## 2.15 Percurso em inglês com texto em HD (F1, F2), 2026-12-23
+- Feito em 1920x1080 por saves montados, um por mapa, e não por uma partida corrida. Fotos em `work/tmp/runtime/ed3_texto/v1` e `v2`; listas `l1.txt` a `l14.txt`.
+- Visto sem travar, sem corte, sem página perdida e sem letra original onde devia ser HD: conversas e lojas nos capítulos 0 a 8, hospedagem, capela, cando, mapa do mundo, uma batalha comum em cada um dos 8 países, derrota ("You were defeated.", e a batalha recomeça).
+- Visto também: passagens do capítulo 0 ao 7, cenas do último capítulo, final, narração e créditos até "Special Thanks".
+- Consertado no percurso: rótulos do painel em letra original e caixa do nome no mapa do mundo (seção 2.11).
+- Falta traduzir, é imagem: faixa de baixo dos mapas de fim de capítulo ("第五章「わかたれた湖」おわり", "次章「動きだす予言」" e as dos outros capítulos). Não está em `traducao/ed3/imagens.tsv`. Fotos `v2/cena005c_*`, `cena1068_*`, `cena2068_*`, `cena3063_*`, `cena4076_*`, `cena5070_*`, `cena6065_*`.
+- Já listado em `imagens.tsv` e ainda em japonês ou em grafia antiga na cópia de teste: nomes nesses mapas, nomes do mapa do mundo, narração do final e créditos.
+- Batalhas saem de gatilhos fixos do mapa (comandos 0x30 e 0x5B do roteiro). Chefes por comando: 8050 (música 78), 8059 (79, o último), 4014 (151 e 111), 0055 (67), 2078, 8019.
+- Não visto: batalha contra chefe da história (8050, 8059 e 4014 não começaram com o save montado; só a dos ratos em 0055), cartas, roleta e sorte de Dice (201a, 2018), créditos depois de "Special Thanks".
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-22.
 - 3º: texto em HD (A7, D7, D8): feito em 2026-12-22; falta a escolha da fonte por ela.
-- 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
-- Tela larga: redesenhar o mapa em imagem maior, trocando os limites 33 e 21 e o tamanho da imagem nº 2. A moldura e os painéis têm de ser reposicionados.
-- Conferir se objetos, gatilhos e personagens além de 512 px já são calculados; não medido.
+- 4º: Smooth motion (B5): feito em 2026-12-23.
 - Por último: controle real, manual.
 
 ## 4. Régua (`C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`)
@@ -160,7 +191,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | A1 | sim | imagem inteira e sem esticar em 1280x720, 1920x1080, 1920x1200, 2560x1080, 2560x1440, 3840x1080, 3840x2160 e 1024x768 (simuladas), com e sem menu | baixa |
 | A2 | não provado | código vem da base (`game_window.h`: DPI, sem borda, Alt+Enter, segundo monitor); não aberto em janela visível | baixa |
 | A3 | sim | janela, tela cheia e três tamanhos trocados com o jogo aberto, por F11 e pelo menu, em área de trabalho invisível: 1280x720, 3840x2160, 1440x1080, 1600x900 | baixa |
-| A4 | não | medido: só 1 bloco de 16 px além da janela de 512x320; exige aumentar a imagem do mapa e refazer a moldura | alta |
+| A4 | não se aplica: decisão dela, 2026-12-22 | ela escolheu laterais pretas, com desfoque como opção; medido antes: só há 1 bloco de 16 px além da janela de 512x320 | - |
 | A5 | sim | preto de fábrica e desfoque como opção, em foto | baixa |
 | A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
 | A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista em fala, loja, menus, equipamento, itens, livro, mapa, gravação, batalha e painel em 1920x1080, e parte em 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed3/`; limites na seção 2.2 | média |
@@ -182,13 +213,13 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não | a lista de desenho dá as posições dos objetos; falta desenhar as posições intermediárias | alta |
+| B5 | não provado, aguarda ela | passos iguais, casa sempre em 32 ms (seção 2.14); sem ele o andar varia de 9,5 a 37 ms conforme o computador, então não há uma velocidade só para igualar; janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | não provado | os botões viram as teclas do jogo; falta percorrer tudo só no controle | média |
 | C3 | não provado | da base; sem teste neste jogo | baixa |
 | C4 | não provado | "Quick save" trocada de F5 para Q pelo menu, em foto: Q grava, F5 deixa de gravar; as outras teclas e o controle sem teste | baixa |
-| C5 | não | o jogo não mostra botões do controle | média |
+| C5 | sim | nenhum texto do jogo manda apertar tecla (busca nas falas; só a piada "Press any key" do mapa 6061); o menu mostra A/B/RT no Xbox, Cross/Circle/R2 no da Sony, vistos em foto com controle simulado | média |
 | C6 | não provado | zona morta e velocidade do ponteiro no menu; o jogo não usa vibração | baixa |
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | D1 | não provado | todas as páginas do menu em foto, por teclado; o controle simulado abriu "Dialogue" e acelerou; mouse e controle real não testados no menu | baixa |
@@ -210,9 +241,9 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | E5 | sim | X da janela, "Quit" do título e Alt+F4 encerram com código 0 | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | título, fala, menus, loja, livro, mapa, gravar, carregar, batalha até o fim, lista de magia e subida de nível vistos por roteiro; faltam magia lançada em batalha e o resto do jogo | média |
-| F2 | não | sem saves de meio e fim | média |
-| F3 | não | vídeos e finais não abertos; legendas são da tradução | alta |
+| F1 | não | título, fala, menus, loja, livro, mapa, gravar, carregar, batalha até o fim, lista de magia e subida de nível vistos por roteiro; faltam os vídeos e um roteiro único do começo ao fim | média |
+| F2 | não provado | seção 2.15: áreas e batalhas comuns de começo, meio e fim sem travar; faltam os chefes da história | média |
+| F3 | não | final e créditos abertos, com a narração ainda em japonês; vídeos não abertos; legendas são da tradução | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
 | G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
 | G3 | não | manual não escrito | baixa |

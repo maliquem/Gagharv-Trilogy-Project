@@ -7,6 +7,11 @@
 #include "hd_text.h"
 #include "presenter.h"
 #include "runtime_util.h"
+#include "sound.h"
+
+#include <windows.h>
+#include <mmsystem.h>
+#include <dsound.h>
 
 #include <algorithm>
 #include <cmath>
@@ -318,6 +323,43 @@ void check_killed_writes(const std::wstring& folder) {
     DeleteFileW((path + L".tmp").c_str());
 }
 
+// The volumes of the player go over the ones of the game, and the game never sees them. Nothing is played.
+void check_sound() {
+    CHECK(sound::gain(1) == 0 && sound::gain(0.5f) == -602 && sound::gain(0) == DSBVOLUME_MIN && sound::gain(0.00001f) == DSBVOLUME_MIN);
+    const auto effect_or_music = [](DWORD flags, DWORD) { return !(flags & DSBCAPS_STATIC); };
+    WAVEFORMATEX wave{WAVE_FORMAT_PCM, 2, 44100, 176400, 4, 16, 0};
+    DSBUFFERDESC d{};
+    d.dwSize = sizeof(d);
+    d.dwBufferBytes = 17640;
+    d.lpwfxFormat = &wave;
+    IDirectSound *plain = nullptr, *ds = nullptr;
+    IDirectSoundBuffer *first = nullptr, *music = nullptr, *effect = nullptr, *copy = nullptr;
+    d.dwFlags = DSBCAPS_CTRLVOLUME;
+    if (FAILED(sound::create(nullptr, &plain, nullptr, nullptr)) || FAILED(plain->SetCooperativeLevel(GetDesktopWindow(), DSSCL_NORMAL)) || FAILED(plain->CreateSoundBuffer(&d, &first, nullptr))) return void(std::puts("no sound device: the volumes were not checked"));
+    const auto real = reinterpret_cast<HRESULT(WINAPI*)(IDirectSoundBuffer*, LONG*)>((*reinterpret_cast<void***>(first))[6]); // before it is answered
+    const auto heard = [&](IDirectSoundBuffer* b) { LONG v = 1; real(b, &v); return v; };
+    const auto told = [](IDirectSoundBuffer* b) { LONG v = 1; b->GetVolume(&v); return v; };
+    CHECK(SUCCEEDED(sound::create(nullptr, &ds, nullptr, effect_or_music)) && SUCCEEDED(ds->SetCooperativeLevel(GetDesktopWindow(), DSSCL_NORMAL)));
+    sound::set(0.5f, 1, false);
+    CHECK(SUCCEEDED(ds->CreateSoundBuffer(&d, &music, nullptr)) && heard(music) == -602 && told(music) == 0);
+    d.dwFlags = DSBCAPS_STATIC;                          // it cannot change its volume: it can now
+    CHECK(SUCCEEDED(ds->CreateSoundBuffer(&d, &effect, nullptr)) && heard(effect) == 0);
+    CHECK(SUCCEEDED(music->SetVolume(-1000)) && heard(music) == -1602 && told(music) == -1000);
+    CHECK(SUCCEEDED(ds->DuplicateSoundBuffer(effect, &copy)));
+    sound::set(1, 0, false);
+    CHECK(heard(music) == -1000 && heard(effect) == DSBVOLUME_MIN && heard(copy) == DSBVOLUME_MIN && told(copy) == 0);
+    sound::set(1, 1, false);
+    sound::set_front(false);
+    CHECK(heard(music) == DSBVOLUME_MIN && heard(effect) == DSBVOLUME_MIN && told(music) == -1000);
+    sound::set(1, 1, true);
+    CHECK(heard(music) == -1000 && heard(effect) == 0);
+    sound::set_front(true);
+    CHECK(copy->Release() == 0 && effect->Release() == 0 && music->Release() == 0 && first->Release() == 0);
+    sound::set(0.3f, 0.3f, false);                       // the freed ones are not touched
+    ds->Release();
+    plain->Release();
+}
+
 int main(int argc, char** argv) {
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
@@ -412,6 +454,8 @@ int main(int argc, char** argv) {
     check_text_changes();
     CHECK(!parse_config("").smooth && parse_config("smooth_motion=1").smooth);
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
+    CHECK(parse_config("").musicVolume == 1 && !parse_config("").soundBehind && parse_config("music_volume=0.5\neffects_volume=7\nsound_behind_windows=1").musicVolume == 0.5f);
+    check_sound();
     check_filters();
     check_films();
     std::puts("ok");

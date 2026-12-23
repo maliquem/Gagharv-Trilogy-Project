@@ -50,7 +50,10 @@ bool patch_module_iat(
         if (desc->OriginalFirstThunk != 0) {
             auto* origThunk = reinterpret_cast<IMAGE_THUNK_DATA32*>(base + desc->OriginalFirstThunk);
             for (; origThunk->u1.AddressOfData != 0; ++origThunk, ++firstThunk) {
-                if (IMAGE_SNAP_BY_ORDINAL32(origThunk->u1.Ordinal)) continue;
+                if (IMAGE_SNAP_BY_ORDINAL32(origThunk->u1.Ordinal)) {
+                    if (firstThunk->u1.Function == static_cast<DWORD>(reinterpret_cast<uintptr_t>(GetProcAddress(GetModuleHandleA(curDll), funcName)))) return overwrite_thunk(firstThunk);
+                    continue;
+                }
                 auto* impByName = reinterpret_cast<IMAGE_IMPORT_BY_NAME*>(base + origThunk->u1.AddressOfData);
                 if (std::strcmp(reinterpret_cast<const char*>(impByName->Name), funcName) != 0) continue;
                 return overwrite_thunk(firstThunk);
