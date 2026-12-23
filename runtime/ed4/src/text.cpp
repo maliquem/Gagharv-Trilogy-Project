@@ -192,13 +192,13 @@ void __fastcall draw_shaded(const Image* image, void*, const Locked* to, int x, 
 
 // Places counted for the short words of Japanese.
 constexpr uint32_t kQuantity = 0x429946, kQuantityBox = 0x429C44; // the text before the numbers of a sale; the first box around one of them
-constexpr uint32_t kStatNames = 0x4DB46C, kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4; // "Attack 30 > 45", in two columns, with letters of 6
+constexpr uint32_t kStatNames = 0x4DB46C, kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4, kStatPlace = 0x416EC5; // "Attack 30 > 45", in two columns, with letters of 6
 constexpr uint32_t kPrice = 0x4DA7E4;                    // "%6dROSE"
 constexpr char kNearer[] = "%s %3d  \x03%c%3d\x01";    // a space less than in the game: the two columns fit in the window
 
-void write_byte(uint32_t addr, size_t value) {
+void write_byte(uint32_t addr, size_t value, size_t most = 127) {
     DWORD old = 0;
-    if (value > 127 || !VirtualProtect(at(addr), 1, PAGE_EXECUTE_READWRITE, &old)) return;
+    if (value > most || !VirtualProtect(at(addr), 1, PAGE_EXECUTE_READWRITE, &old)) return;
     *at(addr) = static_cast<uint8_t>(value);
     VirtualProtect(at(addr), 1, old, &old);
 }
@@ -215,6 +215,7 @@ void make_room() {
     VirtualProtect(at(kStatChange + 1), 4, old, &old);
     write_byte(kStatArrow + 2, (name + 4) * 6 - 4);
     write_byte(kStatColumn + 2, (name + 10) * 6);
+    write_byte(kStatPlace + 2, (name * 2 + 19) * 6, 255); // its width, for the game to wipe all of it
 }
 
 } // namespace
@@ -226,7 +227,7 @@ bool text_matches() {
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
     for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
     return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kPrice, {'%', '6', 'd', 'R', 'O', 'S', 'E', 0}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) &&
-           has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
+           has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(kStatPlace, {0x81, 0xC1, 0xB4, 0x00, 0x00, 0x00}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
            has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }
 
