@@ -119,7 +119,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.9 Tema do menu (D5, `runtime/ed3/src/theme.cpp`)
 - Moldura: 24x28 pontos em 0x4B3234. Ponteiro: a mão nº 8 da tabela 0x4B35C0. Cores: a paleta do momento.
 - Tudo é lido da memória do jogo ao abrir o menu; nada do jogo está no repositório.
-- Tela escura (transição) ou imagem ainda não lida: fica o tema anterior, ou o simples.
+- Só vale a paleta da interface (cores 0xF7 e 0xFA conferidas; iguais no título, campo, menu e batalha). Vídeo da abertura, tela escura ou imagem ainda não lida: fica o tema anterior, ou o simples.
 - Fonte Palatino Linotype. O fundo deixa ver um pouco do jogo, como as janelas dele.
 - Visto em foto: título, campo e fala; 640x480, 1024x768, 1280x720, 1920x1080, 1920x1200, 2560x1080, 3840x1080 e 3840x2160; tecla em espera, saves e histórico.
 
