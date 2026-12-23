@@ -18,7 +18,7 @@ struct Config {
     Filter filter = Filter::Sharp;
     LayerFilter textures = LayerFilter::Same, interfaceFilter = LayerFilter::Same; // the scenery; windows, frame and text (never Bilinear)
     bool hdText = true;          // letters in the resolution of the screen, where the game says what it writes
-    std::string textFont = "Palatino Linotype"; // one of Windows
+    std::string textFont = "Sitka Text"; // one of Windows
     float textSize = 1.0f;       // times the usual size
     bool hdr = false;            // for a monitor with HDR on, where the game has its colors and hdrWhite says how bright its white is
     float hdrWhite = 200;        // candelas per square meter
