@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), foto (D12) e perfis (D10). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended; depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended; a principal pôr na base o conserto da letra do painel (seção 2.2); ver hospedagem, chefes e batalha nos capítulos 1 a 4, 6 e 7 (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -12,7 +12,8 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 
 ## 2. Medido
 - Título, abertura, primeira fala, controle do personagem, menu, gravação e carregamento: vistos em foto no original.
-- Entrar em casa e falar com morador: vistos na cópia de prova com texto trocado. Loja e batalha (começo, turnos e derrota): vistas em cópia de prova com o roteiro trocado. Vídeo: não aberto.
+- Entrar em casa e falar com morador: vistos na cópia de prova com texto trocado. Loja e batalha (começo, turnos e derrota): vistas em cópia de prova com o roteiro trocado. 
+- Abertura (`.mmv`, por "New Game"): toca inteira com a DLL, em 128 fotos de 1,6 em 1,6 s, até o logotipo e a primeira cena com fala. Com save na pasta, o começo mostra só o logotipo da Falcom.
 - 640x480, 8 bits com paleta, 60 Hz.
 - Trava de velocidade: múltiplos de 16 ms por quadro (0x498F80).
 - Mapa: janela de 576x352 em (32,16), 72 x 44 blocos de 8 px. Mapa de origem com 320 blocos de largura.
@@ -65,7 +66,10 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Fala e painel comparados com as amostras em `docs/fotos_fonte/ed5/`: só diferem os pontos que o próprio jogo mexe.
 - Rótulos "LV.", "HP." e "MP." do painel: imagem no jogo (0x4970A0), escritos por cima em HD (`draw_labels`).
 - "----" sai com os traços separados: o hífen de Palatino não encosta.
-- Não vistos em HD: lista de magias e pedras cheias, subida de nível, vitória, caderno de monstros, passos do meio da legenda que surge.
+- Vistos também: magias e pedras cheias, subida de nível, vitória, derrota, caderno de monstros, livro de música, romances e livros, mapa de rota (é imagem), itens com quantidade, legenda no meio do surgimento.
+- Nome seguido do sinal de vezes, ou de outra coluna (pedras, 0x455870): fica dentro das próprias colunas (`followed` em `start`).
+- Sinal de fim de página: a linha cheia para antes dele, na 48ª letra.
+- Defeito da base, ainda aberto: passadas 3000 letras novas sem redesenhar o painel (listas longas, conversa longa num mapa só), nome, HP e MP voltam à letra original até o painel ser redesenhado. Causa: `kMaxLetters` em `runtime/common/hd_text.cpp` tira a mais antiga, mesmo à vista. Conserto provado numa cópia; pedido à principal.
 - Custo por quadro: não medido.
 
 ## 2.3 Histórico de falas
@@ -95,11 +99,12 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Sem esse passo: 6 linhas, sem "Debug", em foto na vila e na caverna. A DLL não mexe no byte: na edição final a opção não aparece.
 
 ## 2.7 Acelerar (D4)
-- Tab ou RB: segura ou liga/desliga, 2x ou 3x (página "Game"). De fábrica: segurar, 2x. Aviso "» 2x" no canto, só quando vale.
+- Tab ou RB: segura ou liga/desliga, 2x ou 3x (página "Game"). De fábrica: segurar, 2x. Aviso "» 2x" no canto enquanto a tecla está ligada, mesmo onde o jogo não acelera.
 - O jogo não usa Tab no campo; Tab, Ins, Del, F6 a F8 e F11 só com a depuração ligada.
 - O relógio que anda mais depressa é o `timeGetTime` (marca em 0x6BB5F4 a 0x6BB60C). Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menus, listas, escolhas, título, jogo de cartas e final (`may_hurry` em `quick.cpp`).
+- Vale: batalha, fala e cena. Não vale: andar, menus, listas, escolhas, título, jogo de cartas e telas 4 e 8 (`may_hurry` em `quick.cpp`). Os créditos são cena (tela 3): com a tecla ligada, aceleram.
 - [0x6BB038] diz a tela: 0 título, 1 campo, 2 batalha, 3 cena, 4 e 8 final, 5 abertura, 6 cartas. [0x6BB03C]: 0x10 livre, 0x11 lista, 0x12 fala, 0xFF pergunta.
+- RB segurado, em 2x, numa fala: 2,00x; solto: 1,01x.
 - Medido pelo relógio do jogo: fala 3,00x; batalha 3,08x; parado, andando, menu, loja e sem Tab 1,00x.
 - Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável. Não ouvida.
 
@@ -124,28 +129,44 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 ## 2.11 Perfis (D10)
 - Vêm da base: Original, Recommended, Light (`docs/modernizacao_ed3.md`, seção 2.10).
 
+## 2.12 Movimento suave (B5)
+- Medido pela memória, andando: um passo do jogo a cada 17 ms, todos desenhados; câmera [0x6A6BE8] e [0x6A6BEC] anda 2 pontos em cada um. Uma casa de 16 pontos = 8 passos iguais.
+- É o que a opção "Smooth motion" do ed3 produz. O método de `runtime/ed3/src/motion.cpp` não se aplica, e não há o que acrescentar nesse ritmo.
+- "Detail" do menu Other ([0x4D152C]): Fair e Rough só pulam desenhos (0x4245D0, 0x424669). Em Normal não pula.
+- Acima de 60 quadros por segundo: não estudado.
+
+## 2.13 Percurso em inglês
+- Saltos pelo menu de teste do próprio jogo (mapa 152), em cópia com o roteiro trocado. Prova de tela, não de jogo contínuo.
+- Vistos: falas e mapas dos capítulos 1 a 8, fim do capítulo 4, final inteiro até "Fin" e a conversa depois dele.
+- Batalhas vistas: caverna do começo, Garito Road (5) e Seabed Cave (8), mais as de prova da seção 2. Batalha nos capítulos 1 a 4, 6 e 7, chefes e hospedagem: não vistos.
+- Defeito de tradução: nenhum achado nas telas vistas.
+- Japonês que sobra, sempre imagem: logotipo e título de capítulo (menu e abertura), texto da abertura, narração de fim de capítulo e do final, nome da música no palco, nomes nos créditos, ícones de ação da batalha.
+- O salto "Lect Island after the collapse" trava em 0x421F3D, também na DLL anterior ao texto em HD. A mesma cena, vinda do ponto anterior, passa: é do atalho.
+- Fim do jogo pelo menu Other, Quit: o processo sai com código 13, igual na DLL anterior.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-23.
 - 3º: texto em HD (A7, D7, D8): feito em 2026-12-23; falta ela aprovar a fonte.
-- 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
+- 4º: acelerar, automático, foto e tema (D4, D9, D12, D5): feito em 2026-12-23; falta ela aprovar o tema.
+- 5º: mais cenário nas laterais (A4): o item mais difícil deste jogo.
 - Tela larga: a janela de 576 px pode crescer, porque o mapa de origem tem 320 blocos (2560 px); falta provar que o motor aceita outro tamanho.
 - A moldura e o painel de baixo têm de ser reposicionados.
-- Por último: controle real, menu com a cara do jogo (D5), manual.
+- Por último: controle real e manual.
 
 ## 4. Régua (`C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`)
 | item | estado | prova ou motivo | dificuldade |
 |---|---|---|---|
-| A1 | não provado | fotos do quadro final em 1920x1080, 2560x1440 e 3840x2160 (simuladas), imagem inteira e sem esticar; faltam 720p, 16:10, 21:9, 32:9 e 4:3 | baixa |
+| A1 | sim | imagem inteira e sem esticar, em foto, em 640x480, 1024x768, 1280x720, 1920x1200, 1920x1080, 2560x1080, 2560x1440, 3840x1080 e 3840x2160 (simuladas) | baixa |
 | A2 | não provado | código vem da base (`game_window.h`: DPI, sem borda, Alt+Enter, segundo monitor); não aberto em janela visível | baixa |
 | A3 | não provado | menu do mod muda janela e tela cheia com o jogo aberto; não fotografado | baixa |
 | A4 | não | medido: nada além da janela de 576x352; o mapa de origem tem 2560 px, então há cenário para mostrar, mas a janela e a moldura precisam mudar | alta |
-| A5 | não provado | preto liso de fábrica; o desfoque opcional vem da base | baixa |
+| A5 | sim | preto de fábrica; desfoque visto em foto | baixa |
 | A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em vila, loja e batalha: só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista em 1920x1080, 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed5/`; limites na seção 2.2 | média |
+| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista de 640x480 a 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed5/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
-| A10 | não provado | passo de cor pronto na base; sem foto neste jogo | baixa |
-| A11 | não provado | CRT Lottes pronto na base; sem foto neste jogo | baixa |
+| A10 | sim | brilho e gama vistos em foto | baixa |
+| A11 | sim | CRT com o mesmo desenho em 1080, 1440 e 2160 linhas, em foto | baixa |
 | A12 | sim | camadas vistas em foto: vila, casa, estrada, caverna, navio, fala, menus, equipamento, itens, gravar, loja e batalha; seção 2.1; não vistos: magias, mapa de rota, mapas de meio e fim de jogo | alta |
 | A13 | não | a base não tem saída HDR | média |
 | A14 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
@@ -161,7 +182,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não | falta achar a lista de posições dos objetos | alta |
+| B5 | não se aplica ao método do ed3 | o jogo já anda em 8 passos iguais por casa, um a cada 17 ms; seção 2.12 | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | não provado | os botões viram as teclas do jogo; falta percorrer tudo só no controle | média |
@@ -171,27 +192,27 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | C6 | não provado | zona morta e velocidade do ponteiro no menu; o jogo não usa vibração | baixa |
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | D1 | não provado | menu em inglês aberto em foto com 4 páginas (General, Colors, Old TV, Controls); controle e mouse não testados | baixa |
-| D2 | não provado | ajustes guardados pelo menu, visto em foto; falta abrir o jogo com arquivo estragado | baixa |
+| D2 | sim | arquivo com lixo e arquivo cortado: o jogo abre e o menu funciona, em foto | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo fora de 6 bytes; falha e arquivo estragado vistos; seção 2.4 | alta |
-| D4 | não | trava em 0x498F80 (n x 16 ms) achada; falta acelerar só batalha e fala | média |
-| D5 | não | falta o tema com as figuras do jogo (`menu_theme.h`) | média |
+| D4 | sim | fala 3,00x, batalha 3,08x; andar, menus e loja 1,00x; seção 2.7 | média |
+| D5 | não provado, falta a aprovação dela | moldura, ponteiro e cores do jogo, vistos nas 9 telas de A1; seção 2.10 | média |
 | D6 | não provado | Home reservada para o menu; F1 apertada no campo, sem efeito visível em foto; o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
-| D7 | não provado | página "Dialogue" vista em 1920x1080 com falas, nome no meio e narração; rolagem, roda do mouse e controle sem teste neste jogo | média |
-| D8 | não provado | tamanho de 80% a 110% no menu, da base, sem foto neste jogo; velocidade do texto é a do menu System do jogo | alta |
-| D9 | não | o D3, de que ele depende, está pronto | alta |
-| D10 | não | perfis não feitos | baixa |
+| D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto; roda do mouse e controle sem teste neste jogo | média |
+| D8 | sim | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo | alta |
+| D9 | sim | grava ao mudar de mapa e carrega pela página "Saves", em foto; seção 2.8 | alta |
+| D10 | sim | Original, Recommended e Light, da base; ela ainda aprova o filtro do Recommended | baixa |
 | D11 | não provado | o jogo já tem BGM e volume no menu Outros; volumes separados e silêncio fora da janela não conferidos | média |
-| D12 | não provado | foto do quadro existe para teste; falta tirar a interface | média |
+| D12 | sim | com e sem interface, em campo, fala, menu, loja e batalha; seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
 | E3 | não provado | os testes rodam em pasta com espaços; faltam acento, só leitura e outros idiomas do Windows | média |
-| E4 | não provado | gravou e carregou nas cópias; saves e teclas reais dela não usados; saída no meio da gravação não testada | média |
-| E5 | não provado | o X da janela encerrou com código 0, com o menu do mod aberto ou fechado; Alt+F4 e saída pelo menu do jogo não testados | baixa |
+| E4 | sim | 3 encerramentos forçados durante F5 seguidos: `ED5QUICK.DAT` inteiro em todos; saves reais dela não usados | média |
+| E5 | sim | X da janela e Alt+F4: código 0; Quit do menu do jogo fecha sem falha no registro, com o código 13 do próprio jogo | baixa |
 | E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | título, fala, menu, gravar e carregar vistos por roteiro; loja e batalha só em cópia de prova; falta vídeo | média |
-| F2 | não | sem saves de meio e fim | média |
-| F3 | não | vídeos e finais não abertos; legendas são da tradução | alta |
+| F1 | não provado | abertura, falas, menus, itens, livros, loja, batalha, derrota e final vistos; faltam hospedagem, chefes e jogo contínuo; seção 2.13 | média |
+| F2 | não provado | 8 capítulos vistos por salto de teste, sem saves reais de meio e fim; seção 2.13 | média |
+| F3 | não provado | abertura e final tocam inteiros; os textos deles ainda são imagem em japonês | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
 | G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
 | G3 | não | manual não escrito | baixa |
