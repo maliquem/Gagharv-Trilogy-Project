@@ -50,6 +50,7 @@ public:
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
     void draw(bool show = true);
     void lose_device_for_tests() { m_lost = true; }
+    bool flips() const;                      // the window gets whole frames without a copy, as in Windows 10 and later
     bool capture(std::vector<uint8_t>& bgra, int& w, int& h);
     // The same for another thread, without the game waiting: call the answer there, once. drawing: held by whoever draws. False: it failed.
     std::function<bool(std::vector<uint8_t>&)> copy(std::recursive_mutex& drawing);

@@ -501,6 +501,22 @@ void check_sound() {
     plain->Release();
 }
 
+// The same window gets a new swap chain each time the card is lost. Nobody sees this window.
+void check_same_window() {
+    const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
+    const Config c;
+    Presenter p(c);
+    const std::vector<uint32_t> frame(640 * 480, 0xFF204060);
+    std::recursive_mutex drawing;
+    std::function<bool(std::vector<uint8_t>&)> photo;    // still being written: it keeps the old card
+    for (int i = 0; i < 4; ++i) {
+        CHECK(p.init(hwnd, 640, 480));
+        CHECK(p.flips());                                // and not the slower way of old Windows, that comes when the first fails
+        p.submit(frame.data(), 640);
+        photo = p.copy(drawing);
+    }
+}
+
 // What the menu of the mod hears from the gamepad never reaches the game, not even when the button is still held as the menu closes.
 void check_pad_menu() {
     using gag_common::PadButton;
@@ -677,5 +693,6 @@ int main(int argc, char** argv) {
     check_movie_words();
 #endif
     check_lost_card();
+    check_same_window();
     std::puts("ok");
 }

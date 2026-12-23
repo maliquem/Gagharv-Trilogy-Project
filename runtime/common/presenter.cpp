@@ -324,8 +324,12 @@ POINT to_picture(const Placement& p, int x, int y) { // from the middle of the w
 }
 
 bool Presenter::init(HWND hwnd, int w, int h) {
-    delete m_gpu; // one swap chain per window
-    m_gpu = nullptr;
+    if (m_gpu) { // a window has one swap chain at a time, and the context keeps the last one while a photo is still being written
+        const ComPtr<ID3D11DeviceContext> old = m_gpu->ctx;
+        old->ClearState();
+        delete std::exchange(m_gpu, nullptr);
+        old->Flush();                                    // only now it is really gone
+    }
     auto gpu = std::make_unique<Gpu>();
     m_hwnd = hwnd;
     m_outW = w;
@@ -400,6 +404,11 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     if (m_layer) set_layer(m_layer, m_layerW, m_layerH, {0, 0, m_layerW, m_layerH});
     if (m_menu) set_menu(m_menu, m_menuRect.left, m_menuRect.top, m_menuRect.right - m_menuRect.left, m_menuRect.bottom - m_menuRect.top);
     return create_target();
+}
+
+bool Presenter::flips() const {
+    DXGI_SWAP_CHAIN_DESC1 sc{};
+    return m_gpu && m_gpu->swap && SUCCEEDED(m_gpu->swap->GetDesc1(&sc)) && sc.SwapEffect == DXGI_SWAP_EFFECT_FLIP_DISCARD;
 }
 
 bool Presenter::ready() {
