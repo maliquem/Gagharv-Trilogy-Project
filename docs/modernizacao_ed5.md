@@ -1,6 +1,6 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7) e salvamento rápido (D3). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`; ligar o degradê das letras quando a base tiver `hd::Ramp` (seção 2.2); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), foto (D12) e perfis (D10). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended; depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -59,10 +59,12 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`; ligar o degrad
 - Fala com item no meio, escolha e legenda: vistas com roteiro de teste (`work/tmp/runtime/ed5_texto/fala.py` e `fala2.py`).
 - Tamanhos vistos: 1920x1080, 2560x1440 e 3840x2160 (simulados), com e sem filtros.
 - `hd_text=0`: 11 telas comparadas com a DLL anterior em 1920x1080; nenhum ponto diferente fora dos que o próprio jogo mudou (água, moradores).
-- Continuam na letra original: "HP.", "LV." e "MP." do painel e números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
+- Continuam na letra original: números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
 - Limite: letra de uma fala coberta por outra janela, com texto novo por cima, aparece na letra original. Visto só com roteiro de teste; nos do jogo a escolha abre longe da fala.
-- Cor: o jogo usa um degradê de 16 linhas nas cores F5, F4 e F3 (tabelas 0x4BFA3C, 0x4BFA7C, 0x4BFABC). A base de hoje pega só a linha mais escura, e a letra sai mais apagada que a original. `hd::Ramp`, feito no ed4, resolve; a troca no ed5 está em `work/tmp/runtime/ed5_texto/rampa.py`.
-- As amostras em `docs/fotos_fonte/ed5/` (`fala`, `menu`, `painel`) já usam esse degradê.
+- Cor: o degradê de 16 linhas do jogo (tabelas 0x4BFA3C, 0x4BFA7C, 0x4BFABC), por `hd::Ramp`.
+- Fala e painel comparados com as amostras em `docs/fotos_fonte/ed5/`: só diferem os pontos que o próprio jogo mexe.
+- Rótulos "LV.", "HP." e "MP." do painel: imagem no jogo (0x4970A0), escritos por cima em HD (`draw_labels`).
+- "----" sai com os traços separados: o hífen de Palatino não encosta.
 - Não vistos em HD: lista de magias e pedras cheias, subida de nível, vitória, caderno de monstros, passos do meio da legenda que surge.
 - Custo por quadro: não medido.
 
@@ -91,6 +93,36 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`; ligar o degrad
 - O exe só lê esse byte, nunca grava. Ele fica fora da área dos saves, então nenhum save liga a opção.
 - Quem ligava: o passo `liga:d692c,1` de `tools/play.py`, usado pelo roteiro `ed5_camadas/c.sh`. Daí aparecer com um save e não com outro.
 - Sem esse passo: 6 linhas, sem "Debug", em foto na vila e na caverna. A DLL não mexe no byte: na edição final a opção não aparece.
+
+## 2.7 Acelerar (D4)
+- Tab ou RB: segura ou liga/desliga, 2x ou 3x (página "Game"). De fábrica: segurar, 2x. Aviso "» 2x" no canto, só quando vale.
+- O jogo não usa Tab no campo; Tab, Ins, Del, F6 a F8 e F11 só com a depuração ligada.
+- O relógio que anda mais depressa é o `timeGetTime` (marca em 0x6BB5F4 a 0x6BB60C). Nenhum quadro de lógica é pulado.
+- Vale: batalha, fala e cena. Não vale: andar, menus, listas, escolhas, título, jogo de cartas e final (`may_hurry` em `quick.cpp`).
+- [0x6BB038] diz a tela: 0 título, 1 campo, 2 batalha, 3 cena, 4 e 8 final, 5 abertura, 6 cartas. [0x6BB03C]: 0x10 livre, 0x11 lista, 0x12 fala, 0xFF pergunta.
+- Medido pelo relógio do jogo: fala 3,00x; batalha 3,08x; parado, andando, menu, loja e sem Tab 1,00x.
+- Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável. Não ouvida.
+
+## 2.8 Salvamento automático (D9)
+- Ao chegar a outro mapa, na primeira vez do jogador (0x480BF7 marca a chegada).
+- Arquivos: `GAGAUTO1.DAT` a `GAGAUTO5.DAT`, na pasta dos saves, em rodízio. O jogo nunca abre esses nomes.
+- Conteúdo: o mesmo do salvamento rápido, com lugar, data e foto.
+- Página "Saves": liga, desliga e carrega (Enter duas vezes), nas mesmas condições do F9.
+
+## 2.9 Foto (D12)
+- F12: a imagem como está. F8: só o mapa e os personagens (1296x792 em tela de 1080 linhas).
+- Pasta: `Imagens\The Legend of Heroes V`. Nos testes: `photos` ao lado do jogo.
+- Sem interface: a DLL guarda o mapa com personagens antes das janelas, dos nomes e dos números (`keep_whole` em `layers.cpp`).
+- Visto em foto: campo, fala, menu, loja e batalha, sem janela e sem ponteiro.
+- Fora do campo e da batalha, F8 não tem mapa para mostrar.
+
+## 2.10 Tema do menu (D5, `runtime/ed5/src/theme.cpp`)
+- Moldura: [0x4D62AC], 48x48 pontos. Ponteiro: a mão nº 8 de [0x4D6570]. Cores: a paleta do jogo.
+- Tudo é lido da memória do jogo; nada dele está no repositório.
+- Fonte Palatino Linotype.
+
+## 2.11 Perfis (D10)
+- Vêm da base: Original, Recommended, Light (`docs/modernizacao_ed3.md`, seção 2.10).
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
