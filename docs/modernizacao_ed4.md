@@ -87,10 +87,14 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - O inglês é `LIB\ED4OP1.ovl` na pasta do jogo, também quando o filme vem do disco. A DLL o desenha em cada imagem, antes de mostrar.
 - Dentro do `.ovl`, por texto: quadro inicial e final, retângulo, furo (onde há letra japonesa), cobertura e tinta do inglês. Formato em `runtime/ed4/src/movie_words.h`.
 - O texto japonês não se mexe: um furo por texto basta, e a DLL o enche com a cor dos pontos em volta em cada imagem. Quadro pulado não atrapalha.
-- O inglês surge junto com o original e no ritmo dele (tabela `SURGE` do gerador). O vídeo refeito por `tools/desenha_filme.py` deixa ver o japonês de 0,8 a 2,2 s antes de cada texto, porque o `QUANDO` dele começa tarde.
+- O inglês surge e some junto com o original, no vídeo refeito e no `.ovl`: tabela `QUANDO` de `tools/desenha_filme.py`, em quadros (surge, nítido, some).
 - Conferidos ao ler: tamanho até 16 MB, tamanho do filme, retângulos, tempos e fim exato. Arquivo ruim: filme sem o inglês e linha "Video words ...: broken" no registro.
-- Gerador: `tools/legenda_filme.py`, com a fonte e os lugares de `tools/desenha_filme.py`. Hoje em Palatino, como prova; ela ainda não escolheu a fonte.
-- ED4OP2 (logotipo): o mesmo formato serve; `LIB\ED4OP2.ovl` sai do gerador com a letra da versão. Fora do pacote até ela escolher.
+- Gerador: `tools/legenda_filme.py`. Fonte e versão do logotipo saem de `traducao/escolha.json`, que `tools/imagens_finais.py` grava; sem o arquivo, Palatino e nenhum logotipo. Ela ainda não escolheu.
+- Fonte larga: a letra diminui de 17 para baixo até as linhas caberem.
+- ED4OP2 (logotipo): `LIB\ED4OP2.ovl`, no pacote só quando há logotipo escolhido. O fundo sob as letras japonesas vai pronto no arquivo, um por quadro, em ponto menor (campo `step`): a cada 8 pontos no trecho parado, a cada 3 quando o anel e os pássaros passam.
+- Fundo do ED4OP2, por trecho: 558 a 628, branco em volta; 628 a 654, cada círculo do anel completado com o resto dele mesmo; 654 a 684, a letra descontada da imagem, o que devolve o pássaro que passa por cima.
+- O anel empurra as letras até o quadro 662: o gerador mede o empurrão em cada círculo e desconta a letra no lugar certo.
+- O subtítulo "THE LEGEND OF HEROES IV" é o do filme, e entorta com o anel como no original.
 - O jogo chama seis funções da DLL de desenho pela tabela 0x1D24F50 a 0x1D24F64 (criar, soltar, desenhar, tocar, parar, volume). A DLL põe as dela no lugar; o laço do jogo (0x45CBD0) continua o mesmo.
 - Decodificação: DirectShow do Windows (SampleGrabber e Null Renderer). Nada foi instalado nem baixado.
 - Ritmo: "desenhar" espera a próxima imagem na hora dela, pelo relógio do som; espera no máximo 50 ms, então o jogo nunca fica preso ali.
@@ -105,7 +109,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - Com o `.ovl`, no jogo a 544x408 (um ponto do filme por ponto da tela): OP1 inteiro com 5099 imagens, 0 perdidas, 169,93 s em 169,96 s, atraso médio de 0,5 ms e máximo de 27,1 ms.
 - Foto dos dez textos contra o mesmo quadro do vídeo refeito, já com a suavização do desenho na tela: diferença média na área do texto de 3,2 a 4,9 em 255 sobre pintura e 0,9 no fundo preto. O próprio vídeo refeito, fotografado no jogo, dá de 0,8 a 4,2 contra si mesmo.
 - A maior diferença é no texto 6 (4,9): o enchimento do fundo sob as letras é outro. A olho, sem japonês à vista nos dez.
-- ED4OP2 com o logotipo B: visto; sobra uma mancha cinza pequena à esquerda do subtítulo e restos na passagem do anel. Acertar quando ela escolher o logotipo.
+- ED4OP2 com A e com B, comparado com o filme original na passagem do anel e dos pássaros (628 a 674, desenhado fora do jogo): sem mancha nem resto do logotipo japonês. No meio do pássaro, a forma dele fica borrada onde havia letra.
 - Sem o `.ovl`, ou com ele cortado: o filme toca em japonês e o jogo segue. Com o filme só no disco e o `.ovl` na pasta: inglês. Os três vistos em 1920x1080.
 - Medido em 1920x1080, vídeos inteiros, antes do `.ovl`: LOGO 5,27 s em 5,31 s; OP1 170,00 s em 170,04 s; OP2 123,27 s em 123,30 s. Atraso médio de 1,0 a 2,3 ms, máximo de 33,3 ms. São 30 imagens por segundo.
 - Esse atraso não inclui o da placa de som nem o do desenho na tela.
