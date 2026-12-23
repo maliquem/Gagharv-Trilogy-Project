@@ -152,7 +152,9 @@ template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint
 
 void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
     g_western = true;
+    bool counted = false;                                // a name, the sign of times and how many: the name ends before the sign
     for (const uint8_t* p = text; *p; ++p) {
+        counted |= *p == 0x81 && p[1] == 0x7E;
         if (*p == 0xA2 || *p == 0xA3 || *p < 0x80) continue;
         g_western = g_western && pairs(*p) && (narrow(p) || *p == 0x81);
         if (pairs(*p) && p[1]) ++p;
@@ -163,7 +165,7 @@ void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
     const std::string_view line(reinterpret_cast<const char*>(text));
     const int head = static_cast<int>(line.find_first_not_of(' ')), end = static_cast<int>(line.find_last_not_of(' ')) + 1;
     if (align == Align::Columns && head > 0 && line.find("  ", head) >= static_cast<size_t>(end) && line.find('\1') == line.npos && std::abs(x * 2 + (head + end) * 8 - window.left - window.right) <= 16) align = Align::Center;
-    hd::begin(align, {}, static_cast<float>(window.right));
+    hd::begin(align, {}, counted ? 0 : static_cast<float>(window.right));
 }
 
 template <size_t N> bool has(const uint32_t (&all)[N], uint32_t one) { return std::find(all, all + N, one) != all + N; }
