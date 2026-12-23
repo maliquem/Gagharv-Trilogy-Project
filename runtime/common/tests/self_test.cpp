@@ -392,6 +392,19 @@ void check_replacing(const std::wstring& folder) {
     DeleteFileW(path.c_str());
 }
 
+// A run that ended in a crash is kept once, whatever comes after it.
+void check_crash_record(const std::wstring& folder) {
+    const std::wstring log = folder + L"\\run.log", kept = folder + L"\\gagharv_crash.log";
+    const auto run = [&](const char* line) { RuntimeLogger::instance().set_log_path(log), RuntimeLogger::instance().logf("%s", line); };
+    const auto text = [&] { std::ifstream in(kept.c_str(), std::ios::binary); return std::string{std::istreambuf_iterator<char>(in), {}}; };
+    run("first"), run("UNHANDLED EXCEPTION");
+    CHECK(text().empty());
+    run("third"), run("fourth");
+    CHECK(text() == "[gag] UNHANDLED EXCEPTION\n\n");
+    RuntimeLogger::instance().set_log_path(L"");
+    for (const std::wstring& f : {log, log + L".old", kept}) DeleteFileW(f.c_str());
+}
+
 void check_autosaves(const std::wstring& folder) {
     const auto path = [&](int i) { return folder + L"\\GAGAUTO" + std::to_wstring(i) + L".DAT"; };
     const auto put = [&](uint32_t n) { return write_autosave(folder + L"\\", {{n, 0}, L"  Place " + std::to_wstring(n), std::vector<uint32_t>(160 * 120, n), std::vector<uint8_t>(2560, static_cast<uint8_t>(n))}); };
@@ -609,6 +622,7 @@ int main(int argc, char** argv) {
     DeleteFileW((folder + L"\\file.dat").c_str());
     check_replacing(folder);
     check_autosaves(folder);
+    check_crash_record(folder);
     check_killed_writes(folder);
     RemoveDirectoryW(folder.c_str());
 
