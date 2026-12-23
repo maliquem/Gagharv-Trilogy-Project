@@ -7,6 +7,7 @@
 
 #include "code_patch.h"
 #include "host.h"
+#include "pace.h"
 #include "quick.h"
 
 #include <windows.h>
@@ -18,26 +19,21 @@ constexpr uint32_t kPace = 0x43EBC0, kPaceCalls[] = {0x41A292, 0x41A353, 0x41A3C
 constexpr uint32_t kWait = 0x43EBF0, kWaitCalls[] = {0x41A288, 0x41A349, 0x41A3BC}; // the picture is shown right after these
 constexpr uint32_t kUnfixed = 0x4409B3, kHold = 0x440A74, kHeld = 0x4CB0BC; // goes to where it waits for the screen; tells until when to hold the next picture; until when
 constexpr uint32_t kScreen = 0x43E760, kScreenCall = 0x4409A5, kWaitFrom = 0x43EB43; // which screen is about to be shown; from when the other waits count
-constexpr uint8_t kSteps = 8;
-constexpr int kPicture = 16, kStep = 4 * kPicture / kSteps; // ms: with "Detail" at Normal a square is 4 pictures
+constexpr uint32_t kDetail = 0x465C3C, kUntil = 0x4CAF64; // the option of the game; until when to wait
 int g_step = 0;                                          // of the square being crossed, or of the movement in a battle
 
 int steps() { return *var<uint8_t*>(0x4C439C); }
-bool on() { return smooth_motion() && steps() == kSteps; }
+bool on() { return short_steps(steps(), smooth_motion(), var<int>(kDetail)); }
 DWORD now() { return var<DWORD(WINAPI*)()>(0x44E2B0)(); } // the clock of the game
-int late(uint32_t due = 0x4CAF64) { return static_cast<int>(now() - var<DWORD>(due)); }
 
-// From the last one, not from now: what the drawing took does not add up. Longer ago than that: it was not waiting.
-bool waiting(uint32_t due) { return late(due) >= 0 && late(due) < 100; }
-DWORD from(uint32_t due) { return waiting(due) ? var<DWORD>(due) : now(); }
-DWORD __cdecl hold() { return from(kHeld) + kPicture; }
-DWORD __cdecl wait_from() { return hurried() ? from(0x4CAF58) : now(); }
+DWORD __cdecl hold() { return from(now(), var<DWORD>(kHeld)) + kPicture; }
+DWORD __cdecl wait_from() { return hurried() ? from(now(), var<DWORD>(0x4CAF58)) : now(); }
 
 uint32_t __cdecl screen() {
     constexpr uint32_t kField = 1, kBattle = 2;
     const uint32_t s = fn<uint32_t(__cdecl*)()>(kScreen)();
     if (s == kField || s == kBattle) return s;           // the game itself holds these
-    while (late(kHeld) < 0 && late(kHeld) >= -kPicture) Sleep(1);
+    for (int by; (by = late(now(), var<DWORD>(kHeld))) < 0 && by >= -kPicture;) Sleep(1);
     var<DWORD>(kHeld) = hold();
     return s;
 }
@@ -45,21 +41,19 @@ uint32_t __cdecl screen() {
 void __cdecl pace() {
     g_step = (g_step + 1) % steps();
     if (!on()) {
-        if (steps() < 4) var<DWORD>(kHeld) += 4 * kPicture / steps() - kPicture; // its own waits, rounded up to when the screen was redrawn
+        var<DWORD>(kHeld) += longer(steps());
         return fn<void(__cdecl*)()>(kPace)();
     }
     skip_frame(false);
-    DWORD& until = var<DWORD>(0x4CAF64);
-    until += kStep;
-    if (const int by = late(); by > kStep * kSteps || by < -kStep) until += by + kStep;
+    var<DWORD>(kUntil) = next_step(now(), var<DWORD>(kUntil));
 }
 
 void __cdecl wait() {
     const bool last = g_step == steps() - 1;             // always seen
-    if (!on()) skip_frame(!last && waiting(kHeld) && late(kHeld) >= kPicture); // the time of the next one has come
+    if (!on()) skip_frame(!last && waiting(now(), var<DWORD>(kHeld)) && late(now(), var<DWORD>(kHeld)) >= kPicture); // the time of the next one has come
     else {
         var<DWORD>(kHeld) = 0;                           // each of the 8 pictures would be held for 16 ms
-        if (!last && late() >= kStep) return skip_frame(true);
+        if (!last && late(now(), var<DWORD>(kUntil)) >= kStep) return skip_frame(true);
     }
     fn<void(__cdecl*)()>(kWait)();
 }
@@ -68,7 +62,7 @@ void __cdecl wait() {
 
 void choose_steps(uint8_t* person) {
     g_step = 0;
-    const uint8_t steps = smooth_motion() ? kSteps : static_cast<uint8_t>(var<int>(0x465C3C)); // the option of the game
+    const uint8_t steps = smooth_motion() ? kSteps : static_cast<uint8_t>(var<int>(kDetail));
     uint8_t& now = *var<uint8_t*>(0x4C439C);
     if (now == steps) return;
     now = person[0x14] = steps;
