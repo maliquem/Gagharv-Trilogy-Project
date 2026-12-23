@@ -124,6 +124,11 @@
 ## Nome do jogador
 - Não há tela de digitar nome: nenhum comando achado. Nomes fixos na tabela 0x452B20.
 
+## Nomes nos mapas de capítulo
+- Mapa: entrada de u16 (128 colunas): combinação = valor>>6 (>= 256), 6 bits baixos são marcas. Combinação: 16 bytes de peças em camadas; peça 16x16; cor 31 = transparente.
+- O nome está na peça de cima de cada célula; as sílabas japonesas são repartidas entre nomes. O jogo mostra só x 1024..2047, y 640..1279 (rolo em cima, mapa aberto embaixo).
+- `images.py` (`nomes`, `poe_nomes`): uma faixa de 16 pontos por nome; dá peça e combinação próprias a cada célula e leva junto as cópias do rolo. Desenho: `tools/desenha_mapa.py`.
+
 ## Imagens
 - DT13 e DT14: paleta de 1024 bytes (R, G, B, marca); imagem = u32 largura, u32 altura, 1 byte por ponto.
 - DT15/0009: mapa-múndi 768×512, paleta 0010. Já traz nomes em letras latinas da própria Falcom.
@@ -140,6 +145,19 @@
 - Abertura: `images.py --quadros` exporta os quadros 0202–0355 que aparecem e somem; cada um se regrava à parte, senão fica em japonês.
 - Mapas: só se pinta onde há peça. Peça repetida tem de ser pintada igual em todos os lugares; as reduções das peças não são refeitas.
 - DT21 e `falcom.bmp`: bitmap sem compressão. As demais entradas voltam comprimidas (`lbdat.squeeze`).
+
+### Logotipos (onde aparecem)
+Gerar: `tools/desenha_logo.py A|B|C` (versão ainda não escolhida); fundos sem letra em `work/tmp/desenha/fundos`.
+
+| Lugar | Tamanho | Animação | No desenhador |
+|---|---|---|---|
+| DT13/0276-0295 | 452x72 | "The Legend of Heroes III" entra com brilho azul (já em latim) | não muda |
+| DT13/0296-0324 | 452x72 | vira 英雄伝説Ⅲ e apaga sobre o relógio | título em latim parado; sai pela entrada ao contrário |
+| DT13/0325-0355 | 364x168 | 白き魔女 surge sobre o relógio (0325 sem logotipo) | logotipo com a força e o desfoque de cada quadro |
+| DT13/0641 | 640x240 | tela de título; 3ª linha é o copyright | logotipo e copyright |
+| DT13/1057-1093 | 352x180 | logotipo surge sobre a floresta (fundo limpo: recorte de 1055 em 136,6) | igual ao 0325-0355; sem os brilhos do original |
+| DT13/1094 | 304x16 | linha de copyright, branca no preto | copyright em inglês |
+| `Ed3_win.exe` (ícone) | 32x32 | "ED3" em latim | não muda |
 
 ## Vídeos e animações
 - Nenhum arquivo de vídeo na cópia do jogo. Abertura e final são quadros de imagem (DT13 e DT14).

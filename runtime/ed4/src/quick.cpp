@@ -4,6 +4,7 @@
 #include "code_patch.h"
 #include "config.h"
 #include "host.h"
+#include "movie.h"
 
 #include <algorithm>
 #include <cstdio>
@@ -167,7 +168,8 @@ std::wstring save_folder() {
 bool may_hurry() {
     const uint8_t* const lists = var<uint8_t*>(kLists);
     const ULONGLONG free = g_free, now = GetTickCount64(); // a step to the next square ends well before this
-    return lists && *reinterpret_cast<const int*>(lists + 0x18) <= 0 && !g_inMenu && !g_inTitle && (free < now && now - free > 600);
+    Film f;
+    return !movie_film(f) && lists && *reinterpret_cast<const int*>(lists + 0x18) <= 0 && !g_inMenu && !g_inTitle && (free < now && now - free > 600);
 }
 
 bool quick_matches() {

@@ -5,6 +5,7 @@
 #include "code_patch.h"
 #include "config.h"
 #include "host.h"
+#include "motion.h"
 #include "text.h"
 
 #include <array>
@@ -111,6 +112,7 @@ uint8_t __cdecl field_menu(uint32_t flags) {
 
 template <int N> int __cdecl walk(void* person) {
     g_free = GetTickCount64();
+    choose_steps(static_cast<uint8_t*>(person));
     return fn<int(__cdecl*)(void*)>(kWalks[N].to)(person);
 }
 

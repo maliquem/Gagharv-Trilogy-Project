@@ -189,10 +189,19 @@ def fita(F, blocos, path):
     core = np.zeros(F.shape[:2], np.uint8)
     core[33, 78:237] = 255                               # o fio
     size = min(maior(path, s, 112, 20) for s in ("Chapter 7", "Prologue"))
+    # o jogo não desenha as células de 16x16 que só têm o quadrado de marcação (a primeira é uma delas): o rótulo não entra nelas
+    marca = {tuple(c) for c in F[:16, :16].reshape(-1, 3)}
+    livre = next(c for c in range(1, 16) if not {tuple(p) for p in F[16:32, c * 16:c * 16 + 16].reshape(-1, 3)} <= marca)
     f = ImageFont.truetype(path, size)
-    core = np.maximum(core, mascara(F.shape, path, rot, size, 236 - f.getlength(rot) / 2, 27))
+    topo = 19 - f.getbbox(rot, anchor="ls")[1]           # linha de base com o alto das letras na segunda fileira
+    if f.getlength(rot) > 238 - 16 * livre:             # DT02/0539: a segunda também é quase toda marcada, desce para a terceira
+        topo += 16
+    core[33, 78:237] = 0
+    fio = max(33, topo + 6)
+    core[fio, 78:237] = 255
+    core = np.maximum(core, mascara(F.shape, path, rot, size, 236 - f.getlength(rot) / 2, max(27, topo)))
     size, linhas = subtitulo(path, sub, 212, 20, 13)
-    for s, base in zip(linhas, (55, 74) if len(linhas) > 1 else (65,)):
+    for s, base in zip(linhas, (fio + 18, 77) if len(linhas) > 1 else (min(76, max(66, fio + 18)),)):
         core = np.maximum(core, mascara(F.shape, path, s, size, 128, base))
     m = core > 130
     for r, cor in ((5, (91, 180, 255)), (3, (5, 70, 201)), (2, (24, 24, 24))):
@@ -211,7 +220,7 @@ def enfeitado(F, blocos, path):
     velho = np.zeros(F.shape[:2], bool)
     areas = [(0, 32, 50, 140), (32, 70, 0, 223)]         # rótulo (entre os arabescos) e subtítulo com furigana
     if len(blocos) > 2:
-        areas = [(0, 32, 50, 111), (32, 70, 0, 223), (70, 112, 0, 256), (112, 142, 40, 215)]    # o 0179 tem os arabescos mais juntos
+        areas = [(0, 32, 50, 111), (32, 70, 0, 223), (70, 112, 0, 256), (112, 144, 40, 215)]    # o 0179 tem os arabescos mais juntos
     for y0, y1, x0, x1 in areas:
         velho[y0:y1, x0:x1] = True
     velho &= (F != fundo).any(-1)
@@ -241,7 +250,7 @@ MAO = "C:/Windows/Fonts/segoepr.ttf"
 DESENHOS = {
     "DT21_0000": (500, [(538, 220, 640, 468), (538, 452, 692, 493)], [[("I'm all", 642, 300, 27), ("tuckered", 642, 345, 27), ("out.", 642, 390, 27)]]),
     "DT21_0001": (620, [(598, 140, 696, 216), (620, 196, 696, 254), (621, 246, 692, 304), (622, 298, 686, 348), (604, 346, 668, 404),
-                        (28, 164, 156, 194), (28, 188, 122, 236), (28, 232, 118, 282), (303, 404, 343, 434)],
+                        (28, 164, 156, 194), (28, 188, 122, 236), (28, 232, 118, 282), (303, 404, 343, 434), (116, 184, 132, 199), (664, 338, 680, 354)],
                   [[("Map", 652, 168, 22), ("under", 652, 203, 22), ("construction", 650, 238, 18)],
                    [("That block", 90, 146, 20), ("goes over there", 90, 176, 20)], [("Whoa!", 322, 422, 18)]]),
     "DT21_0002": (450, [(205, 14, 668, 138)], [[("Plump Mice", 434, 82, 62)]]),

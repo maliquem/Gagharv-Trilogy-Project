@@ -4,6 +4,7 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "movie.h"
 #include "presenter.h"
 
 #include <cstddef>
@@ -98,7 +99,10 @@ template <int... Way> void watch_chips(std::integer_sequence<int, Way...>) {
 
 int __cdecl load_drawing() {
     const int ok = fn<int(__cdecl*)()>(kLoad)();
-    if (ok) watch_chips(std::make_integer_sequence<int, 16>());
+    if (ok) {
+        watch_chips(std::make_integer_sequence<int, 16>());
+        take_movies();
+    }
     return ok;
 }
 
@@ -227,7 +231,7 @@ static void take_pointer_out(uint32_t* bgra) {
 
 bool without_interface(uint32_t* bgra, RECT& part) {
     const SurfacePoints screen = points_of(var<Screen*>(0x1D24F8C));
-    if (!screen.at || g_displayBits != 16) return false;
+    if (Film f; !screen.at || g_displayBits != 16 || movie_film(f)) return false; // a video has no map
     if (!frame_there(screen)) return take_pointer_out(bgra), true; // a picture that fills the screen
     if (!g_view.known) return false;
     part = {g_view.at.x, g_view.at.y, g_view.at.x + kViewW, g_view.at.y + kViewH};

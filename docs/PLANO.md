@@ -1,6 +1,8 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-22): texto dos três jogos 100% traduzido, auditado, comparado entre os jogos e no banco (101 lotes). Falas vistas em foto nos três. Textos em imagem traduzidos (`traducao/<jogo>/imagens.tsv`) e gravador pronto (`tools/imagens.py`). Camadas prontas no ed3.
-Próximo passo: 1) ela escolher a fonte pelas amostras em `docs/fotos_fonte/<jogo>/`; 2) redesenhar as imagens (`tools/desenha.py`), depois logotipos e mapas; 3) camadas do ed4 e do ed5 (branches `ed4-camadas`, `ed5-camadas`, em `work/wt/`), texto em HD e salvamento rápido no ed3, depois nos outros; 4) A4/B5, controle, menu, vídeos do ed4, instalador, manuais, `/analise`.
+Estado (2026-12-23): texto dos três jogos 100% traduzido, auditado e inserido. Camadas, texto em HD, histórico e salvamento rápido prontos nos três. ed3 tem também acelerar, automático, foto, tema e perfis (`docs/modernizacao_ed{3,4,5}.md`). Imagens com letra em inglês: 100 de 110 desenhadas em cópia de teste, nenhuma final ainda.
+Em curso: ed3 percurso em inglês e movimento suave (`main`); ed4 e ed5 seção 7 do guia e percurso (`work/wt/ed4`, `work/wt/ed5`); imagens: narração cortada do ed4, mapas, logotipos (`tools/desenha*.py`).
+Próximo passo: 1) ela escolher a fonte (amostras em `docs/fotos_fonte/<jogo>/`, recomendado Sitka em falas e menus, Palatino nas narrações); 2) gravar as imagens finais em `traducao/<jogo>/imagens/` e rodar `tools/junta.py`; 3) juntar os branches; 4) vídeos, controle, instalador, manuais PT e EN, `/analise`, medição de desempenho com o OK dela.
+Falta sem dono: títulos inteiros de capítulo no painel do ed3 com texto em HD (seção 4, `x_capitulos`), depois da fonte; causa das duas quedas antigas do ed4 (não se repetiram em 80 aberturas).
 
 ## 1. Pedido dela (literal, 2026-12-22)
 - "Traduzir e modernizar os 3 jogos da trilogia. Fazer simultaneamente, mas como se passam no mesmo mundo, tome os devidos cuidados."

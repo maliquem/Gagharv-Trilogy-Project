@@ -341,6 +341,7 @@ def keys():
             out[name] = f, ("cell", item[:4], item[5:])
         else:
             out[name] = f, ({"0002": "sheet"}.get(item, "menu") if pack == "ED5_DT09" else "tiles", item)
+    out |= {f"ED5_DT09_{i}": ("ED5_DT09.DAT", ("menu", i)) for i in ("0010", "0018")}  # mapas-mundi em latim, fora do TSV
     return out, extra
 
 

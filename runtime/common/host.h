@@ -11,6 +11,9 @@
 
 namespace gag {
 
+// A video, shown in the place of the 640x480 frame of the game: as large as the window allows, in its own shape. light: 0 is black.
+struct Film { const uint32_t* bgra = nullptr; int w = 0, h = 0; float light = 1; };
+
 struct Game {
     const char* discLabel;
     const char* discFile;          // a file of the disc that is not in the installed game
@@ -29,6 +32,7 @@ struct Game {
     // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
+    bool smooth = false;           // it asks smooth_motion() and moves that way: the menu then offers it
     // Takes the windows and the pointer out of the 640x480 frame being shown, and tells what part of it is then worth a photo: the key
     // "photo_clean" of actions.h. False: it cannot now.
     bool (*without_interface)(uint32_t* bgra, RECT& part) = nullptr;
@@ -38,6 +42,7 @@ struct Game {
     // for them.
     std::wstring (*save_folder)() = nullptr;
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
+    bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
 };
 extern const Game kGame;
 
@@ -55,6 +60,7 @@ Quick quick_asked();
 // The file is written by another thread.
 void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
+bool smooth_motion();
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game

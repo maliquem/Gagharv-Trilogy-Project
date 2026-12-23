@@ -168,6 +168,6 @@ def confere(mod, jogo):
             a, b = (lbdat._check(p).split(": ", 1)[1] for p in (mod.GAME / f, tmp / Path(f).name))
             assert a.split(" ok")[0] == b.split(" ok")[0] and a.split("KB, ")[1].split(" fora")[0] == b.split("KB, ")[1].split(" fora")[0], (f, a, b)
         mexidas = sum(x != y for x, y in zip(entradas(orig[f]), entradas(d)))
-        assert 0 < mexidas <= len({n for n, (g, _) in mod.LISTA.items() if g == f}), f
+        assert 0 < mexidas <= len({n for n, (g, _) in mod.LISTA.items() if g == f}) + len([k for k in getattr(mod, "JANELAS", ()) if k[0] == f]), f
         packs += 1
     print(f"imagens: {len(pngs)} regravadas sem mudança relidas iguais; {len(pngs)} com retângulo voltam com ele e o resto intacto; {packs} pacotes aceitos pelo lbdat")
