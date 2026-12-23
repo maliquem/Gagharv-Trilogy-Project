@@ -1,8 +1,8 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
-Estado (2026-12-23): texto dos três jogos 100% traduzido e inserido; movimento suave, HDR, letra em alta resolução e instalador em `main` (2fc15bf), compilados e com autoteste ok. Duas revisões corrigidas. Percurso por saves montados e atalhos, não em partida corrida. Fotos em `docs/fotos_teste` (fora do git).
-Em curso: `dist/` refeito e `tests/instalador.py <jogo> basico` nos três.
-Próximo passo: 1) entregar a ela uma cópia para testar, com roteiro curto; 2) ela escolhe fonte, logotipo e os pontos da linha seguinte; 3) medir desempenho e abrir janela visível, com o OK dela.
-Decisões dela a pedir com a build: fonte (provisória Sitka em falas e menus, Palatino nas narrações) e logotipo (provisório A); eco atrás do título do IV (existe no original, tirado em inglês, `work/tmp/titulo_iv.png`); cores escuras do original nos menus; taxas fixas do movimento suave (III 125, IV 240, V 115 imagens/s); perfis Recommended e Maximum e qual vem de fábrica; tema do menu; letra maior refazendo linhas (páginas a mais: III 207, IV 10, V 198); andar do III em 64 ms por casa; pular a abertura do III (7 min 29 s, o original não pula); itens da régua não feitos: A4 (IV e V), A19, A20, A21 (nenhum retrato visto nas falas dos três). Falta sem dono: títulos inteiros de capítulo no painel do ed3 (seção 4, `x_capitulos`), depois da fonte; `entries` e `write_pack` repetidos em quatro ferramentas (levar para `tools/lbdat.py`); movimento suave do ed4 com o PC livre; controle real, som ouvido, monitor HDR e DVD real.
+Estado (2026-12-23): texto dos três jogos 100% traduzido e inserido; movimento suave, HDR, letra em alta resolução e instalador em `main` (0c5ff0e), compilados e com autoteste ok. Duas revisões corrigidas. Percurso por saves montados e atalhos, não em partida corrida. Fotos em `docs/fotos_teste` (fora do git).
+Em curso: ajustes de fábrica pela escolha dela (`runtime/common`), fotos com a letra original, instalador refeito.
+Próximo passo: 1) entregar a segunda build de teste com as escolhas dela; 2) decisões da linha seguinte; 3) medir desempenho e abrir janela visível, com o OK dela.
+Decisões dela a pedir com a build: cores escuras do original nos menus; taxas fixas do movimento suave (III 125, IV 240, V 115 imagens/s); tema do menu; andar do III em 64 ms por casa; pular a abertura do III (7 min 29 s, o original não pula); itens da régua não feitos: A4 (IV e V), A19, A20, A21 (nenhum retrato visto nas falas dos três). Falta sem dono: `entries` e `write_pack` repetidos em quatro ferramentas (levar para `tools/lbdat.py`); movimento suave do ed4 com o PC livre; controle real, som ouvido, monitor HDR e DVD real.
 Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só por atalho de teste; `docs/modernizacao_ed4.md`). As duas de 22/12 continuam sem causa provada.
 
 ## 1. Pedido dela (literal, 2026-12-22)
@@ -36,7 +36,8 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Títulos: III "The White Witch", IV "A Tear of Vermilion", V "Cagesong of the Ocean".
 - Piadas e pontos de gosto das Bíblias do ed3 e do ed4: seguir a recomendação (campo `aprovado` em `duvidas`); mesmo critério no ed5: piada nova quando a literal perde a graça, sem insulto, conta errada do original corrigida.
 - Lotes: os três jogos juntos, no máximo 6 agentes por vez, cerca de 98 lotes (estimativa de 25 a 35 milhões de tokens); começam quando o teste nos jogos passar.
-- Títulos de capítulo do ed3 no painel: 12 letras por linha, então saem encurtados (`x_capitulos`). Quando o texto em HD (A7) entrar com letra proporcional, trocar pelos títulos inteiros das falas ("Little Pilgrims" etc.).
+- Títulos de capítulo do ed3 no painel: 12 letras por linha, então saem encurtados (`x_capitulos`). Ficam assim, porque a letra de fábrica é a original.
+- 2026-12-23: letra ORIGINAL do jogo em falas e menus, de fábrica (texto em alta resolução continua como opção, desligado, com Sitka Text); logotipo A; título do IV sem o eco; perfil de imagem de fábrica: Maximum. Narrações desenhadas em Palatino (não havia letra original em inglês para elas).
 - Testes: cópias abertas em janela escondida e muda, pela fila, mesmo com ela no PC. Medir desempenho ou abrir janela visível: perguntar antes.
 
 ## 5. Medido
