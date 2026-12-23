@@ -5,6 +5,7 @@
 #include "ddraw_com.h"
 #include "disc.h"
 #include "hd_text.h"
+#include "input_mapper.h"
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
@@ -257,6 +258,82 @@ void check_text_presence() {
     write(80);
     forget(96, 100, 16, 16);                             // a letter that stays as the game drew it takes the place of the last one
     CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
+    fill(0, 0, kW, kH, kGround);
+    begin(Align::Flow);
+    before(picture, 80, 100, 8, 16), fill(82, 104, 3, 8, kInk), after(picture, L'a');
+    before(picture, 88, 100, 8, 16), after(picture, L' ');
+    end();
+    std::replace(points.begin(), points.end(), uint8_t{kGround}, uint8_t{kOther}); // the map moved behind a sign half seen through
+    CHECK(shown().size() == 1 && std::count(hidden.begin(), hidden.end(), 1) == 0); // the space does not cut the letter beside it
+}
+
+// Letters of 16 bits with a gradient and a shadow, a list written in the middle of a sentence, and a change of screen.
+void check_text_changes() {
+    using namespace gag::hd;
+    constexpr int kW = 640, kH = 480;
+    constexpr uint16_t kGround = 0x3186, kNew = 0x8410, kInk = 0xFFFF;
+    constexpr Ramp kRamp{0xFFFF, 0x8410};
+    std::vector<uint16_t> points(kW * kH, kGround);
+    std::vector<uint32_t> frame;
+    std::vector<uint8_t> hidden;
+    const auto of = [](const std::vector<uint16_t>& p) { return Picture{reinterpret_cast<const uint8_t*>(p.data()), kW * 2, 2}; };
+    const auto color = [](uint16_t p) { return 0xFF000000u | (p >> 11) << 19 | (p >> 5 & 63) << 10 | (p & 31) << 3; };
+    const auto shown = [&] {
+        frame.clear();
+        for (const uint16_t p : points) frame.push_back(color(p));
+        return compose(of(points), frame.data(), 2, color, hidden);
+    };
+    const auto letter = [&](int x, int y, wchar_t c) {
+        before(of(points), x, y, 8, 16);
+        for (int j = y + 4; j < y + 12; ++j) std::fill_n(points.begin() + j * kW + x + 2, 3, kInk), points[j * kW + x + 5] = 0;
+        after(of(points), c, &kRamp);
+    };
+    const auto say = [&](int x, wchar_t c) { begin(Align::Flow, L""), letter(x, 200, c), end(); };
+    say(80, L'W');
+    begin(Align::Columns, {}, 0, true), letter(300, 100, L'x'), end(); // a list, before the sentence goes on
+    say(88, L'i');
+    auto text = shown();                                 // three shadows, then the letters
+    CHECK(text.size() == 6 && text[0].color == 0xFF000000 && text[5].color == 0xFFFFFFFF);
+    const auto left = [&](wchar_t c) { return std::ranges::max(text, {}, [&](const Overlay& o) { return o.y > 300 ? (c == L'i' ? o.x : -o.x) : -100000; }).x; };
+    CHECK(left(L'i') - left(L'W') > 2 * 9);              // W is wider than its column: what comes next goes right after it, and not to its own column
+    CHECK(std::count(frame.begin(), frame.end(), color(kGround)) == kW * kH);
+
+    const std::vector<uint16_t> old = points, next(kW * kH, kNew);
+    const RECT all{0, 0, kW, kH};
+    const auto mix = [&](int part) {
+        for (int i = 0; i < kW * kH; ++i) {
+            const auto channel = [&](int shift, int mask) { return ((old[i] >> shift & mask) * (256 - part) + (next[i] >> shift & mask) * part) / 256 << shift; };
+            points[i] = static_cast<uint16_t>(channel(11, 31) | channel(5, 63) | channel(0, 31));
+        }
+        points[206 * kW + 82] = 0xF800;                  // the pointer, over a letter
+        change(of(old), of(next), all, part, 0);
+        return shown();
+    };
+    text = mix(64);
+    CHECK(text.size() == 6 && text[5].color >> 24 == 255 * 192 / 256);
+    CHECK(frame[206 * kW + 83] == frame[0] || std::abs(static_cast<int>(frame[206 * kW + 83] & 255) - static_cast<int>(frame[0] & 255)) <= 8); // the small letter is not in the mixture
+    CHECK(hidden[206 * kW + 82] == 1 && frame[206 * kW + 82] == color(0xF800) && std::count(hidden.begin(), hidden.end(), 1) == 1);
+    CHECK(shown().empty());                              // a change is for one picture only
+
+    points = old;
+    for (uint16_t& p : points) p = static_cast<uint16_t>(std::max(0, (p >> 11) - 8) << 11 | std::max(0, (p >> 5 & 63) - 16) << 5 | std::max(0, (p & 31) - 8)); // darker
+    change(of(old), {}, all, 0, -66);
+    text = shown();
+    CHECK(text.size() == 6 && text[5].color >> 24 == 255 && (text[5].color & 255) < 200 && (text[5].color & 255) > 150);
+    forget(0, 0, kW, kH);
+
+    points.assign(kW * kH, kGround);
+    const std::vector<uint16_t> ground = points;
+    for (int y = 300; y < 309; ++y) for (int x = 52; x < 98; x += 2) points[y * kW + x] = y < 305 ? 0xF800 : 0x001F; // a word drawn as a picture, red to blue
+    title(of(ground), of(points), {50, 298, 100, 314}, {L"Item", 0.7f, 11});
+    text = shown();
+    CHECK(text.size() == 1 && std::count(frame.begin(), frame.end(), color(kGround)) == kW * kH);
+    CHECK(text[0].x < 100 && text[0].x + text[0].sprite->w > 200 && std::abs(2 * text[0].x + text[0].sprite->w - 300) <= 2); // in the middle of its place
+    uint32_t first = 0, last = 0;
+    for (const uint32_t p : text[0].sprite->bgra) if (p >> 24 == 255 && p & 0xFFFFFF) first = first ? first : p, last = p;
+    CHECK((first & 255) < 90 && (first >> 16 & 255) > 150 && (last & 255) > 150 && (last >> 16 & 255) < 90);
+    points = ground;
+    CHECK(shown().empty());
 }
 
 // The new file takes the place of the old one whole, or the old one stays as it was.
@@ -373,12 +450,51 @@ void check_sound() {
     plain->Release();
 }
 
+// What the menu of the mod hears from the gamepad never reaches the game, not even when the button is still held as the menu closes.
+void check_pad_menu() {
+    using gag_common::PadButton;
+    static WORD held = 0;
+    static bool there = true;
+    constexpr WORD kUp = 0x1, kStart = 0x10, kBack = 0x20, kA = 0x1000, kB = 0x2000;
+    gag_common::XInputGamepad pad;
+    struct Fake {
+        static DWORD WINAPI state(DWORD slot, gag_common::XInputStateData* s) {
+            s->gamepad.wButtons = held;
+            return slot == 0 && there ? ERROR_SUCCESS : ERROR_DEVICE_NOT_CONNECTED;
+        }
+    };
+    pad.set_get_state_fn_for_tests(&Fake::state);
+    uint64_t now = 0;
+    const auto poll = [&](WORD buttons, bool menu) { held = buttons; return pad.poll(now += 16, 0.016f, menu); };
+    const auto game = [](const gag_common::XInputPollOutput& o, PadButton b) { return o.down[static_cast<size_t>(b)]; };
+    const auto none = [](const gag_common::XInputPollOutput& o) { return std::find(o.down.begin(), o.down.end(), true) == o.down.end(); };
+    CHECK(game(poll(kUp, false), PadButton::DPadUp));
+    auto o = poll(kStart | kBack, false); // opens it
+    CHECK(o.toggleMenuChord && none(o) && none(poll(kStart | kBack, true)) && none(poll(0, true)));
+    o = poll(kB, true); // closes it, and stays held
+    CHECK(o.navCount == 1 && none(o) && none(poll(kB, false)));
+    o = poll(kB | kA, false); // another button is already the game's
+    CHECK(game(o, PadButton::A) && !game(o, PadButton::B));
+    CHECK(none(poll(0, false)) && game(poll(kB, false), PadButton::B) && none(poll(0, false)));
+    CHECK(none(poll(kUp, true)) && none(poll(kUp, false)) && none(poll(0, false)) && game(poll(kUp, false), PadButton::DPadUp)); // a direction held as it closes
+    CHECK(none(poll(0, true)));
+    o = poll(kStart | kBack, true); // closes it with the buttons that open it
+    CHECK(o.toggleMenuChord && none(o) && none(poll(kStart | kBack, false)) && none(poll(kStart, false)) && none(poll(0, false)) && game(poll(kStart, false), PadButton::Start));
+    CHECK(none(poll(kB, true)));
+    there = false; // goes away with the menu open and a button held
+    CHECK(!poll(kB, true).connected && none(poll(kB, false)));
+    there = true;
+    now += 60000;
+    CHECK(game(poll(kB, false), PadButton::B));
+}
+
 int main(int argc, char** argv) {
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
         replace_file(std::filesystem::path(argv[2]).wstring(), all.data(), all.size());
     }
     check_clock();
+    check_pad_menu();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
@@ -464,6 +580,7 @@ int main(int argc, char** argv) {
     CHECK(odd.fullscreen == Config{}.fullscreen && odd.windowW == 640 && odd.textSize == 1 && odd.crt == Crt::Off);
     check_text_places();
     check_text_presence();
+    check_text_changes();
     CHECK(!parse_config("").smooth && parse_config("smooth_motion=1").smooth);
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     CHECK(parse_config("").musicVolume == 1 && !parse_config("").soundBehind && parse_config("music_volume=0.5\neffects_volume=7\nsound_behind_windows=1").musicVolume == 0.5f);

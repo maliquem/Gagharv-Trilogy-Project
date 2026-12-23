@@ -1,5 +1,5 @@
 # Modernização: ed3 (III, The White Witch)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5), perfis (D10) e Smooth motion (B5, falta ela aprovar a velocidade). Percurso em inglês dos capítulos 0 a 8 e do final por saves montados: sem travar (seção 2.15). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5), perfis (D10), volumes e silêncio (D11) e Smooth motion (B5, falta ela aprovar a velocidade). Percurso em inglês dos capítulos 0 a 8 e do final por saves montados: sem travar (seção 2.15). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
 Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended, e dizer se o andar do Smooth motion agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
@@ -164,6 +164,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Ligado: casa em 32,0 e 32,1 ms, em todos os trechos (31,9 a 32,4). A 60 Hz, 6 a 10 pontos por imagem em 91% e 70% das imagens (certo seria 8,3); a 144 Hz, 2 a 4 pontos em 83% e 64%.
 - Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
 - Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
+- O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
 - **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
 - Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
@@ -175,8 +176,32 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Consertado no percurso: rótulos do painel em letra original e caixa do nome no mapa do mundo (seção 2.11).
 - Falta traduzir, é imagem: faixa de baixo dos mapas de fim de capítulo ("第五章「わかたれた湖」おわり", "次章「動きだす予言」" e as dos outros capítulos). Não está em `traducao/ed3/imagens.tsv`. Fotos `v2/cena005c_*`, `cena1068_*`, `cena2068_*`, `cena3063_*`, `cena4076_*`, `cena5070_*`, `cena6065_*`.
 - Já listado em `imagens.tsv` e ainda em japonês ou em grafia antiga na cópia de teste: nomes nesses mapas, nomes do mapa do mundo, narração do final e créditos.
-- Batalhas saem de gatilhos fixos do mapa (comandos 0x30 e 0x5B do roteiro). Chefes por comando: 8050 (música 78), 8059 (79, o último), 4014 (151 e 111), 0055 (67), 2078, 8019.
-- Não visto: batalha contra chefe da história (8050, 8059 e 4014 não começaram com o save montado; só a dos ratos em 0055), cartas, roleta e sorte de Dice (201a, 2018), créditos depois de "Special Thanks".
+- Batalhas saem de gatilhos fixos do mapa (comandos 0x30 e 0x5B do roteiro). Chefes por comando: 8050 (música 78), 8059 (79, o último), 4014 (151 e 111), 0055 (67), 2078 (111). 8019 é batalha comum.
+- Chefes vistos em 2026-12-23, começo, rodadas e vitória, com textos em HD e sem travar: ratos (0055), Bazeller (2078), Kazim e Gil Bazeller (4014, dois gatilhos), Levas (8050) e Queen Isabel (8059).
+- A vitória foi provocada: depois de 12 rodadas os inimigos são derrubados na memória, como faz a rotina de morte do jogo (0x40C870). O grupo do save montado não acertava os golpes.
+- Como começam: 4014 gatilho 3 com `842=00 843=08`, gatilho 4 com `842=60 843=08`; 8050 com +0x835 = 0x1E e Julio em (1F,30); 8059 com +0x835 = 0x20 e Julio em (3D,22), o byte mudado com o jogo aberto; 2078 atravessando a coluna 67.
+- Inimigo n na batalha: 0x4C4DAC + 0x80n; +2 vida, +4 máxima. Vivos: byte em [0x4C3014].
+- Cartas de Dice (201a, 203b) vistas em 2026-12-23: compra de moedas, regras, três partidas, ganhar e perder. O contador traz "枚" em imagem, que não está em `imagens.tsv`.
+- Roleta: só assunto de conversa; o roteiro não tem jogo de roleta (203b é o único e é vinte e um).
+- Créditos vistos até "Fin".
+- Não visto: a conversa da sorte de Dice (2018, pessoa 10): com o save montado o mapa não devolve o controle; volta ao título depois de "Fin".
+
+## 2.16 Som (D11), 2026-12-23
+- Página "Sound" no menu do mod: "Volume of the music", "Volume of the effects" e "Behind other windows" (Silent de fábrica, ou Still heard). Código em `runtime/common/sound.cpp`.
+- Música = o bloco de som sem DSBCAPS_STATIC (`Game.music` em `game.cpp`); o resto é efeito. Os volumes do próprio jogo continuam valendo e somam.
+- Conferido: autoteste em DirectSound real; no jogo o registro mostra um só bloco de música (423360 bytes). Página vista em 1920x1080 e 1280x720.
+- Não conferido: ninguém ouviu; o silêncio atrás de outra janela só no autoteste.
+
+## 2.17 Controle, mouse e falhas, 2026-12-23
+- Tudo com controle simulado (`GAG_PAD`) e cliques mandados à janela escondida; controle real não ligado.
+- Só no controle: título, "New Game" até as falas do prólogo, "Continue", fala, menu do campo com todas as páginas, loja, gravação, batalha do Kazim e as nove páginas do menu do mod.
+- A abertura leva mais de 8 minutos e A, B e Start não a pulam (sem a DLL não conferido); no teste cada parte foi encerrada pela memória (0x4B8428 = 0).
+- Mouse no menu do mod: abas, setas, barras (clique e arrasto), linhas, troca de tecla, Delete, Reset, saves e X mudaram o arquivo como esperado. Histórico: roda e direcional vão até as duas pontas.
+- Desligar e ligar o controle no meio: o teclado segue e o controle volta.
+- Placa de vídeo perdida de propósito, no campo e com o menu aberto: imagem volta igual, com letras em HD (autoteste e jogo).
+- Pasta `José coração`: abre, grava, carrega e fotografa. Pasta sem permissão de escrita: joga e salva; o menu avisa que as escolhas não puderam ser gravadas.
+- Falha provocada: linha "UNHANDLED EXCEPTION" com endereço e registradores em `gagharv_runtime.log`. O aviso na tela não aparece no modo escondido.
+- Exe com um byte trocado: a DLL não muda nada, nem cria arquivos; as funções do Windows seguem as originais.
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
@@ -216,34 +241,34 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | B5 | não provado, aguarda ela | passos iguais, casa sempre em 32 ms (seção 2.14); sem ele o andar varia de 9,5 a 37 ms conforme o computador, então não há uma velocidade só para igualar; janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
-| C2 | não provado | os botões viram as teclas do jogo; falta percorrer tudo só no controle | média |
-| C3 | não provado | da base; sem teste neste jogo | baixa |
-| C4 | não provado | "Quick save" trocada de F5 para Q pelo menu, em foto: Q grava, F5 deixa de gravar; as outras teclas e o controle sem teste | baixa |
+| C2 | sim | controle simulado: título, novo jogo, fala, loja (compra e saída), menus, gravar, lista de carregar, "Continue", batalha e menu do mod (seção 2.17); comprar até o fim e carregar pela lista sem teste | média |
+| C3 | sim | controle simulado desligado e ligado no meio, o teclado segue (seção 2.17); controle real não ligado | baixa |
+| C4 | sim | "Quick save" de F5 para Q pelo menu; X do controle dado a "Cancel" só pelo controle e usado no campo, em foto; mouse troca, limpa e volta ao de fábrica | baixa |
 | C5 | sim | nenhum texto do jogo manda apertar tecla (busca nas falas; só a piada "Press any key" do mapa 6061); o menu mostra A/B/RT no Xbox, Cross/Circle/R2 no da Sony, vistos em foto com controle simulado | média |
 | C6 | não provado | zona morta e velocidade do ponteiro no menu; o jogo não usa vibração | baixa |
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
-| D1 | não provado | todas as páginas do menu em foto, por teclado; o controle simulado abriu "Dialogue" e acelerou; mouse e controle real não testados no menu | baixa |
+| D1 | sim | todas as páginas por teclado, controle simulado e mouse (seção 2.17); controle real não ligado | baixa |
 | D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta; autoteste | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo byte a byte fora do que muda sozinho; falha e arquivo estragado vistos; autoteste da troca de arquivo | alta |
 | D4 | sim | seção 2.6; velocidade medida pelo relógio do jogo; música não ouvida | média |
 | D5 | sim | seção 2.9; ao lado das janelas do jogo em foto; aprovação dela pendente | média |
-| D6 | não provado | Home reservada para o menu; F1 livre no campo, visto em foto | baixa |
-| D7 | não provado | página "Dialogue" no menu do mod: loja com nome e texto em 1920x1080 e 1280x720, rolagem por teclado e a página aberta pelo controle simulado, em foto; roda do mouse, direcional nesta página, controle real, conversa com duas pessoas e texto sem nome sem teste | média |
-| D8 | não provado | tamanho de 80% a 110% no menu, sem refazer linhas nem páginas, então mais que isso não cabe; velocidade do texto é a do menu System do jogo | alta |
+| D6 | sim | Home e Back+Start abrem e fecham; F1 livre no campo, visto em foto | baixa |
+| D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
+| D8 | sim | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido | alta |
 | D9 | sim | seção 2.7 | alta |
 | D10 | sim | seção 2.10; o filtro do Recommended é decisão dela | baixa |
-| D11 | não provado | o jogo já tem ajuste de BGM no menu Outros; volumes separados e silêncio fora da janela não conferidos | média |
+| D11 | não provado, falta ela ouvir | seção 2.16 | média |
 | D12 | sim | seção 2.8 | média |
-| E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
+| E1 | sim | seção 2.17 | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
-| E3 | não provado | os testes rodam em pasta com espaços; faltam acento, só leitura e outros idiomas do Windows | média |
+| E3 | não provado | acento e pasta sem escrita vistos (seção 2.17); outros idiomas do Windows sem teste | média |
 | E4 | sim | autoteste: 40 processos mortos durante a gravação, sempre um arquivo inteiro; no jogo, 3 mortes com F5 repetido, save íntegro; saves reais dela não usados | média |
 | E5 | sim | X da janela, "Quit" do título e Alt+F4 encerram com código 0 | baixa |
-| E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
+| E6 | sim | falha provocada e registrada (seção 2.17); aviso na tela só na janela visível, não visto | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não | título, fala, menus, loja, livro, mapa, gravar, carregar, batalha até o fim, lista de magia e subida de nível vistos por roteiro; faltam os vídeos e um roteiro único do começo ao fim | média |
-| F2 | não provado | seção 2.15: áreas e batalhas comuns de começo, meio e fim sem travar; faltam os chefes da história | média |
+| F2 | sim | seção 2.15: áreas, batalhas comuns e todos os chefes da história, por saves montados; vitória dos chefes provocada pela memória | média |
 | F3 | não | final e créditos abertos, com a narração ainda em japonês; vídeos não abertos; legendas são da tradução | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
-| G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
+| G2 | sim | exe com um byte trocado: nada muda e nada é gravado (seção 2.17) | baixa |
 | G3 | não | manual não escrito | baixa |

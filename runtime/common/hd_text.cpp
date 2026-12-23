@@ -15,7 +15,7 @@
 namespace gag::hd {
 namespace {
 
-constexpr int kW = 640, kH = 480, kMost = 24;           // the largest letter, in points
+constexpr int kW = 640, kH = 480, kMost = 24, kWidest = 160; // the largest letter and the largest title, in points
 constexpr float kUsual = 16;                            // the letters a Look is for; others are larger or smaller in proportion
 constexpr int kRef = 1000;                              // widths are measured at this size: the same proportions at any resolution
 constexpr float kMargin = 3;                            // the last word of a line may always go this much past its columns
@@ -30,17 +30,20 @@ struct Letter {
     Align align;
     float right;
     Spot spot;
-    uint16_t before[kMost * kMost], after[kMost * kMost];
+    std::vector<uint16_t> before, after;
     int ink;                                            // points it changed
     uint16_t color;                                     // of them
     Ramp ramp;                                          // both 0: they have one color
     bool shadow;                                        // some of it shows
+    std::shared_ptr<const Title> title;                 // instead of a letter
 };
 // Never freed, like the presenter: the sprites hold textures.
 std::list<Letter>& g_letters = *new std::list<Letter>;
 struct Drawn { std::shared_ptr<Sprite> sprite; int left, top; unsigned used; };
 using Kind = std::tuple<wchar_t, int, int, uint32_t, uint32_t>;
 std::map<Kind, Drawn>& g_sprites = *new std::map<Kind, Drawn>;
+using TitleKind = std::tuple<std::wstring, int, int, int, int, uint32_t, uint32_t, uint32_t>;
+std::map<TitleKind, Drawn>& g_titles = *new std::map<TitleKind, Drawn>;
 unsigned g_frame = 0, g_lines = 0;
 
 Look g_look;
@@ -49,6 +52,7 @@ std::wstring g_ahead;
 float g_right = 0;
 bool g_whole = false;
 std::vector<Letter> g_text;                             // between begin and end
+struct { std::vector<uint16_t> pictures[2]; RECT place; int part, shade; bool on; } g_change;
 Pen g_pen;                                              // of the sentence that comes in parts
 unsigned g_line = 0;                                    // the one it writes
 int g_penX = 0, g_penY = 0;                             // the column after the last letter of the sentence
@@ -59,11 +63,11 @@ HDC memory_dc() {
 }
 
 // squeeze in kSteps; kSteps: the natural width.
-HFONT gdi_font(int px, int squeeze) {
-    static std::map<std::tuple<std::wstring, int, int>, HFONT> made;
-    HFONT& h = made[{g_look.face, px, squeeze}];
+HFONT gdi_font(int px, int squeeze, bool italic = false, bool bold = false) {
+    static std::map<std::tuple<std::wstring, int, int, bool, bool>, HFONT> made;
+    HFONT& h = made[{g_look.face, px, squeeze, italic, bold}];
     if (h) return h;
-    const auto make = [&](int width) { return CreateFontW(-px, width, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, g_look.face.c_str()); };
+    const auto make = [&](int width) { return CreateFontW(-px, width, 0, 0, bold ? FW_BOLD : FW_NORMAL, italic, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, g_look.face.c_str()); };
     h = make(0);
     if (squeeze == kSteps) return h;
     TEXTMETRICW m{};
@@ -103,6 +107,39 @@ float width(wchar_t c) {
     return it->second * g_look.em;
 }
 
+// How much of each point the letters cover, in the font now in memory_dc().
+std::vector<uint8_t> covered(int w, int h, int x, int y, const std::wstring& glyphs) {
+    static const auto weight = [] {                      // light letters over a dark ground look thinner than they are
+        std::array<uint8_t, 256> made{};
+        for (int i = 0; i < 256; ++i) made[i] = static_cast<uint8_t>(std::lround(255 * std::pow(i / 255.0f, 0.75f)));
+        return made;
+    }();
+    std::vector<uint8_t> out(static_cast<size_t>(w) * h);
+    BITMAPINFO bi{};
+    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), w, -h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
+    void* bits = nullptr;
+    const HDC dc = memory_dc();
+    if (const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0)) {
+        const HGDIOBJ old = SelectObject(dc, bmp);
+        SetBkMode(dc, TRANSPARENT);
+        SetTextAlign(dc, TA_BASELINE | TA_LEFT);
+        SetTextColor(dc, RGB(255, 255, 255));
+        ExtTextOutW(dc, x, y, ETO_GLYPH_INDEX, nullptr, glyphs.data(), static_cast<UINT>(glyphs.size()), nullptr);
+        GdiFlush();
+        for (size_t i = 0; i < out.size(); ++i) out[i] = weight[static_cast<const uint32_t*>(bits)[i] & 255];
+        SelectObject(dc, old);
+        DeleteObject(bmp);
+    }
+    return out;
+}
+
+uint32_t between(uint32_t top, uint32_t bottom, float part) { // part: 0 to 1
+    const int down = static_cast<int>(std::lround(std::clamp(part, 0.0f, 1.0f) * 256));
+    uint32_t color = 0;
+    for (int shift = 0; shift < 24; shift += 8) color |= ((top >> shift & 255) * (256 - down) + (bottom >> shift & 255) * down) / 256 << shift;
+    return color;
+}
+
 // top, bottom: its colors, white when only the overlay has one.
 const Drawn& sprite_of(wchar_t c, int px, int squeeze, uint32_t top = 0xFFFFFFFF, uint32_t bottom = 0xFFFFFFFF) {
     Drawn& d = g_sprites[{c, px, squeeze, top, bottom}];
@@ -113,39 +150,75 @@ const Drawn& sprite_of(wchar_t c, int px, int squeeze, uint32_t top = 0xFFFFFFFF
     s->w = px + px / 4 + 2 * side;
     s->h = up + px / 3 + 1;
     s->bgra.resize(static_cast<size_t>(s->w) * s->h);
-    BITMAPINFO bi{};
-    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), s->w, -s->h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
-    void* bits = nullptr;
-    const HDC dc = memory_dc();
-    if (const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0)) {
-        const HGDIOBJ oldBmp = SelectObject(dc, bmp), oldFont = SelectObject(dc, gdi_font(px, squeeze));
-        SetBkMode(dc, TRANSPARENT);
-        SetTextAlign(dc, TA_BASELINE | TA_LEFT);
-        SetTextColor(dc, RGB(255, 255, 255));
-        const wchar_t glyph = glyph_of(c);
-        ExtTextOutW(dc, side, up, ETO_GLYPH_INDEX, nullptr, &glyph, 1, nullptr);
-        GdiFlush();
-        static const auto weight = [] { // light letters over a dark ground look thinner than they are
-            std::array<uint32_t, 256> w{};
-            for (int i = 0; i < 256; ++i) w[i] = static_cast<uint32_t>(std::lround(255 * std::pow(i / 255.0f, 0.75f)));
-            return w;
-        }();
-        const float first = up - g_look.baseline / g_look.em * px, tall = kUsual / g_look.em * px; // the place of the small letter
-        for (int y = 0; y < s->h; ++y) {
-            const int down = static_cast<int>(std::lround(std::clamp((y - first) / tall, 0.0f, 1.0f) * 256));
-            uint32_t color = 0;
-            for (int shift = 0; shift < 24; shift += 8) color |= ((top >> shift & 255) * (256 - down) + (bottom >> shift & 255) * down) / 256 << shift;
-            for (int x = 0; x < s->w; ++x) s->bgra[y * s->w + x] = weight[static_cast<const uint32_t*>(bits)[y * s->w + x] & 255] << 24 | color;
-        }
-        SelectObject(dc, oldFont);
-        SelectObject(dc, oldBmp);
-        DeleteObject(bmp);
+    const HGDIOBJ old = SelectObject(memory_dc(), gdi_font(px, squeeze));
+    const auto ink = covered(s->w, s->h, side, up, {static_cast<wchar_t>(glyph_of(c))});
+    SelectObject(memory_dc(), old);
+    const float first = up - g_look.baseline / g_look.em * px, tall = kUsual / g_look.em * px; // the place of the small letter
+    for (int y = 0; y < s->h; ++y) {
+        const uint32_t color = between(top, bottom, (y - first) / tall);
+        for (int x = 0; x < s->w; ++x) s->bgra[y * s->w + x] = static_cast<uint32_t>(ink[y * s->w + x]) << 24 | color;
     }
     d = {std::move(s), side, up, g_frame};
     return d;
 }
 
-void copy(const Picture& p, const Letter& l, uint16_t* out) {
+// The mean of the points at most r away, twice.
+std::vector<float> softened(const std::vector<uint8_t>& from, int w, int h, int r) {
+    std::vector<float> a(from.begin(), from.end()), b(a.size());
+    const auto run = [r](const std::vector<float>& in, std::vector<float>& out, int lines, int n, int line, int next) {
+        for (int l = 0; l < lines; ++l) {
+            float sum = 0;
+            for (int i = -r; i < n; ++i) {
+                if (i + r < n) sum += in[l * line + (i + r) * next];
+                if (i - r > 0) sum -= in[l * line + (i - r - 1) * next];
+                if (i >= 0) out[l * line + i * next] = sum / (2 * r + 1);
+            }
+        }
+    };
+    for (int again = 0; again < 2; ++again) run(a, b, h, w, w, 1), run(b, a, w, h, 1, w);
+    return a;
+}
+
+// No wider than its place, w.
+const Drawn& sprite_of(const Title& t, int w, float scale, uint32_t top, uint32_t bottom) {
+    const int px = std::max(1, static_cast<int>(std::lround(g_look.em * t.em * scale))), room = static_cast<int>(w * scale), reach = static_cast<int>(std::ceil(3 * scale));
+    Drawn& d = g_titles[{t.text, px, room, static_cast<int>(t.edge), t.italic | t.bold << 1, t.ink, top, bottom}];
+    d.used = g_frame;
+    if (d.sprite) return d;
+    const HDC dc = memory_dc();
+    std::wstring glyphs;
+    SIZE size{};
+    const auto measure = [&](int squeeze) {
+        SelectObject(dc, gdi_font(px, squeeze, t.italic, t.bold));
+        glyphs.clear();
+        for (const wchar_t c : t.text) glyphs += static_cast<wchar_t>(glyph_of(c));
+        GetTextExtentPointI(dc, reinterpret_cast<WORD*>(glyphs.data()), static_cast<int>(glyphs.size()), &size);
+    };
+    const HGDIOBJ old = GetCurrentObject(dc, OBJ_FONT);
+    measure(kSteps);
+    if (size.cx > room) measure(std::max<int>(kSteps / 2, kSteps * room / size.cx));
+    auto s = std::make_shared<Sprite>();
+    const int up = px + reach, wide = std::max<int>(room, size.cx);
+    s->w = wide + 2 * reach;
+    s->h = up + px / 3 + reach;
+    const auto ink = covered(s->w, s->h, reach + (wide - static_cast<int>(size.cx)) / 2, up, glyphs);
+    SelectObject(dc, old);
+    const bool shadow = t.edge == Title::Edge::Shadow, outline = t.edge == Title::Edge::Outline;
+    const int off = std::max(1, static_cast<int>(std::lround(scale)));
+    const auto soft = shadow ? std::vector<float>{} : softened(ink, s->w, s->h, std::max(1, static_cast<int>(std::lround(scale * (outline ? 0.5f : 1.0f)))));
+    for (int y = 0; y < s->h; ++y) for (int x = 0; x < s->w; ++x) {
+        const int i = y * s->w + x;
+        const float edge = shadow ? (y >= off && x >= off ? ink[i - off * s->w - off] : 0) : std::min(255.0f, soft[i] * (outline ? 4.0f : 1.8f));
+        const float over = ink[i], all = over + edge * (255 - over) / 255; // the letter goes over its edge
+        s->bgra.push_back(static_cast<uint32_t>(std::lround(all)) << 24 | between(t.ink, between(top, bottom, (y - up + px * 0.7f) / (px * 0.7f)), all > 0 ? over / all : 1));
+    }
+    d = {std::move(s), reach + (wide - room) / 2, up, g_frame};
+    return d;
+}
+
+void copy(const Picture& p, const Letter& l, std::vector<uint16_t>& to) {
+    to.resize(static_cast<size_t>(l.w) * l.h);
+    uint16_t* out = to.data();
     for (int y = 0; y < l.h; ++y) for (int x = 0; x < l.w; ++x) {
         const uint8_t* const from = p.at + (l.y + y) * p.pitch + (l.x + x) * p.bytes;
         *out++ = p.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
@@ -163,14 +236,26 @@ void place_line(const std::vector<Letter*>& letters, Pen& pen, const std::wstrin
     for (size_t i = 0; i < letters.size(); ++i) letters[i]->spot = spots[i];
 }
 
+// The same letter written again and again at one place, over a ground that changes: a few are enough, for the pictures the game keeps.
+void keep(Letter& l) {
+    int kept = 0;
+    for (auto old = g_letters.rbegin(); old != g_letters.rend() && kept < 4; ++old) {
+        if (old->x != l.x || old->y != l.y || old->code != l.code || (l.title && old->title->text != l.title->text)) continue;
+        const bool equal = l.after == old->after && l.before == old->before;
+        if (equal || ++kept == 4) { g_letters.erase(std::next(old).base()); break; }
+    }
+    g_letters.push_back(std::move(l));
+    while (g_letters.size() > kMaxLetters) g_letters.pop_front();
+}
+
 } // namespace
 
 void set_look(const Look& look) {
     if (look == g_look) return;
-    if (look.face != g_look.face) g_sprites.clear();
+    if (look.face != g_look.face) g_sprites.clear(), g_titles.clear();
     g_look = look;
     std::map<unsigned, std::vector<Letter*>> lines;     // what is already written gets its new places
-    for (Letter& l : g_letters) lines[l.line].push_back(&l);
+    for (Letter& l : g_letters) if (!l.title) lines[l.line].push_back(&l);
     for (auto& [number, letters] : lines) {
         Pen pen;
         place_line(letters, pen, L"", letters[0]->right);
@@ -254,7 +339,7 @@ void begin(Align align, const std::wstring& ahead, float right, bool whole) {
 }
 
 void before(const Picture& p, int x, int y, int w, int h, int step) {
-    g_text.push_back({x, y, w, h, step ? step : w, 0, 0, g_align, g_right, {}, {}, {}, 0, 0, {}, false});
+    g_text.push_back({x, y, w, h, step ? step : w, 0, 0, g_align, g_right, {}, {}, {}, 0, 0, {}, false, nullptr});
     if (x < 0 || y < 0 || w > kMost || h > kMost || x + w > kW || y + h > kH) { g_text.pop_back(); return; }
     copy(p, g_text.back(), g_text.back().before);
 }
@@ -289,31 +374,58 @@ void end() {
         g_penX = line.back()->x + line.back()->step;
         g_penY = line[0]->y;
     }
-    for (Letter& l : g_text) {
-        // The same letter written again and again at one place, over a ground that changes: a few are enough, for the pictures the game keeps.
-        int kept = 0;
-        for (auto old = g_letters.rbegin(); old != g_letters.rend() && kept < 4; ++old) {
-            if (old->x != l.x || old->y != l.y || old->code != l.code) continue;
-            const bool equal = std::equal(l.after, l.after + l.w * l.h, old->after) && std::equal(l.before, l.before + l.w * l.h, old->before);
-            if (equal || ++kept == 4) { g_letters.erase(std::next(old).base()); break; }
-        }
-        g_letters.push_back(l);
-    }
-    while (g_letters.size() > kMaxLetters) g_letters.pop_front();
+    for (Letter& l : g_text) keep(l);
     g_text.clear();
 }
 
-std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden) {
-    std::vector<Overlay> out;
-    hidden.assign(kW * kH, 0);
-    if (g_letters.empty()) return out;
-    ++g_frame;
-    static std::vector<uint16_t> points;
-    points.resize(kW * kH);
-    for (int y = 0; y < kH; ++y) for (int x = 0; x < kW; ++x) {
-        const uint8_t* const from = now.at + y * now.pitch + x * now.bytes;
-        points[y * kW + x] = now.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
+void title(const Picture& from, const Picture& to, const RECT& place, const Title& t) {
+    const int w = place.right - place.left, h = place.bottom - place.top;
+    if (place.left < 0 || place.top < 0 || place.right > kW || place.bottom > kH || w > kWidest || h > kWidest) return;
+    Letter l{place.left, place.top, w, h, w, L'\xE000', ++g_lines, Align::Center, 0, {}, {}, {}, 0, 0, {}, false, std::make_shared<Title>(t)};
+    copy(from, l, l.before);
+    copy(to, l, l.after);
+    if (t.streak && l.x > 0 && l.x + w < kW) for (int y = 0; y < h; ++y) {
+        const auto light = [&](int x, int shift, int most) {
+            const auto part = [&](const Picture& p) { return *reinterpret_cast<const uint16_t*>(p.at + (l.y + y) * p.pitch + x * 2) >> shift & most; };
+            return part(to) - part(from);
+        };
+        for (const auto [shift, most] : {std::pair{11, 31}, {5, 63}, {0, 31}}) {
+            const int first = light(l.x - 1, shift, most), last = light(l.x + w, shift, most);
+            for (int x = 0; x < w; ++x) {
+                uint16_t& p = l.before[y * w + x];
+                p = static_cast<uint16_t>((p & ~(most << shift)) | std::clamp((p >> shift & most) + (first * (w - x) + last * x) / w, 0, most) << shift);
+            }
+        }
     }
+    for (int i = 0; i < w * h; ++i) l.ink += l.after[i] != l.before[i];
+    // The mean of the lighter points of some lines; the others are of the edge.
+    const auto lighter = [&](float first, float last) {
+        const auto light = [](uint16_t p) { return (p >> 11) * 2 + (p >> 5 & 63) + (p & 31) * 2; };
+        int most = 0, sum[3] = {}, count = 0;
+        const auto each = [&](auto use) {
+            for (int i = 0; i < w * h; ++i) if (const float down = (i / w - t.base) / (g_look.em * t.em); down >= first && down < last && l.after[i] != l.before[i]) use(l.after[i]);
+        };
+        each([&](uint16_t p) { most = std::max(most, light(p)); });
+        each([&](uint16_t p) { if (light(p) * 5 >= most * 3) sum[0] += p >> 11, sum[1] += p >> 5 & 63, sum[2] += p & 31, ++count; });
+        return static_cast<uint16_t>(count ? sum[0] / count << 11 | sum[1] / count << 5 | sum[2] / count : 0);
+    };
+    l.ramp = {lighter(-1, -0.4f), lighter(-0.3f, 0)};    // the letters go from -0.7 to 0
+    if (l.ink) keep(l);
+}
+
+namespace {
+
+void read(const Picture& p, const RECT& place, std::vector<uint16_t>& points) {
+    points.resize(kW * kH);
+    for (int y = place.top; y < place.bottom; ++y) for (int x = place.left; x < place.right; ++x) {
+        const uint8_t* const from = p.at + y * p.pitch + x * p.bytes;
+        points[y * kW + x] = p.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
+    }
+}
+
+// Takes the letters of points out of it and of frame.
+std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden, int shade = 0) {
+    std::vector<Overlay> out;
     // A letter is there while most of it is. Under it the ground may move, as figures of the map do behind a window half seen through; then all
     // of the letter is there, and stands out. One that is under something is there too, if others of its line are.
     std::vector<const Letter*> there, under;
@@ -348,7 +460,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
                 }
                 return l.before[i];
             };
-            uint16_t under_it[kMost * kMost];
+            std::vector<uint16_t> under_it(all);
             for (int i = 0; i < all; ++i) under_it[i] = l.after[i] != l.before[i] ? ground(i) : 0;
             for (int i = 0; i < all; ++i) {
                 const int at = place_of(l, i);
@@ -367,12 +479,14 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
     }
     for (const Letter* l : under) {
         if (!std::binary_search(lines.begin(), lines.end(), l->line)) continue;
+        // A space alone may only have the ground moving under it, and the letter beside it may reach into its place.
+        if (!l->ink && !std::binary_search(touched.begin(), touched.end(), l->line) && !std::ranges::any_of(under, [&](const Letter* o) { return o->ink && o->line == l->line; })) continue;
         there.push_back(l);
         // What still shows of it, beside or above the thing that covers it: whole columns and rows.
         const int all = l->w * l->h;
-        bool rows[kMost], columns[kMost], seen = false;
-        std::fill_n(rows, kMost, true);
-        std::fill_n(columns, kMost, true);
+        bool rows[kWidest], columns[kWidest], seen = false;
+        std::fill_n(rows, kWidest, true);
+        std::fill_n(columns, kWidest, true);
         const auto clear = [&](int i) { return rows[i / l->w] || columns[i % l->w]; };
         for (int i = 0; i < all; ++i) if (points[place_of(*l, i)] != l->after[i]) rows[i / l->w] = columns[i % l->w] = false;
         for (int i = 0; i < all; ++i) seen |= clear(i) && l->after[i] != l->before[i];
@@ -391,17 +505,89 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
     std::vector<Overlay> shadows;                        // under all the letters: one never darkens the letter before it
     for (const Letter* l : there) {
         if (!l->ink) continue;
-        const float size = l->h / kUsual;
+        const float size = l->title ? 1 : l->h / kUsual;
         const int px = std::max(1, static_cast<int>(std::lround(g_look.em * size * scale))), squeeze = std::clamp(static_cast<int>(std::floor(l->spot.squeeze * kSteps + 0.01f)), kSteps / 4, kSteps);
         const bool ramp = l->ramp.top || l->ramp.bottom;
         const auto put = [&](std::vector<Overlay>& to, const Drawn& d, float off, uint32_t ink) {
+            if (shade > 0 && PtInRect(&g_change.place, {l->x, l->y})) ink = (ink & 0xFFFFFF) | static_cast<uint32_t>(255 - shade) << 24;
+            if (shade < 0 && PtInRect(&g_change.place, {l->x, l->y})) for (int shift = 0; shift < 24; shift += 8) {
+                const int own = ramp ? static_cast<int>((color(l->ramp.top) >> shift & 255) + (color(l->ramp.bottom) >> shift & 255)) / 2 : 255, c = static_cast<int>(ink >> shift & 255);
+                ink = (ink & ~(255u << shift)) | static_cast<uint32_t>(own ? std::max(0, ramp ? c * (own + shade) / own : c + shade) : 0) << shift;
+            }
             to.push_back({d.sprite, static_cast<int>(std::lround((l->spot.x + off) * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline * size + off) * scale)) - d.top, ink});
         };
+        if (l->title) {
+            put(out, sprite_of(*l->title, l->w, scale, color(l->ramp.top), color(l->ramp.bottom)), 0, 0xFFFFFFFF);
+            out.back().x = static_cast<int>(std::lround(l->x * scale)) - (out.back().sprite->w - static_cast<int>(l->w * scale)) / 2;
+            out.back().y += static_cast<int>(std::lround((l->title->base - g_look.baseline) * scale));
+            continue;
+        }
         if (l->shadow) put(shadows, sprite_of(l->code, px, squeeze), 1, 0xFF000000);
         put(out, ramp ? sprite_of(l->code, px, squeeze, color(l->ramp.top), color(l->ramp.bottom)) : sprite_of(l->code, px, squeeze), 0, ramp ? 0xFFFFFFFF : color(l->color));
     }
     out.insert(out.begin(), shadows.begin(), shadows.end());
     if (g_sprites.size() > kMaxSprites) std::erase_if(g_sprites, [](const auto& s) { return s.second.used != g_frame; });
+    if (g_titles.size() > kMaxSprites) std::erase_if(g_titles, [](const auto& s) { return s.second.used != g_frame; });
+    return out;
+}
+
+} // namespace
+
+void change(const Picture& from, const Picture& to, const RECT& place, int part, int shade) {
+    g_change.place = place;
+    g_change.part = part;
+    g_change.shade = shade;
+    g_change.on = true;
+    read(from, place, g_change.pictures[0]);
+    g_change.pictures[1].clear();
+    if (to.at) read(to, place, g_change.pictures[1]);
+}
+
+std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden) {
+    hidden.assign(kW * kH, 0);
+    const bool changing = std::exchange(g_change.on, false);
+    if (g_letters.empty()) return {};
+    ++g_frame;
+    static std::vector<uint16_t> points;
+    read(now, {0, 0, kW, kH}, points);
+    if (!changing) return take_letters(points, frame, scale, color, hidden);
+
+    struct Side { std::vector<uint16_t> points; std::vector<uint32_t> plain, frame; std::vector<uint8_t> hidden; std::vector<Overlay> text; };
+    static Side sides[2];
+    const auto& [pictures, place, part, shade, on] = g_change;
+    const int count = pictures[1].empty() ? 1 : 2;
+    const auto in_place = [&](auto use) { for (int y = place.top; y < place.bottom; ++y) for (int x = place.left; x < place.right; ++x) use(y * kW + x); };
+    for (int i = 0; i < count; ++i) {
+        Side& s = sides[i];
+        s.points = points;
+        s.frame.assign(frame, frame + kW * kH);
+        in_place([&](int p) { s.points[p] = pictures[i][p], s.frame[p] = color(pictures[i][p]); });
+        s.plain = s.frame;
+        s.hidden.assign(kW * kH, 0);
+        s.text = take_letters(s.points, s.frame.data(), scale, color, s.hidden, shade);
+        for (int p = 0; p < kW * kH; ++p) hidden[p] |= s.hidden[p];
+    }
+    const Side& from = sides[0], & to = sides[count - 1];
+    const auto mixed = [&](uint32_t a, uint32_t b, int shift) { return std::clamp((static_cast<int>(a >> shift & 255) * (256 - part) + static_cast<int>(b >> shift & 255) * part) / 256 + shade, 0, 255); };
+    std::vector<uint32_t> shown(frame, frame + kW * kH);
+    std::copy(from.frame.begin(), from.frame.end(), frame);
+    in_place([&](int p) {
+        frame[p] = shown[p];
+        if (from.frame[p] == from.plain[p] && to.frame[p] == to.plain[p]) return;
+        uint32_t c = shown[p] & 0xFF000000;
+        bool other = false;                              // something the game drew over the change, as the pointer
+        for (int shift = 0; shift < 24; shift += 8) {
+            other |= std::abs(mixed(from.plain[p], to.plain[p], shift) - static_cast<int>(shown[p] >> shift & 255)) > 24; // colors of 5 bits, cut at each step
+            c |= static_cast<uint32_t>(mixed(from.frame[p], to.frame[p], shift)) << shift;
+        }
+        if (other) hidden[p] = 1; else frame[p] = c;
+    });
+    std::vector<Overlay> out = from.text;
+    if (count == 1) return out;
+    const auto same = [](const Overlay& a, const Overlay& b) { return a.sprite == b.sprite && a.x == b.x && a.y == b.y && a.color == b.color; };
+    const auto fade = [](Overlay& o, int much) { o.color = (o.color & 0xFFFFFF) | static_cast<uint32_t>(255 * much / 256) << 24; };
+    for (Overlay& o : out) if (std::ranges::none_of(to.text, [&](const Overlay& b) { return same(o, b); })) fade(o, 256 - part);
+    for (Overlay o : to.text) if (std::ranges::none_of(from.text, [&](const Overlay& a) { return same(a, o); })) fade(o, part), out.push_back(o);
     return out;
 }
 

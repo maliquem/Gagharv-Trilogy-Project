@@ -434,6 +434,7 @@ void XInputGamepad::reset_state() {
     m_activeSlot = -1;
     m_nextProbeMs.fill(0u);
     m_prevDown.fill(false);
+    m_withheld.fill(false);
     m_prevLt = false;
     m_prevRt = false;
     m_prevChord = false;
@@ -502,6 +503,7 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
                 out.released[b] = m_prevDown[b];
             }
             m_prevDown.fill(false);
+            m_withheld.fill(false);
             m_prevLt = m_prevRt = m_prevChord = m_chordSuppressActive = false;
             m_navRepeatDir = PadNavEvent::None;
             m_connected = false;
@@ -635,6 +637,10 @@ XInputPollOutput XInputGamepad::poll(uint64_t nowMs, float dtSec, bool menuOpen)
         m_navRepeatDir = PadNavEvent::None;
     }
 
+    for (size_t b = 1; b < static_cast<size_t>(PadButton::Count); ++b) {
+        m_withheld[b] = m_prevDown[b] && (menuOpen || m_withheld[b]);
+        if (m_withheld[b]) out.down[b] = false;
+    }
     return out;
 }
 

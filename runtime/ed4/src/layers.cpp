@@ -195,7 +195,8 @@ bool layers_match() {
            // code that names each variable used here: the screen, the picture, the windows' picture, the windows, the view and the table
            has_bytes(0x42E103, {0x8B, 0x15, 0x8C, 0x4F, 0xD2, 0x01}) && has_bytes(0x490077, {0xA1, 0x90, 0x4F, 0xD2, 0x01}) &&
            has_bytes(0x49006E, {0x8B, 0x15, 0x98, 0x4F, 0xD2, 0x01}) && has_bytes(0x430B2B, {0xA1, 0xA0, 0x26, 0x4E, 0x00}) &&
-           has_bytes(0x4303DC, {0xA1, 0x70, 0xC5, 0x4D, 0x00}) && has_bytes(0x41CA2E, {0xFF, 0x15, 0x88, 0x4E, 0xD2, 0x01});
+           has_bytes(0x4303DC, {0xA1, 0x70, 0xC5, 0x4D, 0x00}) && has_bytes(0x41CA2E, {0xFF, 0x15, 0x88, 0x4E, 0xD2, 0x01}) &&
+           has_bytes(0x42BDA3, {0x8B, 0x1C, 0x95, 0x80, 0xA8, 0x4D, 0x00}) && has_bytes(0x42BDC6, {0x8B, 0x99, 0xF0, 0x01, 0x00, 0x00}); // the pointer
 }
 
 void watch_layers() {
@@ -203,6 +204,39 @@ void watch_layers() {
     patch_call(kMapCall, draw_map);
     patch_call(kEffectsCall, draw_effects);
     patch_call(kFrameCall, draw_frame);
+}
+
+// Behind the pointer: what the game keeps of there, as 24 lines of 24 bits that say what the pointer covers and 24 colors.
+static void take_pointer_out(uint32_t* bgra) {
+    struct Kept { int x, y, shape; const uint8_t* points; };
+    const uint8_t* const mouse = at(0x1D22868);
+    const int shape = *reinterpret_cast<const int*>(mouse + 0x1C8);
+    if (shape < 0 || shape >= 30) return;
+    const int* const tip = &var<int>(0x4DA880) + shape * 3;
+    const uint8_t* const look = *reinterpret_cast<const uint8_t* const*>(mouse + 0x1F0) + tip[2] * 0x720;
+    for (int which = 0; which < 2; ++which) {            // one for each picture the game may flip
+        const Kept& kept = **reinterpret_cast<const Kept* const*>(mouse + 0x1F4 + which * 4);
+        const auto each = [&](auto use) {
+            for (int y = 0; y < 24; ++y) for (int x = 0; x < 24; ++x) {
+                const auto* const line = reinterpret_cast<const uint16_t*>(kept.points + y * 0x34), * const drawn = reinterpret_cast<const uint16_t*>(look + y * 0x34);
+                const int sx = kept.x - tip[0] + x, sy = kept.y - tip[1] + y;
+                if (*reinterpret_cast<const uint32_t*>(line) & 0x800000 >> x && sx >= 0 && sy >= 0 && sx < kW && sy < kH) use(bgra[sy * kW + sx], line[2 + x], drawn[2 + x]);
+            }
+        };
+        bool there = true;
+        each([&](uint32_t& now, uint16_t, uint16_t pointer) { there = there && now == frame_color(pointer); });
+        if (there) each([](uint32_t& now, uint16_t behind, uint16_t) { now = frame_color(behind); });
+    }
+}
+
+bool without_interface(uint32_t* bgra, RECT& part) {
+    const SurfacePoints screen = points_of(var<Screen*>(0x1D24F8C));
+    if (Film f; !screen.at || g_displayBits != 16 || movie_film(f)) return false; // a video has no map
+    if (!frame_there(screen)) return take_pointer_out(bgra), true; // a picture that fills the screen
+    if (!g_view.known) return false;
+    part = {g_view.at.x, g_view.at.y, g_view.at.x + kViewW, g_view.at.y + kViewH};
+    for (int y = 0; y < kViewH; ++y) for (int x = 0; x < kViewW; ++x) bgra[(part.top + y) * kW + part.left + x] = frame_color(g_view.shown[y][x]);
+    return true;
 }
 
 bool find_owners(uint8_t* owner, uint32_t* scenery) {

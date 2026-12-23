@@ -187,7 +187,7 @@ template <typename Input> void use_menu(Input input) {
             lock.lock();
         }
         apply_sound();
-        save_config(ini_path(), g_cfg);
+        g_menu.set_saved(save_config(ini_path(), g_cfg));
     }
     if (const Autosave* s = g_menu.take_chosen()) {
         g_chosen = *s;
@@ -382,13 +382,14 @@ void read_keyboard(uint8_t (&keys)[256]) {
     }
 }
 
+int g_seenX = kW / 2, g_seenY = kH / 2; // where the pointer was when the game last asked how far the mouse went
+
 void read_mouse(MouseMove& out) {
-    static int x = g_mouseX, y = g_mouseY;
     poll_pad();
-    out.x = g_mouseX - x;
-    out.y = g_mouseY - y;
-    x = g_mouseX;
-    y = g_mouseY;
+    out.x = g_mouseX - g_seenX;
+    out.y = g_mouseY - g_seenY;
+    g_seenX = g_mouseX;
+    g_seenY = g_mouseY;
     if (g_menu.is_open()) return;
     constexpr int vks[] = {VK_LBUTTON, VK_RBUTTON, VK_MBUTTON};
     for (int i = 0; i < 3; ++i) out.buttons[i] = action_down(vks[i]) ? 0x80 : 0;
@@ -418,7 +419,10 @@ BOOL WINAPI Hook_GetCursorPos(LPPOINT p) {
 }
 
 BOOL WINAPI Hook_SetCursorPos(int x, int y) {
+    const int wasX = g_mouseX, wasY = g_mouseY;
     move_pointer(x, y);
+    g_seenX += g_mouseX - wasX; // where a game puts the pointer is not the mouse moving
+    g_seenY += g_mouseY - wasY;
     if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
     const RealPixels real;
     const Placement p = [] { const std::lock_guard lock(g_screen); return g_presenter.placement(); }();
@@ -779,9 +783,9 @@ HMODULE WINAPI Hook_LoadLibraryA(LPCSTR name) {
     file = file ? file + 1 : name;
     if (file && _stricmp(file, "fsetup.dll") == 0) return g_self;
     const HMODULE m = LoadLibraryA(name);
-    char path[MAX_PATH] = {};
-    const std::string dir = m && GetModuleFileNameA(m, path, sizeof(path)) ? wide_to_utf8(g_dirW) + "\\" : "";
-    if (m != g_self && !dir.empty() && _strnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
+    wchar_t path[MAX_PATH] = {};
+    const std::wstring dir = g_dirW + L"\\";
+    if (m && m != g_self && GetModuleFileNameW(m, path, MAX_PATH) && _wcsnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
     return m;
 }
 
