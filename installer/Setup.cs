@@ -843,9 +843,9 @@ static class T
 {
     public static bool Pt = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "pt";
     static readonly Dictionary<string, string[]> t = new Dictionary<string, string[]> {
-        { "title", new[] { "The Legend of Heroes III, IV and V - English version", "The Legend of Heroes III, IV e V - Versão em inglês" } },
-        { "intro", new[] { "Mark the games and choose where each one is. The original files are kept and come back when you remove the English version. Your saves are never touched.",
-                           "Marque os jogos e escolha onde está cada um. Os arquivos originais ficam guardados e voltam quando você remove a versão em inglês. Seus saves nunca são tocados." } },
+        { "title", new[] { "Gagharv Trilogy - English version", "Gagharv Trilogy - versão em inglês" } },
+        { "intro", new[] { "Mark the games and choose where each one is. The original files are kept and come back when you remove the English version. The saves you make in the game are never touched.",
+                           "Marque os jogos e escolha onde está cada um. Os arquivos originais ficam guardados e voltam quando você remove a versão em inglês. Os saves que você faz no jogo nunca são tocados." } },
         { "game", new[] { "Game folder", "Pasta do jogo" } },
         { "disc", new[] { "ISO or DVD", "ISO ou DVD" } },
         { "hasdisc", new[] { "Already copied to the game folder", "Já copiado para a pasta do jogo" } },
