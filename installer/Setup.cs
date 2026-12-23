@@ -369,8 +369,11 @@ class Game
     public static bool HasPatch(string dir) { return dir != "" && File.Exists(Path.Combine(dir, Files.Home, "journal.txt")); }
     public bool Holds(string dir) { return File.Exists(Files.At(dir, exe)); }
 
+    string damaged;                                                                   // a pasta em que esse dado, copiado por nós, foi lido e está estragado: vale como se faltasse
+
     // O dado de 2 a 3 GB que o jogo só lê do disco já está no HD
-    public bool HasDisc(string dir) { return dir != "" && DiscSize(dir, Mark); }
+    public bool HasDisc(string dir) { return dir != "" && dir != damaged && DiscSize(dir, Mark); }
+    public string DiscWords(string dir) { return dir == damaged ? string.Format(T.S("baddata"), Mark[1]) : HasDisc(dir) ? "" : T.S("stilldvd"); }
     static bool DiscSize(string dir, string[] i) { var f = new FileInfo(Files.At(dir, i[1])); return f.Exists && f.Length == long.Parse(i[4]); }
 
     // O jogo recebe o caminho na tabela de letras do Windows: letra que não está nela vira "?" e ele fecha.
@@ -403,11 +406,16 @@ class Game
         if (j.Alien(Id)) throw new PatchError("alien");
         if (j.State != "installed") throw new PatchError(j.State == "" ? "nothing" : "interrupted");
         int k = 0;
+        damaged = null;
         foreach (var e in j.All)
         {
             MayStop();
             Step(T.S("checking"), k++ * 100 / j.All.Count);
-            if (e.Kind != 'M' && Files.Hash(Files.At(dir, e.Path)) != e.New) bad.Add(e.Path);
+            if (e.Kind != 'M' && Files.Hash(Files.At(dir, e.Path)) != e.New)
+            {
+                bad.Add(e.Path);
+                if (e.Kind == 'X' && DiscSize(dir, Mark)) damaged = dir;
+            }
             if (e.Kind == 'F' && e.Old != "-" && Files.Hash(Files.Backup(dir, e.Path)) != e.Old) bad.Add(Path.Combine(Files.Home, "original", e.Path));
         }
         return bad;
@@ -524,7 +532,9 @@ class Game
         var import = new List<string[]>();                                           // B e D: caminho, caminho no disco, soma, tamanho
         if (fresh || j.Of("B").Any()) import.AddRange(Of("B").Where(i => !File.Exists(Files.At(dir, i[1])) && !File.Exists(Files.Backup(dir, i[1]))));
         var coming = new HashSet<string>(import.Select(i => i[1]), StringComparer.OrdinalIgnoreCase);
-        import.AddRange(Of("D").Where(i => !DiscSize(dir, i)));
+        Step(T.S("checking"), 0);
+        damaged = DiscSize(dir, Mark) && j.Of("X").Any() && Files.Hash(Files.At(dir, Mark[1])) != Mark[3] ? dir : null;
+        if (!HasDisc(dir)) import.Add(Mark);
         Disc disc = null;
         if (import.Count > 0 && !string.IsNullOrEmpty(place))
         {
@@ -572,6 +582,7 @@ class Game
                     if (i[0] == "D") Files.Point("disc");
                     Directory.CreateDirectory(Path.GetDirectoryName(Files.At(dir, i[1])));
                     Files.Move(made, Files.At(dir, i[1]));
+                    if (i[0] == "D") damaged = null;
                     if (k == import.Count / 2) Files.Point("copy");
                 }
             }
@@ -623,7 +634,7 @@ class Game
             Undo(dir, plan);
             throw new PatchError(first || plan.Of("B").Any() ? "undone" : "reverted", Reason(e));       // B: o jogo inteiro veio do disco, e a pasta volta a ficar vazia
         }
-        if (!HasDisc(dir)) Notes.Add(T.S("stilldvd"));
+        if (!HasDisc(dir)) Notes.Add(DiscWords(dir));
         if (!Opens(dir)) Notes.Add(T.S("letters"));
     }
 
@@ -889,9 +900,11 @@ static class T
         { "doneinstall", new[] { "Done. The English version is installed.", "Pronto. A versão em inglês está instalada." } },
         { "doneremove", new[] { "Done. The game is as it was before the English version.", "Pronto. O jogo está como era antes da versão em inglês." } },
         { "doneverify", new[] { "Everything is right: all the files are the ones of this version.", "Tudo certo: todos os arquivos são os desta versão." } },
-        { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar." } },
+        { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.{2}", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar.{2}" } },
         { "stilldvd", new[] { "The game still asks for the DVD. To play without it, choose the ISO file or the DVD and install again.",
                               "O jogo ainda pede o DVD. Para jogar sem ele, escolha o arquivo ISO ou o DVD e instale de novo." } },
+        { "baddata", new[] { "The file {0}, copied from the disc, is damaged. Choose the ISO file or the DVD and install again.",
+                             "O arquivo {0}, copiado do disco, está estragado. Escolha o arquivo ISO ou o DVD e instale de novo." } },
         { "letters", new[] { "This game does not open from a folder with foreign letters in its path. Move it to one like C:\\Games.",
                              "Este jogo não abre de uma pasta com letras estrangeiras no caminho. Leve-o para uma como C:\\Jogos." } },
         { "aside", new[] { "{0} had been changed after the installation: your version is in {1}.", "{0} tinha sido alterado depois da instalação: a sua versão está em {1}." } },
@@ -960,7 +973,7 @@ class Card
         On.Enabled = Pick.Enabled = !busy;
         Iso.Enabled = Dvd.Enabled = DiscBox.Enabled = !busy && !has;
         Said.ForeColor = Text != null && Failed ? Color.FromArgb(160, 0, 0) : SystemColors.WindowText;
-        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + T.S("stilldvd") : "")
+        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + Game.DiscWords(Dir.Text) : "")
             + (Game.Opens(Dir.Text) ? "" : "\r\n" + T.S("letters"));
         Said.ScrollBars = TextRenderer.MeasureText(Said.Text, Said.Font, new Size(Said.Width, 9999), TextFormatFlags.WordBreak).Height > Said.Height ? ScrollBars.Vertical : ScrollBars.None;   // erro do Windows com caminho enorme
     }
@@ -1164,8 +1177,9 @@ static class Program
         if (what == "remove") game.Remove(dir, purge);
         if (what != "verify") return string.Join("\r\n", new[] { T.S("done" + what) }.Concat(game.Notes));
         var bad = game.Verify(dir);
-        if (bad.Count > 0) throw new PatchError("different", bad.Count, string.Join(", ", bad.Take(3)) + (bad.Count > 3 ? "..." : ""));
-        return T.S("doneverify") + (game.HasDisc(dir) ? "" : "\r\n" + T.S("stilldvd"));
+        string disk = game.HasDisc(dir) ? "" : "\r\n" + game.DiscWords(dir);
+        if (bad.Count > 0) throw new PatchError("different", bad.Count, string.Join(", ", bad.Take(3)) + (bad.Count > 3 ? "..." : ""), disk);
+        return T.S("doneverify") + disk;
     }
 
     public static void Say(string text)

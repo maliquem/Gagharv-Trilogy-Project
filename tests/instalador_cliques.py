@@ -123,8 +123,8 @@ class Janela:
     def botao(self, name):
         return next((h for h in self.filhos("BUTTON") if text(h) == name), None)
 
-    def ativo(self, name):
-        h = self.botao(name)
+    def ativo(self, name, title=None):
+        h = next(h for h in self.linha(title, "BUTTON") if text(h) == name) if title else self.botao(name)
         return bool(h and u.IsWindowEnabled(h))
 
     def aperta(self, name, pergunta=False):

@@ -119,6 +119,15 @@ def other_version():
     return other_version.answer
 
 
+def estraga(path):
+    """Um byte trocado no meio, no mesmo tamanho."""
+    with open(path, "r+b") as f:
+        f.seek(path.stat().st_size // 2)
+        b = f.read(1)
+        f.seek(-1, 1)
+        f.write(bytes([b[0] ^ 1]))
+
+
 def put(files):
     for k, v in files.items():
         k.parent.mkdir(parents=True, exist_ok=True)
@@ -341,6 +350,15 @@ def disco(clean):
     same(clean, "desfeito no meio do dado do disco")
     setup("/install", "/disc", OPEN)
     same(want, "da pasta de disco", ours=True)
+    estraga(DIR / "DISC" / ONLY)
+    text = setup("/verify", ok=False)
+    assert ONLY.replace("/", "\\") in text and "Escolha o arquivo ISO" in text, text
+    text = setup("/install")
+    assert "está estragado. Escolha o arquivo ISO" in text, text
+    setup("/install", "/disc", OPEN)
+    same(want, "dado do disco copiado de novo", ours=True)
+    assert "Tudo certo" in setup("/verify")
+    say("dado do disco estragado no mesmo tamanho: conferir acusa, instalar pede o disco, e com ele conserta")
     setup("/remove")
     same(clean, "removido com o disco")
     say("da pasta com os arquivos do disco: igual; encerrado no meio e desfeito")
@@ -423,7 +441,11 @@ def cliques(clean):
 
         assert "está instalada" in faz("Instalar / Atualizar"), w.disse(TITLE)
         same(installed(clean, True), "pelos cliques", ours=True)
-        assert "Tudo certo" in faz("Conferir")
+        assert "Tudo certo" in faz("Conferir") and not w.ativo("ISO...", TITLE)
+        estraga(DIR / "DISC" / ONLY)
+        assert "Escolha o arquivo ISO" in faz("Conferir") and w.ativo("ISO...", TITLE) and w.ativo("DVD...", TITLE), w.disse(TITLE)
+        assert "está instalada" in faz("Instalar / Atualizar") and not w.ativo("ISO...", TITLE), w.disse(TITLE)
+        same(installed(clean, True), "consertado pelos cliques", ours=True)
         put(mod)
         faz("Remover", "cancelar")
         assert w.ativo("Remover")
@@ -436,7 +458,7 @@ def cliques(clean):
         same(clean, "removido apagando", fresh=True)
         assert not any(k.exists() for k in mod) and all(k.read_bytes() == v for k, v in mine.items())
         assert not w.ativo("Remover")
-        say("cliques: Instalar, Conferir e Remover; Cancelar não faz nada, Não guarda os saves do mod, Sim apaga; os saves do jogo ficam nos dois")
+        say("cliques: Instalar, Conferir e Remover; dado do disco estragado libera ISO e DVD e se conserta; Cancelar não faz nada, Não guarda os saves do mod, Sim apaga; os saves do jogo ficam nos dois")
         w.fecha()
         assert w.saiu(20) == 0
         say("cliques: fechar parado sai com código 0")
