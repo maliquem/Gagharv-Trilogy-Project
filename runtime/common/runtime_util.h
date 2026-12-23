@@ -115,16 +115,15 @@ public:
         return *inst;
     }
 
-    void set_log_path(const std::wstring& path) {
+    bool set_log_path(const std::wstring& path) { // false: it cannot be written there
         std::lock_guard<std::mutex> lk(m_mutex);
         m_path = path;
         const size_t copyLen = std::min(path.size(), std::size(s_crashLogPath) - 1u);
         std::wmemcpy(s_crashLogPath, path.data(), copyLen);
         s_crashLogPath[copyLen] = L'\0';
-        if (!m_path.empty()) {
-            MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING); // what went wrong last time
-            std::ofstream ofs(m_path.c_str(), std::ios::binary | std::ios::trunc);
-        }
+        if (m_path.empty()) return false;
+        MoveFileExW(path.c_str(), (path + L".old").c_str(), MOVEFILE_REPLACE_EXISTING); // what went wrong last time
+        return std::ofstream(m_path.c_str(), std::ios::binary | std::ios::trunc).good();
     }
 
     void logf(const char* fmt, ...) {

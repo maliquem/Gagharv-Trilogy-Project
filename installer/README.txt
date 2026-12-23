@@ -74,6 +74,7 @@ COMMON PROBLEMS
   nothing has to be installed again.
 - Something is wrong with the picture or the keys: close the game and delete gagharv_runtime.ini from the game folder.
 - The game closed by itself: gagharv_runtime.log, in the game folder, says what happened.
+  If Windows does not let the game write there, the file is in %LOCALAPPDATA%, in the folder with the name of the game.
 - Uninstalling with the original program of Falcom: press "Remove" here first.
 
 WITHOUT A WINDOW (for scripts)

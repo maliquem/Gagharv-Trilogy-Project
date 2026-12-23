@@ -81,6 +81,9 @@ void check_lost_card() {
     late.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
     late.submit(frame.data(), 640);
     CHECK(late.capture(after, w, h) && after == before);
+    CHECK(late.failures() == 0);
+    CHECK(!late.init(nullptr, 20000, 20000) && !late.init(nullptr, 20000, 20000) && late.failures() == 2); // no card has pictures so large
+    CHECK(late.init(nullptr, 1280, 720) && late.failures() == 0);
 }
 
 #if __has_include("movie_words.h")
@@ -423,6 +426,12 @@ void check_clock() {
     CHECK(c.at(0x20, 3) == 0x40 && c.at(0x20, 1) == 0x40 && c.at(0x25, 1) == 0x45); // back to normal: it goes on from where it was
 }
 
+void check_log(const std::wstring& folder) {
+    CHECK(RuntimeLogger::instance().set_log_path(folder + L"\\log.txt"));
+    CHECK(!RuntimeLogger::instance().set_log_path(folder + L"\\no such folder\\log.txt"));
+    RuntimeLogger::instance().set_log_path(L"");
+}
+
 // The program dies while it writes, many times: what is on the disc is always one of the whole files, the old or the new.
 void check_killed_writes(const std::wstring& folder) {
     const std::wstring path = folder + L"\\killed.dat";
@@ -673,6 +682,7 @@ int main(int argc, char** argv) {
     RemoveDirectoryW(far_.c_str());
     check_replacing(folder);
     check_autosaves(folder);
+    check_log(folder);
     check_killed_writes(folder);
     RemoveDirectoryW(folder.c_str());
 

@@ -99,17 +99,34 @@ std::wstring env_text(const wchar_t* name) {
     return GetEnvironmentVariableW(name, v, MAX_PATH) < MAX_PATH ? v : L"";
 }
 
+// A window of Windows, in its own thread: the game goes on, and this may be called while Windows still loads the DLL. text: a constant.
+void tell(const wchar_t* text) {
+    RuntimeLogger::instance().logf("Message: %s", wide_to_utf8(text).c_str());
+    if (g_headless) return;
+    std::thread([text] { MessageBoxW(nullptr, text, utf8_to_wstring(kGameTitle).c_str(), MB_ICONWARNING | MB_SETFOREGROUND | MB_TOPMOST); }).detach();
+}
+
+void open_log() {
+    constexpr wchar_t name[] = L"\\gagharv_runtime.log";
+    if (RuntimeLogger::instance().set_log_path(g_dirW + name)) return;
+    const std::wstring own = env_text(L"LOCALAPPDATA") + L"\\" + utf8_to_wstring(kGameTitle);
+    const bool told = GetFileAttributesW((own + name).c_str()) != INVALID_FILE_ATTRIBUTES; // once is enough
+    CreateDirectoryW(own.c_str(), nullptr);
+    RuntimeLogger::instance().set_log_path(own + name);
+    if (!told) tell(L"Windows does not let the game write in its own folder. You can play, but what you choose in the settings menu is lost when you close the game.\n\nTo keep it, move the game to another folder, such as C:\\Games.");
+}
+
 void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind); }
 
 void ensure_config() {
     std::call_once(g_configOnce, [] {
         gag_common::g_secondMenuKey = kGame.secondMenuKey;
-        RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
+        open_log();
         RuntimeLogger::instance().install_crash_logger();
         const bool fresh = GetFileAttributesW(ini_path().c_str()) == INVALID_FILE_ATTRIBUTES;
         if (fresh) size_first_window(g_cfg);
         else g_cfg = load_config(ini_path());
-        if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in gagharv_runtime.log, in the folder of the game.");
+        if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in " + RuntimeLogger::instance().log_path());
         if (fresh) save_config(ini_path(), g_cfg);
         apply_sound();
         char size[32] = {};
@@ -988,12 +1005,16 @@ void install_runtime_hooks(HMODULE selfDll) {
     g_self = selfDll;
     g_code = GetModuleHandleW(nullptr);
     g_codeBase = 0x400000;
-    if (!kGame.recognize()) return; // unknown version: everything goes on to Windows
-    g_isHost = true;
     wchar_t path[MAX_PATH] = {};
     GetModuleFileNameW(g_code, path, MAX_PATH);
     g_dirW = path;
     g_dirW.resize(g_dirW.find_last_of(L'\\'));
+    if (!kGame.recognize()) { // everything goes on to Windows
+        open_log();
+        tell(L"This is not a version of the game that the modernization knows, so it stays off and the game runs as it was made.\n\nInstall the modernization again over the original game.");
+        return;
+    }
+    g_isHost = true;
     ensure_config();
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
@@ -1074,6 +1095,8 @@ DirectDrawCallbacks get_ddraw_callbacks() {
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         show_frame(bgra);
+        if (static bool told = false; g_presenter.failures() >= 5 && !std::exchange(told, true)) // not a card that is only coming back
+            tell(L"The picture of the game cannot be shown: Direct3D 11 does not open on this computer.\n\nUpdate the driver of the video card, and close the other programs that use it.");
         if (g_menuAsked) toggle_menu();
         if (g_photo != Photo::None) take_photo();
         if (g_shotAsked) save_shot();

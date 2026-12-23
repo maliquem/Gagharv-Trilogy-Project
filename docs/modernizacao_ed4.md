@@ -261,7 +261,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.12); letra fora da página de código do Windows não testada | média |
 | E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
 | E5 | sim | código 0 no X da janela, no "Exit" do título e no Alt+F4, também durante um salvamento (seção 2.12) | baixa |
-| E6 | sim | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5) | baixa |
+| E6 | não provado, falta ver a caixa | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5); caixa em inglês para exe desconhecido, Direct3D que não abre e pasta sem escrita: da base, provocadas só no ed3 e só vistas no registro | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não | percurso em inglês por roteiro (seção 2.11): cerca de 60 mapas, lojas, hospedagens, guilda, 16 livros, mapa-múndi, batalhas com técnica, vitória, subida de nível, derrota, encerramento e créditos, sem defeito do mod; os três vídeos inteiros; falta jogar a história em ordem | alta |
 | F2 | não | saves de meio e de fim montados, gravados e carregados (seção 2.11); faltam saves de partida jogada | média |

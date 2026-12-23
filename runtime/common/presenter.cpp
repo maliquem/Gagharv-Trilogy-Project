@@ -337,6 +337,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     m_wanted = true;
     m_lost = false;
     m_nextTry = GetTickCount64() + 1000;
+    ++m_failures;                                       // until the end of this
     HRESULT hr = E_FAIL;
     for (const D3D_DRIVER_TYPE type : {D3D_DRIVER_TYPE_HARDWARE, D3D_DRIVER_TYPE_WARP}) {
         hr = D3D11CreateDevice(nullptr, type, nullptr, D3D11_CREATE_DEVICE_BGRA_SUPPORT, nullptr, 0, D3D11_SDK_VERSION, &gpu->device, nullptr, &gpu->ctx);
@@ -403,7 +404,9 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     if (!m_bgra.empty()) m_gpu->ctx->UpdateSubresource(m_gpu->image.Get(), 0, nullptr, m_bgra.data(), kTexW * 4, 0);
     if (m_layer) set_layer(m_layer, m_layerW, m_layerH, {0, 0, m_layerW, m_layerH});
     if (m_menu) set_menu(m_menu, m_menuRect.left, m_menuRect.top, m_menuRect.right - m_menuRect.left, m_menuRect.bottom - m_menuRect.top);
-    return create_target();
+    if (!create_target()) return fail("target", E_FAIL);
+    m_failures = 0;
+    return true;
 }
 
 bool Presenter::flips() const {

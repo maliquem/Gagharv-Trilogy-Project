@@ -227,7 +227,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.14); letra fora da página de código do Windows não testada | média |
 | E4 | sim | 3 encerramentos forçados durante F5 seguidos: `ED5QUICK.DAT` inteiro em todos; saves reais dela não usados | média |
 | E5 | sim | X da janela e Alt+F4: código 0; Quit do menu do jogo fecha sem falha no registro, com o código 13 do próprio jogo | baixa |
-| E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
+| E6 | não provado | registro em `gagharv_runtime.log` e caixas de aviso da base (queda, exe desconhecido, Direct3D que não abre, pasta sem escrita), provocadas só no ed3; aqui, falha não provocada | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não provado | abertura, falas, menus, itens, livros, loja, batalha em todos os capítulos, chefe final, derrota e final vistos; faltam hospedagem, 3 lutas que travam no atalho e jogo contínuo; seção 2.13 | média |
 | F2 | não provado | 8 capítulos vistos por salto de teste, sem saves reais de meio e fim; seção 2.13 | média |

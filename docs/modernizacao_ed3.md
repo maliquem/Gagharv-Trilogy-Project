@@ -201,7 +201,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Placa de vídeo perdida de propósito, no campo e com o menu aberto: imagem volta igual, com letras em HD (autoteste e jogo).
 - Pasta `José coração`: abre, grava, carrega e fotografa. Pasta sem permissão de escrita: joga e salva; o menu avisa que as escolhas não puderam ser gravadas.
 - Falha provocada: linha "UNHANDLED EXCEPTION" com endereço e registradores em `gagharv_runtime.log`. O aviso na tela não aparece no modo escondido.
-- Exe com um byte trocado: a DLL não muda nada, nem cria arquivos; as funções do Windows seguem as originais.
+- Exe com um byte trocado: a DLL não muda nada no jogo e as funções do Windows seguem as originais; só cria o registro e avisa numa caixa (2026-12-23).
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
@@ -264,7 +264,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | E3 | não provado | acento e pasta sem escrita vistos (seção 2.17); outros idiomas do Windows sem teste | média |
 | E4 | sim | autoteste: 40 processos mortos durante a gravação, sempre um arquivo inteiro; no jogo, 3 mortes com F5 repetido, save íntegro; saves reais dela não usados | média |
 | E5 | sim | X da janela, "Quit" do título e Alt+F4 encerram com código 0 | baixa |
-| E6 | sim | falha provocada e registrada (seção 2.17); aviso na tela só na janela visível, não visto | baixa |
+| E6 | não provado, falta ver a caixa | registro visto em 4 falhas provocadas no jogo escondido: queda (seção 2.17), exe com um byte trocado, Direct3D que não abre e pasta sem escrita (registro em `%LOCALAPPDATA%\The Legend of Heroes III`); cada uma tem uma caixa em inglês, que no teste escondido só vai para o registro | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
 | F1 | não | título, fala, menus, loja, livro, mapa, gravar, carregar, batalha até o fim, lista de magia e subida de nível vistos por roteiro; faltam os vídeos e um roteiro único do começo ao fim | média |
 | F2 | sim | seção 2.15: áreas, batalhas comuns e todos os chefes da história, por saves montados; vitória dos chefes provocada pela memória | média |

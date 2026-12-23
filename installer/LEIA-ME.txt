@@ -74,6 +74,7 @@ PROBLEMAS COMUNS
   é preciso instalar de novo.
 - Algo errado na imagem ou nas teclas: feche o jogo e apague gagharv_runtime.ini da pasta do jogo.
 - O jogo fechou sozinho: gagharv_runtime.log, na pasta do jogo, diz o que aconteceu.
+  Se o Windows não deixa o jogo gravar ali, o arquivo fica em %LOCALAPPDATA%, na pasta com o nome do jogo.
 - Para desinstalar com o programa original da Falcom: aperte "Remover" aqui antes.
 
 SEM JANELA (para scripts)
