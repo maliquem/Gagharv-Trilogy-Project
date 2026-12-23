@@ -80,6 +80,7 @@
 - `30 T 3` e `5B T T 3` batalha: T = sinal ligado na vitória. Com o sinal já ligado, não há luta.
 - `36 T`: 1 chance em 3 de apagar o sinal (o inimigo volta). `37 n` abre a loja n (0x47D670).
 - `3B a L R 0 opções`: a = variável do resultado, L = largura, R = linhas. R maior que o número de opções trava em 0x456B38.
+- Janela da 3B: sempre no centro e no alto (0x47D9B0), x = 32 + 8 x ((68 - maior opção) / 2), por cima da fala. `insert.py --check` letra d confere.
 - 12, 13 e 15 nome na caixa; 14 troca de mapa; 30 e 5B batalha; 3B escolha; 85 lista grande; 6F letreiro (só na entrada 167).
 - Contas em pilha (0x47B2A0): C0+ constante, 80 a BF memória, 60 fim, 61 testa sinal, 72 a 7A guardam na memória.
 - 0B liga um sinal e devolve 1 só na primeira vez: é o "primeira vez (F[n])" das notas.

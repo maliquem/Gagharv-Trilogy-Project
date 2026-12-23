@@ -63,8 +63,10 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - `hd_text=0`: 11 telas comparadas com a DLL anterior em 1920x1080; nenhum ponto diferente fora dos que o próprio jogo mudou (água, moradores).
 - Continuam na letra original: números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
 - Limite: letra de uma fala coberta por outra janela, com texto novo por cima, aparece na letra original. A janela da escolha 3B abre sempre no centro, em y = 32 (0x47DA34), por cima da fala. A pergunta de descanso do mapa 18 abre longe.
-- Acontece na história nos mapas 132 (2 escolhas) e 142 (3 perguntas), e no 148 (2), porque a linha em inglês passa do começo da janela; em japonês quase não passa. Com `hd_text=0` também cobre.
-- Conserto proposto, na tradução: quebrar a linha da pergunta. Provado em foto, em 2026-12-23, com "Take whichever/one you like." (132) e "Pick up one/of the stones?" (142). Falta aplicar em `traducao/ed5`: decisão da sessão principal.
+- O original em japonês também cobre, em 4 destas 7 escolhas e nos 13 mapas em aberto (calculado, não visto no jogo): as letras de meia largura do roteiro saem na tela com 16 pontos. Correção, em 2026-12-23, do que esta seção dizia antes.
+- Mapas 132 (2 escolhas), 142 (3) e 148 (2): a pergunta em inglês foi quebrada ou encurtada em 2026-12-23 e não encosta mais na janela, em foto (`docs/fotos_teste/ed5_5.png`).
+- `insert.py --check` letra d recusa linha que passe do começo da janela, com 2 letras de folga. Ficam de fora os mapas de `COBERTOS`: 18, 26, 56, 70, 109, 146, 149, 150, 153, 154, 161, 162 e 191.
+- Em aberto, decisão da sessão principal: nesses 13 mapas a escolha continua cobrindo a fala, como no original.
 - Cor: o degradê de 16 linhas do jogo (tabelas 0x4BFA3C, 0x4BFA7C, 0x4BFABC), por `hd::Ramp`.
 - Fala e painel comparados com as amostras em `docs/fotos_fonte/ed5/`: só diferem os pontos que o próprio jogo mexe.
 - Rótulos "LV.", "HP." e "MP." do painel: imagem no jogo (0x4970A0), escritos por cima em HD (`draw_labels`).

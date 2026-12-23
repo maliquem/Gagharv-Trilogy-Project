@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from game import GAME, PACKS, ROOT, XP, Exe, campo, join, largura, lbdat, load_all, load_entry, pages, raw, show  # noqa: E402
 import images  # noqa: E402
 import imagens  # noqa: E402
+import lote  # noqa: E402
 
 MANIFEST = ROOT / "traducao" / "ed5" / "extracted" / "manifest.json"
 WORK = 0x40000  # memória de leitura do motor, entrada comprimida (exe 0x42AD69)
@@ -24,6 +25,8 @@ ROOM = {0x42ADAB: (0x17000, 0x34000), 0x47B206: (0xF000, 0x10000), 0x47B24B: (0x
 # Nome trocado no original (docs/ERROS_DO_ORIGINAL.md): {(entrada, posição do comando 12 ou 13): (antes, depois)}
 FALANTE = {(325, 0x3436): (b"\x13\0", b"\x12\x0d"), (4, 0x7129): (b"\x13\0", b"\x12\x26"), (35, 0x4FFB): (b"\x13\0", b"\x13\1"),
            **{(145, p): (b"\x12\x22", b"\x12\x21") for p in (0x424, 0x437, 0x495, 0x4AC)}}
+# Mapas em que a escolha já cobre a fala no original e a tradução ficou como estava: falta decidir (docs/modernizacao_ed5.md)
+COBERTOS = {18, 26, 56, 70, 109, 146, 149, 150, 153, 154, 161, 162, 191}
 OLD_ROOM = {"mapa": 0xF000, "batalha": 0x3000, "lib": 0x4000, 7: 0xA000, 8: 0x4000}
 
 
@@ -130,6 +133,33 @@ def seguidas(s):
                 continue
             todo += [s.ends[q]] if c not in (2, 3) else []
             todo += [s.refs[r] for r in range(q + 1, s.ends[q]) if r in s.refs] if c in (1, 2, 3) else []
+    return out
+
+
+def cobertas(s, edits, nomeadas):
+    """[(fala, letras que cabem, linhas da página que fica na tela)] em que a janela da escolha 3B, sempre no alto e no centro (0x47D9B0), cobre a fala.
+    `edits` {posição: bytes} trocados; `nomeadas`: falas com nome na caixa, que têm uma linha a menos por página."""
+    out = []
+    for p, op in s.ops.items():
+        todo, seen = [s.ends[p]] if op == 0x0F else [], set()
+        while todo:
+            q = todo.pop()
+            c = s.ops.get(q)
+            if q in seen or c in (None, 0, 0x0F, 0x10, 0x12, 0x13, 0x15, 0x2B):  # fecha a caixa ou começa outra fala
+                continue
+            seen.add(q)
+            if c != 0x3B:
+                todo += [s.ends[q]] if c not in (2, 3) else []
+                todo += [s.refs[r] for r in range(q + 1, s.ends[q]) if r in s.refs]
+                continue
+            now = {t: show(*pages(edits.get(t, s.d[t:s.texts[t].end]))[-1]) for t in (p + 1, *range(q + 5, s.ends[q])) if t in s.texts}
+            fala = re.split(r"\{(?:NEW|CLR)\}", now.pop(p + 1))[-1].split("{N}")
+            n = 3 if p + 1 in nomeadas else 4
+            # a janela começa em 32 + 8 x coluna e a fala em 120; 2 letras de folga, que a letra em alta resolução é mais larga
+            cabem = (68 - max(map(largura, now.values()))) // 2 - 11 - 2
+            page = fala[(len(fala) - 1) // n * n:]
+            if max(map(largura, page)) > cabem:
+                out.append((p + 1, cabem, page))
     return out
 
 
@@ -310,6 +340,18 @@ def check():
     after = seguidas(objs["ED5_DT00", 330])
     assert len(after[0x65AD]) == 3 and after[0x658E] == after[0x6598] == after[0x65A7] != []  # um de três nomes, pela escolha por valor (03)
     print("c) quebra entre palavras, página, título, linha em branco e colunas do menu: certo")
+    # d) a tradução de hoje: nada escondido debaixo da janela de escolha
+    edits = apply(lote.Jogo("ed5").pronto, objs, ids)
+    where = {tuple(at): i for i, places in ids.items() for at in places}
+    ruins = []
+    for (pack, i), o in objs.items():
+        if pack == "ED5_DT00" and i not in COBERTOS:
+            nomeadas = {p for (q, j, p, _), k in where.items() if (q, j) == (pack, i) and base[k].get("speaker")}
+            for p, cabem, page in cobertas(o, edits.get((pack, i), {}), nomeadas):
+                ruins.append(f"{where[pack, i, p, len(pages(o.d[p:o.texts[p].end])) - 1]}: cabem {cabem} letras antes da janela de escolha: {page}")
+    if ruins:
+        raise SystemExit("\n".join(ruins))
+    print("d) escolha 3B: nenhuma linha da fala passa do começo da janela, fora", len(COBERTOS), "mapas em aberto")
 
 
 def main():
