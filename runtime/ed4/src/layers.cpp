@@ -4,6 +4,7 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "motion.h"
 #include "movie.h"
 #include "presenter.h"
 
@@ -105,6 +106,7 @@ int __cdecl load_drawing() {
     if (ok) {
         watch_chips(std::make_integer_sequence<int, 16>());
         take_movies();
+        take_pace();
     }
     return ok;
 }

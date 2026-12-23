@@ -1,5 +1,5 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), perfis (D10), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), perfis (D10), Smooth motion (B5, falta ela ver), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
 Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
@@ -14,7 +14,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Vila e saída do mapa: vistas na cópia com texto trocado. Loja, campo (Sheep Road) e batalha: vistos na cópia em inglês.
 - 640x480, 16 bits (RGB565). O jogo confere os bits da área de trabalho em 0x4A20E8; a DLL responde.
 - DirectDraw vem de import normal de `DLLDV\WIN565.DLL`. `CoCreateInstance` só serve aos vídeos (AMMultiMediaStream), que a DLL substitui (seção 2.6).
-- Trava de velocidade: `Flip` espera por timeGetTime; `FrameRate` do registro em 1/256 de 1/60 s.
+- Trava de velocidade: `Flip` espera por timeGetTime; `FrameRate` do registro em 1/256 de 1/60 s. O ritmo hoje é da DLL (seção 2.13).
 - Mapa: anel de 33 x 21 blocos de 16 px (528x336), laço em 0x485360, um bloco em 0x485060.
 - Cenário além da tela: 1 bloco de 16 px em cada direção, só para rolar. Em volta da janela há moldura pintada.
 - Texto: `GetACP` do exe responde 932; sem isso o japonês sai embaralhado.
@@ -143,7 +143,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Vale: batalha e fala (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
 - Batalha: [0x4E1218] diferente de 0 (posto em 0x4011ED, zerado em 0x401CC4 e 0x402297).
 - Fala: caixa em [mundo+0x3CA0], com +4 igual a 1 (aberta; 2 é a do mapa-múndi) e +0x178 diferente de 0 (há texto nela).
-- Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x; lista de comandos da batalha, andar, menu e título 1x.
+- Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x (a lógica também: seção 2.13); lista de comandos da batalha, andar, menu e título 1x.
 - Fim de música: nenhum comando do jogo espera uma música acabar (as funções da DLL de som em 0x1D230A0 a 0x1D230B8 só tocam, param e mudam o volume; o comando 2A mede tempo pelo relógio). Por isso não há aqui o `performing()` do V.
 - Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
 
@@ -206,11 +206,28 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Mouse no menu do mod: setas, barra, abas e X; a roda rola a página "Dialogue", a única que rola.
 - Alt+F4: no campo, na fala, no menu do jogo, no menu do mod, no escurecimento e de 0 a 100 ms depois do F5: sempre código 0, `QUICK.DAT` inteiro, nenhum resto.
 
+## 2.13 Smooth motion e ritmo (B5, `runtime/ed4/src/motion.cpp`)
+- O jogo põe mapa e pessoas pelo relógio dele (0x42DF10: posição entre duas casas, em pontos). A opção "Frame Rate" (x1, x2, x4, Fix) diz quantas imagens faz em cada 1/60 s: [0x1D22C24] agora, [0x1D22C28] a escolhida; [0x1D22C08] e [0x1D22C09] dizem se espera a tela.
+- De fábrica ("Fix"): 60 imagens por segundo, 4 pontos por imagem, casa de 16 pontos em 67 ms.
+- "Smooth motion", na página "Game": sempre x4, 240 imagens por segundo, 1 ponto por imagem, a mesma casa em 67 ms. Desligar devolve a opção da pessoa. É do próprio jogo: nada é inventado nem misturado.
+- Desligada em Original e Light, ligada em Recommended. De fábrica: desligada.
+- O ritmo é da DLL em todos os casos: funções `Flip` (0x1D24E44) e "dá tempo?" (0x1D24E48) da tabela. Cada imagem tem a sua hora, contada da anterior. Atrasou uma inteira: a seguinte não é desenhada, e o jogo passa por ela (já era assim).
+- Se não der tempo muitas vezes (PC lento, ou o jogo acelerado), Smooth motion cai para 60 imagens por segundo e tenta de novo depois.
+- Defeito consertado: em tela cheia, x1, x2 e x4 esperavam a varredura do monitor, que a DLL responde na hora; a casa saía em 6 a 29 ms em vez de 67. Só acontecia com quem trocasse a opção.
+- Defeito consertado: com "3x", o relógio corria 3x, mas a lógica ia a 2,4x na fala e 1,2x a 1,8x na batalha, porque a espera do jogo não encurtava. Agora 3,0x na fala e 2,8x a 3,0x na batalha, com e sem Smooth motion ([mundo+0x34], contador da lógica).
+- Medido em 2026-12-23 no campo, pela memória do jogo, a 1280x960, com outras tarefas no PC. Tempo entre duas posições:
+- Ligado: 4,2 ms em média (90% entre 2,1 e 6,4), 1 ponto em 98% das mudanças no caminho reto.
+- Desligado: 16,7 ms (14,9 a 18,3); antes deste ritmo, 17,5 ms (15,0 a 20,5).
+- x1, x2 e x4 escolhidos: 16,7, 8,3 e 4,2 ms.
+- Visto: ligar e desligar no menu com o jogo aberto; fala, batalha, menu, cenas 313 a 320 seguidas; LOGO no tempo certo.
+- O comando 8E do roteiro (só na cena 313) pede "Fix" dali em diante; com Smooth motion ligado ele não vale. Nenhum defeito visto, mas o trecho exato não foi fotografado.
+- Não medido: janela visível, tela de 120 Hz ou mais, desempenho.
+
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3) e automático (D9): feitos em 2026-12-23.
 - 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; falta a escolha da fonte por ela.
-- 4º: mais cenário nas laterais (A4) e Smooth Motion (B5): os itens mais difíceis deste jogo.
+- 4º: mais cenário nas laterais (A4): o item mais difícil deste jogo. Smooth motion (B5): feito em 2026-12-23.
 - Tela larga: o anel de 33 x 21 blocos tem de crescer (limites em 0x485360) junto com a imagem do mapa. A moldura e o painel têm de ser reposicionados.
 - Vídeos (F3): feito em 2026-12-23.
 - Acelerar (D4), foto (D12) e tema do menu (D5): feitos em 2026-12-23; falta a aprovação do tema por ela.
@@ -244,7 +261,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não | falta achar a lista de posições dos objetos | alta |
+| B5 | não provado, aguarda ela | 1 ponto por imagem, 240 por segundo, na mesma velocidade de andar (seção 2.13); janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; só controle simulado (seção 2.12); falta o real | baixa |
 | C2 | não provado | título, fala, menus, loja, batalha e menu do mod percorridos com controle simulado (seção 2.12); falta o real | média |
