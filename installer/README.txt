@@ -51,6 +51,7 @@ RB or R1              faster, like Tab (@may_hurry@)
 SETTINGS MENU
 Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
 - Text: large letters, their font and size (@text@).
+- Sound: volume of the music and of the effects, and whether the game goes silent behind other windows (@music@).
 - Dialogue: what was said since the game was opened (@history@).
 - Saves: the last five automatic saves (@save_folder@).
 
@@ -67,6 +68,9 @@ COMMON PROBLEMS
   installer and choose "Run as administrator".
 - "The file is not the original one": another patch changed it. Put the original file back, or install the game again.
 - The game asks for the DVD: run the installer again and choose the ISO file or the DVD.
+- The game closes as soon as it opens: look at the names of the folders where it is. IV does not open if they have accents, and none of
+  the three opens if they have letters that your Windows does not use, such as Japanese ones. Move the game folder to a simple place, such
+  as C:\Games. Everything goes with it, and nothing has to be installed again.
 - Something is wrong with the picture or the keys: close the game and delete gagharv_runtime.ini from the game folder.
 - The game closed by itself: gagharv_runtime.log, in the game folder, says what happened.
 - Uninstalling with the original program of Falcom: press "Remove" here first.

@@ -371,6 +371,14 @@ class Game
     public bool HasDisc(string dir) { return dir != "" && DiscSize(dir, Mark); }
     static bool DiscSize(string dir, string[] i) { var f = new FileInfo(Files.At(dir, i[1])); return f.Exists && f.Length == long.Parse(i[4]); }
 
+    // O jogo recebe o caminho na tabela de letras do Windows: letra que não está nela vira "?" e ele fecha. O IV ainda lê o caminho como japonês.
+    // shortcut: só avisa; tirar quando a DLL de cada jogo entregar um caminho sem essas letras (docs/instalador.md)
+    public bool Opens(string dir)
+    {
+        var b = Encoding.Default.GetBytes(dir);
+        return Encoding.Default.GetString(b) == dir && (Id != "ed4" || b.SequenceEqual(Encoding.GetEncoding(932).GetBytes(dir)));
+    }
+
     // O jogo na pasta escolhida ou dentro dela; se não há jogo e a pasta tem outras coisas, a pasta nova que ele vai ganhar ali
     public string Folder(string picked)
     {
@@ -603,11 +611,16 @@ class Game
         }
         catch (Exception e)
         {
-            if (!changed) throw;
+            if (!changed)
+            {
+                if (j.All.RemoveAll(x => x.Kind == 'X' && !File.Exists(Files.At(dir, x.Path))) > 0) j.Write();     // o jogo segue como estava, só sem o dado do disco
+                throw;
+            }
             Undo(dir, new Journal(dir));
-            throw new PatchError("undone", Reason(e));
+            throw new PatchError(first ? "undone" : "reverted", Reason(e));
         }
         if (!HasDisc(dir)) Notes.Add(T.S("stilldvd"));
+        if (!Opens(dir)) Notes.Add(T.S("letters"));
     }
 
     public static string Reason(Exception e)
@@ -872,6 +885,8 @@ static class T
         { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar." } },
         { "stilldvd", new[] { "The game still asks for the DVD. To play without it, choose the ISO file or the DVD and install again.",
                               "O jogo ainda pede o DVD. Para jogar sem ele, escolha o arquivo ISO ou o DVD e instale de novo." } },
+        { "letters", new[] { "This game does not open from a folder with these accents or foreign letters in its path. Move it to a simple one, such as C:\\Games.",
+                             "Este jogo não abre de uma pasta com estes acentos ou letras estrangeiras no caminho. Leve-o para uma simples, como C:\\Jogos." } },
         { "aside", new[] { "{0} had been changed after the installation: your version is in {1}.", "{0} tinha sido alterado depois da instalação: a sua versão está em {1}." } },
         { "kept", new[] { "{0} was changed after the installation and stays in the folder.", "{0} foi alterado depois da instalação e continua na pasta." } },
         { "unknown", new[] { "The file {0} is not the original one of the version the installer knows. Nothing was changed.",
@@ -893,6 +908,7 @@ static class T
                           "O caminho desta pasta é longo demais para o jogo. Escolha um mais curto. Nada foi alterado." } },
         { "stopped", new[] { "You asked to stop.", "Você pediu para parar." } },
         { "undone", new[] { "It was not installed, and the folder is as it was before. {0}", "Não foi instalado, e a pasta está como era antes. {0}" } },
+        { "reverted", new[] { "It was not updated, and the game went back to the original, in Japanese. {0}", "Não foi atualizado, e o jogo voltou ao original, em japonês. {0}" } },
         { "denied", new[] { "Windows does not let this program change this folder. Choose another folder, or right-click this program and choose \"Run as administrator\".",
                             "O Windows não deixa este programa mudar esta pasta. Escolha outra pasta, ou clique neste programa com o botão direito e escolha \"Executar como administrador\"." } },
         { "error", new[] { "Windows answered: {0}", "O Windows respondeu: {0}" } },
@@ -937,7 +953,8 @@ class Card
         On.Enabled = Pick.Enabled = !busy;
         Iso.Enabled = Dvd.Enabled = DiscBox.Enabled = !busy && !has;
         Said.ForeColor = Text != null && Failed ? Color.FromArgb(160, 0, 0) : SystemColors.WindowText;
-        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + T.S("stilldvd") : "");
+        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + T.S("stilldvd") : "")
+            + (Game.Opens(Dir.Text) ? "" : "\r\n" + T.S("letters"));
         Said.ScrollBars = TextRenderer.MeasureText(Said.Text, Said.Font, new Size(Said.Width, 9999), TextFormatFlags.WordBreak).Height > Said.Height ? ScrollBars.Vertical : ScrollBars.None;   // erro do Windows com caminho enorme
     }
 }
@@ -950,7 +967,7 @@ class Window : Form
     readonly ProgressBar bar = new ProgressBar();
     readonly ToolTip tip = new ToolTip();
     readonly float scale;
-    bool busy;
+    public bool busy;
 
     public Window(float dpi)
     {
@@ -1109,7 +1126,7 @@ class Window : Form
         if (answer != DialogResult.Cancel) Run("remove", answer == DialogResult.Yes);
     }
 
-    void Run(string what, bool purge)
+    public void Run(string what, bool purge)
     {
         var todo = Cards.Where(c => c.Can(what)).Select(c => new { Card = c, Dir = c.Dir.Text, c.Disc }).ToList();
         foreach (var x in todo) { x.Card.Text = "..."; x.Card.Failed = false; }

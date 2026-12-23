@@ -51,6 +51,7 @@ RB ou R1              acelerar, como o Tab (@may_hurry@)
 MENU DE AJUSTES
 Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
 - Text: letras grandes, a fonte e o tamanho delas (@text@).
+- Sound: volume da música e dos efeitos, e se o jogo fica mudo atrás de outras janelas (@music@).
 - Dialogue: o que foi dito desde que o jogo abriu (@history@).
 - Saves: os cinco últimos saves automáticos (@save_folder@).
 
@@ -67,6 +68,9 @@ PROBLEMAS COMUNS
   botão direito e escolha "Executar como administrador".
 - "O arquivo não é o original": outra modificação mexeu nele. Ponha o arquivo original de volta, ou instale o jogo de novo.
 - O jogo pede o DVD: abra o instalador de novo e escolha o arquivo ISO ou o DVD.
+- O jogo fecha assim que abre: veja os nomes das pastas onde ele está. O IV não abre se eles têm acento, e nenhum dos três abre se têm
+  letras que o seu Windows não usa, como as japonesas. Leve a pasta do jogo para um lugar simples, como C:\Jogos. Tudo vai junto, e não
+  é preciso instalar de novo.
 - Algo errado na imagem ou nas teclas: feche o jogo e apague gagharv_runtime.ini da pasta do jogo.
 - O jogo fechou sozinho: gagharv_runtime.log, na pasta do jogo, diz o que aconteceu.
 - Para desinstalar com o programa original da Falcom: aperte "Remover" aqui antes.
