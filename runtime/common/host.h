@@ -53,8 +53,7 @@ extern const Game kGame;
 void said_by(const std::wstring& who);
 void said(const std::wstring& text);
 
-// Quick save and quick load. A game has them when its actions.h has "quick_save" and "quick_load", and it calls quick_asked() wherever
-// both are safe: the answer is what the player has just asked for, once. Asked anywhere else, the player reads that it cannot be done now.
+// Quick save and quick load. The game calls quick_asked() wherever both are safe: the answer is what the player has just asked for, once. Asked anywhere else, the player reads that it cannot be done now.
 // Auto: one of the automatic saves, chosen in the menu; autosave_asked() has it.
 enum class Quick { None, Save, Load, Auto };
 Quick quick_asked();
@@ -67,6 +66,7 @@ bool autosave_on();                    // the player wants them: ask it before m
 bool smooth_motion();
 void skip_frame(bool skip);            // the next one is not shown: another comes right after it
 void closing();                        // the game has begun to end: these fail when they free their things, and the player does not have to know
+std::wstring folder_of(const char* file); // in the letters of Windows, as the games write it. With a \ at the end
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game
