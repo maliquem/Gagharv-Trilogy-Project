@@ -39,6 +39,12 @@ inline int g_displayBits = 32;
 inline uint32_t g_frameColors[256];
 struct SurfacePoints { const uint8_t* at = nullptr; int pitch = 0, width = 0, height = 0; };
 SurfacePoints surface_points(void* surface);
+inline SurfacePoints g_framePoints;                      // of the frame being shown: one byte each with a palette, RGB565 without
+inline uint32_t frame_color(uint16_t c) {                // of one of them, as it goes to the screen
+    if (g_displayBits == 8) return g_frameColors[c & 255];
+    const uint32_t red = c >> 11, green = (c >> 5) & 63, blue = c & 31;
+    return 0xFF000000u | (red << 3 | red >> 2) << 16 | (green << 2 | green >> 4) << 8 | (blue << 3 | blue >> 2);
+}
 
 // Without a palette, the only pixel format the game sees: RGB565.
 void fill_ddpixelformat(DDPIXELFORMAT& outPf);

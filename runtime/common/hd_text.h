@@ -3,23 +3,16 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <functional>
 #include <memory>
 #include <string>
 #include <vector>
 
-// Text in the resolution of the screen, over a picture of 640x480. Each text is still drawn in the game's own surface, so
-// whatever the game does with it keeps working. When the surface reaches the screen, the points of the text that are
-// still there are replaced by what was under them, and the same text is drawn large at the same place.
+// Text in the resolution of the screen, over a picture of 640x480. The game still draws each letter in its own surface, so whatever it
+// does with the text keeps working. This remembers the points each letter changed. When the picture is about to be shown, the letters
+// that are still there leave it, what was under them comes back, and the same letters are drawn large at the same place.
+// Everything here is for the thread of the game.
 namespace gag::hd {
-
-struct Font {
-    std::wstring face;
-    int weight = FW_NORMAL;
-    float em = 13;          // size of the letters, in points of the game
-    float baseline = 11;    // from the y the game asks for
-    int height = 12;        // of a line, for the game
-    bool operator==(const Font&) const = default;
-};
 
 struct Sprite {
     int w = 0, h = 0;
@@ -31,17 +24,47 @@ struct Sprite {
 struct Overlay {
     std::shared_ptr<Sprite> sprite;
     int x = 0, y = 0;                   // in points of the window, from the corner of the picture
+    uint32_t color = 0xFFFFFFFF;        // times the one of the sprite
 };
 
-constexpr COLORREF kNoOutline = 0xFFFFFFFF;
+// ---------------------------------------------------------------- where the letters go
 
-// On: a text counts as still there by its letters alone. Without it, a dark outline over a dark picture keeps erased text.
-inline bool g_byLetters = false;
+struct Look {
+    std::wstring face = L"Palatino Linotype";
+    float em = 17, baseline = 13.5f;    // size of the letters, and where they stand from the top of the game's own; in points of the game
+    bool operator==(const Look&) const = default;
+};
+void set_look(const Look& look);
 
-float width(const Font& font, const std::wstring& text);
-void draw(HDC dc, const Font& font, int x, int y, const std::wstring& text, COLORREF color, COLORREF outline);
+enum class Align {
+    Flow,                               // sentences: each letter right after the one before it
+    Columns,                            // lists: words start at the column of the game, numbers keep every digit in its own
+    Center,                             // the same, with each group of words in the middle of its own columns
+};
 
-// frame: 640x480 points about to be shown; loses the small text that goes in the list as large text.
-std::vector<Overlay> compose(uint16_t* frame, int w, int h, float scale);
+struct Spot { float x = 0, squeeze = 1; }; // squeeze: width of the letter, times its natural one
+struct Pen { float x = 0, squeeze = 1; bool on = false; }; // where the last letter of a sentence ended; on: the next one goes on from there
+
+// The letters of one line. cells: the left of the column of each one, and the end of the last. What is too wide for the columns of its own
+// words, and the spaces after them, gets narrower letters. ahead: what the game will still write in this line. right: how far its last word
+// may go, when there is room after its columns.
+std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells, Align align, const std::function<float(wchar_t)>& width, Pen& pen, const std::wstring& ahead = {}, float right = 0);
+
+// ---------------------------------------------------------------- what the game writes
+
+struct Picture { const uint8_t* at; int pitch, bytes; }; // where it writes: 640x480 points of 1 or 2 bytes
+
+// begin, then before and after for each letter (spaces too), then end. The letters of a text that is not on the picture, or that the font does
+// not have, are not to be told: they stay as the game draws them.
+void begin(Align align, const std::wstring& ahead = {}, float right = 0);
+void before(const Picture& p, int x, int y, int w, int h);
+void after(const Picture& p, wchar_t letter);
+void forget(int x, int y, int w, int h);                // the game wrote there something that stays as it is
+void end();
+bool has_letter(wchar_t c);
+
+// now: the points about to be shown; frame: the same in colors, which loses the small letters that go in the list as large ones.
+// hidden: 1 for each point where something is over the text. scale: points of the window for each one of the game.
+std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden);
 
 } // namespace gag::hd

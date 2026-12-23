@@ -214,6 +214,11 @@ bool layers_match() {
            has_bytes(0x426030, {0x53, 0x8A, 0x5C, 0x24, 0x18});
 }
 
+int window_right(int x, int y) {
+    for (const Window& w : g_windows) if (x >= w.x && x < w.x + w.w && y >= w.y && y < w.y + w.h) return w.x + w.w - 10;
+    return 0;
+}
+
 void watch_layers() {
     for (const uint32_t call : kCellCalls) patch_call(call, list_cells);
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);

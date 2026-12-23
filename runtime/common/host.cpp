@@ -734,7 +734,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features(kGame.owners != nullptr);
+    g_menu.set_features(kGame.owners != nullptr, kGame.text != nullptr);
     hook_imports(g_code);
 }
 
@@ -752,7 +752,18 @@ DirectDrawCallbacks get_ddraw_callbacks() {
             if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
             if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
         }
-        if (g_presenting) g_presenter.submit(bgra, kW);
+        if (!g_presenting) return;
+        if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
+        static std::vector<uint32_t> frame;
+        static std::vector<uint8_t> hidden;
+        frame.assign(bgra, bgra + kW * kH);
+        hd::Look look = *kGame.text;
+        look.face = utf8_to_wstring(g_cfg.textFont);
+        look.baseline += (g_cfg.textSize - 1) * look.em * 0.35f; // grows up and down
+        look.em *= g_cfg.textSize;
+        hd::set_look(look);
+        auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
+        g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
     };
     return cb;
 }

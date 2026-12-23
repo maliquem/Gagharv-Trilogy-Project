@@ -1,0 +1,345 @@
+#include "hd_text.h"
+
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cwctype>
+#include <iterator>
+#include <list>
+#include <map>
+#include <tuple>
+
+namespace gag::hd {
+namespace {
+
+constexpr int kW = 640, kH = 480, kMost = 16;           // the largest letter, in points
+constexpr int kRef = 1000;                              // widths are measured at this size: the same proportions at any resolution
+constexpr float kMargin = 3;                            // the last word of a line may always go this much past its columns
+constexpr wchar_t kDash = 0x2013, kJoined = 0x3000;     // kJoined: a space that the large text leaves out
+constexpr int kSteps = 32;                              // of the squeeze
+constexpr size_t kMaxLetters = 3000, kMaxSprites = 1500;
+
+struct Letter {
+    int x, y, w, h;
+    wchar_t code;
+    unsigned line;                                      // the letters of one line of a text
+    Align align;
+    float right;
+    Spot spot;
+    uint16_t before[kMost * kMost], after[kMost * kMost];
+    int ink;                                            // points it changed
+    uint16_t color;                                     // of them
+};
+// Never freed, like the presenter: the sprites hold textures.
+std::list<Letter>& g_letters = *new std::list<Letter>;
+struct Drawn { std::shared_ptr<Sprite> sprite; int left, top; unsigned used; };
+std::map<std::tuple<wchar_t, int, int>, Drawn>& g_sprites = *new std::map<std::tuple<wchar_t, int, int>, Drawn>;
+unsigned g_frame = 0, g_line = 0;
+
+Look g_look;
+Align g_align = Align::Columns;
+std::wstring g_ahead;
+float g_right = 0;
+std::vector<Letter> g_text;                             // between begin and end
+Pen g_pen;
+int g_penX = 0, g_penY = 0;                             // the column after the last letter of the sentence
+
+HDC memory_dc() {
+    static const HDC dc = CreateCompatibleDC(nullptr);
+    return dc;
+}
+
+// squeeze in kSteps; kSteps: the natural width.
+HFONT gdi_font(int px, int squeeze) {
+    static std::map<std::tuple<std::wstring, int, int>, HFONT> made;
+    HFONT& h = made[{g_look.face, px, squeeze}];
+    if (h) return h;
+    const auto make = [&](int width) { return CreateFontW(-px, width, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, g_look.face.c_str()); };
+    h = make(0);
+    if (squeeze == kSteps) return h;
+    TEXTMETRICW m{};
+    const HGDIOBJ old = SelectObject(memory_dc(), h);
+    GetTextMetricsW(memory_dc(), &m);
+    SelectObject(memory_dc(), old);
+    DeleteObject(h);
+    return h = make(std::max(1L, std::lround(static_cast<float>(m.tmAveCharWidth) * squeeze / kSteps)));
+}
+
+float width(wchar_t c) {
+    if (c == kJoined) return 0;
+    static std::map<wchar_t, float> known;
+    static std::wstring face;
+    if (face != g_look.face) known.clear(), face = g_look.face;
+    const auto [it, fresh] = known.try_emplace(c, 0.0f);
+    if (fresh) {
+        INT w = 0;
+        const HGDIOBJ old = SelectObject(memory_dc(), gdi_font(kRef, kSteps));
+        GetCharWidth32W(memory_dc(), c, c, &w);
+        SelectObject(memory_dc(), old);
+        it->second = static_cast<float>(w) / kRef;
+    }
+    return it->second * g_look.em;
+}
+
+const Drawn& sprite_of(wchar_t c, int px, int squeeze) {
+    Drawn& d = g_sprites[{c, px, squeeze}];
+    d.used = g_frame;
+    if (d.sprite) return d;
+    const int side = px / 3 + 1, up = px + px / 8;
+    auto s = std::make_shared<Sprite>();
+    s->w = px + px / 4 + 2 * side;
+    s->h = up + px / 3 + 1;
+    s->bgra.resize(static_cast<size_t>(s->w) * s->h);
+    BITMAPINFO bi{};
+    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), s->w, -s->h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
+    void* bits = nullptr;
+    const HDC dc = memory_dc();
+    if (const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0)) {
+        const HGDIOBJ oldBmp = SelectObject(dc, bmp), oldFont = SelectObject(dc, gdi_font(px, squeeze));
+        SetBkMode(dc, TRANSPARENT);
+        SetTextAlign(dc, TA_BASELINE | TA_LEFT);
+        SetTextColor(dc, RGB(255, 255, 255));
+        TextOutW(dc, side, up, &c, 1);
+        GdiFlush();
+        static const auto weight = [] { // light letters over a dark ground look thinner than they are
+            std::array<uint32_t, 256> w{};
+            for (int i = 0; i < 256; ++i) w[i] = static_cast<uint32_t>(std::lround(255 * std::pow(i / 255.0f, 0.75f)));
+            return w;
+        }();
+        for (size_t i = 0; i < s->bgra.size(); ++i) s->bgra[i] = weight[static_cast<const uint32_t*>(bits)[i] & 255] << 24 | 0xFFFFFF;
+        SelectObject(dc, oldFont);
+        SelectObject(dc, oldBmp);
+        DeleteObject(bmp);
+    }
+    d = {std::move(s), side, up, g_frame};
+    return d;
+}
+
+void copy(const Picture& p, const Letter& l, uint16_t* out) {
+    for (int y = 0; y < l.h; ++y) for (int x = 0; x < l.w; ++x) {
+        const uint8_t* const from = p.at + (l.y + y) * p.pitch + (l.x + x) * p.bytes;
+        *out++ = p.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
+    }
+}
+
+// Gives the letters of one line their places.
+void place_line(const std::vector<Letter*>& letters, Pen& pen, const std::wstring& ahead, float right) {
+    std::wstring line;
+    std::vector<int> cells;
+    for (const Letter* l : letters) line += l->code, cells.push_back(l->x);
+    cells.push_back(letters.back()->x + letters.back()->w);
+    const std::vector<Spot> spots = place(line, cells, letters[0]->align, width, pen, ahead, right);
+    for (size_t i = 0; i < letters.size(); ++i) letters[i]->spot = spots[i];
+}
+
+} // namespace
+
+void set_look(const Look& look) {
+    if (look == g_look) return;
+    if (look.face != g_look.face) g_sprites.clear();
+    g_look = look;
+    std::map<unsigned, std::vector<Letter*>> lines;     // what is already written gets its new places
+    for (Letter& l : g_letters) lines[l.line].push_back(&l);
+    for (auto& [number, letters] : lines) {
+        Pen pen;
+        place_line(letters, pen, L"", letters[0]->right);
+        if (number == g_line) g_pen = pen;
+    }
+}
+
+std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells, Align align, const std::function<float(wchar_t)>& width, Pen& pen, const std::wstring& ahead, float right) {
+    const int n = static_cast<int>(line.size());
+    std::vector<Spot> out(n);
+    std::wstring all = line + ahead;
+    const int most = static_cast<int>(all.size());
+    const auto cell = [&](int i) { return static_cast<float>(i <= n ? cells[i] : cells[n] + (i - n) * (n ? cells[n] - cells[n - 1] : 8)); };
+    const auto space = [&](int i) { return i >= most || all[i] == L' '; };
+    const auto wide = [&](int i) { return cell(i + 1) - cell(i); };
+    for (int i = 1, from = 0; i < n; ++i) {              // wide letters with spaces between them are one word, O N
+        if (space(i)) continue;
+        if (i - from > 1 && wide(from) > wide(i - 1) && wide(i) > wide(i - 1)) std::fill(all.begin() + from + 1, all.begin() + i, kJoined);
+        from = i;
+    }
+    const auto word_end = [&](int i) { while (!space(i)) ++i; return i; };
+    const auto number = [&](int i) { return align != Align::Flow && std::none_of(all.begin() + i, all.begin() + word_end(i), [](wchar_t c) { return std::iswalpha(c); }); };
+    // Words with as many spaces before as after were put in the middle of a window.
+    const int head = static_cast<int>(line.find_first_not_of(L' ')), tail = n - 1 - static_cast<int>(line.find_last_not_of(L' '));
+    if (align == Align::Columns && head > 0 && std::abs(head - tail) <= 1 && line.find(L"  ", head) >= static_cast<size_t>(n - tail)) align = Align::Center;
+    for (int i = 0; i < n;) {
+        if (space(i)) {
+            out[i].x = cell(i);
+            if (pen.on) pen.x += width(L' ') * pen.squeeze;
+            if (space(i + 1) && i + 1 < most) pen.on = false; // a gap: what comes next is in a column of its own
+            ++i;
+            continue;
+        }
+        if (number(i)) {
+            for (const int e = std::min(n, word_end(i)); i < e; ++i) {
+                const float room = cell(i + 1) - cell(i), w = width(all[i]);
+                out[i] = {cell(i) + std::max(0.0f, room - w) / 2, std::min(1.0f, room / w)};
+            }
+            pen.on = false;
+            continue;
+        }
+        int e = word_end(i);
+        while (e + 1 < most && !space(e + 1) && !number(e + 1) && (align == Align::Flow || wide(e + 1) == wide(e - 1))) e = word_end(e + 1);
+        if (!pen.on) {
+            float w = 0;
+            for (int k = i; k < e; ++k) w += width(all[k]);
+            const float own = cell(e) - cell(i);
+            int next = e;
+            while (next < most && all[next] == L' ') ++next;
+            const float room = (next < most ? cell(next) - width(L' ') : std::max(cell(next) + kMargin, right)) - cell(i);
+            pen = {cell(i), std::min(1.0f, room / w), true};
+            if (align == Align::Center) pen.x += (own - w * pen.squeeze) / 2;
+        }
+        for (; i < std::min(n, e); ++i) {
+            out[i] = {pen.x, pen.squeeze};
+            pen.x += width(all[i]) * pen.squeeze;
+        }
+        if (align != Align::Flow && i < n) pen.on = false;
+    }
+    return out;
+}
+
+bool has_letter(wchar_t c) {
+    static std::map<std::pair<std::wstring, wchar_t>, bool> known;
+    const auto [it, fresh] = known.try_emplace({g_look.face, c}, true);
+    if (fresh) {
+        WORD glyph = 0;
+        const HGDIOBJ old = SelectObject(memory_dc(), gdi_font(kRef, kSteps));
+        it->second = GetGlyphIndicesW(memory_dc(), &c, 1, &glyph, GGI_MARK_NONEXISTING_GLYPHS) != GDI_ERROR && glyph != 0xFFFF;
+        SelectObject(memory_dc(), old);
+    }
+    return it->second;
+}
+
+void begin(Align align, const std::wstring& ahead, float right) {
+    g_align = align;
+    g_right = right;
+    g_ahead = ahead;
+    g_text.clear();
+}
+
+void before(const Picture& p, int x, int y, int w, int h) {
+    g_text.push_back({x, y, w, h, 0, 0, g_align, g_right, {}, {}, {}, 0, 0});
+    if (x < 0 || y < 0 || w > kMost || h > kMost || x + w > kW || y + h > kH) { g_text.pop_back(); return; }
+    copy(p, g_text.back(), g_text.back().before);
+}
+
+void after(const Picture& p, wchar_t letter) {
+    if (g_text.empty() || g_text.back().code) return;
+    Letter& l = g_text.back();
+    l.code = letter;
+    copy(p, l, l.after);
+    for (int i = 0; i < l.w * l.h; ++i) if (l.after[i] != l.before[i]) ++l.ink, l.color = l.after[i];
+}
+
+void forget(int x, int y, int w, int h) {
+    g_letters.remove_if([&](const Letter& l) { return l.x < x + w && x < l.x + l.w && l.y < y + h && y < l.y + l.h; });
+}
+
+void end() {
+    for (size_t i = 0; i < g_text.size();) {
+        std::vector<Letter*> line{&g_text[i]};
+        while (++i < g_text.size() && g_text[i].y == line[0]->y && g_text[i].x == line.back()->x + line.back()->w) line.push_back(&g_text[i]);
+        if (g_align != Align::Flow || line[0]->x != g_penX || line[0]->y != g_penY) g_pen = {}, ++g_line;
+        for (Letter* l : line) l->line = g_line;
+        // Lines of dashes stand for something missing: longer ones, that nearly touch as in the game.
+        if (g_align != Align::Flow) for (size_t k = 1; k < line.size(); ++k) if (line[k]->code == L'-' && (line[k - 1]->code == L'-' || line[k - 1]->code == kDash)) line[k - 1]->code = line[k]->code = kDash;
+        place_line(line, g_pen, i == g_text.size() ? g_ahead : L"", g_right);
+        g_penX = line.back()->x + line.back()->w;
+        g_penY = line[0]->y;
+    }
+    for (Letter& l : g_text) {
+        // The same letter written again and again at one place, over a ground that changes: a few are enough, for the pictures the game keeps.
+        int kept = 0;
+        for (auto old = g_letters.rbegin(); old != g_letters.rend() && kept < 4; ++old) {
+            if (old->x != l.x || old->y != l.y || old->code != l.code) continue;
+            const bool equal = std::equal(l.after, l.after + l.w * l.h, old->after) && std::equal(l.before, l.before + l.w * l.h, old->before);
+            if (equal || ++kept == 4) { g_letters.erase(std::next(old).base()); break; }
+        }
+        g_letters.push_back(l);
+    }
+    while (g_letters.size() > kMaxLetters) g_letters.pop_front();
+    g_text.clear();
+}
+
+std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, const std::function<uint32_t(uint16_t)>& color, std::vector<uint8_t>& hidden) {
+    std::vector<Overlay> out;
+    hidden.assign(kW * kH, 0);
+    if (g_letters.empty()) return out;
+    ++g_frame;
+    static std::vector<uint16_t> points;
+    points.resize(kW * kH);
+    for (int y = 0; y < kH; ++y) for (int x = 0; x < kW; ++x) {
+        const uint8_t* const from = now.at + y * now.pitch + x * now.bytes;
+        points[y * kW + x] = now.bytes == 1 ? *from : *reinterpret_cast<const uint16_t*>(from);
+    }
+    // A letter is there while most of it is. Under it the ground may move, as figures of the map do behind a window half seen through; then all
+    // of the letter is there, and stands out. One that is under something is there too, if others of its line are.
+    std::vector<const Letter*> there, under;
+    std::vector<unsigned> lines, touched;                // with a letter that is there; with one that something covers in part
+    static std::vector<uint8_t> taken;
+    taken.assign(kW * kH, 0);
+    const auto place_of = [](const Letter& l, int i) { return (l.y + i / l.w) * kW + l.x + i % l.w; };
+    for (auto it = g_letters.rbegin(); it != g_letters.rend(); ++it) { // the last one written is on top
+        const Letter& l = *it;
+        const int all = l.w * l.h;
+        int same = 0, left = 0, back = 0, over = 0, alike = 0;
+        for (int i = 0; i < all; ++i) {
+            const uint16_t p = points[place_of(l, i)];
+            const bool ink = l.after[i] != l.before[i];
+            same += p == l.after[i];
+            left += ink && p == l.after[i];
+            back += ink && p == l.before[i];
+            alike += !ink && l.ink && p == l.color;
+            over += taken[place_of(l, i)];
+        }
+        const bool whole = left == l.ink;
+        if ((left * 2 >= l.ink && same * 2 >= all) || (l.ink && whole && !over && alike * 4 <= all - l.ink)) {
+            there.push_back(&l);
+            if (l.ink) (whole ? lines : touched).push_back(l.line);
+            // Where the ground moved, a point under the letter becomes like the nearest one beside it.
+            const auto ground = [&](int i) {
+                if (same == all) return l.before[i];
+                for (int reach = 1; reach < 4; ++reach) for (const auto& [dx, dy] : {std::pair{-reach, 0}, std::pair{reach, 0}, std::pair{0, -reach}, std::pair{0, reach}}) {
+                    const int x = i % l.w + dx, y = i / l.w + dy, n = y * l.w + x;
+                    if (x < 0 || y < 0 || x >= l.w || y >= l.h || l.after[n] != l.before[n]) continue;
+                    return points[place_of(l, n)] == l.after[n] ? l.before[i] : points[place_of(l, n)];
+                }
+                return l.before[i];
+            };
+            uint16_t under_it[kMost * kMost];
+            for (int i = 0; i < all; ++i) under_it[i] = l.after[i] != l.before[i] ? ground(i) : 0;
+            for (int i = 0; i < all; ++i) {
+                const int at = place_of(l, i);
+                taken[at] = 1;
+                if (points[at] != l.after[i]) { if (!whole) hidden[at] = 1; }
+                else if (l.after[i] != l.before[i]) points[at] = under_it[i], frame[at] = color(under_it[i]);
+            }
+        } else if (!over && (!l.ink || back * 2 < l.ink)) under.push_back(&l);
+    }
+    lines.insert(lines.end(), touched.begin(), touched.end());
+    std::sort(lines.begin(), lines.end());
+    std::sort(touched.begin(), touched.end());
+    for (const Letter* l : there) {                      // a space: only beside a covered letter is it known that something is over it
+        if (l->ink || !std::binary_search(touched.begin(), touched.end(), l->line)) continue;
+        for (int i = 0; i < l->w * l->h; ++i) if (points[place_of(*l, i)] != l->after[i]) hidden[place_of(*l, i)] = 1;
+    }
+    for (const Letter* l : under) {
+        if (!std::binary_search(lines.begin(), lines.end(), l->line)) continue;
+        there.push_back(l);
+        for (int i = 0; i < l->w * l->h; ++i) hidden[place_of(*l, i)] = 1;
+    }
+    const int px = std::max(1, static_cast<int>(std::lround(g_look.em * scale)));
+    for (const Letter* l : there) {
+        if (!l->ink) continue;
+        const Drawn& d = sprite_of(l->code, px, std::clamp(static_cast<int>(std::floor(l->spot.squeeze * kSteps + 0.01f)), kSteps / 4, kSteps));
+        out.push_back({d.sprite, static_cast<int>(std::lround(l->spot.x * scale)) - d.left, static_cast<int>(std::lround((l->y + g_look.baseline) * scale)) - d.top, color(l->color)});
+    }
+    if (g_sprites.size() > kMaxSprites) std::erase_if(g_sprites, [](const auto& s) { return s.second.used != g_frame; });
+    return out;
+}
+
+} // namespace gag::hd

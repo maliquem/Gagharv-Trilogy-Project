@@ -2,18 +2,25 @@
 #include "code_patch.h"
 #include "host.h"
 #include "layers.h"
+#include "text.h"
 
 namespace gag {
+
+const hd::Look kText{L"", 16.5f, 12.4f};                 // between the lines of the box around a chosen item
 
 const Game kGame = {
     .discLabel = "ED3_DVD",
     .discFile = "ED3_XP\\ED3_DT22.DAT",
     .registryKey = nullptr,
     .recognize = [] {
-        return has_bytes(0x41F360, {0x81, 0xEC, 0x44, 0x03, 0x00, 0x00, 0x53, 0x55}) && has_bytes(0x440990, {0xA0, 0xC4, 0x24, 0x4B, 0x00, 0x83, 0xEC, 0x6C}) && has_bytes(0x420640, {0x83, 0xEC, 0x54, 0x53, 0x56}) && layers_match();
+        return has_bytes(0x41F360, {0x81, 0xEC, 0x44, 0x03, 0x00, 0x00, 0x53, 0x55}) && has_bytes(0x440990, {0xA0, 0xC4, 0x24, 0x4B, 0x00, 0x83, 0xEC, 0x6C}) && has_bytes(0x420640, {0x83, 0xEC, 0x54, 0x53, 0x56}) && layers_match() && text_matches();
     },
-    .install = watch_layers,
+    .install = [] {
+        watch_layers();
+        watch_text();
+    },
     .owners = find_owners,
+    .text = &kText,
 };
 
 } // namespace gag

@@ -28,7 +28,7 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    void set_features(bool layers) { m_layers = layers; layout(); } // what this game can do; the rest is not shown
+    void set_features(bool layers, bool text = false) { m_layers = layers; m_text = text; layout(); } // what this game can do; the rest is not shown
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift);
@@ -42,7 +42,8 @@ public:
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
-    enum Tab { General, Color, OldTv, Controls, TabCount };
+    enum Tab { General, Color, OldTv, Controls, Text, TabCount };
+    int tab_count() const { return TabCount - !m_text; }
     int row_count() const;
     void layout();
     bool step(int row, int dir);
@@ -55,7 +56,7 @@ private:
     float* slider(int row, float& lo, float& hi) const;
 
     Config& m_cfg;
-    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false;
+    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false, m_text = false;
     int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
     int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
     float m_scale = 1;

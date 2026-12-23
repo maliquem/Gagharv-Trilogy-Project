@@ -73,11 +73,9 @@ struct DeviceState {
                 for (int x = 0; x < width; ++x) out[x] = look[in[x]];
                 continue;
             }
-            for (int x = 0; x < width; ++x) {
-                const uint32_t c = reinterpret_cast<const uint16_t*>(in)[x], red = c >> 11, green = (c >> 5) & 63, blue = c & 31;
-                out[x] = 0xFF000000u | (red << 3 | red >> 2) << 16 | (green << 2 | green >> 4) << 8 | (blue << 3 | blue >> 2);
-            }
+            for (int x = 0; x < width; ++x) out[x] = frame_color(reinterpret_cast<const uint16_t*>(in)[x]);
         }
+        g_framePoints = {pixels, pitchBytes, width, height};
         callbacks.onPresentFrame(frame.data(), width, height);
     }
 

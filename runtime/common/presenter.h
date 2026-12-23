@@ -31,7 +31,8 @@ public:
 
     bool init(HWND hwnd, int w, int h);      // hwnd null: draws to memory only (tests)
     void resize(int w, int h);
-    void submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts = {}); // 480 lines
+    // 480 lines. hidden: for each point of the picture, 1 where no text may be drawn.
+    void submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts = {}, const uint8_t* hidden = nullptr);
     float text_scale() const { return placement().h / 480; }
     // A sharper copy of parts of the 640x480 picture, drawn over it; on an old TV the lines and color dots go over it too. bgra stays the caller's
     // and must live as long as this; only the points inside dirty are read again. Call it before each submit() that wants the layer.
@@ -66,6 +67,7 @@ private:
     SIZE m_points{640, 480};
     float m_pixel = 1;
     std::vector<uint32_t> m_bgra;
+    bool m_hidden = false;
     RECT m_menuRect{};
     const std::vector<uint32_t>* m_menu = nullptr;
     const uint32_t* m_layer = nullptr;

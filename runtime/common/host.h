@@ -1,6 +1,8 @@
 // What each game tells the shared code in host.cpp about itself. One kGame in runtime/<game>/src/game.cpp.
 #pragma once
 
+#include "hd_text.h"
+
 #include <windows.h>
 
 #include <cstdint>
@@ -17,6 +19,9 @@ struct Game {
     // with nothing over it. Only called while a filter is on. False: nothing is known for sure, so nothing is filtered.
     // Null: the menu does not offer the filters.
     bool (*owners)(uint8_t* owner, uint32_t* scenery) = nullptr;
+    // Size and place of the large letters over the game's own; the face is the player's choice. The game tells hd_text.h each letter it
+    // writes. Null: it does not, and the menu does not offer them.
+    const hd::Look* text = nullptr;
 };
 extern const Game kGame;
 

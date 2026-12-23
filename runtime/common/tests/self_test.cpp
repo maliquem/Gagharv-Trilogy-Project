@@ -1,10 +1,12 @@
 // Checks without a game: colors of an 8-bit picture, transparent copies, the disc in a folder, the settings file
-// and the filters of the layers.
+// the filters of the layers, and the text in high resolution.
 #include "config.h"
 #include "ddraw_com.h"
 #include "disc.h"
+#include "hd_text.h"
 #include "presenter.h"
 
+#include <algorithm>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -70,6 +72,66 @@ void check_filters() {
         c.textures = c.interfaceFilter = LayerFilter::Same;
         CHECK(draw(true) == tube);
     }
+}
+
+// Each letter 6 wide, in columns of 8.
+void check_text_places() {
+    using namespace gag::hd;
+    const auto width = [](wchar_t c) { return c == L' ' ? 4.0f : c == L'W' ? 12.0f : 6.0f; };
+    const auto put = [&](const std::wstring& line, Align align, float right = 0) {
+        std::vector<int> cells;
+        for (size_t i = 0; i <= line.size(); ++i) cells.push_back(80 + 8 * static_cast<int>(i));
+        Pen pen;
+        return place(line, cells, align, width, pen, {}, right);
+    };
+    auto s = put(L"ab cd", Align::Flow);
+    CHECK(s[0].x == 80 && s[1].x == 86 && s[3].x == 96 && s[3].squeeze == 1);
+    s = put(L"Iron    15", Align::Columns);              // the number stays in its columns, each digit in the middle
+    CHECK(s[0].x == 80 && s[8].x == 80 + 64 + 1 && s[9].x == 80 + 72 + 1);
+    s = put(L"WWWW  ab", Align::Columns);                // 48 wide in 48 less a space: narrower, and what follows is in its column
+    CHECK(s[0].squeeze < 1 && s[3].x + 12 * s[3].squeeze <= 80 + 48 - 4 + 0.01f && s[6].x == 80 + 48);
+    s = put(L"WWWW", Align::Columns, 120);               // up to the frame of the window, and not past it
+    CHECK(s[3].x + 12 * s[3].squeeze <= 120.01f);
+    s = put(L"  ab  ", Align::Center);
+    CHECK(s[2].x == 80 + 16 + 2 && s[3].x == s[2].x + 6);
+}
+
+// Writes on a picture of 8 bits as a game does, then changes the picture and looks at what is still shown as text.
+void check_text_presence() {
+    using namespace gag::hd;
+    constexpr int kW = 640, kH = 480, kGround = 3, kInk = 9, kOther = 7;
+    std::vector<uint8_t> points(kW * kH, kGround), hidden;
+    std::vector<uint32_t> frame;
+    const Picture picture{points.data(), kW, 1};
+    const auto fill = [&](int x, int y, int w, int h, uint8_t c) { for (int j = y; j < y + h; ++j) std::fill_n(points.begin() + j * kW + x, w, c); };
+    const auto shown = [&] {
+        frame.assign(kW * kH, 0);
+        for (int i = 0; i < kW * kH; ++i) frame[i] = points[i];
+        return compose(picture, frame.data(), 2, [](uint16_t p) { return static_cast<uint32_t>(p); }, hidden);
+    };
+    const auto write = [&](int x) {
+        begin(Align::Flow);
+        for (int i = 0; i < 3; ++i) before(picture, x + 8 * i, 100, 8, 16), fill(x + 8 * i + 2, 104, 3, 8, kInk), after(picture, static_cast<wchar_t>(L'a' + i));
+        end();
+    };
+    CHECK(shown().empty());
+    write(80);
+    auto text = shown();
+    CHECK(text.size() == 3 && text[0].color == kInk);
+    CHECK(std::count(frame.begin(), frame.end(), kGround) == kW * kH); // the small letters are gone, the ground is back
+    CHECK(std::count(hidden.begin(), hidden.end(), 1) == 0);
+    CHECK(std::count(points.begin(), points.end(), kInk) == 3 * 24);   // the picture of the game is as it was
+    fill(80, 100, 8, 16, kGround);                       // one letter erased
+    CHECK(shown().size() == 2);
+    fill(98, 100, 4, 16, kOther);                        // something over a part of another: the large letter does not go over it
+    text = shown();
+    CHECK(text.size() == 2 && hidden[108 * kW + 99] == 1 && hidden[108 * kW + 90] == 0 && frame[108 * kW + 99] == kOther);
+    fill(0, 0, kW, kH, kOther);                          // another screen
+    CHECK(shown().empty());
+    fill(0, 0, kW, kH, kGround);
+    write(80);
+    forget(96, 100, 16, 16);                             // a letter that stays as the game drew it takes the place of the last one
+    CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
 }
 
 int main() {
@@ -151,6 +213,9 @@ int main() {
     c.interfaceFilter = LayerFilter::Fsr;
     CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);
     CHECK(parse_config("interface_filter=bilinear").interfaceFilter == LayerFilter::Same && parse_config("").textures == LayerFilter::Same);
+    check_text_places();
+    check_text_presence();
+    CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     check_filters();
     std::puts("ok");
 }
