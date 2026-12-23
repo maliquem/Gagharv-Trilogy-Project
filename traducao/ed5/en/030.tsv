@@ -285,7 +285,7 @@ c6_m132_02_013	Thanks to you, the children were saved. Thank you so very much.
 c6_m132_02_014	S-Sir... Hang in there!
 c6_m132_02_015	You'd better not leave the capital. There are vicious wooden soldiers swarming out there.
 c6_m132_02_016	Aww, I wish I could work a puppet like the "Azure Knight."
-c6_m132_02_017	Take whichever one you like.
+c6_m132_02_017	Take one,{N}whichever{N}you like.
 c6_m132_02_018	Azure Sword
 c6_m132_02_019	Black Gauntlets
 c6_m132_02_020	Crimson Claw
@@ -300,7 +300,7 @@ c6_m132_02_028	Say, you wouldn't happen to have every volume of "Puppet Knight,"
 c6_m132_02_029	What, you really do have them?
 c6_m132_02_030	I don't suppose you'd let me have them?
 c6_m132_02_031	Thank you!
-c6_m132_02_032	I'll give you one of these items as a thank-you. Take whichever one you like.
+c6_m132_02_032	I'll give you{N}one of these items{N}as a thank-you.{N}Take one,{N}whichever{N}you like.
 c6_m132_02_033	Huh, you don't want it? Aw, don't say that, please take it.
 c6_m132_02_034	{CLR}{C13}Received {ITEM}.
 c6_m132_02_035	{CLR}What, your bags are full. Come back once you've sorted through them.
