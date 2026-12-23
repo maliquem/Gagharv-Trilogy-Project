@@ -13,6 +13,7 @@ static class Shots
         new[] { "cheia", "original 1", "installed 2", "fresh 1" },
         new[] { "avisos", "fresh 0", "interrupted 2", "other 2" },
         new[] { "recusas", "missing 0", "version 1", "original 0" },
+        new[] { "outro", "alien 0", "original 1 erro undone+error", "installed 2 ok doneinstall+baddata" },
         new[] { "durante", "original 1", "installed 2", "fresh 1" },
         new[] { "erros", "original 1 erro undone+denied", "installed 2 erro different", "original 1 erro nodisc" },
         new[] { "erros2", "original 1 erro undone+baddisc", "installed 2 erro lost", "original 1 erro undone+error" },
@@ -57,7 +58,7 @@ static class Shots
     {
         string file = @"DLLDV\MIDIDEV.DLL";
         if (key == "undone") return T.S(key).Replace(" {0}", "");
-        return key == "different" ? string.Format(T.S(key), 17, @"ED3_DT00.DAT, ED3_DT01.DAT, ED3_DT02.DAT...") : key == "nodisc" ? string.Format(T.S(key), g.Short, dir)
+        return key == "different" ? string.Format(T.S(key), 17, @"ED3_DT00.DAT, ED3_DT01.DAT, ED3_DT02.DAT...", "\r\n" + T.S("baddata")) : key == "nodisc" ? string.Format(T.S(key), g.Short, dir)
             : key == "error" ? string.Format(T.S(key), dir + @"\" + file + ": Não foi possível concluir a operação") : key == "space" ? string.Format(T.S(key), 4720, 1234)
             : string.Format(T.S(key), file, "gagharv_patch\\changed");
     }

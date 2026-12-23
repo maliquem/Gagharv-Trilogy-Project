@@ -16,6 +16,8 @@
 ## Montar
 - Um jogo: `python -X utf8 tools/pacote.py ed3` pela fila. Sem nome: os três. Precisa de `runtime/<jogo>/build` compilado.
 - `--pronto`: usa `work/teste/<jogo>_saida` como está, sem rodar `tools/junta.py`.
+- `tools/junta.py` esvazia `<jogo>_saida` antes de gravar (menos `.ovl` e `.avi`) e para se houver ligação do Windows no caminho ou dentro.
+- O pacote não sai se há linha sem tradução ou recusada, se falta o programa do jogo, ou se `<jogo>_saida` tem arquivo que o original não tem (fora os `.ovl`).
 - O programa sai com todos os jogos que já têm `work/tmp/instalador/<jogo>.zip`. A janela mostra só esses.
 - Conteúdo novo não pede mudança de código: o empacotador compara a saída com `work/game/<jogo>`.
 
@@ -33,11 +35,12 @@
 - Disco: ISO, unidade ou pasta. Opcional se o jogo já está instalado; sem ele o jogo continua pedindo o DVD.
 - Dado do disco vai para `DISC\EDn_XP\...` na pasta do jogo, onde `disc::mount` procura.
 - Espaço por jogo a partir do disco: 4,0 a 4,1 GB. Só o dado do DVD: 2,3 a 2,8 GB.
-- Pasta `gagharv_patch`: `journal.txt` (plano), `original`, `changed` (o que alguém mudou depois de instalar), `new` (temporária).
+- Pasta `gagharv_patch`: `journal.txt` (plano; a linha `state` diz de que jogo é, e o cartão de outro jogo é recusado; sem o nome, de instalador antigo, vale para qualquer um), `original`, `changed` (o que alguém mudou depois de instalar; da segunda vez em diante, com `.2`, `.3`), `new` (temporária).
+- Dado do disco estragado no mesmo tamanho: Conferir e Instalar leem a soma (2 a 3 GB), pedem o disco e liberam ISO e DVD. Enquanto ninguém aperta um dos dois, a janela só olha o tamanho.
 - Falha ou janela fechada no meio: desfaz. Programa encerrado: Instalar termina, Remover desfaz.
 - Atualização que falha: volta ao jogo original em japonês, não à versão anterior.
 - Remover: devolve os originais e tira o dado do disco. O jogo instalado a partir do disco fica, em japonês.
-- Remover pergunta de saves automáticos, rápidos e ajustes; normal é "não". Registro (`gagharv_runtime.log`) sai sempre. Saves do jogo e fotos nunca saem.
+- Remover pergunta de saves automáticos, rápidos e ajustes; normal é "não". Registros (`gagharv_runtime.log`, `gagharv_crash.log`) saem sempre. Saves do jogo e fotos nunca saem.
 - Administrador: o programa não pede. Se a pasta não deixa, avisa e nada muda.
 
 ## Vídeo do ed4

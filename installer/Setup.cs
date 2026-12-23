@@ -26,7 +26,7 @@ class Entry { public char Kind; public string Path, Old = "-", New = "-"; }
 
 class Journal
 {
-    public string State = "", Version = "";          // "installing", "installed" ou "" (nada nosso aqui)
+    public string State = "", Version = "", Game = "";          // State: "installing", "installed" ou "" (nada nosso aqui). Game vazio: anotado antes de haver este campo
     public List<Entry> All = new List<Entry>();
     readonly string file;
 
@@ -38,12 +38,13 @@ class Journal
         foreach (var line in File.ReadAllLines(file))
         {
             var f = line.Split('\t');
-            if (f.Length == 3 && f[0] == "state") { State = f[1]; Version = f[2]; continue; }
+            if ((f.Length == 3 || f.Length == 4) && f[0] == "state") { State = f[1]; Version = f[2]; Game = f.Length == 4 ? f[3] : ""; continue; }
             if (f.Length != 5 || f[4] != "." || f[0].Length != 1 || f[1].Contains("..") || Path.IsPathRooted(f[1])) continue;   // linha cortada
             All.Add(new Entry { Kind = f[0][0], Path = f[1], Old = f[2], New = f[3] });
         }
     }
 
+    public bool Alien(string id) { return Game != "" && Game != id; }
     public IEnumerable<Entry> Of(string kinds) { return All.Where(e => kinds.IndexOf(e.Kind) >= 0); }
 
     static string Line(Entry e) { return e.Kind + "\t" + e.Path + "\t" + e.Old + "\t" + e.New + "\t.\r\n"; }
@@ -53,7 +54,7 @@ class Journal
     {
         using (var f = new FileStream(file + ".new", FileMode.Create))
         {
-            var b = Encoding.UTF8.GetBytes("state\t" + State + "\t" + Version + "\r\n" + string.Concat(All.Select(Line)));
+            var b = Encoding.UTF8.GetBytes("state\t" + State + "\t" + Version + (Game == "" ? "" : "\t" + Game) + "\r\n" + string.Concat(All.Select(Line)));
             f.Write(b, 0, b.Length);
             f.Flush(true);
         }
@@ -352,11 +353,12 @@ class Game
 
     // ---------------------------------------------------------------- situação
     // "none": nenhuma pasta escolhida. "fresh": pasta vazia, o jogo sai do disco. "missing": outra coisa ali. "version", "original", "interrupted",
-    // "other" (outra versão da tradução) ou "installed".
+    // "other" (outra versão da tradução), "alien" (outro jogo da trilogia) ou "installed".
     public string Status(string dir)
     {
         if (dir == "") return "none";
         var j = new Journal(dir);
+        if (j.Alien(Id)) return "alien";
         if (j.State == "installing") return "interrupted";
         if (!File.Exists(Files.At(dir, exe)))
             return j.State == "" && (!Directory.Exists(dir) || Directory.EnumerateFileSystemEntries(dir).All(p => Path.GetFileName(p) == Files.Home)) ? "fresh" : "missing";
@@ -367,8 +369,11 @@ class Game
     public static bool HasPatch(string dir) { return dir != "" && File.Exists(Path.Combine(dir, Files.Home, "journal.txt")); }
     public bool Holds(string dir) { return File.Exists(Files.At(dir, exe)); }
 
+    string damaged;                                                                   // a pasta em que esse dado, copiado por nós, foi lido e está estragado: vale como se faltasse
+
     // O dado de 2 a 3 GB que o jogo só lê do disco já está no HD
-    public bool HasDisc(string dir) { return dir != "" && DiscSize(dir, Mark); }
+    public bool HasDisc(string dir) { return dir != "" && dir != damaged && DiscSize(dir, Mark); }
+    public string DiscWords(string dir) { return dir == damaged ? T.S("baddata") : HasDisc(dir) ? "" : T.S("stilldvd"); }
     static bool DiscSize(string dir, string[] i) { var f = new FileInfo(Files.At(dir, i[1])); return f.Exists && f.Length == long.Parse(i[4]); }
 
     // O jogo recebe o caminho na tabela de letras do Windows: letra que não está nela vira "?" e ele fecha.
@@ -398,13 +403,19 @@ class Game
     {
         var bad = new List<string>();
         var j = new Journal(dir);
+        if (j.Alien(Id)) throw new PatchError("alien");
         if (j.State != "installed") throw new PatchError(j.State == "" ? "nothing" : "interrupted");
         int k = 0;
+        damaged = null;
         foreach (var e in j.All)
         {
             MayStop();
             Step(T.S("checking"), k++ * 100 / j.All.Count);
-            if (e.Kind != 'M' && Files.Hash(Files.At(dir, e.Path)) != e.New) bad.Add(e.Path);
+            if (e.Kind != 'M' && Files.Hash(Files.At(dir, e.Path)) != e.New)
+            {
+                bad.Add(e.Path);
+                if (e.Kind == 'X' && DiscSize(dir, Mark)) damaged = dir;
+            }
             if (e.Kind == 'F' && e.Old != "-" && Files.Hash(Files.Backup(dir, e.Path)) != e.Old) bad.Add(Path.Combine(Files.Home, "original", e.Path));
         }
         return bad;
@@ -494,7 +505,7 @@ class Game
         dir = Path.GetFullPath(dir);
         Notes.Clear();
         string status = Status(dir);
-        if (status == "missing" || status == "version") throw new PatchError(status, exe);
+        if (status == "missing" || status == "version" || status == "alien") throw new PatchError(status, exe);
         bool made = !Directory.Exists(dir);
         try { using (Lock(dir)) InstallLocked(dir, disc, status == "fresh"); }
         finally
@@ -516,11 +527,14 @@ class Game
         Files.DeleteDir(Path.Combine(dir, Files.Home, "new"));
         var j = new Journal(dir);
         bool first = j.State == "";
+        j.Game = Id;
         var known = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         var import = new List<string[]>();                                           // B e D: caminho, caminho no disco, soma, tamanho
         if (fresh || j.Of("B").Any()) import.AddRange(Of("B").Where(i => !File.Exists(Files.At(dir, i[1])) && !File.Exists(Files.Backup(dir, i[1]))));
         var coming = new HashSet<string>(import.Select(i => i[1]), StringComparer.OrdinalIgnoreCase);
-        import.AddRange(Of("D").Where(i => !DiscSize(dir, i)));
+        Step(T.S("checking"), 0);
+        damaged = DiscSize(dir, Mark) && j.Of("X").Any() && Files.Hash(Files.At(dir, Mark[1])) != Mark[3] ? dir : null;
+        if (!HasDisc(dir)) import.Add(Mark);
         Disc disc = null;
         if (import.Count > 0 && !string.IsNullOrEmpty(place))
         {
@@ -568,6 +582,7 @@ class Game
                     if (i[0] == "D") Files.Point("disc");
                     Directory.CreateDirectory(Path.GetDirectoryName(Files.At(dir, i[1])));
                     Files.Move(made, Files.At(dir, i[1]));
+                    if (i[0] == "D") damaged = null;
                     if (k == import.Count / 2) Files.Point("copy");
                 }
             }
@@ -615,10 +630,11 @@ class Game
                 if (j.All.RemoveAll(x => x.Kind == 'X' && !File.Exists(Files.At(dir, x.Path))) > 0) j.Write();     // o jogo segue como estava, só sem o dado do disco
                 throw;
             }
-            Undo(dir, new Journal(dir));
-            throw new PatchError(first ? "undone" : "reverted", Reason(e));
+            var plan = new Journal(dir);
+            Undo(dir, plan);
+            throw new PatchError(first || plan.Of("B").Any() ? "undone" : "reverted", Reason(e));       // B: o jogo inteiro veio do disco, e a pasta volta a ficar vazia
         }
-        if (!HasDisc(dir)) Notes.Add(T.S("stilldvd"));
+        if (!HasDisc(dir)) Notes.Add(DiscWords(dir));
         if (!Opens(dir)) Notes.Add(T.S("letters"));
     }
 
@@ -663,7 +679,8 @@ class Game
             if (sum == e.Old) { Files.Delete(safe); continue; }
             if (sum != "-" && sum != e.New)                                          // trocado por outra pessoa ou programa depois de nós
             {
-                string aside = Path.Combine(dir, Files.Home, "changed", e.Path);
+                string changed = Path.Combine(dir, Files.Home, "changed", e.Path), aside = changed;
+                for (int n = 2; File.Exists(aside); ++n) aside = changed + "." + n;       // a de outra vez também é da pessoa
                 Directory.CreateDirectory(Path.GetDirectoryName(aside));
                 Files.Move(live, aside);
                 Notes.Add(string.Format(T.S("aside"), e.Path, Path.Combine(Files.Home, "changed")));
@@ -706,6 +723,7 @@ class Game
         dir = Path.GetFullPath(dir);
         Notes.Clear();
         if (!HasPatch(dir)) throw new PatchError("nothing");
+        if (new Journal(dir).Alien(Id)) throw new PatchError("alien");
         try
         {
             using (Lock(dir))
@@ -716,7 +734,7 @@ class Game
                 j.State = "installing";
                 j.Write();
                 if (purge) foreach (var f in ModFiles(dir).ToList()) Files.Delete(f);
-                foreach (var f in new[] { "gagharv_runtime.log", "gagharv_runtime.log.old" }) Files.Delete(Files.At(dir, f));   // só registro
+                foreach (var f in new[] { "gagharv_runtime.log", "gagharv_runtime.log.old", "gagharv_crash.log" }) Files.Delete(Files.At(dir, f));   // só registro
                 Undo(dir, j);
             }
         }
@@ -866,6 +884,7 @@ static class T
         { "missing", new[] { "This folder has other things in it, but not {0}. Choose the folder of the game, or an empty one.",
                              "Esta pasta tem outras coisas, mas não tem {0}. Escolha a pasta do jogo, ou uma vazia." } },
         { "version", new[] { "This version of the game is not known to the installer. Nothing was changed.", "O instalador não conhece esta versão do jogo. Nada foi alterado." } },
+        { "alien", new[] { "This folder is of another game of the trilogy. Choose the folder of this one.", "Esta pasta é de outro jogo da trilogia. Escolha a pasta deste." } },
         { "original", new[] { "Original game, ready to install. With the ISO file or the DVD, the game no longer asks for the disc.",
                               "Jogo original, pronto para instalar. Com o arquivo ISO ou o DVD, o jogo para de pedir o disco." } },
         { "installed", new[] { "The English version is installed.", "A versão em inglês está instalada." } },
@@ -881,9 +900,11 @@ static class T
         { "doneinstall", new[] { "Done. The English version is installed.", "Pronto. A versão em inglês está instalada." } },
         { "doneremove", new[] { "Done. The game is as it was before the English version.", "Pronto. O jogo está como era antes da versão em inglês." } },
         { "doneverify", new[] { "Everything is right: all the files are the ones of this version.", "Tudo certo: todos os arquivos são os desta versão." } },
-        { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar." } },
+        { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.{2}", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar.{2}" } },
         { "stilldvd", new[] { "The game still asks for the DVD. To play without it, choose the ISO file or the DVD and install again.",
                               "O jogo ainda pede o DVD. Para jogar sem ele, escolha o arquivo ISO ou o DVD e instale de novo." } },
+        { "baddata", new[] { "The data copied from the disc is damaged. Choose the ISO file or the DVD and install again.",
+                             "O dado copiado do disco está estragado. Escolha o arquivo ISO ou o DVD e instale de novo." } },
         { "letters", new[] { "This game does not open from a folder with foreign letters in its path. Move it to one like C:\\Games.",
                              "Este jogo não abre de uma pasta com letras estrangeiras no caminho. Leve-o para uma como C:\\Jogos." } },
         { "aside", new[] { "{0} had been changed after the installation: your version is in {1}.", "{0} tinha sido alterado depois da instalação: a sua versão está em {1}." } },
@@ -931,8 +952,8 @@ class Card
     public bool Can(string what)
     {
         if (!On.Checked) return false;
-        if (what == "install") return Status == "fresh" ? Disc != "" : Status != "none" && Status != "missing" && Status != "version";
-        return Game.HasPatch(Dir.Text) && (what == "remove" || Status != "interrupted");       // remover, mesmo que outro programa tenha trocado o jogo depois
+        if (what == "install") return Status == "fresh" ? Disc != "" : Status != "none" && Status != "missing" && Status != "version" && Status != "alien";
+        return Game.HasPatch(Dir.Text) && Status != "alien" && (what == "remove" || Status != "interrupted");       // remover, mesmo que outro programa tenha trocado o jogo depois
     }
 
     public void Look() { try { Status = Game.Status(Dir.Text); } catch (Exception e) { Status = "missing"; Text = Game.Reason(e); Failed = true; } }
@@ -952,7 +973,7 @@ class Card
         On.Enabled = Pick.Enabled = !busy;
         Iso.Enabled = Dvd.Enabled = DiscBox.Enabled = !busy && !has;
         Said.ForeColor = Text != null && Failed ? Color.FromArgb(160, 0, 0) : SystemColors.WindowText;
-        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + T.S("stilldvd") : "")
+        Said.Text = Text ?? string.Format(T.S(Status == "fresh" && Disc != "" ? "freshready" : Status), Game.Meta("exe")) + (Status == "installed" && !has ? "\r\n" + Game.DiscWords(Dir.Text) : "")
             + (Game.Opens(Dir.Text) ? "" : "\r\n" + T.S("letters"));
         Said.ScrollBars = TextRenderer.MeasureText(Said.Text, Said.Font, new Size(Said.Width, 9999), TextFormatFlags.WordBreak).Height > Said.Height ? ScrollBars.Vertical : ScrollBars.None;   // erro do Windows com caminho enorme
     }
@@ -1156,8 +1177,9 @@ static class Program
         if (what == "remove") game.Remove(dir, purge);
         if (what != "verify") return string.Join("\r\n", new[] { T.S("done" + what) }.Concat(game.Notes));
         var bad = game.Verify(dir);
-        if (bad.Count > 0) throw new PatchError("different", bad.Count, string.Join(", ", bad.Take(3)) + (bad.Count > 3 ? "..." : ""));
-        return T.S("doneverify") + (game.HasDisc(dir) ? "" : "\r\n" + T.S("stilldvd"));
+        string disk = game.HasDisc(dir) ? "" : "\r\n" + game.DiscWords(dir);
+        if (bad.Count > 0) throw new PatchError("different", bad.Count, string.Join(", ", bad.Take(3)) + (bad.Count > 3 ? "..." : ""), disk);
+        return T.S("doneverify") + disk;
     }
 
     public static void Say(string text)

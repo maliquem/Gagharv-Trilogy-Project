@@ -93,14 +93,16 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - Aviso na tela: "» 2x" no canto, só quando está valendo.
 - O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta (`GameClock` em `runtime_util.h`). Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menus, listas e escolhas (`may_hurry` em `quick.cpp`).
+- Vale: batalha e fala, e só (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menus, listas, escolhas e abertura (`may_hurry` em `quick.cpp`).
+- Espera pelo fim de uma música: só há uma dentro de batalha ou fala, na entrada da batalha (0x401C2F); nela o relógio volta a 1x. Os comandos 1B e 1C do roteiro correm sempre com a fala fechada: o modo de fala só existe dentro de 0x42C650.
+- Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; fala e batalha no texto abaixo.
 - Medido pelo relógio do jogo: fala 3,00x; batalha 3,0x; lista, escolha e andar 1,0x; RB segurado 2,0x.
-- Resto conhecido: 0,3 a 0,4 s da troca de mapa também aceleram; a pessoa não controla nada nesse trecho.
 - Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. Não ouvida. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
 
 ## 2.7 Salvamento automático (D9)
 - Ao trocar de mapa, na mesma hora em que o jogo grava o dele (chamada 0x439A61).
 - Arquivos: `SAVEDATA\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio; o mais velho ou estragado sai. O jogo nunca abre esses nomes.
+- F9 aceito na chegada a um mapa: o automático daquela chegada não é gravado (antes gravava o estado recém-carregado e tirava o mais antigo). Provado no jogo em 2026-12-23, pedido posto na memória da DLL: 3 de 3.
 - Conteúdo: marca, soma, data, lugar, foto de 160x120 e os 0xA00 bytes do estado.
 - Gravado em outra linha de execução, por `.tmp` e troca.
 - Página "Saves": liga, desliga e carrega (Enter duas vezes). Mesmas condições do F9; do título não carrega.
@@ -117,7 +119,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.9 Tema do menu (D5, `runtime/ed3/src/theme.cpp`)
 - Moldura: 24x28 pontos em 0x4B3234. Ponteiro: a mão nº 8 da tabela 0x4B35C0. Cores: a paleta do momento.
 - Tudo é lido da memória do jogo ao abrir o menu; nada do jogo está no repositório.
-- Tela escura (transição) ou imagem ainda não lida: fica o tema anterior, ou o simples.
+- Só vale a paleta da interface (cores 0xF7 e 0xFA conferidas; iguais no título, campo, menu e batalha). Vídeo da abertura, tela escura ou imagem ainda não lida: fica o tema anterior, ou o simples.
 - Fonte Palatino Linotype. O fundo deixa ver um pouco do jogo, como as janelas dele.
 - Visto em foto: título, campo e fala; 640x480, 1024x768, 1280x720, 1920x1080, 1920x1200, 2560x1080, 3840x1080 e 3840x2160; tecla em espera, saves e histórico.
 
@@ -165,7 +167,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
 - Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
 - O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
-- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
+- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só, em `step()`.
 - Desligada em Original; ligada em Recommended e Maximum. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
