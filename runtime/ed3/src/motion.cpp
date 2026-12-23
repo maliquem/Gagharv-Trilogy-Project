@@ -44,7 +44,6 @@ void __cdecl pace() {
         var<DWORD>(kHeld) += longer(steps());
         return fn<void(__cdecl*)()>(kPace)();
     }
-    skip_frame(false);
     var<DWORD>(kUntil) = next_step(now(), var<DWORD>(kUntil));
 }
 
