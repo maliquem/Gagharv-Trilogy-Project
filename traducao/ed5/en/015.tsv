@@ -534,7 +534,7 @@ c0_m073_03_035	Hunting resonance stones and the audition.
 c0_m073_03_036	Those two are our business on Rytom Island.
 c2_m191_01_001	I sell coins and trade them for prizes.
 c2_m191_01_002	If it's your first time, buy your coins here. When you run short, or win yourself a pile, come see me.
-c2_m191_01_003	You have {NUM} coins right now.
+c2_m191_01_003	You have {NUM}{N}coins{N}right now.
 c2_m191_01_004	Buy Coins
 c2_m191_01_005	Trade Coins
 c2_m191_01_006	10 coins   ( 100 G)

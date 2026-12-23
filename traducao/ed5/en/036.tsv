@@ -590,7 +590,7 @@ c9_m151_01_013	{NUM} strokes. Yikes, amateuuur!
 c9_m151_01_014	Next Course
 c9_m151_01_015	Nice! On the green!
 c9_m151_01_016	Help 1
-c9_m161_01_001	Why, Captain, sir-sir! What command shall you be commanding?
+c9_m161_01_001	Why, Captain,{N}sir-sir!{N}{N}What command{N}shall you be{N}commanding?
 c9_m161_01_002	Right
 c9_m161_01_003	Left
 c9_m161_01_004	Front
@@ -601,7 +601,7 @@ c9_m161_01_008	{CLR}Left face, left!
 c9_m161_01_009	{CLR}Front face, front!
 c9_m161_01_010	{CLR}About face means about face!
 c9_m161_01_011	{CLR}Scatter!
-c9_m161_01_012	Why, Captain, sir-sir! What might your esteemed business be-being, sir!
+c9_m161_01_012	Why, Captain, sir-sir!{N}What might{N}your esteemed{N}business{N}be-being,{N}sir!
 c9_m161_01_013	Party, come on!
 c9_m161_01_014	What are you?
 c9_m161_01_015	What should I do?
@@ -616,107 +616,107 @@ c9_m161_01_023	{CLR}Sir!
 c9_m161_01_024	Once the party members have been displayed, you are able to can change them directly with "Party Edit" under "Debug," sir.
 c9_m161_01_025	However, if you give an order while several are on display, all of them will go and obey-bey that order.
 c9_m161_01_026	From "Normal Walk" to "Knocked Back," the patterns are common to all members, so you could say they're most usable, yes sir.
-c9_m161_02_001	Did you know? In III, I'm in Oldos.
-c9_m161_02_002	My old woman was strong. Stronger than me, and I'm a man who can split rocks.
-c9_m161_02_003	Is it really all right for me not to go to school?
+c9_m161_02_001	Did you know?{N}In III,{N}I'm in Oldos.
+c9_m161_02_002	My old woman{N}was strong.{N}Stronger than me,{N}and I'm a man{N}who can{N}split rocks.
+c9_m161_02_003	Is it really{N}all right{N}for me{N}not to go{N}to school?
 c9_m161_02_004	Woof? Hisss!
 c9_m161_02_005	Chirp, chirp. (No data exists.)
-c9_m161_02_006	Walnut bread is the king of breads.
-c9_m161_02_007	Actually, I'm a magician, you know. I can produce as many doves as you like.
-c9_m161_02_008	Don't caaall me good at being aloooone...
-c9_m161_02_009	I'm the only one who's been in three games running.
-c9_m161_02_010	Traveling around with just your dad at my age is a little sad, don't you think?
-c9_m161_02_011	Seems my wife and McBaaain's wife are both still alive somewhere.
-c9_m161_02_012	I left the army over woman trouble.
-c9_m161_02_013	Believe it or not, I've got a wife and kid!
-c9_m161_02_014	Die once and it gets to be a habit. You don't suppose I'll die again?
-c9_m161_02_015	Woof, woof-woof. (Truth is, me a prince.)
-c9_m161_02_016	I don't want to believe I'm going to be old man Roulet in fifty years.
-c9_m161_02_017	I look like a quiet girl, but I'm completely off the wall! My dream is to join a big comedy company as a ventriloquist!
-c9_m161_02_018	The name Duor... I just hope a certain fashion house doesn't sue me.
-c9_m161_02_019	You Think Me Puppet? Big Mistake. Me Am One Working Aida Strings.
-c9_m161_02_020	Me Am Pebble, Child Of Pedro And Capri. No Call Me Pepri Or Cadro!
-c9_m161_03_001	Did you know? In III, I'm in Oldos.
-c9_m161_03_002	My old woman was strong. Stronger than me, and I'm a man who can split rocks.
-c9_m161_03_003	Is it really all right for me not to go to school?
+c9_m161_02_006	Walnut bread{N}is the king{N}of breads.
+c9_m161_02_007	Actually,{N}I'm a magician,{N}you know.{N}I can produce{N}as many doves{N}as you like.
+c9_m161_02_008	Don't caaall{N}me good{N}at being{N}aloooone...
+c9_m161_02_009	I'm the only{N}one who's been{N}in three{N}games{N}running.
+c9_m161_02_010	Traveling around{N}with just your dad{N}at my age{N}is a little{N}sad, don't{N}you think?
+c9_m161_02_011	Seems my wife{N}and McBaaain's wife{N}are both{N}still alive{N}somewhere.
+c9_m161_02_012	I left the{N}army over{N}woman trouble.
+c9_m161_02_013	Believe it{N}or not,{N}I've got{N}a wife{N}and kid!
+c9_m161_02_014	Die once{N}and it gets{N}to be a habit.{N}You don't{N}suppose{N}I'll die again?
+c9_m161_02_015	Woof, woof-woof.{N}{N}{N}(Truth is,{N}me a prince.)
+c9_m161_02_016	I don't want{N}to believe I'm{N}going to be{N}old man Roulet{N}in fifty{N}years.
+c9_m161_02_017	I look like a quiet girl,{N}but I'm completely{N}off the wall!{N}My dream{N}is to join{N}a big comedy company{N}as a{N}ventriloquist!
+c9_m161_02_018	The name Duor...{N}I just hope{N}a certain{N}fashion house{N}doesn't{N}sue me.
+c9_m161_02_019	You Think{N}Me Puppet?{N}Big Mistake.{N}Me Am One{N}Working{N}Aida Strings.
+c9_m161_02_020	Me Am Pebble,{N}Child Of Pedro{N}And Capri.{N}No Call Me{N}Pepri Or{N}Cadro!
+c9_m161_03_001	Did you know?{N}In III,{N}I'm in Oldos.
+c9_m161_03_002	My old woman{N}was strong.{N}Stronger than me,{N}and I'm a man{N}who can{N}split rocks.
+c9_m161_03_003	Is it really{N}all right{N}for me{N}not to go{N}to school?
 c9_m161_03_004	Woof? Hisss!
 c9_m161_03_005	Chirp, chirp. (No data exists.)
-c9_m161_03_006	Walnut bread is the king of breads.
-c9_m161_03_007	Actually, I'm a magician, you know. I can produce as many doves as you like.
-c9_m161_03_008	Don't caaall me good at being aloooone...
-c9_m161_03_009	I'm the only one who's been in three games running.
-c9_m161_03_010	Traveling around with just your dad at my age is a little sad, don't you think?
-c9_m161_03_011	Seems my wife and McBaaain's wife are both still alive somewhere.
-c9_m161_03_012	I left the army over woman trouble.
-c9_m161_03_013	Believe it or not, I've got a wife and kid!
-c9_m161_03_014	Die once and it gets to be a habit. You don't suppose I'll die again?
-c9_m161_03_015	Woof, woof-woof. (Truth is, me a prince.)
-c9_m161_03_016	I don't want to believe I'm going to be old man Roulet in fifty years.
-c9_m161_03_017	I look like a quiet girl, but I'm completely off the wall! My dream is to join a big comedy company as a ventriloquist!
-c9_m161_03_018	The name Duor... I just hope a certain fashion house doesn't sue me.
-c9_m161_03_019	You Think Me Puppet? Big Mistake. Me Am One Working Aida Strings.
-c9_m161_03_020	Me Am Pebble, Child Of Pedro And Capri. No Call Me Pepri Or Cadro!
-c9_m161_04_001	Did you know? In III, I'm in Oldos.
-c9_m161_04_002	My old woman was strong. Stronger than me, and I'm a man who can split rocks.
-c9_m161_04_003	Is it really all right for me not to go to school?
+c9_m161_03_006	Walnut bread{N}is the king{N}of breads.
+c9_m161_03_007	Actually,{N}I'm a magician,{N}you know.{N}I can produce{N}as many doves{N}as you like.
+c9_m161_03_008	Don't caaall{N}me good{N}at being{N}aloooone...
+c9_m161_03_009	I'm the only{N}one who's been{N}in three{N}games{N}running.
+c9_m161_03_010	Traveling around{N}with just your dad{N}at my age{N}is a little{N}sad, don't{N}you think?
+c9_m161_03_011	Seems my wife{N}and McBaaain's wife{N}are both{N}still alive{N}somewhere.
+c9_m161_03_012	I left the{N}army over{N}woman trouble.
+c9_m161_03_013	Believe it{N}or not,{N}I've got{N}a wife{N}and kid!
+c9_m161_03_014	Die once{N}and it gets{N}to be a habit.{N}You don't{N}suppose{N}I'll die again?
+c9_m161_03_015	Woof, woof-woof.{N}{N}{N}(Truth is,{N}me a prince.)
+c9_m161_03_016	I don't want{N}to believe I'm{N}going to be{N}old man Roulet{N}in fifty{N}years.
+c9_m161_03_017	I look like a quiet girl,{N}but I'm completely{N}off the wall!{N}My dream{N}is to join{N}a big comedy company{N}as a{N}ventriloquist!
+c9_m161_03_018	The name Duor...{N}I just hope{N}a certain{N}fashion house{N}doesn't{N}sue me.
+c9_m161_03_019	You Think{N}Me Puppet?{N}Big Mistake.{N}Me Am One{N}Working{N}Aida Strings.
+c9_m161_03_020	Me Am Pebble,{N}Child Of Pedro{N}And Capri.{N}No Call Me{N}Pepri Or{N}Cadro!
+c9_m161_04_001	Did you know?{N}In III,{N}I'm in Oldos.
+c9_m161_04_002	My old woman{N}was strong.{N}Stronger than me,{N}and I'm a man{N}who can{N}split rocks.
+c9_m161_04_003	Is it really{N}all right{N}for me{N}not to go{N}to school?
 c9_m161_04_004	Woof? Hisss!
 c9_m161_04_005	Chirp, chirp. (No data exists.)
-c9_m161_04_006	Walnut bread is the king of breads.
-c9_m161_04_007	Actually, I'm a magician, you know. I can produce as many doves as you like.
-c9_m161_04_008	Don't caaall me good at being aloooone...
-c9_m161_04_009	I'm the only one who's been in three games running.
-c9_m161_04_010	Traveling around with just your dad at my age is a little sad, don't you think?
-c9_m161_04_011	Seems my wife and McBaaain's wife are both still alive somewhere.
-c9_m161_04_012	I left the army over woman trouble.
-c9_m161_04_013	Believe it or not, I've got a wife and kid!
-c9_m161_04_014	Die once and it gets to be a habit. You don't suppose I'll die again?
-c9_m161_04_015	Woof, woof-woof. (Truth is, me a prince.)
-c9_m161_04_016	I don't want to believe I'm going to be old man Roulet in fifty years.
-c9_m161_04_017	I look like a quiet girl, but I'm completely off the wall! My dream is to join a big comedy company as a ventriloquist!
-c9_m161_04_018	The name Duor... I just hope a certain fashion house doesn't sue me.
-c9_m161_04_019	You Think Me Puppet? Big Mistake. Me Am One Working Aida Strings.
-c9_m161_04_020	Me Am Pebble, Child Of Pedro And Capri. No Call Me Pepri Or Cadro!
-c9_m161_05_001	Did you know? In III, I'm in Oldos.
-c9_m161_05_002	My old woman was strong. Stronger than me, and I'm a man who can split rocks.
-c9_m161_05_003	Is it really all right for me not to go to school?
+c9_m161_04_006	Walnut bread{N}is the king{N}of breads.
+c9_m161_04_007	Actually,{N}I'm a magician,{N}you know.{N}I can produce{N}as many doves{N}as you like.
+c9_m161_04_008	Don't caaall{N}me good{N}at being{N}aloooone...
+c9_m161_04_009	I'm the only{N}one who's been{N}in three{N}games{N}running.
+c9_m161_04_010	Traveling around{N}with just your dad{N}at my age{N}is a little{N}sad, don't{N}you think?
+c9_m161_04_011	Seems my wife{N}and McBaaain's wife{N}are both{N}still alive{N}somewhere.
+c9_m161_04_012	I left the{N}army over{N}woman trouble.
+c9_m161_04_013	Believe it{N}or not,{N}I've got{N}a wife{N}and kid!
+c9_m161_04_014	Die once{N}and it gets{N}to be a habit.{N}You don't{N}suppose{N}I'll die again?
+c9_m161_04_015	Woof, woof-woof.{N}{N}{N}(Truth is,{N}me a prince.)
+c9_m161_04_016	I don't want{N}to believe I'm{N}going to be{N}old man Roulet{N}in fifty{N}years.
+c9_m161_04_017	I look like a quiet girl,{N}but I'm completely{N}off the wall!{N}My dream{N}is to join{N}a big comedy company{N}as a{N}ventriloquist!
+c9_m161_04_018	The name Duor...{N}I just hope{N}a certain{N}fashion house{N}doesn't{N}sue me.
+c9_m161_04_019	You Think{N}Me Puppet?{N}Big Mistake.{N}Me Am One{N}Working{N}Aida Strings.
+c9_m161_04_020	Me Am Pebble,{N}Child Of Pedro{N}And Capri.{N}No Call Me{N}Pepri Or{N}Cadro!
+c9_m161_05_001	Did you know?{N}In III,{N}I'm in Oldos.
+c9_m161_05_002	My old woman{N}was strong.{N}Stronger than me,{N}and I'm a man{N}who can{N}split rocks.
+c9_m161_05_003	Is it really{N}all right{N}for me{N}not to go{N}to school?
 c9_m161_05_004	Woof? Hisss!
 c9_m161_05_005	Chirp, chirp. (No data exists.)
-c9_m161_05_006	Walnut bread is the king of breads.
-c9_m161_05_007	Actually, I'm a magician, you know. I can produce as many doves as you like.
-c9_m161_05_008	Don't caaall me good at being aloooone...
-c9_m161_05_009	I'm the only one who's been in three games running.
-c9_m161_05_010	Traveling around with just your dad at my age is a little sad, don't you think?
-c9_m161_05_011	Seems my wife and McBaaain's wife are both still alive somewhere.
-c9_m161_05_012	I left the army over woman trouble.
-c9_m161_05_013	Believe it or not, I've got a wife and kid!
-c9_m161_05_014	Die once and it gets to be a habit. You don't suppose I'll die again?
-c9_m161_05_015	Woof, woof-woof. (Truth is, me a prince.)
-c9_m161_05_016	I don't want to believe I'm going to be old man Roulet in fifty years.
-c9_m161_05_017	I look like a quiet girl, but I'm completely off the wall! My dream is to join a big comedy company as a ventriloquist!
-c9_m161_05_018	The name Duor... I just hope a certain fashion house doesn't sue me.
-c9_m161_05_019	You Think Me Puppet? Big Mistake. Me Am One Working Aida Strings.
-c9_m161_05_020	Me Am Pebble, Child Of Pedro And Capri. No Call Me Pepri Or Cadro!
-c9_m161_06_001	Did you know? In III, I'm in Oldos.
-c9_m161_06_002	My old woman was strong. Stronger than me, and I'm a man who can split rocks.
-c9_m161_06_003	Is it really all right for me not to go to school?
+c9_m161_05_006	Walnut bread{N}is the king{N}of breads.
+c9_m161_05_007	Actually,{N}I'm a magician,{N}you know.{N}I can produce{N}as many doves{N}as you like.
+c9_m161_05_008	Don't caaall{N}me good{N}at being{N}aloooone...
+c9_m161_05_009	I'm the only{N}one who's been{N}in three{N}games{N}running.
+c9_m161_05_010	Traveling around{N}with just your dad{N}at my age{N}is a little{N}sad, don't{N}you think?
+c9_m161_05_011	Seems my wife{N}and McBaaain's wife{N}are both{N}still alive{N}somewhere.
+c9_m161_05_012	I left the{N}army over{N}woman trouble.
+c9_m161_05_013	Believe it{N}or not,{N}I've got{N}a wife{N}and kid!
+c9_m161_05_014	Die once{N}and it gets{N}to be a habit.{N}You don't{N}suppose{N}I'll die again?
+c9_m161_05_015	Woof, woof-woof.{N}{N}{N}(Truth is,{N}me a prince.)
+c9_m161_05_016	I don't want{N}to believe I'm{N}going to be{N}old man Roulet{N}in fifty{N}years.
+c9_m161_05_017	I look like a quiet girl,{N}but I'm completely{N}off the wall!{N}My dream{N}is to join{N}a big comedy company{N}as a{N}ventriloquist!
+c9_m161_05_018	The name Duor...{N}I just hope{N}a certain{N}fashion house{N}doesn't{N}sue me.
+c9_m161_05_019	You Think{N}Me Puppet?{N}Big Mistake.{N}Me Am One{N}Working{N}Aida Strings.
+c9_m161_05_020	Me Am Pebble,{N}Child Of Pedro{N}And Capri.{N}No Call Me{N}Pepri Or{N}Cadro!
+c9_m161_06_001	Did you know?{N}In III,{N}I'm in Oldos.
+c9_m161_06_002	My old woman{N}was strong.{N}Stronger than me,{N}and I'm a man{N}who can{N}split rocks.
+c9_m161_06_003	Is it really{N}all right{N}for me{N}not to go{N}to school?
 c9_m161_06_004	Woof? Hisss!
 c9_m161_06_005	Chirp, chirp. (No data exists.)
-c9_m161_06_006	Walnut bread is the king of breads.
-c9_m161_06_007	Actually, I'm a magician, you know. I can produce as many doves as you like.
-c9_m161_06_008	Don't caaall me good at being aloooone...
-c9_m161_06_009	I'm the only one who's been in three games running.
-c9_m161_06_010	Traveling around with just your dad at my age is a little sad, don't you think?
-c9_m161_06_011	Seems my wife and McBaaain's wife are both still alive somewhere.
-c9_m161_06_012	I left the army over woman trouble.
-c9_m161_06_013	Believe it or not, I've got a wife and kid!
-c9_m161_06_014	Die once and it gets to be a habit. You don't suppose I'll die again?
-c9_m161_06_015	Woof, woof-woof. (Truth is, me a prince.)
-c9_m161_06_016	I don't want to believe I'm going to be old man Roulet in fifty years.
-c9_m161_06_017	I look like a quiet girl, but I'm completely off the wall! My dream is to join a big comedy company as a ventriloquist!
-c9_m161_06_018	The name Duor... I just hope a certain fashion house doesn't sue me.
-c9_m161_06_019	You Think Me Puppet? Big Mistake. Me Am One Working Aida Strings.
-c9_m161_06_020	Me Am Pebble, Child Of Pedro And Capri. No Call Me Pepri Or Cadro!
-c9_m162_01_001	Why, Captain, sir-sir! What command shall you be commanding?
+c9_m161_06_006	Walnut bread{N}is the king{N}of breads.
+c9_m161_06_007	Actually,{N}I'm a magician,{N}you know.{N}I can produce{N}as many doves{N}as you like.
+c9_m161_06_008	Don't caaall{N}me good{N}at being{N}aloooone...
+c9_m161_06_009	I'm the only{N}one who's been{N}in three{N}games{N}running.
+c9_m161_06_010	Traveling around{N}with just your dad{N}at my age{N}is a little{N}sad, don't{N}you think?
+c9_m161_06_011	Seems my wife{N}and McBaaain's wife{N}are both{N}still alive{N}somewhere.
+c9_m161_06_012	I left the{N}army over{N}woman trouble.
+c9_m161_06_013	Believe it{N}or not,{N}I've got{N}a wife{N}and kid!
+c9_m161_06_014	Die once{N}and it gets{N}to be a habit.{N}You don't{N}suppose{N}I'll die again?
+c9_m161_06_015	Woof, woof-woof.{N}{N}{N}(Truth is,{N}me a prince.)
+c9_m161_06_016	I don't want{N}to believe I'm{N}going to be{N}old man Roulet{N}in fifty{N}years.
+c9_m161_06_017	I look like a quiet girl,{N}but I'm completely{N}off the wall!{N}My dream{N}is to join{N}a big comedy company{N}as a{N}ventriloquist!
+c9_m161_06_018	The name Duor...{N}I just hope{N}a certain{N}fashion house{N}doesn't{N}sue me.
+c9_m161_06_019	You Think{N}Me Puppet?{N}Big Mistake.{N}Me Am One{N}Working{N}Aida Strings.
+c9_m161_06_020	Me Am Pebble,{N}Child Of Pedro{N}And Capri.{N}No Call Me{N}Pepri Or{N}Cadro!
+c9_m162_01_001	Why, Captain,{N}sir-sir!{N}{N}What command{N}shall you be{N}commanding?
 c9_m162_01_002	{CLR}Right face, right!
 c9_m162_01_003	{CLR}Left face, left!
 c9_m162_01_004	{CLR}Front face, front!

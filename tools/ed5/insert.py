@@ -25,8 +25,8 @@ ROOM = {0x42ADAB: (0x17000, 0x34000), 0x47B206: (0xF000, 0x10000), 0x47B24B: (0x
 # Nome trocado no original (docs/ERROS_DO_ORIGINAL.md): {(entrada, posição do comando 12 ou 13): (antes, depois)}
 FALANTE = {(325, 0x3436): (b"\x13\0", b"\x12\x0d"), (4, 0x7129): (b"\x13\0", b"\x12\x26"), (35, 0x4FFB): (b"\x13\0", b"\x13\1"),
            **{(145, p): (b"\x12\x22", b"\x12\x21") for p in (0x424, 0x437, 0x495, 0x4AC)}}
-# Mapas em que a escolha já cobre a fala no original e a tradução ficou como estava: falta decidir (docs/modernizacao_ed5.md)
-COBERTOS = {18, 26, 56, 70, 109, 146, 149, 150, 153, 154, 161, 162, 191}
+# Mesas de jogo: a caixa da fala abre no meio ou embaixo, longe da janela da escolha (visto no jogo)
+LONGE = {150, 153, 154}
 OLD_ROOM = {"mapa": 0xF000, "batalha": 0x3000, "lib": 0x4000, 7: 0xA000, 8: 0x4000}
 
 
@@ -345,13 +345,13 @@ def check():
     where = {tuple(at): i for i, places in ids.items() for at in places}
     ruins = []
     for (pack, i), o in objs.items():
-        if pack == "ED5_DT00" and i not in COBERTOS:
+        if pack == "ED5_DT00" and i not in LONGE:
             nomeadas = {p for (q, j, p, _), k in where.items() if (q, j) == (pack, i) and base[k].get("speaker")}
             for p, cabem, page in cobertas(o, edits.get((pack, i), {}), nomeadas):
                 ruins.append(f"{where[pack, i, p, len(pages(o.d[p:o.texts[p].end])) - 1]}: cabem {cabem} letras antes da janela de escolha: {page}")
     if ruins:
         raise SystemExit("\n".join(ruins))
-    print("d) escolha 3B: nenhuma linha da fala passa do começo da janela, fora", len(COBERTOS), "mapas em aberto")
+    print("d) escolha 3B: nenhuma linha da fala passa do começo da janela")
 
 
 def main():

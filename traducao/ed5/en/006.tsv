@@ -434,7 +434,7 @@ c1_m005_01_010	Which 'naturally' was that?
 c1_m005_01_011	In this case, I think he's admitting he let her go first because she's a young lady.
 c1_m005_01_012	Trust you to figure it out, Forty.
 c1_m005_01_013	We've known each other a long time.
-c0_m018_07_001	{CLR}Back to the previous menu.
+c0_m018_07_001	{CLR}Back to the{N}previous menu.
 c0_m018_07_002	Introduction
 c0_m018_07_003	Lighthouse rooftop
 c0_m018_07_004	Lighthouse hole
@@ -443,12 +443,12 @@ c0_m018_07_006	Eve of the recital
 c0_m018_07_007	Pinsel recital
 c0_m018_07_008	After Pinsel recital
 c0_m018_07_009	Departure
-c0_m018_07_010	{CLR}Back to the previous menu.
+c0_m018_07_010	{CLR}Back to the{N}previous menu.
 c0_m018_07_011	Clanca underground
 c0_m018_07_012	Forte's training
 c0_m018_07_013	Miniature voyage 0
 c0_m018_07_014	Miniature voyage 1
-c0_m018_07_015	{CLR}Back to the previous menu.
+c0_m018_07_015	{CLR}Back to the{N}previous menu.
 c0_m018_07_016	Rytom Island landing
 c0_m018_07_017	Audition
 c0_m018_07_018	Day 2
@@ -457,7 +457,7 @@ c0_m018_07_020	Banquet
 c0_m018_07_021	Black Dragon appears
 c0_m018_07_022	Water column
 c0_m018_07_023	Off to Polka!
-c0_m018_07_024	{CLR}Back to the previous menu.
+c0_m018_07_024	{CLR}Back to the{N}previous menu.
 c0_m018_07_025	Polka: Slade's meal
 c0_m018_07_026	Melitos-Zenon talks
 c0_m018_07_027	Aria rescue mission
@@ -466,22 +466,22 @@ c0_m018_07_029	Splash into waterway
 c0_m018_07_030	Capri activation
 c0_m018_07_031	After Capri activation
 c0_m018_07_032	Skip past dance
-c0_m018_07_033	{CLR}Back to the previous menu.
+c0_m018_07_033	{CLR}Back to the{N}previous menu.
 c0_m018_07_034	Capri seized
 c0_m018_07_035	Just after Giraffe Lighthouse
 c0_m018_07_036	Polka arrival
-c0_m018_07_037	{CLR}Back to the previous menu.
+c0_m018_07_037	{CLR}Back to the{N}previous menu.
 c0_m018_08_001	Grimm Bridge
 c0_m018_08_002	Dark Sun runs wild
 c0_m018_08_003	Taken away
 c0_m018_08_004	Pursuit in Pla II
 c0_m018_08_005	Inside Pla II
 c0_m018_08_006	Oasis flashback
-c0_m018_08_007	{CLR}Back to the previous menu.
+c0_m018_08_007	{CLR}Back to the{N}previous menu.
 c0_m018_08_008	Seabed Cave
 c0_m018_08_009	Falling prince
 c0_m018_08_010	Bind released
-c0_m018_08_011	{CLR}Back to the previous menu.
+c0_m018_08_011	{CLR}Back to the{N}previous menu.
 c0_m018_08_012	Chapter 1
 c0_m018_08_013	Chapter 5
 c0_m018_08_014	Chapter 6
@@ -507,7 +507,7 @@ c0_m018_08_033	To Lect Island
 c0_m018_08_034	Calendar Room
 c0_m018_08_035	Final Chapter In
 c0_m018_08_036	Piston
-c0_m018_08_037	{CLR}Back to the previous menu.
+c0_m018_08_037	{CLR}Back to the{N}previous menu.
 c0_m018_09_001	Umm, let's see,
 c0_m018_09_002	0
 c0_m018_09_003	1
@@ -521,7 +521,7 @@ c0_m018_09_010	Grumble
 c0_m018_09_011	Polka
 c0_m018_09_012	Cavallo
 c0_m018_09_013	{CLR}Back to the previous menu.
-c0_m018_09_014	If a jump leaves you stranded, mutter 'oh dear' and press the ESC key to force quit.
+c0_m018_09_014	If a jump{N}leaves you stranded,{N}mutter 'oh dear'{N}and press{N}the ESC key{N}to force quit.
 c0_m018_09_015	Test
 c0_m018_09_016	{CLR}See you later.
 c0_m018_09_017	Alto
