@@ -139,10 +139,12 @@ def basico(clean):
     (DIR / DLL).write_bytes(good[:-1] + b"?")
     assert DLL in setup("/verify", ok=False)
     setup("/install")
-    assert (DIR / DLL).read_bytes() == good and (DIR / "gagharv_patch/changed" / DLL).read_bytes() == good[:-1] + b"?"
+    (DIR / DLL).write_bytes(b"outra vez")
+    setup("/install")
+    assert (DIR / DLL).read_bytes() == good and [(DIR / "gagharv_patch/changed" / (DLL + n)).read_bytes() for n in ("", ".2")] == [good[:-1] + b"?", b"outra vez"]
     shutil.rmtree(DIR / "gagharv_patch/changed")
     same(want, "consertado", ours=True)
-    say("confere: acusa um byte mudado, e instalar de novo conserta e guarda o que estava lá")
+    say("confere: acusa um byte mudado, e instalar de novo conserta e guarda o que estava lá, também na segunda vez")
 
     gone, sum_ = other_version()
     setup("/install", exe=OTHER)

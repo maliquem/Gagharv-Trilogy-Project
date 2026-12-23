@@ -663,7 +663,8 @@ class Game
             if (sum == e.Old) { Files.Delete(safe); continue; }
             if (sum != "-" && sum != e.New)                                          // trocado por outra pessoa ou programa depois de nós
             {
-                string aside = Path.Combine(dir, Files.Home, "changed", e.Path);
+                string changed = Path.Combine(dir, Files.Home, "changed", e.Path), aside = changed;
+                for (int n = 2; File.Exists(aside); ++n) aside = changed + "." + n;       // a de outra vez também é da pessoa
                 Directory.CreateDirectory(Path.GetDirectoryName(aside));
                 Files.Move(live, aside);
                 Notes.Add(string.Format(T.S("aside"), e.Path, Path.Combine(Files.Home, "changed")));

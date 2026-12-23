@@ -33,7 +33,7 @@
 - Disco: ISO, unidade ou pasta. Opcional se o jogo já está instalado; sem ele o jogo continua pedindo o DVD.
 - Dado do disco vai para `DISC\EDn_XP\...` na pasta do jogo, onde `disc::mount` procura.
 - Espaço por jogo a partir do disco: 4,0 a 4,1 GB. Só o dado do DVD: 2,3 a 2,8 GB.
-- Pasta `gagharv_patch`: `journal.txt` (plano), `original`, `changed` (o que alguém mudou depois de instalar), `new` (temporária).
+- Pasta `gagharv_patch`: `journal.txt` (plano), `original`, `changed` (o que alguém mudou depois de instalar; da segunda vez em diante, com `.2`, `.3`), `new` (temporária).
 - Falha ou janela fechada no meio: desfaz. Programa encerrado: Instalar termina, Remover desfaz.
 - Atualização que falha: volta ao jogo original em japonês, não à versão anterior.
 - Remover: devolve os originais e tira o dado do disco. O jogo instalado a partir do disco fica, em japonês.
