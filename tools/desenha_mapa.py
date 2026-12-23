@@ -187,7 +187,7 @@ def latino(a, b, fonte, liso):
     partes = partes[:linha - 1] + [" ".join(partes[linha - 1:])] if len(partes) > linha else partes
     apaga = D.dilata(m, 2 if liso else 1) & ~(perto & ~m)                  # ícone e costa ficam
     rng, B, falta = np.random.default_rng(7), F.copy(), apaga.copy()
-    bom = ~apaga & ~perto & (lum < np.percentile(lum[caixa], 92))          # estrada clara não vira fundo
+    bom = ~apaga & ~perto & (lum < fundo + (fundo - escuro) * .9)          # estrada clara não vira fundo; os pontos claros do pontilhado ficam
     while falta.any():
         antes = bom.copy()
         for i, j in zip(*np.nonzero(falta)):

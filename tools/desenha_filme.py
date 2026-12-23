@@ -84,11 +84,7 @@ def op1(saida):
 
 
 def op2(saida, versao):
-    """O logotipo aparece em cartão branco de 18,7 s a 22,7 s.
-
-    shortcut: o anel e o pássaro que passavam por cima na saída se perdem (o japonês está nos mesmos pontos);
-    para tê-los de volta, redesenhar a transição quadro a quadro.
-    """
+    """O logotipo aparece em cartão branco de 18,7 s a 22,7 s; o anel e o pássaro do original passam por cima dele."""
     ref = subprocess.run(["ffmpeg", "-v", "error", "-ss", "20.5", "-i", str(LIB / "ED4OP2.avi"), "-frames:v", "1", "-f", "rawvideo",
                           "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, check=True).stdout
     ref = np.frombuffer(ref, np.uint8).reshape(H, W, 3).astype(np.float32)
@@ -111,7 +107,19 @@ def op2(saida, versao):
             forca = min(1, (t - 18.6) / .9, (22.8 - t) / .6)
             out = 250 + (logo - 250) * forca
             out[sub] += (legenda - 250) * min(forca, max(0, (t - 19.4) / .5))
-            return out
+            if t < 20.8:
+                return out
+            # o anel e o pássaro são cinzentos e largos; o que sobra das letras japonesas (sombra, contorno) fica junto do
+            # vermelho ou é fino, e sai na abertura de 9 pontos
+            o = orig.astype(np.float32)
+            vermelho = dilata(o[..., 0] - o[..., 1] > 30, 6)
+            cinza = (np.ptp(o, axis=-1) < 60) & (o.min(-1) > 45) & (o.max(-1) < 238) & ~vermelho
+            novo = np.asarray(Image.fromarray(np.uint8(cinza) * 255).filter(ImageFilter.MinFilter(9)).filter(ImageFilter.MaxFilter(11))) > 0
+            novo &= (o.max(-1) < 244)
+            novo[sub] = False
+            m = Image.fromarray(np.uint8(novo) * 255)
+            m = np.asarray(m.filter(ImageFilter.GaussianBlur(1)), np.float32)[..., None] / 255
+            return out * (1 - m) + np.minimum(out, o) * m
     troca_quadros("ED4OP2.avi", saida, quadro)
 
 
