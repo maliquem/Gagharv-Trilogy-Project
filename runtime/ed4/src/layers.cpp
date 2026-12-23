@@ -4,6 +4,7 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "movie.h"
 #include "presenter.h"
 
 #include <cstddef>
@@ -98,7 +99,10 @@ template <int... Way> void watch_chips(std::integer_sequence<int, Way...>) {
 
 int __cdecl load_drawing() {
     const int ok = fn<int(__cdecl*)()>(kLoad)();
-    if (ok) watch_chips(std::make_integer_sequence<int, 16>());
+    if (ok) {
+        watch_chips(std::make_integer_sequence<int, 16>());
+        take_movies();
+    }
     return ok;
 }
 

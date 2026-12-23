@@ -887,13 +887,6 @@ HANDLE WINAPI Hook_CreateFileA(LPCSTR path, DWORD access, DWORD share, LPSECURIT
     return h;
 }
 
-HRESULT WINAPI Hook_CoCreateInstance(REFCLSID cls, LPUNKNOWN outer, DWORD context, REFIID iid, LPVOID* out) {
-    // shortcut: no videos in The Legend of Heroes IV. DirectShow would draw them on a DirectDraw surface of ours, which it cannot use; phase 2 plays them another way.
-    constexpr GUID kMultiMediaStream = {0x49C47CE5, 0x9BA4, 0x11D0, {0x82, 0x12, 0x00, 0xC0, 0x4F, 0xC3, 0x2C, 0x45}};
-    if (std::memcmp(&cls, &kMultiMediaStream, sizeof(GUID)) == 0) return *out = nullptr, REGDB_E_CLASSNOTREG;
-    return CoCreateInstance(cls, outer, context, iid, out);
-}
-
 HRESULT WINAPI Hook_DirectDrawCreate(GUID*, void** out, IUnknown*) { return create_ddraw_proxy(get_ddraw_callbacks(), out); }
 
 } // namespace
@@ -945,7 +938,6 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("AVIFIL32.dll", AVIFileOpenA);
     GAG_HOOK("DINPUT.dll", DirectInputCreateA);
     GAG_HOOK("DDRAW.dll", DirectDrawCreate);
-    GAG_HOOK("ole32.dll", CoCreateInstance);
 #undef GAG_HOOK
 }
 
