@@ -4,6 +4,7 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "motion.h"
 #include "movie.h"
 #include "presenter.h"
 
@@ -57,8 +58,11 @@ struct {
     bool figure[kViewH][kViewW];
     uint8_t owner[kViewH][kViewW];
     POINT at{16, 16};
-    bool drawn, known;
+    bool drawn, known, noted;                            // noted: map and figure too, which only the filters use
 } g_view;
+ULONGLONG g_asked = 0;                                   // when a filter last asked for the owners
+
+bool wanted() { return g_asked && GetTickCount64() - g_asked < 1000; }
 
 using Chip = int(__cdecl*)(const Locked*, int, int, const uint8_t*, const uint16_t*, int, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
 Chip g_chip[16];
@@ -66,7 +70,7 @@ Chip g_chip[16];
 // chip: 16 lines of 16 bits that say which points are clear, 16 that say if any is mixed, and 16 colors. mask: more clear points, to cut a figure.
 void note_figure(const Locked& to, int x, int y, const uint8_t* chip, const uint16_t* mask, int shift, const uint8_t* cover) {
     const bool onWindow = to.screen == windows();
-    if (!onWindow && to.screen != picture()) return;
+    if (!onWindow && (to.screen != picture() || (g_view.drawn && !g_view.noted))) return;
     const RECT place = onWindow ? var<Windows*>(0x4E26A0)->place : RECT{};
     for (int line = 0; line < 16; ++line, chip += 36, mask += 5) {
         const uint32_t clear = (static_cast<uint32_t>(mask[0]) << 16 | mask[1]) >> (16 - shift) | *reinterpret_cast<const uint16_t*>(chip);
@@ -102,6 +106,7 @@ int __cdecl load_drawing() {
     if (ok) {
         watch_chips(std::make_integer_sequence<int, 16>());
         take_movies();
+        take_pace();
     }
     return ok;
 }
@@ -120,6 +125,8 @@ void __fastcall draw_map(void* self) {
     g_view.drawn = now.at && view.left >= kReach && view.top >= kReach && view.right <= kW - kReach && view.bottom <= kH - kReach && view.right - view.left == kViewW && view.bottom - view.top == kViewH;
     if (!g_view.drawn) return;
     g_view.at = {view.left, view.top};
+    g_view.noted = wanted();
+    if (!g_view.noted) return;
     std::memset(g_view.figure, 0, sizeof(g_view.figure));
     for (int y = 0; y < kViewH; ++y) std::memcpy(g_view.map[y], line_of(now, view.top + y) + view.left, sizeof(g_view.map[y]));
 }
@@ -240,16 +247,18 @@ bool without_interface(uint32_t* bgra, RECT& part) {
 }
 
 bool find_owners(uint8_t* owner, uint32_t* scenery) {
+    g_asked = GetTickCount64();
     const SurfacePoints screen = points_of(var<Screen*>(0x1D24F8C));
     if (!screen.at || !frame_there(screen)) return false; // another screen mode; the title and the opening
-    if (g_view.known) share_view();
+    const bool known = g_view.known && g_view.noted;
+    if (known) share_view();
     const RECT view{g_view.at.x, g_view.at.y, g_view.at.x + kViewW, g_view.at.y + kViewH};
     const Windows* const list = var<Windows*>(0x4E26A0);
-    const bool menu = list && list->still && g_view.known;
+    const bool menu = list && list->still && known;
     std::memset(owner, Presenter::Window, kW * kH);
     for (int y = view.top; y < view.bottom; ++y) for (int x = view.left; x < view.right; ++x) {
         const int vx = x - view.left, vy = y - view.top;
-        const bool same = g_view.known && line_of(screen, y)[x] == g_view.shown[vy][vx];
+        const bool same = known && line_of(screen, y)[x] == g_view.shown[vy][vx];
         owner[y * kW + x] = menu && g_view.owner[vy][vx] == Presenter::Scenery ? Presenter::Window : same ? g_view.owner[vy][vx] : Presenter::Figure;
     }
     for (int i = list ? list->first : -1, n = 0; i >= 0 && i < 64 && n < 64; i = list->all[i].next, ++n) {
@@ -262,7 +271,7 @@ bool find_owners(uint8_t* owner, uint32_t* scenery) {
         if (w.routines && reinterpret_cast<const uint8_t*>(w.routines[5]) == at(kBorder)) InflateRect(&all, 16, 16);
         for (int y = std::max<int>(0, all.top); y < std::min<int>(kH, all.bottom); ++y) for (int x = std::max<int>(0, all.left); x < std::min<int>(kW, all.right); ++x) {
             const int vx = x - view.left, vy = y - view.top;
-            const bool onMap = g_view.known && PtInRect(&view, {x, y});
+            const bool onMap = known && PtInRect(&view, {x, y});
             if (onMap && g_view.owner[vy][vx] == Presenter::Figure) owner[y * kW + x] = Presenter::Figure; // it shows through
             else if (!onMap || PtInRect(&in, {x, y}) || line_of(screen, y)[x] != g_view.shown[vy][vx]) owner[y * kW + x] = Presenter::Window;
         }
@@ -273,8 +282,7 @@ bool find_owners(uint8_t* owner, uint32_t* scenery) {
         else if (g_isPasted[y][x] && line_of(screen, y)[x] == g_pasted.at[y][x]) o = Presenter::Figure;
     }
     for (int y = -kReach; y < kViewH + kReach; ++y) for (int x = -kReach; x < kViewW + kReach; ++x) {
-        const uint32_t c = g_view.map[std::clamp(y, 0, kViewH - 1)][std::clamp(x, 0, kViewW - 1)], red = c >> 11, green = c >> 5 & 63, blue = c & 31;
-        scenery[(y + view.top) * kW + x + view.left] = 0xFF000000u | (red << 3 | red >> 2) << 16 | (green << 2 | green >> 4) << 8 | (blue << 3 | blue >> 2);
+        scenery[(y + view.top) * kW + x + view.left] = frame_color(g_view.map[std::clamp(y, 0, kViewH - 1)][std::clamp(x, 0, kViewW - 1)]);
     }
     return true;
 }
