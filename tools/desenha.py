@@ -639,7 +639,7 @@ def prepara(t, tsv, path):
                 ruins.append((n, b["n"], f"não cabe com maiúscula de {MIN_H} px ({b['tipo']}, {int(p.get('largura', p['H']))} x {int(p.get('base', p['W']) - p.get('topo', 0))}): " + " / ".join(b["linhas"])))
                 continue
             jh = p["maxh"]
-            fam = (n if n.startswith("CHR") else "DT13_02" if n.startswith("DT13_02") else re.sub(r"\d*(_mmv|_bmp)?$", "", n), "narracao" if b["tipo"] == "outro" and n.startswith("CHR") else b["tipo"], 0 if n.startswith(("CHR", "DT13_02")) or jh < 18 else 1 if jh < 24 else 2)
+            fam = (n if n.startswith("CHR") else "DT13_02" if n.startswith("DT13_02") else re.sub(r"\d*(_mmv|_bmp)?$", "", n), "narracao" if b["tipo"] == "outro" and n.startswith("CHR") else b["tipo"], 0 if n.startswith(("CHR", "DT13_02", "EFFECT_0044")) or jh < 18 else 1 if jh < 24 else 2)
             planos.append(dict(b=b, m=m, p=p, size=size, giro=giro, linhas=linhas, meios=meios, fam=fam, est=(np.full(C, 255, np.float32), None, []) if n == "EFFECT_0044" and b["tipo"] == "outro" else BRANCO_PRETO if n.startswith("ED5_DT08") else estilo(F, B, m, bool((B - B[0, 0]).any()))))   # tabela: branco, sem contorno
         if n == "CHR_0660" and planos:                    # o japonês sai cortado nas linhas 1 e 2: um estilo só, o da primeira
             for q in planos[1:]:

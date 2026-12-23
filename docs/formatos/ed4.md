@@ -153,6 +153,21 @@
 - LOGO 200x200, 5 s. OP1 544x320, 170 s: 10 textos queimados (no TSV). OP2 544x320, 123 s: só o logotipo.
 - Fala ou canto nos filmes: não verificado (som não foi ouvido). OP1 e OP2 tocam em sequência (0x42A2E5).
 
+## Vídeo ED4OP1
+Estudo de 2026-12-23. Nada gravado no jogo.
+- Próximo passo: decisão da dona sobre regravar; depois, limpar o japonês quadro a quadro.
+- Arquivo: MPEG-1 (programa), 544x320, 60 quadros/s, 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
+- Ferramenta: ffmpeg 9.1 já instalado. Regravar com `-c:v mpeg1video -q:v 1 -qmin 1 -c:a copy`.
+- Medido em 10 s (90 a 100 s), `-q:v 1`: PSNR médio 39,7 dB (pior quadro 32,9), 6 Mbps. Não é sem perda; a olho não foi comparado.
+- `-c:a copy` a partir do original: testado. A partir de um trecho já cortado com `-c copy`: falha.
+- O japonês é claro, fino, sem caixa, e entra e sai com distorção (cerca de 146 s).
+- Fundo parado não há. Em movimento: textos de 59, 69, 81, 93, 108 e 123 s (pintura deslizando, com brilhos por cima).
+- Fundo preto: textos de 134, 141, 148 e 159 s. Apagar é pintar de preto.
+- A DLL de `runtime/ed4` hoje não toca nenhum filme (`Hook_CoCreateInstance` em `runtime/common/host.cpp`).
+- Recomendado: regravar o vídeo. O inglês fica igual com ou sem a DLL, e o japonês sai do próprio quadro.
+- DLL desenhando por cima: depende do tocador de filmes que ainda não existe e tapa a pintura com caixa nos 6 textos com fundo.
+- Não verificado: se o jogo original toca o arquivo regravado; se há voz no som.
+
 ## Modernização (só descrição)
 - Vídeo: DirectDraw com interfaces DirectDraw2 e Direct3D2 nas DLLs WIN565/555 (janela) e FULL565/555 (tela cheia). Filme por DirectShow (CoCreateInstance).
 - Tela 640x480, 16 bpp. Área de mapa: 512x320, recorte 16,16,528,336 (0x4DC570). O resto é moldura (SYSTEM 0).

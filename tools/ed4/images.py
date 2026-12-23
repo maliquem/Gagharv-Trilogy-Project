@@ -107,6 +107,17 @@ def ver(data, key):
     return view(decode(lbdat.unpack(imagens.entradas(data)[key[1]])[0]), key)
 
 
+def mascaras(old, out):
+    """Cada linha da peça de 832 começa por um u32 que o jogo segue ao desenhar: bit 15-i = ponto i vazio, bit 31 = linha com
+    meio-tom. Refaz o das linhas cujo alfa mudou; sem isto o desenho novo sai cortado onde o original era vazio."""
+    antes = np.frombuffer(old, np.uint8).reshape(-1, 832)[:, -256:].reshape(-1, 16, 16)
+    depois = np.frombuffer(out, np.uint8).reshape(-1, 832)[:, -256:].reshape(-1, 16, 16)
+    for k, r in np.argwhere((antes != depois).any(-1)):
+        linha = depois[k, r]
+        bits = sum(1 << 15 - i for i in range(16) if linha[i] == 0)
+        struct.pack_into("<I", out, int(k) * 832 + 36 * int(r), bits | (0x80000000 if ((linha > 0) & (linha < 255)).any() else 0))
+
+
 def poe(data, key, new, tudo):
     e = imagens.entradas(data)[key[1]]
     d, end = lbdat.unpack(e)
@@ -128,6 +139,8 @@ def poe(data, key, new, tudo):
         paint = (want[:, :3] != old[m][:, :3]).any(-1)
         a[color[paint]], a[color[paint] + 1] = v[paint] & 255, v[paint] >> 8
         a[alpha[alpha >= 0]] = (want[alpha >= 0, 3] * top + 127) // 255
+        if top == 255 and len(d) % 832 == 0:
+            mascaras(d, out)
         err = np.abs(view(decode(bytes(out)), key)[m].astype(int) - want.astype(int)).max(-1)
         if err.any():
             print(f"aviso: {name}: {int((err > 0).sum())} pontos arredondados (cor de 15 bits, alfa), maior erro {err.max()}")
