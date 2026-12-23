@@ -348,7 +348,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         auto& [standing, all] = inks[it->line];
         all += it->ink;
         const Match m = match(*it);
-        if (m.over || !stands(*it, m)) continue;
+        if (m.over * 2 > it->step * it->h || !stands(*it, m)) continue; // the line below may reach over its foot
         standing += it->ink;
         for (int i = 0; i < it->w * it->h; ++i) taken[place_of(*it, i)] = 1;
     }

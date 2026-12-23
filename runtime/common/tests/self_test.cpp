@@ -185,6 +185,12 @@ void check_text_presence() {
     CHECK(shown().size() == 20 && frame[108 * kW + 80 + 28 * 8 + 3] == kInk);
     fill(0, 0, kW, kH, kGround);
     write(80);
+    begin(Align::Flow);                                  // the next line, close below: it covers the foot of the letters
+    for (int i = 0; i < 3; ++i) before(picture, 80 + 8 * i, 112, 8, 16), fill(82 + 8 * i, 118, 3, 7, kInk), after(picture, L'c');
+    end();
+    CHECK(shown().size() == 6);
+    fill(0, 0, kW, kH, kGround);
+    write(80);
     CHECK(shown().size() == 3);
     for (int i = 0; i < 4000; ++i) {                     // a clock that never stops, below a name written once
         begin(Align::Flow, {}, 0, true);
