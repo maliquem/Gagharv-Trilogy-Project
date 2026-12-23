@@ -102,6 +102,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.7 Salvamento automático (D9)
 - Ao trocar de mapa, na mesma hora em que o jogo grava o dele (chamada 0x439A61).
 - Arquivos: `SAVEDATA\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio; o mais velho ou estragado sai. O jogo nunca abre esses nomes.
+- F9 aceito na chegada a um mapa: o automático daquela chegada não é gravado (antes gravava o estado recém-carregado e tirava o mais antigo). Provado no jogo em 2026-12-23, pedido posto na memória da DLL: 3 de 3.
 - Conteúdo: marca, soma, data, lugar, foto de 160x120 e os 0xA00 bytes do estado.
 - Gravado em outra linha de execução, por `.tmp` e troca.
 - Página "Saves": liga, desliga e carrega (Enter duas vezes). Mesmas condições do F9; do título não carrega.

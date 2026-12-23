@@ -70,11 +70,14 @@ bool read(State& s) {
     return show_notice(L"The quick save is damaged"), false;
 }
 
+bool g_arriving = false; // on the way to another map
+
 // What "Load" of the game does after reading a file (0x410E75). The last call throws and does not return: nothing here may need cleaning up.
 void load(Quick which) {
     static State s;
     if (which == Quick::Load && !read(s)) return;
     if (which == Quick::Auto && (!autosave_asked(s.data(), s.size()) || !intact(s))) return show_notice(L"The automatic save is damaged");
+    g_arriving = false;                                  // what was just loaded needs no automatic save
     show_notice(which == Quick::Load ? L"Quick save loaded" : L"Automatic save loaded");
     fn<void(__cdecl*)()>(0x41B230)();
     *var<uint16_t*>(0x4C43A0) = 0xFF;
@@ -89,7 +92,6 @@ void load(Quick which) {
     fn<void(__stdcall*)(int*, void*)>(0x442CD3)(&restart, at(0x450630));
 }
 
-bool g_arriving = false; // on the way to another map
 void __cdecl new_map(int how) {
     g_arriving = true;
     fn<void(__cdecl*)(int)>(kGameSave)(how);
