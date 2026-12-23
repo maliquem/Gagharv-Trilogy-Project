@@ -55,13 +55,20 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - Onde o jogo escreve: quadro, imagem das janelas [0x1D24F98] e cópia escura do menu ([0x4E26A0]+0x20). As duas últimas começam no canto de [0x4E26A0]+0x24.
 - Cor: degradê de cima para baixo, da figura 64 + cor de SYSTEM 7. Sombra preta 1 ponto abaixo e à direita, só onde ela aparece no original (janela translúcida não mostra).
 - `hd_text` ganhou: letras de até 24 pontos em proporção, degradê com sombra e letra cujo desenho passa do avanço. O III não usa nada disso.
-- Continuam na letra original: "Lv.", "HP", "MP", "AT", "ROSE", "PISCA" e os números de HP, MP e AT do painel (são imagem), títulos dos menus (imagem) e letras japonesas.
+- Continuam na letra original: SAVE/LOAD/EXIT gravados na moldura, "UP!!"/"DOWN", "BP", logotipo, nomes do mapa-múndi (são arte) e letras japonesas.
 - Nome de lugar na lista de saves: o maior possível (15 letras) e a data cabem inteiros, com espaço entre os dois.
 - `hd_text=0`: quadro do jogo igual ponto a ponto à DLL anterior fora do que o jogo anima (pessoas, água, contorno que pisca, título aceso); casa, rua, loja, fala, menus, saves, campo e batalha em 1920x1080.
-- Defeitos da tradução, também na letra original: na comparação de equipamento o número novo cai sobre o nome da segunda coluna; na loja o contorno da quantidade fica fora do número.
-- Limite: ao abrir e fechar o menu, o jogo mistura as duas imagens por cerca de 0,2 s; nesse tempo o texto do menu aparece na letra original e depois vira HD. Resolver pede entrar na rotina da mistura.
+- Loja e comparação de equipamento: a DLL põe o contorno da quantidade no número e afasta os números de "Magic", "Resist" e "Speed" (commit 7c40327). Vale também com `hd_text=0`.
+- Troca de tela e abertura do menu (mistura de 0,2 s): a letra já aparece em HD e acompanha a mistura (commit cc8b06a). Visto em foto a cada passo. Escurecimento da tela inteira: não fotografado.
 - Não vistos: livro aberto, subida de nível, fim de batalha, título de capítulo e mapa-múndi.
 - Custo por quadro: não medido.
+
+### Rótulos, números e títulos (`runtime/ed4/src/labels.cpp`)
+- Em HD: "Lv.", HP, MP, AT e seus números, "ROZE", "PISCA" e os títulos dos menus, com o degradê e a sombra das letras do jogo.
+- "ROSE" virou "ROZE", a grafia da tradução. Com `hd_text=0` o disco do painel ainda diz ROSE (é imagem); o preço da loja diz ROZE.
+- "----" sai com traços separados em Palatino Linotype.
+- Título aceso do menu: branco, como no original; a luz ao lado da palavra acompanha.
+- Visto em 1920x1080: painel, menu, Save/Load, loja, título do jogo e trocas de tela.
 
 ## 2.3 Histórico de falas
 - Página "Dialogue" do menu do mod, da base. Nome e texto entram quando a fala começa (0x479D80) e a cada letra (0x479F24).
@@ -81,6 +88,30 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/`; dep
 - A janela e o desenho do jogo são linhas de execução separadas (0x4A2351 cria a do jogo). A DLL só chama funções do jogo pela linha dele.
 - Teste de 2026-12-23, filtros FSR 1 no cenário e na interface e texto em HD: a loja aberta e fechada 40 vezes por rodada, com foto na abertura, ao fechar e na abertura seguinte (120 fotos).
 - Resultado: 2 rodadas, 80 aberturas e 240 fotos, nenhuma queda e nenhuma foto com filtro saindo sem filtro. A causa das 2 quedas continua sem prova; a troca da foto para a linha do desenho é a explicação provável.
+
+## 2.6 Acelerar (D4, `may_hurry` em `runtime/ed4/src/quick.cpp`)
+- Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
+- O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta. Nenhum quadro de lógica é pulado.
+- Vale: batalha, fala e cena. Não vale: andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
+- Volta a valer 600 ms depois da última vez que a pessoa pôde andar; um passo dura bem menos.
+- Medido pelo relógio do jogo, 3x ligado: fala 3,0x; batalha 3,0x; andar, título, saves, menu e lista de magias da batalha 1,0x.
+- Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
+
+## 2.7 Salvamento automático (D9)
+- Ao trocar de mapa (0x42D9F8), assim que a pessoa pode andar. O save é o que o próprio jogo escreve, como no F5.
+- Arquivos: `SaveData\GAGAUTO1.DAT` a `GAGAUTO5.DAT`, em rodízio, da base. O jogo abre saves pelo número e não lista a pasta (lido no executável).
+- O save do jogo tem tamanho variável (8 a 20 KB); a DLL completa com zeros até 128 KB, porque a base pede tamanho fixo.
+- O jogo já tem o seu: em algumas trocas de mapa grava no lugar 0. A DLL não mexe nele.
+
+## 2.8 Foto (D12)
+- F12: a imagem como está na tela. F8: só o mapa e os personagens (1152x720 em tela de 1080 linhas), sem janelas, painel e ponteiro.
+- Pasta: `Imagens\The Legend of Heroes IV`. Nos testes: `photos` ao lado do jogo.
+- Tela sem mapa (título, abertura): F8 só tira o ponteiro.
+
+## 2.9 Tema do menu (D5, `runtime/ed4/src/theme.cpp`)
+- Moldura: as 8 peças de 16x16 das janelas do jogo. Ponteiro: o nº 8 da tabela [0x1D22868]+0x1F0. Cores: tiradas do menu do jogo.
+- Tudo é lido da memória do jogo ao abrir o menu; nada do jogo está no repositório.
+- Fonte Palatino Linotype. Imagem ainda não lida: fica o tema simples.
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
