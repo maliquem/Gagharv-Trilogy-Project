@@ -25,6 +25,7 @@ constexpr gag_common::ActionDef kActions[] = {
     {"rclick", "Right click / Cancel", VK_RBUTTON, 0, {{VK_RBUTTON, 0}, {PadButton::LT, PadButton::None}}},
     {"quick_save", "Quick save", VK_F5, 0, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for these
     {"quick_load", "Quick load", VK_F9, 0, {{VK_F9, 0}, {PadButton::None, PadButton::None}}},
+    {"speed", "Fast forward", VK_TAB, 0, {{VK_TAB, 0}, {PadButton::RB, PadButton::None}}},
     {"photo", "Photo", VK_F12, 0, {{VK_F12, 0}, {PadButton::None, PadButton::None}}},
     {"photo_clean", "Photo without the interface", VK_F8, 0, {{VK_F8, 0}, {PadButton::None, PadButton::None}}},
 };

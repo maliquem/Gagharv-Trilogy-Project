@@ -31,7 +31,9 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
+    .may_hurry = may_hurry,
     .without_interface = without_interface,
+    .save_folder = save_folder,
     .history = true,
 };
 
