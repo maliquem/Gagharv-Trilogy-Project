@@ -251,8 +251,13 @@ void check_text_places() {
     CHECK(s[0].x == 80 && s[8].x == 80 + 64 + 1 && s[9].x == 80 + 72 + 1);
     s = put(L"WWWW  ab", Align::Columns);                // 48 wide in 48 less a space: narrower, and what follows is in its column
     CHECK(s[0].squeeze < 1 && s[3].x + 12 * s[3].squeeze <= 80 + 48 - 4 + 0.01f && s[6].x == 80 + 48);
-    s = put(L"WWWW", Align::Columns, 120);               // up to the frame of the window, and not past it
-    CHECK(s[3].x + 12 * s[3].squeeze <= 120.01f);
+    s = put(L"WWWW", Align::Flow, 120);                  // a sentence: up to the frame of the window, and not past it
+    CHECK(s[3].x + 12 * s[3].squeeze <= 120.01f && s[3].x + 12 * s[3].squeeze > 119);
+    for (const Align align : {Align::Columns, Align::Center}) { // a line of a list: the box around it is as wide as its columns, whatever room the window has
+        s = put(L"Medium WWWWWWWWW", align, 400);
+        CHECK(s[0].squeeze < 1 && s[0].x >= 80 - 3 && s[15].x + 12 * s[15].squeeze <= 80 + 16 * 8 + 3.01f);
+        CHECK(put(L"Cure Vial", align, 400)[0].squeeze == 1);
+    }
     s = put(L"WWWW", Align::Columns, -1);                // an icon comes next
     CHECK(s[3].x + 12 * s[3].squeeze <= 80 + 32 - 1 + 0.01f);
     s = put(L"  ab  ", Align::Center);
@@ -408,8 +413,19 @@ void check_text_changes() {
     uint32_t first = 0, last = 0;
     for (const uint32_t p : text[0].sprite->bgra) if (p >> 24 == 255 && p & 0xFFFFFF) first = first ? first : p, last = p;
     CHECK((first & 255) < 90 && (first >> 16 & 255) > 150 && (last & 255) > 150 && (last >> 16 & 255) < 90);
+    const auto light = [](uint16_t p) { return static_cast<uint16_t>(((p >> 11) + 31) / 2 << 11 | ((p >> 5 & 63) + 63) / 2 << 5 | ((p & 31) + 31) / 2); };
+    for (int y = 298; y < 314; ++y) for (int x = 94; x < 100; ++x) points[y * kW + x] = x < 98 ? light(points[y * kW + x]) : 0xFFFF; // a white box, and its light over the last letter
+    for (int x = 50; x < 94; ++x) points[309 * kW + x] = 0xFFFF; // and a side of it right under the letters
+    CHECK(shown().size() == 1 && frame[303 * kW + 94] == color(light(kGround)) && !hidden[303 * kW + 94] && hidden[303 * kW + 98] && frame[303 * kW + 98] == color(0xFFFF) && frame[308 * kW + 60] == color(kGround));
     points = ground;
     CHECK(shown().empty());
+    for (int y = 300; y < 309; ++y) for (int x = 60; x < 80; x += 2) points[y * kW + x] = 0xFFFF;
+    title(of(ground), of(points), {50, 298, 100, 314}, {.text = L"Item", .em = 0.7f, .base = 11, .snug = true});
+    text = shown();
+    int from = 1000, to = 0;                             // of the letters, in the middle line
+    CHECK(text.size() == 1);
+    for (const Overlay& o : text) for (int i = 0; i < o.sprite->w * o.sprite->h; ++i) if (o.sprite->bgra[i] >> 24 == 255 && o.sprite->bgra[i] & 0xFFFFFF) from = std::min(from, o.x + i % o.sprite->w), to = std::max(to, o.x + i % o.sprite->w);
+    CHECK(from >= 2 * 58 && to <= 2 * 81 && to > from);  // no wider than the small ones, in a place with room
 }
 
 // The new file takes the place of the old one whole, or the old one stays as it was.

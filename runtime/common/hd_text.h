@@ -46,8 +46,9 @@ struct Spot { float x = 0, squeeze = 1; }; // squeeze: width of the letter, time
 struct Pen { float x = 0, squeeze = 1; bool on = false; }; // where the last letter of a sentence ended; on: the next one goes on from there
 
 // The letters of one line. cells: the left of the column of each one, and the end of the last. What is too wide for the columns of its own
-// words, and the spaces after them, gets narrower letters. ahead: what the game will still write in this line. right: how far its last word
-// may go, when there is room after its columns; below 0: how much before their end.
+// words, and the spaces after them, gets narrower letters. ahead: what the game will still write in this line. right: how far the last word
+// of a sentence may go, when there is room after its columns; a list stays in them, as the box around the chosen line does. Below 0: how much
+// before their end, in both.
 std::vector<Spot> place(const std::wstring& line, const std::vector<int>& cells, Align align, const std::function<float(wchar_t)>& width, Pen& pen, const std::wstring& ahead = {}, float right = 0);
 
 // ---------------------------------------------------------------- what the game writes
@@ -73,6 +74,7 @@ struct Title {
     enum class Edge { Shadow, Outline, Glow } edge = Edge::Shadow;
     uint32_t ink = 0;
     bool italic = false, bold = false, streak = false;   // streak: a light that comes in at one side of the place and goes out at the other
+    bool snug = false;                                   // no wider than the letters of the game: a box may go around them, inside the place
 };
 // from, to: before and after the game draws it.
 void title(const Picture& from, const Picture& to, const RECT& place, const Title& t);
