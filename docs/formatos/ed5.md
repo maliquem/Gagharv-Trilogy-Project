@@ -154,7 +154,7 @@ Gerar: `tools/desenha_logo.py A|B|C`; fundos sem letra em `work/tmp/desenha/fund
 | Lugar | Tamanho | Animação | No desenhador |
 |---|---|---|---|
 | DT07/sc03_bg2 | 640x480 | fundo da abertura, logotipo vermelho | fundo reconstruído (não há quadro limpo) |
-| DT07/sc03_07.mmv | 2 telas 608x480 por quadro, 91 quadros | logotipo no preto, com brilho que corre | logotipo parado nos 91 quadros (brilho perdido) |
+| DT07/sc03_07.mmv | 2 telas 608x480 por quadro, 91 quadros | logotipo no preto, com brilho que corre | logotipo inglês com o brilho, os anéis e o triângulo de cada quadro (`desenha_logo.py`, função `brilho`) |
 | DT07/sc03_08.mmv | 320x84 | faixa de créditos, sem o logotipo | não muda |
 | DT09/0041 | 640 de largura | tela de título; fundo limpo em 0016 | logotipo; subtítulo latino fica |
 | DT09/0042 | idem, com moldura do menu; limpo em 0017 | parada | mesmo desenho do 0041 |
@@ -166,7 +166,8 @@ Cenas do final: logotipo não procurado nelas.
 
 ## Vídeos
 - Não há AVI no jogo, embora o exe importe AVIFIL32. Abertura, final e logotipo são `.mmv` e `.bmp`.
-- `.M` e `.W` (começam com `BI`): roteiro de tempo de abertura, final e logotipo. Só 2 bytes mudam entre os dois (nenhum no logotipo). Formato interno não descoberto.
+- `.M` e `.W` (começam com `BI`): roteiro de tempo de abertura, final e logotipo. Só 2 bytes mudam entre os dois (nenhum no logotipo). Trilha por item do pacote: nome `00001.` (número do item), depois chaves; chave 12 = u32 quadro inicial, final, x0, y0, x1, y1 (tela 640x480).
+- Textos verticais da abertura (`sc00_tx1`, `sc00_tx2`) são regravados deitados, com tamanho e lugar novos no `.M`/`.W` (`images.py`, `DEITADOS`, chamado pelo `insert.py`); O `.mmv` é opaco (o `sc00_tx2` leva o recorte do `sc00_bg.bmp`: tela = fundo deslocado de 32, -656 nos quadros do texto) e a paleta dele é ignorada: os pontos são índices da paleta da cena (`_p.bmp` ou o fundo, 176 cores). O exe não muda.
 - 30 `.mmv` na abertura (até 640 x 480), 19 no final (até 640 x 200), 1 no logotipo (320 x 160). Há fundos mais altos que a tela (576 x 1400, 640 x 1263).
 - Fala gravada: não descoberto (os WAV não foram ouvidos).
 
@@ -207,4 +208,4 @@ Cenas do final: logotipo não procurado nelas.
 - Instalador, só no disco: FSetup3.exe e SaveFolderUtility.exe têm japonês; não rodam com o jogo. ED5_DT11.DAT: sem estrutura nas 400 amostras.
 
 ## Não descoberto
-- Efeito de vários comandos do roteiro (o tamanho de todos é conhecido). Formato de `.M`/`.W`. Camadas do mapa.
+- Efeito de vários comandos do roteiro (o tamanho de todos é conhecido). Demais chaves do `.M`/`.W`. Camadas do mapa.

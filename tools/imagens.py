@@ -64,9 +64,10 @@ def cores(buf, src, pal):
     return pal[np.where(src >= 0, np.frombuffer(bytes(buf), np.uint8)[src], 0)]
 
 
-def pinta(buf, src, pal, new, nome, usados=None):
+def pinta(buf, src, pal, new, nome, usados=None, contagem=None):
     """Põe em buf os pontos de new que diferem do original, só com índices que a própria imagem já usa.
-    Cor igual: o índice mais usado com ela (assim apagar com a cor do fundo dá o fundo). Cor diferente: a mais próxima, nunca a do índice 0."""
+    Cor igual: o índice mais usado com ela (assim apagar com a cor do fundo dá o fundo). Cor diferente: a mais próxima, nunca a do índice 0.
+    contagem: os `usados` já contados (256 posições), para quem pinta muitos quadros do mesmo vídeo."""
     old = cores(buf, src, pal)
     if new.shape != old.shape:
         raise ValueError(f"{nome}: o PNG tem de ter {old.shape[1]}x{old.shape[0]}")
@@ -76,7 +77,11 @@ def pinta(buf, src, pal, new, nome, usados=None):
     if (src[m] < 0).any():
         raise ValueError(f"{nome}: pintou onde não há peça")
     a = np.frombuffer(buf, np.uint8)
-    idx, count = np.unique(a[src[src >= 0]] if usados is None else usados, return_counts=True)
+    if contagem is None:
+        idx, count = np.unique(a[src[src >= 0]] if usados is None else usados, return_counts=True)
+    else:
+        idx = np.flatnonzero(contagem)
+        count = contagem[idx]
     idx = idx[np.argsort(-count, kind="stable")]
     near = idx[idx != 0] if (idx != 0).any() else idx
     want, inv = np.unique(new[m], axis=0, return_inverse=True)
@@ -104,11 +109,18 @@ def grava(mod, jogo, out, escritos, pasta=None):
     todos = mod.LISTA | mod.EXTRAS
     if fora := [p.name for p in pngs if p.stem not in todos]:
         raise SystemExit(f"{pasta}: nome que não sei regravar: {', '.join(fora)}")
-    novos = {}
+    novos, por_arquivo = {}, {}
     for p in pngs:
         f, k = todos[p.stem]
-        d = novos[f] if f in novos else (Path(out if f in escritos else mod.GAME) / f).read_bytes()
-        novos[f] = mod.poe(d, k, le(p, mod.ver(d, k).shape[2]), False)
+        por_arquivo.setdefault(f, []).append((k, p))
+    for f, itens in por_arquivo.items():
+        d = (Path(out if f in escritos else mod.GAME) / f).read_bytes()
+        if hasattr(mod, "poe_lote"):
+            d = mod.poe_lote(d, itens)
+        else:
+            for k, p in itens:
+                d = mod.poe(d, k, le(p, mod.ver(d, k).shape[2]), False)
+        novos[f] = d
     for f in {f for f, _ in todos.values()} - set(escritos):
         d = novos.get(f, (mod.GAME / f).read_bytes())
         # sem PNG não se grava nada; o que uma rodada anterior gravou volta ao original

@@ -14,6 +14,7 @@
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sony_pad.h"
+#include "sound.h"
 
 #include <mmsystem.h>
 #include <shlobj.h>
@@ -65,6 +66,7 @@ int g_testW = 0, g_testH = 0;
 std::vector<uint32_t> g_lastFrame;
 int g_shotCount = 0;
 bool g_shotAsked = false;
+bool g_skipFrame = false;             // only of the thread that draws
 
 gag_common::XInputGamepad g_pad;
 std::array<bool, static_cast<size_t>(PadButton::Count)> g_padDown{};
@@ -93,6 +95,8 @@ std::wstring env_text(const wchar_t* name) {
     return GetEnvironmentVariableW(name, v, MAX_PATH) < MAX_PATH ? v : L"";
 }
 
+void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind); }
+
 void ensure_config() {
     std::call_once(g_configOnce, [] {
         RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
@@ -102,6 +106,7 @@ void ensure_config() {
         else g_cfg = load_config(ini_path());
         if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in gagharv_runtime.log, in the folder of the game.");
         if (fresh) save_config(ini_path(), g_cfg);
+        apply_sound();
         char size[32] = {};
         if (g_hidden && GetEnvironmentVariableA("GAG_OUT", size, sizeof(size))) std::sscanf(size, "%dx%d", &g_testW, &g_testH);
         std::wstring folder = g_headless ? env_text(L"GAG_DISC") : L"";
@@ -181,7 +186,8 @@ template <typename Input> void use_menu(Input input) {
             apply_window();
             lock.lock();
         }
-        save_config(ini_path(), g_cfg);
+        apply_sound();
+        g_menu.set_saved(save_config(ini_path(), g_cfg));
     }
     if (const Autosave* s = g_menu.take_chosen()) {
         g_chosen = *s;
@@ -376,13 +382,14 @@ void read_keyboard(uint8_t (&keys)[256]) {
     }
 }
 
+int g_seenX = kW / 2, g_seenY = kH / 2; // where the pointer was when the game last asked how far the mouse went
+
 void read_mouse(MouseMove& out) {
-    static int x = g_mouseX, y = g_mouseY;
     poll_pad();
-    out.x = g_mouseX - x;
-    out.y = g_mouseY - y;
-    x = g_mouseX;
-    y = g_mouseY;
+    out.x = g_mouseX - g_seenX;
+    out.y = g_mouseY - g_seenY;
+    g_seenX = g_mouseX;
+    g_seenY = g_mouseY;
     if (g_menu.is_open()) return;
     constexpr int vks[] = {VK_LBUTTON, VK_RBUTTON, VK_MBUTTON};
     for (int i = 0; i < 3; ++i) out.buttons[i] = action_down(vks[i]) ? 0x80 : 0;
@@ -412,7 +419,10 @@ BOOL WINAPI Hook_GetCursorPos(LPPOINT p) {
 }
 
 BOOL WINAPI Hook_SetCursorPos(int x, int y) {
+    const int wasX = g_mouseX, wasY = g_mouseY;
     move_pointer(x, y);
+    g_seenX += g_mouseX - wasX; // where a game puts the pointer is not the mouse moving
+    g_seenY += g_mouseY - wasY;
     if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
     const RealPixels real;
     const Placement p = [] { const std::lock_guard lock(g_screen); return g_presenter.placement(); }();
@@ -607,8 +617,9 @@ void on_mouse(UINT msg, WPARAM wp, int mx, int my) {
 
 LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
-        case WM_GAG_SHOT: { // the next frame saves it, or the timer when the game stands still
+        case WM_GAG_SHOT: { // the next frame saves it, or the timer when the game stands still. wp 1: the video card is lost before that
             const std::lock_guard lock(g_screen);
+            if (g_headless && wp) g_presenter.lose_device_for_tests();
             g_shotAsked = true;
             SetTimer(hwnd, kShotTimer, 700, nullptr);
             return 0;
@@ -650,6 +661,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_NCACTIVATE: // the third game darkens its picture on this one, even before it has a picture
         case WM_ACTIVATE:
         case WM_ACTIVATEAPP: // the games stop reading the keyboard when Windows says they are not in front; they get only the first "you are"
+            if (msg == WM_ACTIVATEAPP && lp != kFirstActivation) sound::set_front(wp);
             if (msg == WM_ACTIVATEAPP && wp && lp == kFirstActivation) break;
             return DefWindowProcA(hwnd, msg, wp, lp);
         case WM_KEYDOWN:
@@ -771,9 +783,9 @@ HMODULE WINAPI Hook_LoadLibraryA(LPCSTR name) {
     file = file ? file + 1 : name;
     if (file && _stricmp(file, "fsetup.dll") == 0) return g_self;
     const HMODULE m = LoadLibraryA(name);
-    char path[MAX_PATH] = {};
-    const std::string dir = m && GetModuleFileNameA(m, path, sizeof(path)) ? wide_to_utf8(g_dirW) + "\\" : "";
-    if (m != g_self && !dir.empty() && _strnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
+    wchar_t path[MAX_PATH] = {};
+    const std::wstring dir = g_dirW + L"\\";
+    if (m && m != g_self && GetModuleFileNameW(m, path, MAX_PATH) && _wcsnicmp(path, dir.c_str(), dir.size()) == 0) hook_imports(m); // a part of the game
     return m;
 }
 
@@ -846,8 +858,13 @@ DWORD WINAPI Hook_timeGetTime() {
 // Tests: the MIDI synthesizer of Windows may play outside the sound session of the game, where tools/mute.py does not reach.
 MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
     static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
-    return g_headless ? MMSYSERR_NODRIVER : real(out, device, n, callback, data, flags);
+    if (g_headless) return MMSYSERR_NODRIVER;
+    const MMRESULT r = real(out, device, n, callback, data, flags);
+    if (r == MMSYSERR_NOERROR && kGame.music) sound::watch_midi(*out);
+    return r;
 }
+
+HRESULT WINAPI Hook_DirectSoundCreate(GUID* device, IDirectSound** out, IUnknown* outer) { return sound::create(device, out, outer, kGame.music); }
 
 MMRESULT WINAPI Hook_auxSetVolume(UINT, DWORD) { return MMSYSERR_NOERROR; } // the volume of the CD drive, for all of Windows
 
@@ -938,6 +955,7 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("WINMM.dll", mciSendCommandA);
     GAG_HOOK("AVIFIL32.dll", AVIFileOpenA);
     GAG_HOOK("DINPUT.dll", DirectInputCreateA);
+    GAG_HOOK("DSOUND.dll", DirectSoundCreate);
     GAG_HOOK("DDRAW.dll", DirectDrawCreate);
 #undef GAG_HOOK
 }
@@ -956,7 +974,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth});
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr});
     hook_imports(g_code);
 }
 
@@ -970,6 +988,7 @@ void said(const std::wstring& text) {
 }
 
 bool smooth_motion() { return g_cfg.smooth; }
+void skip_frame(bool skip) { g_skipFrame = skip; }
 
 Quick quick_asked() {
     const std::lock_guard lock(g_screen);
@@ -1018,6 +1037,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
     cb.onPresentFrame = [](const uint32_t* bgra, int width, int height) {
         if (width != kW || height != kH) return;
         RuntimeLogger::instance().alive();
+        if (g_skipFrame) return;
         const std::lock_guard lock(g_screen);
         if (const bool fast = fast_asked(); fast != g_fastShown) {
             g_fastShown = fast;

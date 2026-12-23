@@ -20,6 +20,7 @@ public:
     explicit Menu(Config& cfg) : m_cfg(cfg) {}
 
     bool is_open() const { return m_open; }
+    void set_saved(bool saved) { m_saved = saved; }
     bool capturing_key() const { return m_captureCol >= 0 && m_captureCol < 2; }
     bool capturing_pad() const { return m_captureCol >= 2; }
     void toggle();
@@ -30,7 +31,7 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false; }; // what this game can do; the rest is not shown
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false, sound = false; }; // what this game can do; the rest is not shown
     void set_features(const Features& f) { m_can = f; layout(); }
 
     void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first
@@ -53,8 +54,8 @@ public:
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
-    enum Tab { General, Color, OldTv, Controls, Text, Play, Saves, History, TabCount };
-    bool has(int tab) const { return tab == Text ? m_can.text : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
+    enum Tab { General, Color, OldTv, Controls, Text, Sound, Play, Saves, History, TabCount };
+    bool has(int tab) const { return tab == Text ? m_can.text : tab == Sound ? m_can.sound : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
     void open_tab(int tab);
     int row_count() const;
     void layout();
@@ -81,6 +82,7 @@ private:
     RECT m_card{}, m_close{}, m_tabs[TabCount]{};
     struct Row { RECT all{}, less{}, more{}, track{}, slots[4]{}; };
     std::vector<Row> m_rows;
+    bool m_saved = true;                     // false: the last choice did not reach the file
     int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
     struct Speech { std::wstring who, text; };
     std::deque<Speech> m_speeches;           // the newest last

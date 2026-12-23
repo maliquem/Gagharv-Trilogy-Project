@@ -145,3 +145,17 @@ ED3_DT15.DAT 0009	36	455	430	52	13	AMDERA	Amdera	mapa	latino: igual
 ED3_DT15.DAT 0009	37	233	443	54	13	HORUKU	Holk	mapa	latino: trocar
 ED3_DT15.DAT 0009	38	564	444	72	11	GIANT TRACKS	Giant Tracks	mapa	latino: igual; sem nome na tabela nem nas falas conferidas; mantido
 ED3_DT15.DAT 0009	39	298	446	196	62	Tirasweel	Tirasweel	mapa	latino: igual
+ED3_DT00.DAT 0092	1	144	300	320	32	序章「小さな巡礼者」おわり	Prologue: Little Pilgrims -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT00.DAT 0092	2	176	300	256	32	次章「テグラの宝石」	Next: The Gems of Tegra	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT01.DAT 0104	1	144	300	320	32	第一章「テグラの宝石」おわり	Chapter 1: The Gems of Tegra -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT01.DAT 0104	2	176	300	256	32	次章「ボルト大決戦」	Next: The Great Battle of Bolt	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT02.DAT 0104	1	144	300	320	32	第二章「ボルト大決戦」おわり	Chapter 2: The Great Battle of Bolt -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT02.DAT 0104	2	176	300	256	32	次章「三都橋の幻影」	Next: Phantom of the Three Capitals Bridge	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT03.DAT 0099	1	144	300	320	32	第三章「三都橋の幻影」おわり	Chapter 3: Phantom of the Three Capitals Bridge -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT03.DAT 0099	2	176	300	256	32	次章「聖獣の住む森」	Next: Forest of the Sacred Beast	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT04.DAT 0118	1	144	300	320	32	第四章「聖獣の住む森」おわり	Chapter 4: Forest of the Sacred Beast -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT04.DAT 0118	2	176	300	256	32	次章「わかたれた湖」	Next: The Divided Lake	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT05.DAT 0112	1	144	300	320	32	第五章「わかたれた湖」おわり	Chapter 5: The Divided Lake -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT05.DAT 0112	2	176	300	256	32	次章「動きだす予言」	Next: The Prophecy Stirs	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT06.DAT 0101	1	144	300	320	32	第六章「動きだす予言」おわり	Chapter 6: The Prophecy Stirs -- The End	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py
+ED3_DT06.DAT 0101	2	176	300	256	32	次章「巡礼者の軌跡」	Next: Path of the Pilgrims	faixa	faixa do fim de capítulo (bonecos do mapa); images.faixas, chamado por insert.py

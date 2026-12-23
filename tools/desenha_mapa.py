@@ -58,6 +58,10 @@ def letras(velho, texto):
     return novo
 
 
+# nomes que ocupam menos células que o japonês: cada célula pede uma peça, e nestes capítulos não há peça livre
+CELULAS = {0: {"Laguna": 3, "Arude": 2, "Deane": 2, "Neeri": 2, "Tegra": 2, "Ragpick": 3}, 4: {"Sifur": 3, "Haizen": 3, "Oldos": 3}}
+
+
 def mapa_ed3(k):
     """Capítulo k do III -> (PNG das faixas para o gravador, mapa antes, mapa depois, nomes)."""
     mod = D.modulo("ed3")
@@ -67,7 +71,11 @@ def mapa_ed3(k):
     faixa = mod.faixas_nomes(dado, k)
     nomes = mod.caixas(k)
     for i, (x, y, w, jp, en) in enumerate(nomes):
-        faixa[16 * i:16 * i + 16, :16 * w] = letras(faixa[16 * i:16 * i + 16, :16 * w].astype(int), en)
+        n = CELULAS.get(k, {}).get(en, w)
+        linha, de = faixa[16 * i:16 * i + 16, :16 * w], (w - n) // 2
+        novo = letras(linha[:, 16 * de:16 * (de + n)].astype(int), en)
+        linha[:] = 31
+        linha[:, 16 * de:16 * (de + n)] = novo
     png = mod.paleta_nomes()[faixa]
     novo = mod.poe(dado, key, png, False)
     assert (mod.ver(novo, key) == png).all()
@@ -187,7 +195,7 @@ def latino(a, b, fonte, liso):
     partes = partes[:linha - 1] + [" ".join(partes[linha - 1:])] if len(partes) > linha else partes
     apaga = D.dilata(m, 2 if liso else 1) & ~(perto & ~m)                  # ícone e costa ficam
     rng, B, falta = np.random.default_rng(7), F.copy(), apaga.copy()
-    bom = ~apaga & ~perto & (lum < np.percentile(lum[caixa], 92))          # estrada clara não vira fundo
+    bom = ~apaga & ~perto & (lum < fundo + (fundo - escuro) * .9)          # estrada clara não vira fundo; os pontos claros do pontilhado ficam
     while falta.any():
         antes = bom.copy()
         for i, j in zip(*np.nonzero(falta)):
@@ -241,7 +249,8 @@ def latino(a, b, fonte, liso):
     return True
 
 
-def main():
+def main(destino=lambda jogo: SAIDA.parent / jogo):
+    """destino(jogo): a pasta que o gravador lê; as folhas de conferência vão sempre para SAIDA."""
     SAIDA.mkdir(parents=True, exist_ok=True)
     for jogo in ("ed3", "ed4", "ed5"):
         linhas = csv.DictReader((D.ROOT / "traducao" / jogo / "imagens.tsv").open(encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE)
@@ -254,8 +263,8 @@ def main():
                 k = int(nome[6:8])
                 arq, png, antes, depois, nomes = mapa_ed3(k)
                 gray = D.modulo("ed3").GRAY
-                (SAIDA.parent / "ed3").mkdir(exist_ok=True)
-                Image.fromarray(png).save(SAIDA.parent / "ed3" / f"{arq}.png")
+                destino("ed3").mkdir(parents=True, exist_ok=True)
+                Image.fromarray(png).save(destino("ed3") / f"{arq}.png")
                 # o mapa inteiro que o jogo usa: o rolo do pergaminho (em cima) e o mapa aberto (embaixo)
                 corte = lambda m: Image.fromarray(gray[m[640:1280, 1024:2048]])
                 folha = Image.new("RGB", (2056, 640), (110, 0, 110))
@@ -277,8 +286,8 @@ def main():
                                y=int(int(b["y"]) * 480 / 576), altura=int(int(b["altura"]) * 480 / 576)) for b in blocos]
             falhas = [b["inglês"] for b in blocos if not troca(a, b, FONTE[jogo])]
             Image.fromarray(a).save(SAIDA / f"{arq}.png")
-            (SAIDA.parent / jogo).mkdir(exist_ok=True)                  # a pasta que o gravador le
-            Image.fromarray(a).save(SAIDA.parent / jogo / f"{arq}.png")
+            destino(jogo).mkdir(parents=True, exist_ok=True)
+            Image.fromarray(a).save(destino(jogo) / f"{arq}.png")
             lado = antes.shape[1] <= antes.shape[0] * 1.2
             folha = np.concatenate([antes, np.full((antes.shape[0], 8, 3) if lado else (8, antes.shape[1], 3), (110, 0, 110), np.uint8), a], 1 if lado else 0)
             Image.fromarray(folha).save(SAIDA / f"{arq}_folha.png")

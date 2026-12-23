@@ -166,6 +166,8 @@ Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` 
 - Fala ou canto nos filmes: não verificado (som não foi ouvido). OP1 e OP2 tocam em sequência (0x42A2E5).
 
 ## Janelas da narração (CHR 544, 645, 660, 808, 809, 810)
+
+- CHR 645 (epílogo) é opaca no original: caixa preta por linha, com degraus, igual no japonês (alfa 255 em todas as peças da tabela 695). Só some em fundo preto; na cena 268 de teste a caixa aparece e não é defeito. Carregada (vaga 0x34, tabela na 0x14) pelas cenas 61, 62, 313, 327 (lista da parte) e 307 (evento, comando 0x83 em 0x161A). Conferido no jogo na cena real 313 (2026-12-23, texto 2, ao lado do japonês); o texto 1 não apareceu nessa rodada.
 - O script (cena 268) não tem largura por linha: `3C ator 04 quadro` (`60 ator campo expressão` no desmonte) liga 8 atores a 8 quadros por meia linha; campos 0 e 1 = posição (x 33, 37, ... 61).
 - A largura vem da tabela de quadros, outra entrada do CHR: 544→554, 645→695, 660→710, 808→818, 809→819, 810→820.
 - Tabela: 8 u16 por quadro (2 colunas de 4 peças, de baixo para cima; FFFF = peça não desenhada). Narração: 16 quadros por linha (8 da metade esquerda, 8 da direita), 32 pontos de alto. 660: títulos de 48 pontos.
@@ -177,7 +179,7 @@ Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` 
 ## Vídeo ED4OP1
 - Gravador (2026-12-23): `tools/desenha_filme.py saida.avi`; apaga o japonês quadro a quadro e escreve o inglês do TSV. Com a letra A/B/C, faz o logotipo do ED4OP2.
 - Tocador na DLL: pronto (2026-12-23), em `runtime/ed4/src/movie.cpp`; ver a seção 2.6 de `docs/modernizacao_ed4.md`.
-- Onde pôr o arquivo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, no lugar do original.
+- No jogo vai só `LIB\ED4OP1.ovl` (`tools/legenda_filme.py`), desenhado por cima do original; o vídeo refeito serve de comparação.
 - Visto no jogo com o mod: o arquivo regravado toca inteiro e o inglês aparece no lugar certo.
 - Arquivo: MPEG-1 (programa), 544x320, 30 quadros/s (o cabeçalho diz 60), 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
 - Regravação: `-c:v mpeg1video -q:v 2 -qmin 1 -c:a copy`. Não é sem perda; a olho não foi comparado em movimento.

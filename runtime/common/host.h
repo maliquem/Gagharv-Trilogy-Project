@@ -33,6 +33,8 @@ struct Game {
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
     bool smooth = false;           // it asks smooth_motion() and moves that way: the menu then offers it
+    // Of a DirectSound buffer the game makes (DSBCAPS_*, bytes): music, or an effect. Null: the menu does not offer the volumes.
+    bool (*music)(DWORD flags, DWORD bytes) = nullptr;
     // Takes the windows and the pointer out of the 640x480 frame being shown, and tells what part of it is then worth a photo: the key
     // "photo_clean" of actions.h. False: it cannot now.
     bool (*without_interface)(uint32_t* bgra, RECT& part) = nullptr;
@@ -61,6 +63,7 @@ Quick quick_asked();
 void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
 bool smooth_motion();
+void skip_frame(bool skip);            // the next one is not shown: another comes right after it
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game

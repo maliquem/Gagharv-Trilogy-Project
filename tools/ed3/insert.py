@@ -446,5 +446,6 @@ if __name__ == "__main__":
             texts.update(json.loads(p.read_text("utf-8")))
         insert(texts, sys.argv[2])
         imagens.grava(images, "ed3", sys.argv[2], [*(f"ED3_DT{k:02}.DAT" for k in range(22)), "Ed3_win.exe"])
+        images.faixas(sys.argv[2])
     else:
         sys.exit(__doc__)

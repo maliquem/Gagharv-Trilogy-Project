@@ -5,6 +5,7 @@
 #include "code_patch.h"
 #include "hd_text.h"
 #include "host.h"
+#include "labels.h"
 #include "layers.h"
 
 #include <algorithm>
@@ -73,7 +74,8 @@ void __fastcall draw_letter(Font* font, void*, const Locked* to, int x, int y, i
     const int size = font->size, step = code > 255 ? size : size / 2, wide = std::max(step, 8); // the shadow of a narrow one may fall in the next place
     POINT corner;
     if (!corner_of(*to, corner) || x < 0 || y < 0 || x + wide > to->w || y + size > to->h) return draw();
-    const wchar_t c = letter_of(code);
+    constexpr wchar_t kHyphen = 0x2010;                  // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
+    const wchar_t c = code == '-' && hd::has_letter(kHyphen) ? kHyphen : letter_of(code);
     if (!hd::has_letter(c)) {
         hd::forget(x + corner.x, y + corner.y, step, size);
         return draw();
@@ -170,6 +172,52 @@ template <bool kSaid> void __fastcall start_speech(Speech* box, void*, const uin
     fn<void(__thiscall*)(Speech*, const uint8_t*)>(kSpeech)(box, text);
 }
 
+// A change of screen: each step mixes a copy of the old picture with one of the new, or makes one of them darker or lighter.
+constexpr uint32_t kMix = 0x4320C0, kMixCall = 0x431FAD, kShade = 0x45F9C0, kShadeCalls[] = {0x4315F4, 0x4317C2, 0x432553};
+
+// parts: how much of the new one there is at each corner, of 256.
+void __cdecl draw_mix(const Locked* from, const Locked* to, const RECT* a, const int* parts, const RECT* b, const RECT* clip, bool mix, bool blur) {
+    fn<void(__cdecl*)(const Locked*, const Locked*, const RECT*, const int*, const RECT*, const RECT*, bool, bool)>(kMix)(from, to, a, parts, b, clip, mix, blur);
+    const RECT& view = var<RECT>(0x4DC570);
+    if (std::count(parts, parts + 4, parts[0]) == 4 && from->w == view.right - view.left && from->h == view.bottom - view.top)
+        hd::change(on_screen(from->points, from->pitch, view.left, view.top), on_screen(to->points, to->pitch, view.left, view.top), view, std::clamp(parts[0], 0, 256), 0);
+}
+
+void __fastcall draw_shaded(const Image* image, void*, const Locked* to, int x, int y) {
+    fn<void(__thiscall*)(const Image*, const Locked*, int, int)>(kShade)(image, to, x, y);
+    const RECT place{x, y, x + image->w, y + image->h};
+    const int light = (image->color & 31) << 3 | (image->color & 31) >> 2;
+    if ((image->way == 1 || image->way == 2) && x >= 0 && y >= 0 && place.right <= 640 && place.bottom <= 480) hd::change(on_screen(image->points, image->w, x, y), {}, place, 0, image->way == 1 ? light : -light);
+}
+
+// Places counted for the short words of Japanese.
+constexpr uint32_t kQuantity = 0x429946, kQuantityBox = 0x429C44; // the text before the numbers of a sale; the first box around one of them
+constexpr uint32_t kStatNames = 0x4DB46C, kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4, kStatPlace = 0x416EC5; // "Attack 30 > 45", in two columns, with letters of 6
+constexpr uint32_t kPrice = 0x4DA7E4;                    // "%6dROSE"
+constexpr char kNearer[] = "%s %3d  \x03%c%3d\x01";    // a space less than in the game: the two columns fit in the window
+
+void write_byte(uint32_t addr, size_t value, size_t most = 127) {
+    DWORD old = 0;
+    if (value > most || !VirtualProtect(at(addr), 1, PAGE_EXECUTE_READWRITE, &old)) return;
+    *at(addr) = static_cast<uint8_t>(value);
+    VirtualProtect(at(addr), 1, old, &old);
+}
+
+void make_room() {
+    write_byte(kQuantityBox + 3, std::strlen(var<const char*>(kQuantity + 1)) * 8 + 4);
+    const size_t name = std::strlen(*var<const char*[8]>(kStatNames));
+    if (name <= 4) return;                               // the Japanese ones
+    write_byte(kPrice + 5, 'Z');                         // "ROZE", as in the rest of the text
+    static const char* const nearer = kNearer;
+    DWORD old = 0;
+    if (!VirtualProtect(at(kStatChange + 1), 4, PAGE_EXECUTE_READWRITE, &old)) return;
+    std::memcpy(at(kStatChange + 1), &nearer, 4);
+    VirtualProtect(at(kStatChange + 1), 4, old, &old);
+    write_byte(kStatArrow + 2, (name + 4) * 6 - 4);
+    write_byte(kStatColumn + 2, (name + 10) * 6);
+    write_byte(kStatPlace + 2, (name * 2 + 19) * 6, 255); // its width, for the game to wipe all of it
+}
+
 } // namespace
 
 bool text_matches() {
@@ -177,11 +225,14 @@ bool text_matches() {
     for (const auto& t : kWholes) if (!is_call(t.call, kWhole)) return false;
     for (const auto& t : kSpeeches) if (!is_call(t.call, kSpeech)) return false;
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
-    return is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
+    for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
+    return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kPrice, {'%', '6', 'd', 'R', 'O', 'S', 'E', 0}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) &&
+           has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(kStatPlace, {0x81, 0xC1, 0xB4, 0x00, 0x00, 0x00}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
            has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }
 
 void watch_text() {
+    make_room();
     for (const auto& t : kPlains) {
         if (t.align == Align::Center) patch_call(t.call, draw_plain<Align::Center>);
         else patch_call(t.call, draw_plain<Align::Columns>);
@@ -195,6 +246,8 @@ void watch_text() {
         if (t.said) patch_call(t.call, start_speech<true>);
         else patch_call(t.call, start_speech<false>);
     }
+    for (const uint32_t call : kShadeCalls) patch_call(call, draw_shaded);
+    patch_call(kMixCall, draw_mix);
     patch_call(kWholeStep, step);
     patch_call(kPenLetter, draw_letter);
     patch_call(kSpoken, draw_spoken);

@@ -23,7 +23,7 @@ VERSOES = [("A: Palatino", "palabi.ttf", 0, 0, 1),
 JOGOS = {
     "ed3": (["The White", "Witch"], [
         ("DT13_0641", (90, 6, 550, 191), lambda a: (a[..., 2] - a[..., 0] > 40) & (a[..., 2] > 150), "branco", 0, dict(liso=True)),
-        ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, ("DT13_0325",), 3),
+        ("DT13_0355", (14, 8, 364, 162), lambda a: a.min(-1) > 205, ("DT13_0275", 128, 104), 3),
         ("DT13_1093", (0, 0, 352, 149), lambda a: a.min(-1) > 236, ("DT13_1055", 136, 6), 3)]),
     "ed4": (["A Tear of", "Vermilion"], [
         ("SYSTEM_0004", (30, 24, 300, 122), lambda a: (a[..., 0] > 140) & (a[..., 2] < 90), "preto", 2,
@@ -246,13 +246,35 @@ def anima(jogo, nomes, k, versao):
         forca = float(np.clip(((quadro(jogo, n) - bg)[m] * cheio).sum() / (cheio ** 2).sum(), 0, 1))
         cam = Image.fromarray(np.uint8(np.clip(novo - bg + 255, 0, 510) / 2 + .5))
         cam = cam.filter(ImageFilter.GaussianBlur((1 - forca) * 3))
-        yield n, np.uint8(np.clip(bg + (np.asarray(cam, np.float32) * 2 - 255) * forca, 0, 255) + .5)
+        yield n, np.uint8(np.clip(bg + (np.asarray(cam, np.float32) * 2 - 256) * forca, 0, 255) + .5)   # 256: sem logotipo dá 0 exato; 1 a mais sai da cor preta da paleta
 
 
-def grava(versao):
+def brilho(novo):
+    """sc03_07.mmv: os riscos de luz e os anéis de cada quadro, repetidos sobre as letras inglesas."""
+    mod = desenha.modulo("ed5")
+    b = dict(mod.index((mod.GAME / "ED5_DT07.DAT").read_bytes()))["sc03_07.mmv"]
+    quadros = np.stack([np.asarray(f.convert("RGB"), np.float32) for f in mod.mmv(b)])
+    parado = np.median(quadros, 0)                       # o logotipo sem o que passa por ele
+    tinta = parado.max(-1) > 40
+    perto = dilata(tinta, 3)
+    sub = np.zeros(tinta.shape, bool)
+    sub[303:342, 150:470] = True
+    letra = np.clip((novo.max(-1, keepdims=True).astype(np.float32) - 8) / 60, 0, 1) * ~sub[..., None]
+    ys, xs = np.nonzero(tinta | (letra[..., 0] > 0))
+    r = np.s_[ys.min():ys.max() + 1, xs.min():xs.max() + 1]      # só o retângulo do logotipo: a tela toda é lenta demais
+    for i, q in enumerate(quadros):
+        luz = np.zeros_like(q)
+        luz[r] = espalha(np.where(tinta[..., None], q - parado, 0)[r], tinta[r])
+        out = novo + luz * letra
+        out = np.where(perto[..., None], out, np.maximum(out, q))     # anéis e triângulo, fora das letras
+        out[sub] = q[sub]
+        yield f"ED5_DT07_sc03_07_mmv_q{i:03}", np.uint8(np.clip(out, 0, 255) + .5)
+
+
+def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo):
     v = VERSOES["ABC".index(versao)]
     for jogo, (_, itens) in JOGOS.items():
-        pasta = ROOT / "work" / "tmp" / "desenha" / jogo
+        pasta = destino(jogo)
         pasta.mkdir(parents=True, exist_ok=True)
         saidas = {item[0]: aplica(jogo, k, v) for k, item in enumerate(itens)}
         if jogo == "ed3":
@@ -268,10 +290,7 @@ def grava(versao):
             dif = (saidas["ED5_DT09_0041"].astype(int) != quadro(jogo, "ED5_DT09_0041")).any(-1)
             tela[dif] = saidas["ED5_DT09_0041"][dif]
             saidas["ED5_DT09_0042"] = tela
-            filme = quadro(jogo, "ED5_DT07_sc03_07_mmv").copy()  # o brilho que corre no japonês não volta: logotipo parado
-            logo = saidas.pop("ED5_DT07_sc03_07_mmv_q000")
-            filme[:len(logo)] = filme[len(logo) + 4:] = logo
-            saidas["ED5_DT07_sc03_07_mmv"] = filme
+            saidas |= brilho(saidas.pop("ED5_DT07_sc03_07_mmv_q000"))
         for nome, x in saidas.items():
             Image.fromarray(x).save(pasta / f"{nome}.png")
         print(jogo, len(saidas), "imagens")
