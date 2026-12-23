@@ -105,6 +105,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Vale: batalha, fala e cena. Não vale: andar, menus, listas, escolhas, título, jogo de cartas e telas 4 e 8 (`may_hurry` em `quick.cpp`). Os créditos são cena (tela 3): com a tecla ligada, aceleram.
 - [0x6BB038] diz a tela: 0 título, 1 campo, 2 batalha, 3 cena, 4 e 8 final, 5 abertura, 6 cartas. [0x6BB03C]: 0x10 livre, 0x11 lista, 0x12 fala, 0xFF pergunta.
 - RB segurado, em 2x, numa fala: 2,00x; solto: 1,01x.
+- Cena presa à música (canto da Aria, capítulo 8): com 3x ligado a imagem acaba antes e a tela fica preta uns 40 s, até a música terminar; depois segue sozinha. Sem acelerar não acontece.
 - Medido pelo relógio do jogo: fala 3,00x; batalha 3,08x; parado, andando, menu, loja e sem Tab 1,00x.
 - Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável. Não ouvida.
 
