@@ -479,8 +479,26 @@ void save_shot() {
     write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
 }
 
+void show_film(const Film& f) {
+    constexpr int kMostW = 864;          // of a picture of the presenter
+    static const std::vector<uint32_t> ground(kMostW * kH, 0xFF000000);
+    static std::vector<uint32_t> picture;
+    const float aspect = std::clamp(g_presenter.aspect(), static_cast<float>(kW) / kH, static_cast<float>(kMostW) / kH);
+    const SIZE size = film_size(f.w, f.h, aspect);
+    const uint32_t light = static_cast<uint32_t>(std::lround(std::clamp(f.light, 0.0f, 1.0f) * 256));
+    picture.assign(static_cast<size_t>(size.cx) * size.cy, 0xFF000000);
+    for (int y = 0; y < f.h; ++y) {
+        const uint32_t* from = f.bgra + static_cast<size_t>(y) * f.w;
+        std::transform(from, from + f.w, &picture[static_cast<size_t>((size.cy - f.h) / 2 + y) * size.cx + (size.cx - f.w) / 2],
+                       [light](uint32_t c) { return 0xFF000000 | ((c & 0xFF00FF) * light >> 8 & 0xFF00FF) | ((c & 0x00FF00) * light >> 8 & 0x00FF00); });
+    }
+    g_presenter.set_layer(picture.data(), size.cx, size.cy, {0, 0, size.cx, size.cy});
+    g_presenter.submit(ground.data(), static_cast<int>(std::lround(kH * aspect)));
+}
+
 void show_frame(const uint32_t* bgra) {
     g_lastFrame.assign(bgra, bgra + kW * kH);
+    if (Film f; g_presenting && kGame.film && kGame.film(f)) return show_film(f);
     if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
         static uint8_t owner[kW * kH];
         static uint32_t scenery[kW * kH];

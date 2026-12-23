@@ -26,6 +26,25 @@ using namespace gag;
 
 constexpr size_t kKilledSize = 1 << 20;
 
+// A video keeps its shape in any window, and a small one keeps its size. The size of the layer may change between two videos.
+void check_films() {
+    const auto is = [](SIZE s, int w, int h) { return s.cx == w && s.cy == h; };
+    CHECK(is(film_size(544, 320, 1.7f), 544, 320) && is(film_size(544, 320, 1.8f), 576, 320));
+    CHECK(is(film_size(544, 320, 4 / 3.0f), 544, 408) && is(film_size(200, 200, 4 / 3.0f), 640, 480));
+    const Config c;
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1920, 1080));
+    const std::vector<uint32_t> ground(864 * 480, 0xFF000000);
+    for (const auto& [w, h] : {std::pair{640, 480}, std::pair{569, 320}}) {
+        const std::vector<uint32_t> white(static_cast<size_t>(w) * h, 0xFFFFFFFF);
+        std::vector<uint8_t> out;
+        int outW = 0, outH = 0;
+        p.set_layer(white.data(), w, h, {0, 0, w, h});
+        p.submit(ground.data(), 853);
+        CHECK(p.capture(out, outW, outH) && out[(540 * 1920 + 960) * 4] == 255 && out[(1070 * 1920 + 1900) * 4] == 255);
+    }
+}
+
 // A made-up frame: scenery only with green, figures only with red and windows only with blue. A color out of its place is a leak.
 void check_filters() {
     constexpr int kW = 640, kH = 480;
@@ -316,5 +335,6 @@ int main(int argc, char** argv) {
     check_text_presence();
     CHECK(!parse_config("hd_text=0").hdText && parse_config("text_font=Constantia").textFont == "Constantia");
     check_filters();
+    check_films();
     std::puts("ok");
 }

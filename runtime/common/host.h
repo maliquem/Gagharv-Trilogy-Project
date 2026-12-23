@@ -11,6 +11,9 @@
 
 namespace gag {
 
+// A video, shown in the place of the 640x480 frame of the game: as large as the window allows, in its own shape. light: 0 is black.
+struct Film { const uint32_t* bgra = nullptr; int w = 0, h = 0; float light = 1; };
+
 struct Game {
     const char* discLabel;
     const char* discFile;          // a file of the disc that is not in the installed game
@@ -38,6 +41,7 @@ struct Game {
     // for them.
     std::wstring (*save_folder)() = nullptr;
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
+    bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
 };
 extern const Game kGame;
 
