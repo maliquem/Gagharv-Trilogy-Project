@@ -256,7 +256,7 @@ bool layers_match() {
            is_call(kEffectsCall, kEffects) && is_call(kNumbersCall, kNumbers) && is_call(kMarkCall, kMark) && has_bytes(kFieldMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x83, 0xEC, 0x28}) &&
            has_bytes(kBattleMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x81, 0xEC, 0xE8}) && has_bytes(kWindow, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x10, 0xA0}) &&
            has_bytes(kFieldFigures, {0xA1, 0xE0, 0xB5, 0x6B, 0x00}) && has_bytes(kBattleFigures, {0x8B, 0x0D, 0xBC, 0x6C, 0x6A, 0x00}) && has_bytes(kEffects, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00}) &&
-           has_bytes(kNumbers, {0xB9, 0x58, 0x0C, 0x4D, 0x00}) && has_bytes(kMark, {0xA0, 0xD0, 0x07, 0x4D, 0x00}) && has_bytes(0x423E44, {0, 0, 0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 0});
+           has_bytes(kNumbers, {0xB9, 0x58, 0x0C, 0x4D, 0x00}) && has_bytes(kMark, {0xA0, 0xD0, 0x07, 0x4D, 0x00}) && has_bytes(0x465C2F, {0x8B, 0x3D, 0x28, 0xB7, 0x6B, 0x00}) && has_bytes(0x465D86, {0xA1, 0x70, 0x65, 0x4D, 0x00}) && has_bytes(0x423E44, {0, 0, 0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 0});
 }
 
 Span window_span(int x, int y) {
@@ -278,10 +278,21 @@ void watch_layers() {
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
 }
 
+// The game keeps what is under its pointer for each of its two pictures (0x465C10); on screen is the one it is not working on.
+static void take_pointer_out(uint32_t* bgra) {
+    struct Saved { int drawn, w, h, skips[2], fromX, fromY, x, y, unused; };
+    const uint32_t side = var<uint32_t>(0x6BB728) ^ 1;
+    const uint8_t* const kept = var<uint8_t*>(0x4D6570);
+    if (side > 1 || !kept) return;
+    const Saved p = var<std::array<Saved, 2>>(0x609EEC)[side];
+    if (!p.drawn || p.x < 0 || p.y < 0 || p.w <= 0 || p.h <= 0 || p.x + p.w > kW || p.y + p.h > kH || p.fromX < 0 || p.fromY < 0 || p.fromX + p.w > 36 || p.fromY + p.h > 32) return;
+    for (int y = 0; y < p.h; ++y) for (int x = 0; x < p.w; ++x) bgra[(p.y + y) * kW + p.x + x] = g_frameColors[kept[((160 + side) * 32 + p.fromY + y) * 36 + p.fromX + x]];
+}
+
 bool without_interface(uint32_t* bgra, RECT& part) {
     const SurfacePoints front = surface_points(var<void*>(0x4D694C));
     if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
-    if (!frame_there(front.at, front.pitch)) return false; // a picture that fills the screen, or a scene with none of the map
+    if (!frame_there(front.at, front.pitch)) return take_pointer_out(bgra), true; // a picture that fills the screen, or a scene with none of the map
     part = kView;
     for (int y = 0; y < kViewH; ++y) for (int x = 0; x < kViewW; ++x) bgra[(y + kView.top) * kW + x + kView.left] = g_frameColors[g_map.whole[y][x]];
     return true;
