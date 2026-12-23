@@ -455,19 +455,21 @@ void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> tex
 
 void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty) {
     m_layerNew = true;
-    if (!m_gpu || dirty.right <= dirty.left) return;
+    const bool same = w == m_layerW && h == m_layerH;
+    m_layer = bgra;                                      // before anything fails: init() reads it, and the last one may be gone
+    m_layerW = w;
+    m_layerH = h;
+    if (!m_gpu) return;
     auto& g = *m_gpu;
     RECT part = dirty;
-    if (!g.layer || w != m_layerW || h != m_layerH) {
+    if (!g.layerView || !same) {
         g.layerView.Reset();
         g.layer.Reset();
         const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
         if (FAILED(g.device->CreateTexture2D(&td, nullptr, &g.layer)) || FAILED(g.device->CreateShaderResourceView(g.layer.Get(), nullptr, &g.layerView))) return;
         part = {0, 0, w, h};
     }
-    m_layer = bgra;
-    m_layerW = w;
-    m_layerH = h;
+    if (part.right <= part.left) return;
     const D3D11_BOX box{static_cast<UINT>(part.left), static_cast<UINT>(part.top), 0, static_cast<UINT>(part.right), static_cast<UINT>(part.bottom), 1};
     g.ctx->UpdateSubresource(g.layer.Get(), 0, &box, bgra + static_cast<size_t>(part.top) * w + part.left, static_cast<UINT>(w * 4), 0);
 }

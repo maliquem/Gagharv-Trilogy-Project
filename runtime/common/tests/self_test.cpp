@@ -74,6 +74,13 @@ void check_lost_card() {
     p.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
     p.submit(frame.data(), 640);
     CHECK(p.capture(after, w, h) && after == before);
+    Presenter late(c);                                   // the layer given while there is no card is there when it comes
+    late.set_layer(layer.data(), 1280, 960, {0, 0, 1280, 960});
+    CHECK(late.init(nullptr, 1280, 720));
+    late.set_menu(&menu, 500, 300, 200, 100);
+    late.set_layer(layer.data(), 1280, 960, {0, 0, 0, 0});
+    late.submit(frame.data(), 640);
+    CHECK(late.capture(after, w, h) && after == before);
 }
 
 #if __has_include("movie_words.h")
