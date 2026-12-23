@@ -664,7 +664,7 @@ c3_m205_02_026	...
 c3_m205_02_027	Take her away.
 c0_m149_01_001	Give up
 c0_m149_01_002	Keep playing
-c0_m149_01_003	{C15}Welcomey-welcome! I'm Kisara. Pleased to meetcha!
+c0_m149_01_003	{C15}Welcomey-welcome!{N}I'm Kisara.{N}{N}Pleased to{N}meetcha!
 c0_m149_01_004	Let's start
 c0_m149_01_005	Explain rules
 c0_m149_01_006	{CLR}Here's how it goes, 'kay? You flip over two cards, and if the numbers match, you get to keep 'em. When you get a match, you get to go again. You and Kisara take turns like that, and whoever's holding the most cards wins!

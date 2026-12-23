@@ -585,7 +585,7 @@ c0_m017_01_011	Once you're old, nothing scares you, does it?
 c0_m017_01_012	Same goes for you.
 c0_m017_01_013	Ah, I can't even be bothered to move the washing anymore.
 c0_m017_01_014	Oh, the poison's soaked right into my washing. What a thing to happen.
-c0_m018_06_001	{N}{C13}There are two books.{N}Which will you read?
+c0_m018_06_001	{N}{C13}There are two books.{N}{N}{N}Which{N}will{N}you{N}read?
 c0_m018_06_002	Fishing Journal
 c0_m018_06_003	Casting Dreams for a Lunker
 c0_m018_06_004	Don't read
@@ -604,7 +604,7 @@ c0_m018_06_016	Maybe I'll loll around for a bit.
 c0_m018_06_017	Fwaah. Now that was a good sleep.
 c0_m018_06_018	Mmm, I feel fresh as a daisy!
 c0_m018_06_019	Why do I always end up sleeping on my face? I've been that way ever since I was little.
-c0_m018_06_020	If you jump too far, mutter "Oh my" and press the F6 key. That might just sort it out.
+c0_m018_06_020	If you jump too far,{N}mutter "Oh my"{N}and press the F6 key.{N}That might{N}just sort{N}it out.
 c0_m018_06_021	Party Setup
 c0_m018_06_022	Events
 c0_m018_06_023	Events 2
