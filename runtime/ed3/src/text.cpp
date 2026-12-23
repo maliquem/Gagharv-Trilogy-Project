@@ -5,7 +5,11 @@
 #include "code_patch.h"
 #include "ddraw_com.h"
 #include "hd_text.h"
+#include "host.h"
 #include "layers.h"
+
+#include <cstddef>
+#include <utility>
 
 namespace gag {
 namespace {
@@ -20,7 +24,11 @@ struct Pen {                                             // the object that writ
     void* more;
     void* font;
     int size;                                            // of the Japanese letters: 0 is 16 points
+    int other[8];
+    uint16_t box;                                        // of what is said, 0x42CB70; 2: a name is over it
 };
+
+static_assert(offsetof(Pen, box) == 0x44);
 
 constexpr uint32_t kText = 0x429350;                     // a whole text, with its codes and numbers
 constexpr uint32_t kLetter = 0x429AF0, kLetterCalls[] = {0x429421, 0x4294A5}, kSpokenCall = 0x42CF46; // one letter: of a text; of what is said, which shows bit by bit
@@ -80,7 +88,43 @@ uint8_t* __fastcall draw_digit(Pen* pen, void*, uint8_t* to, int pitch, int digi
     return write(to, pitch, digit & 0xFF, 8, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kDigit)(pen, to, pitch, digit, color); });
 }
 
+// The letters of a text of the game, without its codes and small pictures.
+std::wstring plain(const uint8_t* p, bool one = false) {
+    std::wstring out;
+    for (; *p; ++p) {
+        if (*p == '|') while (p[1] && *p != 0xA2 && *p != 0xA3) ++p;
+        else if (*p >= 0x80 && *p != 0xA2 && *p != 0xA3 && p[1]) {
+            wchar_t c = 0;
+            MultiByteToWideChar(932, 0, reinterpret_cast<const char*>(p++), 2, &c, 1);
+            out += c == 0x3000 ? L' ' : c;
+        } else if (*p >= ' ' && *p < 0x7F) out += *p;
+        if (one) break;
+    }
+    return out;
+}
+
+bool g_named = false;                                    // the name was written, and what is said comes next
+std::wstring g_name;
+std::wstring g_inserted;                                 // a name or a number in the middle of what is said
+
+bool explains(const Pen* pen) { return pen == reinterpret_cast<const Pen*>(at(0x4B21F8 + 0x30)); } // the box of a list, 0x4290D4: what an item is, and nobody says it
+
+void remember(const Pen* pen, const uint8_t* to, int pitch, const uint8_t* text) {
+    static const uint8_t* last = nullptr;
+    static int lastX = 0, lastY = 0;
+    int x = 0, y = 0;
+    if (!on_surface(to, pitch, x, y) || explains(pen)) return;
+    if (!g_named && !(last && text > last && text - last < 64 && !std::memchr(last, 0, text - last))) said_by(pen->box & 2 ? g_name : L""); // another text
+    if (y != lastY || x < lastX) said(L" ");
+    g_named = false;
+    last = text;
+    lastX = x;
+    lastY = y;
+    said(std::exchange(g_inserted, L"") + (pen->kana == 2 && *text >= 0x7F ? L"" : plain(text, true)));
+}
+
 uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t** text) {
+    remember(pen, to, pitch, *text);
     std::wstring ahead;                                  // of this line; 0A to 1F only change the size or the color
     for (const uint8_t* p = *text + 1; *p >= 0x0A && *p < 0x7F && *p != '|'; ++p) if (*p >= ' ') ahead += *p;
     g_western = false;
@@ -110,6 +154,19 @@ template <Align kAlign> uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* 
     return end;
 }
 
+uint8_t* __fastcall draw_name(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int more) {
+    if (!explains(pen)) {
+        said_by(g_name = plain(text));
+        g_named = true;
+    }
+    return draw_text<Align::Flow>(pen, nullptr, to, pitch, text, more);
+}
+
+uint8_t* __fastcall draw_inserted(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int more) {
+    if (!explains(pen)) g_inserted += plain(text);
+    return draw_text<Align::Flow>(pen, nullptr, to, pitch, text, more);
+}
+
 } // namespace
 
 bool text_matches() {
@@ -125,6 +182,8 @@ void watch_text() {
         else if (t.align == Align::Center) patch_call(t.call, draw_text<Align::Center>);
         else patch_call(t.call, draw_text<Align::Columns>);
     }
+    for (const uint32_t call : {0x42D0A0u, 0x42D185u}) patch_call(call, draw_name);
+    patch_call(0x42CE63, draw_inserted);
     for (const uint32_t call : kLetterCalls) patch_call(call, draw_letter);
     for (const uint32_t call : kDigitCalls) patch_call(call, draw_digit);
     patch_call(kNumberCall, draw_number);

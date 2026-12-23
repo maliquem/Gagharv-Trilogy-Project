@@ -534,8 +534,10 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             set_key(wp, lp, false);
             if (g_menu.is_open()) return 0;
             break;
-        case WM_CHAR:
         case WM_MOUSEWHEEL:
+            if (g_menu.is_open()) use_menu([&] { return g_menu.on_wheel(GET_WHEEL_DELTA_WPARAM(wp) > 0 ? -1 : 1); });
+            [[fallthrough]];
+        case WM_CHAR:
             if (g_menu.is_open()) return 0;
             break;
         case WM_MOUSEMOVE:
@@ -800,8 +802,17 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features(kGame.owners != nullptr, kGame.text != nullptr);
+    g_menu.set_features(kGame.owners != nullptr, kGame.text != nullptr, kGame.history);
     hook_imports(g_code);
+}
+
+void said_by(const std::wstring& who) {
+    const std::lock_guard lock(g_screen);
+    g_menu.said_by(who);
+}
+void said(const std::wstring& text) {
+    const std::lock_guard lock(g_screen);
+    g_menu.said(text);
 }
 
 Quick quick_asked() {

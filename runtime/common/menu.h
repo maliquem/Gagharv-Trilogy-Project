@@ -6,6 +6,7 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <deque>
 #include <string>
 #include <utility>
 #include <vector>
@@ -28,7 +29,7 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    void set_features(bool layers, bool text = false) { m_layers = layers; m_text = text; layout(); } // what this game can do; the rest is not shown
+    void set_features(bool layers, bool text = false, bool history = false) { m_layers = layers; m_text = text; m_history = text && history; layout(); } // what this game can do; the rest is not shown
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift);
@@ -36,6 +37,10 @@ public:
     bool on_pad_button(PadButton b);
     bool on_mouse_move(int x, int y, bool leftDown);
     bool on_mouse_button(uint16_t vk, int x, int y);
+    bool on_wheel(int dir);                  // -1: up
+
+    void said_by(const std::wstring& who);
+    void said(const std::wstring& text);
 
     const std::vector<uint32_t>& render();   // BGRA, opaque text on a slightly transparent card
     const std::vector<uint32_t>& render_note(const std::wstring& s, SIZE& size); // one short line on a card of its own; the menu is closed
@@ -43,8 +48,9 @@ public:
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
-    enum Tab { General, Color, OldTv, Controls, Text, TabCount };
-    int tab_count() const { return TabCount - !m_text; }
+    enum Tab { General, Color, OldTv, Controls, Text, History, TabCount };
+    int tab_count() const { return m_history ? TabCount : m_text ? History : Text; }
+    void open_tab(int tab);
     int row_count() const;
     void layout();
     bool step(int row, int dir);
@@ -57,7 +63,7 @@ private:
     float* slider(int row, float& lo, float& hi) const;
 
     Config& m_cfg;
-    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false, m_text = false;
+    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false, m_text = false, m_history = false;
     int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
     int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
     float m_scale = 1;
@@ -68,6 +74,8 @@ private:
     struct Row { RECT all{}, less{}, more{}, track{}, slots[4]{}; };
     std::vector<Row> m_rows;
     int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
+    struct Speech { std::wstring who, text; };
+    std::deque<Speech> m_speeches;           // the newest last
     std::vector<uint32_t> m_pixels;
 };
 

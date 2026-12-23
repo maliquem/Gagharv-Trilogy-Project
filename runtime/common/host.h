@@ -6,6 +6,7 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <string>
 
 namespace gag {
 
@@ -22,8 +23,13 @@ struct Game {
     // Size and place of the large letters over the game's own; the face is the player's choice. The game tells hd_text.h each letter it
     // writes. Null: it does not, and the menu does not offer them.
     const hd::Look* text = nullptr;
+    bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
 };
 extern const Game kGame;
+
+// What the people of the game say, for the page "Dialogue" of the menu. said_by starts a speech (empty: nobody in particular), said goes on.
+void said_by(const std::wstring& who);
+void said(const std::wstring& text);
 
 // Quick save and quick load. A game has them when its actions.h has "quick_save" and "quick_load", and it calls quick_asked() wherever
 // both are safe: the answer is what the player has just asked for, once. Asked anywhere else, the player reads that it cannot be done now.

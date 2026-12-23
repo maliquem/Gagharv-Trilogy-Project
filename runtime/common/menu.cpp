@@ -16,7 +16,7 @@ using gag_common::utf8_to_wstring;
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
 
-constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text"};
+constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Dialogue"};
 constexpr const wchar_t* kGeneral[] = {
     L"Full screen (F11)",
     L"Window size",
@@ -27,6 +27,8 @@ constexpr const wchar_t* kGeneral[] = {
     L"Scenery filter",
     L"Interface filter",
 };
+constexpr int kNewest = 1 << 20;               // row of the page of what was said: as far down as it goes
+constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
 constexpr int kLayerRow = 6;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
 constexpr const wchar_t* kColor[] = {
@@ -124,13 +126,35 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 } // namespace
 
 int Menu::row_count() const {
+    if (m_tab == History) return 1;
     return m_tab == General ? (m_layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow) : m_tab == Color ? static_cast<int>(std::size(kColor)) : m_tab == OldTv ? static_cast<int>(std::size(kOldTv)) : m_tab == Text ? static_cast<int>(std::size(kText)) : kActionCount + 1;
 }
 
 void Menu::toggle() {
     m_open = !m_open;
     m_captureCol = -1;
+    if (m_tab == History) m_row = kNewest;
     layout();
+}
+
+void Menu::open_tab(int tab) {
+    m_tab = tab;
+    m_row = tab == History ? kNewest : 0;
+    m_col = 0;
+    layout();
+}
+
+void Menu::said_by(const std::wstring& who) {
+    if (!m_speeches.empty() && m_speeches.back().text.empty()) m_speeches.pop_back();
+    m_speeches.push_back({who, L""});
+    if (m_speeches.size() > kMaxSpeeches) m_speeches.pop_front();
+}
+
+void Menu::said(const std::wstring& text) {
+    if (m_speeches.empty()) said_by(L"");
+    if (m_speeches.back().text.size() > kLongSpeech && text == L" ") said_by(std::wstring(m_speeches.back().who)); // so that it always fits in the page
+    std::wstring& s = m_speeches.back().text;
+    for (const wchar_t c : text) if (c != L' ' || (!s.empty() && s.back() != L' ')) s += c;
 }
 
 void Menu::set_screen(int w, int h, int workW, int workH, int dpi) {
@@ -153,6 +177,7 @@ void Menu::layout() {
     m_close = box(kCardW - 24 - 34, 14, 34, 32);
     for (int t = 0; t < TabCount; ++t) m_tabs[t] = t < tab_count() ? box(24 + t * (m_text ? 122.0f : 142.0f), 60, m_text ? 114 : 134, 34) : RECT{};
     m_rows.assign(row_count(), {});
+    if (m_tab == History) return;
     for (int i = 0; i < row_count(); ++i) {
         Row& r = m_rows[i];
         if (m_tab == Controls) {
@@ -169,7 +194,7 @@ void Menu::layout() {
 }
 
 float* Menu::slider(int row, float& lo, float& hi) const {
-    if (m_tab == Controls) return nullptr;
+    if (m_tab == Controls || m_tab == History) return nullptr;
     const auto range = [&](float& v, float a, float b) { lo = a; hi = b; return &v; };
     if (m_tab == General) return row == 4 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 5 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
     if (m_tab == Text) return row == 1 ? range(m_cfg.textSize, 0.8f, 1.1f) : nullptr;
@@ -351,6 +376,7 @@ bool Menu::on_nav(PadNavEvent ev) {
         if (ev == PadNavEvent::Cancel) m_captureCol = -1;
         return false;
     }
+    if (m_tab == History && (ev == PadNavEvent::Up || ev == PadNavEvent::Down)) return on_wheel(ev == PadNavEvent::Up ? -1 : 1);
     const int rows = row_count();
     switch (ev) {
         case PadNavEvent::Up: m_row = (m_row + rows - 1) % rows; return false;
@@ -367,9 +393,7 @@ bool Menu::on_nav(PadNavEvent ev) {
         case PadNavEvent::Cancel: toggle(); return false;
         case PadNavEvent::PrevTab:
         case PadNavEvent::NextTab:
-            m_tab = (m_tab + (ev == PadNavEvent::NextTab ? 1 : tab_count() - 1)) % tab_count();
-            m_row = m_col = 0;
-            layout();
+            open_tab((m_tab + (ev == PadNavEvent::NextTab ? 1 : tab_count() - 1)) % tab_count());
             return false;
         default: return false;
     }
@@ -413,9 +437,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
     if (inside(m_close, x, y)) { toggle(); return false; }
     for (int t = 0; t < tab_count(); ++t) {
         if (!inside(m_tabs[t], x, y)) continue;
-        m_tab = t;
-        m_row = m_col = 0;
-        layout();
+        open_tab(t);
         return false;
     }
     for (int i = 0; i < row_count(); ++i) {
@@ -433,6 +455,11 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
         if (slider(i, lo, hi)) return x >= r.track.left - 8 && x < r.track.right + 8 && set_slider(i, x);
         return activate();
     }
+    return false;
+}
+
+bool Menu::on_wheel(int dir) {
+    if (m_tab == History) m_row = std::max(0, m_row + dir); // render() finds the other end
     return false;
 }
 
@@ -578,7 +605,39 @@ const std::vector<uint32_t>& Menu::render() {
             text(r, kColumns[c], small_, look.title, DT_CENTER);
         }
     }
-    for (int i = 0; i < row_count(); ++i) {
+    if (m_tab == History) {
+        const RECT page = row_box(24, 112, kCardW - 48, 480);
+        fill(page, look.rowBack);
+        const RECT inner{page.left + px(16), page.top + px(10), page.right - px(24), page.bottom - px(10)};
+        const auto paragraph = [&](const std::wstring& s, int top, UINT how) {
+            RECT r{inner.left, top, inner.right, inner.bottom};
+            return DrawTextW(dc, s.c_str(), -1, &r, DT_WORDBREAK | DT_NOPREFIX | how); // its height
+        };
+        SelectObject(dc, normal);
+        std::vector<int> heights;
+        for (const Speech& s : m_speeches) heights.push_back((s.who.empty() ? 0 : paragraph(s.who, 0, DT_CALCRECT)) + (s.text.empty() ? 0 : paragraph(s.text, 0, DT_CALCRECT)) + px(12));
+        int last = static_cast<int>(heights.size()), room = inner.bottom - inner.top + px(12); // the last one that can be the first of the page
+        while (last > 0 && heights[last - 1] <= room) room -= heights[--last];
+        m_row = std::min(m_row, last);
+        int y = inner.top;
+        for (size_t i = m_row; i < heights.size() && y + heights[i] - px(12) <= inner.bottom; ++i) {
+            const Speech& s = m_speeches[i];
+            int at = y;
+            SetTextColor(dc, look.title);
+            if (!s.who.empty()) at += paragraph(s.who, at, 0);
+            SetTextColor(dc, look.text);
+            paragraph(s.text, at, 0);
+            y += heights[i];
+        }
+        if (heights.empty()) text(page, L"Nothing has been said yet", normal, look.dim, DT_CENTER);
+        if (last > 0) {
+            const RECT track{page.right - px(12), inner.top, page.right - px(6), inner.bottom};
+            const int all = track.bottom - track.top, bar = std::max(px(24), all / (last + 1));
+            fill(track, look.field);
+            fill({track.left, track.top + (all - bar) * m_row / last, track.right, track.top + (all - bar) * m_row / last + bar}, look.bar);
+        }
+    }
+    for (int i = 0; i < row_count() && m_tab != History; ++i) {
         const Row& r = m_rows[i];
         const bool focus = i == m_row;
         const bool pictured = paste(focus ? look.rowChosen : i == row_count() - 1 && m_tab != General && look.button ? look.button : look.row, r.all); // the last one: back to the default
@@ -641,6 +700,7 @@ const std::vector<uint32_t>& Menu::render() {
         const std::wstring ok = m_sony ? L"Cross" : L"A", back = m_sony ? L"Circle" : L"B", clear = m_sony ? L"Square" : L"X";
         const std::wstring menu = m_sony ? L"Share + Options" : L"Back + Start", page = m_sony ? L"L1, R1" : L"LB, RB";
         if (m_tab == Controls) help = L"Enter / " + ok + L": change   \u2022   Delete / " + clear + L": leave empty   \u2022   " + (kLeftStickPoints ? L"Left" : L"Right") + L" stick: pointer   \u2022   " + menu + L": this menu";
+        else if (m_tab == History) help = L"Up, Down / wheel: earlier and later   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close";
         else help = L"Arrows: choose and change   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close   \u2022   Saved automatically";
     }
     text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 ? look.notice : look.dim, DT_CENTER);

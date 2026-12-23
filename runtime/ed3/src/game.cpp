@@ -23,6 +23,7 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
+    .history = true,
 };
 
 } // namespace gag
