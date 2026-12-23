@@ -6,9 +6,8 @@
 - Próximo passo: 1) juntar em `main`; 2) com fonte e imagens finais e os branches `ed4-camadas` e `ed5-camadas` juntados, compilar as DLLs e rodar `tools/pacote.py`; 3) rodar os testes; 4) ela testar uma cópia.
 
 ## Pendências de outras áreas
-- Pasta com letras fora da tabela do Windows (medido, Windows em português): o ed4 não abre com acento ("Failed to initialize DirectDraw"), e nenhum dos três abre com japonês. Pasta com espaço abre; ed3 e ed5 abrem com acento. Não foi medido se o jogo sem a DLL também falha.
-- Causa provável no ed4: `Japanese()` em `runtime/ed4/src/game.cpp` faz o jogo ler o caminho como japonês. Conserto possível: a DLL entregar o caminho curto (8.3). Até lá o instalador avisa (`Game.Opens`).
-- Segundo vídeo do ed4 (logotipo japonês do ED4OP2): fora do pacote até ela escolher a versão do logotipo. Ver "Vídeo do ed4".
+- Pasta com letras fora da tabela do Windows (medido, Windows em português): nenhum dos três abre com japonês, e o instalador avisa. Com espaço ou acento, os três abrem; o ed4, só com a DLL de 0a6ee2c e 0f1b3a2 em diante. Não foi medido se o jogo sem a DLL também falha.
+- Segundo vídeo do ed4 (logotipo do ED4OP2): entra sozinho no pacote quando ela escolher a versão. Ver "Vídeo do ed4".
 - `tools/junta.py ed5` com 1195 imagens leva 21 min (medido em 2026-12-23): `imagens.grava` refaz o arquivo inteiro a cada imagem. Passa do limite de 10 min da fila.
 - Manual: a lista de jogos de cada recurso (`@quick_save@` e afins em `installer/README.txt`) é lida de `runtime/<jogo>/src` ao empacotar. Recurso que nenhum jogo tem some do manual.
 - Hoje no manual: F5/F9, Text e Dialogue no III e IV; Tab, F12, F8 e Saves só no III. A página Sound do III entra ao juntar com `main` (`71c9ac8`), e o resto do IV e do V entra sozinho quando `ed4-camadas` e `ed5-camadas` forem juntados.
@@ -42,13 +41,13 @@
 - Administrador: o programa não pede. Se a pasta não deixa, avisa e nada muda.
 
 ## Vídeo do ed4
-- O pacote leva só `LIB\ED4OP1.ovl`: 0,82 MB, 126 KB comprimido. O filme fica o original da pessoa.
+- O pacote leva `LIB\ED4OP1.ovl`: 0,82 MB, 126 KB comprimido. O filme fica o original da pessoa.
+- Com logotipo escolhido, leva também `LIB\ED4OP2.ovl`: 6,6 MB, cerca de 0,98 MB comprimido.
 - A DLL desenha os dez textos sobre o filme durante a execução. Formato e conta: `runtime/ed4/src/movie_words.h` e seção 2.6 de `docs/modernizacao_ed4.md`.
 - Gerador: `python -X utf8 tools/legenda_filme.py SAIDA.ovl` (precisa de ffmpeg). `tools/pacote.py` roda sozinho, depois de `tools/junta.py`; com `--pronto`, usa o que estiver em `work/teste/ed4_saida/LIB/`.
-- Fonte, textos e lugares: os de `tools/desenha_filme.py`. Trocar a fonte lá e empacotar de novo basta.
+- Fonte e logotipo: `traducao/escolha.json`, gravado por `tools/imagens_finais.py`. Rodar esse e empacotar de novo basta. Textos e lugares: `tools/desenha_filme.py`.
 - Arquivo `.avi` em `work/teste/ed4_saida` nunca entra no pacote.
 - O `.ovl` guarda o tamanho do filme original (58,2 MB). Com outro filme no lugar, a DLL não desenha nada e anota no registro.
-- ED4OP2 (logotipo): o gerador faz com a letra da versão (`SAIDA.ovl B`): 2,41 MB, 229 KB comprimido. Depois da escolha dela, falta só chamar em `tools/pacote.py`.
 - Caminhos recusados: o filme inteiro em inglês dava 27,5 MB de diferença; guardar o fundo limpo quadro a quadro dava 22 MB (medido, 6 textos sobre pintura).
 
 ## Testes
@@ -59,7 +58,8 @@
 - Jogos abertos depois de instalados do ISO, escondidos e sem disco: ed4 título e falas em inglês; ed5 menu e falas em inglês; ed3 menu, narração e logotipo da abertura em inglês, sem chegar à primeira fala (a abertura passa de 6 min).
 - Fotos: `work/tmp/instalador/jogos_*.png`.
 - `janela` (parte de `tests/instalador.py`): os mesmos trabalhos pela janela escondida, sem clique.
-- Não testado: unidade de DVD real, Windows em outro idioma, usuário sem administrador, leitor de tela, clique de verdade nos botões e nas janelas de escolher pasta.
+- `cliques` (outra parte): o programa de verdade numa área de trabalho invisível, com cada botão apertado por mensagem: idioma, caixas, Pasta, ISO, Instalar, Conferir, Remover (Cancelar, Não, Sim) e fechar durante a instalação. Não usa o mouse nem o teclado. Código em `tests/instalador_cliques.py`.
+- Não testado: unidade de DVD real, Windows em outro idioma, usuário sem administrador, leitor de tela, mouse e teclado de verdade, botão DVD.
 
 ## Origem do código
 - `C:/src/The War on Genesis Project`, commit `ac282d4`, mais dois acertos de alinhamento e o teste de texto cortado da pasta de trabalho de 2026-12-23.

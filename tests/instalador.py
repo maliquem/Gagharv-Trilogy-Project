@@ -1,6 +1,6 @@
 """Testa o instalador de dist/ sobre cópias dos jogos, numa pasta com acento e espaço. Pela fila, depois de tools/pacote.py.
 
-python -X utf8 tests/instalador.py ed3|ed4|ed5 [parte ...]      partes: basico recusa quebra leitura disco janela; sem nome: todas
+python -X utf8 tests/instalador.py ed3|ed4|ed5 [parte ...]      partes: basico recusa quebra leitura disco janela cliques; sem nome: todas
 As cópias ficam em work/tmp/instalador/teste e são apagadas no fim; o que o instalador não troca é ligação física do original (até 9 GB novos).
 A pasta de saves da pessoa é outra, de mentira: nada toca em AppData.
 """
@@ -159,7 +159,7 @@ def basico(clean):
     assert all(k.read_bytes() == v for k, v in {**game_saves, **mod}.items())
     say("remove: idêntico ao original (tudo relido); saves, ajustes e foto ficaram")
     text = setup("/install")
-    assert "ainda pede o DVD" in text and ("não abre de uma pasta" in text) == (GAME == "ed4"), text        # a pasta do teste tem acento
+    assert "ainda pede o DVD" in text and "não abre de uma pasta" not in text, text        # a pasta do teste tem acento
     same({**installed(clean), **kept, **installed(clean), "gagharv_runtime.ini": pacote.sha(b"ajuste"), "gagharv_options.ini": pacote.sha(b"opcao")}, "sem disco", ours=True)
     setup("/remove", "/purge")
     same(kept, "removido com /purge")
@@ -350,6 +350,81 @@ def janela(clean):
     say("pela janela: instala com o ISO, confere, acusa o arquivo mudado e remove")
 
 
+def cliques(clean):
+    """O programa de verdade, numa área de trabalho que ninguém vê: cada botão apertado por mensagem, sem mouse nem teclado."""
+    from instalador_cliques import Janela
+    mod = {DIR / "gagharv_runtime.ini": b"ajuste", **{MINE / n: b"auto" for n in MODSAVES.split("|")}}
+    mine = {MINE / n: b"save " + n.encode() for n in ("ED3SD000.DAT", "000.sav", "ED5SD000.DAT")}
+    put(mine)
+    (USER / "Desktop").mkdir(parents=True, exist_ok=True)      # sem ela o Windows não abre a janela de pastas
+    with Janela(SETUP, "/lang", "pt", env=env()) as w:
+        assert w.titulo() == "Gagharv Trilogy - versão em inglês", w.titulo()
+        w.aperta("English")
+        assert w.titulo() == "Gagharv Trilogy - English version" and w.botao("Install / Update") and w.botao("Remove")
+        w.aperta("Português")
+        assert w.botao("Instalar / Atualizar")
+        for title in w.jogos():                          # a pessoa pode ter o jogo instalado: aqui, só a cópia do teste
+            if w.marcado(title):
+                w.marca(title)
+        assert not any(map(w.marcado, w.jogos())) and not any(w.ativo(x) for x in ("Instalar / Atualizar", "Conferir", "Remover"))
+        w.marca(TITLE)
+        assert w.marcado(TITLE)
+        w.marca(TITLE)
+        assert not w.marcado(TITLE)
+        say(f"cliques: idioma, ida e volta; caixas de {len(w.jogos())} jogo(s); sem marca, os três botões ficam apagados")
+
+        w.pasta(TITLE, DIR, False)
+        assert not w.marcado(TITLE) and w.campo(TITLE, 0) != str(DIR)
+        strange = BASE / "日本"
+        strange.mkdir(exist_ok=True)
+        w.pasta(TITLE, strange)
+        assert "não abre de uma pasta" in w.disse(TITLE), w.disse(TITLE)
+        w.pasta(TITLE, DIR)
+        assert "não abre de uma pasta" not in w.disse(TITLE), w.disse(TITLE)
+        assert w.campo(TITLE, 0) == str(DIR) and w.marcado(TITLE) and "Jogo original" in w.disse(TITLE), w.disse(TITLE)
+        w.iso(TITLE, ISO, False)
+        w.iso(TITLE, ISO)
+        assert w.campo(TITLE, 1) == str(ISO) and w.ativo("Instalar / Atualizar") and not w.ativo("Remover"), w.campo(TITLE, 1)
+        say("cliques: Pasta e ISO, com OK e com Cancelar; pasta em japonês avisa que o jogo não abre, com acento não")
+
+        def faz(button, answer=None):
+            assert [t for t in w.jogos() if w.marcado(t)] == [TITLE] and w.campo(TITLE, 0) == str(DIR)
+            w.aperta(button, answer is not None)
+            if answer:
+                w.responde(answer)
+                time.sleep(1)                            # o trabalho começa depois que a pergunta fecha
+            w.espera(lambda: w.ativo("English"), 300)
+            return w.disse(TITLE)
+        w.aperta("Instalar / Atualizar")
+        w.espera(lambda: "Copiando" in w.fase() or "Preparando" in w.fase(), 120)
+        assert not w.ativo("English") and not w.ativo("Instalar / Atualizar")
+        w.fecha()
+        w.espera(lambda: w.ativo("English"), 300)
+        assert "Não foi instalado" in w.disse(TITLE) and "Você pediu para parar" in w.disse(TITLE), w.disse(TITLE)
+        same(clean, "fechado durante a instalação")
+        say("cliques: fechar durante a instalação para, desfaz e deixa a janela aberta com o aviso")
+
+        assert "está instalada" in faz("Instalar / Atualizar"), w.disse(TITLE)
+        same(installed(clean, True), "pelos cliques", ours=True)
+        assert "Tudo certo" in faz("Conferir")
+        put(mod)
+        faz("Remover", "cancelar")
+        assert w.ativo("Remover")
+        assert all(k.exists() for k in mod) and (DIR / "gagharv_patch").exists()
+        assert "como era antes" in faz("Remover", "nao"), w.disse(TITLE)
+        same({**clean, "gagharv_runtime.ini": pacote.sha(b"ajuste")}, "removido sem apagar")
+        assert all(k.read_bytes() == v for k, v in {**mod, **mine}.items())
+        assert "está instalada" in faz("Instalar / Atualizar")
+        assert "como era antes" in faz("Remover", "sim")
+        same(clean, "removido apagando", fresh=True)
+        assert not any(k.exists() for k in mod) and all(k.read_bytes() == v for k, v in mine.items())
+        assert not w.ativo("Remover")
+        say("cliques: Instalar, Conferir e Remover; Cancelar não faz nada, Não guarda os saves do mod, Sim apaga; os saves do jogo ficam nos dois")
+        w.fecha()
+        assert w.saiu(20) == 0
+        say("cliques: fechar parado sai com código 0")
+
+
 def copy_game(where):
     """O que o instalador troca é cópia; o resto, ligação física, que não ocupa espaço."""
     changed = {x[1].replace("\\", "/") for x in LINES if x[0] == "F"}
@@ -364,7 +439,7 @@ def copy_game(where):
 
 if __name__ == "__main__":
     START = time.time()
-    parts = sys.argv[2:] or ["basico", "recusa", "quebra", "leitura", "disco", "janela"]
+    parts = sys.argv[2:] or ["basico", "recusa", "quebra", "leitura", "disco", "janela", "cliques"]
     print(GAME, " ".join(parts), flush=True)
     assert not BASE.exists(), f"sobrou {BASE}: apagar antes"
     try:

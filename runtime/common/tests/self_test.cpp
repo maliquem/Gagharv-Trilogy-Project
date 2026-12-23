@@ -82,11 +82,12 @@ void check_movie_words() {
     constexpr uint32_t kGround = 0x204060, kOld = 0xFFFFFF;
     std::vector<uint8_t> file;
     const auto put = [&](const auto& v) { file.insert(file.end(), reinterpret_cast<const uint8_t*>(&v), reinterpret_cast<const uint8_t*>(&v) + sizeof(v)); };
-    const auto make = [&](MovieWords::Head head, MovieWords::Text t) {
+    const auto make = [&](MovieWords::Head head, MovieWords::Text t, const std::vector<uint8_t>& grounds = {}) {
         file.clear();
         put(head), put(t);
         const size_t n = static_cast<size_t>(t.w) * t.h;
         file.resize(file.size() + n, 1);                 // all of it is a hole
+        file.insert(file.end(), grounds.begin(), grounds.end());
         std::vector<uint8_t> cover(n * t.channels), ink(n * t.channels);
         cover[0] = 255, ink[0] = 200;
         file.insert(file.end(), cover.begin(), cover.end());
@@ -123,6 +124,19 @@ void check_movie_words() {
     CHECK(refused([](auto&, auto& t) { t.y = 65535; }) && refused([](auto&, auto& t) { t.last = 10; }) && refused([](auto&, auto& t) { t.channels = 2; }));
     CHECK(!refused([](auto&, auto& t) { t.channels = 3; }) && drawn(14)[2 * kW + 11] == (200u << 16 | (kGround & 0xFFFF)));
     CHECK(!refused([](auto&, auto& t) { t = {10, 20, 0, 0, 0, 0, kW, kH, 1, 0}; }) && drawn(10)[7 * kW + 15] == kOld); // a hole with nothing around
+
+    // grounds of the file: 3 x 3 points for a hole of 5 x 6 with a step of 4, two pictures
+    const MovieWords::Text moving{10, 12, 0, 0, 11, 2, 5, 6, 1, 4};
+    std::vector<uint8_t> grounds(2 * 27, 40);
+    std::fill_n(grounds.begin() + 27, 27, 80);
+    grounds[27 + 3] = 160;                               // the second point of the first row, red, in the second picture
+    make(head, moving, grounds);
+    CHECK(words.load(file, 1000, kW, kH) && drawn(10)[7 * kW + 15] == 0x282828 && drawn(11)[7 * kW + 14] == 0x505050);
+    CHECK(drawn(11)[2 * kW + 15] == 0xA05050 && drawn(11)[2 * kW + 13] == 0x785050 && drawn(11)[4 * kW + 13] == 0x645050);
+    file.pop_back();
+    CHECK(!words.load(file, 1000, kW, kH));
+    make(head, {0, 65535, 0, 0, 0, 0, kW, kH, 1, 1}, grounds);
+    CHECK(!words.load(file, 1000, kW, kH));
 }
 #endif
 

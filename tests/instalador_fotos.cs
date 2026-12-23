@@ -91,6 +91,7 @@ static class Shots
             b.Save(to);
         }
         string name = Path.GetFileName(to);
+        if (TextRenderer.MeasureText(w.Text, SystemFonts.CaptionFont).Width > w.Width - 200 * scale) Console.WriteLine("corta: " + name + ": " + w.Text);      // ícone e três botões
         foreach (Control c in w.Controls)
         {
             if (c.Right > w.ClientSize.Width || c.Bottom > w.ClientSize.Height) Console.WriteLine("fora: " + name + ": " + c.Text);

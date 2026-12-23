@@ -68,8 +68,8 @@ PROBLEMAS COMUNS
   botão direito e escolha "Executar como administrador".
 - "O arquivo não é o original": outra modificação mexeu nele. Ponha o arquivo original de volta, ou instale o jogo de novo.
 - O jogo pede o DVD: abra o instalador de novo e escolha o arquivo ISO ou o DVD.
-- O jogo fecha assim que abre: veja os nomes das pastas onde ele está. O IV não abre se eles têm acento, e nenhum dos três abre se têm
-  letras que o seu Windows não usa, como as japonesas. Leve a pasta do jogo para um lugar simples, como C:\Jogos. Tudo vai junto, e não
+- O jogo fecha assim que abre: veja os nomes das pastas onde ele está. Nenhum dos três abre se eles têm letras que o seu
+  Windows não usa, como as japonesas. Leve a pasta do jogo para um lugar simples, como C:\Jogos. Tudo vai junto, e não
   é preciso instalar de novo.
 - Algo errado na imagem ou nas teclas: feche o jogo e apague gagharv_runtime.ini da pasta do jogo.
 - O jogo fechou sozinho: gagharv_runtime.log, na pasta do jogo, diz o que aconteceu.
