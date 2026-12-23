@@ -1,0 +1,165 @@
+// Tells hd_text.h each letter the game writes: which one, where, and what kind of text it is part of. Only the letters of its own 8x16
+// font and of the 8x8 one, and the wide A to Z and 0 to 9 of texts that have no Japanese. The Japanese ones, from a font of Windows, stay as they are.
+#include "text.h"
+
+#include "code_patch.h"
+#include "ddraw_com.h"
+#include "hd_text.h"
+#include "layers.h"
+#include "pointers.h"
+
+#include <algorithm>
+#include <cstddef>
+#include <cstdlib>
+#include <cstring>
+#include <string>
+#include <string_view>
+
+namespace gag {
+namespace {
+
+using hd::Align;
+
+enum Kana { kHiragana, kKatakana, kRaw, kSmall };        // what a byte is: a letter of half a width; one of the 8x16 font; one of 8x8
+
+struct Pen {                                             // the object that writes, 0x456530
+    const void* calls;
+    int shade, color;                                    // the color of a letter is the sum
+    int kana;
+    int other[6];
+    int size;                                            // of the letters: 0 is 16 points
+};
+static_assert(offsetof(Pen, size) == 0x28);
+
+constexpr uint32_t kText = 0x456B20, kTextEntries[] = {0x4AD92C, 0x4AD934}, kTextCalls[] = {0x4968EB, 0x496962, 0x497A2A}; // a whole text, with its codes and numbers; two classes keep it
+constexpr uint32_t kJapanese = 0x456570, kFading = 0x457570; // one Japanese letter; the same, bit by bit. Each after its kTextEntries
+constexpr uint32_t kLetter = 0x456810, kLetterCalls[] = {0x456CA8, 0x456D07, 0x456D66, 0x456DC9, 0x456E2D, 0x456E8A, 0x456EBC, 0x456F78, 0x456FEC, 0x45725B, 0x4572C1};
+constexpr uint32_t kOne = 0x4571A0, kSpokenCall = 0x46781E; // the next letter of a text; of what is said, which shows bit by bit
+constexpr uint32_t kCaption = 0x4577D0, kCaptionCalls[] = {0x466E20, 0x466E84}; // a line that fades in
+
+constexpr uint32_t kNames[] = {0x467B42, 0x467CB7}, kInserts[] = {0x467675, 0x4676DC}; // where kText goes back to: who says it; a name or a number inside it
+
+constexpr int kRaise = 3;
+
+bool g_western = false;                                  // the text being written has no Japanese
+
+bool on_surface(const uint8_t* to, int pitch, int& x, int& y) {
+    const uint8_t* const surface = var<uint8_t*>(0x6BB76C); // the one it has open
+    const ptrdiff_t at = to - surface;
+    if (!surface || map_alone() || var<void*>(0x6BB764) != var<void*>(0x4D6950) || pitch != var<int>(0x6BB708) || pitch < 640 || at < 0 || at >= pitch * 480) return false;
+    x = static_cast<int>(at % pitch);
+    y = static_cast<int>(at / pitch);
+    return true;
+}
+
+Span span(const uint8_t* to, int pitch, int& x) {
+    int y = 0;
+    return on_surface(to, pitch, x, y) ? window_span(x, y) : Span{};
+}
+
+bool pairs(uint8_t c) { return (c >= 0x80 && c < 0xA0) || c >= 0xE0; } // the first of the two bytes of a letter
+
+// The wide letters 0 to 9, A to Z and a to z, in the code of the game (Shift JIS).
+wchar_t narrow(const uint8_t* c) {
+    if (c[0] != 0x82 || c[1] < 0x4F || c[1] > 0x9A) return 0;
+    return c[1] <= 0x58 ? c[1] - 0x4F + L'0' : c[1] >= 0x60 && c[1] <= 0x79 ? c[1] - 0x60 + L'A' : c[1] >= 0x81 ? c[1] - 0x81 + L'a' : 0;
+}
+
+// up: rows over the ones the game draws in, for a letter of 8x8.
+template <typename Draw> uint8_t* write(uint8_t* to, int pitch, wchar_t c, int w, int up, Draw draw) {
+    constexpr int kH = 16;
+    int x = 0, y = 0;
+    uint8_t* const from = to - up * pitch;
+    if (!on_surface(from, pitch, x, y) || x + w > 640 || y + kH > 480) return draw();
+    if (c < L' ' || !hd::has_letter(c)) {
+        hd::forget(x, y, w, std::max(w, kH));
+        return draw();
+    }
+    uint8_t old[kH * 32];
+    for (int i = 0; i < kH; ++i) std::memcpy(old + i * w, from + i * pitch, w);
+    uint8_t* const end = draw();
+    bool same = c != L' ';
+    for (int i = 0; same && i < kH; ++i) same = !std::memcmp(old + i * w, from + i * pitch, w);
+    if (same) return end;                                // some windows of the battle are drawn twice: the letter told before is still there
+    hd::before({old - y * w - x, w, 1}, x, y, w, kH);
+    hd::after({var<uint8_t*>(0x6BB76C), pitch, 1}, c);
+    return end;
+}
+
+uint8_t* __fastcall draw_letter(Pen* pen, void*, uint8_t* to, int pitch, int c, int color) {
+    c &= 0xFF;
+    const bool small = pen->kana == kSmall;              // only the life of the enemies: as large as the rest, where it is
+    return write(to, pitch, c < 0x7F && (small || pen->size != 3) ? c : 0, 8, small ? kRaise : 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, int, int)>(kLetter)(pen, to, pitch, c, color); });
+}
+
+template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* c, int color) {
+    constexpr int kWidths[] = {16, 24, 32, 12};
+    return write(to, pitch, g_western && !pen->size ? narrow(c) : 0, kWidths[pen->size & 3], 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(Addr)(pen, to, pitch, c, color); });
+}
+
+void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
+    g_western = true;
+    for (const uint8_t* p = text; *p; ++p) {
+        if (*p == 0xA2 || *p == 0xA3 || *p < 0x80) continue;
+        g_western = g_western && pairs(*p) && (narrow(p) || *p == 0x81);
+        if (pairs(*p) && p[1]) ++p;
+    }
+    int x = 0;
+    const Span window = span(to, pitch, x);
+    // One line that starts with spaces and is in the middle of its window was put there.
+    const std::string_view line(reinterpret_cast<const char*>(text));
+    const int head = static_cast<int>(line.find_first_not_of(' ')), end = static_cast<int>(line.find_last_not_of(' ')) + 1;
+    if (align == Align::Columns && head > 0 && line.find("  ", head) >= static_cast<size_t>(end) && line.find('\1') == line.npos && std::abs(x * 2 + (head + end) * 8 - window.left - window.right) <= 16) align = Align::Center;
+    hd::begin(align, {}, static_cast<float>(window.right));
+}
+
+template <size_t N> bool has(const uint32_t (&all)[N], uint32_t one) { return std::find(all, all + N, one) != all + N; }
+
+uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text) {
+    const uint32_t from = static_cast<uint32_t>(static_cast<uint8_t*>(__builtin_return_address(0)) - at(0));
+    start(to, pitch, text, has(kNames, from) || has(kInserts, from) ? Align::Flow : Align::Columns);
+    uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*)>(kText)(pen, to, pitch, text);
+    hd::end();
+    return end;
+}
+
+uint8_t* __fastcall draw_caption(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int step) {
+    start(to, pitch, text, Align::Flow);
+    uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(kCaption)(pen, to, pitch, text, step);
+    hd::end();
+    return end;
+}
+
+uint8_t* __fastcall draw_spoken(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t** text) {
+    std::wstring ahead;                                  // of this line; 0A to 1F only change the size or the color
+    for (const uint8_t* p = *text + 1; *p >= 0x0A && *p != 0x0D && *p < 0x7F && *p != '|' && *p != '@'; ++p) if (*p >= ' ') ahead += *p;
+    g_western = false;
+    int x = 0;
+    hd::begin(Align::Flow, ahead, static_cast<float>(span(to, pitch, x).right));
+    uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t**)>(kOne)(pen, to, pitch, text);
+    hd::end();
+    return end;
+}
+
+} // namespace
+
+bool text_matches() {
+    for (const uint32_t entry : kTextEntries) if (var<uint32_t>(entry) != kText) return false;
+    for (const uint32_t call : kTextCalls) if (!is_call(call, kText)) return false;
+    for (const uint32_t call : kLetterCalls) if (!is_call(call, kLetter)) return false;
+    for (const uint32_t call : kCaptionCalls) if (!is_call(call, kCaption)) return false;
+    return var<uint32_t>(kTextEntries[0] + 4) == kJapanese && var<uint32_t>(kTextEntries[1] + 4) == kFading && is_call(kSpokenCall, kOne) && has_bytes(kNames[0] - 2, {0xFF, 0x12}) && has_bytes(kNames[1] - 2, {0xFF, 0x12}) && has_bytes(kInserts[0] - 2, {0xFF, 0x10}) && has_bytes(kInserts[1] - 2, {0xFF, 0x12}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56}) && has_bytes(kLetter, {0x55, 0x8B, 0xEC, 0x51, 0x8B, 0x51}) &&
+           has_bytes(kOne, {0x83, 0xEC, 0x08, 0x8B, 0x41, 0x0C}) && has_bytes(kCaption, {0x53, 0x56, 0x8B, 0xF1, 0x8B, 0x44}) && has_bytes(kJapanese, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x60}) && has_bytes(kFading, {0x83, 0xEC, 0x7C, 0x53, 0x55});
+}
+
+void watch_text() {
+    for (const uint32_t entry : kTextEntries) set_pointer(entry, draw_text);
+    set_pointer(kTextEntries[0] + 4, draw_japanese<kJapanese>);
+    set_pointer(kTextEntries[1] + 4, draw_japanese<kFading>);
+    for (const uint32_t call : kTextCalls) patch_call(call, draw_text);
+    for (const uint32_t call : kLetterCalls) patch_call(call, draw_letter);
+    for (const uint32_t call : kCaptionCalls) patch_call(call, draw_caption);
+    patch_call(kSpokenCall, draw_spoken);
+}
+
+} // namespace gag

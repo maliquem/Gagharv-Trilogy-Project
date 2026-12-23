@@ -4,6 +4,7 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "pointers.h"
 #include "presenter.h"
 
 #include <cstdlib>
@@ -173,16 +174,17 @@ void __fastcall draw_window(void* self, void*, uint8_t* to, int pitch, int acros
     const ptrdiff_t at = to - screen;
     Window w{0, 0, across * 8 + 32, down * 4 + 24, {}};
     if (pitch >= kW) w.x = static_cast<int>(at % pitch), w.y = static_cast<int>(at / pitch);
-    if (!wanted() || var<void*>(0x6BB764) != var<void*>(0x4D6950) || at < 0 || pitch < kW || w.x + w.w > kW || w.y + w.h > kH) return draw(self, to, pitch, across, down, unused, look);
+    if (var<void*>(0x6BB764) != var<void*>(0x4D6950) || at < 0 || pitch < kW || w.x + w.w > kW || w.y + w.h > kH) return draw(self, to, pitch, across, down, unused, look);
+    const bool look_under = wanted();
     static bool figure[kH][kW];
-    const std::vector<const Window*> under = windows_there(screen, pitch);
-    for (int y = w.y; y < w.y + w.h; ++y) for (int x = w.x; x < w.x + w.w; ++x) {
+    const std::vector<const Window*> under = look_under ? windows_there(screen, pitch) : std::vector<const Window*>{};
+    if (look_under) for (int y = w.y; y < w.y + w.h; ++y) for (int x = w.x; x < w.x + w.w; ++x) {
         const uint8_t c = screen[y * pitch + x];
         const bool covered = std::any_of(under.begin(), under.end(), [&](const Window* o) { return x >= o->x && x < o->x + o->w && y >= o->y && y < o->y + o->h; });
         figure[y][x] = covered ? c == g_through[y][x] : g_map.known && in_view(x, y) && (g_map.figure[y - kView.top][x - kView.left] || c != g_map.alone[y - kView.top][x - kView.left]);
     }
     draw(self, to, pitch, across, down, unused, look);
-    for (int y = w.y; y < w.y + w.h; ++y) for (int x = w.x; x < w.x + w.w; ++x) g_through[y][x] = figure[y][x] ? screen[y * pitch + x] : -1;
+    for (int y = w.y; y < w.y + w.h; ++y) for (int x = w.x; x < w.x + w.w; ++x) g_through[y][x] = look_under && figure[y][x] ? screen[y * pitch + x] : -1;
     for (int i = 0; i < 4; ++i) for (int line = 0; line < 12; ++line) std::memcpy(w.corners[i][line], corner(screen, pitch, w, i, line), 8);
     Window* same = std::find_if(std::begin(g_windows), std::end(g_windows) - 1, [&](const Window& o) { return o.x == w.x && o.y == w.y && o.w == w.w && o.h == w.h; });
     std::rotate(g_windows, same, same + 1);
@@ -225,12 +227,6 @@ void find(const uint8_t* screen, int pitch, uint8_t* owner) {
 // mov dword ptr [0x4D5298], map
 bool sets_map(uint32_t addr, uint32_t map) { return has_bytes(addr, {0xC7, 0x05, 0x98, 0x52, 0x4D, 0x00}) && var<uint32_t>(addr + 6) == map; }
 
-template <typename F> void set_pointer(uint32_t addr, F* to) {
-    const uint32_t old = var<uint32_t>(addr), p = reinterpret_cast<uint32_t>(to);
-    const auto byte = [](uint32_t v, int i) { return static_cast<uint8_t>(v >> i * 8); };
-    patch_bytes(addr, {byte(old, 0), byte(old, 1), byte(old, 2), byte(old, 3)}, {byte(p, 0), byte(p, 1), byte(p, 2), byte(p, 3)});
-}
-
 } // namespace
 
 bool layers_match() {
@@ -241,6 +237,13 @@ bool layers_match() {
            has_bytes(kFieldFigures, {0xA1, 0xE0, 0xB5, 0x6B, 0x00}) && has_bytes(kBattleFigures, {0x8B, 0x0D, 0xBC, 0x6C, 0x6A, 0x00}) && has_bytes(kEffects, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00}) &&
            has_bytes(kNumbers, {0xB9, 0x58, 0x0C, 0x4D, 0x00}) && has_bytes(kMark, {0xA0, 0xD0, 0x07, 0x4D, 0x00}) && has_bytes(0x423E44, {0, 0, 0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 0});
 }
+
+Span window_span(int x, int y) {
+    for (const Window& w : g_windows) if (x >= w.x && x < w.x + w.w && y >= w.y && y < w.y + w.h) return {w.x + 10, w.x + w.w - 10};
+    return {};
+}
+
+bool map_alone() { return g_alone; }
 
 void watch_layers() {
     set_pointer(kFieldSet + 6, draw_map<kFieldMap>);
