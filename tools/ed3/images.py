@@ -2,6 +2,7 @@
 Uso: python -X utf8 -I tools/ed3/images.py [PASTA] [--quadros]     --quadros: também os quadros da abertura
 """
 import io
+import csv
 import struct
 import sys
 from functools import lru_cache
@@ -63,14 +64,35 @@ def compose(mp, tiles, combos):
 
 GAME = F.GAME
 # quadros que aparecem e somem (abertura no DT13, narração do final no DT14): (pacote, primeiro, último, paleta). Exporta só com --quadros
-QUADROS = [(13, 202, 274, 5), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 8), (14, 15, 64, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
+QUADROS = [(13, 202, 274, 5), (13, 276, 299, 8), (13, 300, 324, 7), (13, 325, 355, 8), (13, 1057, 1092, 37), (14, 15, 64, 0), (14, 106, 175, 2), (14, 558, 593, 12)]
 NAMES = {f"DT{k:02}_{n:04}": (f"ED3_DT{k:02}.DAT", ("pic", n, p, k)) for k, n, p in PICS}
 LISTA = NAMES | {f"DT{k:02}_{a:04}_mapa": (f"ED3_DT{k:02}.DAT", ("mapa", a, b, c)) for k, a, b, c in CHAPTERS}
 LISTA |= {"DT15_0009": ("ED3_DT15.DAT", ("cru", 9, 10)), "falcom": ("falcom.bmp", ("bmp", None))}
 LISTA |= {f"DT21_{n:04}": ("ED3_DT21.DAT", ("bmp", n)) for n in range(3)}
 EXTRAS = {f"DT{k:02}_{n:04}": (f"ED3_DT{k:02}.DAT", ("pic", n, p, k)) for k, a, z, p in QUADROS for n in range(a, z + 1) if f"DT{k:02}_{n:04}" not in NAMES}
+# nomes dos mapas de capítulo: uma faixa de 16 pontos por nome, na ordem do TSV. A cor 31 (magenta) deixa ver o terreno.
+EXTRAS |= {f"DT{k:02}_{a:04}_nomes": (f"ED3_DT{k:02}.DAT", ("nomes", k)) for k, a, b, c in CHAPTERS}
 # shortcut: cinza, a paleta das peças dos mapas não foi achada; trocar quando for
 GRAY = np.repeat((np.maximum(np.arange(256) - 32, 0) * 5 % 256)[:, None], 3, 1).astype(np.uint8)
+
+
+def render(mp, tiles, combos):
+    """Como o jogo mostra: mapa inteiro, com a cor 31 transparente."""
+    cells = np.frombuffer(mp, "<u2").reshape(-1, 128) >> 6
+    t = np.frombuffer(tiles[:65536], np.uint8).reshape(256, 16, 16)
+    m = np.frombuffer(combos, np.uint8).reshape(-1, 16)
+    out = np.zeros((cells.shape[0] * 16, 2048), np.uint8)
+    for y, x in np.ndindex(cells.shape):
+        for n in pilha(cells, m, y, x):
+            o = out[y * 16:y * 16 + 16, x * 16:x * 16 + 16]
+            o[(t[n] > 0) & (t[n] != 31)] = t[n][(t[n] > 0) & (t[n] != 31)]
+    return out
+
+
+def pilha(cells, combos, y, x):
+    """Peças de uma célula do mapa, de baixo para cima."""
+    v = int(cells[y, x])
+    return [int(n) for n in ([v] if v < 256 else combos[(v - 256) % len(combos)][:12]) if n]
 
 
 def fontes(mp, tiles, combos):
@@ -111,11 +133,120 @@ def abre(data, key):
     return bytearray(d), 8 + np.arange(w * h).reshape(h, w), pal, close
 
 
+def paleta_nomes():
+    pal = GRAY.copy()
+    pal[31] = (255, 0, 255)
+    return pal
+
+
+@lru_cache(None)
+def caixas(k):
+    """[(coluna, linha, células, japonês, inglês)] dos nomes do mapa do capítulo k, nas células do mapa inteiro."""
+    a = next(c[1] for c in CHAPTERS if c[0] == k)
+    with (F.ROOT / "traducao" / "ed3" / "imagens.tsv").open(encoding="utf-8") as f:
+        linhas = [r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
+                  if r["tipo"] == "mapa" and r["imagem"].startswith(f"ED3_DT{k:02}.DAT {a:04}") and r["japonês"] != r["inglês"]]
+    out = []
+    for r in linhas:
+        x, y, w = int(r["x"]) + 1024, int(r["y"]) + 640, int(r["largura"])
+        assert x % 16 == y % 16 == w % 16 == 0, r
+        out.append((x // 16, y // 16, w // 16, r["japonês"], r["inglês"]))
+    return out
+
+
+def capitulo(data, k):
+    """-> (entradas, {a,b,c: bytes abertos}, células, combinações, peças)."""
+    a, b, c = next(t for t in CHAPTERS if t[0] == k)[1:]
+    es = imagens.entradas(data)
+    d = {n: F.lbdat.unpack(es[n])[0] for n in (a, b, c)}
+    return ((a, b, c), es, d, np.frombuffer(d[a], "<u2").reshape(-1, 128).copy(),
+            np.frombuffer(d[c], np.uint8).reshape(-1, 16).copy(), np.frombuffer(d[b][:65536], np.uint8).reshape(256, 16, 16).copy())
+
+
+def faixas_nomes(data, k):
+    _, _, _, mapa, cm, t = capitulo(data, k)
+    cells, nomes = mapa >> 6, caixas(k)
+    out = np.full((16 * len(nomes), 16 * max(n[2] for n in nomes)), 31, np.uint8)
+    for i, (x, y, w, _, _) in enumerate(nomes):
+        for j in range(w):
+            topo = t[pilha(cells, cm, y, x + j)[-1]]
+            if (topo == 31).any():                       # sem a cor 31 é o próprio terreno: não há letra na célula
+                out[16 * i:16 * i + 16, 16 * j:16 * j + 16] = topo
+    return out
+
+
+def poe_nomes(data, k, new, tudo):
+    """Grava as faixas dos nomes: cada célula ganha peça e combinação próprias (o japonês reparte as peças entre nomes,
+    como letras de uma fonte), e as cópias da célula fora do nome (rolo do pergaminho) vão junto."""
+    (a, b, c), es, d, mapa, cm, t = capitulo(data, k)
+    pal = paleta_nomes().astype(int)
+    old = faixas_nomes(data, k)
+    if (pal[old] == new).all() and not tudo:
+        return data
+    idx = np.where((pal[old] == new).all(-1), old, ((new[..., None, :].astype(int) - pal) ** 2).sum(-1).argmin(-1)).astype(np.uint8)
+    if (idx == old).all() and not tudo:
+        return data
+    cells = mapa >> 6
+    alvo = {}                                            # (linha, coluna) -> (terreno, peça velha, desenho novo)
+    for i, (x, y, w, _, _) in enumerate(caixas(k)):
+        for j in range(w):
+            s = pilha(cells, cm, y, x + j)
+            letra = (t[s[-1]] == 31).any()
+            alvo[y, x + j] = (tuple(s[:-1] if letra else s), s[-1] if letra else 0, idx[16 * i:16 * i + 16, 16 * j:16 * j + 16])
+    # o jogo só mostra este pedaço do mapa (o mesmo do PNG exportado); o resto do buffer é sobra com peças soltas
+    visto = [(y, x) for y in range(40, 80) for x in range(64, 128)]
+    pilhas = {q: pilha(cells, cm, *q) for q in visto}
+    glifos = {v[1] for v in alvo.values() if v[1]}
+    copias = [q for q in visto if q not in alvo and pilhas[q] and pilhas[q][-1] in glifos]
+    outras = {n for q in visto if q not in alvo and q not in copias for n in pilhas[q]}
+    outras |= {n for v in alvo.values() for n in v[0]}
+    # as peças de letra são do nome: recebem o desenho novo; as que nada visível usa completam a reserva
+    reserva = sorted(glifos - outras) + [n for n in range(1, 256) if n not in glifos and n not in outras and not any(n in v for v in pilhas.values())]
+    usados = set(cells.ravel().tolist())
+    livres = iter(256 + i for i in range(len(cm)) if not cm[i].any() and 256 + i not in usados)
+    pecas, combos, novo, peca_de = {}, {}, {}, {}
+
+    def poe_celula(p, s):
+        assert len(s) <= 12
+        if s not in combos:
+            combos[s] = next(livres)
+            cm[combos[s] - 256] = 0
+            cm[combos[s] - 256, :len(s)] = s
+        novo[p] = combos[s]
+    for p, (terreno, velha, desenho) in alvo.items():
+        chave = desenho.tobytes()                        # célula sem letra também leva peça (vazia): ver() lê sempre a de cima
+        if chave not in pecas:
+            assert reserva, (k, "faltam peças livres")
+            pecas[chave] = reserva.pop(0)
+            t[pecas[chave]] = desenho
+        peca_de[p] = (pecas[chave],)
+        poe_celula(p, terreno + peca_de[p])
+
+    def parecido(p, q):
+        dy, dx = p[0] - q[0], p[1] - q[1]
+        return sum(pilhas[q[0] + i, q[1] + j][:-1] == pilhas[q[0] + i + dy, q[1] + j + dx][:-1] for i in (-1, 0, 1) for j in range(-4, 5)
+                   if (q[0] + i + dy, q[1] + j + dx) in pilhas and (q[0] + i, q[1] + j) in pilhas)
+    for p in copias:
+        q = max((q for q, v in alvo.items() if v[1] == pilhas[p][-1]), key=lambda q: parecido(p, q))
+        poe_celula(p, tuple(pilhas[p][:-1]) + peca_de[q])
+    for p, v in novo.items():
+        mapa[p] = v << 6 | mapa[p] & 63
+    feito = {a: mapa.tobytes(), b: t.tobytes() + d[b][65536:], c: cm.tobytes()}
+    for n, x in feito.items():
+        e = F.lbdat.unpack(es[n])[1]
+        data = imagens.troca(data, n, F.lbdat.squeeze(x) + es[n][e:])
+    return data
+
+
 def ver(data, key):
+    if key[0] == "nomes":
+        return paleta_nomes()[faixas_nomes(data, key[1])]
     return imagens.cores(*abre(data, key)[:3])
 
 
 def poe(data, key, new, tudo):
+    if key[0] == "nomes":
+        return poe_nomes(data, key[1], new, tudo)
     buf, src, pal, close = abre(data, key)
     old = bytes(buf)
     name = next(n for n, (_, k) in (LISTA | EXTRAS).items() if k == key)
@@ -140,7 +271,7 @@ if __name__ == "__main__":
     dst.mkdir(parents=True, exist_ok=True)
     for k, n, p in PICS:
         picture(entry(k, n), palette(entry(k, p))).save(dst / f"DT{k:02}_{n:04}.png")
-    for name, (_, (_, n, p, k)) in EXTRAS.items() if quadros else ():
+    for name, (_, (_, n, p, k)) in [x for x in EXTRAS.items() if x[1][1][0] == "pic"] if quadros else ():
         picture(entry(k, n), palette(entry(k, p))).save(dst / f"{name}.png")
     for k, a, b, c in CHAPTERS:
         Image.fromarray(GRAY[compose(entry(k, a), entry(k, b), entry(k, c))]).crop((1024, 640, 2048, 1280)).save(dst / f"DT{k:02}_{a:04}_mapa.png")

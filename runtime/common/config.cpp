@@ -61,6 +61,7 @@ Config parse_config(const std::string& text) {
         else if (key == "text_size") c.textSize = number(v, c.textSize, 0.8f, 1.1f);
         else if (key == "fast_speed") c.fastSpeed = number(v, c.fastSpeed, 2, 3);
         else if (key == "fast_key") c.fastHold = choice(v, !c.fastHold, kFastKeys) == 0;
+        else if (key == "smooth_motion") c.smooth = number(v, c.smooth, 0, 1);
         else if (key == "autosave") c.autosave = number(v, c.autosave, 0, 1);
         else if (key == "disc_folder") c.discFolder = v;
         else if (key == "stick_deadzone") c.stickDeadzone = number(v, c.stickDeadzone, 0.04f, 0.44f);
@@ -91,7 +92,7 @@ std::string config_text(const Config& c) {
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
       << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
-      << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nautosave=" << c.autosave << "\n\n"
+      << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nautosave=" << c.autosave << "\n\n"
       << "[old_tv]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
       << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
       << "\ncrt_brightness=" << c.brightness << "\n\n[color]\ncolor_correction=" << c.color << "\ncolor_brightness=" << c.light

@@ -30,7 +30,7 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false; }; // what this game can do; the rest is not shown
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false; }; // what this game can do; the rest is not shown
     void set_features(const Features& f) { m_can = f; layout(); }
 
     void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first

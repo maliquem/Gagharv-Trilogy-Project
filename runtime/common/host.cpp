@@ -294,7 +294,8 @@ void move_pointer(int x, int y) {
     g_mouseY = std::clamp(y, 0, kH - 1);
 }
 
-// Tests: GAG_PAD names a file with the held buttons (XINPUT_GAMEPAD bits, hexadecimal) and the left stick (x y).
+// Tests: GAG_PAD names a file with the held buttons (XINPUT_GAMEPAD bits, hexadecimal), the left stick (x y) and, if it is one of Sony, a 1.
+int g_testSony = 0;
 DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
     char path[MAX_PATH] = {};
     unsigned buttons = 0;
@@ -302,7 +303,7 @@ DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
     GetEnvironmentVariableA("GAG_PAD", path, sizeof(path));
     FILE* f = slot == 0 ? std::fopen(path, "r") : nullptr;
     if (!f) return ERROR_DEVICE_NOT_CONNECTED;
-    const bool ok = std::fscanf(f, "%x %d %d", &buttons, &x, &y) >= 1;
+    const bool ok = std::fscanf(f, "%x %d %d %d", &buttons, &x, &y, &g_testSony) >= 1;
     std::fclose(f);
     state->gamepad.wButtons = static_cast<uint16_t>(buttons);
     state->gamepad.sThumbLX = static_cast<int16_t>(x);
@@ -330,7 +331,7 @@ void poll_pad() {
     g_pad.set_stick(g_cfg.stickDeadzone, g_cfg.pointerSpeed);
     const auto out = g_pad.poll(now, dt, g_menu.is_open());
     g_padDown = out.down;
-    g_menu.set_gamepad(out.connected, out.sony);
+    g_menu.set_gamepad(out.connected, out.sony || g_testSony);
     if (out.toggleMenuChord) return toggle_menu();
     if (!g_menu.is_open()) {
         // the stick's speed is in points of a 1080-line screen
@@ -479,8 +480,26 @@ void save_shot() {
     write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
 }
 
+void show_film(const Film& f) {
+    constexpr int kMostW = 864;          // of a picture of the presenter
+    static const std::vector<uint32_t> ground(kMostW * kH, 0xFF000000);
+    static std::vector<uint32_t> picture;
+    const float aspect = std::clamp(g_presenter.aspect(), static_cast<float>(kW) / kH, static_cast<float>(kMostW) / kH);
+    const SIZE size = film_size(f.w, f.h, aspect);
+    const uint32_t light = static_cast<uint32_t>(std::lround(std::clamp(f.light, 0.0f, 1.0f) * 256));
+    picture.assign(static_cast<size_t>(size.cx) * size.cy, 0xFF000000);
+    for (int y = 0; y < f.h; ++y) {
+        const uint32_t* from = f.bgra + static_cast<size_t>(y) * f.w;
+        std::transform(from, from + f.w, &picture[static_cast<size_t>((size.cy - f.h) / 2 + y) * size.cx + (size.cx - f.w) / 2],
+                       [light](uint32_t c) { return 0xFF000000 | ((c & 0xFF00FF) * light >> 8 & 0xFF00FF) | ((c & 0x00FF00) * light >> 8 & 0x00FF00); });
+    }
+    g_presenter.set_layer(picture.data(), size.cx, size.cy, {0, 0, size.cx, size.cy});
+    g_presenter.submit(ground.data(), static_cast<int>(std::lround(kH * aspect)));
+}
+
 void show_frame(const uint32_t* bgra) {
     g_lastFrame.assign(bgra, bgra + kW * kH);
+    if (Film f; g_presenting && kGame.film && kGame.film(f)) return show_film(f);
     if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
         static uint8_t owner[kW * kH];
         static uint32_t scenery[kW * kH];
@@ -869,13 +888,6 @@ HANDLE WINAPI Hook_CreateFileA(LPCSTR path, DWORD access, DWORD share, LPSECURIT
     return h;
 }
 
-HRESULT WINAPI Hook_CoCreateInstance(REFCLSID cls, LPUNKNOWN outer, DWORD context, REFIID iid, LPVOID* out) {
-    // shortcut: no videos in The Legend of Heroes IV. DirectShow would draw them on a DirectDraw surface of ours, which it cannot use; phase 2 plays them another way.
-    constexpr GUID kMultiMediaStream = {0x49C47CE5, 0x9BA4, 0x11D0, {0x82, 0x12, 0x00, 0xC0, 0x4F, 0xC3, 0x2C, 0x45}};
-    if (std::memcmp(&cls, &kMultiMediaStream, sizeof(GUID)) == 0) return *out = nullptr, REGDB_E_CLASSNOTREG;
-    return CoCreateInstance(cls, outer, context, iid, out);
-}
-
 HRESULT WINAPI Hook_DirectDrawCreate(GUID*, void** out, IUnknown*) { return create_ddraw_proxy(get_ddraw_callbacks(), out); }
 
 } // namespace
@@ -927,7 +939,6 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("AVIFIL32.dll", AVIFileOpenA);
     GAG_HOOK("DINPUT.dll", DirectInputCreateA);
     GAG_HOOK("DDRAW.dll", DirectDrawCreate);
-    GAG_HOOK("ole32.dll", CoCreateInstance);
 #undef GAG_HOOK
 }
 
@@ -945,7 +956,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr});
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth});
     hook_imports(g_code);
 }
 
@@ -957,6 +968,8 @@ void said(const std::wstring& text) {
     const std::lock_guard lock(g_screen);
     g_menu.said(text);
 }
+
+bool smooth_motion() { return g_cfg.smooth; }
 
 Quick quick_asked() {
     const std::lock_guard lock(g_screen);

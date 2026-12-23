@@ -148,13 +148,44 @@
 - Mesmo tamanho do PNG exportado (CHR em duas metades lado a lado; EFFECT 17 é só o trecho 256x90).
 - Entrada volta comprimida (`lbdat.squeeze`), até 30% maior que a original; EFFECT 44 (créditos) com 1,2 MB não foi visto no jogo.
 
+### Logotipos (onde aparecem)
+Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` (ED4OP2).
+
+| Lugar | Tamanho | Animação | No desenhador |
+|---|---|---|---|
+| SYSTEM/4 | 640x480 | tela de título, subtítulo latino por baixo | logotipo; subtítulo fica |
+| EFFECT/44 | 640x4800 (folha) | topo dos créditos | logotipo |
+| ED4OP2.avi | 544x320, 18,6 s a 22,8 s | surge no branco; anel e pássaro passam por cima na saída | cartão refeito; anel e pássaro do original recompostos por cima (`desenha_filme.py`, `op2`) |
+| ED4OP1.avi | 544x320 | sem logotipo (10 textos, abaixo) | |
+| LOGO.avi | 200x200 | marca da Falcom, em latim | não muda |
+| `ED4_XP.EXE` (ícone) | 32x32 | "EDIV" em latim | não muda |
+
 ## Filmes
-- `LOGO.avi`, `ED4OP1.avi`, `ED4OP2.avi`: MPEG-1 com som MP2 44,1 kHz, 60 quadros/s, apesar da extensão.
+- `LOGO.avi`, `ED4OP1.avi`, `ED4OP2.avi`: MPEG-1 com som MP2 44,1 kHz, 30 quadros/s (o cabeçalho diz 60), apesar da extensão.
 - LOGO 200x200, 5 s. OP1 544x320, 170 s: 10 textos queimados (no TSV). OP2 544x320, 123 s: só o logotipo.
 - Fala ou canto nos filmes: não verificado (som não foi ouvido). OP1 e OP2 tocam em sequência (0x42A2E5).
 
+## Janelas da narração (CHR 544, 645, 660, 808, 809, 810)
+- O script (cena 268) não tem largura por linha: `3C ator 04 quadro` (`60 ator campo expressão` no desmonte) liga 8 atores a 8 quadros por meia linha; campos 0 e 1 = posição (x 33, 37, ... 61).
+- A largura vem da tabela de quadros, outra entrada do CHR: 544→554, 645→695, 660→710, 808→818, 809→819, 810→820.
+- Tabela: 8 u16 por quadro (2 colunas de 4 peças, de baixo para cima; FFFF = peça não desenhada). Narração: 16 quadros por linha (8 da metade esquerda, 8 da direita), 32 pontos de alto. 660: títulos de 48 pontos.
+- A tabela original lista só as peças com japonês. Medido em 1920x1080 (cena 268): linha 1 em x 96 a 448 da tela de 640 = peças 4 a 25; folha inteira pintada não muda a janela.
+- Peça = linha*16 + coluna, mais 512 na metade direita. A tela é o ponto do PNG mais 32; área do mapa: x 16 a 528.
+- `images.py` (`JANELAS`, `alarga`) acrescenta à tabela as peças do desenho novo e recusa desenho fora delas; `desenha.py` (`encaixa`) põe cada linha dentro da sua janela.
+- Visto no jogo sem corte: cenas 268 (CHR 544) e 266 (CHR 809).
+
+## Vídeo ED4OP1
+- Gravador (2026-12-23): `tools/desenha_filme.py saida.avi`; apaga o japonês quadro a quadro e escreve o inglês do TSV. Com a letra A/B/C, faz o logotipo do ED4OP2.
+- Tocador na DLL: pronto (2026-12-23), em `runtime/ed4/src/movie.cpp`; ver a seção 2.6 de `docs/modernizacao_ed4.md`.
+- Onde pôr o arquivo em inglês: `LIB\ED4OP1.avi` na pasta do jogo, no lugar do original.
+- Visto no jogo com o mod: o arquivo regravado toca inteiro e o inglês aparece no lugar certo.
+- Arquivo: MPEG-1 (programa), 544x320, 30 quadros/s (o cabeçalho diz 60), 170 s, cerca de 2,7 Mbps; som MP2 estéreo, 44,1 kHz, 192 kbps.
+- Regravação: `-c:v mpeg1video -q:v 2 -qmin 1 -c:a copy`. Não é sem perda; a olho não foi comparado em movimento.
+- Fundo preto (textos de 134, 141, 148 e 159 s): a caixa é pintada de preto. Nos outros 6, os traços claros e finos são preenchidos pela vizinhança.
+- Não verificado: se o jogo original, sem o mod, toca o arquivo regravado; se há voz no som.
+
 ## Modernização (só descrição)
-- Vídeo: DirectDraw com interfaces DirectDraw2 e Direct3D2 nas DLLs WIN565/555 (janela) e FULL565/555 (tela cheia). Filme por DirectShow (CoCreateInstance).
+- Vídeo: DirectDraw com interfaces DirectDraw2 e Direct3D2 nas DLLs WIN565/555 (janela) e FULL565/555 (tela cheia). Filme por DirectShow (AMMultiMediaStream), pelas funções `CreateMovie`, `RenderMovie` e outras da DLL de desenho (tabela 0x1D24F50 a 0x1D24F64).
 - Tela 640x480, 16 bpp. Área de mapa: 512x320, recorte 16,16,528,336 (0x4DC570). O resto é moldura (SYSTEM 0).
 - Mapa: peças (MAP 0 a 73 e outras), tabela de blocos de 30.720 bytes e grade `MAP3` de 145.416 bytes com células de 10 bytes, provavelmente 128 por linha. Número de camadas: não descoberto.
 - Ritmo: `Flip` (WIN565 0x10001020) espera com `Sleep` até o tempo do quadro; unidade de 1/15360 s, ou seja, base de 60 quadros/s. Opção FrameRate: x1, x2, x4, Fix.

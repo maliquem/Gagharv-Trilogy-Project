@@ -498,7 +498,9 @@ def tarefas(jogo, mod, tsv):
                             quadros={f"{n}_q{i:03}": x for i, x in enumerate(fr) if i in faixa}, cores=np.unique(np.concatenate([x.reshape(-1, 3)[::1] for x in fr]), axis=0)))
         else:
             im = ver(n)
-            out.append(dict(nome=n, paginas={n: im}, fundo=None, quadros=None,
+            f, k = todos[n]
+            janelas = mod.blocos(dados[f], k) if k in getattr(mod, "JANELAS", {}) and k[1] != 660 else None
+            out.append(dict(nome=n, paginas={n: im}, fundo=None, quadros=None, janelas=janelas,
                             folha=n.startswith("ED5_DT02") or n in ("CHR_0660",) or n.startswith("ED5_DT09_003")))
     return out
 
@@ -639,13 +641,15 @@ def prepara(t, tsv, path):
                 ruins.append((n, b["n"], f"não cabe com maiúscula de {MIN_H} px ({b['tipo']}, {int(p.get('largura', p['H']))} x {int(p.get('base', p['W']) - p.get('topo', 0))}): " + " / ".join(b["linhas"])))
                 continue
             jh = p["maxh"]
-            fam = (n if n.startswith("CHR") else "DT13_02" if n.startswith("DT13_02") else re.sub(r"\d*(_mmv|_bmp)?$", "", n), "narracao" if b["tipo"] == "outro" and n.startswith("CHR") else b["tipo"], 0 if n.startswith(("CHR", "DT13_02")) or jh < 18 else 1 if jh < 24 else 2)
+            fam = (n if n.startswith("CHR") else "DT13_02" if n.startswith("DT13_02") else re.sub(r"\d*(_mmv|_bmp)?$", "", n), "narracao" if b["tipo"] == "outro" and n.startswith("CHR") else b["tipo"], 0 if n.startswith(("CHR", "DT13_02", "EFFECT_0044")) or jh < 18 else 1 if jh < 24 else 2)
             planos.append(dict(b=b, m=m, p=p, size=size, giro=giro, linhas=linhas, meios=meios, fam=fam, est=(np.full(C, 255, np.float32), None, []) if n == "EFFECT_0044" and b["tipo"] == "outro" else BRANCO_PRETO if n.startswith("ED5_DT08") else estilo(F, B, m, bool((B - B[0, 0]).any()))))   # tabela: branco, sem contorno
         if n == "CHR_0660" and planos:                    # o japonês sai cortado nas linhas 1 e 2: um estilo só, o da primeira
             for q in planos[1:]:
                 if "est" in q:
                     q["est"] = planos[0]["est"]
         arruma(path, n, planos, W, H)
+        if t.get("janelas"):
+            encaixa(path, n, planos, t["janelas"])
         t["info"][pn] = dict(F=F, B=B, planos=planos, mascara=mascara, C=C)
     return ruins
 
@@ -662,6 +666,24 @@ def junta_curtas(linhas):
             out[i:i + 2] = [tudo] if len(tudo) <= 46 or not corte else [" ".join(palavras[:corte]), " ".join(palavras[corte:])]
         i += 1
     return out
+
+
+def encaixa(path, n, planos, janelas):
+    """ED4: cada linha inteira dentro da janela de texto que o jogo desenha; o corpo, se preciso, desce por igual."""
+    qs = [q for q in planos if "p" in q]
+    def mede(size):
+        f = fonte(path, size)
+        return altura(f), f.getbbox("gjpqy", anchor="ls")[3]
+    donas = [[min(janelas, key=lambda j: abs((j[0] + j[1]) / 2 - y)) for y in q["meios"]] for q in qs]
+    usadas = [j for d in donas for j in d]
+    assert len(usadas) == len(set(usadas)), (n, "duas linhas na mesma janela", usadas)
+    corta = 0
+    while any(sum(mede(q["size"] - corta)) > y1 - y0 - 6 for q, d in zip(qs, donas) for y0, y1 in d):
+        corta += 1
+    for q, d in zip(qs, donas):
+        q["size"] -= corta
+        h, desce = mede(q["size"])
+        q["meios"] = [y0 + (y1 - y0 - h - desce) // 2 + h / 2 for y0, y1 in d]
 
 
 def arruma(path, n, planos, W, H):
