@@ -1,7 +1,7 @@
 """Monta dist/: o instalador (installer/Setup.cs) com o que é nosso e só as diferenças dos arquivos do jogo. Pela fila.
 
 python -X utf8 tools/pacote.py [--pronto] [ed3|ed4|ed5 ...]     sem nome: os três. Refaz a parte desses jogos e remonta o programa com as que já existirem
-Antes de cada jogo roda tools/junta.py e, no ed4, tools/legenda_filme.py (o inglês do filme de abertura), a não ser com --pronto (usa work/teste/<jogo>_saida como está): entram o texto de traducao/<jogo>/en e os PNGs de traducao/<jogo>/imagens. A DLL é a de runtime/<jogo>/build.
+Antes de cada jogo roda tools/junta.py e, no ed4, tools/legenda_filme.py (o inglês dos filmes de abertura; o do logotipo só com traducao/escolha.json), a não ser com --pronto (usa work/teste/<jogo>_saida como está): entram o texto de traducao/<jogo>/en e os PNGs de traducao/<jogo>/imagens. A DLL é a de runtime/<jogo>/build.
 O jogo original sai de work/game e work/discs, só para leitura. Nada do jogo vai no pacote: ver docs/instalador.md.
 """
 import hashlib
@@ -14,6 +14,7 @@ import sys
 import zipfile
 from pathlib import Path
 
+import desenha_filme
 import imagens
 import lbdat
 
@@ -171,7 +172,10 @@ def pack(game, join):
         subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/junta.py"), game], check=True, stdout=subprocess.DEVNULL)
     new, orig, disc = ROOT / f"work/teste/{game}_saida", ROOT / "work/game" / game, ROOT / "work/discs" / game
     if join and game == "ed4":
-        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/legenda_filme.py"), str(new / "LIB/ED4OP1.ovl")], check=True, stdout=subprocess.DEVNULL)
+        logo = desenha_filme.escolha().get("logo")
+        (new / "LIB/ED4OP2.ovl").unlink(missing_ok=True)     # sem logotipo escolhido, o segundo filme fica como é
+        for args in [("ED4OP1.ovl",)] + [("ED4OP2.ovl", logo)] * bool(logo):
+            subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/legenda_filme.py"), str(new / "LIB" / args[0]), *args[1:]], check=True, stdout=subprocess.DEVNULL)
     paths = {p.relative_to(orig).as_posix().lower(): p for p in orig.rglob("*") if p.is_file()}
     lines = [("G", k, win(v)) for k, v in (("title", title), ("exe", exe), ("folder", folder), ("saves", saves), ("modsaves", modsaves))]
     buf, total, fresh, count, arte = io.BytesIO(), 0, 0, 0, []
