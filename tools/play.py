@@ -3,7 +3,7 @@
 py -3 tools/play.py ed3 PASTA_DAS_FOTOS passo passo ...
 Ambiente: GAG_GAME_DIR (outra cópia), GAG_OUT=1920x1080 (desenha a imagem final nesse tamanho), GAG_INTEGER=1 (jogo em escala inteira: acerta os cliques), GAG_WINDOW=1 (janela de verdade), GAG_DISC=pasta com os arquivos do DVD (sem ela, work/discs/<jogo>), GAG_SPEED, GAG_PAD
 GAG_LAYERS=1: cada quadro:nome deixa também nome.raw, .layers (dono de cada ponto em cores), .scenery e .plain (sem os filtros)
-Passos: 3.5 (esperar segundos), enter/esc/space/up/down/left/right/f1.. (tecla; down*2 segura 2 s), click:x,y, jogo:x,y (clique no ponto do quadro do jogo), dir:x,y (botão direito), leva:x,y (só o ponteiro), foto:nome, quadro:nome, semfoco, comfoco, fecha (o X da janela), pad:HEX,x,y (botões e analógico esquerdo do GAG_PAD)
+Passos: 3.5 (esperar segundos), enter/esc/space/up/down/left/right/f1.. (tecla; down*2 segura 2 s), click:x,y, jogo:x,y (clique no ponto do quadro do jogo), dir:x,y (botão direito), leva:x,y (só o ponteiro), foto:nome, quadro:nome, semfoco, comfoco, fecha (o X da janela), altf4, roda:x,y,N (roda do mouse, N dentes; negativo desce), pad:HEX,x,y (botões e analógico esquerdo do GAG_PAD)
 Nada aparece na tela dela nem recebe foco; ao sair, encerra só o processo aberto aqui.
 """
 import ctypes as C, os, shutil, sys, tempfile, threading, time
@@ -158,13 +158,27 @@ def main(slug, outdir, *steps):
                     print(s, "sem quadro")
             elif s == "fecha":                           # o X da janela
                 u.PostMessageW(ws[0][1], 0x10, 0, 0)
+            elif s == "altf4":
+                u.PostMessageW(ws[0][1], 0x104, 115, 0x203E0001)
+            elif s.startswith("roda:"):
+                x, y, n = map(int, s[5:].split(","))
+                for _ in range(abs(n)):
+                    u.PostMessageW(ws[0][1], 0x20A, (120 if n > 0 else -120) % 65536 << 16, y << 16 | x)
+                    time.sleep(0.08)
             elif s in ("semfoco", "comfoco"):            # o que o jogo recebe num Alt+Tab
                 on = s == "comfoco"
                 u.PostMessageW(ws[0][1], 0x1C, on, 0)
                 u.PostMessageW(ws[0][1], 0x06, on, 0)
                 u.PostMessageW(ws[0][1], 0x07 if on else 0x08, 0, 0)
             elif s.startswith("pad:"):                   # botões do controle de mentira (GAG_PAD), em hexadecimal
-                Path(os.environ["GAG_PAD"]).write_text(s[4:].replace(",", " "))
+                new = Path(os.environ["GAG_PAD"] + ".novo")
+                new.write_text(s[4:].replace(",", " "))
+                for _ in range(50):                      # troca de uma vez: lido pela metade, o jogo acharia que o controle saiu
+                    try:
+                        new.replace(os.environ["GAG_PAD"])
+                        break
+                    except PermissionError:
+                        time.sleep(0.005)
             elif s.startswith("foto:"):
                 print(s, ws[0][2:], shot(ws[0][1], ws[0][2], ws[0][3], out / (s[5:] + ".png")))
                 for w in ws[1:]:
