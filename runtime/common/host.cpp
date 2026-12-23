@@ -195,6 +195,7 @@ template <typename Input> void use_menu(Input input) {
 void toggle_menu() {
     const std::lock_guard lock(g_screen);
     size_menu();
+    if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t));
     if (!g_menu.is_open() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
     g_menu.toggle();
     release_keys();
@@ -498,8 +499,8 @@ void show_frame(const uint32_t* bgra) {
     look.em *= g_cfg.textSize;
     hd::set_look(look);
     auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
-    g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
     if (kGame.labels) kGame.labels(frame.data(), g_presenter.text_scale(), look, texts);
+    g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
 }
 
 std::wstring photo_folder() {
