@@ -615,6 +615,8 @@ int main(int argc, char** argv) {
     Config c;
     c.discFolder = "D:\\Discs\\ED3";
     CHECK(parse_config(config_text(c)).discFolder == c.discFolder && parse_config("").discFolder.empty());
+    c.discFolder = "D:\\Discs; old\\ED3";
+    CHECK(parse_config(config_text(c)).discFolder == c.discFolder);
     for (int vk = 1; vk < 256; ++vk) {                   // each key is the same after the game opens again
         const uint16_t key = gag_common::normalize_bind_vk(static_cast<uint16_t>(vk));
         if (gag_common::is_reserved_system_key(key)) continue;

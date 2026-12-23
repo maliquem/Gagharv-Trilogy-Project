@@ -45,7 +45,7 @@ Config parse_config(const std::string& text) {
     Config c;
     std::istringstream in(text);
     for (std::string line; std::getline(in, line);) {
-        line.resize(std::min(line.size(), line.find(';')));
+        if (trim_ascii(line).starts_with(';')) continue; // only there: a folder may have one in its name
         const size_t eq = line.find('=');
         if (eq == std::string::npos) continue;
         const std::string key = lower_ascii(trim_ascii(line.substr(0, eq))), v = trim_ascii(line.substr(eq + 1));
