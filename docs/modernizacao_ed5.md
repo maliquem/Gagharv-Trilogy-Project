@@ -8,6 +8,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Abrir, teclar e fotografar: `py -3 tools/play.py ed5 PASTA passos`. `GAG_OUT=2560x1440` simula a tela; `GAG_GAME_DIR` troca a cópia.
 - Jogo já aberto: passo `vivo:ARQUIVO` e `tools/live.sh`.
 - Autoteste sem jogo: `runtime/ed5/build/self_test.exe`.
+- Conta do movimento suave: `runtime/ed5/tests/motion_test.cpp`, roda sozinha na compilação.
 - Camadas: `GAG_LAYERS=1` no `play.py`; cada `quadro:nome` deixa também `nome.layers.png` (verde = cenário, vermelho = sprite ou desconhecido, azul = interface), `.scenery.png` (mapa sem personagens), `.raw.png` (quadro do jogo) e `.plain.png` (mesma imagem sem os filtros).
 
 ## 2. Medido
@@ -152,11 +153,17 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Quatro imagens por passo não cabem: mostrar cada uma custa cerca de 2 ms, o passo seguinte começa atrasado e o jogo pula o desenho dele (de 25% a 50% dos passos, medido).
 - Com uma no meio, o jogo ainda pula de 0 a 3% dos desenhos, com outros trabalhos rodando na máquina. A posição continua certa.
 - Prova: rajadas de 400 imagens seguidas da tela do jogo. Cada imagem é a anterior deslocada pelo que a câmera andou; só diferem os pontos das pessoas e do mar, nada na borda nem na interface.
-- Fica sem imagem no meio: troca de mapa, pulo de mais de 8 pontos, tremor, clima, efeito de batalha (estes três só lidos no código), fala aberta (o mapa não anda) e Tab na batalha (já são 176 passos por segundo).
+- A conta (ritmo e posição do meio) fica em `runtime/ed5/src/half_way.h`, sem o jogo.
+- Fica sem imagem no meio: troca de mapa, pulo de mais de 8 pontos, tremor, clima, efeito de batalha, fala aberta (o mapa não anda) e Tab na batalha (já são 176 passos por segundo).
+- Tremor ([0x6A6C2C] e [0x6A6C6C]), visto em 2026-12-23 na vila 148, por atalho, e no navio (mapa 12), que balança sozinho: 299 passos seguidos sem imagem no meio. No navio o item não muda nada.
+- Magia, vista na luta do Octo Mage (mapa 272): 1955 passos com efeito e nenhuma imagem no meio; passo de 17,1 ms (mediana) com e sem o item.
+- Troca de mapa andando, do 112 para o 117: a câmera salta 576 pontos e não há imagem no meio.
+- Não visto: clima ([0x4D52C0]), os atalhos não o ligaram; só lido no código. Escada dentro do mesmo mapa, os atalhos não chegaram a ela; usa o mesmo comando 14 da troca de mapa.
+- A poeira do mapa 112 e as segundas camadas tipos 8, 9, 0xB e 0xD não avançam no desenho, e sim no roteiro: o item não as acelera (lido no código).
 - A luz da tocha (camada 2 tipo 2, [0x6A6C20]) treme 0 ou 2 pontos ao acaso e não entra na conta: no meio, a trama dela mudava de brilho.
 - Defeito achado e consertado: na saída da vila a posição continua de um mapa para o outro, mas a parte do mapa na memória muda ([0x4D6898], [0x6A6BFC], [0x6A6C00]); a câmera no meio lia fora dela e o jogo caía em 0x420575.
 - Limite: só com a opção do jogo que copia a imagem para a tela ([0x4D1530] = 1), ligada de fábrica (fica na tela do "Detail", lido no código). Desligada, o item não faz nada: não testado.
-- Seguidores: vistos em rajada na cena e na saída para a batalha; andando livre com eles, só foto solta.
+- Seguidor ([0x69F408], comando 4B): o cão do Jan andando atrás do Forte na vila 148, em rajada: ele e o mapa seguem certos nas imagens do meio.
 - "Detail" do menu Other ([0x4D152C]): Fair e Rough só pulam desenhos (0x424669). Em Normal não pula.
 
 ## 2.13 Percurso em inglês
@@ -188,6 +195,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Volume de efeitos e música em MIDI: não medidos.
 - Pastas `Coleção\ED5` e `José`, com `DISC\` dentro: título, carga, F5, F9, foto e menu, sem mudança no código.
 - `gagharv_crash.log`: da base (`runtime/common/runtime_util.h`), ligado nos três jogos, com autoteste. A queda da partida anterior é guardada quando o jogo abre de novo.
+- `gagharv_runtime.log`: "Map N, entry N" a cada chegada a um mapa, antes de ele ser montado (0x480BF7; número em 0x6A6C40, entrada em 0x6A6C44). Visto em saltos e andando, do 112 para o 117. Andar dentro da mesma estrada não troca de número.
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
