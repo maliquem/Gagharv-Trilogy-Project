@@ -100,10 +100,7 @@ void __cdecl map_ready(int code) {
     fn<void(__cdecl*)(int)>(kMapReady)(code);
 }
 
-ULONGLONG g_free = 0;                                    // when the player last could walk or open the menu
-
 void __cdecl field_turn(void* script) {
-    g_free = GetTickCount64();
     if (!var<int>(0x6B9ABC) && !var<int>(0x6A6C1C) && standing(var<int*>(0x6ADC48)) && standing(var<int*>(0x69F408))) {
         const Quick asked = quick_asked();
         if (asked == Quick::Save) save();
@@ -129,10 +126,8 @@ bool performing() {
 bool may_hurry() {
     constexpr int kField = 1, kBattle = 2, kScene = 3, kPlain = 0x10, kTalk = 0x12; // others: the title and the games of cards; lists and questions
     const int screen = var<int>(0x6BB038), mode = var<int>(0x6BB03C);
-    if ((mode != kPlain && mode != kTalk) || performing()) return false;
-    if (screen == kBattle || screen == kScene || (screen == kField && mode == kTalk)) return true;
-    const ULONGLONG free = g_free;                       // before the clock: another thread may be moving it
-    return screen == kField && GetTickCount64() - free > 600; // a step to the next square ends well before this
+    const bool talk = mode == kTalk && (screen == kField || screen == kBattle || screen == kScene);
+    return (talk || (screen == kBattle && mode == kPlain)) && !performing();
 }
 
 bool quick_matches() {
