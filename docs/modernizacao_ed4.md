@@ -1,6 +1,6 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
-Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
-Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. B1 a B4, B6 e janela visível: só com OK dela.
+Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
+Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed4`, sempre pela fila. Sai `runtime/ed4/build/winmm.dll`.
@@ -71,7 +71,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 
 ## 2.3 Histórico de falas
 - Página "Dialogue" do menu do mod, da base. Nome e texto entram quando a fala começa (0x479D80) e a cada letra (0x479F24).
-- Fora do histórico: descrição de lugar do mapa-múndi (chamada 0x490F20), avisos e livros (janela 0x459A30).
+- Fora do histórico: descrição de lugar do mapa-múndi (chamada 0x490F20), avisos e a janela 0x459A30. Os livros da biblioteca (mapa 5) são fala comum e entram.
 
 ## 2.4 Salvamento rápido (`runtime/ed4/src/quick.cpp`)
 - F5 grava, F9 carrega; trocam-se na página "Controls". O jogo usa F1, F2, F3 e F10 (tabela de teclas em 0x1D228C0).
@@ -87,6 +87,8 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - A janela e o desenho do jogo são linhas de execução separadas (0x4A2351 cria a do jogo). A DLL só chama funções do jogo pela linha dele.
 - Teste de 2026-12-23, filtros FSR 1 no cenário e na interface e texto em HD: a loja aberta e fechada 40 vezes por rodada, com foto na abertura, ao fechar e na abertura seguinte (120 fotos).
 - Resultado: 2 rodadas, 80 aberturas e 240 fotos, nenhuma queda e nenhuma foto com filtro saindo sem filtro. A causa das 2 quedas continua sem prova; a troca da foto para a linha do desenho é a explicação provável.
+- Registro de queda: a linha "UNHANDLED EXCEPTION" traz endereço e módulo, e a linha "Map N, entry N" diz a cena. Ao abrir de novo, o registro que tem uma queda é juntado a `gagharv_crash.log`, ao lado do ini.
+- Provado com queda provocada na cópia de teste (lista de pessoas apontada para o nada, mapa 214): endereço 0x42D6C3, `ED4_XP.EXE`, mapa 214, guardado na abertura seguinte.
 
 ## 2.6 Vídeos (`runtime/ed4/src/movie.cpp`)
 - São três, em `LIB`: `LOGO.avi` ao abrir; `ED4OP1.avi` e `ED4OP2.avi` em "New Game", um depois do outro.
@@ -142,12 +144,36 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Lojas: mapas 2, 40, 46 e 125. Hospedagens: 7 e 55. Guilda: 3. Livro: "Saphy the Swordswoman, Volume 1", na biblioteca do mapa 5, só o começo. Mapa-múndi: aberto pelo item, visto inteiro.
 - Batalhas: Sheep Road até a vitória e "Level Up!"; caverna do mapa 203 com 6 técnicas; chefe Belias (368); mapa 336. Derrota: "You lost the battle" e volta ao último save.
 - Título de parte e narração: mapas 50, 266, 268 e 270. Encerramento: mapa 61, créditos e cronologia até o fim, epílogo no navio (307, entrada 2, com o sinal que o comando 87 liga).
-- Letra em HD solta depois que a fala fecha (defeito visto no ed5): busca automática em cerca de 640 pares de foto e quadro do jogo, com os maiores casos conferidos a olho; nenhuma.
+- Letra em HD solta depois que a fala fecha: busca refeita em 1565 pares de foto e quadro do jogo, todos os casos vistos em folha (204 no painel, 134 no resto); nenhuma. Tudo era fala normal ou aviso do mod.
+- Nome amarelo sobre "Avin" no painel (mapas 68, 93, 274 e outros): só aparece quando o teste salta para o mapa. A cena escreve o nome contando com a janela de fala já aberta do mapa anterior. Igual com `hd_text=0` e com a DLL antiga; trocando de mapa com a fala aberta, sai limpo.
+- Item cinza-escuro no menu ("Rhea Elixir", "Unequip"): cor do jogo para "não pode ser usado agora", constante em 8 fotos seguidas, igual com HD ligado, desligado e no quadro do jogo.
+- Mapa-múndi: descrição vista em Anor Road, Cathedral, Aiton Cave, Torcas Cave e Echo Woods. O mouse não rolava o mapa e o ponto fugia para a borda: o jogo devolve o ponteiro ao centro e a base contava isso como movimento (consertado em `common/host.cpp`, commit 2c6aef6).
+- Livros: os 16 da biblioteca abertos e lidos página a página (cerca de 170 fotos). Letra certa em todas; em 5 livros algumas páginas foram fotografadas no meio da escrita.
+- Chefe final: é o Belias transformado do mapa 368 (roteiro 0x2CAD); depois dele o jogo vai ao mapa 378 e ao encerramento.
+- Batalhas disparadas pelo próprio mapa, até golpes e técnicas: 247 (eventos 2 e 3), 214 (evento 1) e 45 (evento 5).
+- 93, 274 e 113: a luta só abriu chamando a linha do roteiro. A cena que leva a ela espera pessoas que a história anterior põe no mapa. Em 93 a luta parou na primeira ordem ("Cannot use magic"), em 274 o grupo não entra em campo e em 113 o jogo recua ("Cannot form up. Retreating."). Precisa de partida jogada.
+- Saves montados: meio (mapa 214, parte 2, nível 24) e fim (mapa 360, parte 4, nível 45, sinais 1 a 640 ligados) gravados e carregados pelo menu do jogo, e com F5 e F9. Não são saves de partida jogada.
+- Nome de lugar com 15 letras ("Rich Man's Road", "Old Torcas Road", "Nephthys Shrine", "Durga's Sanctum") empurra a data uma casa na lista de saves. Gravar por cima dele deixa o último número da hora sobrando até a lista ser refeita. É do jogo (igual no quadro dele); some se a tradução usar até 14 letras.
+- Mapa-múndi, arte do original contra a tradução: "Balloa" e "Brizahc" no desenho, "Baloa" e "Brizack" no texto.
 - Japonês que sobrou, todo em imagem e já em `traducao/ed4/imagens.tsv`: comandos do anel de batalha (LIB/BATTLE.DAT 778), títulos de parte (LIB/CHR.DAT 809 e 544, CHR.DAT 808), créditos e cronologia (EFFECT.DAT 44).
 - Loja: o lugar do aviso "Not enough roze." fica mais escuro depois que ele fecha. É do jogo: igual com a DLL antiga e `hd_text=0`.
 - Queda causada pelo teste, não pelo mod: a barra de vida tem largura vida x 47 / máximo, sem limite (0x479770). Vida posta à mão acima do máximo derruba o jogo quando o nível sobe e o máximo é recalculado (0x45ED50). Com vida normal, a mesma luta termina bem.
 - Queda causada pelo teste: batalha chamada por fora do roteiro repete o comando 20 dentro da própria batalha até acabar a memória. Zerar a linha do roteiro ao carregar resolve.
-- Não vistos: páginas seguintes dos livros, descrição de lugar no mapa-múndi, chefe final, batalha em todas as regiões e a história jogada em ordem. Em 247, 45 e 113 o grupo não coube ("Cannot form up. Retreating."); em 274, 214 e 93 a luta travou nas posições forçadas.
+- Não vistos: a história jogada em ordem, batalha em todas as regiões e as lutas de 93, 274 e 113 do jeito que a história as abre.
+
+## 2.12 Som, pasta com acento e controle
+- Volumes de música e de efeitos e silêncio atrás de outras janelas: página "Sound", da base. Regra do IV em `.music` (`runtime/ed4/src/game.cpp`).
+- Som do jogo: música com 524288 bytes e marcas 0x180; efeitos com 65536 bytes; vídeo com marcas 0x980E0 (conta como música).
+- Medido pelo volume pedido ao DirectSound, sem ouvir: 95% dá -45, 90% dá -92; sem foco, -10000 nos dois; com foco, volta ao anterior; "Still heard" mantém.
+- Limite: a música MIDI (opção do jogo) sai por `MIDIDEV.DLL` e não segue esse volume.
+- Pasta com acento: o jogo não abria em `Coleção\` (a base comparava o caminho do Windows com UTF-8, commit 0a6ee2c) nem em `José\` (0x4A6BE9 lia o é e a barra como uma letra japonesa, commit 0f1b3a2).
+- Visto nas duas pastas, com `DISC\` dentro: vídeo, carga, F5, F9, troca de mapa, foto e menu. Não depende de nome curto 8.3. Os saves ficam na pasta do jogo.
+- Sem a DLL o jogo para antes, no aviso do disco, com ou sem acento; não dá para comparar.
+- Não testado: pasta com letra fora da página de código do Windows (japonês, "Łódź").
+- Controle simulado: título, fala, menus, loja com compra, batalha, andar e menu do mod. RB segurado: 2,0x na fala e na batalha, pelo relógio do jogo; no menu do jogo continua 1,0x, mas o aviso "2x" aparece.
+- O botão usado no menu do mod chegava ao jogo ao fechar (B abria o menu do jogo). Consertado na base (commit 25dd1af), com caso no autoteste; visto fechando com B segurado, Back+Start e direcional segurado.
+- Mouse no menu do mod: setas, barra, abas e X; a roda rola a página "Dialogue", a única que rola.
+- Alt+F4: no campo, na fala, no menu do jogo, no menu do mod, no escurecimento e de 0 a 100 ms depois do F5: sempre código 0, `QUICK.DAT` inteiro, nenhum resto.
 
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
@@ -189,34 +215,34 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | B4 | não provado, aguarda OK dela | - | baixa |
 | B5 | não | falta achar a lista de posições dos objetos | alta |
 | B6 | não provado, aguarda OK dela | - | média |
-| C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
-| C2 | não provado | os botões viram as teclas do jogo; falta percorrer tudo só no controle | média |
+| C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; só controle simulado (seção 2.12); falta o real | baixa |
+| C2 | não provado | título, fala, menus, loja, batalha e menu do mod percorridos com controle simulado (seção 2.12); falta o real | média |
 | C3 | não provado | da base; sem teste neste jogo | baixa |
 | C4 | não provado | menu de remapear da base ligado às teclas deste jogo; sem teste | baixa |
 | C5 | não | o jogo não mostra botões do controle | média |
 | C6 | não provado | zona morta e velocidade do ponteiro no menu; o jogo não usa vibração | baixa |
 | C7 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
-| D1 | não provado | menu em inglês aberto em foto com 4 páginas (General, Colors, Old TV, Controls); controle e mouse não testados | baixa |
+| D1 | sim | menu em inglês, páginas em foto; teclado, controle simulado, mouse e roda (seção 2.12) | baixa |
 | D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; falha e arquivo estragado vistos (seção 2.4); o automático ao trocar de área é o D9 | alta |
 | D4 | sim | seção 2.7; velocidade medida pelo relógio do jogo; música não ouvida | média |
 | D5 | sim | seção 2.10; as 8 páginas em foto em 1920x1080, 640x480, 3840x2160 e 2560x1080 (simuladas); aprovação dela pendente | média |
 | D6 | não provado | Home (menu), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
-| D7 | não provado | página "Dialogue" no menu do mod (seção 2.3); roda do mouse, controle real e conversa longa sem teste | média |
+| D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
 | D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
 | D10 | não | perfis não feitos | baixa |
-| D11 | não provado | o jogo tem BGMVolume e SEVolume próprios; menu de som e silêncio fora da janela não conferidos | média |
+| D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; a música MIDI não segue | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
-| E3 | não provado | os testes rodam em pasta com espaços; acento é risco conhecido, por causa do `GetACP` 932 | média |
+| E3 | sim | `Coleção\` e `José\` com `DISC\` dentro (seção 2.12); letra fora da página de código do Windows não testada | média |
 | E4 | sim | gravar troca o arquivo inteiro de uma vez; no jogo, 3 mortes com F5 repetido (23, 18 e 18 gravações), QUICK.DAT inteiro nas três e nenhum resto; saves reais dela não usados; o save guarda a posição no roteiro (0x468744): save japonês trava a cópia com texto trocado | alta |
-| E5 | sim | código 0 no X da janela (menu do mod aberto ou fechado) e no "Exit" do título; Alt+F4 não testado | baixa |
-| E6 | não provado | registro em `gagharv_runtime.log` e aviso de falha da base; falha não provocada | baixa |
+| E5 | sim | código 0 no X da janela, no "Exit" do título e no Alt+F4, também durante um salvamento (seção 2.12) | baixa |
+| E6 | sim | registro em `gagharv_runtime.log` e queda guardada em `gagharv_crash.log`, provada com queda provocada (seção 2.5) | baixa |
 | E7 | não provado | não testado pela Steam | baixa |
-| F1 | não | percurso em inglês por roteiro (seção 2.11): cerca de 60 mapas, lojas, hospedagens, guilda, livro, mapa-múndi, batalhas com técnica, vitória, subida de nível, derrota, encerramento e créditos, sem defeito do mod; os três vídeos inteiros; falta jogar a história em ordem | alta |
-| F2 | não | mapas do meio e do fim abertos por roteiro a partir de um save do começo; sem saves verdadeiros de meio e fim | média |
+| F1 | não | percurso em inglês por roteiro (seção 2.11): cerca de 60 mapas, lojas, hospedagens, guilda, 16 livros, mapa-múndi, batalhas com técnica, vitória, subida de nível, derrota, encerramento e créditos, sem defeito do mod; os três vídeos inteiros; falta jogar a história em ordem | alta |
+| F2 | não | saves de meio e de fim montados, gravados e carregados (seção 2.11); faltam saves de partida jogada | média |
 | F3 | não provado | os três vídeos tocam inteiros, no tempo certo, e podem ser pulados (seção 2.6); falta ouvir o som, janela visível e controle real | alta |
 | G1 | não provado | instalador é de outra etapa (`tools/install.py`, de outro agente) | média |
 | G2 | não provado | a DLL confere os bytes do exe antes de mexer; exe diferente não testado | baixa |
