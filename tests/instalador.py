@@ -159,7 +159,7 @@ def basico(clean):
     assert all(k.read_bytes() == v for k, v in {**game_saves, **mod}.items())
     say("remove: idêntico ao original (tudo relido); saves, ajustes e foto ficaram")
     text = setup("/install")
-    assert "ainda pede o DVD" in text and ("não abre de uma pasta" in text) == (GAME == "ed4"), text        # a pasta do teste tem acento
+    assert "ainda pede o DVD" in text and "não abre de uma pasta" not in text, text        # a pasta do teste tem acento
     same({**installed(clean), **kept, **installed(clean), "gagharv_runtime.ini": pacote.sha(b"ajuste"), "gagharv_options.ini": pacote.sha(b"opcao")}, "sem disco", ours=True)
     setup("/remove", "/purge")
     same(kept, "removido com /purge")
@@ -375,12 +375,17 @@ def cliques(clean):
 
         w.pasta(TITLE, DIR, False)
         assert not w.marcado(TITLE) and w.campo(TITLE, 0) != str(DIR)
+        strange = BASE / "日本"
+        strange.mkdir(exist_ok=True)
+        w.pasta(TITLE, strange)
+        assert "não abre de uma pasta" in w.disse(TITLE), w.disse(TITLE)
         w.pasta(TITLE, DIR)
+        assert "não abre de uma pasta" not in w.disse(TITLE), w.disse(TITLE)
         assert w.campo(TITLE, 0) == str(DIR) and w.marcado(TITLE) and "Jogo original" in w.disse(TITLE), w.disse(TITLE)
         w.iso(TITLE, ISO, False)
         w.iso(TITLE, ISO)
         assert w.campo(TITLE, 1) == str(ISO) and w.ativo("Instalar / Atualizar") and not w.ativo("Remover"), w.campo(TITLE, 1)
-        say("cliques: Pasta e ISO, com OK e com Cancelar")
+        say("cliques: Pasta e ISO, com OK e com Cancelar; pasta em japonês avisa que o jogo não abre, com acento não")
 
         def faz(button, answer=None):
             assert [t for t in w.jogos() if w.marcado(t)] == [TITLE] and w.campo(TITLE, 0) == str(DIR)
