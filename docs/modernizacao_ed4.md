@@ -39,7 +39,8 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Personagem visto através de janela translúcida continua sprite. Letra ou ícone em cima dele também fica sem filtro nesses pontos.
 - Desconhecido = sprite, sem filtro: transições, mapa-múndi (0x490C20) e ponteiro sobre o mapa.
 - Se algum byte conferido não bater, a DLL não toca em nada (`layers_match`).
-- Com os filtros desligados, a conta dos donos não roda; ficam a cópia da área do mapa (duas por quadro) e a anotação das peças. Custo em tempo de quadro: não medido.
+- Com os filtros desligados, a conta dos donos, a cópia do mapa sem personagens e a anotação das peças não rodam (`wanted`: um filtro perguntou há menos de 1 s). Fica uma cópia da área do mapa por quadro, que o F8 usa. Custo em tempo de quadro: não medido.
+- Visto em 2026-12-23, a 1280x960: F8 com os filtros desligados; filtros ligados pelo menu com o jogo aberto e valendo ao fechar o menu, andando e no menu do jogo, com os personagens sem filtro; F8 de novo depois de desligar.
 - Imagem de fábrica: com os filtros desligados, 0 pontos diferentes da DLL anterior fora do que o próprio jogo animou entre as duas fotos; loja, fala, menus e rua em 1920x1080 e 2560x1440; em 3840x2160 a comparação da mesma cena vale só para a rua e o menu dela (a loja saiu fora de passo entre as duas DLLs). Batalha não comparada com a DLL anterior.
 - Queda sem causa provada: 0xC0000005, 2 vezes em 2026-12-22, uma delas ao abrir a loja com foto pedida no mesmo instante. Não voltou: ver a seção 2.5.
 - Ferramenta de foto: desde o commit 0be555e a foto sai na linha do desenho, e a com filtro sai com filtro (seção 2.5).
