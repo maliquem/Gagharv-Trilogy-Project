@@ -18,6 +18,7 @@ constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 9
 
 constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Game", L"Saves", L"Dialogue"};
 constexpr const wchar_t* kGeneral[] = {
+    L"Picture profile",
     L"Full screen (F11)",
     L"Window size",
     L"Enlarging the picture",
@@ -29,8 +30,14 @@ constexpr const wchar_t* kGeneral[] = {
 };
 constexpr int kNewest = 1 << 20;               // row of the page of what was said: as far down as it goes
 constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
-constexpr int kLayerRow = 6;
+constexpr int kLayerRow = 7;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
+// Only what changes the picture of the game. A setting changed later leaves the others alone.
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true},
+    {L"Light", LayerFilter::Same, LayerFilter::Same, true},
+};
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
     L"Brightness",
@@ -223,7 +230,7 @@ void Menu::layout() {
 float* Menu::slider(int row, float& lo, float& hi) const {
     if (m_tab == Controls || m_tab == Play || m_tab == Saves || m_tab == History) return nullptr;
     const auto range = [&](float& v, float a, float b) { lo = a; hi = b; return &v; };
-    if (m_tab == General) return row == 4 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 5 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
+    if (m_tab == General) return row == 5 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 6 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
     if (m_tab == Text) return row == 1 ? range(m_cfg.textSize, 0.8f, 1.1f) : nullptr;
     if (m_tab == Color) switch (row) {
         case 1: return range(m_cfg.light, 0.5f, 1.5f);
@@ -244,6 +251,14 @@ float* Menu::slider(int row, float& lo, float& hi) const {
     }
 }
 
+int Menu::profile() const {
+    const Config fresh;
+    const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
+    if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && m_cfg.hdText == kProfiles[i].hdText) return i;
+    return -1;
+}
+
 std::wstring Menu::label(int row) const {
     if (m_tab == General) return kGeneral[row];
     if (m_tab == Color) return kColor[row];
@@ -259,11 +274,12 @@ std::wstring Menu::value(int row) const {
     if (m_tab == General) {
         if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with the old TV" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
         switch (row) {
-            case 0: return on(m_cfg.fullscreen);
-            case 1: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
-            case 2: return m_cfg.filter == Filter::Sharp ? L"Sharp pixels" : m_cfg.filter == Filter::Nearest ? L"Nearest" : L"Integer scale";
-            case 3: return m_cfg.blurSides ? L"Blurred picture" : L"Black";
-            default: return std::to_wstring(std::lround((row == 4 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
+            case 0: return profile() < 0 ? L"Your own" : kProfiles[profile()].name;
+            case 1: return on(m_cfg.fullscreen);
+            case 2: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
+            case 3: return m_cfg.filter == Filter::Sharp ? L"Sharp pixels" : m_cfg.filter == Filter::Nearest ? L"Nearest" : L"Integer scale";
+            case 4: return m_cfg.blurSides ? L"Blurred picture" : L"Black";
+            default: return std::to_wstring(std::lround((row == 5 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
         }
     }
     if (m_tab == Color && row == 0) return on(m_cfg.color);
@@ -312,8 +328,17 @@ bool Menu::step(int row, int dir) {
         return true;
     }
     switch (row) {
-        case 0: m_cfg.fullscreen = !m_cfg.fullscreen; break;
-        case 1: {
+        case 0: {
+            constexpr int n = static_cast<int>(std::size(kProfiles));
+            const int now = profile();
+            const auto& p = kProfiles[now < 0 ? (dir > 0 ? 1 : 0) : (now + dir + n) % n];
+            const Config fresh;
+            m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
+            m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter; m_cfg.hdText = p.hdText;
+            break;
+        }
+        case 1: m_cfg.fullscreen = !m_cfg.fullscreen; break;
+        case 2: {
             std::vector<SIZE> fit;
             for (const SIZE& s : kWindowSizes) if (s.cx <= m_workW && s.cy <= m_workH) fit.push_back(s);
             if (fit.empty()) return false;
@@ -325,7 +350,7 @@ bool Menu::step(int row, int dir) {
             m_cfg.windowH = s.cy;
             break;
         }
-        case 2: m_cfg.filter = static_cast<Filter>((static_cast<int>(m_cfg.filter) + dir + 3) % 3); break;
+        case 3: m_cfg.filter = static_cast<Filter>((static_cast<int>(m_cfg.filter) + dir + 3) % 3); break;
         default: m_cfg.blurSides = !m_cfg.blurSides; break;
     }
     return true;

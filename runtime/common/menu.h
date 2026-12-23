@@ -63,6 +63,7 @@ private:
     bool clear_slot();
     bool bind_key(uint16_t vk);
     bool set_slider(int row, int x);
+    int profile() const;                     // the ready-made one the settings match now, or -1
     std::wstring label(int row) const;
     std::wstring value(int row) const;
     float* slider(int row, float& lo, float& hi) const;
