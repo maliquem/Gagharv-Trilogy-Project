@@ -9,7 +9,7 @@ ED5_DT01:0190:1ea	1	4	4	24	24	具	Items	placa	loja
 ED5_DT01:0190:1ec	1	4	4	24	24	宿	INN	placa	loja
 ED5_DT01:0190:1ee	1	4	4	24	24	酒	Tavern	placa	loja; alternativa que cabe: BAR
 ED5_DT01:0162:1c8	1	4	4	24	24	具	Items	placa	loja
-ED5_DT02:0000	1	160	67	48	28	共鳴	Resonance	botao	balão de comando
+ED5_DT02:0000	1	160	67	48	28	共鳴	Resonate	botao	balão de comando; rótulo decidido para a imagem
 ED5_DT02:0000	2	208	67	48	28	道具	Items	botao	balão de comando
 ED5_DT02:0000	3	160	99	48	28	魔法	Magic	botao	balão de comando
 ED5_DT02:0000	4	208	99	48	28	攻撃	Attack	botao	balão de comando
@@ -29,7 +29,7 @@ ED5_DT02:0000	17	32	176	16	80	乱	CNF	botao	ícone de estado em 5 cores; 16 x 16
 ED5_DT02:0000	18	48	176	16	80	縛	BND	botao	ícone de estado em 5 cores; 16 x 16, não cabe palavra
 ED5_DT02:0000	19	64	176	16	80	凍	FRZ	botao	ícone de estado em 5 cores; 16 x 16, não cabe palavra
 ED5_DT02:0000	20	80	224	16	32	全	ALL	botao	ícone 16 x 16
-ED5_DT02:0000	21	96	224	16	32	後	REAR	botao	ícone 16 x 16; sentido incerto sem ver em uso (retaguarda / depois)
+ED5_DT02:0000	21	96	224	16	32	後	BCK	botao	ícone 16 x 16; sentido incerto sem ver em uso (retaguarda / depois); rótulo decidido para a imagem
 ED5_DT02:0000	22	132	216	20	40	LV.{N}HP.{N}MP.	LV.{N}HP.{N}MP.	outro	latino: igual
 ED5_DT02:0179	1	52	5	56	25	序章	Prologue	titulo	
 ED5_DT02:0179	2	4	35	218	32	旅人(たびびと)たちの前奏曲(プレリュード)	Travelers' Prelude	titulo	furigana: não precisa em inglês
@@ -49,7 +49,7 @@ ED5_DT02:0486	1	56	3	82	28	第６章	Chapter 6	titulo
 ED5_DT02:0486	2	2	33	222	34	過(す)ぎた日(ひ)の夜想曲(ノクターン)	Nocturne of Bygone Days	titulo	
 ED5_DT02:0487	1	56	3	82	28	第７章	Chapter 7	titulo	
 ED5_DT02:0487	2	2	33	222	34	異界(いかい)の月(つき)の鎮魂歌(レクイエム)	Requiem of the Otherworld Moon	titulo	
-ED5_DT02:0493	1	56	3	82	28	最終章	Final Chapter	titulo	
+ED5_DT02:0493	1	56	3	82	28	最終章	Finale	titulo	frase curta: limite de largura na imagem
 ED5_DT02:0493	2	2	33	222	34	大海(たいかい)に響(ひび)く奏鳴曲(ソナタ)	Sonata across the Ocean	titulo	
 ED5_DT02:0526	1	170	5	70	28	序章	Prologue	titulo	
 ED5_DT02:0526	2	19	38	220	36	旅人(たびびと)たちの前奏曲(プレリュード)	Travelers' Prelude	titulo	
@@ -75,7 +75,7 @@ ED5_DT02:0539	3	17	90	162	58	海の檻歌	Cagesong of the Ocean	logo
 ED5_DT02:0545	1	170	5	70	28	第７章	Chapter 7	titulo	
 ED5_DT02:0545	2	19	38	220	36	異界(いかい)の月(つき)の鎮魂歌(レクイエム)	Requiem of the Otherworld Moon	titulo	
 ED5_DT02:0545	3	17	90	162	58	海の檻歌	Cagesong of the Ocean	logo	
-ED5_DT02:0546	1	170	5	70	28	最終章	Final Chapter	titulo	
+ED5_DT02:0546	1	170	5	70	28	最終章	Finale	titulo	frase curta: limite de largura na imagem
 ED5_DT02:0546	2	19	38	220	36	大海(たいかい)に響(ひび)く奏鳴曲(ソナタ)	Sonata across the Ocean	titulo	
 ED5_DT02:0546	3	17	90	162	58	海の檻歌	Cagesong of the Ocean	logo	
 ED5_DT02:0565	1	55	6	195	23	♪それ見よ我が元気	♪Behold My Vigor!	musica	
@@ -120,12 +120,12 @@ ED5_DT02:0584	1	101	6	149	23	♪いざないの歌	♪Song of Invitation	musica
 ED5_DT02:0584	2	117	35	131	16	―フォルト・ソロ―	- Forte, solo -	musica	quem toca
 ED5_DT02:0585	1	12	6	239	23	♪トライアングル ラプソディ	♪Triangle Rhapsody	musica	
 ED5_DT02:0585	2	171	35	79	15	―シラノ―	- Cyrano -	musica	quem toca
-ED5_DT02:0587	1	5	5	113	21	♪今日も元気に	♪Merry again today	cancao	verso cantável; letra só existe em imagem
+ED5_DT02:0587	1	5	5	113	21	♪今日も元気に	♪Merry today	cancao	verso cantável; letra só existe em imagem; frase curta: limite de largura na imagem
 ED5_DT02:0587	2	134	5	84	21	♪つーみー	♪Pick-ing	cancao	verso cantável; letra só existe em imagem
-ED5_DT02:0587	3	6	38	144	19	♪森へ行きましょー	♪Off to the woods we go	cancao	verso cantável; letra só existe em imagem
-ED5_DT02:0587	4	6	71	142	19	♪きらめく光の中へ	♪Into the sparkling light	cancao	verso cantável; letra só existe em imagem
-ED5_DT02:0587	5	6	103	139	18	♪あー 野いちごー	♪Ah, wild strawberries	cancao	verso cantável; letra só existe em imagem
-ED5_DT02:0587	6	6	134	196	18	♪あー 野いちご つーみー	♪Ah, wild strawberries, pick-ing	cancao	verso cantável; letra só existe em imagem
+ED5_DT02:0587	3	6	38	144	19	♪森へ行きましょー	♪Off to the woods	cancao	verso cantável; letra só existe em imagem; frase curta: limite de largura na imagem
+ED5_DT02:0587	4	6	71	142	19	♪きらめく光の中へ	♪Into the light	cancao	verso cantável; letra só existe em imagem; frase curta: limite de largura na imagem
+ED5_DT02:0587	5	6	103	139	18	♪あー 野いちごー	♪Ah, strawberries	cancao	verso cantável; letra só existe em imagem; frase curta: limite de largura na imagem
+ED5_DT02:0587	6	6	134	196	18	♪あー 野いちご つーみー	♪Strawberries, pick-ing	cancao	verso cantável; letra só existe em imagem; frase curta: limite de largura na imagem
 ED5_DT07:sc00_tx1.mmv	1	6	14	20	232	大地にガガーブが刻まれる以前	Before the Gagharv was carved into the land,	narracao	vertical; em inglês pede texto deitado ou girado
 ED5_DT07:sc00_tx2.mmv	1	10	4	50	358	三つの世界が未だひとつであった時代の記憶は、{N}既に人々にない。	when the three worlds were one--{N}that age is lost to all memory.	narracao	vertical; continua sc00_tx1
 ED5_DT07:sc00_ggv.mmv	1	310	46	18	202	大地に残ったのは罪の傷痕	All that remained upon the land was the scar of sin.	narracao	vertical; FORA DA LISTA ed5_imagens.tsv; aparece nos quadros 60 a 116
