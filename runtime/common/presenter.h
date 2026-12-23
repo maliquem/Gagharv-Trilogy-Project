@@ -66,6 +66,7 @@ private:
     bool set_target(bool hdr);
     bool read(bool light, std::vector<uint8_t>& out); // light: as it goes to a screen in HDR
     bool ready();                            // false while there is no Direct3D device; asks for a new one now and then
+    bool lost() const;
 
     const Config& m_cfg;
     Gpu* m_gpu = nullptr;                    // never freed: releasing Direct3D while Windows unloads the DLL can hang

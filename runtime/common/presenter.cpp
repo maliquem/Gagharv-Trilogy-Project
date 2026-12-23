@@ -408,8 +408,10 @@ bool Presenter::flips() const {
     return m_gpu && m_gpu->swap && SUCCEEDED(m_gpu->swap->GetDesc1(&sc)) && sc.SwapEffect == DXGI_SWAP_EFFECT_FLIP_DISCARD;
 }
 
+bool Presenter::lost() const { return m_lost || (m_gpu && FAILED(m_gpu->device->GetDeviceRemovedReason())); }
+
 bool Presenter::ready() {
-    const bool gone = m_lost || (m_gpu && FAILED(m_gpu->device->GetDeviceRemovedReason()));
+    const bool gone = lost();
     if (m_gpu && m_gpu->targetView && !gone) return true;
     if (!m_wanted || GetTickCount64() < m_nextTry) return false;
     RuntimeLogger::instance().logf("Direct3D 11: new device (the last one %s)", gone ? "was lost" : "failed");
@@ -434,8 +436,8 @@ bool hdr_on(HWND hwnd) {
 
 bool Presenter::create_target() {
     const bool want = m_cfg.hdr && m_hdrScreen;
-    if (set_target(want)) return true;
-    if (!want) return false;
+    if (!lost() && set_target(want)) return true;
+    if (!want || lost()) return false;                   // a lost card says nothing of the window: ready() asks for another
     RuntimeLogger::instance().logf("Direct3D 11: no HDR on this window");
     m_hdrScreen = false;
     return set_target(false);
@@ -459,6 +461,7 @@ bool Presenter::set_target(bool hdr) {
         const CD3D11_TEXTURE2D_DESC td(format, static_cast<UINT>(m_outW), static_cast<UINT>(m_outH), 1, 1, D3D11_BIND_RENDER_TARGET);
         g.device->CreateTexture2D(&td, nullptr, &g.target);
     }
+    if (hdr != was) RuntimeLogger::instance().logf("HDR output: %s", hdr ? "on" : "off");
     return g.target && SUCCEEDED(g.device->CreateRenderTargetView(g.target.Get(), nullptr, &g.targetView));
 }
 

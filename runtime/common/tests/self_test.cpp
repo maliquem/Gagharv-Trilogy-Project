@@ -600,6 +600,22 @@ void check_hdr() {
     CHECK(memory.capture(usual, w, h) && now == usual);
 }
 
+// With the card lost, the screen still has HDR: the picture comes back in it.
+void check_remake() {
+    const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
+    const std::vector<uint32_t> frame(640 * 480, 0xFF204060);
+    Config c;
+    c.hdr = true;
+    Presenter p(c);
+    p.set_hdr_screen(true);
+    CHECK(p.init(hwnd, 640, 480) && p.in_hdr());
+    p.lose_device_for_tests();
+    p.resize(800, 600);
+    Sleep(1100);
+    p.submit(frame.data(), 640);
+    CHECK(p.in_hdr());
+}
+
 // The same window gets a new swap chain each time the card is lost. Nobody sees this window.
 void check_same_window() {
     const HWND hwnd = CreateWindowExW(0, L"STATIC", L"", WS_POPUP, 0, 0, 640, 480, nullptr, nullptr, nullptr, nullptr);
@@ -813,5 +829,6 @@ int main(int argc, char** argv) {
     check_lost_card();
     check_same_window();
     check_hdr();
+    check_remake();
     std::puts("ok");
 }
