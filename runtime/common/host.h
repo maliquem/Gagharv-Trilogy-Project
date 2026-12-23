@@ -26,6 +26,9 @@ struct Game {
     // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
+    // Takes the windows and the pointer out of the 640x480 frame being shown, and tells what part of it is then worth a photo: the key
+    // "photo_clean" of actions.h. False: it cannot now.
+    bool (*without_interface)(uint32_t* bgra, RECT& part) = nullptr;
     // Where the automatic saves go: the folder of the saves of the game, with a \ at the end. Null: the game has none, and the menu no page
     // for them.
     std::wstring (*save_folder)() = nullptr;

@@ -158,6 +158,12 @@ bool window_there(const uint8_t* screen, int pitch, const Window& w, const std::
     return good > bad;
 }
 
+std::vector<const Window*> windows_there(const uint8_t* screen, int pitch) { // the one on top first
+    std::vector<const Window*> there;
+    for (const Window& w : g_windows) if (w.w && window_there(screen, pitch, w, there)) there.push_back(&w);
+    return there;
+}
+
 void find(const uint8_t* screen, int pitch, uint8_t* owner, uint8_t (&alone)[kViewH][kViewW]) {
     const SurfacePoints map = surface_points(var<void*>(0x4B2B8C));
     const bool frame = frame_there(screen, pitch), field = frame && g_map.known && map.at && map.width >= kMapW && map.height >= kMapH;
@@ -176,11 +182,8 @@ void find(const uint8_t* screen, int pitch, uint8_t* owner, uint8_t (&alone)[kVi
     }
     uint8_t shades[256];
     const bool see_through = window_shades(shades);
-    std::vector<const Window*> there;
-    for (const Window& w : g_windows) {
-        if (!w.w || !window_there(screen, pitch, w, there)) continue;
-        there.push_back(&w);
-        for (int y = w.y; y < w.y + w.h; ++y) for (int x = w.x; x < w.x + w.w; ++x) {
+    for (const Window* const w : windows_there(screen, pitch)) {
+        for (int y = w->y; y < w->y + w->h; ++y) for (int x = w->x; x < w->x + w->w; ++x) {
             owner[y * kW + x] = Presenter::Window;
             if (!field || x < kView.left || x >= kView.right || y < kView.top || y >= kView.bottom) continue;
             const int vx = x - kView.left, vy = y - kView.top, mx = vx + g_map.scrollX, my = vy + g_map.scrollY;
@@ -224,6 +227,23 @@ void watch_layers() {
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
     patch_call(kPoseCall, draw_pose);
     patch_call(kPartCall, draw_part);
+}
+
+// The game keeps what is under its pointer (0x42B850), and the map with its figures but no window on it.
+bool without_interface(uint32_t* bgra, RECT& part) {
+    const SurfacePoints front = surface_points(var<void*>(0x4B2B84)), map = surface_points(var<void*>(0x4B2B8C));
+    if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
+    struct Saved { int x, y, unused[4], w, h; };              // x and w: in groups of four points
+    const Saved pointer = var<Saved>(0x4B4BC0);
+    if (var<uint8_t>(0x4B4C5C) && var<uint8_t>(0x454871) && pointer.x >= 0 && pointer.y >= 0 && pointer.w > 0 && pointer.h > 0 && pointer.x + pointer.w <= kW / 4 && pointer.y + pointer.h <= kH && pointer.w * 4 * pointer.h <= 0xA80)
+        for (int y = 0; y < pointer.h; ++y) for (int x = 0; x < pointer.w * 4; ++x) bgra[(pointer.y + y) * kW + pointer.x * 4 + x] = g_frameColors[at(0x4B36C0)[y * pointer.w * 4 + x]];
+    if (!frame_there(front.at, front.pitch)) return true;  // a picture that fills the screen
+    if (!g_map.known || !map.at || map.width < kMapW || map.height < kMapH) return false;
+    part = kView;
+    for (const Window* const w : windows_there(front.at, front.pitch))
+        for (int y = std::max<int>(w->y, kView.top); y < std::min<int>(w->y + w->h, kView.bottom); ++y) for (int x = std::max<int>(w->x, kView.left); x < std::min<int>(w->x + w->w, kView.right); ++x)
+            bgra[y * kW + x] = g_frameColors[map.at[(y - kView.top + g_map.scrollY) * map.pitch + x - kView.left + g_map.scrollX]];
+    return true;
 }
 
 bool find_owners(uint8_t* owner, uint32_t* scenery) {

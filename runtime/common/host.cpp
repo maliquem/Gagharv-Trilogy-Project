@@ -16,6 +16,7 @@
 #include "sony_pad.h"
 
 #include <mmsystem.h>
+#include <shlobj.h>
 #include <windowsx.h>
 
 #include <algorithm>
@@ -38,7 +39,7 @@ namespace {
 constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of the game's own frame
 constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
-constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703;
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
@@ -252,6 +253,22 @@ bool g_fastOn = false;                // by a press, when the key does not have 
 
 bool fast_asked() { return kGame.may_hurry && kFastKey && !g_menu.is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn); }
 
+enum class Photo { None, Screen, Clean }; // Clean: without the interface
+constexpr int kPhotoKeys[] = {0, action_key("photo"), action_key("photo_clean")};
+Photo g_photo = Photo::None;          // taken with the next picture of the game, or a little later if it has none
+
+void watch_photo() {
+    static bool was[std::size(kPhotoKeys)];
+    for (size_t p = 1; p < std::size(kPhotoKeys); ++p) {
+        const bool now = kPhotoKeys[p] && !g_menu.is_open() && action_down(kPhotoKeys[p]);
+        if (now && !was[p]) {
+            g_photo = static_cast<Photo>(p);
+            start_timer(kPhotoTimer, 300);
+        }
+        was[p] = now;
+    }
+}
+
 void watch_fast() {
     static bool was = false;
     const bool now = kFastKey && !g_menu.is_open() && action_down(kFastKey);
@@ -262,6 +279,7 @@ void watch_fast() {
 void watch_quick() {
     const std::lock_guard lock(g_screen);
     watch_fast();
+    watch_photo();
     static bool was[std::size(kQuickKeys)];
     for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
         const bool now = kQuickKeys[q] && !g_menu.is_open() && action_down(kQuickKeys[q]);
@@ -460,6 +478,88 @@ void save_shot() {
     write_bgra8_png(dir + "\\frame_" + std::to_string(g_shotCount++) + ".png", w, h, bgra.data());
 }
 
+void show_frame(const uint32_t* bgra) {
+    g_lastFrame.assign(bgra, bgra + kW * kH);
+    if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
+        static uint8_t owner[kW * kH];
+        static uint32_t scenery[kW * kH];
+        const bool known = kGame.owners(owner, scenery);
+        if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
+        if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
+    }
+    if (!g_presenting) return;
+    if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
+    static std::vector<uint32_t> frame;
+    static std::vector<uint8_t> hidden;
+    frame.assign(bgra, bgra + kW * kH);
+    hd::Look look = *kGame.text;
+    look.face = utf8_to_wstring(g_cfg.textFont);
+    look.baseline += (g_cfg.textSize - 1) * look.em * 0.35f; // grows up and down
+    look.em *= g_cfg.textSize;
+    hd::set_look(look);
+    auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
+    g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
+}
+
+std::wstring photo_folder() {
+    if (g_headless) return g_dirW + L"\\photos";
+    PWSTR pictures = nullptr;
+    const std::wstring folder = SUCCEEDED(SHGetKnownFolderPath(FOLDERID_Pictures, KF_FLAG_CREATE, nullptr, &pictures)) ? std::wstring(pictures) + L"\\" + utf8_to_wstring(kGameTitle) : g_dirW + L"\\photos";
+    CoTaskMemFree(pictures);
+    return folder;
+}
+
+// What is on the screen, at its size, without what this DLL writes over it. The file is made by another thread.
+void take_photo() {
+    const Photo asked = std::exchange(g_photo, Photo::None);
+    if (asked == Photo::None || g_lastFrame.empty() || !g_presenting) return;
+    LARGE_INTEGER from{}, to{}, second{};
+    QueryPerformanceCounter(&from);
+    std::vector<uint32_t> frame = g_lastFrame;
+    RECT part{0, 0, kW, kH};
+    const bool clean = asked == Photo::Clean;
+    if (clean) {
+        if (!kGame.without_interface || !kGame.without_interface(frame.data(), part)) return show_notice(L"No photo without the interface right now");
+        if (kGame.owners && g_presenter.wants_owners()) {
+            static uint8_t owner[kW * kH];
+            static uint32_t scenery[kW * kH];
+            if (kGame.owners(owner, scenery)) {
+                for (size_t i = 0; i < frame.size(); ++i) if (frame[i] != g_lastFrame[i]) owner[i] = Presenter::Figure;
+                g_presenter.set_owners(owner, kW, scenery);
+            }
+        }
+        g_presenter.submit(frame.data(), kW, {}, nullptr, false);
+    }
+    g_presenter.set_menu(nullptr, 0, 0, 0, 0);
+    auto copied = g_presenter.copy(g_screen);
+    if (clean) show_frame(std::vector(g_lastFrame).data());
+    refresh_menu();
+    const int w = g_presenter.size().cx, h = g_presenter.size().cy;
+    const Placement at = g_presenter.placement();
+    const auto across = [&](LONG x) { return std::clamp(static_cast<int>(std::lround(at.x + (x - at.srcX) * at.w / at.srcW)), 0, w); };
+    const auto down = [&](LONG y) { return std::clamp(static_cast<int>(std::lround(at.y + y * at.h / kH)), 0, h); };
+    const RECT cut = clean ? RECT{across(part.left), down(part.top), across(part.right), down(part.bottom)} : RECT{0, 0, w, h};
+    QueryPerformanceCounter(&to);
+    QueryPerformanceFrequency(&second);
+    RuntimeLogger::instance().logf("Photo: %dx%d, the game waited %d us", static_cast<int>(cut.right - cut.left), static_cast<int>(cut.bottom - cut.top), static_cast<int>((to.QuadPart - from.QuadPart) * 1000000 / second.QuadPart));
+    std::thread([copied = std::move(copied), w, cut] {
+        static std::mutex one;
+        const std::lock_guard lock(one);
+        const int cw = cut.right - cut.left, ch = cut.bottom - cut.top;
+        std::vector<uint8_t> all, rows(static_cast<size_t>(cw) * ch * 4);
+        if (!copied(all)) return show_notice(L"The photo could not be taken");
+        for (int y = 0; y < ch; ++y) std::memcpy(&rows[static_cast<size_t>(y) * cw * 4], &all[(static_cast<size_t>(cut.top + y) * w + cut.left) * 4], static_cast<size_t>(cw) * 4);
+        const std::wstring folder = photo_folder();
+        CreateDirectoryW(folder.c_str(), nullptr);
+        SYSTEMTIME t{};
+        GetLocalTime(&t);
+        wchar_t name[64] = {};
+        std::swprintf(name, std::size(name), L"\\%04d-%02d-%02d %02d-%02d-%02d.%03d.png", t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond, t.wMilliseconds);
+        const bool done = save_png(folder + name, cw, ch, rows.data());
+        show_notice(done ? (L"Photo saved in " + folder.substr(folder.find_last_of(L'\\', folder.find_last_of(L'\\') - 1) + 1)).c_str() : L"The photo could not be saved");
+    }).detach();
+}
+
 bool ask_to_quit() {
     return MessageBoxW(g_hwnd, L"Close the game? Anything not saved will be lost.", utf8_to_wstring(kGameTitle).c_str(), MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON2) == IDYES;
 }
@@ -552,11 +652,13 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             break;
         }
         case WM_TIMER: {
-            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer) break;
+            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer) break;
             KillTimer(hwnd, wp);
             const std::lock_guard lock(g_screen);
             if (wp == kShotTimer) {
                 if (g_shotAsked) save_shot();
+            } else if (wp == kPhotoTimer) {
+                take_photo();
             } else if (wp == kNoticeTimer) {
                 g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();
@@ -895,29 +997,6 @@ void show_notice(const wchar_t* text) {
     start_timer(kNoticeTimer, 2000);
 }
 
-static void show_frame(const uint32_t* bgra) {
-    g_lastFrame.assign(bgra, bgra + kW * kH);
-    if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
-        static uint8_t owner[kW * kH];
-        static uint32_t scenery[kW * kH];
-        const bool known = kGame.owners(owner, scenery);
-        if (g_showLayers) paint_layers(bgra, known ? owner : nullptr, scenery);
-        if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
-    }
-    if (!g_presenting) return;
-    if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
-    static std::vector<uint32_t> frame;
-    static std::vector<uint8_t> hidden;
-    frame.assign(bgra, bgra + kW * kH);
-    hd::Look look = *kGame.text;
-    look.face = utf8_to_wstring(g_cfg.textFont);
-    look.baseline += (g_cfg.textSize - 1) * look.em * 0.35f; // grows up and down
-    look.em *= g_cfg.textSize;
-    hd::set_look(look);
-    auto texts = hd::compose({g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2}, frame.data(), g_presenter.text_scale(), frame_color, hidden);
-    g_presenter.submit(frame.data(), kW, std::move(texts), hidden.data());
-}
-
 DirectDrawCallbacks get_ddraw_callbacks() {
     DirectDrawCallbacks cb;
     cb.onCooperativeHwnd = [](HWND) { ensure_presenter(); };
@@ -930,6 +1009,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         show_frame(bgra);
+        if (g_photo != Photo::None) take_photo();
         if (g_shotAsked) save_shot();
     };
     return cb;

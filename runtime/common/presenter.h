@@ -6,6 +6,8 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <functional>
+#include <mutex>
 #include <vector>
 
 namespace gag {
@@ -32,7 +34,7 @@ public:
     bool init(HWND hwnd, int w, int h);      // hwnd null: draws to memory only (tests)
     void resize(int w, int h);
     // 480 lines. hidden: for each point of the picture, 1 where no text may be drawn.
-    void submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts = {}, const uint8_t* hidden = nullptr);
+    void submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts = {}, const uint8_t* hidden = nullptr, bool show = true);
     float text_scale() const { return placement().h / 480; }
     // A sharper copy of parts of the 640x480 picture, drawn over it; on an old TV the lines and color dots go over it too. bgra stays the caller's
     // and must live as long as this; only the points inside dirty are read again. Call it before each submit() that wants the layer.
@@ -47,6 +49,9 @@ public:
     void draw(bool show = true);
     void lose_device_for_tests() { m_lost = true; }
     bool capture(std::vector<uint8_t>& bgra, int& w, int& h);
+    // The same for another thread, without the game waiting: call the answer there, once. drawing: held by whoever draws. False: it failed.
+    std::function<bool(std::vector<uint8_t>&)> copy(std::recursive_mutex& drawing);
+    SIZE size() const { return {m_outW, m_outH}; }
     float aspect() const { return m_outH ? static_cast<float>(m_outW) / m_outH : 4 / 3.0f; } // of the window
     Placement placement() const { return place_picture(m_frameW, m_outW, m_outH, m_cfg.filter == Filter::Integer, m_points, m_pixel); }
     // A game whose picture is not 640x480 points: Integer enlarges these ones. The picture itself is still handed in as 640x480,

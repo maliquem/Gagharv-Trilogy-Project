@@ -13,7 +13,7 @@ add_compile_options(-Wall -Wextra -Wno-microsoft-exception-spec)
 add_library(runtime SHARED ${SOURCES} ${DEF}
     ${COMMON}/host.cpp ${COMMON}/disc.cpp ${COMMON}/dinput_com.cpp ${COMMON}/ddraw_com.cpp ${COMMON}/presenter.cpp ${COMMON}/hd_text.cpp ${COMMON}/menu.cpp ${COMMON}/autosave.cpp
     ${COMMON}/config.cpp ${COMMON}/iat_hook.cpp ${COMMON}/png_writer.cpp ${COMMON}/input_mapper.cpp)
-target_link_libraries(runtime PRIVATE d3d11 dxgi d3dcompiler user32 gdi32 usp10 advapi32 ole32)
+target_link_libraries(runtime PRIVATE d3d11 dxgi d3dcompiler user32 gdi32 usp10 advapi32 ole32 shell32 uuid windowscodecs)
 target_link_options(runtime PRIVATE -static -static-libgcc -static-libstdc++)
 set_target_properties(runtime PROPERTIES OUTPUT_NAME ${OUTPUT} PREFIX "")
 
