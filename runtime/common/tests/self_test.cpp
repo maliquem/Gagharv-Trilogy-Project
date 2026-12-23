@@ -536,7 +536,7 @@ int main(int argc, char** argv) {
     CHECK(!disc::letter());
     wchar_t temp[MAX_PATH] = {};
     GetTempPathW(MAX_PATH, temp);
-    const std::wstring folder = std::wstring(temp) + L"gag_self_test";
+    const std::wstring folder = std::wstring(temp) + L"gag_self_test_" + std::to_wstring(GetCurrentProcessId()); // two may run at the same time
     CreateDirectoryW(folder.c_str(), nullptr);
     disc::mount(folder, "ED3_DVD", L"file.dat");
     CHECK(!disc::letter()); // the file is missing: no disc
