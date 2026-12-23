@@ -155,7 +155,7 @@ Gerar: `tools/desenha_logo.py A|B|C` e `tools/desenha_filme.py saida.avi A|B|C` 
 |---|---|---|---|
 | SYSTEM/4 | 640x480 | tela de título, subtítulo latino por baixo | logotipo; subtítulo fica |
 | EFFECT/44 | 640x4800 (folha) | topo dos créditos | logotipo |
-| ED4OP2.avi | 544x320, 18,6 s a 22,8 s | surge no branco; anel e pássaro passam por cima na saída | cartão refeito, anel e subtítulo por cima |
+| ED4OP2.avi | 544x320, 18,6 s a 22,8 s | surge no branco; anel e pássaro passam por cima na saída | cartão refeito; anel e pássaro do original recompostos por cima (`desenha_filme.py`, `op2`) |
 | ED4OP1.avi | 544x320 | sem logotipo (10 textos, abaixo) | |
 | LOGO.avi | 200x200 | marca da Falcom, em latim | não muda |
 | `ED4_XP.EXE` (ícone) | 32x32 | "EDIV" em latim | não muda |
