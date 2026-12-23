@@ -8,6 +8,7 @@
 #include "pointers.h"
 #include "text.h"
 
+#include <algorithm>
 #include <array>
 #include <cerrno>
 #include <cstdio>
@@ -24,6 +25,7 @@ constexpr uint32_t kFieldTurn = 0x47C440, kFieldTurnEntry = 0x4C02E0; // the pla
 constexpr uint32_t kRemember = 0x47A410;                 // for "back to the last point"; 1: also in the file that "Continue" offers
 constexpr uint32_t kThrow = 0x4A0021, kThrowCall = 0x415ACE;
 constexpr uint32_t kRepeats = 0x4D15FC, kEnded = 0x404940; // from where each piece of music repeats, -1: it does not; whether the one that plays has ended
+constexpr uint32_t kClock = 0x4AC2E4;                    // timeGetTime, among the imports
 constexpr uint32_t kMapReady = 0x480380, kMapReadyCall = 0x480BF7; // the last step of getting to a map
 
 } // namespace
@@ -122,17 +124,30 @@ bool performing() {
     return piece >= 0 && piece < 130 && var<int>(kRepeats + piece * 12) == -1 && !fn<bool (__cdecl*)()>(kEnded)();
 }
 
+// The game counts each of its waits from the moment it asks for it, so what was late in one is lost. With the clock at 3 times that is a
+// third of the speed: then the next wait counts from the end of the last one.
+bool g_hurried = false;                                  // may_hurry() is asked by the clock itself, and only while the key is on
+
+template <uint32_t kFrom, uint32_t kLong> DWORD WINAPI wait_from() {
+    g_hurried = false;
+    const DWORD now = var<DWORD(WINAPI*)()>(kClock)(), due = var<DWORD>(kFrom) + var<DWORD>(kLong);
+    return g_hurried && now - due < 100 ? due : now;     // more than that: it was not waiting
+}
+struct Wait { uint32_t call; DWORD(WINAPI* from)(); };
+constinit Wait g_waits[] = {{0x498D08, wait_from<0x6BB5F4, 0x6BB628>}, {0x4991C7, wait_from<0x6BB5F4, 0x6BB628>}, {0x498E00, wait_from<0x6BB5F8, 0x6BB62C>}, {0x498F80, wait_from<0x6BB5FC, 0x6BB630>}};
+
 } // namespace
 
 bool may_hurry() {
     constexpr int kField = 1, kBattle = 2, kScene = 3, kPlain = 0x10, kTalk = 0x12; // others: the title and the games of cards; lists and questions
     const int screen = var<int>(0x6BB038), mode = var<int>(0x6BB03C);
     const bool talk = mode == kTalk && (screen == kField || screen == kBattle || screen == kScene);
-    return (talk || (screen == kBattle && mode == kPlain)) && !performing();
+    return g_hurried = (talk || (screen == kBattle && mode == kPlain)) && !performing();
 }
 
 bool quick_matches() {
-    return var<uint32_t>(kFieldTurnEntry) == kFieldTurn && has_bytes(kFieldTurn, {0xA1, 0xBC, 0x9A, 0x6B, 0x00, 0x83, 0xEC, 0x08}) && has_bytes(0x47A510, {0x81, 0xEC, 0x20, 0x01, 0x00, 0x00}) &&
+    return std::ranges::all_of(g_waits, [](const Wait& w) { return has_bytes(w.call, {0xFF, 0x15, 0xE4, 0xC2, 0x4A, 0x00, 0xA3}); }) &&
+           var<uint32_t>(kFieldTurnEntry) == kFieldTurn && has_bytes(kFieldTurn, {0xA1, 0xBC, 0x9A, 0x6B, 0x00, 0x83, 0xEC, 0x08}) && has_bytes(0x47A510, {0x81, 0xEC, 0x20, 0x01, 0x00, 0x00}) &&
            is_call(0x415A3D, 0x4977D0) && is_call(0x415A48, 0x49D810) && is_call(0x415A4D, 0x41F060) && is_call(0x415A59, 0x4049E0) && is_call(0x415A62, 0x424F80) && is_call(0x415A67, 0x426300) && is_call(0x415AAE, kRemember) && is_call(kThrowCall, kThrow) && is_call(kMapReadyCall, kMapReady) &&
            has_bytes(kEnded, {0xF6, 0x05, 0xA0, 0x6F, 0x6A, 0x00, 0x02}) && has_bytes(0x401604, {0x83, 0xB9, 0xFC, 0x15, 0x4D, 0x00, 0xFF}) && has_bytes(0x401910, {0x8B, 0x41, 0x6C, 0xC3}) &&
            has_bytes(0x4977D4, {0xA3, 0x38, 0xB0, 0x6B, 0x00}) && has_bytes(0x4977F9, {0x89, 0x15, 0x3C, 0xB0, 0x6B, 0x00}) && has_bytes(0x47A80D, {0xA1, 0x74, 0x65, 0x4D, 0x00});
@@ -141,6 +156,7 @@ bool quick_matches() {
 void watch_field() {
     set_pointer(kFieldTurnEntry, field_turn);
     patch_call(kMapReadyCall, map_ready);
+    for (Wait& w : g_waits) set_pointer(w.call + 2, &w.from);
 }
 
 } // namespace gag
