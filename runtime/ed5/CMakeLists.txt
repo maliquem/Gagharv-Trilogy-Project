@@ -4,3 +4,8 @@ set(OUTPUT ddraw)
 set(DEF ddraw.def)
 set(SOURCES src/game.cpp src/layers.cpp src/motion.cpp src/quick.cpp src/text.cpp src/theme.cpp ../common/ddraw_proxy.cpp)
 include(../common/dll.cmake)
+
+# the sums of the smooth motion: a wrong one stops the build
+add_executable(motion_test tests/motion_test.cpp)
+target_link_options(motion_test PRIVATE -static)
+add_custom_command(TARGET motion_test POST_BUILD COMMAND motion_test)

@@ -3,6 +3,7 @@
 #include "motion.h"
 
 #include "code_patch.h"
+#include "half_way.h"
 #include "host.h"
 #include "pointers.h"
 
@@ -11,8 +12,6 @@
 #include <algorithm>
 #include <array>
 #include <chrono>
-#include <cstdlib>
-#include <vector>
 
 namespace gag {
 namespace {
@@ -26,11 +25,9 @@ constexpr uint32_t kMap = 0x4D6898, kMapFrom = 0x6A6BFC;  // the part of the map
 constexpr uint32_t kPeople = 0x6ADC48, kPeopleCount = 0x6A6CBC, kMoreCount = 0x6BB5E0;
 constexpr uint32_t kMessageLeft = 0x4D6924;              // goes down with each drawing
 constexpr int kPerson = 0x60, kPlace = 0x3C;             // size of each one; there, x, y and height
-constexpr int kFar = 8;                                  // points between two drawings: more than this is not walking
 
 using Draw = void(__cdecl*)();
 using Clock = std::chrono::steady_clock;
-using Places = std::vector<int>;                         // of the camera, of the second layer and of each person
 
 template <class Each> void each_place(Each each) {
     for (int i = 0; i < 2; ++i) each(var<int>(kCamera + i * 4));
@@ -73,20 +70,7 @@ void __cdecl draw_step() {
     when = Clock::now();
     here.clear();
     each_place([](int& p) { here.push_back(p); });
-    int most = 0;
-    // The game leaves out the drawing of a step that begins late: 3 ms are for its rules. With its clock hurried there is no time, and no need.
-    if (smooth_motion() && of == last && step < 100 && step / 2 > g_cost + 3 && before.size() == here.size() && still()) {
-        if (var<int>(0x6A6C20) == 2) before[2] = here[2], before[3] = here[3]; // the second layer is the light of a torch: it trembles, and half way its grid of points would not be the same
-        for (size_t i = 0; i < here.size(); ++i) {
-            const int by = std::abs(here[i] - before[i]);
-            if (by > kFar && i < 2) { most = 0; break; }  // another place
-            if (by > kFar) before[i] = here[i];
-            else most = std::max(most, by);
-        }
-    }
-    if (most > 1) {
-        between.clear();
-        for (size_t i = 0; i < here.size(); ++i) between.push_back((before[i] + here[i]) / 2);
+    if (smooth_motion() && of == last && time_for_two(step, g_cost) && still() && half_way(before, here, var<int>(0x6A6C20) == 2, between)) {
         put(between);
         const int left = var<int>(kMessageLeft);
         draw();
