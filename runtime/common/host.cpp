@@ -124,6 +124,7 @@ void start_timer(UINT_PTR which, UINT ms) { PostMessageA(g_hwnd, WM_GAG_TIMER, w
 
 void size_menu() {
     const std::lock_guard lock(g_screen);
+    if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t)); // the notices wear it too
     const RealPixels real;
     RECT client{0, 0, g_testW, g_testH};
     if (!g_testW) GetClientRect(g_hwnd, &client);
@@ -201,7 +202,6 @@ template <typename Input> void use_menu(Input input) {
 void toggle_menu() {
     const std::lock_guard lock(g_screen);
     size_menu();
-    if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t));
     if (!g_menu.is_open() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
     g_menu.toggle();
     release_keys();
