@@ -615,6 +615,13 @@ int main(int argc, char** argv) {
     Config c;
     c.discFolder = "D:\\Discs\\ED3";
     CHECK(parse_config(config_text(c)).discFolder == c.discFolder && parse_config("").discFolder.empty());
+    for (int vk = 1; vk < 256; ++vk) {                   // each key is the same after the game opens again
+        const uint16_t key = gag_common::normalize_bind_vk(static_cast<uint16_t>(vk));
+        if (gag_common::is_reserved_system_key(key)) continue;
+        c.controls.slots[0].keys[0] = key;
+        CHECK(parse_config(config_text(c)).controls.slots[0].keys[0] == key);
+    }
+    c.controls = default_controls();
     c.textures = LayerFilter::Bilinear;
     c.interfaceFilter = LayerFilter::Fsr;
     CHECK(parse_config(config_text(c)).textures == c.textures && parse_config(config_text(c)).interfaceFilter == c.interfaceFilter);

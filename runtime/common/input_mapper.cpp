@@ -42,7 +42,6 @@ constexpr KeyTokenEntry kKeyTokenTable[] = {
     {0, "None", true},
     {0, "---", false},
     {0, "unbound", false},
-    {0, "0", false},
     {VK_LBUTTON, "LClick", true},
     {VK_LBUTTON, "lbutton", false},
     {VK_LBUTTON, "mouse1", false},
