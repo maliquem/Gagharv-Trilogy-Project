@@ -98,6 +98,7 @@ std::wstring plain(const uint8_t* p, bool one = false) {
             MultiByteToWideChar(932, 0, reinterpret_cast<const char*>(p++), 2, &c, 1);
             out += c == 0x3000 ? L' ' : c;
         } else if (*p >= ' ' && *p < 0x7F) out += *p;
+        else if (*p == 1) out += L' ';
         if (one) break;
     }
     return out;
@@ -188,6 +189,12 @@ void watch_text() {
     for (const uint32_t call : kDigitCalls) patch_call(call, draw_digit);
     patch_call(kNumberCall, draw_number);
     patch_call(kSpokenCall, draw_spoken);
+}
+
+std::wstring text_of(const uint8_t* p) {
+    std::wstring out;
+    for (const wchar_t c : plain(p)) if (c != L' ' || (!out.empty() && out.back() != L' ')) out += c; // the game centers lines with spaces
+    return out;
 }
 
 } // namespace gag

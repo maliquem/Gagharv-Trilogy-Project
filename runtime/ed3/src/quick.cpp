@@ -1,13 +1,16 @@
-// Quick save and quick load. The same memory the game puts in its own saves goes to a file beside them, with a name the game never opens.
+// Quick save, quick load and automatic saves. The same memory the game puts in its own saves goes to files beside them, with names the
+// game never opens.
 #include "quick.h"
 
 #include "code_patch.h"
 #include "config.h"
 #include "host.h"
+#include "text.h"
 
 #include <array>
 #include <cstdio>
 #include <string>
+#include <utility>
 
 namespace gag {
 namespace {
@@ -17,18 +20,26 @@ constexpr uint32_t kState = 0x4C43AC;
 constexpr uint32_t kFieldMenu = 0x411010, kFieldMenuCalls[] = {0x439C50, 0x43B2B0};
 constexpr struct { uint32_t call, to; } kWalks[] = {{0x439C7E, 0x4364C0}, {0x43B2CE, 0x436790}}; // the same two places, a little later: with a direction held they skip the menu
 
-std::wstring file_path() {
+constexpr uint32_t kGameSave = 0x437730, kNewMapCall = 0x439A61; // the game itself saves when the map changes, except on the way through a scene
+
+} // namespace
+
+std::wstring save_folder() {
     char own[MAX_PATH] = {};
     fn<void(__cdecl*)(char*, int, int)>(0x4375E0)(own, 20, 0); // ...\SAVEDATA\ED3SD200.DAT
     wchar_t path[MAX_PATH] = {};
     MultiByteToWideChar(CP_ACP, 0, own, -1, path, MAX_PATH - 1);
     const std::wstring p = path;
-    return p.substr(0, p.find_last_of(L'\\') + 1) + L"ED3QUICK.DAT";
+    return p.substr(0, p.find_last_of(L'\\') + 1);
 }
+
+namespace {
+
+std::wstring file_path() { return save_folder() + L"ED3QUICK.DAT"; }
 
 bool intact(const State& s) { return fn<int(__cdecl*)(const uint8_t*)>(0x437550)(s.data()) != 0; }
 
-void save() {
+State now() {
     uint8_t& loaded = *var<uint8_t*>(0x4C3050); // on in every save: tells the map that it is not a new arrival
     loaded = 1;
     State s = var<State>(kState);
@@ -40,6 +51,11 @@ void save() {
     }
     s[s.size() - 2] = sum;
     s[s.size() - 1] = mix;
+    return s;
+}
+
+void save() {
+    const State s = now();
     show_notice(replace_file(file_path(), s.data(), s.size()) ? L"Quick save done" : L"Quick save failed. Nothing was changed");
 }
 
@@ -53,10 +69,11 @@ bool read(State& s) {
 }
 
 // What "Load" of the game does after reading a file (0x410E75). The last call throws and does not return: nothing here may need cleaning up.
-void load() {
+void load(Quick which) {
     static State s;
-    if (!read(s)) return;
-    show_notice(L"Quick save loaded");
+    if (which == Quick::Load && !read(s)) return;
+    if (which == Quick::Auto && (!autosave_asked(s.data(), s.size()) || !intact(s))) return show_notice(L"The automatic save is damaged");
+    show_notice(which == Quick::Load ? L"Quick save loaded" : L"Automatic save loaded");
     fn<void(__cdecl*)()>(0x41B230)();
     *var<uint16_t*>(0x4C43A0) = 0xFF;
     fn<void(__cdecl*)(int, int)>(0x402030)(0xFF, 0x320);
@@ -70,12 +87,22 @@ void load() {
     fn<void(__stdcall*)(int*, void*)>(0x442CD3)(&restart, at(0x450630));
 }
 
+bool g_arriving = false; // on the way to another map
+void __cdecl new_map(int how) {
+    g_arriving = true;
+    fn<void(__cdecl*)(int)>(kGameSave)(how);
+}
+
 ULONGLONG g_free = 0; // when the player last could walk or open the menu
 
 uint8_t __cdecl field_menu(uint32_t flags) {
     const Quick asked = quick_asked();
     if (asked == Quick::Save) save();
-    if (asked == Quick::Load) load();
+    if (asked == Quick::Load || asked == Quick::Auto) load(asked);
+    if (std::exchange(g_arriving, false)) {
+        const State s = now();
+        autosave(text_of(var<uint8_t*>(0x4CA52C) + *var<uint16_t*>(0x4CA540)), s.data(), s.size());
+    }
     g_free = ~0ull;
     const uint8_t used = fn<uint8_t(__cdecl*)(uint32_t)>(kFieldMenu)(flags); // "Load" throws; g_free is right again at the next step
     g_free = GetTickCount64();
@@ -99,13 +126,14 @@ bool may_hurry() {
 }
 
 bool quick_matches() {
-    return is_call(kWalks[0].call, kWalks[0].to) && is_call(kWalks[1].call, kWalks[1].to) && is_call(kFieldMenuCalls[0], kFieldMenu) && is_call(kFieldMenuCalls[1], kFieldMenu) && is_call(0x410EC5, 0x43D8A0) && is_call(0x410EDC, 0x442CD3) && is_call(0x410E91, 0x402030) &&
+    return is_call(kWalks[0].call, kWalks[0].to) && is_call(kWalks[1].call, kWalks[1].to) && is_call(kFieldMenuCalls[0], kFieldMenu) && is_call(kFieldMenuCalls[1], kFieldMenu) && is_call(kNewMapCall, kGameSave) && is_call(0x410EC5, 0x43D8A0) && is_call(0x410EDC, 0x442CD3) && is_call(0x410E91, 0x402030) &&
            has_bytes(0x4375E0, {0x81, 0xEC, 0x2C, 0x02, 0x00, 0x00}) && has_bytes(0x437550, {0x53, 0x56, 0x8B, 0x74, 0x24, 0x0C}) &&
            has_bytes(0x43E6E4, {0xA3, 0xF8, 0xAE, 0x4C, 0x00}) && has_bytes(0x43E709, {0x89, 0x15, 0xFC, 0xAE, 0x4C, 0x00});
 }
 
 void watch_field() {
     for (const uint32_t call : kFieldMenuCalls) patch_call(call, &field_menu);
+    patch_call(kNewMapCall, &new_map);
     patch_call(kWalks[0].call, &walk<0>);
     patch_call(kWalks[1].call, &walk<1>);
 }

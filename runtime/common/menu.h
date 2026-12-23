@@ -1,5 +1,6 @@
 #pragma once
 
+#include "autosave.h"
 #include "config.h"
 #include "menu_theme.h"
 
@@ -29,8 +30,11 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    struct Features { bool layers = false, text = false, history = false, speed = false; }; // what this game can do; the rest is not shown
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false; }; // what this game can do; the rest is not shown
     void set_features(const Features& f) { m_can = f; layout(); }
+
+    void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first
+    const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift);
@@ -49,8 +53,8 @@ public:
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
-    enum Tab { General, Color, OldTv, Controls, Text, Play, History, TabCount };
-    bool has(int tab) const { return tab == Text ? m_can.text : tab == Play ? m_can.speed : tab == History ? m_can.history : true; }
+    enum Tab { General, Color, OldTv, Controls, Text, Play, Saves, History, TabCount };
+    bool has(int tab) const { return tab == Text ? m_can.text : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
     void open_tab(int tab);
     int row_count() const;
     void layout();
@@ -78,6 +82,8 @@ private:
     int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
     struct Speech { std::wstring who, text; };
     std::deque<Speech> m_speeches;           // the newest last
+    std::vector<Autosave> m_saves;
+    int m_sure = -1, m_chosen = -1;          // the save asked for once, and twice
     std::vector<uint32_t> m_pixels;
 };
 

@@ -2,6 +2,7 @@
 // screenshots. What belongs to one of them is in runtime/<game>/src/game.cpp.
 #include "host.h"
 
+#include "autosave.h"
 #include "config.h"
 #include "dinput_com.h"
 #include "disc.h"
@@ -26,6 +27,7 @@
 #include <mutex>
 #include <string>
 #include <string_view>
+#include <thread>
 #include <tuple>
 #include <utility>
 #include <vector>
@@ -153,6 +155,22 @@ void refresh_menu() {
     g_presenter.draw();
 }
 
+void release_keys() {
+    g_key.clear();
+    g_dik.clear();
+}
+
+constexpr ULONGLONG kQuickMs = 500;   // a step to the next square ends well before this
+Quick g_quick = Quick::None;
+ULONGLONG g_quickSince = 0;
+Autosave g_chosen;                    // of Quick::Auto
+
+void ask_quick(Quick q) {
+    g_quick = q;
+    g_quickSince = GetTickCount64();
+    start_timer(kQuickTimer, kQuickMs);
+}
+
 template <typename Input> void use_menu(Input input) {
     std::unique_lock lock(g_screen);
     const auto before = std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH};
@@ -164,17 +182,19 @@ template <typename Input> void use_menu(Input input) {
         }
         save_config(ini_path(), g_cfg);
     }
+    if (const Autosave* s = g_menu.take_chosen()) {
+        g_chosen = *s;
+        g_menu.toggle();
+        release_keys();
+        ask_quick(Quick::Auto);
+    }
     refresh_menu();
-}
-
-void release_keys() {
-    g_key.clear();
-    g_dik.clear();
 }
 
 void toggle_menu() {
     const std::lock_guard lock(g_screen);
     size_menu();
+    if (!g_menu.is_open() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder()));
     g_menu.toggle();
     release_keys();
     refresh_menu();
@@ -226,9 +246,6 @@ constexpr int action_key(std::string_view id) {
     return 0;
 }
 constexpr int kQuickKeys[] = {0, action_key("quick_save"), action_key("quick_load")}; // by Quick
-constexpr ULONGLONG kQuickMs = 500;   // a step to the next square ends well before this
-Quick g_quick = Quick::None;
-ULONGLONG g_quickSince = 0;
 
 constexpr int kFastKey = action_key("speed");
 bool g_fastOn = false;                // by a press, when the key does not have to be held
@@ -248,11 +265,7 @@ void watch_quick() {
     static bool was[std::size(kQuickKeys)];
     for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
         const bool now = kQuickKeys[q] && !g_menu.is_open() && action_down(kQuickKeys[q]);
-        if (now && !was[q]) {
-            g_quick = static_cast<Quick>(q);
-            g_quickSince = GetTickCount64();
-            start_timer(kQuickTimer, kQuickMs);
-        }
+        if (now && !was[q]) ask_quick(static_cast<Quick>(q));
         was[q] = now;
     }
 }
@@ -828,7 +841,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
-    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey});
+    g_menu.set_features({kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr});
     hook_imports(g_code);
 }
 
@@ -846,6 +859,32 @@ Quick quick_asked() {
     return GetTickCount64() - g_quickSince <= kQuickMs ? std::exchange(g_quick, Quick::None) : Quick::None; // too late: the player reads that it was not done
 }
 
+void autosave(const std::wstring& place, const void* state, size_t size) {
+    if (!g_cfg.autosave) return;
+    Autosave s;
+    GetSystemTimeAsFileTime(&s.when);
+    s.place = place;
+    s.state.assign(static_cast<const uint8_t*>(state), static_cast<const uint8_t*>(state) + size);
+    {
+        const std::lock_guard lock(g_screen);
+        if (!g_lastFrame.empty()) s.picture = small_picture(g_lastFrame.data());
+    }
+    std::thread([s = std::move(s), folder = kGame.save_folder()] {
+        static std::mutex one;
+        const std::lock_guard lock(one);
+        const bool done = write_autosave(folder, s);
+        RuntimeLogger::instance().logf("Automatic save: %s", done ? "done" : "failed");
+        if (!done) show_notice(L"Automatic save failed");
+    }).detach();
+}
+
+bool autosave_asked(void* state, size_t size) {
+    const std::lock_guard lock(g_screen);
+    if (g_chosen.state.size() != size) return false;
+    std::memcpy(state, g_chosen.state.data(), size);
+    return true;
+}
+
 void show_notice(const wchar_t* text) {
     RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());
     const std::lock_guard lock(g_screen);
@@ -857,7 +896,7 @@ void show_notice(const wchar_t* text) {
 }
 
 static void show_frame(const uint32_t* bgra) {
-    if (g_headless) g_lastFrame.assign(bgra, bgra + kW * kH);
+    g_lastFrame.assign(bgra, bgra + kW * kH);
     if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
         static uint8_t owner[kW * kH];
         static uint32_t scenery[kW * kH];

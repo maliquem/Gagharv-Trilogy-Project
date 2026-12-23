@@ -26,6 +26,9 @@ struct Game {
     // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
+    // Where the automatic saves go: the folder of the saves of the game, with a \ at the end. Null: the game has none, and the menu no page
+    // for them.
+    std::wstring (*save_folder)() = nullptr;
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
 };
 extern const Game kGame;
@@ -36,8 +39,14 @@ void said(const std::wstring& text);
 
 // Quick save and quick load. A game has them when its actions.h has "quick_save" and "quick_load", and it calls quick_asked() wherever
 // both are safe: the answer is what the player has just asked for, once. Asked anywhere else, the player reads that it cannot be done now.
-enum class Quick { None, Save, Load };
+// Auto: one of the automatic saves, chosen in the menu; autosave_asked() has it.
+enum class Quick { None, Save, Load, Auto };
 Quick quick_asked();
+
+// Automatic save. The game calls autosave() where a quick save is safe, when the player has just come to another map, with the same bytes.
+// The file is written by another thread.
+void autosave(const std::wstring& place, const void* state, size_t size);
+bool autosave_asked(void* state, size_t size); // false: it has another size
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game

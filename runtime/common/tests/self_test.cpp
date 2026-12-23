@@ -1,5 +1,6 @@
 // Checks without a game: colors of an 8-bit picture, transparent copies, the disc in a folder, the settings file
 // the filters of the layers, and the text in high resolution.
+#include "autosave.h"
 #include "config.h"
 #include "ddraw_com.h"
 #include "disc.h"
@@ -161,6 +162,23 @@ void check_replacing(const std::wstring& folder) {
     DeleteFileW(path.c_str());
 }
 
+void check_autosaves(const std::wstring& folder) {
+    const auto path = [&](int i) { return folder + L"\\GAGAUTO" + std::to_wstring(i) + L".DAT"; };
+    const auto put = [&](uint32_t n) { return write_autosave(folder + L"\\", {{n, 0}, L"Place " + std::to_wstring(n), std::vector<uint32_t>(160 * 120, n), std::vector<uint8_t>(2560, static_cast<uint8_t>(n))}); };
+    const auto newest = [&] { std::wstring s; for (const Autosave& a : read_autosaves(folder + L"\\")) s += a.place.substr(6) + L" "; return s; };
+    CHECK(newest().empty());
+    for (uint32_t n = 1; n <= 7; ++n) CHECK(put(n));
+    CHECK(newest() == L"7 6 5 4 3 "); // 1 and 2 gave their places
+    const auto all = read_autosaves(folder + L"\\");
+    CHECK(all[4].state == std::vector<uint8_t>(2560, 3) && all[4].picture[9] == 3 && all[4].when.dwLowDateTime == 3);
+    { std::fstream f(std::filesystem::path(path(2)), std::ios::binary | std::ios::in | std::ios::out); f.seekp(90000 - 13000); f.put('x'); } // 7 is there
+    CHECK(newest() == L"6 5 4 3 ");
+    CHECK(put(8) && newest() == L"8 6 5 4 3 "); // the damaged one goes first
+    std::filesystem::resize_file(path(1), 100);
+    CHECK(newest() == L"8 5 4 3 ");
+    for (int i = 1; i <= 5; ++i) DeleteFileW(path(i).c_str());
+}
+
 void check_clock() {
     GameClock c{0xFFFFFFF0u};
     CHECK(c.at(0xFFFFFFF0u, 3) == 0xFFFFFFF0u && c.at(0x10, 1) == 0x10);      // Windows starts again from 0 every 49 days
@@ -239,6 +257,7 @@ int main() {
     CHECK(disc::real_path("C:\\x.dat") == L"C:\\x.dat");
     DeleteFileW((folder + L"\\file.dat").c_str());
     check_replacing(folder);
+    check_autosaves(folder);
     RemoveDirectoryW(folder.c_str());
 
     Config c;

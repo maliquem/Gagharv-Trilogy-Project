@@ -32,6 +32,7 @@ struct Config {
     float stickDeadzone = 0.24f, pointerSpeed = 1.0f;
     int fastSpeed = 2;           // how many times faster, 2 or 3, where the game says it may
     bool fastHold = true;        // while the key is held; false: each press turns it on or off
+    bool autosave = true;        // when the player comes to another map, where the game offers it
     std::string discFolder;      // with the files of the DVD; relative to the game. Empty: DISC
     InputBindings controls = default_controls();
 };

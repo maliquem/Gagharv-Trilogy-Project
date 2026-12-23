@@ -24,6 +24,7 @@ const Game kGame = {
     .owners = find_owners,
     .text = &kText,
     .may_hurry = may_hurry,
+    .save_folder = save_folder,
     .history = true,
 };
 
