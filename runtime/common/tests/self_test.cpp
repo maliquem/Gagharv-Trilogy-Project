@@ -401,6 +401,12 @@ void check_killed_writes(const std::wstring& folder) {
 
 // The volumes of the player go over the ones of the game, and the game never sees them. Nothing is played.
 void check_sound() {
+    const auto midi = [](std::vector<BYTE> bytes, float music) { sound::set(music, 1, true); sound::scale_midi(bytes.data(), bytes.size()); return bytes; };
+    using Bytes = std::vector<BYTE>;
+    CHECK(midi({0xB3, 7, 100, 7, 80, 10, 100}, 0.25f) == Bytes({0xB3, 7, 50, 7, 40, 10, 100})); // the synthesizer squares it; the status is not said again
+    CHECK(midi({7}, 0) == Bytes({7}) && midi({100, 0x93, 7, 100}, 0) == Bytes({0, 0x93, 7, 100})); // in two blocks; a note
+    CHECK(midi({0xF0, 7, 100, 0xF7, 0xB0, 7, 0xF8, 100}, 1) == Bytes({0xF0, 7, 100, 0xF7, 0xB0, 7, 0xF8, 100}));
+    sound::set(1, 1, false);
     CHECK(sound::gain(1) == 0 && sound::gain(0.5f) == -602 && sound::gain(0) == DSBVOLUME_MIN && sound::gain(0.00001f) == DSBVOLUME_MIN);
     const auto effect_or_music = [](DWORD flags, DWORD) { return !(flags & DSBCAPS_STATIC); };
     WAVEFORMATEX wave{WAVE_FORMAT_PCM, 2, 44100, 176400, 4, 16, 0};

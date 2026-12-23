@@ -1,11 +1,13 @@
 #include "sound.h"
 
+#include "iat_hook.h"
 #include "runtime_util.h"
 
 #include <mmsystem.h>
 #include <dsound.h>
 
 #include <algorithm>
+#include <array>
 #include <cmath>
 #include <cstring>
 #include <map>
@@ -19,6 +21,7 @@ struct Buffer { bool music; LONG asked; };               // asked: by the game
 std::mutex g_lock;
 std::map<IDirectSoundBuffer*, Buffer> g_buffers;
 HMIDIOUT g_midi = nullptr;
+std::array<BYTE, 16> g_channels = [] { std::array<BYTE, 16> all; all.fill(100); return all; }(); // the volumes the song asked
 float g_music = 1, g_effects = 1;
 bool g_behind = false, g_front = true;
 IsMusic g_isMusic = nullptr;
@@ -38,10 +41,37 @@ template <typename F> F system_function(const wchar_t* dll, const char* name) { 
 bool audible() { return g_front || g_behind; }
 LONG heard(const Buffer& b) { return audible() ? std::max<LONG>(DSBVOLUME_MIN, b.asked + gain(b.music ? g_music : g_effects)) : DSBVOLUME_MIN; }
 
+decltype(&midiOutOpen) g_midiOpen = nullptr;
+decltype(&midiOutClose) g_midiClose = nullptr;
+decltype(&midiOutLongMsg) g_midiLong = nullptr;
+
+// By channel: midiOutSetVolume either fails or turns down the whole game, effects too, and Windows remembers it.
+BYTE channel_volume(size_t channel) {
+    return static_cast<BYTE>(audible() ? std::lround(g_channels[channel] * std::sqrt(g_music)) : 0); // the synthesizer squares it
+}
+
 void apply_midi() {
-    static const auto real = system_function<decltype(&midiOutSetVolume)>(L"winmm.dll", "midiOutSetVolume");
-    const DWORD v = audible() ? static_cast<DWORD>(std::lround(g_music * 0xFFFF)) : 0;
-    if (g_midi && real) real(g_midi, v << 16 | v);
+    static const auto send = system_function<decltype(&midiOutShortMsg)>(L"winmm.dll", "midiOutShortMsg");
+    for (DWORD c = 0; g_midi && send && c < g_channels.size(); ++c) send(g_midi, 0xB0 | c | 7 << 8 | channel_volume(c) << 16);
+}
+
+MMRESULT WINAPI MidiOpen(LPHMIDIOUT out, UINT device, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
+    const MMRESULT r = g_midiOpen(out, device, callback, data, flags);
+    RuntimeLogger::instance().logf("Sound: MIDI music -> %u", r);
+    const std::lock_guard lock(g_lock);
+    if (r == MMSYSERR_NOERROR) g_midi = *out;
+    return r;
+}
+
+MMRESULT WINAPI MidiClose(HMIDIOUT midi) {
+    const std::lock_guard lock(g_lock);
+    if (midi == g_midi) g_midi = nullptr;
+    return g_midiClose(midi);
+}
+
+MMRESULT WINAPI MidiLong(HMIDIOUT midi, LPMIDIHDR header, UINT size) { // Windows puts the notes together in these
+    scale_midi(reinterpret_cast<BYTE*>(header->lpData), header->dwBufferLength);
+    return g_midiLong(midi, header, size);
 }
 
 void apply() {
@@ -127,10 +157,35 @@ HRESULT create(GUID* device, IDirectSound** out, IUnknown* outer, IsMusic is_mus
     return r;
 }
 
-void watch_midi(HANDLE stream) {
+void watch_midi() {
+    static const bool once = [] {
+        wchar_t dir[MAX_PATH] = {};
+        GetSystemDirectoryW(dir, MAX_PATH);
+        const HMODULE player = LoadLibraryW((std::wstring(dir) + L"\\mciseq.dll").c_str());
+        const auto import = [&](const char* name, auto& real, auto ours) { return patch_module_iat(player, "WINMM.dll", name, reinterpret_cast<void*>(ours), reinterpret_cast<void**>(&real)); };
+        return import("midiOutLongMsg", g_midiLong, &MidiLong) && import("midiOutClose", g_midiClose, &MidiClose) && import("midiOutOpen", g_midiOpen, &MidiOpen);
+    }();
+    if (!once) RuntimeLogger::instance().logf("Sound: the volume of MIDI music stays as it is");
+}
+
+void scale_midi(BYTE* bytes, size_t n) {
+    static BYTE status = 0, first = 0;                   // a message may leave out the status, when it is the one of the last, and go on in the next block
+    static bool second = false;
     const std::lock_guard lock(g_lock);
-    g_midi = static_cast<HMIDIOUT>(stream);
-    apply_midi();
+    for (BYTE* b = bytes; b != bytes + n; ++b) {
+        if (*b >= 0xF8) continue;                        // the clock, which comes between any two bytes
+        if (*b >= 0x80) {
+            status = *b;
+            second = false;
+        } else if ((status & 0xF0) == 0xB0) {
+            if (second && first == 7) {
+                g_channels[status & 0xF] = *b;
+                *b = channel_volume(status & 0xF);
+            }
+            first = *b;
+            second = !second;
+        }
+    }
 }
 
 void set(float music, float effects, bool behind) {

@@ -859,9 +859,7 @@ DWORD WINAPI Hook_timeGetTime() {
 MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
     static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
     if (g_headless) return MMSYSERR_NODRIVER;
-    const MMRESULT r = real(out, device, n, callback, data, flags);
-    if (r == MMSYSERR_NOERROR && kGame.music) sound::watch_midi(*out);
-    return r;
+    return real(out, device, n, callback, data, flags);
 }
 
 HRESULT WINAPI Hook_DirectSoundCreate(GUID* device, IDirectSound** out, IUnknown* outer) { return sound::create(device, out, outer, kGame.music); }
@@ -882,6 +880,7 @@ MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, 
     if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
     auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
     const LPCSTR asked = open->lpstrElementName;
+    if (kGame.music) sound::watch_midi();
     const std::wstring file = disc::real_path(asked);
     char path[MAX_PATH] = {};
     WideCharToMultiByte(CP_ACP, 0, file.c_str(), -1, path, sizeof(path), nullptr, nullptr);
