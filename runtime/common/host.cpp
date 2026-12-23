@@ -294,7 +294,8 @@ void move_pointer(int x, int y) {
     g_mouseY = std::clamp(y, 0, kH - 1);
 }
 
-// Tests: GAG_PAD names a file with the held buttons (XINPUT_GAMEPAD bits, hexadecimal) and the left stick (x y).
+// Tests: GAG_PAD names a file with the held buttons (XINPUT_GAMEPAD bits, hexadecimal), the left stick (x y) and, if it is one of Sony, a 1.
+int g_testSony = 0;
 DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
     char path[MAX_PATH] = {};
     unsigned buttons = 0;
@@ -302,7 +303,7 @@ DWORD WINAPI Test_GetPad(DWORD slot, gag_common::XInputStateData* state) {
     GetEnvironmentVariableA("GAG_PAD", path, sizeof(path));
     FILE* f = slot == 0 ? std::fopen(path, "r") : nullptr;
     if (!f) return ERROR_DEVICE_NOT_CONNECTED;
-    const bool ok = std::fscanf(f, "%x %d %d", &buttons, &x, &y) >= 1;
+    const bool ok = std::fscanf(f, "%x %d %d %d", &buttons, &x, &y, &g_testSony) >= 1;
     std::fclose(f);
     state->gamepad.wButtons = static_cast<uint16_t>(buttons);
     state->gamepad.sThumbLX = static_cast<int16_t>(x);
@@ -330,7 +331,7 @@ void poll_pad() {
     g_pad.set_stick(g_cfg.stickDeadzone, g_cfg.pointerSpeed);
     const auto out = g_pad.poll(now, dt, g_menu.is_open());
     g_padDown = out.down;
-    g_menu.set_gamepad(out.connected, out.sony);
+    g_menu.set_gamepad(out.connected, out.sony || g_testSony);
     if (out.toggleMenuChord) return toggle_menu();
     if (!g_menu.is_open()) {
         // the stick's speed is in points of a 1080-line screen
