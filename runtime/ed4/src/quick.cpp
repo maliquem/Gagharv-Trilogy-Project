@@ -3,6 +3,7 @@
 
 #include "code_patch.h"
 #include "config.h"
+#include "entries.h"
 #include "host.h"
 #include "movie.h"
 #include "runtime_util.h"
@@ -30,6 +31,7 @@ constexpr uint32_t kCloseFile = 0x4A4064, kCloseCall = 0x40FE46; // of a file it
 constexpr uint32_t kPath = 0x492F30, kSavePath = 0x4930D2, kLoadPath = 0x4973E4; // the name of the file of a save
 constexpr uint32_t kLoad = 0x4979D0, kEmpty = 0x42CD30, kFadeMusic = 0x45CF00;
 constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8, kTitle = 0x424160, kTitleCall = 0x42D835;
+constexpr uint32_t kLoadMap = 0x467380, kLoadMapCall = 0x42D478, kRoom = 0x4A0F40, kRead = 0x4A12D0; // the end of its own memory; and a file into it
 constexpr uint32_t kLists = 0x4E26A0;                    // the windows of the game: how many wait for a choice, at +0x18
 constexpr uint32_t kBattle = 0x4E1218;                    // the battle going on, or null
 constexpr size_t kAutoSize = 0x20000;                    // of an automatic save, with zeros after ours: those of the game have all sizes, up to some 20000 bytes
@@ -148,6 +150,19 @@ void __fastcall new_map(void* world, void*, int map, int entry) {
     g_arriving = true;
 }
 
+// All that opens a map comes here, the saves too.
+void __fastcall load_map(void* scene, void*, int map, int entry) {
+    if (entry) {                                         // the first one always exists
+        uint8_t* const script = fn<uint8_t*(__cdecl*)(int)>(kRoom)(0); // where the game reads it again, right after this
+        fn<int(__cdecl*)(void*, int, int)>(kRead)(script, map, 0);
+        if (const int real = entry_in(script, entry); real != entry) {
+            RuntimeLogger::instance().logf("Map %d has no entry %d: using %d", map & 0xFFF, entry, real);
+            entry = real;
+        }
+    }
+    fn<void(__thiscall*)(void*, int, int)>(kLoadMap)(scene, map, entry);
+}
+
 void __fastcall title(void* screen) {
     g_inTitle = true;
     g_hurry = false;                                     // the title does not ask in_time() of motion.cpp
@@ -185,7 +200,7 @@ bool may_hurry() { return g_hurry && !movie_showing(); }
 
 bool quick_matches() {
     return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
-           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
+           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kLoadMapCall, kLoadMap) && is_call(0x46738E, kRoom) && is_call(0x46739D, kRead) && has_bytes(0x467421, {0x8D, 0x14, 0x49, 0x8D, 0x0C, 0x91, 0x8D, 0x7C, 0x48, 0x1C}) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
            has_bytes(0x4011ED, {0x89, 0x35, 0x18, 0x12, 0x4E, 0x00}) && has_bytes(0x401CC4, {0xC7, 0x05, 0x18, 0x12, 0x4E, 0x00, 0x00, 0x00, 0x00, 0x00}) && has_bytes(0x402297, {0x89, 0x3D, 0x18, 0x12, 0x4E, 0x00}) &&
            has_bytes(0x479BE0, {0x56, 0x8B, 0xF1, 0x83, 0x7E, 0x04, 0x01}) && has_bytes(0x479DC6, {0x89, 0x83, 0x78, 0x01, 0x00, 0x00}) && has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
 }
@@ -198,6 +213,7 @@ void watch_field() {
     patch_call(kLoadPath, path_of);
     patch_call(kCloseCall, close_file);
     patch_call(kNewMapCall, new_map);
+    patch_call(kLoadMapCall, load_map);
     patch_call(kTitleCall, title);
 }
 
