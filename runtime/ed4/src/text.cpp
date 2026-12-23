@@ -1,4 +1,4 @@
-// Tells hd_text.h each letter the game writes: which one, where, and what kind of text it is part of. Every
+// Tells hd_text.h each letter the game writes: which one, where, and what kind of text it is part of; and the menu what is said. Every
 // text of this game goes letter by letter through one function. The Japanese letters, which the font does not have, stay as they are.
 #include "text.h"
 
@@ -21,6 +21,7 @@ struct Pen {                                             // writes a text with c
     int color, size, left, top, x, y, line;
     const uint8_t* after;                                // of a name or a number put in the text: where the text goes on
 };
+struct Speech { uint8_t unused[0x174]; const uint8_t* name; }; // the box where people speak
 static_assert(offsetof(Pen, after) == 0x1C);
 
 constexpr uint32_t kLetter = 0x480840, kPlainLetter = 0x4808F9, kPenLetter = 0x480C05;
@@ -29,6 +30,7 @@ constexpr uint32_t kStep = 0x480A30;                     // of a text with codes
 constexpr uint32_t kWhole = 0x480C70, kWholeStep = 0x480C88; // all of it
 constexpr uint32_t kSaveName = 0x4252DE;                 // in the list of saves: the date comes right after it
 constexpr uint32_t kSpoken = 0x479F24, kSpokenAgain = 0x47A073; // one letter of what is said, which shows bit by bit; all of them, after something was over it
+constexpr uint32_t kSpeech = 0x479D80;                   // starts what is said in the box
 constexpr uint32_t kColors = 0x4E1ED8;                   // [[this] + 44]: pieces of 16x16; from the 64th on, the colors of the letters, from the top to the bottom
 
 struct { uint32_t call; Align align; } constexpr kPlains[] = {
@@ -43,6 +45,7 @@ struct { uint32_t call; Align align; } constexpr kWholes[] = {
     {kSaveName, Align::Columns}, {0x425325, Align::Columns}, {0x429950, Align::Columns}, {0x42997E, Align::Columns}, {0x4299D4, Align::Columns},
     {0x474B03, Align::Columns}, {0x474B50, Align::Columns}, {0x47ADE4, Align::Columns}, {0x47AE41, Align::Columns},
 };
+struct { uint32_t call; bool said; } constexpr kSpeeches[] = {{0x46D361, true}, {0x4706FE, true}, {0x490F20, false}}; // the last one: what a place of the world map is
 
 // In the code of the game (Shift JIS); the wide letters of our alphabet are the same as the narrow ones.
 wchar_t letter_of(int code) {
@@ -133,11 +136,38 @@ std::wstring ahead_of(const Pen& pen, const uint8_t* text) {
     }
 }
 
-const uint8_t* __fastcall draw_spoken(Pen* pen, void*, const Locked* to, const uint8_t* text, char* inserted, int* letter) {
+const uint8_t* __fastcall draw_spoken_again(Pen* pen, void*, const Locked* to, const uint8_t* text, char* inserted, int* letter) {
     hd::begin(Align::Flow, ahead_of(*pen, text), room(Align::Flow, *to, pen->x, pen->y));
     const uint8_t* const next = step(pen, nullptr, to, text, inserted, letter);
     hd::end();
     return next;
+}
+
+bool g_said = false;                                     // by somebody, not the box of a place of the world map
+int g_saidY = -1;                                        // the line of the last letter
+
+const uint8_t* __fastcall draw_spoken(Pen* pen, void*, const Locked* to, const uint8_t* text, char* inserted, int* letter) {
+    int code = 0;
+    const uint8_t* const next = draw_spoken_again(pen, nullptr, to, text, inserted, &code);
+    if (!code) return next;
+    *letter = code;
+    if (g_said) said((g_saidY >= 0 && pen->y != g_saidY ? L" " : L"") + std::wstring(1, letter_of(code)));
+    g_saidY = pen->y;
+    return next;
+}
+
+template <bool kSaid> void __fastcall start_speech(Speech* box, void*, const uint8_t* text) {
+    g_said = kSaid;
+    g_saidY = -1;
+    if (kSaid) {
+        std::wstring name;
+        for (const uint8_t* p = box->name; p && *p;) {
+            if (*p >= ' ') name += letter_of(take(p));
+            else p += *p == 2 || *p == 3 ? 2 : 1;
+        }
+        said_by(name);
+    }
+    fn<void(__thiscall*)(Speech*, const uint8_t*)>(kSpeech)(box, text);
 }
 
 } // namespace
@@ -145,9 +175,10 @@ const uint8_t* __fastcall draw_spoken(Pen* pen, void*, const Locked* to, const u
 bool text_matches() {
     for (const auto& t : kPlains) if (!is_call(t.call, kPlain)) return false;
     for (const auto& t : kWholes) if (!is_call(t.call, kWhole)) return false;
+    for (const auto& t : kSpeeches) if (!is_call(t.call, kSpeech)) return false;
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
     return is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
-           has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00});
+           has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }
 
 void watch_text() {
@@ -160,10 +191,14 @@ void watch_text() {
         else if (t.call == kSaveName) patch_call(t.call, draw_whole<Align::Columns, true>);
         else patch_call(t.call, draw_whole<Align::Columns>);
     }
+    for (const auto& t : kSpeeches) {
+        if (t.said) patch_call(t.call, start_speech<true>);
+        else patch_call(t.call, start_speech<false>);
+    }
     patch_call(kWholeStep, step);
     patch_call(kPenLetter, draw_letter);
     patch_call(kSpoken, draw_spoken);
-    patch_call(kSpokenAgain, draw_spoken);
+    patch_call(kSpokenAgain, draw_spoken_again);
 }
 
 } // namespace gag
