@@ -13,7 +13,11 @@ DISCS = Path(__file__).resolve().parent.parent / "work" / "discs"
 
 def read(path):
     """-> lista de bytes por entrada (vazia = b''), como estão no arquivo."""
-    b = Path(path).read_bytes()
+    return split(Path(path).read_bytes(), path)
+
+
+def split(b, path="pacote"):
+    """O mesmo que read, com o pacote já na memória."""
     if b[:8] != MAGIC:
         raise ValueError(f"{path}: não é LB DAT")
     n = struct.unpack_from("<I", b, 8)[0]
@@ -29,6 +33,16 @@ def read(path):
         if t[i]:
             nxt = t[i]
     return [b[s:e] if s else b"" for s, e in zip(t, ends)]
+
+
+def join(old, entries):
+    """O pacote `old` com estas entradas. O jogo calcula o tamanho pela posição seguinte, então a vazia com posição continua com posição."""
+    n = len(entries)
+    pos, table = 20 + 4 * n, []
+    for t, e in zip(struct.unpack_from(f"<{n + 1}I", old, 16), [*entries, b""]):
+        table.append(pos if t else 0)
+        pos += len(e)
+    return old[:16] + struct.pack(f"<{n + 1}I", *table) + b"".join(entries)
 
 
 def _copy(out, off, n):

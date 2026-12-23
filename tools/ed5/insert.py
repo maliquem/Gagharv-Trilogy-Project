@@ -34,33 +34,14 @@ def limit(pack, i, obj):
     return OLD_ROOM.get(obj.kind if pack != "ED5_DT09" else i)
 
 
-def entries(b):
-    """Entradas de um pacote já na memória: [bytes] e posições. Mesma regra de lbdat.read, que só lê arquivo."""
-    n = struct.unpack_from("<I", b, 8)[0]
-    pos = struct.unpack_from(f"<{n + 1}I", b, 16)
-    parts, end = [], len(b)
-    for p in reversed(pos):
-        parts.append(b[p:end] if p else b"")
-        end = p or end
-    return parts[:0:-1], pos
-
-
 def write_pack(old, new):
     """Pacote com entradas trocadas {número: dados}; o resto fica com os bytes de antes, inclusive o que sobra depois do bloco."""
-    parts, pos = entries(old)
-    n = len(parts)
-    out = bytearray(old[:20 + 4 * n])
-    for i, e in enumerate(parts):
-        if pos[i]:
-            struct.pack_into("<I", out, 16 + 4 * i, len(out))
-            if i in new:
-                e = lbdat.pack(new[i]) + e[lbdat.unpack(e)[1]:]
-                if len(e) > WORK:
-                    raise ValueError(f"entrada {i} com {len(e)} bytes, o motor lê até {WORK}")
-            out += e
-    if pos[n]:
-        struct.pack_into("<I", out, 16 + 4 * n, len(out))
-    return bytes(out)
+    parts = lbdat.split(old)
+    for i, d in new.items():
+        parts[i] = lbdat.pack(d) + parts[i][lbdat.unpack(parts[i])[1]:]
+        if len(parts[i]) > WORK:
+            raise ValueError(f"entrada {i} com {len(parts[i])} bytes, o motor lê até {WORK}")
+    return lbdat.join(old, parts)
 
 
 def quebra(s, larg, col=0):
@@ -245,7 +226,7 @@ def check():
     assert not apply({i: r["source"] for i, r in base.items()}, objs, ids)
     for pack in PACKS:
         old = (GAME / f"{pack}.DAT").read_bytes()
-        assert write_pack(old, {}) == old and entries(old)[0] == packs[pack], pack
+        assert write_pack(old, {}) == old and lbdat.split(old) == packs[pack], pack
         for (q, i), o in objs.items():
             if q == pack:
                 assert o.build({p: o.d[p:t.end] for p, t in o.texts.items()}) == o.d, (q, i)
@@ -308,7 +289,7 @@ def check():
                 assert (new == move[old]) if old in move else (new == old if old < first else not old), (pack, i, hex(s), hex(old), hex(new))
                 refs += 1
     for pack in PACKS:
-        fresh = entries(files[f"{pack}.DAT"])[0]
+        fresh = lbdat.split(files[f"{pack}.DAT"])
         for i, e in enumerate(fresh):
             if (pack, i) in done:
                 assert lbdat.unpack(e)[0] == done[pack, i]

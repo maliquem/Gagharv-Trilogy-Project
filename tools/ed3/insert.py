@@ -281,7 +281,7 @@ def insert(new, out, game=F.GAME):
     for k in range(22):
         shutil.copyfile(F.pack_path(game, k), F.pack_path(out, k))
     for file, es in todo:
-        F.write_pack(out / file, (Path(game) / file).read_bytes(), es)
+        (out / file).write_bytes(F.lbdat.join((Path(game) / file).read_bytes(), es))
     exe = (Path(game) / "Ed3_win.exe").read_bytes()
     texts = {a: raw for a, (_, raw) in edits.get("Ed3_win.exe", {}).get(0, {}).items()}
     (out / "Ed3_win.exe").write_bytes(patch_exe(exe, texts) if edits else exe)
@@ -333,7 +333,7 @@ def check_same(lines, base):
     scripts = 0
     for k in [*range(9), 12]:
         es = F.lbdat.read(F.pack_path(F.GAME, k))
-        F.write_pack(base / "igual" / "x.dat", F.pack_path(F.GAME, k).read_bytes(), es)
+        (base / "igual" / "x.dat").write_bytes(F.lbdat.join(F.pack_path(F.GAME, k).read_bytes(), es))
         assert (base / "igual" / "x.dat").read_bytes() == F.pack_path(F.GAME, k).read_bytes()
         for n, e in enumerate(es):
             b = F.lbdat.unpack(e)[0] if e else b""

@@ -268,16 +268,6 @@ def pack_path(folder, k):
     return Path(folder) / f"ED3_DT{k:02}.DAT"
 
 
-def write_pack(path, original, entries):
-    """Regrava o pacote. O jogo calcula o tamanho pela posição seguinte, então a vazia com posição continua com posição."""
-    n = struct.unpack_from("<I", original, 8)[0]
-    old, pos, table = struct.unpack_from(f"<{n + 1}I", original, 16), 20 + 4 * n, []
-    for t, e in zip(old, [*entries, b""]):
-        table.append(pos if t else 0)
-        pos += len(e)
-    Path(path).write_bytes(original[:16] + struct.pack(f"<{n + 1}I", *table) + b"".join(entries))
-
-
 # ---- quais entradas são roteiro. Em DT00 a DT08 o tipo sai da leitura; o resto não tem cabeçalho que o diga
 DIRECT = {0x1036, 0xC004, *range(0xC006, 0xC014), *range(0xC067, 0xC06F)}
 LISTS = {0xC06F: "descricoes", 0xC070: "rotulos"}

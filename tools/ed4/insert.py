@@ -33,13 +33,7 @@ SCRIPTS = {("SYSTEM.DAT", 36), ("SYSTEM.DAT", 40), ("BATTLE.DAT", 361)}
 
 def write_pack(src, new):
     """Pacote com as entradas de new = {número: dados} trocadas; as outras ficam com os bytes originais."""
-    raw = src.read_bytes()
-    entries = [lbdat.pack(new[i]) if i in new else e for i, e in enumerate(lbdat.read(src))]
-    n, pos, table = len(entries), 20 + 4 * len(entries), []
-    for i, e in enumerate(entries):
-        table.append(pos if u32(raw, 16 + 4 * i) else 0)  # vazia pode ter posição, igual à da seguinte
-        pos += len(e)
-    return raw[:16] + struct.pack(f"<{n}I", *table) + raw[16 + 4 * n:20 + 4 * n] + b"".join(entries)
+    return lbdat.join(src.read_bytes(), [lbdat.pack(new[i]) if i in new else e for i, e in enumerate(lbdat.read(src))])
 
 
 def code(file, entry, d):
