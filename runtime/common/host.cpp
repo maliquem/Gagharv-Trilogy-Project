@@ -191,7 +191,9 @@ template <typename Input> void use_menu(Input input) {
             lock.lock();
         }
         apply_sound();
-        g_menu.set_saved(save_config(ini_path(), g_cfg));
+        const bool saved = save_config(ini_path(), g_cfg);
+        g_menu.set_saved(saved);
+        if (!saved) show_notice(L"The choice could not be saved: the folder of the game does not allow it"); // the menu says it by itself
     }
     if (const Autosave* s = g_menu.take_chosen()) {
         g_chosen = *s;
@@ -683,10 +685,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             const bool first = !(lp & (1 << 30));
             if (first && wp == VK_HOME) { toggle_menu(); return 0; }
             if (first && (wp == VK_F11 || (msg == WM_SYSKEYDOWN && wp == VK_RETURN))) {
-                g_cfg.fullscreen = !g_cfg.fullscreen;
-                apply_window();
-                save_config(ini_path(), g_cfg);
-                refresh_menu();
+                use_menu([] { return g_cfg.fullscreen = !g_cfg.fullscreen, true; });
                 return 0;
             }
             if (g_menu.is_open()) {
