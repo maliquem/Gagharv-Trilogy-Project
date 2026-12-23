@@ -343,7 +343,9 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         const int all = l.w * l.h;
         return (m.left * 2 >= l.ink && m.same * 2 >= all) || (l.ink && m.left == l.ink && !m.over && m.alike * 4 <= all - l.ink);
     };
-    std::map<unsigned, std::pair<int, int>> inks;        // of each line, what stands and all: a dot of an old text may match the picture by chance
+    // Of each line, what stands and all. A little of it is not the line: a dot of an old text matches the picture by chance, and the end of a line
+    // that passes the window stays on the frame when the rest goes. That stays as the game drew it.
+    std::map<unsigned, std::pair<int, int>> inks;
     for (const Letter& l : g_letters) {
         auto& [standing, all] = inks[l.line];
         all += l.ink;
@@ -355,7 +357,7 @@ std::vector<Overlay> compose(const Picture& now, uint32_t* frame, float scale, c
         const Match m = match(l);
         const bool whole = m.left == l.ink;
         const auto& [standing, line] = inks[l.line];
-        l.seen = standing * 8 >= line && stands(l, m);
+        l.seen = standing * 4 >= line && stands(l, m);
         if (l.seen) {
             there.push_back(&l);
             if (l.ink) (whole ? lines : touched).push_back(l.line);
