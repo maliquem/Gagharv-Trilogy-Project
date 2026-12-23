@@ -252,7 +252,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo byte a byte fora do que muda sozinho; falha e arquivo estragado vistos; autoteste da troca de arquivo | alta |
 | D4 | sim | seção 2.6; velocidade medida pelo relógio do jogo; música não ouvida | média |
 | D5 | sim | seção 2.9; ao lado das janelas do jogo em foto; aprovação dela pendente | média |
-| D6 | sim | Home e Back+Start abrem e fecham; F1 livre no campo, visto em foto | baixa |
+| D6 | sim | Home, F1 e Back+Start abrem e fecham; sem a DLL usar F1, a tecla não muda um ponto no título, no campo e no menu (fotos comparadas, 2026-12-23) | baixa |
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
 | D8 | sim | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido | alta |
 | D9 | sim | seção 2.7 | alta |

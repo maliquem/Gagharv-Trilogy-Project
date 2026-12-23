@@ -43,6 +43,7 @@ struct Game {
     // Where the automatic saves go: the folder of the saves of the game, with a \ at the end. Null: the game has none, and the menu no page
     // for them.
     std::wstring (*save_folder)() = nullptr;
+    uint16_t secondMenuKey = 0;    // opens the menu too, besides Home: VK_F1 in a game that has no use for it
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
     bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
 };

@@ -112,7 +112,7 @@ InputBindings make_default_input_bindings(const ActionDef* defs, size_t defCount
 void reset_input_bindings_to_defaults(InputBindings& bindings, const ActionDef* defs, size_t defCount);
 
 uint16_t normalize_bind_vk(uint16_t vk);
-inline uint16_t g_secondMenuKey = 0; // Home opens the menu in all games; VK_F1 too in the ones that do not use that key
+inline uint16_t g_secondMenuKey = 0; // the one of Game in host.h; Home opens the menu in all games
 bool is_reserved_system_key(uint16_t vk);
 bool is_mouse_button_vk(uint16_t vk);
 

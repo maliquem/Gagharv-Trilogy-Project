@@ -44,6 +44,7 @@ const Game kGame = {
     .without_interface = without_interface,
     .theme = menu_theme,
     .save_folder = save_folder,
+    .secondMenuKey = VK_F1,
     .history = true,
 };
 

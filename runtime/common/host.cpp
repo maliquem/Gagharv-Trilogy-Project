@@ -103,6 +103,7 @@ void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.so
 
 void ensure_config() {
     std::call_once(g_configOnce, [] {
+        gag_common::g_secondMenuKey = kGame.secondMenuKey;
         RuntimeLogger::instance().set_log_path(g_dirW + L"\\gagharv_runtime.log");
         RuntimeLogger::instance().install_crash_logger();
         const bool fresh = GetFileAttributesW(ini_path().c_str()) == INVALID_FILE_ATTRIBUTES;
@@ -146,7 +147,7 @@ void ensure_presenter() {
     g_presenting = true;
 }
 
-// ---------------------------------------------------------------- settings menu (Home, or Back+Start)
+// ---------------------------------------------------------------- settings menu (Home, F1 in some games, or Back+Start)
 
 std::wstring g_notice;                // a short line, for a moment
 bool g_fastShown = false;
@@ -685,7 +686,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_SYSKEYDOWN: {
             if (msg == WM_SYSKEYDOWN && wp == VK_F4) return DefWindowProcA(hwnd, msg, wp, lp);
             const bool first = !(lp & (1 << 30));
-            if (first && wp == VK_HOME) { toggle_menu(); return 0; }
+            if (first && (wp == VK_HOME || (kGame.secondMenuKey && wp == kGame.secondMenuKey))) { toggle_menu(); return 0; }
             if (first && (wp == VK_F11 || (msg == WM_SYSKEYDOWN && wp == VK_RETURN))) {
                 use_menu([] { return g_cfg.fullscreen = !g_cfg.fullscreen, true; });
                 return 0;
