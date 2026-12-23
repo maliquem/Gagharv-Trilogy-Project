@@ -138,7 +138,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - "---" sai com três traços separados.
 
 ## 2.12 Molduras (A19) e zoom (A20): não feitos
-- A20, afastar: a imagem do mapa tem 528x336 e a janela mostra 512x320. Só há 16 pontos a mais; é o mesmo trabalho do A4.
+- A20, afastar: a imagem do mapa tem 528x336 e a janela mostra 512x320. Só há 16 pontos a mais; exigiria aumentar a imagem do mapa e refazer a moldura.
 - A20, aproximar: a imagem existe, mas cliques, letras em HD, janelas e ponteiro teriam de ser convertidos à parte. Não é pequeno.
 - A19: a moldura do jogo já ocupa a tela 4:3 inteira e não há imagem dele para as laterais. Precisa de arte nova, aprovada por ela. O desfoque já existe como opção.
 
@@ -157,13 +157,14 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 2.14 Smooth motion (B5)
 - O jogo desenha cada casa de 16 pontos em 1, 2, 4 ou 8 passos: opção "Detail" dele (Rough, Fair, Normal, Smooth), valor em [0x4C439C]. De fábrica: 4.
 - A espera entre passos (0x43EBC0, tabela 0x4594F8 x 16 ms) só existe com 1 (56 ms) e 2 passos (24 ms). Com 4 e 8 é zero: o andar vai tão depressa quanto o computador desenha, e desigual.
-- "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 7 ms do relógio do jogo; casa em 56 ms, o tempo que o próprio jogo usa em Rough. Código em `runtime/ed3/src/motion.cpp`.
+- "Smooth motion", na página "Game": sempre 8 passos de 2 pontos, um a cada 4 ms do relógio do jogo; casa em 32 ms (pedido do coordenador, 2026-12-23: a média do que se media sem ele). Código em `runtime/ed3/src/motion.cpp`.
+- Cada passo tem o seu momento, contado do anterior e não de agora. Atrasou um passo inteiro: a imagem dele não é mostrada (`skip_frame`), e o último de cada casa sempre é.
 - Nada é inventado nem misturado: são as posições que o jogo já sabe desenhar. Sem borrão e sem atraso a mais.
-- Medido andando no campo, PC a 100% por outros trabalhos, com o que uma tela mostraria por imagem:
-- Desligado: casa em 29 a 37 ms; saltos de 4 a 16 pontos; a 60 Hz, de 0 a 20 pontos por imagem.
-- Ligado: casa em 61 ms; saltos de 2 (86%); a 60 Hz, quase sempre 2 a 6 pontos; a 144 Hz, 0 a 4.
-- Efeito colateral: o andar fica mais lento que hoje, porque hoje ele passa do tempo previsto. **A decidir por ela** se o tempo de 56 ms agrada.
-- A régua (B5) pede que a velocidade do jogo não mude: por isso o item não está fechado.
+- Medido andando no campo em 2026-12-23, PC cheio, quatro voltas alternadas, hora de cada quadro tirada na própria DLL:
+- Ligado: casa em 32,0 e 32,1 ms, em todos os trechos (31,9 a 32,4). A 60 Hz, 6 a 10 pontos por imagem em 91% e 70% das imagens (certo seria 8,3); a 144 Hz, 2 a 4 pontos em 83% e 64%.
+- Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
+- Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
+- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
 - Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
@@ -181,9 +182,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-22.
 - 3º: texto em HD (A7, D7, D8): feito em 2026-12-22; falta a escolha da fonte por ela.
-- 4º: mais cenário nas laterais (A4). Smooth motion (B5): feito em 2026-12-23.
-- Tela larga: redesenhar o mapa em imagem maior, trocando os limites 33 e 21 e o tamanho da imagem nº 2. A moldura e os painéis têm de ser reposicionados.
-- Conferir se objetos, gatilhos e personagens além de 512 px já são calculados; não medido.
+- 4º: Smooth motion (B5): feito em 2026-12-23.
 - Por último: controle real, manual.
 
 ## 4. Régua (`C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`)
@@ -192,7 +191,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | A1 | sim | imagem inteira e sem esticar em 1280x720, 1920x1080, 1920x1200, 2560x1080, 2560x1440, 3840x1080, 3840x2160 e 1024x768 (simuladas), com e sem menu | baixa |
 | A2 | não provado | código vem da base (`game_window.h`: DPI, sem borda, Alt+Enter, segundo monitor); não aberto em janela visível | baixa |
 | A3 | sim | janela, tela cheia e três tamanhos trocados com o jogo aberto, por F11 e pelo menu, em área de trabalho invisível: 1280x720, 3840x2160, 1440x1080, 1600x900 | baixa |
-| A4 | não | medido: só 1 bloco de 16 px além da janela de 512x320; exige aumentar a imagem do mapa e refazer a moldura | alta |
+| A4 | não se aplica: decisão dela, 2026-12-22 | ela escolheu laterais pretas, com desfoque como opção; medido antes: só há 1 bloco de 16 px além da janela de 512x320 | - |
 | A5 | sim | preto de fábrica e desfoque como opção, em foto | baixa |
 | A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
 | A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista em fala, loja, menus, equipamento, itens, livro, mapa, gravação, batalha e painel em 1920x1080, e parte em 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed3/`; limites na seção 2.2 | média |
@@ -214,7 +213,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | B2 | não provado, aguarda OK dela | - | média |
 | B3 | não provado, aguarda OK dela | - | baixa |
 | B4 | não provado, aguarda OK dela | - | baixa |
-| B5 | não provado, aguarda ela | passos iguais e sem bloco partido (seção 2.14), mas o andar fica mais lento: casa em 61 ms contra 29 a 37; sem janela visível | alta |
+| B5 | não provado, aguarda ela | passos iguais, casa sempre em 32 ms (seção 2.14); sem ele o andar varia de 9,5 a 37 ms conforme o computador, então não há uma velocidade só para igualar; janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
 | C2 | não provado | os botões viram as teclas do jogo; falta percorrer tudo só no controle | média |
