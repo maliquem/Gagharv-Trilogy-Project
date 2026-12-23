@@ -58,7 +58,7 @@ static class Shots
     {
         string file = @"DLLDV\MIDIDEV.DLL";
         if (key == "undone") return T.S(key).Replace(" {0}", "");
-        return key == "different" ? string.Format(T.S(key), 17, @"ED3_DT00.DAT, ED3_DT01.DAT, ED3_DT02.DAT...", "\r\n" + string.Format(T.S("baddata"), g.Mark[1])) : key == "nodisc" ? string.Format(T.S(key), g.Short, dir)
+        return key == "different" ? string.Format(T.S(key), 17, @"ED3_DT00.DAT, ED3_DT01.DAT, ED3_DT02.DAT...", "\r\n" + T.S("baddata")) : key == "nodisc" ? string.Format(T.S(key), g.Short, dir)
             : key == "error" ? string.Format(T.S(key), dir + @"\" + file + ": Não foi possível concluir a operação") : key == "space" ? string.Format(T.S(key), 4720, 1234)
             : string.Format(T.S(key), file, "gagharv_patch\\changed");
     }

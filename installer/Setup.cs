@@ -373,7 +373,7 @@ class Game
 
     // O dado de 2 a 3 GB que o jogo só lê do disco já está no HD
     public bool HasDisc(string dir) { return dir != "" && dir != damaged && DiscSize(dir, Mark); }
-    public string DiscWords(string dir) { return dir == damaged ? string.Format(T.S("baddata"), Mark[1]) : HasDisc(dir) ? "" : T.S("stilldvd"); }
+    public string DiscWords(string dir) { return dir == damaged ? T.S("baddata") : HasDisc(dir) ? "" : T.S("stilldvd"); }
     static bool DiscSize(string dir, string[] i) { var f = new FileInfo(Files.At(dir, i[1])); return f.Exists && f.Length == long.Parse(i[4]); }
 
     // O jogo recebe o caminho na tabela de letras do Windows: letra que não está nela vira "?" e ele fecha.
@@ -903,8 +903,8 @@ static class T
         { "different", new[] { "Files that are not as installed: {0} ({1}). Install again to repair them.{2}", "Arquivos diferentes dos instalados: {0} ({1}). Instale de novo para consertar.{2}" } },
         { "stilldvd", new[] { "The game still asks for the DVD. To play without it, choose the ISO file or the DVD and install again.",
                               "O jogo ainda pede o DVD. Para jogar sem ele, escolha o arquivo ISO ou o DVD e instale de novo." } },
-        { "baddata", new[] { "The file {0}, copied from the disc, is damaged. Choose the ISO file or the DVD and install again.",
-                             "O arquivo {0}, copiado do disco, está estragado. Escolha o arquivo ISO ou o DVD e instale de novo." } },
+        { "baddata", new[] { "The data copied from the disc is damaged. Choose the ISO file or the DVD and install again.",
+                             "O dado copiado do disco está estragado. Escolha o arquivo ISO ou o DVD e instale de novo." } },
         { "letters", new[] { "This game does not open from a folder with foreign letters in its path. Move it to one like C:\\Games.",
                              "Este jogo não abre de uma pasta com letras estrangeiras no caminho. Leve-o para uma como C:\\Jogos." } },
         { "aside", new[] { "{0} had been changed after the installation: your version is in {1}.", "{0} tinha sido alterado depois da instalação: a sua versão está em {1}." } },
