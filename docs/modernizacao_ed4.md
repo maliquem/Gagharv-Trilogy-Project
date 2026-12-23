@@ -55,7 +55,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Cor: degradê de cima para baixo, da figura 64 + cor de SYSTEM 7. Sombra preta 1 ponto abaixo e à direita, só onde ela aparece no original (janela translúcida não mostra).
 - `hd_text` ganhou: letras de até 24 pontos em proporção, degradê com sombra e letra cujo desenho passa do avanço. O III não usa nada disso.
 - Continuam na letra original: SAVE/LOAD/EXIT gravados na moldura, "UP!!"/"DOWN", "BP", logotipo, nomes do mapa-múndi (são arte) e letras japonesas.
-- Nome de lugar na lista de saves: o maior possível (15 letras) e a data cabem inteiros, com espaço entre os dois.
+- Nome de lugar na lista de saves: até 14 letras; os de 15 saem mais curtos só ali ("Rich Man's Rd.", "Old Torcas Rd.", "Twin Towns Rd.", "Nephthys Shr.", "Durga's Sanct."), porque o jogo só tem 14 letras antes da data (`draw_save` em `text.cpp`). O save e as falas mantêm o nome inteiro.
 - `hd_text=0`: quadro do jogo igual ponto a ponto à DLL anterior fora do que o jogo anima (pessoas, água, contorno que pisca, título aceso); casa, rua, loja, fala, menus, saves, campo e batalha em 1920x1080.
 - Loja e comparação de equipamento: a DLL põe o contorno da quantidade no número e afasta os números de "Magic", "Resist" e "Speed" (commit 7c40327). Vale também com `hd_text=0`.
 - Troca de tela e abertura do menu (mistura de 0,2 s): a letra já aparece em HD e acompanha a mistura (commit cc8b06a). Visto em foto a cada passo. Escurecimento da tela inteira: não fotografado.
@@ -166,24 +166,29 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Batalhas disparadas pelo próprio mapa, até golpes e técnicas: 247 (eventos 2 e 3), 214 (evento 1) e 45 (evento 5).
 - 93, 274 e 113: a luta só abriu chamando a linha do roteiro. A cena que leva a ela espera pessoas que a história anterior põe no mapa. Em 93 a luta parou na primeira ordem ("Cannot use magic"), em 274 o grupo não entra em campo e em 113 o jogo recua ("Cannot form up. Retreating."). Precisa de partida jogada.
 - Saves montados: meio (mapa 214, parte 2, nível 24) e fim (mapa 360, parte 4, nível 45, sinais 1 a 640 ligados) gravados e carregados pelo menu do jogo, e com F5 e F9. Não são saves de partida jogada.
-- Nome de lugar com 15 letras ("Rich Man's Road", "Old Torcas Road", "Nephthys Shrine", "Durga's Sanctum") empurra a data uma casa na lista de saves. Gravar por cima dele deixa o último número da hora sobrando até a lista ser refeita. É do jogo (igual no quadro dele); some se a tradução usar até 14 letras.
+- Nome de lugar com 15 letras empurrava a data uma casa na lista de saves e deixava um número sobrando ao gravar por cima. Resolvido (commit 93ae6ad): os cinco nomes vistos com texto em HD e do jogo, gravando outro nome por cima e voltando.
 - Mapa-múndi, arte do original contra a tradução: "Balloa" e "Brizahc" no desenho, "Baloa" e "Brizack" no texto.
 - Japonês que sobrou, todo em imagem e já em `traducao/ed4/imagens.tsv`: comandos do anel de batalha (LIB/BATTLE.DAT 778), títulos de parte (LIB/CHR.DAT 809 e 544, CHR.DAT 808), créditos e cronologia (EFFECT.DAT 44).
 - Loja: o lugar do aviso "Not enough roze." fica mais escuro depois que ele fecha. É do jogo: igual com a DLL antiga e `hd_text=0`.
 - Queda causada pelo teste, não pelo mod: a barra de vida tem largura vida x 47 / máximo, sem limite (0x479770). Vida posta à mão acima do máximo derruba o jogo quando o nível sobe e o máximo é recalculado (0x45ED50). Com vida normal, a mesma luta termina bem.
 - Queda causada pelo teste: batalha chamada por fora do roteiro repete o comando 20 dentro da própria batalha até acabar a memória. Zerar a linha do roteiro ao carregar resolve.
-- Não vistos: a história jogada em ordem, batalha em todas as regiões e as lutas de 93, 274 e 113 do jeito que a história as abre.
+- Não vistos: a história jogada em ordem e batalha em todas as regiões.
+- Lutas de 93, 274 e 113, uma tentativa a mais de cada pelo roteiro, sem conseguir jogar: 93 (0x1777) abre, mas os botões do teste caíram em "Retreat"; 274 (0x2735) abre com os inimigos no painel e ninguém no campo; 113 (0x0E5B) dá "Cannot form up. Retreating.". Parado a pedido do coordenador.
 
 ## 2.12 Som, pasta com acento e controle
 - Volumes de música e de efeitos e silêncio atrás de outras janelas: página "Sound", da base. Regra do IV em `.music` (`runtime/ed4/src/game.cpp`).
 - Som do jogo: música com 524288 bytes e marcas 0x180; efeitos com 65536 bytes; vídeo com marcas 0x980E0 (conta como música).
 - Medido pelo volume pedido ao DirectSound, sem ouvir: 95% dá -45, 90% dá -92; sem foco, -10000 nos dois; com foco, volta ao anterior; "Still heard" mantém.
-- Limite: a música MIDI (opção do jogo) sai por `MIDIDEV.DLL` e não segue esse volume.
+- Música em MIDI: só por opção do jogo ("BGM Device"; de fábrica é Wave). Toca por MCI (`mciseq.dll`), e o volume do jogo não vale nela (SetVolume de `MIDIDEV.DLL` é vazio).
+- O volume da página "Sound" vale nela: `scale_midi` (`runtime/common/sound.cpp`) muda o controle 7 de cada canal nos blocos que o `mciseq.dll` envia. As 66 músicas do IV e as 66 do III definem esse controle antes da primeira nota.
+- Não usar `midiOutSetVolume`: falha, ou abaixa o jogo inteiro no misturador do Windows, que guarda o valor.
+- Medido com a sessão no mudo, pico na tela de título: 97% 0,15 a 0,36; 25% 0,07 a 0,08; 1% 0,003; sem foco 0; com foco volta. O volume da sessão no Windows ficou em 1,00.
+- `gagharv_runtime.log` em UTF-8 também nos caminhos: visto em `José\` ("Not found", "Video").
 - Pasta com acento: o jogo não abria em `Coleção\` (a base comparava o caminho do Windows com UTF-8, commit 0a6ee2c) nem em `José\` (0x4A6BE9 lia o é e a barra como uma letra japonesa, commit 0f1b3a2).
 - Visto nas duas pastas, com `DISC\` dentro: vídeo, carga, F5, F9, troca de mapa, foto e menu. Não depende de nome curto 8.3. Os saves ficam na pasta do jogo.
 - Sem a DLL o jogo para antes, no aviso do disco, com ou sem acento; não dá para comparar.
 - Não testado: pasta com letra fora da página de código do Windows (japonês, "Łódź").
-- Controle simulado: título, fala, menus, loja com compra, batalha, andar e menu do mod. RB segurado: 2,0x na fala e na batalha, pelo relógio do jogo; no menu do jogo continua 1,0x, mas o aviso "2x" aparece.
+- Controle simulado: título, fala, menus, loja com compra, batalha, andar e menu do mod. RB segurado: 2,0x na fala e na batalha, pelo relógio do jogo; no menu do jogo continua 1,0x. O aviso "2x" aparece na fala e não aparece no menu nem parado no mapa (commit a10815d).
 - O botão usado no menu do mod chegava ao jogo ao fechar (B abria o menu do jogo). Consertado na base (commit 25dd1af), com caso no autoteste; visto fechando com B segurado, Back+Start e direcional segurado.
 - Mouse no menu do mod: setas, barra, abas e X; a roda rola a página "Dialogue", a única que rola.
 - Alt+F4: no campo, na fala, no menu do jogo, no menu do mod, no escurecimento e de 0 a 100 ms depois do F5: sempre código 0, `QUICK.DAT` inteiro, nenhum resto.
@@ -245,7 +250,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D8 | não provado | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
 | D10 | não | perfis não feitos | baixa |
-| D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; a música MIDI não segue | média |
+| D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
 | E2 | não provado | só há Windows 11 e uma placa neste PC | - |
