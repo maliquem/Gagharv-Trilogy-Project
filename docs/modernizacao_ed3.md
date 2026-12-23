@@ -167,7 +167,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Desligado: casa em 12,9 e 19,8 ms (trechos de 9,5 a 24,9). A 60 Hz, de 0 a 56 pontos por imagem. Na medida de antes, com o PC mais ocupado: 29 a 37 ms.
 - Conclusão: sem ele não há "velocidade de hoje"; o andar é tão rápido quanto o computador deixa, de 9,5 a 37 ms por casa. Com ele é sempre 32 ms: igual à medida do PC mais ocupado e mais lento que a do PC mais folgado.
 - O jogo tem "Fixed Speed" em Other > System, OFF no save de teste. As medidas são com OFF; ligado não foi medido.
-- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só: `kStep`.
+- **A decidir por ela:** se 32 ms por casa agrada. Outro tempo é um número só, em `step()`.
 - Desligada em Original e Light; ligada em Recommended. De fábrica: desligada.
 - Não medido: desempenho real e janela visível.
 
