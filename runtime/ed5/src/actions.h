@@ -24,7 +24,9 @@ constexpr gag_common::ActionDef kActions[] = {
     {"lclick", "Click / Walk", VK_LBUTTON, 0, {{VK_LBUTTON, 0}, {PadButton::RT, PadButton::None}}},
     {"rclick", "Right click / Cancel", VK_RBUTTON, 0, {{VK_RBUTTON, 0}, {PadButton::LT, PadButton::None}}},
     {"speed", "Fast forward", VK_TAB, 0, {{VK_TAB, 0}, {PadButton::RB, PadButton::None}}},
-    {"quick_save", "Quick save", VK_F5, 0, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for the last three
+    {"photo", "Photo", VK_F12, 0, {{VK_F12, 0}, {PadButton::None, PadButton::None}}},
+    {"photo_clean", "Photo without the interface", VK_F8, 0, {{VK_F8, 0}, {PadButton::None, PadButton::None}}},
+    {"quick_save", "Quick save", VK_F5, 0, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the game has no use for the last five
     {"quick_load", "Quick load", VK_F9, 0, {{VK_F9, 0}, {PadButton::None, PadButton::None}}},
 };
 constexpr int kActionCount = static_cast<int>(std::size(kActions));

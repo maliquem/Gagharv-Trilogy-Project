@@ -39,6 +39,7 @@ bool g_alone = false;                                    // the map is being dra
 struct { int x, y; bool on; } g_scroll[2];               // where the two layers of the map begin
 struct {
     bool known;
+    uint8_t whole[kViewH][kViewW];                       // the map with its figures, and nothing else
     uint8_t alone[kViewH][kViewW];                       // the map without figures
     bool figure[kViewH][kViewW];                         // where a figure was drawn on it
     int16_t writing[kViewH][kViewW];                     // the color of the names and numbers of the battle over it, or -1
@@ -71,7 +72,18 @@ template <class Draw> void write_over(const RECT& at, bool clear, Draw draw) {
     }
 }
 
-void __cdecl draw_numbers() { if (!g_alone) write_over(kView, false, fn<void(__cdecl*)()>(kNumbers)); }
+void keep_whole() {
+    const SurfacePoints next = surface_points(var<void*>(0x4D6950));
+    if (next.at && next.width >= kW && next.height >= kH) for (int y = 0; y < kViewH; ++y) std::memcpy(g_map.whole[y], next.at + (kView.top + y) * next.pitch + kView.left, kViewW);
+}
+
+bool g_kept = false;                                     // before the names and numbers of the battle
+void __cdecl draw_numbers() {
+    if (g_alone) return;
+    keep_whole();
+    g_kept = true;
+    write_over(kView, false, fn<void(__cdecl*)()>(kNumbers));
+}
 
 void __fastcall draw_enemy(uint8_t* self, void*, uint8_t* to, int pitch) {
     const int x = *reinterpret_cast<int*>(self + 0x64) + 4, y = *reinterpret_cast<int*>(self + 0x68) + 4;
@@ -117,10 +129,23 @@ void mark_figures() {
     }
 }
 
+void draw_and_keep(void(__cdecl* draw)()) {
+    g_kept = false;
+    draw();
+    if (!g_kept) keep_whole();
+    const SurfacePoints next = surface_points(var<void*>(0x4D6950));
+    if (!next.at || next.width < kW || next.height < kH) return;
+    const auto line = [&](int y) { return next.at + y * next.pitch + kView.left; };
+    std::memcpy(g_map.frame[0], line(kView.top - 1), kViewW);
+    std::memcpy(g_map.frame[1], line(kView.bottom), kViewW);
+    for (int y = 0; y < kViewH; ++y) g_map.side[y][0] = line(kView.top + y)[-1], g_map.side[y][1] = line(kView.top + y)[kViewW];
+}
+
 template <uint32_t Addr> void __cdecl draw_map() {
     const auto draw = fn<void(__cdecl*)()>(Addr);
     if (!wanted()) g_map.known = false;
-    if (!wanted() || (var<int>(0x6A6FA0) & 0x2400)) return draw(); // 0x2400: the map stays as it is, or is wiped
+    if (var<int>(0x6A6FA0) & 0x2000) return draw();       // the map stays as it is
+    if (!wanted() || (var<int>(0x6A6FA0) & 0x400)) return draw_and_keep(draw); // 0x400: it is wiped
     // What moves at each drawing: the effect over the map, the wait for a message to go away, and two kinds of tremor.
     int* const moving[] = {&var<int>(0x4D52C0), &var<int>(0x4D6924), &var<int>(0x6A6C2C), &var<int>(0x6A6C6C)};
     int kept[4];
@@ -135,12 +160,8 @@ template <uint32_t Addr> void __cdecl draw_map() {
     const auto line = [&](int y) { return next.at + y * next.pitch + kView.left; };
     if (g_map.known) for (int y = 0; y < kViewH; ++y) std::memcpy(g_map.alone[y], line(kView.top + y), kViewW);
     std::memset(g_map.writing, -1, sizeof(g_map.writing));
-    draw();
-    if (!g_map.known) return;
-    mark_figures();
-    std::memcpy(g_map.frame[0], line(kView.top - 1), kViewW);
-    std::memcpy(g_map.frame[1], line(kView.bottom), kViewW);
-    for (int y = 0; y < kViewH; ++y) g_map.side[y][0] = line(kView.top + y)[-1], g_map.side[y][1] = line(kView.top + y)[kViewW];
+    draw_and_keep(draw);
+    if (g_map.known) mark_figures();
 }
 
 const uint8_t* corner(const uint8_t* screen, int pitch, const Window& w, int i, int line) {
@@ -255,6 +276,15 @@ void watch_layers() {
     patch_call(kNumbersCall, draw_numbers);
     patch_call(kMarkCall, unless_alone<kMark>);
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
+}
+
+bool without_interface(uint32_t* bgra, RECT& part) {
+    const SurfacePoints front = surface_points(var<void*>(0x4D694C));
+    if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
+    if (!frame_there(front.at, front.pitch)) return false; // a picture that fills the screen, or a scene with none of the map
+    part = kView;
+    for (int y = 0; y < kViewH; ++y) for (int x = 0; x < kViewW; ++x) bgra[(y + kView.top) * kW + x + kView.left] = g_frameColors[g_map.whole[y][x]];
+    return true;
 }
 
 bool find_owners(uint8_t* owner, uint32_t* scenery) {
