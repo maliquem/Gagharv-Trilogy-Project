@@ -42,7 +42,7 @@ constexpr uint32_t kLabels = 0x4970A0, kLabelsCalls[] = {0x497403, 0x49766C}; //
 constexpr uint32_t kCaption = 0x4577D0, kCaptionCalls[] = {0x466E20, 0x466E84}; // a line that fades in
 
 constexpr uint32_t kBox = 0x6B9820;                      // the window of what is said
-constexpr uint32_t kNames[] = {0x467B42, 0x467CB7}, kInserts[] = {0x467675, 0x4676DC}; // where kText goes back to: who says it; a name or a number inside it
+constexpr uint32_t kNames[] = {0x467B42, 0x467CB7}, kInserts[] = {0x467675, 0x4676DC}, kGrid = 0x455870; // where kText goes back to: who says it; a name or a number inside it; the names of the stones, side by side
 
 constexpr int kRaise = 3;
 constexpr wchar_t kHyphen = 0x2010;                      // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
@@ -150,11 +150,11 @@ template <uint32_t Addr> uint8_t* __fastcall draw_japanese(Pen* pen, void*, uint
     return write(to, pitch, g_western && !pen->size ? narrow(c) : 0, kWidths[pen->size & 3], 0, 0, [&] { return fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(Addr)(pen, to, pitch, c, color); });
 }
 
-void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
+// followed: something comes right after its columns, as the sign of times after a name.
+void start(uint8_t* to, int pitch, const uint8_t* text, Align align, bool followed = false) {
     g_western = true;
-    bool counted = false;                                // a name, the sign of times and how many: the name ends before the sign
     for (const uint8_t* p = text; *p; ++p) {
-        counted |= *p == 0x81 && p[1] == 0x7E;
+        followed |= *p == 0x81 && p[1] == 0x7E;
         if (*p == 0xA2 || *p == 0xA3 || *p < 0x80) continue;
         g_western = g_western && pairs(*p) && (narrow(p) || *p == 0x81);
         if (pairs(*p) && p[1]) ++p;
@@ -165,7 +165,7 @@ void start(uint8_t* to, int pitch, const uint8_t* text, Align align) {
     const std::string_view line(reinterpret_cast<const char*>(text));
     const int head = static_cast<int>(line.find_first_not_of(' ')), end = static_cast<int>(line.find_last_not_of(' ')) + 1;
     if (align == Align::Columns && head > 0 && line.find("  ", head) >= static_cast<size_t>(end) && line.find('\1') == line.npos && std::abs(x * 2 + (head + end) * 8 - window.left - window.right) <= 16) align = Align::Center;
-    hd::begin(align, {}, counted ? 0 : static_cast<float>(window.right));
+    hd::begin(align, {}, followed ? 0 : static_cast<float>(window.right));
 }
 
 template <size_t N> bool has(const uint32_t (&all)[N], uint32_t one) { return std::find(all, all + N, one) != all + N; }
@@ -175,7 +175,7 @@ uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* to, int pitch, const uin
     const bool named = has(kNames, from);
     g_inserting = has(kInserts, from);
     if (named) said_by(g_name = plain(text)), g_named = true;
-    start(to, pitch, text, named || g_inserting ? Align::Flow : Align::Columns);
+    start(to, pitch, text, named || g_inserting ? Align::Flow : Align::Columns, from == kGrid);
     uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*)>(kText)(pen, to, pitch, text);
     hd::end();
     g_inserting = false;
@@ -240,7 +240,7 @@ bool text_matches() {
     for (const uint32_t call : kLetterCalls) if (!is_call(call, kLetter)) return false;
     for (const uint32_t call : kCaptionCalls) if (!is_call(call, kCaption)) return false;
     for (const uint32_t call : kLabelsCalls) if (!is_call(call, kLabels)) return false;
-    return var<uint32_t>(kTextEntries[0] + 4) == kJapanese && var<uint32_t>(kTextEntries[1] + 4) == kFading && is_call(kSpokenCall, kOne) && has_bytes(kNames[0] - 2, {0xFF, 0x12}) && has_bytes(kNames[1] - 2, {0xFF, 0x12}) && has_bytes(kInserts[0] - 2, {0xFF, 0x10}) && has_bytes(kInserts[1] - 2, {0xFF, 0x12}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56}) && has_bytes(kLetter, {0x55, 0x8B, 0xEC, 0x51, 0x8B, 0x51}) &&
+    return var<uint32_t>(kTextEntries[0] + 4) == kJapanese && var<uint32_t>(kTextEntries[1] + 4) == kFading && is_call(kSpokenCall, kOne) && has_bytes(kNames[0] - 2, {0xFF, 0x12}) && has_bytes(kNames[1] - 2, {0xFF, 0x12}) && has_bytes(kInserts[0] - 2, {0xFF, 0x10}) && has_bytes(kInserts[1] - 2, {0xFF, 0x12}) && has_bytes(kGrid - 2, {0xFF, 0x12}) && has_bytes(kText, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56}) && has_bytes(kLetter, {0x55, 0x8B, 0xEC, 0x51, 0x8B, 0x51}) &&
            has_bytes(kOne, {0x83, 0xEC, 0x08, 0x8B, 0x41, 0x0C}) && has_bytes(kCaption, {0x53, 0x56, 0x8B, 0xF1, 0x8B, 0x44}) && has_bytes(kJapanese, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x60}) && has_bytes(kFading, {0x83, 0xEC, 0x7C, 0x53, 0x55});
 }
 
