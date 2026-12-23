@@ -7,6 +7,7 @@
 #include "host.h"
 #include "labels.h"
 #include "layers.h"
+#include "stats.h"
 
 #include <algorithm>
 #include <cstddef>
@@ -30,6 +31,7 @@ constexpr uint32_t kPlain = 0x4808A0;                    // a text without codes
 constexpr uint32_t kStep = 0x480A30;                     // of a text with codes: up to its next letter, and that letter
 constexpr uint32_t kWhole = 0x480C70, kWholeStep = 0x480C88; // all of it
 constexpr uint32_t kSaveName = 0x4252DE;                 // in the list of saves: the date comes right after it
+constexpr uint32_t kStat = 0x47ADE4, kExperience = 0x47AE41; // when equipment is compared: a line of the two columns; the last one of the second
 constexpr uint32_t kSpoken = 0x479F24, kSpokenAgain = 0x47A073; // one letter of what is said, which shows bit by bit; all of them, after something was over it
 constexpr uint32_t kSpeech = 0x479D80;                   // starts what is said in the box
 constexpr uint32_t kColors = 0x4E1ED8;                   // [[this] + 44]: pieces of 16x16; from the 64th on, the colors of the letters, from the top to the bottom
@@ -44,7 +46,7 @@ struct { uint32_t call; Align align; } constexpr kWholes[] = {
     {0x459659, Align::Flow}, {0x470D11, Align::Flow}, {0x487E27, Align::Flow},                             // what a thing is
     {0x479E1B, Align::Flow}, {0x479E2C, Align::Flow}, {0x47A030, Align::Flow}, {0x47A041, Align::Flow},    // the name of who speaks
     {kSaveName, Align::Columns}, {0x425325, Align::Columns}, {0x429950, Align::Columns}, {0x42997E, Align::Columns}, {0x4299D4, Align::Columns},
-    {0x474B03, Align::Columns}, {0x474B50, Align::Columns}, {0x47ADE4, Align::Columns}, {0x47AE41, Align::Columns},
+    {0x474B03, Align::Columns}, {0x474B50, Align::Columns}, {kStat, Align::Columns}, {kExperience, Align::Columns},
 };
 struct { uint32_t call; bool said; } constexpr kSpeeches[] = {{0x46D361, true}, {0x4706FE, true}, {0x490F20, false}}; // the last one: what a place of the world map is
 
@@ -129,6 +131,18 @@ void __fastcall draw_save(Pen* pen, void*, const Locked* to, const uint8_t* text
     hd::end();
 }
 
+Stats g_stats{};
+constexpr uint32_t kStatNames = 0x4DB46C;                // the last three are in the second column
+
+template <bool kLast> void __fastcall draw_stat(Pen* pen, void*, const Locked* to, char* text) {
+    const auto& names = var<const char*[8]>(kStatNames);
+    if (g_stats.spare && (kLast || std::any_of(names + 5, names + 8, [&](const char* name) { return !std::strncmp(text, name, g_stats.name); }))) {
+        pen->x += Stats::kLetter;
+        if (!kLast) text = g_stats.second(text);
+    }
+    draw_whole<Align::Columns>(pen, nullptr, to, reinterpret_cast<const uint8_t*>(text));
+}
+
 // What comes in the line after the next letter. Up to a name or a number still to be put in it.
 std::wstring ahead_of(const Pen& pen, const uint8_t* text) {
     std::wstring out;
@@ -205,7 +219,7 @@ void __fastcall draw_shaded(const Image* image, void*, const Locked* to, int x, 
 
 // Places counted for the short words of Japanese.
 constexpr uint32_t kQuantity = 0x429946, kQuantityBox = 0x429C44; // the text before the numbers of a sale; the first box around one of them
-constexpr uint32_t kStatNames = 0x4DB46C, kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4, kStatPlace = 0x416EC5; // "Attack 30 > 45", in two columns, with letters of 6
+constexpr uint32_t kStatChange = 0x47AD5D, kStatArrow = 0x47AD8A, kStatColumn = 0x47ADF4, kStatLeft = 0x416EB7, kStatPlace = 0x416EC5; // "Attack 30 > 45", in two columns, with letters of 6
 constexpr uint32_t kPrice = 0x4DA7E4;                    // "%6dROSE"
 constexpr char kNearer[] = "%s %3d  \x03%c%3d\x01";    // a space less than in the game: the two columns fit in the window
 
@@ -218,7 +232,8 @@ void write_byte(uint32_t addr, size_t value, size_t most = 127) {
 
 void make_room() {
     write_byte(kQuantityBox + 3, std::strlen(var<const char*>(kQuantity + 1)) * 8 + 4);
-    const size_t name = std::strlen(*var<const char*[8]>(kStatNames));
+    const auto& names = var<const char*[8]>(kStatNames);
+    const size_t name = std::strlen(names[0]);
     if (name <= 4) return;                               // the Japanese ones
     write_byte(kPrice + 5, 'Z');                         // "ROZE", as in the rest of the text
     static const char* const nearer = kNearer;
@@ -226,9 +241,11 @@ void make_room() {
     if (!VirtualProtect(at(kStatChange + 1), 4, PAGE_EXECUTE_READWRITE, &old)) return;
     std::memcpy(at(kStatChange + 1), &nearer, 4);
     VirtualProtect(at(kStatChange + 1), 4, old, &old);
-    write_byte(kStatArrow + 2, (name + 4) * 6 - 4);
-    write_byte(kStatColumn + 2, (name + 10) * 6);
-    write_byte(kStatPlace + 2, (name * 2 + 19) * 6, 255); // its width, for the game to wipe all of it
+    g_stats = {static_cast<int>(name), std::all_of(names + 5, names + 8, [&](const char* n) { return std::strlen(n) == name && n[name - 1] == ' '; })};
+    write_byte(kStatArrow + 2, g_stats.arrow());
+    write_byte(kStatColumn + 2, g_stats.column());
+    write_byte(kStatLeft + 2, g_stats.width(), 255);
+    write_byte(kStatPlace + 2, g_stats.width(), 255);
 }
 
 } // namespace
@@ -240,7 +257,7 @@ bool text_matches() {
     for (const uint32_t call : {kWholeStep, kSpoken, kSpokenAgain}) if (!is_call(call, kStep)) return false;
     for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
     return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kPrice, {'%', '6', 'd', 'R', 'O', 'S', 'E', 0}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) &&
-           has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(kStatPlace, {0x81, 0xC1, 0xB4, 0x00, 0x00, 0x00}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
+           has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(kStatLeft, {0x81, 0xE9, 0xBC, 0x00, 0x00, 0x00}) && has_bytes(kStatPlace, {0x81, 0xC1, 0xB4, 0x00, 0x00, 0x00}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
            has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
 }
 
@@ -253,6 +270,8 @@ void watch_text() {
     for (const auto& t : kWholes) {
         if (t.align == Align::Flow) patch_call(t.call, draw_whole<Align::Flow>);
         else if (t.call == kSaveName) patch_call(t.call, draw_save);
+        else if (t.call == kStat) patch_call(t.call, draw_stat<false>);
+        else if (t.call == kExperience) patch_call(t.call, draw_stat<true>);
         else patch_call(t.call, draw_whole<Align::Columns>);
     }
     for (const auto& t : kSpeeches) {
