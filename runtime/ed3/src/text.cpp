@@ -147,14 +147,14 @@ uint8_t* __fastcall draw_number(Pen* pen, void*, uint8_t* to, int pitch, int val
     return to;
 }
 
-template <Align kAlign> uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int more) {
+template <Align kAlign, bool kWhole = true> uint8_t* __fastcall draw_text(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int more) {
     g_western = true;
     for (const uint8_t* p = text; *p; ++p) {
         if (*p == '|') while (*p && *p != 0xA2 && *p != 0xA3) ++p; // between these every byte is of the 8x16 font
         if (!*p) break;
         if (*p >= 0x80 && *p != 0xA2 && *p != 0xA3) g_western = (narrow(p) || p[0] == 0x81) && g_western, p += p[1] != 0;
     }
-    hd::begin(kAlign, {}, room(to, pitch));
+    hd::begin(kAlign, {}, room(to, pitch), kWhole);
     uint8_t* const end = fn<uint8_t*(__thiscall*)(Pen*, uint8_t*, int, const uint8_t*, int)>(kText)(pen, to, pitch, text, more);
     hd::end();
     return end;
@@ -170,7 +170,7 @@ uint8_t* __fastcall draw_name(Pen* pen, void*, uint8_t* to, int pitch, const uin
 
 uint8_t* __fastcall draw_inserted(Pen* pen, void*, uint8_t* to, int pitch, const uint8_t* text, int more) {
     if (!explains(pen)) g_inserted += plain(text);
-    return draw_text<Align::Flow>(pen, nullptr, to, pitch, text, more);
+    return draw_text<Align::Flow, false>(pen, nullptr, to, pitch, text, more);
 }
 
 } // namespace
