@@ -110,9 +110,22 @@ const uint8_t* __fastcall step(Pen* pen, void*, const Locked* to, const uint8_t*
     return next;
 }
 
-template <Align kAlign, bool kNext = false> void __fastcall draw_whole(Pen* pen, void*, const Locked* to, const uint8_t* text) {
-    hd::begin(kAlign, kNext ? L"0" : L"", room(kAlign, *to, pen->x, pen->y), true);
+template <Align kAlign> void __fastcall draw_whole(Pen* pen, void*, const Locked* to, const uint8_t* text) {
+    hd::begin(kAlign, L"", room(kAlign, *to, pen->x, pen->y), true);
     fn<void(__thiscall*)(Pen*, const Locked*, const uint8_t*)>(kWhole)(pen, to, text);
+    hd::end();
+}
+
+// "Lv%2d %-14s ": a longer name would push the date to where the game does not wipe it. Only here is it written shorter.
+void __fastcall draw_save(Pen* pen, void*, const Locked* to, const uint8_t* text) {
+    constexpr size_t kLine = 19;
+    std::string line(reinterpret_cast<const char*>(text));
+    for (const auto& [word, brief] : {std::pair{" Road ", " Rd. "}, {" Shrine ", " Shr. "}, {" Sanctum ", " Sanct. "}}) {
+        if (const size_t at = line.rfind(word); line.size() > kLine + 1 && at != line.npos) line.replace(at, line.npos, brief);
+    }
+    line.resize(kLine);
+    hd::begin(Align::Columns, L"0", room(Align::Columns, *to, pen->x, pen->y), true);
+    fn<void(__thiscall*)(Pen*, const Locked*, const uint8_t*)>(kWhole)(pen, to, reinterpret_cast<const uint8_t*>((line + ' ').c_str()));
     hd::end();
 }
 
@@ -239,7 +252,7 @@ void watch_text() {
     }
     for (const auto& t : kWholes) {
         if (t.align == Align::Flow) patch_call(t.call, draw_whole<Align::Flow>);
-        else if (t.call == kSaveName) patch_call(t.call, draw_whole<Align::Columns, true>);
+        else if (t.call == kSaveName) patch_call(t.call, draw_save);
         else patch_call(t.call, draw_whole<Align::Columns>);
     }
     for (const auto& t : kSpeeches) {
