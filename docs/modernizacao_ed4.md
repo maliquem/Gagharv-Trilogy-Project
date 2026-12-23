@@ -139,9 +139,11 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 ## 2.7 Acelerar (D4, `may_hurry` em `runtime/ed4/src/quick.cpp`)
 - Tab ou RB: segura ou liga/desliga, 2x ou 3x (`[game] fast_speed`, `fast_key`; página "Game"). De fábrica: segurar, 2x.
 - O relógio que o jogo lê (`timeGetTime`) anda mais depressa e nunca volta. Nenhum quadro de lógica é pulado.
-- Vale: batalha, fala e cena. Não vale: andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
-- Volta a valer 600 ms depois da última vez que a pessoa pôde andar; um passo dura bem menos.
-- Medido pelo relógio do jogo, 3x ligado: fala 3,0x; batalha 3,0x; andar, título, saves, menu e lista de magias da batalha 1,0x.
+- Vale: batalha e fala (decisão dela, D4: sem mexer em história, vídeo e música). Não vale: cena sem fala, andar, menu, título, listas e escolhas ([0x4E26A0]+0x18 maior que 0).
+- Batalha: [0x4E1218] diferente de 0 (posto em 0x4011ED, zerado em 0x401CC4 e 0x402297).
+- Fala: caixa em [mundo+0x3CA0], com +4 igual a 1 (aberta; 2 é a do mapa-múndi) e +0x178 diferente de 0 (há texto nela).
+- Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x; lista de comandos da batalha, andar, menu e título 1x.
+- Fim de música: nenhum comando do jogo espera uma música acabar (as funções da DLL de som em 0x1D230A0 a 0x1D230B8 só tocam, param e mudam o volume; o comando 2A mede tempo pelo relógio). Por isso não há aqui o `performing()` do V.
 - Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
 
 ## 2.8 Salvamento automático (D9)

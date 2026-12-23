@@ -30,12 +30,12 @@ constexpr uint32_t kPath = 0x492F30, kSavePath = 0x4930D2, kLoadPath = 0x4973E4;
 constexpr uint32_t kLoad = 0x4979D0, kEmpty = 0x42CD30, kFadeMusic = 0x45CF00;
 constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8, kTitle = 0x424160, kTitleCall = 0x42D835;
 constexpr uint32_t kLists = 0x4E26A0;                    // the windows of the game: how many wait for a choice, at +0x18
+constexpr uint32_t kBattle = 0x4E1218;                    // the battle going on, or null
 constexpr size_t kAutoSize = 0x20000;                    // of an automatic save, with zeros after ours: those of the game have all sizes, up to some 20000 bytes
 
 Quick g_asked = Quick::None;
 bool g_arriving = false, g_save = false;                 // the player came to another map; and now can walk there
 bool g_inMenu = false, g_inTitle = false;
-ULONGLONG g_free = 0;                                    // when the player last could walk
 bool g_ours = false, g_saved = false, g_whole = false;   // the next file is ours; the game got to the end of it; all of it is on the disc
 
 void __fastcall path_of(void* world, void*, char* path, int number) {
@@ -132,7 +132,6 @@ void load(void* world, bool automatic) {
 }
 
 bool __fastcall buttons(void* panel) {
-    g_free = GetTickCount64();
     g_inMenu = g_inTitle = false;                        // the game may leave both without going back to them
     const bool chosen = fn<bool(__thiscall*)(void*)>(kButtons)(panel);
     if (chosen) return true;
@@ -174,17 +173,19 @@ std::wstring save_folder() {
     return p.substr(0, p.find_last_of(L'\\') + 1);
 }
 
+// In a battle, or while something said is in the box of the talks. No scene here waits for a piece of music to end.
 bool may_hurry() {
-    const uint8_t* const lists = var<uint8_t*>(kLists);
-    const ULONGLONG free = g_free, now = GetTickCount64(); // a step to the next square ends well before this
-    Film f;
-    return !movie_film(f) && lists && *reinterpret_cast<const int*>(lists + 0x18) <= 0 && !g_inMenu && !g_inTitle && (free < now && now - free > 600);
+    const uint8_t* const lists = var<uint8_t*>(kLists), * const world = var<uint8_t*>(kWorld);
+    if (movie_showing() || g_inMenu || g_inTitle || !lists || !world || *reinterpret_cast<const int*>(lists + 0x18) > 0) return false;
+    const uint8_t* const box = *reinterpret_cast<const uint8_t* const*>(world + 0x3CA0);
+    return var<void*>(kBattle) || (box && *reinterpret_cast<const int*>(box + 4) == 1 && *reinterpret_cast<void* const*>(box + 0x178));
 }
 
 bool quick_matches() {
     return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
            is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
-           has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
+           has_bytes(0x4011ED, {0x89, 0x35, 0x18, 0x12, 0x4E, 0x00}) && has_bytes(0x401CC4, {0xC7, 0x05, 0x18, 0x12, 0x4E, 0x00, 0x00, 0x00, 0x00, 0x00}) && has_bytes(0x402297, {0x89, 0x3D, 0x18, 0x12, 0x4E, 0x00}) &&
+           has_bytes(0x479BE0, {0x56, 0x8B, 0xF1, 0x83, 0x7E, 0x04, 0x01}) && has_bytes(0x479DC6, {0x89, 0x83, 0x78, 0x01, 0x00, 0x00}) && has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
 }
 
 void watch_field() {
