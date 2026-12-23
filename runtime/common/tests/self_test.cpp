@@ -144,6 +144,13 @@ void check_text_presence() {
     write(80);
     forget(96, 100, 16, 16);                             // a letter that stays as the game drew it takes the place of the last one
     CHECK(shown().size() == 2 && frame[108 * kW + 99] == kInk);
+    fill(0, 0, kW, kH, kGround);
+    begin(Align::Flow);
+    before(picture, 80, 100, 8, 16), fill(82, 104, 3, 8, kInk), after(picture, L'a');
+    before(picture, 88, 100, 8, 16), after(picture, L' ');
+    end();
+    std::replace(points.begin(), points.end(), uint8_t{kGround}, uint8_t{kOther}); // the map moved behind a sign half seen through
+    CHECK(shown().size() == 1 && std::count(hidden.begin(), hidden.end(), 1) == 0); // the space does not cut the letter beside it
 }
 
 // Letters of 16 bits with a gradient and a shadow, a list written in the middle of a sentence, and a change of screen.

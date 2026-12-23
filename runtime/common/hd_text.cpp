@@ -479,6 +479,8 @@ std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame
     }
     for (const Letter* l : under) {
         if (!std::binary_search(lines.begin(), lines.end(), l->line)) continue;
+        // A space alone may only have the ground moving under it, and the letter beside it may reach into its place.
+        if (!l->ink && !std::binary_search(touched.begin(), touched.end(), l->line) && !std::ranges::any_of(under, [&](const Letter* o) { return o->ink && o->line == l->line; })) continue;
         there.push_back(l);
         // What still shows of it, beside or above the thing that covers it: whole columns and rows.
         const int all = l->w * l->h;
