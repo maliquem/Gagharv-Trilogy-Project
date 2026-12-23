@@ -193,18 +193,25 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Cartas de Dice (201a, 203b) vistas em 2026-12-23: compra de moedas, regras, três partidas, ganhar e perder. O contador traz "枚" em imagem, que não está em `imagens.tsv`.
 - Roleta: só assunto de conversa; o roteiro não tem jogo de roleta (203b é o único e é vinte e um).
 - Créditos vistos até "Fin".
-- Não visto: a conversa da sorte de Dice (2018, pessoa 10): com o save montado o mapa não devolve o controle; volta ao título depois de "Fin".
+- Conversa da sorte de Dice (2018, pessoa 10) vista em 2026-12-23: falas, a lista das quatro escolhas e a resposta a "Go with cards", sem corte. O save montado travava por ter a flag 0 ligada (cena em curso): usar `830=be 840=01`.
 
 ## 2.16 Som (D11), 2026-12-23
 - Página "Sound" no menu do mod: "Volume of the music", "Volume of the effects" e "Behind other windows" (Silent de fábrica, ou Still heard). Código em `runtime/common/sound.cpp`.
 - Música = o bloco de som sem DSBCAPS_STATIC (`Game.music` em `game.cpp`); o resto é efeito. Os volumes do próprio jogo continuam valendo e somam.
-- Conferido: autoteste em DirectSound real; no jogo o registro mostra um só bloco de música (423360 bytes). Página vista em 1920x1080 e 1280x720.
+- Conferido: autoteste em DirectSound real; no jogo o registro mostra um só bloco de música (423360 bytes). Página vista em 640x480, 800x600, 1024x768, 1280x720 e 1920x1080.
+- MIDI: o jogo também toca por MIDI (MCI, `MIDI\*GM.MID`), se a pessoa escolher; de fábrica é WAVE. Volume medido no mudo em 2026-12-23, pico da saída: 0,5688 em 100%, 0,1415 em 25% e 0 em 0.
 - Não conferido: ninguém ouviu; o silêncio atrás de outra janela só no autoteste.
 
 ## 2.17 Controle, mouse e falhas, 2026-12-23
 - Tudo com controle simulado (`GAG_PAD`) e cliques mandados à janela escondida; controle real não ligado.
 - Só no controle: título, "New Game" até as falas do prólogo, "Continue", fala, menu do campo com todas as páginas, loja, gravação, batalha do Kazim e as nove páginas do menu do mod.
-- A abertura leva mais de 8 minutos e A, B e Start não a pulam (sem a DLL não conferido); no teste cada parte foi encerrada pela memória (0x4B8428 = 0).
+- Abertura do novo jogo (0x433FA0), medida inteira em 2026-12-23: 7 min 29 s (448,8 s com o ritmo de 16 ms por imagem; 449,1 s antes). Enter, Esc, Espaço, os dois cliques, A, B, Start, Tab, Z, baixo e F1, um a cada 6 s até o fim: nada pula, nada acelera.
+- O original também não a pula por tecla: lido no executável, porque a cópia sem a DLL mudaria o modo do monitor dela. As cenas não leem teclado nem mouse.
+- O único salto (exceção 0x23456789, de 0x44115F) vem de voltar à janela depois de perder o foco: efeito colateral da tela cheia de 640x480. A DLL esconde a perda de foco, e por isso ele não acontece.
+- Não acelera de propósito: as cenas esperam 63 momentos da música (0x402120, em centésimos de segundo, o último em 44450).
+- **A decidir por ela:** se quer um jeito de pular a abertura. O jogo já tem o caminho pronto (a mesma exceção).
+- Compra até o fim e carregar pela lista, só no controle (2026-12-23): 80 pia a menos, "You can have that for 80 pia."; save do slot 2 aberto e o personagem anda.
+- Fechar o menu do mod no campo com B ou com Back+Start: o menu do jogo não abre (3 de 3 com cada um, na `main` de 2026-12-23). Antes, com B, abria.
 - Mouse no menu do mod: abas, setas, barras (clique e arrasto), linhas, troca de tecla, Delete, Reset, saves e X mudaram o arquivo como esperado. Histórico: roda e direcional vão até as duas pontas.
 - Desligar e ligar o controle no meio: o teclado segue e o controle volta.
 - Placa de vídeo perdida de propósito, no campo e com o menu aberto: imagem volta igual, com letras em HD (autoteste e jogo).
@@ -250,7 +257,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | B5 | não provado, aguarda ela | passos iguais, casa em 64 ms com e sem Smooth motion, como o original a 60 Hz (seção 2.14); janela visível não medida | alta |
 | B6 | não provado, aguarda OK dela | - | média |
 | C1 | não provado | Xbox por XInput e controles da Sony por mensagens da janela, da base; não ligado neste jogo com controle real | baixa |
-| C2 | sim | controle simulado: título, novo jogo, fala, loja (compra e saída), menus, gravar, lista de carregar, "Continue", batalha e menu do mod (seção 2.17); comprar até o fim e carregar pela lista sem teste | média |
+| C2 | sim | controle simulado: título, novo jogo, fala, loja (compra e saída), menus, gravar, lista de carregar, "Continue", batalha e menu do mod (seção 2.17); comprar até o fim e carregar pela lista também | média |
 | C3 | sim | controle simulado desligado e ligado no meio, o teclado segue (seção 2.17); controle real não ligado | baixa |
 | C4 | sim | "Quick save" de F5 para Q pelo menu; X do controle dado a "Cancel" só pelo controle e usado no campo, em foto; mouse troca, limpa e volta ao de fábrica | baixa |
 | C5 | sim | nenhum texto do jogo manda apertar tecla (busca nas falas; só a piada "Press any key" do mapa 6061); o menu mostra A/B/RT no Xbox, Cross/Circle/R2 no da Sony, vistos em foto com controle simulado | média |
