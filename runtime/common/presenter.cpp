@@ -118,7 +118,7 @@ float3 Mask(float2 p) {
     float3 stripe = uPitch.x * float3(0.0, 1.0, 2.0) / 3.0;
     float x = fmod(p.x, uPitch.x);
     float3 c = Cover(x - stripe, uPitch.x / 3.0, uPitch.x);
-    if (uCrt == 1) c = lerp(c, Cover(x + uPitch.x * 0.5 - stripe, uPitch.x / 3.0, uPitch.x), Cover(fmod(p.y, uPitch.y) - uPitch.y * 0.5, uPitch.y * 0.5, uPitch.y).x);
+    if (uCrt != 2) c = lerp(c, Cover(x + uPitch.x * 0.5 - stripe, uPitch.x / 3.0, uPitch.x), Cover(fmod(p.y, uPitch.y) - uPitch.y * 0.5, uPitch.y * 0.5, uPitch.y).x);
     return lerp(1.0 - uMask * 0.6, 1.0 + uMask * 1.2, c);
 }
 
@@ -518,7 +518,7 @@ void Presenter::draw(bool show) {
     c.crt = static_cast<int>(m_cfg.crt);
     c.nearest = m_cfg.filter != Filter::Sharp;
     // At 1080 lines the dots are 1 point wide on a monitor and 2 on a TV; whole points for each group of three, or bands show up.
-    c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::ShadowMask ? 6 : 3) * p.h / 1080));
+    c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::Aperture ? 3 : 6) * p.h / 1080));
     c.pitchY = std::max(2.0f, std::round(2 * p.h / 1080));
     c.light = m_cfg.light;
     c.contrast = m_cfg.contrast;

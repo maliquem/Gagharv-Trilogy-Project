@@ -47,6 +47,13 @@ constexpr const wchar_t* kColor[] = {
     L"Temperature (cold \u2013 warm)",
     L"Reset this page",
 };
+// How each tube comes: dark lines, dots, glow, sharpness, curve, light. The first is the TV of a new Config.
+constexpr float Config::* kTubeKeys[] = {&Config::scanlines, &Config::mask, &Config::bloom, &Config::sharpness, &Config::curvature, &Config::brightness};
+constexpr struct { const wchar_t* name; float is[std::size(kTubeKeys)]; } kTubes[] = {
+    {L"TV", {0.35f, 0.25f, 0.08f, 3.0f, 0.0f, 1.0f}},
+    {L"PC monitor", {0.2f, 0.2f, 0.05f, 4.4f, 0.0f, 1.0f}},
+    {L"Arcade", {0.55f, 0.3f, 0.15f, 3.0f, 0.032f, 1.15f}},
+};
 constexpr const wchar_t* kOldTv[] = {
     L"Effect",
     L"Dark lines",
@@ -286,12 +293,17 @@ std::wstring Menu::value(int row) const {
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
     if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : m_cfg.fastHold ? L"While held" : L"On and off";
-    if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : m_cfg.crt == Crt::ShadowMask ? L"TV" : L"Monitor";
+    if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : kTubes[static_cast<int>(m_cfg.crt) - 1].name;
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
     if (!v) return L"";
     if (v == &m_cfg.warmth) return (*v > 0.005f ? L"+" : L"") + std::to_wstring(std::lround(*v * 100));
     return std::to_wstring(std::lround((m_tab == Color || v == &m_cfg.brightness ? *v : (*v - lo) / (hi - lo)) * 100)) + L"%";
+}
+
+void Menu::set_tube() {
+    if (m_cfg.crt == Crt::Off) return;
+    for (size_t i = 0; i < std::size(kTubeKeys); ++i) m_cfg.*kTubeKeys[i] = kTubes[static_cast<int>(m_cfg.crt) - 1].is[i];
 }
 
 bool Menu::step(int row, int dir) {
@@ -302,8 +314,14 @@ bool Menu::step(int row, int dir) {
         return *v != before;
     }
     if (m_tab == OldTv) {
-        if (row == 0) m_cfg.crt = static_cast<Crt>((static_cast<int>(m_cfg.crt) + dir + 3) % 3);
-        return row == 0;
+        if (row != 0) return false;
+        m_cfg.crt = static_cast<Crt>((static_cast<int>(m_cfg.crt) + dir + 4) % 4);
+        const auto as_it_comes = [&](const auto& tube) {
+            for (size_t i = 0; i < std::size(kTubeKeys); ++i) if (std::abs(m_cfg.*kTubeKeys[i] - tube.is[i]) > 0.001f) return false;
+            return true;
+        };
+        if (std::any_of(std::begin(kTubes), std::end(kTubes), as_it_comes)) set_tube(); // what somebody changed stays
+        return true;
     }
     if (m_tab == Color) {
         if (row == 0) m_cfg.color = !m_cfg.color;
@@ -374,10 +392,8 @@ bool Menu::activate() {
         return true;
     }
     if (m_tab == OldTv && reset) {
-        const Crt keep = m_cfg.crt;
-        m_cfg.scanlines = fresh.scanlines; m_cfg.mask = fresh.mask; m_cfg.bloom = fresh.bloom;
-        m_cfg.sharpness = fresh.sharpness; m_cfg.curvature = fresh.curvature; m_cfg.brightness = fresh.brightness;
-        m_cfg.crt = keep;
+        if (m_cfg.crt == Crt::Off) for (const auto key : kTubeKeys) m_cfg.*key = fresh.*key;
+        set_tube();
         return true;
     }
     float lo, hi;

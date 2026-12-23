@@ -33,7 +33,7 @@ template <size_t N> int choice(const std::string& v, int fallback, const char* c
     return fallback;
 }
 
-constexpr const char* kCrts[] = {"off", "shadow", "aperture"};
+constexpr const char* kCrts[] = {"off", "shadow", "aperture", "arcade"};
 constexpr const char* kFastKeys[] = {"hold", "toggle"};
 constexpr const char* kSides[] = {"black", "blur"};
 constexpr const char* kFilters[] = {"sharp", "nearest", "integer"}; // "smooth" and "pixels" of older versions: sharp
