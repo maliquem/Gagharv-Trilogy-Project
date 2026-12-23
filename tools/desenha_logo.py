@@ -38,8 +38,8 @@ JOGOS = {
          dict(preserva=(456, 82, 560, 95), ate=82)),
         ("ED5_DT02_0526", (14, 86, 192, 150), lambda a: a.min(-1) > 200, "chapado", 5),
         ("ED5_DT09_0013", (184, 1, 330, 57), lambda a: a.min(-1) > 190, "chapado", 1, dict(nome=["The White", "Witch"])),
-        ("ED5_DT07_sc03_07_mmv_q000", (30, 120, 600, 340), lambda a: a.max(-1) > 40, "preto", 1,
-         dict(preserva=(150, 303, 470, 342), ate=303))]),
+        # o jogo para a tela pintando o último quadro (x + 16) onde o sc03_bg2 é vermelho: a caixa é a do bg2 menos 16
+        ("ED5_DT07_sc03_07_mmv_q000", (24, 108, 584, 300), lambda a: a.max(-1) > 40, "preto", 1)]),
 }
 
 
@@ -302,6 +302,10 @@ def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo)
             for n in ("ED5_DT09_0041", "ED5_DT09_0042"):
                 saidas[n] = desenha_creditos.sem_artigo_no_desenho(saidas[n], desenha_creditos.RODAPE_TELA)
             saidas |= brilho(saidas.pop("ED5_DT07_sc03_07_mmv_q000"))
+            bg2 = saidas["ED5_DT07_sc03_bg2_bmp"].astype(int)
+            vermelho = (bg2[..., 0] - bg2[..., 2] > 30) & (bg2[..., 1] < 60)
+            furo = vermelho[:, 16:624] & (saidas["ED5_DT07_sc03_07_mmv_q090"].max(-1) <= 8)
+            assert furo.sum() < vermelho.sum() * .01, f"{furo.sum()} pontos do bg2 sem letra no sc03_07"
         for nome, x in saidas.items():
             p = pasta / f"{nome}.png"
             if nome in ("ED5_DT02_0526", "EFFECT_0044", "DT14_0317", "ED5_DT09_0013") and p.exists():   # o resto da imagem (título, créditos) o desenha.py já fez
