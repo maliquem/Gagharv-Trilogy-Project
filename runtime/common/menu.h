@@ -1,5 +1,6 @@
 #pragma once
 
+#include "autosave.h"
 #include "config.h"
 #include "menu_theme.h"
 
@@ -29,7 +30,11 @@ public:
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
     void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
 
-    void set_features(bool layers, bool text = false, bool history = false) { m_layers = layers; m_text = text; m_history = text && history; layout(); } // what this game can do; the rest is not shown
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false; }; // what this game can do; the rest is not shown
+    void set_features(const Features& f) { m_can = f; layout(); }
+
+    void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first
+    const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift);
@@ -48,8 +53,8 @@ public:
     static constexpr bool portuguese() { return false; } // the menu is only in English; for games that still ask
 
 private:
-    enum Tab { General, Color, OldTv, Controls, Text, History, TabCount };
-    int tab_count() const { return m_history ? TabCount : m_text ? History : Text; }
+    enum Tab { General, Color, OldTv, Controls, Text, Play, Saves, History, TabCount };
+    bool has(int tab) const { return tab == Text ? m_can.text : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
     void open_tab(int tab);
     int row_count() const;
     void layout();
@@ -58,12 +63,15 @@ private:
     bool clear_slot();
     bool bind_key(uint16_t vk);
     bool set_slider(int row, int x);
+    void set_tube();                         // the values the chosen tube comes with
+    int profile() const;                     // the ready-made one the settings match now, or -1
     std::wstring label(int row) const;
     std::wstring value(int row) const;
     float* slider(int row, float& lo, float& hi) const;
 
     Config& m_cfg;
-    bool m_open = false, m_gamepad = false, m_sony = false, m_layers = false, m_text = false, m_history = false;
+    bool m_open = false, m_gamepad = false, m_sony = false;
+    Features m_can;
     int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
     int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
     float m_scale = 1;
@@ -76,6 +84,8 @@ private:
     int m_takenFrom = -1;                    // the action that lost the key just chosen; its row, until the next choice
     struct Speech { std::wstring who, text; };
     std::deque<Speech> m_speeches;           // the newest last
+    std::vector<Autosave> m_saves;
+    int m_sure = -1, m_chosen = -1;          // the save asked for once, and twice
     std::vector<uint32_t> m_pixels;
 };
 

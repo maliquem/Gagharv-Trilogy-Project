@@ -16,8 +16,9 @@ using gag_common::utf8_to_wstring;
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
 
-constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Dialogue"};
+constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Game", L"Saves", L"Dialogue"};
 constexpr const wchar_t* kGeneral[] = {
+    L"Picture profile",
     L"Full screen (F11)",
     L"Window size",
     L"Enlarging the picture",
@@ -29,8 +30,14 @@ constexpr const wchar_t* kGeneral[] = {
 };
 constexpr int kNewest = 1 << 20;               // row of the page of what was said: as far down as it goes
 constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
-constexpr int kLayerRow = 6;
+constexpr int kLayerRow = 7;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
+// Only what changes the picture of the game. A setting changed later leaves the others alone.
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true},
+    {L"Light", LayerFilter::Same, LayerFilter::Same, true},
+};
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
     L"Brightness",
@@ -39,6 +46,13 @@ constexpr const wchar_t* kColor[] = {
     L"Gamma",
     L"Temperature (cold \u2013 warm)",
     L"Reset this page",
+};
+// How each tube comes: dark lines, dots, glow, sharpness, curve, light. The first is the TV of a new Config.
+constexpr float Config::* kTubeKeys[] = {&Config::scanlines, &Config::mask, &Config::bloom, &Config::sharpness, &Config::curvature, &Config::brightness};
+constexpr struct { const wchar_t* name; float is[std::size(kTubeKeys)]; } kTubes[] = {
+    {L"TV", {0.35f, 0.25f, 0.08f, 3.0f, 0.0f, 1.0f}},
+    {L"PC monitor", {0.2f, 0.2f, 0.05f, 4.4f, 0.0f, 1.0f}},
+    {L"Arcade", {0.55f, 0.3f, 0.15f, 3.0f, 0.032f, 1.15f}},
 };
 constexpr const wchar_t* kOldTv[] = {
     L"Effect",
@@ -51,7 +65,20 @@ constexpr const wchar_t* kOldTv[] = {
     L"Reset this page",
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
+constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key"};
+constexpr const wchar_t* kAutosave = L"Automatic save when you change maps";
 constexpr const wchar_t* kResetControls = L"Reset the controls";
+
+std::wstring date(const FILETIME& when) {
+    SYSTEMTIME utc{}, t{};
+    wchar_t day[80] = {}, hour[80] = {};
+    FileTimeToSystemTime(&when, &utc);
+    SystemTimeToTzSpecificLocalTime(nullptr, &utc, &t);
+    GetDateFormatEx(LOCALE_NAME_USER_DEFAULT, DATE_SHORTDATE, &t, nullptr, day, 80, nullptr);
+    GetTimeFormatEx(LOCALE_NAME_USER_DEFAULT, TIME_NOSECONDS, &t, nullptr, hour, 80);
+    return std::wstring(day) + L"   " + hour;
+}
+
 constexpr const wchar_t* kColumns[] = {L"Key 1", L"Key 2", L"Gamepad 1", L"Gamepad 2"};
 
 struct KeyText { uint16_t vk; const wchar_t* text; };
@@ -126,13 +153,21 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 } // namespace
 
 int Menu::row_count() const {
-    if (m_tab == History) return 1;
-    return m_tab == General ? (m_layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow) : m_tab == Color ? static_cast<int>(std::size(kColor)) : m_tab == OldTv ? static_cast<int>(std::size(kOldTv)) : m_tab == Text ? static_cast<int>(std::size(kText)) : kActionCount + 1;
+    switch (m_tab) {
+        case General: return m_can.layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow;
+        case Color: return static_cast<int>(std::size(kColor));
+        case OldTv: return static_cast<int>(std::size(kOldTv));
+        case Text: return static_cast<int>(std::size(kText));
+        case Play: return static_cast<int>(std::size(kPlay));
+        case Saves: return 1 + static_cast<int>(m_saves.size());
+        case History: return 1;
+        default: return kActionCount + 1;
+    }
 }
 
 void Menu::toggle() {
     m_open = !m_open;
-    m_captureCol = -1;
+    m_captureCol = m_sure = -1;
     if (m_tab == History) m_row = kNewest;
     layout();
 }
@@ -141,6 +176,7 @@ void Menu::open_tab(int tab) {
     m_tab = tab;
     m_row = tab == History ? kNewest : 0;
     m_col = 0;
+    m_sure = -1;
     layout();
 }
 
@@ -175,12 +211,17 @@ void Menu::layout() {
     const int w = px(static_cast<float>(kCardW + in.left + in.right)), h = px(static_cast<float>(kCardH + in.top + in.bottom));
     m_card = {(m_w - w) / 2, (m_h - h) / 2, (m_w - w) / 2 + w, (m_h - h) / 2 + h};
     m_close = box(kCardW - 24 - 34, 14, 34, 32);
-    for (int t = 0; t < TabCount; ++t) m_tabs[t] = t < tab_count() ? box(24 + t * (m_text ? 122.0f : 142.0f), 60, m_text ? 114 : 134, 34) : RECT{};
+    int tabs = 0, place = 0;
+    for (int t = 0; t < TabCount; ++t) tabs += has(t);
+    const float wide = std::min(142.0f, (kCardW - 48 + 6) / static_cast<float>(tabs));
+    for (int t = 0; t < TabCount; ++t) m_tabs[t] = has(t) ? box(24 + place++ * wide, 60, wide - 6, 34) : RECT{};
     m_rows.assign(row_count(), {});
+    m_row = m_tab == History ? m_row : std::min(m_row, row_count() - 1);
     if (m_tab == History) return;
     for (int i = 0; i < row_count(); ++i) {
         Row& r = m_rows[i];
-        if (m_tab == Controls) {
+        if (m_tab == Saves && i > 0) r.all = box(24, 164 + (i - 1) * 86.0f, kCardW - 48, 82);
+        else if (m_tab == Controls) {
             if (i == kActionCount) { r.all = box(24, 566, 300, 28); continue; }
             r.all = box(24, 134 + i * 25.0f, kCardW - 48, 24);
             for (int c = 0; c < 4; ++c) r.slots[c] = box(kCardW - 24 - 4 + (c - 4) * 144.0f, 135 + i * 25.0f, 140, 22);
@@ -194,9 +235,9 @@ void Menu::layout() {
 }
 
 float* Menu::slider(int row, float& lo, float& hi) const {
-    if (m_tab == Controls || m_tab == History) return nullptr;
+    if (m_tab == Controls || m_tab == Play || m_tab == Saves || m_tab == History) return nullptr;
     const auto range = [&](float& v, float a, float b) { lo = a; hi = b; return &v; };
-    if (m_tab == General) return row == 4 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 5 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
+    if (m_tab == General) return row == 5 ? range(m_cfg.pointerSpeed, 0.2f, 2.2f) : row == 6 ? range(m_cfg.stickDeadzone, 0.04f, 0.44f) : nullptr;
     if (m_tab == Text) return row == 1 ? range(m_cfg.textSize, 0.8f, 1.1f) : nullptr;
     if (m_tab == Color) switch (row) {
         case 1: return range(m_cfg.light, 0.5f, 1.5f);
@@ -217,11 +258,21 @@ float* Menu::slider(int row, float& lo, float& hi) const {
     }
 }
 
+int Menu::profile() const {
+    const Config fresh;
+    const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
+    if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && m_cfg.hdText == kProfiles[i].hdText) return i;
+    return -1;
+}
+
 std::wstring Menu::label(int row) const {
     if (m_tab == General) return kGeneral[row];
     if (m_tab == Color) return kColor[row];
     if (m_tab == OldTv) return kOldTv[row];
     if (m_tab == Text) return kText[row];
+    if (m_tab == Play) return kPlay[row];
+    if (m_tab == Saves) return row == 0 ? kAutosave : m_saves[row - 1].place;
     return row == kActionCount ? kResetControls : utf8_to_wstring(kActions[row].label);
 }
 
@@ -230,21 +281,29 @@ std::wstring Menu::value(int row) const {
     if (m_tab == General) {
         if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with the old TV" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
         switch (row) {
-            case 0: return on(m_cfg.fullscreen);
-            case 1: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
-            case 2: return m_cfg.filter == Filter::Sharp ? L"Sharp pixels" : m_cfg.filter == Filter::Nearest ? L"Nearest" : L"Integer scale";
-            case 3: return m_cfg.blurSides ? L"Blurred picture" : L"Black";
-            default: return std::to_wstring(std::lround((row == 4 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
+            case 0: return profile() < 0 ? L"Your own" : kProfiles[profile()].name;
+            case 1: return on(m_cfg.fullscreen);
+            case 2: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
+            case 3: return m_cfg.filter == Filter::Sharp ? L"Sharp pixels" : m_cfg.filter == Filter::Nearest ? L"Nearest" : L"Integer scale";
+            case 4: return m_cfg.blurSides ? L"Blurred picture" : L"Black";
+            default: return std::to_wstring(std::lround((row == 5 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
         }
     }
     if (m_tab == Color && row == 0) return on(m_cfg.color);
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
-    if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : m_cfg.crt == Crt::ShadowMask ? L"TV" : L"Monitor";
+    if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
+    if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : m_cfg.fastHold ? L"While held" : L"On and off";
+    if (row == 0) return m_cfg.crt == Crt::Off ? on(false) : kTubes[static_cast<int>(m_cfg.crt) - 1].name;
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
     if (!v) return L"";
     if (v == &m_cfg.warmth) return (*v > 0.005f ? L"+" : L"") + std::to_wstring(std::lround(*v * 100));
     return std::to_wstring(std::lround((m_tab == Color || v == &m_cfg.brightness ? *v : (*v - lo) / (hi - lo)) * 100)) + L"%";
+}
+
+void Menu::set_tube() {
+    if (m_cfg.crt == Crt::Off) return;
+    for (size_t i = 0; i < std::size(kTubeKeys); ++i) m_cfg.*kTubeKeys[i] = kTubes[static_cast<int>(m_cfg.crt) - 1].is[i];
 }
 
 bool Menu::step(int row, int dir) {
@@ -255,14 +314,29 @@ bool Menu::step(int row, int dir) {
         return *v != before;
     }
     if (m_tab == OldTv) {
-        if (row == 0) m_cfg.crt = static_cast<Crt>((static_cast<int>(m_cfg.crt) + dir + 3) % 3);
-        return row == 0;
+        if (row != 0) return false;
+        m_cfg.crt = static_cast<Crt>((static_cast<int>(m_cfg.crt) + dir + 4) % 4);
+        const auto as_it_comes = [&](const auto& tube) {
+            for (size_t i = 0; i < std::size(kTubeKeys); ++i) if (std::abs(m_cfg.*kTubeKeys[i] - tube.is[i]) > 0.001f) return false;
+            return true;
+        };
+        if (std::any_of(std::begin(kTubes), std::end(kTubes), as_it_comes)) set_tube(); // what somebody changed stays
+        return true;
     }
     if (m_tab == Color) {
         if (row == 0) m_cfg.color = !m_cfg.color;
         return row == 0;
     }
     if (m_tab == Text) return m_cfg.hdText = !m_cfg.hdText, true;
+    if (m_tab == Saves) {
+        if (row == 0) m_cfg.autosave = !m_cfg.autosave;
+        return row == 0;
+    }
+    if (m_tab == Play) {
+        if (row == 0) m_cfg.fastSpeed = 5 - m_cfg.fastSpeed;
+        else m_cfg.fastHold = !m_cfg.fastHold;
+        return true;
+    }
     if (m_tab != General) return false;
     if (row >= kLayerRow) {
         if (m_cfg.crt != Crt::Off) return false;
@@ -272,8 +346,17 @@ bool Menu::step(int row, int dir) {
         return true;
     }
     switch (row) {
-        case 0: m_cfg.fullscreen = !m_cfg.fullscreen; break;
-        case 1: {
+        case 0: {
+            constexpr int n = static_cast<int>(std::size(kProfiles));
+            const int now = profile();
+            const auto& p = kProfiles[now < 0 ? (dir > 0 ? 1 : 0) : (now + dir + n) % n];
+            const Config fresh;
+            m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
+            m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter; m_cfg.hdText = p.hdText;
+            break;
+        }
+        case 1: m_cfg.fullscreen = !m_cfg.fullscreen; break;
+        case 2: {
             std::vector<SIZE> fit;
             for (const SIZE& s : kWindowSizes) if (s.cx <= m_workW && s.cy <= m_workH) fit.push_back(s);
             if (fit.empty()) return false;
@@ -285,7 +368,7 @@ bool Menu::step(int row, int dir) {
             m_cfg.windowH = s.cy;
             break;
         }
-        case 2: m_cfg.filter = static_cast<Filter>((static_cast<int>(m_cfg.filter) + dir + 3) % 3); break;
+        case 3: m_cfg.filter = static_cast<Filter>((static_cast<int>(m_cfg.filter) + dir + 3) % 3); break;
         default: m_cfg.blurSides = !m_cfg.blurSides; break;
     }
     return true;
@@ -297,6 +380,10 @@ bool Menu::activate() {
         m_captureCol = m_col;
         return false;
     }
+    if (m_tab == Saves && m_row > 0) {
+        if (std::exchange(m_sure, m_row) == m_row) m_chosen = m_row - 1;
+        return false;
+    }
     const bool reset = m_row == row_count() - 1;
     const Config fresh;
     if (m_tab == Color && reset) {
@@ -305,10 +392,8 @@ bool Menu::activate() {
         return true;
     }
     if (m_tab == OldTv && reset) {
-        const Crt keep = m_cfg.crt;
-        m_cfg.scanlines = fresh.scanlines; m_cfg.mask = fresh.mask; m_cfg.bloom = fresh.bloom;
-        m_cfg.sharpness = fresh.sharpness; m_cfg.curvature = fresh.curvature; m_cfg.brightness = fresh.brightness;
-        m_cfg.crt = keep;
+        if (m_cfg.crt == Crt::Off) for (const auto key : kTubeKeys) m_cfg.*key = fresh.*key;
+        set_tube();
         return true;
     }
     float lo, hi;
@@ -379,8 +464,8 @@ bool Menu::on_nav(PadNavEvent ev) {
     if (m_tab == History && (ev == PadNavEvent::Up || ev == PadNavEvent::Down)) return on_wheel(ev == PadNavEvent::Up ? -1 : 1);
     const int rows = row_count();
     switch (ev) {
-        case PadNavEvent::Up: m_row = (m_row + rows - 1) % rows; return false;
-        case PadNavEvent::Down: m_row = (m_row + 1) % rows; return false;
+        case PadNavEvent::Up: m_sure = -1; m_row = (m_row + rows - 1) % rows; return false;
+        case PadNavEvent::Down: m_sure = -1; m_row = (m_row + 1) % rows; return false;
         case PadNavEvent::Left:
         case PadNavEvent::Right: {
             const int dir = ev == PadNavEvent::Right ? 1 : -1;
@@ -393,8 +478,7 @@ bool Menu::on_nav(PadNavEvent ev) {
         case PadNavEvent::Cancel: toggle(); return false;
         case PadNavEvent::PrevTab:
         case PadNavEvent::NextTab:
-            open_tab((m_tab + (ev == PadNavEvent::NextTab ? 1 : tab_count() - 1)) % tab_count());
-            return false;
+            for (int t = m_tab;;) if (has(t = (t + (ev == PadNavEvent::NextTab ? 1 : TabCount - 1)) % TabCount)) return open_tab(t), false;
         default: return false;
     }
 }
@@ -435,7 +519,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
     }
     if (vk != VK_LBUTTON) return false;
     if (inside(m_close, x, y)) { toggle(); return false; }
-    for (int t = 0; t < tab_count(); ++t) {
+    for (int t = 0; t < TabCount; ++t) {
         if (!inside(m_tabs[t], x, y)) continue;
         open_tab(t);
         return false;
@@ -591,11 +675,12 @@ const std::vector<uint32_t>& Menu::render() {
         button(m_close, false, CLR_INVALID);
         text(m_close, L"X", normal, look.text, DT_CENTER);
     }
-    for (int t = 0; t < tab_count(); ++t) {
+    for (int t = 0; t < TabCount; ++t) {
+        if (!has(t)) continue;
         button(m_tabs[t], t == m_tab, look.rowBack);
         text(m_tabs[t], kTabNames[t], normal, t == m_tab ? look.tabChosen : look.tab, DT_CENTER);
     }
-    text(row_box(600, 60, 296, 34), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
+    text(row_box(560, 12, 288, 36), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
 
     if (m_tab == Controls) {
         for (int c = 0; c < 4; ++c) {
@@ -640,7 +725,7 @@ const std::vector<uint32_t>& Menu::render() {
     for (int i = 0; i < row_count() && m_tab != History; ++i) {
         const Row& r = m_rows[i];
         const bool focus = i == m_row;
-        const bool pictured = paste(focus ? look.rowChosen : i == row_count() - 1 && m_tab != General && look.button ? look.button : look.row, r.all); // the last one: back to the default
+        const bool pictured = paste(focus ? look.rowChosen : i == row_count() - 1 && r.less.right == 0 && m_tab != Saves && look.button ? look.button : look.row, r.all); // the last one: back to the default
         if (!pictured) fill(r.all, focus ? look.rowChosenBack : look.rowBack);
         if (focus && look.cursor && look.card) {
             const ThemePicture& c = look.cursor;
@@ -669,6 +754,19 @@ const std::vector<uint32_t>& Menu::render() {
             continue;
         }
         if (!pictured) frame(r.all, focus ? look.lineChosen : look.rowBack);
+        if (m_tab == Saves && i > 0) {
+            const Autosave& s = m_saves[i - 1];
+            const RECT picture{r.all.left + px(6), r.all.top + px(5), r.all.left + px(6) + px(96), r.all.top + px(5) + px(72)};
+            BITMAPINFO from{};
+            from.bmiHeader = {sizeof(BITMAPINFOHEADER), Autosave::kPictureW, -Autosave::kPictureH, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
+            SetStretchBltMode(dc, HALFTONE);
+            StretchDIBits(dc, picture.left, picture.top, picture.right - picture.left, picture.bottom - picture.top, 0, 0, Autosave::kPictureW, Autosave::kPictureH, s.picture.data(), &from, DIB_RGB_COLORS, SRCCOPY);
+            const int middle = (r.all.top + r.all.bottom) / 2, left = picture.right + px(16), right = r.all.right - px(200);
+            text({left, middle - px(28), right, middle}, label(i), normal, focus ? look.textChosen : look.text, DT_LEFT);
+            text({left, middle, right, middle + px(26)}, date(s.when), small_, look.dim, DT_LEFT);
+            text({right, r.all.top, r.all.right - px(16), r.all.bottom}, value(i), normal, m_sure == i ? look.notice : look.value, DT_RIGHT);
+            continue;
+        }
         if (r.less.right == 0 || ((m_tab == OldTv || m_tab == Color) && i == row_count() - 1)) { // a button
             if (!focus && !pictured) frame(r.all, look.line);
             text(r.all, label(i), normal, focus ? look.textChosen : look.text, DT_CENTER);
@@ -692,18 +790,22 @@ const std::vector<uint32_t>& Menu::render() {
         text(v, value(i), normal, look.value, DT_CENTER);
     }
 
+    if (m_tab == Saves && m_saves.empty()) text(row_box(24, 164, kCardW - 48, 120), L"No automatic save yet", normal, look.dim, DT_CENTER);
+
     std::wstring help;
     if (capturing_key()) help = L"Press the new key   \u2022   Delete: leave empty   \u2022   Esc: give up";
     else if (capturing_pad()) help = L"Press the new gamepad button   \u2022   Delete: leave empty   \u2022   Esc: give up";
+    else if (m_sure > 0) help = L"What was not saved will be lost. Once more to load it";
     else if (m_takenFrom >= 0) help = L"It was also used by \u201C" + label(m_takenFrom) + L"\u201D, which lost it";
     else {
         const std::wstring ok = m_sony ? L"Cross" : L"A", back = m_sony ? L"Circle" : L"B", clear = m_sony ? L"Square" : L"X";
         const std::wstring menu = m_sony ? L"Share + Options" : L"Back + Start", page = m_sony ? L"L1, R1" : L"LB, RB";
         if (m_tab == Controls) help = L"Enter / " + ok + L": change   \u2022   Delete / " + clear + L": leave empty   \u2022   " + (kLeftStickPoints ? L"Left" : L"Right") + L" stick: pointer   \u2022   " + menu + L": this menu";
         else if (m_tab == History) help = L"Up, Down / wheel: earlier and later   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close";
+        else if (m_tab == Saves) help = L"Enter / " + ok + L": load, twice   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close   \u2022   The saves of the game stay as they are";
         else help = L"Arrows: choose and change   \u2022   Tab / " + page + L": page   \u2022   Esc / " + back + L": close   \u2022   Saved automatically";
     }
-    text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 ? look.notice : look.dim, DT_CENTER);
+    text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 || m_sure > 0 ? look.notice : look.dim, DT_CENTER);
 
     GdiFlush();
     m_pixels.assign(points, points + static_cast<size_t>(w) * h);
