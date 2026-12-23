@@ -43,3 +43,35 @@ Estado (2026-12-22): prontas no ed3 (`runtime/ed3/src/layers.cpp`, `docs/moderni
 - ed4 (16 bits, DLLs): sem paleta, então converter o ponto direto para BGRA; os endereços são relativos à base de cada DLL. Não medido.
 - Prova: `GAG_LAYERS=1` no `play.py` e comparar `nome.png` com `nome.plain.png`: ponto de sprite não pode mudar.
 - Distribuição: incluir `runtime/common/LICENSE-FSR1.txt`.
+
+## 6. Fase 2: texto em HD e salvamento rápido
+Estado (2026-12-22): prontos no ed3 (`runtime/ed3/src/text.cpp` e `quick.cpp`; `docs/modernizacao_ed3.md`, seções 2.2 a 2.4). Próximo passo: ed4 e ed5.
+- Nada do que segue é obrigatório para compilar: campo vazio = o menu não mostra a opção e o jogo fica como está.
+
+Texto (`runtime/common/hd_text.h`):
+- `Game.text`: tamanho (`em`) e linha de base (`baseline`) da letra nova, em pontos do jogo. A fonte vem da configuração; não fixar no código.
+- Achar a rotina que escreve um texto e a que escreve uma letra. Trocar as chamadas por funções próprias; conferir cada uma em `recognize`.
+- Por texto: `hd::begin(alinhamento, resto da linha, limite direito)`, as letras, `hd::end()`.
+- Por letra: `hd::before(imagem, x, y, largura, altura)`, a letra do jogo, `hd::after(imagem, letra)`. Espaço também conta.
+- Alinhamento: `Flow` em fala e livro, `Columns` em lista e número, `Center` em título centralizado.
+- Símbolo que fica original sobre lugar de letra: `hd::forget(x, y, largura, altura)`.
+- `imagem`: início, bytes por linha e bytes por ponto (ed3 e ed5: 1; ed4: 2). Tem de ser a mesma que vai para a tela. Se o jogo escreve em outra e copia, avisar no destino da cópia.
+- Letra que a fonte não tem (`hd::has_letter`): não avisar; ela fica como o jogo a desenhou.
+- ed4, 16 bits: `compose` já lê 2 bytes por ponto; nunca rodou com um jogo.
+- Prova: `GAG_LAYERS=1` deixa `nome.raw.png` (letra original) para comparar com `nome.png`.
+
+Linhas de execução:
+- No ed4 a janela e o desenho são linhas diferentes. O que o menu e o quadro dividem fica sob `g_screen` (`host.cpp`); as funções de `host.h` já travam.
+- `hd::` e as rotinas do jogo: só na linha do desenho.
+
+Histórico de falas (`runtime/common/host.h`):
+- `Game.history = true`; `said_by(nome)` no começo de cada fala (vazio = narração) e `said(texto)` conforme aparece. Troca de linha = `said(L" ")`.
+- Não registrar explicação de item, de tática nem texto de menu.
+
+Salvamento rápido (`runtime/common/host.h`):
+- `actions.h`: ações `quick_save` e `quick_load`, com teclas que o jogo não usa (ed3: F5 e F9). Conferir em cada jogo.
+- Chamar `quick_asked()` só no ponto em que o jogo aceita abrir o menu do campo. A resposta vem uma vez; sem resposta em 500 ms a base avisa que não dá.
+- Gravar com `replace_file()` (arquivo novo e depois a troca), num nome que o jogo não abre. Conferir tamanho e soma ao ler.
+- Avisar com `show_notice()`, em inglês e curto.
+- Carregar pela mesma sequência do menu do jogo. Se ela terminar em exceção, não deixar objeto C++ vivo na função.
+- Prova: comparar com um save feito pelo menu no mesmo lugar.
