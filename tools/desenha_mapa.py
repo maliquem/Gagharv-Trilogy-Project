@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import desenha as D
 
+TRACOS = []   # cada nome escrito, para tools/arte.py repetir em tamanho maior
 SAIDA = D.ROOT / "work" / "tmp" / "desenha" / "mapas"
 FONTE = {"ed3": "C:/Windows/Fonts/timesbd.ttf", "ed4": "C:/Windows/Fonts/palai.ttf", "ed5": "C:/Windows/Fonts/palabi.ttf"}
 
@@ -52,6 +53,8 @@ def letras(velho, texto):
     tinta = np.zeros((16, w), bool)
     x0 = (w - cov.width) // 2
     tinta[:, x0:x0 + cov.width] = np.asarray(cov) > 0
+    TRACOS.append(dict(texto=texto, fonte=f.path, size=size, x=x0 - l * min(1, (w - 2) / (direita - l)), aperta=min(1, (w - 2) / (direita - l)), y=min(max(round(meio - (topo + base) / 2), 1 - topo), 15 - base),
+                       borda=borda, cheio=cheio))
     novo = np.full((16, w), 31)
     novo[D.dilata(tinta, 1)] = borda
     novo[tinta] = cheio
@@ -223,6 +226,8 @@ def latino(a, b, fonte, liso):
                     bom[i, j], falta[i, j] = True, False
                     break
     a[y0:y1, x0:x1] = B
+    escrito = []
+    TRACOS.append(dict(canto=(x0, y0), fundo=B.copy(), apaga=apaga, tinta=tinta, fonte=fonte, escrito=escrito))
     E = 4 if liso else 1
 
     def medida(size, t):
@@ -243,6 +248,7 @@ def latino(a, b, fonte, liso):
         d = ImageDraw.Draw(cov)
         d.fontmode = "L" if liso else "1"
         largo = 0
+        escrito.clear()
         for i, parte in enumerate(partes):
             l, t, r, s_ = f.getbbox(parte, anchor="ls")
             larg = (r - l) / E
@@ -251,6 +257,7 @@ def latino(a, b, fonte, liso):
             cx = min(max(cx, 2), W - larg - 2)
             pe = y0 + base + round((i + (linhas_ - len(partes)) / 2) * passo)
             d.text((round(cx * E) - l, pe * E), parte, 255, f, anchor="ls")
+            escrito.append((round(cx * E) / E - l / E, pe, parte, f.size / E))
         cov = cov.resize((W, H), Image.BOX) if liso else cov
         bate = largo > (ex1 - ex0) * 1.2 and int(((np.asarray(cov) > 127) & escura).sum()) > 6
         return cov, bate

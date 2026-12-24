@@ -140,8 +140,8 @@ def fundo_limpo(jogo, k):
     return out
 
 
-def letras(linhas, w, h, versao):
-    """Máscara w x h do nome, no maior corpo que cabe."""
+def letras(linhas, w, h, versao, vezes=1):
+    """Máscara w x h do nome, no maior corpo que cabe. vezes: a mesma, maior (tools/arte.py)."""
     _, fonte, inclina, aspereza, grosso = versao
     E = 4                                                # desenha em 4x e reduz: borda lisa
     W, H = w * E, h * E
@@ -168,10 +168,11 @@ def letras(linhas, w, h, versao):
         liso = np.asarray(im.filter(ImageFilter.GaussianBlur(E * .9)), np.float32)
         borda = (liso > 24) & (liso < 232)               # o ruído só mexe na borda: longe dela não nascem respingos
         im = Image.fromarray(np.where(liso + borda * ruido * 260 * aspereza * min(1, h / 130) > 128, 255, 0).astype(np.uint8))
-    return np.asarray(im.resize((w, h), Image.LANCZOS), np.float32) / 255
+    return np.asarray(im.resize((w * vezes, h * vezes), Image.LANCZOS), np.float32) / 255
 
 
-def aplica(jogo, k, versao):
+def aplica(jogo, k, versao, pecas=None):
+    """pecas: recebe a tinta, a cor do contorno a cada distância e o texto, para desenhar o mesmo em outro tamanho (tools/arte.py)."""
     linhas, itens = JOGOS[jogo]
     nome, (x0, y0, x1, y1), tinta, limpo, raio, *extra = itens[k]
     op = extra[0] if extra else {}
@@ -200,15 +201,18 @@ def aplica(jogo, k, versao):
             t = np.linspace(linhas_y[0], linhas_y[len(linhas_y) * 2 // 3], len(linha))
             paint[linha] = np.stack([np.interp(t, linhas_y, cor[:, k]) for k in range(3)], -1)[:, None]
         paint = espalha(paint, paint.any(-1))
-    out, dentro = fundo.copy(), c > .4
+    out, dentro, aneis = fundo.copy(), c > .4, {}
     for r in range(raio, 0, -1):                         # contorno e brilho: a cor mediana do original a cada distância
         anel = dilata(m, r) & ~dilata(m, r - 1)
         if not anel.any():
             continue
         dif = np.median((a - fundo)[anel], 0)
+        aneis[r] = dif
         novo = dilata(dentro, r) & ~dilata(dentro, r - 1)
         out[novo] = np.clip(fundo[novo] + dif, 0, 255)
     out = out * (1 - c[..., None]) + paint * c[..., None]
+    if pecas is not None:
+        pecas.update(linhas=op.get("nome", linhas), caixa=(x0, y0, x1, y1), alto=alto, tinta=paint, aneis=aneis, fundo=fundo_limpo(jogo, k), preserva=op.get("preserva"))
     if "preserva" in op:
         out[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = a[py0 - y0:py1 - y0, px0 - x0:px1 - x0]
     r = np.uint8(fundo_limpo(jogo, k) + .5) if limpo == "esmaece" else im.copy()    # a borda macia passa da caixa

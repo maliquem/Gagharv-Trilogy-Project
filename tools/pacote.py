@@ -2,7 +2,7 @@
 
 python -X utf8 tools/pacote.py [--pronto] [ed3|ed4|ed5 ...]     sem nome: os três. Refaz a parte desses jogos e remonta o programa com as que já existirem
 Antes de cada jogo roda tools/junta.py e, no ed4, tools/legenda_filme.py (o inglês dos filmes de abertura; o do logotipo só com traducao/escolha.json), a não ser com --pronto (usa work/teste/<jogo>_saida como está): entram o texto de traducao/<jogo>/en e os PNGs de traducao/<jogo>/imagens. A DLL é a de runtime/<jogo>/build.
-O jogo original sai de work/game e work/discs, só para leitura. Nada do jogo vai no pacote: ver docs/instalador.md.
+O jogo original sai de work/game e work/discs, só para leitura. Do jogo, só vão no pacote as pinturas ampliadas (tools/arte.py): ver docs/instalador.md.
 """
 import hashlib
 import io
@@ -21,6 +21,7 @@ import lbdat
 ROOT = Path(__file__).resolve().parents[1]
 TMP, SETUP, DIST = ROOT / "work/tmp/instalador", ROOT / "installer", ROOT / "dist"
 CSC = "C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe"
+ARTE = "GAGART.DAT"
 NAME = "LegendOfHeroes-Gagharv-English-Setup.exe"
 AUTO = "|".join(f"GAGAUTO{n}.DAT" for n in range(1, 6))
 GAMES = {  # título, executável, pasta no disco, arquivo que só o disco tem, DLL, pasta dos saves, saves nossos (runtime/<jogo>/src/quick.cpp)
@@ -158,6 +159,7 @@ def ours(game):
     out.mkdir(parents=True)
     dll = GAMES[game][4]
     shutil.copyfile(ROOT / "runtime" / game / "build" / dll, out / dll)
+    shutil.copyfile(ROOT / "work/arte" / game / ARTE, out / ARTE)     # falta: rodar tools/arte.py
     for name in ("README.txt", "LEIA-ME.txt", "LICENSES.txt"):
         (out / name).write_text(text_file(name), "utf-8-sig", newline="\r\n")
     return sorted(out.iterdir())
@@ -171,6 +173,7 @@ def pack(game, join):
     title, exe, folder, only, _, saves, modsaves = GAMES[game]
     if join:
         subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/junta.py"), game], check=True, stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/arte.py"), game], check=True, stdout=subprocess.DEVNULL)      # os pontos vêm do que o junta.py deixou em work/teste
     new, orig, disc = ROOT / f"work/teste/{game}_saida", ROOT / "work/game" / game, ROOT / "work/discs" / game
     if join and game == "ed4":
         logo = desenha_filme.escolha().get("logo")
