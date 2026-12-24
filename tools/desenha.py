@@ -644,8 +644,8 @@ def prepara(t, tsv, path):
                 longa = max(fonte(path, 16).getlength(x) for x in texto)
                 b["linhas"] = texto
                 p.update(esquerda=True, x0=max(min(p["x0"], int(W - longa - 4)), 2))
-                p.update(largura=W - p["x0"] - 2, topo=b["y"], base=min(b["y"] + b["h"], H), mid=b["y"] + b["h"] / 2)
-                p["avanco"], p["meios"] = reparte(p, len(texto))
+                p.update(largura=W - p["x0"] - 2, topo=0, base=20 * len(texto), mid=10 * len(texto), pref=20, kmax=len(texto))
+                p["avanco"], p["meios"] = reparte(p, len(texto))   # o jogo recorta a imagem em faixas de 20 pontos, uma por linha
             if t.get("janelas"):                          # uma janela do jogo por linha: não pode quebrar em mais
                 p["kmax"] = len(b["linhas"])
             size, giro, linhas, meios = tamanho(path, b, p)

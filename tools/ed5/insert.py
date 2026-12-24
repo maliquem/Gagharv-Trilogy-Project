@@ -339,6 +339,9 @@ def main():
     if sys.argv[1:] == ["--check"]:
         check()
         images.confere_lote()
+        for f in sorted((imagens.ROOT / "traducao/ed5/imagens").glob("ED5_DT09_003?.png")):   # resumo de capítulo: o jogo recorta uma linha a cada 20 pontos
+            tinta = imagens.le(f, 3).max((1, 2)) > 30
+            assert not tinta[20:221:20].any(), f"{f.name}: linha passa da faixa"
         return imagens.confere(images, "ed5")
     texts, out = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]).resolve()
     if out == GAME.resolve() or GAME.resolve() in out.parents:

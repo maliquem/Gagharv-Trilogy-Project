@@ -41,8 +41,8 @@ def room(fid, kind):
 
 
 # Letras largas que não são texto em japonês, e por isso não estão nas tabelas: {endereço no arquivo: (antes, depois)}, no mesmo tamanho.
-WIDE = {0x526E8: ("Ｂ Ｇ Ｍ", "BGM"), 0x5282C: ("ＯＦＦ", "OFF"), 0x52834: ("Ｏ  Ｎ", "ON"), 0x529F0: ("   Ｂ  Ｇ  Ｍ   ", "      BGM"), 0x56F10: ("ＨＰ", "HP"),
-        **dict.fromkeys((0x56F44, 0x56F7C, 0x5700C, 0x57064), ("ＭＰ", "MP"))}
+LATIN = {0x526E8: ("Ｂ Ｇ Ｍ", "BGM"), 0x5282C: ("ＯＦＦ", "OFF"), 0x52834: ("Ｏ  Ｎ", "ON"), 0x529F0: ("   Ｂ  Ｇ  Ｍ   ", "      BGM"), 0x56F10: ("ＨＰ", "HP"),
+         **dict.fromkeys((0x56F44, 0x56F7C, 0x5700C, 0x57064), ("ＭＰ", "MP"))}
 
 
 def patch_exe(b, edits):
@@ -54,7 +54,7 @@ def patch_exe(b, edits):
         struct.pack_into("<I", b, a - F.BASE, new)
     if not edits:
         return bytes(b)
-    for o, (old, new) in WIDE.items():
+    for o, (old, new) in LATIN.items():
         old = old.encode("cp932")
         if b[o:o + len(old)] != old:
             raise ValueError(f"executável diferente do esperado em {o:06X}")
@@ -384,6 +384,7 @@ def check_long(lines, manifest, base):
             keep = {r + i for a, _, refs in strings if a in text for r in refs for i in range(4)}
             keep |= {a + i for a, n in F.FIXED.items() for i in range(n)}
             keep |= {a + i for a, _, _ in GROW for i in range(4)} | {i + F.BASE for i in range(0xE0, 0x2A0)}
+            keep |= {a + i + F.BASE for a, (o, _) in LATIN.items() for i in range(len(o.encode("cp932")))}
             assert not [i for i in range(len(old)) if old[i] != now[i] and i + F.BASE not in keep]
             continue
         k = int(file[6:8])
