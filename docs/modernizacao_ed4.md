@@ -164,7 +164,8 @@ Próximo passo: achar a parada rara ao abrir a loja (seção 2.2); ela aprovar o
 - Medido pelo relógio do jogo em 2026-12-23, 3x ligado: narração e fala da abertura de New Game 3x, os trechos da mesma cena sem fala 1x; batalha do mapa 93 3x (a lógica também: seção 2.13); lista de comandos da batalha, andar, menu e título 1x.
 - Quem olha a memória é a linha do jogo, a cada quadro (`note_hurry`), e a resposta fica guardada: em janela, a linha da janela também pede a hora quando redesenha a imagem (WM_PAINT, 0x4A2863).
 - Fim de música: nenhum comando do jogo espera uma música acabar (as funções da DLL de som em 0x1D230A0 a 0x1D230B8 só tocam, param e mudam o volume; o comando 2A mede tempo pelo relógio). Por isso não há aqui o `performing()` do V.
-- Música: DXWDEV e MIDIDEV não importam `timeGetTime`. Não ouvida.
+- Música: DXWDEV e MIDIDEV não importam `timeGetTime`.
+- Música medida em 2026-12-24, numa batalha, com 3x: com o botão, relógio do jogo 3,00x e música 0,9999x (80 s); sem ele, 1,0000x (86 s). Medida: o trecho que toca no DirectSound, achado no WAV, contra o relógio real. Música em MIDI (opção do jogo) não medida; ninguém ouviu. Medidor: `work/guardado/musica`.
 
 ## 2.8 Salvamento automático (D9)
 - Ao trocar de mapa (0x42D9F8), assim que a pessoa pode andar. O save é o que o próprio jogo escreve, como no F5.
@@ -293,7 +294,7 @@ Próximo passo: achar a parada rara ao abrir a loja (seção 2.2); ela aprovar o
 | D1 | sim | menu em inglês, páginas em foto; teclado, controle simulado, mouse e roda (seção 2.12) | baixa |
 | D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; falha e arquivo estragado vistos (seção 2.4); o automático ao trocar de área é o D9 | alta |
-| D4 | sim | seção 2.7; velocidade medida pelo relógio do jogo; música não ouvida | média |
+| D4 | sim | seção 2.7; velocidade medida pelo relógio do jogo; música medida: não acelera; não ouvida | média |
 | D5 | sim | seção 2.10; as 8 páginas em foto em 1920x1080, 640x480, 3840x2160 e 2560x1080 (simuladas); aprovação dela pendente | média |
 | D6 | não provado | Home (menu; F1 não abre, é do jogo), F5, F9, F8, F12 e Tab; o jogo usa F1, F2, F3 e F10 (tabela 0x1D228C0) e a DLL não toca nelas; troca de teclas sem teste | baixa |
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |

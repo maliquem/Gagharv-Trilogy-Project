@@ -127,7 +127,8 @@ Próximo passo: ela aprovar o tema do menu e dizer se o Smooth motion agrada (se
 - Passos da lógica por segundo na batalha ([0x6A6C48], mediana de janelas de 0,5 s): 1x 59; 2x de 110 para 117; 3x de 164 para 176.
 - Letras da fala, em pontos por segundo ([0x6B9890], amostra de 20 ms, medida grosseira): 1x 400; 2x de 672 para 926; 3x de 741 para 1361.
 - Medido escondido, a 1280x960, com outras tarefas no PC. Em 4K e com filtros: não medido.
-- Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável. Não ouvida.
+- Música: usa outro relógio (`timeSetEvent`, 0x404AC0), lido no executável.
+- Música medida em 2026-12-24, numa batalha, com 3x: com o botão, relógio do jogo 3,00x e música 1,0000x (60 s); sem ele, 1,0001x (78 s). Medida: o trecho que toca no DirectSound, achado no WAV, contra o relógio real; frequência não muda. Música em MIDI (opção do jogo) não medida; ninguém ouviu. Medidor: `work/guardado/musica`.
 
 ## 2.8 Salvamento automático (D9)
 - Ao chegar a outro mapa, na primeira vez do jogador (0x480BF7 marca a chegada).
@@ -258,7 +259,7 @@ Próximo passo: ela aprovar o tema do menu e dizer se o Smooth motion agrada (se
 | D1 | sim | menu em inglês, com teclado, controle e mouse; seção 2.14 | baixa |
 | D2 | sim | arquivo com lixo e arquivo cortado: o jogo abre e o menu funciona, em foto | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo fora de 6 bytes; falha e arquivo estragado vistos; seção 2.4 | alta |
-| D4 | sim | fala 3,00x, batalha 3,01x; cena sem fala, andar e listas 1,00x; seção 2.7 | média |
+| D4 | sim | fala 3,00x, batalha 3,01x; cena sem fala, andar e listas 1,00x; música medida: não acelera; seção 2.7 | média |
 | D5 | não provado, falta a aprovação dela | moldura, ponteiro e cores do jogo, vistos nas 9 telas de A1; seção 2.10 | média |
 | D6 | não provado | Home abre o menu; F1 não, porque o jogo a usa para "Detail: Normal" (seção 2.4) | baixa |
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |

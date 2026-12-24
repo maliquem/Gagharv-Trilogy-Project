@@ -101,7 +101,8 @@ Próximo passo: ela dizer se o andar em 64 ms por casa agrada; traduzir as faixa
 - Medido em 2026-12-23 com 3x pelo relógio do jogo: cena sem fala 1,00x; caixa de música em 7030 (comando 1C) 1x durante os 18 s de espera; lista, escolha e andar 1,0x.
 - Medido pela lógica em 2026-12-23: fala 48,1, 24,1 e 16,1 ms por letra em 1x, 2x e 3x; batalha 64,0, 32,0 e 21,3 ms por movimento (seção 2.14).
 - Defeito consertado em 2026-12-23: o relógio ia a 3x, mas a batalha não. Com "Fixed Speed" ligado, 43,5, 23,4 e 17,9 ms por passo (1,9x e 2,4x); com ele desligado, quase nenhuma diferença.
-- Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. Não ouvida. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
+- Música: usa outro relógio (`timeSetEvent` e `GetTickCount`), lido no executável. O sumiço de 300 ms da música (0x41B33D) fica mais curto.
+- Música medida em 2026-12-24, numa batalha, com 3x: com o botão, relógio do jogo 3,00x e música 1,0001x (39 s); sem ele, 0,9996x (62 s). Medida: o trecho que toca no DirectSound, achado no WAV, contra o relógio real; frequência não muda. Música em MIDI (opção do jogo) não medida; ninguém ouviu. Medidor: `work/guardado/musica`.
 
 ## 2.7 Salvamento automático (D9)
 - Ao trocar de mapa, na mesma hora em que o jogo grava o dele (chamada 0x439A61).
@@ -275,7 +276,7 @@ Próximo passo: ela dizer se o andar em 64 ms por casa agrada; traduzir as faixa
 | D1 | sim | todas as páginas por teclado, controle simulado e mouse (seção 2.17); controle real não ligado | baixa |
 | D2 | sim | ajustes guardados pelo menu; arquivo com lixo e arquivo cortado no meio abrem com os valores de fábrica no que falta; autoteste | baixa |
 | D3 | sim | F5 e F9, arquivo separado, só no campo; igual ao save do jogo byte a byte fora do que muda sozinho; falha e arquivo estragado vistos; autoteste da troca de arquivo | alta |
-| D4 | sim | seção 2.6; velocidade medida pela lógica: 2,0x e 3,0x na fala e na batalha; música não ouvida | média |
+| D4 | sim | seção 2.6; velocidade medida pela lógica: 2,0x e 3,0x na fala e na batalha; música medida: não acelera; não ouvida | média |
 | D5 | sim | seção 2.9; ao lado das janelas do jogo em foto; aprovação dela pendente | média |
 | D6 | sim | Home, F1 e Back+Start abrem e fecham; sem a DLL usar F1, a tecla não muda um ponto no título, no campo e no menu (fotos comparadas, 2026-12-23) | baixa |
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
