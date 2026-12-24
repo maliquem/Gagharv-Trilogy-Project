@@ -58,7 +58,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Vida dos inimigos: letra 8x8 no jogo, tamanho normal em HD, no mesmo lugar.
 - Uma linha só, com espaços na frente e no meio da janela (menu do título, nome do lugar): centralizada.
 - Vistos em HD, em foto: título, pergunta de dados suspensos, fala, escolha, narração sem nome, legenda, menus, equipamento, itens, livro de música, pedras e magias vazias, táticas, sistema, gravação, loja, painel, nome de lugar e batalha.
-- Fala com item no meio, escolha e legenda: vistas com roteiro de teste (`work/tmp/runtime/ed5_texto/fala.py` e `fala2.py`).
+- Fala com item no meio, escolha e legenda: vistas com roteiro de teste (`work/guardado/runtime/ed5_texto/fala.py` e `fala2.py`).
 - Tamanhos vistos: 1920x1080, 2560x1440 e 3840x2160 (simulados), com e sem filtros.
 - `hd_text=0`: 11 telas comparadas com a DLL anterior em 1920x1080; nenhum ponto diferente fora dos que o próprio jogo mudou (água, moradores).
 - Continuam na letra original: números de dano (são imagem), setas e ícones, letras japonesas, narração da abertura (é imagem), título de capítulo no menu (é imagem).
@@ -191,7 +191,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - O que antes se chamou aqui de "cena de dormir" (comandos 57 a 59, mapas 1, 2, 18, 98 e 325) é a apresentação de música, não hospedagem.
 - Hospedagem paga, com hospedeiro: nenhuma achada na busca por palavras do texto e pelo comando 8C (descanso); a busca não prova que não existe.
 - Títulos dos capítulos 1 a 7 e do final, fins de capítulo, placas e nomes de música: vistos.
-- Atalhos e como abrir cada um: `work/tmp/runtime/ed5_texto/saves_imagens/LEIA.txt`.
+- Atalhos e como abrir cada um: `work/guardado/runtime/ed5_texto/saves_imagens/LEIA.txt`.
 - As falas que passavam da janela no mapa 217 eram do erro do `insert.py` acima; corrigido em `main` (9 falas). Não refeitas em foto neste branch.
 - Japonês que sobra, sempre imagem: logotipo e título de capítulo (menu e abertura), texto da abertura, narração de fim de capítulo e do final, nome da música no palco, nomes nos créditos, ícones de ação da batalha.
 - O salto "Lect Island after the collapse" trava em 0x421F3D, também na DLL anterior ao texto em HD. A mesma cena, vinda do ponto anterior, passa: é do atalho.

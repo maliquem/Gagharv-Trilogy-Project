@@ -155,7 +155,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Julio some em parte do terreno (item fechado em 2026-12-23): é o relevo do original. A casa ao sul é mais alta (0x0B contra 6) e o desenho dela cobre quem está atrás; o capim alto faz o mesmo. Igual com a DLL anterior às camadas e chegando a pé pela vila. Não é defeito.
 - `ED3QUICK.DAT` não é cifrado: os mesmos 0xA00 bytes, com soma e xor no fim. Trocar o arquivo e apertar F9 leva a qualquer mapa sem reabrir o jogo.
 - Pessoa no grupo: byte 0x950 + 0x20n = 0x10 + n. Sem o 0x10 em Chris e nos outros, o jogo não redesenha os números deles na batalha (0x43E613); erro do save montado, não do jogo nem da DLL.
-- Montador e percurso: `work/tmp/runtime/ed3_texto/viagem.py PASTA LISTA MINUTOS` (retoma por `feitas.txt`).
+- Montador e percurso: `work/guardado/runtime/ed3_texto/viagem.py PASTA LISTA MINUTOS` (retoma por `feitas.txt`).
 
 ## 2.14 Smooth motion (B5)
 - O jogo desenha cada casa de 16 pontos em 1, 2, 4 ou 8 passos: opção "Detail" dele (Rough, Fair, Normal, Smooth), valor em [0x4C439C]. De fábrica: 4.
@@ -183,7 +183,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Não medido: desempenho real e janela visível.
 
 ## 2.15 Percurso em inglês com texto em HD (F1, F2), 2026-12-23
-- Feito em 1920x1080 por saves montados, um por mapa, e não por uma partida corrida. Fotos em `work/tmp/runtime/ed3_texto/v1` e `v2`; listas `l1.txt` a `l14.txt`.
+- Feito em 1920x1080 por saves montados, um por mapa, e não por uma partida corrida. Fotos apagadas em 2026-12-23 (OK dela); listas `l1.txt` a `l14.txt` em `work/guardado/runtime/ed3_texto`.
 - Visto sem travar, sem corte, sem página perdida e sem letra original onde devia ser HD: conversas e lojas nos capítulos 0 a 8, hospedagem, capela, cando, mapa do mundo, uma batalha comum em cada um dos 8 países, derrota ("You were defeated.", e a batalha recomeça).
 - Visto também: passagens do capítulo 0 ao 7, cenas do último capítulo, final, narração e créditos até "Special Thanks".
 - Consertado no percurso: rótulos do painel em letra original e caixa do nome no mapa do mundo (seção 2.11).

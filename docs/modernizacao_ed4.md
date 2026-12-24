@@ -182,7 +182,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - Fonte Palatino Linotype. Imagem ainda não lida: fica o tema simples.
 
 ## 2.11 Percurso em inglês (F1, F2)
-- Feito por roteiro, em cópias de `work/tmp/runtime/ed4_texto`: o jogo é levado ao mapa pedido, a conversa é aberta e cada passo vira foto. Não é uma partida jogada do começo ao fim.
+- Feito por roteiro, em cópias de teste apagadas em 2026-12-23 (roteiros e saves em `work/guardado/runtime/ed4_texto`): o jogo é levado ao mapa pedido, a conversa é aberta e cada passo vira foto. Não é uma partida jogada do começo ao fim.
 - Mapas: cerca de 60, do prólogo ao fim (números 2 a 380). Nenhuma letra cortada, fora da caixa ou original onde devia ser HD.
 - Lojas: mapas 2, 40, 46 e 125. Hospedagens: 7 e 55. Guilda: 3. Livro: "Saphy the Swordswoman, Volume 1", na biblioteca do mapa 5, só o começo. Mapa-múndi: aberto pelo item, visto inteiro.
 - Batalhas: Sheep Road até a vitória e "Level Up!"; caverna do mapa 203 com 6 técnicas; chefe Belias (368); mapa 336. Derrota: "You lost the battle" e volta ao último save.
