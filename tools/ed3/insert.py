@@ -40,6 +40,11 @@ def room(fid, kind):
     return 0x3000 if fid == 0xC004 else 0x400 if 0xC006 <= fid < 0xC014 else ROOM[kind]
 
 
+# Letras largas que não são texto em japonês, e por isso não estão nas tabelas: {endereço no arquivo: (antes, depois)}, no mesmo tamanho.
+WIDE = {0x526E8: ("Ｂ Ｇ Ｍ", "BGM"), 0x5282C: ("ＯＦＦ", "OFF"), 0x52834: ("Ｏ  Ｎ", "ON"), 0x529F0: ("   Ｂ  Ｇ  Ｍ   ", "      BGM"), 0x56F10: ("ＨＰ", "HP"),
+        **dict.fromkeys((0x56F44, 0x56F7C, 0x5700C, 0x57064), ("ＭＰ", "MP"))}
+
+
 def patch_exe(b, edits):
     """edits: {endereço: bytes novos}. Os textos vão para uma seção nova e os ponteiros passam a apontar para ela."""
     b = bytearray(b)
@@ -49,6 +54,11 @@ def patch_exe(b, edits):
         struct.pack_into("<I", b, a - F.BASE, new)
     if not edits:
         return bytes(b)
+    for o, (old, new) in WIDE.items():
+        old = old.encode("cp932")
+        if b[o:o + len(old)] != old:
+            raise ValueError(f"executável diferente do esperado em {o:06X}")
+        b[o:o + len(old)] = new.encode().ljust(len(old))
     pe = struct.unpack_from("<I", b, 0x3C)[0]
     n = struct.unpack_from("<H", b, pe + 6)[0]
     head = pe + 24 + struct.unpack_from("<H", b, pe + 20)[0] + 40 * n
