@@ -26,16 +26,17 @@ constexpr const wchar_t* kGeneral[] = {
     L"Gamepad: dead zone of the sticks",
     L"Scenery filter",
     L"Interface filter",
+    L"Paintings",
 };
 constexpr int kNewest = 1 << 20;               // row of the page of what was said: as far down as it goes
 constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
-constexpr int kLayerRow = 7;
+constexpr int kLayerRow = 7, kArtRow = 9;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
 // Only what changes the picture of the game. A setting changed later leaves the others alone.
-constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool smooth; } kProfiles[] = {
-    {L"Original", LayerFilter::Same, LayerFilter::Same, false},
-    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true},
-    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true}, // the scenery and the interface only: the sprites have no filter of their own
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool smooth, art; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
+    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true}, // the scenery and the interface only: the sprites have no filter of their own
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
@@ -157,7 +158,7 @@ void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFram
 
 int Menu::row_count() const {
     switch (m_tab) {
-        case General: return m_can.layers ? static_cast<int>(std::size(kGeneral)) : kLayerRow;
+        case General: return m_can.layers ? kArtRow + m_can.art : kLayerRow; // art.h only comes in games with layers
         case Color: return m_can.hdr ? static_cast<int>(std::size(kColor)) : kHdrRow;
         case OldTv: return static_cast<int>(std::size(kOldTv));
         case Text: return static_cast<int>(std::size(kText));
@@ -232,10 +233,11 @@ void Menu::layout() {
             r.all = box(24, 134 + i * 25.0f, kCardW - 48, 24);
             for (int c = 0; c < 4; ++c) r.slots[c] = box(kCardW - 24 - 4 + (c - 4) * 144.0f, 135 + i * 25.0f, 140, 22);
         } else {
-            r.all = box(24, 112 + i * 50.0f, kCardW - 48, 44);
-            r.less = box(500, 118 + i * 50.0f, 34, 32);
-            r.more = box(kCardW - 24 - 8 - 34, 118 + i * 50.0f, 34, 32);
-            r.track = box(544, 129 + i * 50.0f, 200, 10);
+            const float y = 112 + i * (row_count() > 9 ? 45.0f : 50.0f);
+            r.all = box(24, y, kCardW - 48, 44);
+            r.less = box(500, y + 6, 34, 32);
+            r.more = box(kCardW - 24 - 8 - 34, y + 6, 34, 32);
+            r.track = box(544, y + 17, 200, 10);
         }
     }
 }
@@ -270,7 +272,7 @@ int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
     if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
-    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth)) return i;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
     return -1;
 }
 
@@ -288,6 +290,7 @@ std::wstring Menu::label(int row) const {
 std::wstring Menu::value(int row) const {
     const auto on = [&](bool v) { return v ? L"On" : L"Off"; };
     if (m_tab == General) {
+        if (row == kArtRow) return m_cfg.art ? L"High resolution" : L"Original";
         if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with the old TV" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
         switch (row) {
             case 0: return profile() < 0 ? L"Your own" : kProfiles[profile()].name;
@@ -353,6 +356,7 @@ bool Menu::step(int row, int dir) {
         return true;
     }
     if (m_tab != General) return false;
+    if (row == kArtRow) return m_cfg.art = !m_cfg.art, true;
     if (row >= kLayerRow) {
         if (m_cfg.crt != Crt::Off) return false;
         LayerFilter& f = row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter;
@@ -369,6 +373,7 @@ bool Menu::step(int row, int dir) {
             m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
             m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter;
             if (m_can.smooth) m_cfg.smooth = p.smooth;
+            if (m_can.art) m_cfg.art = p.art;
             break;
         }
         case 1: m_cfg.fullscreen = !m_cfg.fullscreen; break;

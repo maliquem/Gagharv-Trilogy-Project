@@ -1,5 +1,6 @@
 // Checks without a game: colors of an 8-bit picture, transparent copies, the disc in a folder, the settings file
 // the filters of the layers, and the text in high resolution.
+#include "art.h"
 #include "autosave.h"
 #include "config.h"
 #include "ddraw_com.h"
@@ -20,6 +21,9 @@
 #include <windows.h>
 #include <mmsystem.h>
 #include <dsound.h>
+#include <process.h>
+#include <wincodec.h>
+#include <wrl/client.h>
 
 #include <algorithm>
 #include <cmath>
@@ -57,6 +61,37 @@ void check_films() {
         p.submit(ground.data(), 853);
         CHECK(p.capture(out, outW, outH) && out[(540 * 1920 + 960) * 4] == 255 && out[(1070 * 1920 + 1900) * 4] == 255);
     }
+}
+
+// The large copy of a painting is drawn at the points that are its own, of its number in who, and nowhere else.
+void check_art_drawing() {
+    const Config c;
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1920, 1080));
+    const std::vector<uint32_t> frame(640 * 480, 0xFF000000);
+    std::vector<art::Placed> placed(2);
+    for (int n = 0; n < 2; ++n) {
+        auto large = std::make_shared<hd::Sprite>();
+        large->w = large->h = 400;
+        large->bgra.assign(400 * 400, n ? 0xFF00FF00 : 0xFFFF0000);
+        placed[n] = {n, large, 100 + 200 * n, 100, 100, 100};
+    }
+    std::vector<uint8_t> who(640 * 480), out;
+    for (int y = 100; y < 200; ++y) for (int x = 100; x < 200; ++x) who[y * 640 + x] = y < 150, who[y * 640 + x + 200] = 2;
+    p.set_art(placed, who.data());
+    p.submit(frame.data(), 640);
+    int w = 0, h = 0;
+    CHECK(p.capture(out, w, h));
+    const Placement at = p.placement();
+    const auto is = [&](int x, int y, uint32_t bgr) {
+        uint32_t got = 0;
+        std::memcpy(&got, &out[(static_cast<size_t>(at.y + y * at.h / 480) * w + static_cast<size_t>(at.x + x * at.w / 640)) * 4], 4);
+        return (got & 0xFFFFFF) == bgr;
+    };
+    CHECK(is(150, 120, 0xFF0000) && is(350, 120, 0x00FF00) && is(350, 180, 0x00FF00));
+    CHECK(is(150, 180, 0) && is(250, 120, 0) && is(50, 50, 0)); // covered by the game, between the two, outside
+    p.submit(frame.data(), 640);                         // a picture without paintings
+    CHECK(p.capture(out, w, h) && is(150, 120, 0) && is(350, 120, 0));
 }
 
 // A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
@@ -748,19 +783,137 @@ void check_menu_keys() {
     CHECK(m.on_key(VK_RIGHT, false, true) && c.fullscreen);
     m.on_key(VK_ESCAPE, false, true);
     CHECK(m.is_open());
-    m.set_features({.layers = true, .text = true, .smooth = true});
+    m.set_features({.layers = true, .text = true, .smooth = true, .art = true});
     m.on_key(VK_UP, false);                              // the profiles
     c.fastSpeed = 3;
     m.on_key(VK_RIGHT, false);                           // from Maximum, as the game comes. None of them touches the letters
-    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.fastSpeed == 3);
     c.hdText = true;
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth);
+    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth && c.art);
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.filter == Filter::Sharp);
+    CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.art && c.filter == Filter::Sharp);
+    m.on_key(VK_UP, false);                              // from the profiles to the last row: the paintings
+    CHECK(m.on_key(VK_RIGHT, false) && !c.art && m.on_key(VK_RIGHT, false) && c.art);
+}
+
+// A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.
+void check_art(const std::wstring& folder) {
+    using Microsoft::WRL::ComPtr;
+    constexpr int kW = 640, kH = 480, w = 200, h = 150, kHole = 9;
+    CoInitializeEx(nullptr, COINIT_MULTITHREADED);
+    const std::wstring path = folder + L"\\GAGART.DAT";
+    CHECK(!art::load(path));                             // a game without the file goes on as it was
+    const auto png = [&](const void* points, UINT width, UINT height, UINT bytes, GUID format) {
+        const std::wstring one = folder + L"\\one.png";
+        ComPtr<IWICImagingFactory> wic;
+        ComPtr<IWICStream> stream;
+        ComPtr<IWICBitmapEncoder> encoder;
+        ComPtr<IWICBitmapFrameEncode> frame;
+        CHECK(SUCCEEDED(CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&wic))) && SUCCEEDED(wic->CreateStream(&stream)));
+        CHECK(SUCCEEDED(stream->InitializeFromFilename(one.c_str(), GENERIC_WRITE)) && SUCCEEDED(wic->CreateEncoder(GUID_ContainerFormatPng, nullptr, &encoder)));
+        CHECK(SUCCEEDED(encoder->Initialize(stream.Get(), WICBitmapEncoderNoCache)) && SUCCEEDED(encoder->CreateNewFrame(&frame, nullptr)) && SUCCEEDED(frame->Initialize(nullptr)));
+        CHECK(SUCCEEDED(frame->SetSize(width, height)) && SUCCEEDED(frame->SetPixelFormat(&format)));
+        CHECK(SUCCEEDED(frame->WritePixels(height, width * bytes, width * height * bytes, static_cast<BYTE*>(const_cast<void*>(points)))) && SUCCEEDED(frame->Commit()) && SUCCEEDED(encoder->Commit()));
+        encoder.Reset(), frame.Reset(), stream.Reset();
+        std::ifstream f(std::filesystem::path(one), std::ios::binary);
+        std::string all{std::istreambuf_iterator<char>(f), {}};
+        f.close();
+        DeleteFileW(one.c_str());
+        return all;
+    };
+    std::vector<uint8_t> points(w * h);
+    std::vector<uint16_t> wide(w * h);
+    for (int i = 0; i < w * h; ++i) {
+        points[i] = static_cast<uint8_t>(10 + (i * 2654435761u >> 16) % 200);
+        wide[i] = static_cast<uint16_t>((i + 77) * 2654435761u >> 13);
+        if (i % w < 20) points[i] = kHole;
+    }
+    const std::vector<uint32_t> large(4 * w * 4 * h, 0xFF808080);
+    const std::string parts[] = {png(points.data(), w, h, 1, GUID_WICPixelFormat8bppGray), png(large.data(), 4 * w, 4 * h, 4, GUID_WICPixelFormat32bppBGRA),
+                                 png(wide.data(), w, h, 2, GUID_WICPixelFormat16bppGray)};
+    uint32_t colors[256], dark[256];
+    for (uint32_t i = 0; i < 256; ++i) colors[i] = i << 16 | (255 - i) << 8 | i / 2, dark[i] = i / 2 << 16 | (255 - i) / 2 << 8 | i / 4;
+    std::string file("GAGART1\0", 8), body;
+    const auto number = [&](uint32_t v) { file.append(reinterpret_cast<const char*>(&v), 4); };
+    const uint32_t begin = 16 + 2 * (9 * 4 + 1024);
+    number(2), number(9 * 4 + 1024);
+    for (const int bytes : {1, 2}) {
+        const std::string& a = parts[bytes == 1 ? 0 : 2];
+        number(w), number(h), number(bytes), number(bytes == 1 ? kHole : ~0u), number(bytes == 1 ? 2500 : 20000);
+        number(begin + static_cast<uint32_t>(body.size())), number(static_cast<uint32_t>(a.size()));
+        number(begin + static_cast<uint32_t>(body.size() + a.size())), number(static_cast<uint32_t>(parts[1].size()));
+        file.append(reinterpret_cast<const char*>(colors), sizeof(colors));
+        body += a + parts[1];
+    }
+    file += body;
+    wchar_t exe[MAX_PATH] = {};
+    GetModuleFileNameW(nullptr, exe, MAX_PATH);
+    std::string other = file;                            // of another version: the menu does not offer it
+    other[12] ^= 4;
+    CHECK(replace_file(path, other.data(), other.size()) && !art::load(path) && replace_file(path, file.data(), 5) && !art::load(path));
+    for (const size_t cut : {size_t{30}, size_t{3000}, file.size() - parts[1].size() - 5}) { // a file cut short
+        CHECK(replace_file(path, file.data(), cut));
+        CHECK(_wspawnl(_P_WAIT, exe, L"self_test", L"art", (L"\"" + path + L"\"").c_str(), nullptr) == 0);
+    }
+    CHECK(replace_file(path, file.data(), file.size()) && art::load(path));
+    art::wait_for_tests();
+
+    std::vector<uint8_t> who, frame(kW * kH, 3);
+    const auto put = [&](auto& to, const auto& from, int x, int y) {
+        for (int j = 0; j < h; ++j) for (int i = 0; i < w; ++i) if (x + i >= 0 && x + i < kW && y + j >= 0 && y + j < kH) to[(y + j) * kW + x + i] = from[j * w + i];
+    };
+    uint64_t now = 1000;
+    const auto find = [&](const uint32_t* with) { return art::find(frame.data(), kW, 1, with, who, now += 16); };
+    CHECK(find(colors).empty());
+    put(frame, points, 480, -30);                        // only a part of it is in the picture
+    for (int y = 40; y < 60; ++y) for (int x = 520; x < 600; ++x) frame[y * kW + x] = 5; // a window over it
+    auto all = find(colors);
+    CHECK(all.size() == 1 && all[0].which == 0 && all[0].x == 480 && all[0].y == -30 && !all[0].sprite);
+    art::wait_for_tests();
+    all = find(colors);
+    CHECK(all[0].sprite && all[0].sprite->w == 4 * w && all[0].sprite->bgra[5] == 0xFF808080 && all[0].alpha > 0 && all[0].alpha < 0.3f && std::fabs(all[0].gain[0] - 1) < 0.01f);
+    CHECK(who[10 * kW + 560] == 1 && who[50 * kW + 560] == 0 && who[10 * kW + 490] == 0 && who[10 * kW + 100] == 0); // the window and the hole are the game's
+    now += 200;
+    all = find(dark);                                    // the same points with other colors
+    CHECK(all[0].alpha == 1 && std::fabs(all[0].gain[0] - 0.5f) < 0.02f && std::fabs(all[0].gain[1] - 0.5f) < 0.02f && std::fabs(all[0].lift[0]) < 0.01f);
+    dark[points[100 * w + 60]] = 0xFFFFFF;               // a star of the painting that the game lights by itself, and puts out
+    all = find(dark);
+    const auto star = std::count(who.begin(), who.end(), 0);
+    CHECK(all[0].sprite && who[70 * kW + 540] == 0);
+    dark[points[100 * w + 60]] = colors[points[100 * w + 60]] >> 1 & 0x7F7F7F;
+    CHECK(find(dark)[0].sprite && who[70 * kW + 540] == 1 && std::count(who.begin(), who.end(), 0) < star);
+    uint32_t mixed[256];
+    for (uint32_t i = 0; i < 256; ++i) mixed[i] = i * 2654435761u >> 8;
+    CHECK(!find(mixed)[0].sprite);                       // colors that no longer are the ones of the painting
+    std::fill(frame.begin(), frame.end(), uint8_t{3});
+    CHECK(find(colors).empty());
+    std::vector<uint16_t> screen(kW * kH, 0x1234);
+    put(screen, wide, 100, 200);
+    const auto find2 = [&] { return art::find(reinterpret_cast<const uint8_t*>(screen.data()), 2 * kW, 2, colors, who, now += 16); };
+    CHECK(find2().size() == 1);
+    art::wait_for_tests();
+    all = find2();
+    CHECK(all.size() == 1 && all[0].which == 1 && all[0].x == 100 && all[0].y == 200 && all[0].sprite && all[0].gain[0] == 1);
+    auto covered = screen;
+    for (int y = 200; y < 260; ++y) for (int x = 100; x < 300; ++x) covered[y * kW + x] = 7;
+    screen.swap(covered);
+    CHECK(find2().empty());                              // less of it than its own least
+    screen.swap(covered);
+    CHECK(find2().size() == 1);
+    for (int y = 200; y < 350; ++y) for (int x = 100; x < 300; ++x) if ((x * 7 + y * 13) % 40 < 10) screen[y * kW + x] = 7;
+    CHECK(find2().empty());                              // a moving scene that is no longer the one of the copy
+    DeleteFileW(path.c_str());
 }
 
 int main(int argc, char** argv) {
+    if (argc == 3 && std::strcmp(argv[1], "art") == 0) { // a bad file: nothing is found and nothing falls
+        CHECK(art::load(std::filesystem::path(argv[2]).wstring()));
+        art::wait_for_tests();
+        std::vector<uint8_t> who;
+        CHECK(art::find(std::vector<uint8_t>(640 * 480, 1).data(), 640, 1, std::vector<uint32_t>(256).data(), who, 1).empty());
+        return 0;
+    }
     if (argc == 3 && std::strcmp(argv[1], "write") == 0) for (unsigned n = GetTickCount();; ++n) {
         const std::string all(kKilledSize, static_cast<char>('a' + n % 26));
         replace_file(std::filesystem::path(argv[2]).wstring(), all.data(), all.size());
@@ -842,6 +995,7 @@ int main(int argc, char** argv) {
     CHECK(ansi_path(L"C:\\Windows") == "C:\\Windows");
     CHECK(ansi_path(far_).empty() || GetFileAttributesA(ansi_path(far_).c_str()) != INVALID_FILE_ATTRIBUTES); // never a name with "?"
     RemoveDirectoryW(far_.c_str());
+    check_art(folder);
     check_replacing(folder);
     check_autosaves(folder);
     check_crash_record(folder);
@@ -891,6 +1045,7 @@ int main(int argc, char** argv) {
 #if __has_include("movie_words.h")
     check_movie_words();
 #endif
+    check_art_drawing();
     check_lost_card();
     check_same_window();
     check_hdr();

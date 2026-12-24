@@ -51,6 +51,7 @@ RB ou R1              acelerar, como o Tab (@may_hurry@)
 MENU DE AJUSTES
 Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
 - General: também o perfil de imagem. O jogo vem em Maximum; Original deixa a imagem como era.
+  Paintings: as pinturas, os mapas e as telas de título em alta resolução, ou como eram. Personagens e cenários ficam em pixel.
 - Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
 - Text: letras em alta resolução no lugar das do jogo, e o tamanho delas (@text@). Vêm desligadas.
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
@@ -78,6 +79,8 @@ PROBLEMAS COMUNS
 - Algo errado na imagem ou nas teclas: feche o jogo e apague gagharv_runtime.ini da pasta do jogo.
 - O jogo fechou sozinho: gagharv_runtime.log, na pasta do jogo, diz o que aconteceu.
   Se o Windows não deixa o jogo gravar ali, o arquivo fica em %LOCALAPPDATA%, na pasta com o nome do jogo.
+- A Tear of Vermilion (IV): nos nossos testes o jogo fechou sozinho duas vezes, em 22/12/2026, e a causa não foi provada. Não
+  aconteceu de novo desde então. Por garantia, salve de vez em quando; o save automático também ajuda.
 - Para desinstalar com o programa original da Falcom: aperte "Remover" aqui antes.
 
 SEM JANELA (para scripts)

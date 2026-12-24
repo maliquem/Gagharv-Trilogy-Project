@@ -1,0 +1,48 @@
+# Pinturas ampliadas (III, IV e V)
+- Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
+- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
+- Próximo passo: quando chegarem as do Gemini, seguir a seção 1. Ele deve 36 do III e 34 do V; das do V entram 30, porque 4 são cenas em movimento (seção 4).
+
+## 1. Acrescentar ou trocar arte
+- Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
+- `python -X utf8 tools/arte.py ed3` (ou `ed4`, `ed5`; sem nome, os três). Precisa de `work/teste/<jogo>` montado por `tools/junta.py`: a comparação é com a arte já em inglês. Leva até 1 min por jogo.
+- O programa grava `work/arte/<jogo>/GAGART.DAT` (fora do git) e copia para `work/teste/<jogo>`. `--folhas` grava também o PNG de cada arte com letra, para olhar.
+- Arte longe da imagem do jogo (trocada, torta ou de outra proporção): ele diz qual, sai com erro e o `GAGART.DAT` de antes fica. Olhar a arte antes de afrouxar o limite.
+- Arte com laterais novas (V `DT07_sc00_ggv` e `DT07_sc03_03`): vem em 16:9 com o original no meio. O programa recorta o meio pelo `onde` de `_gemini/fila.json` (`tools/arte.py::centro`). As laterais do jogo continuam pretas, decisão dela.
+- Para o jogo de quem já instalou: copiar o `GAGART.DAT` novo por cima do que está ao lado do programa do jogo. Para o instalador: `python -X utf8 tools/pacote.py`.
+
+## 2. Como funciona
+- Nada muda no jogo nem nos dados dele. A DLL procura as pinturas em cada quadro de 640x480 e desenha a cópia grande só nos pontos que ainda são os da pintura (`runtime/common/art.cpp`, `presenter.cpp::PSArt`).
+- Letra, janela, ponteiro e personagem por cima ficam como o jogo desenhou.
+- Escurecer e clarear: a cópia acompanha a paleta do momento (III e V). No IV não há paleta: durante o clarear aparece a original, e a grande entra quando o brilho está cheio.
+- Cor que o jogo muda sozinha, em poucos pontos (estrelas que piscam na abertura do III): esses pontos ficam os do jogo (`art.cpp::colors_of`, `alone`). Se forem mais de 1% da pintura, é a tela inteira clareando, e vale a conta do conjunto.
+- Sem `GAGART.DAT`, ou com um de outra versão, o jogo roda como antes e a linha do menu some. Com ele cortado no meio, a linha fica, as pinturas são as originais e `gagharv_runtime.log` diz "the file is not good".
+- Opção: `large_art` em `[screen]` do `gagharv_runtime.ini`. Perfil Original desliga; Recommended e Maximum ligam.
+
+## 3. A letra em inglês
+- Nunca é ampliada: apaga-se o nome original na cópia grande e o inglês é escrito no tamanho final (`tools/arte.py::com_letras`), com o traço de `tools/desenha_logo.py` e `tools/desenha_mapa.py`.
+- Nomes de mapa que não mudaram são desenho da Falcom e ficam os da pintura ampliada.
+
+## 4. Fora, com o motivo
+- V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
+- V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
+- V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
+- Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
+
+## 4.1 Particularidades do V (`tools/arte.py`)
+- DT09: a arte foi exportada com vermelho e azul trocados. A montagem destroca (`trocado`); vale também para as que vierem do Gemini.
+- `IRMA`: o título mostra a DT09/16, sem o logotipo. A DT09/41 ampliada entra no lugar, com o logotipo apagado.
+- `SOMA`: o jogo soma 192 a cada ponto do título e do mapa de fundo dos fins de capítulo.
+- `MINIMO`: o título só entra com 60% à vista, porque pedaços dele estão na moldura do jogo.
+
+## 5. Medido (2026-12-24)
+- Pontos iguais em bloco (`art.cpp::together`): pintura parada 0,94 ou mais; cena que ondula 0,7 ou menos; limite 0,9.
+- Visto na tela em 1920x1080: III abertura, fim, mapa-múndi e mapas de fim de capítulo; IV título, mapa-múndi e as cenas do fim (mapas 313 a 326); V título, abertura, fins de capítulo e fim. Em 3840x2160: títulos do IV e do V, parte da abertura do III e do V.
+- Menu do mod com a linha nova: 640x480, 1280x720, 1920x1080 e 3840x2160, nos três, sem corte nem sobreposição.
+- Faixa escura atrás de "The Legend of Heroes III" quando a luz azul passa: é do jogo, igual com a opção desligada.
+- Não visto na tela (o atalho de teste não chega lá): III `DT14_0444` e `DT14_0556`; IV `SYSTEM_0041` e `EFFECT_0048`; V `DT09_0010`. Se uma não casar, aparece a original.
+- Desempenho: não medido.
+
+## 6. Descartado
+- Trocar a arte dentro do jogo: os três desenham em 640x480 com paleta fixa.
+- Reconhecer pelo nome do arquivo: o jogo descomprime e recorta antes de desenhar.

@@ -17,6 +17,7 @@ struct Config {
     int windowW = 1280, windowH = 720;
     Filter filter = Filter::Sharp;
     LayerFilter textures = LayerFilter::Fsr, interfaceFilter = LayerFilter::Fsr; // the scenery; windows, frame and text (never Bilinear)
+    bool art = true;             // the paintings of the game in a larger copy, where the installer put them (art.h)
     bool hdText = false;         // letters in the resolution of the screen, where the game says what it writes
     std::string textFont = "Sitka Text"; // one of Windows
     float textSize = 1.0f;       // times the usual size

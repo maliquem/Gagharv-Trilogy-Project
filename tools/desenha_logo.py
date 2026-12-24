@@ -140,8 +140,8 @@ def fundo_limpo(jogo, k):
     return out
 
 
-def letras(linhas, w, h, versao):
-    """Máscara w x h do nome, no maior corpo que cabe."""
+def letras(linhas, w, h, versao, vezes=1):
+    """Máscara w x h do nome, no maior corpo que cabe. vezes: a mesma, maior (tools/arte.py)."""
     _, fonte, inclina, aspereza, grosso = versao
     E = 4                                                # desenha em 4x e reduz: borda lisa
     W, H = w * E, h * E
@@ -168,10 +168,11 @@ def letras(linhas, w, h, versao):
         liso = np.asarray(im.filter(ImageFilter.GaussianBlur(E * .9)), np.float32)
         borda = (liso > 24) & (liso < 232)               # o ruído só mexe na borda: longe dela não nascem respingos
         im = Image.fromarray(np.where(liso + borda * ruido * 260 * aspereza * min(1, h / 130) > 128, 255, 0).astype(np.uint8))
-    return np.asarray(im.resize((w, h), Image.LANCZOS), np.float32) / 255
+    return np.asarray(im.resize((w * vezes, h * vezes), Image.LANCZOS), np.float32) / 255
 
 
-def aplica(jogo, k, versao):
+def aplica(jogo, k, versao, pecas=None):
+    """pecas: recebe a tinta, a cor do contorno a cada distância e o texto, para desenhar o mesmo em outro tamanho (tools/arte.py)."""
     linhas, itens = JOGOS[jogo]
     nome, (x0, y0, x1, y1), tinta, limpo, raio, *extra = itens[k]
     op = extra[0] if extra else {}
@@ -200,15 +201,18 @@ def aplica(jogo, k, versao):
             t = np.linspace(linhas_y[0], linhas_y[len(linhas_y) * 2 // 3], len(linha))
             paint[linha] = np.stack([np.interp(t, linhas_y, cor[:, k]) for k in range(3)], -1)[:, None]
         paint = espalha(paint, paint.any(-1))
-    out, dentro = fundo.copy(), c > .4
+    out, dentro, aneis = fundo.copy(), c > .4, {}
     for r in range(raio, 0, -1):                         # contorno e brilho: a cor mediana do original a cada distância
         anel = dilata(m, r) & ~dilata(m, r - 1)
         if not anel.any():
             continue
         dif = np.median((a - fundo)[anel], 0)
+        aneis[r] = dif
         novo = dilata(dentro, r) & ~dilata(dentro, r - 1)
         out[novo] = np.clip(fundo[novo] + dif, 0, 255)
     out = out * (1 - c[..., None]) + paint * c[..., None]
+    if pecas is not None:
+        pecas.update(linhas=op.get("nome", linhas), caixa=(x0, y0, x1, y1), alto=alto, tinta=paint, aneis=aneis, fundo=fundo_limpo(jogo, k), preserva=op.get("preserva"))
     if "preserva" in op:
         out[py0 - y0:py1 - y0, px0 - x0:px1 - x0] = a[py0 - y0:py1 - y0, px0 - x0:px1 - x0]
     r = np.uint8(fundo_limpo(jogo, k) + .5) if limpo == "esmaece" else im.copy()    # a borda macia passa da caixa
@@ -216,23 +220,23 @@ def aplica(jogo, k, versao):
     return r.astype(np.uint8)
 
 
-def credito(img, caixa, texto):
-    """Linha de copyright: serifa como a original, na cor dela, espremida só na largura se precisar."""
+def credito(img, caixa, texto, vezes=1):
+    """O pedaço da caixa com a linha de copyright: serifa como a original, na cor dela, espremida só na largura se precisar. vezes: maior (tools/arte.py)."""
     x0, y0, x1, y1 = caixa
     a = img[y0:y1, x0:x1].astype(np.float32)
     fundo = np.median(a.reshape(-1, 3), 0)
     longe = np.abs(a - fundo).sum(-1)
     cor = a[longe > longe.max() * .8].mean(0)
-    f = ImageFont.truetype(FONTES + "times.ttf", (y1 - y0) * 4)
+    f = ImageFont.truetype(FONTES + "times.ttf", (y1 - y0) * vezes * 4)
     l, t, r, b = f.getbbox(texto)
-    cov = Image.new("L", (r - l, (y1 - y0) * 4))
-    ImageDraw.Draw(cov).text((-l, ((y1 - y0) * 4 - (b - t)) / 2 - t), texto, 255, f)
-    largo = min(cov.width // 4, x1 - x0)
-    cov = np.asarray(cov.resize((largo, y1 - y0), Image.LANCZOS), np.float32)[..., None] / 255
-    out = img.copy()
-    out[y0:y1, x0:x1] = fundo.astype(np.uint8)
-    e = x0 + (x1 - x0 - largo) // 2
-    out[y0:y1, e:e + largo] = np.uint8(fundo + (cor - fundo) * cov + .5)
+    cov = Image.new("L", (r - l, (y1 - y0) * vezes * 4))
+    ImageDraw.Draw(cov).text((-l, ((y1 - y0) * vezes * 4 - (b - t)) / 2 - t), texto, 255, f)
+    largo = min(cov.width // 4, (x1 - x0) * vezes)
+    cov = np.asarray(cov.resize((largo, (y1 - y0) * vezes), Image.LANCZOS), np.float32)[..., None] / 255
+    out = np.empty(((y1 - y0) * vezes, (x1 - x0) * vezes, 3), np.uint8)
+    out[:] = fundo.astype(np.uint8)
+    e = ((x1 - x0) * vezes - largo) // 2
+    out[:, e:e + largo] = np.uint8(fundo + (cor - fundo) * cov + .5)
     return out
 
 
@@ -284,8 +288,10 @@ def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo)
         pasta.mkdir(parents=True, exist_ok=True)
         saidas = {item[0]: aplica(jogo, k, v) for k, item in enumerate(itens)}
         if jogo == "ed3":
-            saidas["DT13_0641"] = credito(saidas["DT13_0641"], (120, 224, 520, 238), CREDITO)
-            saidas["DT13_1094"] = credito(quadro(jogo, "DT13_1094"), (0, 1, 304, 15), CREDITO)
+            for n, img, caixa in (("DT13_0641", saidas["DT13_0641"], (120, 224, 520, 238)), ("DT13_1094", quadro(jogo, "DT13_1094"), (0, 1, 304, 15))):
+                x0, y0, x1, y1 = caixa
+                saidas[n] = img.copy()
+                saidas[n][y0:y1, x0:x1] = credito(img, caixa, CREDITO)
             saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(325, 355)], 1, v)
             saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(1057, 1093)], 2, v)
             # "英雄伝説Ⅲ" (0296-0324): fica o título em latim que a animação já mostra e ele sai pela entrada ao contrário

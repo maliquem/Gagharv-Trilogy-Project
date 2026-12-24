@@ -51,6 +51,7 @@ RB or R1              faster, like Tab (@may_hurry@)
 SETTINGS MENU
 Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
 - General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
+  Paintings: the paintings, maps and title screens in high resolution, or as they were. Characters and scenery stay in pixels.
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
 - Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.
@@ -78,6 +79,8 @@ COMMON PROBLEMS
 - Something is wrong with the picture or the keys: close the game and delete gagharv_runtime.ini from the game folder.
 - The game closed by itself: gagharv_runtime.log, in the game folder, says what happened.
   If Windows does not let the game write there, the file is in %LOCALAPPDATA%, in the folder with the name of the game.
+- A Tear of Vermilion (IV): in our tests the game closed by itself twice, on 2026-12-22, and the cause was not proven. It has not
+  happened again since. To be safe, save now and then; the automatic save helps too.
 - Uninstalling with the original program of Falcom: press "Remove" here first.
 
 WITHOUT A WINDOW (for scripts)
