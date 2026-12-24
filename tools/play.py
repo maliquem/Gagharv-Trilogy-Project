@@ -74,7 +74,7 @@ def shot(h, w, hh, path):
 
 
 def main(slug, outdir, *steps):
-    cwd, out = Path(os.environ.get("GAG_GAME_DIR", ROOT / "work/dev" / slug)), Path(outdir)
+    cwd, out = Path(os.environ.get("GAG_GAME_DIR", ROOT / "work/teste" / slug)), Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     shots = Path(tempfile.mkdtemp(prefix="gag_"))            # só deste jogo; depois a foto vai para outdir
     desk = u.CreateDesktopW(DESK, None, None, 0, 0x10000000, None)
