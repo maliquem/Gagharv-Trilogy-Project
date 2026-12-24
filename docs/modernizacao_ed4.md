@@ -1,6 +1,7 @@
 # Modernização: ed4 (IV, A Tear of Vermilion)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD com rótulos e títulos (A7), histórico de falas (D7), salvamento rápido (D3) e automático (D9), acelerar 2x/3x (D4), foto (D12), tema do menu (D5), vídeos (F3), som (D11, seção 2.12), perfis (D10), Smooth motion (B5, falta ela ver), pasta com acento (E3) e o percurso em inglês por roteiro (seção 2.11). A DLL abre o jogo sem o DVD na unidade, escondido e mudo. O exe não muda no disco.
-Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
+Decisão dela, 2026-12-23: de fábrica, a letra original do jogo e o perfil Maximum; a letra em HD fica como opção desligada, em Sitka Text. Logotipo A, Palatino; título sem o eco.
+Próximo passo: achar a parada rara ao abrir a loja (seção 2.2); ela aprovar o tema; depois o 4º item da seção 3 e o controle real. Ao juntar o commit df763da do ed5 (letra coberta por janela), refazer as fotos da seção 2.11. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed4`, sempre pela fila. Sai `runtime/ed4/build/winmm.dll`.
@@ -65,9 +66,10 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 
 ### Rótulos, números e títulos (`runtime/ed4/src/labels.cpp`)
 - Em HD: "Lv.", HP, MP, AT e seus números, "ROZE", "PISCA" e os títulos dos menus, com o degradê e a sombra das letras do jogo.
-- "ROSE" virou "ROZE", a grafia da tradução. Com `hd_text=0` o disco do painel ainda diz ROSE (é imagem); o preço da loja diz ROZE.
+- "ROSE" virou "ROZE", a grafia da tradução. O disco do painel é imagem e também diz ROZE nos dados de hoje: visto com a letra original.
 - Perguntas de sim ou não do programa (0x491570, 8 chamadas, um só cálculo em 0x4911E0): com a tradução, a caixa das respostas tem uma letra a mais (byte 0x49127A). "Yes" mede 27 pontos em Sitka e 29 em Verdana; cabiam 24.
-- Aberto, da base: com o cursor em "Yes", dois pontos escuros acima do "Y". A linha do brilho do cursor encosta na letra do jogo, e `ground()` em `runtime/common/hd_text.cpp` toma o brilho por fundo.
+- Resolvido na base em 2026-12-23: com o cursor em "Yes", pontos escuros acima do "Y" (e nas linhas da loja). Procurar primeiro na mesma linha foi testado e recusado: tirava metade deles e criava um dente dourado na moldura ao lado de "Battle".
+- Aberto: em 2026-12-23 o jogo parou uma vez ao abrir a conversa da loja, em 1920x1080 de fábrica, com os três jogos abertos juntos. Não se repetiu em 17 inícios novos nem em cerca de 70 aberturas seguidas. Causa desconhecida. O registro olhava a linha da janela; agora olha a que desenha, e a próxima parada diz onde foi ("No picture for 10 s").
 - "----" sai com traços separados em Palatino Linotype.
 - Título aceso do menu: branco, como no original; a luz ao lado da palavra acompanha.
 - Visto em 1920x1080: painel, menu, Save/Load, loja, título do jogo e trocas de tela.
@@ -120,7 +122,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - O texto japonês não se mexe: um furo por texto basta, e a DLL o enche com a cor dos pontos em volta em cada imagem. Quadro pulado não atrapalha.
 - O inglês surge e some junto com o original, no vídeo refeito e no `.ovl`: tabela `QUANDO` de `tools/desenha_filme.py`, em quadros (surge, nítido, some).
 - Conferidos ao ler: tamanho até 16 MB, tamanho do filme, retângulos, tempos e fim exato. Arquivo ruim: filme sem o inglês e linha "Video words ...: broken" no registro.
-- Gerador: `tools/legenda_filme.py`. Fonte e versão do logotipo saem de `traducao/escolha.json`, que `tools/imagens_finais.py` grava; sem o arquivo, Palatino e nenhum logotipo. Ela ainda não escolheu.
+- Gerador: `tools/legenda_filme.py`. Fonte e versão do logotipo saem de `traducao/escolha.json`, que `tools/imagens_finais.py` grava; sem o arquivo, Palatino e nenhum logotipo. Ela escolheu o A, Palatino, em 2026-12-23.
 - Fonte larga: a letra diminui de 17 para baixo até as linhas caberem.
 - ED4OP2 (logotipo): `LIB\ED4OP2.ovl`, no pacote só quando há logotipo escolhido. O fundo sob as letras japonesas vai pronto no arquivo, um por quadro, em ponto menor (campo `step`): a cada 8 pontos no trecho parado, a cada 3 quando o anel e os pássaros passam.
 - Fundo do ED4OP2, por trecho: 558 a 628, branco em volta; 628 a 654, cada círculo do anel completado com o resto dele mesmo; 654 a 684, a letra descontada da imagem, o que devolve o pássaro que passa por cima.
@@ -227,7 +229,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 - O jogo põe mapa e pessoas pelo relógio dele (0x42DF10: posição entre duas casas, em pontos). A opção "Frame Rate" (x1, x2, x4, Fix) diz quantas imagens faz em cada 1/60 s: [0x1D22C24] agora, [0x1D22C28] a escolhida; [0x1D22C08] e [0x1D22C09] dizem se espera a tela.
 - De fábrica ("Fix"): 60 imagens por segundo, 4 pontos por imagem, casa de 16 pontos em 67 ms.
 - "Smooth motion", na página "Game": sempre x4, 240 imagens por segundo, 1 ponto por imagem, a mesma casa em 67 ms. Desligar devolve a opção da pessoa. É do próprio jogo: nada é inventado nem misturado.
-- Desligada em Original, ligada em Recommended e Maximum. De fábrica: desligada.
+- Desligada em Original, ligada em Recommended e Maximum. De fábrica: ligada.
 - O ritmo é da DLL em todos os casos: funções `Flip` (0x1D24E44) e "dá tempo?" (0x1D24E48) da tabela. Cada imagem tem a sua hora, contada da anterior. Atrasou uma inteira: a seguinte não é desenhada, e o jogo passa por ela (já era assim).
 - Se não der tempo cerca de 25 vezes seguidas (PC lento, ou o jogo acelerado; um tranco só, de até 100 ms, não basta), Smooth motion cai para 60 imagens por segundo e só tenta as 240 de novo 10 s depois, pelo relógio do jogo (3,3 s com 3x). Imagem que o jogo pede "sem espera" (tempo 0: 0x432A7A e 0x432AC1, uma cena de 4 s) não conta como atraso.
 - A conta do ritmo está em `runtime/ed4/src/pace.h`, com autoteste (`check_pace`).
@@ -244,7 +246,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3) e automático (D9): feitos em 2026-12-23.
-- 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; falta a escolha da fonte por ela.
+- 3º: texto em HD e histórico (A7, D7, D8): feitos em 2026-12-23; de fábrica a letra é a original, decisão dela.
 - 4º: mais cenário nas laterais (A4): o item mais difícil deste jogo. Smooth motion (B5): feito em 2026-12-23.
 - Tela larga: o anel de 33 x 21 blocos tem de crescer (limites em 0x485360) junto com a imagem do mapa. A moldura e o painel têm de ser reposicionados.
 - Vídeos (F3): feito em 2026-12-23.
@@ -259,8 +261,8 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | A3 | não provado | menu do mod muda janela e tela cheia com o jogo aberto; não fotografado | baixa |
 | A4 | não | medido: só 1 bloco de 16 px além da janela de 512x320; exige aumentar o anel de blocos e refazer a moldura | alta |
 | A5 | sim | preto de fábrica e desfoque como opção, em foto | baixa |
-| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela em fala, loja, menus, equipamento, itens, saves, batalha, painel, rótulos, títulos de menu, narração do início, epílogo e subida de nível, em 1920x1080; loja e menus também em 1280x720 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed4/`; limites na seção 2.2 | média |
+| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; FSR 1 de fábrica nos dois | alta |
+| A7 | sim, como opção: ela escolheu a letra original de fábrica, 2026-12-23 | letra na resolução da tela em fala, loja, menus, equipamento, itens, saves, batalha, painel, rótulos, títulos de menu, narração do início, epílogo e subida de nível, em 1920x1080; loja e menus também em 1280x720 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed4/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
 | A10 | sim | neutra: 0 pontos diferentes em 1920x1080 (em 3840x2160 só a gente animada); brilho e gama mudam a imagem, em foto | baixa |
 | A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
@@ -297,7 +299,7 @@ Próximo passo: ela escolher a fonte pelas fotos de `docs/fotos_fonte/ed4/` e ap
 | D7 | não provado | página "Dialogue" (seção 2.3); roda do mouse vista com um livro inteiro; falta o controle real | média |
 | D8 | não, a letra maior não refaz linhas nem páginas | tamanho de 80% a 110% no menu, visto nos dois extremos em loja e menus, sem refazer linhas nem páginas; a velocidade do texto já existe no jogo. Hoje a quebra vem pronta de `tools/ed4/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (4131 de 35673 linhas de fala, até 83% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 10 páginas pediriam uma página a mais | alta |
 | D9 | sim | seção 2.8; lista, carga e rodízio dos 5 arquivos vistos | alta |
-| D10 | sim | Original, Recommended e Maximum, da base (`docs/modernizacao_ed3.md`, seção 2.10), em foto; passa a "Your own" ao mudar um filtro; ela ainda aprova o que cada um leva | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base (`docs/modernizacao_ed3.md`, seção 2.10), em foto; passa a "Your own" ao mudar um filtro; de fábrica Maximum, decisão dela, 2026-12-23 | baixa |
 | D11 | sim | seção 2.12; medido pelo volume pedido, não ouvido; também na música MIDI | média |
 | D12 | sim | seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |

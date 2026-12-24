@@ -1,6 +1,7 @@
 # Modernização: ed5 (V, Cagesong of the Ocean)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido e automático (D3, D9), acelerar (D4), tema do menu (D5), som (D11), foto (D12), perfis (D10) e movimento suave (B5). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema do menu e o filtro do perfil Recommended, e dizer se o Smooth motion agrada (seção 2.12); jogar um trecho contínuo (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
+Decisão dela, 2026-12-23: de fábrica, a letra original do jogo e o perfil Maximum; a letra em HD fica como opção desligada, em Sitka Text.
+Próximo passo: ela aprovar o tema do menu e dizer se o Smooth motion agrada (seção 2.12); jogar um trecho contínuo (seção 2.13). B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed5`, sempre pela fila. Sai `runtime/ed5/build/ddraw.dll`.
@@ -43,7 +44,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Desconhecido = sprite, sem filtro: efeitos, transições, fundo do título, logotipo e capítulo no menu, ponteiro sobre o mapa, telas inteiras sem mapa.
 - Ponteiro sobre a moldura ou sobre janela, ícones de item e ícones de ação no painel: contam como interface.
 - Imagem de fábrica: igual ponto a ponto à da DLL anterior no menu do título, em 1920x1080; na caverna e no menu sobre ela, só diferem pontos que já se mexem sozinhos na DLL anterior (água e luz).
-- Com os dois filtros em "Same as picture" (de fábrica) ou com o CRT ligado, o mapa é desenhado uma vez só e nada é anotado.
+- Com os dois filtros em "Same as picture" (perfil Original) ou com o CRT ligado, o mapa é desenhado uma vez só e nada é anotado.
 - Custo dos filtros em tempo de quadro: não medido. O mapa desenhado duas vezes entra nessa conta.
 - Batalha chamada fora do lugar certo, ou sem o roteiro de entrada do mapa, trava em 0x4086BC (caminho do inimigo). Visto só com o atalho de teste, e igual na DLL anterior. Causa: seção 2.13.
 
@@ -151,7 +152,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 - Vêm da base: Original, Recommended, Maximum (`docs/modernizacao_ed3.md`, seção 2.10).
 
 ## 2.12 Movimento suave (B5, `runtime/ed5/src/motion.cpp`)
-- Feito em 2026-12-23. "Smooth motion" na página "Game" do menu do mod. De fábrica desligado; ligado nos perfis Recommended e Maximum.
+- Feito em 2026-12-23. "Smooth motion" na página "Game" do menu do mod. Ligado nos perfis Recommended e Maximum e, desde 2026-12-23, de fábrica.
 - O jogo dá um passo a cada 17 ms e desenha todos. Quem anda vai 2 pontos por passo (mouse perto do Forte) ou 4 (teclado: corre).
 - Com o item, cada passo de 2 pontos ou mais ganha uma imagem no meio: 58 imagens por segundo passam a 115. Quem anda 1 ponto por passo (parte da batalha e das cenas) não tem meio e fica igual.
 - Como: em 0x4246FE a DLL põe câmera, camada 2 e pessoas no meio do caminho, chama o desenho do próprio jogo, mostra (0x49B4A0), repõe os valores e só então deixa sair o desenho normal. Lógica e ritmo não mudam.
@@ -210,7 +211,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-23.
-- 3º: texto em HD (A7, D7, D8): feito em 2026-12-23; falta ela aprovar a fonte.
+- 3º: texto em HD (A7, D7, D8): feito em 2026-12-23; de fábrica desligado, decisão dela.
 - 4º: acelerar, automático, foto e tema (D4, D9, D12, D5): feito em 2026-12-23; falta ela aprovar o tema.
 - 5º: mais cenário nas laterais (A4): o item mais difícil deste jogo.
 - Tela larga: a janela de 576 px pode crescer, porque o mapa de origem tem 320 blocos (2560 px); falta provar que o motor aceita outro tamanho.
@@ -225,8 +226,8 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | A3 | não provado | menu do mod muda janela e tela cheia com o jogo aberto; não fotografado | baixa |
 | A4 | não | medido: nada além da janela de 576x352; o mapa de origem tem 2560 px, então há cenário para mostrar, mas a janela e a moldura precisam mudar | alta |
 | A5 | sim | preto de fábrica; desfoque visto em foto | baixa |
-| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em vila, loja e batalha: só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista de 640x480 a 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed5/`; limites na seção 2.2 | média |
+| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em vila, loja e batalha: só cenário e interface mudam, 0 pontos de sprite alterados; FSR 1 de fábrica nos dois | alta |
+| A7 | sim, como opção: ela escolheu a letra original de fábrica, 2026-12-23 | letra na resolução da tela, vista de 640x480 a 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed5/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
 | A10 | sim | brilho e gama vistos em foto | baixa |
 | A11 | sim | CRT com o mesmo desenho em 1080, 1440 e 2160 linhas, em foto | baixa |
@@ -263,7 +264,7 @@ Próximo passo: ela escolher a fonte por `docs/fotos_fonte/ed5/`, aprovar o tema
 | D7 | sim | página "Dialogue" com conversa longa, rolada até o começo e de volta, em foto, e com a roda do mouse | média |
 | D8 | não, a letra maior não refaz linhas nem páginas | 80% e 110% em 30 falas, nada cortado nem fora da caixa, em foto; velocidade do texto é a do menu System do jogo. Hoje a quebra vem pronta de `tools/ed5/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (3472 de 46750 linhas de fala, até 76% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 198 páginas pediriam uma página a mais | alta |
 | D9 | sim | grava ao mudar de mapa e carrega pela página "Saves", em foto; seção 2.8 | alta |
-| D10 | sim | Original, Recommended e Maximum, da base; ela ainda aprova o que cada um leva | baixa |
+| D10 | sim | Original, Recommended e Maximum, da base; de fábrica Maximum, decisão dela, 2026-12-23 | baixa |
 | D11 | sim | volume de música e silêncio fora da janela medidos; volume de efeitos ligado, não medido; seção 2.14 | média |
 | D12 | sim | com e sem interface, em campo, fala, menu, loja e batalha; seção 2.9 | média |
 | E1 | não provado | a base recria o vídeo quando o dispositivo se perde; sem teste neste jogo | média |
