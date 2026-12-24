@@ -877,6 +877,12 @@ void check_art(const std::wstring& folder) {
     now += 200;
     all = find(dark);                                    // the same points with other colors
     CHECK(all[0].alpha == 1 && std::fabs(all[0].gain[0] - 0.5f) < 0.02f && std::fabs(all[0].gain[1] - 0.5f) < 0.02f && std::fabs(all[0].lift[0]) < 0.01f);
+    dark[points[100 * w + 60]] = 0xFFFFFF;               // a star of the painting that the game lights by itself, and puts out
+    all = find(dark);
+    const auto star = std::count(who.begin(), who.end(), 0);
+    CHECK(all[0].sprite && who[70 * kW + 540] == 0);
+    dark[points[100 * w + 60]] = colors[points[100 * w + 60]] >> 1 & 0x7F7F7F;
+    CHECK(find(dark)[0].sprite && who[70 * kW + 540] == 1 && std::count(who.begin(), who.end(), 0) < star);
     uint32_t mixed[256];
     for (uint32_t i = 0; i < 256; ++i) mixed[i] = i * 2654435761u >> 8;
     CHECK(!find(mixed)[0].sprite);                       // colors that no longer are the ones of the painting

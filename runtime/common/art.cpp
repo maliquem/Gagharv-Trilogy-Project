@@ -26,6 +26,7 @@ constexpr int kRows = 4;                        // one row of the picture in eac
 constexpr size_t kMost = 8, kTries = 16;        // paintings at once; places tried
 constexpr int kVotes = 5;                       // keys that agree
 constexpr double kTogether = 0.9;               // see together(). Measured in the opening of V: the paintings 0.94 and more, the scenes that wave 0.7 and less
+constexpr float kOwnColor = 40;                 // of 255: a color this far from the line of the others is one the game changes by itself, like the stars of the opening of III
 constexpr uint64_t kForget = 4000, kComing = 120; // milliseconds: the large copy nobody sees leaves the memory; how long one takes to appear
 
 #pragma pack(push, 1)
@@ -241,28 +242,41 @@ void drop_specks(const Place& p, std::vector<uint8_t>& who, uint8_t mark) {
 }
 
 // What the game made of the colors of the painting: a line for each of red, green and blue, by the colors that are in sight. False: no line says it.
-bool colors_of(const Place& p, const std::vector<uint8_t>& now, const uint8_t* who, uint8_t mark, const uint32_t* colors, Placed& out) {
+// alone: the ones the game changes by themselves; their points are not the painting's now.
+bool colors_of(const Place& p, const std::vector<uint8_t>& now, const uint8_t* who, uint8_t mark, const uint32_t* colors, Placed& out, std::array<bool, 256>& alone) {
     const Entry& e = g_all[p.which].e;
     const RECT r = in_sight(p);
     std::array<int, 256> times{};
     for (int y = r.top; y < r.bottom; y += 3)
         for (int x = r.left; x < r.right; x += 2) if (who[y * kW + x] == mark) ++times[now[static_cast<size_t>(y) * kW + x]];
-    double wrong = 0, all = 0;
-    for (int c = 0; c < 3; ++c) {
-        const int shift = 16 - 8 * c;
-        double n = 0, sa = 0, sb = 0, saa = 0, sab = 0, sbb = 0;
-        for (int i = 0; i < 256; ++i) {
-            if (!times[i]) continue;
-            const double k = times[i], a = e.colors[i] >> shift & 255, b = colors[i] >> shift & 255;
-            n += k; sa += k * a; sb += k * b; saa += k * a * a; sab += k * a * b; sbb += k * b * b;
+    double wrong = 0, all = 0, total = 0;
+    for (const int n : times) total += n;
+    for (const bool last : {false, true}) {             // the second time without the ones that go alone
+        wrong = all = 0;
+        for (int c = 0; c < 3; ++c) {
+            const int shift = 16 - 8 * c;
+            double n = 0, sa = 0, sb = 0, saa = 0, sab = 0, sbb = 0;
+            for (int i = 0; i < 256; ++i) {
+                if (!times[i] || alone[i]) continue;
+                const double k = times[i], a = e.colors[i] >> shift & 255, b = colors[i] >> shift & 255;
+                n += k; sa += k * a; sb += k * b; saa += k * a * a; sab += k * a * b; sbb += k * b * b;
+            }
+            if (!n) return false;
+            const double spread = saa - sa * sa / n;
+            const double gain = spread > n ? (sab - sa * sb / n) / spread : 1, lift = (sb - gain * sa) / n;
+            out.gain[c] = static_cast<float>(gain);
+            out.lift[c] = static_cast<float>(lift / 255);
+            wrong += sbb - 2 * gain * sab - 2 * lift * sb + gain * gain * saa + 2 * gain * lift * sa + n * lift * lift;
+            all += n;
         }
-        if (!n) return false;
-        const double spread = saa - sa * sa / n;
-        const double gain = spread > n ? (sab - sa * sb / n) / spread : 1, lift = (sb - gain * sa) / n;
-        out.gain[c] = static_cast<float>(gain);
-        out.lift[c] = static_cast<float>(lift / 255);
-        wrong += sbb - 2 * gain * sab - 2 * lift * sb + gain * gain * saa + 2 * gain * lift * sa + n * lift * lift;
-        all += n;
+        for (int i = 0; !last && i < 256; ++i) for (int c = 0; c < 3; ++c) {
+            const int shift = 16 - 8 * c;
+            const float want = std::clamp((e.colors[i] >> shift & 255) * out.gain[c] + out.lift[c] * 255, 0.0f, 255.0f);
+            alone[i] |= std::fabs(want - static_cast<float>(colors[i] >> shift & 255)) > kOwnColor;
+        }
+        double few = 0;
+        for (int i = 0; i < 256; ++i) few += alone[i] ? times[i] : 0;
+        if (few > total * 0.01) alone.fill(false);      // many: the picture comes or goes, and part of it in pixels would be a patch
     }
     return wrong / all < 10 * 10;
 }
@@ -270,6 +284,8 @@ bool colors_of(const Place& p, const std::vector<uint8_t>& now, const uint8_t* w
 template <class T> void search(const uint8_t* points, int pitch, const uint32_t* colors, std::vector<uint8_t>& who, uint64_t now, std::vector<Placed>& out) {
     static std::vector<T> picture;
     static std::vector<Place> places;                   // of the last picture
+    static std::vector<uint8_t> whole;                  // who, before the colors the game changes by themselves
+    static bool less = false;                           // who has less than that
     static int row = 0;
     bool again = !picture.empty() && who.size() == picture.size();
     for (int y = 0; again && y < kH; ++y) again = !std::memcmp(&picture[static_cast<size_t>(y) * kW], points + y * pitch, kW * sizeof(T));
@@ -325,7 +341,10 @@ template <class T> void search(const uint8_t* points, int pitch, const uint32_t*
             count(p, picture, who.data(), 1, static_cast<uint8_t>(places.size()));
             drop_specks(p, who, static_cast<uint8_t>(places.size()));
         }
+        less = false;
+        if (sizeof(T) == 1) whole = who;
     }
+    if (std::exchange(less, false)) who = whole;
     const std::lock_guard lock(g_lock);
     for (size_t i = 0; i < places.size(); ++i) {
         Painting& art = g_all[places[i].which];
@@ -333,7 +352,13 @@ template <class T> void search(const uint8_t* points, int pitch, const uint32_t*
         if (now - art.seen > 250) art.shown = 0;        // not in the last pictures
         art.seen = now;
         if (!p.sprite && !art.asked) art.asked = true, g_queue.push_back(places[i].which), g_wake.notify_one();
-        if constexpr (sizeof(T) == 1) if (!colors_of(places[i], picture, who.data(), static_cast<uint8_t>(i + 1), colors, p)) p.sprite = nullptr;
+        if constexpr (sizeof(T) == 1) {
+            const uint8_t mark = static_cast<uint8_t>(i + 1);
+            std::array<bool, 256> alone{};
+            if (!colors_of(places[i], picture, who.data(), mark, colors, p, alone)) p.sprite = nullptr;
+            else if (std::find(alone.begin(), alone.end(), true) != alone.end())
+                for (size_t at = 0; at < who.size(); ++at) if (who[at] == mark && alone[picture[at]]) who[at] = 0, less = true;
+        }
         if (p.sprite && !art.shown) art.shown = now;
         p.alpha = p.sprite ? std::clamp((now - art.shown + 1) / static_cast<float>(kComing), 0.0f, 1.0f) : 0;
         out.push_back(p);                               // also without a large copy: who counts them
