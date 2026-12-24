@@ -50,8 +50,10 @@ RB or R1              faster, like Tab (@may_hurry@)
 
 SETTINGS MENU
 Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
+- General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
-- Text: large letters and their size (@text@). Their font is the line text_font of gagharv_runtime.ini, in the game folder.
+- Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
+  Their font is the line text_font of gagharv_runtime.ini, in the game folder.
 - Sound: volume of the music and of the effects, and whether the game goes silent behind other windows (@music@).
 - Dialogue: what was said since the game was opened (@history@).
 - Saves: the last five automatic saves (@save_folder@).

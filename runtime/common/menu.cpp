@@ -32,10 +32,10 @@ constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
 constexpr int kLayerRow = 7;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
 // Only what changes the picture of the game. A setting changed later leaves the others alone.
-constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool hdText, smooth; } kProfiles[] = {
-    {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
-    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
-    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true}, // the scenery and the interface only: the sprites have no filter of their own
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool smooth; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true},
+    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true}, // the scenery and the interface only: the sprites have no filter of their own
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
@@ -270,7 +270,7 @@ int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
     if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
-    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && m_cfg.hdText == kProfiles[i].hdText && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth)) return i;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth)) return i;
     return -1;
 }
 
@@ -367,7 +367,7 @@ bool Menu::step(int row, int dir) {
             const auto& p = kProfiles[now < 0 ? (dir > 0 ? 1 : 0) : (now + dir + n) % n];
             const Config fresh;
             m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
-            m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter; m_cfg.hdText = p.hdText;
+            m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter;
             if (m_can.smooth) m_cfg.smooth = p.smooth;
             break;
         }

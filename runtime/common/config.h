@@ -16,8 +16,8 @@ struct Config {
     bool fullscreen = true;      // borderless, on the monitor the window is on
     int windowW = 1280, windowH = 720;
     Filter filter = Filter::Sharp;
-    LayerFilter textures = LayerFilter::Same, interfaceFilter = LayerFilter::Same; // the scenery; windows, frame and text (never Bilinear)
-    bool hdText = true;          // letters in the resolution of the screen, where the game says what it writes
+    LayerFilter textures = LayerFilter::Fsr, interfaceFilter = LayerFilter::Fsr; // the scenery; windows, frame and text (never Bilinear)
+    bool hdText = false;         // letters in the resolution of the screen, where the game says what it writes
     std::string textFont = "Sitka Text"; // one of Windows
     float textSize = 1.0f;       // times the usual size
     bool hdr = false;            // for a monitor with HDR on, where the game has its colors and hdrWhite says how bright its white is
@@ -34,7 +34,7 @@ struct Config {
     float stickDeadzone = 0.24f, pointerSpeed = 1.0f;
     int fastSpeed = 2;           // how many times faster, 2 or 3, where the game says it may
     bool fastHold = true;        // while the key is held; false: each press turns it on or off
-    bool smooth = false;         // the figures and the map move in small, even steps, where the game says it can
+    bool smooth = true;          // the figures and the map move in small, even steps, where the game says it can
     bool autosave = true;        // when the player comes to another map, where the game offers it
     float musicVolume = 1.0f, effectsVolume = 1.0f; // over the ones of the game, where the game says which sound is which
     bool soundBehind = false;    // also heard while another window is in front

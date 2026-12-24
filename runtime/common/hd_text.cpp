@@ -494,9 +494,9 @@ std::vector<Overlay> take_letters(std::vector<uint16_t>& points, uint32_t* frame
         if (l.seen) {
             there.push_back(&l);
             if (l.ink) (whole ? lines : touched).push_back(l.line);
-            // Where the ground moved, a point under the letter becomes like the nearest one beside it.
+            // Where the ground moved, and not only got the frame of a choice around the letter, a point under the letter becomes like the nearest one beside it.
             const auto ground = [&](int i) {
-                if (m.same == all) return l.before[i];
+                if ((m.same - m.left) * 2 >= all - l.ink) return l.before[i];
                 for (int reach = 1; reach < 4; ++reach) for (const auto& [dx, dy] : {std::pair{-reach, 0}, std::pair{reach, 0}, std::pair{0, -reach}, std::pair{0, reach}}) {
                     const int x = i % l.w + dx, y = i / l.w + dy, n = y * l.w + x;
                     if (x < 0 || y < 0 || x >= l.w || y >= l.h || l.after[n] != l.before[n]) continue;

@@ -1,6 +1,7 @@
 # Modernização: ed3 (III, The White Witch)
 Estado (2026-12-23): fase 1 feita; da fase 2, feitos: camadas e filtros por camada (A6, A12), texto em HD (A7, D8), histórico de falas (D7), salvamento rápido (D3), acelerar (D4), salvamento automático (D9), foto (D12), tema (D5), perfis (D10), volumes e silêncio (D11) e Smooth motion (B5, falta ela aprovar a velocidade). Percurso em inglês dos capítulos 0 a 8 e do final por saves montados: sem travar (seção 2.15). A DLL abre o jogo sem o DVD na unidade, escondido e mudo, e chega à primeira fala. O exe não muda no disco.
-Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do perfil Recommended, e dizer se o andar em 64 ms por casa agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
+Decisão dela, 2026-12-23: de fábrica, a letra original do jogo e o perfil Maximum; a letra em HD fica como opção desligada, em Sitka Text.
+Próximo passo: ela dizer se o andar em 64 ms por casa agrada; traduzir as faixas dos mapas de fim de capítulo (seção 2.15); depois a ordem da seção 3. B1 a B4, B6 e janela visível: só com OK dela.
 
 ## 1. Como rodar
 - Compilar: `sh runtime/build.sh ed3`, sempre pela fila. Sai `runtime/ed3/build/ddraw.dll`.
@@ -43,7 +44,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Filtros: Nearest, Sharp pixels, Bicubic (Catmull-Rom), FSR 1 e, só no cenário, Bilinear. FSR 1 é MIT (AMD): `runtime/common/LICENSE-FSR1.txt` vai junto na distribuição. Os outros são código próprio do projeto.
 - Imagem de fábrica: igual ponto a ponto à da DLL anterior em cenas paradas: campo e menu nos três tamanhos, submenu em 2560x1440.
 - Custo dos filtros em tempo de quadro: não medido.
-- Com os dois filtros em "Same as picture" (de fábrica) ou com o CRT ligado, a conta dos donos não roda; só fica a anotação das janelas e da lista do mapa.
+- Com os dois filtros em "Same as picture" (perfil Original) ou com o CRT ligado, a conta dos donos não roda; só fica a anotação das janelas e da lista do mapa.
 
 ## 2.2 Texto em HD (`runtime/ed3/src/text.cpp`, `runtime/common/hd_text.*`)
 - O jogo continua desenhando a sua letra. A DLL anota os pontos que cada letra mudou, tira da imagem final as que ainda estão lá e desenha as mesmas em alta resolução.
@@ -56,6 +57,8 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - Letra com uma janela por cima: a parte livre aparece em HD, cortada na borda da janela.
 - Escurecimento: a cor vem da paleta do quadro.
 - Dígitos: todos da mesma altura (recurso `lnum` da fonte); em Constantia e Sitka os de fábrica sobem e descem.
+- De fábrica desligado (`hd_text=0`), com `text_font=Sitka Text`: decisão dela, 2026-12-23.
+- Um ponto debaixo da letra só copia o vizinho quando metade ou mais do fundo da letra mudou. Antes bastava um ponto, e a moldura de uma escolha deixava pontinhos acima do "Y" de "Yes" e nas linhas das lojas do IV (`ground()` em `take_letters`).
 - Configuração: `[text] hd_text`, `text_font` (nome de fonte do Windows), `text_size` (0.8 a 1.1). No menu: página "Text".
 - Continuam na letra original: a seta de página dos números, letras japonesas, nomes desenhados no mapa-múndi, narração da abertura (é imagem; também fica fora do histórico).
 - `hd_text=0`: título igual ponto a ponto à DLL anterior; campo igual fora de uma pena animada, que também muda entre duas aberturas da mesma DLL.
@@ -126,11 +129,12 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 
 ## 2.10 Perfis (D10)
 - Primeira linha da página "General": Original, Recommended, Maximum. "Your own" quando os ajustes não batem com nenhum.
-- Original: sem texto em HD, sem filtro, laterais pretas, sem CRT, sem cor.
-- Recommended: texto em HD e cenário em "Sharp pixels"; interface igual à imagem. O filtro é provisório: **a decidir por ela**.
-- Maximum: texto em HD, Smooth motion, "FSR 1" no cenário e na interface; sprites sem filtro. **A aprovar por ela**, 2026-12-23.
-- Trocar de perfil só mexe na imagem e no Smooth motion. Teclas, janela, velocidade e saves ficam.
-- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em "Your own": texto em HD, sem filtro por camada, sem Smooth motion. **A decidir por ela**: abrir já em Recommended.
+- Original: sem filtro, laterais pretas, sem CRT, sem cor.
+- Recommended: Smooth motion e cenário em "Sharp pixels"; interface igual à imagem.
+- Maximum: Smooth motion, "FSR 1" no cenário e na interface; sprites sem filtro. É o de fábrica: decisão dela, 2026-12-23.
+- FSR 1 sobre a letra original, em 1920x1080, contra a mesma imagem sem filtro: a área da letra muda de -6% a +5% e o brilho até 2 em 255; nas fotos ampliadas, sem halo e sem borrão. Em 640x480 o filtro não faz nada.
+- Trocar de perfil só mexe na imagem e no Smooth motion. A letra em HD, teclas, janela, velocidade e saves ficam.
+- O perfil não é guardado: sai da comparação dos ajustes. De fábrica o jogo abre em "Maximum".
 
 ## 2.11 Rótulos do painel
 - "HP.", "Lv." e "VP." são parte da imagem [0x4B2488]. Com texto em HD, a DLL apaga os pontos e escreve por cima (`draw_labels` em `text.cpp`).
@@ -179,7 +183,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 - `WaitForVerticalBlank` (sete chamadas) só acompanha escurecer e clarear, que têm hora própria (0x43EB40): nada a consertar.
 - **A decidir por ela:** se o andar em 64 ms por casa agrada. É a velocidade do original a 60 Hz; outro tempo é um número só, `kPicture`.
 - Não conferido: o jogo sem a DLL não foi aberto, porque mudaria o modo do monitor dela; a velocidade do original foi lida no executável.
-- Desligada em Original; ligada em Recommended e Maximum. De fábrica: desligada.
+- Desligada em Original; ligada em Recommended e Maximum. De fábrica: ligada.
 - Não medido: desempenho real e janela visível.
 
 ## 2.15 Percurso em inglês com texto em HD (F1, F2), 2026-12-23
@@ -227,7 +231,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 ## 3. Plano da fase 2
 - 1º: separar mapa, sprites e interface (A12): feito em 2026-12-22.
 - 2º: salvamento rápido (D3): feito em 2026-12-22.
-- 3º: texto em HD (A7, D7, D8): feito em 2026-12-22; falta a escolha da fonte por ela.
+- 3º: texto em HD (A7, D7, D8): feito em 2026-12-22; de fábrica desligado, decisão dela.
 - 4º: Smooth motion (B5): feito em 2026-12-23.
 - Por último: controle real, manual.
 
@@ -239,8 +243,8 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | A3 | sim | janela, tela cheia e três tamanhos trocados com o jogo aberto, por F11 e pelo menu, em área de trabalho invisível: 1280x720, 3840x2160, 1440x1080, 1600x900 | baixa |
 | A4 | não se aplica: decisão dela, 2026-12-22 | ela escolheu laterais pretas, com desfoque como opção; medido antes: só há 1 bloco de 16 px além da janela de 512x320 | - |
 | A5 | sim | preto de fábrica e desfoque como opção, em foto | baixa |
-| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; desligado de fábrica | alta |
-| A7 | não provado, falta a escolha da fonte por ela | letra na resolução da tela, vista em fala, loja, menus, equipamento, itens, livro, mapa, gravação, batalha e painel em 1920x1080, e parte em 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed3/`; limites na seção 2.2 | média |
+| A6 | sim | fotos com e sem filtro em 1920x1080, 2560x1440 e 3840x2160 (simuladas): só cenário e interface mudam, 0 pontos de sprite alterados; FSR 1 de fábrica nos dois | alta |
+| A7 | sim, como opção: ela escolheu a letra original de fábrica, 2026-12-23 | letra na resolução da tela, vista em fala, loja, menus, equipamento, itens, livro, mapa, gravação, batalha e painel em 1920x1080, e parte em 2560x1440 e 3840x2160 (simuladas); três fontes em `docs/fotos_fonte/ed3/`; limites na seção 2.2 | média |
 | A8 | não provado | a imagem inteira cresce com a tela, então a interface não encolhe; conferir quando houver tela larga | baixa |
 | A10 | sim | neutra: só muda onde há gente animada; brilho e gama mudam a imagem, em foto | baixa |
 | A11 | sim | CRT Lottes com o mesmo aspecto em 1920x1080, 2560x1440 e 3840x2160 (simuladas), em foto | baixa |
@@ -277,7 +281,7 @@ Próximo passo: ela escolher a fonte (`docs/fotos_fonte/ed3/`) e o filtro do per
 | D7 | sim | página "Dialogue": loja e cena com cinco pessoas, com nome e texto; roda do mouse, direcional e teclado até as duas pontas, em foto; texto sem nome sem teste | média |
 | D8 | não, a letra maior não refaz linhas nem páginas | tamanho de 80% a 110% no menu do mod; velocidade do texto é "Messages" em Other > System do próprio jogo, em foto 2026-12-23; mudar o valor não medido. Hoje a quebra vem pronta de `tools/ed3/insert.py`, em colunas de 8 pontos; em 110% a DLL estreita a letra para caber (1917 de 28168 linhas de fala, até 85% da largura), sem sair da caixa pelo cálculo. Caminho medido em 2026-12-23: quebrar nas ferramentas já pela largura da letra em 110%; 207 páginas pediriam uma página a mais | alta |
 | D9 | sim | seção 2.7 | alta |
-| D10 | sim | seção 2.10; Original, Recommended e Maximum em foto; ela ainda aprova o que cada um leva | baixa |
+| D10 | sim | seção 2.10; Original, Recommended e Maximum em foto; de fábrica Maximum, decisão dela, 2026-12-23 | baixa |
 | D11 | não provado, falta ela ouvir | seção 2.16 | média |
 | D12 | sim | seção 2.8 | média |
 | E1 | sim | seção 2.17 | média |
