@@ -351,6 +351,9 @@ void check_text_presence() {
     before(picture, 80, 100, 8, 16), fill(82, 104, 3, 8, kInk), after(picture, L'a');
     before(picture, 88, 100, 8, 16), after(picture, L' ');
     end();
+    fill(80, 103, 16, 1, kOther);                        // the frame of a choice, right above the letter: it is not the ground of what the letter covers
+    CHECK(shown().size() == 1 && frame[104 * kW + 83] == kGround);
+    fill(80, 103, 16, 1, kGround);
     std::replace(points.begin(), points.end(), uint8_t{kGround}, uint8_t{kOther}); // the map moved behind a sign half seen through
     CHECK(shown().size() == 1 && std::count(hidden.begin(), hidden.end(), 1) == 0); // the space does not cut the letter beside it
 }
