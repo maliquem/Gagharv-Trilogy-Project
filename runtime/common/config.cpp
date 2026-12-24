@@ -58,6 +58,7 @@ Config parse_config(const std::string& text) {
         else if (key == "screen_filter") c.filter = static_cast<Filter>(choice(v, static_cast<int>(c.filter), kFilters));
         else if (key == "textures_filter") c.textures = static_cast<LayerFilter>(choice(v, static_cast<int>(c.textures), kLayerFilters));
         else if (key == "interface_filter") { if (const auto f = static_cast<LayerFilter>(choice(v, static_cast<int>(c.interfaceFilter), kLayerFilters)); f != LayerFilter::Bilinear) c.interfaceFilter = f; }
+        else if (key == "large_art") c.art = number(v, c.art, 0, 1);
         else if (key == "hd_text") c.hdText = number(v, c.hdText, 0, 1);
         else if (key == "text_font") { if (!v.empty()) c.textFont = v; }
         else if (key == "text_size") c.textSize = number(v, c.textSize, 0.8f, 1.1f);
@@ -95,7 +96,7 @@ std::string config_text(const Config& c) {
       << "[screen]\n"
       << "fullscreen=" << c.fullscreen << "\nwindow_width=" << c.windowW << "\nwindow_height=" << c.windowH
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
-      << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
+      << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
       << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nautosave=" << c.autosave << "\n\n"
       << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\n\n"

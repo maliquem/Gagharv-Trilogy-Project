@@ -32,6 +32,7 @@ struct Constants {
     int textures, window;             // LayerFilter; textures + 8: the scenery has a picture of its own
     int sharpen;
     float ink[4];                     // color of a text
+    float artPlace[4], artGain[4], artLift[4]; // of a painting: corner and size in points of the picture; its colors now. artLift[3]: which one it is
 };
 
 // The CRT code follows Timothy Lottes' public-domain CRT shader.
@@ -45,6 +46,7 @@ cbuffer C : register(b0) {
     float uWarmth;
     int uTextures, uWindow, uSharpen;
     float4 uInk;
+    float4 uArtPlace, uArtGain, uArtLift;
 };
 Texture2D uImage : register(t0);
 Texture2D uWords : register(t1);
@@ -77,6 +79,15 @@ float4 PSLayer(V i) : SV_Target {
     float4 c = uImage.SampleLevel(uLinear, uv + d, 0.0) + uImage.SampleLevel(uLinear, uv - d, 0.0) +
                uImage.SampleLevel(uLinear, uv + float2(d.x, -d.y), 0.0) + uImage.SampleLevel(uLinear, uv + float2(-d.x, d.y), 0.0);
     return float4(c.rgb / max(c.a, 0.001), c.a * 0.25);
+}
+
+Texture2D<uint> uWho : register(t5);
+float4 PSArt(V i) : SV_Target { // the large copy of a painting, only at the points of the game that are its own
+    float2 at = (uOrigin + uSize * i.uv) * uTex, uv = (at - uArtPlace.xy) / uArtPlace.zw, d = fwidth(uv) * 0.25;
+    if (uWho.Load(int3(floor(at), 0)) != uint(uArtLift.w + 0.5)) discard;
+    float3 c = uImage.SampleLevel(uLinear, uv + d, 0.0).rgb + uImage.SampleLevel(uLinear, uv - d, 0.0).rgb +
+               uImage.SampleLevel(uLinear, uv + float2(d.x, -d.y), 0.0).rgb + uImage.SampleLevel(uLinear, uv + float2(-d.x, d.y), 0.0).rgb;
+    return float4(saturate(c * 0.25 * uArtGain.rgb + uArtLift.rgb), uArtGain.a);
 }
 
 float4 PSMenu(V i) : SV_Target { return uImage.SampleLevel(uPoint, i.uv, 0.0); }
@@ -272,16 +283,29 @@ struct Presenter::Gpu {
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> ctx;
     ComPtr<IDXGISwapChain1> swap;
-    ComPtr<ID3D11Texture2D> target, image, menu, layer, owner, scenery, hidden;
+    ComPtr<ID3D11Texture2D> target, image, menu, layer, owner, scenery, hidden, who;
     ComPtr<ID3D11RenderTargetView> targetView;
-    ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView, ownerView, sceneryView, hiddenView;
+    ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView, ownerView, sceneryView, hiddenView, whoView;
     ComPtr<ID3D11VertexShader> vs;
-    ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, light, layersPs, sharpen;
+    ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, light, layersPs, sharpen, artPs;
     ComPtr<ID3D11Buffer> constants;
     ComPtr<ID3D11SamplerState> linear, point;
     ComPtr<ID3D11BlendState> alpha;
     std::vector<hd::Overlay> texts;
+    std::vector<art::Placed> paintings;
     unsigned number = 0;
+    ID3D11ShaderResourceView* view(hd::Sprite& s) {     // null: it could not be made
+        if (!s.texture || s.device != number) {
+            const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(s.w), static_cast<UINT>(s.h), 1, 1, D3D11_BIND_SHADER_RESOURCE, D3D11_USAGE_IMMUTABLE);
+            const D3D11_SUBRESOURCE_DATA data{s.bgra.data(), static_cast<UINT>(s.w * 4), 0};
+            ComPtr<ID3D11Texture2D> made;
+            ComPtr<ID3D11ShaderResourceView> as;
+            if (FAILED(device->CreateTexture2D(&td, &data, &made)) || FAILED(device->CreateShaderResourceView(made.Get(), nullptr, &as))) return nullptr;
+            s.texture = {as.Detach(), [](void* v) { static_cast<ID3D11ShaderResourceView*>(v)->Release(); }};
+            s.device = number;
+        }
+        return static_cast<ID3D11ShaderResourceView*>(s.texture.get());
+    }
 };
 
 Placement place_picture(int frameW, int outW, int outH, bool whole) {
@@ -351,7 +375,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
         return SUCCEEDED(hr);
     };
     if (!compile("VSMain", "vs_4_0") || FAILED(hr = gpu->device->CreateVertexShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, &gpu->vs))) return fail("vertex shader", hr);
-    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}, std::pair{"PSLight", gpu->light.GetAddressOf()}}) {
+    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSArt", gpu->artPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}, std::pair{"PSLight", gpu->light.GetAddressOf()}}) {
         if (!compile(entry, "ps_4_0") || FAILED(hr = gpu->device->CreatePixelShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, ps))) return fail(entry, hr);
     }
 
@@ -495,6 +519,7 @@ void Presenter::submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> tex
         g.ctx->UpdateSubresource(g.hidden.Get(), 0, &all, hidden, w, 0);
     }
     m_layerOn = std::exchange(m_layerNew, false);
+    m_artOn = std::exchange(m_artNew, false) && w == 640;
     m_ownersOn = std::exchange(m_ownersNew, false) && m_ownersW == w;
     m_frameW = w;
     m_bgra.resize(kTexW * kTexH);
@@ -523,6 +548,16 @@ void Presenter::set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty)
     if (part.right <= part.left) return;
     const D3D11_BOX box{static_cast<UINT>(part.left), static_cast<UINT>(part.top), 0, static_cast<UINT>(part.right), static_cast<UINT>(part.bottom), 1};
     g.ctx->UpdateSubresource(g.layer.Get(), 0, &box, bgra + static_cast<size_t>(part.top) * w + part.left, static_cast<UINT>(w * 4), 0);
+}
+
+void Presenter::set_art(std::vector<art::Placed> placed, const uint8_t* who) {
+    if (!m_gpu) return;
+    auto& g = *m_gpu;
+    const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_R8_UINT, 640, kTexH, 1, 1);
+    if (!g.whoView && (FAILED(g.device->CreateTexture2D(&td, nullptr, &g.who)) || FAILED(g.device->CreateShaderResourceView(g.who.Get(), nullptr, &g.whoView)))) return;
+    g.ctx->UpdateSubresource(g.who.Get(), 0, nullptr, who, 640, 0);
+    g.paintings = std::move(placed);
+    m_artNew = true;
 }
 
 void Presenter::set_owners(const uint8_t* owner, int w, const uint32_t* scenery) {
@@ -624,6 +659,21 @@ void Presenter::draw(bool show) {
     }
     const auto letters = [&](float left, float top) {
         ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);
+        for (size_t i = 0; m_artOn && i < g.paintings.size(); ++i) {
+            const art::Placed& a = g.paintings[i];
+            ID3D11ShaderResourceView* const view = a.sprite ? g.view(*a.sprite) : nullptr;
+            if (!view) continue;
+            const float place[4] = {static_cast<float>(a.x), static_cast<float>(a.y), static_cast<float>(a.w), static_cast<float>(a.h)};
+            std::copy_n(place, 4, c.artPlace);
+            std::copy_n(a.gain, 3, c.artGain);
+            std::copy_n(a.lift, 3, c.artLift);
+            c.artGain[3] = a.alpha;
+            c.artLift[3] = static_cast<float>(i + 1);
+            source(p.srcX, 0, p.srcW, 480);
+            ctx->PSSetShaderResources(0, 1, &view);
+            ctx->PSSetShaderResources(5, 1, g.whoView.GetAddressOf());
+            pass(g.artPs.Get(), left, top, p.w, p.h);
+        }
         if (g.layerView && m_layerOn) {
             source(p.srcX * kTexW / m_frameW, 0, p.srcW * kTexW / m_frameW, 480); // the layer covers the whole frame
             ctx->PSSetShaderResources(0, 1, g.layerView.GetAddressOf());
@@ -644,16 +694,8 @@ void Presenter::draw(bool show) {
                 ctx->UpdateSubresource(g.constants.Get(), 0, nullptr, &c, 0, 0);
             }
             hd::Sprite& s = *t.sprite;
-            if (!s.texture || s.device != g.number) {
-                const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(s.w), static_cast<UINT>(s.h), 1, 1, D3D11_BIND_SHADER_RESOURCE, D3D11_USAGE_IMMUTABLE);
-                const D3D11_SUBRESOURCE_DATA data{s.bgra.data(), static_cast<UINT>(s.w * 4), 0};
-                ComPtr<ID3D11Texture2D> texture;
-                ComPtr<ID3D11ShaderResourceView> view;
-                if (FAILED(g.device->CreateTexture2D(&td, &data, &texture)) || FAILED(g.device->CreateShaderResourceView(texture.Get(), nullptr, &view))) continue;
-                s.texture = {view.Detach(), [](void* v) { static_cast<ID3D11ShaderResourceView*>(v)->Release(); }};
-                s.device = g.number;
-            }
-            auto* view = static_cast<ID3D11ShaderResourceView*>(s.texture.get());
+            auto* view = g.view(s);
+            if (!view) continue;
             ctx->PSSetShaderResources(0, 1, &view);
             pass(g.textPs.Get(), left + t.x, top + t.y, static_cast<float>(s.w), static_cast<float>(s.h));
         }

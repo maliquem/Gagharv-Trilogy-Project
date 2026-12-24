@@ -2,6 +2,7 @@
 // screenshots. What belongs to one of them is in runtime/<game>/src/game.cpp.
 #include "host.h"
 
+#include "art.h"
 #include "autosave.h"
 #include "config.h"
 #include "dinput_com.h"
@@ -557,8 +558,49 @@ void show_film(const Film& f) {
     g_presenter.submit(ground.data(), static_cast<int>(std::lround(kH * aspect)));
 }
 
+// GAG_FRAMES=file: the points and the colors of the game, up to once each GAG_FRAMES_MS (250), when they are not the ones of the last time:
+// u32 milliseconds, u32 bytes of each point, 256 colors, 640x480 points. For tests of the large art (art.h).
+void record_frame() {
+    static const HANDLE file = [] {
+        const std::wstring name = g_headless ? env_text(L"GAG_FRAMES") : L"";
+        return name.empty() ? INVALID_HANDLE_VALUE : CreateFileW(name.c_str(), GENERIC_WRITE, FILE_SHARE_READ, nullptr, CREATE_ALWAYS, 0, nullptr);
+    }();
+    static const std::wstring pause = env_text(L"GAG_FRAMES_MS");
+    static const DWORD each = pause.empty() ? 250 : static_cast<DWORD>(_wtoi(pause.c_str()));
+    static DWORD last = 0;
+    if (file == INVALID_HANDLE_VALUE || !g_framePoints.at || (last && GetTickCount() - last < each)) return;
+    static std::vector<uint8_t> before, now;
+    const uint32_t size = g_displayBits == 8 ? 1 : 2;
+    now.assign(8 + 1024 + size * kW * kH, 0);
+    std::memcpy(&now[4], &size, 4);
+    if (size == 1) std::memcpy(&now[8], g_frameColors, 1024);
+    for (int y = 0; y < kH; ++y) std::memcpy(&now[1032 + size * kW * y], g_framePoints.at + y * g_framePoints.pitch, size * kW);
+    if (now == before) return;
+    before = now;
+    last = GetTickCount();
+    std::memcpy(&now[0], &last, 4);
+    DWORD done = 0;
+    WriteFile(file, now.data(), static_cast<DWORD>(now.size()), &done, nullptr);
+}
+
+// Before each submit() of the picture that g_framePoints is of.
+void give_art() {
+    if (!g_can.art || !g_cfg.art) return;
+    static std::vector<uint8_t> who;
+    const auto& placed = art::find(g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2, g_frameColors, who, GetTickCount64());
+    if (g_headless) {
+        static std::string last;
+        std::string now;
+        for (const art::Placed& p : placed) now += " " + std::to_string(p.which) + "@" + std::to_string(p.x) + "," + std::to_string(p.y) + (p.sprite ? "" : "?");
+        if (now != last) RuntimeLogger::instance().logf("Art:%s", now.c_str());
+        last = now;
+    }
+    if (!placed.empty()) g_presenter.set_art(placed, who.data());
+}
+
 void show_frame(const uint32_t* bgra) {
     g_lastFrame.assign(bgra, bgra + kW * kH);
+    record_frame();
     if (Film f; g_presenting && kGame.film && kGame.film(f)) return show_film(f);
     if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
         static uint8_t owner[kW * kH];
@@ -568,6 +610,7 @@ void show_frame(const uint32_t* bgra) {
         if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
     }
     if (!g_presenting) return;
+    give_art();
     if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
     static std::vector<uint32_t> frame;
     static std::vector<uint8_t> hidden;
@@ -609,6 +652,7 @@ void take_photo() {
                 g_presenter.set_owners(owner, kW, scenery);
             }
         }
+        give_art();
         g_presenter.submit(frame.data(), kW, {}, nullptr, false);
     }
     g_presenter.set_menu(nullptr, 0, 0, 0, 0);
@@ -1047,6 +1091,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
     g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.music != nullptr};
+    g_can.art = art::load(g_dirW + L"\\GAGART.DAT"); // tools/arte.py
     g_menu.set_features(g_can);
     hook_imports(g_code);
 }

@@ -1,5 +1,6 @@
 #pragma once
 
+#include "art.h"
 #include "config.h"
 #include "hd_text.h"
 
@@ -38,6 +39,8 @@ public:
     // A sharper copy of parts of the 640x480 picture, drawn over it; on an old TV the lines and color dots go over it too. bgra stays the caller's
     // and must live as long as this; only the points inside dirty are read again. Call it before each submit() that wants the layer.
     void set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty);
+    // The large copies of the paintings that are in the next submit(), and who each point of the 640x480 picture belongs to (art.h). It is good for one submit().
+    void set_art(std::vector<art::Placed> placed, const uint8_t* who);
     // Who each point of the next submit() belongs to, one byte each, w points wide (as the picture) and 480 high: only then do the filters of
     // each layer work, and only on their own points, without a color of another owner in them. It is good for one submit(). scenery: the
     // scenery with nothing over it, if the game has it; it then stays smooth right up to the figures. With both filters at Same nothing is made.
@@ -89,6 +92,7 @@ private:
     const std::vector<uint32_t>* m_menu = nullptr;
     const uint32_t* m_layer = nullptr;
     int m_layerW = 0, m_layerH = 0;
+    bool m_artNew = false, m_artOn = false;
     bool m_ownersNew = false, m_ownersOn = false, m_hasScenery = false;
     int m_ownersW = 0;
     bool m_layerNew = false, m_layerOn = false;
