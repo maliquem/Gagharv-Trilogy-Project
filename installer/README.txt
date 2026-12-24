@@ -79,6 +79,8 @@ COMMON PROBLEMS
 - Something is wrong with the picture or the keys: close the game and delete gagharv_runtime.ini from the game folder.
 - The game closed by itself: gagharv_runtime.log, in the game folder, says what happened.
   If Windows does not let the game write there, the file is in %LOCALAPPDATA%, in the folder with the name of the game.
+- A Tear of Vermilion (IV): in our tests the game closed by itself twice, on 2026-12-22, and the cause was not proven. It has not
+  happened again since. To be safe, save now and then; the automatic save helps too.
 - Uninstalling with the original program of Falcom: press "Remove" here first.
 
 WITHOUT A WINDOW (for scripts)
