@@ -63,6 +63,37 @@ void check_films() {
     }
 }
 
+// The large copy of a painting is drawn at the points that are its own, of its number in who, and nowhere else.
+void check_art_drawing() {
+    const Config c;
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1920, 1080));
+    const std::vector<uint32_t> frame(640 * 480, 0xFF000000);
+    std::vector<art::Placed> placed(2);
+    for (int n = 0; n < 2; ++n) {
+        auto large = std::make_shared<hd::Sprite>();
+        large->w = large->h = 400;
+        large->bgra.assign(400 * 400, n ? 0xFF00FF00 : 0xFFFF0000);
+        placed[n] = {n, large, 100 + 200 * n, 100, 100, 100};
+    }
+    std::vector<uint8_t> who(640 * 480), out;
+    for (int y = 100; y < 200; ++y) for (int x = 100; x < 200; ++x) who[y * 640 + x] = y < 150, who[y * 640 + x + 200] = 2;
+    p.set_art(placed, who.data());
+    p.submit(frame.data(), 640);
+    int w = 0, h = 0;
+    CHECK(p.capture(out, w, h));
+    const Placement at = p.placement();
+    const auto is = [&](int x, int y, uint32_t bgr) {
+        uint32_t got = 0;
+        std::memcpy(&got, &out[(static_cast<size_t>(at.y + y * at.h / 480) * w + static_cast<size_t>(at.x + x * at.w / 640)) * 4], 4);
+        return (got & 0xFFFFFF) == bgr;
+    };
+    CHECK(is(150, 120, 0xFF0000) && is(350, 120, 0x00FF00) && is(350, 180, 0x00FF00));
+    CHECK(is(150, 180, 0) && is(250, 120, 0) && is(50, 50, 0)); // covered by the game, between the two, outside
+    p.submit(frame.data(), 640);                         // a picture without paintings
+    CHECK(p.capture(out, w, h) && is(150, 120, 0) && is(350, 120, 0));
+}
+
 // A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
 void check_lost_card() {
     const Config c;
@@ -752,16 +783,18 @@ void check_menu_keys() {
     CHECK(m.on_key(VK_RIGHT, false, true) && c.fullscreen);
     m.on_key(VK_ESCAPE, false, true);
     CHECK(m.is_open());
-    m.set_features({.layers = true, .text = true, .smooth = true});
+    m.set_features({.layers = true, .text = true, .smooth = true, .art = true});
     m.on_key(VK_UP, false);                              // the profiles
     c.fastSpeed = 3;
     m.on_key(VK_RIGHT, false);                           // from Maximum, as the game comes. None of them touches the letters
-    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && c.fastSpeed == 3);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.fastSpeed == 3);
     c.hdText = true;
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth);
+    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth && c.art);
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.filter == Filter::Sharp);
+    CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.art && c.filter == Filter::Sharp);
+    m.on_key(VK_UP, false);                              // from the profiles to the last row: the paintings
+    CHECK(m.on_key(VK_RIGHT, false) && !c.art && m.on_key(VK_RIGHT, false) && c.art);
 }
 
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.
@@ -816,7 +849,10 @@ void check_art(const std::wstring& folder) {
     file += body;
     wchar_t exe[MAX_PATH] = {};
     GetModuleFileNameW(nullptr, exe, MAX_PATH);
-    for (const size_t cut : {size_t{0}, size_t{30}, size_t{3000}, file.size() - parts[1].size() - 5}) { // a file cut short
+    std::string other = file;                            // of another version: the menu does not offer it
+    other[12] ^= 4;
+    CHECK(replace_file(path, other.data(), other.size()) && !art::load(path) && replace_file(path, file.data(), 5) && !art::load(path));
+    for (const size_t cut : {size_t{30}, size_t{3000}, file.size() - parts[1].size() - 5}) { // a file cut short
         CHECK(replace_file(path, file.data(), cut));
         CHECK(_wspawnl(_P_WAIT, exe, L"self_test", L"art", (L"\"" + path + L"\"").c_str(), nullptr) == 0);
     }
@@ -1003,6 +1039,7 @@ int main(int argc, char** argv) {
 #if __has_include("movie_words.h")
     check_movie_words();
 #endif
+    check_art_drawing();
     check_lost_card();
     check_same_window();
     check_hdr();

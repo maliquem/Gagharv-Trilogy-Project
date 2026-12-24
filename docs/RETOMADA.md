@@ -15,7 +15,7 @@
 | DLL do mod | `runtime/common` (comum) e `runtime/<jogo>` |
 | Jogo original | `Jogos/`: só leitura, nunca apagar |
 
-## 2. Pinturas do Gemini (faltam 36 do III e 34 do V)
+## 2. Pinturas do Gemini (faltam 36 do III e 34 do V, das quais 4 não entram: `docs/arte_ampliada.md`, seção 4)
 1. Conferir se os PNG estão em `C:/src/Arte 2D para upscale/Legend of Heroes <III ou V>/ampliadas/`, com o caminho e o nome que têm em `ampliadas_janai/`.
 2. Se `work/teste/<jogo>` não existir: `python -X utf8 tools/junta.py <jogo>`.
 3. `python -X utf8 tools/arte.py ed3 ed5`. Tem de terminar sem avisos.

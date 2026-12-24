@@ -8,6 +8,7 @@ No fim, confere cada arte: reduzida ao tamanho do jogo, tem de ser a imagem que 
 """
 import csv
 import io
+import json
 import re
 import shutil
 import struct
@@ -233,20 +234,8 @@ def com_letras(jogo, nome, im, velho, novo, cor, linhas, prontas):
     elif longo in [x[0] for x in desenha_logo.JOGOS[jogo][1]]:
         logotipo(jogo, longo, g, K, prontas)
         if longo == "DT13_0641":
-            x0, y0, x1, y1 = 120, 224, 520, 238          # desenha_logo.credito, com a mesma letra
-            f = ImageFont.truetype(desenha_logo.FONTES + "times.ttf", (y1 - y0) * K * 2)
-            l, t, r, b = f.getbbox(desenha_logo.CREDITO)
-            a = cor(velho)[y0:y1, x0:x1].astype(np.float32)
-            chao = np.median(a.reshape(-1, 3), 0)
-            longe = np.abs(a - chao).sum(-1)
-            tinta = a[longe > longe.max() * .8].mean(0)
-            cov = Image.new("L", (r - l, (y1 - y0) * K * 2))
-            ImageDraw.Draw(cov).text((-l, ((y1 - y0) * K * 2 - (b - t)) / 2 - t), desenha_logo.CREDITO, 255, f)
-            largo = min(round(cov.width / 2 * 1), (x1 - x0) * K)
-            cov = np.asarray(cov.resize((largo, (y1 - y0) * K), Image.LANCZOS), np.float32)[..., None] / 255
-            g[y0 * K:y1 * K, x0 * K:x1 * K] = chao
-            e = x0 * K + ((x1 - x0) * K - largo) // 2
-            g[y0 * K:y1 * K, e:e + largo] = chao + (tinta - chao) * cov
+            x0, y0, x1, y1 = caixa = 120, 224, 520, 238
+            g[y0 * K:y1 * K, x0 * K:x1 * K] = desenha_logo.credito(cor(velho), caixa, desenha_logo.CREDITO, K)
     elif nome.endswith("_mapa"):
         nomes_do_capitulo(nome, g, K, velho, novo, cor(np.arange(256)))
     else:
@@ -278,6 +267,18 @@ def arquivo(im, **como):
     b = io.BytesIO()
     im.save(b, **como)
     return b.getvalue()
+
+
+def centro(jogo, rel, im, tam):
+    """Arte do Gemini com laterais novas: a tela é 16:9 e o original fica no meio (_gemini/fila.json). O jogo só mostra o meio."""
+    if abs(im.width / im.height * tam[1] / tam[0] - 1) < .02:
+        return im
+    fila = json.loads((ARTE / "_gemini/fila.json").read_text("utf-8"))["saidas"]
+    onde = next((s["onde"] for s in fila if (s["jogo"], s["arquivo"]) == (JOGOS[jogo], rel) and "onde" in s), None)
+    if not onde:
+        sys.exit(f"{jogo} {rel}: {im.size} não tem a proporção do original {tam}. Tirar de ampliadas/ (vale a do JaNai) ou gerar de novo")
+    x, y, w, h = (v * im.width / 1344 for v in onde)     # a fila mede numa tela de 1344x756
+    return im.crop((round(x), round(y), round(x + w), round(y + h)))
 
 
 def monta(jogo, folhas):
@@ -320,7 +321,7 @@ def monta(jogo, folhas):
                 furo = int(np.bincount(velho[alfa == 0]).argmax())
                 assert (velho[alfa == 0] == furo).all(), rel
             cor = lambda v, c=cores: c[v]
-        im = Image.open(achadas[rel])
+        im = centro(jogo, rel, Image.open(achadas[rel]), orig.size)
         im = macia(im) if furo >= 0 and im.mode == "RGBA" else im.convert("RGB")
         if trocado:
             im = Image.fromarray(np.asarray(im)[..., ::-1])
@@ -350,6 +351,8 @@ def monta(jogo, folhas):
         pal[:] = 0xFF000000 | cores[:, 0].astype(np.uint32) << 16 | cores[:, 1].astype(np.uint32) << 8 | cores[:, 2]
         itens.append((nome, novo, furo, pal.tobytes(), arquivo(Image.fromarray(novo), format="PNG", optimize=True),
                       arquivo(im, format="JPEG", quality=95, subsampling=0, optimize=True)))
+    if ruins:                                            # o arquivo de antes fica: nada torto chega ao jogo nem ao instalador
+        return [f"{jogo} {r}" for r in ruins]
     at, tabela, corpo = 16 + len(itens) * (ENTRADA.size + 1024), b"", b""
     for nome, novo, furo, pal, a, b in itens:
         tabela += ENTRADA.pack(novo.shape[1], novo.shape[0], novo.dtype.itemsize, furo, MINIMO.get(nome, 2500), at + len(corpo), len(a), at + len(corpo) + len(a), len(b)) + pal
@@ -358,11 +361,11 @@ def monta(jogo, folhas):
     (sai / "lista.txt").write_text("\n".join(f"{i}\t{x[0]}" for i, x in enumerate(itens)), "utf-8")
     shutil.copyfile(sai / "GAGART.DAT", teste / "GAGART.DAT")
     print(f"{jogo}: {len(itens)} artes, {gemini} do Gemini, {(sai / 'GAGART.DAT').stat().st_size / 1e6:.1f} MB")
-    return [f"{jogo} {r}" for r in ruins]
+    return []
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     ruins = [r for j in [a for a in sys.argv[1:] if a in JOGOS] or JOGOS for r in monta(j, "--folhas" in sys.argv)]
     if ruins:
-        sys.exit("\n".join([f"{len(ruins)} avisos:", *ruins]))
+        sys.exit("\n".join([f"{len(ruins)} avisos, e o arquivo desses jogos não mudou:", *ruins]))

@@ -20,7 +20,7 @@ struct Placed {
     float alpha = 1;                             // it comes in little by little
 };
 
-bool load(const std::wstring& path);             // begins to read it, in another thread. False: there is no such file
+bool load(const std::wstring& path);             // begins to read it, in another thread. False: there is no such file, or it is not one of this version
 void wait_for_tests();                           // until the last thing asked for has been read
 // points: 640x480, of 1 or 2 bytes, as the game made them; colors: of the points of 1 byte. who: for each point 0, or 1 + the place in the list of
 // the painting it belongs to. Only for the thread that shows the picture. now: milliseconds.

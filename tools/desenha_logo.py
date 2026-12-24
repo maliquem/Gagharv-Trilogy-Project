@@ -220,23 +220,23 @@ def aplica(jogo, k, versao, pecas=None):
     return r.astype(np.uint8)
 
 
-def credito(img, caixa, texto):
-    """Linha de copyright: serifa como a original, na cor dela, espremida só na largura se precisar."""
+def credito(img, caixa, texto, vezes=1):
+    """O pedaço da caixa com a linha de copyright: serifa como a original, na cor dela, espremida só na largura se precisar. vezes: maior (tools/arte.py)."""
     x0, y0, x1, y1 = caixa
     a = img[y0:y1, x0:x1].astype(np.float32)
     fundo = np.median(a.reshape(-1, 3), 0)
     longe = np.abs(a - fundo).sum(-1)
     cor = a[longe > longe.max() * .8].mean(0)
-    f = ImageFont.truetype(FONTES + "times.ttf", (y1 - y0) * 4)
+    f = ImageFont.truetype(FONTES + "times.ttf", (y1 - y0) * vezes * 4)
     l, t, r, b = f.getbbox(texto)
-    cov = Image.new("L", (r - l, (y1 - y0) * 4))
-    ImageDraw.Draw(cov).text((-l, ((y1 - y0) * 4 - (b - t)) / 2 - t), texto, 255, f)
-    largo = min(cov.width // 4, x1 - x0)
-    cov = np.asarray(cov.resize((largo, y1 - y0), Image.LANCZOS), np.float32)[..., None] / 255
-    out = img.copy()
-    out[y0:y1, x0:x1] = fundo.astype(np.uint8)
-    e = x0 + (x1 - x0 - largo) // 2
-    out[y0:y1, e:e + largo] = np.uint8(fundo + (cor - fundo) * cov + .5)
+    cov = Image.new("L", (r - l, (y1 - y0) * vezes * 4))
+    ImageDraw.Draw(cov).text((-l, ((y1 - y0) * vezes * 4 - (b - t)) / 2 - t), texto, 255, f)
+    largo = min(cov.width // 4, (x1 - x0) * vezes)
+    cov = np.asarray(cov.resize((largo, (y1 - y0) * vezes), Image.LANCZOS), np.float32)[..., None] / 255
+    out = np.empty(((y1 - y0) * vezes, (x1 - x0) * vezes, 3), np.uint8)
+    out[:] = fundo.astype(np.uint8)
+    e = ((x1 - x0) * vezes - largo) // 2
+    out[:, e:e + largo] = np.uint8(fundo + (cor - fundo) * cov + .5)
     return out
 
 
@@ -288,8 +288,10 @@ def grava(versao, destino=lambda jogo: ROOT / "work" / "tmp" / "desenha" / jogo)
         pasta.mkdir(parents=True, exist_ok=True)
         saidas = {item[0]: aplica(jogo, k, v) for k, item in enumerate(itens)}
         if jogo == "ed3":
-            saidas["DT13_0641"] = credito(saidas["DT13_0641"], (120, 224, 520, 238), CREDITO)
-            saidas["DT13_1094"] = credito(quadro(jogo, "DT13_1094"), (0, 1, 304, 15), CREDITO)
+            for n, img, caixa in (("DT13_0641", saidas["DT13_0641"], (120, 224, 520, 238)), ("DT13_1094", quadro(jogo, "DT13_1094"), (0, 1, 304, 15))):
+                x0, y0, x1, y1 = caixa
+                saidas[n] = img.copy()
+                saidas[n][y0:y1, x0:x1] = credito(img, caixa, CREDITO)
             saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(325, 355)], 1, v)
             saidas |= anima(jogo, [f"DT13_{i:04}" for i in range(1057, 1093)], 2, v)
             # "英雄伝説Ⅲ" (0296-0324): fica o título em latim que a animação já mostra e ele sai pela entrada ao contrário

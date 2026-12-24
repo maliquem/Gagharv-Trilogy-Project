@@ -64,6 +64,15 @@ bool read_part(HANDLE f, uint32_t at, void* to, uint32_t size) {
     return SetFilePointerEx(f, where, nullptr, FILE_BEGIN) && ReadFile(f, to, size, &done, nullptr) && done == size;
 }
 
+struct Head { char magic[8]; uint32_t count, size; };
+HANDLE open_art(const std::wstring& path, Head& head) { // null: not a file of tools/arte.py, or one of another version
+    const HANDLE f = CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_DELETE, nullptr, OPEN_EXISTING, FILE_FLAG_RANDOM_ACCESS, nullptr);
+    if (f == INVALID_HANDLE_VALUE) return nullptr;
+    if (read_part(f, 0, &head, sizeof(head)) && !std::memcmp(head.magic, "GAGART1", 8) && head.size == sizeof(Entry) && head.count < 1000) return f;
+    CloseHandle(f);
+    return nullptr;
+}
+
 bool decode(IWICImagingFactory* wic, std::vector<uint8_t>& file, const GUID& format, UINT bytes, UINT& w, UINT& h, void* (*room)(void*, size_t), void* to) {
     ComPtr<IWICStream> stream;
     ComPtr<IWICBitmapDecoder> decoder;
@@ -125,10 +134,9 @@ void work() {
     const HRESULT com = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
     {
         ComPtr<IWICImagingFactory> wic;
-        const HANDLE f = CreateFileW(g_path.c_str(), GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_DELETE, nullptr, OPEN_EXISTING, FILE_FLAG_RANDOM_ACCESS, nullptr);
-        struct { char magic[8]; uint32_t count, size; } head{};
-        bool good = f != INVALID_HANDLE_VALUE && read_part(f, 0, &head, sizeof(head)) && !std::memcmp(head.magic, "GAGART1", 8) && head.size == sizeof(Entry) && head.count < 1000 &&
-                    SUCCEEDED(CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&wic)));
+        Head head{};
+        const HANDLE f = open_art(g_path, head);
+        bool good = f && SUCCEEDED(CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&wic)));
         const auto open = [&](uint32_t at, uint32_t size, std::vector<uint8_t>& file) {
             if (size > 64u << 20) return false;
             file.resize(size);
@@ -166,7 +174,7 @@ void work() {
         g_busy = false;
         g_done.notify_all();
         lock.unlock();
-        if (f != INVALID_HANDLE_VALUE) CloseHandle(f);
+        if (f) CloseHandle(f);
     }
     if (SUCCEEDED(com)) CoUninitialize();
 }
@@ -259,11 +267,13 @@ bool colors_of(const Place& p, const std::vector<uint8_t>& now, const uint8_t* w
     return wrong / all < 10 * 10;
 }
 
-template <class T> void search(const uint8_t* points, int pitch, bool again, const uint32_t* colors, std::vector<uint8_t>& who, uint64_t now, std::vector<Placed>& out) {
+template <class T> void search(const uint8_t* points, int pitch, const uint32_t* colors, std::vector<uint8_t>& who, uint64_t now, std::vector<Placed>& out) {
     static std::vector<T> picture;
     static std::vector<Place> places;                   // of the last picture
     static int row = 0;
-    if (!again || picture.empty()) {
+    bool again = !picture.empty() && who.size() == picture.size();
+    for (int y = 0; again && y < kH; ++y) again = !std::memcmp(&picture[static_cast<size_t>(y) * kW], points + y * pitch, kW * sizeof(T));
+    if (!again) {
         picture.resize(static_cast<size_t>(kW) * kH);
         for (int y = 0; y < kH; ++y) std::memcpy(&picture[static_cast<size_t>(y) * kW], points + y * pitch, kW * sizeof(T));
         std::vector<Place> tries;
@@ -334,7 +344,10 @@ template <class T> void search(const uint8_t* points, int pitch, bool again, con
 } // namespace
 
 bool load(const std::wstring& path) {
-    if (!g_path.empty() || GetFileAttributesW(path.c_str()) == INVALID_FILE_ATTRIBUTES) return false;
+    Head head{};
+    const HANDLE f = g_path.empty() ? open_art(path, head) : nullptr;
+    if (!f) return false;
+    CloseHandle(f);
     g_path = path;
     std::thread(work).detach();
     return true;
@@ -347,18 +360,10 @@ void wait_for_tests() {
 
 const std::vector<Placed>& find(const uint8_t* points, int pitch, int bytes, const uint32_t* colors, std::vector<uint8_t>& who, uint64_t now) {
     static std::vector<Placed> out;
-    static std::vector<uint8_t> last;
     out.clear();
     if (!g_ready || !points) return out;
-    const size_t line = static_cast<size_t>(kW) * bytes;
-    bool again = last.size() == line * kH && who.size() == static_cast<size_t>(kW) * kH;
-    for (int y = 0; again && y < kH; ++y) again = !std::memcmp(&last[line * y], points + y * pitch, line);
-    if (!again) {
-        last.resize(line * kH);
-        for (int y = 0; y < kH; ++y) std::memcpy(&last[line * y], points + y * pitch, line);
-    }
-    if (bytes == 1) search<uint8_t>(points, pitch, again, colors, who, now, out);
-    else search<uint16_t>(points, pitch, again, colors, who, now, out);
+    if (bytes == 1) search<uint8_t>(points, pitch, colors, who, now, out);
+    else search<uint16_t>(points, pitch, colors, who, now, out);
     return out;
 }
 

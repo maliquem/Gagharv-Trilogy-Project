@@ -1,20 +1,21 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
 - Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
-- Próximo passo: quando chegarem as do Gemini (36 do III e 34 do V), seguir a seção 1.
+- Próximo passo: quando chegarem as do Gemini, seguir a seção 1. Ele deve 36 do III e 34 do V; das do V entram 30, porque 4 são cenas em movimento (seção 4).
 
 ## 1. Acrescentar ou trocar arte
 - Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
 - `python -X utf8 tools/arte.py ed3` (ou `ed4`, `ed5`; sem nome, os três). Precisa de `work/teste/<jogo>` montado por `tools/junta.py`: a comparação é com a arte já em inglês. Leva até 1 min por jogo.
 - O programa grava `work/arte/<jogo>/GAGART.DAT` (fora do git) e copia para `work/teste/<jogo>`. `--folhas` grava também o PNG de cada arte com letra, para olhar.
-- Ele avisa e sai com erro se uma arte ficar longe da imagem do jogo (arte trocada, torta ou de outro tamanho). Olhar a arte antes de afrouxar o limite.
+- Arte longe da imagem do jogo (trocada, torta ou de outra proporção): ele diz qual, sai com erro e o `GAGART.DAT` de antes fica. Olhar a arte antes de afrouxar o limite.
+- Arte com laterais novas (V `DT07_sc00_ggv` e `DT07_sc03_03`): vem em 16:9 com o original no meio. O programa recorta o meio pelo `onde` de `_gemini/fila.json` (`tools/arte.py::centro`). As laterais do jogo continuam pretas, decisão dela.
 - Para o jogo de quem já instalou: copiar o `GAGART.DAT` novo por cima do que está ao lado do programa do jogo. Para o instalador: `python -X utf8 tools/pacote.py`.
 
 ## 2. Como funciona
 - Nada muda no jogo nem nos dados dele. A DLL procura as pinturas em cada quadro de 640x480 e desenha a cópia grande só nos pontos que ainda são os da pintura (`runtime/common/art.cpp`, `presenter.cpp::PSArt`).
 - Letra, janela, ponteiro e personagem por cima ficam como o jogo desenhou.
 - Escurecer e clarear: a cópia acompanha a paleta do momento (III e V). No IV não há paleta: durante o clarear aparece a original, e a grande entra quando o brilho está cheio.
-- Sem `GAGART.DAT`, ou com ele estragado, o jogo roda como antes e a linha do menu some.
+- Sem `GAGART.DAT`, ou com um de outra versão, o jogo roda como antes e a linha do menu some. Com ele cortado no meio, a linha fica, as pinturas são as originais e `gagharv_runtime.log` diz "the file is not good".
 - Opção: `large_art` em `[screen]` do `gagharv_runtime.ini`. Perfil Original desliga; Recommended e Maximum ligam.
 
 ## 3. A letra em inglês
