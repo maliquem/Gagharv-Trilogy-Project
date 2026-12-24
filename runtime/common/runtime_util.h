@@ -193,14 +193,19 @@ public:
         }
     }
 
-    // Call it for every picture of the game, in the game's thread: ten seconds without one leaves a record of where it is.
+    // Call it for every picture of the game, in the thread that shows it: ten seconds without one leaves a record of where that one is.
     void alive() {
         static std::atomic<ULONGLONG> last{0};
-        static HANDLE thread = nullptr;
-        static const uint32_t* top = nullptr;
+        static std::atomic<HANDLE> thread{nullptr};
+        static std::atomic<const uint32_t*> top{nullptr};
+        static std::atomic<DWORD> id{0};     // the fourth game shows its first picture in the thread of the window, and the others in its own
         last = GetTickCount64();
-        if (thread || !DuplicateHandle(GetCurrentProcess(), GetCurrentThread(), GetCurrentProcess(), &thread, 0, FALSE, DUPLICATE_SAME_ACCESS)) return;
+        if (id == GetCurrentThreadId()) return;
+        HANDLE now = nullptr;
+        if (!DuplicateHandle(GetCurrentProcess(), GetCurrentThread(), GetCurrentProcess(), &now, 0, FALSE, DUPLICATE_SAME_ACCESS)) return;
+        id = GetCurrentThreadId();
         top = reinterpret_cast<const uint32_t*>(reinterpret_cast<const NT_TIB*>(NtCurrentTeb())->StackBase);
+        if (thread.exchange(now)) return;    // the watcher is there; the old handle stays open, it may be looking at it
         struct Watcher { static DWORD WINAPI run(void*) {
             for (ULONGLONG told = 0;; Sleep(1000)) {
                 const ULONGLONG at = last;
@@ -209,16 +214,18 @@ public:
                 const HANDLE h = CreateFileW(s_crashLogPath, FILE_APPEND_DATA, FILE_SHARE_READ | FILE_SHARE_WRITE, nullptr, OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
                 CONTEXT c{};
                 c.ContextFlags = CONTEXT_CONTROL;
-                if (h == INVALID_HANDLE_VALUE || SuspendThread(thread) == static_cast<DWORD>(-1)) continue;
+                if (h == INVALID_HANDLE_VALUE) continue;
+                const HANDLE stopped = thread;
+                if (SuspendThread(stopped) == static_cast<DWORD>(-1)) { CloseHandle(h); continue; }
                 // nothing here may ask for memory: the thread that stopped can be holding the heap
-                if (GetThreadContext(thread, &c)) {
+                if (GetThreadContext(stopped, &c)) {
                     char line[80];
                     DWORD written = 0;
                     const int len = std::snprintf(line, sizeof(line), "[gag] No picture for 10 s. EIP=%08lX\r\n", static_cast<unsigned long>(c.Eip));
                     WriteFile(h, line, static_cast<DWORD>(len), &written, nullptr);
                     write_stack(h, reinterpret_cast<const uint32_t*>(c.Esp), top);
                 }
-                ResumeThread(thread);
+                ResumeThread(stopped);
                 CloseHandle(h);
             }
         } };
