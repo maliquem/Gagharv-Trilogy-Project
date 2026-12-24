@@ -24,7 +24,7 @@ using Microsoft::WRL::ComPtr;
 constexpr int kW = 640, kH = 480, kRun = 8;     // points in a row that make a key
 constexpr int kRows = 4;                        // one row of the picture in each so many is searched for keys
 constexpr size_t kMost = 8, kTries = 16;        // paintings at once; places tried
-constexpr int kVotes = 5, kLeast = 2500;        // keys that agree; points of the painting that must be seen
+constexpr int kVotes = 5;                       // keys that agree
 constexpr double kTogether = 0.9;               // see together(). Measured in the opening of V: the paintings 0.94 and more, the scenes that wave 0.7 and less
 constexpr uint64_t kForget = 4000, kComing = 120; // milliseconds: the large copy nobody sees leaves the memory; how long one takes to appear
 
@@ -32,6 +32,7 @@ constexpr uint64_t kForget = 4000, kComing = 120; // milliseconds: the large cop
 struct Entry {
     uint32_t w, h, bytes;
     int32_t hole;                               // the point that is not part of the painting; -1: none
+    int32_t least;                              // points of the painting that must be seen
     uint32_t pointsAt, pointsSize, largeAt, largeSize;
     uint32_t colors[256];                       // the ones the large copy was made with
 };
@@ -302,13 +303,14 @@ template <class T> void search(const uint8_t* points, int pitch, bool again, con
             for (size_t i = 0; i < tries.size(); ++i) {
                 int missing = 0;
                 const int n = count(tries[i], picture, who.data(), kRows, 0, &missing);
-                const bool all = n * kRows >= kLeast && missing * 50 < n;
+                if (n * kRows < g_all[tries[i].which].e.least) continue;
+                const bool all = missing * 50 < n;
                 if (all > whole || (all == whole && n > most)) most = n, best = i, whole = all;
             }
+            if (!most) break;
             const Place p = tries[best];
             tries.erase(tries.begin() + static_cast<ptrdiff_t>(best));
-            if (most * kRows < kLeast) break;
-            if (count(p, picture, who.data(), 1, 0) < kLeast || together(p, picture, who.data()) < kTogether) continue;
+            if (count(p, picture, who.data(), 1, 0) < g_all[p.which].e.least || together(p, picture, who.data()) < kTogether) continue;
             places.push_back(p);
             count(p, picture, who.data(), 1, static_cast<uint8_t>(places.size()));
             drop_specks(p, who, static_cast<uint8_t>(places.size()));

@@ -1,6 +1,6 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-24): 112 pinturas nos jogos (III 60, IV 4, V 48), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
+- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
 - Próximo passo: quando chegarem as do Gemini (36 do III e 34 do V), seguir a seção 1.
 
 ## 1. Acrescentar ou trocar arte
@@ -23,10 +23,20 @@
 
 ## 4. Fora, com o motivo
 - V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
+- V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
+- V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
 - Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
+
+## 4.1 Particularidades do V (`tools/arte.py`)
+- DT09: a arte foi exportada com vermelho e azul trocados. A montagem destroca (`trocado`); vale também para as que vierem do Gemini.
+- `IRMA`: o título mostra a DT09/16, sem o logotipo. A DT09/41 ampliada entra no lugar, com o logotipo apagado.
+- `SOMA`: o jogo soma 192 a cada ponto do título e do mapa de fundo dos fins de capítulo.
+- `MINIMO`: o título só entra com 60% à vista, porque pedaços dele estão na moldura do jogo.
 
 ## 5. Medido (2026-12-24)
 - Pontos iguais em bloco (`art.cpp::together`): pintura parada 0,94 ou mais; cena que ondula 0,7 ou menos; limite 0,9.
+- Visto na tela em 1920x1080: abertura e fim dos três, mapas-múndi do III e do IV, mapas de fim de capítulo do III, fins de capítulo e título do V.
+- Não visto na tela (o atalho de teste não chega lá): III `DT14_0444` e `DT14_0556`; IV `SYSTEM_0041` e `EFFECT_0048`; V `DT09_0010`. Se uma não casar, aparece a original.
 - Desempenho: não medido.
 
 ## 6. Descartado

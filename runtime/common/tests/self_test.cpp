@@ -803,11 +803,11 @@ void check_art(const std::wstring& folder) {
     for (uint32_t i = 0; i < 256; ++i) colors[i] = i << 16 | (255 - i) << 8 | i / 2, dark[i] = i / 2 << 16 | (255 - i) / 2 << 8 | i / 4;
     std::string file("GAGART1\0", 8), body;
     const auto number = [&](uint32_t v) { file.append(reinterpret_cast<const char*>(&v), 4); };
-    const uint32_t begin = 16 + 2 * (8 * 4 + 1024);
-    number(2), number(8 * 4 + 1024);
+    const uint32_t begin = 16 + 2 * (9 * 4 + 1024);
+    number(2), number(9 * 4 + 1024);
     for (const int bytes : {1, 2}) {
         const std::string& a = parts[bytes == 1 ? 0 : 2];
-        number(w), number(h), number(bytes), number(bytes == 1 ? kHole : ~0u);
+        number(w), number(h), number(bytes), number(bytes == 1 ? kHole : ~0u), number(bytes == 1 ? 2500 : 20000);
         number(begin + static_cast<uint32_t>(body.size())), number(static_cast<uint32_t>(a.size()));
         number(begin + static_cast<uint32_t>(body.size() + a.size())), number(static_cast<uint32_t>(parts[1].size()));
         file.append(reinterpret_cast<const char*>(colors), sizeof(colors));
@@ -853,6 +853,12 @@ void check_art(const std::wstring& folder) {
     art::wait_for_tests();
     all = find2();
     CHECK(all.size() == 1 && all[0].which == 1 && all[0].x == 100 && all[0].y == 200 && all[0].sprite && all[0].gain[0] == 1);
+    auto covered = screen;
+    for (int y = 200; y < 260; ++y) for (int x = 100; x < 300; ++x) covered[y * kW + x] = 7;
+    screen.swap(covered);
+    CHECK(find2().empty());                              // less of it than its own least
+    screen.swap(covered);
+    CHECK(find2().size() == 1);
     for (int y = 200; y < 350; ++y) for (int x = 100; x < 300; ++x) if ((x * 7 + y * 13) % 40 < 10) screen[y * kW + x] = 7;
     CHECK(find2().empty());                              // a moving scene that is no longer the one of the copy
     DeleteFileW(path.c_str());

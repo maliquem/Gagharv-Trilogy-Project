@@ -29,9 +29,14 @@ JOGOS = {"ed3": "Legend of Heroes III", "ed4": "Legend of Heroes IV", "ed5": "Le
 _FILME = "cena em movimento, e só um dos quadros foi ampliado: em alta piscaria"
 # arte que não serve, e o motivo. Contado em todos os quadros de cada animação, 2026-12-24
 FORA = dict.fromkeys(("DT07_s2c00000", "DT07_sc01a", "DT07_sc01_ttl_a", "DT07_sc01_ttl_b", "DT07_sc03_04_a", "DT07_sc03_04_b"), _FILME)
+FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel"
+FORA["DT09_0031"] = "chefe da última batalha: boneco em pixel, com partes que o jogo desenha por cima; ficava um remendo de dois estilos"
+IRMA = {"DT09_0041": "DT09_0016"}                        # o jogo mostra a mesma pintura, sem o logotipo
+SOMA = {"DT09_0018": 192, "DT09_0041": 192}              # o que o jogo soma a cada ponto ao desenhar
+MINIMO = {"DT09_0041": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do jogo, que fica em pixel
 VERSAO = desenha_logo.VERSOES[0]                         # logotipo A, decisão dela, 2026-12-23
 PAINEL = "C:/Windows/Fonts/pala.ttf"                     # traducao/escolha.json
-ENTRADA = struct.Struct("<3Ii4I")
+ENTRADA = struct.Struct("<3I2i4I")
 
 
 def rgb555(v):
@@ -189,9 +194,10 @@ def nomes_latinos(jogo, linhas, nome, g, K):
     for b in blocos:
         desenha_mapa.troca(a, b, PAINEL)
     for t in desenha_mapa.TRACOS:
-        poe_fundo(g, t["fundo"], t["apaga"], t["canto"], K, jogo == "ed3")
+        ordem = slice(None, None, -1 if jogo == "ed5" else 1)      # os dois mapas do V estão no DT09: ver "trocado", em monta
+        poe_fundo(g, t["fundo"][..., ordem], t["apaga"], t["canto"], K, jogo == "ed3")
         for x, y, texto, size in t["escrito"]:
-            escreve(g, K, t["fonte"], size, x, y, texto, t["tinta"], .8)
+            escreve(g, K, t["fonte"], size, x, y, texto, t["tinta"][ordem], .8)
 
 
 def nomes_do_capitulo(nome, g, K, velho, novo, pal):
@@ -222,15 +228,8 @@ def com_letras(jogo, nome, im, velho, novo, cor, linhas, prontas):
     K = max(2, round(im.width / W))
     g = np.asarray(im.resize((W * K, H * K), Image.LANCZOS) if im.size != (W * K, H * K) else im, np.float32).copy()
     longo = {"ed4": nome, "ed3": nome}.get(jogo) or "ED5_" + nome + ("_bmp" if nome == "DT07_sc03_bg2" else "_mmv_q000" if nome == "DT07_sc03_07" else "")
-    if longo in ("ED5_DT09_0041", "ED5_DT09_0042"):      # a 0042 é a mesma tela com a moldura do menu
-        logotipo(jogo, "ED5_DT09_0041", g, K, prontas) if longo.endswith("41") else None
-        if longo.endswith("42"):
-            x0, y0, x1, y1 = (v * K for v in desenha_logo.JOGOS["ed5"][1][1][1])
-            g[y0:y1, x0:x1] = np.asarray(Image.fromarray(prontas["DT09_0041"]).resize((W * K, H * K), Image.LANCZOS), np.float32)[y0:y1, x0:x1]
-        y0, y1, x0, _, xa, xc, x1 = desenha_logo.desenha_creditos.RODAPE_TELA      # a linha do rodapé perde o "THE": as letras do jogo, mudadas de lugar
-        muda = np.zeros((H, W), bool)
-        muda[y0:y1, x0:x1] = (velho != novo)[y0:y1, x0:x1]
-        poe_fundo(g, cor(novo), muda, (0, 0), K)
+    if nome in IRMA:
+        poe_fundo(g, cor(novo), velho != novo, (0, 0), K)
     elif longo in [x[0] for x in desenha_logo.JOGOS[jogo][1]]:
         logotipo(jogo, longo, g, K, prontas)
         if longo == "DT13_0641":
@@ -300,11 +299,14 @@ def monta(jogo, folhas):
             print(f"{jogo} {nome}: fora, {FORA[nome]}")
             continue
         velho = pontos(jogo, mod, mod.GAME, nome, onde[rel])
-        novo = pontos(jogo, mod, teste, nome, onde[rel])
+        novo = pontos(jogo, mod, teste, IRMA.get(nome, nome), onde[rel])
         orig = Image.open(base / "originais" / rel)
         assert orig.size == velho.shape[::-1] and velho.shape == novo.shape, rel
         alfa = np.asarray(orig.convert("RGBA"))[..., 3]
         o = np.asarray(orig.convert("RGB"))
+        trocado = nome.startswith("DT09")                # do V: nessas a arte foi exportada com o vermelho no lugar do azul
+        if trocado:
+            o = o[..., ::-1]
         furo, cores = -1, np.zeros((256, 3), np.uint8)
         if jogo == "ed4":
             assert np.abs(rgb555(velho).astype(int) - o).max() <= 1, rel
@@ -320,6 +322,8 @@ def monta(jogo, folhas):
             cor = lambda v, c=cores: c[v]
         im = Image.open(achadas[rel])
         im = macia(im) if furo >= 0 and im.mode == "RGBA" else im.convert("RGB")
+        if trocado:
+            im = Image.fromarray(np.asarray(im)[..., ::-1])
         gemini += "ampliadas_janai" not in achadas[rel].parts
         if (velho != novo).any():
             im = com_letras(jogo, nome, im, velho, novo, cor, linhas, prontas)
@@ -339,13 +343,16 @@ def monta(jogo, folhas):
         print(f"{jogo} {nome}: {im.width / orig.width:.2f}x, diferença {d.mean():.1f}, pior pedaço {blocos.max():.0f}{', com letra' if (velho != novo).any() else ''}", flush=True)
         if jogo == "ed4":                                # o que o jogo põe na tela: 5, 6 e 5 bits
             novo = ((novo & 0x7FE0) << 1 | novo & 31).astype(np.uint16)
+        elif nome in SOMA:
+            assert novo.max() + SOMA[nome] < 256 and furo < 0, nome
+            novo, cores = novo + np.uint8(SOMA[nome]), np.roll(cores, SOMA[nome], 0)
         pal = np.zeros(256, "<u4")
         pal[:] = 0xFF000000 | cores[:, 0].astype(np.uint32) << 16 | cores[:, 1].astype(np.uint32) << 8 | cores[:, 2]
         itens.append((nome, novo, furo, pal.tobytes(), arquivo(Image.fromarray(novo), format="PNG", optimize=True),
                       arquivo(im, format="JPEG", quality=95, subsampling=0, optimize=True)))
     at, tabela, corpo = 16 + len(itens) * (ENTRADA.size + 1024), b"", b""
     for nome, novo, furo, pal, a, b in itens:
-        tabela += ENTRADA.pack(novo.shape[1], novo.shape[0], novo.dtype.itemsize, furo, at + len(corpo), len(a), at + len(corpo) + len(a), len(b)) + pal
+        tabela += ENTRADA.pack(novo.shape[1], novo.shape[0], novo.dtype.itemsize, furo, MINIMO.get(nome, 2500), at + len(corpo), len(a), at + len(corpo) + len(a), len(b)) + pal
         corpo += a + b
     (sai / "GAGART.DAT").write_bytes(struct.pack("<8s2I", b"GAGART1", len(itens), ENTRADA.size + 1024) + tabela + corpo)
     (sai / "lista.txt").write_text("\n".join(f"{i}\t{x[0]}" for i, x in enumerate(itens)), "utf-8")
