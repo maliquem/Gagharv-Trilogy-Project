@@ -28,7 +28,7 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Todas de 2026-12-22.
 - Idioma: só inglês, direto do japonês.
 - Nomes: grafia própria e fiel ao japonês, uma tabela única para a trilogia; forma correta do nome real quando reconhecível. O da Bandai só fica quando já é o certo (Avin, Michel, Thomas, Gagharv).
-- Laterais: preto liso de fábrica; imagem desfocada como opção (A5).
+- Laterais: preto liso de fábrica; imagem desfocada como opção (A5). Pedido mais novo dela, 2026-12-24: moldura com arte do jogo (seção "Moldura nas laterais").
 - Salvamento e carregamento rápidos por botão, mais automático ao trocar de área, em arquivos separados (D3).
 - Acelerar batalhas e falas 2x ou 3x segurando um botão, sem mexer em história, vídeo e música (D4).
 - Jogar sem o DVD: os dados do disco são lidos de uma pasta no HD, tirada do ISO dela. O patch não leva dados do jogo.
@@ -75,3 +75,22 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Decisão dela, repassada (2026-12-22), "Mandar pro Gemini": pinturas da abertura e do final do ed3 e do ed5 vão no Gemini. A coordenadora gera, ela aprova o antes e depois, e só então recolocamos no jogo.
 - Cenário, sprites e ícones dos três ficam em pixel, sem 2x. A coordenadora disse isso a ela na mesma pergunta, e ela não pediu mudança.
 - Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
+
+## Moldura nas laterais (A19): para o Antigravity, não começada
+- Pedido dela, 2026-12-24, repassado pela coordenadora: "fez uma moldura para telas em 4x3 em monitores 16x9 ou maior [...] e para os outros jogos anotarem pro Antigravity fazer o mesmo".
+- Pedido completo, modelo (Seventh Seal) e passos: `C:\src\PARIDADE_DOS_JOGOS.md`, seção 7. Ela escolhe a amostra, e se vem ligada de fábrica, antes de aplicar.
+- Particularidade: aqui a tela é 4:3 o jogo inteiro (A4 não feito), então a moldura fica à vista também no mapa, encostada na moldura pintada do jogo. As amostras têm de incluir o mapa, não só título e menu.
+- Largura de cada lado, em pontos de uma tela de 480 de altura: 107 (16:9), cerca de 240 (21:9), 533 (32:9).
+
+Arte que serviria (vista em 2026-12-24, sem amostra montada; originais em `C:\src\Arte 2D para upscale\Legend of Heroes <III|IV|V>\originais\`):
+| Jogo | Primeira ideia | Outras | Evitar |
+|---|---|---|---|
+| III | `interface/DT15_0000`: ramos e pedra esculpida da moldura do jogo | `fundos/DT13_0563` (pedra escura da abertura); `fundos/DT15_0009` (mapa-múndi, escurecido) | repetir a estátua da mulher, que já está à direita no mapa |
+| IV | `interface/SYSTEM_0001`: faixa marrom dos painéis, arcos e folhas | `interface/SYSTEM_0011` (brasão vermelho); `fundos/SYSTEM_0041` (céu estrelado) | repetir a figura alada e o medalhão de `SYSTEM_0000`, que já estão à direita no mapa |
+| V | `interface/DT09_0016`: roda de pedra escura com hera, a mais parecida com a roda do Seventh Seal | `interface/DT07_s1_frm_m` (cortina e violino); `fundos/DT09_0018` (mapa em sépia) | a faixa de baixo de `DT09_0016`, com o logotipo |
+
+Onde mexer:
+- Desenho: `runtime/common/presenter.cpp`, trecho `if (m_cfg.blurSides && ...)` (pinta a janela inteira antes da imagem 4:3) e a passada de cor `if (m_cfg.blurSides) pass(g.color...)`, que com moldura também tem de cobrir a janela inteira.
+- Opção: hoje é sim ou não, `blurSides` em `runtime/common/config.h`; vira três valores. Mudar junto `config.cpp` (`kSides`, `screen_sides`) e `menu.cpp` (4 lugares com `blurSides`). Modelo: `Sides` e `set_side` do Seventh Seal.
+- Leitura da arte: a DLL não abre os pacotes `LB DAT`; só `tools/lbdat.py` abre. Escolher entre ler da memória do jogo e gravar no `GAGART.DAT` pelo `tools/arte.py`, como as pinturas.
+- Na memória hoje: III, a moldura em [0x4B20C8] (640x480, com paleta); IV, `g_frame` em `runtime/ed4/src/layers.cpp`. As duas só existem depois que o jogo as lê do disco: antes disso (título, abertura) não servem. V: só a borda do mapa é guardada.

@@ -1,7 +1,7 @@
 # Retomada (para o Antigravity ou qualquer modelo)
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
-- Próximo passo: acrescentar as pinturas do Gemini quando chegarem (seção 2). Depois, as decisões dela em `docs/PLANO.md`.
+- Próximo passo: acrescentar as pinturas do Gemini quando chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |
