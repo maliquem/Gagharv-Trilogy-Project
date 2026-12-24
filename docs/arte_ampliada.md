@@ -15,6 +15,7 @@
 - Nada muda no jogo nem nos dados dele. A DLL procura as pinturas em cada quadro de 640x480 e desenha a cópia grande só nos pontos que ainda são os da pintura (`runtime/common/art.cpp`, `presenter.cpp::PSArt`).
 - Letra, janela, ponteiro e personagem por cima ficam como o jogo desenhou.
 - Escurecer e clarear: a cópia acompanha a paleta do momento (III e V). No IV não há paleta: durante o clarear aparece a original, e a grande entra quando o brilho está cheio.
+- Cor que o jogo muda sozinha, em poucos pontos (estrelas que piscam na abertura do III): esses pontos ficam os do jogo (`art.cpp::colors_of`, `alone`). Se forem mais de 1% da pintura, é a tela inteira clareando, e vale a conta do conjunto.
 - Sem `GAGART.DAT`, ou com um de outra versão, o jogo roda como antes e a linha do menu some. Com ele cortado no meio, a linha fica, as pinturas são as originais e `gagharv_runtime.log` diz "the file is not good".
 - Opção: `large_art` em `[screen]` do `gagharv_runtime.ini`. Perfil Original desliga; Recommended e Maximum ligam.
 
@@ -36,7 +37,9 @@
 
 ## 5. Medido (2026-12-24)
 - Pontos iguais em bloco (`art.cpp::together`): pintura parada 0,94 ou mais; cena que ondula 0,7 ou menos; limite 0,9.
-- Visto na tela em 1920x1080: abertura e fim dos três, mapas-múndi do III e do IV, mapas de fim de capítulo do III, fins de capítulo e título do V.
+- Visto na tela em 1920x1080: III abertura, fim, mapa-múndi e mapas de fim de capítulo; IV título, mapa-múndi e as cenas do fim (mapas 313 a 326); V título, abertura, fins de capítulo e fim. Em 3840x2160: títulos do IV e do V, parte da abertura do III e do V.
+- Menu do mod com a linha nova: 640x480, 1280x720, 1920x1080 e 3840x2160, nos três, sem corte nem sobreposição.
+- Faixa escura atrás de "The Legend of Heroes III" quando a luz azul passa: é do jogo, igual com a opção desligada.
 - Não visto na tela (o atalho de teste não chega lá): III `DT14_0444` e `DT14_0556`; IV `SYSTEM_0041` e `EFFECT_0048`; V `DT09_0010`. Se uma não casar, aparece a original.
 - Desempenho: não medido.
 
