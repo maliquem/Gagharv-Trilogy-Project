@@ -1,13 +1,11 @@
 # Instalador dos três jogos
 
-## Estado (2026-12-23, branch `instalador`)
-- Pronto e testado nos três jogos com o conteúdo de agora: texto inteiro e imagens de rascunho. O pacote de `dist/` é só teste.
-- Pacote: ed3 4,8 MB, ed4 2,2 MB, ed5 5,1 MB; `LegendOfHeroes-Gagharv-English-Setup.exe` com os três, 12,2 MB.
-- Próximo passo: 1) juntar em `main`; 2) com fonte e imagens finais e os branches `ed4-camadas` e `ed5-camadas` juntados, compilar as DLLs e rodar `tools/pacote.py`; 3) rodar os testes; 4) ela testar uma cópia.
+## Estado (2026-12-24, `main`)
+- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 82,2 MB com os três jogos e as pinturas em alta. No pacote: ed3 37,8 MB, ed4 8,5 MB, ed5 35,9 MB.
+- Próximo passo: arte nova ou texto mudado: `tools/arte.py`, `tools/pacote.py` e os testes de baixo.
 
 ## Pendências de outras áreas
 - Pasta com letras fora da tabela do Windows (medido, Windows em português): nenhum dos três abre com japonês, e o instalador avisa. Com espaço ou acento, os três abrem; o ed4, só com a DLL de 0a6ee2c e 0f1b3a2 em diante. Não foi medido se o jogo sem a DLL também falha.
-- Segundo vídeo do ed4 (logotipo do ED4OP2): entra sozinho no pacote quando ela escolher a versão. Ver "Vídeo do ed4".
 - `tools/junta.py ed5` com 1195 imagens leva 21 min (medido em 2026-12-23): `imagens.grava` refaz o arquivo inteiro a cada imagem. Passa do limite de 10 min da fila.
 - Manual: a lista de jogos de cada recurso (`@quick_save@` e afins em `installer/README.txt`) é lida de `runtime/<jogo>/src` ao empacotar. Recurso que nenhum jogo tem some do manual.
 - Hoje no manual: F5/F9, Text e Dialogue no III e IV; Tab, F12, F8 e Saves só no III. A página Sound do III entra ao juntar com `main` (`71c9ac8`), e o resto do IV e do V entra sozinho quando `ed4-camadas` e `ed5-camadas` forem juntados.
@@ -22,7 +20,7 @@
 - Conteúdo novo não pede mudança de código: o empacotador compara a saída com `work/game/<jogo>`.
 
 ## O que vai no pacote
-- `GAGART.DAT` de cada jogo (33, 5 e 33 MB): as pinturas ampliadas, feitas por `tools/arte.py`. É a única arte do jogo que vai inteira; o resto é só diferença. Por isso o programa passou de 14 para cerca de 85 MB.
+- `GAGART.DAT` de cada jogo (33, 5 e 33 MB): as pinturas ampliadas, feitas por `tools/arte.py`. É a única arte do jogo que vai inteira; o resto é só diferença. Por isso o programa passou de 14 para 82 MB.
 - `files.txt`: G dado do jogo; F arquivo trocado (origem, somas, tamanho, diferença); B arquivo do jogo e onde está no disco, com soma; D o dado que só o disco tem.
 - Diferença: trechos copiados do original da pessoa e bytes novos.
 - Entradas comprimidas de `LB DAT`: o instalador abre a do original, aplica a diferença e comprime de novo (`Lb` em `Setup.cs`, a mesma conta de `tools/lbdat.py`). O resultado é conferido por soma.
