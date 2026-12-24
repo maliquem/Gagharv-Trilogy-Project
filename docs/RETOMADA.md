@@ -21,6 +21,7 @@
 3. `python -X utf8 tools/arte.py ed3 ed5`. Tem de terminar sem avisos.
 4. Jogo já instalado: copiar `work/arte/<jogo>/GAGART.DAT` por cima do que está ao lado do programa do jogo.
 5. Instalador: `python -X utf8 tools/pacote.py` e `python -X utf8 tests/instalador.py <jogo> basico`.
+6. Entrega: copiar o instalador novo de `dist/` por cima do que está em `D:/Jogos Modernizados/<jogo>/Mod/`, abrir e escolher a pasta `Jogo completo`: "Instalar / Atualizar". Os saves ficam.
 
 ## 3. Compilar
 - `sh runtime/build.sh ed3` (ou `ed4`, `ed5`), pela fila da máquina, um por vez. Faz tudo do zero se a pasta `build` não existir.
