@@ -51,6 +51,7 @@ RB or R1              faster, like Tab (@may_hurry@)
 SETTINGS MENU
 Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
 - General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
+  Paintings: the paintings, maps and title screens in high resolution, or as they were. Characters and scenery stay in pixels.
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
 - Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.

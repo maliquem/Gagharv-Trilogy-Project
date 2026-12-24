@@ -1,0 +1,34 @@
+# Pinturas ampliadas (III, IV e V)
+- Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
+- Estado (2026-12-24): 112 pinturas nos jogos (III 60, IV 4, V 48), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
+- Próximo passo: quando chegarem as do Gemini (36 do III e 34 do V), seguir a seção 1.
+
+## 1. Acrescentar ou trocar arte
+- Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
+- `python -X utf8 tools/arte.py ed3` (ou `ed4`, `ed5`; sem nome, os três). Precisa de `work/teste/<jogo>` montado por `tools/junta.py`: a comparação é com a arte já em inglês. Leva até 1 min por jogo.
+- O programa grava `work/arte/<jogo>/GAGART.DAT` (fora do git) e copia para `work/teste/<jogo>`. `--folhas` grava também o PNG de cada arte com letra, para olhar.
+- Ele avisa e sai com erro se uma arte ficar longe da imagem do jogo (arte trocada, torta ou de outro tamanho). Olhar a arte antes de afrouxar o limite.
+- Para o jogo de quem já instalou: copiar o `GAGART.DAT` novo por cima do que está ao lado do programa do jogo. Para o instalador: `python -X utf8 tools/pacote.py`.
+
+## 2. Como funciona
+- Nada muda no jogo nem nos dados dele. A DLL procura as pinturas em cada quadro de 640x480 e desenha a cópia grande só nos pontos que ainda são os da pintura (`runtime/common/art.cpp`, `presenter.cpp::PSArt`).
+- Letra, janela, ponteiro e personagem por cima ficam como o jogo desenhou.
+- Escurecer e clarear: a cópia acompanha a paleta do momento (III e V). No IV não há paleta: durante o clarear aparece a original, e a grande entra quando o brilho está cheio.
+- Sem `GAGART.DAT`, ou com ele estragado, o jogo roda como antes e a linha do menu some.
+- Opção: `large_art` em `[screen]` do `gagharv_runtime.ini`. Perfil Original desliga; Recommended e Maximum ligam.
+
+## 3. A letra em inglês
+- Nunca é ampliada: apaga-se o nome original na cópia grande e o inglês é escrito no tamanho final (`tools/arte.py::com_letras`), com o traço de `tools/desenha_logo.py` e `tools/desenha_mapa.py`.
+- Nomes de mapa que não mudaram são desenho da Falcom e ficam os da pintura ampliada.
+
+## 4. Fora, com o motivo
+- V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
+- Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
+
+## 5. Medido (2026-12-24)
+- Pontos iguais em bloco (`art.cpp::together`): pintura parada 0,94 ou mais; cena que ondula 0,7 ou menos; limite 0,9.
+- Desempenho: não medido.
+
+## 6. Descartado
+- Trocar a arte dentro do jogo: os três desenham em 640x480 com paleta fixa.
+- Reconhecer pelo nome do arquivo: o jogo descomprime e recorta antes de desenhar.

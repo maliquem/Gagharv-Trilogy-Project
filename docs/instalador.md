@@ -22,6 +22,7 @@
 - Conteúdo novo não pede mudança de código: o empacotador compara a saída com `work/game/<jogo>`.
 
 ## O que vai no pacote
+- `GAGART.DAT` de cada jogo (33, 5 e 33 MB): as pinturas ampliadas, feitas por `tools/arte.py`. É a única arte do jogo que vai inteira; o resto é só diferença. Por isso o programa passou de 14 para cerca de 85 MB.
 - `files.txt`: G dado do jogo; F arquivo trocado (origem, somas, tamanho, diferença); B arquivo do jogo e onde está no disco, com soma; D o dado que só o disco tem.
 - Diferença: trechos copiados do original da pessoa e bytes novos.
 - Entradas comprimidas de `LB DAT`: o instalador abre a do original, aplica a diferença e comprime de novo (`Lb` em `Setup.cs`, a mesma conta de `tools/lbdat.py`). O resultado é conferido por soma.

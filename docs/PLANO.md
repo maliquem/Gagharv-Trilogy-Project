@@ -62,7 +62,7 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Cena 16:9 volta com a arte original no centro, na mesma escala.
 - Só ampliar, sem laterais: ed3 `DT13_0876` e `DT13_0275`. Esperando o logo em inglês: ed5 `DT07_sc03_bg2`.
 - Falta decisão dela (a coordenadora pergunta): cena 16:9 no lugar das laterais pretas nessas telas. Até lá valem as laterais pretas.
-- Falta: com o inglês das imagens pronto, exportar a arte sem letras em `originais_sem_texto\<categoria>\` e redesenhar o texto depois do upscale.
+- Feito (2026-12-24): 112 pinturas em alta nos jogos, com o inglês escrito por cima, e opção "Paintings" no menu. Como funciona e como acrescentar as do Gemini: `docs/arte_ampliada.md`.
 - Falta: achar a paleta certa de `DT14_0014_p02` vendo a cena no jogo.
 
 ## Cenário e interface em 2x (Colab)

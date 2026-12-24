@@ -51,6 +51,7 @@ RB ou R1              acelerar, como o Tab (@may_hurry@)
 MENU DE AJUSTES
 Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
 - General: também o perfil de imagem. O jogo vem em Maximum; Original deixa a imagem como era.
+  Paintings: as pinturas, os mapas e as telas de título em alta resolução, ou como eram. Personagens e cenários ficam em pixel.
 - Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
 - Text: letras em alta resolução no lugar das do jogo, e o tamanho delas (@text@). Vêm desligadas.
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
