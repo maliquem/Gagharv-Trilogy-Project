@@ -32,6 +32,11 @@ _FILME = "cena em movimento, e só um dos quadros foi ampliado: em alta piscaria
 FORA = dict.fromkeys(("DT07_s2c00000", "DT07_sc01a", "DT07_sc01_ttl_a", "DT07_sc01_ttl_b", "DT07_sc03_04_a", "DT07_sc03_04_b"), _FILME)
 FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel"
 FORA["DT09_0031"] = "chefe da última batalha: boneco em pixel, com partes que o jogo desenha por cima; ficava um remendo de dois estilos"
+VALE_A_ANTIGA = {                                        # a do Gemini saiu pior que a do JaNai; olhado em 2026-12-24
+    "DT14_0102",                                         # 1,56x, mais borrada que o 3x do JaNai (nitidez 1,95 contra 2,86)
+    "DT07_scrl01",                                       # contorno verde e roxo em volta da árvore e na linha do morro
+}
+BEIRA = {"DT13_1037": (4, 28)}                           # o Gemini pintou por cima da moldura preta: até 4 pontos da beira vale a do JaNai, a partir de 28 a dele
 IRMA = {"DT09_0041": "DT09_0016"}                        # o jogo mostra a mesma pintura, sem o logotipo
 SOMA = {"DT09_0018": 192, "DT09_0041": 192}              # o que o jogo soma a cada ponto ao desenhar
 MINIMO = {"DT09_0041": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do jogo, que fica em pixel
@@ -270,15 +275,30 @@ def arquivo(im, **como):
 
 
 def centro(jogo, rel, im, tam):
-    """Arte do Gemini com laterais novas: a tela é 16:9 e o original fica no meio (_gemini/fila.json). O jogo só mostra o meio."""
+    """Arte do Gemini que não é a imagem inteira (_gemini/fila.json): com laterais novas, só o meio é do jogo; só a parte pintada, o resto fica transparente."""
     if abs(im.width / im.height * tam[1] / tam[0] - 1) < .02:
         return im
     fila = json.loads((ARTE / "_gemini/fila.json").read_text("utf-8"))["saidas"]
-    onde = next((s["onde"] for s in fila if (s["jogo"], s["arquivo"]) == (JOGOS[jogo], rel) and "onde" in s), None)
+    desta = next((s for s in fila if (s["jogo"], s["arquivo"]) == (JOGOS[jogo], rel)), {})
+    onde, (x0, y0, x1, y1) = desta.get("onde"), desta.get("caixa", (0, 0, *tam))
+    if not onde and (x1 - x0, y1 - y0) != tuple(tam) and abs(im.width / im.height * (y1 - y0) / (x1 - x0) - 1) < .02:
+        k = im.width / (x1 - x0)
+        inteira = Image.new("RGBA", (round(tam[0] * k), round(tam[1] * k)))
+        inteira.paste(im.convert("RGB"), (round(x0 * k), round(y0 * k)))
+        return inteira
     if not onde:
         sys.exit(f"{jogo} {rel}: {im.size} não tem a proporção do original {tam}. Tirar de ampliadas/ (vale a do JaNai) ou gerar de novo")
     x, y, w, h = (v * im.width / 1344 for v in onde)     # a fila mede numa tela de 1344x756
     return im.crop((round(x), round(y), round(x + w), round(y + h)))
+
+
+def com_beira(im, antiga, tam, de, ate):
+    """A beira da arte antiga, em volta da nova, com passagem gradual. de, ate: pontos do jogo."""
+    w, h = antiga.size
+    y, x = np.mgrid[:h, :w]
+    longe = np.minimum.reduce([x, y, w - 1 - x, h - 1 - y]) * tam[0] / w
+    m = Image.fromarray(np.uint8(np.clip((longe - de) / (ate - de), 0, 1) * 255))
+    return Image.composite(im.convert("RGB").resize((w, h), Image.LANCZOS), antiga.convert("RGB"), m)
 
 
 def monta(jogo, folhas):
@@ -291,6 +311,8 @@ def monta(jogo, folhas):
     achadas = {}
     for pasta in ("ampliadas_janai", "ampliadas"):       # a do Gemini, que vem depois, vale mais
         for p in (base / pasta).rglob("*.png"):
+            if pasta == "ampliadas" and p.stem in VALE_A_ANTIGA:
+                continue
             achadas[p.relative_to(base / pasta).as_posix()] = p
     lista, prontas, ruins, itens, gemini = sorted(achadas), {}, [], [], 0
     lista.sort(key=lambda r: "titulo_logos" in r)        # um logotipo usa o fundo de outra pintura
@@ -322,6 +344,8 @@ def monta(jogo, folhas):
                 assert (velho[alfa == 0] == furo).all(), rel
             cor = lambda v, c=cores: c[v]
         im = centro(jogo, rel, Image.open(achadas[rel]), orig.size)
+        if nome in BEIRA and "ampliadas_janai" not in achadas[rel].parts:
+            im = com_beira(im, Image.open(base / "ampliadas_janai" / rel), orig.size, *BEIRA[nome])
         im = macia(im) if furo >= 0 and im.mode == "RGBA" else im.convert("RGB")
         if trocado:
             im = Image.fromarray(np.asarray(im)[..., ::-1])

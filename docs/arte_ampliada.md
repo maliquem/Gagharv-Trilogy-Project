@@ -1,14 +1,14 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Uma já é do Gemini; as outras, do JaNai.
-- Próximo passo: quando chegarem as do Gemini, seguir a seção 1. Ele deve 36 do III e 34 do V; das do V entram 30, porque 4 são cenas em movimento (seção 4).
+- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 22 no V, na cópia de teste (`work/teste`), à espera do OK dela (o que falta: topo de `docs/RETOMADA.md`); nos jogos do D:, só uma do V. As outras são do JaNai.
+- Próximo passo: com o OK dela, levar as da cópia de teste ao D: (`docs/RETOMADA.md`, seção 2). Faltam chegar do Gemini 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
 
 ## 1. Acrescentar ou trocar arte
 - Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
 - `python -X utf8 tools/arte.py ed3` (ou `ed4`, `ed5`; sem nome, os três). Precisa de `work/teste/<jogo>` montado por `tools/junta.py`: a comparação é com a arte já em inglês. Leva até 1 min por jogo.
 - O programa grava `work/arte/<jogo>/GAGART.DAT` (fora do git) e copia para `work/teste/<jogo>`. `--folhas` grava também o PNG de cada arte com letra, para olhar.
 - Arte longe da imagem do jogo (trocada, torta ou de outra proporção): ele diz qual, sai com erro e o `GAGART.DAT` de antes fica. Olhar a arte antes de afrouxar o limite.
-- Arte com laterais novas (V `DT07_sc00_ggv` e `DT07_sc03_03`): vem em 16:9 com o original no meio. O programa recorta o meio pelo `onde` de `_gemini/fila.json` (`tools/arte.py::centro`). As laterais do jogo continuam pretas, decisão dela.
+- Arte com laterais novas (V `DT07_sc00_ggv` e `DT07_sc03_03`): vem em 16:9 com o original no meio. O programa recorta o meio pelo `onde` de `_gemini/fila.json` (`tools/arte.py::centro`). Arte que veio só com a parte pintada (V `DT09_0021`): `centro` a põe no lugar pela `caixa` da mesma fila, e o resto fica transparente. As laterais do jogo continuam pretas, decisão dela.
 - Para o jogo de quem já instalou: copiar o `GAGART.DAT` novo por cima do que está ao lado do programa do jogo. Para o instalador: `python -X utf8 tools/pacote.py`.
 
 ## 2. Como funciona
@@ -27,6 +27,8 @@
 - V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
 - V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
 - V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
+- Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, e V `DT07_scrl01`, com contorno verde e roxo na árvore. Se vierem melhores, tirar da lista.
+- III `DT13_1037` (`BEIRA`): o Gemini pintou por cima da moldura preta; a beira é a do JaNai.
 - Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
 
 ## 4.1 Particularidades do V (`tools/arte.py`)
