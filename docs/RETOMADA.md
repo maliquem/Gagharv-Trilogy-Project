@@ -1,11 +1,10 @@
 # Retomada (para o Antigravity ou qualquer modelo)
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
-- Parado em 2026-12-24, 23:50, para ela reiniciar o PC, no meio das pinturas do Gemini (pedido dela: "Colocar as pinturas"). Nada rodando, D: não mexido.
-  - Montadas em `work/teste`: 14 do III (prontas) e 23 do V. No V falta tirar a `DT07_scrl01` do Gemini: `tools/arte.py` já a recusa, mas o `GAGART.DAT` ainda não foi refeito.
-  - Vistas na tela em 1920x1080: as do III, menos `DT14_0444` (nenhum atalho chega lá), e as 23 do V.
-  - Falta: 1) `python -X utf8 tools/arte.py ed5`, que tem de dizer 22 do Gemini, sem avisos; 2) uma foto das colinas na abertura do V (`work/tmp/arte/foto.sh ed5`, cerca de 2 min 15 s depois do início); 3) pôr em `work/teste/<jogo>` as opções de fábrica, porque o `gagharv_runtime.ini` de lá é o dos testes; 4) mostrar a ela `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg` e pedir o OK para levar ao D:.
-- Próximo passo: os quatro itens acima; depois, as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
+- Pinturas do Gemini (pedido dela, 2026-12-24: "Colocar as pinturas"): prontas nas cópias de teste, à espera do OK dela para o D:.
+  - `work/teste/ed3` (14 do Gemini) e `work/teste/ed5` (22): opções de fábrica, `DISC/` por ligação física com `work/discs`, sem DVD. Abertas de verdade, usam os mesmos saves do jogo do D:.
+  - Vistas na tela em 1920x1080, menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
+- Próximo passo: com o OK dela, seção 2, passos 4 a 6. Depois, as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |

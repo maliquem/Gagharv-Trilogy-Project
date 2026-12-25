@@ -1,6 +1,6 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 22 no V, na cópia de teste (`work/teste`), à espera do OK dela (o que falta: topo de `docs/RETOMADA.md`); nos jogos do D:, só uma do V. As outras são do JaNai.
+- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 22 no V, na cópia de teste (`work/teste`), à espera do OK dela; nos jogos do D:, só uma do V. As outras são do JaNai.
 - Próximo passo: com o OK dela, levar as da cópia de teste ao D: (`docs/RETOMADA.md`, seção 2). Faltam chegar do Gemini 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
 
 ## 1. Acrescentar ou trocar arte
