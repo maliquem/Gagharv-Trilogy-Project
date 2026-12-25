@@ -1,10 +1,12 @@
 # Retomada (para o Antigravity ou qualquer modelo)
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
-- Pinturas do Gemini (pedido dela, 2026-12-24: "Colocar as pinturas"): prontas nas cópias de teste, à espera do OK dela para o D:.
-  - `work/teste/ed3` (14 do Gemini) e `work/teste/ed5` (21): opções de fábrica, `DISC/` por ligação física com `work/discs`, sem DVD. Abertas de verdade, usam os mesmos saves do jogo do D:.
+- Pinturas do Gemini: 14 no III e 21 no V, nos jogos do D: e no instalador desde 2026-12-25 (OK dela, 2026-12-25: "Pode colocar"). `/verify` certo nos três; instalador sha256 8b1baad454fd630f..., nas três pastas `Mod`.
+  - `work/teste/ed3` e `ed5` continuam montadas, com as mesmas pinturas: opções de fábrica, `DISC/` por ligação física com `work/discs`. Abertas de verdade, usam os mesmos saves do jogo do D:.
+  - Instalador anterior guardado em `work/guardado/instalador_antes_das_pinturas/`.
+  - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual foi corrigido depois de empacotar: a correção entra no próximo pacote.
   - Vistas na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
-- Próximo passo: com o OK dela, seção 2, passos 4 a 6. Depois, as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
+- Próximo passo: as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |
@@ -22,11 +24,11 @@
 1. Conferir se os PNG estão em `C:/src/Arte 2D para upscale/Legend of Heroes <III ou V>/ampliadas/`, com o caminho e o nome que têm em `ampliadas_janai/`.
 2. Se `work/teste/<jogo>` não existir (o do IV foi apagado em 2026-12-24): seção 2.1.
 3. `python -X utf8 tools/arte.py ed3 ed5`. Tem de terminar sem avisos.
-4. Jogo já instalado: copiar `work/arte/<jogo>/GAGART.DAT` por cima do que está ao lado do programa do jogo.
-5. Instalador: `python -X utf8 tools/pacote.py ed4`, depois `python -X utf8 tools/pacote.py --pronto ed3 ed5`, e `python -X utf8 tests/instalador.py <jogo> basico`. O programa só leva os jogos com zip em `work/tmp/instalador`, apagada em 2026-12-24: sem o ed4 aqui, o IV fica de fora.
-6. Entrega: copiar o instalador novo de `dist/` por cima do que está em `D:/Jogos Modernizados/<jogo>/Mod/`, abrir e escolher a pasta `Jogo completo`: "Instalar / Atualizar". Os saves ficam.
+4. Não copiar `GAGART.DAT` solto para o D:: o "Conferir" do instalador passaria a acusar o arquivo.
+5. Instalador: `python -X utf8 tools/pacote.py --pronto ed3 ed5`, e `python -X utf8 tests/instalador.py <jogo> basico`. O programa só leva os jogos com zip em `work/tmp/instalador`. Sem `ed4.zip` ali e sem mudança no IV: tirar o recurso `ed4` do instalador que está no D: (`Assembly.Load` e `GetManifestResourceStream`, no PowerShell do Windows) e gravar com esse nome. Assim o IV sai idêntico, sem refazer as pastas dele.
+6. Entrega, só com o OK dela: instalador `/install /quiet /game <jogo> "<pasta Jogo completo>"`, `/verify` antes e depois, e copiar o programa novo de `dist/` para as três pastas `Mod`. Os saves ficam.
 
-Estado em 2026-12-24: no topo deste arquivo. Levar ao D: (passos 4 a 6) só com o OK dela. As recusadas e o motivo: `docs/arte_ampliada.md`, seção 4.
+Feito em 2026-12-25 com as 35 que já tinham chegado. As recusadas e o motivo: `docs/arte_ampliada.md`, seção 4.
 
 ## 2.1 Refazer as pastas de trabalho a partir de `Jogos/`
 Para cada jogo, na raiz do projeto, pela fila (exemplo do III; trocar `ed3` e o nome do ISO):

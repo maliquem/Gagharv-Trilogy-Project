@@ -60,7 +60,7 @@ Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself
 - Saves: the last five automatic saves (@save_folder@).
 
 YOUR SAVES
-- They are not in the game folder, but in your user folder: AppData\Roaming\FALCOM. The installer never touches them.
+- They are not in the game folder, but in your user folder: Application Data\FALCOM (on many PCs, the same as AppData\Roaming\FALCOM). The installer never touches them.
   If the name of that folder has letters that your Windows does not use, they are in the folder "user", inside the game folder.
 - Saves of the Japanese version open in the English one. Some names inside them may stay in Japanese.
 - Quick save has one place only: each one replaces the last. It works while you can walk, not in talks, battles or menus.

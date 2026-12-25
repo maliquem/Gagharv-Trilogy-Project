@@ -60,7 +60,7 @@ Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O
 - Saves: os cinco últimos saves automáticos (@save_folder@).
 
 SEUS SAVES
-- Não ficam na pasta do jogo, e sim na sua pasta de usuário: AppData\Roaming\FALCOM. O instalador nunca toca neles.
+- Não ficam na pasta do jogo, e sim na sua pasta de usuário: Application Data\FALCOM (em muitos PCs, é a mesma que AppData\Roaming\FALCOM). O instalador nunca toca neles.
   Se o nome dessa pasta tem letras que o seu Windows não usa, eles ficam na pasta "user", dentro da pasta do jogo.
 - Os saves da versão japonesa abrem na versão em inglês. Alguns nomes dentro deles podem continuar em japonês.
 - O save rápido tem um lugar só: cada um substitui o anterior. Funciona enquanto você pode andar, não em falas, batalhas ou menus.

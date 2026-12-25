@@ -1,7 +1,7 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 21 no V, na cópia de teste (`work/teste`), à espera do OK dela; nos jogos do D:, só uma do V. As outras são do JaNai.
-- Próximo passo: com o OK dela, levar as da cópia de teste ao D: (`docs/RETOMADA.md`, seção 2). Faltam chegar do Gemini 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
+- Estado (2026-12-25): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 21 no V, nos jogos do D: e no instalador. As outras são do JaNai.
+- Próximo passo: acrescentar as que faltam chegar do Gemini (`docs/RETOMADA.md`, seção 2): 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
 
 ## 1. Acrescentar ou trocar arte
 - Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
@@ -9,7 +9,7 @@
 - O programa grava `work/arte/<jogo>/GAGART.DAT` (fora do git) e copia para `work/teste/<jogo>`. `--folhas` grava também o PNG de cada arte com letra, para olhar.
 - Arte longe da imagem do jogo (trocada, torta ou de outra proporção): ele diz qual, sai com erro e o `GAGART.DAT` de antes fica. Olhar a arte antes de afrouxar o limite.
 - Arte com laterais novas (V `DT07_sc00_ggv` e `DT07_sc03_03`): vem em 16:9 com o original no meio. O programa recorta o meio pelo `onde` de `_gemini/fila.json` (`tools/arte.py::centro`). Arte que veio só com a parte pintada (V `DT09_0021`): `centro` a põe no lugar pela `caixa` da mesma fila, e o resto fica transparente. As laterais do jogo continuam pretas, decisão dela.
-- Para o jogo de quem já instalou: copiar o `GAGART.DAT` novo por cima do que está ao lado do programa do jogo. Para o instalador: `python -X utf8 tools/pacote.py`.
+- Para o jogo de quem já instalou: refazer o instalador e atualizar por ele (`docs/RETOMADA.md`, seção 2).
 
 ## 2. Como funciona
 - Nada muda no jogo nem nos dados dele. A DLL procura as pinturas em cada quadro de 640x480 e desenha a cópia grande só nos pontos que ainda são os da pintura (`runtime/common/art.cpp`, `presenter.cpp::PSArt`).
