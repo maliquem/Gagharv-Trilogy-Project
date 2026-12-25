@@ -33,8 +33,9 @@ FORA = dict.fromkeys(("DT07_s2c00000", "DT07_sc01a", "DT07_sc01_ttl_a", "DT07_sc
 FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel"
 FORA["DT09_0031"] = "chefe da última batalha: boneco em pixel, com partes que o jogo desenha por cima; ficava um remendo de dois estilos"
 VALE_A_ANTIGA = {                                        # a do Gemini saiu pior que a do JaNai; olhado em 2026-12-24
-    "DT14_0102",                                         # 1,56x, mais borrada que o 3x do JaNai (nitidez 1,95 contra 2,86)
-    "DT07_scrl01",                                       # contorno verde e roxo em volta da árvore e na linha do morro
+    "DT14_0102": "a do Gemini tem 1,56x e é mais borrada que o 3x do JaNai",
+    "DT07_scrl01": "a do Gemini tem contorno verde e roxo em volta da árvore e na linha do morro",
+    "DT07_scrl02": "a do Gemini tem traço a tinta no morro do fundo, que no original é desfocado, e destoa do morro do meio",
 }
 BEIRA = {"DT13_1037": (4, 28)}                           # o Gemini pintou por cima da moldura preta: até 4 pontos da beira vale a do JaNai, a partir de 28 a dele
 IRMA = {"DT09_0041": "DT09_0016"}                        # o jogo mostra a mesma pintura, sem o logotipo
@@ -281,7 +282,7 @@ def centro(jogo, rel, im, tam):
     fila = json.loads((ARTE / "_gemini/fila.json").read_text("utf-8"))["saidas"]
     desta = next((s for s in fila if (s["jogo"], s["arquivo"]) == (JOGOS[jogo], rel)), {})
     onde, (x0, y0, x1, y1) = desta.get("onde"), desta.get("caixa", (0, 0, *tam))
-    if not onde and (x1 - x0, y1 - y0) != tuple(tam) and abs(im.width / im.height * (y1 - y0) / (x1 - x0) - 1) < .02:
+    if not onde and abs(im.width / im.height * (y1 - y0) / (x1 - x0) - 1) < .02:
         k = im.width / (x1 - x0)
         inteira = Image.new("RGBA", (round(tam[0] * k), round(tam[1] * k)))
         inteira.paste(im.convert("RGB"), (round(x0 * k), round(y0 * k)))
@@ -312,6 +313,7 @@ def monta(jogo, folhas):
     for pasta in ("ampliadas_janai", "ampliadas"):       # a do Gemini, que vem depois, vale mais
         for p in (base / pasta).rglob("*.png"):
             if pasta == "ampliadas" and p.stem in VALE_A_ANTIGA:
+                print(f"{jogo} {p.stem}: vale a do JaNai, {VALE_A_ANTIGA[p.stem]}")
                 continue
             achadas[p.relative_to(base / pasta).as_posix()] = p
     lista, prontas, ruins, itens, gemini = sorted(achadas), {}, [], [], 0

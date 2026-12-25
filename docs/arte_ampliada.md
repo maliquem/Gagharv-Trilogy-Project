@@ -1,6 +1,6 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 22 no V, na cópia de teste (`work/teste`), à espera do OK dela; nos jogos do D:, só uma do V. As outras são do JaNai.
+- Estado (2026-12-24): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 21 no V, na cópia de teste (`work/teste`), à espera do OK dela; nos jogos do D:, só uma do V. As outras são do JaNai.
 - Próximo passo: com o OK dela, levar as da cópia de teste ao D: (`docs/RETOMADA.md`, seção 2). Faltam chegar do Gemini 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
 
 ## 1. Acrescentar ou trocar arte
@@ -27,7 +27,7 @@
 - V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
 - V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
 - V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
-- Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, e V `DT07_scrl01`, com contorno verde e roxo na árvore. Se vierem melhores, tirar da lista.
+- Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, V `DT07_scrl01`, com contorno verde e roxo na árvore, e V `DT07_scrl02`, com traço a tinta no morro do fundo, que no original é desfocado. O programa diz quais recusou. Se vierem melhores, tirar da lista.
 - III `DT13_1037` (`BEIRA`): o Gemini pintou por cima da moldura preta; a beira é a do JaNai.
 - Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
 

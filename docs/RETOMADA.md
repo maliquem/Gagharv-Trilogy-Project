@@ -2,8 +2,8 @@
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
 - Pinturas do Gemini (pedido dela, 2026-12-24: "Colocar as pinturas"): prontas nas cópias de teste, à espera do OK dela para o D:.
-  - `work/teste/ed3` (14 do Gemini) e `work/teste/ed5` (22): opções de fábrica, `DISC/` por ligação física com `work/discs`, sem DVD. Abertas de verdade, usam os mesmos saves do jogo do D:.
-  - Vistas na tela em 1920x1080, menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
+  - `work/teste/ed3` (14 do Gemini) e `work/teste/ed5` (21): opções de fábrica, `DISC/` por ligação física com `work/discs`, sem DVD. Abertas de verdade, usam os mesmos saves do jogo do D:.
+  - Vistas na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
 - Próximo passo: com o OK dela, seção 2, passos 4 a 6. Depois, as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
@@ -34,6 +34,7 @@ Para cada jogo, na raiz do projeto, pela fila (exemplo do III; trocar `ed3` e o 
 2. `python -X utf8 -I tools/install.py ed3`
 3. Criar `work/teste` e copiar `work/game/ed3` para `work/teste/ed3`. Sem isso, `junta.py` falha.
 4. `python -X utf8 tools/junta.py ed3`
+5. Para abrir o jogo com o mod: copiar a DLL de `runtime/<jogo>/build` (`ddraw.dll`; no IV, `winmm.dll`) para `work/teste/<jogo>`, rodar `tools/arte.py <jogo>` e ligar o arquivo que só o disco tem (`GAMES`, em `tools/pacote.py`): `ln work/discs/ed3/ED3_XP/ED3_DT22.DAT work/teste/ed3/DISC/ED3_XP/`.
 - Espaço: cerca de 6,5 GB por jogo. O `junta.py` do V levou 21 min em 2026-12-23 e 2 min em 2026-12-24, com a máquina mais livre.
 - Provado em 2026-12-24 no III: disco, jogo, textos e arquivos em inglês iguais aos de antes, byte a byte. No IV e no V só foi provado que o ISO é igual ao que havia em `work/discs` e `work/game`.
 - Os filmes do IV (`.ovl`) não vêm do `junta.py`: `tools/pacote.py ed4`, sem `--pronto`, os refaz (precisa de ffmpeg).
