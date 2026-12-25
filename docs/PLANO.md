@@ -1,7 +1,7 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
 Estado (2026-12-24): texto dos três jogos 100% traduzido e inserido; movimento suave, HDR, letra em alta resolução, pinturas em alta e instalador em `main`, compilados e com autoteste ok. Três revisões corrigidas. Percurso por saves montados e atalhos, não em partida corrida. Repositório privado: `maliquem/Gagharv-Trilogy-Project`, enviado com o OK dela em 2026-12-24.
 Entrega de 2026-12-24 em `D:/Jogos Modernizados/<título em inglês>/`, uma pasta por jogo: `Mod` (instalador, manuais) e `Jogo completo` (3,7 a 3,8 GB, com o mod e as pinturas em alta). Conferido: somas, `/verify`, abrir sem DVD, título, mapa, F5, andar e F9 nos três. Instalador de 82 MB, sha256 4224ac84.
-Próximo passo: 1) ela testar o `Jogo completo` e dizer o que mudar; 2) decisões da linha seguinte; 3) medir desempenho e abrir janela visível, com o OK dela. Limpeza de 2026-12-24 com o OK dela: 9,5 GB (cópias `work/dev`, worktrees, fotos, temporários). Ficaram para acrescentar arte: `work/game`, `work/discs`, `work/teste`, `work/arte`, `work/tmp/ed5`, `work/tmp/desenha`, `work/tmp/instalador`. Saves e roteiros de teste em `work/guardado`.
+Próximo passo: 1) ela testar o `Jogo completo` e dizer o que mudar; 2) decisões da linha seguinte; 3) medir desempenho e abrir janela visível, com o OK dela. Limpeza de 2026-12-24 com o OK dela, em duas vezes: 9,5 GB e depois 19 GB (`work/discs`, `work/game`, `work/teste`, `work/tmp/instalador`). Voltam a partir de `Jogos/`: `docs/RETOMADA.md`, seção 2.1. Saves e roteiros de teste em `work/guardado` (`saves_teste`: os que estavam em `work/teste`).
 Decisões dela a pedir com a build: cores escuras do original nos menus; taxas fixas do movimento suave (III 125, IV 240, V 115 imagens/s); tema do menu; andar do III em 64 ms por casa; pular a abertura do III (7 min 29 s, o original não pula); itens da régua não feitos: A4 (IV e V), A19, A20, A21 (nenhum retrato visto nas falas dos três). Falta sem dono: movimento suave do ed4 com o PC livre; controle real, som ouvido, monitor HDR e DVD real.
 Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só por atalho de teste; `docs/modernizacao_ed4.md`). As duas de 22/12 continuam sem causa provada.
 
@@ -51,7 +51,7 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 ## 6. Mapa
 - `tools/lbdat.py`: abre, confere e regrava pacotes. `tools/install.py`: monta `work/game/<slug>`.
 - `docs/leitura/nomes_oficiais.tsv`: grafias da Bandai (PSP) e outras, com fonte. Pista, não regra.
-- `work/discs/<slug>`: disco aberto. `work/game/<slug>`: cópia instalada. `work/raw/<slug>`: entradas já descomprimidas.
+- `work/discs/<slug>`: disco aberto. `work/game/<slug>`: cópia instalada. As duas apagadas em 2026-12-24; refazer: `docs/RETOMADA.md`, seção 2.1. `work/raw/<slug>`: entradas já descomprimidas.
 - Base da modernização: `C:\src\The War on Genesis Project\runtime\common` (só leitura; copiar). Régua: `C:\src\Sword and Fairy Project\docs\EXIGENCIAS.md`.
 - Base da tradução por lotes: `C:\src\The War on Genesis Project\tools\lote.py` e `docs/PEDIDO_TRADUCAO.md`.
 

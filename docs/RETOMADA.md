@@ -17,11 +17,23 @@
 
 ## 2. Pinturas do Gemini (faltam 36 do III e 34 do V, das quais 4 não entram: `docs/arte_ampliada.md`, seção 4)
 1. Conferir se os PNG estão em `C:/src/Arte 2D para upscale/Legend of Heroes <III ou V>/ampliadas/`, com o caminho e o nome que têm em `ampliadas_janai/`.
-2. Se `work/teste/<jogo>` não existir: `python -X utf8 tools/junta.py <jogo>`.
+2. Se `work/teste/<jogo>` não existir (apagada em 2026-12-24): seção 2.1.
 3. `python -X utf8 tools/arte.py ed3 ed5`. Tem de terminar sem avisos.
 4. Jogo já instalado: copiar `work/arte/<jogo>/GAGART.DAT` por cima do que está ao lado do programa do jogo.
-5. Instalador: `python -X utf8 tools/pacote.py` e `python -X utf8 tests/instalador.py <jogo> basico`.
+5. Instalador: `python -X utf8 tools/pacote.py ed4`, depois `python -X utf8 tools/pacote.py --pronto ed3 ed5`, e `python -X utf8 tests/instalador.py <jogo> basico`. O programa só leva os jogos com zip em `work/tmp/instalador`, apagada em 2026-12-24: sem o ed4 aqui, o IV fica de fora.
 6. Entrega: copiar o instalador novo de `dist/` por cima do que está em `D:/Jogos Modernizados/<jogo>/Mod/`, abrir e escolher a pasta `Jogo completo`: "Instalar / Atualizar". Os saves ficam.
+
+Chegaram em 2026-12-24 e ainda não estão nos jogos: 15 PNG no III e 23 no V em `ampliadas/` (contados; um deles já estava). No III, `arte.py` recusou dois: `DT13_1037` (pior pedaço 68) e `DT14_0102` (pior pedaço 78). Olhar os dois antes de tudo. Os do V não foram testados.
+
+## 2.1 Refazer as pastas de trabalho a partir de `Jogos/`
+Para cada jogo, na raiz do projeto, pela fila (exemplo do III; trocar `ed3` e o nome do ISO):
+1. `7z x "-owork/discs/ed3" "-x!DIRECTX" "Jogos/The Legend of Heroes III - The White Witch.iso"`
+2. `python -X utf8 -I tools/install.py ed3`
+3. Criar `work/teste` e copiar `work/game/ed3` para `work/teste/ed3`. Sem isso, `junta.py` falha.
+4. `python -X utf8 tools/junta.py ed3`
+- Espaço: cerca de 6,5 GB por jogo. O `junta.py` do V levou 21 min em 2026-12-23.
+- Provado em 2026-12-24 no III: disco, jogo, textos e arquivos em inglês iguais aos de antes, byte a byte. No IV e no V só foi provado que o ISO é igual ao que havia em `work/discs` e `work/game`.
+- Os filmes do IV (`.ovl`) não vêm do `junta.py`: `tools/pacote.py ed4`, sem `--pronto`, os refaz (precisa de ffmpeg).
 
 ## 3. Compilar
 - `sh runtime/build.sh ed3` (ou `ed4`, `ed5`), pela fila da máquina, um por vez. Faz tudo do zero se a pasta `build` não existir.
