@@ -1,7 +1,8 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-25): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini: 14 no III e 21 no V, nos jogos do D: e no instalador. As outras são do JaNai.
-- Próximo passo: acrescentar as que faltam chegar do Gemini (`docs/RETOMADA.md`, seção 2): 21 do III e 12 do V; das do V entram 8, porque 4 são cenas em movimento (seção 4).
+- Estado (2026-12-25): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini, nos jogos do D: e no instalador: 14 no III e 21 no V. Na cópia de teste (`work/teste`), à espera do OK dela: 33 no III e 26 no V. As outras são do JaNai.
+- Próximo passo: OK dela para a segunda leva (`work/entrega/pinturas_III_2.jpg` e `pinturas_V_2.jpg`); depois, `docs/RETOMADA.md`, seção 2, passos 5 e 6.
+- Faltam do Gemini (cota volta em 2026-12-26, 02:46): III `DT13_0828` e V `DT07_sc02c4`; o V `DT07_sc03_04_a` não entra, é cena em movimento. Quando chegarem em `ampliadas/`, na raiz do projeto: `node C:/src/agy-toolkit/modules/recomp-lab/bin/fila-exec.mjs --peso 1 --nome arte --tipo Teste -- python -X utf8 tools/arte.py ed3 ed5`. Tem de dizer 34 do Gemini no III e 27 no V, sem avisos. Olhar cada uma no jogo antes de aceitar: a medida não vê corte na beira.
 
 ## 1. Acrescentar ou trocar arte
 - Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
@@ -27,7 +28,8 @@
 - V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
 - V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
 - V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
-- Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, V `DT07_scrl01`, com contorno verde e roxo na árvore, e V `DT07_scrl02`, com traço a tinta no morro do fundo, que no original é desfocado. O programa diz quais recusou. Se vierem melhores, tirar da lista.
+- Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, V `DT07_scrl01`, com contorno verde e roxo na árvore, e V `DT07_scrl02`, com traço a tinta no morro do fundo, que no original é desfocado; V `DT07_sc00_ggv` (as duas versões, a de 2026-12-25 12:12 e a corrigida das 22:25), com paredão na sombra lisa e corte reto em cima e embaixo, e o jogo só mostra o meio; V `DT07_sc00_ar1`, com contorno e pedras na figura desfocada. O programa diz quais recusou.
+- Do Gemini, com a beira do JaNai (`BEIRA`): III `DT13_1037` (moldura preta), `DT13_0496` e `DT13_0573` (narrações: a beira se desfaz no fundo, e a do Gemini cortava reto). Se vierem melhores, tirar da lista.
 - III `DT13_1037` (`BEIRA`): o Gemini pintou por cima da moldura preta; a beira é a do JaNai.
 - Cenário, personagens, ícones e interface: ficam em pixel (decisão dela).
 

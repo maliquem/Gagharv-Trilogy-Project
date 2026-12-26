@@ -2,11 +2,12 @@
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
 - Pinturas do Gemini: 14 no III e 21 no V, nos jogos do D: e no instalador desde 2026-12-25 (OK dela, 2026-12-25: "Pode colocar"). `/verify` certo nos três; instalador sha256 8b1baad454fd630f..., nas três pastas `Mod`.
-  - `work/teste/ed3` e `ed5` continuam montadas, com as mesmas pinturas: opções de fábrica, `DISC/` por ligação física com `work/discs`. Abertas de verdade, usam os mesmos saves do jogo do D:.
+  - Segunda leva, 2026-12-25: `work/teste/ed3` com 33 do Gemini e `ed5` com 26, à espera do OK dela. O D: continua com a primeira. Estado, folhas e comando para as duas que faltam: topo de `docs/arte_ampliada.md`.
+  - `work/teste/ed3` e `ed5`: opções de fábrica, `DISC/` por ligação física com `work/discs`. Abertas de verdade, usam os mesmos saves do jogo do D:.
   - Instalador anterior guardado em `work/guardado/instalador_antes_das_pinturas/`.
   - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual foi corrigido depois de empacotar: a correção entra no próximo pacote.
   - Vistas na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
-- Próximo passo: as pinturas do Gemini que ainda chegarem (seção 2). Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
+- Próximo passo: OK dela para a segunda leva e seção 2, passos 5 e 6. Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |
@@ -20,7 +21,7 @@
 | DLL do mod | `runtime/common` (comum) e `runtime/<jogo>` |
 | Jogo original | `Jogos/`: só leitura, nunca apagar |
 
-## 2. Pinturas do Gemini (faltam 21 do III e 12 do V, das quais 4 não entram: `docs/arte_ampliada.md`, seção 4)
+## 2. Pinturas do Gemini (o que falta: topo de `docs/arte_ampliada.md`)
 1. Conferir se os PNG estão em `C:/src/Arte 2D para upscale/Legend of Heroes <III ou V>/ampliadas/`, com o caminho e o nome que têm em `ampliadas_janai/`.
 2. Se `work/teste/<jogo>` não existir (o do IV foi apagado em 2026-12-24): seção 2.1.
 3. `python -X utf8 tools/arte.py ed3 ed5`. Tem de terminar sem avisos.

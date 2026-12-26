@@ -36,8 +36,13 @@ VALE_A_ANTIGA = {                                        # a do Gemini saiu pior
     "DT14_0102": "a do Gemini tem 1,56x e é mais borrada que o 3x do JaNai",
     "DT07_scrl01": "a do Gemini tem contorno verde e roxo em volta da árvore e na linha do morro",
     "DT07_scrl02": "a do Gemini tem traço a tinta no morro do fundo, que no original é desfocado, e destoa do morro do meio",
+    "DT07_sc00_ggv": "as duas do Gemini põem um paredão na sombra lisa da esquerda e cortam reto em cima e embaixo, onde o original some no preto; o jogo só mostra o meio",
+    "DT07_sc00_ar1": "a do Gemini põe contorno e pedras na figura, que no original é desfocada",
 }
-BEIRA = {"DT13_1037": (4, 28)}                           # o Gemini pintou por cima da moldura preta: até 4 pontos da beira vale a do JaNai, a partir de 28 a dele
+BEIRA = {                                                # o Gemini pintou por cima da beira: até tantos pontos dela vale a do JaNai, a partir do segundo número a dele
+    "DT13_1037": (4, 28),                                # moldura preta
+    "DT13_0496": (12, 64), "DT13_0573": (12, 64),        # narração: a beira se desfaz no fundo da tela; sem isso, corte reto
+}
 IRMA = {"DT09_0041": "DT09_0016"}                        # o jogo mostra a mesma pintura, sem o logotipo
 SOMA = {"DT09_0018": 192, "DT09_0041": 192}              # o que o jogo soma a cada ponto ao desenhar
 MINIMO = {"DT09_0041": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do jogo, que fica em pixel
