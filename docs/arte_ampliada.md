@@ -1,8 +1,8 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-26): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini, nos jogos do D: e no instalador de lá: 33 no III e 26 no V (OK dela, 2026-12-25: "Pode atualizar"). As outras são do JaNai. O Gemini terminou a fila.
-- Próximo passo: OK dela para as duas últimas (III `DT13_0828`, V `DT07_sc02c4`; folha `work/entrega/pinturas_ultimas_2.jpg`). Já estão na cópia de teste e em `dist/` (34 no III, 27 no V). Levar ao D:, na raiz do projeto, um jogo por vez (ed3, ed4, ed5): `node C:/src/agy-toolkit/modules/recomp-lab/bin/fila-exec.mjs --peso 1 --nome entrega --tipo Teste -- python -X utf8 work/tmp/instalador/entrega.py ed3`. Não abre jogo; guarda os arquivos trocados em `work/guardado/entrega_segunda_leva/`.
-- Não vistas dentro do jogo: V `DT07_sc03_03` e as duas últimas; III `DT14_0444` não tem atalho. O V `DT07_sc03_04_a` chegou e fica fora: cena em movimento.
+- Estado (2026-12-26): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini, nos jogos do D: e no instalador de lá: 34 no III e 27 no V (OK dela, 2026-12-25 e 26). As outras são do JaNai. O Gemini terminou a fila.
+- Próximo passo: conferir a abertura do III e do V dentro do jogo (lista em `C:/src/ENTREGA_DOS_JOGOS.md`); depois, as laterais pintadas da V `DT07_sc03_03` (seção 1), com o OK dela.
+- Não vistas dentro do jogo: V `DT07_sc03_03` e as duas últimas (III `DT13_0828`, V `DT07_sc02c4`; antes e depois em `work/entrega/pinturas_ultimas_2.jpg`); III `DT14_0444` não tem atalho. O V `DT07_sc03_04_a` chegou e fica fora: cena em movimento.
 
 ## 1. Acrescentar ou trocar arte
 - Pôr o PNG em `C:/src/Arte 2D para upscale/Legend of Heroes <III|IV|V>/ampliadas/`, com o mesmo caminho e nome que tem em `ampliadas_janai/`. O que está em `ampliadas/` vale mais.
