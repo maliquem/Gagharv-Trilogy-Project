@@ -32,7 +32,7 @@ _FILME = "cena em movimento, e só um dos quadros foi ampliado: em alta piscaria
 FORA = dict.fromkeys(("DT07_s2c00000", "DT07_sc01a", "DT07_sc01_ttl_a", "DT07_sc01_ttl_b", "DT07_sc03_04_a", "DT07_sc03_04_b"), _FILME)
 FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel"
 FORA["DT09_0031"] = "chefe da última batalha: boneco em pixel, com partes que o jogo desenha por cima; ficava um remendo de dois estilos"
-VALE_A_ANTIGA = {                                        # a do Gemini saiu pior que a do JaNai; olhado em 2026-12-24
+VALE_A_ANTIGA = {                                        # a do Gemini saiu pior que a do JaNai; olhado em 2026-12-24 e 25
     "DT14_0102": "a do Gemini tem 1,56x e é mais borrada que o 3x do JaNai",
     "DT07_scrl01": "a do Gemini tem contorno verde e roxo em volta da árvore e na linha do morro",
     "DT07_scrl02": "a do Gemini tem traço a tinta no morro do fundo, que no original é desfocado, e destoa do morro do meio",

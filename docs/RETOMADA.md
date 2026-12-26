@@ -1,13 +1,14 @@
 # Retomada (para o Antigravity ou qualquer modelo)
 - Serve para: continuar este projeto sem as conversas antigas.
-- Estado (2026-12-24): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
-- Pinturas do Gemini: 14 no III e 21 no V, nos jogos do D: e no instalador desde 2026-12-25 (OK dela, 2026-12-25: "Pode colocar"). `/verify` certo nos três; instalador sha256 8b1baad454fd630f..., nas três pastas `Mod`.
-  - Segunda leva, 2026-12-25: `work/teste/ed3` com 33 do Gemini e `ed5` com 26, à espera do OK dela. O D: continua com a primeira. Estado, folhas e comando para as duas que faltam: topo de `docs/arte_ampliada.md`.
+- Estado (2026-12-26): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
+- Pinturas do Gemini: 33 no III e 26 no V, nos jogos do D: e no instalador de lá (OK dela, 2026-12-25: "Pode atualizar"). `/verify` certo nos três; instalador sha256 6facec4f..., nas três pastas `Mod`. Os jogos não foram abertos a partir do D:, a pedido dela.
+  - As duas últimas (III `DT13_0828`, V `DT07_sc02c4`) esperam o OK dela: estão em `work/teste` e em `dist/` (sha256 af1525f2...). Comando: topo de `docs/arte_ampliada.md`.
   - `work/teste/ed3` e `ed5`: opções de fábrica, `DISC/` por ligação física com `work/discs`. Abertas de verdade, usam os mesmos saves do jogo do D:.
-  - Instalador anterior guardado em `work/guardado/instalador_antes_das_pinturas/`.
-  - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual foi corrigido depois de empacotar: a correção entra no próximo pacote.
-  - Vistas na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
-- Próximo passo: OK dela para a segunda leva e seção 2, passos 5 e 6. Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
+  - Guardados em `work/guardado/`: `instalador_antes_das_pinturas`, `instalador_primeira_leva`, `instalador_segunda_leva` (o do D: hoje) e `entrega_primeira_leva` (arquivos trocados no D: em 2026-12-25).
+  - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual corrigido já está no D:, nos três jogos.
+  - Primeira leva, vista na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
+  - Segunda leva (19 do III, 5 do V), vista na tela em 1920x1080, menos a V `DT07_sc03_03`. Antes e depois: `pinturas_III_2.jpg` e `pinturas_V_2.jpg`.
+- Próximo passo: OK dela para as duas últimas. Depois, a moldura nas laterais (pedido dela, 2026-12-24) e as decisões dela, as duas em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |

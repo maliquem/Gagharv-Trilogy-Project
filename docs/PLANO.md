@@ -1,6 +1,6 @@
 # Plano: trilogia Gagharv (ED3, ED4, ED5), japonês e modernização
 Estado (2026-12-24): texto dos três jogos 100% traduzido e inserido; movimento suave, HDR, letra em alta resolução, pinturas em alta e instalador em `main`, compilados e com autoteste ok. Três revisões corrigidas. Percurso por saves montados e atalhos, não em partida corrida. Repositório privado: `maliquem/Gagharv-Trilogy-Project`, enviado com o OK dela em 2026-12-24.
-Entrega de 2026-12-24 em `D:/Jogos Modernizados/<título em inglês>/`, uma pasta por jogo: `Mod` (instalador, manuais) e `Jogo completo` (3,7 a 3,8 GB, com o mod e as pinturas em alta). Conferido: somas, `/verify`, abrir sem DVD, título, mapa, F5, andar e F9 nos três. Instalador trocado em 2026-12-25, com as pinturas do Gemini: 76 MB, sha256 8b1baad4.
+Entrega de 2026-12-24 em `D:/Jogos Modernizados/<título em inglês>/`, uma pasta por jogo: `Mod` (instalador, manuais) e `Jogo completo` (3,7 a 3,8 GB, com o mod e as pinturas em alta). Conferido: somas, `/verify`, abrir sem DVD, título, mapa, F5, andar e F9 nos três. Instalador trocado em 2026-12-26, com a segunda leva do Gemini: 78 MB, sha256 6facec4f.
 Próximo passo: 1) ela testar o `Jogo completo` e dizer o que mudar; 2) decisões da linha seguinte; 3) medir desempenho e abrir janela visível, com o OK dela. Limpeza de 2026-12-24 com o OK dela, em duas vezes: 9,5 GB e depois 19 GB (`work/discs`, `work/game`, `work/teste`, `work/tmp/instalador`). Voltam a partir de `Jogos/`: `docs/RETOMADA.md`, seção 2.1. Saves e roteiros de teste em `work/guardado` (`saves_teste`: os que estavam em `work/teste`).
 Decisões dela a pedir com a build: cores escuras do original nos menus; taxas fixas do movimento suave (III 125, IV 240, V 115 imagens/s); tema do menu; andar do III em 64 ms por casa; pular a abertura do III (7 min 29 s, o original não pula); itens da régua não feitos: A4 (IV e V), A19, A20, A21 (nenhum retrato visto nas falas dos três). Falta sem dono: movimento suave do ed4 com o PC livre; controle real, som ouvido, monitor HDR e DVD real.
 Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só por atalho de teste; `docs/modernizacao_ed4.md`). As duas de 22/12 continuam sem causa provada.
@@ -61,7 +61,7 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Fora do primeiro lote: imagens com `texto=original` (163), `DT14_0014_p02` do ed3 (paleta duvidosa), ícones 16x16 e 24x24, rostinhos 32x32 do ed4.
 - Cena 16:9 volta com a arte original no centro, na mesma escala.
 - Só ampliar, sem laterais: ed3 `DT13_0876` e `DT13_0275`. Esperando o logo em inglês: ed5 `DT07_sc03_bg2`.
-- Falta decisão dela (a coordenadora pergunta): cena 16:9 no lugar das laterais pretas nessas telas. Até lá valem as laterais pretas.
+- Falta decisão dela (a coordenadora pergunta): cena 16:9 no lugar das laterais pretas nessas telas. Até lá valem as laterais pretas. Situação em 2026-12-25: `docs/arte_ampliada.md`, seção 1.
 - Feito (2026-12-24): 110 pinturas em alta nos jogos, com o inglês escrito por cima, e opção "Paintings" no menu. Como funciona e como acrescentar as do Gemini: `docs/arte_ampliada.md`.
 - Falta: achar a paleta certa de `DT14_0014_p02` vendo a cena no jogo.
 

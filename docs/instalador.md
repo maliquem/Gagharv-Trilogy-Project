@@ -1,7 +1,7 @@
 # Instalador dos três jogos
 
-## Estado (2026-12-25, `main`)
-- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 76,1 MB com os três jogos e as pinturas em alta. No pacote: ed3 35,0 MB, ed4 8,5 MB, ed5 32,6 MB.
+## Estado (2026-12-26, `main`)
+- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 77,6 MB com os três jogos e as pinturas em alta. No pacote: ed3 37,2 MB, ed4 8,5 MB, ed5 31,9 MB.
 - Próximo passo: arte nova ou texto mudado: `tools/arte.py`, `tools/pacote.py` e os testes de baixo.
 
 ## Pendências de outras áreas
@@ -20,7 +20,7 @@
 - Conteúdo novo não pede mudança de código: o empacotador compara a saída com `work/game/<jogo>`.
 
 ## O que vai no pacote
-- `GAGART.DAT` de cada jogo (30, 5 e 28 MB): as pinturas ampliadas, feitas por `tools/arte.py`. É a única arte do jogo que vai inteira; o resto é só diferença. Por isso o programa passou de 14 para 76 MB.
+- `GAGART.DAT` de cada jogo (33, 5 e 27 MB): as pinturas ampliadas, feitas por `tools/arte.py`. É a única arte do jogo que vai inteira; o resto é só diferença. Por isso o programa passou de 14 para 78 MB.
 - `files.txt`: G dado do jogo; F arquivo trocado (origem, somas, tamanho, diferença); B arquivo do jogo e onde está no disco, com soma; D o dado que só o disco tem.
 - Diferença: trechos copiados do original da pessoa e bytes novos.
 - Entradas comprimidas de `LB DAT`: o instalador abre a do original, aplica a diferença e comprime de novo (`Lb` em `Setup.cs`, a mesma conta de `tools/lbdat.py`). O resultado é conferido por soma.
