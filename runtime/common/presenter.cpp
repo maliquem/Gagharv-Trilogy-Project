@@ -33,6 +33,7 @@ struct Constants {
     int sharpen;
     float ink[4];                     // color of a text
     float artPlace[4], artGain[4], artLift[4]; // of a painting: corner and size in points of the picture; its colors now. artLift[3]: which one it is
+    float picture[4];                 // left and right end of the picture of the game, in texture coordinates: the old TV also shows the sides of a frame
 };
 
 // The CRT code follows Timothy Lottes' public-domain CRT shader.
@@ -46,7 +47,7 @@ cbuffer C : register(b0) {
     float uWarmth;
     int uTextures, uWindow, uSharpen;
     float4 uInk;
-    float4 uArtPlace, uArtGain, uArtLift;
+    float4 uArtPlace, uArtGain, uArtLift, uPicture;
 };
 Texture2D uImage : register(t0);
 Texture2D uWords : register(t1);
@@ -85,6 +86,7 @@ Texture2D<uint> uWho : register(t5);
 float4 PSArt(V i) : SV_Target { // the large copy of a painting, only at the points of the game that are its own
     float2 at = (uOrigin + uSize * i.uv) * uTex, uv = (at - uArtPlace.xy) / uArtPlace.zw, d = fwidth(uv) * 0.25;
     if (uWho.Load(int3(floor(at), 0)) != uint(uArtLift.w + 0.5)) discard;
+    if (uArtLift.w == 0.0 && abs(at.x / uTex.x * 2.0 - uPicture.x - uPicture.y) < uPicture.y - uPicture.x + 1.0 / uTex.x) discard; // the sides only: the game is in the middle
     float3 c = uImage.SampleLevel(uLinear, uv + d, 0.0).rgb + uImage.SampleLevel(uLinear, uv - d, 0.0).rgb +
                uImage.SampleLevel(uLinear, uv + float2(d.x, -d.y), 0.0).rgb + uImage.SampleLevel(uLinear, uv + float2(-d.x, d.y), 0.0).rgb;
     return float4(saturate(c * 0.25 * uArtGain.rgb + uArtLift.rgb), uArtGain.a);
@@ -105,7 +107,7 @@ float Gaus(float p, float s) { return exp2(s * p * p); }
 float3 Fetch(float2 texel) {
     float2 uv = (floor(texel) + 0.5) / uTex;
     if (any(uv < uOrigin) || any(uv > uOrigin + uSize)) return 0.0;
-    return ToLinear(uImage.SampleLevel(uPoint, uv, 0.0).rgb);
+    return ToLinear(uImage.SampleLevel(uPoint, float2(clamp(uv.x, uPicture.x, uPicture.y), uv.y), 0.0).rgb);
 }
 
 float3 Horizontal(float2 texel, float row, float scale) {
@@ -618,6 +620,8 @@ void Presenter::draw(bool show) {
     // At 1080 lines the dots are 1 point wide on a monitor and 2 on a TV; whole points for each group of three, or bands show up.
     c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::Aperture ? 3 : 6) * p.h / 1080));
     c.pitchY = std::max(2.0f, std::round(2 * p.h / 1080));
+    c.picture[0] = (p.srcX + 0.5f) / kTexW;
+    c.picture[1] = (p.srcX + p.srcW - 0.5f) / kTexW;
     c.light = m_cfg.light;
     c.contrast = m_cfg.contrast;
     c.saturation = m_cfg.saturation;
@@ -651,29 +655,34 @@ void Presenter::draw(bool show) {
         ctx->UpdateSubresource(g.constants.Get(), 0, nullptr, &c, 0, 0);
     };
 
-    if (m_cfg.blurSides && (p.w < m_outW - 1 || p.h < m_outH - 1)) {
+    if (m_cfg.sides == Sides::Blur && (p.w < m_outW - 1 || p.h < m_outH - 1)) {
         ctx->GenerateMips(g.imageView.Get());
         const float zoom = std::max(m_outW / p.srcW, m_outH / 480.0f), w = m_outW / zoom, h = m_outH / zoom; // fills the window
         source(p.srcX + (p.srcW - w) / 2, (480 - h) / 2, w, h);
         pass(g.sides.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
     }
+    // number: of its points in who; 0 is also what there is outside the picture. more: points of the game at each side of it.
+    const auto painting = [&](const art::Placed& a, size_t number, float left, float top, float more) {
+        ID3D11ShaderResourceView* const view = a.sprite ? g.view(*a.sprite) : nullptr;
+        if (!view) return;
+        const float place[4] = {a.x - a.side, static_cast<float>(a.y), a.w + 2 * a.side, static_cast<float>(a.h)}, scale = p.w / p.srcW;
+        std::copy_n(place, 4, c.artPlace);
+        std::copy_n(a.gain, 3, c.artGain);
+        std::copy_n(a.lift, 3, c.artLift);
+        c.artGain[3] = a.alpha;
+        c.artLift[3] = static_cast<float>(number);
+        source(p.srcX - more, 0, p.srcW + 2 * more, 480);
+        ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);
+        ctx->PSSetShaderResources(0, 1, &view);
+        ctx->PSSetShaderResources(5, 1, g.whoView.GetAddressOf());
+        pass(g.artPs.Get(), left - more * scale, top, p.w + 2 * more * scale, p.h);
+    };
+    const auto frame = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.side > 0; });
+    const bool framed = m_cfg.sides == Sides::Art && m_artOn && frame != g.paintings.end();
+    const float beside = framed ? std::floor(std::min(frame->side * p.w / p.srcW, m_outW - p.x - p.w)) : 0, more = beside * p.srcW / p.w; // at each side: points of the window, and of the game
     const auto letters = [&](float left, float top) {
         ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);
-        for (size_t i = 0; m_artOn && i < g.paintings.size(); ++i) {
-            const art::Placed& a = g.paintings[i];
-            ID3D11ShaderResourceView* const view = a.sprite ? g.view(*a.sprite) : nullptr;
-            if (!view) continue;
-            const float place[4] = {static_cast<float>(a.x), static_cast<float>(a.y), static_cast<float>(a.w), static_cast<float>(a.h)};
-            std::copy_n(place, 4, c.artPlace);
-            std::copy_n(a.gain, 3, c.artGain);
-            std::copy_n(a.lift, 3, c.artLift);
-            c.artGain[3] = a.alpha;
-            c.artLift[3] = static_cast<float>(i + 1);
-            source(p.srcX, 0, p.srcW, 480);
-            ctx->PSSetShaderResources(0, 1, &view);
-            ctx->PSSetShaderResources(5, 1, g.whoView.GetAddressOf());
-            pass(g.artPs.Get(), left, top, p.w, p.h);
-        }
+        for (size_t i = 0; m_artOn && m_cfg.art && i < g.paintings.size(); ++i) painting(g.paintings[i], i + 1, left, top, 0);
         if (g.layerView && m_layerOn) {
             source(p.srcX * kTexW / m_frameW, 0, p.srcW * kTexW / m_frameW, 480); // the layer covers the whole frame
             ctx->PSSetShaderResources(0, 1, g.layerView.GetAddressOf());
@@ -701,12 +710,18 @@ void Presenter::draw(bool show) {
         }
     };
     ID3D11ShaderResourceView* const none[2] = {};
-    const bool tube = m_cfg.crt != Crt::Off && g.words.fit(g.device.Get(), static_cast<int>(p.w), static_cast<int>(p.h));
-    if (tube) { // the letters go through the old TV: first alone, then with the picture
+    const bool tube = m_cfg.crt != Crt::Off && g.words.fit(g.device.Get(), static_cast<int>(p.w + 2 * beside), static_cast<int>(p.h));
+    if (beside > 0 && !tube) {                           // the picture comes over the middle of it
+        painting(*frame, 0, p.x, p.y, more);
+        ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
+        ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
+    }
+    if (tube) { // the letters and the sides go through the old TV: first alone, then with the picture
         constexpr float clear[4] = {};
         ctx->OMSetRenderTargets(1, g.words.target.GetAddressOf(), nullptr);
         ctx->ClearRenderTargetView(g.words.target.Get(), clear);
-        letters(0, 0);
+        if (beside > 0) painting(*frame, 0, beside, 0, more);
+        letters(beside, 0);
         ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
         ctx->OMSetRenderTargets(1, &canvas, nullptr);
         ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
@@ -733,8 +748,9 @@ void Presenter::draw(bool show) {
         }
         ctx->PSSetShaderResources(2, 2, none);
     } else {
-        source(p.srcX, 0, p.srcW, 480);
-        pass(g.picture.Get(), p.x, p.y, p.w, p.h);
+        const float wide = tube ? beside : 0;
+        source(p.srcX - wide * p.srcW / p.w, 0, p.srcW * (1 + 2 * wide / p.w), 480);
+        pass(g.picture.Get(), p.x - wide, p.y, p.w + 2 * wide, p.h);
     }
     ctx->PSSetShaderResources(0, 2, none);
     if (!tube) letters(p.x, p.y);
@@ -744,7 +760,7 @@ void Presenter::draw(bool show) {
         ctx->OMSetRenderTargets(1, &whole, nullptr);
         ctx->ClearRenderTargetView(whole, black);
         ctx->PSSetShaderResources(0, 1, g.scene.view.GetAddressOf());
-        if (m_cfg.blurSides) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
+        if (m_cfg.sides != Sides::Black) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
         else pass(g.color.Get(), p.x, p.y, p.w, p.h);                        // black sides stay black
         ctx->PSSetShaderResources(0, 1, none);
     }

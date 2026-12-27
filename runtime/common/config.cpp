@@ -35,7 +35,7 @@ template <size_t N> int choice(const std::string& v, int fallback, const char* c
 
 constexpr const char* kCrts[] = {"off", "shadow", "aperture", "arcade"};
 constexpr const char* kFastKeys[] = {"hold", "toggle"};
-constexpr const char* kSides[] = {"black", "blur"};
+constexpr const char* kSides[] = {"black", "blur", "art"};
 constexpr const char* kFilters[] = {"sharp", "nearest", "integer"}; // "smooth" and "pixels" of older versions: sharp
 constexpr const char* kLayerFilters[] = {"same", "nearest", "sharp", "bicubic", "fsr1", "bilinear"};
 
@@ -52,7 +52,7 @@ Config parse_config(const std::string& text) {
         if (key == "fullscreen") c.fullscreen = number(v, c.fullscreen, 0, 1);
         else if (key == "window_width") c.windowW = number(v, c.windowW, 640, 7680);
         else if (key == "window_height") c.windowH = number(v, c.windowH, 480, 4320);
-        else if (key == "screen_sides") c.blurSides = choice(v, c.blurSides, kSides);
+        else if (key == "screen_sides") c.sides = static_cast<Sides>(choice(v, static_cast<int>(c.sides), kSides));
         else if (key == "hdr_output") c.hdr = number(v, c.hdr, 0, 1);
         else if (key == "hdr_white") c.hdrWhite = number(v, c.hdrWhite, 80.0f, 480.0f);
         else if (key == "screen_filter") c.filter = static_cast<Filter>(choice(v, static_cast<int>(c.filter), kFilters));
@@ -96,7 +96,7 @@ std::string config_text(const Config& c) {
       << "[screen]\n"
       << "fullscreen=" << c.fullscreen << "\nwindow_width=" << c.windowW << "\nwindow_height=" << c.windowH
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
-      << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[c.blurSides] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
+      << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[static_cast<int>(c.sides)] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
       << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nautosave=" << c.autosave << "\n\n"
       << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\n\n"

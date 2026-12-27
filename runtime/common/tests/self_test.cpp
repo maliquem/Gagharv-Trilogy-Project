@@ -65,7 +65,7 @@ void check_films() {
 
 // The large copy of a painting is drawn at the points that are its own, of its number in who, and nowhere else.
 void check_art_drawing() {
-    const Config c;
+    Config c;
     Presenter p(c);
     CHECK(p.init(nullptr, 1920, 1080));
     const std::vector<uint32_t> frame(640 * 480, 0xFF000000);
@@ -82,16 +82,52 @@ void check_art_drawing() {
     p.submit(frame.data(), 640);
     int w = 0, h = 0;
     CHECK(p.capture(out, w, h));
-    const Placement at = p.placement();
     const auto is = [&](int x, int y, uint32_t bgr) {
+        const Placement at = p.placement();
         uint32_t got = 0;
-        std::memcpy(&got, &out[(static_cast<size_t>(at.y + y * at.h / 480) * w + static_cast<size_t>(at.x + x * at.w / 640)) * 4], 4);
+        std::memcpy(&got, &out[(static_cast<size_t>(at.y + (y + 0.5f) * at.h / 480) * w + static_cast<size_t>(at.x + (x + 0.5f) * at.w / 640)) * 4], 4);
         return (got & 0xFFFFFF) == bgr;
     };
     CHECK(is(150, 120, 0xFF0000) && is(350, 120, 0x00FF00) && is(350, 180, 0x00FF00));
     CHECK(is(150, 180, 0) && is(250, 120, 0) && is(50, 50, 0)); // covered by the game, between the two, outside
     p.submit(frame.data(), 640);                         // a picture without paintings
     CHECK(p.capture(out, w, h) && is(150, 120, 0) && is(350, 120, 0));
+
+    // A frame goes on to the sides, each at its own place, up to the end of the copy. The middle is not drawn over the game.
+    auto large = std::make_shared<hd::Sprite>();
+    large->w = 800;                                      // 80 points of the game more at each side of the 640
+    large->h = 480;
+    large->bgra.assign(800 * 480, 0xFFFF0000);
+    for (int y = 0; y < 480; ++y) std::fill_n(&large->bgra[y * 800 + 720], 80, 0xFF00FF00);
+    std::fill(who.begin(), who.end(), uint8_t{0});
+    who[100 * 640 + 100] = 1;
+    const auto shown = [&](Sides sides, bool art, float gain) {
+        c.sides = sides;
+        c.art = art;
+        art::Placed one{0, large, 0, 0, 640, 480, 80};
+        std::fill_n(one.gain, 3, gain);
+        p.set_art({one}, who.data());
+        p.submit(frame.data(), 640);
+        return p.capture(out, w, h);
+    };
+    CHECK(shown(Sides::Art, true, 1) && is(-60, 100, 0xFF0000) && is(-79, 470, 0xFF0000) && is(700, 100, 0x00FF00) && is(-90, 100, 0) && is(730, 100, 0));
+    CHECK(is(2, 100, 0) && is(637, 100, 0) && is(200, 200, 0) && is(100, 100, 0xFF0000));
+    CHECK(shown(Sides::Art, true, 0.4f) && is(-60, 100, 0x660000));
+    CHECK(shown(Sides::Art, false, 1) && is(-60, 100, 0xFF0000) && is(100, 100, 0));
+    CHECK(shown(Sides::Black, true, 1) && is(-60, 100, 0) && is(700, 100, 0) && is(100, 100, 0xFF0000));
+    c.crt = Crt::ShadowMask;                             // the sides go through the old TV too, with the same lines, and the game stays where it was
+    c.scanlines = 1;
+    c.mask = c.bloom = 0;
+    const auto red = [&](int x, float y) {
+        const Placement at = p.placement();
+        return static_cast<int>(out[(static_cast<size_t>(at.y + y * at.h / 480) * w + static_cast<size_t>(at.x + (x + 0.5f) * at.w / 640)) * 4 + 2]);
+    };
+    p.resize(3840, 2160);
+    CHECK(shown(Sides::Art, true, 1) && red(-60, 100.5f) > 200 && red(-60, 100.0f) < 200 && red(-60, 100.0f) == red(100, 100.0f) && red(200, 200.5f) == 0 && red(-90, 100.5f) == 0);
+    CHECK(shown(Sides::Black, true, 1) && red(-60, 100.5f) == 0 && red(100, 100.5f) > 200);
+    c.crt = Crt::Off;
+    p.resize(640, 480);                                  // no sides at all
+    CHECK(shown(Sides::Art, true, 1) && is(2, 100, 0) && is(100, 100, 0xFF0000));
 }
 
 // A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
@@ -795,6 +831,9 @@ void check_menu_keys() {
     CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.art && c.filter == Filter::Sharp);
     m.on_key(VK_UP, false);                              // from the profiles to the last row: the paintings
     CHECK(m.on_key(VK_RIGHT, false) && !c.art && m.on_key(VK_RIGHT, false) && c.art);
+    for (int i = 0; i < 5; ++i) m.on_key(VK_UP, false);  // the sides: black, blurred, painted
+    for (const Sides now : {Sides::Blur, Sides::Art, Sides::Black}) CHECK(m.on_key(VK_RIGHT, false) && c.sides == now && parse_config(config_text(c)).sides == now);
+    CHECK(m.on_key(VK_LEFT, false) && c.sides == Sides::Art);
 }
 
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.
@@ -829,22 +868,26 @@ void check_art(const std::wstring& folder) {
         wide[i] = static_cast<uint16_t>((i + 77) * 2654435761u >> 13);
         if (i % w < 20) points[i] = kHole;
     }
+    std::vector<uint8_t> around(w * h);
+    for (int i = 0; i < w * h; ++i) around[i] = static_cast<uint8_t>(10 + ((i + 5) * 2654435761u >> 19) % 200);
     const std::vector<uint32_t> large(4 * w * 4 * h, 0xFF808080);
+    std::vector<uint32_t> framed(8 * w * 4 * h);         // half of it is outside of the picture of the game
+    for (int i = 0; i < 8 * w * 4 * h; ++i) framed[i] = 0xFF000000 | i % (8 * w) * 255 / (8 * w);
     const std::string parts[] = {png(points.data(), w, h, 1, GUID_WICPixelFormat8bppGray), png(large.data(), 4 * w, 4 * h, 4, GUID_WICPixelFormat32bppBGRA),
-                                 png(wide.data(), w, h, 2, GUID_WICPixelFormat16bppGray)};
+                                 png(wide.data(), w, h, 2, GUID_WICPixelFormat16bppGray), png(around.data(), w, h, 1, GUID_WICPixelFormat8bppGray), png(framed.data(), 8 * w, 4 * h, 4, GUID_WICPixelFormat32bppBGRA)};
     uint32_t colors[256], dark[256];
     for (uint32_t i = 0; i < 256; ++i) colors[i] = i << 16 | (255 - i) << 8 | i / 2, dark[i] = i / 2 << 16 | (255 - i) / 2 << 8 | i / 4;
     std::string file("GAGART1\0", 8), body;
     const auto number = [&](uint32_t v) { file.append(reinterpret_cast<const char*>(&v), 4); };
-    const uint32_t begin = 16 + 2 * (9 * 4 + 1024);
-    number(2), number(9 * 4 + 1024);
-    for (const int bytes : {1, 2}) {
-        const std::string& a = parts[bytes == 1 ? 0 : 2];
-        number(w), number(h), number(bytes), number(bytes == 1 ? kHole : ~0u), number(bytes == 1 ? 2500 : 20000);
+    const uint32_t begin = 16 + 3 * (10 * 4 + 1024);
+    number(3), number(10 * 4 + 1024);
+    for (const int n : {0, 1, 2}) {
+        const std::string &a = parts[n == 2 ? 3 : 2 * n], &b = parts[n == 2 ? 4 : 1];
+        number(w), number(h), number(n == 1 ? 2 : 1), number(n == 0 ? kHole : ~0u), number(n == 1 ? 20000 : 2500), number(n == 2);
         number(begin + static_cast<uint32_t>(body.size())), number(static_cast<uint32_t>(a.size()));
-        number(begin + static_cast<uint32_t>(body.size() + a.size())), number(static_cast<uint32_t>(parts[1].size()));
+        number(begin + static_cast<uint32_t>(body.size() + a.size())), number(static_cast<uint32_t>(b.size()));
         file.append(reinterpret_cast<const char*>(colors), sizeof(colors));
-        body += a + parts[1];
+        body += a + b;
     }
     file += body;
     wchar_t exe[MAX_PATH] = {};
@@ -852,7 +895,7 @@ void check_art(const std::wstring& folder) {
     std::string other = file;                            // of another version: the menu does not offer it
     other[12] ^= 4;
     CHECK(replace_file(path, other.data(), other.size()) && !art::load(path) && replace_file(path, file.data(), 5) && !art::load(path));
-    for (const size_t cut : {size_t{30}, size_t{3000}, file.size() - parts[1].size() - 5}) { // a file cut short
+    for (const size_t cut : {size_t{30}, size_t{3000}, file.size() - parts[4].size() - 5}) { // a file cut short
         CHECK(replace_file(path, file.data(), cut));
         CHECK(_wspawnl(_P_WAIT, exe, L"self_test", L"art", (L"\"" + path + L"\"").c_str(), nullptr) == 0);
     }
@@ -888,6 +931,19 @@ void check_art(const std::wstring& folder) {
     CHECK(!find(mixed)[0].sprite);                       // colors that no longer are the ones of the painting
     std::fill(frame.begin(), frame.end(), uint8_t{3});
     CHECK(find(colors).empty());
+    put(frame, around, 50, 60);                          // a frame: there from the first time, with the sides a window of 16:9 has room for
+    all = find(colors);
+    CHECK(all.size() == 1 && all[0].which == 2 && all[0].sprite && all[0].alpha == 1 && all[0].sprite->w == 1068 && std::fabs(all[0].side - 33.5f) < 0.01f && (all[0].sprite->bgra[534] & 255) == 127);
+    art::set_window_shape(4);                            // a wider one: all there is. The one of before stays until then
+    CHECK(find(colors)[0].side < 34);
+    art::wait_for_tests();
+    all = find(colors);
+    CHECK(all[0].sprite->w == 8 * w && all[0].side == 100 && (all[0].sprite->bgra[0] & 255) == 0);
+    std::fill(frame.begin(), frame.end(), uint8_t{3});
+    now += 60000;
+    CHECK(find(colors).empty());
+    put(frame, around, 50, 60);
+    CHECK(find(colors)[0].sprite);                       // it never leaves
     std::vector<uint16_t> screen(kW * kH, 0x1234);
     put(screen, wide, 100, 200);
     const auto find2 = [&] { return art::find(reinterpret_cast<const uint8_t*>(screen.data()), 2 * kW, 2, colors, who, now += 16); };

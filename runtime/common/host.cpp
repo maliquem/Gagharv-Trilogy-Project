@@ -560,8 +560,9 @@ void show_film(const Film& f) {
 
 // Before each submit() of the picture that g_framePoints is of.
 void give_art() {
-    if (!g_can.art || !g_cfg.art) return;
+    if (!g_can.art || (!g_cfg.art && g_cfg.sides != Sides::Art)) return;
     static std::vector<uint8_t> who;
+    art::set_window_shape(g_presenter.aspect());
     const auto& placed = art::find(g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2, g_frameColors, who, GetTickCount64());
     if (g_headless) {
         static std::string last;

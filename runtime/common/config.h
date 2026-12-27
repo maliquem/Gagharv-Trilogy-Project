@@ -12,6 +12,9 @@ enum class Filter : int { Sharp, Nearest, Integer }; // how the picture grows; I
 // How one layer of the picture grows, when not like the rest. The sprites never get one of these.
 enum class LayerFilter : int { Same, Nearest, Sharp, Bicubic, Fsr, Bilinear };
 
+// What fills the sides of a 4:3 picture. Art: the frame of the game goes on to them (art.h); black where the picture has no frame.
+enum class Sides : int { Black, Blur, Art };
+
 struct Config {
     bool fullscreen = true;      // borderless, on the monitor the window is on
     int windowW = 1280, windowH = 720;
@@ -23,7 +26,7 @@ struct Config {
     float textSize = 1.0f;       // times the usual size
     bool hdr = false;            // for a monitor with HDR on, where the game has its colors and hdrWhite says how bright its white is
     float hdrWhite = 200;        // candelas per square meter
-    bool blurSides = false;      // what fills the sides of a 4:3 picture; false = black
+    Sides sides = Sides::Black;
 
     Crt crt = Crt::Off;
     float scanlines = 0.35f, mask = 0.25f, bloom = 0.08f, sharpness = 3.0f, curvature = 0.0f, brightness = 1.0f;

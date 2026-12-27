@@ -271,7 +271,7 @@ float* Menu::slider(int row, float& lo, float& hi) const {
 int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
-    if (m_cfg.filter != fresh.filter || m_cfg.blurSides != fresh.blurSides || m_cfg.crt != fresh.crt || !neutral) return -1;
+    if (m_cfg.filter != fresh.filter || m_cfg.sides != fresh.sides || m_cfg.crt != fresh.crt || !neutral) return -1;
     for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
     return -1;
 }
@@ -297,7 +297,7 @@ std::wstring Menu::value(int row) const {
             case 1: return on(m_cfg.fullscreen);
             case 2: return std::to_wstring(m_cfg.windowW) + L" x " + std::to_wstring(m_cfg.windowH);
             case 3: return m_cfg.filter == Filter::Sharp ? L"Sharp pixels" : m_cfg.filter == Filter::Nearest ? L"Nearest" : L"Integer scale";
-            case 4: return m_cfg.blurSides ? L"Blurred picture" : L"Black";
+            case 4: return m_cfg.sides == Sides::Blur ? L"Blurred picture" : m_cfg.sides == Sides::Art && m_can.art ? L"Painted frame" : L"Black";
             default: return std::to_wstring(std::lround((row == 5 ? m_cfg.pointerSpeed : m_cfg.stickDeadzone) * 100)) + L"%";
         }
     }
@@ -370,7 +370,7 @@ bool Menu::step(int row, int dir) {
             const int now = profile();
             const auto& p = kProfiles[now < 0 ? (dir > 0 ? 1 : 0) : (now + dir + n) % n];
             const Config fresh;
-            m_cfg.filter = fresh.filter; m_cfg.blurSides = fresh.blurSides; m_cfg.crt = fresh.crt; m_cfg.color = false;
+            m_cfg.filter = fresh.filter; m_cfg.sides = fresh.sides; m_cfg.crt = fresh.crt; m_cfg.color = false;
             m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter;
             if (m_can.smooth) m_cfg.smooth = p.smooth;
             if (m_can.art) m_cfg.art = p.art;
@@ -390,7 +390,11 @@ bool Menu::step(int row, int dir) {
             break;
         }
         case 3: m_cfg.filter = static_cast<Filter>((static_cast<int>(m_cfg.filter) + dir + 3) % 3); break;
-        default: m_cfg.blurSides = !m_cfg.blurSides; break;
+        default: {
+            const int n = m_can.art ? 3 : 2;             // the frame comes in the file of the paintings
+            m_cfg.sides = static_cast<Sides>((static_cast<int>(m_cfg.sides) % n + dir + n) % n);
+            break;
+        }
     }
     return true;
 }
