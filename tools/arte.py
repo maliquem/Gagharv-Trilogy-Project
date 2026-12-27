@@ -81,7 +81,10 @@ def pontos(jogo, mod, pasta, nome, origem):
         if nome.endswith("_mapa"):                       # o recorte exportado: a parte do pergaminho que o jogo mostra
             partes = next(c[1:] for c in mod.CHAPTERS if c[0] == k)
             return mod.render(*(un(arq, i) for i in partes))[976:1264, 1216:1920]
-        return (np.frombuffer(un(arq, n), np.uint8, 768 * 512).reshape(512, 768) if k == 15 and n > 1 else np.frombuffer(un(arq, n), np.uint8, 640 * 480).reshape(480, 640) if k == 15 else caixa(un(arq, n)))
+        if k != 15:
+            return caixa(un(arq, n))
+        w, h = (768, 512) if n > 1 else (640, 480)
+        return np.frombuffer(un(arq, n), np.uint8, w * h).reshape(h, w)
     if k == 9:
         e = imagens.entradas(dados(pasta / arq))[int(nome[5:9])]
         return caixa(lbdat.unpack(e[lbdat.unpack(e)[1]:])[0])

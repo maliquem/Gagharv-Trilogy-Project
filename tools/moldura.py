@@ -89,10 +89,10 @@ def recado(nome):
     return "\nIMPORTANT, a previous attempt got this wrong: " + RECADO[nome] if nome in RECADO else ""
 
 
-def pede(nome, tela, pedido):
-    """'' se a bruta já existe ou veio agora; senão, o motivo"""
+def pede(nome, tela, pedido, de=None):
+    """'' se a bruta já existe ou veio agora; senão, o motivo. de: a peça de que esta parte; mais nova que esta, esta é refeita"""
     arq = SAI / f"{nome}_bruta.png"
-    if arq.exists():
+    if arq.exists() and (not de or arq.stat().st_mtime > (SAI / f"{de}_bruta.png").stat().st_mtime):
         return ""
     espera, motivo = rodar.cota()
     if espera:
@@ -115,14 +115,14 @@ def bruta(nome):
         tela.paste(original("V", "DT07_s1_frm_s", *DENTRO), ((W - DENTRO[0]) // 2, (H - DENTRO[1]) // 2))
         return pede(nome, tela, RESTAURA)
     if nome == "ed4_roze":
-        return pede(nome, le("ed4_mapa").crop(DETALHE).resize((W, H), Image.LANCZOS), ROZE)
+        return pede(nome, le("ed4_mapa").crop(DETALHE).resize((W, H), Image.LANCZOS), ROZE, "ed4_mapa")
     if nome == "ed3_batalha":
         k = L / 640
         x0, y0, x1, y1 = (round(v * k) for v in COLUNA)
         tela = le("ed3_mapa")
         tela.paste(rodar.MAG, FAIXA)
         tela.paste(original("III", "DT15_0001", L, H).crop((x0, y0, x1, y1)), (X + x0, y0))
-        return pede(nome, tela, BATALHA)
+        return pede(nome, tela, BATALHA, "ed3_mapa")
     tela.paste(entrada(nome), (X, 0))
     return pede(nome, tela, PEDIDO.format(tema=MOLDURAS[nome][2], recado=recado(nome)))
 
@@ -132,7 +132,7 @@ def larga(nome, lado):
     tela = Image.new("RGB", (W, H), rodar.MAG)
     esq = lado == "esq"
     tela.paste(le(nome).crop((0, 0, MEIA, H) if esq else (MEIA, 0, W, H)), (MEIA if esq else 0, 0))
-    return pede(f"{nome}_{lado}", tela, LARGA.format(lado=LADOS[lado], tema=MOLDURAS[nome][2]) + recado(f"{nome}_{lado}"))
+    return pede(f"{nome}_{lado}", tela, LARGA.format(lado=LADOS[lado], tema=MOLDURAS[nome][2]) + recado(f"{nome}_{lado}"), nome)
 
 
 def rampa(n):
@@ -155,7 +155,7 @@ def acaba(nome):
     fora = a[:, np.r_[0:X, X + L:W]]
     magenta = ((fora[..., 0] > 190) & (fora[..., 1] < 90) & (fora[..., 2] > 190)).mean()
     desvio = rodar.desvio(o, a[:, X:X + L])
-    assert desvio == [0, 0] or tuple(desvio) == (0, 0), (nome, desvio)     # nunca aconteceu; se vier, gerar de novo
+    assert tuple(desvio) == (0, 0), (nome, desvio)     # nunca aconteceu; se vier, gerar de novo
     a = a.copy()
     a[:, X:X + L][(o.max(2) < 6) & (a[:, X:X + L].max(2) < 24)] = 0      # onde o jogo aparece: preto puro
     if nome == "ed4_mapa":                           # o jogo em inglês escreve ROZE (traducao/ed4/imagens.tsv); do detalhe só sai a letra
