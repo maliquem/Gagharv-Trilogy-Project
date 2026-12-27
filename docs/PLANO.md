@@ -76,12 +76,12 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Cenário, sprites e ícones dos três ficam em pixel, sem 2x. A coordenadora disse isso a ela na mesma pergunta, e ela não pediu mudança.
 - Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
 
-## Moldura nas laterais (A19): na cópia de teste dos três, falta ela testar
+## Moldura nas laterais (A19): nos três jogos do D:, ligada de fábrica
 - Pedidos dela, 2026-12-27: "Coloque o NB3 para fazer o outpainting das molduras que os jogos já tem"; "faça o upscale com outpainting"; refazer a do muro com lírios; "Pode colocar" (na cópia de teste, como opção no menu).
-- Feito: opção "Sides of the 4:3 picture" com Black, Blurred picture e Painted frame (`screen_sides=black|blur|art`); miolo da moldura em alta (opção "Paintings"); lados até 32:9. De fábrica continua preto.
+- Feito: opção "Sides of the 4:3 picture" com Black, Blurred picture e Painted frame (`screen_sides=black|blur|art`); miolo da moldura em alta (opção "Paintings"); lados até 32:9. De fábrica: Painted frame; o perfil Original fica com os lados pretos.
 - Artes: `tools/moldura.py` -> `work/molduras/` (oito: mapa e batalha do III, mapa do IV, mapa, título e três da abertura do V). Como entram: `docs/arte_ampliada.md`, seção 2.1.
-- Próximo passo: ela testa `work/teste/ed3`, `ed4` e `ed5` (`screen_sides=art` já ligado). Com o OK: `tools/pacote.py`, instalador e D:.
-- Decisões dela: se vem ligada de fábrica; o que mostrar nas telas sem moldura (títulos do III e do IV, narrações), hoje pretas.
+- Decisão dela, 2026-12-27: "Pode levar, ligadas". No D: e no instalador no mesmo dia; `/verify` certo nos três, saves iguais. Os jogos não foram abertos a partir do D:.
+- Decisão dela pendente: o que mostrar nas telas sem moldura (títulos do III e do IV, narrações), hoje pretas.
 - Visto em foto (2026-12-27), escondido: III mapa e batalha, com e sem TV antiga, e com a tela curva; IV mapa; V título, mapa, menu do jogo, batalha e abertura; 1600x1200, 1920x1080, 1920x1200, 3440x1440, 3840x1080 e 3840x2160 (cada tamanho em um ou dois jogos).
 - Não visto: batalha do IV (o atalho de teste derruba o jogo). O jogo tem uma moldura só; se alguma não casar, fica a original com lados pretos.
 - Na batalha do III, o painel de quem está na vez (vermelho ou verde) fica em pixel; HP, Lv e VP também, como no mapa.

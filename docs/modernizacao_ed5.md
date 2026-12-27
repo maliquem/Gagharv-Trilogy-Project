@@ -239,7 +239,7 @@ Próximo passo: ela aprovar o tema do menu e dizer se o Smooth motion agrada (se
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A17 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A18 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
-| A19 | falta ela testar | título, mapa, batalha e abertura, em foto; `docs/PLANO.md`, "Moldura nas laterais" | média |
+| A19 | sim | título, mapa, batalha e abertura, em foto; `docs/PLANO.md`, "Moldura nas laterais" | média |
 | A20 | não | zoom do mapa não feito | média |
 | A21 | não | depende de amostra aprovada por ela | média |
 | A22 | não provado | predefinições do CRT prontas na base; sem foto neste jogo | baixa |

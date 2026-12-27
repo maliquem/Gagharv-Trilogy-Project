@@ -1,6 +1,6 @@
 # Pinturas ampliadas (III, IV e V)
 - Serve para: saber como a arte em alta resolução entra nos três jogos e como acrescentar a que ainda falta.
-- Estado (2026-12-26): 110 pinturas nos jogos (III 60, IV 4, V 46), opção "Paintings" no menu do mod. Do Gemini, nos jogos do D: e no instalador de lá: 34 no III e 27 no V (OK dela, 2026-12-25 e 26). As outras são do JaNai. O Gemini terminou a fila.
+- Estado (2026-12-27): 117 pinturas nos jogos (III 62, IV 5, V 50), com as molduras, opção "Paintings" no menu do mod. Do Gemini, nos jogos do D: e no instalador de lá: 34 no III e 27 no V (OK dela, 2026-12-25 e 26). As outras são do JaNai. O Gemini terminou a fila.
 - Próximo passo: conferir a abertura do III e do V dentro do jogo (lista em `C:/src/ENTREGA_DOS_JOGOS.md`); depois, as laterais pintadas da V `DT07_sc03_03` (seção 1), com o OK dela.
 - Não vistas dentro do jogo: V `DT07_sc03_03` e as duas últimas (III `DT13_0828`, V `DT07_sc02c4`; antes e depois em `work/entrega/pinturas_ultimas_2.jpg`); III `DT14_0444` não tem atalho. O V `DT07_sc03_04_a` chegou e fica fora: cena em movimento.
 

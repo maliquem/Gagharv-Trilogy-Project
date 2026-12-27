@@ -1,14 +1,15 @@
 # Retomada (para o Antigravity ou qualquer modelo)
 - Serve para: continuar este projeto sem as conversas antigas.
 - Estado (2026-12-26): III, IV e V traduzidos para o inglês e modernizados; pinturas em alta nos três; instalador único.
-- Pinturas do Gemini: 34 no III e 27 no V, nos jogos do D: e no instalador (OK dela, 2026-12-25 e 26). `/verify` certo nos três; instalador sha256 af1525f2..., em `dist/` e nas três pastas `Mod`. Os jogos não foram abertos a partir do D: (recado da sessão coordenadora: ela testa pelo Antigravity).
+- Pinturas do Gemini: 34 no III e 27 no V, nos jogos do D: e no instalador (OK dela, 2026-12-25 e 26). `/verify` certo nos três; instalador daquele dia, sha256 af1525f2.... Os jogos não foram abertos a partir do D: (recado da sessão coordenadora: ela testa pelo Antigravity).
   - As duas últimas (III `DT13_0828`, V `DT07_sc02c4`) entraram no D: em 2026-12-26, 08:21. Conferidas só na imagem, não dentro do jogo.
   - `work/teste/ed3` e `ed5`: opções de fábrica, `DISC/` por ligação física com `work/discs`. Abertas de verdade, usam os mesmos saves do jogo do D:.
-  - Guardados em `work/guardado/`: `instalador_antes_das_pinturas`, `instalador_primeira_leva`, `instalador_segunda_leva` (sem as duas últimas), `entrega_primeira_leva` e `entrega_segunda_leva` (arquivos trocados no D: em cada vez).
+  - Guardados em `work/guardado/`: `instalador_antes_das_pinturas`, `instalador_primeira_leva`, `instalador_segunda_leva` (sem as duas últimas), `entrega_primeira_leva` e `entrega_segunda_leva` (arquivos trocados no D: em cada vez); `instalador_terceira_leva` e `entrega_terceira_leva` são os de antes das molduras.
   - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual corrigido já está no D:, nos três jogos.
   - Primeira leva, vista na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
   - Segunda leva (19 do III, 5 do V), vista na tela em 1920x1080, menos a V `DT07_sc03_03`. Antes e depois: `pinturas_III_2.jpg` e `pinturas_V_2.jpg`.
-- Próximo passo: ela testar as molduras nas laterais (2026-12-27) em `work/teste/ed3`, `ed4` e `ed5`; com o OK, instalador novo e D:. `docs/PLANO.md`, "Moldura nas laterais". Também: conferir as aberturas do III e do V no jogo e as decisões dela, em `docs/PLANO.md`.
+- Molduras nas laterais: no D: e no instalador (sha256 f3caf557..., 104 MB) desde 2026-12-27, ligadas de fábrica (OK dela). `docs/PLANO.md`, "Moldura nas laterais".
+- Próximo passo: o retorno dela sobre as molduras. Também: conferir as aberturas do III e do V no jogo e as decisões dela, em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |

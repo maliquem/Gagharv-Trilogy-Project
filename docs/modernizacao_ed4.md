@@ -274,7 +274,7 @@ Próximo passo: achar a parada rara ao abrir a loja (seção 2.2); ela aprovar o
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A17 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A18 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
-| A19 | falta ela testar | mapa, em foto; batalha não vista; `docs/PLANO.md`, "Moldura nas laterais" | média |
+| A19 | sim | mapa, em foto; batalha não vista; `docs/PLANO.md`, "Moldura nas laterais" | média |
 | A20 | não | zoom do mapa não feito | média |
 | A21 | não | depende de amostra aprovada por ela | média |
 | A22 | não provado | predefinições do CRT prontas na base; sem foto neste jogo | baixa |
