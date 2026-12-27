@@ -145,10 +145,10 @@ Próximo passo: ela dizer se o andar em 64 ms por casa agrada; traduzir as faixa
 - Caixa do nome no mapa do mundo (0x425510): feita de peças de 2 letras; com número ímpar ("Ragpick") faltava uma peça. A DLL arredonda para cima.
 - "---" sai com três traços separados.
 
-## 2.12 Molduras (A19) e zoom (A20): não feitos
+## 2.12 Molduras (A19) e zoom (A20)
 - A20, afastar: a imagem do mapa tem 528x336 e a janela mostra 512x320. Só há 16 pontos a mais; exigiria aumentar a imagem do mapa e refazer a moldura.
 - A20, aproximar: a imagem existe, mas cliques, letras em HD, janelas e ponteiro teriam de ser convertidos à parte. Não é pequeno.
-- A19: a moldura do jogo já ocupa a tela 4:3 inteira e não há imagem dele para as laterais. Precisa de arte nova, aprovada por ela. O desfoque já existe como opção.
+- A20: não feito. A19: na cópia de teste, com arte nova; estado em `docs/PLANO.md`, "Moldura nas laterais".
 
 ## 2.13 Save de teste
 - Pessoa n (0 a 3), a partir de 0x950 + 0x20n: +2 e +4 vida, +7 nível, +0xE magias sabidas (bits), +0x10 experiência, +0x14 lista de magia (0x10 ou 0x20; 0 = sem magia).
@@ -256,7 +256,7 @@ Próximo passo: ela dizer se o andar em 64 ms por casa agrada; traduzir as faixa
 | A16 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A17 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
 | A18 | não se aplica | motor 2D: não há cena 3D (só DirectDraw, medido nos imports) | - |
-| A19 | não | medido: seção 2.12; precisa de arte nova aprovada por ela | média |
+| A19 | falta ela testar | mapa e batalha, em foto; `docs/PLANO.md`, "Moldura nas laterais" | média |
 | A20 | não | medido: seção 2.12; não é pequeno | alta |
 | A21 | não | depende de amostra aprovada por ela | média |
 | A22 | sim | TV, monitor de PC e fliperama no menu, em foto; trocar de tipo não apaga valor mudado pela pessoa | baixa |

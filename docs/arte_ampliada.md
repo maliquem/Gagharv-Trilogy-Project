@@ -23,12 +23,12 @@
 
 ## 2.1 Molduras em volta do jogo
 - Entram no `GAGART.DAT` como pinturas (`tools/arte.py::MOLDURAS`), com o campo `frame` = 1. A cópia grande tem 7680x2160: o 4:3 no meio e o resto para os lados, até 32:9.
-- A DLL lê só o miolo que cabe na janela (16:9 no mínimo; lê de novo se a janela alarga), antes de precisar, e não esquece: do mapa para a batalha os lados não podem piscar (`art.cpp::search`).
+- A DLL lê só o miolo que cabe na janela (16:9 no mínimo; lê de novo se a janela alarga), antes de precisar, e não esquece: do mapa para a batalha os lados não podem piscar (`art.cpp::search`). Com os lados desligados, lê só o 4:3, e só da moldura que aparecer.
 - Lados: `presenter.cpp::draw`, da mesma cópia, com a cor do momento. Com a TV antiga, passam por ela junto com a imagem.
 - Miolo em alta segue `large_art`; lados seguem `screen_sides=art`. Um funciona sem o outro.
 - Batalha do III (`DT15_0001`): a folha tem peças no lugar da janela (`PAINEIS`) e "HP", "Lv" e "VP" escritos nela; esses pontos são do jogo.
 - Mapa do IV: o jogo em inglês escreve ROZE; a letra foi refeita (`moldura.py::ROZE`).
-- Fazer de novo: `python -X utf8 tools/moldura.py [nome]`, depois `tools/arte.py`. Um pedaço recusado: tirar a `_bruta.png` dele de `work/molduras`.
+- Fazer de novo: `python -X utf8 tools/moldura.py [nome]`, depois `tools/arte.py`. Um pedaço recusado: tirar a `_bruta.png` dele de `work/molduras`; as peças que partem dele (lados, batalha, ROZE) são refeitas sozinhas, se o programa rodar sem nome.
 
 ## 3. A letra em inglês
 - Nunca é ampliada: apaga-se o nome original na cópia grande e o inglês é escrito no tamanho final (`tools/arte.py::com_letras`), com o traço de `tools/desenha_logo.py` e `tools/desenha_mapa.py`.
