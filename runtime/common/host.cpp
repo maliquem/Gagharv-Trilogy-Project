@@ -562,7 +562,7 @@ void show_film(const Film& f) {
 void give_art() {
     if (!g_can.art || (!g_cfg.art && g_cfg.sides != Sides::Art)) return;
     static std::vector<uint8_t> who;
-    art::set_window_shape(g_presenter.aspect());
+    art::set_window_shape(g_cfg.sides == Sides::Art ? g_presenter.aspect() : 0);
     const auto& placed = art::find(g_framePoints.at, g_framePoints.pitch, g_displayBits == 8 ? 1 : 2, g_frameColors, who, GetTickCount64());
     if (g_headless) {
         static std::string last;

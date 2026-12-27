@@ -677,7 +677,7 @@ void Presenter::draw(bool show) {
         ctx->PSSetShaderResources(5, 1, g.whoView.GetAddressOf());
         pass(g.artPs.Get(), left - more * scale, top, p.w + 2 * more * scale, p.h);
     };
-    const auto frame = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.side > 0; });
+    const auto frame = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.side > 0 && a.sprite; });
     const bool framed = m_cfg.sides == Sides::Art && m_artOn && frame != g.paintings.end();
     const float beside = framed ? std::floor(std::min(frame->side * p.w / p.srcW, m_outW - p.x - p.w)) : 0, more = beside * p.srcW / p.w; // at each side: points of the window, and of the game
     const auto letters = [&](float left, float top) {
@@ -760,8 +760,8 @@ void Presenter::draw(bool show) {
         ctx->OMSetRenderTargets(1, &whole, nullptr);
         ctx->ClearRenderTargetView(whole, black);
         ctx->PSSetShaderResources(0, 1, g.scene.view.GetAddressOf());
-        if (m_cfg.sides != Sides::Black) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
-        else pass(g.color.Get(), p.x, p.y, p.w, p.h);                        // black sides stay black
+        if (m_cfg.sides == Sides::Blur) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
+        else pass(g.color.Get(), p.x - beside, p.y, p.w + 2 * beside, p.h);  // black sides stay black
         ctx->PSSetShaderResources(0, 1, none);
     }
     ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);

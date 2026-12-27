@@ -14,6 +14,7 @@
 #include <cstring>
 #include <deque>
 #include <mutex>
+#include <new>
 #include <thread>
 
 namespace gag::art {
@@ -45,7 +46,7 @@ struct Painting {
     std::vector<uint8_t> points;
     std::shared_ptr<hd::Sprite> large;          // with g_lock
     bool asked = false;                         // the same
-    float shape = 0;                            // of a frame: the width / height that was asked for
+    float shape = 0;                            // of a frame: the width / height to read, at first only the picture of the game
     uint64_t seen = 0, shown = 0;               // when it was last in sight; since when the large copy is there
 };
 struct Key { uint32_t key; uint16_t which; int16_t x, y; };
@@ -55,7 +56,7 @@ std::vector<Painting> g_all;
 std::vector<Key> g_keys;                        // in order
 std::vector<uint32_t> g_first;                  // where the ones that begin with these 16 bits begin
 std::atomic<bool> g_ready{false};
-std::atomic<float> g_shape{0};                  // of the window
+std::atomic<float> g_shape{0};                  // of the window; 0: the sides are not shown
 std::mutex g_lock;
 std::condition_variable g_wake, g_done;
 std::deque<size_t> g_queue;
@@ -88,7 +89,7 @@ bool decode(IWICImagingFactory* wic, std::vector<uint8_t>& file, const GUID& for
         FAILED(wic->CreateDecoderFromStream(stream.Get(), nullptr, WICDecodeMetadataCacheOnDemand, &decoder)) || FAILED(decoder->GetFrame(0, &frame)) ||
         FAILED(frame->GetSize(&w, &h)) || !w || !h || w > 8192 || h > 8192 || FAILED(wic->CreateBitmapClipper(&middle)) || FAILED(wic->CreateFormatConverter(&as))) return false;
     const UINT all = w;
-    if (shape > 0) w = std::min(all, static_cast<UINT>(std::ceil(h * shape / 2)) * 2);
+    if (shape > 0) w = std::min(all, static_cast<UINT>(std::ceil(h * shape / 2 - 0.01f)) * 2);
     const WICRect part{static_cast<INT>((all - w) / 2), 0, static_cast<INT>(w), static_cast<INT>(h)};
     if (FAILED(middle->Initialize(frame.Get(), &part)) || FAILED(as->Initialize(middle.Get(), format, WICBitmapDitherTypeNone, nullptr, 0, WICBitmapPaletteTypeCustom))) return false;
     const size_t size = static_cast<size_t>(w) * h * bytes;
@@ -158,6 +159,7 @@ void work() {
             UINT w = 0, h = 0;
             good = read_part(f, static_cast<uint32_t>(sizeof(head) + n * sizeof(Entry)), &p.e, sizeof(Entry)) && (p.e.bytes == 1 || p.e.bytes == 2) && open(p.e.pointsAt, p.e.pointsSize, file) &&
                    decode(wic.Get(), file, p.e.bytes == 1 ? GUID_WICPixelFormat8bppGray : GUID_WICPixelFormat16bppGray, p.e.bytes, w, h, grow_bytes, &p.points) && w == p.e.w && h == p.e.h;
+            if (good && p.e.frame) p.shape = static_cast<float>(w) / h;
         }
         if (good) make_keys();
         RuntimeLogger::instance().logf("Large art: %d paintings, %d keys%s", good ? static_cast<int>(g_all.size()) : 0, static_cast<int>(g_keys.size()), good ? "" : "; the file is not good");
@@ -174,7 +176,10 @@ void work() {
             lock.unlock();
             auto large = std::make_shared<hd::Sprite>();
             UINT w = 0, h = 0;
-            const bool read = open(g_all[n].e.largeAt, g_all[n].e.largeSize, file) && decode(wic.Get(), file, GUID_WICPixelFormat32bppBGRA, 4, w, h, grow_colors, &large->bgra, shape);
+            bool read = false;
+            try {
+                read = open(g_all[n].e.largeAt, g_all[n].e.largeSize, file) && decode(wic.Get(), file, GUID_WICPixelFormat32bppBGRA, 4, w, h, grow_colors, &large->bgra, shape);
+            } catch (const std::bad_alloc&) {}           // a game of 32 bits: it goes on with its own picture
             large->w = static_cast<int>(w);
             large->h = static_cast<int>(h);
             if (!read) RuntimeLogger::instance().logf("Large art: painting %d could not be read", static_cast<int>(n));
@@ -355,9 +360,10 @@ template <class T> void search(const uint8_t* points, int pitch, const uint32_t*
     }
     if (std::exchange(less, false)) who = whole;
     const std::lock_guard lock(g_lock);
-    for (size_t n = 0; n < g_all.size(); ++n) {         // the frames before they are seen, and again for a wider window
+    const float window = g_shape;
+    for (size_t n = 0; window > 0 && n < g_all.size(); ++n) { // the frames before they are seen, and again for a wider window
         Painting& art = g_all[n];
-        const float shape = std::max(16 / 9.0f, g_shape.load());
+        const float shape = std::max(16 / 9.0f, window);
         if (art.e.frame && art.shape < shape) art.shape = shape, art.asked = true, g_queue.push_back(n), g_wake.notify_one();
     }
     for (size_t i = 0; i < places.size(); ++i) {

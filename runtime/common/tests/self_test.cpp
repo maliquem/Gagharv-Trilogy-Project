@@ -125,7 +125,17 @@ void check_art_drawing() {
     p.resize(3840, 2160);
     CHECK(shown(Sides::Art, true, 1) && red(-60, 100.5f) > 200 && red(-60, 100.0f) < 200 && red(-60, 100.0f) == red(100, 100.0f) && red(200, 200.5f) == 0 && red(-90, 100.5f) == 0);
     CHECK(shown(Sides::Black, true, 1) && red(-60, 100.5f) == 0 && red(100, 100.5f) > 200);
+    art::Placed lost{0, nullptr, 0, 0, 640, 480, 80};    // its colors of now are not known: black, and not the edge of the game drawn out
+    c.sides = Sides::Art;
+    p.set_art({lost}, who.data());
+    p.submit(std::vector<uint32_t>(640 * 480, 0xFFFF0000).data(), 640);
+    CHECK(p.capture(out, w, h) && red(-60, 100.5f) == 0 && red(100, 100.5f) > 200);
     c.crt = Crt::Off;
+    c.contrast = 0.5f;                                   // black sides stay black, with and without a frame
+    p.submit(frame.data(), 640);
+    CHECK(p.capture(out, w, h) && is(-60, 100, 0) && !is(100, 100, 0));
+    CHECK(shown(Sides::Art, true, 1) && !is(-60, 100, 0) && !is(-60, 100, 0xFF0000) && is(-90, 100, 0));
+    c.contrast = 1;
     p.resize(640, 480);                                  // no sides at all
     CHECK(shown(Sides::Art, true, 1) && is(2, 100, 0) && is(100, 100, 0xFF0000));
 }
@@ -931,7 +941,14 @@ void check_art(const std::wstring& folder) {
     CHECK(!find(mixed)[0].sprite);                       // colors that no longer are the ones of the painting
     std::fill(frame.begin(), frame.end(), uint8_t{3});
     CHECK(find(colors).empty());
-    put(frame, around, 50, 60);                          // a frame: there from the first time, with the sides a window of 16:9 has room for
+    put(frame, around, 50, 60);                          // a frame with the sides off: like the others, and only what is over the game
+    CHECK(!find(colors)[0].sprite);
+    art::wait_for_tests();
+    all = find(colors);
+    CHECK(all[0].sprite && all[0].sprite->w == 4 * w && all[0].side == 0 && (all[0].sprite->bgra[2 * w] & 255) == 127);
+    art::set_window_shape(1.5f);                         // on: at least the sides a window of 16:9 has room for
+    find(colors);
+    art::wait_for_tests();
     all = find(colors);
     CHECK(all.size() == 1 && all[0].which == 2 && all[0].sprite && all[0].alpha == 1 && all[0].sprite->w == 1068 && std::fabs(all[0].side - 33.5f) < 0.01f && (all[0].sprite->bgra[534] & 255) == 127);
     art::set_window_shape(4);                            // a wider one: all there is. The one of before stays until then
