@@ -78,9 +78,12 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 
 ## Moldura nas laterais (A19): arte pronta, falta ela aprovar e pôr nos jogos
 - Pedido dela, 2026-12-27: "Coloque o NB3 para fazer o outpainting das molduras que os jogos já tem". Vale no lugar das ideias da tabela abaixo.
-- Feito: `tools/moldura.py` continua a moldura do jogo para os lados, em 16:9. Seis artes de 1344x756 em `work/molduras/<nome>.png` (o meio é o original, e só os lados, de 168 pontos cada, interessam): `ed3_mapa` (`DT15_0000`), `ed4_mapa` (`SYSTEM_0000`), `ed5_mapa` (`DT09_0017`), `ed5_titulo` (`DT09_0016`), `ed5_abertura1` e `ed5_abertura2` (`DT07_s1_frm_m`, `DT07_s2_frm_m`).
+- Pedidos dela, 2026-12-27: "faça o upscale com outpainting" (o miolo tinha ficado em baixa resolução) e refazer a do muro com lírios ("da pra perceber o outpainting"). Feitos.
+- Feito: `tools/moldura.py` redesenha a moldura inteira em alta (miolo e lados juntos, no Nano Banana 3) e amplia no JaNai. Seis artes de 3840x2160 em `work/molduras/<nome>.png` (o 4:3 do jogo ocupa 2880 pontos a partir do 480): `ed3_mapa` (`DT15_0000`), `ed4_mapa` (`SYSTEM_0000`), `ed5_mapa` (`DT09_0017`), `ed5_titulo` (`DT09_0016`), `ed5_abertura1` e `ed5_abertura2` (`DT07_s1_frm_m`, `DT07_s2_frm_m`).
+- Medido: miolo sem desvio de posição contra o original nas seis; cor até 12 de 255 de diferença, sombras mais fechadas. Recusadas em `work/molduras/recusadas/`.
 - Antes e depois: `work/entrega/molduras_mapa.jpg` e `molduras_V.jpg`. Conferidas só na imagem, não no jogo.
-- Próximo passo: OK dela para as artes. Depois, os lados no `GAGART.DAT` e o desenho no `presenter.cpp`, escolhendo a arte pela moldura que está na tela.
+- Próximo passo: OK dela para as artes. Depois, na cópia de teste: miolo e lados no `GAGART.DAT` (o miolo entra como as pinturas, só nos pontos que ainda são os da moldura), e os lados desenhados no `presenter.cpp`, escolhidos pela moldura que está na tela.
+- O miolo em alta troca a decisão antiga de deixar a moldura em pixel, só para estas seis. Ícones, letras e números do jogo por cima continuam em pixel.
 - Falta: 21:9 e 32:9 (segunda geração, para fora da de 16:9); a batalha do III (`DT15_0001`: beira esquerda igual à do mapa, direita diferente entre as linhas 43 e 359); o que mostrar nas telas sem moldura (títulos do III e do IV, narrações).
 - Pedido dela, 2026-12-24, repassado pela coordenadora: "fez uma moldura para telas em 4x3 em monitores 16x9 ou maior [...] e para os outros jogos anotarem pro Antigravity fazer o mesmo".
 - Pedido completo, modelo (Seventh Seal) e passos: `C:\src\PARIDADE_DOS_JOGOS.md`, seção 7. Ela escolhe a amostra, e se vem ligada de fábrica, antes de aplicar.
