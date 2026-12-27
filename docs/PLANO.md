@@ -76,7 +76,12 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Cenário, sprites e ícones dos três ficam em pixel, sem 2x. A coordenadora disse isso a ela na mesma pergunta, e ela não pediu mudança.
 - Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
 
-## Moldura nas laterais (A19): para o Antigravity, não começada
+## Moldura nas laterais (A19): arte pronta, falta ela aprovar e pôr nos jogos
+- Pedido dela, 2026-12-27: "Coloque o NB3 para fazer o outpainting das molduras que os jogos já tem". Vale no lugar das ideias da tabela abaixo.
+- Feito: `tools/moldura.py` continua a moldura do jogo para os lados, em 16:9. Seis artes de 1344x756 em `work/molduras/<nome>.png` (o meio é o original, e só os lados, de 168 pontos cada, interessam): `ed3_mapa` (`DT15_0000`), `ed4_mapa` (`SYSTEM_0000`), `ed5_mapa` (`DT09_0017`), `ed5_titulo` (`DT09_0016`), `ed5_abertura1` e `ed5_abertura2` (`DT07_s1_frm_m`, `DT07_s2_frm_m`).
+- Antes e depois: `work/entrega/molduras_mapa.jpg` e `molduras_V.jpg`. Conferidas só na imagem, não no jogo.
+- Próximo passo: OK dela para as artes. Depois, os lados no `GAGART.DAT` e o desenho no `presenter.cpp`, escolhendo a arte pela moldura que está na tela.
+- Falta: 21:9 e 32:9 (segunda geração, para fora da de 16:9); a batalha do III (`DT15_0001`: beira esquerda igual à do mapa, direita diferente entre as linhas 43 e 359); o que mostrar nas telas sem moldura (títulos do III e do IV, narrações).
 - Pedido dela, 2026-12-24, repassado pela coordenadora: "fez uma moldura para telas em 4x3 em monitores 16x9 ou maior [...] e para os outros jogos anotarem pro Antigravity fazer o mesmo".
 - Pedido completo, modelo (Seventh Seal) e passos: `C:\src\PARIDADE_DOS_JOGOS.md`, seção 7. Ela escolhe a amostra, e se vem ligada de fábrica, antes de aplicar.
 - Particularidade: aqui a tela é 4:3 o jogo inteiro (A4 não feito), então a moldura fica à vista também no mapa, encostada na moldura pintada do jogo. As amostras têm de incluir o mapa, não só título e menu.
