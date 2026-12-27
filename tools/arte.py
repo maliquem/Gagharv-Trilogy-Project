@@ -30,7 +30,7 @@ JOGOS = {"ed3": "Legend of Heroes III", "ed4": "Legend of Heroes IV", "ed5": "Le
 _FILME = "cena em movimento, e só um dos quadros foi ampliado: em alta piscaria"
 # arte que não serve, e o motivo. Contado em todos os quadros de cada animação, 2026-12-24
 FORA = dict.fromkeys(("DT07_s2c00000", "DT07_sc01a", "DT07_sc01_ttl_a", "DT07_sc01_ttl_b", "DT07_sc03_04_a", "DT07_sc03_04_b"), _FILME)
-FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel"
+FORA["DT09_0042"] = "o jogo não mostra esta tela, e a moldura dela é a do mapa, que já vai em MOLDURAS"
 FORA["DT09_0031"] = "chefe da última batalha: boneco em pixel, com partes que o jogo desenha por cima; ficava um remendo de dois estilos"
 VALE_A_ANTIGA = {                                        # a do Gemini saiu pior que a do JaNai; olhado em 2026-12-24 e 25
     "DT14_0102": "a do Gemini tem 1,56x e é mais borrada que o 3x do JaNai",
@@ -43,12 +43,16 @@ BEIRA = {                                                # o Gemini pintou por c
     "DT13_1037": (4, 28),                                # moldura preta
     "DT13_0496": (12, 64), "DT13_0573": (12, 64),        # narração: a beira se desfaz no fundo da tela; sem isso, corte reto
 }
-IRMA = {"DT09_0041": "DT09_0016"}                        # o jogo mostra a mesma pintura, sem o logotipo
-SOMA = {"DT09_0018": 192, "DT09_0041": 192}              # o que o jogo soma a cada ponto ao desenhar
-MINIMO = {"DT09_0041": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do jogo, que fica em pixel
+FORA["DT09_0041"] = "vale a moldura do título, a mesma pintura (MOLDURAS)"
+# molduras em volta do jogo, com os lados até 32:9 (tools/moldura.py): o ampliado de cada uma. A do título do V o jogo mostra sem o logotipo
+MOLDURAS = {"DT15_0000": "ed3_mapa", "DT15_0001": "ed3_batalha", "SYSTEM_0000": "ed4_mapa", "DT09_0016": "ed5_titulo", "DT09_0017": "ed5_mapa",
+            "DT07_s1_frm_m": "ed5_abertura1", "DT07_s1_frm_s": "ed5_abertura1_dentro", "DT07_s2_frm_m": "ed5_abertura2"}
+PAINEIS = [(15, 37, 531, 359)]                           # na folha da batalha do III, peças que o jogo recorta: na tela, ali é o jogo
+SOMA = {"DT09_0018": 192, "DT09_0016": 192, "DT09_0017": 192}  # o que o jogo soma a cada ponto ao desenhar
+MINIMO = {"DT09_0016": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do mapa
 VERSAO = desenha_logo.VERSOES[0]                         # logotipo A, decisão dela, 2026-12-23
 PAINEL = "C:/Windows/Fonts/pala.ttf"                     # traducao/escolha.json
-ENTRADA = struct.Struct("<3I2i4I")
+ENTRADA = struct.Struct("<3I3i4I")
 
 
 def rgb555(v):
@@ -77,7 +81,7 @@ def pontos(jogo, mod, pasta, nome, origem):
         if nome.endswith("_mapa"):                       # o recorte exportado: a parte do pergaminho que o jogo mostra
             partes = next(c[1:] for c in mod.CHAPTERS if c[0] == k)
             return mod.render(*(un(arq, i) for i in partes))[976:1264, 1216:1920]
-        return (np.frombuffer(un(arq, n), np.uint8, 768 * 512).reshape(512, 768) if k == 15 else caixa(un(arq, n)))
+        return (np.frombuffer(un(arq, n), np.uint8, 768 * 512).reshape(512, 768) if k == 15 and n > 1 else np.frombuffer(un(arq, n), np.uint8, 640 * 480).reshape(480, 640) if k == 15 else caixa(un(arq, n)))
     if k == 9:
         e = imagens.entradas(dados(pasta / arq))[int(nome[5:9])]
         return caixa(lbdat.unpack(e[lbdat.unpack(e)[1]:])[0])
@@ -240,9 +244,7 @@ def com_letras(jogo, nome, im, velho, novo, cor, linhas, prontas):
     K = max(2, round(im.width / W))
     g = np.asarray(im.resize((W * K, H * K), Image.LANCZOS) if im.size != (W * K, H * K) else im, np.float32).copy()
     longo = {"ed4": nome, "ed3": nome}.get(jogo) or "ED5_" + nome + ("_bmp" if nome == "DT07_sc03_bg2" else "_mmv_q000" if nome == "DT07_sc03_07" else "")
-    if nome in IRMA:
-        poe_fundo(g, cor(novo), velho != novo, (0, 0), K)
-    elif longo in [x[0] for x in desenha_logo.JOGOS[jogo][1]]:
+    if longo in [x[0] for x in desenha_logo.JOGOS[jogo][1]]:
         logotipo(jogo, longo, g, K, prontas)
         if longo == "DT13_0641":
             x0, y0, x1, y1 = caixa = 120, 224, 520, 238
@@ -321,6 +323,9 @@ def monta(jogo, folhas):
                 print(f"{jogo} {p.stem}: vale a do JaNai, {VALE_A_ANTIGA[p.stem]}")
                 continue
             achadas[p.relative_to(base / pasta).as_posix()] = p
+    for rel in onde:
+        if Path(rel).stem in MOLDURAS:
+            achadas[rel] = ROOT / "work/molduras" / f"{MOLDURAS[Path(rel).stem]}.png"
     lista, prontas, ruins, itens, gemini = sorted(achadas), {}, [], [], 0
     lista.sort(key=lambda r: "titulo_logos" in r)        # um logotipo usa o fundo de outra pintura
     for rel in lista:
@@ -329,7 +334,7 @@ def monta(jogo, folhas):
             print(f"{jogo} {nome}: fora, {FORA[nome]}")
             continue
         velho = pontos(jogo, mod, mod.GAME, nome, onde[rel])
-        novo = pontos(jogo, mod, teste, IRMA.get(nome, nome), onde[rel])
+        novo = pontos(jogo, mod, teste, nome, onde[rel])
         orig = Image.open(base / "originais" / rel)
         assert orig.size == velho.shape[::-1] and velho.shape == novo.shape, rel
         alfa = np.asarray(orig.convert("RGBA"))[..., 3]
@@ -350,19 +355,28 @@ def monta(jogo, folhas):
                 furo = int(np.bincount(velho[alfa == 0]).argmax())
                 assert (velho[alfa == 0] == furo).all(), rel
             cor = lambda v, c=cores: c[v]
-        im = centro(jogo, rel, Image.open(achadas[rel]), orig.size)
+        lados = nome in MOLDURAS and orig.size == (640, 480)
+        if nome == "DT15_0001":
+            novo = velho = velho.copy()
+            for x0, y0, x1, y1 in PAINEIS:
+                novo[y0:y1, x0:x1] = furo
+            difere = velho != pontos(jogo, mod, ROOT / "work/teste" / jogo, "DT15_0000", "")
+            difere[:360] = False
+            novo[difere & (velho == np.bincount(velho[difere]).argmax())] = furo       # HP, Lv e VP: aqui são da pintura; em pixel, como o jogo os escreve no mapa
+        im = Image.open(achadas[rel]) if lados else centro(jogo, rel, Image.open(achadas[rel]), orig.size)
         if nome in BEIRA and "ampliadas_janai" not in achadas[rel].parts:
             im = com_beira(im, Image.open(base / "ampliadas_janai" / rel), orig.size, *BEIRA[nome])
         im = macia(im) if furo >= 0 and im.mode == "RGBA" else im.convert("RGB")
         if trocado:
             im = Image.fromarray(np.asarray(im)[..., ::-1])
         gemini += "ampliadas_janai" not in achadas[rel].parts
-        if (velho != novo).any():
+        if (velho != novo).any() and not lados:
             im = com_letras(jogo, nome, im, velho, novo, cor, linhas, prontas)
             if folhas:
                 im.save(sai / f"{nome}.png")
         prontas[nome] = np.asarray(im)
-        volta = np.asarray(im.resize(orig.size, Image.BOX), int)       # do tamanho do jogo, é a mesma imagem?
+        meio = (im.width - im.height * orig.width / orig.height) / 2 if lados else 0
+        volta = np.asarray(im.resize(orig.size, Image.BOX, (meio, 0, im.width - meio, im.height)), int)       # do tamanho do jogo, é a mesma imagem?
         if (velho != novo).any() and jogo != "ed4":      # o logotipo refeito pode vir de outra paleta: valem as cores da cópia grande
             for i in np.unique(novo):
                 if "titulo_logos" in rel or i not in velho:
@@ -380,13 +394,13 @@ def monta(jogo, folhas):
             novo, cores = novo + np.uint8(SOMA[nome]), np.roll(cores, SOMA[nome], 0)
         pal = np.zeros(256, "<u4")
         pal[:] = 0xFF000000 | cores[:, 0].astype(np.uint32) << 16 | cores[:, 1].astype(np.uint32) << 8 | cores[:, 2]
-        itens.append((nome, novo, furo, pal.tobytes(), arquivo(Image.fromarray(novo), format="PNG", optimize=True),
+        itens.append((nome, novo, furo, lados, pal.tobytes(), arquivo(Image.fromarray(novo), format="PNG", optimize=True),
                       arquivo(im, format="JPEG", quality=95, subsampling=0, optimize=True)))
     if ruins:                                            # o arquivo de antes fica: nada torto chega ao jogo nem ao instalador
         return [f"{jogo} {r}" for r in ruins]
     at, tabela, corpo = 16 + len(itens) * (ENTRADA.size + 1024), b"", b""
-    for nome, novo, furo, pal, a, b in itens:
-        tabela += ENTRADA.pack(novo.shape[1], novo.shape[0], novo.dtype.itemsize, furo, MINIMO.get(nome, 2500), at + len(corpo), len(a), at + len(corpo) + len(a), len(b)) + pal
+    for nome, novo, furo, lados, pal, a, b in itens:
+        tabela += ENTRADA.pack(novo.shape[1], novo.shape[0], novo.dtype.itemsize, furo, MINIMO.get(nome, 2500), lados, at + len(corpo), len(a), at + len(corpo) + len(a), len(b)) + pal
         corpo += a + b
     (sai / "GAGART.DAT").write_bytes(struct.pack("<8s2I", b"GAGART1", len(itens), ENTRADA.size + 1024) + tabela + corpo)
     (sai / "lista.txt").write_text("\n".join(f"{i}\t{x[0]}" for i, x in enumerate(itens)), "utf-8")

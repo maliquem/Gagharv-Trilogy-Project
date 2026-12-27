@@ -8,7 +8,7 @@
   - Os saves ficam em `<pasta da pessoa>\Application Data\FALCOM` (`host.cpp::GetUserPath`). No PC dela é uma pasta de verdade, não o atalho para `AppData\Roaming`. O manual corrigido já está no D:, nos três jogos.
   - Primeira leva, vista na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
   - Segunda leva (19 do III, 5 do V), vista na tela em 1920x1080, menos a V `DT07_sc03_03`. Antes e depois: `pinturas_III_2.jpg` e `pinturas_V_2.jpg`.
-- Próximo passo: OK dela para as molduras de 16:9 feitas no Nano Banana 3 em 2026-12-27, e pô-las nos jogos. Também: conferir as aberturas do III e do V no jogo e as decisões dela, em `docs/PLANO.md`.
+- Próximo passo: ela testar as molduras nas laterais (2026-12-27) em `work/teste/ed3`, `ed4` e `ed5`; com o OK, instalador novo e D:. `docs/PLANO.md`, "Moldura nas laterais". Também: conferir as aberturas do III e do V no jogo e as decisões dela, em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |

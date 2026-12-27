@@ -76,29 +76,17 @@ Quedas do ed4: a de 23/12 tem causa e conserto (entrada de mapa inexistente, só
 - Cenário, sprites e ícones dos três ficam em pixel, sem 2x. A coordenadora disse isso a ela na mesma pergunta, e ela não pediu mudança.
 - Não montar pacote de cenário. O A12 continua na fila por causa dos filtros.
 
-## Moldura nas laterais (A19): arte pronta, falta ela aprovar e pôr nos jogos
-- Pedido dela, 2026-12-27: "Coloque o NB3 para fazer o outpainting das molduras que os jogos já tem". Vale no lugar das ideias da tabela abaixo.
-- Pedidos dela, 2026-12-27: "faça o upscale com outpainting" (o miolo tinha ficado em baixa resolução) e refazer a do muro com lírios ("da pra perceber o outpainting"). Feitos.
-- Feito: `tools/moldura.py` redesenha a moldura inteira em alta (miolo e lados juntos, no Nano Banana 3) e amplia no JaNai. Seis artes de 3840x2160 em `work/molduras/<nome>.png` (o 4:3 do jogo ocupa 2880 pontos a partir do 480): `ed3_mapa` (`DT15_0000`), `ed4_mapa` (`SYSTEM_0000`), `ed5_mapa` (`DT09_0017`), `ed5_titulo` (`DT09_0016`), `ed5_abertura1` e `ed5_abertura2` (`DT07_s1_frm_m`, `DT07_s2_frm_m`).
-- Medido: miolo sem desvio de posição contra o original nas seis; cor até 12 de 255 de diferença, sombras mais fechadas. Recusadas em `work/molduras/recusadas/`.
-- Antes e depois: `work/entrega/molduras_mapa.jpg` e `molduras_V.jpg`. Conferidas só na imagem, não no jogo.
-- Próximo passo: OK dela para as artes. Depois, na cópia de teste: miolo e lados no `GAGART.DAT` (o miolo entra como as pinturas, só nos pontos que ainda são os da moldura), e os lados desenhados no `presenter.cpp`, escolhidos pela moldura que está na tela.
-- O miolo em alta troca a decisão antiga de deixar a moldura em pixel, só para estas seis. Ícones, letras e números do jogo por cima continuam em pixel.
-- Falta: 21:9 e 32:9 (segunda geração, para fora da de 16:9); a batalha do III (`DT15_0001`: beira esquerda igual à do mapa, direita diferente entre as linhas 43 e 359); o que mostrar nas telas sem moldura (títulos do III e do IV, narrações).
+## Moldura nas laterais (A19): na cópia de teste dos três, falta ela testar
+- Pedidos dela, 2026-12-27: "Coloque o NB3 para fazer o outpainting das molduras que os jogos já tem"; "faça o upscale com outpainting"; refazer a do muro com lírios; "Pode colocar" (na cópia de teste, como opção no menu).
+- Feito: opção "Sides of the 4:3 picture" com Black, Blurred picture e Painted frame (`screen_sides=black|blur|art`); miolo da moldura em alta (opção "Paintings"); lados até 32:9. De fábrica continua preto.
+- Artes: `tools/moldura.py` -> `work/molduras/` (oito: mapa e batalha do III, mapa do IV, mapa, título e três da abertura do V). Como entram: `docs/arte_ampliada.md`, seção 2.1.
+- Próximo passo: ela testa `work/teste/ed3`, `ed4` e `ed5` (`screen_sides=art` já ligado). Com o OK: `tools/pacote.py`, instalador e D:.
+- Decisões dela: se vem ligada de fábrica; o que mostrar nas telas sem moldura (títulos do III e do IV, narrações), hoje pretas.
+- Visto em foto (2026-12-27), escondido: III mapa e batalha, com e sem TV antiga, e com a tela curva; IV mapa; V título, mapa, menu do jogo, batalha e abertura; 1600x1200, 1920x1080, 1920x1200, 3440x1440, 3840x1080 e 3840x2160 (cada tamanho em um ou dois jogos).
+- Não visto: batalha do IV (o atalho de teste derruba o jogo). O jogo tem uma moldura só; se alguma não casar, fica a original com lados pretos.
+- Na batalha do III, o painel de quem está na vez (vermelho ou verde) fica em pixel; HP, Lv e VP também, como no mapa.
+- Desempenho e memória: não medidos. Conta: cada moldura ocupa 33 MB em 16:9 e 66 MB em 32:9, e não sai da memória (III 2, IV 1, V 4).
 - Pedido dela, 2026-12-24, repassado pela coordenadora: "fez uma moldura para telas em 4x3 em monitores 16x9 ou maior [...] e para os outros jogos anotarem pro Antigravity fazer o mesmo".
 - Pedido completo, modelo (Seventh Seal) e passos: `C:\src\PARIDADE_DOS_JOGOS.md`, seção 7. Ela escolhe a amostra, e se vem ligada de fábrica, antes de aplicar.
 - Particularidade: aqui a tela é 4:3 o jogo inteiro (A4 não feito), então a moldura fica à vista também no mapa, encostada na moldura pintada do jogo. As amostras têm de incluir o mapa, não só título e menu.
 - Largura de cada lado, em pontos de uma tela de 480 de altura: 107 (16:9), cerca de 240 (21:9), 533 (32:9).
-
-Arte que serviria (vista em 2026-12-24, sem amostra montada; originais em `C:\src\Arte 2D para upscale\Legend of Heroes <III|IV|V>\originais\`):
-| Jogo | Primeira ideia | Outras | Evitar |
-|---|---|---|---|
-| III | `interface/DT15_0000`: ramos e pedra esculpida da moldura do jogo | `fundos/DT13_0563` (pedra escura da abertura); `fundos/DT15_0009` (mapa-múndi, escurecido) | repetir a estátua da mulher, que já está à direita no mapa |
-| IV | `interface/SYSTEM_0001`: faixa marrom dos painéis, arcos e folhas | `interface/SYSTEM_0011` (brasão vermelho); `fundos/SYSTEM_0041` (céu estrelado) | repetir a figura alada e o medalhão de `SYSTEM_0000`, que já estão à direita no mapa |
-| V | `interface/DT09_0016`: roda de pedra escura com hera, a mais parecida com a roda do Seventh Seal | `interface/DT07_s1_frm_m` (cortina e violino); `fundos/DT09_0018` (mapa em sépia) | a faixa de baixo de `DT09_0016`, com o logotipo |
-
-Onde mexer:
-- Desenho: `runtime/common/presenter.cpp`, trecho `if (m_cfg.blurSides && ...)` (pinta a janela inteira antes da imagem 4:3) e a passada de cor `if (m_cfg.blurSides) pass(g.color...)`, que com moldura também tem de cobrir a janela inteira.
-- Opção: hoje é sim ou não, `blurSides` em `runtime/common/config.h`; vira três valores. Mudar junto `config.cpp` (`kSides`, `screen_sides`) e `menu.cpp` (4 lugares com `blurSides`). Modelo: `Sides` e `set_side` do Seventh Seal.
-- Leitura da arte: a DLL não abre os pacotes `LB DAT`; só `tools/lbdat.py` abre. Escolher entre ler da memória do jogo e gravar no `GAGART.DAT` pelo `tools/arte.py`, como as pinturas.
-- Na memória hoje: III, a moldura em [0x4B20C8] (640x480, com paleta); IV, `g_frame` em `runtime/ed4/src/layers.cpp`. As duas só existem depois que o jogo as lê do disco: antes disso (título, abertura) não servem. V: só a borda do mapa é guardada.

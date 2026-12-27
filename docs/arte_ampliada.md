@@ -21,6 +21,15 @@
 - Sem `GAGART.DAT`, ou com um de outra versão, o jogo roda como antes e a linha do menu some. Com ele cortado no meio, a linha fica, as pinturas são as originais e `gagharv_runtime.log` diz "the file is not good".
 - Opção: `large_art` em `[screen]` do `gagharv_runtime.ini`. Perfil Original desliga; Recommended e Maximum ligam.
 
+## 2.1 Molduras em volta do jogo
+- Entram no `GAGART.DAT` como pinturas (`tools/arte.py::MOLDURAS`), com o campo `frame` = 1. A cópia grande tem 7680x2160: o 4:3 no meio e o resto para os lados, até 32:9.
+- A DLL lê só o miolo que cabe na janela (16:9 no mínimo; lê de novo se a janela alarga), antes de precisar, e não esquece: do mapa para a batalha os lados não podem piscar (`art.cpp::search`).
+- Lados: `presenter.cpp::draw`, da mesma cópia, com a cor do momento. Com a TV antiga, passam por ela junto com a imagem.
+- Miolo em alta segue `large_art`; lados seguem `screen_sides=art`. Um funciona sem o outro.
+- Batalha do III (`DT15_0001`): a folha tem peças no lugar da janela (`PAINEIS`) e "HP", "Lv" e "VP" escritos nela; esses pontos são do jogo.
+- Mapa do IV: o jogo em inglês escreve ROZE; a letra foi refeita (`moldura.py::ROZE`).
+- Fazer de novo: `python -X utf8 tools/moldura.py [nome]`, depois `tools/arte.py`. Um pedaço recusado: tirar a `_bruta.png` dele de `work/molduras`.
+
 ## 3. A letra em inglês
 - Nunca é ampliada: apaga-se o nome original na cópia grande e o inglês é escrito no tamanho final (`tools/arte.py::com_letras`), com o traço de `tools/desenha_logo.py` e `tools/desenha_mapa.py`.
 - Nomes de mapa que não mudaram são desenho da Falcom e ficam os da pintura ampliada.
@@ -28,7 +37,7 @@
 ## 4. Fora, com o motivo
 - V `DT07_s2c00000`, `DT07_sc01a`, `DT07_sc01_ttl_a`, `DT07_sc01_ttl_b`, `DT07_sc03_04_a`, `DT07_sc03_04_b`: cenas em movimento com um só quadro ampliado; em alta piscariam (`FORA`, em `tools/arte.py`). Entram se todos os quadros forem ampliados.
 - V `DT09_0031`: chefe da última batalha. É boneco em pixel, e o jogo desenha partes por cima: ficava um remendo de dois estilos.
-- V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do jogo inteiro, que fica em pixel.
+- V `DT09_0042`: o jogo não mostra esta tela, e a moldura dela é a do mapa, `DT09_0017`.
 - Do Gemini, valendo a do JaNai (`VALE_A_ANTIGA`): III `DT14_0102`, que veio menor e mais borrada, V `DT07_scrl01`, com contorno verde e roxo na árvore, e V `DT07_scrl02`, com traço a tinta no morro do fundo, que no original é desfocado; V `DT07_sc00_ggv` (as duas versões, a de 2026-12-25 12:12 e a corrigida das 22:25), com paredão na sombra lisa e corte reto em cima e embaixo, e o jogo só mostra o meio; V `DT07_sc00_ar1`, com contorno e pedras na figura desfocada. O programa diz quais recusou. Se vierem melhores, tirar da lista.
 - Do Gemini, com a beira do JaNai (`BEIRA`): III `DT13_1037` (moldura preta), `DT13_0496` e `DT13_0573` (narrações: a beira se desfaz no fundo, e a do Gemini cortava reto).
 - Entraram com detalhe que o original não tem, à vista dela nas folhas: V `DT07_sc01b` (rocha na sombra lisa), III `DT13_0984` (nuvens na área rosa), `DT13_0763` (tijolos no fundo desfocado), `DT13_0921` e `DT13_0596`, V `DT07_sc03_03` (desfoque virou traço). A que ela recusar vai para `VALE_A_ANTIGA`.
@@ -36,9 +45,9 @@
 
 ## 4.1 Particularidades do V (`tools/arte.py`)
 - DT09: a arte foi exportada com vermelho e azul trocados. A montagem destroca (`trocado`); vale também para as que vierem do Gemini.
-- `IRMA`: o título mostra a DT09/16, sem o logotipo. A DT09/41 ampliada entra no lugar, com o logotipo apagado.
-- `SOMA`: o jogo soma 192 a cada ponto do título e do mapa de fundo dos fins de capítulo.
-- `MINIMO`: o título só entra com 60% à vista, porque pedaços dele estão na moldura do jogo.
+- O título mostra a DT09/16, sem o logotipo. Entra a moldura `ed5_titulo`; a DT09/41 ampliada saiu.
+- `SOMA`: o jogo soma 192 a cada ponto do título, da moldura do mapa e do mapa de fundo dos fins de capítulo.
+- `MINIMO`: o título só entra com 60% à vista, porque pedaços dele estão na moldura do mapa.
 
 ## 5. Medido (2026-12-24)
 - Pontos iguais em bloco (`art.cpp::together`): pintura parada 0,94 ou mais; cena que ondula 0,7 ou menos; limite 0,9.
