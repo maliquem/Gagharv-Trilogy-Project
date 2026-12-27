@@ -53,7 +53,7 @@ Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself
 - General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
   Paintings: the paintings, maps, title screens and the frame around the game in high resolution, or as they were. Characters and scenery stay in pixels.
   Sides of the 4:3 picture: what a wide monitor shows at the sides. Black; Blurred picture, the picture itself out of focus;
-  Painted frame, the frame of the game carried on to the edge (black on the screens that have no frame).
+  Painted frame, as the game comes, the frame of the game carried on to the edge (black on the screens that have no frame).
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
 - Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.

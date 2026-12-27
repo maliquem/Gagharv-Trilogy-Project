@@ -53,7 +53,7 @@ Janela, imagem, cores, TV antiga, teclas e controle. Tudo é guardado sozinho. O
 - General: também o perfil de imagem. O jogo vem em Maximum; Original deixa a imagem como era.
   Paintings: as pinturas, os mapas, as telas de título e a moldura em volta do jogo em alta resolução, ou como eram. Personagens e cenários ficam em pixel.
   Sides of the 4:3 picture: o que aparece nos lados num monitor largo. Black é preto; Blurred picture, a própria imagem desfocada;
-  Painted frame, a moldura do jogo continuada até a beira (preto nas telas que não têm moldura).
+  Painted frame, que já vem ligada, a moldura do jogo continuada até a beira (preto nas telas que não têm moldura).
 - Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
 - Text: letras em alta resolução no lugar das do jogo, e o tamanho delas (@text@). Vêm desligadas.
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.

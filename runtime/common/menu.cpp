@@ -271,8 +271,8 @@ float* Menu::slider(int row, float& lo, float& hi) const {
 int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
-    if (m_cfg.filter != fresh.filter || m_cfg.sides != fresh.sides || m_cfg.crt != fresh.crt || !neutral) return -1;
-    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
+    if (m_cfg.filter != fresh.filter || m_cfg.crt != fresh.crt || !neutral) return -1;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.sides == (kProfiles[i].art ? fresh.sides : Sides::Black) && m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
     return -1;
 }
 
@@ -370,7 +370,7 @@ bool Menu::step(int row, int dir) {
             const int now = profile();
             const auto& p = kProfiles[now < 0 ? (dir > 0 ? 1 : 0) : (now + dir + n) % n];
             const Config fresh;
-            m_cfg.filter = fresh.filter; m_cfg.sides = fresh.sides; m_cfg.crt = fresh.crt; m_cfg.color = false;
+            m_cfg.filter = fresh.filter; m_cfg.sides = p.art ? fresh.sides : Sides::Black; m_cfg.crt = fresh.crt; m_cfg.color = false;
             m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter;
             if (m_can.smooth) m_cfg.smooth = p.smooth;
             if (m_can.art) m_cfg.art = p.art;

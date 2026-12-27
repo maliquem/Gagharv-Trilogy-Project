@@ -833,17 +833,17 @@ void check_menu_keys() {
     m.on_key(VK_UP, false);                              // the profiles
     c.fastSpeed = 3;
     m.on_key(VK_RIGHT, false);                           // from Maximum, as the game comes. None of them touches the letters
-    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.fastSpeed == 3);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.sides == Sides::Black && c.fastSpeed == 3);
     c.hdText = true;
     m.on_key(VK_RIGHT, false);
-    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth && c.art);
+    CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth && c.art && c.sides == Sides::Art);
     m.on_key(VK_RIGHT, false);
     CHECK(c.textures == Config{}.textures && c.interfaceFilter == Config{}.interfaceFilter && c.hdText && c.smooth && c.art && c.filter == Filter::Sharp);
     m.on_key(VK_UP, false);                              // from the profiles to the last row: the paintings
     CHECK(m.on_key(VK_RIGHT, false) && !c.art && m.on_key(VK_RIGHT, false) && c.art);
-    for (int i = 0; i < 5; ++i) m.on_key(VK_UP, false);  // the sides: black, blurred, painted
-    for (const Sides now : {Sides::Blur, Sides::Art, Sides::Black}) CHECK(m.on_key(VK_RIGHT, false) && c.sides == now && parse_config(config_text(c)).sides == now);
-    CHECK(m.on_key(VK_LEFT, false) && c.sides == Sides::Art);
+    for (int i = 0; i < 5; ++i) m.on_key(VK_UP, false);  // the sides: painted, as the game comes, black, blurred
+    for (const Sides now : {Sides::Black, Sides::Blur, Sides::Art}) CHECK(m.on_key(VK_RIGHT, false) && c.sides == now && parse_config(config_text(c)).sides == now);
+    CHECK(m.on_key(VK_LEFT, false) && c.sides == Sides::Blur);
 }
 
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.

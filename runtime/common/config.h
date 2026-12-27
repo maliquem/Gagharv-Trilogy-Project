@@ -26,7 +26,7 @@ struct Config {
     float textSize = 1.0f;       // times the usual size
     bool hdr = false;            // for a monitor with HDR on, where the game has its colors and hdrWhite says how bright its white is
     float hdrWhite = 200;        // candelas per square meter
-    Sides sides = Sides::Black;
+    Sides sides = Sides::Art;
 
     Crt crt = Crt::Off;
     float scanlines = 0.35f, mask = 0.25f, bloom = 0.08f, sharpness = 3.0f, curvature = 0.0f, brightness = 1.0f;
