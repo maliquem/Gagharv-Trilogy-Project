@@ -11,6 +11,7 @@
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
+#include <cstring>
 #include <functional>
 #include <memory>
 #include <string>
@@ -254,17 +255,106 @@ inline std::shared_ptr<hd::Sprite> render_load_modal(
     int hoverTab,
     bool hoverClose,
     const std::array<bool, LoadLayout::kPageCount>& pageHasData,
-    const std::vector<SaveSlotEntry>& slots) {
-    detail::Canvas c(LoadLayout::kCanvasW, LoadLayout::kCanvasH);
-    if (!c.bits) return nullptr;
-    c.paint_glass_base(t);
+    const std::vector<SaveSlotEntry>& slots);
 
-    // Header
-    c.draw_text({40, 26, LoadLayout::kCanvasW - 40, 76}, L"LOAD GAME", c.fTitle, t.textMain, DT_CENTER);
+struct LoadModalCache {
+    detail::Canvas canvas{LoadLayout::kCanvasW, LoadLayout::kCanvasH};
+    std::vector<uint32_t> baseBits;
+    std::vector<uint8_t> baseAlpha;
+    std::shared_ptr<hd::Sprite> sprite;
+    Theme lastTheme{};
+    int lastRows = -1;
+    bool valid = false;
+    uint64_t bakes = 0;
+
+    bool matches(const Theme& t, int rows) const {
+        return valid && lastRows == rows &&
+               lastTheme.glassTop == t.glassTop && lastTheme.glassBot == t.glassBot &&
+               lastTheme.borderOuter == t.borderOuter && lastTheme.borderInner == t.borderInner &&
+               lastTheme.accent == t.accent && lastTheme.textMain == t.textMain &&
+               lastTheme.textMuted == t.textMuted && lastTheme.glassAlpha == t.glassAlpha;
+    }
+
+    void bake_base(const Theme& t, int rows) {
+        const int w = LoadLayout::kCanvasW, h = LoadLayout::kCanvasH;
+        const size_t n = static_cast<size_t>(w) * h;
+        std::fill_n(canvas.bits, n, 0u);
+        canvas.paint_glass_base(t);
+        canvas.draw_text({40, 26, w - 40, 76}, L"LOAD GAME", canvas.fTitle, t.textMain, DT_CENTER);
+        canvas.draw_text({w - 300, 32, w - 42, 70}, L"Esc / Right-Click: Back", canvas.fSmall, t.textMuted, DT_RIGHT);
+        canvas.fill_rect({38, 82, w - 38, 84}, t.borderInner);
+        canvas.draw_text({40, 714, w - 196, 752},
+                         L"\u2191\u2193 Select    \u2190\u2192 Page    Enter: Load    Esc: Back", canvas.fSmall, t.textMuted, DT_LEFT);
+        GdiFlush();
+        baseBits.assign(canvas.bits, canvas.bits + n);
+        baseAlpha.resize(n);
+        const int x0 = canvas.pad, y0 = canvas.pad, x1 = w - canvas.pad, y1 = h - canvas.pad;
+        const int baseLuma = std::max(detail::luma(t.glassTop), detail::luma(t.glassBot));
+        for (int y = 0; y < h; ++y) {
+            for (int x = 0; x < w; ++x) {
+                const size_t idx = static_cast<size_t>(y) * w + x;
+                if (x < x0 || x >= x1 || y < y0 || y >= y1) {
+                    const int dx = std::max({0, x0 - x, x - x1 + 1});
+                    const int dy = std::max({0, y0 - y, y - y1 + 1});
+                    const float dist = std::sqrt(static_cast<float>(dx * dx + dy * dy));
+                    baseAlpha[idx] = dist < canvas.pad ? static_cast<uint8_t>(std::lround(115.0f * (1.0f - dist / canvas.pad) * (1.0f - dist / canvas.pad))) : 0;
+                    continue;
+                }
+                const uint32_t rgb = baseBits[idx] & 0x00FFFFFFu;
+                const int r = (rgb >> 16) & 0xFF, g = (rgb >> 8) & 0xFF, b = rgb & 0xFF;
+                const int lum = (r * 77 + g * 150 + b * 29) >> 8;
+                const bool onFrame = (x < x0 + 7 || x >= x1 - 7 || y < y0 + 7 || y >= y1 - 7);
+                uint8_t a = t.glassAlpha;
+                if (onFrame) a = 250;
+                else if (lum > baseLuma + 10) a = static_cast<uint8_t>(a + std::min(255 - a, (lum - baseLuma - 10) * 2));
+                baseAlpha[idx] = a;
+            }
+        }
+        if (!sprite) {
+            sprite = std::make_shared<hd::Sprite>();
+            sprite->w = w;
+            sprite->h = h;
+            sprite->dynamic = true;
+            sprite->bgra.resize(n);
+        }
+        lastTheme = t;
+        lastRows = rows;
+        valid = true;
+        ++bakes;
+    }
+};
+
+inline LoadModalCache& load_modal_cache() {
+    thread_local LoadModalCache cache;
+    return cache;
+}
+
+inline uint64_t load_modal_base_bakes_for_tests() {
+    return load_modal_cache().bakes;
+}
+
+inline std::shared_ptr<hd::Sprite> render_load_modal(
+    const Theme& t,
+    const LoadLayout& lay,
+    int page,
+    int selRow,
+    int hoverRow,
+    int hoverTab,
+    bool hoverClose,
+    const std::array<bool, LoadLayout::kPageCount>& pageHasData,
+    const std::vector<SaveSlotEntry>& slots) {
+    LoadModalCache& cache = load_modal_cache();
+    detail::Canvas& c = cache.canvas;
+    if (!c.bits) return nullptr;
+    if (!cache.matches(t, lay.rowsPerPage)) cache.bake_base(t, lay.rowsPerPage);
+
+    const int w = LoadLayout::kCanvasW, h = LoadLayout::kCanvasH;
+    const size_t n = static_cast<size_t>(w) * h;
+    std::memcpy(c.bits, cache.baseBits.data(), n * sizeof(uint32_t));
+
+    // Dynamic page subtitle
     const std::wstring pageSub = page < 10 ? (L"Page " + std::to_wstring(page + 1) + L" / 10") : L"Auto & Quick";
     c.draw_text({42, 32, 280, 70}, pageSub, c.fSmall, t.accent, DT_LEFT);
-    c.draw_text({LoadLayout::kCanvasW - 300, 32, LoadLayout::kCanvasW - 42, 70}, L"Esc / Right-Click: Back", c.fSmall, t.textMuted, DT_RIGHT);
-    c.fill_rect({38, 82, LoadLayout::kCanvasW - 38, 84}, t.borderInner);
 
     // Page tabs
     for (int i = 0; i < LoadLayout::kPageCount; ++i) {
@@ -320,14 +410,31 @@ inline std::shared_ptr<hd::Sprite> render_load_modal(
         }
     }
 
-    // Footer + Close button
-    c.draw_text({40, 714, LoadLayout::kCanvasW - 196, 752},
-                L"\u2191\u2193 Select    \u2190\u2192 Page    Enter: Load    Esc: Back", c.fSmall, t.textMuted, DT_LEFT);
+    // Close button
     c.fill_rect(lay.closeBtn, hoverClose ? t.rowActive : t.rowHover);
     c.frame_rect(lay.closeBtn, hoverClose ? t.accent : t.borderInner, hoverClose ? 2 : 1);
     c.draw_text(lay.closeBtn, L"Close", c.fSmall, t.textMain, DT_CENTER);
 
-    return c.finish(t);
+    GdiFlush();
+    const uint32_t* bits = c.bits;
+    const uint32_t* base = cache.baseBits.data();
+    const uint8_t* alpha = cache.baseAlpha.data();
+    uint32_t* dst = cache.sprite->bgra.data();
+    const int baseLuma = std::max(detail::luma(t.glassTop), detail::luma(t.glassBot));
+    for (size_t i = 0; i < n; ++i) {
+        const uint32_t rgb = bits[i] & 0x00FFFFFFu;
+        if (bits[i] == base[i]) {
+            dst[i] = (static_cast<uint32_t>(alpha[i]) << 24) | rgb;
+            continue;
+        }
+        const int r = (rgb >> 16) & 0xFF, g = (rgb >> 8) & 0xFF, b = rgb & 0xFF;
+        const int lum = (r * 77 + g * 150 + b * 29) >> 8;
+        uint8_t a = t.glassAlpha;
+        if (lum > baseLuma + 10) a = static_cast<uint8_t>(a + std::min(255 - a, (lum - baseLuma - 10) * 2));
+        dst[i] = (static_cast<uint32_t>(a) << 24) | rgb;
+    }
+    ++cache.sprite->revision;
+    return cache.sprite;
 }
 
 // ---------------------------------------------------------------- Clean Edge + Repeat Input Poller

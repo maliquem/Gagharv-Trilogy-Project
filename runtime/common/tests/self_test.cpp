@@ -1138,7 +1138,27 @@ void check_menu_mouse_and_chrome() {
         std::vector<title_ui::SaveSlotEntry> slots(8);
         slots[0].badge = L"No. 01"; slots[0].title = L"Phildin"; slots[0].valid = true;
         auto sp = title_ui::render_load_modal(th, lay8, 0, 0, -1, -1, false, has, slots);
-        CHECK(sp && sp->w == title_ui::LoadLayout::kCanvasW && sp->h == title_ui::LoadLayout::kCanvasH && (sp->bgra[0] >> 24) == 0);
+        CHECK(sp && sp->dynamic && sp->w == title_ui::LoadLayout::kCanvasW && sp->h == title_ui::LoadLayout::kCanvasH && (sp->bgra[0] >> 24) == 0);
+        const uint8_t borderA = static_cast<uint8_t>(sp->bgra[static_cast<size_t>(18) * title_ui::LoadLayout::kCanvasW + 18] >> 24);
+        CHECK(borderA >= 240);
+        const uint64_t bakes0 = title_ui::load_modal_base_bakes_for_tests();
+        const uint64_t rev0 = sp->revision;
+        auto sp2 = title_ui::render_load_modal(th, lay8, 0, 1, 2, -1, false, has, slots);
+        CHECK(sp2 == sp && sp2->revision == rev0 + 1 && title_ui::load_modal_base_bakes_for_tests() == bakes0);
+
+        // Dynamic hd::Sprite GPU texture reuse: multiple revision bumps allocate only 1 texture.
+        TitleLayer dynTitle;
+        dynTitle.active = true;
+        dynTitle.useArtBackdrop = true;
+        dynTitle.sprites.push_back({sp, 56.0f, 44.0f, 528.0f, 392.0f});
+        const std::vector<uint32_t> black(640 * 480, 0xFF000000u);
+        const uint64_t spAllocs0 = p.sprite_allocs_for_tests();
+        p.set_title(&dynTitle);
+        p.submit(black.data(), 640);
+        CHECK(p.capture(out, ow, oh) && p.sprite_allocs_for_tests() == spAllocs0 + 1);
+        title_ui::render_load_modal(th, lay8, 0, 2, 3, -1, true, has, slots);
+        CHECK(p.capture(out, ow, oh) && p.sprite_allocs_for_tests() == spAllocs0 + 1);
+        p.set_title(nullptr);
     }
 }
 

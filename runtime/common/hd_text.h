@@ -19,6 +19,10 @@ struct Sprite {
     std::vector<uint32_t> bgra;         // straight alpha
     std::shared_ptr<void> texture;      // made and kept by the presenter
     unsigned device = 0;
+    uint64_t revision = 0;              // bumped when bgra updates in-place on dynamic sprites
+    uint64_t uploadedRev = 0;           // last revision uploaded by the presenter
+    int texW = 0, texH = 0;             // dimensions of cached GPU texture (dynamic sprites)
+    bool dynamic = false;               // true: D3D11_USAGE_DEFAULT updated via UpdateSubresource
 };
 
 struct Overlay {

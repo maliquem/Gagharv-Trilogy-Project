@@ -111,6 +111,7 @@ bool g_menuDrawPending = false;           // coalesced WM_MOUSEMOVE redraw waiti
 bool g_menuPaintTimerArmed = false;
 LARGE_INTEGER g_qpcFreq{}, g_lastMenuDrawQpc{};
 bool g_configDirty = false;               // deferred save_config() during slider drag (protected by g_screen)
+bool g_soundDirty = false;                // coalesced apply_sound() during slider drag (protected by g_screen)
 bool g_optionsLoaded = false;             // game-thread-only initial wrapped GameOption registration
 bool g_appliedSoundfontSet = false;
 std::string g_appliedSoundfont;
@@ -162,14 +163,37 @@ std::vector<std::string> scan_soundfonts_utf8() {
     return out;
 }
 
-void apply_sound() {
-    sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind);
+struct SoundSnapshot {
+    float music = 1.0f, effects = 1.0f;
+    bool behind = false, sfChanged = false;
+    std::string soundfont;
+};
+
+SoundSnapshot take_sound_snapshot() { // caller holds g_screen
+    g_soundDirty = false;
+    SoundSnapshot s{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, false, {}};
     if (!g_appliedSoundfontSet || g_appliedSoundfont != g_cfg.soundfont) {
         g_appliedSoundfontSet = true;
         g_appliedSoundfont = g_cfg.soundfont;
-        midi_synth::set_soundfont_utf8(g_cfg.soundfont);
+        s.sfChanged = true;
+        s.soundfont = g_cfg.soundfont;
     }
+    return s;
+}
+
+void commit_sound_snapshot(const SoundSnapshot& s) { // call WITHOUT holding g_screen
+    sound::set(s.music, s.effects, s.behind);
+    if (s.sfChanged) midi_synth::set_soundfont_utf8(s.soundfont);
     g_volumesDirty.store(true, std::memory_order_release);
+}
+
+void apply_sound() {
+    SoundSnapshot s;
+    {
+        const std::lock_guard lock(g_screen);
+        s = take_sound_snapshot();
+    }
+    commit_sound_snapshot(s);
 }
 
 void start_sound_once() {
@@ -451,6 +475,10 @@ void on_menu_closed() {
     g_menuOpen.store(false, std::memory_order_release);
     g_menuRendered = false;
     g_menu.clear_mouse_state();
+    if (g_soundDirty) {
+        const SoundSnapshot s = take_sound_snapshot();
+        commit_sound_snapshot(s);
+    }
     flush_config_if_dirty();
     g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
     if (!g_hidden) {
@@ -489,7 +517,12 @@ template <typename Input> void use_menu(Input input, bool deferSave = false) {
             apply_window();
             lock.lock();
         }
-        if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) apply_sound();
+        if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) {
+            const SoundSnapshot s = take_sound_snapshot();
+            lock.unlock();
+            commit_sound_snapshot(s);
+            lock.lock();
+        }
         if (deferSave) {
             g_configDirty = true;
         } else {
@@ -673,7 +706,11 @@ void poll_pad() {
         const int dx = static_cast<int>(x), dy = static_cast<int>(y);
         x -= dx;
         y -= dy;
-        if (dx || dy) move_pointer(g_mouseX + dx, g_mouseY + dy);
+        if (dx || dy) {
+            move_pointer(g_mouseX + dx, g_mouseY + dy);
+            g_rawMouseX.store(g_mouseX, std::memory_order_relaxed);
+            g_rawMouseY.store(g_mouseY, std::memory_order_relaxed);
+        }
     } else if ([&] { const std::lock_guard lock(g_screen); return g_menu.capturing_pad(); }() && out.firstCaptureButton != PadButton::None) {
         use_menu([&] { return g_menu.on_pad_button(out.firstCaptureButton); });
     } else if (out.navCount || connected != out.connected) {
@@ -996,7 +1033,10 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
             use_menu([&] { return g_menu.on_mouse_button(vk, mx, my); });
         } else if (up) {
             g_swallowMouseUp &= static_cast<uint8_t>(~bit);
+            const bool flushSnd = (vk == VK_LBUTTON) && g_soundDirty;
+            const SoundSnapshot sndSnap = flushSnd ? take_sound_snapshot() : SoundSnapshot{};
             lock.unlock();
+            if (flushSnd) commit_sound_snapshot(sndSnap);
             if (!g_hidden && !anyHeld && GetCapture() == g_hwnd) ReleaseCapture();
             use_menu([&] {
                 const bool ch = g_menu.on_mouse_up(vk, mx, my);
@@ -1007,22 +1047,30 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
             const auto soundBefore = std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont};
             const bool cfgChanged = g_menu.on_mouse_move(mx, my, (wp & MK_LBUTTON) != 0);
             if (cfgChanged) {
-                if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) apply_sound();
+                if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) g_soundDirty = true;
                 g_configDirty = true; // defer save_config() while dragging a slider
             }
             const double minMs = 1000.0 / std::clamp(display_refresh_hz(), 60, 240);
             if (ms_since_menu_draw() >= minMs) {
+                const bool flushSnd = g_soundDirty;
+                const SoundSnapshot sndSnap = flushSnd ? take_sound_snapshot() : SoundSnapshot{};
                 if (cfgChanged || g_menu.needs_redraw()) {
                     lock.unlock();
+                    if (flushSnd) commit_sound_snapshot(sndSnap);
                     use_menu([&] { return false; }, true);
                 } else if (g_presenting) {
                     const auto& cur = g_menu.cursor_sprite();
                     g_presenter.set_cursor(&cur.bgra, g_curWinX - cur.hotX, g_curWinY - cur.hotY, cur.w, cur.h, cur.id);
                     mark_menu_drawn();
                     g_presenter.draw();
+                    lock.unlock();
+                    if (flushSnd) commit_sound_snapshot(sndSnap);
+                } else {
+                    lock.unlock();
+                    if (flushSnd) commit_sound_snapshot(sndSnap);
                 }
             } else {
-                // Coalesce high-rate mouse moves to display Hz so Hook_WndProc never stalls or blocks the game thread.
+                // Coalesce high-rate mouse moves & slider audio updates to display Hz so Hook_WndProc never stalls.
                 g_menuDrawPending = true;
                 if (!g_menuPaintTimerArmed) {
                     g_menuPaintTimerArmed = true;
@@ -1166,7 +1214,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_TIMER: {
             if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer && wp != kMenuTimer && wp != kMenuPaintTimer) break;
             KillTimer(hwnd, wp);
-            const std::lock_guard lock(g_screen);
+            std::unique_lock lock(g_screen);
             if (wp == kShotTimer) {
                 if (g_shotAsked) save_shot();
             } else if (wp == kPhotoTimer) {
@@ -1175,7 +1223,13 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                 if (g_menuAsked) toggle_menu(true);
             } else if (wp == kMenuPaintTimer) {
                 g_menuPaintTimerArmed = false;
-                if (g_menu.is_open() && g_menuDrawPending) refresh_menu();
+                if (g_menu.is_open() && (g_menuDrawPending || g_soundDirty)) {
+                    const bool flushSnd = g_soundDirty;
+                    const SoundSnapshot sndSnap = flushSnd ? take_sound_snapshot() : SoundSnapshot{};
+                    if (g_menuDrawPending) refresh_menu();
+                    lock.unlock();
+                    if (flushSnd) commit_sound_snapshot(sndSnap);
+                }
             } else if (wp == kNoticeTimer) {
                 g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();

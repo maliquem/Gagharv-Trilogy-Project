@@ -81,6 +81,7 @@ public:
     bool capture_hdr_for_tests(std::vector<uint8_t>& rgba); // what goes to the screen: 4 numbers of 16 bits for each point
     void lose_device_for_tests() { m_lost = true; }
     uint64_t menu_allocs_for_tests() const { return m_menuAllocs; }
+    uint64_t sprite_allocs_for_tests() const;
     int failures() const { return m_failures; } // tries in a row, one each second, without a Direct3D device
     bool flips() const;                      // the window gets whole frames without a copy, as in Windows 10 and later
     bool capture(std::vector<uint8_t>& bgra, int& w, int& h); // always as without HDR
