@@ -203,6 +203,44 @@ void check_title_layer() {
     p.set_title(nullptr);
     p.submit(frame.data(), 640);
     CHECK(p.capture(out, w, h) && !p.title_shown() && px(960, 540) == 0);
+
+    // Must #2: useArtBackdrop without HD art (Original profile / missing GAGART.DAT) still renders title sprites over the 4:3 base frame.
+    {
+        const std::vector<uint32_t> blueFrame(640 * 480, 0xFF000080u);
+        TitleLayer artTitle;
+        artTitle.active = true;
+        artTitle.useArtBackdrop = true;
+        artTitle.sprites.push_back({fg, 300.0f, 220.0f, 40.0f, 40.0f});
+        p.set_title(&artTitle);
+        p.submit(blueFrame.data(), 640); // no set_art() -> m_artOn == false
+        CHECK(p.capture(out, w, h) && p.title_shown());
+        CHECK((px(500, 540) & 0xFF) == 0x80 && ((px(960, 540) >> 16) & 0xFF) > 200);
+    }
+
+    // Should #8: PSTitle straight-alpha 4-tap supersampling has zero dark halo across opaque-red -> transparent-black seams over white.
+    {
+        const std::vector<uint32_t> whiteFrame(640 * 480, 0xFFFFFFFFu);
+        auto edge = std::make_shared<hd::Sprite>();
+        edge->w = 2;
+        edge->h = 1;
+        edge->bgra = {0xFFFF0000u, 0x00000000u}; // opaque red left, transparent black right
+        TitleLayer seamTitle;
+        seamTitle.active = true;
+        seamTitle.useArtBackdrop = true;
+        seamTitle.sprites.push_back({edge, 300.0f, 220.0f, 40.0f, 40.0f});
+        p.set_title(&seamTitle);
+        p.submit(whiteFrame.data(), 640);
+        CHECK(p.capture(out, w, h) && p.title_shown());
+        bool sawTransition = false;
+        for (int x = 940; x <= 980; ++x) {
+            const uint32_t col = px(x, 540);
+            const int r = (col >> 16) & 0xFF, g = (col >> 8) & 0xFF, b = col & 0xFF;
+            CHECK(r >= 250); // never darkened by transparent black RGB=(0,0,0)
+            if (g > 10 && g < 245 && b > 10 && b < 245) sawTransition = true;
+        }
+        CHECK(sawTransition);
+    }
+    p.set_title(nullptr);
 }
 
 // A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
@@ -996,15 +1034,30 @@ void check_menu_mouse_and_chrome() {
     m.render();
     CHECK(!m.needs_redraw());
     // Drag slider smoothly even after Y moves way outside the row bounds!
-    CHECK(m.on_mouse_button(VK_LBUTTON, sx, sy));
+    CHECK(m.on_mouse_button(VK_LBUTTON, sx, sy) && m.is_dragging());
     const float mid = c.pointerSpeed;
-    CHECK(m.on_mouse_move(sx + static_cast<int>(std::lround(80 * sc)), card.top + 10, true));
+    CHECK(m.on_mouse_move(sx + static_cast<int>(std::lround(80 * sc)), card.top + 10, true) && m.is_dragging());
     CHECK(c.pointerSpeed > mid);
     m.on_mouse_up(VK_LBUTTON, sx, card.top + 10);
+    CHECK(!m.is_dragging());
     const float afterUp = c.pointerSpeed;
     // After releasing the mouse button, moving far outside the track (even with leftDown=true) must NOT keep dragging.
     CHECK(!m.on_mouse_move(sx - static_cast<int>(std::lround(120 * sc)), card.top + 10, true));
     CHECK(std::fabs(c.pointerSpeed - afterUp) < 1e-5f);
+    // Must #6: "Reset this page" on Colors tab responds to clicks across its full width (including old r.less x=500..534 / r.more).
+    c.light = 1.35f;
+    c.contrast = 0.75f;
+    m.on_key(VK_TAB, false); // General -> Colors (row 6 = Reset this page, y=112+6*50=412..456)
+    const int resetY = card.top + static_cast<int>(std::lround(434 * sc));
+    const int resetAtOldLess = card.left + static_cast<int>(std::lround(517 * sc));
+    CHECK(m.on_mouse_button(VK_LBUTTON, resetAtOldLess, resetY));
+    CHECK(std::fabs(c.light - 1.0f) < 1e-5f && std::fabs(c.contrast - 1.0f) < 1e-5f);
+    // Also verify clicking right edge (old r.more x=854..888) hits Reset this page.
+    c.light = 1.25f;
+    const int resetAtOldMore = card.left + static_cast<int>(std::lround(870 * sc));
+    CHECK(m.on_mouse_button(VK_LBUTTON, resetAtOldMore, resetY));
+    CHECK(std::fabs(c.light - 1.0f) < 1e-5f);
+    m.on_key(VK_TAB, true); // Colors -> General
     // Right-click closes menu cleanly.
     CHECK(!m.on_mouse_button(VK_RBUTTON, card.left + cw / 2, card.top + ch / 2) && !m.is_open());
     // Left-click outside card closes menu cleanly.
@@ -1171,6 +1224,26 @@ void check_soundfont_config_and_dropdown() {
     m.on_wheel(-1);
     m.on_mouse_move(card.left + 600, card.top + 328, false);
     CHECK(m.on_mouse_button(VK_LBUTTON, card.left + 600, card.top + 328) && c.soundfont.empty() && !m.dropdown_open());
+
+    // MIDI-mode off: SoundFont row renders dimmed "Only in Midi mode", ignores arrows/Enter/clicks, and preserves config.soundfont untouched.
+    c.soundfont = "Beta.sf3";
+    m.on_key(VK_RETURN, false);
+    CHECK(m.dropdown_open());
+    m.set_midi_active(false);
+    CHECK(!m.midi_active() && !m.dropdown_open());
+    CHECK(!m.on_key(VK_RIGHT, false) && c.soundfont == "Beta.sf3");
+    CHECK(!m.on_key(VK_LEFT, false) && c.soundfont == "Beta.sf3");
+    CHECK(!m.on_key(VK_RETURN, false) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
+    // Click across row 3 (y=112+3*50=262..306) on < arrow, center, and > arrow: all no-op.
+    CHECK(!m.on_mouse_button(VK_LBUTTON, card.left + 517, card.top + 284) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
+    CHECK(!m.on_mouse_button(VK_LBUTTON, card.left + 650, card.top + 284) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
+    CHECK(!m.on_mouse_button(VK_LBUTTON, card.left + 870, card.top + 284) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
+    CHECK(!m.render().empty());
+    // Turning MIDI mode back on re-enables dropdown & stepping without touching saved soundfont.
+    m.set_midi_active(true);
+    CHECK(m.midi_active() && c.soundfont == "Beta.sf3");
+    CHECK(!m.on_key(VK_RETURN, false) && m.dropdown_open());
+    m.on_key(VK_ESCAPE, false);
 }
 
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.

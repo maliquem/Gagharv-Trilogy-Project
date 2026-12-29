@@ -50,7 +50,6 @@ cbuffer C : register(b0) {
     float4 uArtPlace, uArtGain, uArtLift, uPicture;
 };
 Texture2D uImage : register(t0);
-Texture2D uWords : register(t1);
 SamplerState uLinear : register(s0);
 SamplerState uPoint : register(s1);
 
@@ -93,6 +92,36 @@ float4 PSArt(V i) : SV_Target { // the large copy of a painting, only at the poi
 }
 
 float4 PSMenu(V i) : SV_Target { return uImage.SampleLevel(uPoint, uOrigin + uSize * i.uv, 0.0); }
+
+// Premultiply each texel BEFORE bilinear interpolation so transparent black RGB never bleeds dark halos onto sprite edges.
+float4 SamplePremul(float2 uv) {
+    uint tw = 1, th = 1;
+    uImage.GetDimensions(tw, th);
+    float2 texel = clamp(uv, 0.0, 1.0) * float2(tw, th) - 0.5;
+    int2 p0 = int2(floor(texel));
+    float2 f = frac(texel);
+    int2 hi = int2(int(tw) - 1, int(th) - 1);
+    float4 c00 = uImage.Load(int3(clamp(p0, int2(0, 0), hi), 0));
+    float4 c10 = uImage.Load(int3(clamp(p0 + int2(1, 0), int2(0, 0), hi), 0));
+    float4 c01 = uImage.Load(int3(clamp(p0 + int2(0, 1), int2(0, 0), hi), 0));
+    float4 c11 = uImage.Load(int3(clamp(p0 + int2(1, 1), int2(0, 0), hi), 0));
+    float4 p00 = float4(c00.rgb * c00.a, c00.a);
+    float4 p10 = float4(c10.rgb * c10.a, c10.a);
+    float4 p01 = float4(c01.rgb * c01.a, c01.a);
+    float4 p11 = float4(c11.rgb * c11.a, c11.a);
+    return lerp(lerp(p00, p10, f.x), lerp(p01, p11, f.x), f.y);
+}
+
+// Straight-alpha 4-tap bilinear supersampling for TitleLayer sprites/backdrops (zero dark halo, zero over-brightening).
+float4 PSTitle(V i) : SV_Target {
+    float2 uv = uOrigin + uSize * i.uv, d = fwidth(uv) * 0.25;
+    float4 sum = 0.0;
+    [unroll] for (int k = 0; k < 4; k++) {
+        float2 off = float2((k & 1) ? d.x : -d.x, (k & 2) ? d.y : -d.y);
+        sum += SamplePremul(uv + off);
+    }
+    return float4(sum.rgb / max(sum.a, 1e-4), sum.a * 0.25);
+}
 
 Texture2D<uint> uHidden : register(t4);
 float4 PSText(V i) : SV_Target { // here uOrigin is the corner of the picture in the window, and uSize its points for each one of the window
@@ -156,9 +185,7 @@ float4 PSPicture(V i) : SV_Target {
     c += wide / (Gaus(d - 1.0, -2.0) + Gaus(d, -2.0) + Gaus(d + 1.0, -2.0)) * uBloom;
     float3 dots = Mask(floor(i.pos.xy)) * uBrightness;
     c = saturate(ToSrgb(c * dots));
-    float4 words = uWords.SampleLevel(uLinear, p, 0.0); // the sharp letters, behind the same lines and dots
-    float3 ink = ToLinear(words.rgb / max(words.a, 0.001)) * lerp(1.0, Gaus(d - 1.0, hard) + Gaus(d, hard) + Gaus(d + 1.0, hard), lines) * dots;
-    return float4(lerp(c, saturate(ToSrgb(ink)), words.a), 1.0);
+    return float4(c, 1.0);
 }
 
 float4 PSColor(V i) : SV_Target {
@@ -281,7 +308,7 @@ struct Canvas { // somewhere to draw that is drawn again later
 };
 
 struct Presenter::Gpu {
-    Canvas words, scene, layers, ready; // the sharp letters for CRT; the picture before the color correction; what FSR 1 enlarged, before PSSharpen; the finished picture, when the screen gets it in HDR
+    Canvas scene, layers, ready; // the picture before the color correction; what FSR 1 enlarged, before PSSharpen; the finished picture, when the screen gets it in HDR
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> ctx;
     ComPtr<IDXGISwapChain1> swap;
@@ -289,7 +316,7 @@ struct Presenter::Gpu {
     ComPtr<ID3D11RenderTargetView> targetView;
     ComPtr<ID3D11ShaderResourceView> imageView, menuView, cursorView, layerView, ownerView, sceneryView, hiddenView, whoView;
     ComPtr<ID3D11VertexShader> vs;
-    ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, light, layersPs, sharpen, artPs;
+    ComPtr<ID3D11PixelShader> picture, sides, menuPs, titlePs, textPs, layerPs, color, light, layersPs, sharpen, artPs;
     ComPtr<ID3D11Buffer> constants;
     ComPtr<ID3D11SamplerState> linear, point;
     ComPtr<ID3D11BlendState> alpha;
@@ -377,7 +404,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
         return SUCCEEDED(hr);
     };
     if (!compile("VSMain", "vs_4_0") || FAILED(hr = gpu->device->CreateVertexShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, &gpu->vs))) return fail("vertex shader", hr);
-    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSArt", gpu->artPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}, std::pair{"PSLight", gpu->light.GetAddressOf()}}) {
+    for (const auto& [entry, ps] : {std::pair{"PSPicture", gpu->picture.GetAddressOf()}, std::pair{"PSSides", gpu->sides.GetAddressOf()}, std::pair{"PSMenu", gpu->menuPs.GetAddressOf()}, std::pair{"PSTitle", gpu->titlePs.GetAddressOf()}, std::pair{"PSText", gpu->textPs.GetAddressOf()}, std::pair{"PSLayer", gpu->layerPs.GetAddressOf()}, std::pair{"PSArt", gpu->artPs.GetAddressOf()}, std::pair{"PSColor", gpu->color.GetAddressOf()}, std::pair{"PSLight", gpu->light.GetAddressOf()}}) {
         if (!compile(entry, "ps_4_0") || FAILED(hr = gpu->device->CreatePixelShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, ps))) return fail(entry, hr);
     }
 
@@ -840,7 +867,7 @@ void Presenter::draw(bool show) {
             c.srcSize[1] = (y1 - y0) / dh * vH;
             ctx->UpdateSubresource(g.constants.Get(), 0, nullptr, &c, 0, 0);
             ctx->PSSetShaderResources(0, 1, &view);
-            pass(g.menuPs.Get(), x0, y0, x1 - x0, y1 - y0);
+            pass(g.titlePs.Get(), x0, y0, x1 - x0, y1 - y0);
         };
         const float sx = p.w / 640.0f, sy = p.h / 480.0f;
         bool backdropReady = false;
@@ -855,15 +882,18 @@ void Presenter::draw(bool show) {
                 ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
                 draw_quad(view, 0.5f - uHalf, 0.0f, uHalf * 2.0f, 1.0f, p.x - wing, p.y, p.w + wing * 2.0f, p.h);
             }
-        } else if (m_title.useArtBackdrop && m_artOn) {
-            const auto artBg = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.w == 640 && a.h == 480 && a.sprite; });
-            if (artBg != g.paintings.end()) {
-                if (auto* view = g.view(*artBg->sprite)) {
-                    backdropReady = true;
-                    const float totalW = artBg->w + 2.0f * artBg->side;
-                    const float u0 = artBg->side / totalW, uW = artBg->w / totalW;
-                    ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
-                    draw_quad(view, u0, 0.0f, uW, 1.0f, p.x, p.y, p.w, p.h);
+        } else if (m_title.useArtBackdrop) {
+            // Fall back to the already-drawn 4:3 base frame when HD artBg is disabled (Original profile) or missing.
+            backdropReady = true;
+            if (m_artOn) {
+                const auto artBg = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.w == 640 && a.h == 480 && a.sprite; });
+                if (artBg != g.paintings.end()) {
+                    if (auto* view = g.view(*artBg->sprite)) {
+                        const float totalW = artBg->w + 2.0f * artBg->side;
+                        const float u0 = artBg->side / totalW, uW = artBg->w / totalW;
+                        ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
+                        draw_quad(view, u0, 0.0f, uW, 1.0f, p.x, p.y, p.w, p.h);
+                    }
                 }
             }
         }

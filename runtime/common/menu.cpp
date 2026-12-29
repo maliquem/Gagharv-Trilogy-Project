@@ -412,7 +412,15 @@ std::wstring Menu::soundfont_item_label(int idx) const {
     return utf8_to_wstring(m_soundfonts[idx - 1]);
 }
 
+void Menu::set_midi_active(bool on) {
+    if (m_midiActive == on) return;
+    m_midiActive = on;
+    if (!on) close_dropdown();
+    m_dirty = true;
+}
+
 void Menu::open_dropdown() {
+    if (!m_midiActive) return;
     refresh_soundfonts();
     m_dropOpen = true;
     m_dropHover = -1;
@@ -533,9 +541,11 @@ void Menu::layout() {
         } else {
             const float y = 112 + i * (row_count() > 9 ? 45.0f : 50.0f);
             r.all = box(24, y, kCardW - 48, 44);
-            r.less = box(500, y + 6, 34, 32);
-            r.more = box(kCardW - 24 - 8 - 34, y + 6, 34, 32);
-            r.track = box(544, y + 17, 200, 10);
+            if (!is_reset(i)) {
+                r.less = box(500, y + 6, 34, 32);
+                r.more = box(kCardW - 24 - 8 - 34, y + 6, 34, 32);
+                r.track = box(544, y + 17, 200, 10);
+            }
         }
     }
     m_dropBox = {};
@@ -644,6 +654,7 @@ std::wstring Menu::value(int row) const {
     if (m_tab == Sound) {
         if (row == 2) return m_cfg.soundBehind ? L"Still heard" : L"Silent";
         if (row == soundfont_row()) {
+            if (!m_midiActive) return L"Only in Midi mode";
             const wchar_t* chev = m_dropOpen ? L"  \u25B4" : L"  \u25BE";
             if (m_cfg.soundfont.empty()) return std::wstring(L"Windows MIDI (Default)") + chev;
             const bool found = current_soundfont_index() > 0;
@@ -712,6 +723,7 @@ bool Menu::step(int row, int dir) {
     if (m_tab == Text) return m_cfg.hdText = !m_cfg.hdText, true;
     if (m_tab == Sound) {
         if (row == soundfont_row()) {
+            if (!m_midiActive) return false;
             refresh_soundfonts();
             const int n = soundfont_count();
             if (n <= 1) {
@@ -808,6 +820,7 @@ bool Menu::activate() {
         return true;
     }
     if (m_tab == Sound && m_row == soundfont_row()) {
+        if (!m_midiActive) return false;
         if (m_dropOpen) return choose_dropdown_item(m_dropSel);
         open_dropdown();
         return false;
@@ -1001,8 +1014,9 @@ bool Menu::on_mouse_move(int x, int y, bool leftDown) {
             if (m_tab == Controls) {
                 for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_hoverSlot = m_col = c; break; }
             } else {
-                if (r.less.right > r.less.left && inside(r.less, x, y)) m_hoverArrow = 0;
-                else if (r.more.right > r.more.left && inside(r.more, x, y)) m_hoverArrow = 1;
+                const bool sfDisabled = (m_tab == Sound && i == soundfont_row() && !m_midiActive);
+                if (!sfDisabled && r.less.right > r.less.left && inside(r.less, x, y)) m_hoverArrow = 0;
+                else if (!sfDisabled && r.more.right > r.more.left && inside(r.more, x, y)) m_hoverArrow = 1;
                 if (is_any_slider(i) && x >= r.track.left - 8 && x < r.track.right + 8 && y >= r.all.top && y < r.all.bottom) {
                     m_hoverTrack = true;
                     if (leftDown) { m_dragRow = i; changed = set_slider(i, x); }
@@ -1078,6 +1092,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
             for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_col = m_hoverSlot = c; return activate(); }
             return false;
         }
+        if (m_tab == Sound && i == soundfont_row() && !m_midiActive) return false;
         if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; return step(i, -1); }
         if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; return step(i, 1); }
         if (is_any_slider(i)) {
@@ -1477,19 +1492,22 @@ const std::vector<uint32_t>& Menu::render() {
             text(r.all, label(i), normal, focus ? look.textChosen : look.text, DT_CENTER);
             continue;
         }
-        text(pad(r.all, 14), label(i), normal, focus ? look.textChosen : look.text, DT_LEFT);
-        for (int side = 0; side < 2; ++side) {
-            const RECT& b = side == 0 ? r.less : r.more;
-            const bool hover = (m_hoverRow == i && m_hoverArrow == side);
-            const bool pressed = (m_pressedRow == i && m_pressedArrow == side);
-            const ThemePicture& norm = side == 0 ? look.arrowLeft : look.arrowRight;
-            const ThemePicture& hov = side == 0 ? look.arrowLeftHover : look.arrowRightHover;
-            const ThemePicture& prs = side == 0 ? look.arrowLeftPressed : look.arrowRightPressed;
-            const ThemePicture& pic = (pressed && prs) ? prs : (hover && hov) ? hov : norm;
-            const float ashade = (pressed && !prs) ? 0.80f : (hover && !hov) ? 1.22f : 1.0f;
-            if (!paste_fit(pic, b, ashade)) {
-                button(b, false, hover, pressed, look.field);
-                text(b, side == 0 ? L"\u2039" : L"\u203A", big, (hover || pressed) ? look.textChosen : look.title, DT_CENTER);
+        const bool sfDisabled = (m_tab == Sound && i == soundfont_row() && !m_midiActive);
+        text(pad(r.all, 14), label(i), normal, sfDisabled ? look.dim : focus ? look.textChosen : look.text, DT_LEFT);
+        if (!sfDisabled) {
+            for (int side = 0; side < 2; ++side) {
+                const RECT& b = side == 0 ? r.less : r.more;
+                const bool hover = (m_hoverRow == i && m_hoverArrow == side);
+                const bool pressed = (m_pressedRow == i && m_pressedArrow == side);
+                const ThemePicture& norm = side == 0 ? look.arrowLeft : look.arrowRight;
+                const ThemePicture& hov = side == 0 ? look.arrowLeftHover : look.arrowRightHover;
+                const ThemePicture& prs = side == 0 ? look.arrowLeftPressed : look.arrowRightPressed;
+                const ThemePicture& pic = (pressed && prs) ? prs : (hover && hov) ? hov : norm;
+                const float ashade = (pressed && !prs) ? 0.80f : (hover && !hov) ? 1.22f : 1.0f;
+                if (!paste_fit(pic, b, ashade)) {
+                    button(b, false, hover, pressed, look.field);
+                    text(b, side == 0 ? L"\u2039" : L"\u203A", big, (hover || pressed) ? look.textChosen : look.title, DT_CENTER);
+                }
             }
         }
         float lo = 0, hi = 1;
@@ -1518,7 +1536,7 @@ const std::vector<uint32_t>& Menu::render() {
             }
             v.left = r.track.right;
         }
-        text(v, value(i), normal, look.value, DT_CENTER);
+        text(v, value(i), normal, sfDisabled ? look.dim : look.value, DT_CENTER);
     }
 
     if (m_tab == Saves && m_saves.empty()) text(row_box(24, 164, kCardW - 48, 120), L"No automatic save yet", normal, look.dim, DT_CENTER);
