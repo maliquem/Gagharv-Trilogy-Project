@@ -78,8 +78,10 @@ bool render_smf_for_test(const std::wstring& sf2Path, const uint8_t* smfData, si
                          int sampleRate, int frames, std::vector<float>& outStereo);
 // Waits until all queued async SoundFont loads have finished; returns true if the last load succeeded.
 bool wait_soundfont_for_tests(uint32_t timeoutMs = 5000);
-// Returns true if start_runtime() has launched worker threads (false after DllMain-safe init() alone).
+// Returns true if start_runtime() has initialized the Soundfont directory (false after DllMain-safe init() alone).
 bool is_runtime_started_for_tests();
+// Returns true if the WASAPI/FluidSynth audio thread has been spawned (must stay false when SoundFont is empty!).
+bool is_audio_thread_started_for_tests();
 // Pure helper used by WinMM midiStream passthrough to clone & scale MEVT_SHORTMSG CC#7 events without mutating src.
 void scale_midi_stream_events(const uint8_t* src, size_t byteLen, float musicVol, bool muted,
                               std::array<uint8_t, 16>& rawCc7, std::vector<uint8_t>& out);
