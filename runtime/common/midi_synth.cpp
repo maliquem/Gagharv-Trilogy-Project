@@ -576,17 +576,22 @@ struct CallbackPump {
     std::thread worker;
     HMIDISTRM activeShadowStream = nullptr;
     bool running = false;
+    bool stopped = false;
 
-    void start_lazy() {
+    void reset() {
         std::lock_guard lock(mu);
-        if (running) return;
-        running = true;
-        worker = std::thread([this] { run(); });
+        stopped = false;
+    }
+
+    bool is_running() {
+        std::lock_guard lock(mu);
+        return running;
     }
 
     void stop() {
         {
             std::lock_guard lock(mu);
+            stopped = true;
             if (!running) return;
             running = false;
             queue.clear();
@@ -613,6 +618,7 @@ struct CallbackPump {
     void push(PendingCallback cb) {
         {
             std::lock_guard lock(mu);
+            if (stopped) return;
             if (!running) {
                 running = true;
                 worker = std::thread([this] { run(); });
@@ -749,6 +755,7 @@ struct Engine {
     float smoothGain = 1.0f;
 
     uint16_t nextMciId = kSyntheticMciBase;
+    std::mutex mciWinmmMu; // Level 1 (outer): serializes real WinMM MCI calls against migrate_mci_*; NEVER acquired under mu!
     std::map<MCIDEVICEID, MciDevice> mciDevices;
     std::map<MCIDEVICEID, MCIDEVICEID> realToGameMci;
 
@@ -1432,6 +1439,7 @@ void CALLBACK winmm_stream_thunk(HMIDIOUT, UINT msg, DWORD_PTR instance, DWORD_P
 
 void Engine::migrate_mci_to_synth() {
     const auto realMciA = sys_winmm<decltype(&mciSendCommandA)>("mciSendCommandA");
+    std::lock_guard mlock(mciWinmmMu);
     std::vector<MCIDEVICEID> keys;
     {
         std::lock_guard lock(mu);
@@ -1486,6 +1494,7 @@ void Engine::migrate_mci_to_winmm() {
     const auto realMciA = sys_winmm<decltype(&mciSendCommandA)>("mciSendCommandA");
     if (!realMciW || !realMciA) return;
 
+    std::lock_guard mlock(mciWinmmMu);
     std::vector<MCIDEVICEID> keys;
     {
         std::lock_guard lock(mu);
@@ -1693,6 +1702,8 @@ void Engine::migrate_streams_to_winmm() {
                 stillValid = true;
                 st->realHandle = realH;
                 st->usingSynth = false;
+                // Refresh running/paused state in case midi_stream_pause/stop ran while realOpen was off-lock.
+                shouldRun = st->running && !st->paused;
                 while (!st->synthQueue.empty()) {
                     pendingHdrs.push_back(st->synthQueue.front().hdr);
                     st->synthQueue.pop_front();
@@ -1844,6 +1855,7 @@ void init(const std::wstring& gameDir, bool headless) {
     e.gameDir = gameDir;
     e.headless = headless;
     e.configured = true;
+    e.callbacks.reset();
 }
 
 // Post-DllMain runtime startup: ensures `<gameDir>\Soundfont\` exists.
@@ -1858,6 +1870,7 @@ void start_runtime() {
         std::lock_guard lock(e.mu);
         if (e.started) return;
         e.started = true;
+        e.callbacks.reset();
         newlyStarted = true;
         dirToCreate = e.gameDir;
         isHeadless = e.headless;
@@ -1884,6 +1897,7 @@ void shutdown() {
     e.audioWake.notify_all();
     if (e.loaderThread.joinable()) e.loaderThread.join();
     if (e.audioThread.joinable()) e.audioThread.join();
+    // Mark CallbackPump stopped BEFORE closing real WinMM handles so late MOM_DONE callbacks cannot resurrect worker!
     e.callbacks.stop();
 
     const auto realMciA = sys_winmm<decltype(&mciSendCommandA)>("mciSendCommandA");
@@ -1895,6 +1909,7 @@ void shutdown() {
     std::vector<std::shared_ptr<StreamInstance>> oldStreams;
     std::vector<MCIDEVICEID> oldRealMci;
     {
+        std::lock_guard mlock(e.mciWinmmMu);
         std::lock_guard lock(e.mu);
         for (auto& [id, dev] : e.mciDevices) {
             if (!dev.usingSynth && dev.realId) oldRealMci.push_back(dev.realId);
@@ -1917,11 +1932,14 @@ void shutdown() {
         e.configured = false;
     }
 
-    for (MCIDEVICEID rid : oldRealMci) {
-        if (realMciA) {
-            MCI_GENERIC_PARMS gp{};
-            realMciA(rid, MCI_STOP, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
-            realMciA(rid, MCI_CLOSE, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+    {
+        std::lock_guard mlock(e.mciWinmmMu);
+        for (MCIDEVICEID rid : oldRealMci) {
+            if (realMciA) {
+                MCI_GENERIC_PARMS gp{};
+                realMciA(rid, MCI_STOP, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+                realMciA(rid, MCI_CLOSE, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+            }
         }
     }
     for (auto& st : oldStreams) {
@@ -1939,6 +1957,7 @@ void shutdown() {
             if (realClose) realClose(rh);
         }
     }
+    e.callbacks.stop();
 }
 
 bool set_soundfont(const std::wstring& pathOrName) {
@@ -2082,12 +2101,13 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
 
         if (is_mci_sequencer_open(flags, &asked, resolvedPath)) {
             start_runtime();
+            std::lock_guard mlock(e.mciWinmmMu);
             bool useSynth = false;
             {
                 std::lock_guard lock(e.mu);
                 useSynth = e.want_synth_locked() || e.headless;
             }
-            if (useSynth) {
+            auto openSynthetic = [&]() -> MCIERROR {
                 SmfSong song;
                 if (!resolvedPath.empty() && !load_smf_file(resolvedPath, song)) {
                     RuntimeLogger::instance().logf("MidiSynth MCI open failed (cannot parse): %s", wide_to_utf8(resolvedPath).c_str());
@@ -2111,9 +2131,10 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
                                                e.mciDevices[devId].song.totalUs / 1e6,
                                                e.mciDevices[devId].song.events.size());
                 return 0;
-            }
+            };
+            if (useSynth) return openSynthetic();
 
-            // Passthrough to Windows MCI completely WITHOUT holding e.mu!
+            // Passthrough to Windows MCI serialized under mciWinmmMu (never holding e.mu!).
             sound::watch_midi();
             std::wstring typeW, aliasW;
             const auto widen = [](LPCSTR& s, std::wstring& w) {
@@ -2129,13 +2150,28 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
             open->lpstrAlias = asked.lpstrAlias;
             RuntimeLogger::instance().logf("MCI (WinMM MIDI): %s -> %lu (dev %u)", wide_to_utf8(resolvedPath).c_str(), static_cast<unsigned long>(r), open->wDeviceID);
             if (r == 0) {
-                std::lock_guard lock(e.mu);
-                MciDevice dev;
-                dev.gameId = open->wDeviceID;
-                dev.realId = open->wDeviceID;
-                dev.usingSynth = false;
-                dev.path = resolvedPath;
-                e.mciDevices[dev.gameId] = std::move(dev);
+                bool switchedMidOpen = false;
+                {
+                    std::lock_guard lock(e.mu);
+                    if (e.want_synth_locked()) {
+                        switchedMidOpen = true;
+                    } else {
+                        MciDevice dev;
+                        dev.gameId = open->wDeviceID;
+                        dev.realId = open->wDeviceID;
+                        dev.usingSynth = false;
+                        dev.path = resolvedPath;
+                        e.mciDevices[dev.gameId] = std::move(dev);
+                    }
+                }
+                if (switchedMidOpen) {
+                    if (realA) {
+                        MCI_GENERIC_PARMS gp{};
+                        realA(open->wDeviceID, MCI_STOP, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+                        realA(open->wDeviceID, MCI_CLOSE, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+                    }
+                    return openSynthetic();
+                }
             }
             return r;
         }
@@ -2160,6 +2196,16 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
         return realA ? realA(id, msg, flags, param) : MCIERR_DRIVER_INTERNAL;
     }
 
+    bool isTracked = false;
+    {
+        std::lock_guard lock(e.mu);
+        isTracked = e.mciDevices.count(id) != 0;
+    }
+    if (!isTracked) return realA ? realA(id, msg, flags, param) : MCIERR_INVALID_DEVICE_ID;
+
+    // Acquire mciWinmmMu (outer) before mu (inner) to prevent TOCTOU races between passthrough MCI_CLOSE
+    // and concurrent migrate_mci_to_synth/winmm!
+    std::lock_guard mlock(e.mciWinmmMu);
     MCIDEVICEID passthroughTarget = 0;
     bool isPassthrough = false;
     {
@@ -2586,9 +2632,9 @@ MMRESULT midi_stream_out(HMIDISTRM hms, LPMIDIHDR pmh, UINT cbmh) {
     std::lock_guard wlock(st->winmmMu);
     HMIDISTRM rh = st->realHandle;
     if (!rh) {
-        // Stream migrated to FluidSynth while waiting for winmmMu: queue onto FluidSynth cleanly!
+        // Stream migrated to FluidSynth while waiting for winmmMu: verify stream is still open & active before queuing!
         std::lock_guard lock(e.mu);
-        if (st->usingSynth) {
+        if (st->usingSynth && !st->switchingBackend && e.streams.count(hms) != 0) {
             pmh->dwFlags &= ~MHDR_DONE;
             pmh->dwFlags |= MHDR_INQUEUE;
             st->synthQueue.push_back({pmh, 0, byteLen, 0.0, false});
@@ -2907,6 +2953,17 @@ bool is_audio_thread_started_for_tests() {
     auto& e = engine();
     std::lock_guard lock(e.mu);
     return e.audioThreadStarted;
+}
+
+bool is_callback_worker_running_for_tests() {
+    return engine().callbacks.is_running();
+}
+
+void push_noop_callback_for_tests() {
+    PendingCallback cb;
+    cb.kind = PendingCallback::MciNotify;
+    cb.hwnd = nullptr;
+    engine().callbacks.push(std::move(cb));
 }
 
 bool render_smf_for_test(const std::wstring& sf2Path, const uint8_t* smfData, size_t smfSize,

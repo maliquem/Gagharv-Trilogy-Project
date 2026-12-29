@@ -82,6 +82,10 @@ bool wait_soundfont_for_tests(uint32_t timeoutMs = 5000);
 bool is_runtime_started_for_tests();
 // Returns true if the WASAPI/FluidSynth audio thread has been spawned (must stay false when SoundFont is empty!).
 bool is_audio_thread_started_for_tests();
+// Returns true if CallbackPump's worker thread is currently active (must remain false after shutdown() even on late pushes).
+bool is_callback_worker_running_for_tests();
+// Attempts to push a no-op callback into CallbackPump (for verifying shutdown() prevents thread resurrection).
+void push_noop_callback_for_tests();
 // Pure helper used by WinMM midiStream passthrough to clone & scale MEVT_SHORTMSG CC#7 events without mutating src.
 void scale_midi_stream_events(const uint8_t* src, size_t byteLen, float musicVol, bool muted,
                               std::array<uint8_t, 16>& rawCc7, std::vector<uint8_t>& out);

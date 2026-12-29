@@ -449,6 +449,10 @@ inline void check_midi_synth() {
         }
         GAG_MIDI_TEST_CHECK(!midi_synth::is_audio_thread_started_for_tests());
         midi_synth::shutdown();
+        // Verify CallbackPump::push() after shutdown() NEVER resurrects the worker thread (Wave 5 Must #1).
+        GAG_MIDI_TEST_CHECK(!midi_synth::is_callback_worker_running_for_tests());
+        midi_synth::push_noop_callback_for_tests();
+        GAG_MIDI_TEST_CHECK(!midi_synth::is_callback_worker_running_for_tests());
     }
 
     fs::remove_all(root, ec);
