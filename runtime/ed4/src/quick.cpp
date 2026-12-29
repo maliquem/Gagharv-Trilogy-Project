@@ -3,6 +3,7 @@
 
 #include "code_patch.h"
 #include "config.h"
+#include "ed4_save.h"
 #include "entries.h"
 #include "host.h"
 #include "movie.h"
@@ -192,6 +193,16 @@ std::wstring save_folder() {
 
 bool read_state_from_slot(void* world, void* state, int slot, const std::vector<char>* unsealedRaw) {
     if (!world || !state) return false;
+    struct ReadArgs {
+        void* world;
+        void* state;
+        int slot;
+    };
+    const auto call_read_slot = [](void* raw) {
+        auto* const a = static_cast<ReadArgs*>(raw);
+        fn<void(__thiscall*)(void*, void*, int)>(kReadSlot)(a->world, a->state, a->slot);
+    };
+
     if (unsealedRaw) {
         if (unsealedRaw->empty()) return false;
         const std::wstring temp = file_path(L"QSV.TMP");
@@ -206,16 +217,18 @@ bool read_state_from_slot(void* world, void* state, int slot, const std::vector<
             DeleteFileW(temp.c_str());
             return false;
         }
+        ReadArgs args{world, state, 0};
         g_ours = true;
-        fn<void(__thiscall*)(void*, void*, int)>(kReadSlot)(world, state, 0);
+        const bool ok = seh_guarded_call(call_read_slot, &args);
         g_ours = false;
         CloseHandle(held);
         DeleteFileW(temp.c_str());
-        return true;
+        return ok;
     }
     if (slot < 0 || slot >= 80) return false;
+    ReadArgs args{world, state, slot};
     g_ours = false;
-    fn<void(__thiscall*)(void*, void*, int)>(kReadSlot)(world, state, slot);
+    if (!seh_guarded_call(call_read_slot, &args)) return false;
     var<int32_t>(kLastSlotVar) = slot;
     fn<void(__cdecl*)()>(kSaveReg)();
     return true;

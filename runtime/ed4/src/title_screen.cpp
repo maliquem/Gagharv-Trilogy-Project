@@ -310,16 +310,16 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
     } modalGuard;
 
     title_ui::InputState input;
-    input.reset(game_key_down, game_mouse_pos());
+    input.reset(game_key_down, game_raw_mouse_pos());
 
     int hoverRow = -1, hoverTab = -1;
     bool hoverClose = false;
     bool dirty = true;
     bool wasMenuOpen = false;
 
-    auto wait_lbutton_release = []() {
+    auto wait_key_release = [](int vk) {
         const ULONGLONG t0 = GetTickCount64();
-        while (game_key_down(VK_LBUTTON) && GetTickCount64() - t0 < 160) {
+        while (game_key_down(vk) && GetTickCount64() - t0 < 160) {
             if (!pump_and_present()) break;
         }
     };
@@ -358,16 +358,17 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
         }
         if (wasMenuOpen) {
             wasMenuOpen = false;
-            input.reset(game_key_down, game_mouse_pos());
+            input.reset(game_key_down, game_raw_mouse_pos());
             continue;
         }
 
         const int activeRows = (page < 10) ? kSlotsPerPage : 6;
         if (selRow >= activeRows) { selRow = activeRows - 1; dirty = true; }
 
-        const auto ev = input.poll(game_key_down, game_mouse_pos());
+        const auto ev = input.poll(game_key_down, game_raw_mouse_pos());
         if (ev.cancel || ev.rclick) {
             play_se(kSeCancel);
+            if (ev.rclick) wait_key_release(VK_RBUTTON);
             return 0;
         }
         if (ev.up) { selRow = (selRow + activeRows - 1) % activeRows; play_se(kSeMove); dirty = true; }
@@ -406,7 +407,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
             const POINT cp = title_ui::LoadLayout::to_canvas(ev.mouse.x, ev.mouse.y);
             if (title_ui::detail::pt_in(lay.closeBtn, cp.x, cp.y)) {
                 play_se(kSeCancel);
-                wait_lbutton_release();
+                wait_key_release(VK_LBUTTON);
                 return 0;
             }
             bool handled = false;
@@ -425,7 +426,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
             if (!handled) {
                 for (int i = 0; i < activeRows; ++i) {
                     if (title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) {
-                        selRow = i;
+                        if (selRow != i) { selRow = i; dirty = true; }
                         if (try_load_row(selRow)) return 1;
                         break;
                     }
