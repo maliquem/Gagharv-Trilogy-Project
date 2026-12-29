@@ -604,6 +604,17 @@ void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w,
     if (SUCCEEDED(g.device->CreateTexture2D(&td, &data, &g.menu))) g.device->CreateShaderResourceView(g.menu.Get(), nullptr, &g.menuView);
 }
 
+void Presenter::set_title(const TitleLayer* title) {
+    if (title && title->active) {
+        m_title = *title;
+        m_titleOn = true;
+    } else {
+        m_title = {};
+        m_titleOn = false;
+        m_titleDrawn = false;
+    }
+}
+
 void Presenter::set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id) {
     const bool same = bgra && !bgra->empty() && w > 0 && h > 0 && id != 0 && id == m_cursorId && m_cursor == bgra &&
                       w == (m_cursorRect.right - m_cursorRect.left) && h == (m_cursorRect.bottom - m_cursorRect.top);
@@ -782,14 +793,66 @@ void Presenter::draw(bool show) {
     }
     ctx->PSSetShaderResources(0, 2, none);
     if (!tube) letters(p.x, p.y);
+    float titleBeside = 0;
+    m_titleDrawn = false;
+    if (m_titleOn && m_title.active) {
+        const auto draw_quad = [&](ID3D11ShaderResourceView* view, float u0, float v0, float uW, float vH, float dx, float dy, float dw, float dh) {
+            if (!view || dw <= 0 || dh <= 0) return;
+            const float x0 = std::max(0.0f, dx), y0 = std::max(0.0f, dy);
+            const float x1 = std::min(static_cast<float>(m_outW), dx + dw), y1 = std::min(static_cast<float>(m_outH), dy + dh);
+            if (x1 <= x0 || y1 <= y0) return;
+            c.srcOrigin[0] = u0 + (x0 - dx) / dw * uW;
+            c.srcOrigin[1] = v0 + (y0 - dy) / dh * vH;
+            c.srcSize[0] = (x1 - x0) / dw * uW;
+            c.srcSize[1] = (y1 - y0) / dh * vH;
+            ctx->UpdateSubresource(g.constants.Get(), 0, nullptr, &c, 0, 0);
+            ctx->PSSetShaderResources(0, 1, &view);
+            pass(g.menuPs.Get(), x0, y0, x1 - x0, y1 - y0);
+        };
+        const float sx = p.w / 640.0f, sy = p.h / 480.0f;
+        bool backdropReady = false;
+        if (m_title.backdrop && m_title.backdrop->w > 0 && m_title.backdrop->h > 0) {
+            if (auto* view = g.view(*m_title.backdrop)) {
+                backdropReady = true;
+                const float fullW = static_cast<float>(m_title.backdrop->w) * p.h / static_cast<float>(m_title.backdrop->h);
+                const float sidePx = std::max(0.0f, (fullW - p.w) * 0.5f);
+                const float wing = (m_cfg.sides == Sides::Art) ? std::floor(std::min(sidePx, std::max(p.x, static_cast<float>(m_outW) - p.x - p.w))) : 0.0f;
+                titleBeside = wing;
+                const float uHalf = (p.w * 0.5f + wing) / std::max(fullW, 1.0f);
+                ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
+                draw_quad(view, 0.5f - uHalf, 0.0f, uHalf * 2.0f, 1.0f, p.x - wing, p.y, p.w + wing * 2.0f, p.h);
+            }
+        } else if (m_title.useArtBackdrop && m_artOn) {
+            const auto artBg = std::find_if(g.paintings.begin(), g.paintings.end(), [](const art::Placed& a) { return a.w == 640 && a.h == 480 && a.sprite; });
+            if (artBg != g.paintings.end()) {
+                if (auto* view = g.view(*artBg->sprite)) {
+                    backdropReady = true;
+                    const float totalW = artBg->w + 2.0f * artBg->side;
+                    const float u0 = artBg->side / totalW, uW = artBg->w / totalW;
+                    ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
+                    draw_quad(view, u0, 0.0f, uW, 1.0f, p.x, p.y, p.w, p.h);
+                }
+            }
+        }
+        if (backdropReady) {
+            m_titleDrawn = true;
+            ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);
+            for (const TitleSprite& s : m_title.sprites) {
+                if (!s.sprite || s.sprite->w <= 0 || s.sprite->h <= 0) continue;
+                draw_quad(g.view(*s.sprite), 0.0f, 0.0f, 1.0f, 1.0f, p.x + s.x * sx, p.y + s.y * sy, s.w * sx, s.h * sy);
+            }
+        }
+        ctx->PSSetShaderResources(0, 1, none);
+    }
     if (graded) {
+        const float gradeBeside = std::max(beside, titleBeside);
         ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
         ctx->PSSetShaderResources(0, 1, none);
         ctx->OMSetRenderTargets(1, &whole, nullptr);
         ctx->ClearRenderTargetView(whole, black);
         ctx->PSSetShaderResources(0, 1, g.scene.view.GetAddressOf());
         if (m_cfg.sides == Sides::Blur) pass(g.color.Get(), 0, 0, static_cast<float>(m_outW), static_cast<float>(m_outH));
-        else pass(g.color.Get(), p.x - beside, p.y, p.w + 2 * beside, p.h);  // black sides stay black
+        else pass(g.color.Get(), p.x - gradeBeside, p.y, p.w + 2 * gradeBeside, p.h);  // black sides stay black
         ctx->PSSetShaderResources(0, 1, none);
     }
     ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);

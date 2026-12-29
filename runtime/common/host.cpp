@@ -566,6 +566,10 @@ BOOL WINAPI Hook_SetCursorPos(int x, int y) {
     move_pointer(x, y);
     g_seenX += g_mouseX - wasX; // where a game puts the pointer is not the mouse moving
     g_seenY += g_mouseY - wasY;
+    if (kGame.map_mouse && g_presenting && g_presenter.title_shown()) {
+        int tx = 0, ty = 0;
+        if (kGame.map_mouse(tx, ty)) return TRUE; // title overlay remaps hitboxes: never warp OS cursor on keyboard nav
+    }
     if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
     const RealPixels real;
     const Placement p = [] { const std::lock_guard lock(g_screen); return g_presenter.placement(); }();
@@ -691,6 +695,12 @@ void show_frame(const uint32_t* bgra) {
     }
     if (!g_presenting) return;
     give_art();
+    if (kGame.title_layer) {
+        static TitleLayer title;
+        title = {};
+        if (kGame.title_layer(title) && title.active) g_presenter.set_title(&title);
+        else g_presenter.set_title(nullptr);
+    }
     if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
     static std::vector<uint32_t> frame;
     static std::vector<uint8_t> hidden;
@@ -813,7 +823,11 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
         g_clientX = mx;
         g_clientY = my;
         const std::lock_guard lock(g_screen);
-        const POINT at = g_presenting ? to_picture(g_presenter.placement(), mx, my) : POINT{mx, my};
+        POINT at = g_presenting ? to_picture(g_presenter.placement(), mx, my) : POINT{mx, my};
+        if (kGame.map_mouse && g_presenting && g_presenter.title_shown()) {
+            int tx = at.x, ty = at.y;
+            if (kGame.map_mouse(tx, ty)) at = {tx, ty};
+        }
         move_pointer(at.x, at.y);
     }
     if (!move) g_key.set(vk, down);
@@ -836,10 +850,16 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             return 0;
         }
         case WM_ERASEBKGND: return 1;
-        case WM_SETCURSOR:
+        case WM_SETCURSOR: {
             if (LOWORD(lp) != HTCLIENT) return DefWindowProcA(hwnd, msg, wp, lp);
-            SetCursor(nullptr); // overlay draws the crisp menu pointer; the games draw their own
+            HCURSOR cur = nullptr;
+            if (!g_menu.is_open() && kGame.map_mouse && g_presenting && g_presenter.title_shown()) {
+                int tx = 0, ty = 0;
+                if (kGame.map_mouse(tx, ty)) cur = g_menu.pointer(); // show themed hand over title overlay
+            }
+            SetCursor(cur); // overlay draws the crisp menu pointer; the games draw their own
             return TRUE;
+        }
         case WM_SIZE:
             if (g_hidden || wp == SIZE_MINIMIZED || !LOWORD(lp) || !HIWORD(lp)) return 0;
             {

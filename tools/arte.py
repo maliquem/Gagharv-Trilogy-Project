@@ -45,11 +45,11 @@ BEIRA = {                                                # o Gemini pintou por c
 }
 FORA["DT09_0041"] = "vale a moldura do título, a mesma pintura (MOLDURAS)"
 # molduras em volta do jogo, com os lados até 32:9 (tools/moldura.py): o ampliado de cada uma. A do título do V o jogo mostra sem o logotipo
-MOLDURAS = {"DT15_0000": "ed3_mapa", "DT15_0001": "ed3_batalha", "SYSTEM_0000": "ed4_mapa", "DT09_0016": "ed5_titulo", "DT09_0017": "ed5_mapa",
+MOLDURAS = {"DT15_0000": "ed3_mapa", "DT15_0001": "ed3_batalha", "SYSTEM_0000": "ed4_mapa", "SYSTEM_0004": "ed4_titulo", "DT09_0016": "ed5_titulo", "DT09_0017": "ed5_mapa",
             "DT07_s1_frm_m": "ed5_abertura1", "DT07_s1_frm_s": "ed5_abertura1_dentro", "DT07_s2_frm_m": "ed5_abertura2"}
 PAINEIS = [(15, 37, 531, 359)]                           # na folha da batalha do III, peças que o jogo recorta: na tela, ali é o jogo
 SOMA = {"DT09_0018": 192, "DT09_0016": 192, "DT09_0017": 192}  # o que o jogo soma a cada ponto ao desenhar
-MINIMO = {"DT09_0016": 640 * 480 * 6 // 10}              # pontos à vista: pedaços dela estão na moldura do mapa
+MINIMO = {"DT09_0016": 640 * 480 * 6 // 10, "SYSTEM_0004": 640 * 480 * 6 // 10} # pontos à vista: pedaços dela estão na moldura do mapa / botões no título
 VERSAO = desenha_logo.VERSOES[0]                         # logotipo A, decisão dela, 2026-12-23
 PAINEL = "C:/Windows/Fonts/pala.ttf"                     # traducao/escolha.json
 ENTRADA = struct.Struct("<3I3i4I")

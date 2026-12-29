@@ -8,10 +8,23 @@
 
 #include <cstdint>
 #include <functional>
+#include <memory>
 #include <mutex>
 #include <vector>
 
 namespace gag {
+
+struct TitleSprite {
+    std::shared_ptr<hd::Sprite> sprite;          // straight-alpha BGRA, cached via Presenter::Gpu::view()
+    float x = 0, y = 0, w = 0, h = 0;            // destination rect in 640x480 game coordinates
+};
+
+struct TitleLayer {
+    bool active = false;
+    bool useArtBackdrop = false;                 // cover 4:3 center with the loaded 640x480 GAGART.DAT frame (ED5 title)
+    std::shared_ptr<hd::Sprite> backdrop;        // optional 32:9 full-canvas backdrop (ED3 title; center 4:3 always shown, wings when Sides::Art)
+    std::vector<TitleSprite> sprites;            // ordered foreground RGBA sprites (scrim, logo, dividers, glow ribbon, items, pointer)
+};
 
 // Which part of the game's picture is on screen, and where.
 struct Placement {
@@ -48,6 +61,8 @@ public:
     bool wants_owners() const { return m_cfg.crt == Crt::Off && (m_cfg.textures != LayerFilter::Same || m_cfg.interfaceFilter != LayerFilter::Same); }
     void set_owners(const uint8_t* owner, int w, const uint32_t* scenery = nullptr);
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
+    void set_title(const TitleLayer* title);     // null disables it; cached GPU sprites live in caller's shared_ptr<hd::Sprite>
+    bool title_shown() const { return m_titleDrawn; }
     // Overlay cursor drawn over the menu (never hidden by fullscreen/borderless/ShowCursor). id != 0 skips texture re-upload when unchanged.
     void set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id = 0);
     void set_cursor_pos(int x, int y);
@@ -101,6 +116,8 @@ private:
     bool m_ownersNew = false, m_ownersOn = false, m_hasScenery = false;
     int m_ownersW = 0;
     bool m_layerNew = false, m_layerOn = false;
+    TitleLayer m_title;
+    bool m_titleOn = false, m_titleDrawn = false;
 };
 
 } // namespace gag

@@ -6,6 +6,7 @@
 #include "quick.h"
 #include "text.h"
 #include "theme.h"
+#include "title_screen.h"
 
 #include <windows.h>
 #include <mmsystem.h>
@@ -26,7 +27,7 @@ const Game kGame = {
     .discFile = "ED5_XP\\ED5_DT11.DAT",
     .registryKey = "SOFTWARE\\FALCOM\\ED5_XP",
     .recognize = [] {
-        return has_bytes(0x42A3D0, {0x81, 0xEC, 0x9C, 0x00, 0x00, 0x00, 0x53, 0x33}) && has_bytes(0x450C00, {0x83, 0xEC, 0x40, 0x53, 0x8B, 0x5C, 0x24, 0x48}) && has_bytes(0x42BD00, {0xA0, 0xFB, 0xEC, 0x4B, 0x00}) && layers_match() && text_matches() && quick_matches() && theme_matches() && motion_matches() && is_call(kEndCall, kEnd);
+        return has_bytes(0x42A3D0, {0x81, 0xEC, 0x9C, 0x00, 0x00, 0x00, 0x53, 0x33}) && has_bytes(0x450C00, {0x83, 0xEC, 0x40, 0x53, 0x8B, 0x5C, 0x24, 0x48}) && has_bytes(0x42BD00, {0xA0, 0xFB, 0xEC, 0x4B, 0x00}) && layers_match() && text_matches() && quick_matches() && theme_matches() && motion_matches() && title_matches() && is_call(kEndCall, kEnd);
     },
     .install = [] {
         patch_call(kEndCall, end);
@@ -34,6 +35,7 @@ const Game kGame = {
         watch_text();
         watch_field();
         watch_motion();
+        watch_title();
     },
     .owners = find_owners,
     .text = &kText,
@@ -45,6 +47,8 @@ const Game kGame = {
     .theme = menu_theme,
     .save_folder = save_folder,
     .history = true,
+    .title_layer = title_layer,
+    .map_mouse = title_map_mouse,
 };
 
 } // namespace gag

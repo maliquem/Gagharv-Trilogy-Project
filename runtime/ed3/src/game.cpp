@@ -6,6 +6,7 @@
 #include "quick.h"
 #include "text.h"
 #include "theme.h"
+#include "title_screen.h"
 
 #include <windows.h>
 #include <mmsystem.h>
@@ -26,7 +27,7 @@ const Game kGame = {
     .discFile = "ED3_XP\\ED3_DT22.DAT",
     .registryKey = nullptr,
     .recognize = [] {
-        return has_bytes(0x41F360, {0x81, 0xEC, 0x44, 0x03, 0x00, 0x00, 0x53, 0x55}) && has_bytes(0x440990, {0xA0, 0xC4, 0x24, 0x4B, 0x00, 0x83, 0xEC, 0x6C}) && has_bytes(0x420640, {0x83, 0xEC, 0x54, 0x53, 0x56}) && layers_match() && text_matches() && quick_matches() && motion_matches() && is_call(kEndCall, kEnd);
+        return has_bytes(0x41F360, {0x81, 0xEC, 0x44, 0x03, 0x00, 0x00, 0x53, 0x55}) && has_bytes(0x440990, {0xA0, 0xC4, 0x24, 0x4B, 0x00, 0x83, 0xEC, 0x6C}) && has_bytes(0x420640, {0x83, 0xEC, 0x54, 0x53, 0x56}) && layers_match() && text_matches() && quick_matches() && motion_matches() && title_matches() && is_call(kEndCall, kEnd);
     },
     .install = [] {
         patch_call(kEndCall, end);
@@ -34,6 +35,7 @@ const Game kGame = {
         watch_text();
         watch_field();
         watch_motion();
+        watch_title();
     },
     .owners = find_owners,
     .text = &kText,
@@ -47,6 +49,8 @@ const Game kGame = {
     .save_folder = save_folder,
     .secondMenuKey = VK_F1,
     .history = true,
+    .title_layer = title_layer,
+    .map_mouse = title_map_mouse,
 };
 
 } // namespace gag

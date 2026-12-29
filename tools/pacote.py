@@ -152,17 +152,42 @@ def manual(name):
     return ("\n".join(out) + "\n").replace("%SETUP%", NAME)
 
 
+MENU_ART_COMMON = (
+    "tab_active.png", "tab_inactive.png",
+    "arrow_left_normal.png", "arrow_left_hover.png",
+    "arrow_right_normal.png", "arrow_right_hover.png",
+)
+TITLE_ART_EXTRA = {
+    "ed3": (
+        "title_bg.jpg", "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png",
+        *(f"title_item_{i}_{s}.png" for i in range(4) for s in ("normal", "active")),
+    ),
+    "ed4": (),
+    "ed5": (
+        "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png", "title_div.png",
+        *(f"title_item_{i}_{s}.png" for i in range(4) for s in ("normal", "active")),
+    ),
+}
+
+
 def ours(game):
-    """A DLL, os manuais e as licenças; cópia, porque a DLL pode ser compilada de novo a qualquer hora."""
+    """A DLL, os manuais, as licenças e a arte de interface (menu_art/); cópia, porque a DLL pode ser compilada de novo a qualquer hora."""
     out = TMP / game / "nosso"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
     dll = GAMES[game][4]
     shutil.copyfile(ROOT / "runtime" / game / "build" / dll, out / dll)
     shutil.copyfile(ROOT / "work/arte" / game / ARTE, out / ARTE)     # falta: rodar tools/arte.py
+    art_src = ROOT / "work/menu_art" / game
+    art_dst = out / "menu_art"
+    for fname in (*MENU_ART_COMMON, *TITLE_ART_EXTRA.get(game, ())):
+        p = art_src / fname
+        if p.is_file():
+            art_dst.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(p, art_dst / fname)
     for name in ("README.txt", "LEIA-ME.txt", "LICENSES.txt"):
         (out / name).write_text(text_file(name), "utf-8-sig", newline="\r\n")
-    return sorted(out.iterdir())
+    return sorted(p for p in out.rglob("*") if p.is_file())
 
 
 def text_file(name):
@@ -188,9 +213,10 @@ def pack(game, join):
         raise SystemExit(f"{new}: não é do jogo nem está em SO_NOSSOS: {', '.join(odd)}")
     lines = [("G", k, win(v)) for k, v in (("title", title), ("exe", exe), ("folder", folder), ("saves", saves), ("modsaves", modsaves))]
     buf, total, fresh, count, arte = io.BytesIO(), 0, 0, 0, []
+    nosso = TMP / game / "nosso"
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for f in [*(new / r for r in sorted(made)), *ours(game)]:
-            rel = f.relative_to(new if new in f.parents else f.parent).as_posix()
+            rel = f.relative_to(new if new in f.parents else nosso).as_posix()
             src, data = paths.get(rel.lower()), f.read_bytes()
             old = src.read_bytes() if src else b""
             if old == data:

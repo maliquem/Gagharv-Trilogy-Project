@@ -3,6 +3,7 @@
 
 #include "hd_text.h"
 #include "menu_theme.h"
+#include "presenter.h"
 
 #include <windows.h>
 
@@ -47,6 +48,8 @@ struct Game {
     uint16_t secondMenuKey = 0;    // opens the menu too, besides Home: VK_F1 in a game that has no use for it
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
     bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
+    bool (*title_layer)(TitleLayer& out) = nullptr; // optional upgraded title-screen layer (ED3/ED5); drawn before F1/Home menu
+    bool (*map_mouse)(int& x, int& y) = nullptr;    // optional 640x480 mouse hitbox remap when title_layer is active
 };
 extern const Game kGame;
 

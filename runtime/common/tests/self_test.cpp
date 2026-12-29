@@ -140,6 +140,48 @@ void check_art_drawing() {
     CHECK(shown(Sides::Art, true, 1) && is(2, 100, 0) && is(100, 100, 0xFF0000));
 }
 
+// TitleLayer draws a 32:9 backdrop with side wings only in Sides::Art, composites RGBA foreground sprites, and clears cleanly.
+void check_title_layer() {
+    Config c;
+    c.sides = Sides::Art;
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1920, 1080));
+    const std::vector<uint32_t> frame(640 * 480, 0xFF000000);
+    auto bg = std::make_shared<hd::Sprite>();
+    bg->w = 320;
+    bg->h = 90; // exact 32:9 (center 4:3 = x 100..220)
+    bg->bgra.assign(static_cast<size_t>(bg->w) * bg->h, 0xFF0000CC); // red wings (BGRA -> B=CC, R=00 -> blue)
+    for (int y = 0; y < bg->h; ++y) std::fill_n(&bg->bgra[static_cast<size_t>(y) * bg->w + 100], 120, 0xFF00AA00); // green center
+    auto fg = std::make_shared<hd::Sprite>();
+    fg->w = fg->h = 16;
+    fg->bgra.assign(16 * 16, 0xFFFF0000); // opaque red square (BGRA -> R=FF)
+
+    TitleLayer t;
+    t.active = true;
+    t.backdrop = bg;
+    t.sprites.push_back({fg, 300.0f, 220.0f, 40.0f, 40.0f});
+    p.set_title(&t);
+    p.submit(frame.data(), 640);
+    std::vector<uint8_t> out;
+    int w = 0, h = 0;
+    CHECK(p.capture(out, w, h) && p.title_shown());
+    const auto px = [&](int x, int y) {
+        uint32_t v = 0;
+        std::memcpy(&v, &out[(static_cast<size_t>(y) * w + x) * 4], 4);
+        return v & 0xFFFFFF;
+    };
+    // Sides::Art -> left wing (x=100) has backdrop wing color, center has green, sprite rect has red.
+    CHECK((px(100, 540) & 0xFF) > 180 && ((px(500, 540) >> 8) & 0xFF) > 150 && ((px(960, 540) >> 16) & 0xFF) > 200);
+    // Sides::Black -> left wing (x=100) stays black while center + sprite stay visible.
+    c.sides = Sides::Black;
+    CHECK(p.capture(out, w, h) && p.title_shown());
+    CHECK(px(100, 540) == 0 && ((px(500, 540) >> 8) & 0xFF) > 150 && ((px(960, 540) >> 16) & 0xFF) > 200);
+    // Clearing title layer restores original black game frame.
+    p.set_title(nullptr);
+    p.submit(frame.data(), 640);
+    CHECK(p.capture(out, w, h) && !p.title_shown() && px(960, 540) == 0);
+}
+
 // A lost video card gives way to a new one with the same picture: the game, the layer and the menu.
 void check_lost_card() {
     const Config c;
@@ -1253,6 +1295,7 @@ int main(int argc, char** argv) {
     check_movie_words();
 #endif
     check_art_drawing();
+    check_title_layer();
     check_lost_card();
     check_same_window();
     check_hdr();
