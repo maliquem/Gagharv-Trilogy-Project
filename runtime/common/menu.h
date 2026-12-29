@@ -32,7 +32,7 @@ public:
     bool capturing_pad() const { return m_captureCol >= 2; }
     void toggle();
     HCURSOR pointer();                       // of the mouse over the menu, for WM_SETCURSOR (fallback if OS cursor used)
-    const CursorSprite& cursor_sprite();     // crisp software cursor rendered inside the overlay whenever the menu is open
+    const CursorSprite& cursor_sprite(float targetPx = 0.0f); // crisp software cursor rendered in overlay (targetPx=0 uses menu scale)
     void set_theme(MenuTheme theme) { m_look = std::move(theme); m_pointerZoom = 0; m_cursorZoom = 0; m_dirty = true; layout(); } // before it, or without it: the plain look
     // Window size, the largest window that fits the monitor, and window_dpi() (96: 100%). The menu grows with the picture and is
     // never smaller than Windows makes its own text, while it fits.
@@ -47,6 +47,7 @@ public:
     // SoundFont filenames (.sf2 / .sf3) inside <game_dir>\Soundfont\. Index 0 in the dropdown is always Windows MIDI (Default).
     void set_soundfonts(std::vector<std::string> files);
     void set_soundfont_scanner(std::function<std::vector<std::string>()> fn) { m_scanSoundfonts = std::move(fn); }
+    void set_game_options(std::vector<GameOption> opts);
     bool dropdown_open() const { return m_dropOpen; }
 
     // Each returns true when the configuration changed.
@@ -82,6 +83,11 @@ private:
     bool set_slider(int row, int x);
     void set_history_scroll(int y);
     void refresh_soundfonts();
+    int game_option_count(GameOptionTab tab) const;
+    int soundfont_row() const { return 3 + game_option_count(GameOptionTab::Sound); }
+    GameOption* game_option_at(int row);
+    const GameOption* game_option_at(int row) const;
+    bool is_any_slider(int row) const;
     int soundfont_count() const { return 1 + static_cast<int>(m_soundfonts.size()); }
     int current_soundfont_index() const;
     void open_dropdown();
@@ -116,6 +122,7 @@ private:
     MenuTheme m_look;
     HCURSOR m_pointer = nullptr;             // Windows frees it with the process
     float m_pointerZoom = 0, m_cursorZoom = 0;
+    float m_cursorTargetPx = 0;
     CursorSprite m_cursorSprite;
     uint64_t m_cursorNextId = 1;
     RECT m_card{}, m_close{}, m_tabs[TabCount]{};
@@ -127,12 +134,12 @@ private:
     std::deque<Speech> m_speeches;           // the newest last
     std::vector<Autosave> m_saves;
     int m_sure = -1, m_chosen = -1;          // the save asked for once, and twice
-    static constexpr int kSoundfontRow = 3;
     static constexpr int kDropMaxVisible = 7;
+    std::vector<GameOption> m_gameOptions;
     std::vector<std::string> m_soundfonts;
     std::function<std::vector<std::string>()> m_scanSoundfonts;
     bool m_dropOpen = false, m_dropDragScroll = false;
-    int m_dropSel = 0, m_dropScroll = 0, m_dropHover = -1, m_dropLast = 0;
+    int m_dropSel = 0, m_dropScroll = 0, m_dropHover = -1, m_dropLast = 0, m_dropVisible = 1;
     RECT m_dropBox{}, m_dropTrack{};
     std::vector<uint32_t> m_pixels;
 };

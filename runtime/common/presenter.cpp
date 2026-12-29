@@ -33,7 +33,7 @@ struct Constants {
     int sharpen;
     float ink[4];                     // color of a text
     float artPlace[4], artGain[4], artLift[4]; // of a painting: corner and size in points of the picture; its colors now. artLift[3]: which one it is
-    float picture[4];                 // left and right end of the picture of the game, in texture coordinates: CRT also shows the sides of a frame
+    float picture[4];                 // (left, top, right, bottom) UV bounds for CRT clamping (never bleeds outside pixel viewport)
 };
 
 // The CRT code follows Timothy Lottes' public-domain CRT shader.
@@ -86,7 +86,7 @@ Texture2D<uint> uWho : register(t5);
 float4 PSArt(V i) : SV_Target { // the large copy of a painting, only at the points of the game that are its own
     float2 at = (uOrigin + uSize * i.uv) * uTex, uv = (at - uArtPlace.xy) / uArtPlace.zw, d = fwidth(uv) * 0.25;
     if (uWho.Load(int3(floor(at), 0)) != uint(uArtLift.w + 0.5)) discard;
-    if (uArtLift.w == 0.0 && abs(at.x / uTex.x * 2.0 - uPicture.x - uPicture.y) < uPicture.y - uPicture.x + 1.0 / uTex.x) discard; // the sides only: the game is in the middle
+    if (uArtLift.w == 0.0 && abs(at.x / uTex.x * 2.0 - uPicture.x - uPicture.z) < uPicture.z - uPicture.x + 1.0 / uTex.x) discard; // the sides only: the game is in the middle
     float3 c = uImage.SampleLevel(uLinear, uv + d, 0.0).rgb + uImage.SampleLevel(uLinear, uv - d, 0.0).rgb +
                uImage.SampleLevel(uLinear, uv + float2(d.x, -d.y), 0.0).rgb + uImage.SampleLevel(uLinear, uv + float2(-d.x, d.y), 0.0).rgb;
     return float4(saturate(c * 0.25 * uArtGain.rgb + uArtLift.rgb), uArtGain.a);
@@ -107,7 +107,7 @@ float Gaus(float p, float s) { return exp2(s * p * p); }
 float3 Fetch(float2 texel) {
     float2 uv = (floor(texel) + 0.5) / uTex;
     if (any(uv < uOrigin) || any(uv > uOrigin + uSize)) return 0.0;
-    return ToLinear(uImage.SampleLevel(uPoint, float2(clamp(uv.x, uPicture.x, uPicture.y), uv.y), 0.0).rgb);
+    return ToLinear(uImage.SampleLevel(uPoint, clamp(uv, uPicture.xy, uPicture.zw), 0.0).rgb);
 }
 
 float3 Horizontal(float2 texel, float row, float scale) {
@@ -615,6 +615,22 @@ void Presenter::set_title(const TitleLayer* title) {
     }
 }
 
+void Presenter::set_crt_rect(const RECT* rect) {
+    if (rect) {
+        const LONG l = std::clamp<LONG>(rect->left, 0, 640);
+        const LONG t = std::clamp<LONG>(rect->top, 0, 480);
+        const LONG r = std::clamp<LONG>(rect->right, 0, 640);
+        const LONG b = std::clamp<LONG>(rect->bottom, 0, 480);
+        if (r > l && b > t) {
+            m_crtRect = {l, t, r, b};
+            m_crtRectActive = true;
+            return;
+        }
+    }
+    m_crtRect = {};
+    m_crtRectActive = false;
+}
+
 void Presenter::set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id) {
     const bool same = bgra && !bgra->empty() && w > 0 && h > 0 && id != 0 && id == m_cursorId && m_cursor == bgra &&
                       w == (m_cursorRect.right - m_cursorRect.left) && h == (m_cursorRect.bottom - m_cursorRect.top);
@@ -659,8 +675,8 @@ void Presenter::draw(bool show) {
     // At 1080 lines the dots are 1 point wide on a monitor and 2 on a TV; whole points for each group of three, or bands show up.
     c.pitchX = std::max(2.0f, std::round((m_cfg.crt == Crt::Aperture ? 3 : 6) * p.h / 1080));
     c.pitchY = std::max(2.0f, std::round(2 * p.h / 1080));
-    c.picture[0] = (p.srcX + 0.5f) / kTexW;
-    c.picture[1] = (p.srcX + p.srcW - 0.5f) / kTexW;
+    const float fullPic[4] = {(p.srcX + 0.5f) / kTexW, 0.5f / kTexH, (p.srcX + p.srcW - 0.5f) / kTexW, (480.0f - 0.5f) / kTexH};
+    std::copy_n(fullPic, 4, c.picture);
     c.light = m_cfg.light;
     c.contrast = m_cfg.contrast;
     c.saturation = m_cfg.saturation;
@@ -749,23 +765,13 @@ void Presenter::draw(bool show) {
         }
     };
     ID3D11ShaderResourceView* const none[2] = {};
-    const bool tube = m_cfg.crt != Crt::Off && g.words.fit(g.device.Get(), static_cast<int>(p.w + 2 * beside), static_cast<int>(p.h));
-    if (beside > 0 && !tube) {                           // the picture comes over the middle of it
+    // Widescreen side wings are always rendered clean (never through CRT).
+    if (beside > 0) {
         painting(*frame, 0, p.x, p.y, more);
         ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
         ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
     }
-    if (tube) { // the letters and the sides go through CRT: first alone, then with the picture
-        constexpr float clear[4] = {};
-        ctx->OMSetRenderTargets(1, g.words.target.GetAddressOf(), nullptr);
-        ctx->ClearRenderTargetView(g.words.target.Get(), clear);
-        if (beside > 0) painting(*frame, 0, beside, 0, more);
-        letters(beside, 0);
-        ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
-        ctx->OMSetRenderTargets(1, &canvas, nullptr);
-        ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
-        ctx->PSSetShaderResources(1, 1, g.words.view.GetAddressOf());
-    }
+    ctx->PSSetShaderResources(1, 1, none);
     if (m_ownersOn && g.ownerView && wants_owners()) {
         c.textures = static_cast<int>(m_cfg.textures) + (m_hasScenery && m_cfg.textures != LayerFilter::Same ? 8 : 0);
         c.window = static_cast<int>(m_cfg.interfaceFilter);
@@ -786,13 +792,40 @@ void Presenter::draw(bool show) {
             pass(g.sharpen.Get(), p.x, p.y, p.w, p.h);
         }
         ctx->PSSetShaderResources(2, 2, none);
+    } else if (m_cfg.crt != Crt::Off && m_crtRectActive) {
+        // Scoped CRT: draw the full 4:3 frame clean first (preserving painted frame border), then apply CRT strictly inside m_crtRect.
+        c.crt = 0;
+        std::copy_n(fullPic, 4, c.picture);
+        source(p.srcX, 0, p.srcW, 480);
+        pass(g.picture.Get(), p.x, p.y, p.w, p.h);
+
+        const float rx0 = std::max(p.srcX, static_cast<float>(m_crtRect.left));
+        const float ry0 = std::max(0.0f, static_cast<float>(m_crtRect.top));
+        const float rx1 = std::min(p.srcX + p.srcW, static_cast<float>(m_crtRect.right));
+        const float ry1 = std::min(480.0f, static_cast<float>(m_crtRect.bottom));
+        if (rx1 > rx0 && ry1 > ry0) {
+            c.crt = static_cast<int>(m_cfg.crt);
+            c.picture[0] = (rx0 + 0.5f) / kTexW;
+            c.picture[1] = (ry0 + 0.5f) / kTexH;
+            c.picture[2] = (rx1 - 0.5f) / kTexW;
+            c.picture[3] = (ry1 - 0.5f) / kTexH;
+            source(rx0, ry0, rx1 - rx0, ry1 - ry0);
+            const float dx = p.x + (rx0 - p.srcX) * p.w / p.srcW;
+            const float dy = p.y + ry0 * p.h / 480.0f;
+            const float dw = (rx1 - rx0) * p.w / p.srcW;
+            const float dh = (ry1 - ry0) * p.h / 480.0f;
+            pass(g.picture.Get(), dx, dy, dw, dh);
+            std::copy_n(fullPic, 4, c.picture);
+        }
     } else {
-        const float wide = tube ? beside : 0;
-        source(p.srcX - wide * p.srcW / p.w, 0, p.srcW * (1 + 2 * wide / p.w), 480);
-        pass(g.picture.Get(), p.x - wide, p.y, p.w + 2 * wide, p.h);
+        // Full-screen pixel-art scene (or CRT off): CRT applies strictly to the 4:3 game viewport p, never widescreen sides.
+        std::copy_n(fullPic, 4, c.picture);
+        source(p.srcX, 0, p.srcW, 480);
+        pass(g.picture.Get(), p.x, p.y, p.w, p.h);
     }
     ctx->PSSetShaderResources(0, 2, none);
-    if (!tube) letters(p.x, p.y);
+    // HD paintings, FMV layer, and HD text are always composited clean AFTER CRT so they remain razor-sharp.
+    letters(p.x, p.y);
     float titleBeside = 0;
     m_titleDrawn = false;
     if (m_titleOn && m_title.active) {
@@ -870,8 +903,8 @@ void Presenter::draw(bool show) {
         ctx->PSSetShaderResources(0, 1, &view);
         pass(g.menuPs.Get(), x0, y0, x1 - x0, y1 - y0);
     };
-    if (g.menuView) {
-        draw_overlay(g.menuView.Get(), m_menuRect);
+    if (g.menuView || g.cursorView) {
+        if (g.menuView) draw_overlay(g.menuView.Get(), m_menuRect);
         if (g.cursorView) draw_overlay(g.cursorView.Get(), m_cursorRect);
         ctx->PSSetShaderResources(0, 1, none);
     }

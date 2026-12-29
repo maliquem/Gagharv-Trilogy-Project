@@ -63,7 +63,11 @@ public:
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
     void set_title(const TitleLayer* title);     // null disables it; cached GPU sprites live in caller's shared_ptr<hd::Sprite>
     bool title_shown() const { return m_titleDrawn; }
-    // Overlay cursor drawn over the menu (never hidden by fullscreen/borderless/ShowCursor). id != 0 skips texture re-upload when unchanged.
+    // Restricts CRT scanlines/mask/curvature strictly to this 640x480 game-space viewport rect (e.g. 512x320 gameplay window).
+    // nullptr applies CRT only to the 4:3 game picture p (never widescreen side wings, HD art, HD text, or TitleLayer).
+    void set_crt_rect(const RECT* rect);
+    bool has_crt_rect() const { return m_crtRectActive; }
+    // Overlay cursor drawn over the menu (or during gameplay when Game::game_cursor is active). id != 0 skips texture re-upload when unchanged.
     void set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id = 0);
     void set_cursor_pos(int x, int y);
     // The screen has HDR on, now: only then does Config::hdr do something. Without it, the picture goes as it always did.
@@ -118,6 +122,8 @@ private:
     bool m_layerNew = false, m_layerOn = false;
     TitleLayer m_title;
     bool m_titleOn = false, m_titleDrawn = false;
+    RECT m_crtRect{};
+    bool m_crtRectActive = false;
 };
 
 } // namespace gag

@@ -15,6 +15,9 @@ namespace gag {
 // A video, shown in the place of the 640x480 frame of the game: as large as the window allows, in its own shape. light: 0 is black.
 struct Film { const uint32_t* bgra = nullptr; int w = 0, h = 0; float light = 1; };
 
+// HD overlay pointer shown during gameplay when the F1/Home menu is closed (coords in 640x480 game space, size in 480p game units).
+struct GameCursor { bool active = false; float x = 0, y = 0; float size = 26.0f; };
+
 struct Game {
     const char* discLabel;
     const char* discFile;          // a file of the disc that is not in the installed game
@@ -50,6 +53,10 @@ struct Game {
     bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
     bool (*title_layer)(TitleLayer& out) = nullptr; // optional upgraded title-screen layer (ED3/ED5); drawn before F1/Home menu
     bool (*map_mouse)(int& x, int& y) = nullptr;    // optional 640x480 mouse hitbox remap when title_layer is active
+    bool (*pixel_viewport)(RECT& out) = nullptr;    // optional 640x480 pixel-art rect for scoped CRT (keeps frame/HD art/text clean)
+    std::vector<GameOption> (*game_options)() = nullptr; // optional native game options injected into F1/Home Sound/Text/Play tabs
+    void (*sync_volumes)(float music01, float effects01) = nullptr; // keeps game's native BGM/SE volume synced with F1/Home sliders
+    GameCursor (*game_cursor)() = nullptr;          // optional HD mouse_cursor.png overlay during gameplay (menu closed)
 };
 extern const Game kGame;
 
@@ -78,6 +85,7 @@ void show_notice(const wchar_t* text); // a short line over the picture, for a m
 bool game_key_down(int vk);            // remapped key/gamepad state (false while F1/Home menu is open)
 POINT game_mouse_pos();                // current 640x480 game pointer position
 bool menu_is_open();                   // true while F1/Home settings menu is open
+void open_menu();                      // opens the F1/Home settings menu (swallows matching mouse-up so Option click never leaks in)
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game
 

@@ -129,9 +129,11 @@ void open_log() {
     if (!told) tell(L"Windows does not let the game write in its own folder. You can play, but what you choose in the settings menu is lost when you close the game.\n\nTo keep it, move the game to another folder, such as C:\\Games.");
 }
 
+bool g_installed = false;
 void apply_sound() {
     sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind);
     midi_synth::set_soundfont_utf8(g_cfg.soundfont);
+    if (g_installed && kGame.sync_volumes) kGame.sync_volumes(g_cfg.musicVolume, g_cfg.effectsVolume);
 }
 
 void ensure_config() {
@@ -214,6 +216,25 @@ void ensure_presenter() {
 std::wstring g_notice;                // a short line, for a moment
 bool g_fastShown = false;
 
+void update_game_cursor() {
+    if (!g_presenting || g_menu.is_open()) return;
+    if (!kGame.game_cursor) {
+        g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
+        return;
+    }
+    const GameCursor gc = kGame.game_cursor();
+    if (!gc.active) {
+        g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
+        return;
+    }
+    const Placement p = g_presenter.placement();
+    const float targetPx = std::max(14.0f, gc.size * p.h / 480.0f);
+    const auto& cur = g_menu.cursor_sprite(targetPx);
+    const int wx = static_cast<int>(std::lround(p.x + (gc.x - p.srcX) * p.w / p.srcW));
+    const int wy = static_cast<int>(std::lround(p.y + gc.y * p.h / 480.0f));
+    g_presenter.set_cursor(&cur.bgra, wx - cur.hotX, wy - cur.hotY, cur.w, cur.h, cur.id);
+}
+
 void refresh_menu() {
     if (!g_presenting) return;
     const std::lock_guard lock(g_screen);
@@ -227,7 +248,7 @@ void refresh_menu() {
         g_presenter.set_cursor(&cur.bgra, g_curWinX - cur.hotX, g_curWinY - cur.hotY, cur.w, cur.h, cur.id);
     } else {
         g_menuRendered = false;
-        g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
+        update_game_cursor();
         if (!g_notice.empty() || g_fastShown) {
             SIZE size{};
             const auto& pixels = g_menu.render_note(!g_notice.empty() ? g_notice : L"\u00BB " + std::to_wstring(g_cfg.fastSpeed) + L"x", size);
@@ -349,7 +370,10 @@ void toggle_menu(bool waited = false) {
     }
     g_menuAsked = false;
     size_menu();
-    if (!g_menu.is_open() && in_game_thread() && kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
+    if (!g_menu.is_open() && in_game_thread()) {
+        if (kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
+        if (kGame.game_options) g_menu.set_game_options(kGame.game_options());
+    }
     const bool wasOpen = g_menu.is_open();
     g_menu.toggle();
     if (!wasOpen && g_menu.is_open()) on_menu_opened();
@@ -675,6 +699,8 @@ void show_film(const Film& f) {
         std::transform(from, from + f.w, &picture[static_cast<size_t>((size.cy - f.h) / 2 + y) * size.cx + (size.cx - f.w) / 2],
                        [light](uint32_t c) { return 0xFF000000 | ((c & 0xFF00FF) * light >> 8 & 0xFF00FF) | ((c & 0x00FF00) * light >> 8 & 0x00FF00); });
     }
+    g_presenter.set_crt_rect(nullptr);
+    g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
     g_presenter.set_layer(picture.data(), size.cx, size.cy, {0, 0, size.cx, size.cy});
     g_presenter.submit(ground.data(), static_cast<int>(std::lround(kH * aspect)));
 }
@@ -713,6 +739,10 @@ void show_frame(const uint32_t* bgra) {
         if (kGame.title_layer(title) && title.active) g_presenter.set_title(&title);
         else g_presenter.set_title(nullptr);
     }
+    RECT crtRect{};
+    if (kGame.pixel_viewport && kGame.pixel_viewport(crtRect)) g_presenter.set_crt_rect(&crtRect);
+    else g_presenter.set_crt_rect(nullptr);
+    update_game_cursor();
     if (!kGame.text || !g_cfg.hdText) return g_presenter.submit(bgra, kW);
     static std::vector<uint32_t> frame;
     static std::vector<uint8_t> hidden;
@@ -758,6 +788,7 @@ void take_photo() {
         g_presenter.submit(frame.data(), kW, {}, nullptr, false);
     }
     g_presenter.set_menu(nullptr, 0, 0, 0, 0);
+    g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
     auto copied = g_presenter.copy(g_screen);
     if (clean) show_frame(std::vector(g_lastFrame).data());
     refresh_menu();
@@ -1270,6 +1301,9 @@ void install_runtime_hooks(HMODULE selfDll) {
     char speed[8] = {};
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
+    g_installed = true;
+    if (kGame.game_options) g_menu.set_game_options(kGame.game_options());
+    apply_sound();
     g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.highFps, kGame.music != nullptr};
     g_can.art = art::load(g_dirW + L"\\GAGART.DAT"); // tools/arte.py
     g_menu.set_features(g_can);
@@ -1348,6 +1382,13 @@ POINT game_mouse_pos() {
 }
 
 bool menu_is_open() { return g_menu.is_open(); }
+
+void open_menu() {
+    g_swallowMouseUp |= 1u; // swallow release of the click that activated Option
+    const std::lock_guard lock(g_screen);
+    if (g_menu.is_open()) return;
+    toggle_menu(in_game_thread());
+}
 
 void show_notice(const wchar_t* text) {
     RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());

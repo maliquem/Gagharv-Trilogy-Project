@@ -6,6 +6,8 @@
 #include <windows.h>
 
 #include <cstdint>
+#include <functional>
+#include <string>
 #include <vector>
 
 namespace gag {
@@ -39,6 +41,7 @@ struct MenuTheme {
     ThemePicture close, closeHover, closePressed; // in place of the X that closes the menu
     ThemePicture pointer;                // of the mouse, its tip at (pointerHotX, pointerHotY); drawn inside the overlay
     int pointerHotX = 0, pointerHotY = 0;
+    int pointerRefH = 0;                 // 0 = legacy 24-32px pixel pointer scaled by baseZoom; >0 (e.g. 128) = HD PNG scaled to ~28px * m_scale
     bool titleCentered = false;
 
     // CLR_INVALID in a color of a surface or line: not drawn, the card shows.
@@ -56,6 +59,18 @@ struct MenuTheme {
     float letter = 1.12f;                // size of the letters, for fonts that look small or large
 
     RECT inset{};                        // room for a thick frame around the contents, in points of a window 720 high
+};
+
+// Dynamic per-game native options injected into the F1/Home settings menu (Sound, Text, Play tabs).
+enum class GameOptionTab { Sound, Text, Play };
+struct GameOption {
+    GameOptionTab tab = GameOptionTab::Sound;
+    std::wstring label;
+    std::function<std::wstring()> value;
+    int sliderMin = 0, sliderMax = 0;    // when sliderMax > sliderMin, renders as a draggable integer slider
+    std::function<int()> getInt;
+    std::function<void(int)> setInt;
+    std::function<void(int dir)> step;
 };
 
 } // namespace gag

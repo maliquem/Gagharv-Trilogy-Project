@@ -118,7 +118,7 @@ void check_art_drawing() {
     CHECK(shown(Sides::Art, true, 0.4f) && is(-60, 100, 0x660000));
     CHECK(shown(Sides::Art, false, 1) && is(-60, 100, 0xFF0000) && is(100, 100, 0));
     CHECK(shown(Sides::Black, true, 1) && is(-60, 100, 0) && is(700, 100, 0) && is(100, 100, 0xFF0000));
-    c.crt = Crt::ShadowMask;                             // the sides go through CRT too, with the same lines, and the game stays where it was
+    c.crt = Crt::ShadowMask;                             // Wave 4: CRT applies ONLY to the 4:3 pixel viewport, never to widescreen side wings
     c.scanlines = 1;
     c.mask = c.bloom = 0;
     const auto red = [&](int x, float y) {
@@ -126,8 +126,28 @@ void check_art_drawing() {
         return static_cast<int>(out[(static_cast<size_t>(at.y + y * at.h / 480) * w + static_cast<size_t>(at.x + (x + 0.5f) * at.w / 640)) * 4 + 2]);
     };
     p.resize(3840, 2160);
-    CHECK(shown(Sides::Art, true, 1) && red(-60, 100.5f) > 200 && red(-60, 100.0f) < 200 && red(-60, 100.0f) == red(100, 100.0f) && red(200, 200.5f) == 0 && red(-90, 100.5f) == 0);
+    // Side wing (-60) stays 100% clean (255 across rows), while game pixel (100) has scanlines; HD painting pixel (100,100) is clean after CRT.
+    CHECK(shown(Sides::Art, true, 1) && red(-60, 100.5f) == 255 && red(-60, 100.0f) == 255 && red(200, 200.5f) == 0 && red(-90, 100.5f) == 0);
     CHECK(shown(Sides::Black, true, 1) && red(-60, 100.5f) == 0 && red(100, 100.5f) > 200);
+    // Verify scoped CRT rect (e.g. ED3 512x320 gameplay viewport): scanlines ONLY inside rect, clean frame outside!
+    {
+        std::vector<uint32_t> gameplay(640 * 480, 0xFFCC2222u); // painted frame border = solid red-brown
+        for (int y = 38; y < 358; ++y) std::fill_n(&gameplay[y * 640 + 16], 512, 0xFFFF0000u); // pure red inside pixel viewport
+        const RECT vp{16, 38, 528, 358};
+        p.set_crt_rect(&vp);
+        p.submit(gameplay.data(), 640);
+        CHECK(p.has_crt_rect() && p.capture(out, w, h));
+        // Inside viewport: scanlines modulate red strongly between row center (.5) and row boundary (.0).
+        const int insideMid = red(200, 100.5f), insideEdge = red(200, 100.0f);
+        CHECK(insideMid > 200 && insideEdge < insideMid - 30);
+        // Outside viewport (frame border at x=580, y=100 and x=200, y=420): 100% clean, NO scanlines!
+        CHECK(red(580, 100.5f) == 0xCC && red(580, 100.0f) == 0xCC);
+        CHECK(red(200, 420.5f) == 0xCC && red(200, 420.0f) == 0xCC);
+        // Zero bleed across right edge of viewport (x=527 vs x=528)
+        CHECK(red(529, 100.5f) == 0xCC && red(529, 100.0f) == 0xCC);
+        p.set_crt_rect(nullptr);
+        CHECK(!p.has_crt_rect());
+    }
     art::Placed lost{0, nullptr, 0, 0, 640, 480, 80};    // its colors of now are not known: black, and not the edge of the game drawn out
     c.sides = Sides::Art;
     p.set_art({lost}, who.data());
@@ -1017,10 +1037,75 @@ void check_menu_mouse_and_chrome() {
     p.set_cursor_pos(-5, -5);
     CHECK(p.capture(out, ow, oh));
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 255 && out[(5 * 1280 + 5) * 4 + 1] == 255 && out[(5 * 1280 + 5) * 4 + 2] == 0);
-    // Closing menu hides cursor too
+    // Closing menu with cursor still set keeps cursor visible for HD in-game pointer; clearing cursor hides it.
     p.set_menu(nullptr, 0, 0, 0, 0);
     CHECK(p.capture(out, ow, oh));
+    CHECK(out[(5 * 1280 + 5) * 4 + 0] == 255 && out[(5 * 1280 + 5) * 4 + 1] == 255 && out[(5 * 1280 + 5) * 4 + 2] == 0);
+    p.set_cursor(nullptr, 0, 0, 0, 0);
+    CHECK(p.capture(out, ow, oh));
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 0 && out[(5 * 1280 + 5) * 4 + 1] == 0);
+}
+
+void check_game_options_and_hd_cursor() {
+    Config c;
+    Menu m(c);
+    int bgmMode = 0, msgSpeed = 4, detail = 1;
+    const wchar_t* bgmNames[] = {L"Wave", L"Midi", L"Silent"};
+    std::vector<GameOption> opts;
+    opts.push_back({GameOptionTab::Sound, L"BGM device", [&] { return std::wstring(bgmNames[bgmMode]); }, 0, 0, {}, {}, [&](int d) { bgmMode = (bgmMode + d + 3) % 3; }});
+    opts.push_back({GameOptionTab::Sound, L"Dummy A", [] { return L"On"; }, 0, 0, {}, {}, [](int) {}});
+    opts.push_back({GameOptionTab::Sound, L"Dummy B", [] { return L"On"; }, 0, 0, {}, {}, [](int) {}});
+    opts.push_back({GameOptionTab::Text, L"Message speed", [&] { return std::to_wstring(msgSpeed); }, 0, 8, [&] { return msgSpeed; }, [&](int v) { msgSpeed = v; }, {}});
+    opts.push_back({GameOptionTab::Play, L"Detail level", [&] { return std::to_wstring(detail); }, 0, 3, [&] { return detail; }, [&](int v) { detail = v; }, {}});
+    m.set_soundfonts({"FluidR3.sf2", "SC55.sf3"});
+    m.set_game_options(std::move(opts));
+    m.set_features({.text = true, .speed = true, .smooth = true, .highFps = true, .sound = true});
+    m.set_screen(1280, 720, 1920, 1080, 96);
+    m.toggle();
+
+    // Navigate to Text tab: General(0), Colors(1), CRT(2), Controls(3), Text(4)
+    for (int i = 0; i < 4; ++i) m.on_key(VK_TAB, false);
+    m.on_key(VK_DOWN, false); // row 1: Size
+    m.on_key(VK_DOWN, false); // row 2: Message speed (0..8)
+    m.on_key(VK_RIGHT, false);
+    CHECK(msgSpeed == 5);
+    m.on_key(VK_LEFT, false);
+    CHECK(msgSpeed == 4);
+
+    // Sound tab (5): rows 0..2 built-in, 3=BGM device, 4=Dummy A, 5=Dummy B, 6=SoundFont (dynamic!)
+    m.on_key(VK_TAB, false);
+    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false); // row 3: BGM device
+    CHECK(!m.on_key(VK_RIGHT, false) && bgmMode == 1);
+    CHECK(!m.on_key(VK_RETURN, false) && bgmMode == 2);
+    // Advance down to SoundFont row (row 6) and open dropdown (must stay inside card and render cleanly without clipping footer)
+    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false);
+    CHECK(!m.on_key(VK_RETURN, false) && m.dropdown_open());
+    const auto& ddImg = m.render();
+    CHECK(!ddImg.empty());
+    m.on_key(VK_ESCAPE, false);
+    CHECK(!m.dropdown_open());
+
+    // Play tab (6): built-in 0..3, row 4 = Detail level
+    m.on_key(VK_TAB, false);
+    for (int i = 0; i < 4; ++i) m.on_key(VK_DOWN, false);
+    m.on_key(VK_RIGHT, false);
+    CHECK(detail == 2);
+
+    // HD mouse_cursor.png scaling (pointerRefH = 128, hotspot = 6,6): at 1920x1080 (m_scale=1.5) -> ~42x42 with hotspot ~(2,2)
+    MenuTheme theme;
+    theme.pointer = {128, 128, std::vector<uint32_t>(128 * 128, 0xFFFFD066u)};
+    theme.pointerHotX = 6;
+    theme.pointerHotY = 6;
+    theme.pointerRefH = 128;
+    m.set_theme(std::move(theme));
+    m.set_screen(1920, 1080, 1920, 1080, 96);
+    const auto& hdCur = m.cursor_sprite();
+    const uint64_t hdId = hdCur.id;
+    CHECK(hdCur.w == 42 && hdCur.h == 42 && hdCur.hotX == 2 && hdCur.hotY == 2);
+    CHECK(hdCur.bgra.size() == static_cast<size_t>(hdCur.w) * hdCur.h && (hdCur.bgra[10 * hdCur.w + 10] >> 24) == 255);
+    // Custom target size for gameplay HD cursor (e.g. 58.5px at 1080p for size=26 in 480p units)
+    const auto& gameCur = m.cursor_sprite(58.5f);
+    CHECK(gameCur.w == 59 && gameCur.h == 59 && gameCur.id != hdId);
 }
 
 void check_soundfont_config_and_dropdown() {
@@ -1239,6 +1324,7 @@ int main(int argc, char** argv) {
     check_frame_rate_config_and_menu();
     check_menu_mouse_and_chrome();
     check_soundfont_config_and_dropdown();
+    check_game_options_and_hd_cursor();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
