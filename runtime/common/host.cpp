@@ -1211,9 +1211,14 @@ void install_runtime_hooks(HMODULE selfDll) {
     GetModuleFileNameW(g_code, path, MAX_PATH);
     g_dirW = path;
     g_dirW.resize(g_dirW.find_last_of(L'\\'));
+    // Test binaries built next to winmm.dll/ddraw.dll load the proxy via Windows loader; never treat them as an unknown game.
+    const wchar_t* const exe = std::wcsrchr(path, L'\\') ? std::wcsrchr(path, L'\\') + 1 : path;
+    if (_wcsicmp(exe, L"self_test.exe") == 0 || _wcsicmp(exe, L"motion_test.exe") == 0) return;
     if (!kGame.recognize()) { // everything goes on to Windows
-        open_log();
-        tell(L"This is not a version of the game that the modernization knows, so it stays off and the game runs as it was made.\n\nInstall the modernization again over the original game.");
+        if (!g_headless) {
+            open_log();
+            tell(L"This is not a version of the game that the modernization knows, so it stays off and the game runs as it was made.\n\nInstall the modernization again over the original game.");
+        }
         return;
     }
     g_isHost = true;
