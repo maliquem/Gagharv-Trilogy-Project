@@ -6,11 +6,13 @@
 #include "ddraw_com.h"
 #include "disc.h"
 #include "hd_text.h"
+#include "host.h"
 #include "input_mapper.h"
 #include "menu.h"
 #include "presenter.h"
 #include "runtime_util.h"
 #include "sound.h"
+#include "title_modal.h"
 #if __has_include("seal.h")
 #include "seal.h"
 #endif
@@ -1019,6 +1021,13 @@ void check_menu_mouse_and_chrome() {
     m.set_theme(std::move(theme));
     const auto& frame1080 = m.render();
     CHECK(!frame1080.empty() && !m.needs_redraw());
+    const uint64_t builtAfterFirst = m.chrome_builds_for_tests();
+    CHECK(builtAfterFirst > 0);
+    // Repeated renders & row selection changes at the same scale/theme MUST reuse baked chrome sprites (0 rebuilds).
+    m.on_key(VK_DOWN, false);
+    CHECK(!m.render().empty() && m.chrome_builds_for_tests() == builtAfterFirst);
+    m.on_key(VK_DOWN, false);
+    CHECK(!m.render().empty() && m.chrome_builds_for_tests() == builtAfterFirst);
     m.set_screen(3840, 2160, 3840, 2160, 144);
     const auto& frame4k = m.render();
     CHECK(!frame4k.empty());
@@ -1091,12 +1100,46 @@ void check_menu_mouse_and_chrome() {
     CHECK(p.capture(out, ow, oh));
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 255 && out[(5 * 1280 + 5) * 4 + 1] == 255 && out[(5 * 1280 + 5) * 4 + 2] == 0);
     // Closing menu with cursor still set keeps cursor visible for HD in-game pointer; clearing cursor hides it.
+    const uint64_t allocs0 = p.menu_allocs_for_tests();
+    CHECK(allocs0 == 1);
+    const std::vector<uint32_t> menuTex2(200 * 100, 0xFF404040u);
+    p.set_menu(&menuTex2, 100, 100, 200, 100);
+    CHECK(p.menu_allocs_for_tests() == allocs0); // same size updates in place via UpdateSubresource
     p.set_menu(nullptr, 0, 0, 0, 0);
     CHECK(p.capture(out, ow, oh));
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 255 && out[(5 * 1280 + 5) * 4 + 1] == 255 && out[(5 * 1280 + 5) * 4 + 2] == 0);
+    // Reopening at the same size reuses the persistent GPU texture with zero reallocation.
+    p.set_menu(&menuTex, 100, 100, 200, 100);
+    CHECK(p.menu_allocs_for_tests() == allocs0);
+    // Resizing menu allocates a new persistent GPU texture once.
+    const std::vector<uint32_t> menuTexBig(220 * 110, 0xFF303030u);
+    p.set_menu(&menuTexBig, 100, 100, 220, 110);
+    CHECK(p.menu_allocs_for_tests() == allocs0 + 1);
+    p.set_menu(nullptr, 0, 0, 0, 0);
     p.set_cursor(nullptr, 0, 0, 0, 0);
     CHECK(p.capture(out, ow, oh));
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 0 && out[(5 * 1280 + 5) * 4 + 1] == 0);
+
+    // Cursor warp guard: SetCursorPos never warps while menu/title is open or after physical mouse input.
+    CHECK(!allow_game_cursor_warp(true, false, false));
+    CHECK(!allow_game_cursor_warp(false, true, false));
+    CHECK(!allow_game_cursor_warp(false, false, true));
+    CHECK(allow_game_cursor_warp(false, false, false));
+
+    // Configurable LoadLayout(8) for ED4 (8 slots/page) renders cleanly inside the unified 1056x784 canvas.
+    {
+        const title_ui::LoadLayout lay8(8);
+        CHECK(lay8.rowsPerPage == 8 && lay8.rows[7].bottom <= 700 && lay8.rows[1].top > lay8.rows[0].bottom);
+        const title_ui::Theme th{RGB(30, 18, 22), RGB(18, 10, 14), RGB(214, 178, 107), RGB(142, 112, 66),
+                                 RGB(242, 206, 124), RGB(62, 34, 38), RGB(96, 48, 44), RGB(248, 240, 222),
+                                 RGB(214, 198, 168), RGB(128, 115, 96), RGB(236, 194, 104), RGB(64, 53, 40), 218};
+        std::array<bool, title_ui::LoadLayout::kPageCount> has{};
+        has[0] = true;
+        std::vector<title_ui::SaveSlotEntry> slots(8);
+        slots[0].badge = L"No. 01"; slots[0].title = L"Phildin"; slots[0].valid = true;
+        auto sp = title_ui::render_load_modal(th, lay8, 0, 0, -1, -1, false, has, slots);
+        CHECK(sp && sp->w == title_ui::LoadLayout::kCanvasW && sp->h == title_ui::LoadLayout::kCanvasH && (sp->bgra[0] >> 24) == 0);
+    }
 }
 
 void check_game_options_and_hd_cursor() {

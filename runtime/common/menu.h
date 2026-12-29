@@ -19,6 +19,9 @@ namespace gag {
 class Menu {
 public:
     explicit Menu(Config& cfg) : m_cfg(cfg) {}
+    ~Menu();
+    Menu(const Menu&) = delete;
+    Menu& operator=(const Menu&) = delete;
 
     struct CursorSprite {
         int w = 0, h = 0, hotX = 0, hotY = 0;
@@ -33,7 +36,7 @@ public:
     void toggle();
     HCURSOR pointer();                       // of the mouse over the menu, for WM_SETCURSOR (fallback if OS cursor used)
     const CursorSprite& cursor_sprite(float targetPx = 0.0f); // crisp software cursor rendered in overlay (targetPx=0 uses menu scale)
-    void set_theme(MenuTheme theme) { m_look = std::move(theme); m_pointerZoom = 0; m_cursorZoom = 0; m_dirty = true; layout(); } // before it, or without it: the plain look
+    void set_theme(MenuTheme theme) { m_look = std::move(theme); ++m_themeVersion; m_pointerZoom = 0; m_cursorZoom = 0; m_dirty = true; layout(); } // before it, or without it: the plain look
     // Window size, the largest window that fits the monitor, and window_dpi() (96: 100%). The menu grows with the picture and is
     // never smaller than Windows makes its own text, while it fits.
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
@@ -64,6 +67,7 @@ public:
     void clear_mouse_state();
     bool needs_redraw() const { return m_dirty; }
     void mark_dirty() { m_dirty = true; }
+    uint64_t chrome_builds_for_tests() const { return m_chromeBuilds; }
 
     void said_by(const std::wstring& who);
     void said(const std::wstring& text);
@@ -100,6 +104,9 @@ private:
     std::wstring soundfont_item_label(int idx) const;
     void set_crt_preset();                   // the values the chosen CRT preset comes with
     bool has_chrome_art() const;
+    bool ensure_dib(int w, int h);
+    void ensure_fonts(bool anyOrnateTabs, int ornateTabPad);
+    void free_render_cache();
     int profile() const;                     // the ready-made one the settings match now, or -1
     std::wstring label(int row) const;
     std::wstring value(int row) const;
@@ -146,6 +153,33 @@ private:
     int m_dropSel = 0, m_dropScroll = 0, m_dropHover = -1, m_dropLast = 0, m_dropVisible = 1;
     RECT m_dropBox{}, m_dropTrack{};
     std::vector<uint32_t> m_pixels;
+    uint64_t m_themeVersion = 1, m_chromeBuilds = 0;
+    HDC m_dibDc = nullptr;
+    HBITMAP m_dibBmp = nullptr;
+    HGDIOBJ m_dibOldBmp = nullptr;
+    uint32_t* m_dibBits = nullptr;
+    int m_dibW = 0, m_dibH = 0;
+    HFONT m_fBig = nullptr, m_fNormal = nullptr, m_fSmall = nullptr, m_fTab = nullptr;
+    float m_fontScale = 0;
+    uint64_t m_fontThemeVer = 0;
+    uint32_t m_fontTabMask = 0;
+    int m_fontTabPad = -1;
+    bool m_fontOrnate = false;
+    std::vector<uint32_t> m_cardBg, m_under;
+    std::vector<uint8_t> m_cardOpaque, m_opaque;
+    int m_cardCacheW = 0, m_cardCacheH = 0;
+    float m_cardCacheScale = 0;
+    uint64_t m_cardCacheThemeVer = 0;
+    bool m_cardCacheAlpha = false;
+    struct CachedSprite {
+        uint64_t key = 0;
+        int w = 0, h = 0;
+        std::vector<uint32_t> rgb;
+        std::vector<uint8_t> alpha;
+    };
+    std::vector<CachedSprite> m_chromeCache;
+    uint64_t m_chromeCacheThemeVer = 0;
+    float m_chromeCacheScale = 0;
 };
 
 // Loads optional NB3 straight-alpha RGBA tab frames and < > arrow PNGs from `dir` into `theme`. Missing files keep fallbacks.

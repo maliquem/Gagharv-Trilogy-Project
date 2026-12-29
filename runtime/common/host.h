@@ -87,6 +87,8 @@ void show_notice(const wchar_t* text); // a short line over the picture, for a m
 bool game_key_down(int vk);            // remapped key/gamepad state (false while F1/Home menu is open)
 POINT game_mouse_pos();                // current 640x480 game pointer position
 POINT game_raw_mouse_pos();            // unmapped 640x480 game pointer position (before map_mouse)
+// True only when a game's SetCursorPos call may move the virtual pointer (never while menu/title is open or after physical mouse input).
+inline bool allow_game_cursor_warp(bool menuOpen, bool titleActive, bool physicalMouseUsed) { return !menuOpen && !titleActive && !physicalMouseUsed; }
 bool menu_is_open();                   // true while F1/Home settings menu is open
 void open_menu();                      // opens the F1/Home settings menu (swallows matching mouse-up so Option click never leaks in)
 

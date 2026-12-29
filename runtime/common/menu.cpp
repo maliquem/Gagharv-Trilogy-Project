@@ -223,6 +223,40 @@ void draw_picture_fit(uint32_t* points, uint8_t* opaque, int w, int h, const The
     }
 }
 
+void blit_cached(uint32_t* points, uint8_t* opaque, int w, int h, const uint32_t* srcRgb, const uint8_t* srcAlpha, int sw, int sh, const RECT& r) {
+    const int y0 = std::max(0L, -r.top), y1 = std::min(sh, static_cast<int>(h - r.top));
+    const int x0 = std::max(0L, -r.left), x1 = std::min(sw, static_cast<int>(w - r.left));
+    for (int y = y0; y < y1; ++y) {
+        const size_t dstRow = static_cast<size_t>(r.top + y) * w + r.left;
+        const size_t srcRow = static_cast<size_t>(y) * sw;
+        for (int x = x0; x < x1; ++x) {
+            const uint8_t a = srcAlpha[srcRow + x];
+            if (a == 0) continue;
+            const uint32_t sp = srcRgb[srcRow + x];
+            const size_t at = dstRow + x;
+            if (a == 255) {
+                points[at] = sp;
+                opaque[at] = 255;
+            } else if (opaque[at] == 255) {
+                const uint32_t inv = 255u - a;
+                const uint32_t dp = points[at];
+                const uint32_t b = ((sp & 0xFFu) * a + (dp & 0xFFu) * inv + 127u) / 255u;
+                const uint32_t g = (((sp >> 8) & 0xFFu) * a + ((dp >> 8) & 0xFFu) * inv + 127u) / 255u;
+                const uint32_t rr = (((sp >> 16) & 0xFFu) * a + ((dp >> 16) & 0xFFu) * inv + 127u) / 255u;
+                points[at] = (rr << 16) | (g << 8) | b;
+            } else {
+                const float sa = a * (1.0f / 255.0f);
+                const float before = opaque[at] * (1.0f / 255.0f) * (1.0f - sa), all = sa + before;
+                const uint32_t dp = points[at];
+                uint32_t mixed = 0;
+                for (int k = 0; k < 3; ++k) mixed |= static_cast<uint32_t>(std::lround(std::min(255.0f, (((sp >> (8 * k)) & 255) * sa + ((dp >> (8 * k)) & 255) * before) / all))) << (8 * k);
+                points[at] = mixed;
+                opaque[at] = static_cast<uint8_t>(std::lround(std::min(1.0f, all) * 255));
+            }
+        }
+    }
+}
+
 COLORREF blend_rgb(COLORREF a, COLORREF b, float t) {
     if (a == CLR_INVALID) return b;
     if (b == CLR_INVALID) return a;
@@ -1242,115 +1276,99 @@ const std::vector<uint32_t>& Menu::render_note(const std::wstring& s, SIZE& size
     return m_pixels;
 }
 
-const std::vector<uint32_t>& Menu::render() {
-    m_dirty = false;
-    const int w = m_card.right - m_card.left, h = m_card.bottom - m_card.top;
-    const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
+Menu::~Menu() {
+    free_render_cache();
+    if (m_pointer) DestroyCursor(m_pointer);
+}
 
+void Menu::free_render_cache() {
+    for (HFONT* f : {&m_fBig, &m_fNormal, &m_fSmall, &m_fTab}) {
+        if (*f) { DeleteObject(*f); *f = nullptr; }
+    }
+    if (m_dibDc && m_dibOldBmp) { SelectObject(m_dibDc, m_dibOldBmp); m_dibOldBmp = nullptr; }
+    if (m_dibBmp) { DeleteObject(m_dibBmp); m_dibBmp = nullptr; }
+    if (m_dibDc) { DeleteDC(m_dibDc); m_dibDc = nullptr; }
+    m_dibBits = nullptr;
+    m_dibW = m_dibH = 0;
+    m_fontScale = 0;
+    m_fontThemeVer = 0;
+}
+
+bool Menu::ensure_dib(int w, int h) {
+    if (w <= 0 || h <= 0) return false;
+    if (m_dibDc && m_dibBmp && m_dibBits && m_dibW == w && m_dibH == h) return true;
+    if (m_dibDc && m_dibOldBmp) { SelectObject(m_dibDc, m_dibOldBmp); m_dibOldBmp = nullptr; }
+    if (m_dibBmp) { DeleteObject(m_dibBmp); m_dibBmp = nullptr; }
+    if (!m_dibDc) m_dibDc = CreateCompatibleDC(nullptr);
     BITMAPINFO bi{};
     bi.bmiHeader = {sizeof(BITMAPINFOHEADER), w, -h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
     void* bits = nullptr;
-    const HDC dc = CreateCompatibleDC(nullptr);
-    const HBITMAP bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0);
-    if (!dc || !bmp) { m_pixels.clear(); DeleteDC(dc); return m_pixels; }
-    const HGDIOBJ oldBmp = SelectObject(dc, bmp), oldFont = GetCurrentObject(dc, OBJ_FONT);
-    const MenuTheme& look = m_look;
-    const auto font = [&](float size, int weight) {
-        return CreateFontW(-std::max(px(size * look.letter), 11), 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_ROMAN, look.font);
-    };
-    const HFONT big = font(20, look.titleWeight), normal = font(17, look.weight), small_ = font(14, look.smallWeight);
-    const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
-    const auto frame = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FrameRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
-    const auto text = [&](RECT r, const std::wstring& s, HFONT f, COLORREF c, UINT align, COLORREF fallbackShadow = CLR_INVALID) {
-        SelectObject(dc, f);
-        const UINT how = align | DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX | DT_END_ELLIPSIS;
-        const COLORREF sh = look.shadow != CLR_INVALID ? look.shadow : fallbackShadow;
-        if (sh != CLR_INVALID) {
-            RECT under = r;
-            OffsetRect(&under, px(1), px(1));
-            SetTextColor(dc, sh);
-            DrawTextW(dc, s.c_str(), -1, &under, how);
-        }
-        SetTextColor(dc, c);
-        DrawTextW(dc, s.c_str(), -1, &r, how);
-    };
-    const auto pad = [&](RECT r, float x) { r.left += px(x); r.right -= px(x); return r; };
-    SetBkMode(dc, TRANSPARENT);
+    m_dibBmp = m_dibDc ? CreateDIBSection(m_dibDc, &bi, DIB_RGB_COLORS, &bits, nullptr, 0) : nullptr;
+    if (!m_dibDc || !m_dibBmp || !bits) { m_dibBits = nullptr; m_dibW = m_dibH = 0; return false; }
+    m_dibOldBmp = SelectObject(m_dibDc, m_dibBmp);
+    m_dibBits = static_cast<uint32_t*>(bits);
+    m_dibW = w;
+    m_dibH = h;
+    return true;
+}
 
-    // Pictures of the theme go straight into the points; what GDI draws later is told apart by comparing with `under`.
-    auto* points = static_cast<uint32_t*>(bits);
-    std::vector<uint32_t> under;
-    std::vector<uint8_t> opaque;
+void Menu::ensure_fonts(bool anyOrnateTabs, int ornateTabPad) {
+    const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
+    const auto make_font = [&](float size, int weight) {
+        return CreateFontW(-std::max(px(size * m_look.letter), 11), 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_ROMAN, m_look.font);
+    };
+    uint32_t tabMask = 0;
+    for (int t = 0; t < TabCount; ++t) if (has(t)) tabMask |= (1u << t);
+    const bool baseChanged = !m_fBig || !m_fNormal || !m_fSmall || std::fabs(m_fontScale - m_scale) > 0.0005f || m_fontThemeVer != m_themeVersion;
+    if (baseChanged) {
+        if (m_fBig) DeleteObject(m_fBig);
+        if (m_fNormal) DeleteObject(m_fNormal);
+        if (m_fSmall) DeleteObject(m_fSmall);
+        m_fBig = make_font(20, m_look.titleWeight);
+        m_fNormal = make_font(17, m_look.weight);
+        m_fSmall = make_font(14, m_look.smallWeight);
+        m_fontScale = m_scale;
+        m_fontThemeVer = m_themeVersion;
+    }
+    if (baseChanged || m_fontTabMask != tabMask || m_fontTabPad != ornateTabPad || m_fontOrnate != anyOrnateTabs) {
+        if (m_fTab) { DeleteObject(m_fTab); m_fTab = nullptr; }
+        m_fontTabMask = tabMask;
+        m_fontTabPad = ornateTabPad;
+        m_fontOrnate = anyOrnateTabs;
+        const auto fits_tabs = [&](HFONT f) {
+            SelectObject(m_dibDc, f);
+            for (int t = 0; t < TabCount; ++t) {
+                if (!has(t)) continue;
+                SIZE sz{};
+                GetTextExtentPoint32W(m_dibDc, kTabNames[t], static_cast<int>(wcslen(kTabNames[t])), &sz);
+                if (sz.cx > (m_tabs[t].right - m_tabs[t].left) - 2 * ornateTabPad) return false;
+            }
+            return true;
+        };
+        if (!fits_tabs(m_fNormal)) {
+            float tabSize = 17.0f;
+            while (tabSize > 10.5f) {
+                tabSize -= 0.5f;
+                HFONT cand = make_font(tabSize, m_look.weight);
+                if (fits_tabs(cand) || tabSize <= 10.5f) { m_fTab = cand; break; }
+                DeleteObject(cand);
+            }
+        }
+    }
+}
+
+const std::vector<uint32_t>& Menu::render() {
+    m_dirty = false;
+    const int w = m_card.right - m_card.left, h = m_card.bottom - m_card.top;
+    if (!ensure_dib(w, h)) { m_pixels.clear(); return m_pixels; }
+    const size_t n = static_cast<size_t>(w) * h;
+    const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
+    const HDC dc = m_dibDc;
+    const HGDIOBJ oldFont = GetCurrentObject(dc, OBJ_FONT);
+    const MenuTheme& look = m_look;
     const bool useAlphaBuf = has_chrome_art();
     const float baseZoom = m_scale * 720 / std::max(1, look.lines);
-    const auto sync_under = [&](const RECT& r) {
-        for (int y = std::max(0L, r.top); y < std::min<int>(h, r.bottom); ++y)
-            std::copy(points + y * w + std::max(0L, r.left), points + y * w + std::min<int>(w, r.right), under.begin() + y * w + std::max(0L, r.left));
-    };
-    const auto paste = [&](const ThemeFrame& f, const RECT& r, float shade = 1.0f, float maxCornerFracX = 0.0f) {
-        if (!f || !useAlphaBuf) return false;
-        GdiFlush();
-        const float z = f.refH > 0 ? std::max(0.05f, (r.bottom - r.top) / static_cast<float>(f.refH)) : baseZoom;
-        draw_frame(points, opaque.data(), w, h, f, r, z, shade, maxCornerFracX);
-        sync_under(r);
-        return true;
-    };
-    const auto paste_fit = [&](const ThemePicture& pic, const RECT& r, float shade = 1.0f) {
-        if (!pic || !useAlphaBuf) return false;
-        GdiFlush();
-        draw_picture_fit(points, opaque.data(), w, h, pic, r, shade);
-        sync_under(r);
-        return true;
-    };
-    const RECT card{0, 0, w, h};
-    if (useAlphaBuf) {
-        under.assign(static_cast<size_t>(w) * h, 0);
-        opaque.assign(static_cast<size_t>(w) * h, 0);
-        if (look.card) {
-            paste(look.card, card);
-        } else {
-            fill(card, look.back);
-            frame(card, look.lineChosen);
-            GdiFlush();
-            const uint32_t bgKey = (look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16);
-            for (size_t i = 0; i < opaque.size(); ++i) opaque[i] = (points[i] & 0xFFFFFF) == bgKey ? 0xECu : 0xFFu;
-            sync_under(card);
-        }
-    } else {
-        fill(card, look.back);
-        frame(card, look.lineChosen);
-    }
-    const auto button = [&](const RECT& r, bool chosen, bool hover, bool pressed, COLORREF plain) {
-        const float shade = pressed ? 0.85f : hover ? 1.18f : 1.0f;
-        if (paste(chosen ? look.buttonChosen : look.button, r, shade)) return;
-        COLORREF bg = chosen ? look.buttonChosenBack : look.buttonBack != CLR_INVALID ? look.buttonBack : plain;
-        if (!chosen && (hover || pressed)) bg = blend_rgb(bg, look.buttonChosenBack, pressed ? 0.72f : 0.42f);
-        fill(r, bg);
-        frame(r, (chosen || hover || pressed) ? look.lineChosen : look.line);
-    };
     constexpr float kTabCornerFracX = 0.34f; // keeps ornate wings/ribbons/scrolls intact while preserving ~66% dark center for labels
-    const auto tab_button = [&](const RECT& r, bool active, bool hover, bool pressed) {
-        const ThemeFrame* f = nullptr;
-        float shade = 1.0f;
-        if (active && look.tabFrameActive) { f = &look.tabFrameActive; shade = pressed ? 0.9f : 1.0f; }
-        else if (hover && look.tabFrameHover) { f = &look.tabFrameHover; shade = pressed ? 0.86f : 1.0f; }
-        else if (look.tabFrame) { f = &look.tabFrame; shade = pressed ? 0.85f : (hover || active) ? 1.18f : 1.0f; }
-        if (f && paste(*f, r, shade, kTabCornerFracX)) return true;
-        button(r, active, hover, pressed, look.rowBack);
-        return false;
-    };
-    const auto row_box = [&](float x, float y, float bw, float bh) { const RECT& in = look.inset; return RECT{px(x + in.left), px(y + in.top), px(x + in.left + bw), px(y + in.top + bh)}; };
-    text(row_box(look.titleCentered ? 70.0f : 24.0f, 12, 780, 36), utf8_to_wstring(kGameTitle), big, look.title, look.titleCentered ? DT_CENTER : DT_LEFT);
-    {
-        const RECT sq{m_close.right - (m_close.bottom - m_close.top), m_close.top, m_close.right, m_close.bottom};
-        const ThemePicture& cp = (m_pressedClose && look.closePressed) ? look.closePressed : (m_hoverClose && look.closeHover) ? look.closeHover : look.close;
-        const float cshade = (m_pressedClose && !look.closePressed) ? 0.82f : (m_hoverClose && !look.closeHover) ? 1.22f : 1.0f;
-        if (!paste_fit(cp, sq, cshade)) {
-            button(m_close, false, m_hoverClose, m_pressedClose, CLR_INVALID);
-            text(m_close, L"X", normal, (m_hoverClose || m_pressedClose) ? look.textChosen : look.text, DT_CENTER);
-        }
-    }
-    HFONT tabFont = nullptr;
     const bool anyOrnateTabs = useAlphaBuf && (look.tabFrame || look.tabFrameActive || look.tabFrameHover);
     int ornateTabPad = px(2);
     if (anyOrnateTabs) {
@@ -1369,25 +1387,151 @@ const std::vector<uint32_t>& Menu::render() {
         }
         ornateTabPad = maxCap + px(2);
     }
+    ensure_fonts(anyOrnateTabs, ornateTabPad);
+    const HFONT big = m_fBig, normal = m_fNormal, small_ = m_fSmall, tabFont = m_fTab;
+    const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
+    const auto frame = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FrameRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
+    const auto text = [&](RECT r, const std::wstring& s, HFONT f, COLORREF c, UINT align, COLORREF fallbackShadow = CLR_INVALID) {
+        SelectObject(dc, f);
+        const UINT how = align | DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX | DT_END_ELLIPSIS;
+        const COLORREF sh = look.shadow != CLR_INVALID ? look.shadow : fallbackShadow;
+        if (sh != CLR_INVALID) {
+            RECT under = r;
+            OffsetRect(&under, px(1), px(1));
+            SetTextColor(dc, sh);
+            DrawTextW(dc, s.c_str(), -1, &under, how);
+        }
+        SetTextColor(dc, c);
+        DrawTextW(dc, s.c_str(), -1, &r, how);
+    };
+    const auto pad = [&](RECT r, float x) { r.left += px(x); r.right -= px(x); return r; };
+    SetBkMode(dc, TRANSPARENT);
+
+    if (m_chromeCacheThemeVer != m_themeVersion || std::fabs(m_chromeCacheScale - m_scale) > 0.0005f) {
+        m_chromeCache.clear();
+        m_chromeCacheThemeVer = m_themeVersion;
+        m_chromeCacheScale = m_scale;
+    }
+
+    auto* points = m_dibBits;
+    const auto sync_under = [&](const RECT& r) {
+        const int y0 = std::max(0L, r.top), y1 = std::min<int>(h, r.bottom);
+        const int x0 = std::max(0L, r.left), x1 = std::min<int>(w, r.right);
+        for (int y = y0; y < y1; ++y) std::memcpy(m_under.data() + static_cast<size_t>(y) * w + x0, points + static_cast<size_t>(y) * w + x0, static_cast<size_t>(std::max(0, x1 - x0)) * sizeof(uint32_t));
+    };
+    const auto get_frame_sprite = [&](uint8_t kind, const ThemeFrame& f, int bw, int bh, float shade, float maxCornerFracX) -> const CachedSprite& {
+        const uint64_t key = (static_cast<uint64_t>(kind) << 40) | (static_cast<uint64_t>(std::lround(shade * 100.0f) & 0xFF) << 32) |
+                             (static_cast<uint64_t>(bw & 0xFFFF) << 16) | static_cast<uint64_t>(bh & 0xFFFF);
+        for (const auto& s : m_chromeCache) if (s.key == key) return s;
+        CachedSprite s;
+        s.key = key; s.w = bw; s.h = bh;
+        s.rgb.assign(static_cast<size_t>(bw) * bh, 0);
+        s.alpha.assign(static_cast<size_t>(bw) * bh, 0);
+        const float z = f.refH > 0 ? std::max(0.05f, bh / static_cast<float>(f.refH)) : baseZoom;
+        draw_frame(s.rgb.data(), s.alpha.data(), bw, bh, f, {0, 0, bw, bh}, z, shade, maxCornerFracX);
+        ++m_chromeBuilds;
+        m_chromeCache.push_back(std::move(s));
+        return m_chromeCache.back();
+    };
+    const auto get_pic_sprite = [&](uint8_t kind, const ThemePicture& pic, int bw, int bh, float shade) -> const CachedSprite& {
+        const uint64_t key = (static_cast<uint64_t>(kind) << 40) | (static_cast<uint64_t>(std::lround(shade * 100.0f) & 0xFF) << 32) |
+                             (static_cast<uint64_t>(bw & 0xFFFF) << 16) | static_cast<uint64_t>(bh & 0xFFFF);
+        for (const auto& s : m_chromeCache) if (s.key == key) return s;
+        CachedSprite s;
+        s.key = key; s.w = bw; s.h = bh;
+        s.rgb.assign(static_cast<size_t>(bw) * bh, 0);
+        s.alpha.assign(static_cast<size_t>(bw) * bh, 0);
+        draw_picture_fit(s.rgb.data(), s.alpha.data(), bw, bh, pic, {0, 0, bw, bh}, shade);
+        ++m_chromeBuilds;
+        m_chromeCache.push_back(std::move(s));
+        return m_chromeCache.back();
+    };
+    const auto paste = [&](uint8_t kind, const ThemeFrame& f, const RECT& r, float shade = 1.0f, float maxCornerFracX = 0.0f) {
+        if (!f || !useAlphaBuf || r.right <= r.left || r.bottom <= r.top) return false;
+        GdiFlush();
+        const auto& s = get_frame_sprite(kind, f, r.right - r.left, r.bottom - r.top, shade, maxCornerFracX);
+        blit_cached(points, m_opaque.data(), w, h, s.rgb.data(), s.alpha.data(), s.w, s.h, r);
+        sync_under(r);
+        return true;
+    };
+    const auto paste_fit = [&](uint8_t kind, const ThemePicture& pic, const RECT& r, float shade = 1.0f) {
+        if (!pic || !useAlphaBuf || r.right <= r.left || r.bottom <= r.top) return false;
+        GdiFlush();
+        const auto& s = get_pic_sprite(kind, pic, r.right - r.left, r.bottom - r.top, shade);
+        blit_cached(points, m_opaque.data(), w, h, s.rgb.data(), s.alpha.data(), s.w, s.h, r);
+        sync_under(r);
+        return true;
+    };
+
+    const RECT card{0, 0, w, h};
+    const bool cardStale = m_cardCacheW != w || m_cardCacheH != h || std::fabs(m_cardCacheScale - m_scale) > 0.0005f ||
+                           m_cardCacheThemeVer != m_themeVersion || m_cardCacheAlpha != useAlphaBuf;
+    if (cardStale) {
+        m_cardCacheW = w; m_cardCacheH = h; m_cardCacheScale = m_scale;
+        m_cardCacheThemeVer = m_themeVersion; m_cardCacheAlpha = useAlphaBuf;
+        m_cardBg.assign(n, 0);
+        if (useAlphaBuf) {
+            m_cardOpaque.assign(n, 0);
+            if (look.card) {
+                const float z = look.card.refH > 0 ? std::max(0.05f, h / static_cast<float>(look.card.refH)) : baseZoom;
+                draw_frame(m_cardBg.data(), m_cardOpaque.data(), w, h, look.card, card, z, 1.0f, 0.0f);
+                ++m_chromeBuilds;
+            } else {
+                fill(card, look.back);
+                frame(card, look.lineChosen);
+                GdiFlush();
+                std::memcpy(m_cardBg.data(), points, n * sizeof(uint32_t));
+                const uint32_t bgKey = (look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16);
+                for (size_t i = 0; i < n; ++i) m_cardOpaque[i] = (m_cardBg[i] & 0xFFFFFF) == bgKey ? 0xECu : 0xFFu;
+            }
+        } else {
+            m_cardOpaque.clear();
+            fill(card, look.back);
+            frame(card, look.lineChosen);
+            GdiFlush();
+            std::memcpy(m_cardBg.data(), points, n * sizeof(uint32_t));
+        }
+    }
+    GdiFlush();
+    std::memcpy(points, m_cardBg.data(), n * sizeof(uint32_t));
+    if (useAlphaBuf) {
+        m_under.resize(n);
+        m_opaque.resize(n);
+        std::memcpy(m_under.data(), m_cardBg.data(), n * sizeof(uint32_t));
+        std::memcpy(m_opaque.data(), m_cardOpaque.data(), n);
+    }
+
+    const auto button = [&](const RECT& r, bool chosen, bool hover, bool pressed, COLORREF plain) {
+        const float shade = pressed ? 0.85f : hover ? 1.18f : 1.0f;
+        if (paste(chosen ? 2 : 1, chosen ? look.buttonChosen : look.button, r, shade)) return;
+        COLORREF bg = chosen ? look.buttonChosenBack : look.buttonBack != CLR_INVALID ? look.buttonBack : plain;
+        if (!chosen && (hover || pressed)) bg = blend_rgb(bg, look.buttonChosenBack, pressed ? 0.72f : 0.42f);
+        fill(r, bg);
+        frame(r, (chosen || hover || pressed) ? look.lineChosen : look.line);
+    };
+    const auto tab_button = [&](const RECT& r, bool active, bool hover, bool pressed) {
+        const ThemeFrame* f = nullptr;
+        uint8_t kind = 0;
+        float shade = 1.0f;
+        if (active && look.tabFrameActive) { f = &look.tabFrameActive; kind = 5; shade = pressed ? 0.9f : 1.0f; }
+        else if (hover && look.tabFrameHover) { f = &look.tabFrameHover; kind = 4; shade = pressed ? 0.86f : 1.0f; }
+        else if (look.tabFrame) { f = &look.tabFrame; kind = 3; shade = pressed ? 0.85f : (hover || active) ? 1.18f : 1.0f; }
+        if (f && paste(kind, *f, r, shade, kTabCornerFracX)) return true;
+        button(r, active, hover, pressed, look.rowBack);
+        return false;
+    };
+    const auto row_box = [&](float x, float y, float bw, float bh) { const RECT& in = look.inset; return RECT{px(x + in.left), px(y + in.top), px(x + in.left + bw), px(y + in.top + bh)}; };
+    text(row_box(look.titleCentered ? 70.0f : 24.0f, 12, 780, 36), utf8_to_wstring(kGameTitle), big, look.title, look.titleCentered ? DT_CENTER : DT_LEFT);
     {
-        float tabSize = 17.0f;
-        const auto fits_tabs = [&](HFONT f) {
-            SelectObject(dc, f);
-            for (int t = 0; t < TabCount; ++t) {
-                if (!has(t)) continue;
-                SIZE sz{};
-                GetTextExtentPoint32W(dc, kTabNames[t], static_cast<int>(wcslen(kTabNames[t])), &sz);
-                if (sz.cx > (m_tabs[t].right - m_tabs[t].left) - 2 * ornateTabPad) return false;
-            }
-            return true;
-        };
-        if (!fits_tabs(normal)) {
-            while (tabSize > 10.5f) {
-                tabSize -= 0.5f;
-                HFONT cand = font(tabSize, look.weight);
-                if (fits_tabs(cand) || tabSize <= 10.5f) { tabFont = cand; break; }
-                DeleteObject(cand);
-            }
+        const RECT sq{m_close.right - (m_close.bottom - m_close.top), m_close.top, m_close.right, m_close.bottom};
+        const bool usePrs = m_pressedClose && look.closePressed;
+        const bool useHov = !usePrs && m_hoverClose && look.closeHover;
+        const uint8_t ckind = usePrs ? 12 : useHov ? 11 : 10;
+        const ThemePicture& cp = usePrs ? look.closePressed : useHov ? look.closeHover : look.close;
+        const float cshade = (m_pressedClose && !look.closePressed) ? 0.82f : (m_hoverClose && !look.closeHover) ? 1.22f : 1.0f;
+        if (!paste_fit(ckind, cp, sq, cshade)) {
+            button(m_close, false, m_hoverClose, m_pressedClose, CLR_INVALID);
+            text(m_close, L"X", normal, (m_hoverClose || m_pressedClose) ? look.textChosen : look.text, DT_CENTER);
         }
     }
     for (int t = 0; t < TabCount; ++t) {
@@ -1397,7 +1541,6 @@ const std::vector<uint32_t>& Menu::render() {
         const RECT tr = ornate ? RECT{m_tabs[t].left + ornateTabPad, m_tabs[t].top, m_tabs[t].right - ornateTabPad, m_tabs[t].bottom} : pad(m_tabs[t], 2);
         text(tr, kTabNames[t], tabFont ? tabFont : normal, (active || hover) ? look.tabChosen : look.tab, DT_CENTER, ornate ? RGB(10, 8, 6) : CLR_INVALID);
     }
-    if (tabFont) DeleteObject(tabFont);
     text(row_box(560, 12, 288, 36), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
 
     if (m_tab == Controls) {
@@ -1445,12 +1588,13 @@ const std::vector<uint32_t>& Menu::render() {
     for (int i = 0; i < row_count() && m_tab != History; ++i) {
         const Row& r = m_rows[i];
         const bool focus = i == m_row;
-        const bool pictured = paste(focus ? look.rowChosen : i == row_count() - 1 && r.less.right == 0 && m_tab != Saves && look.button ? look.button : look.row, r.all); // the last one: back to the default
+        const bool useRowBtn = !focus && i == row_count() - 1 && r.less.right == 0 && m_tab != Saves && look.button;
+        const bool pictured = paste(focus ? 7 : useRowBtn ? 1 : 6, focus ? look.rowChosen : useRowBtn ? look.button : look.row, r.all); // the last one: back to the default
         if (!pictured) fill(r.all, focus ? look.rowChosenBack : look.rowBack);
         if (focus && look.cursor && useAlphaBuf) {
             const ThemePicture& c = look.cursor;
             const int cw = std::lround(c.w * baseZoom), ch = std::lround(c.h * baseZoom), left = r.all.left - cw + static_cast<int>(std::lround(look.cursorX * baseZoom)), top = (r.all.top + r.all.bottom - ch) / 2;
-            paste({c, 0, 0, 0, 0}, {left, top, left + cw, top + ch});
+            paste(8, {c, 0, 0, 0, 0}, {left, top, left + cw, top + ch});
         }
         if (m_tab == Controls && i < kActionCount) {
             text(pad(r.all, 10), label(i), small_, focus ? look.textChosen : look.text, DT_LEFT);
@@ -1502,9 +1646,12 @@ const std::vector<uint32_t>& Menu::render() {
                 const ThemePicture& norm = side == 0 ? look.arrowLeft : look.arrowRight;
                 const ThemePicture& hov = side == 0 ? look.arrowLeftHover : look.arrowRightHover;
                 const ThemePicture& prs = side == 0 ? look.arrowLeftPressed : look.arrowRightPressed;
-                const ThemePicture& pic = (pressed && prs) ? prs : (hover && hov) ? hov : norm;
+                const bool useArPrs = pressed && prs;
+                const bool useArHov = !useArPrs && hover && hov;
+                const uint8_t akind = static_cast<uint8_t>((side == 0 ? 13 : 16) + (useArPrs ? 2 : useArHov ? 1 : 0));
+                const ThemePicture& pic = useArPrs ? prs : useArHov ? hov : norm;
                 const float ashade = (pressed && !prs) ? 0.80f : (hover && !hov) ? 1.22f : 1.0f;
-                if (!paste_fit(pic, b, ashade)) {
+                if (!paste_fit(akind, pic, b, ashade)) {
                     button(b, false, hover, pressed, look.field);
                     text(b, side == 0 ? L"\u2039" : L"\u203A", big, (hover || pressed) ? look.textChosen : look.title, DT_CENTER);
                 }
@@ -1599,18 +1746,23 @@ const std::vector<uint32_t>& Menu::render() {
     text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 || m_sure > 0 || !m_saved ? look.notice : look.dim, DT_CENTER);
 
     GdiFlush();
-    m_pixels.assign(points, points + static_cast<size_t>(w) * h);
+    m_pixels.resize(n);
     if (useAlphaBuf) {
-        for (size_t i = 0; i < m_pixels.size(); ++i) m_pixels[i] = (m_pixels[i] & 0xFFFFFF) | (((m_pixels[i] ^ under[i]) & 0xFFFFFF) ? 0xFFu : opaque[i]) << 24;
+        const uint32_t* p = points;
+        const uint32_t* u = m_under.data();
+        const uint8_t* o = m_opaque.data();
+        uint32_t* dst = m_pixels.data();
+        for (size_t i = 0; i < n; ++i) dst[i] = (p[i] & 0xFFFFFFu) | (((p[i] ^ u[i]) & 0xFFFFFFu) ? 0xFF000000u : (static_cast<uint32_t>(o[i]) << 24));
         for (int y = solidDrop.top; y < solidDrop.bottom; ++y)
             for (int x = solidDrop.left; x < solidDrop.right; ++x)
-                m_pixels[static_cast<size_t>(y) * w + x] |= 0xFF000000u;
+                dst[static_cast<size_t>(y) * w + x] |= 0xFF000000u;
+    } else {
+        const uint32_t bgKey = (look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16);
+        const uint32_t* p = points;
+        uint32_t* dst = m_pixels.data();
+        for (size_t i = 0; i < n; ++i) dst[i] = (p[i] & 0xFFFFFFu) | ((p[i] & 0xFFFFFFu) == bgKey ? 0xEC000000u : 0xFF000000u);
     }
-    else for (uint32_t& p : m_pixels) p = (p & 0xFFFFFF) | ((p & 0xFFFFFF) == ((look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16)) ? 0xEC000000u : 0xFF000000u);
     SelectObject(dc, oldFont);
-    SelectObject(dc, oldBmp);
-    for (const HGDIOBJ o : {HGDIOBJ(big), HGDIOBJ(normal), HGDIOBJ(small_), HGDIOBJ(bmp)}) DeleteObject(o);
-    DeleteDC(dc);
     return m_pixels;
 }
 

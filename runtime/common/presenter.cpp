@@ -448,6 +448,7 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     static unsigned made = 0;
     gpu->number = ++made;
     m_gpu = gpu.release();
+    m_menuTexW = m_menuTexH = 0;
     if (!m_bgra.empty()) m_gpu->ctx->UpdateSubresource(m_gpu->image.Get(), 0, nullptr, m_bgra.data(), kTexW * 4, 0);
     if (m_layer) set_layer(m_layer, m_layerW, m_layerH, {0, 0, m_layerW, m_layerH});
     if (m_menu) set_menu(m_menu, m_menuRect.left, m_menuRect.top, m_menuRect.right - m_menuRect.left, m_menuRect.bottom - m_menuRect.top);
@@ -619,16 +620,29 @@ void Presenter::set_owners(const uint8_t* owner, int w, const uint32_t* scenery)
 }
 
 void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h) {
+    if (!bgra || bgra->empty() || w <= 0 || h <= 0) {
+        m_menu = nullptr;
+        m_menuRect = {};
+        return; // keep persistent GPU texture allocated to avoid churn on reopen
+    }
     m_menu = bgra;
     m_menuRect = {x, y, x + w, y + h};
     if (!m_gpu) return;
     auto& g = *m_gpu;
+    if (g.menuView && m_menuTexW == w && m_menuTexH == h) {
+        g.ctx->UpdateSubresource(g.menu.Get(), 0, nullptr, bgra->data(), static_cast<UINT>(w * 4), 0);
+        return;
+    }
     g.menuView.Reset();
     g.menu.Reset();
-    if (!bgra || bgra->empty() || w <= 0 || h <= 0) return;
+    m_menuTexW = m_menuTexH = 0;
     const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
     const D3D11_SUBRESOURCE_DATA data{bgra->data(), static_cast<UINT>(w * 4), 0};
-    if (SUCCEEDED(g.device->CreateTexture2D(&td, &data, &g.menu))) g.device->CreateShaderResourceView(g.menu.Get(), nullptr, &g.menuView);
+    if (SUCCEEDED(g.device->CreateTexture2D(&td, &data, &g.menu)) && SUCCEEDED(g.device->CreateShaderResourceView(g.menu.Get(), nullptr, &g.menuView))) {
+        m_menuTexW = w;
+        m_menuTexH = h;
+        ++m_menuAllocs;
+    }
 }
 
 void Presenter::set_title(const TitleLayer* title) {
@@ -933,9 +947,9 @@ void Presenter::draw(bool show) {
         ctx->PSSetShaderResources(0, 1, &view);
         pass(g.menuPs.Get(), x0, y0, x1 - x0, y1 - y0);
     };
-    if (g.menuView || g.cursorView) {
-        if (g.menuView) draw_overlay(g.menuView.Get(), m_menuRect);
-        if (g.cursorView) draw_overlay(g.cursorView.Get(), m_cursorRect);
+    if ((m_menu && g.menuView) || (m_cursor && g.cursorView)) {
+        if (m_menu && g.menuView) draw_overlay(g.menuView.Get(), m_menuRect);
+        if (m_cursor && g.cursorView) draw_overlay(g.cursorView.Get(), m_cursorRect);
         ctx->PSSetShaderResources(0, 1, none);
     }
     if (m_hdr) {

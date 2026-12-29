@@ -46,7 +46,7 @@ constexpr UINT WM_GAG_SHOT = WM_APP + 0x77; // tools/play.py asks for a PNG of t
 constexpr UINT WM_GAG_TIMER = WM_APP + 0x78; // wp: which, lp: after how long
 constexpr UINT WM_GAG_REMAKE = WM_APP + 0x79; // Presenter::remake()
 constexpr LPARAM kFirstActivation = 0x474147; // marks the WM_ACTIVATEAPP this DLL sends itself
-constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704, kMenuTimer = 0x47414705;
+constexpr UINT_PTR kQuickTimer = 0x47414701, kNoticeTimer = 0x47414702, kShotTimer = 0x47414703, kPhotoTimer = 0x47414704, kMenuTimer = 0x47414705, kMenuPaintTimer = 0x47414706;
 constexpr int kW = 640, kH = 480;
 constexpr char kWindowClass[] = "Falcom";   // in the three games
 
@@ -97,6 +97,7 @@ struct Keys {
 Keys g_key, g_dik;
 int g_mouseX = kW / 2, g_mouseY = kH / 2, g_clientX = -1, g_clientY = -1;
 std::atomic<int> g_rawMouseX{kW / 2}, g_rawMouseY{kH / 2};
+std::atomic<bool> g_physicalMouseUsed{false};
 int g_curWinX = -1, g_curWinY = -1;       // window client coords for the overlay cursor while the menu is open
 uint8_t g_swallowMouseUp = 0;             // bitmask (L=0, R=1, M=2, X1=3, X2=4): swallow matching UP even if click closed menu
 int g_gameCursorCount = 0;                // virtual ShowCursor counter tracked across game calls
@@ -106,8 +107,13 @@ RECT g_gameClipRect{};
 bool g_savedClipActive = false;
 RECT g_savedClipRect{};
 bool g_menuRendered = false;              // forces initial upload after open/resize/theme change
+bool g_menuDrawPending = false;           // coalesced WM_MOUSEMOVE redraw waiting for next frame or kMenuPaintTimer
+bool g_menuPaintTimerArmed = false;
+LARGE_INTEGER g_qpcFreq{}, g_lastMenuDrawQpc{};
 bool g_configDirty = false;               // deferred save_config() during slider drag (protected by g_screen)
 bool g_optionsLoaded = false;             // game-thread-only initial wrapped GameOption registration
+bool g_appliedSoundfontSet = false;
+std::string g_appliedSoundfont;
 std::atomic<bool> g_menuOpen{false};
 std::atomic<bool> g_titleActive{false};
 std::atomic<bool> g_cursorActive{false};
@@ -158,7 +164,11 @@ std::vector<std::string> scan_soundfonts_utf8() {
 
 void apply_sound() {
     sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind);
-    midi_synth::set_soundfont_utf8(g_cfg.soundfont);
+    if (!g_appliedSoundfontSet || g_appliedSoundfont != g_cfg.soundfont) {
+        g_appliedSoundfontSet = true;
+        g_appliedSoundfont = g_cfg.soundfont;
+        midi_synth::set_soundfont_utf8(g_cfg.soundfont);
+    }
     g_volumesDirty.store(true, std::memory_order_release);
 }
 
@@ -344,9 +354,22 @@ void update_game_cursor() {
     g_presenter.set_cursor(&cur.bgra, wx - cur.hotX, wy - cur.hotY, cur.w, cur.h, cur.id);
 }
 
-void refresh_menu() {
+void mark_menu_drawn() {
+    if (!g_qpcFreq.QuadPart) QueryPerformanceFrequency(&g_qpcFreq);
+    QueryPerformanceCounter(&g_lastMenuDrawQpc);
+    g_menuDrawPending = false;
+}
+
+double ms_since_menu_draw() {
+    if (!g_qpcFreq.QuadPart) QueryPerformanceFrequency(&g_qpcFreq);
+    if (!g_lastMenuDrawQpc.QuadPart || !g_qpcFreq.QuadPart) return 1000.0;
+    LARGE_INTEGER now{};
+    QueryPerformanceCounter(&now);
+    return (now.QuadPart - g_lastMenuDrawQpc.QuadPart) * 1000.0 / g_qpcFreq.QuadPart;
+}
+
+void sync_menu_overlay() { // caller holds g_screen
     if (!g_presenting) return;
-    const std::lock_guard lock(g_screen);
     const RECT c = g_menu.card();
     if (g_menu.is_open()) {
         if (!g_menuRendered || g_menu.needs_redraw()) {
@@ -365,6 +388,13 @@ void refresh_menu() {
             g_presenter.set_menu(&pixels, left, std::max<int>(8, (c.top + c.bottom) / 40), size.cx, size.cy);
         } else g_presenter.set_menu(nullptr, 0, 0, 0, 0);
     }
+    mark_menu_drawn();
+}
+
+void refresh_menu() {
+    if (!g_presenting) return;
+    const std::lock_guard lock(g_screen);
+    sync_menu_overlay();
     g_presenter.draw();
 }
 
@@ -452,13 +482,14 @@ template <typename Input> void use_menu(Input input, bool deferSave = false) {
     std::unique_lock lock(g_screen);
     const bool wasOpen = g_menu.is_open();
     const auto before = std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH};
+    const auto soundBefore = std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont};
     if (input()) {
         if (before != std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH}) {
             lock.unlock();
             apply_window();
             lock.lock();
         }
-        apply_sound();
+        if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) apply_sound();
         if (deferSave) {
             g_configDirty = true;
         } else {
@@ -719,20 +750,13 @@ BOOL WINAPI Hook_GetCursorPos(LPPOINT p) {
 }
 
 BOOL WINAPI Hook_SetCursorPos(int x, int y) {
-    if (menu_is_open()) return TRUE; // never let the game warp the cursor while the menu is open
+    // Never let the game warp the cursor while menu/title is active, or yank the OS cursor away from physical mouse input.
+    if (!allow_game_cursor_warp(menu_is_open(), g_titleActive.load(std::memory_order_relaxed), g_physicalMouseUsed.load(std::memory_order_relaxed))) return TRUE;
     const int wasX = g_mouseX, wasY = g_mouseY;
     move_pointer(x, y);
     g_seenX += g_mouseX - wasX; // where a game puts the pointer is not the mouse moving
     g_seenY += g_mouseY - wasY;
-    if (g_titleActive.load(std::memory_order_relaxed)) return TRUE; // title overlay remaps hitboxes: never warp OS cursor on keyboard nav
-    if (g_headless || !g_presenting || GetForegroundWindow() != g_hwnd) return TRUE;
-    const RealPixels real;
-    const Placement p = [] { const std::lock_guard lock(g_screen); return g_presenter.placement(); }();
-    POINT at{std::lround(p.x + (g_mouseX + 0.5f - p.srcX) * p.w / p.srcW), std::lround(p.y + (g_mouseY + 0.5f) * p.h / kH)};
-    g_clientX = at.x; // the move it causes is not hers
-    g_clientY = at.y;
-    ClientToScreen(g_hwnd, &at);
-    return SetCursorPos(at.x, at.y);
+    return TRUE;
 }
 
 int WINAPI Hook_ShowCursor(BOOL show) {
@@ -853,13 +877,17 @@ void show_frame(const uint32_t* bgra) {
         if (known && g_presenting) g_presenter.set_owners(owner, kW, scenery);
     }
     if (!g_presenting) return;
-    give_art();
+    // Skip expensive art::find() 124k-key scan when title_layer provides its own full backdrop (ED3/ED4); keep it for ED5 useArtBackdrop.
+    bool skipArt = false;
     if (kGame.title_layer) {
         static TitleLayer title;
         title = {};
-        if (kGame.title_layer(title) && title.active) g_presenter.set_title(&title);
-        else g_presenter.set_title(nullptr);
+        if (kGame.title_layer(title) && title.active) {
+            g_presenter.set_title(&title);
+            skipArt = (title.backdrop != nullptr);
+        } else g_presenter.set_title(nullptr);
     }
+    if (!skipArt) give_art();
     RECT crtRect{};
     if (kGame.pixel_viewport && kGame.pixel_viewport(crtRect)) g_presenter.set_crt_rect(&crtRect);
     else g_presenter.set_crt_rect(nullptr);
@@ -958,6 +986,7 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
 
     std::unique_lock lock(g_screen);
     if (g_menu.is_open()) {
+        if (!move || mx != g_curWinX || my != g_curWinY) g_physicalMouseUsed.store(true, std::memory_order_relaxed);
         g_curWinX = mx;
         g_curWinY = my;
         if (down) {
@@ -975,14 +1004,30 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
                 return ch;
             });
         } else {
+            const auto soundBefore = std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont};
             const bool cfgChanged = g_menu.on_mouse_move(mx, my, (wp & MK_LBUTTON) != 0);
-            if (cfgChanged || g_menu.needs_redraw()) {
-                lock.unlock();
-                use_menu([&] { return cfgChanged; }, true); // defer save_config() while dragging a slider
-            } else if (g_presenting) {
-                const auto& cur = g_menu.cursor_sprite();
-                g_presenter.set_cursor(&cur.bgra, g_curWinX - cur.hotX, g_curWinY - cur.hotY, cur.w, cur.h, cur.id);
-                g_presenter.draw();
+            if (cfgChanged) {
+                if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) apply_sound();
+                g_configDirty = true; // defer save_config() while dragging a slider
+            }
+            const double minMs = 1000.0 / std::clamp(display_refresh_hz(), 60, 240);
+            if (ms_since_menu_draw() >= minMs) {
+                if (cfgChanged || g_menu.needs_redraw()) {
+                    lock.unlock();
+                    use_menu([&] { return false; }, true);
+                } else if (g_presenting) {
+                    const auto& cur = g_menu.cursor_sprite();
+                    g_presenter.set_cursor(&cur.bgra, g_curWinX - cur.hotX, g_curWinY - cur.hotY, cur.w, cur.h, cur.id);
+                    mark_menu_drawn();
+                    g_presenter.draw();
+                }
+            } else {
+                // Coalesce high-rate mouse moves to display Hz so Hook_WndProc never stalls or blocks the game thread.
+                g_menuDrawPending = true;
+                if (!g_menuPaintTimerArmed) {
+                    g_menuPaintTimerArmed = true;
+                    start_timer(kMenuPaintTimer, static_cast<UINT>(std::max(4, static_cast<int>(std::ceil(minMs)))));
+                }
             }
         }
         return true; // strictly swallow all mouse input while menu is open
@@ -996,6 +1041,7 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
     if (mx != g_clientX || my != g_clientY) { // Windows also sends moves when nothing moved
         g_clientX = mx;
         g_clientY = my;
+        g_physicalMouseUsed.store(true, std::memory_order_relaxed);
         POINT at = g_presenting ? to_picture(g_presenter.placement(), mx, my) : POINT{mx, my};
         g_rawMouseX.store(std::clamp<int>(at.x, 0, kW - 1), std::memory_order_relaxed);
         g_rawMouseY.store(std::clamp<int>(at.y, 0, kH - 1), std::memory_order_relaxed);
@@ -1118,7 +1164,7 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             break;
         }
         case WM_TIMER: {
-            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer && wp != kMenuTimer) break;
+            if (wp != kQuickTimer && wp != kNoticeTimer && wp != kShotTimer && wp != kPhotoTimer && wp != kMenuTimer && wp != kMenuPaintTimer) break;
             KillTimer(hwnd, wp);
             const std::lock_guard lock(g_screen);
             if (wp == kShotTimer) {
@@ -1127,6 +1173,9 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                 take_photo();
             } else if (wp == kMenuTimer) {
                 if (g_menuAsked) toggle_menu(true);
+            } else if (wp == kMenuPaintTimer) {
+                g_menuPaintTimerArmed = false;
+                if (g_menu.is_open() && g_menuDrawPending) refresh_menu();
             } else if (wp == kNoticeTimer) {
                 g_notice.clear();
                 if (!g_menu.is_open()) refresh_menu();
@@ -1583,6 +1632,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
             g_fastShown = fast, g_lookAsked = false;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
+        if (g_menu.is_open() && (g_menuDrawPending || !g_menuRendered || g_menu.needs_redraw())) sync_menu_overlay();
         show_frame(bgra);
         if (static bool told = false; g_presenter.failures() >= 5 && !std::exchange(told, true)) // not a card that is only coming back
             tell(L"The picture of the game cannot be shown: Direct3D 11 does not open on this computer.\n\nUpdate the driver of the video card, and close the other programs that use it.");

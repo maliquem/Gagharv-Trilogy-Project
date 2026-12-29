@@ -213,11 +213,12 @@ struct LoadLayout {
     static constexpr int kPageCount = 11; // 0..9 = Page 1..10 (slots 000..099), 10 = Auto/Quick
     static constexpr int kRowsPerPage = 10;
 
+    int rowsPerPage = kRowsPerPage;
     RECT pageTabs[kPageCount]{};
     RECT rows[kRowsPerPage]{};
     RECT closeBtn{};
 
-    LoadLayout() {
+    explicit LoadLayout(int nRows = kRowsPerPage) : rowsPerPage(std::clamp(nRows, 1, kRowsPerPage)) {
         const int px = 38;
         // 11 page tabs across y=96..138
         const int tabW = 82, tabGap = 6, tabY0 = 96, tabY1 = 136;
@@ -225,10 +226,13 @@ struct LoadLayout {
             const int x = px + i * (tabW + tabGap);
             pageTabs[i] = {x, tabY0, x + (i == kPageCount - 1 ? tabW + 18 : tabW), tabY1};
         }
-        // 10 slot rows across y=150..700
-        for (int i = 0; i < kRowsPerPage; ++i) {
-            const int y = 150 + i * 55;
-            rows[i] = {px, y, kCanvasW - px, y + 49};
+        // rowsPerPage slot rows distributed evenly across y=150..700 (10 rows: step=55, h=49; 8 rows: step=68, h=60)
+        const int areaH = 550;
+        const int step = areaH / rowsPerPage;
+        const int rowH = std::max(36, step - (rowsPerPage <= 8 ? 8 : 6));
+        for (int i = 0; i < rowsPerPage; ++i) {
+            const int y = 150 + i * step;
+            rows[i] = {px, y, kCanvasW - px, y + rowH};
         }
         closeBtn = {kCanvasW - 178, 714, kCanvasW - px, 752};
     }
@@ -285,7 +289,7 @@ inline std::shared_ptr<hd::Sprite> render_load_modal(
     }
 
     // Slot rows
-    for (int i = 0; i < LoadLayout::kRowsPerPage; ++i) {
+    for (int i = 0; i < lay.rowsPerPage; ++i) {
         const RECT& r = lay.rows[i];
         const bool active = (i == selRow);
         const bool hover = (i == hoverRow && !active);
