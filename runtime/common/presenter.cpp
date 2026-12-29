@@ -323,19 +323,34 @@ struct Presenter::Gpu {
     std::vector<hd::Overlay> texts;
     std::vector<art::Placed> paintings;
     unsigned number = 0;
+    uint64_t spriteAllocs = 0;
     ID3D11ShaderResourceView* view(hd::Sprite& s) {     // null: it could not be made
-        if (!s.texture || s.device != number) {
-            const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(s.w), static_cast<UINT>(s.h), 1, 1, D3D11_BIND_SHADER_RESOURCE, D3D11_USAGE_IMMUTABLE);
+        const bool needCreate = !s.texture || s.device != number || (s.dynamic && (s.texW != s.w || s.texH != s.h));
+        if (needCreate) {
+            const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(s.w), static_cast<UINT>(s.h), 1, 1, D3D11_BIND_SHADER_RESOURCE,
+                                           s.dynamic ? D3D11_USAGE_DEFAULT : D3D11_USAGE_IMMUTABLE);
             const D3D11_SUBRESOURCE_DATA data{s.bgra.data(), static_cast<UINT>(s.w * 4), 0};
             ComPtr<ID3D11Texture2D> made;
             ComPtr<ID3D11ShaderResourceView> as;
             if (FAILED(device->CreateTexture2D(&td, &data, &made)) || FAILED(device->CreateShaderResourceView(made.Get(), nullptr, &as))) return nullptr;
             s.texture = {as.Detach(), [](void* v) { static_cast<ID3D11ShaderResourceView*>(v)->Release(); }};
             s.device = number;
+            s.texW = s.w;
+            s.texH = s.h;
+            s.uploadedRev = s.revision;
+            ++spriteAllocs;
+        } else if (s.dynamic && s.uploadedRev != s.revision) {
+            auto* srv = static_cast<ID3D11ShaderResourceView*>(s.texture.get());
+            ComPtr<ID3D11Resource> res;
+            srv->GetResource(&res);
+            ctx->UpdateSubresource(res.Get(), 0, nullptr, s.bgra.data(), static_cast<UINT>(s.w * 4), 0);
+            s.uploadedRev = s.revision;
         }
         return static_cast<ID3D11ShaderResourceView*>(s.texture.get());
     }
 };
+
+uint64_t Presenter::sprite_allocs_for_tests() const { return m_gpu ? m_gpu->spriteAllocs : 0; }
 
 Placement place_picture(int frameW, int outW, int outH, bool whole) {
     Placement p;

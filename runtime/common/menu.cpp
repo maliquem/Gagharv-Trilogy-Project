@@ -245,13 +245,21 @@ void blit_cached(uint32_t* points, uint8_t* opaque, int w, int h, const uint32_t
                 const uint32_t rr = (((sp >> 16) & 0xFFu) * a + ((dp >> 16) & 0xFFu) * inv + 127u) / 255u;
                 points[at] = (rr << 16) | (g << 8) | b;
             } else {
-                const float sa = a * (1.0f / 255.0f);
-                const float before = opaque[at] * (1.0f / 255.0f) * (1.0f - sa), all = sa + before;
-                const uint32_t dp = points[at];
-                uint32_t mixed = 0;
-                for (int k = 0; k < 3; ++k) mixed |= static_cast<uint32_t>(std::lround(std::min(255.0f, (((sp >> (8 * k)) & 255) * sa + ((dp >> (8 * k)) & 255) * before) / all))) << (8 * k);
-                points[at] = mixed;
-                opaque[at] = static_cast<uint8_t>(std::lround(std::min(1.0f, all) * 255));
+                const uint32_t da = opaque[at];
+                if (da == 0) {
+                    points[at] = sp;
+                    opaque[at] = a;
+                } else {
+                    const uint32_t inv = 255u - a;
+                    const uint32_t before255 = (da * inv + 127u) / 255u;
+                    const uint32_t all255 = a + before255;
+                    const uint32_t dp = points[at];
+                    const uint32_t b = ((sp & 0xFFu) * a + (dp & 0xFFu) * before255 + (all255 >> 1)) / all255;
+                    const uint32_t g = (((sp >> 8) & 0xFFu) * a + ((dp >> 8) & 0xFFu) * before255 + (all255 >> 1)) / all255;
+                    const uint32_t rr = (((sp >> 16) & 0xFFu) * a + ((dp >> 16) & 0xFFu) * before255 + (all255 >> 1)) / all255;
+                    points[at] = (rr << 16) | (g << 8) | b;
+                    opaque[at] = static_cast<uint8_t>(std::min(255u, all255));
+                }
             }
         }
     }
@@ -1389,8 +1397,10 @@ const std::vector<uint32_t>& Menu::render() {
     }
     ensure_fonts(anyOrnateTabs, ornateTabPad);
     const HFONT big = m_fBig, normal = m_fNormal, small_ = m_fSmall, tabFont = m_fTab;
-    const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
-    const auto frame = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FrameRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
+    bool gdiDirty = false;
+    const auto flush_gdi = [&] { if (gdiDirty) { GdiFlush(); gdiDirty = false; } };
+    const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); gdiDirty = true; };
+    const auto frame = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FrameRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); gdiDirty = true; };
     const auto text = [&](RECT r, const std::wstring& s, HFONT f, COLORREF c, UINT align, COLORREF fallbackShadow = CLR_INVALID) {
         SelectObject(dc, f);
         const UINT how = align | DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX | DT_END_ELLIPSIS;
@@ -1403,6 +1413,7 @@ const std::vector<uint32_t>& Menu::render() {
         }
         SetTextColor(dc, c);
         DrawTextW(dc, s.c_str(), -1, &r, how);
+        gdiDirty = true;
     };
     const auto pad = [&](RECT r, float x) { r.left += px(x); r.right -= px(x); return r; };
     SetBkMode(dc, TRANSPARENT);
@@ -1417,7 +1428,8 @@ const std::vector<uint32_t>& Menu::render() {
     const auto sync_under = [&](const RECT& r) {
         const int y0 = std::max(0L, r.top), y1 = std::min<int>(h, r.bottom);
         const int x0 = std::max(0L, r.left), x1 = std::min<int>(w, r.right);
-        for (int y = y0; y < y1; ++y) std::memcpy(m_under.data() + static_cast<size_t>(y) * w + x0, points + static_cast<size_t>(y) * w + x0, static_cast<size_t>(std::max(0, x1 - x0)) * sizeof(uint32_t));
+        if (x0 >= x1 || y0 >= y1) return;
+        for (int y = y0; y < y1; ++y) std::memcpy(m_under.data() + static_cast<size_t>(y) * w + x0, points + static_cast<size_t>(y) * w + x0, static_cast<size_t>(x1 - x0) * sizeof(uint32_t));
     };
     const auto get_frame_sprite = [&](uint8_t kind, const ThemeFrame& f, int bw, int bh, float shade, float maxCornerFracX) -> const CachedSprite& {
         const uint64_t key = (static_cast<uint64_t>(kind) << 40) | (static_cast<uint64_t>(std::lround(shade * 100.0f) & 0xFF) << 32) |
@@ -1448,7 +1460,7 @@ const std::vector<uint32_t>& Menu::render() {
     };
     const auto paste = [&](uint8_t kind, const ThemeFrame& f, const RECT& r, float shade = 1.0f, float maxCornerFracX = 0.0f) {
         if (!f || !useAlphaBuf || r.right <= r.left || r.bottom <= r.top) return false;
-        GdiFlush();
+        flush_gdi();
         const auto& s = get_frame_sprite(kind, f, r.right - r.left, r.bottom - r.top, shade, maxCornerFracX);
         blit_cached(points, m_opaque.data(), w, h, s.rgb.data(), s.alpha.data(), s.w, s.h, r);
         sync_under(r);
@@ -1456,7 +1468,7 @@ const std::vector<uint32_t>& Menu::render() {
     };
     const auto paste_fit = [&](uint8_t kind, const ThemePicture& pic, const RECT& r, float shade = 1.0f) {
         if (!pic || !useAlphaBuf || r.right <= r.left || r.bottom <= r.top) return false;
-        GdiFlush();
+        flush_gdi();
         const auto& s = get_pic_sprite(kind, pic, r.right - r.left, r.bottom - r.top, shade);
         blit_cached(points, m_opaque.data(), w, h, s.rgb.data(), s.alpha.data(), s.w, s.h, r);
         sync_under(r);
@@ -1479,7 +1491,7 @@ const std::vector<uint32_t>& Menu::render() {
             } else {
                 fill(card, look.back);
                 frame(card, look.lineChosen);
-                GdiFlush();
+                flush_gdi();
                 std::memcpy(m_cardBg.data(), points, n * sizeof(uint32_t));
                 const uint32_t bgKey = (look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16);
                 for (size_t i = 0; i < n; ++i) m_cardOpaque[i] = (m_cardBg[i] & 0xFFFFFF) == bgKey ? 0xECu : 0xFFu;
@@ -1488,11 +1500,11 @@ const std::vector<uint32_t>& Menu::render() {
             m_cardOpaque.clear();
             fill(card, look.back);
             frame(card, look.lineChosen);
-            GdiFlush();
+            flush_gdi();
             std::memcpy(m_cardBg.data(), points, n * sizeof(uint32_t));
         }
     }
-    GdiFlush();
+    flush_gdi();
     std::memcpy(points, m_cardBg.data(), n * sizeof(uint32_t));
     if (useAlphaBuf) {
         m_under.resize(n);
@@ -1625,6 +1637,7 @@ const std::vector<uint32_t>& Menu::render() {
             from.bmiHeader = {sizeof(BITMAPINFOHEADER), Autosave::kPictureW, -Autosave::kPictureH, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
             SetStretchBltMode(dc, HALFTONE);
             StretchDIBits(dc, picture.left, picture.top, picture.right - picture.left, picture.bottom - picture.top, 0, 0, Autosave::kPictureW, Autosave::kPictureH, s.picture.data(), &from, DIB_RGB_COLORS, SRCCOPY);
+            gdiDirty = true;
             const int middle = (r.all.top + r.all.bottom) / 2, left = picture.right + px(16), right = r.all.right - px(200);
             text({left, middle - px(28), right, middle}, label(i), normal, focus ? look.textChosen : look.text, DT_LEFT);
             text({left, middle, right, middle + px(26)}, date(s.when), small_, look.dim, DT_LEFT);
@@ -1745,7 +1758,7 @@ const std::vector<uint32_t>& Menu::render() {
     }
     text(row_box(24, 602, kCardW - 48, 28), help, small_, m_captureCol >= 0 || m_takenFrom >= 0 || m_sure > 0 || !m_saved ? look.notice : look.dim, DT_CENTER);
 
-    GdiFlush();
+    flush_gdi();
     m_pixels.resize(n);
     if (useAlphaBuf) {
         const uint32_t* p = points;
