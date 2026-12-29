@@ -73,7 +73,7 @@ constexpr title_ui::Theme kEd5ModalTheme{
     .glassAlpha = 218,
 };
 
-enum class SubMode { Title, Load, Option };
+enum class SubMode { Title, Load };
 
 struct Assets {
     bool loaded = false;
@@ -383,132 +383,19 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
     }
 }
 
-// ---------------------------------------------------------------- Option Modal Loop
+// ---------------------------------------------------------------- Native Game Options (F1/Home Menu)
 
 void apply_ed5_bgm_mode(int mode) {
     if (var<int32_t>(kCfgBase) == mode) return;
-    const int song = fn<int(__cdecl*)()>(kBgmCurSong)();
-    fn<void(__cdecl*)()>(kBgmClose)();
-    var<int32_t>(kCfgBase) = mode;
-    fn<void(__cdecl*)(int)>(kBgmInit)(mode);
-    fn<void(__cdecl*)(int)>(kBgmPlay)(song);
-}
-
-std::vector<title_ui::OptionRow> build_ed5_options() {
-    const int bgm = var<int32_t>(kCfgBase);
-    const int bgmVol = std::clamp(var<int32_t>(kCfgBase + 0x04), 1, 10);
-    const bool seOn = var<int32_t>(kCfgBase + 0x0C) != 0;
-    const int seVol = std::clamp(var<int32_t>(kCfgBase + 0x10), 1, 10);
-
-    std::wstring bgmName = L"Silent";
-    if (bgm == 1 || bgm == 5) bgmName = L"Wave";
-    else if (bgm == 2) bgmName = L"Midi";
-    else if (bgm == 3) bgmName = L"MIDIStream";
-    else if (bgm == 4) bgmName = L"CDDA";
-
-    return {
-        {L"BGM Device", bgmName, 0, 0, true, false},
-        {L"BGM Volume", std::to_wstring(bgmVol), bgmVol, 10, true, false},
-        {L"Sound Effects", seOn ? L"On" : L"Off", 0, 0, true, false},
-        {L"S.E. Volume", std::to_wstring(seVol), seVol, 10, true, false},
-        {L"Back to Title", L"", 0, 0, false, true},
-    };
-}
-
-void step_ed5_option(int row, int dir) {
-    if (row == 0) {
-        constexpr int kModes[] = {1, 2, 3, 0}; // Wave, Midi (MCI), MIDIStream, Silent
-        const int cur = var<int32_t>(kCfgBase);
-        int idx = 0;
-        for (int i = 0; i < 4; ++i) if (kModes[i] == cur) idx = i;
-        idx = (idx + dir + 4) % 4;
-        apply_ed5_bgm_mode(kModes[idx]);
-        play_se(0);
-    } else if (row == 1) {
-        const int v = std::clamp(var<int32_t>(kCfgBase + 0x04) + dir, 1, 10);
-        fn<void(__cdecl*)(int)>(kBgmVol)(v);
-        var<int32_t>(kCfgBase + 0x04) = v;
-        play_se(0);
-    } else if (row == 2) {
-        const int on = var<int32_t>(kCfgBase + 0x0C) ? 0 : 1;
-        var<int32_t>(kCfgBase + 0x0C) = on;
-        if (on) play_se(0);
-    } else if (row == 3) {
-        const int v = std::clamp(var<int32_t>(kCfgBase + 0x10) + dir, 1, 10);
-        fn<void(__cdecl*)(int)>(kSeVol)(v);
-        var<int32_t>(kCfgBase + 0x10) = v;
-        play_se(0);
+    if (var<void*>(0x4D03A8)) {
+        const int song = fn<int(__cdecl*)()>(kBgmCurSong)();
+        fn<void(__cdecl*)()>(kBgmClose)();
+        var<int32_t>(kCfgBase) = mode;
+        fn<void(__cdecl*)(int)>(kBgmInit)(mode);
+        fn<void(__cdecl*)(int)>(kBgmPlay)(song);
+    } else {
+        var<int32_t>(kCfgBase) = mode;
     }
-}
-
-void run_option_modal(title_ui::InputState& input) {
-    const title_ui::OptionLayout lay(5);
-    int selRow = 0, hoverRow = -1, hoverArrow = 0;
-    bool dirty = true;
-
-    {
-        const std::lock_guard lock(g_uiMutex);
-        g_mode = SubMode::Option;
-    }
-    input.reset(game_key_down, game_mouse_pos());
-
-    while (true) {
-        if (dirty) {
-            const auto rows = build_ed5_options();
-            auto sp = title_ui::render_option_modal(kEd5ModalTheme, lay, selRow, hoverRow, hoverArrow, rows);
-            set_modal_sprite(std::move(sp), lay.kDstX, lay.kDstY, lay.kDstW, lay.kDstH);
-            dirty = false;
-        }
-        if (!pump_and_present()) break;
-        if (menu_is_open()) continue;
-
-        const auto ev = input.poll(game_key_down, game_mouse_pos());
-        if (ev.cancel || ev.rclick) {
-            play_se(2);
-            break;
-        }
-        if (ev.up) { selRow = (selRow + lay.rowCount - 1) % lay.rowCount; play_se(0); dirty = true; }
-        if (ev.down) { selRow = (selRow + 1) % lay.rowCount; play_se(0); dirty = true; }
-        if (ev.left && selRow < lay.rowCount - 1) { step_ed5_option(selRow, -1); dirty = true; }
-        if (ev.right && selRow < lay.rowCount - 1) { step_ed5_option(selRow, 1); dirty = true; }
-
-        if (ev.mouseMoved) {
-            const POINT cp = title_ui::OptionLayout::to_canvas(ev.mouse.x, ev.mouse.y);
-            int nhr = -1, nha = 0;
-            for (int i = 0; i < lay.rowCount; ++i) {
-                if (!title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) continue;
-                nhr = i;
-                if (i < lay.rowCount - 1) {
-                    if (title_ui::detail::pt_in(lay.lessBtn[i], cp.x, cp.y)) nha = -1;
-                    else if (title_ui::detail::pt_in(lay.moreBtn[i], cp.x, cp.y)) nha = 1;
-                }
-                break;
-            }
-            if (nhr >= 0 && nhr != selRow) { selRow = nhr; dirty = true; }
-            if (nhr != hoverRow || nha != hoverArrow) { hoverRow = nhr; hoverArrow = nha; dirty = true; }
-        }
-
-        if (ev.lclick) {
-            const POINT cp = title_ui::OptionLayout::to_canvas(ev.mouse.x, ev.mouse.y);
-            for (int i = 0; i < lay.rowCount; ++i) {
-                if (!title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) continue;
-                selRow = i;
-                if (i == lay.rowCount - 1) { play_se(1); goto save_and_exit; }
-                if (title_ui::detail::pt_in(lay.lessBtn[i], cp.x, cp.y)) step_ed5_option(i, -1);
-                else step_ed5_option(i, 1);
-                dirty = true;
-                break;
-            }
-        }
-
-        if (ev.ok) {
-            if (selRow == lay.rowCount - 1) { play_se(1); break; }
-            step_ed5_option(selRow, 1);
-            dirty = true;
-        }
-    }
-
-save_and_exit:
     fn<void(__thiscall*)(void*)>(kCfgSave)(at(kCfgBase));
 }
 
@@ -621,14 +508,14 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
             play_se(1);
             result = 1;
             break;
-        } else if (chosen == 3) { // Option
+        } else if (chosen == 3) { // Option: open unified F1/Home settings menu
             play_se(1);
-            run_option_modal(input);
-            {
-                const std::lock_guard lock(g_uiMutex);
-                g_mode = SubMode::Title;
-                g_modalSprite.reset();
+            open_menu();
+            bool quitRequested = false;
+            while (menu_is_open()) {
+                if (!pump_and_present()) { quitRequested = true; break; }
             }
+            if (quitRequested) { result = 3; break; }
             input.reset(game_key_down, game_mouse_pos());
         } else if (chosen == 4) { // Exit
             play_se(1);
@@ -660,6 +547,65 @@ void watch_title() {
     patch_call(kTitleRunCall, &title_menu_run);
     patch_call(kContinueLoadCall, &hook_continue_load);
     patch_call(kContinuePromptCall, &hook_continue_prompt);
+}
+
+bool title_active() {
+    return menu_active();
+}
+
+std::vector<GameOption> ed5_game_options() {
+    std::vector<GameOption> opts;
+    opts.push_back({
+        GameOptionTab::Sound,
+        L"BGM device",
+        []() -> std::wstring {
+            const int m = var<int32_t>(kCfgBase);
+            if (m == 1 || m == 5) return L"Wave";
+            if (m == 2) return L"Midi";
+            if (m == 3) return L"MIDIStream";
+            if (m == 4) return L"CDDA";
+            return L"Silent";
+        },
+        0, 0, nullptr, nullptr,
+        [](int dir) {
+            constexpr int kModes[] = {1, 2, 3, 0}; // Wave, Midi (MCI), MIDIStream, Silent
+            const int cur = var<int32_t>(kCfgBase);
+            int idx = 0;
+            for (int i = 0; i < 4; ++i) if (kModes[i] == cur) idx = i;
+            idx = (idx + dir + 4) % 4;
+            apply_ed5_bgm_mode(kModes[idx]);
+        },
+    });
+    opts.push_back({
+        GameOptionTab::Sound,
+        L"Sound effects",
+        []() -> std::wstring { return var<int32_t>(kCfgBase + 0x0C) ? L"On" : L"Off"; },
+        0, 0, nullptr, nullptr,
+        [](int) {
+            var<int32_t>(kCfgBase + 0x0C) = var<int32_t>(kCfgBase + 0x0C) ? 0 : 1;
+            fn<void(__thiscall*)(void*)>(kCfgSave)(at(kCfgBase));
+        },
+    });
+    return opts;
+}
+
+void ed5_sync_volumes(float music01, float effects01) {
+    if (!var<void*>(0x4D03A8)) return; // sound engine not initialized yet
+    // Keep native DirectSound volume un-capped at full (10) whenever audible so sound.cpp controls 0..100% cleanly without double-attenuation.
+    const int wantBgm = music01 > 0.0f ? 10 : 1;
+    const int wantSe = effects01 > 0.0f ? 10 : 1;
+    bool changed = false;
+    if (var<int32_t>(kCfgBase + 0x04) != wantBgm) {
+        fn<void(__cdecl*)(int)>(kBgmVol)(wantBgm);
+        var<int32_t>(kCfgBase + 0x04) = wantBgm;
+        changed = true;
+    }
+    if (var<int32_t>(kCfgBase + 0x10) != wantSe) {
+        fn<void(__cdecl*)(int)>(kSeVol)(wantSe);
+        var<int32_t>(kCfgBase + 0x10) = wantSe;
+        changed = true;
+    }
+    if (changed) fn<void(__thiscall*)(void*)>(kCfgSave)(at(kCfgBase));
 }
 
 bool title_layer(TitleLayer& out) {

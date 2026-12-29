@@ -7,6 +7,7 @@
 #include "motion.h"
 #include "movie.h"
 #include "presenter.h"
+#include "title_screen.h"
 
 #include <cstddef>
 #include <utility>
@@ -25,6 +26,23 @@ constexpr uint32_t kBorder = 0x48F100;                           // draws the bo
 constexpr uint32_t kFrame = 0x45F9C0, kFrameCall = 0x42FD0F;     // draws the painted frame
 constexpr uint32_t kDrawChip = 0x1D24E88;                        // 16 functions of that table: a piece of 16x16 points, in every way
 constexpr uint32_t kFigures = 0x41C9A0, kFiguresEnd = 0x41DB60;  // the code that calls them for figures; icons and windows have their own
+constexpr uint32_t kDrawCursor = 0x42BD70, kDrawCursorCalls[] = {0x42423D, 0x42433B, 0x42E3ED, 0x45CC73};
+
+bool g_hdCursorActive = false;
+
+void __fastcall draw_cursor_hook(uint8_t* mouse, void*, void* screen, uint8_t show) {
+    const int32_t shape = *reinterpret_cast<const int32_t*>(mouse + 0x1C8);
+    const bool vis = *reinterpret_cast<const uint8_t*>(mouse + 0x158) != 0 && show != 0;
+    if (vis && shape >= 24 && shape <= 27) {             // standard pointer/click shapes (0x4DA880 sprites 8 & 9, hot=(0,0))
+        if (uint8_t* const kept = *reinterpret_cast<uint8_t**>(mouse + 0x1F4)) {
+            *reinterpret_cast<int32_t*>(kept + 8) = -1;  // makes 0x42BDF0 restore a clean no-op
+        }
+        g_hdCursorActive = true;
+        return;
+    }
+    g_hdCursorActive = false;
+    fn<void(__thiscall*)(void*, void*, uint8_t)>(kDrawCursor)(mouse, screen, show);
+}
 
 const Screen* picture() { return var<Screen*>(0x1D24F90); }
 const Screen* windows() { return var<Screen*>(0x1D24F98); }      // where the windows are put together, before they go to the picture
@@ -197,7 +215,9 @@ int window_right(int x, int y) {
 }
 
 bool layers_match() {
+    for (const uint32_t call : kDrawCursorCalls) if (!is_call(call, kDrawCursor)) return false;
     return is_call(kLoadCall, kLoad) && is_call(kMapCall, kMap) && is_call(kEffectsCall, kEffects) && is_call(kFrameCall, kFrame) &&
+           has_bytes(kDrawCursor, {0x8B, 0x81, 0xF4, 0x01, 0x00, 0x00}) &&
            has_bytes(kBorder, {0x6A, 0xFF, 0x68, 0x68, 0x41, 0x4C, 0x00}) &&
            // code that names each variable used here: the screen, the picture, the windows' picture, the windows, the view and the table
            has_bytes(0x42E103, {0x8B, 0x15, 0x8C, 0x4F, 0xD2, 0x01}) && has_bytes(0x490077, {0xA1, 0x90, 0x4F, 0xD2, 0x01}) &&
@@ -211,6 +231,26 @@ void watch_layers() {
     patch_call(kMapCall, draw_map);
     patch_call(kEffectsCall, draw_effects);
     patch_call(kFrameCall, draw_frame);
+    for (const uint32_t call : kDrawCursorCalls) patch_call(call, draw_cursor_hook);
+}
+
+bool pixel_viewport(RECT& out) {
+    const SurfacePoints screen = points_of(var<Screen*>(0x1D24F8C));
+    if (Film f; !screen.at || g_displayBits != 16 || movie_film(f)) return false;
+    if (!frame_there(screen)) return false;
+    const POINT pt = g_view.known ? g_view.at : POINT{16, 16};
+    out = {pt.x, pt.y, pt.x + kViewW, pt.y + kViewH};
+    return true;
+}
+
+GameCursor game_cursor() {
+    if (title_active()) {
+        const POINT pt = title_raw_mouse();
+        return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
+    }
+    if (!g_hdCursorActive) return {};
+    const POINT pt = game_mouse_pos();
+    return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
 }
 
 // Behind the pointer: what the game keeps of there, as 24 lines of 24 bits that say what the pointer covers and 24 colors.

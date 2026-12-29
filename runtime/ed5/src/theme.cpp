@@ -35,6 +35,12 @@ void apply_chrome(MenuTheme& t) {
     t.arrowRight = cached.arrowRight;
     t.arrowRightHover = cached.arrowRightHover;
     t.arrowRightPressed = cached.arrowRightPressed;
+    if (cached.pointer) {
+        t.pointer = cached.pointer;
+        t.pointerHotX = cached.pointerHotX;
+        t.pointerHotY = cached.pointerHotY;
+        t.pointerRefH = cached.pointerRefH;
+    }
 }
 
 } // namespace
@@ -43,19 +49,27 @@ bool theme_matches() { return has_bytes(0x451090, {0x8B, 0x0D, 0xAC, 0x62, 0x4D,
 
 bool menu_theme(MenuTheme& t) {
     const uint8_t* const frame = var<uint8_t*>(kFrames), * const pointers = var<uint8_t*>(kPointers);
-    if (!frame || !pointers) return false;               // not read from the disc yet
-    constexpr struct { int from, size; } kAcross[] = {{3, 13}, {16, 8}, {32, 13}}, kDown[] = {{4, 8}, {16, 4}, {32, 9}}; // without the empty border
+    bool hasNative = false;
     ThemePicture whole{34, 21, {}}, hand{31, 28, {}};
-    for (const auto& down : kDown) for (int y = 0; y < down.size; ++y) for (const auto& across : kAcross) for (int x = 0; x < across.size; ++x)
-        whole.bgra.push_back(color(frame[(down.from + y) * 48 + across.from + x]));
-    if (std::none_of(whole.bgra.begin(), whole.bgra.end(), [](uint32_t c) { return light(c) > 400; })) return false; // the screen is dark, and the colors with it
-    const uint8_t* const tip = pointers + 8 * 36 * 32 + 4 * 36 + 5; // of the finger
-    for (int y = 0; y < hand.h; ++y) for (int x = 0; x < hand.w; ++x) hand.bgra.push_back(color(tip[y * 36 + x]));
+    if (frame && pointers) {
+        constexpr struct { int from, size; } kAcross[] = {{3, 13}, {16, 8}, {32, 13}}, kDown[] = {{4, 8}, {16, 4}, {32, 9}};
+        for (const auto& down : kDown) for (int y = 0; y < down.size; ++y) for (const auto& across : kAcross) for (int x = 0; x < across.size; ++x)
+            whole.bgra.push_back(color(frame[(down.from + y) * 48 + across.from + x]));
+        if (std::any_of(whole.bgra.begin(), whole.bgra.end(), [](uint32_t c) { return light(c) > 400; })) {
+            const uint8_t* const tip = pointers + 8 * 36 * 32 + 4 * 36 + 5;
+            for (int y = 0; y < hand.h; ++y) for (int x = 0; x < hand.w; ++x) hand.bgra.push_back(color(tip[y * 36 + x]));
+            hasNative = true;
+        }
+    }
     t = {};
-    t.card = {std::move(whole), 13, 8, 13, 9, true};
-    t.pointer = std::move(hand);
-    t.pointerHotX = t.pointerHotY = 0;
+    if (hasNative) {
+        t.card = {std::move(whole), 13, 8, 13, 9, true};
+        t.pointer = std::move(hand);
+        t.pointerHotX = t.pointerHotY = 0;
+    }
     apply_chrome(t);
+    if (!hasNative && !t.pointer && !t.tabFrame) return false;
+    t.back = RGB(14, 20, 34);
     t.inset = {10, 12, 10, 12};
     t.font = L"Palatino Linotype";
     t.weight = t.titleWeight = FW_NORMAL;

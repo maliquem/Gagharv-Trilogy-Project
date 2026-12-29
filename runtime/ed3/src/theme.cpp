@@ -40,20 +40,30 @@ void apply_chrome(MenuTheme& t) {
     t.arrowRight = cached.arrowRight;
     t.arrowRightHover = cached.arrowRightHover;
     t.arrowRightPressed = cached.arrowRightPressed;
+    if (cached.pointer) {
+        t.pointer = cached.pointer;
+        t.pointerHotX = cached.pointerHotX;
+        t.pointerHotY = cached.pointerHotY;
+        t.pointerRefH = cached.pointerRefH;
+    }
 }
 
 } // namespace
 
 bool menu_theme(MenuTheme& t) {
     const uint8_t* const frame = at(kFrame), * const hand = var<uint8_t*>(kPointer);
-    if (!frame[0] || !hand || !interface_colors()) return false; // the first two: not read from the disc yet
-    ThemePicture whole = picture(frame, 24, 24, 28);
-    for (int y = 12; y < 16; ++y) std::fill_n(whole.bgra.begin() + y * 24 + 8, 8, kGround);
+    const bool hasNative = frame[0] && hand && interface_colors();
     t = {};
-    t.card = {std::move(whole), 8, 12, 8, 12, true};
-    t.pointer = picture(hand + 1, 28, 27, 24);           // the tip of its finger is the second point
-    t.pointerHotX = t.pointerHotY = 0;
+    if (hasNative) {
+        ThemePicture whole = picture(frame, 24, 24, 28);
+        for (int y = 12; y < 16; ++y) std::fill_n(whole.bgra.begin() + y * 24 + 8, 8, kGround);
+        t.card = {std::move(whole), 8, 12, 8, 12, true};
+        t.pointer = picture(hand + 1, 28, 27, 24);       // fallback if mouse_cursor.png is absent
+        t.pointerHotX = t.pointerHotY = 0;
+    }
     apply_chrome(t);
+    if (!hasNative && !t.pointer && !t.tabFrame) return false;
+    t.back = RGB(20, 17, 13);
     t.inset = {8, 14, 8, 14};
     t.font = L"Palatino Linotype";
     t.weight = t.titleWeight = FW_NORMAL;

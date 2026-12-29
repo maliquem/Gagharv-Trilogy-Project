@@ -6,6 +6,7 @@
 #include "ddraw_com.h"
 #include "pointers.h"
 #include "presenter.h"
+#include "title_screen.h"
 
 #include <cstdlib>
 #include <vector>
@@ -24,6 +25,18 @@ constexpr uint32_t kFieldMap = 0x423380, kFieldSet = 0x428B59, kBattleMap = 0x42
 constexpr uint32_t kFieldFigures = 0x420180, kFieldFiguresCall = 0x4235E1, kBattleFigures = 0x4202E0, kBattleFiguresCall = 0x4243B1;
 constexpr uint32_t kEffects = 0x442510, kEffectsCall = 0x424539, kNumbers = 0x40CC20, kNumbersCall = 0x42453E, kMark = 0x40CC80, kMarkCall = 0x424543; // after the map of the battle
 constexpr uint32_t kEnemy = 0x451AB0, kEnemyEntry = 0x4ACABC; // draws the name and the health of an enemy; where its class keeps that
+constexpr uint32_t kDrawCursor = 0x465C10, kDrawCursorCall = 0x46621A;
+constexpr uint32_t kCursorShape = 0x609EDC, kCursorVisible = 0x609EE8; // shapes 8 & 9 = standard pointer / click hand
+
+bool want_hd_cursor() {
+    const int32_t shape = var<int32_t>(kCursorShape);
+    return var<uint8_t>(kCursorVisible) != 0 && (shape == 8 || shape == 9);
+}
+
+void __fastcall draw_cursor_hook(void* self, void*, int arg) {
+    if (want_hd_cursor()) return;                        // [self + 0xB4] stays 0 -> 0x465EE0 restore is a clean no-op
+    fn<void(__thiscall*)(void*, int)>(kDrawCursor)(self, arg);
+}
 constexpr uint32_t kWindow = 0x451060, kWindowCalls[] = {0x45171F, 0x45183B, 0x4520C7, 0x4521F0, 0x452CFC, 0x452FCB, 0x45342F, 0x45382B, 0x453C67, 0x453FFD, 0x45427E,
     0x45436C, 0x454CCA, 0x454FF3, 0x455771, 0x4559A8, 0x467237, 0x46756E, 0x467945, 0x4679ED, 0x467A4B, 0x467BBB, 0x493DEE, 0x493E47, 0x4947DE, 0x494837, 0x4950CE,
     0x495127, 0x49576E, 0x4957C7, 0x4960DE, 0x49612D};
@@ -252,7 +265,7 @@ bool sets_map(uint32_t addr, uint32_t map) { return has_bytes(addr, {0xC7, 0x05,
 
 bool layers_match() {
     for (const uint32_t call : kWindowCalls) if (!is_call(call, kWindow)) return false;
-    return var<uint32_t>(kEnemyEntry) == kEnemy && has_bytes(kEnemy, {0x55, 0x8B, 0xEC, 0x81, 0xEC, 0x90}) && sets_map(kFieldSet, kFieldMap) && sets_map(kBattleSet, kBattleMap) && is_call(kFieldFiguresCall, kFieldFigures) && is_call(kBattleFiguresCall, kBattleFigures) &&
+    return var<uint32_t>(kEnemyEntry) == kEnemy && is_call(kDrawCursorCall, kDrawCursor) && has_bytes(kEnemy, {0x55, 0x8B, 0xEC, 0x81, 0xEC, 0x90}) && sets_map(kFieldSet, kFieldMap) && sets_map(kBattleSet, kBattleMap) && is_call(kFieldFiguresCall, kFieldFigures) && is_call(kBattleFiguresCall, kBattleFigures) &&
            is_call(kEffectsCall, kEffects) && is_call(kNumbersCall, kNumbers) && is_call(kMarkCall, kMark) && has_bytes(kFieldMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x83, 0xEC, 0x28}) &&
            has_bytes(kBattleMap, {0xA1, 0xA0, 0x6F, 0x6A, 0x00, 0x81, 0xEC, 0xE8}) && has_bytes(kWindow, {0x55, 0x8B, 0xEC, 0x83, 0xEC, 0x10, 0xA0}) &&
            has_bytes(kFieldFigures, {0xA1, 0xE0, 0xB5, 0x6B, 0x00}) && has_bytes(kBattleFigures, {0x8B, 0x0D, 0xBC, 0x6C, 0x6A, 0x00}) && has_bytes(kEffects, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00}) &&
@@ -275,7 +288,22 @@ void watch_layers() {
     patch_call(kEffectsCall, unless_alone<kEffects>);
     patch_call(kNumbersCall, draw_numbers);
     patch_call(kMarkCall, unless_alone<kMark>);
+    patch_call(kDrawCursorCall, draw_cursor_hook);
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
+}
+
+bool pixel_viewport(RECT& out) {
+    const SurfacePoints front = surface_points(var<void*>(0x4D694C));
+    if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
+    if (!frame_there(front.at, front.pitch)) return false;
+    out = kView;
+    return true;
+}
+
+GameCursor game_cursor() {
+    if (!title_active() && !want_hd_cursor()) return {};
+    const POINT pt = game_mouse_pos();
+    return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
 }
 
 // The game keeps what is under its pointer for each of its two pictures (0x465C10). It works on 0x6BB728, and shows a copy of it, or the other one when they take turns.

@@ -5,6 +5,7 @@
 #include "code_patch.h"
 #include "ddraw_com.h"
 #include "presenter.h"
+#include "title_screen.h"
 
 #include <cstdlib>
 #include <vector>
@@ -23,6 +24,33 @@ constexpr uint32_t kCells = 0x417FA0, kCellCalls[] = {0x41960A, 0x419713}; // wr
 constexpr uint32_t kWindow = 0x426130, kWindowCalls[] = {0x426421, 0x4265B8, 0x42686F, 0x4275E5, 0x427B8A, 0x428C7F, 0x42CBA6, 0x42CE8D, 0x42D036, 0x42D116};
 constexpr uint32_t kPose = 0x440DF0, kPoseCall = 0x428D87;                  // a figure of the map drawn inside a window, whole
 constexpr uint32_t kPart = 0x440DB0, kPartCall = 0x427D1C;                  // or one piece of it, in the window of the order of the party
+constexpr uint32_t kDrawCursor = 0x42B850, kDrawCursorCalls[] = {0x440A0E, 0x440B38};
+constexpr uint32_t kRestoreCursor = 0x42B8B0, kRestoreCursorCall = 0x440AC0;
+constexpr uint32_t kCursorShape = 0x458568;                                 // 8 = standard pointer; 0..7, 9..15 = directional/action
+constexpr uint32_t kCursorVisA = 0x4B4C5C, kCursorVisB = 0x454871;
+
+bool g_hidCursor[4]{};
+
+bool want_hd_cursor() {
+    return var<uint8_t>(kCursorVisA) != 0 && var<uint8_t>(kCursorVisB) != 0 && var<int32_t>(kCursorShape) == 8;
+}
+
+void __cdecl draw_cursor_hook(void* buf, int pitch, int slot) {
+    if (want_hd_cursor()) {
+        if (slot >= 0 && slot < 4) g_hidCursor[slot] = true;
+        return;
+    }
+    if (slot >= 0 && slot < 4) g_hidCursor[slot] = false;
+    fn<void(__cdecl*)(void*, int, int)>(kDrawCursor)(buf, pitch, slot);
+}
+
+void __cdecl restore_cursor_hook(void* buf, int pitch, int slot) {
+    if (slot >= 0 && slot < 4 && g_hidCursor[slot]) {
+        g_hidCursor[slot] = false;
+        return;
+    }
+    fn<void(__cdecl*)(void*, int, int)>(kRestoreCursor)(buf, pitch, slot);
+}
 
 struct Piece {                                           // one of the pieces that make a cell, from the back to the front
     int16_t next;
@@ -213,7 +241,9 @@ void find(const uint8_t* screen, int pitch, uint8_t* owner, uint8_t (&alone)[kVi
 bool layers_match() {
     for (const uint32_t call : kCellCalls) if (!is_call(call, kCells)) return false;
     for (const uint32_t call : kWindowCalls) if (!is_call(call, kWindow)) return false;
-    return is_call(kPoseCall, kPose) && is_call(kPartCall, kPart) && has_bytes(kCells, {0x8B, 0x0D, 0xCC, 0x56, 0x4C, 0x00}) && has_bytes(kWindow, {0x83, 0xEC, 0x10, 0x89, 0x4C, 0x24, 0x0C}) && has_bytes(0x425F70, {0x51, 0x8A, 0x44, 0x24, 0x18}) &&
+    return is_call(kPoseCall, kPose) && is_call(kPartCall, kPart) &&
+           is_call(kDrawCursorCalls[0], kDrawCursor) && is_call(kDrawCursorCalls[1], kDrawCursor) && is_call(kRestoreCursorCall, kRestoreCursor) &&
+           has_bytes(kCells, {0x8B, 0x0D, 0xCC, 0x56, 0x4C, 0x00}) && has_bytes(kWindow, {0x83, 0xEC, 0x10, 0x89, 0x4C, 0x24, 0x0C}) && has_bytes(0x425F70, {0x51, 0x8A, 0x44, 0x24, 0x18}) &&
            has_bytes(0x426030, {0x53, 0x8A, 0x5C, 0x24, 0x18});
 }
 
@@ -227,6 +257,22 @@ void watch_layers() {
     for (const uint32_t call : kWindowCalls) patch_call(call, draw_window);
     patch_call(kPoseCall, draw_pose);
     patch_call(kPartCall, draw_part);
+    for (const uint32_t call : kDrawCursorCalls) patch_call(call, draw_cursor_hook);
+    patch_call(kRestoreCursorCall, restore_cursor_hook);
+}
+
+bool pixel_viewport(RECT& out) {
+    const SurfacePoints front = surface_points(var<void*>(0x4B2B84));
+    if (!front.at || front.pitch < kW || front.width != kW || front.height != kH) return false;
+    if (!frame_there(front.at, front.pitch)) return false;
+    out = kView;
+    return true;
+}
+
+GameCursor game_cursor() {
+    if (!title_active() && !want_hd_cursor()) return {};
+    const POINT pt = game_mouse_pos();
+    return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
 }
 
 // The game keeps what is under its pointer (0x42B850), and the map with its figures but no window on it.

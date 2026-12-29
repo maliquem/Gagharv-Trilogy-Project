@@ -156,6 +156,7 @@ MENU_ART_COMMON = (
     "tab_active.png", "tab_inactive.png",
     "arrow_left_normal.png", "arrow_left_hover.png",
     "arrow_right_normal.png", "arrow_right_hover.png",
+    "mouse_cursor.png",
 )
 TITLE_ART_EXTRA = {
     "ed3": (

@@ -22,6 +22,17 @@ constexpr uint32_t kContinueCall = 0x429F7F, kContinueFn = 0x42A040;
 constexpr uint32_t kLoadCall = 0x429F87, kLoadFn = 0x42A1E0;
 constexpr uint32_t kNewGameCall = 0x429F8F, kNewGameFn = 0x42A280;
 constexpr uint32_t kOptionCall = 0x429F97, kOptionFn = 0x42A400;
+constexpr uint32_t kBgmPlayerObj = 0x1D22F30;
+constexpr uint32_t kBgmDriverHandle = 0x1D24FA8;
+constexpr uint32_t kBgmStopFnPtr = 0x1D230A4;
+constexpr uint32_t kBgmDeviceVar = 0x1D22C30;            // 0=Wave, 1=Midi, 2=Silent
+constexpr uint32_t kBgmVolVar = 0x1D22C34;               // 0..0x10000
+constexpr uint32_t kSeVolVar = 0x1D22C38;                // 0..0x10000
+constexpr uint32_t kMsgWaitVar = 0x1D22C1C;              // 0..8 (MessageSpeed = 8 - MessageWait)
+constexpr uint32_t kSePlayerObj = 0x1D230C0;
+constexpr uint32_t kBgmStop = 0x45CEE0, kBgmClose = 0x45CE60, kBgmLoad = 0x45CE00, kBgmInit = 0x45CDA0, kBgmPlay = 0x45CE90;
+constexpr uint32_t kBgmInitArg = 0x4E1230;
+constexpr uint32_t kBgmSetVol = 0x45CFC0, kSeSetVol = 0x476A00, kSaveRegistry = 0x4A1850;
 constexpr int kItemCount = 5;                            // Continue, Load, New Game, Option, Exit
 
 // Same Window / Windows layout verified in layers.cpp:36-52.
@@ -56,6 +67,7 @@ constexpr float kHitY0 = kFirstRowCy - kRowPitch * 0.5f;
 constexpr float kHitY1 = kHitY0 + kItemCount * kRowPitch;
 
 std::atomic<int> g_subActionDepth{0};
+std::atomic<int> g_rawMouseX{320}, g_rawMouseY{240};
 
 template <uint32_t kTarget>
 void __fastcall run_sub_action(void* self) {
@@ -64,6 +76,28 @@ void __fastcall run_sub_action(void* self) {
         ~Guard() { g_subActionDepth.fetch_sub(1, std::memory_order_acq_rel); }
     } guard;
     fn<void(__thiscall*)(void*)>(kTarget)(self);
+}
+
+void __fastcall open_option_menu(void*) {
+    // Redirect ED4 Title "Option" directly to the unified F1/Home settings menu (which now hosts ED4's BGM device & Message speed).
+    open_menu();
+}
+
+void apply_ed4_bgm_device(int mode) {
+    mode = std::clamp(mode, 0, 2);
+    if (var<int32_t>(kBgmDeviceVar) == mode) return;
+    if (var<void*>(kBgmDriverHandle) && var<void*>(kBgmStopFnPtr)) {
+        const uint32_t cur = var<uint32_t>(kBgmPlayerObj);
+        fn<void(__thiscall*)(void*)>(kBgmStop)(at(kBgmPlayerObj));
+        fn<void(__thiscall*)(void*)>(kBgmClose)(at(kBgmPlayerObj));
+        var<int32_t>(kBgmDeviceVar) = mode;
+        fn<void(__thiscall*)(void*, int)>(kBgmLoad)(at(kBgmPlayerObj), mode);
+        fn<void(__thiscall*)(void*, void*)>(kBgmInit)(at(kBgmPlayerObj), at(kBgmInitArg));
+        fn<void(__thiscall*)(void*, uint32_t, int)>(kBgmPlay)(at(kBgmPlayerObj), cur, 1);
+    } else {
+        var<int32_t>(kBgmDeviceVar) = mode;
+    }
+    fn<void(__cdecl*)()>(kSaveRegistry)();
 }
 
 struct Assets {
@@ -123,14 +157,82 @@ bool title_matches() {
            is_call(kContinueCall, kContinueFn) &&
            is_call(kLoadCall, kLoadFn) &&
            is_call(kNewGameCall, kNewGameFn) &&
-           is_call(kOptionCall, kOptionFn);
+           is_call(kOptionCall, kOptionFn) &&
+           has_bytes(kBgmStop, {0xA1, 0xA8, 0x4F, 0xD2, 0x01, 0x56}) &&
+           has_bytes(kBgmSetVol, {0xA1, 0xA8, 0x4F, 0xD2, 0x01, 0x85, 0xC0}) &&
+           has_bytes(kSeSetVol, {0x8B, 0x44, 0x24, 0x04, 0x56, 0x85, 0xC0}) &&
+           has_bytes(kSaveRegistry, {0x6A, 0xFF, 0x68, 0xC8, 0x48, 0x4C, 0x00});
 }
 
 void watch_title() {
     patch_call(kContinueCall, &run_sub_action<kContinueFn>);
     patch_call(kLoadCall, &run_sub_action<kLoadFn>);
     patch_call(kNewGameCall, &run_sub_action<kNewGameFn>);
-    patch_call(kOptionCall, &run_sub_action<kOptionFn>);
+    patch_call(kOptionCall, &open_option_menu);
+}
+
+bool title_active() {
+    return active_title_menu() != nullptr;
+}
+
+POINT title_raw_mouse() {
+    return {g_rawMouseX.load(std::memory_order_relaxed), g_rawMouseY.load(std::memory_order_relaxed)};
+}
+
+std::vector<GameOption> ed4_game_options() {
+    std::vector<GameOption> opts;
+    opts.push_back({
+        GameOptionTab::Sound,
+        L"BGM device",
+        []() -> std::wstring {
+            const int m = var<int32_t>(kBgmDeviceVar);
+            return m == 0 ? L"Wave" : m == 1 ? L"Midi" : L"Silent";
+        },
+        0, 0, nullptr, nullptr,
+        [](int dir) {
+            const int cur = std::clamp(var<int32_t>(kBgmDeviceVar), 0, 2);
+            apply_ed4_bgm_device((cur + dir + 3) % 3);
+        },
+    });
+    opts.push_back({
+        GameOptionTab::Text,
+        L"Message speed",
+        []() -> std::wstring {
+            const int spd = 8 - std::clamp(var<int32_t>(kMsgWaitVar), 0, 8);
+            return std::to_wstring(spd + 1) + L" / 9";
+        },
+        0, 8,
+        []() -> int { return 8 - std::clamp(var<int32_t>(kMsgWaitVar), 0, 8); },
+        [](int v) {
+            var<int32_t>(kMsgWaitVar) = 8 - std::clamp(v, 0, 8);
+            fn<void(__cdecl*)()>(kSaveRegistry)();
+        },
+        [](int dir) {
+            const int spd = std::clamp(8 - std::clamp(var<int32_t>(kMsgWaitVar), 0, 8) + dir, 0, 8);
+            var<int32_t>(kMsgWaitVar) = 8 - spd;
+            fn<void(__cdecl*)()>(kSaveRegistry)();
+        },
+    });
+    return opts;
+}
+
+void ed4_sync_volumes(float music01, float effects01) {
+    if (!var<void*>(kBgmDriverHandle)) return;           // sound engine not initialized yet
+    // Keep native ED4 volumes at full (0x10000) when audible so sound.cpp controls 0..100% cleanly without double-attenuation.
+    const int wantBgm = music01 > 0.0f ? 0x10000 : 0;
+    const int wantSe = effects01 > 0.0f ? 0x10000 : 0;
+    bool changed = false;
+    if (var<int32_t>(kBgmVolVar) != wantBgm) {
+        var<int32_t>(kBgmVolVar) = wantBgm;
+        fn<void(__thiscall*)(void*, int)>(kBgmSetVol)(at(kBgmPlayerObj), wantBgm);
+        changed = true;
+    }
+    if (var<int32_t>(kSeVolVar) != wantSe) {
+        var<int32_t>(kSeVolVar) = wantSe;
+        fn<void(__thiscall*)(void*, int)>(kSeSetVol)(at(kSePlayerObj), wantSe);
+        changed = true;
+    }
+    if (changed) fn<void(__cdecl*)()>(kSaveRegistry)();
 }
 
 bool title_layer(TitleLayer& out) {
@@ -180,6 +282,8 @@ bool title_layer(TitleLayer& out) {
 
 bool title_map_mouse(int& x, int& y) {
     if (!active_title_menu()) return false;
+    g_rawMouseX.store(x, std::memory_order_relaxed);
+    g_rawMouseY.store(y, std::memory_order_relaxed);
     if (x >= static_cast<int>(kHitX0) && x <= static_cast<int>(kHitX1) &&
         y >= static_cast<int>(kHitY0) && y < static_cast<int>(kHitY1)) {
         const int row = std::clamp(static_cast<int>((y - kHitY0) / kRowPitch), 0, kItemCount - 1);

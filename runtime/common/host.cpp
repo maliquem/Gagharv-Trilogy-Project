@@ -172,11 +172,15 @@ void ensure_config() {
 void start_timer(UINT_PTR which, UINT ms) { PostMessageA(g_hwnd, WM_GAG_TIMER, which, ms); } // only the thread of the window can
 
 bool g_lookAsked = false;              // from another thread: the look of the game is read with its next picture
+bool g_themeApplied = false;
 
 void size_menu() {
     const std::lock_guard lock(g_screen);
     if (!in_game_thread()) g_lookAsked = true;
-    else if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) g_menu.set_theme(std::move(t)); // the notices wear it too
+    else if (MenuTheme t; !g_menu.is_open() && kGame.theme && kGame.theme(t)) {
+        g_menu.set_theme(std::move(t)); // the notices wear it too
+        g_themeApplied = true;
+    }
     const RealPixels real;
     RECT client{0, 0, g_testW, g_testH};
     if (!g_testW) GetClientRect(g_hwnd, &client);
@@ -896,11 +900,12 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_SETCURSOR: {
             if (LOWORD(lp) != HTCLIENT) return DefWindowProcA(hwnd, msg, wp, lp);
             HCURSOR cur = nullptr;
-            if (!g_menu.is_open() && kGame.map_mouse && g_presenting && g_presenter.title_shown()) {
+            const bool gpuCursor = !g_menu.is_open() && kGame.game_cursor && kGame.game_cursor().active;
+            if (!g_menu.is_open() && !gpuCursor && kGame.map_mouse && g_presenting && g_presenter.title_shown()) {
                 int tx = 0, ty = 0;
                 if (kGame.map_mouse(tx, ty)) cur = g_menu.pointer(); // show themed hand over title overlay
             }
-            SetCursor(cur); // overlay draws the crisp menu pointer; the games draw their own
+            SetCursor(cur); // overlay draws the crisp menu/HD pointer; the games draw directional ones
             return TRUE;
         }
         case WM_SIZE:
@@ -1409,7 +1414,7 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         g_gameThread = GetCurrentThreadId();
         if (std::exchange(g_skipFrame, false)) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = hurrying(); fast != g_fastShown || g_lookAsked) {
+        if (const bool fast = hurrying(); fast != g_fastShown || g_lookAsked || (!g_themeApplied && kGame.theme)) {
             g_fastShown = fast, g_lookAsked = false;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }

@@ -1162,10 +1162,12 @@ const Menu::CursorSprite& Menu::cursor_sprite(float targetPx) {
 
 HCURSOR Menu::pointer() {
     const ThemePicture& p = m_look.pointer;
-    const float zoom = m_scale * 720 / std::max(1, m_look.lines);
     if (!p) return LoadCursorW(nullptr, reinterpret_cast<LPCWSTR>(IDC_ARROW));
-    if (zoom == m_pointerZoom && m_pointer) return m_pointer;
-    const int w = std::lround(p.w * zoom), h = std::lround(p.h * zoom);
+    const float zoom = m_look.pointerRefH > 0 ? std::max(0.05f, 28.0f * m_scale / static_cast<float>(m_look.pointerRefH))
+                                              : m_scale * 720.0f / std::max(1, m_look.lines);
+    if (std::fabs(zoom - m_pointerZoom) < 0.001f && m_pointer) return m_pointer;
+    const int w = std::max(1, static_cast<int>(std::lround(p.w * zoom)));
+    const int h = std::max(1, static_cast<int>(std::lround(p.h * zoom)));
     BITMAPINFO bi{};
     bi.bmiHeader = {sizeof(BITMAPINFOHEADER), w, -h, 1, 32, BI_RGB, 0, 0, 0, 0, 0};
     void* bits = nullptr;
@@ -1176,7 +1178,9 @@ HCURSOR Menu::pointer() {
         std::fill_n(points, opaque.size(), 0);
         draw_frame(points, opaque.data(), w, h, {p, 0, 0, 0, 0}, {0, 0, w, h}, zoom);
         for (size_t i = 0; i < opaque.size(); ++i) points[i] |= static_cast<uint32_t>(opaque[i]) << 24;
-        ICONINFO info{FALSE, 0, 0, mask, color};
+        const DWORD hx = static_cast<DWORD>(std::clamp(static_cast<int>(std::lround(m_look.pointerHotX * zoom)), 0, w - 1));
+        const DWORD hy = static_cast<DWORD>(std::clamp(static_cast<int>(std::lround(m_look.pointerHotY * zoom)), 0, h - 1));
+        ICONINFO info{FALSE, hx, hy, mask, color};
         if (const auto made = reinterpret_cast<HCURSOR>(CreateIconIndirect(&info))) {
             if (m_pointer) DestroyCursor(m_pointer);
             m_pointer = made;
