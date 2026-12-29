@@ -29,6 +29,8 @@ constexpr uint32_t kSaveCommand = 0x469E20;              // of the scripts: save
 constexpr uint32_t kSave = 0x4930A0, kSaveCall = 0x469E69;
 constexpr uint32_t kCloseFile = 0x4A4064, kCloseCall = 0x40FE46; // of a file it was writing or reading: it does not look at whether the last part got to the disc
 constexpr uint32_t kPath = 0x492F30, kSavePath = 0x4930D2, kLoadPath = 0x4973E4; // the name of the file of a save
+constexpr uint32_t kReadSlot = 0x4973A0;                 // world->readSlot(void* state, int slot)
+constexpr uint32_t kLastSlotVar = 0x1D22C2C, kSaveReg = 0x4A1850;
 constexpr uint32_t kLoad = 0x4979D0, kEmpty = 0x42CD30, kFadeMusic = 0x45CF00;
 constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8, kTitle = 0x424160, kTitleCall = 0x42D835;
 constexpr uint32_t kLoadMap = 0x467380, kLoadMapCall = 0x42D478, kRoom = 0x4A0F40, kRead = 0x4A12D0; // the end of its own memory; and a file into it
@@ -188,6 +190,37 @@ std::wstring save_folder() {
     return folder_of(own);
 }
 
+bool read_state_from_slot(void* world, void* state, int slot, const std::vector<char>* unsealedRaw) {
+    if (!world || !state) return false;
+    if (unsealedRaw) {
+        if (unsealedRaw->empty()) return false;
+        const std::wstring temp = file_path(L"QSV.TMP");
+        HANDLE held = INVALID_HANDLE_VALUE;
+        if (replace_file(temp, unsealedRaw->data(), unsealedRaw->size())) {
+            for (int i = 0; i < 5 && held == INVALID_HANDLE_VALUE; ++i) {
+                if (i) Sleep(50);
+                held = CreateFileW(temp.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
+            }
+        }
+        if (held == INVALID_HANDLE_VALUE) {
+            DeleteFileW(temp.c_str());
+            return false;
+        }
+        g_ours = true;
+        fn<void(__thiscall*)(void*, void*, int)>(kReadSlot)(world, state, 0);
+        g_ours = false;
+        CloseHandle(held);
+        DeleteFileW(temp.c_str());
+        return true;
+    }
+    if (slot < 0 || slot >= 80) return false;
+    g_ours = false;
+    fn<void(__thiscall*)(void*, void*, int)>(kReadSlot)(world, state, slot);
+    var<int32_t>(kLastSlotVar) = slot;
+    fn<void(__cdecl*)()>(kSaveReg)();
+    return true;
+}
+
 // In a battle, or while something said is in the box of the talks. No scene here waits for a piece of music to end.
 void note_hurry() {
     const uint8_t* const lists = var<uint8_t*>(kLists), * const world = var<uint8_t*>(kWorld);
@@ -199,7 +232,7 @@ void note_hurry() {
 bool may_hurry() { return g_hurry && !movie_showing(); }
 
 bool quick_matches() {
-    return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
+    return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && has_bytes(kReadSlot, {0x64, 0xA1, 0x00, 0x00, 0x00, 0x00, 0x6A, 0xFF, 0x68, 0xBB, 0x42, 0x4C, 0x00}) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
            is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kLoadMapCall, kLoadMap) && is_call(0x46738E, kRoom) && is_call(0x46739D, kRead) && has_bytes(0x467421, {0x8D, 0x14, 0x49, 0x8D, 0x0C, 0x91, 0x8D, 0x7C, 0x48, 0x1C}) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
            has_bytes(0x4011ED, {0x89, 0x35, 0x18, 0x12, 0x4E, 0x00}) && has_bytes(0x401CC4, {0xC7, 0x05, 0x18, 0x12, 0x4E, 0x00, 0x00, 0x00, 0x00, 0x00}) && has_bytes(0x402297, {0x89, 0x3D, 0x18, 0x12, 0x4E, 0x00}) &&
            has_bytes(0x479BE0, {0x56, 0x8B, 0xF1, 0x83, 0x7E, 0x04, 0x01}) && has_bytes(0x479DC6, {0x89, 0x83, 0x78, 0x01, 0x00, 0x00}) && has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});

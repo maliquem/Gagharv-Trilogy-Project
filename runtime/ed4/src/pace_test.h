@@ -1,5 +1,6 @@
 // Part of self_test.cpp, which has CHECK.
 #pragma once
+#include "ed4_save.h"
 #include "pace.h"
 
 void check_pace() {
@@ -7,6 +8,27 @@ void check_pace() {
     using gag::TurboGate;
     constexpr uint32_t kFine = 64, kMid = 128, kCoarse = 256; // 240, 120, and 60 ticks a second
     CHECK(gag::desired_rate(60) == 1 && gag::desired_rate(90) == 4 && gag::desired_rate(120) == 2);
+
+    // ED4 save header parser: ASCII, Shift-JIS (CP932), UTF-8, and invalid headers.
+    {
+        int lv = -1;
+        std::wstring place;
+        const char asciiHdr[] = "ED4C 12 \"Lookout Cabin\"\r\n<binary>";
+        CHECK(gag::parse_ed4_save_header(asciiHdr, sizeof(asciiHdr) - 1, lv, place));
+        CHECK(lv == 12 && place == L"Lookout Cabin");
+
+        // "見晴らし小屋" in Shift-JIS (CP932)
+        const char sjisHdr[] = "ED4C 0 \"\x8C\xA9\x90\xB0\x82\xE7\x82\xB5\x8F\xAC\x89\xAE\"\n";
+        CHECK(gag::parse_ed4_save_header(sjisHdr, sizeof(sjisHdr) - 1, lv, place));
+        CHECK(lv == 0 && place == L"\u898B\u6674\u3089\u3057\u5C0F\u5C4B");
+
+        const char utf8Hdr[] = "ED4C 7 \"Cabana S\xC3\xA3o\"\n";
+        CHECK(gag::parse_ed4_save_header(utf8Hdr, sizeof(utf8Hdr) - 1, lv, place));
+        CHECK(lv == 7 && place == L"Cabana S\u00E3o");
+
+        const char badHdr[] = "NOT_ED4 1 \"Nope\"\n";
+        CHECK(!gag::parse_ed4_save_header(badHdr, sizeof(badHdr) - 1, lv, place));
+    }
 
     Pace even;
     for (int i = 0; i < 240; ++i) even.next(kFine);

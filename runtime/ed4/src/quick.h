@@ -1,6 +1,7 @@
 #pragma once
 
 #include <string>
+#include <vector>
 
 namespace gag {
 
@@ -9,5 +10,6 @@ void watch_field();
 bool may_hurry();                                        // Game::may_hurry
 void note_hurry();                                       // for may_hurry, that any thread calls: only the game's thread may look
 std::wstring save_folder();                              // Game::save_folder
+bool read_state_from_slot(void* world, void* state, int slot, const std::vector<char>* unsealedRaw = nullptr);
 
 } // namespace gag
