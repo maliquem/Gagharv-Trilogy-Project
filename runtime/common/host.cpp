@@ -133,7 +133,10 @@ bool g_installed = false;
 void apply_sound() {
     sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind);
     midi_synth::set_soundfont_utf8(g_cfg.soundfont);
-    if (g_installed && kGame.sync_volumes) kGame.sync_volumes(g_cfg.musicVolume, g_cfg.effectsVolume);
+    // Never invoke game-internal sound/config functions during DllMain before the game's CRT & sound engine initialize.
+    if (g_installed && g_gameThread.load(std::memory_order_relaxed) != 0 && kGame.sync_volumes) {
+        kGame.sync_volumes(g_cfg.musicVolume, g_cfg.effectsVolume);
+    }
 }
 
 void ensure_config() {

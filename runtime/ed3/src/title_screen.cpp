@@ -584,7 +584,7 @@ std::vector<GameOption> ed3_game_options() {
 }
 
 void ed3_sync_volumes(float music01, float effects01) {
-    if (!var<void*>(0x45220C)) return; // sound engine not initialized yet
+    if (var<uint32_t>(kScreenVar) == 0 || !var<void*>(0x45220C)) return; // game/sound engine not initialized yet
     // Keep native DirectSound volume un-capped at full (9) whenever audible so sound.cpp controls 0..100% cleanly without double-attenuation.
     const int wantBgm = music01 > 0.0f ? 9 : 1;
     const int wantSe = effects01 > 0.0f ? 9 : 1;
