@@ -5,7 +5,7 @@ CODE OF OTHER AUTHORS INSIDE ddraw.dll AND winmm.dll
 2. MinGW-w64 runtime: the notices are below.
 3. libc++, libc++abi, libunwind and compiler-rt, of the LLVM project: Apache License 2.0 with LLVM Exceptions. The exception allows
    code that the compiler puts inside a program to be passed on without the text of the license. https://llvm.org/LICENSE.txt
-4. The old TV effect follows the CRT shader that Timothy Lottes placed in the public domain.
+4. The CRT effect follows the CRT shader that Timothy Lottes placed in the public domain.
 
 PAINTINGS IN HIGH RESOLUTION (GAGART.DAT)
 (Português: as pinturas em alta resolução)

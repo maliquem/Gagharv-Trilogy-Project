@@ -2,6 +2,8 @@
 
 #include "common_str.h"
 
+#include <windows.h>
+
 #include <algorithm>
 #include <cmath>
 #include <cstdlib>
@@ -41,6 +43,57 @@ constexpr const char* kLayerFilters[] = {"same", "nearest", "sharp", "bicubic", 
 
 } // namespace
 
+int snap_frame_rate(int hz) {
+    if (hz <= 0) return 0;
+    if (hz <= 75) return 60;
+    if (hz <= 105) return 90;
+    return 120;
+}
+
+int resolve_target_frame_rate(bool highFps, int cfgFrameRate, bool smoothOn, int displayHz) {
+    if (!highFps || !smoothOn) return 60;
+    const int rate = snap_frame_rate(cfgFrameRate);
+    if (rate == 60) return 60;
+    if (rate == 0) {
+        if (displayHz >= 115) return 120;
+        if (displayHz >= 85) return 90;
+        return 60;
+    }
+    return rate;
+}
+
+int query_monitor_refresh_hz() {
+    char env[16] = {};
+    if (GetEnvironmentVariableA("GAG_REFRESH_HZ", env, sizeof(env)) > 0) {
+        const int v = std::atoi(env);
+        if (v >= 60 && v <= 360) return v;
+    }
+    DEVMODEW dm{};
+    dm.dmSize = sizeof(dm);
+    if (EnumDisplaySettingsW(nullptr, ENUM_CURRENT_SETTINGS, &dm) && dm.dmDisplayFrequency >= 60 && dm.dmDisplayFrequency <= 360)
+        return static_cast<int>(dm.dmDisplayFrequency);
+    return 60;
+}
+
+static int parse_frame_rate(const std::string& v, int fallback) {
+    const std::string s = lower_ascii(v);
+    if (s == "auto") return 0;
+    if (s == "original") return 60;
+    char* end = nullptr;
+    const long n = std::strtol(s.c_str(), &end, 10);
+    if (end == s.c_str()) return fallback;
+    return snap_frame_rate(static_cast<int>(std::clamp<long>(n, 0, 240)));
+}
+
+static const char* frame_rate_name(int hz) {
+    switch (snap_frame_rate(hz)) {
+        case 60: return "60";
+        case 90: return "90";
+        case 120: return "120";
+        default: return "auto";
+    }
+}
+
 Config parse_config(const std::string& text) {
     Config c;
     std::istringstream in(text);
@@ -65,6 +118,7 @@ Config parse_config(const std::string& text) {
         else if (key == "fast_speed") c.fastSpeed = number(v, c.fastSpeed, 2, 3);
         else if (key == "fast_key") c.fastHold = choice(v, !c.fastHold, kFastKeys) == 0;
         else if (key == "smooth_motion") c.smooth = number(v, c.smooth, 0, 1);
+        else if (key == "frame_rate") c.frameRate = parse_frame_rate(v, c.frameRate);
         else if (key == "autosave") c.autosave = number(v, c.autosave, 0, 1);
         else if (key == "music_volume") c.musicVolume = number(v, c.musicVolume, 0.0f, 1.0f);
         else if (key == "effects_volume") c.effectsVolume = number(v, c.effectsVolume, 0.0f, 1.0f);
@@ -98,9 +152,9 @@ std::string config_text(const Config& c) {
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
       << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[static_cast<int>(c.sides)] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
-      << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nautosave=" << c.autosave << "\n\n"
+      << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nframe_rate=" << frame_rate_name(c.frameRate) << "\nautosave=" << c.autosave << "\n\n"
       << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\n\n"
-      << "[old_tv]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
+      << "[crt]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
       << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
       << "\ncrt_brightness=" << c.brightness << "\n\n[color]\ncolor_correction=" << c.color << "\ncolor_brightness=" << c.light
       << "\ncolor_contrast=" << c.contrast << "\ncolor_saturation=" << c.saturation << "\ncolor_gamma=" << c.gamma

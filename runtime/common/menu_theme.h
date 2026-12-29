@@ -21,6 +21,7 @@ struct ThemeFrame {
     ThemePicture picture;
     int left = 0, top = 0, right = 0, bottom = 0; // size of the corners, in points of the picture
     bool tile = false;                   // sides and middle: repeated (patterns) instead of stretched (plain or shaded)
+    int refH = 0;                        // when > 0, zoom = boxHeight / refH so high-res assets preserve corner proportions across resolutions
     explicit operator bool() const { return picture && left >= 0 && top >= 0 && right >= 0 && bottom >= 0 && left + right < picture.w && top + bottom < picture.h; }
 };
 
@@ -29,11 +30,15 @@ struct MenuTheme {
 
     ThemeFrame card;                     // frame and background of the whole menu
     ThemeFrame row, rowChosen;           // a line of the menu
-    ThemeFrame button, buttonChosen;     // page tabs, close, arrows
+    ThemeFrame button, buttonChosen;     // page tabs, close, arrows (fallback when tab/arrow art below is absent)
+    ThemeFrame tabFrame, tabFrameHover, tabFrameActive; // optional ornate NB3 9-slice tab frames (falls back to button/buttonChosen, then vector chrome)
+    ThemePicture arrowLeft, arrowLeftHover, arrowLeftPressed;   // optional ornate NB3 < arrow states (straight-alpha RGBA)
+    ThemePicture arrowRight, arrowRightHover, arrowRightPressed; // optional ornate NB3 > arrow states (straight-alpha RGBA)
     ThemePicture cursor;                 // at the left of the chosen line
     int cursorX = 0;                     // moves it to the right, in points of the game
-    ThemePicture close;                  // in place of the X that closes the menu
-    ThemePicture pointer;                // of the mouse, its tip at the first point; see Menu::pointer()
+    ThemePicture close, closeHover, closePressed; // in place of the X that closes the menu
+    ThemePicture pointer;                // of the mouse, its tip at (pointerHotX, pointerHotY); drawn inside the overlay
+    int pointerHotX = 0, pointerHotY = 0;
     bool titleCentered = false;
 
     // CLR_INVALID in a color of a surface or line: not drawn, the card shows.
@@ -46,9 +51,9 @@ struct MenuTheme {
     COLORREF bar = RGB(230, 190, 110);   // filled part of a slider
     COLORREF shadow = CLR_INVALID;       // behind every letter
 
-    const wchar_t* font = L"Segoe UI";   // must exist in every Windows, or be loaded by the game before
-    int weight = FW_SEMIBOLD, titleWeight = FW_BOLD, smallWeight = FW_NORMAL;
-    float letter = 1;                    // size of the letters, for fonts that look small or large
+    const wchar_t* font = L"Palatino Linotype"; // matches trilogy UI font (traducao/escolha.json); built into Windows
+    int weight = FW_NORMAL, titleWeight = FW_NORMAL, smallWeight = FW_NORMAL;
+    float letter = 1.12f;                // size of the letters, for fonts that look small or large
 
     RECT inset{};                        // room for a thick frame around the contents, in points of a window 720 high
 };

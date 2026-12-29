@@ -25,7 +25,7 @@ SIZE film_size(int w, int h, float aspect);
 bool hdr_on(HWND hwnd); // in Windows, for the monitor of this window. It takes some milliseconds
 POINT to_picture(const Placement& p, int x, int y); // the point of the picture under a point of the window, which may be outside it
 
-// Draws the game's picture with Direct3D 11: sharp pixels, the sides, the old-TV effect and the settings menu on top.
+// Draws the game's picture with Direct3D 11: sharp pixels, the sides, the CRT effect and the settings menu on top.
 // Everything runs in the game's own thread, once per game frame.
 class Presenter {
 public:
@@ -36,7 +36,7 @@ public:
     // 480 lines. hidden: for each point of the picture, 1 where no text may be drawn.
     void submit(const uint32_t* bgra, int w, std::vector<hd::Overlay> texts = {}, const uint8_t* hidden = nullptr, bool show = true);
     float text_scale() const { return placement().h / 480; }
-    // A sharper copy of parts of the 640x480 picture, drawn over it; on an old TV the lines and color dots go over it too. bgra stays the caller's
+    // A sharper copy of parts of the 640x480 picture, drawn over it; with CRT on, the lines and color dots go over it too. bgra stays the caller's
     // and must live as long as this; only the points inside dirty are read again. Call it before each submit() that wants the layer.
     void set_layer(const uint32_t* bgra, int w, int h, const RECT& dirty);
     // The large copies of the paintings that are in the next submit(), and who each point of the 640x480 picture belongs to (art.h). It is good for one submit().
@@ -48,6 +48,9 @@ public:
     bool wants_owners() const { return m_cfg.crt == Crt::Off && (m_cfg.textures != LayerFilter::Same || m_cfg.interfaceFilter != LayerFilter::Same); }
     void set_owners(const uint8_t* owner, int w, const uint32_t* scenery = nullptr);
     void set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w, int h); // null closes it; stays the caller's
+    // Overlay cursor drawn over the menu (never hidden by fullscreen/borderless/ShowCursor). id != 0 skips texture re-upload when unchanged.
+    void set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id = 0);
+    void set_cursor_pos(int x, int y);
     // The screen has HDR on, now: only then does Config::hdr do something. Without it, the picture goes as it always did.
     void set_hdr_screen(bool on) { m_hdrScreen = on; }
     bool in_hdr() const { return m_hdr; }
@@ -88,8 +91,10 @@ private:
     int m_outW = 0, m_outH = 0, m_frameW = 640;
     std::vector<uint32_t> m_bgra;
     bool m_hidden = false;
-    RECT m_menuRect{};
+    RECT m_menuRect{}, m_cursorRect{};
     const std::vector<uint32_t>* m_menu = nullptr;
+    const std::vector<uint32_t>* m_cursor = nullptr;
+    uint64_t m_cursorId = 0;
     const uint32_t* m_layer = nullptr;
     int m_layerW = 0, m_layerH = 0;
     bool m_artNew = false, m_artOn = false;

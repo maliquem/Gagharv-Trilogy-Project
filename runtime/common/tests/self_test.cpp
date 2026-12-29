@@ -115,7 +115,7 @@ void check_art_drawing() {
     CHECK(shown(Sides::Art, true, 0.4f) && is(-60, 100, 0x660000));
     CHECK(shown(Sides::Art, false, 1) && is(-60, 100, 0xFF0000) && is(100, 100, 0));
     CHECK(shown(Sides::Black, true, 1) && is(-60, 100, 0) && is(700, 100, 0) && is(100, 100, 0xFF0000));
-    c.crt = Crt::ShadowMask;                             // the sides go through the old TV too, with the same lines, and the game stays where it was
+    c.crt = Crt::ShadowMask;                             // the sides go through CRT too, with the same lines, and the game stays where it was
     c.scanlines = 1;
     c.mask = c.bloom = 0;
     const auto red = [&](int x, float y) {
@@ -316,7 +316,7 @@ void check_filters() {
             }
             CHECK(changed > 1000 || (t <= 2 && i <= 2) || at.h == kH); // the filter does something; at the size of the game there is nothing to do
         }
-        c.crt = Crt::Aperture;                           // the old TV draws the whole picture: no filter of a layer with it
+        c.crt = Crt::Aperture;                           // CRT draws the whole picture: no filter of a layer with it
         const std::vector<uint8_t> tube = draw(true);
         c.textures = c.interfaceFilter = LayerFilter::Same;
         CHECK(draw(true) == tube);
@@ -846,6 +846,138 @@ void check_menu_keys() {
     CHECK(m.on_key(VK_LEFT, false) && c.sides == Sides::Blur);
 }
 
+void check_frame_rate_config_and_menu() {
+    CHECK(snap_frame_rate(0) == 0 && snap_frame_rate(60) == 60 && snap_frame_rate(75) == 60 && snap_frame_rate(90) == 90 && snap_frame_rate(120) == 120 && snap_frame_rate(144) == 120);
+    CHECK(resolve_target_frame_rate(false, 120, true, 144) == 60);
+    CHECK(resolve_target_frame_rate(true, 120, false, 144) == 60);
+    CHECK(resolve_target_frame_rate(true, 60, true, 144) == 60);
+    CHECK(resolve_target_frame_rate(true, 90, true, 60) == 90);
+    CHECK(resolve_target_frame_rate(true, 120, true, 60) == 120);
+    CHECK(resolve_target_frame_rate(true, 0, true, 60) == 60);
+    CHECK(resolve_target_frame_rate(true, 0, true, 90) == 90);
+    CHECK(resolve_target_frame_rate(true, 0, true, 120) == 120);
+    CHECK(resolve_target_frame_rate(true, 0, true, 144) == 120);
+    CHECK(parse_config("").frameRate == 0);
+    CHECK(parse_config("frame_rate=auto").frameRate == 0);
+    CHECK(parse_config("frame_rate=original").frameRate == 60);
+    CHECK(parse_config("frame_rate=90").frameRate == 90);
+    CHECK(parse_config("frame_rate=120").frameRate == 120);
+    CHECK(parse_config("frame_rate=bogus").frameRate == 0);
+    Config c;
+    c.frameRate = 90;
+    CHECK(parse_config(config_text(c)).frameRate == 90);
+    // Backwards-compatible INI loading: [old_tv] section header and all crt* keys still parse cleanly; output uses [crt].
+    const Config oldIni = parse_config("[old_tv]\ncrt=aperture\ncrt_scanlines=0.5\ncrt_mask=0.4\ncrt_bloom=0.1\ncrt_sharpness=4.0\ncrt_curvature=0.02\ncrt_brightness=1.1\n");
+    CHECK(oldIni.crt == Crt::Aperture && std::fabs(oldIni.scanlines - 0.5f) < 1e-4f && std::fabs(oldIni.curvature - 0.02f) < 1e-4f);
+    const std::string saved = config_text(oldIni);
+    CHECK(saved.find("[crt]\n") != std::string::npos && saved.find("[old_tv]") == std::string::npos);
+    CHECK(parse_config(saved).crt == Crt::Aperture && std::fabs(parse_config(saved).scanlines - 0.5f) < 1e-4f);
+
+    // Profile sync with highFps enabled and Play tab Frame rate cycling.
+    Config mc;
+    Menu m(mc);
+    m.set_features({.layers = true, .text = true, .speed = true, .smooth = true, .highFps = true, .art = true});
+    m.set_screen(1280, 720, 1920, 1080);
+    m.toggle();
+    m.on_key(VK_RIGHT, false); // Maximum -> Original
+    CHECK(!mc.smooth && mc.frameRate == 60);
+    m.on_key(VK_RIGHT, false); // Original -> Recommended
+    CHECK(mc.smooth && mc.frameRate == 0);
+    // Navigate to Game (Play) tab: General(0)->Colors(1)->CRT(2)->Controls(3)->Text(4)->Game(5)
+    for (int i = 0; i < 5; ++i) m.on_key(VK_TAB, false);
+    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false); // row 3: Frame rate
+    CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 60);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 90);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 120);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 0);
+    CHECK(m.on_key(VK_LEFT, false) && mc.frameRate == 120);
+}
+
+void check_menu_mouse_and_chrome() {
+    Config c;
+    Menu m(c);
+    m.set_features({.layers = true, .text = true, .history = true, .speed = true, .saves = true, .smooth = true, .highFps = true, .sound = true, .art = true});
+    m.set_screen(1920, 1080, 1920, 1080, 96);
+    m.toggle();
+    CHECK(m.is_open());
+    const auto& cur = m.cursor_sprite();
+    CHECK(cur.w >= 18 && cur.h >= 18 && cur.bgra.size() == static_cast<size_t>(cur.w) * cur.h);
+    CHECK(std::any_of(cur.bgra.begin(), cur.bgra.end(), [](uint32_t p) { return (p >> 24) == 255; }));
+
+    // Verify rendering with ornate straight-alpha NB3-style 9-slice tabs + < > arrows preserves transparent outer corners and works at 4K.
+    MenuTheme theme;
+    theme.tabFrame = {{384, 96, std::vector<uint32_t>(384 * 96, 0xCC443322u)}, 68, 18, 68, 18, false, 96};
+    for (int y = 0; y < 8; ++y) for (int x = 0; x < 8; ++x) theme.tabFrame.picture.bgra[y * 384 + x] = 0;
+    theme.tabFrameActive = {{384, 96, std::vector<uint32_t>(384 * 96, 0xFF996633u)}, 68, 18, 68, 18, false, 96};
+    theme.arrowLeft = {96, 96, std::vector<uint32_t>(96 * 96, 0xFFDDA855u)};
+    theme.arrowLeftHover = {96, 96, std::vector<uint32_t>(96 * 96, 0xFFFFEE99u)};
+    theme.arrowRight = {96, 96, std::vector<uint32_t>(96 * 96, 0xFFDDA855u)};
+    theme.arrowRightHover = {96, 96, std::vector<uint32_t>(96 * 96, 0xFFFFEE99u)};
+    m.set_theme(std::move(theme));
+    const auto& frame1080 = m.render();
+    CHECK(!frame1080.empty() && !m.needs_redraw());
+    m.set_screen(3840, 2160, 3840, 2160, 144);
+    const auto& frame4k = m.render();
+    CHECK(!frame4k.empty());
+    m.set_screen(1920, 1080, 1920, 1080, 96);
+    const RECT card = m.card();
+    const int cw = card.right - card.left, ch = card.bottom - card.top;
+    // Scale at 1920x1080 is 1.5; row 5 ("Gamepad: pointer speed") slider track is inside logical x=544..744, y=112+5*45+17=354..364
+    const float sc = 1.5f;
+    const int sx = card.left + static_cast<int>(std::lround(644 * sc));
+    const int sy = card.top + static_cast<int>(std::lround(359 * sc));
+    m.on_mouse_move(sx, sy, false);
+    CHECK(m.needs_redraw());
+    m.render();
+    CHECK(!m.needs_redraw());
+    // Drag slider smoothly even after Y moves way outside the row bounds!
+    CHECK(m.on_mouse_button(VK_LBUTTON, sx, sy));
+    const float mid = c.pointerSpeed;
+    CHECK(m.on_mouse_move(sx + static_cast<int>(std::lround(80 * sc)), card.top + 10, true));
+    CHECK(c.pointerSpeed > mid);
+    m.on_mouse_up(VK_LBUTTON, sx, card.top + 10);
+    const float afterUp = c.pointerSpeed;
+    // After releasing the mouse button, moving far outside the track (even with leftDown=true) must NOT keep dragging.
+    CHECK(!m.on_mouse_move(sx - static_cast<int>(std::lround(120 * sc)), card.top + 10, true));
+    CHECK(std::fabs(c.pointerSpeed - afterUp) < 1e-5f);
+    // Right-click closes menu cleanly.
+    CHECK(!m.on_mouse_button(VK_RBUTTON, card.left + cw / 2, card.top + ch / 2) && !m.is_open());
+    // Left-click outside card closes menu cleanly.
+    m.toggle();
+    CHECK(m.is_open());
+    CHECK(!m.on_mouse_button(VK_LBUTTON, 2, 2) && !m.is_open());
+    // Wheel scrolls History without changing settings.
+    m.toggle();
+    for (int i = 0; i < 8; ++i) m.on_key(VK_TAB, false); // Dialogue (History)
+    for (int i = 0; i < 40; ++i) m.said_by(L"A"), m.said(L"Line " + std::to_wstring(i));
+    m.render();
+    CHECK(!m.on_wheel(-1) && m.needs_redraw());
+    m.render();
+    CHECK(!m.on_wheel(1) && m.needs_redraw());
+
+    // Presenter overlay cursor draws visibly above menu and clips cleanly at window edges.
+    Presenter p(c);
+    CHECK(p.init(nullptr, 1280, 720));
+    const std::vector<uint32_t> bg(640 * 480, 0xFF000000u);
+    const std::vector<uint32_t> menuTex(200 * 100, 0xFF202020u);
+    const std::vector<uint32_t> curTex(20 * 20, 0xFF00FFFFu);
+    p.set_menu(&menuTex, 100, 100, 200, 100);
+    p.set_cursor(&curTex, 120, 120, 20, 20, 1);
+    p.submit(bg.data(), 640);
+    std::vector<uint8_t> out;
+    int ow = 0, oh = 0;
+    CHECK(p.capture(out, ow, oh));
+    CHECK(out[(125 * 1280 + 125) * 4 + 0] == 255 && out[(125 * 1280 + 125) * 4 + 1] == 255 && out[(125 * 1280 + 125) * 4 + 2] == 0);
+    // Negative edge clip test: cursor rect [-5,-5 .. 15,15] must clip cleanly and paint cyan at (5,5)
+    p.set_cursor_pos(-5, -5);
+    CHECK(p.capture(out, ow, oh));
+    CHECK(out[(5 * 1280 + 5) * 4 + 0] == 255 && out[(5 * 1280 + 5) * 4 + 1] == 255 && out[(5 * 1280 + 5) * 4 + 2] == 0);
+    // Closing menu hides cursor too
+    p.set_menu(nullptr, 0, 0, 0, 0);
+    CHECK(p.capture(out, ow, oh));
+    CHECK(out[(5 * 1280 + 5) * 4 + 0] == 0 && out[(5 * 1280 + 5) * 4 + 1] == 0);
+}
+
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.
 void check_art(const std::wstring& folder) {
     using Microsoft::WRL::ComPtr;
@@ -994,6 +1126,8 @@ int main(int argc, char** argv) {
     check_clock();
     check_pad_menu();
     check_menu_keys();
+    check_frame_rate_config_and_menu();
+    check_menu_mouse_and_chrome();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;

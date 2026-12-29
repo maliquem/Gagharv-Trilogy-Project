@@ -416,4 +416,33 @@ const std::vector<Placed>& find(const uint8_t* points, int pitch, int bytes, con
     return out;
 }
 
+bool load_png_bgra(const std::wstring& path, int& w, int& h, std::vector<uint32_t>& bgra) {
+    w = h = 0;
+    bgra.clear();
+    const HANDLE f = CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_DELETE, nullptr, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (f == INVALID_HANDLE_VALUE) return false;
+    LARGE_INTEGER size{};
+    std::vector<uint8_t> bytes;
+    DWORD done = 0;
+    const bool read = GetFileSizeEx(f, &size) && size.QuadPart > 0 && size.QuadPart <= (16ll << 20) &&
+                      (bytes.resize(static_cast<size_t>(size.QuadPart)), ReadFile(f, bytes.data(), static_cast<DWORD>(size.QuadPart), &done, nullptr) && done == bytes.size());
+    CloseHandle(f);
+    if (!read) return false;
+    const HRESULT com = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
+    bool ok = false;
+    {
+        ComPtr<IWICImagingFactory> wic;
+        UINT uw = 0, uh = 0;
+        if (SUCCEEDED(CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&wic))) &&
+            decode(wic.Get(), bytes, GUID_WICPixelFormat32bppBGRA, 4, uw, uh, grow_colors, &bgra) && uw <= 4096 && uh <= 4096) {
+            w = static_cast<int>(uw);
+            h = static_cast<int>(uh);
+            ok = true;
+        }
+    }
+    if (SUCCEEDED(com)) CoUninitialize();
+    if (!ok) bgra.clear();
+    return ok;
+}
+
 } // namespace gag::art

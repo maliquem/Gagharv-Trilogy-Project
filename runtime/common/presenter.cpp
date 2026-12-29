@@ -33,7 +33,7 @@ struct Constants {
     int sharpen;
     float ink[4];                     // color of a text
     float artPlace[4], artGain[4], artLift[4]; // of a painting: corner and size in points of the picture; its colors now. artLift[3]: which one it is
-    float picture[4];                 // left and right end of the picture of the game, in texture coordinates: the old TV also shows the sides of a frame
+    float picture[4];                 // left and right end of the picture of the game, in texture coordinates: CRT also shows the sides of a frame
 };
 
 // The CRT code follows Timothy Lottes' public-domain CRT shader.
@@ -92,7 +92,7 @@ float4 PSArt(V i) : SV_Target { // the large copy of a painting, only at the poi
     return float4(saturate(c * 0.25 * uArtGain.rgb + uArtLift.rgb), uArtGain.a);
 }
 
-float4 PSMenu(V i) : SV_Target { return uImage.SampleLevel(uPoint, i.uv, 0.0); }
+float4 PSMenu(V i) : SV_Target { return uImage.SampleLevel(uPoint, uOrigin + uSize * i.uv, 0.0); }
 
 Texture2D<uint> uHidden : register(t4);
 float4 PSText(V i) : SV_Target { // here uOrigin is the corner of the picture in the window, and uSize its points for each one of the window
@@ -281,13 +281,13 @@ struct Canvas { // somewhere to draw that is drawn again later
 };
 
 struct Presenter::Gpu {
-    Canvas words, scene, layers, ready; // the sharp letters for the old TV; the picture before the color correction; what FSR 1 enlarged, before PSSharpen; the finished picture, when the screen gets it in HDR
+    Canvas words, scene, layers, ready; // the sharp letters for CRT; the picture before the color correction; what FSR 1 enlarged, before PSSharpen; the finished picture, when the screen gets it in HDR
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> ctx;
     ComPtr<IDXGISwapChain1> swap;
-    ComPtr<ID3D11Texture2D> target, image, menu, layer, owner, scenery, hidden, who;
+    ComPtr<ID3D11Texture2D> target, image, menu, cursor, layer, owner, scenery, hidden, who;
     ComPtr<ID3D11RenderTargetView> targetView;
-    ComPtr<ID3D11ShaderResourceView> imageView, menuView, layerView, ownerView, sceneryView, hiddenView, whoView;
+    ComPtr<ID3D11ShaderResourceView> imageView, menuView, cursorView, layerView, ownerView, sceneryView, hiddenView, whoView;
     ComPtr<ID3D11VertexShader> vs;
     ComPtr<ID3D11PixelShader> picture, sides, menuPs, textPs, layerPs, color, light, layersPs, sharpen, artPs;
     ComPtr<ID3D11Buffer> constants;
@@ -424,6 +424,11 @@ bool Presenter::init(HWND hwnd, int w, int h) {
     if (!m_bgra.empty()) m_gpu->ctx->UpdateSubresource(m_gpu->image.Get(), 0, nullptr, m_bgra.data(), kTexW * 4, 0);
     if (m_layer) set_layer(m_layer, m_layerW, m_layerH, {0, 0, m_layerW, m_layerH});
     if (m_menu) set_menu(m_menu, m_menuRect.left, m_menuRect.top, m_menuRect.right - m_menuRect.left, m_menuRect.bottom - m_menuRect.top);
+    if (m_cursor) {
+        const uint64_t id = m_cursorId;
+        m_cursorId = 0; // force re-upload on new device
+        set_cursor(m_cursor, m_cursorRect.left, m_cursorRect.top, m_cursorRect.right - m_cursorRect.left, m_cursorRect.bottom - m_cursorRect.top, id);
+    }
     if (!create_target()) return fail("target", E_FAIL);
     m_failures = 0;
     return true;
@@ -593,10 +598,33 @@ void Presenter::set_menu(const std::vector<uint32_t>* bgra, int x, int y, int w,
     auto& g = *m_gpu;
     g.menuView.Reset();
     g.menu.Reset();
-    if (!bgra || bgra->empty()) return;
+    if (!bgra || bgra->empty() || w <= 0 || h <= 0) return;
     const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
     const D3D11_SUBRESOURCE_DATA data{bgra->data(), static_cast<UINT>(w * 4), 0};
     if (SUCCEEDED(g.device->CreateTexture2D(&td, &data, &g.menu))) g.device->CreateShaderResourceView(g.menu.Get(), nullptr, &g.menuView);
+}
+
+void Presenter::set_cursor(const std::vector<uint32_t>* bgra, int x, int y, int w, int h, uint64_t id) {
+    const bool same = bgra && !bgra->empty() && w > 0 && h > 0 && id != 0 && id == m_cursorId && m_cursor == bgra &&
+                      w == (m_cursorRect.right - m_cursorRect.left) && h == (m_cursorRect.bottom - m_cursorRect.top);
+    m_cursor = bgra;
+    m_cursorRect = {x, y, x + w, y + h};
+    if (!m_gpu) { m_cursorId = bgra ? id : 0; return; }
+    auto& g = *m_gpu;
+    if (same && g.cursorView) return;
+    g.cursorView.Reset();
+    g.cursor.Reset();
+    m_cursorId = 0;
+    if (!bgra || bgra->empty() || w <= 0 || h <= 0) return;
+    const CD3D11_TEXTURE2D_DESC td(DXGI_FORMAT_B8G8R8A8_UNORM, static_cast<UINT>(w), static_cast<UINT>(h), 1, 1);
+    const D3D11_SUBRESOURCE_DATA data{bgra->data(), static_cast<UINT>(w * 4), 0};
+    if (SUCCEEDED(g.device->CreateTexture2D(&td, &data, &g.cursor)) && SUCCEEDED(g.device->CreateShaderResourceView(g.cursor.Get(), nullptr, &g.cursorView)))
+        m_cursorId = id;
+}
+
+void Presenter::set_cursor_pos(int x, int y) {
+    const int w = m_cursorRect.right - m_cursorRect.left, h = m_cursorRect.bottom - m_cursorRect.top;
+    m_cursorRect = {x, y, x + w, y + h};
 }
 
 void Presenter::draw(bool show) {
@@ -716,7 +744,7 @@ void Presenter::draw(bool show) {
         ctx->OMSetBlendState(nullptr, nullptr, 0xFFFFFFFF);
         ctx->PSSetShaderResources(0, 1, g.imageView.GetAddressOf());
     }
-    if (tube) { // the letters and the sides go through the old TV: first alone, then with the picture
+    if (tube) { // the letters and the sides go through CRT: first alone, then with the picture
         constexpr float clear[4] = {};
         ctx->OMSetRenderTargets(1, g.words.target.GetAddressOf(), nullptr);
         ctx->ClearRenderTargetView(g.words.target.Get(), clear);
@@ -765,10 +793,24 @@ void Presenter::draw(bool show) {
         ctx->PSSetShaderResources(0, 1, none);
     }
     ctx->OMSetBlendState(g.alpha.Get(), nullptr, 0xFFFFFFFF);
+    const auto draw_overlay = [&](ID3D11ShaderResourceView* view, const RECT& r) {
+        const float rw = static_cast<float>(r.right - r.left), rh = static_cast<float>(r.bottom - r.top);
+        if (rw <= 0 || rh <= 0) return;
+        const float x0 = std::max(0.0f, static_cast<float>(r.left)), y0 = std::max(0.0f, static_cast<float>(r.top));
+        const float x1 = std::min(static_cast<float>(m_outW), static_cast<float>(r.right)), y1 = std::min(static_cast<float>(m_outH), static_cast<float>(r.bottom));
+        if (x1 <= x0 || y1 <= y0) return;
+        c.srcOrigin[0] = (x0 - r.left) / rw;
+        c.srcOrigin[1] = (y0 - r.top) / rh;
+        c.srcSize[0] = (x1 - x0) / rw;
+        c.srcSize[1] = (y1 - y0) / rh;
+        ctx->UpdateSubresource(g.constants.Get(), 0, nullptr, &c, 0, 0);
+        ctx->PSSetShaderResources(0, 1, &view);
+        pass(g.menuPs.Get(), x0, y0, x1 - x0, y1 - y0);
+    };
     if (g.menuView) {
-        ctx->PSSetShaderResources(0, 1, g.menuView.GetAddressOf());
-        pass(g.menuPs.Get(), static_cast<float>(m_menuRect.left), static_cast<float>(m_menuRect.top),
-             static_cast<float>(m_menuRect.right - m_menuRect.left), static_cast<float>(m_menuRect.bottom - m_menuRect.top));
+        draw_overlay(g.menuView.Get(), m_menuRect);
+        if (g.cursorView) draw_overlay(g.cursorView.Get(), m_cursorRect);
+        ctx->PSSetShaderResources(0, 1, none);
     }
     if (m_hdr) {
         c.ink[0] = m_cfg.hdrWhite / 80;

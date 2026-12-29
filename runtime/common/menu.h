@@ -19,22 +19,29 @@ class Menu {
 public:
     explicit Menu(Config& cfg) : m_cfg(cfg) {}
 
+    struct CursorSprite {
+        int w = 0, h = 0, hotX = 0, hotY = 0;
+        uint64_t id = 0;
+        std::vector<uint32_t> bgra; // straight-alpha BGRA, pre-scaled for current screen/DPI
+    };
+
     bool is_open() const { return m_open; }
-    void set_saved(bool saved) { m_saved = saved; }
+    void set_saved(bool saved) { if (m_saved != saved) { m_saved = saved; m_dirty = true; } }
     bool capturing_key() const { return m_captureCol >= 0 && m_captureCol < 2; }
     bool capturing_pad() const { return m_captureCol >= 2; }
     void toggle();
-    HCURSOR pointer();                       // of the mouse over the menu, for WM_SETCURSOR
-    void set_theme(MenuTheme theme) { m_look = std::move(theme); m_pointerZoom = 0; layout(); } // before it, or without it: the plain look
+    HCURSOR pointer();                       // of the mouse over the menu, for WM_SETCURSOR (fallback if OS cursor used)
+    const CursorSprite& cursor_sprite();     // crisp software cursor rendered inside the overlay whenever the menu is open
+    void set_theme(MenuTheme theme) { m_look = std::move(theme); m_pointerZoom = 0; m_cursorZoom = 0; m_dirty = true; layout(); } // before it, or without it: the plain look
     // Window size, the largest window that fits the monitor, and window_dpi() (96: 100%). The menu grows with the picture and is
     // never smaller than Windows makes its own text, while it fits.
     void set_screen(int w, int h, int workW, int workH, int dpi = 96);
-    void set_gamepad(bool connected, bool sony = false) { m_gamepad = connected; m_sony = sony; }
+    void set_gamepad(bool connected, bool sony = false) { if (m_gamepad != connected || m_sony != sony) { m_gamepad = connected; m_sony = sony; m_dirty = true; } }
 
-    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false, sound = false, hdr = false, art = false; }; // what this game can do; the rest is not shown
-    void set_features(const Features& f) { m_can = f; layout(); }
+    struct Features { bool layers = false, text = false, history = false, speed = false, saves = false, smooth = false, highFps = false, sound = false, hdr = false, art = false; }; // what this game can do; the rest is not shown
+    void set_features(const Features& f) { m_can = f; m_dirty = true; layout(); }
 
-    void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); layout(); } // the newest first
+    void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); m_dirty = true; layout(); } // the newest first
     const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
 
     // Each returns true when the configuration changed.
@@ -43,7 +50,11 @@ public:
     bool on_pad_button(PadButton b);
     bool on_mouse_move(int x, int y, bool leftDown);
     bool on_mouse_button(uint16_t vk, int x, int y);
+    bool on_mouse_up(uint16_t vk, int x, int y);
     bool on_wheel(int dir);                  // -1: up
+    void clear_mouse_state();
+    bool needs_redraw() const { return m_dirty; }
+    void mark_dirty() { m_dirty = true; }
 
     void said_by(const std::wstring& who);
     void said(const std::wstring& text);
@@ -53,18 +64,20 @@ public:
     RECT card() const { return m_card; }
 
 private:
-    enum Tab { General, Color, OldTv, Controls, Text, Sound, Play, Saves, History, TabCount };
+    enum Tab { General, Color, CrtTab, Controls, Text, Sound, Play, Saves, History, TabCount };
     bool has(int tab) const { return tab == Text ? m_can.text : tab == Sound ? m_can.sound : tab == Play ? m_can.speed : tab == Saves ? m_can.saves : tab == History ? m_can.history : true; }
     void open_tab(int tab);
     int row_count() const;
-    bool is_reset(int row) const;            // the button of the colors and of the old TV
+    bool is_reset(int row) const;            // the button of the colors and of CRT
     void layout();
     bool step(int row, int dir);
     bool activate();
     bool clear_slot();
     bool bind_key(uint16_t vk);
     bool set_slider(int row, int x);
-    void set_tube();                         // the values the chosen tube comes with
+    void set_history_scroll(int y);
+    void set_crt_preset();                   // the values the chosen CRT preset comes with
+    bool has_chrome_art() const;
     int profile() const;                     // the ready-made one the settings match now, or -1
     std::wstring label(int row) const;
     std::wstring value(int row) const;
@@ -72,13 +85,26 @@ private:
 
     Config& m_cfg;
     bool m_open = false, m_gamepad = false, m_sony = false;
+    bool m_dirty = true;
     Features m_can;
     int m_tab = General, m_row = 0, m_col = 0, m_captureCol = -1;
+    int m_hoverTab = -1, m_pressedTab = -1;
+    bool m_hoverClose = false, m_pressedClose = false;
+    int m_hoverRow = -1, m_pressedRow = -1;
+    int m_hoverArrow = -1, m_pressedArrow = -1; // 0: <, 1: >
+    int m_hoverSlot = -1;
+    bool m_hoverTrack = false;
+    int m_dragRow = -1;
+    bool m_dragHistory = false;
+    RECT m_historyTrack{};
+    int m_historyLast = 0;
     int m_dpi = 96, m_w = 0, m_h = 0, m_workW = 1280, m_workH = 720;
     float m_scale = 1;
     MenuTheme m_look;
     HCURSOR m_pointer = nullptr;             // Windows frees it with the process
-    float m_pointerZoom = 0;
+    float m_pointerZoom = 0, m_cursorZoom = 0;
+    CursorSprite m_cursorSprite;
+    uint64_t m_cursorNextId = 1;
     RECT m_card{}, m_close{}, m_tabs[TabCount]{};
     struct Row { RECT all{}, less{}, more{}, track{}, slots[4]{}; };
     std::vector<Row> m_rows;
@@ -90,5 +116,8 @@ private:
     int m_sure = -1, m_chosen = -1;          // the save asked for once, and twice
     std::vector<uint32_t> m_pixels;
 };
+
+// Loads optional NB3 straight-alpha RGBA tab frames and < > arrow PNGs from `dir` into `theme`. Missing files keep fallbacks.
+bool load_menu_chrome(const std::wstring& dir, MenuTheme& theme, int tabL, int tabT, int tabR, int tabB, int refH = 96);
 
 } // namespace gag

@@ -1,5 +1,6 @@
 #include "menu.h"
 
+#include "art.h"
 #include "runtime_util.h"
 
 #include <algorithm>
@@ -15,7 +16,7 @@ using gag_common::PadNavEvent;
 constexpr int kCardW = 920, kCardH = 640;     // at a window height of 720; everything grows with the window
 constexpr SIZE kWindowSizes[] = {{960, 720}, {1280, 720}, {1440, 1080}, {1600, 900}, {1920, 1080}, {2560, 1440}, {3840, 2160}};
 
-constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"Old TV", L"Controls", L"Text", L"Sound", L"Game", L"Saves", L"Dialogue"};
+constexpr const wchar_t* kTabNames[] = {L"General", L"Colors", L"CRT", L"Controls", L"Text", L"Sound", L"Game", L"Saves", L"Dialogue"};
 constexpr const wchar_t* kGeneral[] = {
     L"Picture profile",
     L"Full screen (F11)",
@@ -32,11 +33,18 @@ constexpr int kNewest = 1 << 20;               // row of the page of what was sa
 constexpr size_t kMaxSpeeches = 200, kLongSpeech = 500;
 constexpr int kLayerRow = 7, kArtRow = 9;
 constexpr const wchar_t* kLayerValues[] = {L"Same as picture", L"Nearest", L"Sharp pixels", L"Bicubic", L"FSR 1", L"Bilinear"}; // LayerFilter
+constexpr int kFrameRates[] = {0, 60, 90, 120};
+constexpr const wchar_t* kFrameRateNames[] = {L"Auto (up to 120)", L"60 FPS (Original)", L"90 FPS", L"120 FPS"};
+int frame_rate_index(int hz) {
+    const int s = snap_frame_rate(hz);
+    for (int i = 0; i < static_cast<int>(std::size(kFrameRates)); ++i) if (kFrameRates[i] == s) return i;
+    return 0;
+}
 // Only what changes the picture of the game. A setting changed later leaves the others alone.
-constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool smooth, art; } kProfiles[] = {
-    {L"Original", LayerFilter::Same, LayerFilter::Same, false, false},
-    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true},
-    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true}, // the scenery and the interface only: the sprites have no filter of their own
+constexpr struct { const wchar_t* name; LayerFilter textures, interfaceFilter; bool smooth, art; int frameRate; } kProfiles[] = {
+    {L"Original", LayerFilter::Same, LayerFilter::Same, false, false, 60},
+    {L"Recommended", LayerFilter::Sharp, LayerFilter::Same, true, true, 0},
+    {L"Maximum", LayerFilter::Fsr, LayerFilter::Fsr, true, true, 0}, // the scenery and the interface only: the sprites have no filter of their own
 };
 constexpr const wchar_t* kColor[] = {
     L"Color correction",
@@ -50,26 +58,26 @@ constexpr const wchar_t* kColor[] = {
     L"White of the game in HDR",
 };
 constexpr int kHdrRow = 7;
-// How each tube comes: dark lines, dots, glow, sharpness, curve, light. The first is the TV of a new Config.
-constexpr float Config::* kTubeKeys[] = {&Config::scanlines, &Config::mask, &Config::bloom, &Config::sharpness, &Config::curvature, &Config::brightness};
-constexpr struct { const wchar_t* name; float is[std::size(kTubeKeys)]; } kTubes[] = {
+// How each CRT preset comes: dark lines, dots, glow, sharpness, curve, light. The first is the TV preset of a new Config.
+constexpr float Config::* kCrtKeys[] = {&Config::scanlines, &Config::mask, &Config::bloom, &Config::sharpness, &Config::curvature, &Config::brightness};
+constexpr struct { const wchar_t* name; float is[std::size(kCrtKeys)]; } kCrtPresets[] = {
     {L"TV", {0.35f, 0.25f, 0.08f, 3.0f, 0.0f, 1.0f}},
     {L"PC monitor", {0.2f, 0.2f, 0.05f, 4.4f, 0.0f, 1.0f}},
     {L"Arcade", {0.55f, 0.3f, 0.15f, 3.0f, 0.032f, 1.15f}},
 };
-constexpr const wchar_t* kOldTv[] = {
+constexpr const wchar_t* kCrt[] = {
     L"Effect",
     L"Dark lines",
     L"Color dots",
     L"Glow",
     L"Sharpness",
     L"Curved screen",
-    L"Light of the tube",
+    L"CRT brightness",
     L"Reset this page",
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
 constexpr const wchar_t* kSound[] = {L"Volume of the music", L"Volume of the effects", L"Behind other windows"};
-constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key", L"Smooth motion"};
+constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key", L"Smooth motion", L"Frame rate"};
 constexpr const wchar_t* kAutosave = L"Automatic save when you change maps";
 constexpr const wchar_t* kResetControls = L"Reset the controls";
 
@@ -130,28 +138,158 @@ std::vector<Along> along(int box, int picture, int first, int last, float zoom, 
     return out;
 }
 
-// Over what is there: colors in `points`, how much hides the game in `opaque`. Enlarged softly.
-void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFrame& f, const RECT& r, float zoom) {
+// Over what is there: colors in `points`, how much hides the game in `opaque`.
+// Uses area-averaged sampling when shrinking high-res NB3 chrome so thin gold borders stay crisp without shimmering.
+void blend_rgba_pixel(uint32_t* points, uint8_t* opaque, size_t at, const float sum[4]) {
+    if (sum[3] <= 0.0f) return;
+    const float before = opaque[at] / 255.0f * (1.0f - sum[3]), all = sum[3] + before;
+    uint32_t mixed = 0;
+    for (int k = 0; k < 3; ++k) mixed |= static_cast<uint32_t>(std::lround(std::min(255.0f, (sum[k] + (points[at] >> (8 * k) & 255) * before) / all))) << (8 * k);
+    points[at] = mixed;
+    opaque[at] = static_cast<uint8_t>(std::lround(std::min(1.0f, all) * 255));
+}
+
+void sample_bilinear(const ThemePicture& pic, float u, float v, float shade, float out[4]) {
+    u = std::clamp(u, 0.0f, static_cast<float>(pic.w - 1));
+    v = std::clamp(v, 0.0f, static_cast<float>(pic.h - 1));
+    const int x0 = static_cast<int>(u), y0 = static_cast<int>(v);
+    const int x1 = std::min(x0 + 1, pic.w - 1), y1 = std::min(y0 + 1, pic.h - 1);
+    const float fx = u - x0, fy = v - y0;
+    const uint32_t* up = &pic.bgra[static_cast<size_t>(y0) * pic.w];
+    const uint32_t* dn = &pic.bgra[static_cast<size_t>(y1) * pic.w];
+    out[0] = out[1] = out[2] = out[3] = 0.0f;
+    for (const auto& [p, share] : {std::pair{up[x0], (1 - fx) * (1 - fy)}, std::pair{up[x1], fx * (1 - fy)}, std::pair{dn[x0], (1 - fx) * fy}, std::pair{dn[x1], fx * fy}}) {
+        const float a = (p >> 24) / 255.0f * share;
+        out[3] += a;
+        for (int k = 0; k < 3; ++k) out[k] += std::min(255.0f, (p >> (8 * k) & 255) * shade) * a;
+    }
+}
+
+void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFrame& f, const RECT& r, float zoom, float shade = 1.0f) {
     const auto xs = along(r.right - r.left, f.picture.w, f.left, f.right, zoom, f.tile), ys = along(r.bottom - r.top, f.picture.h, f.top, f.bottom, zoom, f.tile);
+    const int taps = zoom < 0.45f ? 3 : zoom < 0.8f ? 2 : 1;
+    const float inv = 1.0f / (taps * taps);
     for (int y = std::max(0L, -r.top); y < static_cast<int>(ys.size()) && r.top + y < h; ++y) {
-        const uint32_t *up = &f.picture.bgra[static_cast<size_t>(ys[y].a) * f.picture.w], *down = &f.picture.bgra[static_cast<size_t>(ys[y].b) * f.picture.w];
+        const float vBase = ys[y].a + ys[y].t;
+        const float vStep = (y + 1 < static_cast<int>(ys.size()) ? (ys[y + 1].a + ys[y + 1].t - vBase) : (y > 0 ? vBase - (ys[y - 1].a + ys[y - 1].t) : 1.0f));
         for (int x = std::max(0L, -r.left); x < static_cast<int>(xs.size()) && r.left + x < w; ++x) {
-            const Along& c = xs[x];
-            float sum[4] = {};                       // multiplied by the transparency, so that hidden colors do not show at the edges
-            for (const auto& [p, share] : {std::pair{up[c.a], (1 - c.t) * (1 - ys[y].t)}, std::pair{up[c.b], c.t * (1 - ys[y].t)}, std::pair{down[c.a], (1 - c.t) * ys[y].t}, std::pair{down[c.b], c.t * ys[y].t}}) {
-                const float a = (p >> 24) / 255.0f * share;
-                sum[3] += a;
-                for (int k = 0; k < 3; ++k) sum[k] += (p >> (8 * k) & 255) * a;
+            const float uBase = xs[x].a + xs[x].t;
+            float sum[4] = {};
+            if (taps == 1) {
+                sample_bilinear(f.picture, uBase, vBase, shade, sum);
+            } else {
+                const float uStep = (x + 1 < static_cast<int>(xs.size()) ? (xs[x + 1].a + xs[x + 1].t - uBase) : (x > 0 ? uBase - (xs[x - 1].a + xs[x - 1].t) : 1.0f));
+                for (int sy = 0; sy < taps; ++sy) {
+                    const float vv = vBase + ((sy + 0.5f) / taps - 0.5f) * vStep;
+                    for (int sx = 0; sx < taps; ++sx) {
+                        float one[4];
+                        sample_bilinear(f.picture, uBase + ((sx + 0.5f) / taps - 0.5f) * uStep, vv, shade, one);
+                        for (int k = 0; k < 4; ++k) sum[k] += one[k] * inv;
+                    }
+                }
             }
-            if (sum[3] <= 0) continue;
-            const size_t at = static_cast<size_t>(r.top + y) * w + r.left + x;
-            const float before = opaque[at] / 255.0f * (1 - sum[3]), all = sum[3] + before;
-            uint32_t mixed = 0;
-            for (int k = 0; k < 3; ++k) mixed |= static_cast<uint32_t>(std::lround(std::min(255.0f, (sum[k] + (points[at] >> (8 * k) & 255) * before) / all))) << (8 * k);
-            points[at] = mixed;
-            opaque[at] = static_cast<uint8_t>(std::lround(std::min(1.0f, all) * 255));
+            blend_rgba_pixel(points, opaque, static_cast<size_t>(r.top + y) * w + r.left + x, sum);
         }
     }
+}
+
+void draw_picture_fit(uint32_t* points, uint8_t* opaque, int w, int h, const ThemePicture& pic, const RECT& r, float shade = 1.0f) {
+    const int bw = r.right - r.left, bh = r.bottom - r.top;
+    if (!pic || bw <= 0 || bh <= 0) return;
+    const float scale = std::min(bw / static_cast<float>(pic.w), bh / static_cast<float>(pic.h));
+    const int dw = std::max(1, static_cast<int>(std::lround(pic.w * scale)));
+    const int dh = std::max(1, static_cast<int>(std::lround(pic.h * scale)));
+    const RECT dst{r.left + (bw - dw) / 2, r.top + (bh - dh) / 2, r.left + (bw - dw) / 2 + dw, r.top + (bh - dh) / 2 + dh};
+    const int taps = scale < 0.45f ? 3 : scale < 0.8f ? 2 : 1;
+    const float inv = 1.0f / (taps * taps), step = 1.0f / scale;
+    for (int y = std::max(0L, -dst.top); y < dh && dst.top + y < h; ++y) {
+        for (int x = std::max(0L, -dst.left); x < dw && dst.left + x < w; ++x) {
+            const float uBase = (x + 0.5f) * step - 0.5f, vBase = (y + 0.5f) * step - 0.5f;
+            float sum[4] = {};
+            if (taps == 1) {
+                sample_bilinear(pic, uBase, vBase, shade, sum);
+            } else {
+                for (int sy = 0; sy < taps; ++sy) for (int sx = 0; sx < taps; ++sx) {
+                    float one[4];
+                    sample_bilinear(pic, uBase + ((sx + 0.5f) / taps - 0.5f) * step, vBase + ((sy + 0.5f) / taps - 0.5f) * step, shade, one);
+                    for (int k = 0; k < 4; ++k) sum[k] += one[k] * inv;
+                }
+            }
+            blend_rgba_pixel(points, opaque, static_cast<size_t>(dst.top + y) * w + dst.left + x, sum);
+        }
+    }
+}
+
+COLORREF blend_rgb(COLORREF a, COLORREF b, float t) {
+    if (a == CLR_INVALID) return b;
+    if (b == CLR_INVALID) return a;
+    const auto mix = [&](int shift) { return std::clamp(static_cast<int>(std::lround(((a >> shift) & 255) * (1.0f - t) + ((b >> shift) & 255) * t)), 0, 255); };
+    return RGB(mix(0), mix(8), mix(16));
+}
+
+// High-contrast crisp arrow cursor synthesized at 2x supersample when the game hasn't provided its hand pointer.
+std::vector<uint32_t> build_fallback_cursor(int size, COLORREF fillCol, COLORREF edgeCol) {
+    constexpr int kBase = 24;
+    const int s = std::clamp(size, 18, 96);
+    std::vector<uint32_t> out(static_cast<size_t>(s) * s, 0);
+    // Classic RPG arrow polygon in [0..24] coords, tip exactly at (0.5, 0.5)
+    constexpr float poly[][2] = {{0.5f, 0.5f}, {0.5f, 19.5f}, {5.2f, 15.0f}, {8.5f, 22.0f}, {11.4f, 20.6f}, {8.1f, 13.7f}, {14.6f, 13.5f}};
+    const auto dist_to_poly = [&](float px, float py, bool& insidePoly) {
+        insidePoly = false;
+        float best = 1e9f;
+        constexpr size_t n = std::size(poly);
+        for (size_t i = 0, j = n - 1; i < n; j = i++) {
+            const float x1 = poly[j][0], y1 = poly[j][1], x2 = poly[i][0], y2 = poly[i][1];
+            if ((y1 > py) != (y2 > py) && px < (x2 - x1) * (py - y1) / (y2 - y1) + x1) insidePoly = !insidePoly;
+            const float dx = x2 - x1, dy = y2 - y1, len2 = dx * dx + dy * dy;
+            const float t = len2 > 0 ? std::clamp(((px - x1) * dx + (py - y1) * dy) / len2, 0.0f, 1.0f) : 0.0f;
+            const float ex = px - (x1 + t * dx), ey = py - (y1 + t * dy);
+            best = std::min(best, std::sqrt(ex * ex + ey * ey));
+        }
+        return insidePoly ? -best : best;
+    };
+    const float fillR = GetRValue(fillCol), fillG = GetGValue(fillCol), fillB = GetBValue(fillCol);
+    const float edgeR = GetRValue(edgeCol), edgeG = GetGValue(edgeCol), edgeB = GetBValue(edgeCol);
+    const float k = static_cast<float>(kBase) / s;
+    for (int y = 0; y < s; ++y) for (int x = 0; x < s; ++x) {
+        float sr = 0, sg = 0, sb = 0, sa = 0;
+        for (int sy = 0; sy < 2; ++sy) for (int sx = 0; sx < 2; ++sx) {
+            const float px = (x + (sx + 0.5f) * 0.5f) * k, py = (y + (sy + 0.5f) * 0.5f) * k;
+            bool in = false;
+            const float d = dist_to_poly(px, py, in);
+            bool inSh = false;
+            const float ds = dist_to_poly(px - 1.1f, py - 1.3f, inSh);
+            float r = 0, g = 0, b = 0, a = 0;
+            if (ds <= 1.2f) { r = 0; g = 0; b = 0; a = 0.42f * std::clamp(1.2f - ds, 0.0f, 1.0f); }
+            if (d <= 1.15f) {
+                const float cov = std::clamp(1.15f - d, 0.0f, 1.0f);
+                float cr = 18.0f, cg = 14.0f, cb = 10.0f; // dark outer rim
+                if (d < -0.55f) {
+                    const float shade = std::clamp(1.0f - (py - 1.0f) * 0.015f, 0.72f, 1.0f);
+                    cr = fillR * shade; cg = fillG * shade; cb = fillB * shade;
+                } else if (d < 0.25f) {
+                    const float rim = std::clamp((0.25f - d) / 0.8f, 0.0f, 1.0f);
+                    cr = 18.0f * (1 - rim) + edgeR * rim;
+                    cg = 14.0f * (1 - rim) + edgeG * rim;
+                    cb = 10.0f * (1 - rim) + edgeB * rim;
+                }
+                const float outA = cov + a * (1 - cov);
+                r = (cr * cov + r * a * (1 - cov)) / std::max(outA, 1e-4f);
+                g = (cg * cov + g * a * (1 - cov)) / std::max(outA, 1e-4f);
+                b = (cb * cov + b * a * (1 - cov)) / std::max(outA, 1e-4f);
+                a = outA;
+            }
+            sr += r * a; sg += g * a; sb += b * a; sa += a;
+        }
+        if (sa > 0.01f) {
+            const uint32_t R = static_cast<uint32_t>(std::lround(std::clamp(sr / sa, 0.0f, 255.0f)));
+            const uint32_t G = static_cast<uint32_t>(std::lround(std::clamp(sg / sa, 0.0f, 255.0f)));
+            const uint32_t B = static_cast<uint32_t>(std::lround(std::clamp(sb / sa, 0.0f, 255.0f)));
+            const uint32_t A = static_cast<uint32_t>(std::lround(std::clamp(sa * 0.25f * 255.0f, 0.0f, 255.0f)));
+            out[static_cast<size_t>(y) * s + x] = (A << 24) | (R << 16) | (G << 8) | B;
+        }
+    }
+    return out;
 }
 
 } // namespace
@@ -160,22 +298,44 @@ int Menu::row_count() const {
     switch (m_tab) {
         case General: return m_can.layers ? kArtRow + m_can.art : kLayerRow; // art.h only comes in games with layers
         case Color: return m_can.hdr ? static_cast<int>(std::size(kColor)) : kHdrRow;
-        case OldTv: return static_cast<int>(std::size(kOldTv));
+        case CrtTab: return static_cast<int>(std::size(kCrt));
         case Text: return static_cast<int>(std::size(kText));
         case Sound: return static_cast<int>(std::size(kSound));
-        case Play: return static_cast<int>(std::size(kPlay)) - !m_can.smooth;
+        case Play: return 2 + static_cast<int>(m_can.smooth) + static_cast<int>(m_can.highFps);
         case Saves: return 1 + static_cast<int>(m_saves.size());
         case History: return 1;
         default: return kActionCount + 1;
     }
 }
 
-bool Menu::is_reset(int row) const { return m_tab == Color ? row == kHdrRow - 1 : m_tab == OldTv && row == row_count() - 1; }
+bool Menu::is_reset(int row) const { return m_tab == Color ? row == kHdrRow - 1 : m_tab == CrtTab && row == row_count() - 1; }
+
+bool Menu::has_chrome_art() const {
+    return m_look.card || m_look.tabFrame || m_look.tabFrameHover || m_look.tabFrameActive ||
+           m_look.arrowLeft || m_look.arrowRight || m_look.close || m_look.closeHover || m_look.closePressed;
+}
+
+void Menu::clear_mouse_state() {
+    const bool changed = m_hoverTab >= 0 || m_pressedTab >= 0 || m_hoverClose || m_pressedClose ||
+                         m_hoverRow >= 0 || m_pressedRow >= 0 || m_hoverArrow >= 0 || m_pressedArrow >= 0 ||
+                         m_hoverSlot >= 0 || m_hoverTrack || m_dragRow >= 0 || m_dragHistory;
+    m_hoverTab = m_pressedTab = -1;
+    m_hoverClose = m_pressedClose = false;
+    m_hoverRow = m_pressedRow = -1;
+    m_hoverArrow = m_pressedArrow = -1;
+    m_hoverSlot = -1;
+    m_hoverTrack = false;
+    m_dragRow = -1;
+    m_dragHistory = false;
+    if (changed) m_dirty = true;
+}
 
 void Menu::toggle() {
     m_open = !m_open;
     m_captureCol = m_sure = -1;
+    clear_mouse_state();
     if (m_tab == History) m_row = kNewest;
+    m_dirty = true;
     layout();
 }
 
@@ -184,6 +344,9 @@ void Menu::open_tab(int tab) {
     m_row = tab == History ? kNewest : 0;
     m_col = 0;
     m_sure = -1;
+    m_hoverRow = m_pressedRow = m_hoverArrow = m_pressedArrow = m_hoverSlot = m_dragRow = -1;
+    m_hoverTrack = m_dragHistory = false;
+    m_dirty = true;
     layout();
 }
 
@@ -191,6 +354,7 @@ void Menu::said_by(const std::wstring& who) {
     if (!m_speeches.empty() && m_speeches.back().text.empty()) m_speeches.pop_back();
     m_speeches.push_back({who, L""});
     if (m_speeches.size() > kMaxSpeeches) m_speeches.pop_front();
+    if (m_tab == History) m_dirty = true;
 }
 
 void Menu::said(const std::wstring& text) {
@@ -198,14 +362,17 @@ void Menu::said(const std::wstring& text) {
     if (m_speeches.back().text.size() > kLongSpeech && text == L" ") said_by(std::wstring(m_speeches.back().who)); // so that it always fits in the page
     std::wstring& s = m_speeches.back().text;
     for (const wchar_t c : text) if (c != L' ' || (!s.empty() && s.back() != L' ')) s += c;
+    if (m_tab == History) m_dirty = true;
 }
 
 void Menu::set_screen(int w, int h, int workW, int workH, int dpi) {
+    if (m_dpi == dpi && m_w == w && m_h == h && m_workW == workW && m_workH == workH) return;
     m_dpi = dpi;
     m_w = w;
     m_h = h;
     m_workW = workW;
     m_workH = workH;
+    m_dirty = true;
     layout();
 }
 
@@ -272,17 +439,20 @@ int Menu::profile() const {
     const Config fresh;
     const bool neutral = !m_cfg.color || (m_cfg.light == fresh.light && m_cfg.contrast == fresh.contrast && m_cfg.saturation == fresh.saturation && m_cfg.gamma == fresh.gamma && m_cfg.warmth == fresh.warmth);
     if (m_cfg.filter != fresh.filter || m_cfg.crt != fresh.crt || !neutral) return -1;
-    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.sides == (kProfiles[i].art ? fresh.sides : Sides::Black) && m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
+    for (int i = 0; i < static_cast<int>(std::size(kProfiles)); ++i) if (m_cfg.sides == (kProfiles[i].art ? fresh.sides : Sides::Black) && m_cfg.textures == kProfiles[i].textures && m_cfg.interfaceFilter == kProfiles[i].interfaceFilter && (!m_can.smooth || m_cfg.smooth == kProfiles[i].smooth) && (!m_can.highFps || snap_frame_rate(m_cfg.frameRate) == kProfiles[i].frameRate) && (!m_can.art || m_cfg.art == kProfiles[i].art)) return i;
     return -1;
 }
 
 std::wstring Menu::label(int row) const {
     if (m_tab == General) return kGeneral[row];
     if (m_tab == Color) return kColor[row];
-    if (m_tab == OldTv) return kOldTv[row];
+    if (m_tab == CrtTab) return kCrt[row];
     if (m_tab == Text) return kText[row];
     if (m_tab == Sound) return kSound[row];
-    if (m_tab == Play) return kPlay[row];
+    if (m_tab == Play) {
+        if (row == 2 && !m_can.smooth) return kPlay[3];
+        return kPlay[row];
+    }
     if (m_tab == Saves) return row == 0 ? kAutosave : m_saves[row - 1].place;
     return row == kActionCount ? kResetControls : utf8_to_wstring(kActions[row].label);
 }
@@ -291,7 +461,7 @@ std::wstring Menu::value(int row) const {
     const auto on = [&](bool v) { return v ? L"On" : L"Off"; };
     if (m_tab == General) {
         if (row == kArtRow) return m_cfg.art ? L"High resolution" : L"Original";
-        if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with the old TV" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
+        if (row >= kLayerRow) return m_cfg.crt != Crt::Off ? L"Not with CRT" : kLayerValues[static_cast<int>(row == kLayerRow ? m_cfg.textures : m_cfg.interfaceFilter)];
         switch (row) {
             case 0: return profile() < 0 ? L"Your own" : kProfiles[profile()].name;
             case 1: return on(m_cfg.fullscreen);
@@ -305,8 +475,13 @@ std::wstring Menu::value(int row) const {
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
     if (m_tab == Sound && row == 2) return m_cfg.soundBehind ? L"Still heard" : L"Silent";
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
-    if (m_tab == Play) return row == 0 ? std::to_wstring(m_cfg.fastSpeed) + L"x" : row == 2 ? on(m_cfg.smooth) : m_cfg.fastHold ? L"While held" : L"On and off";
-    if (m_tab == OldTv && row == 0) return m_cfg.crt == Crt::Off ? on(false) : kTubes[static_cast<int>(m_cfg.crt) - 1].name;
+    if (m_tab == Play) {
+        if (row == 0) return std::to_wstring(m_cfg.fastSpeed) + L"x";
+        if (row == 1) return m_cfg.fastHold ? L"While held" : L"On and off";
+        if (row == 2 && m_can.smooth) return on(m_cfg.smooth);
+        return kFrameRateNames[frame_rate_index(m_cfg.frameRate)];
+    }
+    if (m_tab == CrtTab && row == 0) return m_cfg.crt == Crt::Off ? on(false) : kCrtPresets[static_cast<int>(m_cfg.crt) - 1].name;
     float lo = 0, hi = 1;
     const float* v = slider(row, lo, hi);
     if (!v) return L"";
@@ -315,9 +490,9 @@ std::wstring Menu::value(int row) const {
     return std::to_wstring(std::lround((m_tab == Color || v == &m_cfg.brightness ? *v : (*v - lo) / (hi - lo)) * 100)) + L"%";
 }
 
-void Menu::set_tube() {
+void Menu::set_crt_preset() {
     if (m_cfg.crt == Crt::Off) return;
-    for (size_t i = 0; i < std::size(kTubeKeys); ++i) m_cfg.*kTubeKeys[i] = kTubes[static_cast<int>(m_cfg.crt) - 1].is[i];
+    for (size_t i = 0; i < std::size(kCrtKeys); ++i) m_cfg.*kCrtKeys[i] = kCrtPresets[static_cast<int>(m_cfg.crt) - 1].is[i];
 }
 
 bool Menu::step(int row, int dir) {
@@ -327,14 +502,14 @@ bool Menu::step(int row, int dir) {
         *v = std::clamp(std::round((*v - lo) / (hi - lo) * 20 + dir) / 20 * (hi - lo) + lo, lo, hi);
         return *v != before;
     }
-    if (m_tab == OldTv) {
+    if (m_tab == CrtTab) {
         if (row != 0) return false;
         m_cfg.crt = static_cast<Crt>((static_cast<int>(m_cfg.crt) + dir + 4) % 4);
-        const auto as_it_comes = [&](const auto& tube) {
-            for (size_t i = 0; i < std::size(kTubeKeys); ++i) if (std::abs(m_cfg.*kTubeKeys[i] - tube.is[i]) > 0.001f) return false;
+        const auto as_it_comes = [&](const auto& preset) {
+            for (size_t i = 0; i < std::size(kCrtKeys); ++i) if (std::abs(m_cfg.*kCrtKeys[i] - preset.is[i]) > 0.001f) return false;
             return true;
         };
-        if (std::any_of(std::begin(kTubes), std::end(kTubes), as_it_comes)) set_tube(); // what somebody changed stays
+        if (std::any_of(std::begin(kCrtPresets), std::end(kCrtPresets), as_it_comes)) set_crt_preset(); // what somebody changed stays
         return true;
     }
     if (m_tab == Color) {
@@ -351,8 +526,12 @@ bool Menu::step(int row, int dir) {
     }
     if (m_tab == Play) {
         if (row == 0) m_cfg.fastSpeed = 5 - m_cfg.fastSpeed;
-        else if (row == 2) m_cfg.smooth = !m_cfg.smooth;
-        else m_cfg.fastHold = !m_cfg.fastHold;
+        else if (row == 1) m_cfg.fastHold = !m_cfg.fastHold;
+        else if (row == 2 && m_can.smooth) m_cfg.smooth = !m_cfg.smooth;
+        else {
+            constexpr int n = static_cast<int>(std::size(kFrameRates));
+            m_cfg.frameRate = kFrameRates[(frame_rate_index(m_cfg.frameRate) + dir + n) % n];
+        }
         return true;
     }
     if (m_tab != General) return false;
@@ -373,6 +552,7 @@ bool Menu::step(int row, int dir) {
             m_cfg.filter = fresh.filter; m_cfg.sides = p.art ? fresh.sides : Sides::Black; m_cfg.crt = fresh.crt; m_cfg.color = false;
             m_cfg.textures = p.textures; m_cfg.interfaceFilter = p.interfaceFilter;
             if (m_can.smooth) m_cfg.smooth = p.smooth;
+            if (m_can.highFps) m_cfg.frameRate = p.frameRate;
             if (m_can.art) m_cfg.art = p.art;
             break;
         }
@@ -416,9 +596,9 @@ bool Menu::activate() {
         m_cfg.gamma = fresh.gamma; m_cfg.warmth = fresh.warmth;
         return true;
     }
-    if (m_tab == OldTv && reset) {
-        if (m_cfg.crt == Crt::Off) for (const auto key : kTubeKeys) m_cfg.*key = fresh.*key;
-        set_tube();
+    if (m_tab == CrtTab && reset) {
+        if (m_cfg.crt == Crt::Off) for (const auto key : kCrtKeys) m_cfg.*key = fresh.*key;
+        set_crt_preset();
         return true;
     }
     float lo, hi;
@@ -460,6 +640,7 @@ bool Menu::on_pad_button(PadButton b) {
 bool Menu::on_key(uint16_t vk, bool shift, bool repeated) {
     if (repeated && (m_captureCol >= 0 || !((vk >= VK_LEFT && vk <= VK_DOWN) || vk == VK_PRIOR || vk == VK_NEXT))) return false; // a held Enter would load a save
     m_takenFrom = -1;
+    m_dirty = true;
     if (m_captureCol >= 0) {
         const bool bindsEsc = capturing_key() && kActions[m_row].origVk == VK_ESCAPE;
         if (vk == VK_ESCAPE && !bindsEsc) { m_captureCol = -1; return false; }
@@ -483,6 +664,7 @@ bool Menu::on_key(uint16_t vk, bool shift, bool repeated) {
 
 bool Menu::on_nav(PadNavEvent ev) {
     m_takenFrom = -1;
+    m_dirty = true;
     if (m_captureCol >= 0) {
         if (ev == PadNavEvent::Cancel) m_captureCol = -1;
         return false;
@@ -514,63 +696,174 @@ bool Menu::set_slider(int row, int x) {
     float* v = slider(row, lo, hi);
     if (!v) return false;
     const RECT& t = m_rows[row].track;
-    const float at = std::clamp(static_cast<float>(x - t.left) / (t.right - t.left), 0.0f, 1.0f);
+    const float span = static_cast<float>(std::max<LONG>(1, t.right - t.left));
+    const float at = std::clamp((x - t.left) / span, 0.0f, 1.0f);
+    const float before = *v;
     *v = lo + (hi - lo) * std::round(at * 100) / 100; // so that the middle, which changes nothing, can be hit
-    return true;
+    if (*v != before) m_dirty = true;
+    return *v != before;
+}
+
+void Menu::set_history_scroll(int y) {
+    if (m_tab != History || m_historyLast <= 0 || m_historyTrack.bottom <= m_historyTrack.top) return;
+    const float all = static_cast<float>(m_historyTrack.bottom - m_historyTrack.top);
+    const float bar = std::max(24.0f * m_scale, all / (m_historyLast + 1));
+    const float usable = std::max(1.0f, all - bar);
+    const float frac = std::clamp((y - m_historyTrack.top - bar * 0.5f) / usable, 0.0f, 1.0f);
+    const int target = std::clamp(static_cast<int>(std::lround(frac * m_historyLast)), 0, m_historyLast);
+    if (target != m_row) { m_row = target; m_dirty = true; }
 }
 
 bool Menu::on_mouse_move(int x, int y, bool leftDown) {
     if (m_captureCol >= 0) return false;
     x -= m_card.left;
     y -= m_card.top;
-    for (int i = 0; i < row_count(); ++i) {
-        const Row& r = m_rows[i];
-        if (!inside(r.all, x, y)) continue;
-        m_row = i;
-        for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) m_col = c;
-        return leftDown && x >= r.track.left - 8 && x < r.track.right + 8 && set_slider(i, x);
+    if (leftDown && m_dragRow >= 0 && m_dragRow < row_count()) return set_slider(m_dragRow, x);
+    if (leftDown && m_dragHistory) { set_history_scroll(y); return false; }
+    if (!leftDown) { m_dragRow = -1; m_dragHistory = false; }
+
+    const bool oldClose = m_hoverClose;
+    const int oldTab = m_hoverTab, oldRow = m_hoverRow, oldArrow = m_hoverArrow, oldSlot = m_hoverSlot, oldRowSel = m_row, oldColSel = m_col;
+    const bool oldTrack = m_hoverTrack;
+    m_hoverClose = inside(m_close, x, y);
+    m_hoverTab = -1;
+    m_hoverRow = m_hoverArrow = m_hoverSlot = -1;
+    m_hoverTrack = false;
+    for (int t = 0; t < TabCount; ++t) {
+        if (has(t) && inside(m_tabs[t], x, y)) { m_hoverTab = t; break; }
     }
-    return false;
+    bool changed = false;
+    if (!m_hoverClose && m_hoverTab < 0 && m_tab != History) {
+        for (int i = 0; i < row_count(); ++i) {
+            const Row& r = m_rows[i];
+            if (!inside(r.all, x, y)) continue;
+            m_hoverRow = i;
+            m_row = i;
+            if (m_tab == Controls) {
+                for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_hoverSlot = m_col = c; break; }
+            } else {
+                if (r.less.right > r.less.left && inside(r.less, x, y)) m_hoverArrow = 0;
+                else if (r.more.right > r.more.left && inside(r.more, x, y)) m_hoverArrow = 1;
+                float lo, hi;
+                if (slider(i, lo, hi) && x >= r.track.left - 8 && x < r.track.right + 8 && y >= r.all.top && y < r.all.bottom) {
+                    m_hoverTrack = true;
+                    if (leftDown) { m_dragRow = i; changed = set_slider(i, x); }
+                }
+            }
+            break;
+        }
+    }
+    if (oldClose != m_hoverClose || oldTab != m_hoverTab || oldRow != m_hoverRow || oldArrow != m_hoverArrow ||
+        oldSlot != m_hoverSlot || oldTrack != m_hoverTrack || oldRowSel != m_row || oldColSel != m_col || changed) m_dirty = true;
+    return changed;
 }
 
 bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
     m_takenFrom = -1;
+    m_dirty = true;
     x -= m_card.left;
     y -= m_card.top;
     if (m_captureCol >= 0) {
-        const bool onSlot = inside(m_rows[m_row].slots[m_captureCol], x, y);
+        const bool onSlot = m_tab == Controls && m_row < row_count() && inside(m_rows[m_row].slots[m_captureCol], x, y);
         if (capturing_key() && (onSlot || vk > VK_RBUTTON)) return bind_key(vk);
         m_captureCol = -1;
         return false;
     }
+    if (vk == VK_RBUTTON) {
+        if (m_sure >= 0) { m_sure = -1; return false; }
+        toggle();
+        return false;
+    }
     if (vk != VK_LBUTTON) return false;
-    if (inside(m_close, x, y)) { toggle(); return false; }
+    m_pressedClose = false;
+    m_pressedTab = m_pressedRow = m_pressedArrow = m_dragRow = -1;
+    m_dragHistory = false;
+    if (inside(m_close, x, y)) { m_pressedClose = true; toggle(); return false; }
     for (int t = 0; t < TabCount; ++t) {
-        if (!inside(m_tabs[t], x, y)) continue;
+        if (!has(t) || !inside(m_tabs[t], x, y)) continue;
+        m_pressedTab = t;
         open_tab(t);
+        return false;
+    }
+    if (m_tab == History) {
+        if (m_historyLast > 0 && x >= m_historyTrack.left - 8 && x <= m_historyTrack.right + 8 && y >= m_historyTrack.top && y <= m_historyTrack.bottom) {
+            m_dragHistory = true;
+            set_history_scroll(y);
+        }
         return false;
     }
     for (int i = 0; i < row_count(); ++i) {
         const Row& r = m_rows[i];
         if (!inside(r.all, x, y)) continue;
-        m_row = i;
+        m_row = m_hoverRow = i;
         if (m_tab == Controls) {
             if (i == kActionCount) return activate();
-            for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_col = c; return activate(); }
+            for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_col = m_hoverSlot = c; return activate(); }
             return false;
         }
-        if (inside(r.less, x, y)) return step(i, -1);
-        if (inside(r.more, x, y)) return step(i, 1);
+        if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; return step(i, -1); }
+        if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; return step(i, 1); }
         float lo, hi;
-        if (slider(i, lo, hi)) return x >= r.track.left - 8 && x < r.track.right + 8 && set_slider(i, x);
+        if (slider(i, lo, hi)) {
+            if (x >= r.track.left - 8 && x < r.track.right + 8) { m_dragRow = i; return set_slider(i, x); }
+            return false;
+        }
         return activate();
     }
+    m_sure = -1;
+    if (!inside(RECT{0, 0, m_card.right - m_card.left, m_card.bottom - m_card.top}, x, y)) { toggle(); return false; }
+    return false;
+}
+
+bool Menu::on_mouse_up(uint16_t vk, int, int) {
+    if (vk != VK_LBUTTON) return false;
+    const bool had = m_pressedClose || m_pressedTab >= 0 || m_pressedRow >= 0 || m_pressedArrow >= 0 || m_dragRow >= 0 || m_dragHistory;
+    m_pressedClose = false;
+    m_pressedTab = m_pressedRow = m_pressedArrow = m_dragRow = -1;
+    m_dragHistory = false;
+    if (had) m_dirty = true;
     return false;
 }
 
 bool Menu::on_wheel(int dir) {
-    if (m_tab == History) m_row = std::max(0, m_row + dir); // render() finds the other end
+    if (m_captureCol >= 0) return false;
+    if (m_tab == History) {
+        const int next = std::clamp(m_row + dir, 0, m_historyLast > 0 ? m_historyLast : kNewest);
+        if (next != m_row) { m_row = next; m_dirty = true; }
+        return false;
+    }
+    const int rows = row_count();
+    if (rows <= 0) return false;
+    const int next = std::clamp(m_row + dir, 0, rows - 1);
+    if (next != m_row || m_sure >= 0) { m_sure = -1; m_row = next; m_dirty = true; }
     return false;
+}
+
+const Menu::CursorSprite& Menu::cursor_sprite() {
+    const float zoom = std::max(0.75f, m_scale * 720.0f / std::max(1, m_look.lines));
+    if (zoom == m_cursorZoom && !m_cursorSprite.bgra.empty()) return m_cursorSprite;
+    m_cursorZoom = zoom;
+    m_cursorSprite = {};
+    m_cursorSprite.id = ++m_cursorNextId;
+    if (m_look.pointer) {
+        const ThemePicture& p = m_look.pointer;
+        const int w = std::max(1, static_cast<int>(std::lround(p.w * zoom)));
+        const int h = std::max(1, static_cast<int>(std::lround(p.h * zoom)));
+        std::vector<uint8_t> opaque(static_cast<size_t>(w) * h, 0);
+        m_cursorSprite.bgra.assign(static_cast<size_t>(w) * h, 0);
+        draw_frame(m_cursorSprite.bgra.data(), opaque.data(), w, h, {p, 0, 0, 0, 0}, {0, 0, w, h}, zoom);
+        for (size_t i = 0; i < opaque.size(); ++i) m_cursorSprite.bgra[i] |= static_cast<uint32_t>(opaque[i]) << 24;
+        m_cursorSprite.w = w;
+        m_cursorSprite.h = h;
+        m_cursorSprite.hotX = std::clamp(static_cast<int>(std::lround(m_look.pointerHotX * zoom)), 0, w - 1);
+        m_cursorSprite.hotY = std::clamp(static_cast<int>(std::lround(m_look.pointerHotY * zoom)), 0, h - 1);
+    } else {
+        const int s = std::clamp(static_cast<int>(std::lround(24.0f * m_scale)), 18, 96);
+        m_cursorSprite.bgra = build_fallback_cursor(s, m_look.textChosen, m_look.lineChosen);
+        m_cursorSprite.w = m_cursorSprite.h = s;
+        m_cursorSprite.hotX = m_cursorSprite.hotY = 0;
+    }
+    return m_cursorSprite;
 }
 
 HCURSOR Menu::pointer() {
@@ -604,7 +897,7 @@ HCURSOR Menu::pointer() {
 const std::vector<uint32_t>& Menu::render_note(const std::wstring& s, SIZE& size) {
     const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
     const HDC dc = CreateCompatibleDC(nullptr);
-    const HFONT font = CreateFontW(-std::max(px(17 * m_look.letter), 11), 0, 0, 0, m_look.weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_SWISS, m_look.font);
+    const HFONT font = CreateFontW(-std::max(px(17 * m_look.letter), 11), 0, 0, 0, m_look.weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_ROMAN, m_look.font);
     const HGDIOBJ oldFont = SelectObject(dc, font);
     GetTextExtentPoint32W(dc, s.c_str(), static_cast<int>(s.size()), &size);
     size.cx += px(36);
@@ -637,6 +930,7 @@ const std::vector<uint32_t>& Menu::render_note(const std::wstring& s, SIZE& size
 }
 
 const std::vector<uint32_t>& Menu::render() {
+    m_dirty = false;
     const int w = m_card.right - m_card.left, h = m_card.bottom - m_card.top;
     const auto px = [&](float v) { return std::max(1, static_cast<int>(std::lround(v * m_scale))); };
 
@@ -649,7 +943,7 @@ const std::vector<uint32_t>& Menu::render() {
     const HGDIOBJ oldBmp = SelectObject(dc, bmp), oldFont = GetCurrentObject(dc, OBJ_FONT);
     const MenuTheme& look = m_look;
     const auto font = [&](float size, int weight) {
-        return CreateFontW(-std::max(px(size * look.letter), 11), 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_SWISS, look.font);
+        return CreateFontW(-std::max(px(size * look.letter), 11), 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH | FF_ROMAN, look.font);
     };
     const HFONT big = font(20, look.titleWeight), normal = font(17, look.weight), small_ = font(14, look.smallWeight);
     const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
@@ -673,39 +967,106 @@ const std::vector<uint32_t>& Menu::render() {
     auto* points = static_cast<uint32_t*>(bits);
     std::vector<uint32_t> under;
     std::vector<uint8_t> opaque;
-    const float zoom = m_scale * 720 / std::max(1, look.lines);
-    const auto paste = [&](const ThemeFrame& f, const RECT& r) {
-        if (!f || !look.card) return false;
+    const bool useAlphaBuf = has_chrome_art();
+    const float baseZoom = m_scale * 720 / std::max(1, look.lines);
+    const auto sync_under = [&](const RECT& r) {
+        for (int y = std::max(0L, r.top); y < std::min<int>(h, r.bottom); ++y)
+            std::copy(points + y * w + std::max(0L, r.left), points + y * w + std::min<int>(w, r.right), under.begin() + y * w + std::max(0L, r.left));
+    };
+    const auto paste = [&](const ThemeFrame& f, const RECT& r, float shade = 1.0f) {
+        if (!f || !useAlphaBuf) return false;
         GdiFlush();
-        draw_frame(points, opaque.data(), w, h, f, r, zoom);
-        for (int y = std::max(0L, r.top); y < std::min<int>(h, r.bottom); ++y) std::copy(points + y * w + std::max(0L, r.left), points + y * w + std::min<int>(w, r.right), under.begin() + y * w + std::max(0L, r.left));
+        const float z = f.refH > 0 ? std::max(0.05f, (r.bottom - r.top) / static_cast<float>(f.refH)) : baseZoom;
+        draw_frame(points, opaque.data(), w, h, f, r, z, shade);
+        sync_under(r);
+        return true;
+    };
+    const auto paste_fit = [&](const ThemePicture& pic, const RECT& r, float shade = 1.0f) {
+        if (!pic || !useAlphaBuf) return false;
+        GdiFlush();
+        draw_picture_fit(points, opaque.data(), w, h, pic, r, shade);
+        sync_under(r);
         return true;
     };
     const RECT card{0, 0, w, h};
-    if (look.card) {
+    if (useAlphaBuf) {
         under.assign(static_cast<size_t>(w) * h, 0);
         opaque.assign(static_cast<size_t>(w) * h, 0);
-        paste(look.card, card);
+        if (look.card) {
+            paste(look.card, card);
+        } else {
+            fill(card, look.back);
+            frame(card, look.lineChosen);
+            GdiFlush();
+            const uint32_t bgKey = (look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16);
+            for (size_t i = 0; i < opaque.size(); ++i) opaque[i] = (points[i] & 0xFFFFFF) == bgKey ? 0xECu : 0xFFu;
+            sync_under(card);
+        }
     } else {
         fill(card, look.back);
         frame(card, look.lineChosen);
     }
-    const auto button = [&](const RECT& r, bool chosen, COLORREF plain) {
-        if (paste(chosen ? look.buttonChosen : look.button, r)) return;
-        fill(r, chosen ? look.buttonChosenBack : look.buttonBack != CLR_INVALID ? look.buttonBack : plain);
-        frame(r, chosen ? look.lineChosen : look.line);
+    const auto button = [&](const RECT& r, bool chosen, bool hover, bool pressed, COLORREF plain) {
+        const float shade = pressed ? 0.85f : hover ? 1.18f : 1.0f;
+        if (paste(chosen ? look.buttonChosen : look.button, r, shade)) return;
+        COLORREF bg = chosen ? look.buttonChosenBack : look.buttonBack != CLR_INVALID ? look.buttonBack : plain;
+        if (!chosen && (hover || pressed)) bg = blend_rgb(bg, look.buttonChosenBack, pressed ? 0.72f : 0.42f);
+        fill(r, bg);
+        frame(r, (chosen || hover || pressed) ? look.lineChosen : look.line);
+    };
+    const auto tab_button = [&](const RECT& r, bool active, bool hover, bool pressed) {
+        const ThemeFrame* f = nullptr;
+        float shade = 1.0f;
+        if (active && look.tabFrameActive) { f = &look.tabFrameActive; shade = pressed ? 0.9f : 1.0f; }
+        else if (hover && look.tabFrameHover) { f = &look.tabFrameHover; shade = pressed ? 0.86f : 1.0f; }
+        else if (look.tabFrame) { f = &look.tabFrame; shade = pressed ? 0.85f : (hover || active) ? 1.18f : 1.0f; }
+        if (f && paste(*f, r, shade)) return true;
+        button(r, active, hover, pressed, look.rowBack);
+        return false;
     };
     const auto row_box = [&](float x, float y, float bw, float bh) { const RECT& in = look.inset; return RECT{px(x + in.left), px(y + in.top), px(x + in.left + bw), px(y + in.top + bh)}; };
     text(row_box(look.titleCentered ? 70.0f : 24.0f, 12, 780, 36), utf8_to_wstring(kGameTitle), big, look.title, look.titleCentered ? DT_CENTER : DT_LEFT);
-    if (!paste({look.close, 0, 0, 0, 0}, {m_close.right - (m_close.bottom - m_close.top), m_close.top, m_close.right, m_close.bottom})) {
-        button(m_close, false, CLR_INVALID);
-        text(m_close, L"X", normal, look.text, DT_CENTER);
+    {
+        const RECT sq{m_close.right - (m_close.bottom - m_close.top), m_close.top, m_close.right, m_close.bottom};
+        const ThemePicture& cp = (m_pressedClose && look.closePressed) ? look.closePressed : (m_hoverClose && look.closeHover) ? look.closeHover : look.close;
+        const float cshade = (m_pressedClose && !look.closePressed) ? 0.82f : (m_hoverClose && !look.closeHover) ? 1.22f : 1.0f;
+        if (!paste_fit(cp, sq, cshade)) {
+            button(m_close, false, m_hoverClose, m_pressedClose, CLR_INVALID);
+            text(m_close, L"X", normal, (m_hoverClose || m_pressedClose) ? look.textChosen : look.text, DT_CENTER);
+        }
+    }
+    HFONT tabFont = nullptr;
+    {
+        float tabSize = 17.0f;
+        const bool anyOrnateTabs = useAlphaBuf && (look.tabFrame || look.tabFrameActive || look.tabFrameHover);
+        const int tabPad = anyOrnateTabs ? px(6) : px(3);
+        const auto fits_tabs = [&](HFONT f) {
+            SelectObject(dc, f);
+            for (int t = 0; t < TabCount; ++t) {
+                if (!has(t)) continue;
+                SIZE sz{};
+                GetTextExtentPoint32W(dc, kTabNames[t], static_cast<int>(wcslen(kTabNames[t])), &sz);
+                if (sz.cx > (m_tabs[t].right - m_tabs[t].left) - 2 * tabPad) return false;
+            }
+            return true;
+        };
+        if (!fits_tabs(normal)) {
+            while (tabSize > 11.0f) {
+                tabSize -= 1.0f;
+                HFONT cand = font(tabSize, look.weight);
+                if (fits_tabs(cand) || tabSize <= 11.0f) { tabFont = cand; break; }
+                DeleteObject(cand);
+            }
+        }
     }
     for (int t = 0; t < TabCount; ++t) {
         if (!has(t)) continue;
-        button(m_tabs[t], t == m_tab, look.rowBack);
-        text(m_tabs[t], kTabNames[t], normal, t == m_tab ? look.tabChosen : look.tab, DT_CENTER);
+        const bool active = t == m_tab, hover = t == m_hoverTab, pressed = t == m_pressedTab;
+        const bool ornate = tab_button(m_tabs[t], active, hover, pressed);
+        const RECT tr = ornate ? pad(m_tabs[t], 6) : pad(m_tabs[t], 2);
+        text(tr, kTabNames[t], tabFont ? tabFont : normal, (active || hover) ? look.tabChosen : look.tab, DT_CENTER);
     }
+    if (tabFont) DeleteObject(tabFont);
     text(row_box(560, 12, 288, 36), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
 
     if (m_tab == Controls) {
@@ -729,6 +1090,7 @@ const std::vector<uint32_t>& Menu::render() {
         for (const Speech& s : m_speeches) heights.push_back((s.who.empty() ? 0 : paragraph(s.who, 0, DT_CALCRECT)) + (s.text.empty() ? 0 : paragraph(s.text, 0, DT_CALCRECT)) + px(12));
         int last = static_cast<int>(heights.size()), room = inner.bottom - inner.top + px(12); // the last one that can be the first of the page
         while (last > 0 && heights[last - 1] <= room) room -= heights[--last];
+        m_historyLast = last;
         m_row = std::min(m_row, last);
         int y = inner.top;
         for (size_t i = m_row; i < heights.size() && y + heights[i] - px(12) <= inner.bottom; ++i) {
@@ -741,8 +1103,9 @@ const std::vector<uint32_t>& Menu::render() {
             y += heights[i];
         }
         if (heights.empty()) text(page, L"Nothing has been said yet", normal, look.dim, DT_CENTER);
+        m_historyTrack = last > 0 ? RECT{page.right - px(12), inner.top, page.right - px(6), inner.bottom} : RECT{};
         if (last > 0) {
-            const RECT track{page.right - px(12), inner.top, page.right - px(6), inner.bottom};
+            const RECT& track = m_historyTrack;
             const int all = track.bottom - track.top, bar = std::max(px(24), all / (last + 1));
             fill(track, look.field);
             fill({track.left, track.top + (all - bar) * m_row / last, track.right, track.top + (all - bar) * m_row / last + bar}, look.bar);
@@ -753,9 +1116,9 @@ const std::vector<uint32_t>& Menu::render() {
         const bool focus = i == m_row;
         const bool pictured = paste(focus ? look.rowChosen : i == row_count() - 1 && r.less.right == 0 && m_tab != Saves && look.button ? look.button : look.row, r.all); // the last one: back to the default
         if (!pictured) fill(r.all, focus ? look.rowChosenBack : look.rowBack);
-        if (focus && look.cursor && look.card) {
+        if (focus && look.cursor && useAlphaBuf) {
             const ThemePicture& c = look.cursor;
-            const int cw = std::lround(c.w * zoom), ch = std::lround(c.h * zoom), left = r.all.left - cw + static_cast<int>(std::lround(look.cursorX * zoom)), top = (r.all.top + r.all.bottom - ch) / 2;
+            const int cw = std::lround(c.w * baseZoom), ch = std::lround(c.h * baseZoom), left = r.all.left - cw + static_cast<int>(std::lround(look.cursorX * baseZoom)), top = (r.all.top + r.all.bottom - ch) / 2;
             paste({c, 0, 0, 0, 0}, {left, top, left + cw, top + ch});
         }
         if (m_tab == Controls && i < kActionCount) {
@@ -799,18 +1162,35 @@ const std::vector<uint32_t>& Menu::render() {
             continue;
         }
         text(pad(r.all, 14), label(i), normal, focus ? look.textChosen : look.text, DT_LEFT);
-        for (const auto& [b, s] : {std::pair{&r.less, L"\u2039"}, std::pair{&r.more, L"\u203A"}}) {
-            button(*b, false, look.field);
-            text(*b, s, big, look.title, DT_CENTER);
+        for (int side = 0; side < 2; ++side) {
+            const RECT& b = side == 0 ? r.less : r.more;
+            const bool hover = (m_hoverRow == i && m_hoverArrow == side);
+            const bool pressed = (m_pressedRow == i && m_pressedArrow == side);
+            const ThemePicture& norm = side == 0 ? look.arrowLeft : look.arrowRight;
+            const ThemePicture& hov = side == 0 ? look.arrowLeftHover : look.arrowRightHover;
+            const ThemePicture& prs = side == 0 ? look.arrowLeftPressed : look.arrowRightPressed;
+            const ThemePicture& pic = (pressed && prs) ? prs : (hover && hov) ? hov : norm;
+            const float ashade = (pressed && !prs) ? 0.80f : (hover && !hov) ? 1.22f : 1.0f;
+            if (!paste_fit(pic, b, ashade)) {
+                button(b, false, hover, pressed, look.field);
+                text(b, side == 0 ? L"\u2039" : L"\u203A", big, (hover || pressed) ? look.textChosen : look.title, DT_CENTER);
+            }
         }
         float lo = 0, hi = 1;
         RECT v{r.less.right, r.all.top, r.more.left, r.all.bottom};
         if (const float* s = slider(i, lo, hi)) {
+            const bool activeTrack = (m_dragRow == i) || (m_hoverRow == i && m_hoverTrack);
             RECT done = r.track;
             fill(r.track, look.field);
-            frame(r.track, look.line);
+            frame(r.track, activeTrack ? look.lineChosen : look.line);
             done.right = done.left + std::lround((done.right - done.left) * (*s - lo) / (hi - lo));
             fill(done, look.bar);
+            if (activeTrack) {
+                const int kw = px(6), kh = px(16), cy = (r.track.top + r.track.bottom) / 2;
+                const RECT knob{done.right - kw / 2, cy - kh / 2, done.right + kw / 2, cy + kh / 2};
+                fill(knob, look.textChosen);
+                frame(knob, look.lineChosen);
+            }
             v.left = r.track.right;
         }
         text(v, value(i), normal, look.value, DT_CENTER);
@@ -836,13 +1216,43 @@ const std::vector<uint32_t>& Menu::render() {
 
     GdiFlush();
     m_pixels.assign(points, points + static_cast<size_t>(w) * h);
-    if (look.card) for (size_t i = 0; i < m_pixels.size(); ++i) m_pixels[i] = (m_pixels[i] & 0xFFFFFF) | (((m_pixels[i] ^ under[i]) & 0xFFFFFF) ? 0xFFu : opaque[i]) << 24;
+    if (useAlphaBuf) for (size_t i = 0; i < m_pixels.size(); ++i) m_pixels[i] = (m_pixels[i] & 0xFFFFFF) | (((m_pixels[i] ^ under[i]) & 0xFFFFFF) ? 0xFFu : opaque[i]) << 24;
     else for (uint32_t& p : m_pixels) p = (p & 0xFFFFFF) | ((p & 0xFFFFFF) == ((look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16)) ? 0xEC000000u : 0xFF000000u);
     SelectObject(dc, oldFont);
     SelectObject(dc, oldBmp);
     for (const HGDIOBJ o : {HGDIOBJ(big), HGDIOBJ(normal), HGDIOBJ(small_), HGDIOBJ(bmp)}) DeleteObject(o);
     DeleteDC(dc);
     return m_pixels;
+}
+
+bool load_menu_chrome(const std::wstring& dir, MenuTheme& theme, int tabL, int tabT, int tabR, int tabB, int refH) {
+    if (dir.empty()) return false;
+    const std::wstring base = (dir.back() == L'\\' || dir.back() == L'/') ? dir : dir + L"\\";
+    bool any = false;
+    const auto load_pic = [&](const wchar_t* name, ThemePicture& out) {
+        int w = 0, h = 0;
+        std::vector<uint32_t> bgra;
+        if (!art::load_png_bgra(base + name, w, h, bgra)) return false;
+        out = {w, h, std::move(bgra)};
+        any = true;
+        return true;
+    };
+    const auto load_tab = [&](const wchar_t* name, ThemeFrame& out) {
+        ThemePicture pic;
+        if (!load_pic(name, pic)) return;
+        if (tabL + tabR >= pic.w || tabT + tabB >= pic.h) return;
+        out = {std::move(pic), tabL, tabT, tabR, tabB, false, refH};
+    };
+    load_tab(L"tab_inactive.png", theme.tabFrame);
+    load_tab(L"tab_hover.png", theme.tabFrameHover);
+    load_tab(L"tab_active.png", theme.tabFrameActive);
+    load_pic(L"arrow_left_normal.png", theme.arrowLeft);
+    load_pic(L"arrow_left_hover.png", theme.arrowLeftHover);
+    load_pic(L"arrow_left_pressed.png", theme.arrowLeftPressed);
+    load_pic(L"arrow_right_normal.png", theme.arrowRight);
+    load_pic(L"arrow_right_hover.png", theme.arrowRightHover);
+    load_pic(L"arrow_right_pressed.png", theme.arrowRightPressed);
+    return any;
 }
 
 } // namespace gag

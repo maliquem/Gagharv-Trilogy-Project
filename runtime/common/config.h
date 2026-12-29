@@ -39,6 +39,7 @@ struct Config {
     int fastSpeed = 2;           // how many times faster, 2 or 3, where the game says it may
     bool fastHold = true;        // while the key is held; false: each press turns it on or off
     bool smooth = true;          // the figures and the map move in small, even steps, where the game says it can
+    int frameRate = 0;           // 0: Auto (up to 120), or 60 / 90 / 120 FPS where the game supports highFps
     bool autosave = true;        // when the player comes to another map, where the game offers it
     float musicVolume = 1.0f, effectsVolume = 1.0f; // over the ones of the game, where the game says which sound is which
     bool soundBehind = false;    // also heard while another window is in front
@@ -48,6 +49,9 @@ struct Config {
 
 Config parse_config(const std::string& text);
 std::string config_text(const Config& cfg);
+int snap_frame_rate(int hz);
+int resolve_target_frame_rate(bool highFps, int cfgFrameRate, bool smoothOn, int displayHz);
+int query_monitor_refresh_hz();
 Config load_config(const std::wstring& path);
 bool replace_file(const std::wstring& path, const void* data, size_t size); // whole or not at all: the old file stays if anything fails
 bool save_config(const std::wstring& path, const Config& cfg);

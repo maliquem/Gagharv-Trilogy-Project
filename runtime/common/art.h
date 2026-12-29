@@ -28,4 +28,7 @@ void wait_for_tests();                           // until the last thing asked f
 // the painting it belongs to. Only for the thread that shows the picture. now: milliseconds.
 const std::vector<Placed>& find(const uint8_t* points, int pitch, int bytes, const uint32_t* colors, std::vector<uint8_t>& who, uint64_t now);
 
+// Decodes a straight-alpha RGBA/BGRA PNG (e.g. menu chrome / ornate tabs / arrows) via WIC. Returns false if missing or invalid.
+bool load_png_bgra(const std::wstring& path, int& w, int& h, std::vector<uint32_t>& bgra);
+
 } // namespace gag::art

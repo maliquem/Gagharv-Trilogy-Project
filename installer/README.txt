@@ -49,7 +49,7 @@ RT or R2, LT or L2    mouse buttons          Back+Start, or Share+Options: setti
 RB or R1              faster, like Tab (@may_hurry@)
 
 SETTINGS MENU
-Window, picture, colors, old TV, keys and gamepad. Everything is saved by itself. There are also pages for:
+Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. There are also pages for:
 - General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
   Paintings: the paintings, maps, title screens and the frame around the game in high resolution, or as they were. Characters and scenery stay in pixels.
   Sides of the 4:3 picture: what a wide monitor shows at the sides. Black; Blurred picture, the picture itself out of focus;

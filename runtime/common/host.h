@@ -33,6 +33,7 @@ struct Game {
     // Called often, and by any thread. Null: the menu does not offer it.
     bool (*may_hurry)() = nullptr;
     bool smooth = false;           // it asks smooth_motion() and moves that way: the menu then offers it
+    bool highFps = false;          // it honors target_frame_rate() (60 / 90 / 120 FPS): the menu then offers Frame rate
     // Of a DirectSound buffer the game makes (DSBCAPS_*, bytes): music, or an effect. Null: the menu does not offer the volumes.
     bool (*music)(DWORD flags, DWORD bytes) = nullptr;
     // Takes the windows and the pointer out of the 640x480 frame being shown, and tells what part of it is then worth a photo: the key
@@ -64,9 +65,12 @@ void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
 bool autosave_on();                    // the player wants them: ask it before making the bytes for autosave()
 bool smooth_motion();
+int target_frame_rate();               // 60, 90, or 120 (resolved from config, smooth_motion, kGame.highFps, and monitor Hz)
+int display_refresh_hz();              // monitor refresh rate cached on startup and WM_DISPLAYCHANGE / monitor move
 void skip_frame(bool skip);            // the next one is not shown: another comes right after it
 void closing();                        // the game has begun to end: these fail when they free their things, and the player does not have to know
 std::wstring folder_of(const char* file); // in the letters of Windows, as the games write it. With a \ at the end
+const std::wstring& game_dir();        // directory containing the game EXE, no trailing backslash
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game
