@@ -75,6 +75,9 @@ void closing();                        // the game has begun to end: these fail 
 std::wstring folder_of(const char* file); // in the letters of Windows, as the games write it. With a \ at the end
 const std::wstring& game_dir();        // directory containing the game EXE, no trailing backslash
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
+bool game_key_down(int vk);            // remapped key/gamepad state (false while F1/Home menu is open)
+POINT game_mouse_pos();                // current 640x480 game pointer position
+bool menu_is_open();                   // true while F1/Home settings menu is open
 
 void hook_imports(HMODULE module); // the functions of Windows this DLL answers instead, in one more module of the game
 

@@ -1,6 +1,7 @@
 #include "sound.h"
 
 #include "iat_hook.h"
+#include "midi_synth.h"
 #include "runtime_util.h"
 
 #include <mmsystem.h>
@@ -77,6 +78,8 @@ MMRESULT WINAPI MidiLong(HMIDIOUT midi, LPMIDIHDR header, UINT size) { // Window
 void apply() {
     for (const auto& [b, is] : g_buffers) g_setVolume(b, heard(is));
     apply_midi();
+    midi_synth::set_volume(g_music);
+    midi_synth::set_muted(!audible());
 }
 
 ULONG WINAPI Release(IDirectSoundBuffer* b) {

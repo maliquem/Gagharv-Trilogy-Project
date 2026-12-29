@@ -11,6 +11,7 @@
 #include "hooks.h"
 #include "iat_hook.h"
 #include "menu.h"
+#include "midi_synth.h"
 #include "png_writer.h"
 #include "presenter.h"
 #include "runtime_util.h"
@@ -128,7 +129,10 @@ void open_log() {
     if (!told) tell(L"Windows does not let the game write in its own folder. You can play, but what you choose in the settings menu is lost when you close the game.\n\nTo keep it, move the game to another folder, such as C:\\Games.");
 }
 
-void apply_sound() { sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind); }
+void apply_sound() {
+    sound::set(g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind);
+    midi_synth::set_soundfont_utf8(g_cfg.soundfont);
+}
 
 void ensure_config() {
     std::call_once(g_configOnce, [] {
@@ -141,6 +145,14 @@ void ensure_config() {
         if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in " + RuntimeLogger::instance().log_path());
         if (fresh) save_config(ini_path(), g_cfg);
         g_displayHz = query_monitor_refresh_hz();
+        midi_synth::init(g_dirW, g_headless);
+        auto scan_soundfonts = [] {
+            std::vector<std::string> out;
+            for (const auto& w : midi_synth::list_soundfonts(g_dirW)) out.push_back(wide_to_utf8(w));
+            return out;
+        };
+        g_menu.set_soundfont_scanner(scan_soundfonts);
+        g_menu.set_soundfonts(scan_soundfonts());
         apply_sound();
         char size[32] = {};
         if (g_hidden && GetEnvironmentVariableA("GAG_OUT", size, sizeof(size))) std::sscanf(size, "%dx%d", &g_testW, &g_testH);
@@ -974,6 +986,9 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             if (on_mouse(msg, wp, GET_X_LPARAM(lp), GET_Y_LPARAM(lp))) return 0;
             lp = MAKELPARAM(g_mouseX, g_mouseY);
             break;
+        case MM_MCINOTIFY:
+            midi_synth::translate_mci_notify(lp);
+            break;
         default: break;
     }
     return CallWindowProcA(g_origWndProc, hwnd, msg, wp, lp);
@@ -1110,12 +1125,24 @@ DWORD WINAPI Hook_timeGetTime() {
     return clock.at(real(), times);
 }
 
-// Tests: the MIDI synthesizer of Windows may play outside the sound session of the game, where tools/mute.py does not reach.
+// SoundFont MIDI synthesizer + native Windows MIDI passthrough (silent when g_headless).
 MMRESULT WINAPI Hook_midiStreamOpen(LPHMIDISTRM out, LPUINT device, DWORD n, DWORD_PTR callback, DWORD_PTR data, DWORD flags) {
-    static const auto real = winmm<MMRESULT(WINAPI*)(LPHMIDISTRM, LPUINT, DWORD, DWORD_PTR, DWORD_PTR, DWORD)>("midiStreamOpen");
-    if (g_headless) return MMSYSERR_NODRIVER;
-    return real(out, device, n, callback, data, flags);
+    return midi_synth::midi_stream_open(out, device, n, callback, data, flags);
 }
+MMRESULT WINAPI Hook_midiStreamClose(HMIDISTRM hms) { return midi_synth::midi_stream_close(hms); }
+MMRESULT WINAPI Hook_midiStreamProperty(HMIDISTRM hms, LPBYTE prop, DWORD flags) { return midi_synth::midi_stream_property(hms, prop, flags); }
+MMRESULT WINAPI Hook_midiStreamOut(HMIDISTRM hms, LPMIDIHDR hdr, UINT sz) { return midi_synth::midi_stream_out(hms, hdr, sz); }
+MMRESULT WINAPI Hook_midiStreamRestart(HMIDISTRM hms) { return midi_synth::midi_stream_restart(hms); }
+MMRESULT WINAPI Hook_midiStreamPause(HMIDISTRM hms) { return midi_synth::midi_stream_pause(hms); }
+MMRESULT WINAPI Hook_midiStreamStop(HMIDISTRM hms) { return midi_synth::midi_stream_stop(hms); }
+MMRESULT WINAPI Hook_midiStreamPosition(HMIDISTRM hms, LPMMTIME mt, UINT sz) { return midi_synth::midi_stream_position(hms, mt, sz); }
+MMRESULT WINAPI Hook_midiOutPrepareHeader(HMIDIOUT hmo, LPMIDIHDR hdr, UINT sz) { return midi_synth::midi_out_prepare_header(hmo, hdr, sz); }
+MMRESULT WINAPI Hook_midiOutUnprepareHeader(HMIDIOUT hmo, LPMIDIHDR hdr, UINT sz) { return midi_synth::midi_out_unprepare_header(hmo, hdr, sz); }
+MMRESULT WINAPI Hook_midiOutShortMsg(HMIDIOUT hmo, DWORD msg) { return midi_synth::midi_out_short_msg(hmo, msg); }
+MMRESULT WINAPI Hook_midiOutLongMsg(HMIDIOUT hmo, LPMIDIHDR hdr, UINT sz) { return midi_synth::midi_out_long_msg(hmo, hdr, sz); }
+MMRESULT WINAPI Hook_midiOutReset(HMIDIOUT hmo) { return midi_synth::midi_out_reset(hmo); }
+MMRESULT WINAPI Hook_midiOutSetVolume(HMIDIOUT hmo, DWORD vol) { return midi_synth::midi_out_set_volume(hmo, vol); }
+MMRESULT WINAPI Hook_midiOutGetVolume(HMIDIOUT hmo, LPDWORD vol) { return midi_synth::midi_out_get_volume(hmo, vol); }
 
 HRESULT WINAPI Hook_DirectSoundCreate(GUID* device, IDirectSound** out, IUnknown* outer) { return sound::create(device, out, outer, kGame.music); }
 
@@ -1129,26 +1156,9 @@ HMMIO WINAPI Hook_mmioOpenA(LPSTR name, LPMMIOINFO info, DWORD flags) {
     return realW(path.data(), info, flags);
 }
 
-// Videos and music tracks of the disc.
+// Videos and music tracks of the disc (sequencer MIDI routed through midi_synth when a SoundFont is active).
 MCIERROR WINAPI Hook_mciSendCommandA(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR p) {
-    static const auto real = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandA");
-    static const auto realW = winmm<MCIERROR(WINAPI*)(MCIDEVICEID, UINT, DWORD_PTR, DWORD_PTR)>("mciSendCommandW"); // the folder may have letters of any language
-    if (msg != MCI_OPEN || !(flags & MCI_OPEN_ELEMENT) || !p) return real(id, msg, flags, p);
-    auto* open = reinterpret_cast<MCI_OPEN_PARMSA*>(p);
-    const MCI_OPEN_PARMSA asked = *open;
-    if (kGame.music) sound::watch_midi();
-    const std::wstring file = disc::real_path(asked.lpstrElementName);
-    std::wstring type, alias;
-    const auto widen = [](LPCSTR& s, std::wstring& w) { w = utf8_to_wstring(s); s = reinterpret_cast<LPCSTR>(w.c_str()); };
-    open->lpstrElementName = reinterpret_cast<LPCSTR>(file.c_str());
-    if ((flags & (MCI_OPEN_TYPE | MCI_OPEN_TYPE_ID)) == MCI_OPEN_TYPE) widen(open->lpstrDeviceType, type);
-    if (flags & MCI_OPEN_ALIAS) widen(open->lpstrAlias, alias);
-    const MCIERROR r = realW(id, msg, flags, p);
-    open->lpstrDeviceType = asked.lpstrDeviceType;
-    open->lpstrElementName = asked.lpstrElementName;
-    open->lpstrAlias = asked.lpstrAlias;
-    RuntimeLogger::instance().logf("MCI: %s -> %lu", wide_to_utf8(file).c_str(), static_cast<unsigned long>(r));
-    return r;
+    return midi_synth::mci_send_command_a(id, msg, flags, p);
 }
 
 HRESULT WINAPI Hook_AVIFileOpenA(void** out, LPCSTR name, UINT mode, LPCLSID handler) {
@@ -1213,6 +1223,20 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("WINMM.dll", joyGetPosEx);
     GAG_HOOK("WINMM.dll", joyGetDevCapsA);
     GAG_HOOK("WINMM.dll", midiStreamOpen);
+    GAG_HOOK("WINMM.dll", midiStreamClose);
+    GAG_HOOK("WINMM.dll", midiStreamProperty);
+    GAG_HOOK("WINMM.dll", midiStreamOut);
+    GAG_HOOK("WINMM.dll", midiStreamRestart);
+    GAG_HOOK("WINMM.dll", midiStreamPause);
+    GAG_HOOK("WINMM.dll", midiStreamStop);
+    GAG_HOOK("WINMM.dll", midiStreamPosition);
+    GAG_HOOK("WINMM.dll", midiOutPrepareHeader);
+    GAG_HOOK("WINMM.dll", midiOutUnprepareHeader);
+    GAG_HOOK("WINMM.dll", midiOutShortMsg);
+    GAG_HOOK("WINMM.dll", midiOutLongMsg);
+    GAG_HOOK("WINMM.dll", midiOutReset);
+    GAG_HOOK("WINMM.dll", midiOutSetVolume);
+    GAG_HOOK("WINMM.dll", midiOutGetVolume);
     GAG_HOOK("WINMM.dll", auxSetVolume);
     GAG_HOOK("WINMM.dll", mmioOpenA);
     GAG_HOOK("WINMM.dll", mciSendCommandA);
@@ -1233,7 +1257,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     g_dirW.resize(g_dirW.find_last_of(L'\\'));
     // Test binaries built next to winmm.dll/ddraw.dll load the proxy via Windows loader; never treat them as an unknown game.
     const wchar_t* const exe = std::wcsrchr(path, L'\\') ? std::wcsrchr(path, L'\\') + 1 : path;
-    if (_wcsicmp(exe, L"self_test.exe") == 0 || _wcsicmp(exe, L"motion_test.exe") == 0) return;
+    if (_wcsicmp(exe, L"self_test.exe") == 0 || _wcsicmp(exe, L"motion_test.exe") == 0 || _wcsicmp(exe, L"midi_synth_test.exe") == 0) return;
     if (!kGame.recognize()) { // everything goes on to Windows
         if (!g_headless) {
             open_log();
@@ -1263,6 +1287,7 @@ void said(const std::wstring& text) {
 
 void closing() {
     g_gameQuitting = true;
+    midi_synth::shutdown();
     RuntimeLogger::instance().logf("Closing");
 }
 
@@ -1311,6 +1336,18 @@ std::wstring folder_of(const char* file) {
 }
 
 const std::wstring& game_dir() { return g_dirW; }
+
+bool game_key_down(int vk) {
+    poll_pad();
+    return !g_menu.is_open() && action_down(vk);
+}
+
+POINT game_mouse_pos() {
+    poll_pad();
+    return {g_mouseX, g_mouseY};
+}
+
+bool menu_is_open() { return g_menu.is_open(); }
 
 void show_notice(const wchar_t* text) {
     RuntimeLogger::instance().logf("Notice: %s", wide_to_utf8(text).c_str());
