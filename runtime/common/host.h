@@ -52,10 +52,12 @@ struct Game {
     bool history = false;          // it calls said_by() and said(): the menu then has the page with what was said
     bool (*film)(Film& f) = nullptr; // asked for each frame, in the thread of the game. False: none is playing
     bool (*title_layer)(TitleLayer& out) = nullptr; // optional upgraded title-screen layer (ED3/ED5); drawn before F1/Home menu
+    bool (*title_active)() = nullptr;                // true while title_layer overlay owns mouse/cursor (never calls map_mouse)
     bool (*map_mouse)(int& x, int& y) = nullptr;    // optional 640x480 mouse hitbox remap when title_layer is active
     bool (*pixel_viewport)(RECT& out) = nullptr;    // optional 640x480 pixel-art rect for scoped CRT (keeps frame/HD art/text clean)
     std::vector<GameOption> (*game_options)() = nullptr; // optional native game options injected into F1/Home Sound/Text/Play tabs
     void (*sync_volumes)(float music01, float effects01) = nullptr; // keeps game's native BGM/SE volume synced with F1/Home sliders
+    bool (*midi_active)() = nullptr;                // optional: true when the game's BGM device is MIDI (false dims SoundFont row)
     GameCursor (*game_cursor)() = nullptr;          // optional HD mouse_cursor.png overlay during gameplay (menu closed)
 };
 extern const Game kGame;
@@ -84,6 +86,7 @@ const std::wstring& game_dir();        // directory containing the game EXE, no 
 void show_notice(const wchar_t* text); // a short line over the picture, for a moment
 bool game_key_down(int vk);            // remapped key/gamepad state (false while F1/Home menu is open)
 POINT game_mouse_pos();                // current 640x480 game pointer position
+POINT game_raw_mouse_pos();            // unmapped 640x480 game pointer position (before map_mouse)
 bool menu_is_open();                   // true while F1/Home settings menu is open
 void open_menu();                      // opens the F1/Home settings menu (swallows matching mouse-up so Option click never leaks in)
 

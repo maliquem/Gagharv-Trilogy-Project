@@ -48,7 +48,10 @@ public:
     void set_soundfonts(std::vector<std::string> files);
     void set_soundfont_scanner(std::function<std::vector<std::string>()> fn) { m_scanSoundfonts = std::move(fn); }
     void set_game_options(std::vector<GameOption> opts);
+    void set_midi_active(bool on);
+    bool midi_active() const { return m_midiActive; }
     bool dropdown_open() const { return m_dropOpen; }
+    bool is_dragging() const { return m_dragRow >= 0 || m_dragHistory || m_dropDragScroll; }
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift, bool repeated = false); // repeated: by Windows, with the key still held
@@ -139,6 +142,7 @@ private:
     std::vector<std::string> m_soundfonts;
     std::function<std::vector<std::string>()> m_scanSoundfonts;
     bool m_dropOpen = false, m_dropDragScroll = false;
+    bool m_midiActive = true;
     int m_dropSel = 0, m_dropScroll = 0, m_dropHover = -1, m_dropLast = 0, m_dropVisible = 1;
     RECT m_dropBox{}, m_dropTrack{};
     std::vector<uint32_t> m_pixels;
