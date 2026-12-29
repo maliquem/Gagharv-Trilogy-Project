@@ -1303,7 +1303,7 @@
 | 岩柱の鍵 | Rock Pillar Key |  | item | jogo | - | item; ed5 |
 | 峠の茶屋 | Pass Teahouse |  | location | jogo | - | lugar; ed5 |
 | 巡礼 | pilgrimage |  | concept | jogo | - | conceito; ed3 |
-| 巣立ち | leaving the nest |  | concept | jogo | - | termo; ed4 |
+| 巣立ち | taking wing |  | concept | jogo | - | termo; ed4 |
 | 帆布の盾 | Canvas Shield |  | item | jogo | - | item; ed5 |
 | 常夜の地 | Land of Endless Night |  | location | jogo | - | lugar; ed5 |
 | 幅広の剣 | Broadsword |  | item | jogo | - | item; ed3,ed5 |

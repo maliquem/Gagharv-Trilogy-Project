@@ -54,7 +54,7 @@ PARAGRAFOS = {
 ESTROFES = ("DT13_0487", "DT13_0564")   # cada bloco do TSV é uma estrofe
 # quebra decidida à mão: (linhas, meio x, meio y, entrelinha em corpos)
 FIXAS = {"ED5_DT07_sc00_ggv_mmv": (["All that remained", "upon the land", "was the scar", "of sin."], 272, 108, 1.3),
-         "ED5_DT07_sc00-01t_mmv": (["Since when", "has Man", "borne sin?"], None, None, 1.6)}
+         "ED5_DT07_sc00-01t_mmv": (["When did", "mankind", "first bear sin?"], None, None, 1.6)}
 # entre os enfeites dos títulos de fim de capítulo (DT09/32 a 39) só o meio é texto
 ENFEITE = (158, 243)
 ENFEITES = {f"ED5_DT09_00{k}": v for k, v in ((33, (144, 233)), (34, (155, 243)), (35, (156, 244)), (36, (162, 250)),

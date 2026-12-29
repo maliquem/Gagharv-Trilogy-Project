@@ -1112,7 +1112,7 @@
 | 山刀使い | Machete Wielder |  | creature | jogo | - | monstro; ed4 |
 | 岩ヲ降リ注グ | Rain of Rocks |  | skill | jogo | - | magia/golpe; ed4 |
 | 巡礼 | pilgrimage |  | concept | jogo | - | conceito; ed3 |
-| 巣立ち | leaving the nest |  | concept | jogo | - | termo; ed4 |
+| 巣立ち | taking wing |  | concept | jogo | - | termo; ed4 |
 | 工員 | Factory Worker |  | concept | jogo | - | rótulo; ed4 |
 | 工場長 | Manager |  | character | jogo | - | pessoa; ed4 |
 | 工場長の手紙 | Manager's Letter |  | item | jogo | - | item; ed4 |

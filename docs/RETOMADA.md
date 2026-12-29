@@ -9,7 +9,8 @@
   - Primeira leva, vista na tela em 1920x1080 (parte da abertura do V também em 2560x1440 e 3840x2160), menos a III `DT14_0444` (nenhum atalho chega lá). Antes e depois: `work/entrega/pinturas_III.jpg` e `pinturas_V.jpg`.
   - Segunda leva (19 do III, 5 do V), vista na tela em 1920x1080, menos a V `DT07_sc03_03`. Antes e depois: `pinturas_III_2.jpg` e `pinturas_V_2.jpg`.
 - Molduras nas laterais: no D: e no instalador (sha256 f3caf557..., 104 MB) desde 2026-12-27, ligadas de fábrica (OK dela). `docs/PLANO.md`, "Moldura nas laterais".
-- Próximo passo: o retorno dela sobre as molduras. Também: conferir as aberturas do III e do V no jogo e as decisões dela, em `docs/PLANO.md`.
+- Revisão literária/poética + vídeo ED4OP1 (2026-12-28): 3.012 falas (1.187 cenas) e 71 telas poéticas/aberturas revisadas nos três jogos via GameTrans (motivos unificados na trilogia, 0 erros de lint, 0 avisos `cobertas` no V); `ED4OP1.ovl` refeito com placa limpa temporal + Poisson (12,83 MB / 6.996 KB comprimido, dentro do teto de 16 MB da DLL). Novo instalador (111,3 MB, sha256 `770e1276...`) entregue no `D:\Jogos Modernizados` (`Mod` + `Jogo completo`), `/verify` OK e abertura escondida/muda conferida nos três jogos (`ED4OP1.ovl: drawn` no log do IV).
+- Próximo passo: retorno dela jogando no D: e decisões pendentes em `docs/PLANO.md`.
 
 ## 1. Onde está cada coisa
 | O quê | Onde |

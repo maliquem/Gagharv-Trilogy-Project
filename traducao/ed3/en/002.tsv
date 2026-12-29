@@ -157,7 +157,7 @@ c0_061_ev01_010	You did too, Chris.
 c0_061_ev01_011	Anyway, I'm glad. Glad you're better. But why did you desert?
 c0_061_ev01_012	We didn't run because we hated being in the army. We broke away because we couldn't accept the way Levas does things.
 c0_061_ev01_013	We swore our loyalty to the king, but we couldn't stomach the high-handed ways of Levas, the man at his side. ...What's to become of Pholthia now?
-c0_061_ev01_014	We'll be all right now. We'll impose here a little longer, and then we'll be on our way.
+c0_061_ev01_014	We'll be all right now. We'll impose on their hospitality a little longer, and then we'll be on our way.
 c0_061_ev01_015	Thank you for everything. Here's hoping your pilgrimage goes well.
 c0_061_ev01_016	I have word that a deserter is hiding in this town. Do you know anything about it?
 c0_061_ev01_017	... A deserter?
@@ -310,7 +310,7 @@ c0_065_np_004	The voyage from Neeri to Laguna has also ended safely...
 c0_065_np_005	Passengers this time... six, was it? Cargo, twenty barrels of peat, and dried fish...
 c0_065_np_006	Looks like they're really busy. We'd better not get in the way.
 c0_065_np_007	You're right. Let's go.
-c0_081_ev01_001	Wowww! What a really pretty room.
+c0_081_ev01_001	Wowww! This room is really pretty!
 c0_081_ev01_002	It really is! What a lovely room. It takes my breath away.
 c0_081_ev01_003	Like it, do you? Not a bad cabin for second class, eh?
 c0_081_ev01_004	Hey, Julio. There's a bed and a table and everything. It's like we're on our honeymoon.
@@ -328,7 +328,7 @@ c0_081_ev01_015	Isn't it great, Julio? Everyone on the ship seems so nice.
 c0_081_ev01_016	It looks like it'll be a fun voyage.
 c0_081_ev01_017	I wonder how many days it takes to get to Neeri in Menarth.
 c0_081_ev01_018	Three or four, I think, if all goes well.
-c0_081_ev01_019	Hmm...? Julio, are you by any chance scared of the ship?
+c0_081_ev01_019	Hmm...? Julio, you're not scared of the ship, are you?
 c0_081_ev01_020	N-no, I'm not.
 c0_081_ev01_021	I... I can swim, so I'm fine.
 c0_081_ev01_022	Hmmm. Putting on a brave face, are we?
@@ -352,8 +352,8 @@ c0_066_ev_005	Oh, boy...
 c0_066_ev_006	What? Got a problem with that?
 c0_066_ev_007	...
 c0_066_ev_008	Julio. You're in the way, so go over there!
-c0_066_ev_009	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
-c0_066_ev_010	{x18}<<Sea Chart of Tirasweel>>{N}{x14}It is a map of Tirasweel. The names of the countries, the ports, the sea routes and more are written all over it.
+c0_066_ev_009	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing draws to a close. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the year's final voyage have come aboard: the pilgrims Julio and Chris. I intend to finish this voyage in fine style.
+c0_066_ev_010	{x18}<<Sea Chart of Tirasweel>>{N}{x14}A map of Tirasweel. It is crowded with the names of every nation, the locations of ports, sea lanes, and more.
 c0_066_ev_011	My house isn't on here.
 c0_066_ev_012	Miss Chris. Come and give this one a taste for me, will you?
 c0_066_ev_013	Coming.
@@ -365,7 +365,7 @@ c0_066_np01_005	Looks like supper's about ready, so go eat with Chris in the cre
 c0_066_np01_006	Hey, you're working hard. I'm working hard on lookout, too.
 c0_066_np01_007	Starboard, all clear! Port, all clear! And all clear between my ears, too!
 c0_066_np01_008	... Weird.
-c0_066_np01_009	Ohhh, ohhh!{N}I'm a sailor, and the ship sails on!{N}Waves like mountains? Bring them on!{N}Seven seas in a single stride,{N}and a girl on every tide!{N}Storms may scare me, just a bit...{N}but hey, I'll get the hang of it!
+c0_066_np01_009	Ohhh, ohhh!{N}I'm a sailor, and the ship sails on!{N}Waves like mountains? Just a yawn!{N}Seven seas in a single stride,{N}and a girl on every tide!{N}Storms may give me half a fright,{N}but hey, it'll all work out all right!
 c0_066_np01_010	... Weird song.
 c0_066_np01_011	Ain't the sea grand? So wide, and so blue...
 c0_066_np01_012	You think so too, don't you?
@@ -376,7 +376,7 @@ c0_066_np01_016	Really?
 c0_066_np01_017	Really! Tell a lie at sea and the Siren'll punish you for it.
 c0_066_np01_018	The head cook's food is the best there is. But that smell today, it's kind of... a bit different from usual...? Did he change the seasoning, I wonder?
 c0_066_np01_019	Ah, Julio. I see you have set to work already.
-c0_066_np01_020	Will you be cleaning in here, too? The captain's cabin you may skip. I keep it in good order myself. A captain must be a model to every sailor. I have just finished writing up the log. I put you two in it. If you are curious about a captain's work, you are welcome to read it.
+c0_066_np01_020	Will you be cleaning in here, too? You may skip the captain's cabin. I keep it in good order myself. A captain must be a model to every sailor. I have just finished writing up the log, and I wrote about you two as well. If you are curious about a captain's work, you are welcome to read it.
 c0_066_np01_021	I, too, partook of Chris's cooking. It was... how shall I put it... a taste all its own.
 c0_066_np01_022	Do not be overeager and wear yourself out.
 c0_066_np01_023	Julio, I always keep the galley clean, so never you mind cleaning in here. Now then, Miss Chris.
@@ -586,7 +586,7 @@ c0_067_ev01_030	Good work. Take it easy for the rest of the day.
 c0_067_ev01_031	I want to do more work. What should I do next?
 c0_067_ev01_032	Huh? You mean it? You're a rare one for a kid these days. All right, go ask Captain Silva if he's got a job your size.
 c0_067_ev01_033	Chris, you're helping in the galley. Give us another tasty meal today.
-c0_067_ev01_034	Okaaay!
+c0_067_ev01_034	All riiight!
 c0_067_ev01_035	I'm off to the galley, then.
 c0_067_ev01_036	I'll go and see Captain Silva.
 c0_067_ev01_037	And I'll get on with checking the cargo.
@@ -610,7 +610,7 @@ c0_067_np_008	This time of day, the captain ought to be making his rounds of the
 c0_067_np_009	The horizon as far as the eye can see... You can tell why the Hawk's Talon starts to feel like home, can't you?
 c0_067_np_010	Oh, Captain Silva? I saw him leave his cabin a little while ago.
 c0_067_np_011	Cleaning the deck again today? Oh, yes, Captain Silva was singing your praises. Says you're a good lad and a hard worker.
-c0_067_np_012	Heh heh, you're making me shy.
+c0_067_np_012	Heh heh, aw, you're making me blush.
 c0_067_np_013	Well, today it's another joint effort in the kitchen with Miss Chris.
 c0_067_np_014	Captain Silva truly treasures this ship and her crew.
 c0_067_np_015	Whenever he has a spare moment, he goes round looking in on every part of her.
@@ -663,13 +663,13 @@ c0_068_ev_001	Report our present course.
 c0_068_ev_002	The Panan Current has us drifting a touch to the southeast, but once we catch the afternoon wind we should come back on course.
 c0_068_ev_003	Good work. Then there is no harm in Julio relieving you, is there?
 c0_068_ev_004	None, sir. We're long since clear of Glades Reef.
-c0_068_ev_005	Very well, Julio. Take up the lookout at the bow at once.
+c0_068_ev_005	Now then, Julio. Take up the lookout at the bow at once.
 c0_068_ev_006	From here on, I want you to mind other ships more than our course.
 c0_068_ev_007	Garton, you take your post below the second mast.
 c0_068_ev_008	Aye aye, sir!
 c0_068_ev_009	I am counting on you, Julio.
 c0_068_ev_010	Aye aye, sir!!
-c0_068_ev_011	Heh... Very good.
+c0_068_ev_011	Heh... Very well.
 c0_068_ev_012	Now then.
 c0_068_ev_013	Chris! You're not going to...
 c0_068_ev_014	I'll show you I can take in the washing as smartly as Bosley. Watch me, Julio.
@@ -690,23 +690,23 @@ c0_068_ev_028	There's something I'd like a word with the captain about... Would 
 c0_068_ev_029	Sure. Let's go right now.
 c0_068_ev_030	Captain Silva!
 c0_068_ev_031	Huh...? Where did he go?
-c0_068_ev_032	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
+c0_068_ev_032	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing draws to a close. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the year's final voyage have come aboard: the pilgrims Julio and Chris. I intend to finish this voyage in fine style.
 c0_068_ev_033	{x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.
 c0_068_ev_034	At this rate, we should reach Neeri at dawn on the third day, as planned. Blessings upon the pilgrims!
-c0_068_ev_035	Still, the pair in the second-class cabin have not shown themselves from it a single time. Are they shy, perhaps...
+c0_068_ev_035	Still, the pair in the second-class cabin have not stepped out a single time. Are they shy, perhaps...
 c0_068_ev_036	He hasn't written today's yet.
 c0_068_ev_037	{x14}Julio looked at the Sea Chart of Tirasweel.
 c0_068_ev_038	Tirasweel sure is big...
 c0_068_ev_039	It might really take about three months, like the mayor said.
 c0_068_ev_040	Looking at a map this big isn't going to tell me where the captain is.
-c0_068_np_001	Always, I was losing sight{N}of a dream of mine.{N}I stared out at the sea by night,{N}swaying in time...{N}I'll wash my old scars away.
+c0_068_np_001	Always losing sight{N}of a dream of mine...{N}Gazing at the sea by night,{N}rocking in the gentle sway...{N}I'll wash my old scars away.
 c0_068_np_002	That's a nice song.
 c0_068_np_003	It was a favorite of the girl I left back home.
 c0_068_np_004	Captain Silva? The captain's got a strong sense of duty, you see.
 c0_068_np_005	I reckon he's making the rounds, to see the passengers are comfortable.
 c0_068_np_006	Hey, Julio.
 c0_068_np_007	Word is you've been looking for him, so the captain's waiting for you.
-c0_068_np_008	Uh-oh. Slack off and Chris'll give you an earful. Back to your post at the bow, off you go.
+c0_068_np_008	Come on, now. Slack off and Chris'll give you an earful. Back to your post at the bow, off you go.
 c0_068_np_009	Watching the sea gives me a funny feeling. I wonder what this ship looks like from the bottom of the ocean?
 c0_068_np_010	I saw Captain Silva going down toward the hold. Don't fret, take your time looking.
 c0_068_np_011	Hey, Julio. The captain went off toward the bow.

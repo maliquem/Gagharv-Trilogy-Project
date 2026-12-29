@@ -5,7 +5,7 @@
   "core_themes": [
    "Bonds that are chosen: Avin and Aimel, Avin and Myle, Lutice and Luca, Madram and Dominique",
    "Fate against human longing: can people get free of the gods who use them?",
-   "Leaving the nest: a child, a pupil and at last humankind learn to stand alone",
+   "Taking wing: a child, a pupil and at last humankind learn to stand alone",
    "Light is not simply good and dark is not simply evil: Baldus and Octum are halves of one being",
    "Hatred eats the one who carries it (Madram, Lutice, the novel about Saphy)",
    "Kindness hidden under rough talk"
@@ -22,7 +22,7 @@
    "Strings and puppets (Lutice)",
    "Diana's songs, which seem to know more than she says",
    "The novel 'Ravin the Gale', which copies Avin and Myle's journey, and whose heroes answer the story: 'Face the storm head-on'",
-   "Leaving the nest, from Croire's scripture to the last narration"
+   "Taking wing, from Croire's scripture to the last narration"
   ],
   "arc_tones": {
    "arc_00_prologue": "cap_0. Bright childhood at the Cathedral, broken in one night. Then a silent boy and a patient old man; the friendship with Myle starts as pestering. Children speak like children. Belias is already perfectly polite.",
@@ -6626,8 +6626,8 @@
     "夜明け前の暗がりに怯え、迷っていた"
    ],
    "origin_scene_id": "0_061_OP02000_02",
-   "canonical_en": "And we who have come to the season of leaving the nest / wandered, afraid, in the dark before the dawn.",
-   "notes": "Narration. The nest image must be the same phrase as in the scripture (cb_scripture_4)."
+   "canonical_en": "And we who have come to the season of taking wing / wandered, afraid, in the dark before the dawn.",
+   "notes": "Narration. The taking-wing image must be the same phrase as in the scripture (cb_scripture_4)."
   },
   {
    "id": "cb_ending_3",
@@ -6818,8 +6818,8 @@
     "巣立ちの季節"
    ],
    "origin_scene_id": "1_272_TN45001_15",
-   "canonical_en": "And humankind shall greet the great season of leaving the nest.",
-   "notes": "巣立ち is always 'leaving the nest'. ed5 takes the image up in the opera of c1_m004_19 (巣立ちの時が来た): same words there."
+   "canonical_en": "And humankind shall greet the great season of taking wing.",
+   "notes": "巣立ち is always 'taking wing' / 'take wing'. ed5 takes the image up in the opera of c1_m004_19 (巣立ちの時が来た): same words there."
   },
   {
    "id": "cb_dark_driver",
@@ -15840,7 +15840,7 @@
   {
    "source": "巣立ち",
    "aliases": [],
-   "en": "leaving the nest",
+   "en": "taking wing",
    "category": "concept",
    "notes": "termo; ed4"
   },

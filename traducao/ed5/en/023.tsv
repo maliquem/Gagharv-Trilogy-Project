@@ -10,18 +10,18 @@ c3_m105_04_009	{C13}Aida is fast asleep.
 c3_m105_04_010	Aida, this bed... The springs have gone all squishy right here, and nowhere else?
 c3_m105_04_011	Tee-hee.
 c3_m105_04_012	{C13}The spine reads "Puppet Knight," Volume 1.{N}Read "Puppet Knight," Volume 1?
-c3_m105_04_013	{NEW}{C14}[Puppet Knight, Vol. 1: The Puppeteer's Apprentice]{N}{C13}Once upon a time, a long, long time ago, there lived a boy in a little village. He was about thirteen years old, and his name was Pedro.
+c3_m105_04_013	{NEW}{C14}[Puppet Knight 1: The Puppeteer's Apprentice]{N}{C13}Once upon a time, long, long ago, there lived a boy in a small village. He was about thirteen, and his name was Pedro.
 c3_m105_04_014	{NEW}{N}Pedro was small, and he wasn't very strong, but he was so clever with his hands that it left everyone speechless.
-c3_m105_04_015	{NEW}He had only to move his well-worn little chisel, as if by magic, and in no time there sat a little bird carved from wood... This was the sort of work by which the boy earned his daily bread.
+c3_m105_04_015	{NEW}A few deft strokes of his worn little chisel, as if by magic, and a carved wooden bird took shape... Such was the craft that earned the boy his daily bread.
 c3_m105_04_016	{NEW}One day, some strange travelers came to the village. There were two of them: an old man with a piercing gaze, and a big man dressed all in black.
-c3_m105_04_017	{NEW}They happened to step into the village shop, and there they found a little wooden bird that looked just like a real one. You could almost hear it flap its wings. It was Pedro's newest work.
+c3_m105_04_017	{NEW}Wandering into the village shop, they chanced upon a lifelike wooden bird -- so vivid you could almost hear its wings beat. It was Pedro's latest work.
 c3_m105_04_018	{NEW}{N}They asked the shopkeeper where to find him, and the old man and the big man paid a visit to the hut where Pedro lived.{N}{NEW}{N}And the moment the old man opened his mouth...
 c3_m105_04_019	{NEW}{N}"Get yourself ready. We're leaving for the capital!"
 c3_m105_04_020	{NEW}{N}It was no wonder Pedro's eyes went round. A man he had never met before was ordering him about, out of the blue.
 c3_m105_04_021	{NEW}{N}"Wait a minute. You can't just come out with that. Who in the world are you two..."
 c3_m105_04_022	{NEW}Pedro's words failed him. The moment he turned his eyes to the big man waiting behind, he even forgot to breathe.
 c3_m105_04_023	{NEW}{N}"Hmm. So you did notice."
-c3_m105_04_024	{NEW}Clear threads stretched from the old man's fingertips. When he set the threads dancing, the big man in black made an elegant bow. The big man was really a puppet, worked by clever machinery.
+c3_m105_04_024	{NEW}Clear threads ran from the old man's fingers. As he set them dancing, the big man in black made a graceful bow -- he was truly a clockwork puppet.
 c3_m105_04_025	{NEW}{N}"He is called the 'Black Priest.' My greatest masterpiece."
 c3_m105_04_026	{NEW}The old man grinned like a mischievous child. He was none other than the great craftsman Capri Oratorio, a puppeteer whose name rang throughout Weltluna.
 c3_m105_04_027	{NEW}{N}"You should be able to build something even finer than this. Well? Getting excited, aren't you?"
@@ -385,7 +385,7 @@ c3_m097_02_019	Ho, so he's taken up lodging in a lighthouse.
 c3_m097_02_020	He's certainly found himself the perfect spot.
 c3_m097_02_021	(That's Breger, the one who was in league with Riche on Rytom Island!?)
 c3_m097_02_022	(Huh!? Huh!?) (What's he doing in a place like this...?)
-c3_m097_02_023	Well, well... If it isn't Ambassador Breger. It has been a very long time.
+c3_m097_02_023	My, my... If it isn't Ambassador Breger. It has been a long time indeed.
 c3_m097_02_024	I hadn't heard so much as a whisper of you since that scheme on Rytom Island fell through, and I was quite concerned.
 c3_m097_02_025	Hee-hee-hee...
 c3_m097_02_026	I didn't come all this way to hear your sarcasm.
@@ -398,7 +398,7 @@ c3_m097_02_032	I have just now sent some soldiers to fetch him.
 c3_m097_02_033	Hee-hee-hee...
 c3_m097_02_034	Sent soldiers to fetch him...?
 c3_m097_02_035	Oh, no. Rozet and the others are in danger!
-c3_m215_01_001	Now that Ambassador Breger's joined us, all we do is put that old puppet maker and the puppet called Capri or whatever on the ship coming for us, and we can go home.
+c3_m215_01_001	Now that Ambassador Breger's here, we just load the old puppet maker and that Capri puppet onto the ship, and we're heading home.
 c3_m215_01_002	That was an easy job.
 c3_m215_01_003	What the... Who are you people!?
 c3_m215_01_004	We'll have you turn Rozet loose.
@@ -422,13 +422,13 @@ c3_m215_01_021	This is most convenient. There was something I wished to ask you.
 c3_m215_01_022	{C13}Necros took out the "Wind" resonance stone.
 c3_m215_01_023	(G-Grandpa!)
 c3_m215_01_024	(Aye, it seems he's the one who took the resonance stone out of the Wind Cave.)
-c3_m215_01_025	(If he's found out about resonance stones, that's a bit awkward.)
+c3_m215_01_025	(If he knows about the resonance stones, that's going to be trouble.)
 c3_m215_01_026	Ah, that appears to ring a bell.
 c3_m215_01_027	I hear you people use a curious sort of magic.
 c3_m215_01_028	Hee-hee-hee... As one who dabbles in sorcery, I find it most intriguing.
 c3_m215_01_029	N-Never mind that! Where's Rozet!?
 c3_m215_01_030	...So you mean to play dumb.
-c3_m215_01_031	Well, very well.
+c3_m215_01_031	Very well, then.
 c3_m215_01_032	Mac!
 c3_m215_01_033	Rozet!
 c3_m215_01_034	Drop our guard and he'd have Capri fighting us, you see. So we're keeping him sitting quietly over there.
@@ -493,7 +493,7 @@ c3_m215_02_022	C-Capri...
 c3_m215_02_023	Eee-hee-hee-hee...
 c3_m215_02_024	Dadgum it!! He's laughing at us!
 c3_m215_02_025	They even had a warship waiting. Oh, that makes me so mad!
-c3_m215_02_026	Ohh...
+c3_m215_02_026	Ugh...
 c3_m215_02_027	Rozet...
 c3_m215_02_028	Never mind me...
 c3_m215_02_029	What matters... is that they've taken Capri...
@@ -643,8 +643,8 @@ c3_m210_02_021	Numeros took him away.
 c3_m210_02_022	Capri...
 c3_m210_02_023	Looks like the wooden soldiers are mostly cleared up, too.
 c3_m210_02_024	Let's go back to the workshop.
-c3_m210_02_025	{C13}Thanks to the efforts of Forte and his friends, Rozet was rescued from the clutches of Breger and Necros of the Numeros Empire.
-c3_m210_02_026	But the puppet Capri, which Rozet had poured his heart and soul into making, was taken by the Numeros Empire, and for McBain and his friends it was an ending that left them uneasy.
+c3_m210_02_025	{C13}Forte and his friends managed to rescue Rozet from the clutches of Breger and Necros of the Numeros Empire.
+c3_m210_02_026	Yet Capri, the puppet Rozet had poured his heart and soul into crafting, was stolen away by the Numeros Empire, leaving a shadow of unease over McBain and his friends.
 c0_m088_01_001	A stele. It looks to be very old.
 c0_m088_01_002	There's something carved on it.
 c0_m088_01_003	Let's see now.
@@ -670,27 +670,27 @@ c0_m088_01_022	Only it seems we're to get there on our own.
 c0_m088_01_023	You mean we have to vanish the same way?
 c0_m088_01_024	But, but, how?
 c0_m088_01_025	Hmm...
-c0_m088_01_026	Right after the stele resonated with her singing, she disappeared. It appears to be a device that sends you somewhere else when a certain melody is played.
+c0_m088_01_026	She vanished right after the stele resonated with her song. Seems playing a certain melody carries you off to another place.
 c0_m088_01_027	It's just like resonance magic, where you set a resonance stone vibrating.
 c0_m088_01_028	If Aria is a descendant of the "People of the Deep," then the workings around here make sense.
-c0_m088_01_029	You might say the resonance stones we're gathering are Leone's copy of the magic of the "People of the Deep," his way of bringing it back.
+c0_m088_01_029	You might say the resonance stones we're gathering are Leone's own recreation of the magic of the "People of the Deep."
 c0_m088_01_030	...So that means we just have to play the same melody Aria sang.
 c0_m088_01_031	Forte, my boy. Could you pick it up after hearing it only once?
 c0_m088_01_032	Uh, hang on a second.
 c0_m088_01_033	I think I can probably manage it.
-c0_m208_03_001	Wow... What is this view...!
+c0_m208_03_001	Whoa... Just look at that...!
 c0_m208_03_002	What a sight...
 c0_m208_03_003	A truly... magnificent view...
-c0_m208_03_004	That way's north, over there, right?
+c0_m208_03_004	That way is north, right?
 c0_m208_03_005	If so... then we're now looking down at what lies on the far side of the Great Serpent's Backbone.
 c0_m208_03_006	Say, Old Mac... What do you suppose that land we can see over there is called?
 c0_m208_03_007	That's probably not Weltluna.
-c0_m208_03_008	So there was a world besides Weltluna...
+c0_m208_03_008	So there really is another world beyond Weltluna...
 c0_m208_03_009	...It's the first time I've seen it, too.
-c0_m208_03_010	I never knew there was such a big world spread out on the far side of the Great Serpent's Backbone...
-c0_m208_03_011	I wonder how the people in that world spreading out over there live...
-c0_m208_03_012	So there was a place where you could gaze out on such a splendid view.
-c0_m208_03_013	And to find that another world went on beyond the Great Serpent's Backbone... It's astonishing.
+c0_m208_03_010	To think a whole world we never knew stretches out on the far side of the Great Serpent's Backbone...
+c0_m208_03_011	I wonder what kind of lives the people out in that distant world lead...
+c0_m208_03_012	I never dreamed there was a place where you could gaze out on so splendid a view.
+c0_m208_03_013	And to find another world stretching on beyond the Great Serpent's Backbone... It's truly astonishing.
 c3_m101_01_001	Huh?
 c3_m101_01_002	Look, there's something floating over there.
 c3_m101_01_003	{C13}Una reached out and picked it up.
@@ -708,10 +708,10 @@ c3_m101_01_014	And it's completely empty!
 c3_m101_01_015	Hmmm. From the workings of this cave, I'm sure Leone hid a resonance stone here.
 c3_m101_01_016	Could someone have gotten here before us...?
 c3_m101_01_017	Grandpa, what'll we do?
-c3_m101_01_018	If it's not in the chest, there's no use fretting. We have to count it as a gain just to know it isn't in this cave.
+c3_m101_01_018	If it's not in the chest, there's no use fretting. Just knowing it isn't here is progress enough.
 c3_m101_01_019	...By the look of things, it was opened not long ago.
 c3_m101_01_020	If we ask the folks in Ecul or Giraffe, we're sure to find a clue.
-c3_m101_01_021	Let's go and try again.
+c3_m101_01_021	Let's head back and start fresh.
 c3_m101_01_022	Oh, right. Some of the resonance stones so far were already in people's hands, too.
 c3_m101_01_023	A hiccup like this is only to be expected. Shall we head back to Rozet's place for now?
 c3_m101_01_024	Yes, you're right.
@@ -733,7 +733,7 @@ c3_m217_11_002	When I retire from the road, I'll drop by and give these bones a 
 c3_m217_11_003	Thanks to you and yours chasing them off, Mr. McBain, there's not a Numeros soldier to be seen.
 c3_m217_11_004	I was on pins and needles, thinking they'd station troops here like they did in Cavallo.
 c3_m217_11_005	Now I can rest easy.
-c3_m217_11_006	But Mayor, we've driven off the danger at our door, to be sure, but you can't relax yet.
+c3_m217_11_006	Still, Mayor, we've driven off the danger at our door, to be sure, but you can't relax yet.
 c3_m217_11_007	Those Numeros Empire devils will study "Capri" and make their wooden soldiers stronger.
 c3_m217_11_008	About that.
 c3_m217_11_009	I hate to ask, Mac, but would you take something on for me?
@@ -765,7 +765,7 @@ c3_m217_11_034	Having "Capri" taken must have hit her very hard.
 c0_m208_04_001	Wow... What is this view...!
 c0_m208_04_002	What a sight...
 c0_m208_04_003	A truly... magnificent view...
-c0_m208_04_004	Wonderful, what a superb view. So there was a place where you could see scenery as splendid as this. It's a big world, isn't it...
+c0_m208_04_004	Wonderful... what a superb view. To think a place with scenery this splendid even existed. It's a big world, isn't it...
 c0_m208_04_005	He's saying the same things we did.
 c0_m208_04_006	That's odd.
 c0_m208_04_007	If he's from the village, this shouldn't be anything special to him.
@@ -790,9 +790,9 @@ c0_m208_04_025	The world we live in, you see, is made up of three worlds, broadl
 c0_m208_04_026	Tirasweel and El Phildin... Those are names I've never heard.
 c0_m208_04_027	Most people live out their lives in the land where they were born, and die without ever knowing there are other worlds besides.
 c0_m208_04_028	And so long as no particular problem arises, there's no harm in that whatsoever, but...
-c0_m208_04_029	when a problem with deep roots does arise, sometimes it can't be dealt with unless one faces it with a broad view. It does happen, you know.
+c0_m208_04_029	when a deep-rooted problem arises, there are times it can only be met with a broader view. It does happen, you know.
 c0_m208_04_030	"It does happen, you know"...?
-c0_m208_04_031	At the very least, before the Gagharv was carved into the land, the three worlds were one. That much, at least, I'd like you to keep in a corner of your mind.
+c0_m208_04_031	Before the Gagharv was carved into the land, the three worlds were one. Please keep that much, at least, in the back of your mind.
 c0_m208_04_032	Mr. McBain.
 c0_m208_04_033	"Mr. McBain," he says... Just who are you?
 c0_m208_04_034	How do you know my name?
@@ -820,7 +820,7 @@ c3_m217_12_015	Ehehehe. Pedro's with me already.
 c3_m217_12_016	Huh... Where?
 c3_m217_12_017	Watch this.
 c3_m217_12_018	Whoa, that's amazing.
-c3_m217_12_019	He really is.
+c3_m217_12_019	He really was with you!
 c3_m217_12_020	I used Granny Clotho's thread to improve him.
 c3_m217_12_021	Now he folds up in a snap, so he won't be any bother even on a long trip.
 c3_m217_12_022	Hup!
@@ -837,7 +837,7 @@ c3_m217_13_003	We saw with our own eyes what she did at the Giraffe Lighthouse. 
 c3_m217_13_004	No, I wouldn't be so sure.
 c3_m217_13_005	Huh? What do you mean?
 c3_m217_13_006	My puppets can carry out every movement without a hair's breadth of error. That is their greatest strength, but...
-c3_m217_13_007	the other way around, a jolt to the puppet comes back to the one working it. Is that it?
+c3_m217_13_007	...Meaning it works both ways--a jolt to the puppet comes back to the one working it?
 c3_m217_13_008	Just so. Pedro can take a blow better than a flesh-and-blood person, but past a certain point, Aida will feel it too.
 c3_m217_13_009	So if a monster attacks Pedro, Aida gets hurt too?
 c3_m217_13_010	Put simply, yes.
@@ -847,7 +847,7 @@ c3_m217_13_013	You be very careful now. Don't go doing anything reckless.
 c3_m217_13_014	I will.
 c3_m217_13_015	It'd hurt me more to have Pedro broken than to get hurt myself. We'll both come home safe.
 c3_m217_13_016	Right, we've no time to lose.
-c3_m217_13_017	We'll leave Cavallo to Shao and Rachel, and make for Numeros, searching for the resonance stones along the way, hot on the trail of "Capri."
+c3_m217_13_017	We'll leave Cavallo to Shao and Rachel. We're bound for Numeros, searching for resonance stones on the trail of "Capri."
 c3_m217_13_018	Let's be off at once.
 c3_m217_13_019	Well, we'll be setting out, too, yesss.
 c3_m217_13_020	Let's meet again somewhere.

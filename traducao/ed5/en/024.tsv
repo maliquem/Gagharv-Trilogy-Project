@@ -22,7 +22,7 @@ c3_m222_11_021	Well, I'm off. See you!
 c3_m222_11_022	Aida. I wonder how things are looking in Cavallo?
 c3_m222_11_023	No good, no good. Sounds like the Numeros soldiers are still camped out there, so I doubt you could even get into town.
 c3_m222_11_024	Is that so? Well, that's a real nuisance.
-c3_m222_11_025	I went to all the trouble of hauling local goods from Austan. And now that I've made it this far, I really do want to do business in Cavallo.
+c3_m222_11_025	I hauled these local goods all the way from Austan. Coming this far, I really do want to trade in Cavallo.
 c3_m222_11_026	I've made a tidy profit in this town, so I could just head back to Austan... but if I go to Cavallo, I can expect to sell even more.
 c3_m222_11_027	Oh, I really do want to do business in Cavallo! The Melitos Group pays handsomely. I wish those Numeros fellows would hurry up and go home.
 c3_m222_13_001	The main thing is that old Rozet is safe and sound.
@@ -87,8 +87,8 @@ c0_m208_06_002	Aria has finished her meditation.
 c0_m208_06_003	To begin with... I must tell you about resonance magic.
 c0_m208_06_004	Let's hear it, then.
 c0_m208_06_005	...Very well.
-c0_m208_06_006	In the distant past... the People of the Deep discovered a system of magic called resonance magic, and by mastering it, they built a magical civilization.
-c0_m208_06_007	As the leaders of the people of that age, the People of the Deep sought to better their lives by spreading resonance magic throughout the world.
+c0_m208_06_006	In the distant past... the People of the Deep discovered resonance magic, and by mastering it, built a magical civilization.
+c0_m208_06_007	As the leaders of that age, the People of the Deep sought to ease the lives of all by spreading resonance magic across the world.
 c0_m208_06_008	But resonance magic had a terrible side that no one could have imagined.
 c0_m208_06_009	A terrible side...
 c0_m208_06_010	One controls the resonance of sound to bring forth all manner of power. That is the principle of resonance magic.
@@ -97,18 +97,18 @@ c0_m208_06_012	Through the vibration of sound, it is possible to create flame, o
 c0_m208_06_013	But resonance magic had one great problem. Reproducing the sounds exactly was not enough.
 c0_m208_06_014	If you play a melody that draws out a phenomenon, the power will indeed be released.
 c0_m208_06_015	But if the heart of the player is clouded, the melody is clouded as well.
-c0_m208_06_016	That clouding gradually piled up, until it became a power dangerous enough to destroy the world.
+c0_m208_06_016	That clouding slowly gathered, until it grew into a power dangerous enough to destroy the world.
 c0_m208_06_017	They did not realize that each use of resonance magic was also loosing an evil power upon the world.
 c0_m208_06_018	Our ancestors, unaware of that evil power, went on using resonance magic.
 c0_m208_06_019	And by the time they finally noticed, that power had grown so great that it could no longer be erased.
 c0_m208_06_020	So that power is the Demon King from the fairy tale.
 c0_m208_06_021	Yes... Our ancestors could no longer destroy that power, so they sealed it away in another world.
 c0_m208_06_022	And from that time on... they strictly forbade the use of resonance magic.
-c0_m208_06_023	So, in that case... it was no good, our using resonance magic whenever we pleased.
+c0_m208_06_023	In that case... we had no business using resonance magic whenever we pleased.
 c0_m208_06_024	What do we do... Grandpa?
 c0_m208_06_025	I used it, too...
 c0_m208_06_026	Do not worry.
-c0_m208_06_027	Strictly speaking, it is not a good thing, but the resonance magic you and your troupe use seems to be corrected by passing through the resonance stones.
+c0_m208_06_027	Strictly speaking, it is not ideal, but your resonance magic seems to be corrected by passing through the resonance stones.
 c0_m208_06_028	I do not know whether Leone made them that way knowingly, but the resonance stones soften the evil power.
 c0_m208_06_029	Besides... it is nothing compared with the abuses of the past. Though, of course, it is not only a matter of how much it is used...
 c0_m208_06_030	Phew... I feel a bit easier, hearing that.
@@ -117,14 +117,14 @@ c0_m208_06_032	Just as we know that resonance magic carries an element of danger
 c0_m208_06_033	we also know that, should the worst ever happen, resonance magic is the one card we can play.
 c0_m208_06_034	And so we set strict conditions, and have passed down the whole of resonance magic to one person and one alone.
 c0_m208_06_035	And that's Aria.
-c0_m208_06_036	The evil power that builds up when resonance magic is used may also be described as a certain frequency born of the clouding in the caster's heart. We call it the "harmful frequency."
+c0_m208_06_036	The evil power that gathers in resonance magic is a frequency born of a clouded heart. We call it the "harmful frequency."
 c0_m208_06_037	You could say that the evil power is one great mass of this "harmful frequency."
 c0_m208_06_038	Aria gives off almost none of it. That, you see, is the foremost condition for being the heir, and for handling resonance magic.
-c0_m208_06_039	...I see.
+c0_m208_06_039	...So that's the way of it.
 c0_m208_07_001	If it's magic with a history like that, we'd better not use it anymore.
 c0_m208_07_002	It's been my dream for many a year to gather the resonance stones and hear the "Melody of the Deep"...
 c0_m208_07_003	but I can't go putting the world in danger for the sake of my own dream.
-c0_m208_07_004	Yeah. It's a shame, but maybe it's best to think again.
+c0_m208_07_004	Yeah. It's a shame, but maybe we'd better rethink this.
 c0_m208_07_005	Say, Old Mac.
 c0_m208_07_006	It was your dream to hear the "Melody of the Deep," after all.
 c0_m208_07_007	Aye, and it looks as though the dream's gone up in smoke.
@@ -132,7 +132,7 @@ c0_m208_07_008	But, but if it's the "Phantom Melody," couldn't Aria just teach i
 c0_m208_07_009	I mean, she's the heir who's inherited everything, isn't she?
 c0_m208_07_010	Oh, right... that's true.
 c0_m208_07_011	The "Melody of the Deep" is Leone's re-creation of the "Phantom Melody," after all.
-c0_m208_07_012	We don't have to go to the trouble of piecing the tune together from the phrases on Leone's resonance stones. These people are descended from the ones who wrote the real thing.
+c0_m208_07_012	Why go to all the trouble of piecing Leone's stones together when these are the descendants of the ones who wrote the real thing?
 c0_m208_07_013	That may be so, but still.
 c0_m208_07_014	There'd be nothing to treasure that way, and it'd fall short of the grand, stirring finale I had all planned out.
 c0_m208_07_015	Hmm, I think I can see what Grandpa means.
@@ -154,17 +154,17 @@ c0_m208_07_030	{S28}Huh!?
 c0_m208_07_031	Wh-wh-wh-what...?
 c0_m208_07_032	We ask this of you as the united will of the hidden village of Schulf.
 c0_m208_07_033	As you all know... the Numeros Empire is moving, little by little, in a dangerous direction.
-c0_m208_07_034	Their attempt to capture me is one sign of it, but if things go on like this, the people of the Numeros Empire will likely lay their hands on resonance magic as well.
+c0_m208_07_034	Their attempt to capture me is one sign, and if this continues, the Numeros Empire will likely lay hands on resonance magic as well.
 c0_m208_07_035	If the people of the Numeros Empire were to obtain the resonance stones, it would be a disaster.
 c0_m208_07_036	Before the Empire turns its eyes to the resonance stones, we would like you to recover them.
-c0_m208_07_037	The resonance stones are scattered all over the world. Anyone less used to travel than you would find it difficult to act without the Empire's people noticing.
+c0_m208_07_037	The stones are scattered across the world. Anyone less seasoned in travel than you could hardly move without the Empire noticing.
 c0_m208_07_038	Please.
 c0_m208_07_039	We have no other way now but to rely on you.
 c0_m208_08_001	G-Grandpa... what are you going to do?
 c0_m208_08_002	Hmm, now that I've heard the whole story... with folks counting on me this much, there's no wriggling out of it.
 c0_m208_08_003	What shall we do with the resonance stones we recover?
 c0_m208_08_004	We leave that to your judgment. So long as the stones never fall into the hands of the wicked, we are content.
-c0_m208_08_005	The resonance stones were never ours to begin with. Moreover, it has been the law of our village to stand apart from the world and to avoid interfering as far as we possibly can.
+c0_m208_08_005	The stones were never ours. Besides, our village law bids us stand apart from the world and avoid interfering wherever we can.
 c0_m208_08_006	This time, several events came together and we foresaw a coming danger, so we have overstepped. By rights, we are only onlookers.
 c0_m208_08_007	The resonance stones are a concern, but... what Chief Oratorio truly fears is that something far worse may come to pass.
 c0_m208_08_008	Our ancestors sealed away in another world an evil power that might well be called one great mass of "harmful frequency."
@@ -182,7 +182,7 @@ c0_m208_08_019	Or it may be that it was never accurately handed down to Schulf i
 c0_m208_08_020	There are other clans besides Schulf that descend from the People of the Deep. Perhaps their descendants are guarding it.
 c0_m208_08_021	But since no one knows where the true "Phantom Melody" is...
 c0_m208_08_022	we can only pin our hopes on Leone's "Melody of the Deep."
-c0_m208_08_023	At the very least, the resonance stones we have examined are composed in keeping with the resonance magic wielded by the People of the Deep, and the way the motifs are expressed satisfied us.
+c0_m208_08_023	At least the stones we examined follow the resonance magic of the People of the Deep, and their motifs ring true.
 c0_m208_08_024	Above all, the fact that even a single phrase can invoke magic proves that they are the same as the real thing.
 c0_m208_08_025	Now that the "Phantom Melody" is lost, we can only place our faith in the "Melody of the Deep" that Leone brought back to life.
 c0_m208_08_026	I've got one question for you.
@@ -196,7 +196,7 @@ c0_m208_08_033	A record of that has surely been left somewhere.
 c0_m208_08_034	In the course of seeking the resonance stones, you are certain to find a clue.
 c0_m208_08_035	Very well. The job's mine, and you have my word on it.
 c0_m208_08_036	That's great, Grandpa!
-c0_m208_08_037	For a moment there, I thought my dream had gone to pieces. Who'd have guessed I'd be asked to do the very thing instead? There's no telling how things will turn out in this world.
+c0_m208_08_037	For a moment I thought my dream had shattered, yet here I am being asked to do it! No telling how things turn out.
 c0_m208_08_038	But I'm worried. What if something happens that means the "Melody of the Deep" is needed...
 c0_m208_08_039	Aye. I expect it's our job, too, to nip trouble in the bud so it never comes to that.
 c0_m208_08_040	Hey, Grandpa.
@@ -207,7 +207,7 @@ c0_m208_09_004	There's bound to be more trouble ahead, and if we can't use the r
 c0_m208_09_005	As Aria told you,
 c0_m208_09_006	there should be no problem if it is you who use them.
 c0_m208_09_007	The "harmful frequency" is given off when someone plays with a clouded heart.
-c0_m208_09_008	However, though I hope it never comes to pass, if the ember of that evil power should ever revive, you must on no account use them anywhere near it.
+c0_m208_09_008	Though I hope it never comes to pass, should the ember of evil ever revive, you must never use them near it.
 c0_m208_09_009	Their resonance would act upon each other and rouse its power.
 c0_m208_09_010	What would happen?
 c0_m208_09_011	The moment the ember of evil is set free, it will begin to grow at great speed.
@@ -226,7 +226,7 @@ c0_m208_09_023	That makes thirteen resonance stones so far. There are twenty-fou
 c0_m208_09_024	There are eleven left, then.
 c0_m208_09_025	I am sorry to be asking so many selfish things of you.
 c0_m208_09_026	No, no, if we're talking of selfishness, we're even. If anything, I'm delighted.
-c0_m208_09_027	Here was something I meant to do purely to please myself, and now I find there are others who want it done too, even if their aim is different.
+c0_m208_09_027	I set out to do this purely for myself, and now I find others want it done too, even if for a different reason.
 c0_m208_09_028	And if it does the world some good, so much the better. It's as though my own whim has been handed a noble cause.
 c0_m208_09_029	By the way... Aria. You'd best not leave this village for a while.
 c0_m208_09_030	Those Numeros soldiers are sure to be hunting high and low for you still.
@@ -261,11 +261,11 @@ c0_m336_01_001	I am afraid you must not.
 c0_m336_01_002	Aria will soon be done with her meditation. Until then, she must not be disturbed.
 c0_m336_01_003	Let me see... If you like, you might take a turn around the hidden village in the meantime.
 c0_m336_01_004	If you speak with the villagers yourselves, you may learn something from their own voices that no explanation of mine could give you.
-c0_m336_01_005	By rights, the people of the hidden village of Schulf have always avoided interfering in the world below... but this time, we could not stand idly by.
+c0_m336_01_005	By rights, we of Schulf have always avoided interfering in the world below... but this time, we could not stand idly by.
 c0_m336_01_006	For if the world itself should vanish, there would be nothing anyone could do.
 c0_m336_01_007	When you are ready, come to the middle of the flower garden. We will send you to the world below.
 c0_m336_01_008	I can only pray that the Numeros Empire takes no interest in resonance magic...
-c0_m336_01_009	...To leave this village, we activate the transfer gate in the same flower garden where you arrived, and you are transferred down to the world below.
+c0_m336_01_009	...To leave, we activate the transfer gate in the flower garden where you arrived, and send you back to the world below.
 c0_m336_01_010	I would have liked you to rest here in the village for a while...
 c0_m336_01_011	but if you wish to set out at once, please wait in the flower garden.
 c0_m336_01_012	I will be there shortly.
@@ -279,7 +279,7 @@ c0_m336_01_019	For 943 years, not a single stranger has come calling at this vil
 c0_m336_01_020	Today will go down in history.
 c0_m336_01_021	Now and then I think about it.
 c0_m336_01_022	Those of us born in this village bear all sorts of restrictions from birth, just by being people of a hidden village...
-c0_m336_01_023	but if we ever grow tired of it here, we need only swear to keep the village's secret, and we can move down to the world below whenever we like.
+c0_m336_01_023	but if we ever tire of it here, we need only swear to keep our secret, and we can move to the world below whenever we like.
 c0_m336_01_024	But Aria, who was chosen to inherit the craft, isn't allowed to do that.
 c0_m336_01_025	Perhaps inheriting resonance magic means being bound forever to the history of the People of the Deep.
 c0_m336_02_001	If you're the people Aria invited, then we have nothing to fear.
@@ -307,9 +307,9 @@ c0_m336_02_022	Resonance magic was made with the hope of helping people, and ins
 c0_m336_03_001	Chief Oratorio's hut is at the very north end of the village. Aria will be waiting there, too.
 c0_m336_03_002	Go and call on them.
 c0_m336_03_003	I serve this hidden village as its lorekeeper of the calendar.
-c0_m336_03_004	One is lorekeeper of the attacking resonance arts, another of the supporting resonance arts, and so on. Each craft is handed down to a single lorekeeper.
-c0_m336_03_005	But a lorekeeper is only given the knowledge. The lorekeeper of a magic can't work that magic.
-c0_m336_03_006	The only one who can put the knowledge to use as a craft is Aria, who is recognized as having inherited the gift.
+c0_m336_03_004	One keeps the lore of attack resonance, another of support resonance, and so on. Each art is passed down to a single lorekeeper.
+c0_m336_03_005	Yet a lorekeeper inherits only the knowledge. Even a lorekeeper of magic can't actually work it.
+c0_m336_03_006	Only Aria, the one proven to have inherited the gift, can put that knowledge into practice.
 c0_m336_03_007	Aria alone receives the knowledge of every lorekeeper, and she alone can wield the craft of the People of the Deep.
 c0_m336_03_008	But if something were to happen to the lorekeepers or to Aria, wouldn't there be nobody left to carry on the craft?
 c0_m336_03_009	If there's no one left to carry it on, then so be it.
@@ -320,20 +320,20 @@ c0_m336_03_013	It's been 950 years now, and it has all survived this way. Which 
 c0_m336_03_014	Why, that custom of yours is like... like telling fortunes by who wins a wager. But there's truth in it, all the same.
 c0_m336_03_015	The calendar lore I keep isn't like the magic lore. There's nothing secret about it. Shall I tell you a little, if you'd care to hear?
 c0_m336_03_016	Very well. Then I'll begin.
-c0_m336_03_017	It was in the distant past... In the days when the land now split in three was still one, all things lay in the cradle of the gods.
-c0_m336_03_018	In time, justice and wickedness were born in the hearts of people, and before long these brought about a war between light and darkness.
+c0_m336_03_017	Long, long ago... when the land now split in three was still one, all things rested in the cradle of the gods.
+c0_m336_03_018	In time, justice and wickedness were born in human hearts, and before long they kindled a war between light and darkness.
 c0_m336_03_019	The war raged on as though it would never end, until at last the god of darkness was sealed away, and so it came to a close.
-c0_m336_03_020	But light and darkness were two sides of one thing.
-c0_m336_03_021	The light fell asleep along with the darkness, and the Spirit Goddess, who had watched the two at war, also entered a slumber of many thousand years.
+c0_m336_03_020	Yet light and darkness were two halves of a single whole.
+c0_m336_03_021	Light slumbered with darkness, and the Spirit Goddess, who had watched their strife, fell into a sleep of thousands of years.
 c0_m336_03_022	The gods departed from the earth, and in time the age of humankind arrived.
-c0_m336_03_023	Our forebears, whom later ages would call the People of the Deep, established in that age a system of magic known as resonance magic. That was already a thousand years ago.
-c0_m336_03_024	Resonance magic was a craft that used the resonance of sound to make every kind of miracle possible.
-c0_m336_03_025	It made possible gates that carried a person to another place in an instant, and even wondrous mirrors that showed the past and the future...
-c0_m336_03_026	But resonance magic also had the power to give shape to the dark feelings of destruction and lament that lurked in the hearts of those who wielded it.
-c0_m336_03_027	People went on using it without knowing this. The force born each time they used resonance magic piled up in the world, unseen by any eye.
+c0_m336_03_023	In that era, our forebears, later called the People of the Deep, established resonance magic. That was a thousand years ago.
+c0_m336_03_024	Resonance magic was a craft that harnessed the vibrations of sound to work every manner of miracle.
+c0_m336_03_025	With it, they crafted gates that bore a person elsewhere in an instant, and wondrous mirrors revealing past and future...
+c0_m336_03_026	Yet resonance magic also gave form to the dark emotions of destruction and lament lurking in its wielders' hearts.
+c0_m336_03_027	Unaware, the people went on wielding it. With every spell, that force gathered across the world, unseen by any eye.
 c0_m336_03_028	By the time they learned that it was dangerous enough to destroy the world, it was already too late.
-c0_m336_03_029	Our ancestors, to answer for having spread resonance magic through the world, weighed every means and sought a way out.
-c0_m336_03_030	But the only answer they could find was not a way to destroy that dangerous force, but merely a way to drive it off to another place.
+c0_m336_03_029	To answer for spreading resonance magic across the world, our ancestors weighed every means and sought a way out.
+c0_m336_03_030	Yet the only answer they found was not a means to destroy that perilous force, only to drive it off to another place.
 c0_m336_03_031	From then on, the civilization of resonance magic vanished. But our people are bound even now to the duty they could not fulfill.
 c0_m336_03_032	Is that so? Well, if there's nothing in it for you, there's no use my telling it.
 c0_m336_03_033	If you ever want to hear my calendar lore, come back any time.
@@ -386,7 +386,7 @@ c0_m336_05_018	I may not look it, but the bakers I've trained number well over a
 c0_m336_05_019	(There aren't even a hundred people in this village...)
 c0_m336_05_020	(...Which means...)
 c0_m336_05_021	Now then, what shall I tell you about?
-c0_m336_05_022	In the world of long ago, they say, our ancestors the Blue People and the horse-riding Red Tribe fought tooth and nail across the vast land.
+c0_m336_05_022	They say that long ago, our ancestors the Blue People and the horse-riding Red Tribe fought tooth and nail across the vast land.
 c0_m336_05_023	That was long, long before the Gagharv Calendar began.
 c0_m336_05_024	The civilization of our ancestors, the Blue People, was threatened by the Red Tribe time and time again, they say.
 c0_m336_05_025	But when this land was split in three, the Red Tribe's invasions came to an end as well.
@@ -401,7 +401,7 @@ c0_m336_05_033	Which means the "Vessel" and the "Burden" may well have been pass
 c0_m336_06_001	The bread my grandfather bakes is simply the finest.
 c0_m336_06_002	His one flaw is that he's so quick to boast about it himself.
 c0_m336_06_003	Aria had a family too, you know.
-c0_m336_06_004	When she was chosen as heir at four years old, the whole family went down to the world below, all but the Chief, her grandfather and the heir before her.
+c0_m336_06_004	When she was chosen heir at four, her whole family went down to the world below--all but the Chief, her grandfather and previous heir.
 c0_m336_06_005	There was the law of the village, but it seems there were other reasons, too...
 c0_m336_06_006	All because she had the gift... she was saddled with a mission, and had to live apart from her father, her mother, and her little brother.
 c0_m336_06_007	Poor thing...
@@ -439,10 +439,10 @@ c0_m208_01_021	Aria has gone into meditation, so perhaps you would be good enoug
 c0_m208_01_022	You called it the hidden village of Schulf. So the people here really are descendants of the People of the Deep, aren't they?
 c0_m208_01_023	{C13}Oratorio quietly nodded at Forte's question.
 c0_m208_01_024	We have lived in hiding atop this cliff, unknown to anyone, all this while.
-c0_m208_01_025	However, our fellows who left the village and scattered through the world, and representatives of the village such as Aria, go down the mountain from time to time...
+c0_m208_01_025	Yet our fellows scattered in the world, and village envoys such as Aria, descend the mountain from time to time...
 c0_m208_01_026	and so we have a fair notion of how the world is changing.
 c0_m208_01_027	And we also know what sort of people you are.
-c0_m208_01_028	Oh? Then that makes things quick.
+c0_m208_01_028	Oh? Then that saves us some time.
 c0_m208_01_029	To come straight to the point, might we hear why you invited us here?
 c0_m208_01_030	If you're revealing your hidden village to us, you must have a pretty serious reason, right?
 c3_m094_01_001	{C14}Ecul
@@ -458,13 +458,13 @@ c0_m208_02_008	She's someone who works miracles with her singing voice.
 c0_m208_02_009	That's what the Numeros soldiers said when they were trying to capture her.
 c0_m208_02_010	Aria is, after all, the only young woman in this world who can wield resonance magic with her voice alone.
 c0_m208_02_011	Can't anyone else use it?
-c0_m208_02_012	Those who live in the hidden village repented of the error our ancestors committed in a distant age, and resolved never to use resonance magic.
+c0_m208_02_012	We of this hidden village repented of the error our ancestors committed long ago, and vowed never to use resonance magic.
 c0_m208_02_013	Not for the sake of wielding its power, that is. The sole exception is one who, like Aria, preserves it as heir to that civilization.
 c0_m208_02_014	There were others besides Aria who had the gift to be heir, but...
 c0_m208_02_015	only one may stay in the village and inherit the craft.
 c0_m208_02_016	The error your ancestors committed... was it really summoning the Demon King?
 c0_m208_02_017	You mean the fairy tale told in the world below. Well, it is not altogether wrong.
-c0_m208_02_018	It is a legend, glorious yet full of sin, of those who vanished from the great stage of history into the dark water.
+c0_m208_02_018	It is a legend, glorious yet full of sin, of those who vanished from the great stage of history into the dark depths.
 c0_m208_02_019	A legend, glorious yet full of sin...
 c0_m208_02_020	The truth is, I had you come here because I wished you to hear of the error our ancestors committed.
 c0_m208_02_021	I would have you hear it and understand it, as is fitting for those who draw near to resonance magic.
@@ -501,9 +501,9 @@ c0_m090_02_022	Resonance magic was made with the hope of helping people, and ins
 c0_m090_03_001	Chief Oratorio's hut is at the very north end of the village. Aria will be waiting there, too.
 c0_m090_03_002	Go and call on them.
 c0_m090_03_003	I serve this hidden village as its lorekeeper of the calendar.
-c0_m090_03_004	One is lorekeeper of the attacking resonance arts, another of the supporting resonance arts, and so on. Each craft is handed down to a single lorekeeper.
-c0_m090_03_005	But a lorekeeper is only given the knowledge. The lorekeeper of a magic can't work that magic.
-c0_m090_03_006	The only one who can put the knowledge to use as a craft is Aria, who is recognized as having inherited the gift.
+c0_m090_03_004	One keeps the attack resonance arts, another the support arts, and so on--each craft is handed down to a single lorekeeper.
+c0_m090_03_005	Yet a lorekeeper inherits only the knowledge. Even a lorekeeper of magic can't actually work it.
+c0_m090_03_006	Only Aria, the one proven to have inherited the gift, can put that knowledge into practice.
 c0_m090_03_007	Aria alone receives the knowledge of every lorekeeper, and she alone can wield the craft of the People of the Deep.
 c0_m090_03_008	But if something were to happen to the lorekeepers or to Aria, wouldn't there be nobody left to carry on the craft?
 c0_m090_03_009	If there's no one left to carry it on, then so be it.
@@ -514,20 +514,20 @@ c0_m090_03_013	It's been 950 years now, and it has all survived this way. Which 
 c0_m090_03_014	Why, that custom of yours is like... like telling fortunes by who wins a wager. But there's truth in it, all the same.
 c0_m090_03_015	The calendar lore I keep isn't like the magic lore. There's nothing secret about it. Shall I tell you a little, if you'd care to hear?
 c0_m090_03_016	Very well. Then I'll begin.
-c0_m090_03_017	It was in the distant past... In the days when the land now split in three was still one, all things lay in the cradle of the gods.
-c0_m090_03_018	In time, justice and wickedness were born in the hearts of people, and before long these brought about a war between light and darkness.
+c0_m090_03_017	Long, long ago... when the land now split in three was still one, all things rested in the cradle of the gods.
+c0_m090_03_018	In time, justice and wickedness were born in human hearts, and before long they kindled a war between light and darkness.
 c0_m090_03_019	The war raged on as though it would never end, until at last the god of darkness was sealed away, and so it came to a close.
-c0_m090_03_020	But light and darkness were two sides of one thing.
-c0_m090_03_021	The light fell asleep along with the darkness, and the Spirit Goddess, who had watched the two at war, also entered a slumber of many thousand years.
+c0_m090_03_020	But light and darkness were two halves of one whole.
+c0_m090_03_021	Light slept alongside darkness, and the Spirit Goddess, who had watched their strife, sank into a slumber of thousands of years.
 c0_m090_03_022	The gods departed from the earth, and in time the age of humankind arrived.
-c0_m090_03_023	Our forebears, whom later ages would call the People of the Deep, established in that age a system of magic known as resonance magic. That was already a thousand years ago.
-c0_m090_03_024	Resonance magic was a craft that used the resonance of sound to make every kind of miracle possible.
-c0_m090_03_025	It made possible gates that carried a person to another place in an instant, and even wondrous mirrors that showed the past and the future...
-c0_m090_03_026	But resonance magic also had the power to give shape to the dark feelings of destruction and lament that lurked in the hearts of those who wielded it.
-c0_m090_03_027	People went on using it without knowing this. The force born each time they used resonance magic piled up in the world, unseen by any eye.
+c0_m090_03_023	In that age our forebears, later called the People of the Deep, founded the art of resonance magic. That was a thousand years ago.
+c0_m090_03_024	Resonance magic was a craft that harnessed the vibrations of sound to work every manner of miracle.
+c0_m090_03_025	With it, they crafted gates that bore a person elsewhere in an instant, and wondrous mirrors revealing past and future...
+c0_m090_03_026	Yet resonance magic also gave form to the dark feelings of destruction and lament lurking in its wielders' hearts.
+c0_m090_03_027	People went on using it without knowing this. The force born each time they used resonance magic gathered in the world, unseen by any eye.
 c0_m090_03_028	By the time they learned that it was dangerous enough to destroy the world, it was already too late.
-c0_m090_03_029	Our ancestors, to answer for having spread resonance magic through the world, weighed every means and sought a way out.
-c0_m090_03_030	But the only answer they could find was not a way to destroy that dangerous force, but merely a way to drive it off to another place.
+c0_m090_03_029	To answer for spreading resonance magic across the world, our ancestors weighed every means and sought a way out.
+c0_m090_03_030	Yet the only answer they found was not a means to destroy that perilous force, only to drive it off to another place.
 c0_m090_03_031	From then on, the civilization of resonance magic vanished. But our people are bound even now to the duty they could not fulfill.
 c0_m090_03_032	Is that so? Well, if there's nothing in it for you, there's no use my telling it.
 c0_m090_03_033	If you ever want to hear my calendar lore, come back any time.
@@ -580,7 +580,7 @@ c0_m090_05_018	I may not look it, but the bakers I've trained number well over a
 c0_m090_05_019	(There aren't even a hundred people in this village...)
 c0_m090_05_020	(...Which means...)
 c0_m090_05_021	Now then, what shall I tell you about?
-c0_m090_05_022	In the world of long ago, they say, our ancestors the Blue People and the horse-riding Red Tribe fought tooth and nail across the vast land.
+c0_m090_05_022	They say that long ago, our ancestors the Blue People and the horse-riding Red Tribe fought tooth and nail across the vast land.
 c0_m090_05_023	That was long, long before the Gagharv Calendar began.
 c0_m090_05_024	The civilization of our ancestors, the Blue People, was threatened by the Red Tribe time and time again, they say.
 c0_m090_05_025	But when this land was split in three, the Red Tribe's invasions came to an end as well.
@@ -595,7 +595,7 @@ c0_m090_05_033	Which means the "Vessel" and the "Burden" may well have been pass
 c0_m090_06_001	The bread my grandfather bakes is simply the finest.
 c0_m090_06_002	His one flaw is that he's so quick to boast about it himself.
 c0_m090_06_003	Aria had a family too, you know.
-c0_m090_06_004	When she was chosen as heir at four years old, the whole family went down to the world below, all but the Chief, her grandfather and the heir before her.
+c0_m090_06_004	When she was chosen heir at four, her whole family went down to the world below--all but the Chief, her grandfather and previous heir.
 c0_m090_06_005	There was the law of the village, but it seems there were other reasons, too...
 c0_m090_06_006	All because she had the gift... she was saddled with a mission, and had to live apart from her father, her mother, and her little brother.
 c0_m090_06_007	Poor thing...
@@ -613,11 +613,11 @@ c0_m090_01_001	I am afraid you must not.
 c0_m090_01_002	Aria will soon be done with her meditation. Until then, she must not be disturbed.
 c0_m090_01_003	Let me see... If you like, you might take a turn around the hidden village in the meantime.
 c0_m090_01_004	If you speak with the villagers yourselves, you may learn something from their own voices that no explanation of mine could give you.
-c0_m090_01_005	By rights, the people of the hidden village of Schulf have always avoided interfering in the world below... but this time, we could not stand idly by.
+c0_m090_01_005	By rights, we of Schulf have always avoided interfering in the world below... but this time, we could not stand idly by.
 c0_m090_01_006	For if the world itself should vanish, there would be nothing anyone could do.
 c0_m090_01_007	When you are ready, come to the middle of the flower garden. We will send you to the world below.
 c0_m090_01_008	I can only pray that the Numeros Empire takes no interest in resonance magic...
-c0_m090_01_009	...To leave this village, we activate the transfer gate in the same flower garden where you arrived, and you are transferred down to the world below.
+c0_m090_01_009	...To leave, we activate the transfer gate in the flower garden where you arrived, and send you back to the world below.
 c0_m090_01_010	I would have liked you to rest here in the village for a while...
 c0_m090_01_011	but if you wish to set out at once, please wait in the flower garden.
 c0_m090_01_012	I will be there shortly.
@@ -631,6 +631,6 @@ c0_m090_01_019	For 943 years, not a single stranger has come calling at this vil
 c0_m090_01_020	Today will go down in history.
 c0_m090_01_021	Now and then I think about it.
 c0_m090_01_022	Those of us born in this village bear all sorts of restrictions from birth, just by being people of a hidden village...
-c0_m090_01_023	but if we ever grow tired of it here, we need only swear to keep the village's secret, and we can move down to the world below whenever we like.
+c0_m090_01_023	but if we ever tire of it here, we need only swear to keep our secret, and we can move to the world below whenever we like.
 c0_m090_01_024	But Aria, who was chosen to inherit the craft, isn't allowed to do that.
 c0_m090_01_025	Perhaps inheriting resonance magic means being bound forever to the history of the People of the Deep.

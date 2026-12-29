@@ -14,71 +14,83 @@ from pathlib import Path
 import numpy as np
 
 import desenha_filme as filme
+from desenha_filme import borra, enche, quadros
 from desenha_logo import dilata
 
 H, W = filme.H, filme.W
 PASSO = 3                                                # de quantos em quantos pontos vai o fundo refeito, onde há movimento
 BRANCO = 252                                             # o cartão do ED4OP2
+MAX_OVL = 16 << 20                                       # teto de leitura em runtime/ed4/src/movie.cpp (16 MB)
 
 
-def quadros(nome, a, z):
-    b = subprocess.run(["ffmpeg", "-v", "error", "-i", str(filme.LIB / nome), "-vf", f"trim=start_frame={a}:end_frame={z}", "-fps_mode", "passthrough",
-                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, check=True).stdout
-    q = np.frombuffer(b, np.uint8).reshape(-1, H, W, 3)
-    assert len(q) == z - a, (nome, a, z, len(q))
-    return q
-
-
-def parte(a, z, surge, some, furo, cobre, tinta, passo=0, fundos=()):
-    """fundos: com passo, um quadro (H, W, 3) para cada quadro, guardado a cada passo pontos. furo: bool (H, W). cobre e tinta: 0 a 1 e 0 a 255, (H, W, 1 ou 3). Na força toda o ponto fica: o que havia * (1 - cobre) + tinta."""
+def parte(a, z, surge, some, furo, cobre, tinta, passo=0, fundos=(), origem=(0, 0)):
+    """fundos: com passo, quadros (H, W, 3) ou recortes a partir de `origem=(y0, x0)`. furo: bool (H, W). cobre e tinta: 0 a 1 e 0 a 255, (H, W, 1 ou 3)."""
     cobre, tinta = np.uint8(cobre * 255 + .5), np.uint8(tinta + .5)
     ys, xs = np.nonzero(furo | cobre.any(-1) | tinta.any(-1))
     y, x, h, w = ys.min(), xs.min(), np.ptp(ys) + 1, np.ptp(xs) + 1
     r = np.s_[y:y + h, x:x + w]
     if passo:
         gy, gx = (np.minimum(o + passo * np.arange((n - 1) // passo + 2), lim - 1) for o, n, lim in ((y, h, H), (x, w, W)))
-        fundos = [np.uint8(f[np.ix_(gy, gx)] + .5).tobytes() for f in fundos]
-        assert len(fundos) == z - a
+        furo_r = furo[r]
+        ativo = np.zeros((len(gy), len(gx)), bool)
+        fy, fx = np.nonzero(furo_r)
+        if len(fy):
+            iy, ix = fy // passo, fx // passo
+            ativo[iy, ix] = ativo[iy, ix + 1] = ativo[iy + 1, ix] = ativo[iy + 1, ix + 1] = True
+        oy, ox = origem
+        fundos_b = []
+        for f in fundos:
+            fh, fw = f.shape[:2]
+            ry = np.clip(gy - oy, 0, fh - 1)
+            rx = np.clip(gx - ox, 0, fw - 1)
+            grade = np.uint8(np.clip(f[np.ix_(ry, rx)] + (.5 if np.issubdtype(f.dtype, np.floating) else 0), 0, 255))
+            fundos_b.append(np.where(ativo[..., None], grade, np.uint8(0)).tobytes())
+        assert len(fundos_b) == z - a
+        fundos = fundos_b
     b = struct.pack("<10H", a, z, surge, some, x, y, w, h, cobre.shape[-1], passo) + furo[r].tobytes() + b"".join(fundos) + cobre[r].tobytes() + tinta[r].tobytes()
     print(f"quadros {a} a {z}: {w}x{h} em {x},{y}, furo de {furo.sum()} pontos; {len(b) / 1e3:.0f} KB, comprimido {len(zlib.compress(b, 9)) / 1e3:.1f} KB")
     return b
 
 
-def op1():
-    for surge, nitido, some, caixa, letra, sombra in filme.textos():
-        furo = np.zeros((H, W), bool)
-        if surge >= filme.PRETO:
-            furo[caixa] = True                           # em volta é preto
-        else:
-            vezes = np.zeros((H, W), int)                # os traços da pintura andam; os do texto ficam
-            for q in quadros("ED4OP1.avi", nitido, some):
-                limpo = q.copy()
-                filme.limpa(limpo, caixa, False)
-                vezes += (limpo != q).any(-1)
-            furo = vezes > (some - nitido) / 2
-        yield parte(surge, some, nitido - surge, 24, furo, 1 - (1 - sombra * .7) * (1 - letra), 245 * letra)   # as contas de op1() em desenha_filme.py
+def _faixas_horizontais(furo):
+    """Separa as linhas de texto horizontais de `furo` em faixas independentes (evita guardar vãos vazios entre linhas)."""
+    tem = furo.any(axis=1)
+    ys = np.flatnonzero(tem)
+    if not len(ys):
+        return []
+    cortes = np.flatnonzero(np.diff(ys) > 1) + 1
+    out = []
+    for bloco in np.split(ys, cortes):
+        m = np.zeros_like(furo)
+        m[bloco[0]:bloco[-1] + 1] = furo[bloco[0]:bloco[-1] + 1]
+        out.append(m)
+    return out
 
 
-def borra(a, s):
-    """Quase uma gaussiana de desvio s: três médias corridas em cada eixo."""
-    r = max(1, round((np.sqrt(4 * s * s + 1) - 1) / 2))
-    for eixo in (0, 1) * 3:
-        p = np.cumsum(np.pad(a, [(r + 1, r) if i == eixo else (0, 0) for i in range(a.ndim)], "edge"), eixo, np.float64)
-        n = a.shape[eixo]
-        a = np.float32((p.take(range(2 * r + 1, 2 * r + 1 + n), eixo) - p.take(range(n), eixo)) / (2 * r + 1))
-    return a
+def op1(passo=PASSO):
+    tudo = list(filme.textos())
+    zero1 = np.zeros((H, W, 1), np.float32)
+    sem_furo = np.zeros((H, W), bool)
+    limpos = list(filme.op1_limpos())
 
+    def monta(passos):
+        partes = []
+        for idx, ((surge, some, (y0, y1, x0, x1), furo, caixas), (_, nitido, _, _, letra, sombra)) in enumerate(zip(limpos, tudo)):
+            p = passos[idx] if isinstance(passos, (tuple, list)) else passos
+            for faixa in _faixas_horizontais(furo):
+                partes.append(parte(surge, some, 0, 0, faixa, zero1, zero1, p, caixas, origem=(y0, x0)))
+            partes.append(parte(surge, some, nitido - surge, 24, sem_furo, 1 - (1 - sombra * .7) * (1 - letra), 245 * letra))
+        for surge, nitido, some, caixa, letra, sombra in tudo[len(filme.PLANOS_OP1):]:
+            furo = np.zeros((H, W), bool)
+            furo[caixa] = True
+            partes.append(parte(surge, some, nitido - surge, 24, furo, 1 - (1 - sombra * .7) * (1 - letra), 245 * letra))
+        return partes
 
-def enche(cor, peso, escalas=(1, 2, 4, 8, 16, 32)):
-    """Média dos pontos conhecidos em volta (peso), da escala mais fina para a mais larga: sem as emendas de espalha()."""
-    out, falta = np.zeros_like(cor), np.ones(peso.shape, np.float32)
-    for s in escalas:
-        n = borra(peso, s)
-        m = borra(cor * peso[..., None], s) / np.maximum(n, 1e-6)[..., None]
-        c = np.clip(n * 4, 0, 1) * falta
-        out += m * c[..., None]
-        falta -= c
-    return out + m * falta[..., None]
+    for candidatos in (passo, (4, 4, 4, 4, 4, 2), (4, 4, 4, 4, 4, 3), passo + 1):
+        partes = monta(candidatos)
+        if 20 + sum(map(len, partes)) <= MAX_OVL:
+            break
+    yield from partes
 
 
 def enche_anel(cor, sabe, giros=720):
@@ -165,10 +177,36 @@ def op2(versao):
         yield parte(de, ate, surge, some, marca, cobre, nada, passo, [borra(fundo(n), 1).clip(0, 255) for n in range(de, ate)])
 
 
+def verifica(b, nome):
+    """Confere o contrato binário de runtime/ed4/src/movie_words.h e o teto de 16 MB em movie.cpp."""
+    assert len(b) <= MAX_OVL, f"{nome}: {len(b)} bytes passa do teto de {MAX_OVL} bytes em movie.cpp"
+    mark, vbytes, w, h, count = struct.unpack_from("<8sI2HI", b, 0)
+    assert mark == b"GAGWORD1" and (w, h) == (W, H), (mark, w, h)
+    assert vbytes == (filme.LIB / nome).stat().st_size, (vbytes, nome)
+    at = 20
+    for i in range(count):
+        first, last, _, _, x, y, pw, ph, ch, step = struct.unpack_from("<10H", b, at)
+        at += 20
+        assert first < last and pw > 0 and ph > 0 and x + pw <= W and y + ph <= H and ch in (1, 3), i
+        pts = pw * ph
+        g = (last - first) * ((pw - 1) // step + 2) * ((ph - 1) // step + 2) * 3 if step else 0
+        at += pts + g + pts * ch * 2
+        assert at <= len(b), i
+    assert at == len(b), (at, len(b))
+    return count
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    if sys.argv[1:] and sys.argv[1] == "--check":
+        p = Path(sys.argv[2])
+        nome = "ED4OP2.avi" if "OP2" in p.name.upper() else "ED4OP1.avi"
+        n = verifica(p.read_bytes(), nome)
+        print(f"{p}: ok ({n} partes, {p.stat().st_size / 1e6:.2f} MB <= 16 MB)")
+        sys.exit(0)
     nome, partes = ("ED4OP2.avi", op2(sys.argv[2].upper())) if sys.argv[2:] else ("ED4OP1.avi", op1())
     partes = list(partes)
     b = struct.pack("<8sI2HI", b"GAGWORD1", (filme.LIB / nome).stat().st_size, W, H, len(partes)) + b"".join(partes)
+    verifica(b, nome)
     Path(sys.argv[1]).write_bytes(b)
     print(f"{sys.argv[1]}: {len(b) / 1e6:.2f} MB, comprimido {len(zlib.compress(b, 9)) / 1e3:.0f} KB")

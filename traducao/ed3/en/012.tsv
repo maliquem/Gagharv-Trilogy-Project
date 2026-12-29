@@ -238,7 +238,7 @@ c3_063_np02_014	Do you have any books on cooking?
 c3_063_np02_015	Ah. In that case, I am sure there is one right here.
 c3_063_np02_016	This is the library of Amdera Castle.
 c3_063_np02_017	It holds works on the history of Ambisch, along with books gathered from all over Tirasweel.
-c3_063_np02_018	Please, browse as you please.
+c3_063_np02_018	Please, browse at your leisure.
 c3_063_ev01_001	...
 c3_063_ev01_002	Let me see, I believe it was somewhere around here...
 c3_063_ev01_003	Oh. Here it is.
@@ -265,14 +265,14 @@ c3_063_ev01_023	I'm sure Chris will make something delicious.
 c3_063_ev01_024	{x14}{LIMPA}{N}Magisa was sleeping peacefully.
 c3_063_ev01_025	{x14}There was a book with "Lake of Amdera" written on its spine.
 c3_063_ev01_026	Julio picked it up and opened it.
-c3_063_ev01_027	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as big as a mountain range. Having beaten the great serpent, the giant once hoisted it onto his shoulders and raised a shout of victory.
-c3_063_ev01_028	{LIMPA}It is said that the lake was born of the weight he bore at that moment. The giant then laid the great serpent down to sprawl along the southern border of Ambisch. There it became the great mountain range of Ambisch.
+c3_063_ev01_027	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as vast as a mountain range. Having bested the great serpent, the giant hoisted it onto his shoulders and raised a cry of victory.
+c3_063_ev01_028	{LIMPA}It is said that the lake was born of the crushing weight he bore in that moment. The giant then laid the serpent full length along the southern border, where it became the great mountain range of Ambisch.
 c3_063_ev01_029	{LIMPA}{N}Water filled the giant's footprint, and it became a beautiful lake, clear and blue.
 c3_063_ev01_030	{x14}There was a book with "Words of the White Witch" written on its spine.
 c3_063_ev01_031	Julio picked it up and opened it.
 c3_063_ev01_032	{x1F}{LIMPA}Her name was Gerd. She walked the length and breadth of Tirasweel, left behind words of ill omen, and vanished. She was young, a girl not yet twenty, and because of her silver-white hair, people in time came to call her the White Witch.
 c3_063_ev01_033	{LIMPA}"The mountain of woe shall rise from the sea and turn the capital to rubble." These words of Gerd's survive along the east coast of Menarth and all across Ambisch. Scholars take the mountain that rises from the sea to mean a new island thrown up by an earthquake.
-c3_063_ev01_034	{LIMPA}"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is named as the source of the evil, but unlike the former mountain, this one defies interpretation.
+c3_063_ev01_034	{LIMPA}"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is spoken of as the root of the calamity, yet unlike the first, this one defies interpretation.
 c3_063_ev01_035	{LIMPA}There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.
 c3_052_ev02_001	Hey, can you really cook?
 c3_052_ev02_002	Leave it to me. I'll be fine. You ate my cooking on the Hawk's Talon, didn't you?
@@ -322,7 +322,7 @@ c3_053_ev01_028	If you tasted it, you might just keel over. Ha ha ha!
 c3_053_ev01_029	And what's that supposed to mean?
 c3_053_ev01_030	...
 c3_053_ev01_031	I mean, really, who's going to eat food like this? A person ought to take cooking more seriously.
-c3_053_ev01_032	This has way too much oil, so it's heavy. You've got to bring out the flavor of what goes in, and coax out the subtle touch of the spices.
+c3_053_ev01_032	Way too much oil--it's greasy and heavy. You've got to bring out the flavor of the ingredients and coax out a subtle hint of spice.
 c3_053_ev01_033	Well, talking to myself won't get me anywhere. Guess I'll fix it up a bit.
 c3_053_ev02_001	Spices and rock salt, we've got. Water... where's the water. Whoops. Oh, this much will do the trick.
 c3_053_ev02_002	Now you do this, see. Gently... there you go. Like so. A little sprinkle.
@@ -363,7 +363,7 @@ c3_053_ev02_036	Oh, that's the poison-tasting thing.
 c3_053_ev02_037	Yeah. You'd better do that really, re-e-eally carefully.
 c3_053_ev02_038	Be my guest!
 c3_053_ev02_039	Then, if you will excuse me.
-c3_053_ev03_001	{x14}{N}Giorno took a tiny lick from the pot.
+c3_053_ev03_001	{x14}{N}Giorno took a tiny taste from the pot.
 c3_053_ev03_002	...
 c3_053_ev03_003	...!?
 c3_053_ev03_004	Mm, this is...
@@ -373,14 +373,14 @@ c3_053_ev03_007	What did I tell you?
 c3_053_ev03_008	This is delicious. A splendid flavor. A dish like this could be served anywhere without the least embarrassment.
 c3_053_ev03_009	Pardon me. Master Giorno, the people entering the cooking contest should be arriving about now.
 c3_053_ev03_010	Yes, everything is ready on our end. We can begin at any time.
-c3_053_ev03_011	{x14}Chris's dish, too, was safely finished. Before long, the other entrants came to the castle, each carrying the dish they were proudest of. Alf and the queen took their seats, and at last the cooking contest began.
+c3_053_ev03_011	{x14}Chris's dish was finished without a hitch. Before long, the other entrants arrived at the castle, each bearing their finest creation. Alf and the queen took their seats, and at last the cooking contest began.
 c3_054_ev01_001	Very well, let us begin.
 c3_054_ev01_002	Show the entrants in.
 c3_054_ev01_003	Please, do come in.
 c3_054_ev01_004	Ah, curtains. How very thoughtful.
 c3_054_ev01_005	We now open the cooking contest hosted by the nation of Ambisch.
 c3_054_ev01_006	Your Majesty, your address, if you please.
-c3_054_ev01_007	Today's cooking contest is held to commemorate our having safely defended Ambisch from the attack of Galga.
+c3_054_ev01_007	Today's cooking contest is held to celebrate our successful defense of Ambisch against Galga's attack.
 c3_054_ev01_008	As a special judge, we welcome Julio, who fought alongside us for our sake at Bolt.
 c3_054_ev01_009	Everyone, let us see the full measure of the cooking skills you have honed day by day.
 c3_054_ev01_010	Also taking part, at her own earnest request, is Chris, who together with Julio lent us her aid at Bolt.
@@ -397,7 +397,7 @@ c3_054_ev01_020	Huh? Oh, no, it's just, um...
 c3_054_ev01_021	The judging will take a little while, so would all the entrants please take a seat and wait.
 c3_054_ev01_022	My, every one of them tastes wonderful.
 c3_054_ev01_023	Quite so, Your Majesty.
-c3_054_ev01_024	They were all so good. Funny, even Chris's was pretty good.
+c3_054_ev01_024	Every single one was delicious. Funny enough, even Chris's turned out pretty good.
 c3_054_ev01_025	Hm, it is hard to choose between them.
 c3_054_ev01_026	Yes, it's a difficult choice.
 c3_054_ev01_027	Whisper, whisper, whisper...
@@ -432,7 +432,7 @@ c3_054_ev02_024	I'm a little interested, that's all.
 c3_054_ev02_025	Since when were you interested in cooking?
 c3_054_ev02_026	Hm... nah. Not really.
 c3_054_ev02_027	It's nothing like that.
-c3_054_ev02_028	{x14}{LIMPA}Goose was extremely anxious to know how the dish he had made would do, but he hid it from Shara, for fear she would call it unmanly.
+c3_054_ev02_028	{x14}{LIMPA}Goose was terribly eager to know how his own dish had fared, but he hid it from Shara, afraid she would call it unmanly.
 c3_054_ev02_029	And now, at last, I shall announce the winner.
 c3_054_ev02_030	The winner of the cooking contest hosted by the nation of Ambisch is...!{N}
 c3_054_ev02_031	Chris, for her Beef Curry
@@ -444,7 +444,7 @@ c3_054_ev02_036	Thank you very much.
 c3_054_ev02_037	Congratulations.
 c3_054_ev02_038	Thank you very much.
 c3_054_ev02_039	So it's been decided, huh.
-c3_054_ev02_040	We're going. You've had enough now, haven't you?
+c3_054_ev02_040	We're going. You've heard enough now, haven't you?
 c3_054_ev03_001	(Yes! That's yours truly for you.)
 c3_054_ev03_002	{x14}Goose savored his joy all by himself.
 c3_054_ev03_003	Kind of gets you right here, you know...
@@ -486,10 +486,10 @@ c3_054_ev03_038	Huh?
 c3_054_ev04_001	You've got to be kidding me.
 c3_054_ev04_002	See? What did I tell you.
 c3_054_ev04_003	Huh, the maid... It was you, Shara.
-c3_054_ev04_004	Oops, found out.
+c3_054_ev04_004	Oops, I've been found out.
 c3_054_ev04_005	Well, if the jig's up, it's up.
 c3_054_ev04_006	{F32}Thieeeves!
-c3_054_ev04_007	Uh-oh-oh...
+c3_054_ev04_007	Uh-oh, uh-oh...
 c3_054_ev04_008	What, thieves!?
 c3_054_ev04_009	Run for it!
 c3_055_ev01_001	Found one yet?
@@ -584,7 +584,7 @@ c3_055_ev02_026	Aren't you the one carrying it?
 c3_055_ev02_027	Huh?
 c3_055_ev02_028	Oh, no!!
 c3_055_ev02_029	...I dropped it.
-c3_055_ev02_030	Klutz! Blockhead! Belly-button! Stubby legs! Nitwit!
+c3_055_ev02_030	Klutz! Blockhead! Birdbrain! Stubby legs! Nitwit!
 c3_055_ev02_031	This is the burlap sack the villains dropped.
 c3_055_ev02_032	So this is everything they stole, is it?
 c3_055_ev02_033	Just so, Your Majesty.
@@ -621,7 +621,7 @@ c3_055_ev03_023	Wait. This isn't sleeping powder again, like on the Hawk's Talon
 c3_055_ev03_024	I know, I can tell if I pinch his nose.
 c3_064_ev01_001	Sneaking into Amdera Castle... That pair of thieves certainly has some nerve.
 c3_064_ev01_002	The entrants in the cooking contest have all been sent home.
-c3_064_ev01_003	They seemed startled by the sudden appearance of thieves, but they also appeared to be delighted with it as a fine entertainment to go with the contest.
+c3_064_ev01_003	They seemed startled by the sudden appearance of thieves, yet they also looked quite pleased, treating it as fine entertainment for the contest.
 c3_064_ev01_004	In any case, what matters most is that no one was hurt.
 c3_064_ev01_005	Precisely so, Your Majesty.
 c3_064_ev01_006	Ah, yes, there is a certificate and a prize for Miss Chris.
@@ -803,7 +803,7 @@ c3_056_ev_025	Very good, Your Majesty.
 c3_056_ev_026	Well then, take care. Give my regards to your parents back home.
 c3_056_ev_027	Yeah.
 c3_056_ev_028	I will.
-c3_056_ev_029	It can be after your journey is over. Come and visit us again.
+c3_056_ev_029	Come back and visit us again, even if it has to wait until your journey is over.
 c3_056_ev_030	I'll be praying for your safety on the road.
 c3_056_ev_031	Huh? You're still hanging around here?
 c3_056_ev_032	You're the one still in bed, Lodi.
@@ -847,7 +847,7 @@ c3_064_ev03_004	Yes, thanks to you.
 c3_064_ev03_005	I'm feeling much better. It looks as though I'll soon be my old self again.
 c3_064_ev03_006	Thank goodness.
 c3_064_ev03_007	I'm so very glad.
-c3_064_ev03_008	A sudden drain of magic power is not easily recovered from.
+c3_064_ev03_008	It is no easy thing to recover from a sudden drain of magic power.
 c3_064_ev03_009	It was a great help indeed that Miss Chris is able to use Chapel magic.
 c3_064_ev03_010	Why, Master.
 c3_064_ev03_011	Dressed like that?
@@ -905,9 +905,9 @@ c3_065_np01_037	Why, Chris. Julio.
 c3_065_np01_038	Thanks to you, I'm completely well again.
 c3_065_np01_039	Thank goodness.
 c3_065_np01_040	I think you'll be able to learn all sorts of things in Oldos, Chris. Good luck.
-c3_065_np02_001	Books are a wonderful treasure that humankind has brought forth.
+c3_065_np02_001	Books are a wondrous treasure born of humankind.
 c3_065_np02_002	They are a fountain of knowledge. Even if you forget, you have only to read to remember.
-c3_065_np02_003	You laugh, you weep, you are moved, and sometimes reading a book fills you with courage. I wish to live my life buried in books.
+c3_065_np02_003	They make you weep, they make you laugh, they stir the heart, and at times a book can fill you with courage. I wish to spend my days buried in books.
 c3_065_np02_004	Huh?
 c3_065_np02_005	It's like he's reciting a poem.
 c3_065_np02_006	I bet that's what you call an old man's soapbox speech.

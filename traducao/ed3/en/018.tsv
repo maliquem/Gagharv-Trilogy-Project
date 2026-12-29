@@ -1,5 +1,5 @@
 c6_049_ev02_001	Oh, it's you two.
-c6_049_ev02_002	What's up?
+c6_049_ev02_002	What's the matter?
 c6_049_ev02_003	It looks like Kandata took Chris off to Ghidonel, but the soldiers won't let us through at the edge of town.
 c6_049_ev02_004	Doesn't look like they'll lift the alert until they've caught the Black Panther of the Desert.
 c6_049_ev02_005	Oh, my...
@@ -27,7 +27,7 @@ c6_049_ev02_026	What will you sell me?
 c6_049_ev02_027	{ITEM}, is it? We can take that for {MEIO_PRECO}.
 c6_049_ev02_028	The exchange rate is 14 pia to the goa. Will that do?
 c6_049_ev02_029	That comes to {NUM} in all.
-c6_049_ev02_030	You have no lapica, I see. Once you have saved some, please come by any time.
+c6_049_ev02_030	It seems you have no lapica. Once you have saved some, please come by any time.
 c6_049_ev02_031	Is there anything else I can do for you?
 c6_049_ev02_032	Thank you very much.
 c6_049_ev02_033	Until the Black Panther of the Desert is caught, no traveler of unknown background comes or goes. You'll be staying in this town for a while.
@@ -142,7 +142,7 @@ c6_053_ev01_030	You're coming out of there.
 c6_053_ev01_031	Come on.
 c6_053_ev01_032	No! I won't!
 c6_053_ev01_033	What are you going to do with Chris!?
-c6_053_ev01_034	You're noisy.
+c6_053_ev01_034	Pipe down.
 c6_053_ev01_035	Shut up and behave yourself.
 c6_053_ev01_036	If you don't do as you're told, that boy is as good as dead.
 c6_053_ev01_037	Julio...
@@ -187,7 +187,7 @@ c6_053_ev02_035	Probably not.
 c6_053_ev02_036	Won't the Ghidonan soldiers do something about it?
 c6_053_ev02_037	You saw those soldiers just now. Ghidona's a land run by the great merchant Urgit. Merchants come before everybody.
 c6_053_ev02_038	W-We've got to go rescue her...
-c6_053_ev02_039	What are you so easygoing about? Before you fret over somebody else, you'd better worry about yourself.
+c6_053_ev02_039	How can you be so carefree? Before you fret over somebody else, you'd better worry about yourself.
 c6_053_ev02_040	Do you even know where you are?
 c6_053_ev03_001	Where?
 c6_053_ev03_002	This is underneath the arena.
@@ -278,7 +278,7 @@ c6_056_ev_005	Get out there. The crowd's getting tired of waiting.
 c6_056_ev_006	{x14}{LIMPA}Julio's heart was hammering.{N}He had fought monsters many times,{N}but never before had he fought a hardened villain.{N}And he had to do it all alone...
 c6_056_ev_007	The plan he had made with Badatt could not go ahead unless he won this match. No matter what, he had to win.
 c6_056_ev_008	Right!
-c6_056_ev_009	{x14}{LIMPA}{N}Julio forced himself to get fired up.
+c6_056_ev_009	{x14}{LIMPA}{N}Julio forced himself to muster his fighting spirit.
 c6_056_ev_010	Think he'll be all right?
 c6_057_ev_001	In the west corner, the mystery traveler, Julio!
 c6_057_ev_002	In the east corner, the highway robber, Gajo!
@@ -296,7 +296,7 @@ c6_057_ev_013	Contestant Julio, please wait in the west corner.
 c6_057_ev_014	(Whew...)
 c6_057_ev_015	(Badatt... I wonder if he'll keep his promise...)
 c6_008_ev_001	{x14}{N}South: Sandview Checkpoint, 949 milo{N}North: Baraka, 63 milo
-c6_008_ev_002	{x14}{N}Southeast: Tirasweel Public Corp.   Who knows how many milo
+c6_008_ev_002	{x14}{N}Southeast: Tirasweel Public Corp.   Go see for yourself-milo
 c6_058_ev01_001	And now, today's main event!
 c6_058_ev01_002	In the west corner, the mystery traveler, Julio!
 c6_058_ev01_003	In the east corner, the roughneck, Badatt!
@@ -327,7 +327,7 @@ c6_058_ev01_027	Yaaah!{N}{x18}Badatt{N}{x1F}Hiyaaah!
 c6_058_ev01_028	Ouch!
 c6_058_ev01_029	Julio's not half bad.
 c6_058_ev01_030	{x14}{N}Julio and Badatt grew more and more heated,
-c6_058_ev01_031	and the whole arena grew more excited right along with them.
+c6_058_ev01_031	and the whole arena swelled with excitement right along with them.
 c6_058_ev01_032	But just then...
 c6_058_ev01_033	Huh?
 c6_058_ev01_034	Huh...?
@@ -415,12 +415,12 @@ c6_063_ev01_025	Step right up, step right up!
 c6_063_ev01_026	Come one, come all, come and have a look! Bargains galore!
 c6_063_ev01_027	Heeey, heeey, step right uuup!
 c6_063_ev01_028	From fresh fruit and vegetables to crockery, we've got it allll!
-c6_063_ev01_029	Now, now, now, now!
+c6_063_ev01_029	Come on, come on, come on, come on!
 c6_063_ev01_030	If you've no business pressing and nowhere to rush, step right up and have a look!
-c6_063_ev01_031	From southern-born mangoes to plump, bouncy, bouncy papayas, the fruits of the world, all in a row!
+c6_063_ev01_031	From southern mangoes to big, bouncy papayas--the fruits of the world, all in a row!
 c6_063_ev01_032	You there, mister, come have a look!
 c6_063_ev01_033	What you're dying to see is the ladies' bath!
-c6_063_ev01_034	What you're itching to climb is the bathhouse chimney, and there you have it!
+c6_063_ev01_034	And you'd climb right up the bathhouse chimney for a peek--how about that!
 c6_063_ev01_035	They're awfully lively around here.
 c6_063_ev02_001	Welcome.
 c6_063_ev02_002	This is the item wholesaler run directly by the great merchant Urgit.
@@ -530,7 +530,7 @@ c6_063_np_029	What's wrong with you?
 c6_063_np_030	Just now you stayed sitting down and spun right around to face us.
 c6_063_np_031	Oh, that.
 c6_063_np_032	Amazing...
-c6_063_np_033	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_063_np_033	We don't use chairs much around here. So ever since we were kids, we've played this sort of game a lot.
 c6_063_np_034	Mmmh... Turning that fast has made me queasy. Sorry, leave me be for a bit.
 c6_064_ev01_001	Well, do take your time and enjoy your stay.
 c6_064_ev01_002	Go out this way and the western highway will take you to Baraka.
@@ -571,19 +571,19 @@ c6_049_ev01_003	Thank you.
 c6_049_ev01_004	Why did you help us out?
 c6_049_ev01_005	Because I know you're not the ones who destroyed Kandata's house.
 c6_049_ev01_006	I couldn't stand by while innocent people were held prisoner...
-c6_049_ev01_007	Hmm, I see. Much obliged.
+c6_049_ev01_007	Huh, fair enough. Much obliged.
 c6_049_ev01_008	Hey, Nadje, you don't happen to know a girl named Chris, do you?
 c6_049_ev01_009	Chris?
 c6_049_ev01_010	Her name's Christina. She got caught in the blast and was with us as far as the jail, but then a man called Kandata took her away.
 c6_049_ev01_011	Oh, no, Kandata...
 c6_049_ev01_012	That's terrible.
 c6_049_ev01_013	Kandata is a very bad man. I'm worried...
-c6_049_ev01_014	Now that you mention it, I've heard a rumor that Kandata is looking for a housemaid for Urgit, the great merchant in Ghidonel, the next town...
+c6_049_ev01_014	Now that you mention it, I've heard a rumor that Kandata is looking for a housemaid for Urgit, the great merchant in the next town, Ghidonel...
 c6_049_ev01_015	You don't suppose he took her to Ghidonel...
-c6_049_ev01_016	This is bad. We've got to find out the truth fast, and if that's how it is, rescue her in a hurry.
+c6_049_ev01_016	This is bad. We've got to find out the truth fast, and if that's where she is, get her out in a hurry.
 c6_049_ev01_017	What? Badatt, you'll help us?
 c6_049_ev01_018	Of course I will. Now that I know all that, I can't just look the other way.
-c6_049_ev01_019	I don't train to fight just to get strong. I'm toughening myself up so I can get strong and help people. Leave it to me.
+c6_049_ev01_019	I don't fight just for the sake of getting strong. I train to grow strong so I can help people. Leave it to me.
 c6_049_ev01_020	That's so neat.
 c6_049_ev01_021	Well, yeah.
 c6_049_ev01_022	{x14}{N}Badatt joined the party.
@@ -600,7 +600,7 @@ c6_049_ev01_032	You might hear some news of Chris at the shop.
 c6_049_ev01_033	Yeah. Thanks for everything, Nadje.
 c6_049_ev01_034	We'll go and check out Kandata's item shop right away.
 c6_049_ev01_035	Oh, it's you two.
-c6_049_ev01_036	What's up?
+c6_049_ev01_036	Is something the matter?
 c6_049_ev01_037	We just got a little homesick for town and came back, that's all.
 c6_049_ev01_038	We're not lost.
 c6_049_ev01_039	Well, that's all right, then.{N}
@@ -673,7 +673,7 @@ c6_064_np_026	What's wrong with you?
 c6_064_np_027	Just now you stayed sitting down and spun right around to face us.
 c6_064_np_028	Oh, that.
 c6_064_np_029	Amazing...
-c6_064_np_030	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_064_np_030	We don't use chairs much around here. So ever since we were kids, we've played this sort of game a lot.
 c6_064_np_031	Hm?
 c6_064_np_032	Ah, if you mean the most prized thing around here right now, that'd be figs, of course.
 c6_064_np_033	Anyone would be overjoyed to get a fig.
@@ -817,7 +817,7 @@ c6_066_np_029	What's wrong with you?
 c6_066_np_030	Just now you stayed sitting down and spun right around to face us.
 c6_066_np_031	Oh, that.
 c6_066_np_032	Amazing...
-c6_066_np_033	We don't use chairs much around here. So ever since we're kids, we play this sort of game a lot.
+c6_066_np_033	We don't use chairs much around here. So ever since we were kids, we've played this sort of game a lot.
 c6_066_np_034	Yes, if you mean the most prized thing around here right now, that'd be figs, of course.
 c6_066_np_035	Anyone would be overjoyed to get a fig.
 c6_021_ev_001	Once we're out of town, we don't need to hide our faces.

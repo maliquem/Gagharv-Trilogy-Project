@@ -1,13 +1,13 @@
 c3_065_ev_001	{x14}There was a book with "Lake of Amdera" written on its spine.
 c3_065_ev_002	Julio picked it up and opened it.
-c3_065_ev_003	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as big as a mountain range. Having beaten the great serpent, the giant once hoisted it onto his shoulders and raised a shout of victory.
-c3_065_ev_004	{LIMPA}It is said that the lake was born of the weight he bore at that moment. The giant then laid the great serpent down to sprawl along the southern border of Ambisch. There it became the great mountain range of Ambisch.
+c3_065_ev_003	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as vast as a mountain range. Having bested the great serpent, the giant hoisted it onto his shoulders and raised a cry of victory.
+c3_065_ev_004	{LIMPA}It is said that the lake was born of the crushing weight he bore in that moment. The giant then laid the serpent full length along the southern border, where it became the great mountain range of Ambisch.
 c3_065_ev_005	{LIMPA}Water filled the giant's footprint, and it became a beautiful lake, clear and blue.
 c3_065_ev_006	{x14}There was a book with "Words of the White Witch" written on its spine.
 c3_065_ev_007	Julio picked it up and opened it.
 c3_065_ev_008	{x1F}{LIMPA}Her name was Gerd. She walked the length and breadth of Tirasweel, left behind words of ill omen, and vanished. She was young, a girl not yet twenty, and because of her silver-white hair, people in time came to call her the White Witch.
 c3_065_ev_009	{LIMPA}"The mountain of woe shall rise from the sea and turn the capital to rubble." These words of Gerd's survive along the east coast of Menarth and all across Ambisch. Scholars take the mountain that rises from the sea to mean a new island thrown up by an earthquake.
-c3_065_ev_010	{LIMPA}"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is named as the source of the evil, but unlike the former mountain, this one defies interpretation.
+c3_065_ev_010	{LIMPA}"When the land forgets its harvest, the mountain shall cross the sea, and the cries of the people shall echo." These words survive throughout nearly all of Menarth. Here, too, a mountain is spoken of as the root of the calamity, yet unlike the first, this one defies interpretation.
 c3_065_ev_011	{LIMPA}There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.
 c3_065_ev_012	{x14}The words "Joy of Cooking" were written on the spine. Julio opened the book.
 c3_065_ev_013	{x18}The Ten Basic Ingredients{N}{x1F}Tomato puree. Onions. Carrots. Celery.{N}Potatoes. Red wine. Garlic. Olive oil.{N}Spices. Rock salt.
@@ -19,9 +19,9 @@ c3_065_ev_018	Now you, too, are a master cook. Do try this wonderful harmony of 
 c3_065_ev_019	{x14}There was a book with <<Sorcerer Geppeus's Treasure>> written on its spine.
 c3_065_ev_020	Julio picked it up and opened it.
 c3_065_ev_021	{x18}<<Sorcerer Geppeus's Treasure>>{N}{x1F}Once there was a sorcerer named Geppeus, who was defeated in a contest of skill by the great archmage Ortega. He shut himself away among the icebergs of the north and trained, so that he might challenge Ortega again.
-c3_065_ev_022	There was nothing wicked about Geppeus's sorcery. But his was an art aimed only at beating Ortega. It had no higher purpose and was driven by nothing but a hunger for glory, and however long he trained, it never grew any finer.
-c3_065_ev_023	Then one day, a devil whispered to Geppeus. The devil offered to grant him power on one condition, and commanded him to strike Ortega down. Only then did Geppeus see for the first time how foolish he had been.
-c3_065_ev_024	The illusionist Geppeus and the archmage Ortega joined their strength and destroyed the devil. Both of them used up nearly all their power, but their friendship remained. And that became an everlasting treasure, one they would not have traded for anything.
+c3_065_ev_022	Geppeus's sorcery was never wicked in itself, yet an art bent solely on defeating Ortega lacked higher purpose. Driven only by a hunger for renown, it grew no finer no matter how long he trained.
+c3_065_ev_023	Then one day, a devil whispered to Geppeus. Offering power in return, the devil commanded him to strike Ortega down. Only then did Geppeus see how foolish he had been.
+c3_065_ev_024	The illusionist Geppeus and the archmage Ortega joined their strength and vanquished the devil. Both spent nearly all of their power, yet their friendship remained -- an everlasting treasure beyond all price.
 c3_065_ev_025	So Geppeus the illusionist wasn't a bad guy after all.
 c3_072_ev_001	{x14}East: Amdera, 1189 milo{N}West: Fort Dotta, 38 milo
 c3_074_ev_001	Oh, Chris, look, look. Acorns.
@@ -39,7 +39,7 @@ c3_074_ev_012	Hey, you should come visit sometime, Morrison. And bring Alf with 
 c3_074_ev_013	I should be delighted to call on you. The village you two come from is sure to be a splendid place.
 c3_078_ev_001	Well then, let us be going.
 c3_078_ev_002	To get to Sifur, where the next Sharine is, we have to go all the way back to Chanom, where Dice was, don't we?
-c3_078_ev_003	On the way here we went north around the Ambisch coast, so this time we go back to the fort by the south way, and then we cross the Three Capitals Bridge, right?
+c3_078_ev_003	On the way here we went north around the Ambisch coast, so this time we take the southern route back to the fort, and then cross the Three Capitals Bridge, right?
 c3_078_ev_004	Just so.
 c3_078_ev_005	If we follow this highway, it will bring us to the fort. Now then, let us be on our way.
 c3_078_ev_006	{x14}Amdera, Royal Capital of Ambisch{N}West: Fort Dotta, 1227 milo
@@ -73,14 +73,14 @@ c3_086_ev01_021	Although these days it seems he doesn't use magic at all, and ju
 c3_086_ev01_022	But never mind that. Young lady, Lap's staff has come to suit you very well.
 c3_086_ev01_023	...!?
 c3_086_ev01_024	Morrison, what's wrong?
-c3_086_ev01_025	Well... The strange thing is that I did not notice it until now. I, too, have seen that staff before.
+c3_086_ev01_025	Ah, yes... It is a wonder I did not notice it until now. I, too, have seen that staff before.
 c3_086_ev01_026	What? But how? This staff... it belonged to Old Lap, back in Ragpick.
-c3_086_ev01_027	Indeed. And Master Lap's name has come back to me as well. I believe his name in the world was Michel de Lap Heaven.
+c3_086_ev01_027	Indeed. And Master Lap's name has come back to me as well. I believe his full name was Michel de Lap Heaven.
 c3_086_ev01_028	To be precise, he is not a great wizard. He is an archmage.
 c3_086_ev01_029	Surely he is the legendary archmage, the only one ever to cross to the Witches' Isle.
-c3_086_ev01_030	So, he has been in good health...
+c3_086_ev01_030	So he has been well all this time...
 c3_086_ev01_031	Hey, what's the Witches' Isle?
-c3_086_ev01_032	An island said to lie in the inland sea of Tirasweel, where the witches are said to live. It is held to be the place where magic was born.
+c3_086_ev01_032	An island said to lie in the inland sea of Tirasweel, where the witches dwell. It is held to be the place where magic was born.
 c3_086_ev01_033	I can't believe it... Old Lap was that famous?
 c3_086_ev01_034	I'll have to get his autograph when we get home.
 c3_086_ev01_035	What are you talking about!?
@@ -88,9 +88,9 @@ c3_086_ev01_036	And as for that staff...
 c3_086_ev01_037	Ah, no. I had better not be the one to speak of it...
 c3_086_ev01_038	If Master Lap gave it to Miss Chris, then I am sure he had some deep purpose in mind.
 c3_086_ev01_039	What? What is it? Stop being so mysterious and tell me.
-c3_086_ev01_040	I am truly sorry. I am sure the time will come, somewhere on your journey, when you will learn.
+c3_086_ev01_040	I am truly sorry. I am sure the time will come, somewhere along your journey, when you will learn of it.
 c3_086_ev02_001	I believe it is best that you learn it in the natural course of things.
-c3_086_ev02_002	I see.
+c3_086_ev02_002	Hmm.
 c3_086_ev02_003	All right, I'll do that.
 c3_086_ev02_004	Oh, that reminds me.
 c3_086_ev02_005	We didn't cross the sea. We came home the western way, down across the continent, and there were an awful lot of soldiers at the border facing Ghidona.
@@ -145,7 +145,7 @@ c3_093_np_005	Galga's gone quietly back to the sea. Anyhow, what a relief, what 
 c3_094_ev_001	Did you see that just now!?
 c3_094_ev_002	Huh?
 c3_094_ev_003	He vanished!
-c3_094_ev_004	Oh, honestly. Were you dozing off while you walked?
+c3_094_ev_004	Oh, come on. Were you dozing off while you walked?
 c3_094_ev_005	Yeah, you're right. People don't just vanish.
 c3_094_ev_006	That man just now... He vanished.
 c3_094_ev_007	H-Hey, cut it out. No trying to scare each other.
@@ -158,17 +158,17 @@ c3_094_ev_013	V-V-V-Vanished... That man just now!
 c3_094_ev_014	Morrison, you must be worn out from looking after us.
 c3_094_ev_015	Yeah. People don't just vanish.
 c3_094_ev_016	...
-c3_094_ev_017	There you are, thanks for making the walk.
+c3_094_ev_017	There you are. Quite a walk across, wasn't it?
 c3_094_ev_018	Still, there sure aren't many people crossing today.
 c3_094_ev_019	You're right, there really aren't.
-c3_094_ev_020	The only one we passed just now was one old man.
+c3_094_ev_020	The only person we passed just now was an old man.
 c3_094_ev_021	An old man?
 c3_094_ev_022	That's odd... No old man's come through here today.
 c3_094_ev_023	What? But... we only just met him, up on the bridge.
 c3_094_ev_024	There you go, telling tall tales to give me a fright. You almost had me.
 c3_094_ev_025	If that's true, you saw a ghost. Ah ha ha ha...
 c3_094_ev_026	So those are the ones who got in the way of the Galga Plan...
-c3_094_ev_027	I cannot believe they have that much power, but I had better at least make my report. Heh heh heh...
+c3_094_ev_027	They hardly seem capable of much, yet I had better report this all the same. Heh heh heh...
 c3_094_np_001	Ghosts don't come out in broad daylight. Ah ha ha ha...
 c3_094_np_002	Here you are. Go right through.
 c3_094_np_003	Did any old person come through here and cross the bridge today?
@@ -190,7 +190,7 @@ c3_088_ev01_009	If you ask me so many questions all at once, I...
 c3_088_ev01_010	All right, so what might your name be?
 c3_088_ev01_011	It's Gana...
 c3_088_ev01_012	Gana, huh. Sounds sweet enough to eat. Nice name.
-c3_088_ev01_013	(That's Goose.) (Looks like he's asking a girl out.)
+c3_088_ev01_013	(That's Goose. Looks like he's asking a girl out.)
 c3_088_ev01_014	(I wonder what happened to Shara.)
 c3_088_ev01_015	(He's such a klutz. I bet she dumped him.)
 c3_088_ev01_016	(Yes, that must be it.)
@@ -199,8 +199,8 @@ c3_088_ev01_018	Somebody's talking about me...
 c3_088_ev01_019	(What shall we do?)
 c3_088_ev01_020	(He failed in the attempt, but he is one of the thieves who stole into the castle.)
 c3_088_ev01_021	(Shall I tie him up and hand him over to the soldiers?)
-c3_088_ev01_022	(No, I feel sorry for him.) (Let's just leave him be.)
-c3_088_ev01_023	(True.) (It looks like Shara's dumped him, so we'll let him off just this once.)
+c3_088_ev01_022	(No, I feel sorry for him. Let's just leave him be.)
+c3_088_ev01_023	(True. It looks like Shara's dumped him, so we'll let him off just this once.)
 c3_088_ev01_024	(That lady's sure to dump him too.)
 c3_088_ev01_025	(Yeah.)
 c3_088_ev01_026	Get out of my way, please!
@@ -214,7 +214,7 @@ c3_088_ev01_033	You got dumped.
 c3_088_ev01_034	Y-You two...
 c3_088_ev01_035	You were watching?
 c3_088_ev01_036	Yep. Saw the whole thing.
-c3_088_ev01_037	Aargh, how could I, of all people? How embarrassing.
+c3_088_ev01_037	Aargh, how could I let that happen? How embarrassing.
 c3_088_ev01_038	No good. I've got no time for this.
 c3_088_ev01_039	See ya!!
 c3_088_np01_001	We'd like to go to Sifur.
@@ -252,8 +252,8 @@ c3_088_np01_032	Udor's strict about letting people in. I know it's a bother, but
 c3_088_np01_033	Sorry it's taking so long. I keep getting my letters wrong.
 c3_088_np01_034	Ah! I got it wrong!
 c3_088_np01_035	Well, I made a killing over in Dice. Heh heh heh.
-c3_088_np02_001	Honestly, every time I come here it drives me up the wall.
-c3_088_np02_002	My name is so long it makes you sick.
+c3_088_np02_001	Ugh, every time I come here it drives me up the wall.
+c3_088_np02_002	My name is absurdly long, that's why.
 c3_088_np02_003	Would you like to hear my name?
 c3_088_np02_004	Fine. I'll let you hear it.
 c3_088_np02_005	My name is Leewid the Cain Lancas Elizabetta Tia Kanna Forces.
@@ -305,17 +305,17 @@ c3_088_ev03_003	Uh-oh!
 c3_088_ev03_004	Why do we have to run away too!?
 c3_088_ev03_005	Aw, don't be such a stickler!
 c3_088_ev03_006	Waaait!
-c3_088_ev03_007	{x14}In Amdera, Julio and his friends were Alfred's guests and passed a happy time there.
+c3_088_ev03_007	{x14}Welcomed as Alfred's guests in Amdera, Julio and his friends spent a happy time together.
 c3_088_ev03_008	Lodi, too, was mending well, and they could carry on their pilgrimage with easy minds.
 c3_088_ev03_009	But Julio and his friends had forgotten something of great importance.
-c3_088_ev03_010	Someone had been controlling Galga...
-c3_088_ev03_011	A new whirl of calamity had already begun to turn, with Julio and his friends at its center.
+c3_088_ev03_010	The one who had been controlling Galga...
+c3_088_ev03_011	A new maelstrom of calamity had already begun to turn, with Julio and his friends at its center.
 c3_088_ev03_012	{x14}Chapter 3: Phantom of the Three Capitals Bridge -- The End
 c3_088_ev03_013	{x14}Udor Border: Windvale Checkpoint{N}East: Three Capitals Bridge, 515 milo{N}East: Dice, 368 milo
 c3_088_ev03_014	Excuse me.
 c3_088_ev03_015	It looks like your papers aren't ready yet.
 c3_088_ev03_016	Please wait in the waiting room.
-c3_088_ev03_017	First go through the formalities at an office. You won't get a pass otherwise.
+c3_088_ev03_017	First go through the formalities at the office. You won't get a pass otherwise.
 c4_000_ev_001	Whew. That was scary.
 c4_000_ev_002	Honestly! That gave me such a fright.
 c4_000_ev_003	Yeah, sorry, sorry. Who'd have figured she had a fiance?
@@ -388,9 +388,9 @@ c4_045_ev01_037	{MAGIA}, is it now?
 c4_045_ev01_038	Do drop by again.
 c4_045_np_001	Huh, what...?
 c4_045_np_002	Oh, a customer.
-c4_045_np_003	I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... heh.
+c4_045_np_003	I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... Get it?
 c4_045_np_004	...
-c4_045_np_005	Too much?
+c4_045_np_005	Fell flat, huh?
 c4_045_np_006	Oh, well. Never mind, never mind.
 c4_045_np_007	Udor's a small country, but it's a good one, blessed with forests.
 c4_045_np_008	Yeah. My brother's in the back, and he's fond of jokes that aren't funny. It's a real pain. You don't have to humor him.
@@ -401,7 +401,7 @@ c4_045_np_012	So the Sage has no place to live, and every Sage, one after the ne
 c4_045_np_013	Pebra stands at the entrance to the Sharine in the Sage's place.
 c4_045_np_014	He keeps watch so that nobody but pilgrims can get in.
 c4_045_np_015	Really it'd be best if the Sage stood there the whole time, though.
-c4_045_np_016	But the Sage is busy with one thing and another, so that's not how it goes.
+c4_045_np_016	But the Sage is busy with one thing and another, so that just isn't possible.
 c4_045_np_017	Are you on a pilgrimage to the Sharine too? So am I.
 c4_045_np_018	But I got all the way to Sifur, and some fellow called Pebra is blocking the way into the Sharine, and there's no sage to be found.
 c4_045_np_019	Seeing the magic mirror here looks to be quite a job.
@@ -427,7 +427,7 @@ c4_045_ev02_008	That comes to {NUM} in all.
 c4_045_ev02_009	You have no lapica, I see. Once you have saved some, please come by any time.
 c4_045_ev02_010	Thank you very much. Please come again.
 c4_045_ev02_011	Welcome. Are you keeping your weapons up to date?
-c4_045_ev02_012	When you find a new weapon, just give it a try, is what I say.
+c4_045_ev02_012	When you find a new weapon, I say you ought to give it a try.
 c4_045_ev02_013	Well, have a look at what I've got.
 c4_045_ev02_014	What do you want to buy?
 c4_045_ev02_015	That'll be {PRECO}.
@@ -472,18 +472,18 @@ c4_020_ev01_010	Ah!?
 c4_020_ev01_011	That's Kazim's voice!
 c4_020_ev01_012	I have not broken the magic mirror. You may rest easy.
 c4_020_ev01_013	We are not fools. Why would we wantonly destroy a thing that can still be put to so much use?
-c4_020_ev01_014	You are more stubborn than I expected.
+c4_020_ev01_014	You are more persistent than I expected.
 c4_020_ev01_015	Is that him? The one who was picking on you?
 c4_020_ev01_016	Yeah.
 c4_020_ev01_017	Looks tough.
 c4_020_ev01_018	That he is. He is a notorious killer in the underworld.
 c4_020_ev01_019	Think we couldn't beat him, even four on one?
 c4_020_ev01_020	It may be a near thing.
-c4_020_ev01_021	I did not think you would still be alive. I dropped by just to make sure, and it seems I was wise to. Heh heh heh...
-c4_020_ev01_022	Come, all four at once will suit me fine. Have at me. This time I shall make certain you stop breathing.
+c4_020_ev01_021	I did not think you would still be alive. I dropped by just to make sure, and it seems I was wise to do so. Heh heh heh...
+c4_020_ev01_022	Come, all four at once will suit me fine. Have at me. This time I shall snuff out your lives for good.
 c4_020_ev01_023	Sage, please get back where it's safe.
 c4_020_ev01_024	Damn, looks like we've got no choice.
-c4_020_ev01_025	Hey, what do you think that last illusion he did just now was?
+c4_020_ev01_025	Hey, what do you think that last illusion of his was?
 c4_020_ev01_026	Are you two all right?
 c4_020_ev01_027	Yeah, not a scratch on me.
 c4_020_ev01_028	That Kazim, scaring us like that. He botched his own illusion.
@@ -511,13 +511,13 @@ c4_020_ev02_014	My name is Kazim the Illusionist.
 c4_020_ev02_015	Ah, the man we passed on the Three Capitals Bridge...
 c4_020_ev02_016	Hey, wait a second. Then where's the real Sage?
 c4_020_ev02_017	Killing a sage would make trouble down the line. So the Sage of Sifur is having a nap somewhere nice and quiet.
-c4_020_ev02_018	You thwarted our Galga Plan. I cannot let you live the way I let the sage. You will pay for it with your own lives.
+c4_020_ev02_018	You thwarted our Galga Plan. I cannot spare you as I spared the Sage. You will pay for it with your lives.
 c4_020_np_001	What can that man have meant to do with this Sharine?
 c4_122_bt_001	You are rather good, are you not?
 c4_122_bt_002	Very well, I shall take you on myself.
 c4_122_bt_003	So you were mere children after all.
 c4_123_bt_001	I-Impossible... That I... should lose... to you...
-c4_123_bt_002	Curse you... My last illusion... Take it... and my curse with it!
+c4_123_bt_002	Damn you... My final illusion... Take this... and bear my curse!
 c4_046_ev01_001	Good thing I went to see how you were doing... You'd have been goners if I'd left you like that.
 c4_046_ev01_002	Still, who could have done such a thing?
 c4_046_ev01_003	No idea. But one thing's for sure, somebody's out to get Julio and Chris.
@@ -597,9 +597,9 @@ c4_046_ev02_036	If you want to go to the Sharine, bring the Sage here.
 c4_046_ev02_037	If you don't, the rule is I'm not to let you through.
 c4_046_np_001	Huh, what...?
 c4_046_np_002	Oh, a customer.
-c4_046_np_003	I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... heh.
+c4_046_np_003	I'm looking for a plate for my salad. Let us have some lettuce... Let us, lettuce... Get it?
 c4_046_np_004	...
-c4_046_np_005	Too much?
+c4_046_np_005	Fell flat, huh?
 c4_046_np_006	Oh, well. Never mind, never mind.
 c4_046_np_007	Udor's a small country, but it's a good one, blessed with forests.
 c4_046_np_008	Yeah. My brother's in the back, and he's fond of jokes that aren't funny. It's a real pain. You don't have to humor him.
@@ -610,7 +610,7 @@ c4_046_np_012	So the Sage has no place to live, and every Sage, one after the ne
 c4_046_np_013	Pebra stands at the entrance to the Sharine in the Sage's place.
 c4_046_np_014	He keeps watch so that nobody but pilgrims can get in.
 c4_046_np_015	Really it'd be best if the Sage stood there the whole time, though.
-c4_046_np_016	But the Sage is busy with one thing and another, so that's not how it goes.
+c4_046_np_016	But the Sage is busy with one thing and another, so that just isn't possible.
 c4_046_np_017	Are you on a pilgrimage to the Sharine too? So am I.
 c4_046_np_018	But I got all the way to Sifur, and some fellow called Pebra is blocking the way into the Sharine, and there's no sage to be found.
 c4_046_np_019	Seeing the magic mirror here looks to be quite a job.
@@ -638,7 +638,7 @@ c4_041_ev_011	Are you all right?
 c4_041_ev_012	How good of you to find me. That was a close call.
 c4_041_ev_013	{x14}Chris cast {MAGIA} on the Sage of Sifur.
 c4_041_ev_014	{x14}The Sage of Sifur's strength returned.
-c4_041_ev_015	You can use Chapel magic, can you? My, what a lot you are doing for me.
+c4_041_ev_015	You can use Chapel magic, can you? My, you've gone to no end of trouble for me.
 c4_041_ev_016	Oh, but I can't sit about like this. I'm worried for the Sharine. I must go at once and see how it stands...
 c4_041_ev_017	We're pilgrims.
 c4_041_ev_018	We'll go with you.
@@ -713,21 +713,21 @@ c4_021_ev_003	Oh, by all means. Please, look.
 c4_021_ev_004	Is it all right if we look, too?
 c4_021_ev_005	Yes, I have no objection.
 c4_021_ev_006	People commonly say that only pilgrims can see the magic mirror, but what that means is that it can be seen only by those who cherish the heart of a pilgrim.
-c4_021_ev_007	A silver dagger is needed, of course. But once the magic mirror has begun to move, anyone who has a pure heart should be able to see the images.
+c4_021_ev_007	A silver dagger is needed, of course. But once the magic mirror has stirred to life, anyone with a pure heart should be able to see its visions.
 c4_021_ev_008	A pure heart, huh. Can't say I'm too sure about that...
-c4_021_ev_009	Still, even when people look into the magic mirror at the same time, it seems they sometimes see different things, depending on the aspirations of the one looking.
+c4_021_ev_009	Still, even when people look into the magic mirror at the same time, it seems they sometimes see different things, depending on the resolve of the one who looks.
 c4_021_ev_010	Now, go ahead. This is the Sharine you protected. You have nothing to fear.
 c4_021_ev_011	It was like walking through a forest.
 c4_021_ev_012	Yeah, that's what I saw too.
 c4_021_ev_013	Somebody was standing in the forest. And an animal like a water buffalo.
-c4_021_ev_014	It looks like Julio and I saw the same picture.
+c4_021_ev_014	It looks like Julio and I saw the same vision.
 c4_021_ev_015	What was yours like, Goose?
 c4_021_ev_016	Me? Never mind about mine.
 c4_021_ev_017	I get it. It was Shara, wasn't it?
 c4_021_ev_018	The magic mirror, you know, shows you things that are weighing on you deep down in your heart, or things that are going to happen.
 c4_021_ev_019	Miss Chris. If I may say so, it is the custom not to speak lightly of what one has seen in the mirror.
 c4_021_ev_020	I'm sorry...
-c4_021_ev_021	No, forgive me. Of all people, I should not have spoken so harshly.
+c4_021_ev_021	No, forgive me. I forgot myself and spoke too harshly.
 c4_047_ev01_001	I am truly obliged to you for all the trouble you have taken.
 c4_047_ev01_002	You are bound for Oldos, I expect?
 c4_047_ev01_003	You haven't far to go. One more good push. Do take care as you continue your journey.

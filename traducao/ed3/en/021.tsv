@@ -165,7 +165,7 @@ c7_023_ev01_003	Badatt!
 c7_023_ev01_004	Uncle Huck.
 c7_023_ev01_005	Well, you took your time.
 c7_023_ev01_006	I thought you ought to be turning up about now.
-c7_023_ev01_007	We got swept off from the waterway at the border, and as luck had it, we washed up right near here.
+c7_023_ev01_007	We got swept down the border waterway, and as luck had it, we washed up right near here.
 c7_023_ev01_008	Why, it was a simple calculation.
 c7_023_ev01_009	Given the set of the tides, it was the only possible outcome.
 c7_023_ev01_010	Huck, thank you.
@@ -174,7 +174,7 @@ c7_023_ev01_012	No, no, it's thanks to Julio and Chris making their pilgrimage.
 c7_023_ev01_013	Besides, it seems that this...
 c7_023_ev01_014	...is not merely Lord Durzel's wish. I can't help feeling it holds some far weightier, deeper meaning.
 c7_023_ev01_015	Your grandfather says very little, but I'm sure he is waiting for something.
-c7_023_ev01_016	Well, once I start talking we shall be here all day, so I'll leave it at that for now and let us hurry to Lord Durzel at once.
+c7_023_ev01_016	Well, once I start talking we'll be here all day, so I'll leave it at that for now. Let's hurry to Lord Durzel at once.
 c7_023_ev01_017	I relieved the soldier on watch of the key. One glare from Badatt, and he handed it over without a fuss.
 c7_023_ev01_018	Truth is, it was the old man who scared him.
 c7_023_ev01_019	Ha ha. Well, what does it matter?
@@ -195,7 +195,7 @@ c7_023_ev01_033	Grandfather.
 c7_023_ev01_034	Joanna...
 c7_023_ev01_035	I've brought the people you have been waiting for, Grandfather.
 c7_023_ev01_036	What?
-c7_023_ev01_037	This is Julio and this is Chris. They carry the silver dagger and have been traveling on their pilgrimage.
+c7_023_ev01_037	This is Julio and this is Chris. They carry the silver dagger and have been making the pilgrimage.
 c7_023_np_001	I'll unlock it now.
 c7_023_np_002	Leave things here to us. Go on, head inside.
 c7_023_ev02_001	How do you do?
@@ -209,7 +209,7 @@ c7_023_ev02_008	That's only because there wasn't anyone the right age. The last 
 c7_023_ev02_009	And you made the pilgrimage in the old way, carrying the silver dagger and visiting all five Sharines.
 c7_023_ev02_010	Yes. We've been to all five, every one.
 c7_023_ev02_011	Deane, Tegra, Ignis, Sifur. And last of all, Oldos.
-c7_023_ev02_012	I see.
+c7_023_ev02_012	So you have.
 c7_023_ev02_013	While we were on the pilgrimage, we heard about the White Witch all over the place.
 c7_023_ev02_014	You mean Gerd...
 c7_023_ev02_015	Yeah. And we saw it in the magic mirror at Oldos. Pholthia leading the world to ruin.
@@ -235,7 +235,7 @@ c7_023_ev02_034	But the floors below are bound to be full of soldiers.
 c7_023_ev02_035	I'm the one who had this tower designed.
 c7_023_ev02_036	Levas doesn't know that, of course. I could have walked out of here any time I cared to.
 c7_023_ev02_037	{x14}{N}Durzel pushed a stone in the wall.
-c7_023_ev02_038	Wow, there was a trick like this all along.
+c7_023_ev02_038	Wow, there was a hidden mechanism here all along.
 c7_023_ev02_039	Kicking them without hurting them is pretty tricky, you know.
 c7_023_ev03_001	Ah, Lord Durzel.
 c7_023_ev03_002	I don't believe we've had the pleasure. I am Huck, who happens to be Chris's uncle.
@@ -352,7 +352,7 @@ c7_041_ev_010	But King Rudolf... Just as I had feared, he fell captive to the wo
 c7_041_ev_011	The two of them were soon in love.
 c7_041_ev_012	The woman's name was Isabel. She is now the Queen of Pholthia.
 c7_041_ev_013	Queen Isabel...
-c7_041_ev_014	A woman no one knew anything about. She might be a witch. Once that doubt had risen, it only swelled.
+c7_041_ev_014	A woman of unknown origin. She might be a witch. Once that doubt had risen, it only swelled.
 c7_041_ev_015	If nothing came of it, so much the better, of course. But however much time passed, I could not shake off my unease.
 c7_041_ev_016	It was half a year after Queen Isabel had entered Rood Castle.
 c7_041_ev_017	At the queen's request, it was decided that an Orrery Chamber would be built within the castle.
@@ -363,7 +363,7 @@ c7_041_ev_021	That was Levas.
 c7_041_ev_022	Levas...
 c7_041_ev_023	He's the one who showed up in Ghidona too and egged on Urgit and Kandata.
 c7_041_ev_024	Come to think of it, Berat said something about "Lord Levas," too.
-c7_041_ev_025	Like the queen, he was a man no one knew anything about. It was all a trap, carefully laid. Looking at it now, none of it is surprising.
+c7_041_ev_025	Like the queen, he was a man of unknown origin. It was all a trap, carefully laid. Looking back now, none of it is surprising.
 c7_041_ev_026	If only I had managed to make King Rudolf understand the unease I felt at the very start...
 c7_041_ev_027	Yes. It was just about then.
 c7_041_ev_028	I heard rumors of a White Witch who made pilgrimage through the nations, preaching prophecies to the people.
@@ -383,32 +383,32 @@ c7_056_ev_002	When I met Gerd, I understood at once why the girl was called the 
 c7_056_ev_003	She was a girl like a crystal-clear spring, nothing at all like what the word "witch" calls to mind.
 c7_056_ev_004	When Gerd saw me, the man sent after her, a sorrowful look came over her face.
 c7_056_ev_005	But that look was not for herself, nor was it for me.
-c7_056_ev_006	The White Witch, Gerd, turned her compassion on everyone in the world, and feared for them in the woe that was to come.
+c7_056_ev_006	Gerd, the White Witch, looked with compassion upon every soul in the world, fearing the woe that was to come.
 c7_056_ev_007	Gerd turned her eyes to the murmuring brook, and said this.
-c7_056_ev_008	In time, the gap between rich and poor will weigh down the hearts of this country's people, and the murmuring brook will cloud as well.
+c7_056_ev_008	In time, the gulf between rich and poor will weigh down the hearts of the people of this land, and the murmuring brook will grow clouded as well.
 c7_056_ev_009	But that is no one's fault.
 c7_056_ev_010	Nature only mirrors what people's hearts desire.
 c7_056_ev_011	Arrest the White Witch. If she proves too much for you, you may kill her.
 c7_056_ev_012	It was a duty I had no liking for from the first.
 c7_056_ev_013	Meeting Gerd, I felt I had recovered a truth I had all but forgotten.
 c7_056_ev_014	I resolved to watch over Gerd's pilgrimage for a while.
-c7_056_ev_015	Gerd traveled on from town to town, and in the towns she passed through, she left behind many words.
+c7_056_ev_015	Gerd traveled on from town to town, leaving behind many words wherever she passed.
 c7_056_ev_016	She was sounding a warning to people for the days to come.
-c7_056_ev_017	The road they should follow. The things they should hold to heart... Not everyone, of course, took the White Witch's words kindly.
+c7_056_ev_017	The road they should follow. The things they should take to heart... Not everyone, of course, received the White Witch's words kindly.
 c7_056_ev_018	This was before there was Cando or Chapel, before magic had become a strength for ordinary people.
-c7_056_ev_019	Merely because she had a power others lacked, many were afraid, and some flung their hostility at Gerd without hiding it.
+c7_056_ev_019	Merely because she held a power others lacked, many were afraid, and some hurled open hostility at Gerd.
 c7_056_ev_020	Even so, Gerd would not give up her journey.
 c7_056_ev_021	Call her a witch if you like. She was a girl of eighteen.
 c7_056_ev_022	It was not as though the way people treated her never wounded her.
 c7_056_ev_023	How important a pilgrimage it was...
 c7_056_ev_024	For whose sake it was made...
 c7_056_ev_025	That girl... journeyed for people who could not understand what it meant, and went on with a pilgrimage that brought her nothing but scorn.
-c7_056_ev_026	To speak and not be understood. To be reviled and be unable to answer a word...
+c7_056_ev_026	To speak and never be understood. To be reviled and unable to answer a single word...
 c7_056_ev_027	Watching Gerd's journey, I came to know only too well how bitter a thing that is.
 c7_056_ev_028	Gerd told me of it.
 c7_056_ev_029	Of the wrong that my own homeland, Pholthia, was about to commit...
-c7_056_ev_030	Of the wave of woe that the world was about to meet...
-c7_056_ev_031	And that Gerd's own life was fated to be cut short with her purpose half done...
+c7_056_ev_030	Of the wave of woe that the world was about to face...
+c7_056_ev_031	And that Gerd's own life was fated to be cut short with her purpose half-fulfilled...
 c7_056_ev_032	That girl knew even her own future. Still, to leave hope to this world, Gerd had to carry on with her pilgrimage.
 c7_056_ev_033	By then, arresting Gerd was simply beyond me.
 c7_056_ev_034	I decided to return to Pholthia and try to persuade the king to withdraw the order for the White Witch's arrest.
@@ -421,26 +421,26 @@ c7_055_ev_004	Had I been able to move then, I would without a doubt have turned 
 c7_055_ev_005	To keep me from doing so, Gerd bound my body with magic...
 c7_055_ev_006	She gave up her own life to leave behind the road of hope...
 c7_041_np01_001	This is Gerd's Hill.
-c7_041_np01_002	Gerd, the White Witch who wandered from nation to nation, went to her rest in this place twenty years ago.
+c7_041_np01_002	Gerd, the White Witch who wandered from land to land, went to her final rest here twenty years ago.
 c7_041_np01_003	The White Witch... So she really... was dead...
 c7_041_np01_004	She really died...?
-c7_041_np01_005	Th-Then, then we can't ask her about Raual...
+c7_041_np01_005	Th-Then... we can't even ask her about Raual...
 c7_041_np01_006	Has it been twenty years already...?
 c7_041_np01_007	To me it seems as though it were only yesterday.
 c7_041_np01_008	Well, I'll be...
 c7_041_np01_009	So it was the last prophecy because she died, huh?
 c7_041_np01_010	No wonder her trail goes cold right here.
 c7_041_np01_011	You know...
-c7_041_np01_012	My feelings just now are very mixed.
+c7_041_np01_012	My feelings are all tangled up right now.
 c7_041_np01_013	To be sure, even I had considered that we might arrive at a truth like this...
 c7_041_np01_014	But still.
-c7_041_np01_015	Just now, I am only sad.
-c7_041_np01_016	It is as though a cold wind were blowing through a gap in my heart.
+c7_041_np01_015	All I feel now is sadness.
+c7_041_np01_016	It is as though a cold wind were blowing through an empty space in my heart.
 c7_041_np01_017	...
 c7_041_np01_018	You're safe.
-c7_041_np01_019	We have been expecting you.
+c7_041_np01_019	We have been waiting for you.
 c7_041_np01_020	I've explained most of it to Huck and the others.
-c7_041_np01_021	I see.
+c7_041_np01_021	Good.
 c7_041_np01_022	I'd heard of it from Grandfather, but this is the first time I've been here myself.
 c7_041_np01_023	It's such a lonely place...
 c7_041_np02_001	It's a sword...
@@ -449,7 +449,7 @@ c7_041_np02_003	It's been left out in the night dew all this time.
 c7_041_np02_004	It's all rusted.
 c7_041_np02_005	That is my sword.
 c7_041_np02_006	I could not protect that girl.
-c7_041_np02_007	And so, from that day on, the sword that was the mark of a court swordsman has lain buried beside her.
+c7_041_np02_007	And so, since that day, the sword that was the mark of a court swordsman has lain buried beside her.
 c7_041_np02_008	I no longer have the right to carry it.
 c7_041_np02_009	...
 c7_041_np02_010	There are words carved on the stone.
@@ -457,7 +457,7 @@ c7_041_np02_011	{x14}{LIMPA}G.C. 972{N}The goddess they called the White Witch{N
 c7_041_np02_012	{N}So read the words carved into the stone.
 c7_041_np02_013	It is as you see.
 c7_041_np02_014	Gerd is no longer of this world.
-c7_041_np02_015	But because you have come here, we should be able to borrow Gerd's power.
+c7_041_np02_015	But now that you have come here, we should be able to draw upon Gerd's power.
 c7_041_np02_016	Even though she's dead?
 c7_041_np02_017	That is right.
 c7_041_np02_018	The body may perish, but the soul lives on.
@@ -474,18 +474,18 @@ c7_042_ev01_009	Why...?
 c7_042_ev01_010	Why... why does this world have to be destroyed?
 c7_042_ev01_011	I don't know.
 c7_042_ev01_012	In any case, Gerd learned of this outrage and came to this world to thwart Isabel's designs.
-c7_042_ev01_013	But it was far more than anyone could accomplish alone and all at once.
+c7_042_ev01_013	But that was far more than one person could accomplish alone, or all at once.
 c7_042_ev01_014	Gerd had no choice but to entrust it to the next generation.
 c7_042_ev01_015	She had to warn people, and it would all mean nothing unless the world paid heed to her call.
 c7_042_ev01_016	Wasn't Gerd afraid of being killed...?
 c7_042_ev01_017	Witch or not, she was a girl not so different in age from you.
 c7_042_ev01_018	Even knowing it was her fate, she could not have helped being afraid.
 c7_042_ev01_019	Simply being alive is a wonderful thing.
-c7_042_ev01_020	And Gerd gave even that up, and died for the sake of our world.
+c7_042_ev01_020	Yet Gerd gave up even that, and died for the sake of our world.
 c7_042_ev01_021	...
 c7_042_ev01_022	After Levas was gone, I buried Gerd here in secret.
 c7_042_ev01_023	By then, King Rudolf's mind had been sealed by the queen's magic, and he was little more than a puppet.
-c7_042_ev01_024	I kept a watch on Levas and the queen without letting them notice, but three years ago they found out and shut me up in Dolphes Tower.
+c7_042_ev01_024	I kept watch on Levas and the queen as discreetly as I could, but three years ago they found out and locked me away in Dolphes Tower.
 c7_042_ev01_025	Is there a way to stop the Wave of Raual?
 c7_042_ev01_026	There is one way, and only one, that Gerd taught me. It is the silver dagger.
 c7_042_ev01_027	The silver dagger...?
@@ -505,7 +505,7 @@ c7_042_ev01_040	If they want to destroy the world, the Wave of Raual would be pl
 c7_042_ev02_001	That's true...
 c7_042_ev02_002	I had been wondering about that myself.
 c7_042_ev02_003	It doesn't account for the soldiers with blank faces in the last prophecy, either.
-c7_042_ev02_004	From what I overheard Isabel and Levas say at the castle, the Wave of Raual, which exists in the Otherworld, is drawn by thoughts of lament.
+c7_042_ev02_004	From what I overheard Isabel and Levas say at the castle, the Wave of Raual in the Otherworld is drawn by thoughts of lament.
 c7_042_ev02_005	When war breaks out, people grieve and lament...
 c7_042_ev02_006	The war is most likely the bait to lure the Wave of Raual out of the Otherworld.
 c7_042_ev02_007	How awful... To go that far just to destroy this world...
@@ -513,7 +513,7 @@ c7_042_ev02_008	Well then, let us begin.
 c7_042_ev02_009	Gerd is dead, but on this hill her power still lives.
 c7_042_ev02_010	We shall draw that power out with the silver dagger.
 c7_042_ev02_011	Chris. Place your staff before the grave marker.
-c7_042_ev02_012	Gerd's power should come to dwell in your staff, with which you work Chapel magic, and grant you her protection.
+c7_042_ev02_012	Your staff channels Chapel magic, so Gerd's power should dwell within it and grant you her protection.
 c7_042_ev02_013	My staff...
 c7_042_ev02_014	This one? Old Lap's staff?
 c7_042_ev02_015	Yes. That staff.
@@ -521,7 +521,7 @@ c7_042_ev02_016	Julio.
 c7_042_ev02_017	Yeah.
 c7_042_ev02_018	Set down the silver dagger, just as you do at a Sharine.
 c7_042_ev02_019	All right.
-c7_042_ev02_020	Amazing... I can feel a tremendous magic power...
+c7_042_ev02_020	Amazing... I can feel tremendous magical power...
 c7_042_ev02_021	Oh, the sword... the sword's starting to shine, too.
 c7_042_ev02_022	My staff... The staff Old Lap gave me has changed shape.
 c7_042_ev02_023	It has become Gerd's Staff.
@@ -533,12 +533,12 @@ c7_042_ev02_028	I did not foresee that it would go so far, but it seems so.
 c7_042_ev02_029	You take that sword.
 c7_042_ev02_030	It is a gift from Gerd.
 c7_042_ev02_031	But this is your sword, isn't it?
-c7_042_ev02_032	The age when a sword was the proof of a swordsman may be over. But I have my own scruples.
+c7_042_ev02_032	The age when a sword was the proof of a swordsman may be over. But I have my own code.
 c7_042_ev02_033	Whatever fate may have decreed, I failed to protect Gerd, and I no longer have the right to carry a sword.
 c7_042_ev02_034	Besides, for some reason it seems to me that you are the right one to carry it.
 c7_042_ev02_035	...
 c7_042_ev02_036	Yeah. All right.
-c7_042_ev02_037	I'll put it to use.
+c7_042_ev02_037	I'll put it to good use.
 c7_042_ev02_038	(I really have to take this with me. But then I ought to leave something here...)
 c7_042_ev02_039	{x14}Julio got Durzel's sword.
 c7_042_ev03_001	It seems I have drawn you all into this. Please forgive me.
@@ -550,7 +550,7 @@ c7_042_ev03_006	I'll go with you, too.
 c7_042_ev03_007	Count me in.
 c7_042_ev03_008	I shall go with you as well.
 c7_042_ev03_009	W-Wait just a moment.
-c7_042_ev03_010	This wish of everyone's to face it together is a precious thing, I'm sure, but...
+c7_042_ev03_010	Everyone wanting to face this together is a fine thing, I'm sure, but...
 c7_042_ev03_011	Something about it doesn't sit right with me.
 c7_042_ev03_012	Will destroying the orrery really be enough to set everything to rights...?
 c7_042_ev03_013	If that would shut out the Wave of Raual, well, this is the White Witch we're talking about. She could have found any number of ways to stop the orrery being made in the first place.
@@ -585,7 +585,7 @@ c7_042_ev04_001	Badatt, Joanna. Let us be off at once.
 c7_042_ev04_002	Oh, Uncle Huck.
 c7_042_ev04_003	Yes? What is it?
 c7_042_ev04_004	I've still got your notebook.
-c7_042_ev04_005	Ah, the notebook. You hang on to it. It may come in useful somehow.
+c7_042_ev04_005	Ah, the notebook. You hang on to it. It may come in handy yet.
 c7_042_ev04_006	Why, it's quite all right. Everything written in there is safe and sound inside my head.
 c7_042_ev04_007	Well, we'll be on our way.
 c7_042_ev04_008	Now my blood is up!
@@ -598,9 +598,9 @@ c7_042_ev04_014	Yeah.
 c7_042_ev04_015	Let's go.
 c7_042_ev04_016	We'll manage somehow, I'm sure.
 c7_042_ev04_017	After all, it's the road the White Witch left for us.
-c7_042_ev04_018	{x14}{LIMPA}Julio and his friends joined up with Durzel, the old swordsman held prisoner in Dolphes Tower, and were led to the hill where the White Witch lay buried. Gerd was no longer of this world. Yet the party had not even a moment to reel from the blow.
-c7_042_ev04_019	The state of things at Rood Castle, as Durzel told it, had taken a dreadful turn. The designs concerning the Wave of Raual were a far-reaching plot, laid by the astrologer Levas and Isabel, the queen from the Otherworld.
-c7_042_ev04_020	Entrusting Huck, Badatt and Joanna, bound for Ghidona, with further inquiry into the Wave of Raual, the four of them, Julio, Chris, Durzel and Stella, resolved to make for Rood Castle.
+c7_042_ev04_018	{x14}{LIMPA}Having joined with Durzel, the old swordsman held prisoner in Dolphes Tower, Julio and his companions were led to the hill where the White Witch lay buried. Gerd was no longer of this world. Yet they had not even a moment to reel from the shock.
+c7_042_ev04_019	By Durzel's account, affairs at Rood Castle had taken a dreadful turn. The schemes surrounding the Wave of Raual were a far-reaching plot, devised by the astrologer Levas and Isabel, the queen from the Otherworld.
+c7_042_ev04_020	Entrusting further inquiry into the Wave of Raual to Huck, Badatt, and Joanna as they set out for Ghidona, the four companions--Julio, Chris, Durzel, and Stella--resolved to make for Rood Castle.
 c7_042_ev04_021	{N}Chapter 7: Path of the Pilgrims -- The End
 c8_000_ev_001	{x14}      "Final Chapter: The Gentle Witch"
 c8_000_ev_002	Let us go to Rood Castle.
@@ -802,7 +802,7 @@ c8_014_ev01_005	Oh, he's here.
 c8_014_ev01_006	Lord Durzel.
 c8_014_ev01_007	It has been a long time.
 c8_014_ev01_008	Britt, you haven't changed.
-c8_014_ev01_009	No, sir, thanks to you.
+c8_014_ev01_009	No, sir. I keep well, thank you.
 c8_014_ev01_010	To come straight to the point, I want to get into the castle.
 c8_014_ev01_011	Could you arrange it for us?
 c8_014_ev01_012	Of course, sir.
@@ -816,21 +816,21 @@ c8_014_ev01_019	Yes, sir.
 c8_014_ev01_020	As to the soldiers they have lately begun sending to the border...
 c8_014_ev01_021	They are soldiers whose souls have been drawn out by some uncanny art of Levas's.
 c8_014_ev01_022	Their souls drawn out...?
-c8_014_ev01_023	The soldiers have no awareness.
+c8_014_ev01_023	The soldiers have no consciousness left.
 c8_014_ev01_024	They are a fearsome army that acts exactly as it is ordered, feeling neither terror nor pity.
 c8_014_ev01_025	How terrible...
 c8_014_ev01_026	So once Levas gives the order, it's all over.
 c8_014_ev01_027	Say, what do you suppose happened to the souls that were drawn out...?
 c8_014_ev01_028	I cannot say for certain, but Levas uses the orrery to work all manner of arts.
-c8_014_ev01_029	Most likely, I suspect, the soldiers' souls are being drawn into the orrery...
+c8_014_ev01_029	In all likelihood, the soldiers' souls are being drawn into the orrery...
 c8_014_ev01_030	Into the orrery...
 c8_014_ev01_031	Can such a thing really be...?
 c8_014_ev01_032	No one has witnessed Levas's rites, but I have overheard him speaking of such things with the queen.
 c8_014_ev01_033	If I recall, he said those souls also become a force that summons the Wave.
 c8_014_ev01_034	So it is bound up with the Wave of Raual after all.
-c8_014_ev01_035	Is destroying the orrery, and quickly, our only choice...?
+c8_014_ev01_035	Then we have no choice but to destroy the orrery without delay...
 c8_014_ev01_036	It is not yet openly known, but King Rudolf has already lost the reins of government.
 c8_014_ev01_037	King Rudolf sits upon his throne and, because of Levas's art, cannot move so much as a single step.
-c8_014_ev01_038	I am deeply sorry. That this should happen while I was there...
-c8_014_ev01_039	Don't blame yourself, Britt. You are up against a queen from the Otherworld. Even a man like you could hardly help it.
+c8_014_ev01_038	I am deeply sorry. That this should happen right on my watch...
+c8_014_ev01_039	Don't blame yourself, Britt. You are up against a queen from the Otherworld. Even a man like you could do nothing against that.
 c8_014_ev01_040	More to the point, it seems our road has become clear.

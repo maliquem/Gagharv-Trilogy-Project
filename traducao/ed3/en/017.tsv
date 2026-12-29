@@ -1,7 +1,7 @@
 c5_087_ev01_001	Oh? It's you children.
 c5_087_ev01_002	Hello, Your Majesty.
 c5_087_ev01_003	Why, it's Philly. You've brought your friends along today.
-c5_087_ev01_004	Your Majesty, you don't seem very cheerful.
+c5_087_ev01_004	Your Majesty, you do not seem in very good spirits.
 c5_087_ev01_005	No.
 c5_087_ev01_006	To tell the truth, I'm not.
 c5_087_ev01_007	You're worried about King Carrack in South Phenthe, aren't you?
@@ -10,7 +10,7 @@ c5_087_ev01_009	We've been to Holk.
 c5_087_ev01_010	Here, it's a letter for you.
 c5_087_ev01_011	{x14}Julio handed over {ITEM}.
 c5_087_ev01_012	{x14}{LIMPA}King Eneton opened the letter at once and read King Carrack's message, nodding deeply again and again.
-c5_087_ev01_013	I see, so that's how it was...
+c5_087_ev01_013	Ah, so that's how it was...
 c5_087_ev01_014	I'd hardly had any word from Carrack of late, and then I heard that every road into Holk had been sealed off, not just the North-South Road. I was worried.
 c5_087_ev01_015	There's the White Witch's prophecy, too. I even started imagining the unthinkable, that Carrack might have designs on Haizen.
 c5_087_ev01_016	The White Witch's prophecies are warnings. If you try hard enough, you can even stop bad things from happening.
@@ -71,9 +71,9 @@ c5_087_ev02_030	Oh, what to do...
 c5_087_ev02_031	My dear.
 c5_087_ev02_032	Yes?
 c5_087_ev02_033	It is because you are so indecisive that people can take advantage of a quarrel between brothers, and some fellow called Berat can set his sights on the country.
-c5_087_ev02_034	You do nothing but fret, forever. Have you no opinion that you can offer of your own accord, as these young people do?
+c5_087_ev02_034	All you ever do is fret and dither. Have you no ideas of your own to offer, as these young people do?
 c5_087_ev02_035	I'm sorry...
-c5_087_ev02_036	For the record, I agree with these young people.
+c5_087_ev02_036	For my part, I agree with these young people.
 c5_087_ev02_037	I expect this plan has its dangers, too, but when one thinks of Queen Carly, taking troops there is more dangerous still.
 c5_087_ev02_038	Hmm... All right.
 c5_087_ev02_039	I'll come to a decision now.
@@ -84,13 +84,13 @@ c5_087_ev03_003	We'll go with that plan.
 c5_087_ev03_004	And you'll have my full support. This whole business is yours to settle.
 c5_087_ev03_005	It's decided.
 c5_087_ev03_006	Since that's settled, let's head for the fort at Lake Lupinus right away.
-c5_087_ev03_007	Yes, let's. I shall go to Holk, then, and let King Carrack know.
+c5_087_ev03_007	Indeed. I shall go to Holk, then, and let King Carrack know.
 c5_087_ev03_008	{x14}There was a book with <<On the Shores of Lake Lupinus>> written on its spine.
 c5_087_ev03_009	Julio picked it up and opened it.
 c5_087_ev03_010	The land of Phenthe, which spreads along the shores of Lake Lupinus, is divided into two regions, north and south. The north belongs to the elder brother, King Eneton.
 c5_087_ev03_011	{LIMPA}The south is ruled by the younger brother, Carrack. At first the realm was governed from the castle of Haizen in the north, its capital, but when twin princes were born, a residence was built in Holk as well, and the land was divided.
-c5_087_ev03_012	And so the two capitals of Holk and Haizen came to be. It was hoped that the power of two kings would build a new kind of country. The brothers labored at it as though in a race, and for good and for ill, each strove to outdo the other.
-c5_087_ev03_013	Did a traveling witch see in this act a cause for grief? Here are the words she left behind: "When a mother shares her blood, it is not to divide a nation." They can be read as words of fear for the future of Phenthe.
+c5_087_ev03_012	And so the two capitals of Holk and Haizen came to be, born of the hope that the strength of two kings might forge a new nation. The brothers threw themselves into the work as rivals, striving to outdo each other for better and for worse.
+c5_087_ev03_013	Did a traveling witch see in this act a cause for grief? Here are the words she left behind: "When a mother shares her blood, it is not to divide a nation." One may well read them as words of foreboding for the future of Phenthe.
 c5_087_ev03_014	It's too hard. I don't really get it.
 c5_087_ev03_015	{x14}There was a book with <<The Daring Wildcat>> written on its spine. It seemed to be a story for children.
 c5_087_ev03_016	Julio picked it up and opened it.
@@ -115,7 +115,7 @@ c5_087_np_013	And then he'll work the south to reach into the north, and in the 
 c5_087_np_014	My heart aches when I think of Queen Carly held captive at that fort.
 c5_087_np_015	I do wish we could rescue her soon.
 c5_087_np_016	I believe there was a book on that shelf there with a witch's prophecy in it. Have you read it?
-c5_087_np_017	It seems the White Witch saw through everything.
+c5_087_np_017	It seems the White Witch foresaw everything.
 c5_087_np_018	King Eneton always has something to worry about.
 c5_087_np_019	I don't know what it is he worries over, but worrying seems to be His Majesty's hobby.
 c5_091_ev_001	We cannot get there by this road. Let us finish our errand quickly and report to King Carrack.
@@ -261,8 +261,8 @@ c5_103_ev01_013	You shouldn't be able to get in here.
 c5_103_ev01_014	H-Hello.
 c5_103_ev01_015	Um, there were bandits. And they chased us, and we ran all the way here.
 c5_103_ev01_016	What, bandits?
-c5_103_ev01_017	I see. Well, if that's how it is, all right, but don't go wandering all over the place.
-c5_103_ev01_018	We'd better fix it so the weapons can't be used.
+c5_103_ev01_017	Well, if that's the case, I suppose we have little choice, but don't go wandering all over the place.
+c5_103_ev01_018	We'd better make sure the weapons can't be used.
 c5_103_ev01_019	Yes, let's do that.
 c5_103_ev01_020	So, how?
 c5_103_ev01_021	From the look of it, there are lots of spears and bows and arrows. Let's burn them.
@@ -324,7 +324,7 @@ c5_103_ev03_010	{x14}{LIMPA}Queen Carly did not seem to realize in the least tha
 c5_103_ev03_011	Julio and Chris explained to Queen Carly what Berat had been plotting.
 c5_103_ev03_012	My, so that was it. No wonder Berat will not let me out of here.
 c5_103_ev03_013	Anyway, you'd better get out of here quickly, before Berat spots you.
-c5_103_ev03_014	We've already explained things to the Haizen side, too.
+c5_103_ev03_014	We've already explained things to Haizen, too.
 c5_103_ev03_015	As soon as we let them know you're safe, Your Majesty, King Carrack and King Eneton are going to come.
 c5_103_ev03_016	My, is that so?
 c5_103_ev03_017	I understand. Then let us be going at once.
@@ -345,7 +345,7 @@ c5_103_ev03_031	Hey, you can't go in there.
 c5_103_ev03_032	Get out.
 c5_103_ev03_033	This is the armory.
 c5_103_ev03_034	Arson, was it?
-c5_103_ev03_035	There should not be anyone that suspicious in this fort, sir...
+c5_103_ev03_035	There shouldn't be anyone suspicious in this fort, sir...
 c5_103_ev03_036	We can't be sure that someone hasn't sneaked in.
 c5_103_ev03_037	We'd better make a thorough search of the fort for anyone suspicious.
 c5_103_ev03_038	Huh, you kids.
@@ -384,7 +384,7 @@ c5_104_ev01_022	I did it again.
 c5_104_ev01_023	Sorry, ma'am.
 c5_104_ev01_024	Sorry, sorry.
 c5_104_ev01_025	Heh heh heh!
-c5_104_ev01_026	Listen, don't botch this. It's our very first job. No screwups.
+c5_104_ev01_026	Listen, don't botch this. It's our very first job. No slip-ups.
 c5_104_ev01_027	Building a fort in a place like this? They've got to be cooking up something rotten.
 c5_104_ev01_028	So we'll help ourselves to anything worth money, and no holding back.
 c5_104_ev01_029	You got it.
@@ -428,7 +428,7 @@ c5_105_ev01_016	It's all burned up.
 c5_105_ev01_017	Gaaah...
 c5_105_ev01_018	The spears and bows are no good.
 c5_105_ev01_019	Burned to nice clean cinders.
-c5_105_ev01_020	Why's this place been on fire?
+c5_105_ev01_020	Why's this place all burned up?
 c5_105_ev01_021	Why, why, why!?
 c5_105_ev01_022	When I find whoever burned it, they're not getting off easy...
 c5_105_ev01_023	...
@@ -499,7 +499,7 @@ c5_105_ev02_007	Ah!?
 c5_105_ev02_008	Your Majesty...
 c5_105_ev02_009	Trying to slip away in the confusion over the bandits, are you? I'm afraid not.
 c5_105_ev02_010	She isn't here either?
-c5_105_ev02_011	Honestly, where has she gone?
+c5_105_ev02_011	Where could she have gone?
 c5_105_ev02_012	She's not here.
 c5_105_ev02_013	Where could she have gotten to?
 c5_105_ev02_014	Don't come a step closer.
@@ -543,7 +543,7 @@ c5_106_ev01_011	Hey, Julio.
 c5_106_ev01_012	Huh?
 c5_106_ev01_013	Oh!
 c5_106_ev01_014	What're you doing goofing off in a place like this, you two?
-c5_106_ev01_015	I see... I let my guard down because you were children, but you were part of this bandit gang all along.
+c5_106_ev01_015	So that's it... I let my guard down because you were children, when you were part of this bandit gang all along.
 c5_106_ev01_016	We're part of the bandit gang?
 c5_106_ev01_017	(Looks like he thinks we're in cahoots with Goose.)
 c5_106_ev01_018	(What a ridiculous idea.)
@@ -561,7 +561,7 @@ c5_106_ev01_029	Daring Wildcat Gang, hear me well!
 c5_106_ev01_030	I have Queen Carly of Holk in my keeping. Lift a finger and the queen dies. Now be off with you, and be quick about it!
 c5_106_ev01_031	Hey, hey, hold on.
 c5_106_ev01_032	That's got nothing to do with us. Not one bit, not at all, not the teeniest little scrap.
-c5_106_ev01_033	We came all the way out here, and there's nothing worth a cent. That's what's got us sore.
+c5_106_ev01_033	We came all the way out here, and there's nothing worth stealing. That's what's got us sore.
 c5_106_ev01_034	We figured if worse came to worst, we'd swipe the weapons and turn 'em into cash, and even those were all burned up.
 c5_106_ev01_035	What...? Then it wasn't you who set fire to the armory?
 c5_106_ev01_036	Which means...
@@ -602,7 +602,7 @@ c5_106_ev02_030	Listen. All I have to do is push her off from here, and that's t
 c5_106_ev02_031	No funny business.
 c5_106_ev02_032	Aw, shut up and butt out!
 c5_106_ev02_033	Hey, you brats! This time you've really pushed me too far.
-c5_106_ev02_034	Why is it you're always, always getting in our way!
+c5_106_ev02_034	Why are you always, always getting in our way!?
 c5_106_ev02_035	Hmph. I don't see that a gang of bandits has any right to complain to us!
 c5_106_ev02_036	(I'm being ignored again...)
 c5_106_ev02_037	{x14}{LIMPA}{N}Goose picked up a rock.
@@ -632,7 +632,7 @@ c5_107_ev01_017	Ah!?
 c5_107_ev01_018	Urk...!?
 c5_107_ev01_019	Awawawa...
 c5_107_ev01_020	Curse you... Thanks to you, my plan is ruined.
-c5_107_ev01_021	I meant to play on the two kings' suspicions, and, starting with Phenthe, to throw the world into confusion, but...
+c5_107_ev01_021	I meant to play on the two kings' suspicions and throw the world into confusion, starting with Phenthe, but...
 c5_107_ev01_022	I did not bargain for such meddling.
 c5_107_ev01_023	We're not going to let you do that.
 c5_107_ev01_024	That's right!
@@ -672,7 +672,7 @@ c5_107_ev02_021	What'd you go and give the signal for?
 c5_107_ev02_022	You're the one who told her to, Goose.
 c5_107_ev02_023	Well, sure I did, but...
 c5_107_ev02_024	This is bad. We're pulling out.
-c5_107_ev02_025	Retreating again with nothing to show for it, this time too?
+c5_107_ev02_025	Retreating empty-handed again?
 c5_107_ev02_026	Come on!
 c5_107_ev02_027	Oh, do wait a moment.
 c5_107_ev02_028	What is it?
@@ -702,8 +702,8 @@ c5_108_ev_014	I'm so glad.
 c5_108_ev_015	But Your Majesties, you mustn't relax just yet.
 c5_108_ev_016	That Berat. He talked as if he'd turn up again someday.
 c5_108_ev_017	Yes, we'll be careful.
-c5_108_ev_018	But we'll be all right now. We brothers have just made sure of the strong bond between us.
-c5_108_ev_019	No matter who turns up and tries to egg us on now, we won't fall for it.
+c5_108_ev_018	But we'll be all right now. We brothers have just reaffirmed the strong bond between us.
+c5_108_ev_019	No matter who turns up trying to lead us astray now, we won't fall for it.
 c5_108_ev_020	That is so.
 c5_108_ev_021	This uproar has bound north and south more closely than ever. Phenthe's future is bright.
 c5_108_ev_022	We really ought to be grateful to Berat.
@@ -715,9 +715,9 @@ c5_108_ev_027	My, how behind the times you are.
 c5_108_ev_028	They are noble outlaws who guard the peace of Phenthe.
 c5_108_ev_029	Thieves?
 c5_108_ev_030	No, noble outlaws.
-c5_108_ev_031	{x14}{LIMPA}{N}King Carrack and King Eneton clasped hands firmly, and knew once more that the bond between them as brothers was unchanged.
-c5_108_ev_032	Berat's wicked scheme was stopped before it could bear fruit, thanks to the efforts of Julio, Chris and Philly, and to Goose and his Daring Wildcat Gang, who came bursting in.
-c5_108_ev_033	Phenthe's heart no longer had any weak spot to be preyed upon. North and south alike, the two kings vowed to join their strength as brothers and build a land of peace.
+c5_108_ev_031	{x14}{LIMPA}{N}King Carrack and King Eneton clasped hands firmly, reaffirming the unbroken bond between them as brothers.
+c5_108_ev_032	Berat's wicked scheme was stopped before it could bear fruit, thanks to the efforts of Julio, Chris, and Philly, as well as Goose and his Daring Wildcat Gang bursting onto the scene.
+c5_108_ev_033	No shadow of doubt remained in the heart of Phenthe. With north and south as one, the two brother kings vowed to unite their strength and build a land of peace.
 c5_108_ev_034	Julio and the others went to Holk with King Carrack, and there they resolved to take up their journey to Pholthia once again.
 c5_071_ev_001	We're truly indebted to you.
 c5_071_ev_002	Thank you.
@@ -778,7 +778,7 @@ c5_071_np_023	So young and so bold. You're both terribly dashing.
 c5_071_np_024	Thank you for all you have done.
 c5_071_np_025	I should like to meet the Daring Wildcat again someday.
 c5_071_np_026	Thank you very much.
-c5_071_np_027	You are the very heroes who rescued our Phenthe from its plight.
+c5_071_np_027	You are the very heroes who rescued our Phenthe from its hour of peril.
 c5_062_ev_001	Ha ha, if we go this way we'll end up right back at the Ambisch border. It's not this way.
 c5_062_ev_002	That's right, it's the other way.
 c5_062_ev_003	Let's get going.
@@ -845,7 +845,7 @@ c5_064_np_009	You mustn't go tormenting the animals in the forest.
 c5_064_np_010	For a while there I really thought north and south would go to war.
 c5_064_np_011	Thank goodness it all ended without anything happening.
 c5_064_np_012	That shady traveler, I hear his name was Berat.
-c5_064_np_013	Is that so, he got away.
+c5_064_np_013	Is that so? He got away?
 c5_064_np_014	I wonder if he means to make mischief somewhere else. Really, travelers like that are such a nuisance.
 c5_064_np_015	So having the highway closed was all Berat's scheme.
 c5_064_np_016	So he was trying to cut off contact between north and south and make each side more and more uneasy...
@@ -872,10 +872,10 @@ c5_047_ev01_019	{x14}Julio showed his silver dagger.
 c5_047_ev01_020	Yes, that's in order.
 c5_047_ev01_021	Well done. You're free to pass.
 c5_047_ev01_022	It's your homeland, so I expect you're concerned, but it's still only a rumor. Better not let it weigh on you too much.
-c5_047_ev01_023	{LIMPA}{x14}Berat's designs on Phenthe had been thwarted before they could bear fruit, thanks to Julio and the others. By heeding the White Witch's warning and facing it head-on, they had seen to it that Gerd's prophecy was not wasted.
+c5_047_ev01_023	{LIMPA}{x14}Berat's designs on Phenthe had been thwarted before they could bear fruit, thanks to Julio and his companions. By heeding the White Witch's warning and rising to meet the danger, they had made sure Gerd's prophecy was not in vain.
 c5_047_ev01_024	A prophecy is not a future that cannot be changed, but a signpost Gerd left behind for us... After what had happened in Phenthe, Julio and the others felt this more strongly than ever.
-c5_047_ev01_025	Ugly rumors about Pholthia were spreading. And what did Durzel know, the man High Priest Denken had sent word for them to meet...?
-c5_047_ev01_026	What was about to happen in Pholthia...? Holding their impatience in check, Julio and Chris passed through the Ghidona border and left Phenthe behind.
+c5_047_ev01_025	Dark rumors about Pholthia were spreading. And as for Durzel, the man High Priest Denken had told them to meet--what did he know...?
+c5_047_ev01_026	What was about to happen in Pholthia...? Reining in their anxious haste, Julio and Chris crossed the Ghidona border and left Phenthe behind.
 c5_047_ev01_027	{N}Chapter 5: The Divided Lake -- The End
 c5_047_ev01_028	{x14}Sandview Checkpoint
 c5_047_ev01_029	{x14}Sandview Checkpoint

@@ -27,25 +27,25 @@ c0_m019_02_026	A book?
 c0_m019_02_027	If it says Volume One, there's more of it, right?
 c0_m019_02_028	It might be fun to collect the whole set.
 c0_m007_07_001	They say thieves and pirates fought bitterly over that map.
-c0_m007_07_002	In the end, nobody ever learned who got hold of the 'magic map,' and it faded right out of people's talk...
-c0_m007_07_003	If this is the 'magic map,' maybe the pirate or thief who took it hid it here for now, got done in by his pursuers, and here it stayed.
+c0_m007_07_002	In the end, nobody ever learned who got hold of the "magic map," and it faded right out of people's talk...
+c0_m007_07_003	If this is the "magic map," maybe the pirate or thief who stole it hid it here for a time, got done in by pursuers, and here it stayed.
 c0_m007_07_004	That's a grisly story.
 c0_m007_07_005	Maybe that wrecked ship where Forty's family lives is the very one those pirates sailed in on.
 c0_m007_07_006	I'd rather not picture that.
-c0_m007_07_007	But we still don't know for sure that this is the 'magic map.'
+c0_m007_07_007	But we still don't know for sure that this is the "magic map."
 c0_m007_07_008	Right, let's find out without delay.
 c0_m007_07_009	Find out how...? Oh, I get it. All we have to do is go to Clanca.
-c0_m007_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the 'magic map.'
+c0_m007_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the "magic map."
 c0_m007_07_011	Who wants to go to Clanca?
 c0_m007_07_012	{S36}Hands up!
 c0_m007_07_013	{S36}Me!
 c0_m007_07_014	{S36}Me too-o!
 c0_m007_07_015	Woof!
 c0_m007_07_016	Right, that settles it. To Clanca we go.
-c0_m007_07_017	{C13}Loooong time no see!{N}Master, well, knock me over with a salamander! Do a little dance for joy, won't you?
-c0_m007_07_018	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.
+c0_m007_07_017	{C13}Loooong time no see!{N}Well, Master, knock me over with a salamander! Do a little dance for joy, won't you?
+c0_m007_07_018	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it and passed it on to me?
 c0_m007_07_019	{NEW}It was real all along! Gave me quite a turn! So I'm rushing it off to you. Ten years now since you retired, huh? This might just get your old touring blood stirring.
-c0_m007_07_020	{NEW}As for me, I'm fixing to breeze on through the Graysur parts next. If fate's willing, we might run into each other.{N}Shao
+c0_m007_07_020	{NEW}As for me, I'm fixing to breeze on through Graysur way next. If fate's willing, we might run into each other.{N}Shao
 c0_m007_07_021	He writes exactly the way he does his comic patter.
 c0_m007_07_022	{C13}McBain opened the parcel and took out a book.
 c0_m007_07_023	The cover read: Melody of the Deep.
@@ -53,14 +53,14 @@ c0_m007_07_024	Well, isn't this something...
 c0_m007_07_025	There are precious few copies of this book. Just turning one up is a miracle.
 c0_m007_07_026	{C13}McBain opened Melody of the Deep.
 c0_m007_07_027	{NEW}{C14}Melody of the Deep{N}{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.
-c0_m007_07_028	{NEW}According to the writings on the People of the Deep, the powerful music they used was built from twenty-four basic phrases.
+c0_m007_07_028	{NEW}According to the texts concerning the People of the Deep, the music of power they wielded was built on twenty-four basic phrases.
 c0_m007_07_029	{NEW}Their themes are: Mark, Skill, Endurance, Power, March, Hermit, Mirror, Life, Love, Ablution, Flame, Light, Earth, Water, Wind, Darkness, Spirit, Lullaby, Binding, Mind's Eye, Mire, Time, Doubt, Birth.
-c0_m007_07_030	{NEW}Each phrase works even on its own, but the "Phantom Melody," weaving all twenty-four together, is even said to be a pure song that will save the world from its final end.
-c0_m007_07_031	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing to begin with. Joy, anger, sorrow: it conveys every feeling, exactly, to those who hear it.
-c0_m007_07_032	{NEW}If the ancients understood the effects a melody brings about, and could wield them at will, then this legend was no mere fable. I longed to hear the "Phantom Melody."
+c0_m007_07_030	{NEW}Each phrase holds power on its own, yet the "Phantom Melody," woven from all twenty-four, is said to be a pure strain able to save the world from its end.
+c0_m007_07_031	{NEW}To me, this was a most fascinating legend. Music is wondrous by its very nature. Joy, anger, sorrow -- it carries every emotion unerringly to those who hear it.
+c0_m007_07_032	{NEW}If the ancients grasped the effects a melody can stir and wielded them at will, then this legend was no mere fable. I longed to hear the "Phantom Melody."
 c0_m007_07_033	{NEW}Relying on what few clues survive today, I completed the twenty-four phrases of power.
-c0_m007_07_034	{NEW}I named the music I had thus recreated the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
-c0_m007_07_035	{NEW}So I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and resolved to hide them across the world, with people I trust or deep in dark caves.
+c0_m007_07_034	{NEW}This recreated work I named the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
+c0_m007_07_035	{NEW}And so I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and hid them across the world -- with those I trust, or deep in dark caverns.
 c0_m007_07_036	{NEW}I have made just one magic map that responds to the resonance stones. I pray that it never falls into wicked hands.{N}Leone Frederick Richter
 c0_m331_03_001	Hey, don't interrupt my practice.
 c0_m331_03_002	Grandpa, do you really mean to go traveling all by yourself?
@@ -78,7 +78,7 @@ c0_m331_03_013	There's a book at home, so you read it properly.
 c0_m331_03_014	Now, you're interrupting my practice.
 c0_m331_03_015	Off with you, off you go.
 c0_m331_03_016	Forty.
-c0_m331_03_017	This really isn't the mood for talking to him.
+c0_m331_03_017	This really isn't the moment to talk to him.
 c0_m331_03_018	I don't want to get yelled at for bothering him, so shall we come back later?
 c0_m331_03_019	But... what romantic playing...
 c0_m331_03_020	Grandpa's playing really is amazing.
@@ -87,17 +87,17 @@ c0_m331_03_022	Uh-oh. He's noticed us!
 c0_m331_03_023	Forte! Una! Look out!
 c0_m331_03_024	Huh...!?
 c0_m331_03_025	Eek!?
-c0_m331_03_026	Oh, honestly... another monster!?
+c0_m331_03_026	Not again... another monster!?
 c0_m331_03_027	It's me you're fighting! Come and get it!
 c0_m331_03_028	Grandpa!
 c0_m331_03_029	Amazing!
-c0_m331_03_030	What was that just now? Grandpa, you were magnificent!
+c0_m331_03_030	What was that just now? Grandpa, you were incredible!
 c0_m331_03_031	That was one of the special moves I came up with myself!
 c0_m007_08_001	The magic map, eh.
-c0_m007_08_002	{C13}Forte and Una unlocked the chest.
+c0_m007_08_002	{C13}Forte and the others unlocked the chest.
 c0_m331_04_001	"Rock Rush," it's called.
 c0_m331_04_002	That's amazing!
-c0_m331_04_003	I never imagined a special move could be anything that amazing.
+c0_m331_04_003	I never imagined a special move could be that amazing.
 c0_m331_04_004	When you're on the road, you can run into dangerous situations.
 c0_m331_04_005	Plenty of the people I know have learned how to fight, as a means of self-defense no traveler can do without.
 c0_m331_04_006	To guard yourself and others, and at times to cut down evil for justice's sake! That's a traveling performer's other face.
@@ -111,7 +111,7 @@ c0_m331_04_013	I-I thought I was going to fall.
 c0_m331_04_014	You're the one who said you'd throw me over, Grandpa.
 c0_m331_04_015	It was a joke, obviously!
 c0_m331_04_016	Hey.
-c0_m331_04_017	I think that bump just now put a hole in the roof of the room below.
+c0_m331_04_017	I think that crash just now put a hole in the roof of the room below.
 c0_m331_04_018	Huh... a hole in the roof?
 c0_m331_04_019	It's true. The monster fell and made a hole.
 c0_m331_04_020	That spot...
@@ -173,7 +173,7 @@ c0_m002_06_029	You must have met my dad and the others on the riverbank on your 
 c0_m002_06_030	The dye from Lacos Palma is such good quality that they're all fired up to make cloth worthy of it.
 c0_m002_06_031	It looks like we'll have lots of fine cloth again this year.
 c0_m331_06_001	G-Grandpa. What do we do... it's a chest.
-c0_m331_06_002	D-Don't get all worked up... It might be empty, and then we'd have got our hopes up for nothing. D-D-Don't get worked up, now...
+c0_m331_06_002	D-Don't get all worked up... It might be empty, and then we'd have gotten our hopes up for nothing. D-D-Don't get worked up, now...
 c0_m331_06_003	You're the one getting worked up, Grandpa.
 c0_m331_06_004	Does it look like it'll open?
 c0_m331_06_005	I wonder...
@@ -187,7 +187,7 @@ c0_m331_06_012	It says, "The bottom of the hole where water is drawn."
 c0_m331_06_013	Hey, maybe that's telling us where the key to this chest is?
 c0_m331_06_014	Ho, a little riddle.
 c0_m331_06_015	"The bottom of the hole where water is drawn," now that would be...
-c0_m331_06_016	The bottom of a water pail with no bottom, maybe?
+c0_m331_06_016	A water pail with no bottom, maybe?
 c0_m331_06_017	No, no. It says 'the bottom of the hole where water is drawn,' so it must mean the bottom of a water jar.
 c0_m331_06_018	Was there ever a water jar around here?
 c0_m331_06_019	Come to that, was there ever a pail with no bottom?
@@ -202,14 +202,14 @@ c0_m331_06_027	I've never seen anything like it. Grandpa, haven't you ever heard
 c0_m331_06_028	I have.
 c0_m331_06_029	Huh...?
 c0_m331_06_030	This map might just be...
-c0_m331_06_031	...the 'magic map.' They say Leone made just the one, to show where the resonance stones are.
+c0_m331_06_031	...the "magic map." They say Leone made just the one, to show where the resonance stones are.
 c0_m331_06_032	The magic map?
 c0_m331_06_033	It was written in Leone's book, the one an old companion of mine sent me.
-c0_m331_06_034	He scattered the resonance stones across the world, it said, but made a 'magic map' that answers to them, in case they ever had to be gathered...
+c0_m331_06_034	He scattered the resonance stones across the world, and made a "magic map" that answers to them if they ever have to be gathered...
 c0_m331_06_035	What's a resonance stone?
 c0_m331_06_036	{C13}McBain explained resonance stones to Una.
-c0_m331_06_037	Hmmm, I se-e.
-c0_m331_06_038	So a composer named Leone wrote a piece called the "Melody of the Deep," and these are stones with the score carved on them in pieces.
+c0_m331_06_037	Hmmm, ohhh, now I get it.
+c0_m331_06_038	So a composer named Leone wrote a piece called the "Melody of the Deep," and those stones have the score carved on them in pieces.
 c0_m331_06_039	If I remember... from a rumor I heard back when I was on the road...
 c0_m002_07_001	Huh, I thought you'd gone off on your travels...
 c0_m002_07_002	So Forte and Una are going to follow old McBain around and train as traveling musicians, eh? That'll make for an interesting troupe.
@@ -287,11 +287,11 @@ c0_m002_13_034	Seems monsters with poison in them moved in. The underground wate
 c0_m002_13_035	Ho... So there's an underground waterway.
 c0_m002_13_036	A body can't even do her washing in peace.
 c0_m002_13_037	Fancy the poison leaking out now, after all this time.
-c0_m002_13_038	Building this waterway, they couldn't be bothered and just buried the poison monsters' hole. Maybe it's come back to punish us.
+c0_m002_13_038	When they built this waterway, they couldn't be bothered and just buried the poison monsters' hole. Maybe it's come back to punish us.
 c0_m002_13_039	Seems monsters with poison in them have settled in under Clanca. Every so often poison gets into the water in the waterway.
 c0_m002_13_040	If you're washing and don't notice, all your good clean laundry gets dirtied. It's a real nuisance.
 c0_m331_08_001	The magic map, eh.
-c0_m331_08_002	{C13}Forte and Una unlocked the chest.
+c0_m331_08_002	{C13}Forte and the others unlocked the chest.
 c0_m002_05_001	You look so relieved.
 c0_m002_05_002	You've got the face of someone who's just got back something precious.
 c0_m002_05_003	W-Well, something like that.
@@ -430,15 +430,15 @@ c0_m002_10_033	It's been ages since you two came to Clanca together, hasn't it?
 c0_m002_10_034	Show your faces more often. Cooped up in Lacos Palma, even you two must get bored.
 c0_m002_10_035	Forte, I hear you're playing in the recital. I'm rooting for you.
 c0_m331_07_001	They say thieves and pirates fought bitterly over that map.
-c0_m331_07_002	In the end, nobody ever learned who got hold of the 'magic map,' and it faded right out of people's talk...
-c0_m331_07_003	If this is the 'magic map,' maybe the pirate or thief who took it hid it here for now, got done in by his pursuers, and here it stayed.
+c0_m331_07_002	In the end, nobody ever learned who got hold of the "magic map," and it faded right out of people's talk...
+c0_m331_07_003	If this is the "magic map," maybe the pirate or thief who stole it hid it here for a time, got done in by pursuers, and here it stayed.
 c0_m331_07_004	That's a grisly story.
 c0_m331_07_005	Maybe that wrecked ship where Forty's family lives is the very one those pirates sailed in on.
 c0_m331_07_006	I'd rather not picture that.
-c0_m331_07_007	But we still don't know for sure that this is the 'magic map.'
+c0_m331_07_007	But we still don't know for sure that this is the "magic map."
 c0_m331_07_008	Right, let's find out without delay.
 c0_m331_07_009	Find out how...? Oh, I get it. All we have to do is go to Clanca.
-c0_m331_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the 'magic map.'
+c0_m331_07_010	If we find a resonance stone in Clanca, we'll know for certain this is the "magic map."
 c0_m331_07_011	Who wants to go to Clanca?
 c0_m331_07_012	{S36}Hands up!
 c0_m331_07_013	{S36}Me!
@@ -447,9 +447,9 @@ c0_m331_07_015	Woof!
 c0_m331_07_016	Right, that settles it. To Clanca we go.
 c0_m331_07_017	{C14}{S28}    Warning!{N}{N}{S20}CANT ADD {ITEM} (ERROR-2205.SRC)
 c0_m331_07_018	Loooong time no see!{N}Master, well, knock me over with a salamander! Do a little dance for joy, won't you?
-c0_m331_07_019	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it, and passed it on to me.
+c0_m331_07_019	{NEW}That book you were always going on about, Master. A book, mind you, not a spook! Would you believe somebody I met on my travels had it and passed it on to me?
 c0_m331_07_020	{NEW}It was real all along! Gave me quite a turn! So I'm rushing it off to you. Ten years now since you retired, huh? This might just get your old touring blood stirring.
-c0_m331_07_021	{NEW}As for me, I'm fixing to breeze on through the Graysur parts next. If fate's willing, we might run into each other.{N}Shao
+c0_m331_07_021	{NEW}As for me, I'm fixing to breeze on through Graysur way next. If fate's willing, we might run into each other.{N}Shao
 c0_m331_07_022	He writes exactly the way he does his comic patter.
 c0_m331_07_023	{C13}McBain opened the parcel and took out a book.
 c0_m331_07_024	The cover read: Melody of the Deep.
@@ -457,14 +457,14 @@ c0_m331_07_025	Well, isn't this something...
 c0_m331_07_026	There are precious few copies of this book. Just turning one up is a miracle.
 c0_m331_07_027	{C13}McBain opened Melody of the Deep.
 c0_m331_07_028	{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.
-c0_m331_07_029	{NEW}According to the writings on the People of the Deep, the powerful music they used was built from twenty-four basic phrases.
+c0_m331_07_029	{NEW}According to the writings on the People of the Deep, the music of power they played was built from twenty-four basic phrases.
 c0_m331_07_030	{NEW}Their themes are: Mark, Skill, Endurance, Power, March, Hermit, Mirror, Life, Love, Ablution, Flame, Light, Earth, Water, Wind, Darkness, Spirit, Lullaby, Binding, Mind's Eye, Mire, Time, Doubt, Birth.
-c0_m331_07_031	{NEW}Each phrase works even on its own, but the "Phantom Melody," weaving all twenty-four together, is even said to be a pure song that will save the world from its final end.
-c0_m331_07_032	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing to begin with. Joy, anger, sorrow: it conveys every feeling, exactly, to those who hear it.
-c0_m331_07_033	{NEW}If the ancients understood the effects a melody brings about, and could wield them at will, then this legend was no mere fable. I longed to hear the "Phantom Melody."
+c0_m331_07_031	{NEW}Each phrase holds power on its own, yet the "Phantom Melody," weaving all twenty-four together, is said to be a pure melody that can save the world from its end.
+c0_m331_07_032	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing by nature. Joy, anger, sorrow -- it conveys every emotion faithfully to those who hear it.
+c0_m331_07_033	{NEW}If the ancients grasped the power a melody evokes and could command it at will, then this legend was no mere fable. I longed to hear the "Phantom Melody."
 c0_m331_07_034	{NEW}Relying on what few clues survive today, I completed the twenty-four phrases of power.
-c0_m331_07_035	{NEW}I named the music I had thus recreated the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
-c0_m331_07_036	{NEW}So I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and resolved to hide them across the world, with people I trust or deep in dark caves.
+c0_m331_07_035	{NEW}This recreated work I named the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
+c0_m331_07_036	{NEW}And so I carved it, phrase by phrase, into twenty-four stones, named them resonance stones, and hid them across the world -- with those I trust, or deep in dark caverns.
 c0_m331_07_037	{NEW}I have made just one magic map that responds to the resonance stones. I pray that it never falls into wicked hands.{N}Leone Frederick Richter
 c0_m018_03_001	McBain, you're not as young as you were, so don't push yourself too hard.
 c0_m018_03_002	You two have your work cut out. If things get dicey, you drag McBain back, even if you have to haul him.
@@ -484,7 +484,7 @@ c0_m018_03_015	Have you heard any talk around these parts of anyone seeing a lit
 c0_m018_03_016	A little stone, huh... Dunno. Never heard any talk like that.
 c0_m018_03_017	I see. No leads here either, then.
 c0_m018_03_018	Aw, too bad.
-c0_m018_03_019	A little stone, right? Hmm... Sorry, after you came all the way out here. Nothing comes to mind.
+c0_m018_03_019	A little stone, right? Hmm... Sorry to let you down, after you came all the way out here. Nothing comes to mind.
 c0_m018_03_020	What, you're telling me the poison's spreading and spreading?
 c0_m018_03_021	That's bad... Come to that, one way or another, we might have to close the sluice.
 c0_m002_11_001	The water! Why, why is it like that?
@@ -512,7 +512,7 @@ c0_m018_01_002	{C13}There was {ITEM} in the chest.{N}Forte and Una's bags were f
 c0_m018_01_003	{C13}The chest was empty.
 c0_m018_01_004	Dorso, we got Skuld's permission.
 c0_m018_01_005	If we don't close off the sluice and drain the water fast, the poison will pool up in the waterway.
-c0_m018_01_006	Dorso, something awful's happened, awful!
+c0_m018_01_006	Dorso! Something awful's happened, just awful!
 c0_m018_01_007	The poison seeping into the waterway keeps spreading, and it's turned into a real mess.
 c0_m018_01_008	What's that? That's terrible.
 c0_m018_01_009	If it's Elder Skuld's permission you want, I've got it.
@@ -551,7 +551,7 @@ c0_m018_04_012	That's Leone's crest.
 c0_m018_04_013	Huh, so that's what that was.
 c0_m018_04_014	I heard the underground waterway was filled in when they built the one above ground, but is the part around there still left?
 c0_m018_04_015	Sure, I'd say it's just the way it was.
-c0_m018_04_016	They only filled in where the waterway went in up top. If you wanted down, you could still slip right in from its side.
+c0_m018_04_016	They only filled in where the upper waterway runs. If you wanted to head down, you could still slip right in from the side.
 c0_m018_04_017	I-Is that so? Truly?
 c0_m018_04_018	H-Hey.
 c0_m018_04_019	I don't know what kind of treasure hunt this is, but... you're not planning on going into the underground waterway, are you?
@@ -561,7 +561,7 @@ c0_m018_04_022	So once we've got Elder Skuld's permission, you'll shut the sluic
 c0_m018_04_023	Pushy old man, isn't he... I can't keep up.
 c0_m018_04_024	You going down into the waterway?
 c0_m018_04_025	All right, let's get that sluice closed.
-c0_m018_04_026	I see. When you want the sluice closed again, just give me a shout.
+c0_m018_04_026	Fair enough. When you want the sluice closed again, just give me a shout.
 c0_m018_04_027	Next time you come, let me hear you play.
 c0_m018_04_028	Oh, leave it to me. You shall have a performance second to none.
 c0_m018_04_029	You and your smooth talk. There's no beating you, McBain.
@@ -668,7 +668,7 @@ c0_m018_02_020	Huh. So that's the thing, eh.
 c0_m018_02_021	It's called a resonance stone. A sort of charm for musicians.
 c0_m018_02_022	Well, the poison's stopped, and best of all, you came back alive. If anything had happened to you, I'd have felt responsible.
 c0_m018_02_023	Let the elder know the poison's stopped, too. He's bound to be worrying.
-c0_m021_01_001	Whoa. There's no way we're getting through that, Grandpa.
+c0_m021_01_001	Whoa. We'll never get through that, Grandpa.
 c0_m021_01_002	That's what this is for. Have you forgotten my special move already?
 c0_m021_01_003	Grandpa, there it is!
 c0_m021_01_004	It's just like Dorso said.
@@ -681,11 +681,11 @@ c0_m021_01_010	That's what it says.
 c0_m021_01_011	Break it and go through?
 c0_m021_01_012	Grandpa, punch it! Punch it!
 c0_m021_01_013	This is your chance to show off that move.
-c0_m021_01_014	I see. So the slab with the crest is a lid. Right, then: break it and pass through!
+c0_m021_01_014	Aha. So the slab with the crest is a lid. Right, then: break it and pass through!
 c0_m021_01_015	Eek! Wh-What is it?
 c0_m021_01_016	Grandpa.
 c0_m021_01_017	It looks as if these are the culprits leaking poison into the waterway.
-c0_m021_01_018	Hester did say that when they built the waterway, they just filled in underground with everything still there.
+c0_m021_01_018	Hester did say that when they built the waterway, they just filled in the underground as it was.
 c0_m021_01_019	Most likely the monsters buried along with it bred down here, until there were enough of them to seep poison into the waterway.
 c0_m021_01_020	So if we beat these things, the poison will stop flowing out.
 c0_m021_01_021	Aye. As luck would have it, we've got the "Ablution" resonance stone. Let's finish them off right here!
@@ -731,7 +731,7 @@ c0_m330_14_023	I shall go to zero-five-zero-zero, and the way shall be opened.
 c0_m330_14_024	What's that supposed to mean?
 c0_m002_14_001	Seems monsters with poison in them have settled in under Clanca. Every so often poison gets into the water in the waterway.
 c0_m002_14_002	If you're washing and don't notice, all your good clean laundry gets dirtied. It's a real nuisance.
-c0_m002_14_003	Oh, got your passport booklet back, did you? Not for nothing did you make short work of that monster.
+c0_m002_14_003	Oh, got your passport booklet back, did you? No wonder, seeing how you made short work of that monster.
 c0_m002_14_004	Your passport booklet got stolen? Now that's a bit of a pickle.
 c0_m002_14_005	If you're in a hurry to travel, it's quicker to hunt down the culprit yourselves. If anybody can, it's you folks.
 c0_m002_14_006	I like watching the waterwheel like this.
@@ -806,22 +806,22 @@ c0_m000_03_001	We came by that resonance stone in Clanca very nicely.
 c0_m000_03_002	Now then, Forte. What say I give you a bit of a lesson on the kithara?
 c0_m000_03_003	Really!?
 c0_m000_03_004	You really mean it!? If you're going to coach me, Grandpa, I couldn't ask for anything better!
-c0_m000_03_005	Say what you like, you're kind after all, Grandpa.
+c0_m000_03_005	For all your gruff talk, you really are kind, Grandpa.
 c0_m000_03_006	Ah, ahem.
-c0_m000_03_007	It's only that it'd be a disgrace if the grandson of McBain here got nowhere at all at the recital.
+c0_m000_03_007	It'd just be a disgrace if a grandson of McBain didn't even make a showing at the recital.
 c0_m000_03_008	He's embarrassed, he's embarrassed.
 c0_m000_03_009	...Ahem! Well then, shall we go and practice over at the lighthouse?
 c0_m000_03_010	Yes!
-c0_m000_03_011	Music isn't just tracing the notes on the page. You're to carry the feeling of the piece across. More now, put your whole body into showing it.
+c0_m000_03_011	Music isn't just tracing notes on a page. You have to bring out the heart of the piece. Put your whole body into it!
 c0_m000_03_012	Yes!
 c0_m000_03_013	You've a long way to go yet, but that was far better than before.
 c0_m000_03_014	Thank you, Grandpa.
 c0_m000_03_015	Well? Practicing over and over by yourself matters too, but it's different when somebody teaches you, isn't it?
 c0_m000_03_016	Yeah.
-c0_m000_03_017	Say, Grandpa. Now that we know for sure the map's the real 'magic map,' are you going on a journey after all?
+c0_m000_03_017	Say, Grandpa. Now that we know for sure it's the real "magic map," are you really going on that journey?
 c0_m000_03_018	Aye, my mind's made up.
 c0_m000_03_019	I'll see you through the Pinsel recital, and then I'll set out.
 c0_m000_03_020	This next journey is my last chance.
 c0_m000_03_021	Now, play it once more.
 c0_m000_03_022	Yes!
-c0_m000_03_023	{NEW}{C13}With McBain's advice, Forte's playing improved by leaps and bounds. That day, McBain stayed with him through his kithara practice until late.
+c0_m000_03_023	{NEW}{C13}With McBain's guidance, Forte's playing improved by leaps and bounds. That day, McBain stayed with him to practice the kithara late into the evening.

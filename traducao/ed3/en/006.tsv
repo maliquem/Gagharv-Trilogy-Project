@@ -1,24 +1,24 @@
 c1_002_ev02_001	{x14}There is a book on the shelf. It is a book about Captain Thomas.
 c1_002_ev02_002	The cover says "Captain Thomas's Great Voyage." It is a story Julio loves.
 c1_002_ev02_003	It is a little long. Would you like to read it?
-c1_002_ev02_004	{x18}{LIMPA}<<Captain Thomas's Great Voyage>>{N}{x1F}The sea threw back the morning sun and sparkled. This was the Emerald Sea, the most beautiful of the seven seas. Gulls wheeled overhead, and dolphins swam by in schools.
+c1_002_ev02_004	{x18}{LIMPA}<<Captain Thomas's Great Voyage>>{N}{x1F}The sea glittered in the light of the morning sun. This was the Emerald Sea, the fairest of the seven seas. Gulls wheeled overhead, and dolphins glided by in schools.
 c1_002_ev02_005	{LIMPA}A ship with her white sails spread wide was cutting boldly through the waves. She was the Planetos, the "White Bird of Passage," under the command of Captain Thomas. Today, as ever, the Planetos roamed the sea as she pleased.
-c1_002_ev02_006	{LIMPA}At long last, Captain Thomas had found the lair of Ramon the Pirate King. Ramon, the ruffian of the sea. Who could ever have imagined that his stronghold lay here, in the beautiful Emerald Sea...
-c1_002_ev02_007	{LIMPA}"This time you will not get away!" Standing on the deck in the morning sun, Captain Thomas clenched his strong arm, burned a deep copper, and muttered these words. The battle would be fought at evening, in the waters 1200 milo southwest of Pirate Island.
-c1_002_ev02_008	{LIMPA}The Planetos made good headway and reached the appointed waters soon after noon. He had fought Ramon the Pirate King many times, but never before on the pirate's own ground. There was no telling what traps lay in wait. Thomas dropped anchor and posted a lookout.
+c1_002_ev02_006	{LIMPA}At long last, Captain Thomas had found the lair of Ramon the Pirate King. Ramon, scourge of the seas. Who could ever have imagined that his stronghold lay here, in the beautiful Emerald Sea...
+c1_002_ev02_007	{LIMPA}"This time you will not get away!" Standing on deck in the morning sun, Captain Thomas tensed his thick, copper-tanned arm and muttered the vow. The battle would be fought at dusk, in the waters 1200 milo southwest of Pirate Island.
+c1_002_ev02_008	{LIMPA}The Planetos made good headway and reached the appointed waters soon after noon. Thomas had fought Ramon the Pirate King many times, but never before in the pirate's own waters. There was no telling what traps might lie in wait. He dropped anchor and posted a lookout.
 c1_002_ev02_009	{LIMPA}By and by, when the sun had sunk low, the fleet of Ramon the Pirate King came into view. There were six ships, every one a warship mounting enormous cannons. Thomas had cannons too, but he had only the one ship, the Planetos.
-c1_002_ev02_010	{LIMPA}But this was no time to turn his back on the enemy. "Today is the day we settle it once and for all..." On the Emerald Sea, dyed by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
+c1_002_ev02_010	{LIMPA}But this was no time to turn his back on the enemy. "Today is the day we settle this once and for all..." On the Emerald Sea, stained crimson by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
 c1_002_ev02_011	{LIMPA}Ramon's guns opened fire. They made a fearful noise, but their shot fell short. Captain Thomas brought his ship around and took the wind. "Curse you! You have stolen the wind from me!" cried Ramon the Pirate King bitterly. Now his cannonballs would never hit.
-c1_002_ev02_012	{LIMPA}But only now did Captain Thomas's true plan begin. "Spread every sail!!" At his call, white flowers burst open all at once from the masts. The Planetos shot forward like a cannonball.
+c1_002_ev02_012	{LIMPA}Yet Captain Thomas's true plan was only just beginning. "Unfurl every sail!!" At his command, white blossoms burst open all at once from the masts, and the Planetos shot forward like a cannonball.
 c1_002_ev02_013	{LIMPA}No one could stop the Planetos when she rode the wind. "Ram Ramon's ship! We will fight them hand to hand!" The wheel spun like a pulley, and the Planetos steered straight for Ramon's ship.
 c1_002_ev02_014	{LIMPA}Any ship that got in the way was answered with cannon fire. Before she ever reached her mark, the Planetos had already sunk three of them. "Curse that impudent Captain Thomas!" Ramon the Pirate King stamped his feet in rage.
 c1_002_ev02_015	{LIMPA}The Planetos drove into the side of Ramon's ship. "Board her! Leap across!" The crews of the two locked ships surged together, and the hand-to-hand fight began. Captain Thomas raced across the sinking ship in search of Ramon the Pirate King.
-c1_002_ev02_016	{LIMPA}"Ramon! Where are you? It is I, Captain Thomas, who will face you!!" All at once Ramon the Pirate King struck at him from behind. "Hyaah!" Thomas dodged by a hair's breadth. "You coward!" Sparks flew from their clashing swords.
-c1_002_ev02_017	{LIMPA}The flooded hull began to list badly. "Ramon! Today is your last!" "I... wouldn't be so sure. You are finished too!" In desperation, Ramon set fire to the explosives.
-c1_002_ev02_018	{LIMPA}"Everyone, into the sea!!" Shouting, Captain Thomas dived into the sea. The two ships, still locked together, blew apart with a mighty roar. So the curtain fell on the Captain's last voyage.
-c1_002_ev02_019	{LIMPA}After this battle, there was no more trouble from pirates. But from that day on, no one ever again saw the gallant figure of Captain Thomas. Whenever we see a bird of passage, we will remember: the man who drove the Planetos across the seven seas.
-c1_002_ev02_020	{LIMPA}We will remember that there once was a Captain Thomas...{N}THE END
-c1_002_ev02_021	{x14}Julio was a little happy to learn that Tobai was a fan of Captain Thomas, too.
+c1_002_ev02_016	{LIMPA}"Ramon! Where are you? Come out and face Captain Thomas!!" All at once Ramon the Pirate King struck at him from behind. "Hyaah!" Thomas dodged by a hair's breadth. "You coward!" Sparks flew from their clashing swords.
+c1_002_ev02_017	{LIMPA}The flooded hull began to list sharply. "Ramon! Today is your last!" "I... would not be so sure. You are finished, too!" In desperation, Ramon lit the powder.
+c1_002_ev02_018	{LIMPA}"Everyone, into the sea!!" With that cry, Captain Thomas leaped into the waves. Still locked together, the two ships blew apart with a thunderous roar. And so the curtain fell on the Captain's final voyage.
+c1_002_ev02_019	{LIMPA}After that battle, the seas knew no more trouble from pirates. Yet from that day on, no one ever saw the gallant figure of Captain Thomas again. Whenever we see a bird of passage, we will remember him -- the man who sailed the Planetos across the seven seas...
+c1_002_ev02_020	{LIMPA}We will remember that there once lived a Captain Thomas...{N}THE END
+c1_002_ev02_021	{x14}Julio was quietly pleased to learn that Tobai was a fan of Captain Thomas, too.
 c1_002_np_001	Even once I've left my home on Negar Island and crossed to the mainland, I know there are hard times ahead. But for Inta's sake, too, I have to do my best.
 c1_047_ev_001	Thank you, Tobai.
 c1_047_ev_002	Thank you, Tobai. You really saved us.
@@ -34,7 +34,7 @@ c1_047_ev_011	Up we go, up we go.
 c1_047_ev_012	Up we go, and up... there!
 c1_047_ev_013	Up we go. Chris... you climb too fast.
 c1_047_ev_014	You're just slow. Hurry up and keep up with me!
-c1_047_ev_015	Why is it Chris always gets so keen at times like this? ...And up we go.
+c1_047_ev_015	Why is it Chris always gets so fired up at times like this? ...And up we go.
 c1_047_ev_016	Up we go.
 c1_047_ev_017	And up!
 c1_047_ev_018	Heeey! Julio! Chris! You watch yourselves out there!
@@ -49,7 +49,7 @@ c1_047_ev_026	Take care of yourself!
 c1_047_ev_027	Bye-byyye!
 c1_047_ev_028	{x14}{LIMPA}Julio and Chris waved until the Thalatta was out of sight. Tobai, Emena and Inta went on waving back to them the whole time. Quietly the boat made her way across the sea, bound for Arude.
 c1_047_ev_029	Well, shall we go?
-c1_047_ev_030	Yeah. Next is the Sharine of fire in Ignis, right? Our first stop is Citta. Come on, let's go!
+c1_047_ev_030	Yeah. Next is the Sharine of Fire in Ignis, right? Our first stop is Citta. Come on, let's go!
 c1_047_ev_031	No, Julio. What if you fall off the cliff?
 c1_047_ev_032	And the boat's gone now, so there's no use climbing back down, is there?
 c1_047_ev_033	Come on, let's hurry to Citta.
@@ -81,10 +81,10 @@ c1_041_np_012	There you are, {NUM}.
 c1_041_np_013	Come again when you've saved up some lapica.
 c1_041_np_014	Is there anything else you need?
 c1_045_ev01_001	Here we are. Well done, everyone. This is the village of Citta.
-c1_045_ev01_002	My legs have turned to sticks.
+c1_045_ev01_002	My legs feel like lead.
 c1_045_ev01_003	Here at last, are we? That's hard going for old bones.
 c1_045_ev01_004	This is a post town, so there's got to be something to eat, right?
-c1_045_ev01_005	Don't you worry, Gredo. We've got money, so your big sister will buy you something.
+c1_045_ev01_005	Don't you worry, Gredo. We've got money, so I'll buy you something.
 c1_045_ev01_006	Hooray!
 c1_045_ev01_007	You there! Do not go off and leave me behind. You are being insolent, all of you. I say... I say there!
 c1_045_ev01_008	What's the matter with those people?
@@ -119,7 +119,7 @@ c1_054_tx01_001	(Where in the world has that Morrison gotten to...)
 c1_054_tx01_002	(Dear me, this is a fix...)
 c1_054_tx01_003	What are you doing, mister?
 c1_054_tx01_004	...
-c1_054_tx01_005	Hey, Julio. It's that mister we saw at the way into Citta, the odd one who was out of step.
+c1_054_tx01_005	Hey, Julio. That's the mister we saw at the entrance to Citta--the one who seemed a little off.
 c1_054_tx01_006	Oh, so it is.
 c1_054_tx01_007	Hey, mister. What are you doing out here?
 c1_054_tx01_008	...Hm?
@@ -374,13 +374,13 @@ c1_064_np01_002	That Galga. Of all the places it could flatten, did it have to b
 c1_064_np01_003	Dear, oh dear... It's a pity, but it'd be quicker to build this house over from scratch. It does look like it hit Bande awfully hard.
 c1_064_np01_004	He's been standing there just like that ever since his house came down.
 c1_064_np01_005	Most of the houses in Nelva are in this state.
-c1_064_np01_006	The weapons in this shop are all first-rate. They use them at Nelva Castle, too. But we were up against the wrong foe. All of us soldiers went at Galga in a body, and we couldn't do a thing.
+c1_064_np01_006	The weapons in this shop are all first-rate. They use them at Nelva Castle, too. But we were up against the wrong foe. All of us soldiers went at Galga together, and we couldn't do a thing.
 c1_064_np01_007	We may be soldiers of Nelva, but nobody trained us to fight giant beasts. There was nothing we could do.
 c1_064_np01_008	Actually, I came to buy medicinal herbs. A lot of us Nelva soldiers got hurt in Galga's attack. It's a great help that Julia's shop has plenty of herbs. Well, so long.
 c1_064_np01_009	Awful, isn't it? The seawater got in and everything's soaked.
 c1_064_np01_010	Might be better to just rebuild it as a port town.
 c1_064_np01_011	Now, where do we start? Looking at all this damage, to tell the truth, I'm at a complete loss.
-c1_064_np01_012	What a sorry sight. How anything could smash up so much, so thoroughly... Thanks to it, most of this town has sunk into the sea. Whatever is to become of us?
+c1_064_np01_012	What a sorry sight. How anything could smash up so much, so thoroughly... Because of that beast, most of this town has sunk into the sea. Whatever is to become of us?
 c1_064_np01_013	Oh, that hateful Galga!
 c1_064_np01_014	It was really, really something! Can you believe it? It was a monster thiiis big! Nelva Castle got smashed in no time at all. It really was something, I tell you.
 c1_064_np01_015	Now that I think of it... Where did King Nordic go? You don't think... it got him?
@@ -389,7 +389,7 @@ c1_064_np01_017	All Galga did was pass through, and there isn't a trace of the c
 c1_064_np01_018	I'm thinking of opening our house to the people of Menarth who've suffered. Well? Isn't that a fine idea?
 c1_064_np01_019	The soldiers have set up temporary headquarters at the inn and started on the rebuilding. Galga got the castle, but Nelva's inn is the biggest in Menarth, so it's just the place for headquarters.
 c1_064_np01_020	Still, to think of Galga coming up onto land... I only hope it isn't a sign of something worse to come...
-c1_064_np01_021	Some twenty years ago, it was. It seems to me someone said a thing like this would happen. Aye... a young girl, she was. A traveling girl, like you. That girl did say it, sure enough... Word went round the town at once, and it must have reached King Nordic's ears, too... So talk is never anything more than talk, is it? But what a hollow thing. To think we let that girl's prophecy go to waste...
+c1_064_np01_021	Some twenty years ago, it was. It seems to me someone said a thing like this would happen. Aye... a young girl, she was. A traveling girl, like you. That girl did say it, sure enough... Word went round the town at once, and it must have reached King Nordic's ears, too... So talk is never anything more than talk, is it? But how hollow it feels... to think we let that girl's prophecy go to waste.
 c1_064_np01_022	When I think of that girl, it pains my heart.
 c1_064_np01_023	I wasn't scared of Galga one little bit. 'Cause I know a charm. Want me to teach you my charm?
 c1_064_np01_024	Eheheh. All right, I'll teach you. With my charm, you say this three times.
@@ -428,7 +428,7 @@ c1_066_ev_009	{MAGIA}, is it? I shall bestow it upon you.
 c1_066_ev_010	May magic be a good friend to you.
 c1_066_ev_011	Hear me! Nelva, the royal capital of our land, now stands on the brink of ruin!
 c1_066_ev_012	We shall bring light and the laughter of its people back to this town!
-c1_066_ev_013	And we shall restore Nelva Castle, so that we may welcome King Nordic home at the earliest day. Now, every man to his post!!
+c1_066_ev_013	And we shall restore Nelva Castle, so that we may welcome King Nordic home without delay. Now, every man to his post!!
 c1_066_ev_014	Aye!
 c1_066_ev_015	Sorry to keep you waiting. Word has come that King Nordic has arrived in Tyuyell, so you may pass now.
 c1_066_ev_016	We wish you a safe journey.
@@ -518,9 +518,9 @@ c1_068_ev_003	So Galga grows more savage each time it comes ashore... Something 
 c1_068_ev_004	The castle stood right here...
 c1_068_ev_005	With a town as big as this one, I bet it was a splendid castle.
 c1_068_ev_006	Is there nothing people can do against Galga...?
-c1_068_ev_007	Ngh... This is dreadful. I had no idea Galga's power of destruction was so great.
+c1_068_ev_007	Ngh... This is dreadful. I had no idea Galga's destructive power was so great.
 c1_068_ev_008	This is... horrible, somehow.
-c1_068_ev_009	It hurts, deep in my chest... I don't want to see any more sights like this.
+c1_068_ev_009	It hurts, deep in my chest... I never want to see a sight like this again.
 c1_068_ev_010	Galga. I'll bring you down with my own hands. Count on it.
 c1_068_np_001	"The mountain of woe shall rise from the sea and turn the capital to rubble," eh...
 c1_068_np_002	So this is what it meant...
@@ -547,7 +547,7 @@ c1_068_np_022	Yeah, let's.
 c1_068_np_023	Julio. Alf. We're going to tell the King of Ambisch about Galga. Let's hurry.
 c1_068_np_024	But, leaving me aside, you two are in the middle of your pilgrimage, are you not?
 c1_068_np_025	This is no time to be worrying about that.
-c1_068_np_026	Yeah. Besides, we're headed for Ignis anyway. It's the same direction. Lots of people's lives are at stake. We can't just leave it.
+c1_068_np_026	Yeah. Besides, we're headed for Ignis anyway. It's the same direction. Lots of people's lives are at stake. We can't just do nothing.
 c1_068_np_027	Is that so... Thank you. You are the finest traveling companions a man could have.
 c1_068_np_028	Galga will surely appear. Make haste to Ambisch.
 c1_074_ev_001	{x14}Nelva, royal capital of Menarth{N}South: Tyuyell, 2050 milo

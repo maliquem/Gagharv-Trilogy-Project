@@ -115,7 +115,7 @@ c0_069_ev02_009	Aw.{N}You get fussy about the weirdest things.
 c0_069_ev02_010	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
 c0_069_ev02_011	{x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.
 c0_069_ev02_012	At this rate, we should reach Neeri at dawn on the third day, as planned. Blessings upon the pilgrims!
-c0_069_ev02_013	Still, the pair in the second-class cabin have not shown themselves from it a single time. Are they shy, perhaps...
+c0_069_ev02_013	Still, the pair in the second-class cabin have not stepped out of it a single time. Are they shy, perhaps...
 c0_069_ev02_014	{x14}Julio looked at the Sea Chart of Tirasweel.
 c0_069_ev02_015	Tirasweel sure is big...
 c0_069_ev02_016	It might really take about three months, like the mayor said.
@@ -136,7 +136,7 @@ c0_084_ev01_013	{x18}Man's Voice{N}{x1F}Chris...{N}Julio...
 c0_084_ev01_014	Huh?{N}I think somebody called me, too.
 c0_084_ev01_015	{x18}Man's Voice{N}{x1F}Over here, over here.
 c0_084_ev01_016	{x18}Julio & Chris{N}{x1F}Uncle Huck!?
-c0_084_ev01_017	Well, well, we meet again. If this is not what they call a trick of fate, then what else could one possibly call it!
+c0_084_ev01_017	Ah, we meet again! If this is not what they call a trick of fate, then what else could it be!
 c0_084_ev01_018	Wh-Why are you here?
 c0_084_ev01_019	Ha ha ha ha...{N}As I said, by an unavoidable trick of fate. I have no business with moneylenders who cannot comprehend my research!
 c0_084_ev01_020	A true scholar must press ever onward with a spirit of inquiry. And so I boarded this vessel.
@@ -260,7 +260,7 @@ c0_070_ev01_032	You're right.{N}They're definitely fishy.
 c0_070_ev01_033	But I don't think we should go suspecting people too much...
 c0_070_ev01_034	This is no time to say that!{N}Somebody's already been robbed. Once we get to Neeri, they'll get away. We've got to do something before then!
 c0_070_ev01_035	Very well. Let us at least have them show their faces.
-c0_070_ev01_036	I have a duty to protect my passengers' property. There is nothing else for it.
+c0_070_ev01_036	I have a duty to protect my passengers' property. I have no other choice.
 c0_070_ev01_037	Julio, Chris.{N}Come with me. We shall take Bruto along too, in case of need.
 c0_070_np_001	Julio.{N}You never passed on the captain's orders, did you?
 c0_070_np_002	Oh! I'm sorry.{N}Did the captain scold you?
@@ -275,20 +275,20 @@ c0_070_np_010	Yeah, sorry.{N}Captain Silva asked me to look for the seasickness 
 c0_070_np_011	That so? You've got your work cut out.{N}I'll just have to do your share as well as mine.
 c0_070_np_012	I'll cook up something that'll have those sailors singing my praises.
 c0_070_np_013	No seasickness medicine?{N}Come to think of it, on the last voyage there was a lady who couldn't take the sea. Ask the captain, and he'll know where the spare is, I expect.
-c0_070_ev02_001	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
+c0_070_ev02_001	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this brings our year's sailing to a close. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the year's final crossing have come aboard: the pilgrims Julio and Chris. I intend to finish this voyage in fine style.
 c0_070_ev02_002	{x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.
 c0_070_ev02_003	At this rate, we should reach Neeri at dawn on the third day, as planned. Blessings upon the pilgrims!
-c0_070_ev02_004	Still, the pair in the second-class cabin have not shown themselves from it a single time. Are they shy, perhaps...
+c0_070_ev02_004	Still, the pair in the second-class cabin have not stepped out a single time. Are they shy, perhaps...
 c0_070_ev02_005	{x14}Julio looked at the Sea Chart of Tirasweel.
 c0_070_ev02_006	Tirasweel sure is big...
 c0_070_ev02_007	It might really take about three months, like the mayor said.
 c0_070_ev02_008	{x14}There are two wanted notices.{N}Which one will you look at?
 c0_070_ev02_009	Notice from Rood
 c0_070_ev02_010	Notice from Nelva
-c0_070_ev02_011	{x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at burgling empty houses.{N}Loose tongues have left many of their crimes unfinished.
+c0_070_ev02_011	{x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at housebreaking.{N}Loose tongues have led to many botched attempts.
 c0_070_ev02_012	Please go on and read the notice from Nelva as well.
 c0_070_ev02_013	{x18}<<Thief No. A-14 (male)>>{N}{x1F}Commits repeated thefts disguised as a middle-aged gentleman.{N}Generally works alone, but an organization appears to be behind him.
-c0_070_ev02_014	{N}Skilled at planned crimes and highly cautious.{N}Crimes using sleeping drugs have been reported.
+c0_070_ev02_014	{N}Skilled at premeditated thefts and highly cautious.{N}Incidents involving sleeping drugs have been reported.
 c0_070_ev02_015	Would you read the notice from Rood as well?
 c0_070_ev02_016	Hmm...
 c0_070_ev02_017	That pair, man and woman, in the notice from Rood... it troubles me.
@@ -511,11 +511,11 @@ c0_086_ev_029	We've got to go after Mr. Heston!
 c0_071_ev_001	{x18}<<Ship's Log, Day 1>>{N}{x1F}At last, this year's sailing is nearly over. The season of drift ice is closing in. We turn about at Neeri, and once we are back in Laguna, winter leave begins. Passengers worthy of the last voyage of the year have come aboard: Julio and Chris, pilgrims. I intend to finish this voyage in fine style.
 c0_071_ev_002	{x18}<<Ship's Log, Day 2>>{N}{x1F}The weather today leaves nothing to be desired. Julio and Chris, our pilgrims, are both good children and hard workers.
 c0_071_ev_003	At this rate, we should reach Neeri at dawn on the third day, as planned. Blessings upon the pilgrims!
-c0_071_ev_004	Still, the pair in the second-class cabin have not shown themselves from it a single time. Are they shy, perhaps...
+c0_071_ev_004	Still, the pair in the second-class cabin have not shown their faces once. Are they shy, perhaps...
 c0_071_ev_005	{x14}Julio looked at the Sea Chart of Tirasweel.
 c0_071_ev_006	This is no time to be looking at this.
 c0_071_ev_007	{x14}There are two wanted notices.{N}Which one will you look at?
-c0_071_ev_008	{x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at burgling empty houses.{N}Loose tongues have left many of their crimes unfinished.
+c0_071_ev_008	{x18}<<Pair of Young Thieves, Man and Woman>>{N}{x1F}Thieves No. 86 (male) and No. 87 (female){N}Names unknown. The two always act together.{N}A handsome man and a beautiful woman.{N}{N}The woman excels at disguise, the man at burgling empty houses.{N}Loose tongues have foiled many of their attempts.
 c0_071_ev_009	{x18}<<Thief No. A-14 (male)>>{N}{x1F}Commits repeated thefts disguised as a middle-aged gentleman.{N}Generally works alone, but an organization appears to be behind him.
 c0_071_ev_010	{N}Skilled at planned crimes and highly cautious.{N}Crimes using sleeping drugs have been reported.
 c0_071_np01_001	Zzz, zzz...
@@ -577,7 +577,7 @@ c0_071_np02_014	Mr. Heston!
 c0_071_np02_015	Let's go!
 c0_071_np02_016	If Mr. Roger and Mrs. Tess did it, they'd hardly drink the sleeping drug themselves.
 c0_071_np02_017	If they meant to take over the ship, they'd never put everyone to sleep!
-c0_071_np02_018	The fish was the giant rat's doing, remember? Julio, you mustn't go pretending you know.
+c0_071_np02_018	The fish was the giant rat's doing, remember? Julio, don't go acting like you know it all.
 c0_071_np02_019	I didn't smell any liquor on the people sleeping.
 c0_071_np02_020	Something doesn't fit.{N}Let's think it over once more.
 c0_071_np02_021	Zzz...{N}Done... just... right...{N}mmf.
@@ -603,7 +603,7 @@ c0_072_ev01_012	Wh-Who the devil are you!?
 c0_072_ev01_013	Huh...?{N}W-Well, that's...{N}It's a se-cret.
 c0_072_ev01_014	A fellow's got a past he doesn't want poked at!{N}
 c0_072_ev01_015	So what'll it be, Mr. Sneak Thief Dressed Up as a Gentleman?
-c0_072_ev01_016	Khh...!{N}I shall pay you back for this another day.
+c0_072_ev01_016	Ngh...!{N}I shall pay you back for this another day.
 c0_072_ev01_017	He jumped!?
 c0_072_ev01_018	Nah, knowing him.{N}
 c0_072_ev01_019	His pals' ship will be waiting close by.
@@ -621,7 +621,7 @@ c0_072_ev01_030	A thief acts like a thief!{N}That's my motto!
 c0_072_ev01_031	Shara!
 c0_072_ev01_032	Julio!{N}
 c0_072_ev01_033	After them!!
-c0_072_ev01_034	Oh, honestly!{N}Keep pestering like this and your girlfriend will get sick of you!
+c0_072_ev01_034	Oh, give it a rest!{N}Keep pestering like this and your girlfriend will get sick of you!
 c0_072_ev01_035	Huh!?
 c0_072_ev01_036	Julio!{N}This is no time to get all flustered!!
 c0_072_ev01_037	This way!
@@ -665,7 +665,7 @@ c0_073_ev02_001	I've heard the whole story from Chris.
 c0_073_ev02_002	So these five are the only hands we have.{N}If you all divide the work and do as I say, we should probably reach Neeri safely.
 c0_073_ev02_003	"Probably"...{N}Meaning you're not... a hundred percent sure?
 c0_073_ev02_004	Quite right.{N}There is absolutely no such thing in this world as "absolutely"!
-c0_073_ev02_005	Archaeology, the study of magic, one and all of them are "probably".
+c0_073_ev02_005	Archaeology and the study of magic alike--all of them are "probably."
 c0_073_ev02_006	Moreover, I know nothing whatsoever of navigation.
 c0_073_ev02_007	Hey now, you're awfully bold about saying so.
 c0_073_ev02_008	Nevertheless, rest as easy as if you were aboard a great ship.
@@ -691,7 +691,7 @@ c0_073_ev02_027	My hands hurt already.
 c0_073_ev02_028	Julio, if you start whining, you'll turn into a weakling.
 c0_073_ev02_029	They don't hurt one bit.
 c0_073_ev02_030	Splendid, Chris, Julio!{N}Keep it up.
-c0_073_ev02_031	{x14}The sky filled with shining stars, but the five were not allowed to sleep. Captain Silva and the others, put under, had yet to wake. Huck's orders went on all through the night.
+c0_073_ev02_031	{x14}A full sky of stars began to shine above, yet the five were allowed no sleep. Captain Silva and the others still had not woken from their drugged slumber, and Huck's orders went on all through the night.
 c0_073_ev02_032	There! What I can just make out over there is, without a doubt, the coastline of Menarth!!{N}We're safe now.
 c0_073_ev02_033	How about that!{N}The accuracy of my directions!{N}
 c0_073_ev02_034	...Huh?{N}What's this... they're all asleep.
@@ -713,8 +713,8 @@ c0_087_ev_008	We did it!
 c0_087_ev_009	Let's go up on deck.
 c0_087_ev_010	Yeah!
 c0_074_ev_001	Julio, Chris.{N}You two have worked very hard indeed.
-c0_074_ev_002	What is more, it is all thanks to you that the stolen goods were returned and that this ship arrived safely at Neeri. I am truly grateful.{N}It is not much, but take it as a token of my gratitude.
-c0_074_ev_003	{x14}As shipmates who had shared the voyage with him, Captain Silva gave the two of them {NUM}.
+c0_074_ev_002	What is more, it is all thanks to you that the stolen goods were returned and that this ship arrived safely at Neeri. I am truly grateful.{N}It is not much, but please take this as a token of my thanks.
+c0_074_ev_003	{x14}Captain Silva gave the two of them {NUM}, as shipmates who had shared the voyage with him.
 c0_074_ev_004	Thank you, Captain Silva.
 c0_074_ev_005	Thank you very much.
 c0_074_ev_006	Oh, right, I've got to give back the seasickness medicine.
@@ -724,8 +724,8 @@ c0_074_ev_009	{x18}Julio & Chris{N}{x1F}Yes, sir!
 c0_074_ev_010	Julio, you've got the makings of a sailor. If you finish your pilgrimage and you feel like it, come join the Hawk's Talon!
 c0_074_ev_011	Yeah!{N}...But I don't know what I want to be yet.
 c0_074_ev_012	Ha ha ha!{N}
-c0_074_ev_013	Sure you don't. I just drifted around till I was eighteen, myself.
-c0_074_ev_014	Well, it'll only get harder to say goodbye. Mr. Huck and Mr. and Mrs. Roger are waiting down below.
+c0_074_ev_013	True enough. I just drifted around till I was eighteen, myself.
+c0_074_ev_014	Well, it'll only get harder to say goodbye. Mr. Huck, Roger, and Tess are waiting down below.
 c0_074_ev_015	Take care of yourselves!
 c0_074_ev_016	Thank you for teaching me to cook, sir.
 c0_074_ev_017	Now, now.{N}Cooking is all about love.
@@ -774,4 +774,4 @@ c0_109_ev_033	I know you want to see everybody, but break the rules and there's 
 c0_109_ev_034	You'll just have to put up with it.
 c0_109_ev_035	Excuse me, you two.
 c0_109_ev_036	Once the bureau's inspection begins, you will not be allowed in past this point. Please bear that in mind.
-c0_109_ev_037	The entry inspection of the Hawk's Talon has already begun. From here on, no one but those concerned is permitted to enter.
+c0_109_ev_037	The entry inspection of the Hawk's Talon has already begun. Past this point, only those on official business are permitted.

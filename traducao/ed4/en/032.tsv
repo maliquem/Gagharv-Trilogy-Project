@@ -50,8 +50,8 @@
 1_192_RD17100_01_004	{C3}{N}Avin and the others got {C4}{ITEM441}{C3}.
 1_192_RD17100_01_005	{C3}{N}The chest holds {C4}{ITEM441}{C3}.{N}Avin and the others are carrying too much,{N}so they left {C4}{ITEM441}{C3} behind.
 1_192_RD17100_01_006	{C3}{N}The chest is empty.
-1_207_RD28200_01_001	{N}{C7}East: Aiton Trail{N}North: holy city Valkud, 385 milo{N}South: Brizack, 127 milo{C1}
-1_207_RD28200_01_002	{N}{C7}East: Brizack{N}West: holy city Valkud, 512 milo{C1}
+1_207_RD28200_01_001	{N}{C7}East: Aiton Trail{N}North: Holy City Valkud, 385 milo{N}South: Brizack, 127 milo{C1}
+1_207_RD28200_01_002	{N}{C7}East: Brizack{N}West: Holy City Valkud, 512 milo{C1}
 1_207_RD28200_01_003	I hear there are monsters in the cave up ahead. It would be a poor thing to get yourself hurt before we even reach Brizack.
 1_207_RD28200_01_004	Let's go back to Brizack. We're going to blow that ley line sky-high. I can hardly wait.
 1_207_RD28200_01_005	Aiton Cave is to the east. We have no time to go back to the holy city.
@@ -99,19 +99,19 @@
 2_256_CV14005_01_009	...The feast begins.
 2_256_CV14005_01_010	The great Octum awakens... and the world shall enter an age of destruction and rebirth.
 2_256_CV14005_01_011	You are fortunate indeed, to be present at such a moment.
-2_256_CV14005_01_012	I didn't come here to listen to your garbage...
+2_256_CV14005_01_012	I didn't come here to listen to you preach...
 2_256_CV14005_01_013	I came to take back Aimel and Myle!
 2_256_CV14005_01_014	Dear me. Those are hardly the words one expects from the bearer of the divine sword.
-2_256_CV14005_01_015	The moment that will decide the fate of the world draws near, and you can speak only on so petty a level...
+2_256_CV14005_01_015	The moment that will decide the fate of the world draws near, and still you can think only of such petty concerns...
 2_256_CV14005_01_016	...Lutice, I shall give you one last chance. Leave that young man and return to my side.
 2_256_CV14005_01_017	You are worthy to be one of those who build the new world.
 2_256_CV14005_01_018	Lord Belias... I looked up to you...
 2_256_CV14005_01_019	I had nothing but a wretched life ahead of me, and you were the one who gave me a road to walk.
 2_256_CV14005_01_020	But traveling with Avin... I've found a road of my own.
 2_256_CV14005_01_021	I don't want the beautiful, perfect world that waits beyond destruction and rebirth...
-2_256_CV14005_01_022	It may be ugly, and dirty, and imperfect, but I want to live in this warm world, where the people I care about live!
-2_256_CV14005_01_023	... I see.
-2_256_CV14005_01_024	Then I shall say no more. I cast you out of the Apostles of Octum, completely.
+2_256_CV14005_01_022	Even if it's ugly, dirty, and imperfect, I want to live in this warm world -- with the people I care about!
+2_256_CV14005_01_023	...So be it.
+2_256_CV14005_01_024	Then I shall say no more. I cast you out of the Apostles of Octum once and for all.
 2_256_CV14005_01_025	From this moment, you and I are enemies. You had best come at me with all your strength.
 2_256_CV14005_01_026	Lord Belias...
 2_256_CV14005_01_027	Thank you...
@@ -119,7 +119,7 @@
 2_256_CV14005_01_029	You are by no means a man who cannot see reason.
 2_256_CV14005_01_030	To destroy the world and remake it merely because it is imperfect is the height of folly.
 2_256_CV14005_01_031	Surely it is not impossible to preserve the world as it is and better it little by little.
-2_256_CV14005_01_032	Why do you stoop to clinging to Octum?
+2_256_CV14005_01_032	Why would you stoop so low as to cling to Octum?
 2_256_CV14005_01_033	...If you wish to know that, come to the lowest level of the Sealed Land.
 2_256_CV14005_01_034	Should you manage to reach it, I shall tell you everything I know.
 2_256_CV14005_01_035	That is, of course... if you can get past this place.
@@ -166,11 +166,11 @@
 2_256_CV14005_02_038	So when I saw you back in Urt, I... I was so happy I could've cried...
 2_256_CV14005_02_039	Koff...
 2_256_CV14005_02_040	So... I can take it!
-2_256_CV14005_03_001	I'll stay right here taking it like this... for as long as it takes you to wake up!
+2_256_CV14005_03_001	I'll stay right here with you... until you wake up, no matter how long it takes!
 2_256_CV14005_03_002	Avin... please, stop!
 2_256_CV14005_03_003	I can't... bear to watch any more...
 2_256_CV14005_03_004	Avin! Your friend's heart is wholly steeped in darkness!
-2_256_CV14005_03_005	There is no longer any way... but to use Elysion!
+2_256_CV14005_03_005	We have no choice left... You must use Elysion!
 2_256_CV14005_03_006	Ngh!
 2_256_CV14005_03_007	S-Shut up! Keep your mouth shut!
 2_256_CV14005_03_008	I know Myle better than anyone! He's not the kind of guy who loses to some curse!
@@ -188,7 +188,7 @@
 2_256_CV14005_03_020	Myle!?
 2_256_CV14005_03_021	You... you know who I am!?
 2_256_CV14005_03_022	Of course... sound!
-2_256_CV14005_03_023	Even if he can't understand words... the ring of a sound might still reach his heart!
+2_256_CV14005_03_023	Even if words can't get through... a sound might still reach his heart!
 2_256_CV14005_03_024	If that sound means something important to him!
 2_256_CV14005_03_025	Avin, let him hear the bell!
 2_256_CV14005_03_026	...I will!
@@ -199,7 +199,7 @@
 2_256_CV14005_03_031	Hey, Myle... A lot's happened since we left Urt, huh?
 2_256_CV14005_03_032	All I could think about was seeing Aimel again, and I never dreamed things would turn out like this...
 2_256_CV14005_03_033	But even so... I'm glad we set out.
-2_256_CV14005_03_034	I mean... right? We've got nothing but memories we'll never forget...
+2_256_CV14005_03_034	I mean... right? We've made so many memories we'll never forget...
 2_256_CV14005_03_035	{C3}{N}Michel was nowhere to be seen.{C1}
 1_220_RD35000_01_001	...We've come far enough. We are safe now.
 1_220_RD35000_01_002	The quake seems to have died down at last.
@@ -212,8 +212,8 @@
 1_220_RD35000_01_009	We have to get to Canapia as soon as we possibly can, and yet...
 1_220_RD35000_01_010	B-But...
 1_220_RD35000_01_011	...You don't have the resolve!
-1_220_RD35000_01_012	The resolve to sacrifice something for what you're after!
-1_220_RD35000_01_013	What you're after is gathering the Sacred Treasures of Baldus so you can save Aimel, isn't it!?
+1_220_RD35000_01_012	The resolve to make sacrifices for your goal!
+1_220_RD35000_01_013	Your goal is to gather the Sacred Treasures of Baldus and save Aimel, isn't it!?
 1_220_RD35000_01_014	You'll never beat Lord Belias if you're that soft!
 1_220_RD35000_01_015	...Yeah, maybe I am soft.
 1_220_RD35000_01_016	But you know... I don't regret it.
@@ -347,9 +347,9 @@
 2_376_CV19005_01_001	W-What is... this place!?
 2_376_CV19005_01_002	It's like a sight from some other world...
 2_376_CV19005_01_003	It would seem... that space itself is warped.
-2_376_CV19005_01_004	I think the power of Octum, as he wakes, is twisting time and space...
+2_376_CV19005_01_004	I think Octum's awakening power is twisting time and space...
 2_376_CV19005_01_005	But I'm sure there's a path through somewhere.
-2_376_CV19005_01_006	Avin, don't give up, right to the very end. Once we're through here, you can get to Aimel.
+2_376_CV19005_01_006	Avin, don't give up until the very end. Once we're through here, you can get to Aimel.
 2_376_CV19005_01_007	Yeah...!
 2_376_CV19005_01_008	{C3}{N}Avin and the others got {C4}{ITEM399}{C3}.
 2_376_CV19005_01_009	{C3}{N}The chest holds {C4}{ITEM399}{C3}.{N}Avin and the others are carrying too much,{N}so they left {C4}{ITEM399}{C3} behind.
@@ -378,10 +378,10 @@
 1_165_EV03000_01_004	...What do you mean?
 1_165_EV03000_01_005	...To the Apostles of Octum, the Planetos was an opponent never to be taken lightly.
 1_165_EV03000_01_006	A pure white sailing ship that appeared all over El Phildin, carrying the Sage of Strength wherever he went...
-1_165_EV03000_01_007	The White Eagle of the Sea, sinking one pirate ship after another that was in the pay of the Apostles of Octum...
+1_165_EV03000_01_007	The White Eagle of the Sea, sinking pirate ships in the pay of the Apostles of Octum one after another...
 1_165_EV03000_01_008	Huh... So she's not just a fast ship.
-1_165_EV03000_01_009	...I hear the Apostles of Octum once had a base on Canapia Island, too, where we're headed.
-1_165_EV03000_01_010	But I was told it was overrun by the warrior monks the Sage of Strength led, who arrived aboard the Planetos.
+1_165_EV03000_01_009	...I hear Canapia Island, where we're headed, once held a base for the Apostles of Octum, too.
+1_165_EV03000_01_010	But I heard the Sage of Strength brought his warrior monks aboard the Planetos and overran it.
 1_165_EV03000_01_011	Hearing that makes even Gawain sound like a big deal.
 1_165_EV03000_01_012	He looks like a pretty ordinary old guy to me, though...
 1_165_EV03000_01_013	That's only because you've known him since you were little.
@@ -429,7 +429,7 @@
 1_165_EV03000_02_006	It's a strait over a thousand milo wide, full of giant whirlpools that can swallow a ship in the blink of an eye.
 1_165_EV03000_02_007	Many a Hero of the Seas has had a go at it, but not one has ever made it across.
 1_165_EV03000_02_008	...I hear even the boss took a crack at the Gagharv when he was young.
-1_165_EV03000_02_009	Huh... Even Gawain, huh?
+1_165_EV03000_02_009	Huh... Even Gawain?
 1_165_EV03000_02_010	So what's on the other side of this Gagharv?
 1_165_EV03000_02_011	...Nobody has the faintest idea.
 1_165_EV03000_02_012	The seawater the big whirlpools throw up covers the whole Gagharv like a fog.
@@ -448,7 +448,7 @@
 1_165_EV03000_02_025	Thomas!
 1_165_EV03000_02_026	What is it, boss? You look like you've seen a ghost...
 1_165_EV03000_02_027	Something is wrong with the sea! At this rate, the ship will be caught in it!
-1_165_EV03000_02_028	...You're kidding me!?
+1_165_EV03000_02_028	...What did you say!?
 1_165_EV03000_02_029	Sorry, I've got my hands full right now.
 1_165_EV03000_02_030	We're about half a day out from Canapia. Make yourself at home till then.
 1_165_EV03000_02_031	I hear the boss was a sailor back in his young days, sir, the kind folks called a Hero of the Seas.
@@ -509,7 +509,7 @@
 1_165_EV03000_04_006	...
 1_165_EV03000_04_007	Doesn't look like he swallowed much water. He should come around soon.
 1_165_EV03000_04_008	Still, that's one odd getup this fellow's got on.
-1_165_EV03000_04_009	There's no mistake... It's the man from that time.
+1_165_EV03000_04_009	No mistake about it... It's the man from before.
 1_165_EV03000_04_010	So it is him, huh.
 1_165_EV03000_04_011	What, do you know each other?
 1_165_EV03000_04_012	He is the young man who lent us his help at the ruins on the Isle of Truth. His name was... Michel, I believe.
@@ -521,7 +521,7 @@
 1_165_EV03000_05_003	...It has been some time, Michel. I did not expect to meet you again in a place like this.
 1_165_EV03000_05_004	Oh, you're... the people I met at the ruins of the Blue People.
 1_165_EV03000_05_005	Thank you, you've saved my life.
-1_165_EV03000_05_006	You're as off-the-wall as ever.
+1_165_EV03000_05_006	You're as unpredictable as ever.
 1_165_EV03000_05_007	What were you doing drowning out there?
 1_165_EV03000_05_008	...Did the ship you were on have an accident?
 1_165_EV03000_05_009	No, I was out in a small boat by myself.
@@ -533,7 +533,7 @@
 1_165_EV03000_05_015	Suicidal? What do you mean?
 1_165_EV03000_05_016	Octum's barrier reaches all the way out over the sea.
 1_165_EV03000_05_017	Even if you try to slip in behind the Cathedral by ship, the barrier simply shuts you out.
-1_165_EV03000_05_018	I see... A barrier made with the power of the creator god of darkness...
+1_165_EV03000_05_018	Ah, that explains it... A barrier forged by the power of the creator god of darkness...
 1_165_EV03000_05_019	Then it's no wonder a power like mine had no effect on it.
 1_165_EV03000_05_020	You... just who are you?
 1_165_EV03000_05_021	What you're saying is fishy enough, but... what bothers me most is that accent of yours.
@@ -547,7 +547,7 @@
 1_165_EV03000_05_029	Yeah, he really is way too suspicious...
 1_165_EV03000_05_030	H-Hold on... If you're going to stick up for me, please see it through to the end.
 1_165_EV03000_05_031	...Michel, was it?
-1_165_EV03000_05_032	I'm the one in charge of the Planetos, and I can't just let a suspicious character be.
+1_165_EV03000_05_032	I'm the one in charge of the Planetos, and I can't just let a suspicious character roam free.
 1_165_EV03000_05_033	...If you won't come clean about who you are, you may find yourself cooling your heels down in the hold.
 1_165_EV03000_05_034	That is enough, Thomas.
 1_165_EV03000_05_035	I have thought something was strange ever since we first met.
@@ -556,7 +556,7 @@
 1_165_EV03000_05_038	Hahaha, boss, have you gone senile on us?
 1_165_EV03000_05_039	If he wasn't born in El Phildin, then where was he born?
 1_165_EV03000_05_040	You're not going to tell us it was heaven, are you?
-1_165_EV03000_06_001	For our purposes, it may amount to much the same thing.
+1_165_EV03000_06_001	To us, it may be much the same thing.
 1_165_EV03000_06_002	...I would guess that you have come from the far side of the Gagharv.
 1_165_EV03000_06_003	The Gagharv... you mean...
 1_165_EV03000_06_004	That rift at the end of the world...?
@@ -581,7 +581,7 @@
 1_165_EV03000_06_023	...Yes!
 1_165_EV03000_06_024	W-What the...!?
 1_165_EV03000_06_025	The Crimson Flame got bigger...?
-1_165_EV03000_06_026	It appears the Crimson Flame is a mineral that grows by drawing in the 'spirit' of the natural world.
+1_165_EV03000_06_026	It appears the Crimson Flame is a mineral that grows by drawing in the "spirit" of the natural world.
 1_165_EV03000_06_027	So I predicted that if we poured a great deal of magical power into it, it would start to grow in just the same way.
 1_165_EV03000_06_028	How in the world... do you even come up with stuff like that?
 1_165_EV03000_06_029	You never cease to astonish me, Michel.
@@ -600,7 +600,7 @@
 1_165_EV03000_07_010	Did they do it...!?
 1_165_EV03000_07_011	Look... the waves are dying down!
 1_165_EV03000_07_012	Yes, a great success!
-1_166_EV04000_01_001	W-What the heck is that!
+1_166_EV04000_01_001	W-What is that thing!
 1_166_EV04000_01_002	{G}Hard to pooort!{P}
 1_166_EV04000_01_003	{G}Planetos, swing hard to port!{P}
 1_166_EV04000_01_004	Now then, let's proceed just as we arranged.
@@ -642,21 +642,21 @@
 1_368_EV05100_04_004	Heh, how naive you are. However skilled he may be, he is no more than a mortal man.
 1_368_EV05100_04_005	He is no match for an apostle of Octum who has become immortal.
 1_368_EV05100_04_006	There is nothing... left to say.
-1_368_EV05100_04_007	Learn the might of a god with your own bodies...
+1_368_EV05100_04_007	Know the might of a god in your own flesh...
 1_368_EV05100_04_008	Lord Belias... what you've become...
 1_368_EV05100_04_009	So you have cast away your humanity at last...
-1_368_EV05100_04_010	{C3}I have no lingering attachment to life as a man... If I may live for my ideal, I shall have no regrets.{C1}
+1_368_EV05100_04_010	{C3}I care nothing for life as a mortal... So long as I live for my ideal, I shall have no regrets.{C1}
 1_368_EV05100_04_011	Don't drag other people into your selfish ideal!
 1_368_EV05100_04_012	It makes no difference what you turn into! When I win, you're giving Aimel back!
 1_368_EV05100_04_013	{C3}Heh heh... Try it, if you are able.
-1_368_EV05100_04_014	... Prepare yourself!{C1}
+1_368_EV05100_04_014	...Prepare yourselves!{C1}
 1_368_EV05100_04_015	...It cannot be...
-1_368_EV05100_04_016	I, who received the divine breath of Octum... that I should ever... be defeated...
+1_368_EV05100_04_016	I, who received the divine breath of Octum... How could I ever... be defeated...
 1_368_EV05100_04_017	We win! Now you're letting Aimel go!
 1_368_EV05100_04_018	I was not... defeated by you... I was defeated by the power of Baldus... dwelling in the divine sword.
-1_368_EV05100_04_019	...I can... no longer be particular about my means.
+1_368_EV05100_04_019	...I can no longer... afford to spare any means.
 1_368_EV05100_04_020	...Book of Life... O grimoire wherein great wisdom is written...
-1_368_EV05100_04_021	Grant unto me... your last power...
+1_368_EV05100_04_021	Grant unto me... the last of your power...
 1_368_EV05100_04_022	What is that...!
 1_368_EV05100_04_023	Octum is...
 1_368_EV05100_04_024	{G}AIMEEEEEL!{P}
@@ -702,7 +702,7 @@
 1_222_CV13000_01_028	You underestimate me!
 1_222_CV13000_01_029	It looks like enemy reinforcements have come down from the Cathedral.
 1_222_CV13000_01_030	Hmph... How impertinent.
-1_222_CV13000_01_031	All of you, hurry on ahead! We shall meet these newcomers!
+1_222_CV13000_01_031	All of you, hurry on ahead! We shall intercept this fresh wave!
 1_222_CV13000_01_032	Once we've cleared them out, we'll come after you!
 1_222_CV13000_01_033	Got it! Watch yourselves!
 1_222_CV13000_01_034	{C3}{N}Avin and the others got {C4}{ITEM260}{C3}.
@@ -717,11 +717,11 @@
 1_222_CV13000_02_003	This is...
 1_222_CV13000_02_004	So this is... the Sealed Land!
 1_222_CV13000_02_005	...The place where light and darkness fought in ancient times.
-1_222_CV13000_02_006	The overwhelming power of the gods gouged deep into the earth and created an immense underground cavern thousands of milo deep.
+1_222_CV13000_02_006	The overwhelming might of the gods tore open the earth, carving an immense underground cavern thousands of milo deep.
 1_222_CV13000_02_007	So the old legends tell it.
 1_222_CV13000_02_008	I knew it lay beneath the Cathedral, but this is the first time I have actually set foot in it myself.
 1_222_CV13000_02_009	Still... what an ominous place this is.
-1_222_CV13000_02_010	The miasma of Octum is pouring out in great quantities from the Gate of the Netherworld at the lowest level.
+1_222_CV13000_02_010	The miasma of Octum is billowing up in thick clouds from the Gate of the Netherworld at the lowest level.
 1_222_CV13000_02_011	Fearsome monsters born of the miasma are prowling around in swarms, so please be careful.
 1_222_CV13000_02_012	It makes no difference what comes at us. We're going down to the lowest level and getting Aimel out, no matter what.
 1_222_CV13000_02_013	Everyone... let's go!
@@ -746,7 +746,7 @@
 1_225_CV13200_01_014	Waaah! Don't come near me!
 1_225_CV13200_01_015	That idiot, that's what he gets for showing off!
 1_225_CV13200_01_016	Avin, let's go down! We can't reach the cliff over there from here!
-1_225_CV13200_01_017	Where did that Rael go?
+1_225_CV13200_01_017	Where did Rael run off to?
 1_225_CV13200_01_018	Avin, over there!
 1_225_CV13200_01_019	Waaah! Don't come over heeere!
 1_225_CV13200_01_020	{G}RAEEEL!{P}
@@ -754,7 +754,7 @@
 1_225_CV13200_01_022	{C3}"You who drift, you who nurture life,{N}heed my call, and rise from the mirror of the water!"{C1}
 1_225_CV13200_01_023	...Come forth, Fenrir!
 1_225_CV13200_01_024	Eeeep... I'm saved.
-1_225_CV13200_01_025	Honestly, what a handful you are... I take my eyes off you for one moment and you disappear.
+1_225_CV13200_01_025	Goodness, what a handful you are... I take my eyes off you for one moment and you disappear.
 1_225_CV13200_02_001	Nyahaha, sorreee!
 1_225_CV13200_02_002	So you came too, Miss Eleanor...
 1_225_CV13200_02_003	It has been a long while, Avin.
@@ -787,7 +787,7 @@
 1_227_CV13400_01_003	...
 1_227_CV13400_01_004	Damn it, at this rate...
 1_227_CV13400_01_005	Attacking from a place where no one can lay a hand on you...
-1_227_CV13400_01_006	You people ought to be ashamed of yourselves.
+1_227_CV13400_01_006	Have you no shame?
 1_227_CV13400_01_007	B-Baron!?
 1_227_CV13400_01_008	I am Conrod, lord of Baloa!
 1_227_CV13400_01_009	Apostles of Octum, stand and face me in fair combat!

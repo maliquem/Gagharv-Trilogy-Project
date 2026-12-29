@@ -78,7 +78,7 @@ c0_000_ev01_007	That was when I was only ten!
 c0_000_ev01_008	Still, if he takes after me and ends up with no sense of direction, that's trouble.
 c0_000_ev01_009	That would be the worst thing imaginable.
 c0_000_ev01_010	...Anyway, tonight we celebrate.
-c0_000_ev01_011	Yes, we do. I'll make us a real feast.
+c0_000_ev01_011	Yes, let's. I'll make us a real feast.
 c0_000_ev01_012	So there you have it. This time of year, boars come out in West Field, don't they?
 c0_000_ev01_013	That's it. Giant boar meat would be just the thing to see a young man off.
 c0_000_ev01_014	{x14}Julio was handed {ITEM}.
@@ -91,9 +91,9 @@ c0_000_ev01_020	All right, off you go. Looks like we'll be eating giant boar ton
 c0_000_ev01_021	You can't get lost in West Field, so I can wait without worrying. But do hurry back.
 c0_000_ev01_022	You still have to go to the mayor's with Chris today and hear how a pilgrim ought to behave.
 c0_000_ev01_023	Christina, are you ready for tomorrow? Get everything you need ready today, so you're not in a rush tomorrow.
-c0_000_ev01_024	Don't worry, Mother. I'd be more worried about Julio than me, and he's the one coming along.
-c0_000_ev01_025	Honestly, that Julio. He's still the same old crybaby, and he can't do a thing without me...
-c0_000_ev01_026	Our pilgrimage starts tomorrow, too. Is he really going to be all right?
+c0_000_ev01_024	Don't worry, Mother. You ought to worry more about Julio than me -- he's the one coming along.
+c0_000_ev01_025	Oh, that Julio. He's still the same old crybaby, and he can't do a thing without me...
+c0_000_ev01_026	With our pilgrimage starting tomorrow, is he really going to be all right?
 c0_000_ev01_027	My, my. Listen to you, Chris... Playing the big sister.
 c0_000_ev01_028	Julio has a manly side of his own, you know. There's no need to worry.
 c0_000_ev01_029	Oh, that reminds me, Chris. We may be out of healing herbs.
@@ -107,7 +107,7 @@ c0_000_ev02_006	Oh... Mother's music box.
 c0_000_ev02_007	{x14}Chris opened the music box in the cupboard.
 c0_000_ev02_008	What a lovely sound...
 c0_000_ev02_009	Say, Mother! Do you remember the promise about this music box?
-c0_000_ev02_010	Yes, I remember. When your coming-of-age rite is over, I promised to give it to you as a present.
+c0_000_ev02_010	Yes, I remember. I promised to give it to you as a present once your coming-of-age rite is over.
 c0_000_ev02_011	You'd better!
 c0_000_ev02_012	Well, I'm off to West Field to pick those herbs.
 c0_000_ev02_013	Take care, now. You have a long journey starting tomorrow, so don't be too much of a tomboy.
@@ -126,7 +126,7 @@ c0_000_np_005	I see. Then when you've finished, come back with Christina.
 c0_000_np_006	When you've finished, come back here with Christina.
 c0_000_np_007	Chris caught a cold last year and the pilgrimage had to be put off, but looking at it another way, that may have been lucky.
 c0_000_np_008	Tomboy or not, I really was worried about sending Chris off on a pilgrimage all by herself.
-c0_000_np_009	Why, Julio. Come in. Look after Chris from tomorrow, won't you?
+c0_000_np_009	Why, Julio. Come in. Look after Chris starting tomorrow, won't you?
 c0_000_np_010	After this, you two will be counted among the grown-ups.
 c0_000_np_011	Hey, it's Julio. I got asked to fix a window. So your pilgrimage finally starts tomorrow.
 c0_000_np_012	I traveled alone, not like you two, but the magic mirror was so beautiful it blew all that loneliness clean away.
@@ -182,10 +182,10 @@ c0_001_ev01_007	It certainly does, dear.
 c0_001_ev01_008	Here's to our son setting out!
 c0_001_ev01_009	Cheers!
 c0_001_ev01_010	Cheeers!
-c0_001_ev01_011	{x14}And so the night before the pilgrimage wore on.{x1F}
+c0_001_ev01_011	{x14}And so the eve of the pilgrimage grew late.{x1F}
 c0_001_ev01_012	Ah, Julio and Christina. Let us talk right away about the pilgrimage that begins tomorrow.
 c0_001_ev01_013	It may be a long one, so be patient and hear him out.
-c0_001_ev01_014	Now then. Julio, Christina. Tomorrow at last you two set out on the pilgrimage, which is your coming-of-age rite... Do you understand what sort of thing it is?
+c0_001_ev01_014	Now then. Julio, Christina. Tomorrow at last you two set out on the pilgrimage, your coming-of-age rite... Do you understand what sort of journey it is?
 c0_001_ev01_015	Julio. You are not to go showing off that know-it-all act of yours on the road. Listen carefully.
 c0_001_ev01_016	Very good, an honest answer. Then I shall explain.
 c0_001_ev01_017	Since the far distant past, there have been five shrines in the land of Tirasweel called Sharines, and in each of them rests a magic mirror.
@@ -198,7 +198,7 @@ c0_001_ev01_023	It will be a long journey. Let me see, a month... A month and a 
 c0_001_ev01_024	By the time you leave Oldos, drift ice will have stopped the ships from Neeri, so you will have to return to Pholthia by the western route.
 c0_001_ev01_025	I expect you will be back in this village... in three months, if all goes well.
 c0_001_ev01_026	Three months!? What do we do about money all that time?
-c0_001_ev01_027	You need not worry about that. By custom, those who go on pilgrimage carry a silver dagger. As long as you have it, all your lodging and passage on ships is free. It also serves as your pass at the checkpoints. So you two can carry on your journey at your own pace, with no need to hurry. Now listen, Julio, Christina. What matters is not finishing the pilgrimage. It is what you find on your journey. Well, that is about all I have to say to prepare you. Get a good rest today and be ready for tomorrow. I shall hand you the silver dagger tomorrow, before you leave.
+c0_001_ev01_027	You need not worry about that. By custom, those who go on pilgrimage carry a silver dagger. As long as you have it, your lodging and passage on ships are all free. It also serves as your pass at the checkpoints. So you two can travel at your own pace, with no need to hurry. Now listen, Julio, Christina. What matters is not finishing the pilgrimage. It is what you find on your journey. Well, that is about all I have to say to prepare you. Get a good rest today and be ready for tomorrow. I shall hand you the silver dagger tomorrow, before you leave.
 c0_001_ev01_028	So basically, we can travel any way we like?
 c0_001_ev01_029	...Chris. Be sure you never take your eyes off Julio.
 c0_001_ev01_030	Now, both of you, get your things ready for tomorrow and have a good sound sleep tonight.
@@ -212,8 +212,8 @@ c0_001_ev01_037	All right.
 c0_001_ev01_038	{x14}Julio opened the music box.{x1F}
 c0_001_ev01_039	It's a pretty tune, no matter how many times I hear it.
 c0_001_ev01_040	Isn't it? I just love this tune, too.
-c0_001_ev02_001	Ah, Julio. Take care of my daughter from tomorrow. She's a tomboy, but she has her ladylike side too... I'm sure she must.
-c0_001_ev02_002	Take care of my daughter from tomorrow.
+c0_001_ev02_001	Ah, Julio. Take care of my daughter starting tomorrow. She's a tomboy, but she has her ladylike side too... I'm sure she must.
+c0_001_ev02_002	Take care of my daughter starting tomorrow.
 c0_001_np_001	I'll come and get you tomorrow morning. Then we'll go to the mayor's together. But if I find you oversleeping, you'll be sorry.
 c0_001_np_002	Did you listen properly?
 c0_001_np_003	Welcome home. So you're all ready for tomorrow?
@@ -259,7 +259,7 @@ c0_002_ev_010	Your father and I will be along later.
 c0_002_ev_011	You know, I saw a minstrel just now. It's not often a minstrel comes to the village.
 c0_002_ev_012	A min-strel?
 c0_002_ev_013	She was a really pretty lady.
-c0_002_ev_014	Oh, look. She's at it now.
+c0_002_ev_014	Oh, look! She's already started.
 c0_002_ev_015	Huh? Log's here too.
 c0_002_ev_016	You bet I am. As if I'd miss out on a bit of fun. Look, the mayor's here too.
 c0_002_ev_017	The mayor, too?
@@ -348,7 +348,7 @@ c0_003_ev_032	Don't eat them.
 c0_003_np_001	Y-You come home safe, you hear.
 c0_003_np_002	Be careful about drinking water that hasn't been boiled.
 c0_003_np_003	You mustn't think only of your own goal. Let your heart grow, too.
-c0_003_np_004	Be sure you come back safe and sound, both of you, and let us see you.
+c0_003_np_004	Be sure the two of you come home to us safe and sound.
 c0_003_np_005	When this journey is over, you will be full-fledged adults. There may be hard times, but don't lose heart, and do your best.
 c0_003_np_006	Deane is over the bridge at Crystal Lake. Even walking slowly, it shouldn't take very long.
 c0_003_np_007	Go and see lots of the world, you two. There are all sorts of countries out there, and it's great fun. If you come across any good food, learn how to make it for me.
@@ -410,9 +410,9 @@ c0_014_ev_011	We mean Lap, the greatest sorcerer in all Pholthia. There's no mis
 c0_014_ev_012	A great sorcerer?
 c0_014_ev_013	Oh, didn't you know?
 c0_014_ev_014	Is that really true?
-c0_014_ev_015	True? Why, I remember it as if it were yesterday, ten years ago. If Lap hadn't driven off that pack of wolves, we'd never have come through unharmed.
+c0_014_ev_015	True? Why, looking back, it was ten years ago now. If Lap hadn't driven off that pack of wolves, we'd never have come through unharmed.
 c0_014_ev_016	And this boy would never have been born, of course. Our family is here today all thanks to Lap.
-c0_014_ev_017	Oh my. That staff the young lady is holding...
+c0_014_ev_017	Oh my. That staff you're holding, young lady...
 c0_014_ev_018	Old Lap gave it to me.
 c0_014_ev_019	Now that's something! Lap must think very highly of you, young lady.
 c0_014_ev_020	Huh...
@@ -471,23 +471,23 @@ c0_031_ev_006	You can find pretty stones here.
 c0_031_ev_007	Hmm. But they're stones, right? Just stones.
 c0_031_ev_008	They're very pretty stones, I hear!
 c0_031_ev_009	Ohhh.
-c0_031_ev_010	Honestly! You're so slow. Look for one for me!
+c0_031_ev_010	Oh, really! You're so dense. Go find one for me!
 c0_031_ev_011	You could've just said so from the start. Wait a second. I'll find you one in no time.
 c0_031_ev_012	Here! Look, Chris.
 c0_031_ev_013	Wow... It's just lovely.
 c0_031_ev_014	It really suits you!
 c0_031_ev_015	Thank you. I'll treasure it, Julio.
-c0_031_ev_016	Aw, now I'm all bashful. Well, shall we get going?
+c0_031_ev_016	Aw, you're making me blush. Well, shall we get going?
 c0_031_ev_017	Yes.
 c0_031_ev_018	Julio!?
 c0_031_ev_019	Where are you going? You said you'd find me a pretty stone!
 c0_031_ev_020	Julio, I said!!
-c0_031_ev_021	Honestly! Look properly.
+c0_031_ev_021	Oh, come on! Look properly, will you?
 c0_031_ev_022	Hm? Yes! Found one!!
 c0_031_ev_023	I've got so much stuff I can't carry any more. I'll have to get rid of something...
 c0_031_ev_024	{x14}Julio found {ITEM}.{x1F}
 c0_031_ev_025	Chriiis! I found one!
-c0_031_ev_026	Got it! ...It's a bit of old bottle worn all around.
+c0_031_ev_026	Got it! ...Just a bit of old bottle worn smooth.
 c0_031_ev_027	Ouch! You rotten crayfish!!
 c0_031_ev_028	Ah! I found... one, but it's got a crack in it. This is harder than I thought.
 c0_031_ev_029	Yes!! A gold coin!
@@ -509,9 +509,9 @@ c0_044_ev01_005	These Sharines, which still stand in five places, were built by 
 c0_044_ev01_006	Witches? Not sorcerers... but witches...?
 c0_044_ev01_007	That is right. Witches. Unlike us, they had no need to learn incantations. They could work magic simply by willing it.
 c0_044_ev01_008	Few people visit this Sharine now, and few know of the witches or of the great works they left behind.
-c0_044_ev01_009	By rights, this Sharine exists to pass on magic and to aid the prophecies of the witches.
+c0_044_ev01_009	Originally, this Sharine was meant to pass down magic and aid the witches in their prophecies.
 c0_044_ev01_010	Does that have something to do with our journey?
-c0_044_ev01_011	It is not unconnected. They say the coming-of-age rite of Ragpick began with going to see the witches' prophecies. The magic mirrors can be seen only by witches or children. That is why you set out at fourteen.
+c0_044_ev01_011	Indeed, it does. They say Ragpick's coming-of-age rite began as a journey to witness the witches' prophecies. Only witches and children can see into the magic mirrors. That is why you set out at fourteen.
 c0_044_ev01_012	Um... I was ill last year... so really, I'm already fifteen.
 c0_044_ev01_013	The age is no more than a rule of Ragpick village. I am sure you will be fine, so long as you have an honest heart that believes in the magic mirror. Now, let me show you to the Mirror Chamber.
 c0_044_ev01_014	...From what you tell me, dark clouds suddenly gathered in the magic mirror. Is that so?
@@ -533,18 +533,18 @@ c0_044_ev01_029	...You have terrible handwriting, Julio.
 c0_044_ev01_030	Haah... When I think of the children of Ragpick seeing this notebook...
 c0_044_ev01_031	Aw. Then you should've done the writing.
 c0_044_ev01_032	{x14}Julio opened a dusty book.{N}{x1F}
-c0_044_ev01_033	{x18}<<The Witches' Pilgrimage>>{N}{x1F}It has been long since the witches who went from Sharine to Sharine disappeared. Where have the witches gone? Have they no more need of the magic mirrors?
-c0_044_ev01_034	The last record of a witch visiting the Sharine of Deane is that of the White Witch, in Year 971 of the Gagharv Calendar, and there the record breaks off. No visit by a witch has been set down since. Only the pilgrimages of ordinary people remain, by village custom.
+c0_044_ev01_033	{x18}<<The Witches' Pilgrimage>>{N}{x1F}Long has it been since the witches who walked from Sharine to Sharine vanished from sight. Where have they gone? Have they no more need of the magic mirrors?
+c0_044_ev01_034	The record of witches visiting the Sharine of Deane breaks off with the White Witch, in Year 971 of the Gagharv Calendar. No witch's visit has been set down since; only the pilgrimages of ordinary folk remain, kept by village custom.
 c0_044_ev01_035	What a hard book. It's making me sleepy.
 c0_044_ev01_036	{x14}Julio opened a book.{N}{x1F}
-c0_044_ev01_037	{x18}<<Sharines of the Land>>{N}{x1F}There are five Sharines in Tirasweel, each bearing a role rooted in its own land. Deane, which governs water; Tegra, the pillar of the earth;
-c0_044_ev01_038	Ignis, guardian of flame; Sifur, master of the wind; and Oldos of the sky, which rules over them all.
+c0_044_ev01_037	{x18}<<Sharines of the Land>>{N}{x1F}Five Sharines stand across Tirasweel, each bearing a charge rooted in its land: Deane, ruler of water; Tegra, pillar of the earth;
+c0_044_ev01_038	Ignis, guardian of flame; Sifur, master of the wind; and Oldos of the sky, sovereign over them all.
 c0_044_ev02_001	{x14}Julio opened a diary.{N}{x1F}
 c0_044_ev02_002	{x18}<<My Diary>>{N}{x1F}Month X, Day X{N}It has been raining since this morning. I wonder what my dear one is doing just now...
 c0_044_ev02_003	P-Please don't read my diary!
 c0_044_ev02_004	I'm sorry!
 c0_044_ev02_005	{x14}Julio opened a children's storybook.{x1F}
-c0_044_ev02_006	{x18}<<Captain Thomas>>{N}{x1F}On the Emerald Sea, dyed red by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
+c0_044_ev02_006	{x18}<<Captain Thomas>>{N}{x1F}Upon the Emerald Sea, painted crimson by the setting sun, the final battle between Captain Thomas and Ramon the Pirate King was about to begin.
 c0_044_ev02_007	My mom used to read me this when I was little.
 c0_044_ev02_008	We played pirates a lot, too.
 c0_044_ev02_009	Yeah, and you always had to be Captain Thomas.
@@ -583,7 +583,7 @@ c0_044_np_031	Oh, it's you two. I work under the Sage, you know.
 c0_044_np_032	When I've finished my training here, I'll go to Oldos and become a splendid sage one day, you'll see.
 c0_045_ev_001	Beyond this door is the Mirror Chamber of Deane. Go inside and set your silver dagger in the pedestal. Then the magic mirror should answer you.
 c0_045_ev_002	From here on is sacred ground, which only pilgrims may enter. You will see this magic mirror only once in your life. Be sure to hold it fast in your hearts.
-c0_045_ev_003	How was it? What? Such a thing happened...
+c0_045_ev_003	How was it? What? Could such a thing really have happened...?
 c0_045_ev_004	Would you tell me about it in a little more detail? Let us go to my room.
 c0_045_ev_005	Chris! Look! I can't believe how clear the water is. Even well water isn't this clean.
 c0_045_ev_006	Julio... Is it all right for you to be standing right where the Sage told us to put the dagger?
@@ -591,7 +591,7 @@ c0_045_ev_007	Oops.
 c0_045_ev_008	Let's hurry and put the silver dagger there.
 c0_045_ev_009	This is kind of exciting.
 c0_045_ev_010	My heart's pounding.
-c0_045_ev_011	Wh-What was that... That whirlpool just now.
+c0_045_ev_011	Wh-What was that... that whirlpool just now?
 c0_045_ev_012	It gave me such an ominous feeling.
 c0_045_ev_013	But everyone in the village said it was really beautiful.
 c0_045_ev_014	Let's go and ask the Sage.
@@ -615,17 +615,17 @@ c0_057_ev_008	So it's come back to you? You haven't changed one bit, Julio. I kn
 c0_057_ev_009	Are you on your pilgrimage, by any chance?
 c0_057_ev_010	Yeah. Thanks a lot for that time.
 c0_057_ev_011	Oh, don't mention it. I know, come and see me if you have time. My house is on the west edge of town, so you'll find it easily. See you later, then.
-c0_057_ev_012	So your getting lost is famous.
+c0_057_ev_012	Seems you're quite famous for getting lost.
 c0_057_ev_013	Aw. It happened when I was little, and everybody still remembers it.
 c0_057_ev_014	Hello, welcome!
 c0_057_ev_015	Will you be traveling on the Hawk's Talon? She is a fast ship that runs between Laguna and Neeri. As passenger vessels go, she is likely the largest anywhere in Pholthia. From Captain Silva on down, her crew are all first-rate. I'm sure we can promise you a pleasant voyage.
 c0_057_ev_016	The Hawk's Talon has already entered Laguna harbor. She will be tying up at the pier shortly.
 c0_057_ev_017	It looks as though it will be a while yet before she sails. Please do come again.
 c0_057_ev_018	What a relief. Julio, we have to hurry to Deane before the ship comes.
-c0_057_ev_019	Welcome to the world of the power woven from words.
+c0_057_ev_019	Welcome to the realm of power woven from words.
 c0_057_ev_020	Whom shall I bestow it upon?
 c0_057_ev_021	Which spell do you wish for?
-c0_057_ev_022	{MAGIA}, is it? Please use it in a way that will not shame your conscience.
+c0_057_ev_022	{MAGIA}, is it? Please wield it with a clear conscience.
 c0_057_ev_023	Please call again.
 c0_057_ev_024	Welcome. This is the apothecary. What sort of medicine do you need?
 c0_057_ev_025	Huh? I'm fine. I don't need any medicine.
@@ -635,11 +635,11 @@ c0_057_ev_028	Huh?
 c0_057_ev_029	Coast guard duty is the dullest thing there is. I want to get back to Rood Castle.
 c0_057_ev_030	{x14}There is a book with a blue spine. Will you read it?
 c0_057_ev_031	{x18}<<Saphy the Swordswoman, Volume 1: Two Swordsmen>>{N}{x1F}Few know why she is called Saphy.
-c0_057_ev_032	Some said it was because her eyes were as blue as sapphire, while others whispered that it was because her heart was as cold as a jewel.
-c0_057_ev_033	{N}Her rapier was harder to catch than the wind, and more certain than the sun itself.
+c0_057_ev_032	Some say it is for eyes as blue as sapphires; others whisper it is for a heart as cold as a jewel.
+c0_057_ev_033	{N}Her rapier was more elusive than the wind, and more certain than the sun itself.
 c0_057_ev_034	Even among the men who lived by the sword, her skill never paled. If anything, it seemed to shine all the brighter.
 c0_057_ev_035	And there was but one whom Saphy the Swordswoman would own as her rival: Brad, the swordsman of Valhalla.
-c0_057_ev_036	The fame of these two reached even the ears of royalty, and their swords knew no fear. That is, until the day they met...
+c0_057_ev_036	The fame of these two reached even the ears of royalty, and their swords knew no fear. Until the day they met...
 c0_057_ev_037	Did you enjoy it?
 c0_057_ev_038	There are nine volumes of that book in all, but they're terribly hard to come by.
 c0_057_ev_039	Whenever you feel like reading it again, you're welcome to, any time.
@@ -667,5 +667,5 @@ c0_057_np_020	He can be a bit helpless, but Roger is the dearest person in the w
 c0_057_np_021	Being a guide means I get to talk with people from all sorts of countries, and it's great fun.
 c0_057_np_022	I've got a bit of a job coming up. Just filling my belly first.
 c0_057_np_023	I don't know what backwoods you crawled out of, but I haven't time to bother with children. Go play outside!
-c0_057_np_024	What's your problem, Mister Bos--
+c0_057_np_024	Hey! Don't act so high and--
 c0_057_np_025	Chris! I don't want to get chased again!

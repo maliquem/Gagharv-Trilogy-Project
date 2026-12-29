@@ -1,7 +1,7 @@
 # Instalador dos três jogos
 
-## Estado (2026-12-27, `main`)
-- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 104,5 MB com os três jogos, as pinturas em alta e as molduras. No pacote: ed3 45,4 MB, ed4 13,0 MB, ed5 46,0 MB.
+## Estado (2026-12-28, `main`)
+- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 111,3 MB (sha256 `770e1276...`) com os três jogos, tradução revisada (3.012 falas + 71 telas poéticas/aberturas), pinturas em alta, molduras e `ED4OP1.ovl` reconstruído por placa limpa temporal. No pacote: ed3 45,5 MB, ed4 19,9 MB, ed5 45,9 MB.
 - Próximo passo: arte nova ou texto mudado: `tools/arte.py`, `tools/pacote.py` e os testes de baixo.
 
 ## Pendências de outras áreas
@@ -43,14 +43,15 @@
 - Administrador: o programa não pede. Se a pasta não deixa, avisa e nada muda.
 
 ## Vídeo do ed4
-- O pacote leva `LIB\ED4OP1.ovl`: 0,82 MB, 126 KB comprimido. O filme fica o original da pessoa.
+- O pacote leva `LIB\ED4OP1.ovl`: 12,83 MB (6.996 KB comprimido; limite da DLL `16 << 20` = 16 MB em `runtime/ed4/src/movie.cpp:216`). O filme fica o original da pessoa.
+- Os 6 quadros sobre pintura em movimento usam reconstrução temporal de placa limpa (rastreamento subpixel por fase FFT: pan nos cartões 1–5 e zoom no cartão 6 + correspondência Poisson por quadro + faixas horizontais separadas, passos `4,4,4,4,4,3`), sem manchas atrás das letras.
 - Com logotipo escolhido, leva também `LIB\ED4OP2.ovl`: 6,6 MB, cerca de 0,98 MB comprimido.
 - A DLL desenha os dez textos sobre o filme durante a execução. Formato e conta: `runtime/ed4/src/movie_words.h` e seção 2.6 de `docs/modernizacao_ed4.md`.
 - Gerador: `python -X utf8 tools/legenda_filme.py SAIDA.ovl` (precisa de ffmpeg). `tools/pacote.py` roda sozinho, depois de `tools/junta.py`; com `--pronto`, usa o que estiver em `work/teste/ed4_saida/LIB/`.
 - Fonte e logotipo: `traducao/escolha.json`, gravado por `tools/imagens_finais.py`. Rodar esse e empacotar de novo basta. Textos e lugares: `tools/desenha_filme.py`.
 - Arquivo `.avi` em `work/teste/ed4_saida` nunca entra no pacote.
 - O `.ovl` guarda o tamanho do filme original (58,2 MB). Com outro filme no lugar, a DLL não desenha nada e anota no registro.
-- Caminhos recusados: o filme inteiro em inglês dava 27,5 MB de diferença; guardar o fundo limpo quadro a quadro dava 22 MB (medido, 6 textos sobre pintura).
+- Caminhos recusados: o filme inteiro em inglês dava 27,5 MB de diferença; guardar o fundo limpo quadro a quadro em passo 1 ou 2 passava do limite de 16 MB (40,5 MB no passo 2).
 
 ## Testes
 - `tests/instalador.py ed3|ed4|ed5 [parte ...]`: instalar, conferir, atualizar, remover, recusas, 5 pontos de parada na instalação, 4 na atualização, 3 na instalação do disco, 1 na remoção, só leitura, sem permissão, ISO e pasta de disco. Até 5 min por jogo.

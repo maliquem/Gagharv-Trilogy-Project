@@ -30,7 +30,7 @@ c6_m133_05_005	We're close to being able to destroy the "Dark Sun." Prince Duor 
 c6_m133_05_006	Pray that he succeeds.
 c6_m133_05_007	We will.
 c6_m133_05_008	I never dreamed the Violarium was such an enormous thing...
-c6_m133_05_009	That thing that came up from under Lect Island... is that really the Violarium, the legacy of the People of the Deep, the ancestors of us Brodainians?
+c6_m133_05_009	That thing that rose from under Lect Island... is that really the Violarium, legacy of our Brodainian ancestors, the People of the Deep?
 c6_m133_05_010	Aye, that's right.
 c6_m133_05_011	Restocking your gear? Thank you for all your trouble.
 c6_m133_05_012	Please, all of you. Take good care of His Highness.
@@ -136,7 +136,7 @@ c6_m133_08_016	If you don't find the book you're after here, you might try looki
 c6_m133_08_017	Anyone is free to read the books here. Please, help yourself.
 c6_m133_08_018	I'll just have a little peek, if I may.
 c6_m133_08_019	Mr. McBain, you said your name was.
-c6_m133_08_020	Traveling here and there the way you do, you must have plenty of adventures to tell that ordinary folk could never experience.
+c6_m133_08_020	Traveling far and wide the way you do, you must have plenty of tales of adventure that ordinary folk could never experience.
 c6_m133_08_021	How about it? Why not put them all together in a book?
 c6_m133_08_022	Now, that does sound like fun. But I'm hardly in the mood for it just now.
 c6_m133_08_023	Is that so. What a pity.
@@ -169,9 +169,9 @@ c6_m133_09_015	We want to get into that locked room down in the cellars. Mind if
 c6_m133_09_016	I shall fetch the key at once.
 c6_m133_10_001	Should you discover anything, I am sure His Highness will be delighted. Please, search as freely as you like.
 c6_m133_10_002	{C13}The cover reads "The History of the Prison Island."
-c6_m133_10_003	{NEW}{C14}The History of the Prison Island{N}{C13}North of Grabadol, two thousand milo out to sea, lies Lect Island. In the reign of Luzark II it served as a penal colony, and many criminals were sent there.
-c6_m133_10_004	{NEW}It is said that even the famous musician Leone Frederick Richter was banished there by Luzark II. To live on that barren land, with nothing but sheer cliffs, was thought more bitter than death.
-c6_m133_10_005	{NEW}Lect Island was where they sent those whose crimes were judged too grave for mere execution. Not a few, it is said, were sent there though they had done no wrong. It stands as one great example of the tyranny of Luzark II.
+c6_m133_10_003	{NEW}{C14}The History of the Prison Island{N}{C13}Two thousand milo north of Grabadol, out at sea, lies Lect Island. Under Luzark II, many criminals were exiled to this penal colony.
+c6_m133_10_004	{NEW}Even the famed musician Leone Frederick Richter was banished there by Luzark II, it is said. Life on that barren isle of sheer cliffs was held to be worse than death.
+c6_m133_10_005	{NEW}Lect Island received those whose offenses were deemed too grave for death alone. Many innocents, it is said, were sent there as well -- a grim proof of Luzark II's tyranny.
 c6_m133_10_006	{NEW}His Highness Prince Duor, resolved to set right the wrongs of the king his father, has here made the record public.
 c6_m133_10_007	Hmm... Laying bare his own father's crimes, huh?
 c6_m133_10_008	{C13}The cover reads "The Calendar Room."
@@ -180,14 +180,14 @@ c6_m133_10_010	{NEW}A curious figure is drawn upon the floor of the room, but it
 c6_m133_10_011	{NEW}The most widely held view is that it was an underground tomb of an ancient dynasty, though there is no firm ground for it. Its many riddles remain unsolved to this day.
 c6_m133_10_012	Is it something like the underground ruins at Selbart?
 c6_m133_10_013	{C13}The cover reads "The History of Grabadol."
-c6_m133_10_014	{NEW}{C14}The History of Grabadol{N}{C13}Just after the passing of His Majesty Luzark I, a ruinous fire swept over Grabadol. For ten days the blaze consumed town and castle, and much treasure was lost.
-c6_m133_10_015	{NEW}Because of this, most of the history before that time became unknown. All that we can learn today is the history of a mere seventy years or so.
+c6_m133_10_014	{NEW}{C14}The History of Grabadol{N}{C13}After His Majesty Luzark I's passing, a ruinous fire swept Grabadol. For ten days it consumed town and castle, and much wealth was lost.
+c6_m133_10_015	{NEW}Thus nearly all history before that time was lost to us. Today, our knowledge reaches back a mere seventy years or so.
 c6_m133_10_016	{C13}The spine reads "Melody of the Deep," by Leone F. Richter.
 c6_m133_10_017	{NEW}{C14}Melody of the Deep{N}{C13}It is said that the People of the Deep, a lost ancient race, could call forth all manner of powers by playing music.
 c6_m133_10_018	{NEW}According to the writings on the People of the Deep, the powerful music they used was built from twenty-four basic phrases.
 c6_m133_10_019	{NEW}Their themes are: Mark, Skill, Endurance, Power, March, Hermit, Mirror, Life, Love, Ablution, Flame, Light, Earth, Water, Wind, Darkness, Spirit, Lullaby, Binding, Mind's Eye, Mire, Time, Doubt, Birth.
-c6_m133_10_020	{NEW}Each phrase works even on its own, but the "Phantom Melody," weaving all twenty-four together, is even said to be a pure song that will save the world from its final end.
-c6_m133_10_021	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing to begin with. Joy, anger, sorrow: it conveys every feeling, exactly, to those who hear it.
+c6_m133_10_020	{NEW}Each phrase holds power on its own, yet the "Phantom Melody," weaving all twenty-four together, is said to be a pure song that can save the world from its end.
+c6_m133_10_021	{NEW}To me, this was a most fascinating legend. Music is a wondrous thing by its very nature: joy, anger, sorrow -- it carries every feeling true and whole to those who listen.
 c6_m133_10_022	{NEW}If the ancients understood the effects a melody brings about, and could wield them at will, then this legend was no mere fable. I longed to hear the "Phantom Melody."
 c6_m133_10_023	{NEW}Relying on what few clues survive today, I completed the twenty-four phrases of power.
 c6_m133_10_024	{NEW}I named the music I had thus recreated the Melody of the Deep. Yet a fear remains that this melody might be put to evil use.
@@ -195,14 +195,14 @@ c6_m133_10_025	{NEW}So I carved it, phrase by phrase, into twenty-four stones, n
 c6_m133_10_026	{NEW}I have made just one magic map that responds to the resonance stones. I pray that it never falls into wicked hands.{N}Leone Frederick Richter
 c6_m133_10_027	{C13}The spine reads "The Ancients Lost to the Sea," compiled by the Weltluna Historical Society.
 c6_m133_10_028	{NEW}{C14}The Ancients Lost to the Sea{N}{C13}Once, many hundreds of years ago, this world flourished through the wondrous arts of a people called the People of the Deep.
-c6_m133_10_029	{NEW}Those arts, it is said, let them wield magic by playing melodies. Yet the footprints of the People of the Deep, who had prospered so greatly, vanish suddenly from history some nine hundred and fifty years ago.
+c6_m133_10_029	{NEW}Those arts, it is said, let them wield magic through melody. Yet for all their prosperity, every trace of the People of the Deep vanished from history some 950 years ago.
 c6_m133_10_030	{NEW}Many causes may be imagined, but to quote a children's fairy tale: "By using too much magic they called forth the Demon King, and suffered terrible harm."
-c6_m133_10_031	{NEW}It was most likely a side effect of the very arts on which their prosperity rested, but the truth cannot now be known. At that time, it is written, the People of the Deep sealed away the Demon King with a pure magic, the "Phantom Melody."
-c6_m133_10_032	{NEW}At the Selbart ruins in Austan there has been found an inscription that seems an irony of that age: "It was magic that drove us to the brink, and magic, too, that saved the world."
+c6_m133_10_031	{NEW}Likely it was a side effect of the very arts behind their prosperity, though the truth is lost. It is written they sealed the Demon King with a pure magic, the "Phantom Melody."
+c6_m133_10_032	{NEW}An inscription found at Austan's Selbart ruins captures the irony of that age: "It was magic that drove us to the brink, and magic, too, that saved the world."
 c6_m133_10_033	{C13}The spine reads "Chords and Obbligatos."
-c6_m133_10_034	{C14}{NEW}Chords and Obbligatos{N}{C15}Resonance magic is called forth by playing various phrases, but there is a manner of playing that calls it forth in a higher form: the ensemble, in which several pieces are played at once.
+c6_m133_10_034	{C14}{NEW}Chords and Obbligatos{N}{C15}Resonance magic is invoked by playing phrases, yet a higher form exists: the ensemble, in which several pieces are played at once.
 c6_m133_10_035	{NEW}Its effect arises from the many resonances that playing together brings forth, and it is made up, broadly speaking, of two elements: the chord and the obbligato, or countermelody.
-c6_m133_10_036	{NEW}A chord takes effect where notes are sounded at the same moment, an obbligato through the intertwining of notes. Though the pieces that serve as motifs are limited, the ways of combining them through performance may be called endless.
+c6_m133_10_036	{NEW}A chord takes effect when notes sound together, an obbligato where they intertwine. Though the motif pieces are limited, their combinations in performance are endless.
 c6_m223_01_001	Nothing to report!
 c6_m223_01_002	That ship... I wonder what ever happened to it...
 c6_m223_01_003	I saw it. I went and saw it.
@@ -313,19 +313,19 @@ c6_m270_03_019	The "Dark Sun" is only one part of the evil power that was sealed
 c6_m270_03_020	I heard that because the Violarium wasn't finished, they made use of the "harmful frequency" they drew out of the evil power.
 c6_m270_03_021	And the mass of harmful frequency from back then is the "Dark Sun," isn't it?
 c6_m270_03_022	Precisely.
-c6_m270_03_023	Nine hundred and fifty years ago, the evil power reached the limit of what could be held in check, and the People of the Deep resolved to part with resonance magic.
+c6_m270_03_023	950 years ago, the evil power could no longer be held in check, and the People of the Deep resolved to part with resonance magic.
 c6_m270_03_024	And they set out to drive the evil power from "this world."
 c6_m270_03_025	But even with the completion of the Violarium just within reach, the world came to the brink of destruction.
 c6_m270_03_026	So they didn't finish it in time?
 c6_m270_03_027	Yeah, it looks that way.
-c6_m270_03_028	So the People of the Deep extracted a portion of the harmful frequency that made up the evil power, and used its resonance to make up what the unfinished Violarium lacked.
+c6_m270_03_028	So they drew out a portion of the evil power's harmful frequency and used its resonance to supply what the unfinished Violarium lacked.
 c6_m270_03_029	Huh, so that's how it was.
-c6_m270_03_030	What matters is that the evil power, likened in the fairy tales to a Demon King, and the "Dark Sun," which was once a part of it, are both masses of the same harmful frequency.
+c6_m270_03_030	The point is, both the evil power called a Demon King in tales and its offshoot, the "Dark Sun," are masses of the same harmful frequency.
 c6_m270_03_031	Once either one becomes active, it begins to absorb negative thought from outside and grow.
 c6_m270_03_032	We do not have much time left.
 c6_m270_03_033	If it keeps on absorbing, it'll set off a tremendous explosion, right?
 c6_m270_03_034	The explosion itself would do terrible damage, but the greater threat is the vast resonance of harmful frequency it would unleash.
-c6_m270_03_035	With the shock of the blast, the harmful frequency that made up the "Dark Sun" will set off resonance after resonance, gradually become a wave, and swallow the world.
+c6_m270_03_035	That blast will drive the "Dark Sun's" harmful frequency into a chain of resonance, swelling into a wave that swallows the world.
 c6_m270_03_036	I learned of this great resonance in the course of my inquiries...
 c6_m270_03_037	And the truth is, it's something I recognize.
 c6_m270_03_038	Something you recognize...?
@@ -614,7 +614,7 @@ c0_m235_01_003	I have heard tell of it, but I am not confident I can make it wor
 c0_m235_01_004	If I can disarm the trap cleanly, all will be well, but... even if I do get it moving... there is no guessing what will happen.
 c0_m235_01_005	It is dangerous. Stand well back.
 c0_m235_01_006	Are you gonna be all right, Prince?
-c0_m235_01_007	Whatever may happen to me, I will see that the pressure device is set working.
+c0_m235_01_007	Whatever may happen to me, I will see the pressure device activated.
 c0_m235_01_008	Now, stand back.
 c0_m235_01_009	{C13}Duor carefully began to work the controls.
 c0_m235_01_010	There, that should do it.
@@ -622,7 +622,7 @@ c0_m235_01_011	Oh...
 c0_m235_01_012	Blast it...!?
 c0_m235_01_013	Prince Duor!
 c0_m235_01_014	Do not come any closer!!
-c0_m235_01_015	I have managed to set the pressure device working. McBain, I leave the rest to you.
+c0_m235_01_015	I have activated the pressure device. McBain, I leave the rest to you.
 c0_m235_01_016	As for me... have no fear.
 c0_m235_01_017	Go on ahead.
 c0_m235_01_018	Priiince!!
@@ -656,15 +656,15 @@ c6_m219_01_021	I'd guess so.
 c6_m219_01_022	Might it mean that Leone's cell is somewhere high up?
 c6_m219_01_023	Let's look for a cliff that fits.
 c0_m235_02_001	Begooone!! This is no place for the likes of you to tread. Oh-ho-ho-ho-ho-ho.
-c6_m219_02_001	{C14}"Prisoner Doen's Diary"{N}{C13}Got beaten by a soldier again today. Got beaten by a soldier yesterday too. Got beaten by a soldier the day before that. Got beaten by a soldier the day before the day before, too.
-c6_m219_02_002	Got beaten the day before the day before the day before the day before, too. A week ago I got beaten by a soldier. A month ago... yep, beaten. Damn it all, is getting beaten the only thing I ever do?!
+c6_m219_02_001	{C14}"Prisoner Doen's Diary"{N}{C13}Got beaten by a soldier again today. Beaten yesterday too. Beaten the day before that. Beaten the day before the day before, too.
+c6_m219_02_002	Beaten the day before the day before the day before that, too. A week ago, beaten by a soldier. A month ago... yep, beaten. Damn it, do I ever do anything but get beaten?!
 c6_m219_02_003	My fellow inmate Gaowa is tap-tap-tapping away. Looks like he's found himself a purpose: making a "Goddess of Peace."
 c6_m219_02_004	{C14}"Prisoner Gaowa's Diary"{N}{C13}How long is this life of mine going to last? My goddess statue isn't finished yet. I can't die till I've carved her.
 c6_m219_02_005	{N}I'll line up goddesses along this cliff and lay to rest the friends who've died.
 c6_m219_02_006	{C14}"Prisoner Sanok's Diary"{N}{C13}I heard Leone's violin again today. So that nobody would find me out, I signaled to him with the call of the hoo-hoo bird.
 c6_m219_02_007	Leone answered my request and played a lovely tune. It made me think of my home village, and I cried.
-c6_m219_02_008	Leone is all by himself on the cliff up above. The soldiers drove wedges into the cliff face to make footholds, left Leone at the top, and pulled the wedges out one by one as they came down.
-c6_m219_02_009	I've made up my mind to collect the wedges. So nobody will find them... ...I know, I'll have the goddess watch over them.
+c6_m219_02_008	Leone is all alone on the cliff above. The soldiers drove wedges into the rock for footholds, left him at the top, and pulled them out as they climbed down.
+c6_m219_02_009	I've made up my mind to collect the wedges. So nobody will find them... I know--I'll ask the goddess to watch over them.
 c6_m219_02_010	Seems Leone's cell is up on top of the cliff.
 c6_m219_02_011	So if we use these wedges, we can get there.
 c6_m219_02_012	The wedges are probably hidden in one of the goddess statues. Let's hunt for them.
@@ -708,7 +708,7 @@ c6_m219_04_010	Come, let's go.
 c6_m219_04_011	All right, Forte. Drive in the wedges. We're going up.
 c6_m219_04_012	Without wedges we're not getting anywhere. Let's go find some.
 c6_m219_04_013	That's it! These scars on the cliff... they're where wedges were driven in.
-c6_m219_04_014	Um... so where Leone was shut up is up there?
+c6_m219_04_014	Um... so Leone was locked up somewhere up there?
 c6_m219_04_015	All right, let's drive wedges into these holes as we go.
 c6_m219_04_016	So with wedges we can get to the top. I wonder if there are any around...
 c6_m219_04_017	We've got a rope ladder on the ship, but those are for letting down from above.

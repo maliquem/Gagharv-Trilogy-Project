@@ -37,7 +37,7 @@ c3_048_ev02_036	What sort of goal?
 c3_048_ev02_037	Well.
 c3_048_ev02_038	I'm going to train harder with the sword, and someday I'll be a court swordsman of Menarth.
 c3_048_ev02_039	But it doesn't stop there. Somehow I doubt a sword is going to settle everything from here on.
-c3_048_ev02_040	With the heart I forge through sword training, I want to help everyone live happily, not just in Menarth but all over Tirasweel.
+c3_048_ev02_040	With the heart I forge through my sword training, I want to do my part so everyone can live happily -- not just in Menarth, but all across Tirasweel.
 c3_048_ev03_001	That's wonderful!
 c3_048_ev03_002	Trust you, Lodi!
 c3_048_ev03_003	You're my sword teacher, all right.
@@ -99,7 +99,7 @@ c3_037_np02_017	You see, I'm... the truth is...
 c3_037_np02_018	I'm a... ahem, ahem!... a great admirer of Anne's. At the item shop.
 c3_037_np02_019	{x14}Knox's face turned red.
 c3_037_np02_020	Ohhh... Miss Anne...
-c3_037_np02_021	Oh, honestly. Look, come over here a minute.
+c3_037_np02_021	Oh, you're hopeless. Come over here a minute.
 c3_037_np02_022	Thank you. It's all thanks to you two.
 c3_037_np02_023	Miss Anne really is lovely. Getting to have tea with Miss Anne... I'm so happy.
 c3_037_np02_024	Just between you and me, Knox is sweet on Anne at the item shop.
@@ -107,7 +107,7 @@ c3_037_np02_025	Granny says I needn't bother coming home. So where am I going to
 c3_037_ev01_001	Oh?
 c3_037_ev01_002	You're friends of the king, aren't you?
 c3_037_ev01_003	Thank you for everything at Bolt.
-c3_037_ev01_004	Leaving town already? You shouldn't shut us out like that.
+c3_037_ev01_004	Leaving town already? Don't treat us like strangers.
 c3_037_ev01_005	I'm not letting you through. Stay in town a while longer and take it easy.
 c3_037_ev01_006	Oh, here she comes.
 c3_037_ev01_007	Huh?
@@ -221,16 +221,16 @@ c3_060_ev02_003	Let me try.
 c3_060_ev02_004	What?
 c3_060_ev02_005	I'm not as powerful as Magisa, but I can use Chapel magic.
 c3_060_ev02_006	Someone like me might not be good enough, but please, let me at least try.
-c3_060_ev02_007	I see. Thank you, Chris. I'm so glad to hear you say that.
+c3_060_ev02_007	Ah... Thank you, Chris. I am truly glad you offered.
 c3_060_ev02_008	Come to think of it, Magisa said Chris has wonderful hidden potential.
-c3_060_ev02_009	Miss Chris, I beg you to do so.
+c3_060_ev02_009	Please, Miss Chris. I beg of you.
 c3_060_ev02_010	Then I shall take you to Magisa's room at once.
 c3_060_ev02_011	{x14}Magisa lay asleep, her breathing labored.
 c3_060_ev02_012	Magisa looks like she's in pain...
 c3_060_ev02_013	Even for a Cando Master like Magisa, to use that much power at once... It is no wonder that she collapsed.
 c3_060_ev02_014	Miss Chris, please listen carefully. If you try to force her recovery, it is your own health that will suffer next.
 c3_060_ev02_015	Picture in your heart a globe of healing, and then ease it gently into Magisa's body.
-c3_060_ev02_016	So long as enough healing power enters her to set things in motion, she should be able to recover the rest of the way on her own energy.
+c3_060_ev02_016	Once enough healing power enters her to set things in motion, her own energy should carry her the rest of the way.
 c3_060_ev02_017	I understand.
 c3_060_ev02_018	I'll try.
 c3_060_ev02_019	{x14}Chris pictured a globe of healing in her heart.
@@ -310,14 +310,14 @@ c3_061_np02_011	Thank you very much.
 c3_061_np02_012	Julio.
 c3_061_np02_013	Hey, Julio!
 c3_061_np02_014	Julio! Greet the queen properly.
-c3_061_np02_015	Th-th-it's the queen. It's the queen.
+c3_061_np02_015	I-i-it's the queen. It's the queen.
 c3_061_np02_016	I'm sorry, Your Majesty. Julio's just terribly nervous.
 c3_061_np02_017	Oh, my.
 c3_061_np02_018	H-hello. I'm Julio.
 c3_061_np02_019	Hello.
 c3_061_np02_020	Well, Julio? How do you like the view from here?
 c3_061_np02_021	Wow, it's so pretty.
-c3_061_np02_022	Honestly, Julio, whatever it is, the first thing you say is "wow." Can't you come up with anything smarter?
+c3_061_np02_022	Really, Julio, the first word out of your mouth is always "wow." Can't you come up with anything a little smarter?
 c3_061_np02_023	Well, it's worth a "wow."
 c3_061_np02_024	This castle, you know, is built halfway out over the lake.
 c3_061_np02_025	Really?
@@ -364,8 +364,8 @@ c3_061_ev01_028	Let's. A fancy room is nice and all, but it just doesn't seem to
 c3_061_ev01_029	{x14}Magisa was sleeping peacefully.
 c3_061_ev01_030	{x14}There was a book with "Lake of Amdera" written on its spine.
 c3_061_ev01_031	Julio picked it up and opened it.
-c3_061_ev01_032	{x1F}{LIMPA}According to the creation legend of this land, the Lake of Amdera is the footprint of a giant who fought a serpent as big as a mountain range. Having beaten the great serpent, the giant once hoisted it onto his shoulders and raised a shout of victory.
-c3_061_ev01_033	{LIMPA}It is said that the lake was born of the weight he bore at that moment. The giant then laid the great serpent down to sprawl along the southern border of Ambisch. There it became the great mountain range of Ambisch.
+c3_061_ev01_032	{x1F}{LIMPA}According to this land's creation legend, the Lake of Amdera is the footprint of a giant who battled a serpent as vast as a mountain range. Triumphant over the great serpent, the giant hoisted it onto his shoulders for a moment and raised a cry of victory.
+c3_061_ev01_033	{LIMPA}The lake is said to have been pressed into the earth by the sheer weight he bore at that moment. Then the giant laid the serpent along the southern border of Ambisch, where its sprawling form became the kingdom's great mountain range.
 c3_061_ev01_034	{LIMPA}Water filled the giant's footprint, and it became a beautiful lake, clear and blue.
 c3_061_ev01_035	{x14}There was a book with "Words of the White Witch" written on its spine.
 c3_061_ev01_036	Julio picked it up and opened it.
@@ -375,10 +375,10 @@ c3_061_ev01_039	{LIMPA}"When the land forgets its harvest, the mountain shall cr
 c3_061_ev01_040	{LIMPA}There are also those among the students of the occult who read these sayings from an entirely different point of view. They hold that the mountain in both is one and the same, and that it foretells the coming of a gigantic creature from the sea.
 c3_061_ev02_001	{x14}There was a book with <<Sorcerer Geppeus's Treasure>> written on its spine.
 c3_061_ev02_002	Julio picked it up and opened it.
-c3_061_ev02_003	{x18}<<Sorcerer Geppeus's Treasure>>{N}{x1F}Once there was a sorcerer named Geppeus, who was defeated in a contest of skill by the great archmage Ortega. He shut himself away among the icebergs of the north and trained, so that he might challenge Ortega again.
-c3_061_ev02_004	There was nothing wicked about Geppeus's sorcery. But his was an art aimed only at beating Ortega. It had no higher purpose and was driven by nothing but a hunger for glory, and however long he trained, it never grew any finer.
-c3_061_ev02_005	Then one day, a devil whispered to Geppeus. The devil offered to grant him power on one condition, and commanded him to strike Ortega down. Only then did Geppeus see for the first time how foolish he had been.
-c3_061_ev02_006	The illusionist Geppeus and the archmage Ortega joined their strength and destroyed the devil. Both of them used up nearly all their power, but their friendship remained. And that became an everlasting treasure, one they would not have traded for anything.
+c3_061_ev02_003	{x18}<<Sorcerer Geppeus's Treasure>>{N}{x1F}Once there was a sorcerer named Geppeus, who lost a contest of skill to the great archmage Ortega. Shutting himself away among the icy peaks of the north, he trained relentlessly so that he might challenge Ortega once more.
+c3_061_ev02_004	There was nothing wicked in Geppeus's sorcery, yet an art devoted solely to besting Ortega lacked any higher purpose. Driven only by a hunger for glory, his craft grew no finer no matter how long he trained.
+c3_061_ev02_005	Then one day, a devil whispered to Geppeus, offering to grant him power on one condition: that he strike Ortega down. Only then did Geppeus realize how foolish he had been.
+c3_061_ev02_006	The illusionist Geppeus and the archmage Ortega joined forces and vanquished the devil. Though both spent nearly all their power, their friendship endured -- becoming an everlasting treasure they would not have traded for anything.
 c3_061_ev02_007	So Geppeus the illusionist wasn't a bad guy after all.
 c3_061_ev02_008	I'm kind of tired from all that walking.
 c3_061_ev02_009	It's still light out, but should we turn in for today?
@@ -474,10 +474,10 @@ c3_041_np01_001	Oh, travelers. Come on in, and welcome to Ambisch!
 c3_041_np01_002	The Galga uproar has settled down, and everyone's just delighted.
 c3_041_np01_003	There's a cooking contest tomorrow, hosted by King Alfred. I can't wait.
 c3_041_np01_004	I'm thinking of entering tomorrow's cooking contest, but I can't make up my mind what to make.
-c3_041_np01_005	Cream stew would be nice, and so would potato gratin. I'm pretty sure of my doria, too.
+c3_041_np01_005	Cream stew would be nice, and so would potato gratin. I'm pretty confident in my doria, too.
 c3_041_np01_006	What do you think would be good?
 c3_041_np01_007	All of them!
-c3_041_np01_008	Honestly, what are you saying? "All of them" isn't an answer. She's asking which one she should make.
+c3_041_np01_008	Come on, what are you talking about? "All of them" isn't an answer. She's asking which one she should make.
 c3_041_np01_009	Oh, you mean she's not making it for me?
 c3_041_np01_010	Then anything's fine.
 c3_041_np01_011	I know. What if I put potato gratin on top of rice and pour cream stew over it?
@@ -504,7 +504,7 @@ c3_041_np01_031	They say the king means to give that Randy a special medal of me
 c3_041_np01_032	It's Lodi.
 c3_041_np01_033	Ah, so it was. Lodi, was it? Got it for good this time.
 c3_041_np01_034	Lodi's really something. But then, he fought so hard, he's earned it.
-c3_041_np01_035	It didn't end the way he set out to end it. But now he knows the monsters were to blame, so I'm sure Lodi can accept it.
+c3_041_np01_035	It didn't turn out the way he'd planned. Still, now that he knows the monsters were to blame, I'm sure Lodi's made his peace with it.
 c3_041_np01_036	So is Andy all better now, I wonder?
 c3_041_np01_037	{x18}{LIMPA}Julio & Chris{N}{x1F}It's LODI!
 c3_041_np02_001	Right now this town can't talk of anything but tomorrow's cooking contest.
@@ -573,7 +573,7 @@ c3_068_ev_013	No. If we vanish now, we're the first ones they'll suspect. We'll 
 c3_068_ev_014	See you tomorrow, then, Goose.
 c3_068_ev_015	Yeah.
 c3_068_ev_016	Shara.
-c3_068_ev_017	Go, team, go!
+c3_068_ev_017	Onward to glory, hooray.
 c3_068_ev_018	...
 c3_068_ev_019	Never mind that, keep a proper lookout.
 c3_068_ev_020	We don't want anyone stealing our treasure.
@@ -588,7 +588,7 @@ c3_042_ev_007	Heh heh, we get to eat lots of good food.
 c3_042_ev_008	Good morning.
 c3_042_ev_009	{x18}Julio & Chris{N}{x1F}Good morniiing.
 c3_042_ev_010	I have come to escort you.
-c3_042_ev_011	There is still some time before the cooking contest, but I took the liberty of calling early, to allow ample time.
+c3_042_ev_011	There is still a little while before the cooking contest, but I took the liberty of calling early to leave us ample time.
 c3_042_ev_012	Yes, thank you for being so thoughtful.
 c3_042_ev_013	Now then, if you please. Shall we go?
 c3_042_ev_014	I hear a traveling swordsman who was hurt in the battle at Bolt is resting up at the castle.
@@ -654,7 +654,7 @@ c3_063_np01_032	Well, well. That is something to look forward to.
 c3_063_np01_033	You're here for the spice Her Majesty left with me, aren't you?
 c3_063_np01_034	Yes, here you are.
 c3_063_np01_035	{x14}Julio got the curry spice.
-c3_063_np01_036	Say, say, do you know if Lodi has a sweetheart? I'm an admirer of his, you see.
+c3_063_np01_036	Say, do you know if Lodi has a sweetheart? I'm an admirer of his, you see.
 c3_063_np01_037	Aren't those short pants just lovely? I could swoon.
 c3_063_np01_038	...
 c3_063_np01_039	Hello.
@@ -712,7 +712,7 @@ c3_051_ev01_018	Good morning.
 c3_051_ev01_019	You're looking awfully lively.
 c3_051_ev01_020	I bet it's because he's such a favorite.
 c3_051_ev01_021	It's an honorable wound, after all.
-c3_051_ev01_022	When everybody's being so nice to you, it makes you want to hurry up and get your body mended.
+c3_051_ev01_022	When everybody's being so nice to you, it makes you want to hurry up and get back on your feet.
 c3_051_ev01_023	Speaking of which, one of your admirers gave us some medicine for you.
 c3_051_ev01_024	{x14}You gave Ethos's Medicine to Lodi.
 c3_051_ev01_025	That's some kind of stink.
@@ -730,7 +730,7 @@ c3_051_ev01_036	Haaah, phew.
 c3_051_ev01_037	That's the bitterest medicine I ever had.
 c3_051_ev01_038	By the way, Chris, aren't you going to enter the cooking contest?
 c3_051_ev01_039	What, me?
-c3_051_ev01_040	Oh, you're not? I figured Chris would have a specialty or two to brag about...
+c3_051_ev01_040	Oh, you're not? I figured you'd have a specialty or two to brag about, Chris...
 c3_051_ev02_001	It's Lodi's counterattack.
 c3_051_ev02_002	I had to choke down that stuff. The least I should get is a taste of Chris's home cooking to get rid of it.
 c3_051_ev02_003	Aw, you're not entering? Well, if you're not up to it, that's all right.
@@ -750,9 +750,9 @@ c3_051_ev02_016	Chris, Lodi's room isn't that way.
 c3_051_ev02_017	Chris, let's give Lodi the medicine.
 c3_051_ev02_018	Chris... did you forget how to get to Lodi's room?
 c3_051_ev02_019	You were lost, too, Julio.
-c3_051_np_001	Say, say. Do you have a full set of kitchen knives?
+c3_051_np_001	Hey, do you have a full set of kitchen knives?
 c3_051_np_002	Why, certainly we do. This is the kitchen of Amdera Castle, after all.
-c3_051_np_003	Say, say. Do you have seasonings, too?
+c3_051_np_003	Tell me, do you have seasonings, too?
 c3_051_np_004	I believe we have a few.
 c3_051_np_005	And what about pots?
 c3_051_np_006	Of course we have pots.

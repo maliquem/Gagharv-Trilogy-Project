@@ -30,7 +30,7 @@ c3_m099_05_029	Hold steady... and aim...
 c3_m099_05_030	Hyah!
 c3_m099_05_031	Yes! Great shot!
 c3_m099_05_032	Well done, Una.
-c3_m099_05_033	Now, while that lightning rod's drawing the bolts is our chance. On to the shrine.
+c3_m099_05_033	While that lightning rod's drawing the bolts, now's our chance. On to the shrine.
 c3_m099_05_034	I wonder if we'll be all right.
 c3_m099_05_035	{C13}McBain picked up a stone at his feet.
 c3_m099_05_036	We'll be fine.
@@ -49,7 +49,7 @@ c3_m205_07_012	This is Madame Melitos's...
 c3_m205_07_013	Checking the escape route is my job, after all.
 c3_m205_07_014	From the back of Madame Melitos's room, we can climb up to the elevated aqueduct.
 c3_m205_07_015	If we go along the top of it, we shouldn't run into any soldiers.
-c3_m205_07_016	I get it.
+c3_m205_07_016	Aha.
 c3_m205_07_017	You've got a sharp eye.
 c3_m205_07_018	Come, let's hurry.
 c0_m104_08_001	Altos. When you get back, I'll teach you how to make my walnut bread.
@@ -72,10 +72,10 @@ c0_m104_08_017	Fancy places don't agree with us. Even this establishment is almo
 c0_m104_08_018	Oh, you're just being modest.
 c0_m104_08_019	That's not what President Melitos told me.
 c0_m104_08_020	She said you might be hundreds of times better than any musician in Cavallo.
-c0_m104_08_021	Ho, now that makes me itch all over.
+c0_m104_08_021	Ho, now you're making me blush.
 c0_m104_08_022	That customer looked kind of scary, didn't he?
 c0_m104_08_023	My old woman dragged me along to hear this special performance thing.
-c0_m104_08_024	They tell me there's a diva and a genius pianist, but to be honest, it's all Greek to me.
+c0_m104_08_024	They tell me there's a diva and a genius pianist, but to be honest, I can't make head or tail of it.
 c0_m104_08_025	Is it really as much fun as all that?
 c3_m099_06_001	So this is the Thunder Shrine...
 c3_m099_06_002	It looks very old.
@@ -166,20 +166,20 @@ c3_m099_08_001	Could it be a letter?
 c3_m099_08_002	Hm... What's this?
 c3_m099_08_003	With apologies to the good captain, I believe I'll have a little peek.
 c3_m099_08_004	Let's see now...
-c3_m099_08_005	{NEW}{C14}Report of Inquiry on the Detention Request (Copy){N}{C13}Report on the inquiry into Aria, the target whose detention was requested by the home country.
+c3_m099_08_005	{NEW}{C14}Inquiry Report: Detention Request (Copy){N}{C13}Report on Aria, the subject whose detention was ordered by home command.
 c3_m099_08_006	{NEW}Information gathered in Melherose has confirmed that her singing voice worked a miracle. It appears that with her voice she instantly healed the injuries the villagers had suffered.
-c3_m099_08_007	{NEW}The inquiry is still ongoing, but she in no way appears to be the dangerous individual described in the instructions from the home country.
-c3_m099_08_008	{NEW}So that the honor of the Army of the Numeros Empire may not be stained, I ask that the order be changed. Respectfully submitted to His Excellency Zenon, Commander of the Imperial Army.{N}-- Palman
+c3_m099_08_007	{NEW}The inquiry is still ongoing, yet she in no way resembles the dangerous figure described in orders from home command.
+c3_m099_08_008	{NEW}To keep the Numeros Imperial Army's honor unstained, I ask that this order be amended. Submitted to His Excellency, Commander Zenon.{N}-- Palman
 c3_m099_08_009	It seems to be a copy of a report.
 c3_m099_08_010	...Judging from the wording,
 c3_m099_08_011	Captain Palman himself seems to be against capturing this Aria.
 c3_m099_08_012	There are two more copies here. Let's see, what have we...
-c3_m099_08_013	{NEW}{C14}Operation 1105{N}{C13}In the long-planned Melherose ...ation scheme, the k... to ...ccess is the Cav...llo Operation. The solidarity of the citizens of Cava...o is not to be underestimated.
-c3_m099_08_014	{NEW}It would be best to proceed by exploiting the rumored feud between Mayor Dem... and President Meli...s, and so strip both of them of the support of the people of Cavallo.{N}-- Commander-in-Chief Zenon
+c3_m099_08_013	{NEW}{C14}Operation 1105{N}{C13}In our Melherose ...ation plan, the k... is the Cav...llo Operation. The unity of Cava...o's citizens is not to be underestimated.
+c3_m099_08_014	{NEW}Best to exploit the rumored feud between Mayor Dem... and President Meli...s, stripping both of Cavallo's public support before acting.{N}-- Commander-in-Chief Zenon
 c3_m099_08_015	This one's quite old. It's all in tatters.
 c3_m099_08_016	The contents are mighty troubling, but...
 c3_m099_08_017	The other one is new.
-c3_m099_08_018	{NEW}{C14}Operation 1207{N}{C13}On the appointed day, rendezvous in Cavallo with the Seventh Division of the Numeros Army. Carry out the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon
+c3_m099_08_018	{NEW}{C14}Operation 1207{N}{C13}Meet the Numeros 7th Division in Cavallo on the set date. Execute the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon
 c3_m099_08_019	Commander Zenon, that's...
 c3_m099_08_020	The man Captain Palman sent that letter to, isn't he?
 c3_m099_08_021	I saw him in Polka. He's the high-and-mighty man who was aboard the Numeros warship.
@@ -189,13 +189,13 @@ c3_m099_08_024	Who knows.
 c3_m099_08_025	Right, that's enough of that.
 c3_m099_08_026	That tattered letter bothers me. We'd better warn Madame Melitos and Mayor Demir to be on their guard, just in case.
 c3_m099_08_027	{C13}Forte looked over the papers on the desk again.
-c3_m099_08_028	{NEW}{C14}Report of Inquiry on the Detention Request (Copy){N}{C13}Report on the inquiry into Aria, the target whose detention was requested by the home country.
+c3_m099_08_028	{NEW}{C14}Inquiry Report: Detention Request (Copy){N}{C13}Report on Aria, the subject whose detention was ordered by home command.
 c3_m099_08_029	{NEW}Information gathered in Melherose has confirmed that her singing voice worked a miracle. It appears that with her voice she instantly healed the injuries the villagers had suffered.
-c3_m099_08_030	{NEW}The inquiry is still ongoing, but she in no way appears to be the dangerous individual described in the instructions from the home country.
-c3_m099_08_031	{NEW}So that the honor of the Army of the Numeros Empire may not be stained, I ask that the order be changed. Respectfully submitted to His Excellency Zenon, Commander of the Imperial Army.{N}-- Palman
-c3_m099_08_032	{NEW}{C14}Operation 1105{N}{C13}In the long-planned Melherose ...ation scheme, the k... to ...ccess is the Cav...llo Operation. The solidarity of the citizens of Cava...o is not to be underestimated.
-c3_m099_08_033	{NEW}It would be best to proceed by exploiting the rumored feud between Mayor Dem... and President Meli...s, and so strip both of them of the support of the people of Cavallo.{N}-- Commander-in-Chief Zenon
-c3_m099_08_034	{NEW}{C14}Operation 1207{N}{C13}On the appointed day, rendezvous in Cavallo with the Seventh Division of the Numeros Army. Carry out the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon
+c3_m099_08_030	{NEW}The inquiry is still ongoing, yet she in no way resembles the dangerous figure described in orders from home command.
+c3_m099_08_031	{NEW}To keep the Numeros Imperial Army's honor unstained, I ask that this order be amended. Submitted to His Excellency, Commander Zenon.{N}-- Palman
+c3_m099_08_032	{NEW}{C14}Operation 1105{N}{C13}In our Melherose ...ation plan, the k... is the Cav...llo Operation. The unity of Cava...o's citizens is not to be underestimated.
+c3_m099_08_033	{NEW}Best to exploit the rumored feud between Mayor Dem... and President Meli...s, stripping both of Cavallo's public support before acting.{N}-- Commander-in-Chief Zenon
+c3_m099_08_034	{NEW}{C14}Operation 1207{N}{C13}Meet the Numeros 7th Division in Cavallo on the set date. Execute the Wooden Soldier Plan.{N}-- Commander-in-Chief Zenon
 c3_m204_01_001	Why would the one who healed my old man's broken bone go and attack Cavallo?
 c3_m204_01_002	What that Commander Zenon fellow says doesn't make a lick of sense.
 c3_m204_01_003	Even helping himself to city hall like that... We might as well be occupied.
@@ -219,7 +219,7 @@ c3_m204_01_020	I've been wanting to be a soldier, but being a musician sounds go
 c3_m204_01_021	I wonder which I should pick...
 c3_m204_01_022	Hmm, that's a tough one.
 c3_m099_09_001	The fool!
-c3_m099_09_002	As if such a thing could ever be allowed!
+c3_m099_09_002	I cannot let such a thing stand!
 c3_m099_09_003	He seems to be angry about something...
 c3_m099_09_004	It looks like something serious.
 c3_m099_09_005	Hey, Cap. What did Commander Zenon say back?
@@ -227,7 +227,7 @@ c3_m099_09_006	...
 c3_m099_09_007	...Read it for yourself.
 c3_m099_09_008	Um, let's see here...
 c3_m099_09_009	Yeesh, what the... So he's not backing down an inch on capturing that girl.
-c3_m099_09_010	And what's more, it even says we may use armed force, and that we need not care if she is injured, sir.
+c3_m099_09_010	What's more, it even authorizes armed force--no matter if she gets hurt, sir.
 c3_m099_09_011	How could he...
 c3_m099_09_012	Rocco, Latel. The girl is still where she was?
 c3_m099_09_013	Yes, sir!
@@ -247,7 +247,7 @@ c3_m099_09_026	{C13}Private Gray tore up the written orders.
 c3_m099_09_027	I'll follow you to the depths of hell, sir.
 c3_m099_09_028	I feel the same way, sir.
 c3_m099_09_029	...Thank you, all of you.
-c3_m099_09_030	All right. Before Commander Zenon can get ahead of us, we take Aria into our protection.
+c3_m099_09_030	All right. Before Commander Zenon beats us to her, we'll put Aria under our protection.
 c3_m099_09_031	{S28}Captain Palmaaaaan!
 c3_m099_09_032	The north marsh road is swarming with wooden soldiers!
 c3_m099_09_033	What...!?
@@ -267,13 +267,13 @@ c3_m099_10_009	Ah!
 c3_m099_10_010	Woof!
 c3_m099_10_011	Captain Palman!
 c3_m099_10_012	How awful...
-c3_m099_10_013	{C13}Captain Palman was covered all over with countless wounds.
+c3_m099_10_013	{C13}Captain Palman's body was covered in countless wounds.
 c3_m099_10_014	Ngh... uuugh...
 c3_m099_10_015	Captain!
 c3_m099_10_016	Is that you, Forte...?
 c3_m099_10_017	It's dangerous... Get away from here. The puppets will attack...
 c3_m099_10_018	My men...?
-c3_m099_10_019	They're all right. From what I could see at a glance, none of them is badly hurt.
+c3_m099_10_019	They're all right. From what I could see at a glance, none of them are badly hurt.
 c3_m099_10_020	That's a relief...
 c3_m099_10_021	You threw yourself in the way and shielded them, didn't you?
 c3_m099_10_022	Uh...
@@ -286,7 +286,7 @@ c3_m099_10_028	It's my own body... I can tell...
 c3_m099_10_029	Grandpa, isn't there anything we can do?
 c3_m099_10_030	{C13}McBain shook his head with a grief-stricken look.
 c3_m099_10_031	It's all right...
-c3_m099_10_032	...I deceived myself that it was for my homeland... and did wicked things as well... This too... is heaven's punishment...
+c3_m099_10_032	...I fooled myself into thinking it was for my homeland... and did terrible things... This... is heaven's punishment...
 c3_m099_10_033	That singing voice...?
 c0_m107_01_001	I'm a regular at the International Theater, you know. When I heard about this special performance, I very nearly danced for joy.
 c0_m107_01_002	After all, it's the Cavallo Trio and the diva Wendy performing together. You don't often get a lineup as grand as that.
@@ -301,7 +301,7 @@ c0_m107_01_010	The members of the Cavallo Trio are the cream of the young player
 c0_m107_01_011	I bought a ticket for the performance too. Madame Melitos set one aside for me.
 c0_m107_01_012	The Thunder Shrine, eh...
 c0_m107_01_013	To be sure, back when I was a child, a pilgrim would turn up there now and then...
-c0_m107_01_014	But from a certain time on, lightning began striking so often that I doubt anyone has been there in ages.
+c0_m107_01_014	But at some point, lightning began striking so often that I doubt anyone has been there in ages.
 c0_m107_01_015	Yes, yes.
 c0_m107_01_016	That was right around the days when the genius composer Leone Frederick Richter was making his name here in Cavallo.
 c0_m107_01_017	The "Stardust Cantata" is Leone's work too. We'll see how well those youngsters can manage it.
@@ -341,7 +341,7 @@ c0_m107_02_007	Oh, right.
 c0_m107_02_008	You're... Could you be Enora, who got lost in the marshland about ten years ago?
 c0_m107_02_009	Don't go reminding me of nasty things.
 c0_m107_02_010	Yeah, that was me, all right.
-c0_m107_02_011	I was out playing and fell into a stream. It carried me farther and farther, and by the time I came to my senses, I was in the lightning zone.
+c0_m107_02_011	I was out playing and fell into a stream. It carried me farther and farther, and before I knew it, I was in the lightning zone.
 c0_m107_02_012	Thanks to that, I nearly died.
 c0_m107_02_013	Brrrr...
 c0_m107_02_014	Somebody came to rescue me, so I got off with my life. If they hadn't, I'd have been burnt to a crisp.
@@ -368,8 +368,8 @@ c3_m099_12_001	Aria's power may have saved your life, but that was a wound that 
 c3_m099_12_002	You'd best not push yourself for a while.
 c3_m099_12_003	As for Mayor Demir and Madame Melitos, don't you worry. We'll find some way to deal with it.
 c3_m099_12_004	So nothing gets past you.
-c3_m099_12_005	Turn the mayor and Madame Melitos against each other until the citizens lose faith in them. Then exploit the opening, and have the Numeros Army occupy Cavallo.
-c3_m099_12_006	Cavallo is the richest city in Weltluna. Make it a colony and use it as the foothold for a war of conquest. That is Commander Zenon's plan.
+c3_m099_12_005	Pit the mayor against Madame Melitos until the public loses faith, then seize the chance for the Numeros Army to occupy Cavallo.
+c3_m099_12_006	Cavallo is Weltluna's richest city. Turn it into a colony and foothold for a war of conquest--that is Commander Zenon's plan.
 c3_m099_12_007	And what about their trying to capture Aria?
 c3_m099_12_008	She is...
 c3_m099_12_009	Most likely a descendant of the People of the Deep...
@@ -385,7 +385,7 @@ c3_m099_12_018	What a thing for those scoundrels to dream up.
 c3_m099_12_019	The craft of the People of the Deep had already been reproduced to some degree in the Empire, though imperfectly.
 c3_m099_12_020	The result is those wooden soldiers.
 c3_m099_12_021	The ones who attacked Edel were a detached unit under orders from Commander Zenon.
-c3_m099_12_022	I see... That ties everything together.
+c3_m099_12_022	Oh... That ties everything together.
 c3_m099_12_023	But, but why did wooden soldiers show up even in the marshland?
 c3_m099_12_024	I do not know either.
 c3_m099_12_025	No...
@@ -530,8 +530,8 @@ c3_m099_15_010	We took on that many wooden soldiers, and it's a wonder we came o
 c3_m099_15_011	That girl might be a goddess of good fortune. I'm really glad we didn't catch her.
 c3_m099_15_012	Grandpa, look! There's something like a scorched iron spit stuck in the ground.
 c3_m099_15_013	That's the mark of a lightning strike.
-c3_m099_15_014	When a powerful bolt hits it, even an iron rod ends up in tatters.
-c3_m099_15_015	It's likely in tatters from being exposed to the wind and rain for so long, but judging by the scorch marks, that was quite a blow.
+c3_m099_15_014	When a powerful bolt hits it, even an iron rod ends up in pieces.
+c3_m099_15_015	It's likely worn to pieces from being exposed to the wind and rain for so long, but judging by the scorch marks, that was quite a blow.
 c3_m099_15_016	I sure wouldn't want to get struck by lightning.
 c3_m099_15_017	You said it.
 c0_m108_02_001	What's the very best way to become a musician?
@@ -560,7 +560,7 @@ c0_m108_02_023	I hear strange monsters have appeared around Cavallo.
 c0_m108_02_024	It's just before the performance, so I do hope we won't get fewer visitors.
 c0_m108_02_025	I'd heard some bigwig from Numeros was coming to town, but I never dreamed it would be a military man.
 c0_m108_02_026	I wonder if he came to hear the special performance?
-c3_m100_04_001	Sigh... What a bother.
+c3_m100_04_001	Oh, dear... What a bother.
 c3_m100_04_002	What's the matter, Madame Melitos?
 c3_m100_04_003	You seem to be in quite a fix. Has something gone wrong?
 c3_m100_04_004	Some strange monsters have appeared near Cavallo. The highway has become dangerous.
@@ -575,12 +575,12 @@ c3_m100_04_012	As a matter of fact, we found some troubling letters at the Numer
 c3_m100_04_013	{C13}McBain told Madame Melitos what they had learned at the Numeros camp.
 c3_m100_04_014	And that, more or less, was what they said.
 c3_m100_04_015	A letter addressed to Commander-in-Chief Zenon...
-c3_m100_04_016	Yes, I have heard talk of that individual. A cold-blooded man, they say.
+c3_m100_04_016	Yes, I've heard rumors about the man. Cold-blooded, they say.
 c3_m100_04_017	This "operation" bothers me too, but what concerns me most is the talk of a woman named Aria, with black hair.
 c3_m100_04_018	Um, I think we ought to shelter her so the people from Numeros don't find her...
 c3_m100_04_019	Yes... I'll tell my employees that if they see her, they're to shelter her quietly.
 c3_m100_04_020	If she has such a marvelous singing voice, I would be delighted if this led to her joining us.
-c3_m100_04_021	Aria with the black hair... What sort of voice does she have? I simply must hear it once.
+c3_m100_04_021	Aria with the black hair... What sort of voice does she have? I simply must hear her sing.
 c3_m100_04_022	I'd say hers is a voice of rare quality, but whether she's suited to show business, I couldn't tell you.
 c3_m100_04_023	Yes, that is the difficult part of this world.
 c3_m100_04_024	Divas aren't found so very easily, after all.
@@ -589,7 +589,7 @@ c3_m100_04_026	How did things go at city hall?
 c3_m100_04_027	{C13}They told her that Commander Zenon had called at city hall.
 c3_m100_04_028	Just as I thought.
 c3_m100_04_029	...That being so, I'm simply dying to know what answer Mayor Demir gave Commander Zenon.
-c3_m100_04_030	If possible, I would like Commander Zenon's soldiers to get rid of the monsters on the highway for nothing... but I have no wish to be in Numeros's debt.
+c3_m100_04_030	I'd love for Commander Zenon's soldiers to clear the highway for nothing... yet I have no wish to owe Numeros a favor.
 c3_m100_04_031	It is quite a dilemma.
 c3_m100_04_032	This is getting interesting.
 c3_m100_04_033	I think I'll drop by city hall myself later.
@@ -627,17 +627,17 @@ c0_m169_01_031	What are you goading them for?
 c0_m169_01_032	I'm so sorry. Wolf has never once beaten Balthazar in a contest or anything of the sort, you see.
 c0_m169_01_033	So it seems it really stung him when that same Balthazar lost to somebody else.
 c0_m169_01_034	Q-Quiet, you.
-c0_m169_01_035	Now, now, let's leave it at that. Forte and his friends seem to be in the middle of seeing Cavallo. It wouldn't do to take up any more of their time.
+c0_m169_01_035	Now, now, let's leave it at that. Forte and Una are out sightseeing in Cavallo--we mustn't keep them any longer.
 c0_m169_01_036	Well then, do enjoy yourselves.
 c0_m169_01_037	Next year's main competition will be held right here, won't it?
 c0_m169_01_038	I'm starting to feel nervous.
 c0_m169_01_039	If anyone will be fine, it's you, Forty.
 c3_m100_02_001	My name is Zenon, Commander-in-Chief of the Imperial Army.
-c3_m100_02_002	And you, I take it, are the much-spoken-of head of the Melitos Group.
+c3_m100_02_002	And you, I take it, are the renowned head of the Melitos Group.
 c3_m100_02_003	It is an honor to meet you. I had no idea you were so very beautiful.
 c3_m100_02_004	My, what a smooth tongue you have.
 c3_m100_02_005	Heh...
-c3_m100_02_006	And why would such a great man of the Empire come to Cavallo? Have you perhaps come to look over the ground before an invasion?
+c3_m100_02_006	And what brings so grand a figure of the Empire to Cavallo? Scouting the ground ahead of an invasion, perhaps?
 c3_m100_02_007	Surely not. Nothing of the kind.
 c3_m100_02_008	This visit to Melherose is one of goodwill.
 c3_m100_02_009	That, and I have a personal interest in this special performance at the International Theater.
@@ -653,12 +653,12 @@ c3_m100_02_018	My, your manner is far more sincere than rumor had it.
 c3_m100_02_019	I am told that this fair city of the arts has lately been menaced by wooden men.
 c3_m100_02_020	And with a special performance coming up, too. How worried you must be.
 c3_m100_02_021	If it is agreeable to you, my unit will sweep them away.
-c3_m100_02_022	You certainly have quick ears.
-c3_m100_02_023	But the decision whether to borrow your strength rests with Mayor Demir, not with me.
+c3_m100_02_022	Word certainly reaches you fast.
+c3_m100_02_023	But whether to accept your aid is Mayor Demir's decision, not mine.
 c3_m100_02_024	Why don't you run along to city hall?
 c3_m100_02_025	No authority, you say? You are too modest.
 c3_m100_02_026	My, how good you are at flattery.
-c3_m100_02_027	But I'll thank you not to underestimate me. I built this group because I can tell what smells wrong.
+c3_m100_02_027	But I'll thank you not to underestimate me. I built this group to what it is because I know when something smells rotten.
 c3_m100_02_028	I believe I shall ask you to leave for today.
 c3_m100_02_029	Very well.
 c3_m100_02_030	We are always on your side. Do not forget that, at least.
@@ -678,7 +678,7 @@ c0_m169_02_011	I only hope I can give a performance that doesn't shame Leone's m
 c0_m169_02_012	The Thunder Shrine... I've heard talk of it, but does it really exist?
 c0_m169_02_013	Hmm, this is a tough one...
 c0_m169_02_014	It looks as though it will be some time yet before I can play it perfectly.
-c0_m169_02_015	They say monsters no one has ever seen have appeared on the outskirts of Cavallo. I hope the audience coming to the performance will be all right.
+c0_m169_02_015	They say strange new monsters have appeared outside Cavallo. I only hope our audience coming to the show will be safe.
 c0_m169_02_016	President Melitos was saying how very much she wanted to see you all, Forte.
 c0_m169_02_017	She should be on the second floor of the inn, so do go and let her see you.
 c0_m169_02_018	Mr. McBain, how lovely to see you again. It's wonderful to find you looking so well.

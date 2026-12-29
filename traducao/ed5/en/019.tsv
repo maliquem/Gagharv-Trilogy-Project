@@ -1,7 +1,7 @@
 c3_m205_03_001	Commander Zenon, wait just a moment!
 c3_m205_03_002	Where is your proof that this girl is the culprit?
 c3_m205_03_003	At the very least, you have no authority to arrest anyone in Cavallo.
-c3_m205_03_004	Well, well... Mayor Demir and President Melitos.
+c3_m205_03_004	My, my... Mayor Demir and President Melitos.
 c3_m205_03_005	And what business could you possibly have with me at this late hour...?
 c3_m205_03_006	Do you have any proof that this girl was controlling the wooden men?
 c3_m205_03_007	We have long been pursuing this woman, who works her magic through an uncanny song.
@@ -28,7 +28,7 @@ c3_m205_03_027	The matter's been settled: Aria is the culprit.
 c3_m205_03_028	...Yes, sir.
 c3_m205_03_029	Hm? And who might you be?
 c3_m205_03_030	Why, hello there, soldier. A good day to you.
-c3_m205_03_031	To thank you brave soldiers for protecting the town from those wooden men, there's to be a special performance at the International Theater.
+c3_m205_03_031	To thank you soldiers for saving the town from those wooden men, there's a special performance at the International Theater.
 c3_m205_03_032	And you folks are the ones playing?
 c3_m205_03_033	Perish the thought.
 c3_m205_03_034	The Cavallo International Theater is no place for the likes of us, humble traveling players. The playing will be left to proper musicians.
@@ -170,13 +170,13 @@ c0_m109_02_003	Mr. Riche Campbell Visits Cavallo
 c0_m109_02_004	Missing Boy Found Safe
 c0_m109_02_005	{C14}September, G.932{N}Mr. Demir Elected New Mayor of Cavallo, City of the Arts!
 c0_m109_02_006	{NEW}{C13}Following the retirement of former Mayor Borquet, Cavallo held a mayoral election. Mr. Demir, secretary to the former mayor, won and will take office as the new mayor.
-c0_m109_02_007	{NEW}At first some saw the advantage as lying with Madame Melitos, head of the Melitos Group, but in the end the votes went to Mr. Demir from citizens who placed their hopes in his record. We look forward to great things from our new mayor.
+c0_m109_02_007	{NEW}Though Melitos Group head Madame Melitos was first favored, voters backed Mr. Demir for his proven record. We look forward to great things from our new mayor.
 c0_m109_02_008	{C14}June, G.933{N}Mr. Riche Campbell Visits Cavallo
-c0_m109_02_009	{NEW}{C13}Mr. Riche Campbell, a celebrated tycoon active in a neighboring country, has visited Cavallo. The prevailing view is that he plans to move into Melherose in competition with the Melitos Group.
-c0_m109_02_010	{NEW}No sooner had he arrived than he pressed Mayor Demir to let him buy the long-struggling International Theater, rubbing the people of Cavallo the wrong way. The mayor, however, gave him a sharp rebuke for putting a price on a cultural treasure, in an impressive display of diplomatic skill.
+c0_m109_02_009	{NEW}{C13}Mr. Riche Campbell, a celebrated tycoon from a neighboring land, has visited Cavallo. Most believe he plans to enter Melherose to rival the Melitos Group.
+c0_m109_02_010	{NEW}Upon arrival, he pressed Mayor Demir to sell the struggling International Theater, angering Cavallo. The mayor rebuked him for putting a price on heritage, showing fine diplomacy.
 c0_m109_02_011	{C14}March, G.933{N}Missing Boy Found Safe
-c0_m109_02_012	{NEW}{C13}Boy A (15), a resident of Cavallo who had been missing for three days in the lightning-ridden marshland, has been found safe. The boy insists that deep in the marsh he saw the legendary ruin known as the Thunder Shrine.
-c0_m109_02_013	{NEW}Though the Thunder Shrine appears in the history books, not one person in recent years has confirmed that it exists. If the boy is telling the truth, this is a great discovery, but sadly the lightning makes it impossible to verify.
+c0_m109_02_012	{NEW}{C13}A 15-year-old Cavallo boy, missing three days in the lightning-ridden marsh, has been found safe. He claims he saw the fabled Thunder Shrine deep inside.
+c0_m109_02_013	{NEW}Though recorded in history, no one in recent years has confirmed the Thunder Shrine exists. If he tells the truth, it is a great find -- sadly, lightning keeps it unverified.
 c0_m109_02_014	{C13}The cover says The Thunder Shrine. Read this book?
 c0_m109_02_015	{NEW}{C14}The Thunder Shrine{N}{C13}In the marshland south of Cavallo there is said to stand an ancient shrine called the Thunder Shrine.
 c0_m109_02_016	{NEW}{N}However, frequent lightning strikes make the area impossible to enter, and the shrine's existence has never been confirmed.
@@ -197,7 +197,7 @@ c0_m109_02_030	{NEW}According to this newspaper's own investigation, there is a 
 c0_m109_02_031	{NEW}We must stand united to make the Numeros army lift martial law and withdraw from this land without a moment's delay.
 c0_m109_02_032	{NEW}The freedom of the people of Cavallo must be guaranteed at all times.
 c0_m109_02_033	{NEW}Every member of the Cavallo Times is prepared to fight to the end with the pen, even should we be banned from publishing.
-c0_m109_02_034	{NEW}{C14}Cavallo Times{N}{C13}As to the sailing ship that captured a band of thieves, reported in a recent issue, it is widely believed to be the Planetos II, which of late has struck terror into pirates and thieves.
+c0_m109_02_034	{NEW}{C14}Cavallo Times{N}{C13}The ship that captured the bandits in our last report is widely thought to be the Planetos II, dread of pirates and outlaws alike.
 c0_m109_02_035	{NEW}The Planetos II is, as all the world knows, the ship of the famous Captain Thomas.
 c0_m109_02_036	{NEW}Sailing his white ship and guarding the seas of Weltluna without asking any reward, he is ever more highly renowned. Yet few can claim to have seen him.
 c0_m109_02_037	{NEW}Many readers have asked for an exclusive interview with him, but our own reporters at the Cavallo Times have yet to find so much as a chance to make contact.
@@ -335,13 +335,13 @@ c3_m100_01_037	I'm sorry to leave you like this, Boss.
 c3_m100_01_038	We're much obliged to you for going to such trouble.
 c3_m100_01_039	Think nothing of it. This is part of Altos's training, too.
 c3_m201_03_001	I'm sorry. The truth is, it's just as Balthazar feared.
-c3_m201_03_002	Aria's healing took away the pain of my injury, but... until I can play to my own satisfaction...
+c3_m201_03_002	Aria's healing took away the pain, but... I still can't play well enough to satisfy myself...
 c3_m201_03_003	If only there were someone who could play the violin in my place.
-c3_m201_03_004	I see... That's a problem.
+c3_m201_03_004	Ah... That puts us in a bind.
 c3_m201_03_005	(The violin...)
 c3_m201_03_006	(That's it! If it's the violin...!)
 c3_m201_03_007	...
-c3_m201_03_008	That understudy... would you let me do it?
+c3_m201_03_008	Filling in for you... would you let me do it?
 c3_m201_03_009	You're... Altos, was it? Can you play the violin?
 c3_m201_03_010	Yes, I've had a little training.
 c3_m201_03_011	A little? Altos won the preliminary at Pinsel.
@@ -350,7 +350,7 @@ c3_m201_03_013	My, to think we had someone like that here!
 c3_m201_03_014	Right, there's no time to lose.
 c3_m201_03_015	While we're handing out invitations to the soldiers, you have Mr. Wolf put you through your paces.
 c3_m201_03_016	Yes.
-c3_m201_03_017	I'm warning you, practice will be hard. This isn't some amateur contest. You'll be playing with the name of the Cavallo International Theater on your shoulders.
+c3_m201_03_017	I'll warn you, practice won't be easy. This isn't some amateur contest--you'll carry the Cavallo International Theater's name.
 c3_m201_03_018	I'm ready for it. Please teach me!
 c3_m201_03_019	All right, the operation's under way!
 c3_m201_03_020	Here, these are your tickets.
@@ -507,7 +507,7 @@ c3_m099_01_022	Does that mean that, depending on our answer, you might turn host
 c3_m099_01_023	No, please rest assured.
 c3_m099_01_024	My unit will never, under any circumstances, raise a blade against civilians.
 c3_m099_01_025	Hmm, I'm relieved to hear it.
-c3_m099_01_026	I'd rather not take my fists to human beings if I can help it, myself.
+c3_m099_01_026	I'd rather not raise my fists against people if I can help it.
 c3_m099_01_027	And if we tell you our business, might we hear about that "mistaken identity" of yours?
 c3_m099_01_028	...You have me there.
 c3_m099_01_029	Well, we can hardly talk in weather like this. Allow me to show you to our camp.
@@ -601,12 +601,12 @@ c3_m206_03_004	It was a terrifying enemy.
 c3_m206_03_005	A few of them got away toward the marshland.
 c3_m206_03_006	I just hope nobody else gets hurt.
 c3_m206_03_007	What is it?
-c3_m206_03_008	There's going to be a special performance at the International Theater. Mayor Demir and President Melitos want to invite the heroes who saved Cavallo.
+c3_m206_03_008	The International Theater is putting on a special performance. Mayor Demir and President Melitos want to invite Cavallo's heroes.
 c3_m206_03_009	Here you are, this is {ITEM}.
 c3_m206_03_010	Oh... now that's thoughtful. Thank you. I'll enjoy it.
 c3_m206_03_011	I hear the wooden men that fled south were found wrecked out in the marshland.
 c3_m206_03_012	Did they fight among themselves, I wonder?
-c3_m206_03_013	I see... a special performance.
+c3_m206_03_013	Huh... a special performance.
 c3_m206_03_014	If they're calling it special, I bet it'll be even more spectacular than usual.
 c3_m206_03_015	We're grateful to the people of Cavallo.
 c3_m206_03_016	Hic...?
@@ -636,7 +636,7 @@ c3_m206_04_004	{S20}I haven't had liquor this good in ages!
 c3_m206_04_005	A drink after you've clobbered some wooden men, now that's something special.
 c3_m206_04_006	Leave it to me!
 c3_m206_04_007	What's up?
-c3_m206_04_008	Um, well, there's a special performance at the International Theater. Mayor Demir and the others want to invite all you soldiers to say thank you.
+c3_m206_04_008	Um, there's a special performance at the International Theater. Mayor Demir and the others want to invite you to say thanks.
 c3_m206_04_009	"Stardust Cantata"...? I'll take it, anyway.
 c3_m206_04_010	I don't know a thing about music, but I never turn down something free. Good work.
 c3_m206_04_011	A concert, huh... I don't really know much about music.
@@ -806,9 +806,9 @@ c3_m205_05_019	{S28}Come and enjoy it!
 c3_m205_05_020	{S28}Woof, woooof!
 c3_m205_05_021	{S28}Squeak, eek!
 c3_m205_05_022	Now that's how it's done.
-c3_m205_05_023	Grandpa, it's great that it went so well, but not one customer is coming.
+c3_m205_05_023	Grandpa, that went great and all, but not a single soul is coming.
 c3_m205_05_024	We handed out the invitations properly, and they ought to know it's free, so why aren't they coming?
-c3_m205_05_025	With this sort of affair, it's mighty hard going until the first person goes in and a crowd starts to follow. Same as with our own shows.
+c3_m205_05_025	With this sort of affair, it's slow going till the first soul steps inside and draws a crowd. Same as our own shows.
 c3_m205_05_026	Oh, I get it.
 c3_m205_05_027	Then if we play for them out here, maybe they'll come into the theater.
 c3_m205_05_028	That's it! That's just the ticket!
@@ -848,7 +848,7 @@ c3_m205_06_007	I have confirmed that Commander Zenon has taken his seat.
 c3_m205_06_008	Sounds like it's started.
 c3_m205_06_009	Right, let's get to work on our part.
 c3_m205_06_010	Every moment counts in this rescue. Let us hurry to City Hall.
-c3_m205_06_011	Of all the times to be stuck holding the fort. Everybody's gone off to the International Theater to have a good time, and just my luck.
+c3_m205_06_011	Of all the times to be stuck on watch. Everybody's off having fun at the International Theater--what rotten luck.
 c3_m205_06_012	Oh, you're... Captain Palman?
 c3_m205_06_013	Good work on watch.
 c3_m205_06_014	Are you not going to the theater?

@@ -14,7 +14,7 @@
 2_129_TN15005_01_014	(...Is that how it works...?)
 2_129_TN15005_01_015	With Lucias protecting us, we have nothing to fear.
 2_129_TN15005_01_016	Thank you so much for your help just now.
-2_129_TN15005_01_017	...The miasma those men carried with them still lingers here and there all over the convent.
+2_129_TN15005_01_017	...The miasma those men carried with them still lingers throughout the convent.
 2_129_TN15005_01_018	We're dividing up the work and cleansing it with holy water.
 2_129_TN15005_01_019	Um... Do you have any plans to go to the royal capital?
 2_129_TN15005_01_020	Yeah, I figure we'll pass through at least once...
@@ -23,7 +23,7 @@
 2_129_TN15005_01_023	I haven't been able to get word to her, so I'm sure she's worried.
 2_129_TN15005_01_024	Sure. That's no trouble at all.
 2_129_TN15005_01_025	{N}You were entrusted with {C4}{ITEM410}{C3}.{C1}
-2_129_TN15005_01_026	I never dreamed there were people who actually worshipped Octum...
+2_129_TN15005_01_026	I never dreamed there were people who actually worshiped Octum...
 2_129_TN15005_01_027	If my grandmother heard about it, she might just faint.
 2_129_TN15005_01_028	My grandmother lives in the residential quarter of Phildin. Please, I'm counting on you.
 2_348_TN10005_03_001	{N}You got {C4}{ITEM473}{C3}.{C1}
@@ -389,7 +389,7 @@
 2_375_TN07105_04_001	I understand the archive at the Grand Basilica in Valkud holds precious ancient manuscripts found nowhere else.
 2_375_TN07105_04_002	I would so love to peruse them, if only once.
 2_375_TN07105_04_003	I cannot find a book called "Hundred Court Dishes." Princess Mildine, would you happen to know of it?
-2_375_TN07105_04_004	I am afraid my specialty is eating it.
+2_375_TN07105_04_004	I am afraid my specialty is eating.
 2_375_TN07105_04_005	...Mother was a very fine cook, though.
 2_375_TN07105_04_006	...So she was. I was treated to her cooking a number of times myself.
 2_375_TN07105_04_007	If Your Highness has not borrowed it, then who else...
@@ -480,12 +480,12 @@
 2_375_TN07105_06_018	{C3}{N}Avin picked up a book titled "In Search of the Ancient People." Will you read it?
 2_375_TN07105_06_019	Yes
 2_375_TN07105_06_020	No
-2_375_TN07105_06_021	{N}{C2}Off Dawkes, in the Dusis Region, lies the Isle of Truth. There sleep the ruins of an ancient folk called the "Blue People."
+2_375_TN07105_06_021	{N}{C2}Off Dawkes, in the Dusis region, lies the Isle of Truth. There sleep the ruins of an ancient folk called the "Blue People."
 2_375_TN07105_06_022	{N}Hardly any writings about the "Blue People" remain, and few today even know the name.
-2_375_TN07105_06_023	{N}What is known is very little: that they built an advanced civilization surpassing that of El Phildin today, and that they afterward vanished, no one knows where.
+2_375_TN07105_06_023	{N}Very little is known of them save that they built an advanced civilization surpassing today's El Phildin, and afterward vanished without a trace.
 2_375_TN07105_06_024	{N}They are said to have vanished around the time the Gagharv Calendar began, though there is no proof of this either.
 2_375_TN07105_06_025	{N}The "Blue People" are mentioned in one passage of the writings of the "Red Tribe," a nation of horsemen that once held mighty sway around the Gagharv.
-2_375_TN07105_06_026	{N}According to it, they wielded tremendous power by making use of the workings of sound, but nothing more than that is known.
+2_375_TN07105_06_026	{N}According to that passage, they harnessed the properties of sound to wield tremendous power, though nothing further is known.
 2_375_TN07105_06_027	{N}Today, only ruins such as those on the Isle of Truth offer a glimpse of that advanced civilization.
 2_375_TN07105_06_028	{N}{C3}Books about ancient civilizations line the shelves.
 2_375_TN07105_06_029	{N}{C3}Maps and works of geography line the shelves.
@@ -497,11 +497,11 @@
 2_375_TN07105_07_006	{N}These are the names of spirits counted among the kin of the Spirit Goddess Durga.
 2_375_TN07105_07_007	{N}Each governs one of the four elements that make up the natural world, and is honored in its region as the object of a modest faith.
 2_375_TN07105_07_008	{N}In Urt, a village famed for its vegetables, a festival is held every year to thank Nephthys for the autumn harvest. It is a time of ease and comfort for the local villagers.
-2_375_TN07105_07_009	{N}Searching out the wish slips hidden about the village and floating them with a prayer at the pool sacred to Nephthys is the rite that may be said to close the farming season in Urt.
-2_375_TN07105_07_010	{N}Bornn and New Bornn hold a festival connected with Idun. The bout fought on the water between champions from each town is one of the most stirring events in the Boreas region.
+2_375_TN07105_07_009	{N}Searching out the wish slips hidden about the village and floating them with a prayer upon the pool sacred to Nephthys is the rite that brings Urt's farming season to a close.
+2_375_TN07105_07_010	{N}Bornn and New Bornn hold a festival in honor of Idun. The bout fought on the water between champions from each town is one of the most stirring events in the Boreas region.
 2_375_TN07105_07_011	{N}It is said, too, that shrines to each of the Four Spirits once existed in El Phildin.
 2_375_TN07105_07_012	{N}Each shrine was guarded by a priest called a Keeper, and the office was handed down within the same family.
-2_375_TN07105_07_013	{N}The Shrine of Scotia is said to have stood in the Dusis Region, the Shrine of Idun in the Boreas region, and the Shrine of Nephthys in the Notos Region, but of Zaal, the writings no longer make any mention.
+2_375_TN07105_07_013	{N}The Shrine of Scotia is said to have stood in the Dusis region, the Shrine of Idun in the Boreas region, and the Shrine of Nephthys in the Notos region, while of Zaal the records make no mention.
 2_375_TN07105_07_014	{N}The Shrine of Nephthys is surmised to have been somewhere near the village of Urt, on the outskirts of Phildin, but no decisive proof has yet been found.
 2_375_TN07105_07_015	{N}It is likewise unknown whether the duties of the Keepers are still handed down to this day.
 2_375_TN07105_07_016	{N}{C3}Books about the Church of Baldus and the royal house line the shelves.
@@ -512,7 +512,7 @@
 2_375_TN07105_07_021	Yes
 2_375_TN07105_07_022	No
 2_375_TN07105_07_023	{N}{C2}"Official History of El Phildin: Chronology"
-2_375_TN07105_07_024	Gagharv Calendar{N}Year 200: Through the plot of the sorcerer Tempest,{N}the strife within the Red Tribe grows fiercer.{N}All El Phildin is drawn into the whirl of war.
+2_375_TN07105_07_024	Gagharv Calendar{N}Year 200: Through the plot of the sorcerer Tempest,{N}the strife within the Red Tribe grows fiercer.{N}All El Phildin is drawn into the turmoil of war.
 2_375_TN07105_07_025	{N}247: The warrior Milligan meets the Red Tribe's Sword Emperor Zamza{N}in battle on the Kadesh Plain.
 2_375_TN07105_07_026	{N}251: The warrior Milligan and the dragon steed Albrecht{N}bring down Tempest.
 2_375_TN07105_07_027	258: The warrior Milligan unites the warring Red Tribe{N}and founds a united kingdom.{N}With the church's support, he takes the throne as its first king.
@@ -558,7 +558,7 @@
 1_041_TN44000_01_011	Sage Gawain went racing off just a moment ago at a tremendous pace.
 1_041_TN44000_01_012	And him past sixty! What a remarkable man.
 1_041_TN44000_01_013	We'll guard the Basilica while Master Gawain is away. Please have a safe journey.
-1_041_TN44000_01_014	So it's the last battle at long last. Leave the defense of the Grand Basilica to us!
+1_041_TN44000_01_014	So the final battle is here at last. Leave the defense of the Grand Basilica to us!
 1_041_TN44000_01_015	So you're crossing to Canapia... I hear it was a battlefield long ago.
 1_041_TN44000_01_016	Please be very careful out there.
 1_041_TN44000_01_017	Your search for the Sacred Treasures seems to be going well. Keep it up.
@@ -623,7 +623,7 @@
 2_138_CH06005_01_026	That's a big help.
 2_138_CH06005_01_027	By the way... is Muse doing all right?
 2_138_CH06005_01_028	Here now, you will call her Her Highness Princess Mildine.
-2_138_CH06005_01_029	Well... how shall I put it? She is as ever: far too full of spirit, much to my trouble.
+2_138_CH06005_01_029	Well... how shall I put it? She is as full of spirit as ever--far too much so, much to my dismay.
 2_138_CH06005_01_030	My one regret in marching off is leaving her behind in the capital.
 2_138_CH06005_01_031	Ha ha, I can sort of see why.
 2_138_CH06005_01_032	Well then... take good care of yourself.

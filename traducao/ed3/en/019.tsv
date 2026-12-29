@@ -28,12 +28,12 @@ c6_075_ev03_027	Could it be...
 c6_075_ev03_028	(Ack, it's Kandata...)
 c6_075_ev03_029	Show yourselves!
 c6_038_ev_001	Wow, that's really something. These dragon statues.
-c6_038_ev_002	I wonder if the folks who built these ruins worshipped dragons or something.
+c6_038_ev_002	I wonder if the folks who built these ruins worshiped dragons or something.
 c6_038_ev_003	Don't you know much about the history around here, Badatt?
 c6_038_ev_004	I've been a drifter all my life. Beats me.
 c6_038_ev_005	I did hear a bit from a local once, though. Seems this place had something to do with the west side of the Gagharv, way back.
 c6_038_ev_006	The Gagharv?
-c6_038_ev_007	It's a huge crack in the earth, west of here in Ghidona. Splits the land from north to south.
+c6_038_ev_007	It's a huge crack in the earth, just west of Ghidona. Splits the land from north to south.
 c6_038_ev_008	Oh, I think I've heard of that.
 c6_038_ev_009	There's no contact at all these days, but these ruins might have a link to what's beyond the Gagharv.
 c6_038_ev_010	{x14}There is a treasure chest.
@@ -42,7 +42,7 @@ c6_038_ev_012	Might be something good inside.
 c6_038_ev_013	I don't think we should just open it without asking.
 c6_038_ev_014	Don't be such a stickler.
 c6_038_ev_015	It's not as if anybody owns it.
-c6_038_ev_016	And if there's something inside that helps us on the road, why, that's just wonderful, isn't it?
+c6_038_ev_016	And if there's something inside that helps us on the road, all the better, isn't it?
 c6_038_ev_017	From the look of it, this treasure wasn't buried for the dead, so there won't be any curse on us.
 c6_038_ev_018	R-Right, sure.
 c6_038_ev_019	{x14}Badatt opened the chest.
@@ -154,7 +154,7 @@ c6_040_ev01_022	Gonrooo! Where are yooou!?
 c6_040_ev01_023	Broooo! Right where we were together just now!
 c6_040_ev01_024	I don't know which way to go, so tell me the waaay!
 c6_040_ev01_025	All riiight, listen up!
-c6_040_ev01_026	Where I am is southeast of where you are now!
+c6_040_ev01_026	I'm southeast of where you're standing right now!
 c6_040_ev01_027	Southeast, riiight!
 c6_040_ev01_028	Got it, bro!
 c6_040_ev01_029	I'm coming!
@@ -189,7 +189,7 @@ c6_076_ev_024	If somebody rammed them, I bet they'd break.
 c6_076_ev_025	And who's going to do the ramming?
 c6_076_ev_026	...
 c6_076_ev_027	What's with that look?
-c6_076_ev_028	Sure, we might break it by ramming it. But unless we're really slick about it, if we fumble around, we'll be caught in no time.
+c6_076_ev_028	Sure, we might break it by ramming it, but unless we do it quick and clean, we'll be caught in no time.
 c6_076_ev_029	It'd be another story if we had a bomb... One good ram isn't going to get us through that.
 c6_040_ev02_001	Sniff... sniff... hic...
 c6_040_ev02_002	Hic... hic... snuffle...
@@ -219,12 +219,12 @@ c6_040_ev02_025	You two! Where are yooou!?
 c6_040_ev02_026	Broooo! Right where we were with you just now!
 c6_040_ev02_027	We don't know which way to go, so tell us the waaay!
 c6_040_ev02_028	All riiight, listen up!
-c6_040_ev02_029	Where I am is northeast of where you two are now!
+c6_040_ev02_029	I'm northeast of where you two are right now!
 c6_040_ev02_030	Northeast, riiight!
 c6_040_ev02_031	Got it, bro!
 c6_040_ev02_032	We're coming!
 c6_040_ev02_033	There they go again.
-c6_040_ev02_034	Honestly, those two never stop.
+c6_040_ev02_034	Good grief, those two never stop.
 c6_040_ev02_035	{x14}Badatt opened the chest.
 c6_040_ev02_036	{x14}The chest was empty.
 c6_040_ev02_037	There's a well-seasoned suit of armor in here. Shall we lighten our load and come back for it later?
@@ -284,13 +284,13 @@ c6_071_ev01_014	What?
 c6_071_ev01_015	N-Nadje...
 c6_071_ev01_016	Nadje is... the Black Panther of the Desert?
 c6_071_ev01_017	I never meant to cause you trouble, but... I'm sorry.
-c6_071_ev01_018	I-Is that how it is... No, I mean, if it's you, Nadje, that's different. Sorry I said such harsh things.
+c6_071_ev01_018	S-So that's how it is... No, I mean, if it's you, Nadje, that's different. Sorry I came down so hard on you.
 c6_071_ev01_019	Why is it different if it's Nadje?
 c6_071_ev01_020	It just is. It's fine.
-c6_071_ev01_021	Urgit does just as he likes with this country. Everyone feels something has to be done. But feeling it solves nothing.
+c6_071_ev01_021	Urgit does just as he pleases with this country. Everyone thinks something must be done, yet thinking alone solves nothing.
 c6_071_ev01_022	Someone has to stand up to the lawlessness of the great merchants.
 c6_071_ev01_023	Even in Ghidona there are people who help me, like Pasha just now. It's for their sake too that I rose up as the Black Panther of the Desert.
-c6_071_ev01_024	So that's how it was. That's a fine story.
+c6_071_ev01_024	So that's how it is. I admire that.
 c6_071_ev01_025	Count me in.
 c6_071_ev01_026	{x14}{LIMPA}{N}The Black Panther of the Desert gave a happy nod.
 c6_071_ev01_027	Nadje is only a name I borrowed to fool the officials. My real name is Stella.
@@ -298,7 +298,7 @@ c6_071_ev01_028	Nadje... Black Panther of the Desert... Stella... Just how many 
 c6_071_ev01_029	Please call me Stella from now on. Stella is my real name, with nothing false about it.
 c6_071_ev01_030	Yeah, got it.
 c6_071_ev01_031	All that uproar just now has Urgit rattled.
-c6_071_ev01_032	I'll help you as well. Now is our chance. Let's take up the mission to rescue Chris again right away.
+c6_071_ev01_032	I'll help you as well. Now is our chance. Let's put our plan to rescue Chris back in motion right away.
 c6_071_ev01_033	But where Chris is locked up, the door's iron and the room's walls are stone. Even a bomb couldn't get through.
 c6_071_ev01_034	I've already looked into that.
 c6_071_ev01_035	That room has an outer door and an inner door. The outer one is iron, but the inner one is an ordinary wooden door.
@@ -357,7 +357,7 @@ c6_036_ev_015	We were together just a minute ago.
 c6_036_ev_016	Heeey!
 c6_036_ev_017	Gonrooo!
 c6_036_ev_018	Renjiii!
-c6_036_ev_019	Honestly, where did they go?
+c6_036_ev_019	Where could they have gone?
 c6_036_ev_020	My brothers' voices sound so close, though.
 c6_036_ev_021	Broooo!
 c6_036_ev_022	Little broootherrr!
@@ -506,7 +506,7 @@ c6_078_ev02_010	Oh, right, we've got to get the Crimson Flame back too.
 c6_078_ev02_011	What, you gave him the Crimson Flame?
 c6_078_ev02_012	Well, he wasn't going to hear us out unless we gave him something rare.
 c6_078_ev02_013	Heh heh heh...
-c6_078_ev02_014	Take it back if you think you can. I've made a pact with Levas. No ordinary person can bring down this body now.
+c6_078_ev02_014	Take it back if you think you can. I've made a pact with Levas. No ordinary foe can bring me down now.
 c6_078_ev02_015	Levas...?
 c6_078_ev02_016	I've heard that name somewhere before.
 c6_078_ev02_017	Look!
@@ -574,7 +574,7 @@ c6_079_ev02_033	Master Kandata!
 c6_079_ev02_034	Ow, ow, ow...
 c6_079_ev02_035	My head's clear, but I ache all over. Carry me to bed.
 c6_079_ev02_036	Yes, sir, right away.
-c6_079_ev02_037	{x14}{LIMPA}In the fierce battle with Julio and the others, the evil thing that had taken over the minds of Urgit and Kandata vanished.
+c6_079_ev02_037	{x14}{LIMPA}Through the fierce battle with Julio and the others, the evil presence that had taken hold of Urgit and Kandata's minds vanished.
 c6_079_ev02_038	The soldiers who gathered grasped what had happened, and Urgit and Kandata were soon carried into the mansion.
 c6_080_ev01_001	Phew... I've calmed down now.
 c6_080_ev01_002	It's an odd thing to say about myself, but it seems my mind had gone numb.
@@ -666,7 +666,7 @@ c6_080_ev03_012	Of course, I'm going as well.
 c6_080_ev03_013	Stella.
 c6_080_ev03_014	Urgit and Kandata are back in their right minds, so Ghidona will be all right now.
 c6_080_ev03_015	But if Pholthia attacks, things will be worse for Ghidona than ever. No, for the whole world.
-c6_080_ev03_016	Whatever it takes, we have to prevent that much...
+c6_080_ev03_016	Whatever it takes, we have to prevent that, at least...
 c6_080_ev03_017	Thank you, Stella.
 c6_080_ev03_018	{x14}{LIMPA}{N}Stella joined the party.
 c6_080_ev03_019	Master Urgit. Please don't go sending troops to the border, whatever you do.
@@ -800,7 +800,7 @@ c6_086_ev01_017	Just sitting here waiting till it's time for the drawbridge to c
 c6_086_ev01_018	Let's look around this place a little more.
 c6_086_ev01_019	Yeah, you're right. Let's do that.
 c6_086_ev01_020	The corps that left Rood Castle is expected to arrive shortly at the Pholthian border to the north.
-c6_086_ev01_021	Hmph. An elite corps all the way from the castle, unlike us frontier men...
+c6_086_ev01_021	Hmph. An elite corps all the way from the castle, unlike us out here on the frontier...
 c6_086_ev01_022	There's no need for them to come. What can King Rudolf be thinking? We don't need any more forces than this...
 c6_086_ev01_023	I hear the corps is to wait on the north side until orders come from the castle.
 c6_086_ev01_024	What sort of orders will they be, I wonder?
@@ -868,15 +868,15 @@ c6_087_ev01_016	(I can see feet on the other side of the barrel...)
 c6_087_ev01_017	Mmnya...
 c6_087_ev01_018	Zzz... hwaah... mmnya...
 c6_087_ev01_019	(Whoa, he's asleep...)
-c6_087_ev01_020	How did it go?
+c6_087_ev01_020	Well? What did you see?
 c6_087_ev01_021	He was asleep.
 c6_087_ev01_022	What sort of man is he?
 c6_087_ev01_023	All I could see were his feet.
-c6_087_ev01_024	I see.
+c6_087_ev01_024	Oh.
 c6_087_ev01_025	Sleeping easy as you please in a prison cell. He's got some nerve.
 c6_087_ev01_026	Might be best not to go near him.
 c6_087_ev01_027	It seems so.
-c6_087_ev01_028	Shall we stay over on this side and try our best not to get talked to?
+c6_087_ev01_028	Should we stay over on this side so he doesn't try talking to us?
 c6_087_ev01_029	Good idea.
 c6_087_ev01_030	So what do we do now?
 c6_087_ev01_031	What should we do?

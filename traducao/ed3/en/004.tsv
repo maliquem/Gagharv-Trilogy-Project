@@ -30,7 +30,7 @@ c0_109_np_029	It's been a mighty long while since the captain and I had a chat, 
 c0_109_np_030	That's right, I've got something good for you. Here's {ITEM}, same as the crew of the Hawk's Talon carry.
 c0_109_np_031	{x14}Julio got {ITEM} from the head cook.
 c0_109_np_032	You take good care of it, now.
-c0_109_np_033	I've been on ships a long time, but I never did see anything so out of the blue happen before.
+c0_109_np_033	I've been on ships a long time, but I never did see anything quite so unexpected happen before.
 c0_109_np_034	Thanks to Julio and Miss Chris, it was a right enjoyable voyage.
 c0_101_ev01_001	Welcome to Menarth. I am Marsha, the immigration officer. Do you have anything to declare?
 c0_101_ev01_002	Oh? You two are pilgrims, aren't you? In that case there's no need to declare anything.
@@ -102,7 +102,7 @@ c7_128_ev_028	Which spell do you wish for?
 c7_128_ev_029	{MAGIA}, is it? Very well. I shall teach it to you.
 c7_128_ev_030	Please call again.
 c0_101_np_001	Oh, you're going to help out?
-c0_101_np_002	Sorry, but would you let me by? I want to pour something hot into my stomach.
+c0_101_np_002	Sorry, but would you let me by? I want to get something warm in my belly.
 c0_101_np_003	The bouillabaisse here is as superb as ever. Now that's what I call warmed to the core.
 c0_101_np_004	Everybody's saying the harvests keep failing in Menarth because of the White Witch's curse.
 c0_101_np_005	Witches sure are scary... Hic...
@@ -248,7 +248,7 @@ c0_103_np01_022	We all need a hand sometimes! Leave it to us. We just have to gi
 c0_103_np01_023	If you change your minds before you leave this town, do stop by again.
 c0_103_np01_024	So you did stop by. Then I'm counting on you to get this letter to the mayor of Arude.
 c0_103_np01_025	Oh, it looks as though your hands are full. Lighten your load and come back again, would you?
-c0_103_np01_026	{x14}Julio took charge of {ITEM}.
+c0_103_np01_026	{x14}Julio was entrusted with {ITEM}.
 c0_103_np01_027	I'm sorry. I haven't a thing I can give you by way of thanks...
 c0_103_np01_028	But good things are sure to come to those who do good. That's the way of it.
 c0_103_np01_029	It's a fair distance even to Arude, the next village over. So having food brought in by land isn't easy either, you see.
@@ -297,7 +297,7 @@ c0_103_np02_032	I'm so glad you found what you were looking for. Take care on th
 c0_115_ev_001	{x14}Welcome to the port town of Neeri!{N}Berth of the Hawk's Talon, regular ship to Laguna{N}East: Arude, 1164 milo
 c0_117_ev_001	{x14}{N}West: Neeri, 639 milo{N}South: Arude, 525 milo
 c0_121_ev_001	{x14}Welcome to Arude!{N}Ferry port for Tegra{N}East: Citta, 1108 milo{N}West: Neeri, 1164 milo
-c0_126_ev_001	Please don't come inside the counter.
+c0_126_ev_001	Please don't come behind the counter.
 c0_126_ev_002	Welcome. Are you in want of a weapon, perhaps?
 c0_126_ev_003	For customers such as yourselves, I believe something along these lines would be just right.
 c0_126_ev_004	That will be {PRECO}.
@@ -339,7 +339,7 @@ c0_126_np01_019	The drift ice came early this year. And if it was only the ice, 
 c0_126_np01_020	Even we can't get our boats out to fish. We're plain out of business.
 c0_126_np01_021	Go try somebody else.
 c0_126_np01_022	I'm sorry. My husband's in a foul mood just now.
-c0_126_np01_023	I wonder where his father's gotten to. He was pottering about just a little while ago.
+c0_126_np01_023	I wonder where his father's gotten to. He was puttering around just a little while ago.
 c0_126_np01_024	Where's Old Miguel gotten to, I wonder.
 c0_126_np01_025	And here I was thinking we'd have a cup of tea together. Where's that old man gone?
 c0_126_np02_001	I'll do as Raspa asks. Next time a merchant comes, I'll arrange for him to stop in Neeri.
@@ -379,7 +379,7 @@ c0_126_np02_034	I see now that Citta isn't the only place suffering. But what am
 c0_126_np02_035	There's been a landslide on the highway, and the road to Citta is blocked. What a fix...
 c0_126_np02_036	On my way here I met an old man at the landslide. I wonder if he's from this village...
 c0_126_np02_037	Those seals went and sank my boat!
-c0_127_ev01_001	Please don't come inside the counter.
+c0_127_ev01_001	Please don't come behind the counter.
 c0_127_ev01_002	That's mean! You stepped on me! And I was hiding so well!!
 c0_127_ev01_003	S-Sorry.
 c0_127_ev01_004	Found you!
@@ -575,12 +575,12 @@ c0_090_ev_009	What!? You've got a meal ready?
 c0_090_ev_010	Course I have. When a fisherman goes out, there's no telling how many days he'll be.
 c0_090_ev_011	So food's one thing I always keep extra of on board. Mind you, it's nothing but wheat.
 c0_090_ev_012	Come on, follow me. I'll give you something to eat.
-c0_090_ev_013	Wooow! What could it be? This is great!
+c0_090_ev_013	Wooow! What could it be? It's incredible!
 c0_090_ev_014	Heeey, what's wrong?
 c0_090_ev_015	T-T-Tobai! That... what is that?
 c0_090_ev_016	Tobai! What's that thing?
 c0_090_ev_017	Th-That's... You don't mean... No, that's crazy...
-c0_090_ev_018	{x14}Out on the sea off Negar Island, something like an enormous hump was moving south.
+c0_090_ev_018	{x14}Out in the open waters off Negar Island, a shape like an enormous hump was moving southward.
 c0_090_ev_019	...It's as if a mountain were crossing the sea...
 c0_090_ev_020	No mistake! It's Galga...
 c0_090_ev_021	Whaaat!?
@@ -610,24 +610,24 @@ c0_091_ev_009	Yeah, it was really good.
 c0_091_ev_010	{x14}There is a book on the shelf. It is a book about Captain Thomas.
 c0_091_ev_011	The cover says "Captain Thomas's Great Voyage." It is a story Julio loves.
 c0_091_ev_012	It is a little long. Would you like to read it?
-c0_091_ev_013	{x18}{LIMPA}<<Captain Thomas's Great Voyage>>{N}{x1F}The sea threw back the morning sun and sparkled. This was the Emerald Sea, the most beautiful of the seven seas. Gulls wheeled overhead, and dolphins swam by in schools.
+c0_091_ev_013	{x18}{LIMPA}<<Captain Thomas's Great Voyage>>{N}{x1F}The sea glittered in the light of the morning sun. This was the Emerald Sea, the fairest of the seven seas. Gulls wheeled overhead, and dolphins glided by in schools.
 c0_091_ev_014	{LIMPA}A ship with her white sails spread wide was cutting boldly through the waves. She was the Planetos, the "White Bird of Passage," under the command of Captain Thomas. Today, as ever, the Planetos roamed the sea as she pleased.
-c0_091_ev_015	{LIMPA}At long last, Captain Thomas had found the lair of Ramon the Pirate King. Ramon, the ruffian of the sea. Who could ever have imagined that his stronghold lay here, in the beautiful Emerald Sea...
-c0_091_ev_016	{LIMPA}"This time you will not get away!" Standing on the deck in the morning sun, Captain Thomas clenched his strong arm, burned a deep copper, and muttered these words. The battle would be fought at evening, in the waters 1200 milo southwest of Pirate Island.
-c0_091_ev_017	{LIMPA}The Planetos made good headway and reached the appointed waters soon after noon. He had fought Ramon the Pirate King many times, but never before on the pirate's own ground. There was no telling what traps lay in wait. Thomas dropped anchor and posted a lookout.
+c0_091_ev_015	{LIMPA}At long last, Captain Thomas had found the lair of Ramon the Pirate King. Ramon, scourge of the seas. Who could ever have imagined that his stronghold lay here, in the beautiful Emerald Sea...
+c0_091_ev_016	{LIMPA}"This time you will not get away!" Standing on deck in the morning sun, Captain Thomas tensed his thick, copper-tanned arm and muttered the vow. The battle would be fought at dusk, in the waters 1200 milo southwest of Pirate Island.
+c0_091_ev_017	{LIMPA}The Planetos made good headway and reached the appointed waters soon after noon. Thomas had fought Ramon the Pirate King many times, but never before in the pirate's own waters. There was no telling what traps might lie in wait. He dropped anchor and posted a lookout.
 c0_091_ev_018	{LIMPA}By and by, when the sun had sunk low, the fleet of Ramon the Pirate King came into view. There were six ships, every one a warship mounting enormous cannons. Thomas had cannons too, but he had only the one ship, the Planetos.
-c0_091_ev_019	{LIMPA}But this was no time to turn his back on the enemy. "Today is the day we settle it once and for all..." On the Emerald Sea, dyed by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
+c0_091_ev_019	{LIMPA}But this was no time to turn his back on the enemy. "Today is the day we settle this once and for all..." On the Emerald Sea, stained crimson by the setting sun, the last battle between Captain Thomas and Ramon the Pirate King was about to begin.
 c0_091_ev_020	{LIMPA}Ramon's guns opened fire. They made a fearful noise, but their shot fell short. Captain Thomas brought his ship around and took the wind. "Curse you! You have stolen the wind from me!" cried Ramon the Pirate King bitterly. Now his cannonballs would never hit.
-c0_091_ev_021	{LIMPA}But only now did Captain Thomas's true plan begin. "Spread every sail!!" At his call, white flowers burst open all at once from the masts. The Planetos shot forward like a cannonball.
+c0_091_ev_021	{LIMPA}Yet Captain Thomas's true plan was only just beginning. "Unfurl every sail!!" At his command, white blossoms burst open all at once from the masts, and the Planetos shot forward like a cannonball.
 c0_091_ev_022	{LIMPA}No one could stop the Planetos when she rode the wind. "Ram Ramon's ship! We will fight them hand to hand!" The wheel spun like a pulley, and the Planetos steered straight for Ramon's ship.
 c0_091_ev_023	{LIMPA}Any ship that got in the way was answered with cannon fire. Before she ever reached her mark, the Planetos had already sunk three of them. "Curse that impudent Captain Thomas!" Ramon the Pirate King stamped his feet in rage.
 c0_091_ev_024	{LIMPA}The Planetos drove into the side of Ramon's ship. "Board her! Leap across!" The crews of the two locked ships surged together, and the hand-to-hand fight began. Captain Thomas raced across the sinking ship in search of Ramon the Pirate King.
-c0_091_ev_025	{LIMPA}"Ramon! Where are you? It is I, Captain Thomas, who will face you!!" All at once Ramon the Pirate King struck at him from behind. "Hyaah!" Thomas dodged by a hair's breadth. "You coward!" Sparks flew from their clashing swords.
-c0_091_ev_026	{LIMPA}The flooded hull began to list badly. "Ramon! Today is your last!" "I... wouldn't be so sure. You are finished too!" In desperation, Ramon set fire to the explosives.
-c0_091_ev_027	{LIMPA}"Everyone, into the sea!!" Shouting, Captain Thomas dived into the sea. The two ships, still locked together, blew apart with a mighty roar. So the curtain fell on the Captain's last voyage.
-c0_091_ev_028	{LIMPA}After this battle, there was no more trouble from pirates. But from that day on, no one ever again saw the gallant figure of Captain Thomas. Whenever we see a bird of passage, we will remember: the man who drove the Planetos across the seven seas.
-c0_091_ev_029	{LIMPA}We will remember that there once was a Captain Thomas...{N}THE END
-c0_091_ev_030	{x14}Julio was a little happy to learn that Tobai was a fan of Captain Thomas, too.
+c0_091_ev_025	{LIMPA}"Ramon! Where are you? Come out and face Captain Thomas!!" All at once Ramon the Pirate King struck at him from behind. "Hyaah!" Thomas dodged by a hair's breadth. "You coward!" Sparks flew from their clashing swords.
+c0_091_ev_026	{LIMPA}The flooded hull began to list sharply. "Ramon! Today is your last!" "I... would not be so sure. You are finished, too!" In desperation, Ramon lit the powder.
+c0_091_ev_027	{LIMPA}"Everyone, into the sea!!" With that cry, Captain Thomas leaped into the waves. Still locked together, the two ships blew apart with a thunderous roar. And so the curtain fell on the Captain's final voyage.
+c0_091_ev_028	{LIMPA}After that battle, the seas knew no more trouble from pirates. Yet from that day on, no one ever saw the gallant figure of Captain Thomas again. Whenever we see a bird of passage, we will remember him -- the man who sailed the Planetos across the seven seas...
+c0_091_ev_029	{LIMPA}We will remember that there once lived a Captain Thomas...{N}THE END
+c0_091_ev_030	{x14}Julio was quietly pleased to learn that Tobai was a fan of Captain Thomas, too.
 c0_091_ev_031	Hey, Julio. Somehow, whenever I see a barrel, I feel as if Uncle Huck is going to pop out of it.
 c0_091_ev_032	But I'd like to see him again.
 c0_091_ev_033	Well, so would I. Uncle Huck's a bit odd, but I'm very fond of him.

@@ -2,7 +2,7 @@ c1_m042_05_001	Ah, Altos. Boy, am I in a fix. Who'd have thought it would come t
 c1_m042_05_002	We can't let the Swing Gang run loose any longer. I'm thinking of helping Forte and the others catch them.
 c1_m042_05_003	Are you? Well, I'm rooting for you.
 c1_m042_05_004	Say, Forte, I left that bucket with you, didn't I?
-c1_m042_05_005	If you're joining the posse, I can't have you doing a stonemason's part-time job.
+c1_m042_05_005	If you're joining the posse, I can't have you working part-time as a stonemason.
 c1_m042_05_006	I'll be taking that bucket back.
 c1_m042_05_007	{C13}You returned the bucket.
 c1_m042_05_008	{C15}Looks like you put in a good bit of work. I'll pay you your wages, fair and square.
@@ -85,16 +85,16 @@ c1_m046_02_014	Come on, boys, let's get 'em!
 c1_m046_02_015	Yeah!
 c1_m046_02_016	A-one, a-two!
 c1_m046_02_017	Huuush now, good little boy, go to sleeeep...
-c1_m046_02_018	Sleepy, sleep, sleepy-bye...
+c1_m046_02_018	Hush-a-bye, sleepy-bye, drift to sleep...
 c1_m046_02_019	What do you think you're doing?
 c1_m046_02_020	Are you making fun of us!?
 c1_m046_02_021	Lullaby-bye-bye, lullaby. Mama's song will close your eye...
-c1_m046_02_022	Night-night, sleepy, lulla-byyye...
+c1_m046_02_022	Nighty-night, sleepy-bye, lulla-byyye...
 c1_m046_02_023	Huh... I'm starting... to feel... sleepy...
 c1_m046_02_024	Jan!
-c1_m046_02_025	...That's right. The Swing Gang is the one that...
-c1_m046_02_026	puts people... to sleep... and then... stea... ls...
-c1_m046_02_027	Lullaby-bye-bye to the good little boy. Lullaby-bye, lul... la... bye...
+c1_m046_02_025	...That's right... The Swing Gang, they're the ones who...
+c1_m046_02_026	put people... to sleep... and... rob... them...
+c1_m046_02_027	For the good little boy, a lullaby. Lullaby-bye-bye, lul... la... bye...
 c1_m046_02_028	{C13}'Hear the voice of the stone.{N}Who does not know its melody{N}shall not obtain the law of the earth.'
 c1_m046_02_029	{C13}It's locked.
 c1_m046_02_030	{C13}There is {ITEM} in the chest.{N}Error error error error{N}You cannot carry any more resonance stones
@@ -109,8 +109,8 @@ c1_m042_06_008	Even the boss got done in, huh...
 c1_m042_06_009	...Zzz
 c1_m042_06_010	"Wager battle handling: leave it to Mr. Ogawa," it says.
 c1_m042_06_011	You folks ought to try the wager battles. We hold them in this ring now and then. I'll be rooting for you, for sure.
-c1_m042_06_012	Forget it. Old Danke doesn't go easy on anybody. There's no way you folks could cut it as stonemasons.
-c1_m042_06_013	The fun for us stonemasons is the wager battles held in this ring. We have them now and then, so come and watch.
+c1_m042_06_012	Forget it. Old Danke doesn't go easy on anybody. You folks would never cut it as stonemasons.
+c1_m042_06_013	For us stonemasons, the real fun is the wager battles in this ring. We hold them now and then, so come watch.
 c1_m042_06_014	Hello, Ripple Ring here! Thank you for your business, as always.
 c1_m042_06_015	I've brought the bread you ordered...
 c1_m042_06_016	Ah!?
@@ -135,7 +135,7 @@ c1_m042_07_003	R-Right.
 c1_m042_07_004	{C13}Forte checked the luggage.
 c1_m042_07_005	H-Huh? The "Earth" resonance stone is gone!
 c1_m042_07_006	That Swing Gang. I'll not let them get away with it any longer. Now I'm angry!
-c1_m042_07_007	This time they've really done it! I'll pound them into mush and then into nothing!
+c1_m042_07_007	This time they've gone too far! I'll pound them to pulp and scatter the pieces!
 c1_m042_07_008	Still, I'm glad they didn't take the other resonance stones too.
 c1_m042_07_009	Yeah. I guess they didn't notice them.
 c1_m042_07_010	Seems they had their heads full of the stone from here and nothing else.
@@ -149,7 +149,7 @@ c1_m042_07_017	Yes, one of the apprentice stonemasons...
 c1_m042_07_018	An apprentice stonemason... then that would mean...
 c1_m042_07_019	Of course!
 c1_m042_07_020	{S28}Mint candy!
-c1_m042_07_021	I get it.
+c1_m042_07_021	That explains it.
 c1_m042_07_022	Let's go and ask him to share a few with us.
 c1_m042_07_023	You're coming with us, Altos?
 c1_m042_07_024	After what they've done, I can't just stand by while our best customers get hurt. Will you let me come along?
@@ -165,8 +165,8 @@ c1_m043_02_004	Candy...?
 c1_m043_02_005	See, I'm the type that gets drowsy the minute I'm down in the pit.
 c1_m043_02_006	If they catch me nodding off they dock my pay, so I suck on mint candy.
 c1_m043_02_007	It is dark down in the pit, isn't it?
-c1_m043_02_008	People aren't night animals, so somewhere dark, or where the air's stale, we just naturally get sleepy, you see.
-c1_m043_02_009	Yep, yep, that's how it is, they say.
+c1_m043_02_008	People aren't nocturnal, so when we're somewhere dark or where the air's stale, we just naturally get sleepy, you see.
+c1_m043_02_009	Yep, yep, that's what they say.
 c1_m043_02_010	So I make sure to have a mint candy going.
 c1_m043_02_011	I get a sailor I know to buy me some extra-strong ones they don't sell in Graysur.
 c1_m043_02_012	As long as I've got one in my mouth, I never get sleepy.
@@ -255,7 +255,7 @@ c1_m041_01_024	I felt sorry for 'em.
 c1_m041_01_025	This one doesn't really seem like such a bad person, does he?
 c1_m041_01_026	Oh, Madame Lupusha.
 c1_m041_01_027	My... how dreadful.
-c1_m041_01_028	They were put to sleep, and then someone struck them out cold.
+c1_m041_01_028	They were put to sleep, and then someone knocked them out cold.
 c1_m041_01_029	We had better take them back to Bozar and tend to them.
 c1_m041_01_030	...H-Hey?
 c1_m041_01_031	After doin' all this, is it the death sentence for the Swing Gang?
@@ -263,8 +263,8 @@ c1_m041_01_032	You're awfully hung up on the death sentence, aren't you?
 c1_m041_01_033	'Cause... we've done a whole heap of bad stuff...
 c1_m041_01_034	I told him we oughta quit. I told the Boss over and over.
 c1_m041_01_035	...Please, I'm begging you. I don't care if I get the death sentence. Just let the Boss go.
-c1_m041_01_036	He's a good Boss, really... No matter what job I did, I always messed up, and he taught me to sing.
-c1_m041_01_037	He let me into the Swing Gang, and he took me traveling all over with him. ...Those were good times... If only we'd never found that "Lullaby" resonance stone...
+c1_m041_01_036	He's a good Boss, really... I messed up every job I ever tried, and still he taught me how to sing.
+c1_m041_01_037	He let me into the Swing Gang and took me traveling everywhere... Those were good times. If we'd never found that "Lullaby" stone...
 c1_m041_01_038	we'd never have started doin' bad things...
 c1_m041_01_039	Hm...!?
 c1_m037_09_001	What's that? What did you just say?
@@ -289,11 +289,11 @@ c1_m037_09_019	Said if we found more stones like it, they'd buy the whole lot fo
 c1_m037_09_020	Hmm... It seems a good half of this was those fellows egging you on.
 c1_m037_09_021	Hey, help us out. Don't let it be the death sentence.
 c1_m037_09_022	That depends on how you conduct yourselves from here on, I'd say.
-c1_m037_09_023	For real? It's not too late, even now?
+c1_m037_09_023	You mean it? It's not too late, even now?
 c1_m037_09_024	Depending on what you do, you might just squeak by.
 c1_m037_09_025	Got it. I'll go tell the Boss one more time.
 c1_m037_09_026	I'll try and talk him into quittin' all the bad stuff.
-c1_m037_09_027	Good. You talk to him good and proper.
+c1_m037_09_027	All right. You talk to him good and proper.
 c1_m037_09_028	Yeah. I'll get him to turn himself in, you'll see.
 c1_m037_09_029	...Grandpa, do you think he'll be all right?
 c1_m037_09_030	Don't you worry, he'll be fine.
@@ -302,7 +302,7 @@ c1_m037_09_032	It seems the Swing Gang themselves aren't such a bad bunch.
 c1_m037_09_033	As long as nothing gets in the way, I have a feeling this will wrap up easier than we think.
 c1_m037_09_034	I think so too. There's someone else out there who's truly wicked.
 c1_m037_09_035	So it would appear.
-c1_m037_09_036	Let's go to the Old Quarry too. I'm a little worried about our underling friend.
+c1_m037_09_036	Let's go to the Old Quarry too. I'm a little worried about that poor fellow.
 c1_m037_09_037	{C13}Bozar Town Watch now recruiting. Anyone who loves this town is welcome.
 c1_m037_09_038	{C13}Anti-Swing Gang posse now recruiting. Volunteers apply at the Lupusha residence. Ages: 15 and over, under 60.
 c1_m041_02_001	What did you just say?
@@ -327,11 +327,11 @@ c1_m041_02_019	Said if we found more stones like it, they'd buy the whole lot fo
 c1_m041_02_020	So that's it... It seems a good half of this was those fellows egging you on.
 c1_m041_02_021	Hey, help us out. Don't let it be the death sentence.
 c1_m041_02_022	That depends on how you conduct yourselves from here on, I'd say.
-c1_m041_02_023	For real? It's not too late, even now?
+c1_m041_02_023	You mean it? It's not too late, even now?
 c1_m041_02_024	Depending on what you do, you might just squeak by.
 c1_m041_02_025	Got it. I'll go tell the Boss one more time.
 c1_m041_02_026	I'll try and talk him into quittin' all the bad stuff.
-c1_m041_02_027	Good. You talk to him good and proper.
+c1_m041_02_027	All right. You talk to him good and proper.
 c1_m041_02_028	Yeah. I'll get him to turn himself in, you'll see.
 c1_m041_02_029	...Grandpa, do you think he'll be all right?
 c1_m041_02_030	Don't you worry, he'll be fine.
@@ -372,8 +372,8 @@ c1_m055_02_024	You're awfully hung up on the death sentence, aren't you?
 c1_m055_02_025	'Cause... we've done a whole heap of bad stuff...
 c1_m055_02_026	I told him we oughta quit. I told the Boss over and over.
 c1_m055_02_027	...Please, I'm begging you. I don't care if I get the death sentence. Just let the Boss go.
-c1_m055_02_028	He's a good Boss, really... No matter what job I did, I always messed up, and he taught me to sing.
-c1_m055_02_029	He let me into the Swing Gang, and he took me traveling all over with him. ...Those were good times... If only we'd never found that "Lullaby" resonance stone...
+c1_m055_02_028	He's a good Boss, really... I bungled every job I ever tried, and still he taught me how to sing.
+c1_m055_02_029	He took me into the Swing Gang and on the road. ...Those were good times... If only we'd never found that "Lullaby" resonance stone...
 c1_m055_02_030	we'd never have started doin' bad things...
 c1_m055_02_031	Hm...!?
 c1_m048_02_001	{C13}The McBain Troupe and Altos. The members of Madame Lupusha's posse...
@@ -399,7 +399,7 @@ c1_m048_02_020	Quit talkin' nonsense.
 c1_m048_02_021	I asked Madame Lupusha.
 c1_m048_02_022	Tch, listen to that spineless talk!
 c1_m048_02_023	{C13}Smack! Whack! Smack!
-c1_m048_02_024	...P-Please, Boss... no more bad...
+c1_m048_02_024	...P-Please, Boss... no more bad stuff...
 c1_m048_02_025	Still at it!!
 c1_m048_02_026	{C13}Smack! Whack! Smack!
 c1_m048_02_027	Grandpa, this is awful...
@@ -430,11 +430,11 @@ c1_m055_03_019	Said if we found more stones like it, they'd buy the whole lot fo
 c1_m055_03_020	Hmm... It seems a good half of this was those fellows egging you on.
 c1_m055_03_021	Hey, help us out. Don't let it be the death sentence.
 c1_m055_03_022	That depends on how you conduct yourselves from here on, I'd say.
-c1_m055_03_023	For real? It's not too late, even now?
+c1_m055_03_023	You mean it? It's not too late, even now?
 c1_m055_03_024	Depending on what you do, you might just squeak by.
 c1_m055_03_025	Got it. I'll go tell the Boss one more time.
 c1_m055_03_026	I'll try and talk him into quittin' all the bad stuff.
-c1_m055_03_027	Good. You talk to him good and proper.
+c1_m055_03_027	All right. You talk to him good and proper.
 c1_m055_03_028	Yeah. I'll get him to turn himself in, you'll see.
 c1_m055_03_029	I wonder if he'll be all right.
 c1_m055_03_030	Don't you worry, he'll be fine.
@@ -442,7 +442,7 @@ c1_m055_03_031	Are you quite sure? That Boss of theirs might very well fly into 
 c1_m055_03_032	It seems the Swing Gang themselves aren't such a bad bunch.
 c1_m055_03_033	I think so too. There's someone else out there who's truly wicked.
 c1_m055_03_034	So it would appear.
-c1_m055_03_035	Let's go to the Old Quarry too. I'm a little worried about our underling friend.
+c1_m055_03_035	Let's go to the Old Quarry too. I'm a little worried about that poor fellow.
 c1_m041_03_001	Now then, where might our young underling be?
 c1_m041_03_002	I don't see him anywhere.
 c1_m041_03_003	Shall we go and fetch him, by and by?
@@ -485,9 +485,9 @@ c1_m048_03_023	Does that have anything to do with right now?
 c1_m048_03_024	It was sealed off ten years ago... because vicious monsters turned up.
 c1_m048_03_025	Vicious... monsters... You don't mean one of those is going to come out, do you...?
 c1_m048_03_026	Gulp...
-c1_m048_03_027	Gwah, ha ha ha...! Here it is, that very vicious monster!
+c1_m048_03_027	Gwah, ha ha ha...! Here it is--the vicious monster itself!
 c1_m048_03_028	Truth is, we couldn't beat it either, so we had no choice but to put it to sleep and lock it in a cage.
-c1_m048_03_029	Gwah, ha ha ha! Become its supper!!
+c1_m048_03_029	Gwah, ha ha ha! Go on, be its supper!!
 c1_m048_04_001	Urk, y-you...!?
 c1_m048_04_002	What happened to the monster? Don't tell me... you beat it?
 c1_m048_04_003	A thing like that was a pushover. You can't run anymore, Swing Gang!
@@ -524,7 +524,7 @@ c1_m048_01_014	...Madame Lupusha, please. Let the Boss off.
 c1_m048_01_015	I don't care if it's the death sentence for me.
 c1_m048_01_016	Please spare the Boss and the others.
 c1_m048_01_017	You... you're really somethin'...
-c1_m048_01_018	I... I knocked you out and locked you up, you know?
+c1_m048_01_018	I... I beat you up and locked you away, you know?
 c1_m048_01_019	That doesn't matter one bit.
 c1_m048_01_020	You taught me to sing, Boss, and you took me all sorts of places.
 c1_m048_01_021	You never left me out!
@@ -537,7 +537,7 @@ c1_m048_01_027	Boss...
 c1_m048_01_028	Damn it, I really am a fool!
 c1_m048_01_029	It seems he's finally seen the light.
 c1_m048_01_030	Now then, Madame Lupusha. What do you mean to do with the Swing Gang?
-c1_m048_01_031	If they've a mind to work honestly, I shall find them positions.
+c1_m048_01_031	If they've a mind to make an honest living, I shall find them work.
 c1_m048_01_032	I'll do anything!
 c1_m048_01_033	How about it, Madame Lupusha? Why not let them work at the quarry?
 c1_m048_01_034	That's a splendid idea.
@@ -566,8 +566,8 @@ c1_m055_04_017	You took your time, Altos.
 c1_m055_04_018	I thought you wouldn't make it before Forte and his friends set off.
 c1_m055_04_019	I'm sorry. I was getting ready for a journey.
 c1_m055_04_020	A journey? Are you going somewhere too, Altos?
-c1_m055_04_021	Yes, it's been settled that I'm going to Embolin.
-c1_m055_04_022	A fellow who was a step ahead of me back when I was learning to bake now runs a bakery in Embolin, in Peninsola.
+c1_m055_04_021	Yeah, it turns out I'm going to Embolin.
+c1_m055_04_022	An older apprentice from my baking days now runs a bakery in Embolin, over in Peninsola.
 c1_m055_04_023	He wrote saying he wants to put Altos's new bread on his shelves.
 c1_m055_04_024	So Altos is going to stay there a while to show him how it's made.
 c1_m055_04_025	That's how it is. It's only as far as Embolin, but would you take me along with you?
@@ -577,7 +577,7 @@ c1_m055_04_028	Do look after him for us, won't you?
 c1_m055_04_029	Dad, Mom, I'm off.
 c1_m055_04_030	Take care of yourself.
 c1_m055_04_031	We shall meet again.
-c1_m055_04_032	...Here, a boxed lunch for you.
+c1_m055_04_032	...Here, a packed lunch for the road.
 c1_m055_04_033	Oh my, now that's very kind of you.
 c1_m055_04_034	Dad, Mom, I'm off.
 c1_m055_04_035	Take care of yourself.
@@ -604,7 +604,7 @@ c1_m045_01_005	Pour some water on that wood there. Plenty of it.
 c1_m045_01_006	What, you're new? Go get the water bucket!
 c1_m045_01_007	Workin' honest is a fine thing. And come nightfall, we get to sing, too. Shoulda done this long ago.
 c1_m045_01_008	This suits fellas like us. We never were cut out to be villains.
-c1_m045_01_009	The older stonemasons are all real nice to us. Folks' kindness sure is warm...
+c1_m045_01_009	The older stonemasons are all real nice to us. People's kindness sure feels warm...
 c1_m045_01_010	I'm never doin' anything bad again. I'm gonna work hard here and do my bit for the world.
 c1_m045_01_011	Thanks, Forte. I'm real happy.
 c1_m045_01_012	I get to work honest with the Boss and everybody, and sing... I'm happy.
@@ -628,10 +628,10 @@ c1_m037_08_001	Well, that's one matter settled. I suppose we'll be moving on to 
 c1_m037_08_002	Let's go straight to the embassy and see to the formalities.
 c1_m037_08_003	Why, you're that troupe everyone's talking about. The ones who taught the Swing Gang a lesson.
 c1_m037_08_004	We're very happy to have people like you visit our country.
-c1_m037_08_005	Now, if you would lend me your passport booklet.
+c1_m037_08_005	Now, if you would hand me your passport booklet.
 c1_m037_08_006	{C13}Forte and the others obtained an entry permit for the Duchy of Peninsola.
 c1_m037_08_007	Madame Lupusha said she wished to see you off.
-c1_m037_08_008	She said she'd be waiting at the way out of town.
+c1_m037_08_008	She said she'd be waiting at the edge of town.
 c1_m037_08_009	...Have a pleasant journey!
 c1_m037_08_010	{C14}Old Woman's Voice{N}{C15}I'm the la-a-ady of the swa-a-ap shop, fair of face...{N}Lo-o-ovely items have I to se-e-ell...{N}Lil, lil, bring me your lil and come...
 c1_m037_08_011	Woof! Woof, woof, woof!!
@@ -646,7 +646,7 @@ c1_m037_08_019	You're awfully hung up on the death sentence, aren't you?
 c1_m037_08_020	'Cause... we've done a whole heap of bad stuff...
 c1_m037_08_021	I told him we oughta quit. I told the Boss over and over.
 c1_m037_08_022	...Please, I'm begging you. I don't care if I get the death sentence. Just let the Boss go.
-c1_m037_08_023	He's a good Boss, really... No matter what job I did, I always messed up, and he taught me to sing.
+c1_m037_08_023	He's a good Boss, really... I botched every job I ever tried, and he's the one who taught me to sing.
 c1_m037_08_024	He let me into the Swing Gang, and he took me traveling all over with him. ...Those were good times... If only we'd never found that "Lullaby" resonance stone...
 c1_m037_08_025	we'd never have started doin' bad things...
 c1_m037_08_026	Hm...!?
@@ -658,7 +658,7 @@ c0_m287_01_005	That's proof you're getting a musician's ear.
 c0_m287_01_006	Now then, which way do we go next?
 c0_m287_01_007	Forte, will you play that melody?
 c0_m287_01_008	Sure.
-c0_m287_01_009	Mm, let's leave it a little longer.
+c0_m287_01_009	Mm, let's wait a little longer.
 c0_m052_01_001	{C13}The chest is unlocked.
 c0_m240_01_001	If you'll be staying the night, please come around to the counter.
 c0_m240_01_002	{C14}Embolin{N}{C13}East: Mousse, 483 milo
@@ -680,7 +680,7 @@ c0_m058_01_002	At last, the Duchy of Peninsola.
 c0_m058_01_003	Curtain up, curtain up, on the McBain Troupe's tour of Peninsola!
 c0_m058_01_004	I hope it turns out as fulfilling a journey as Graysur did.
 c0_m058_01_005	Grandpa... what part of that Swing Gang mess was fulfilling?
-c0_m058_01_006	All sorts happening is the very joy of travel. Fresh surprises and feelings are what deepen a musician's soul.
+c0_m058_01_006	All the ups and downs are the very joy of travel. Fresh surprises and feelings are what deepen a musician's soul.
 c0_m058_01_007	Trust Mr. McBain. Those words are simply steeped in experience.
 c0_m058_01_008	That they are.
 c0_m058_01_009	Altos, don't flatter him too much. It goes right to his head.

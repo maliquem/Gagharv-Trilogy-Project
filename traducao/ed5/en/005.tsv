@@ -30,7 +30,7 @@ c0_m006_11_006	So that's it. The thieves were hiding under the warehouse.
 c0_m006_11_007	No wonder Zuban and Ian, working right there in the warehouse, never noticed them, hiding underground like that. Nobody's used the spare storeroom down below in years.
 c0_m006_11_008	I'm so glad you found your {ITEM}.
 c0_m006_11_009	Say, have you heard of Captain Thomas?
-c0_m006_11_010	He's a pirate who's been the talk lately. Puts the wicked pirates in their place. A pirate on the side of justice, they say. Sailors can't stop going on about him.
+c0_m006_11_010	He's a pirate folk are talking about lately -- beats down the wicked pirates for justice, they say. Sailors can't stop going on about him.
 c0_m006_11_011	Sad to say, there's bad folk in this world. Tough luck for you.
 c0_m006_11_012	Thieves hiding under the warehouse, were they?
 c0_m006_11_013	This town's turned into a dangerous place too...
@@ -49,7 +49,7 @@ c0_m006_12_006	...Gulp.
 c0_m006_12_007	Money I can manage if I work, but it takes ages to get an entry permit reissued. You'd better watch out.
 c0_m006_12_008	I'm a traveler, you know.
 c0_m006_12_009	I was thinking, what a kind person, and the moment I set my bags down, off they went with them.
-c0_m006_12_010	...So are we.
+c0_m006_12_010	...It happened to us, too.
 c0_m006_12_011	My {ITEM}, my money, my change of clothes, my souvenirs, my snacks, they took it all, all of it, every bit.
 c0_m006_12_012	...In our case it's only the {ITEM}.
 c0_m006_12_013	Money I can manage if I work, but it takes ages to get an entry permit reissued. Tough luck for you.
@@ -147,7 +147,7 @@ c0_m006_03_028	Hey, whoa. That's way too much, even for...
 c0_m006_03_029	{S36}Hwaaaaaaah!!
 c0_m006_03_030	Water, water, I say water!!
 c0_m006_03_031	Haah, haah, haah... W-Waddah!
-c0_m006_03_032	Hawawawa... Water!! Water!!
+c0_m006_03_032	Fwah, fwah, fwah... Water!! Water!!
 c0_m006_03_033	Heh heh. Passport booklet, all mine!
 c0_m006_03_034	Boss, what about the other goodies?
 c0_m006_03_035	A pro only lays hands on what he needs, see?
@@ -158,7 +158,7 @@ c0_m326_02_002	Let us have all our contestants take the stage once more.
 c0_m326_02_003	Contestants, if you please!
 c0_m326_02_004	The Pinsel recital, held once every four years. Not only is the winner awarded the honor of victory,
 c0_m326_02_005	but, wonder of wonders, the top two
-c0_m326_02_006	are also granted the right to take part in next year's international concert at the Cavallo International Theater, in Melherose's city of the arts!
+c0_m326_02_006	also earn a place in next year's international concert at the Cavallo International Theater, in Melherose's city of the arts!
 c0_m326_02_007	And now, the results!
 c0_m326_02_008	In third place!
 c0_m326_02_009	Pepeka, who played the ocarina for us! Congratulations!
@@ -166,7 +166,7 @@ c0_m326_02_010	I can't believe it!
 c0_m326_02_011	Next, our runner-up!
 c0_m326_02_012	Young Forte, who came to join us from Lacos Palma!
 c0_m326_02_013	Congratulations!
-c0_m326_02_014	Waaah! It's Forty! Yes!
+c0_m326_02_014	Yay! It's Forty! You did it!
 c0_m326_02_015	At last, the moment to announce our winner!
 c0_m326_02_016	The winner is...
 c0_m326_02_017	Altos, who came to join us from Graysur!
@@ -180,14 +180,14 @@ c0_m326_02_024	Second place! I knew you could do it.
 c0_m326_02_025	Yeah... thanks.
 c0_m326_02_026	What's wrong, Forty? You don't look very happy.
 c0_m326_02_027	Coming in second is really something, you know.
-c0_m326_02_028	It's all right to be glad.
+c0_m326_02_028	You've got every right to be happy about it.
 c0_m326_02_029	...Yeah.
 c0_m332_02_001	The judges' results have just arrived. Now, on whom will the goddess of melody smile?
 c0_m332_02_002	Let us have all our contestants take the stage once more.
 c0_m332_02_003	Contestants, if you please!
 c0_m332_02_004	The Pinsel recital, held once every four years. Not only is the winner awarded the honor of victory,
 c0_m332_02_005	but, wonder of wonders, the top two
-c0_m332_02_006	are also granted the right to take part in next year's international concert at the Cavallo International Theater, in Melherose's city of the arts!
+c0_m332_02_006	are also granted a place in next year's international concert at Cavallo International Theater, in Melherose's city of the arts!
 c0_m332_02_007	And now, the results!
 c0_m332_02_008	In third place!
 c0_m332_02_009	Pepeka, who played the ocarina for us! Congratulations!
@@ -195,7 +195,7 @@ c0_m332_02_010	I can't believe it!
 c0_m332_02_011	Next, our runner-up!
 c0_m332_02_012	Young Forte, who came to join us from Lacos Palma!
 c0_m332_02_013	Congratulations!
-c0_m332_02_014	Waaah! It's Forty! Yes!
+c0_m332_02_014	Yay! It's Forty! Yes!
 c0_m332_02_015	At last, the moment to announce our winner!
 c0_m332_02_016	The winner is...
 c0_m332_02_017	Altos, who came to join us from Graysur!
@@ -209,7 +209,7 @@ c0_m332_02_024	Second place! I knew you could do it.
 c0_m332_02_025	Yeah... thanks.
 c0_m332_02_026	What's wrong, Forty? You don't look very happy.
 c0_m332_02_027	Coming in second is really something, you know.
-c0_m332_02_028	It's all right to be glad.
+c0_m332_02_028	It's all right to be happy about it.
 c0_m332_02_029	...Yeah.
 c0_m006_04_001	Those folks'll be coming back any moment.
 c0_m006_04_002	Let's clear out.
@@ -263,16 +263,16 @@ c0_m001_01_011	In all my long history on the road, getting stranded because some
 c0_m001_01_012	Let's get away from here before we run into anyone from Lacos Palma.
 c0_m001_01_013	I don't think it's anything to be ashamed of, but if they hear our passport booklet got stolen, they'll all worry.
 c0_m001_01_014	True enough.
-c0_m001_01_015	Forte, Una. Whenever I set out to travel the world, I always think this.
+c0_m001_01_015	Forte, Una. Whenever I set out to travel the world, the same thought always comes to me.
 c0_m001_01_016	Look back, and there's the road you know so well.
 c0_m001_01_017	Look ahead, and there's a road that leads to new adventures.
-c0_m001_01_018	And the next time I come back along this road, I wonder, what treasure in my heart will I have found?
+c0_m001_01_018	And I wonder -- the next time I come back along this road, what treasure in my heart will I have found?
 c0_m001_01_019	A treasure in our hearts?
 c0_m001_01_020	Aye.
 c0_m001_01_021	You're quite the romantic, Old Mac.
 c0_m001_01_022	Ha ha ha, maybe I am.
 c0_m001_01_023	When our journey's over and we walk back up this road, I wonder what treasure in our hearts we'll have found.
-c0_m001_01_024	I'm sure you'll find a wonderful treasure.
+c0_m001_01_024	I'm sure we'll find a wonderful treasure.
 c0_m001_01_025	Aye.
 c0_m001_01_026	Still, something doesn't feel quite settled, does it?
 c0_m001_01_027	Clanca's waterway is still cloudy with poison.
@@ -287,7 +287,7 @@ c0_m326_03_007	{S28}I'm coming with you!
 c0_m326_03_008	...
 c0_m326_03_009	You want to travel the road with me?
 c0_m326_03_010	Yes, I do.
-c0_m326_03_011	I've started wanting to take music seriously. So I'm going with you, Grandpa.
+c0_m326_03_011	I want to take music seriously now. So I'm going with you, Grandpa.
 c0_m326_03_012	I'm going to be a player everyone loves, just like you.
 c0_m326_03_013	Well said, Forte!
 c0_m326_03_014	(W-Wait just a minute...)
@@ -300,10 +300,10 @@ c0_m326_03_020	I-In that case...
 c0_m326_03_021	I'm...
 c0_m326_03_022	{S28}I'm going too!
 c0_m326_03_023	Why you, Una?
-c0_m326_03_024	By all means. I never turn away anyone who comes.
+c0_m326_03_024	By all means. I never turn anyone away.
 c0_m326_03_025	Grandpa... just like that?
 c0_m326_03_026	But the training will be hard. Once we're back in the village, we start practicing right away.
-c0_m326_03_027	If we're raising a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
+c0_m326_03_027	If we're starting a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
 c0_m326_03_028	(...He's really getting into it.)
 c0_m326_03_029	We'll have to talk it over with Una's parents too...
 c0_m326_03_030	That's right.
@@ -319,7 +319,7 @@ c0_m332_03_007	{S28}I'm coming with you!
 c0_m332_03_008	...
 c0_m332_03_009	You want to travel the road with me?
 c0_m332_03_010	Yes, I do.
-c0_m332_03_011	I've started wanting to take music seriously. So I'm going with you, Grandpa.
+c0_m332_03_011	I want to take music seriously now. So I'm going with you, Grandpa.
 c0_m332_03_012	I'm going to be a player everyone loves, just like you.
 c0_m332_03_013	Well said, Forte!
 c0_m332_03_014	(W-Wait just a minute...)
@@ -332,10 +332,10 @@ c0_m332_03_020	I-In that case...
 c0_m332_03_021	I'm...
 c0_m332_03_022	{S28}I'm going too!
 c0_m332_03_023	Why you, Una?
-c0_m332_03_024	By all means. I never turn away anyone who comes.
+c0_m332_03_024	By all means. I never turn anyone away.
 c0_m332_03_025	Grandpa... just like that?
 c0_m332_03_026	But the training will be hard. Once we're back in the village, we start practicing right away.
-c0_m332_03_027	If we're raising a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
+c0_m332_03_027	If we're starting a troupe, we'd better all be able to play properly, or we'd be doing our audiences a disservice.
 c0_m332_03_028	(...He's really getting into it.)
 c0_m332_03_029	We'll have to talk it over with Una's parents too...
 c0_m332_03_030	That's right.
@@ -659,7 +659,7 @@ c1_m004_13_011	Your face is pass enough, Mr. McBain. Please, come and go as you 
 c1_m004_13_012	Do you know Riche Campbell, the millionaire? He's been buying up islands all over lately. Now he's built himself a mansion on Rytom Island.
 c1_m004_13_013	He's a bad sort, but he's a man of influence. So I have to attend the party to celebrate the finished mansion. An official's lot is a miserable one.
 c1_m004_13_014	You had your passport booklets taken?
-c1_m004_13_015	What a calamity. Well, you'd do quicker to catch the thief. That's what you should do.
+c1_m004_13_015	What a calamity. Well, it'd be quicker to catch the thief. That's what you should do.
 c1_m004_13_016	Oh, busy, busy... I really must get ready for my trip...
 c1_m004_13_017	Ah, did you find your {ITEM}?
 c1_m004_13_018	Sorry for all the fuss. Here, as you see.
@@ -689,7 +689,7 @@ c1_m004_14_019	Oh, th-thank you very much.
 c1_m004_14_020	Wow, Forty. It's like you're famous.
 c1_m004_14_021	I see, so you're becoming a traveling musician and setting out to train in earnest at last. Well, well, the future looks bright.
 c1_m004_14_022	You had your {ITEM} taken? So they got you.
-c1_m004_14_023	In that case, you'd do quicker to catch the thief than go through the reissue.
+c1_m004_14_023	In that case, it'd be quicker to catch the thief than go through the reissue.
 c1_m004_14_024	Did you manage to catch the thieves and get your {ITEM} back?
 c1_m004_14_025	Well, that really is good. A reissue would have taken you a month.
 c1_m004_15_001	The Republic of Graysur is a fine country. Do enjoy your journey.
@@ -737,7 +737,7 @@ c1_m004_06_023	Lighting the sky!
 c1_m004_06_024	{S28}O black light of the Dark Sun!
 c1_m004_06_025	{S28}Behold the moon! And you shall be saved!
 c1_m004_06_026	Wh-What a voice.
-c1_m004_06_027	By Leone Frederick Richter. From the opera "The People of the Deep", Act Six, Scene Three, "Behold the Moon!"... That was it.
+c1_m004_06_027	By Leone Frederick Richter. From the opera "The People of the Deep," Act Six, Scene Three: "Behold the Moon!" ...And there you have it.
 c1_m004_06_028	The spirit of the traveling player is alive and well! It did my heart good to listen, truly it did.
 c1_m004_07_001	The Pinsel recital was a huge success, wasn't it? I still haven't come down from the excitement.
 c1_m004_07_002	Hey, you. Aren't you Forte, who came second? Yes, it is you.
