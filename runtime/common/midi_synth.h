@@ -3,6 +3,7 @@
 #include <windows.h>
 #include <mmsystem.h>
 
+#include <array>
 #include <cstdint>
 #include <string>
 #include <vector>
@@ -16,16 +17,22 @@ std::wstring soundfont_dir(const std::wstring& gameDir);
 // of all supported SoundFont files (.sf2, .sf3, .dls) found inside it.
 std::vector<std::wstring> list_soundfonts(const std::wstring& gameDir);
 
-// Initializes the FluidSynth 2.6.4 MIDI synthesizer subsystem (call once on host startup).
-// When headless is true, no OS audio device is ever opened and zero audio is emitted.
+// Lightweight DllMain-safe initialization: only records gameDir & headless flag.
+// Performs zero thread creation, zero COM/WASAPI init, and zero filesystem I/O.
 void init(const std::wstring& gameDir, bool headless);
 
-// Shuts down audio output and frees synthesizer resources cleanly.
+// Idempotent post-DllMain runtime startup: creates `<gameDir>\Soundfont\` and starts
+// the FluidSynth audio, loader, and callback worker threads. Called lazily on first MIDI/SoundFont use
+// or explicitly after DllMain (e.g. Hook_CreateWindowExA).
+void start_runtime();
+
+// Shuts down worker threads, audio output, and frees synthesizer resources cleanly.
 void shutdown();
 
 // Selects the active SoundFont by full path OR bare filename inside `<gameDir>\Soundfont\`.
 // Empty string (or "Windows MIDI (Default)") switches back to native Windows MIDI passthrough.
-// Live hot-switch: takes effect immediately without restarting the game.
+// Non-blocking: SoundFont file loading runs asynchronously on a dedicated worker thread and hot-swaps
+// seamlessly under lock without stalling UI/WndProc or audio output.
 bool set_soundfont(const std::wstring& pathOrName);
 
 // UTF-8 convenience overload matching Config::soundfont (`std::string`, empty = Windows MIDI default).
@@ -37,7 +44,8 @@ std::wstring active_soundfont();
 // Returns true when a SoundFont is loaded and FluidSynth is actively synthesizing MIDI.
 bool is_active();
 
-// Sets master music volume multiplier [0.0f .. 1.0f] (multiplies cleanly over game CC#7 fades).
+// Sets master music volume multiplier [0.0f .. 1.0f] (multiplies cleanly over game CC#7 fades,
+// including WinMM midiStream passthrough).
 void set_volume(float volume);
 
 // Mutes/unmutes audio output (e.g. unfocused window when soundBehind is false).
@@ -64,9 +72,16 @@ MMRESULT midi_out_reset(HMIDIOUT hmo);
 MMRESULT midi_out_set_volume(HMIDIOUT hmo, DWORD dwVolume);
 MMRESULT midi_out_get_volume(HMIDIOUT hmo, LPDWORD pdwVolume);
 
-// --- Offline synthesis helper for automated tests (never opens an OS audio device) ---
+// --- Helpers for automated unit tests (never open an OS audio device) ---
 // Loads sf2Path, plays SMF bytes offline, and renders `frames` stereo float samples at `sampleRate`.
 bool render_smf_for_test(const std::wstring& sf2Path, const uint8_t* smfData, size_t smfSize,
                          int sampleRate, int frames, std::vector<float>& outStereo);
+// Waits until all queued async SoundFont loads have finished; returns true if the last load succeeded.
+bool wait_soundfont_for_tests(uint32_t timeoutMs = 5000);
+// Returns true if start_runtime() has launched worker threads (false after DllMain-safe init() alone).
+bool is_runtime_started_for_tests();
+// Pure helper used by WinMM midiStream passthrough to clone & scale MEVT_SHORTMSG CC#7 events without mutating src.
+void scale_midi_stream_events(const uint8_t* src, size_t byteLen, float musicVol, bool muted,
+                              std::array<uint8_t, 16>& rawCc7, std::vector<uint8_t>& out);
 
 } // namespace gag::midi_synth

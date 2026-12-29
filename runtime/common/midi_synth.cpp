@@ -1,7 +1,8 @@
 // State-of-the-art SoundFont MIDI synthesizer for The Legend of Heroes III, IV, and V.
 // Powered by FluidSynth 2.6.4 (C++11 OSAL, SF2 + SF3 Ogg Vorbis + DLS, 7th-order sinc interpolation,
 // Freeverb reverb + stereo chorus DSP, 256 voices, GM/GS/XG SysEx) with WASAPI + waveOut output,
-// sample-accurate MCI SMF sequencer, full midiStream*/midiOut* virtualization, and live hot-switching.
+// sample-accurate MCI SMF sequencer, full midiStream*/midiOut* virtualization, async non-blocking
+// SoundFont loading & live hot-switching, and DllMain-safe deferred thread startup.
 #include "midi_synth.h"
 
 #include "disc.h"
@@ -18,6 +19,7 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <chrono>
 #include <cmath>
 #include <condition_variable>
 #include <cstdint>
@@ -104,11 +106,38 @@ inline float soft_limit(float x) {
     return x < 0.0f ? -limited : limited;
 }
 
+inline uint8_t scale_cc7_value(uint8_t rawVal, float musicVol, bool isMuted) {
+    if (isMuted || musicVol <= 0.0f) return 0;
+    const float clamped = std::clamp(musicVol, 0.0f, 1.0f);
+    // GM/GS synthesizers square MIDI CC#7 to linear amplitude (matches runtime/common/sound.cpp).
+    return static_cast<uint8_t>(std::clamp<long>(std::lround((rawVal & 0x7Fu) * std::sqrt(clamped)), 0, 127));
+}
+
 void fluid_log_cb(int level, const char* message, void*) {
     if (!message) return;
     if (level == FLUID_PANIC || level == FLUID_ERR || level == FLUID_WARN) {
         RuntimeLogger::instance().logf("FluidSynth[%d]: %s", level, message);
     }
+}
+
+fluid_settings_t* make_fluid_settings(int sampleRate, int polyphony) {
+    fluid_set_log_function(FLUID_PANIC, fluid_log_cb, nullptr);
+    fluid_set_log_function(FLUID_ERR, fluid_log_cb, nullptr);
+    fluid_set_log_function(FLUID_WARN, fluid_log_cb, nullptr);
+    fluid_set_log_function(FLUID_INFO, nullptr, nullptr);
+    fluid_set_log_function(FLUID_DBG, nullptr, nullptr);
+
+    fluid_settings_t* s = new_fluid_settings();
+    if (!s) return nullptr;
+    fluid_settings_setnum(s, "synth.sample-rate", static_cast<double>(sampleRate));
+    fluid_settings_setint(s, "synth.polyphony", polyphony);
+    fluid_settings_setnum(s, "synth.gain", kDefaultGain);
+    fluid_settings_setint(s, "synth.reverb.active", 1);
+    fluid_settings_setint(s, "synth.chorus.active", 1);
+    fluid_settings_setint(s, "synth.cpu-cores", 1);
+    fluid_settings_setint(s, "synth.device-id", 16);
+    fluid_settings_setstr(s, "synth.midi-bank-select", "gs");
+    return s;
 }
 
 // ============================================================================
@@ -190,7 +219,6 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
 
     const uint16_t tracksToRead = (format == 2) ? std::min<uint16_t>(numTracks, 1) : numTracks;
     for (uint16_t t = 0; t < tracksToRead && pos + 8 <= size; ++t) {
-        // Skip non-MTrk chunks safely.
         while (pos + 8 <= size && std::memcmp(raw + pos, "MTrk", 4) != 0) {
             const uint32_t skipLen = read_be32(raw + pos + 4);
             if (pos + 8 + skipLen > size) { pos = size; break; }
@@ -224,7 +252,6 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
             }
 
             if (status == 0xFFu) {
-                // Meta event
                 if (p >= trkEnd) break;
                 const uint8_t metaType = raw[p++];
                 uint32_t metaLen = 0;
@@ -240,7 +267,6 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
                 }
                 p += metaLen;
             } else if (status == 0xF0u || status == 0xF7u) {
-                // SysEx event
                 uint32_t sysLen = 0;
                 if (!read_vlq(raw, trkEnd, p, sysLen)) break;
                 if (p + sysLen > trkEnd) break;
@@ -271,7 +297,6 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
                 ev.d2 = (dataBytes == 2) ? raw[p++] : 0;
                 events.push_back(std::move(ev));
             } else {
-                // Other system common / realtime
                 if (status == 0xF2u) p += std::min<size_t>(2, trkEnd - p);
                 else if (status == 0xF1u || status == 0xF3u) p += std::min<size_t>(1, trkEnd - p);
             }
@@ -299,7 +324,7 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
         if (smpte) return static_cast<uint64_t>(std::llround(targetTick * smpteUsPerTick));
         double total = 0.0;
         uint32_t prevTick = 0;
-        uint32_t curTempo = 500000; // 120 BPM default
+        uint32_t curTempo = 500000;
         for (const TempoChange& tc : tempos) {
             if (tc.tick >= targetTick) break;
             total += static_cast<double>(tc.tick - prevTick) * curTempo / division;
@@ -314,7 +339,6 @@ bool parse_smf_bytes(const uint8_t* raw, size_t size, SmfSong& song) {
         for (SmfEvent& ev : events) ev.timeUs = static_cast<uint64_t>(std::llround(ev.tick * smpteUsPerTick));
         song.totalUs = static_cast<uint64_t>(std::llround(maxTick * smpteUsPerTick));
     } else {
-        // Linear pass over sorted events and tempo changes: O(E + T).
         double curUs = 0.0;
         uint32_t prevTick = 0;
         uint32_t curTempo = 500000;
@@ -355,14 +379,15 @@ bool load_smf_file(const std::wstring& path, SmfSong& song) {
 }
 
 // ============================================================================
-// Mirrored MIDI Channel State (for glitch-free live SoundFont hot-switching)
+// Mirrored MIDI Channel State (for glitch-free live SoundFont hot-switching
+// and WinMM midiStream volume / background mute scaling)
 // ============================================================================
 
 struct ChannelState {
     std::array<uint8_t, 16> bankMsb{};
     std::array<uint8_t, 16> bankLsb{};
     std::array<uint8_t, 16> program{};
-    std::array<uint8_t, 16> volume{};
+    std::array<uint8_t, 16> volume{}; // raw unscaled CC#7 requested by song/game
     std::array<uint8_t, 16> expression{};
     std::array<uint8_t, 16> pan{};
     std::array<uint8_t, 16> modulation{};
@@ -412,7 +437,7 @@ struct ChannelState {
                 case 93: chorus[ch] = v; break;
                 case 100: rpnLsb[ch] = v; break;
                 case 101: rpnMsb[ch] = v; break;
-                case 121: // Reset All Controllers
+                case 121:
                     modulation[ch] = 0;
                     expression[ch] = 127;
                     sustain[ch] = 0;
@@ -442,7 +467,7 @@ struct ChannelState {
         }
     }
 
-    void replay_to_winmm(HMIDIOUT out) const {
+    void replay_to_winmm(HMIDIOUT out, float musicVol, bool isMuted) const {
         if (!out) return;
         static const auto shortMsg = sys_winmm<decltype(&midiOutShortMsg)>("midiOutShortMsg");
         if (!shortMsg) return;
@@ -450,7 +475,8 @@ struct ChannelState {
             shortMsg(out, 0xB0u | ch | (0u << 8) | (DWORD(bankMsb[ch]) << 16));
             shortMsg(out, 0xB0u | ch | (32u << 8) | (DWORD(bankLsb[ch]) << 16));
             shortMsg(out, 0xC0u | ch | (DWORD(program[ch]) << 8));
-            shortMsg(out, 0xB0u | ch | (7u << 8) | (DWORD(volume[ch]) << 16));
+            const uint8_t scaledVol = scale_cc7_value(volume[ch], musicVol, isMuted);
+            shortMsg(out, 0xB0u | ch | (7u << 8) | (DWORD(scaledVol) << 16));
             shortMsg(out, 0xB0u | ch | (11u << 8) | (DWORD(expression[ch]) << 16));
             shortMsg(out, 0xB0u | ch | (10u << 8) | (DWORD(pan[ch]) << 16));
             shortMsg(out, 0xB0u | ch | (1u << 8) | (DWORD(modulation[ch]) << 16));
@@ -458,6 +484,16 @@ struct ChannelState {
             shortMsg(out, 0xB0u | ch | (93u << 8) | (DWORD(chorus[ch]) << 16));
             shortMsg(out, 0xB0u | ch | (64u << 8) | (DWORD(sustain[ch]) << 16));
             shortMsg(out, 0xE0u | ch | (DWORD(pitchBend[ch] & 0x7Fu) << 8) | (DWORD((pitchBend[ch] >> 7) & 0x7Fu) << 16));
+        }
+    }
+
+    void push_cc7_to_winmm(HMIDIOUT out, float musicVol, bool isMuted) const {
+        if (!out) return;
+        static const auto shortMsg = sys_winmm<decltype(&midiOutShortMsg)>("midiOutShortMsg");
+        if (!shortMsg) return;
+        for (DWORD ch = 0; ch < 16; ++ch) {
+            const uint8_t scaledVol = scale_cc7_value(volume[ch], musicVol, isMuted);
+            shortMsg(out, 0xB0u | ch | (7u << 8) | (DWORD(scaledVol) << 16));
         }
     }
 };
@@ -487,7 +523,6 @@ void dispatch_sysex_to_fluid(fluid_synth_t* synth, ChannelState& state, const ui
     if (end <= start) return;
     const uint8_t* body = data + start;
     const size_t bodyLen = end - start;
-    // Detect GM / GS / XG system reset SysEx to reset mirrored channel state as well.
     const bool gmReset = bodyLen == 4 && body[0] == 0x7Eu && body[1] == 0x7Fu && body[2] == 0x09u && body[3] == 0x01u;
     const bool gsReset = bodyLen >= 9 && body[0] == 0x41u && body[2] == 0x42u && body[3] == 0x12u &&
                          body[4] == 0x40u && body[5] == 0x00u && body[6] == 0x7Fu;
@@ -500,17 +535,28 @@ void dispatch_sysex_to_fluid(fluid_synth_t* synth, ChannelState& state, const ui
 }
 
 // ============================================================================
+// Shadow Submission for WinMM midiStream Passthrough (preserves game's lpData
+// untouched while scaling CC#7 volume & mute cleanly)
+// ============================================================================
+
+struct ShadowSubmission {
+    LPMIDIHDR userHdr = nullptr;
+    HMIDISTRM realStream = nullptr;
+    MIDIHDR realHdr{};
+    std::vector<uint8_t> scaledData;
+};
+
+// ============================================================================
 // Asynchronous Game Callback Queue (MM_MCINOTIFY + midiStream MOM_DONE/OPEN/CLOSE)
-// Never calls into game code while holding the synth lock or on the audio thread!
+// Also safely unprepares completed WinMM shadow headers off-callback & off-lock.
 // ============================================================================
 
 struct PendingCallback {
     enum Kind { MciNotify, MidiStreamCb } kind = MciNotify;
-    // MciNotify
     HWND hwnd = nullptr;
     WPARAM wp = 0;
     LPARAM lp = 0;
-    // MidiStreamCb
+
     DWORD_PTR cbTarget = 0;
     DWORD_PTR cbInstance = 0;
     DWORD cbFlags = 0;
@@ -518,13 +564,18 @@ struct PendingCallback {
     UINT msg = 0;
     DWORD_PTR param1 = 0;
     DWORD_PTR param2 = 0;
+
+    // Optional completed WinMM shadow header to unprepare & release before notifying game.
+    std::unique_ptr<ShadowSubmission> finishedShadow;
 };
 
 struct CallbackPump {
     std::mutex mu;
     std::condition_variable cv;
+    std::condition_variable drainedCv;
     std::deque<PendingCallback> queue;
     std::thread worker;
+    HMIDISTRM activeShadowStream = nullptr;
     bool running = false;
 
     void start() {
@@ -545,6 +596,21 @@ struct CallbackPump {
         if (worker.joinable()) worker.join();
     }
 
+    // Waits for any queued WinMM shadow-header unprepares for `realStream` to complete before closing `realStream`.
+    void wait_shadows_drained(HMIDISTRM realStream) {
+        if (!realStream) return;
+        std::unique_lock lock(mu);
+        if (!running || std::this_thread::get_id() == worker.get_id()) return;
+        drainedCv.wait(lock, [&] {
+            if (!running) return true;
+            if (activeShadowStream == realStream) return false;
+            for (const auto& cb : queue) {
+                if (cb.finishedShadow && cb.finishedShadow->realStream == realStream) return false;
+            }
+            return true;
+        });
+    }
+
     void push(PendingCallback cb) {
         {
             std::lock_guard lock(mu);
@@ -555,6 +621,7 @@ struct CallbackPump {
     }
 
     void run() {
+        const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
         for (;;) {
             PendingCallback cb;
             {
@@ -563,6 +630,23 @@ struct CallbackPump {
                 if (!running) break;
                 cb = std::move(queue.front());
                 queue.pop_front();
+                activeShadowStream = cb.finishedShadow ? cb.finishedShadow->realStream : nullptr;
+            }
+            if (cb.finishedShadow) {
+                if (cb.finishedShadow->realStream && realUnprep && (cb.finishedShadow->realHdr.dwFlags & MHDR_PREPARED)) {
+                    realUnprep(reinterpret_cast<HMIDIOUT>(cb.finishedShadow->realStream),
+                               &cb.finishedShadow->realHdr, sizeof(MIDIHDR));
+                }
+                if (cb.finishedShadow->userHdr) {
+                    cb.finishedShadow->userHdr->dwFlags &= ~MHDR_INQUEUE;
+                    cb.finishedShadow->userHdr->dwFlags |= MHDR_DONE;
+                }
+                cb.finishedShadow.reset();
+                {
+                    std::lock_guard lock(mu);
+                    activeShadowStream = nullptr;
+                }
+                drainedCv.notify_all();
             }
             if (cb.kind == PendingCallback::MciNotify) {
                 if (cb.hwnd) PostMessageA(cb.hwnd, MM_MCINOTIFY, cb.wp, cb.lp);
@@ -609,7 +693,7 @@ struct StreamBuffer {
     LPMIDIHDR hdr = nullptr;
     size_t bytePos = 0;
     size_t byteLen = 0;
-    double tickWaitUs = 0.0; // remaining wait before next event in this buffer
+    double tickWaitUs = 0.0;
     bool parsedDelta = false;
 };
 
@@ -631,7 +715,8 @@ struct StreamInstance {
     double totalTicks = 0.0;
     DWORD volumeWord = 0xFFFFFFFFu;
     std::deque<StreamBuffer> synthQueue;
-    std::vector<LPMIDIHDR> realInFlight; // tracked while WinMM owns buffers for hot-switch migration
+    // Active WinMM shadow headers keyed by &shadow->realHdr so winmm_stream_thunk can map back to userHdr.
+    std::vector<std::unique_ptr<ShadowSubmission>> realInFlight;
 };
 
 // ============================================================================
@@ -640,7 +725,8 @@ struct StreamInstance {
 
 struct Engine {
     std::mutex mu;
-    bool initialized = false;
+    bool configured = false;
+    bool started = false;
     bool headless = false;
     std::wstring gameDir;
     std::wstring activeSfName;
@@ -658,53 +744,36 @@ struct Engine {
 
     uint16_t nextMciId = kSyntheticMciBase;
     std::map<MCIDEVICEID, MciDevice> mciDevices;
-    std::map<MCIDEVICEID, MCIDEVICEID> realToGameMci; // for MM_MCINOTIFY translation after hot-switch
+    std::map<MCIDEVICEID, MCIDEVICEID> realToGameMci;
 
     uintptr_t nextStreamId = 1;
     std::map<HMIDISTRM, std::unique_ptr<StreamInstance>> streams;
 
     CallbackPump callbacks;
 
+    // Audio thread
     std::condition_variable audioWake;
     std::atomic<bool> audioStop{false};
     std::thread audioThread;
+
+    // Async non-blocking SoundFont loader thread
+    std::condition_variable loaderCv;
+    std::condition_variable loaderDoneCv;
+    std::atomic<bool> loaderStop{false};
+    std::thread loaderThread;
+    uint64_t loadGeneration = 0;
+    uint64_t completedGeneration = 0;
+    bool hasPendingLoad = false;
+    bool loadingInProgress = false;
+    bool lastLoadOk = true;
+    std::wstring pendingSfPath;
 
     bool is_synth_active_locked() const {
         return synth != nullptr && sfontId != FLUID_FAILED && !activeSfName.empty();
     }
 
-    bool should_run_audio_locked() const {
-        if (audioStop.load(std::memory_order_relaxed)) return false;
-        return is_synth_active_locked();
-    }
-
-    bool ensure_fluid_locked() {
-        if (synth) return true;
-        fluid_set_log_function(FLUID_PANIC, fluid_log_cb, nullptr);
-        fluid_set_log_function(FLUID_ERR, fluid_log_cb, nullptr);
-        fluid_set_log_function(FLUID_WARN, fluid_log_cb, nullptr);
-        fluid_set_log_function(FLUID_INFO, nullptr, nullptr);
-        fluid_set_log_function(FLUID_DBG, nullptr, nullptr);
-
-        settings = new_fluid_settings();
-        if (!settings) return false;
-        fluid_settings_setnum(settings, "synth.sample-rate", static_cast<double>(sampleRate));
-        fluid_settings_setint(settings, "synth.polyphony", kMaxPolyphony);
-        fluid_settings_setnum(settings, "synth.gain", kDefaultGain);
-        fluid_settings_setint(settings, "synth.reverb.active", 1);
-        fluid_settings_setint(settings, "synth.chorus.active", 1);
-        fluid_settings_setint(settings, "synth.cpu-cores", 1);
-        fluid_settings_setint(settings, "synth.device-id", 16);
-        fluid_settings_setstr(settings, "synth.midi-bank-select", "gs");
-
-        synth = new_fluid_synth(settings);
-        if (!synth) {
-            delete_fluid_settings(settings);
-            settings = nullptr;
-            return false;
-        }
-        fluid_synth_set_interp_method(synth, -1, FLUID_INTERP_7THORDER);
-        return true;
+    bool want_synth_locked() const {
+        return is_synth_active_locked() || hasPendingLoad || loadingInProgress;
     }
 
     void destroy_fluid_locked() {
@@ -748,7 +817,6 @@ struct Engine {
                 if (resetAndReplay) dispatch_sysex_to_fluid(synth, channelState, ev.sysex.data(), ev.sysex.size());
             } else {
                 const uint8_t hi = ev.status & 0xF0u;
-                // Replay all non-note state changes (program, bank, CC, pitch bend, pressure) up to seek target.
                 if (resetAndReplay && hi != 0x80u && hi != 0x90u) {
                     dispatch_short_to_fluid(synth, channelState, ev.status, ev.d1, ev.d2);
                 }
@@ -895,14 +963,11 @@ struct Engine {
         }
     }
 
-    // Renders `frames` stereo float samples into `outInterleaved` (size >= frames * 2).
-    // Sample-accurate sub-block stepping at 64 frames (~1.33 ms at 48 kHz) ensures crisp MIDI timing
-    // and smooth de-clicked master volume/mute transitions.
     void render_frames(float* outInterleaved, int frames) {
         constexpr int kSub = 64;
         float left[kSub], right[kSub];
         const float targetGain = muted.load(std::memory_order_relaxed) ? 0.0f : std::clamp(masterVolume.load(std::memory_order_relaxed), 0.0f, 1.0f);
-        const float rampStep = 1.0f / (sampleRate * 0.005f); // 5ms smooth de-click
+        const float rampStep = 1.0f / (sampleRate * 0.005f);
 
         std::lock_guard lock(mu);
         int done = 0;
@@ -935,9 +1000,84 @@ struct Engine {
         advance_streams_locked(dtUs);
     }
 
-    // Audio pump: WASAPI shared-mode event-driven stereo float32 with automatic waveOut fallback.
-    // Sleeps with zero CPU and zero open audio endpoints while Windows MIDI (Default) is selected.
-    // Never opens an audio device when headless == true!
+    void loader_loop() {
+        for (;;) {
+            std::wstring pathToLoad;
+            uint64_t gen = 0;
+            int sr = kDefaultSampleRate;
+            {
+                std::unique_lock lock(mu);
+                loaderCv.wait(lock, [this] {
+                    return loaderStop.load(std::memory_order_relaxed) || hasPendingLoad;
+                });
+                if (loaderStop.load(std::memory_order_relaxed)) break;
+                pathToLoad = pendingSfPath;
+                gen = loadGeneration;
+                sr = sampleRate;
+                hasPendingLoad = false;
+                loadingInProgress = true;
+            }
+
+            // Build fresh FluidSynth instance & load SF2/SF3/DLS completely OFF-LOCK:
+            // UI/WndProc and WASAPI audio never stall even on 500 MB SoundFonts!
+            fluid_settings_t* newSettings = make_fluid_settings(sr, kMaxPolyphony);
+            fluid_synth_t* newSynth = newSettings ? new_fluid_synth(newSettings) : nullptr;
+            int newSfId = FLUID_FAILED;
+            const std::string utf8Path = wide_to_utf8(pathToLoad);
+            if (newSynth) {
+                fluid_synth_set_interp_method(newSynth, -1, FLUID_INTERP_7THORDER);
+                newSfId = fluid_synth_sfload(newSynth, utf8Path.c_str(), 1);
+            }
+
+            fluid_synth_t* oldSynth = nullptr;
+            fluid_settings_t* oldSettings = nullptr;
+            {
+                std::unique_lock lock(mu);
+                loadingInProgress = false;
+                const bool stale = loaderStop.load(std::memory_order_relaxed) || (gen != loadGeneration);
+                if (stale || newSfId == FLUID_FAILED) {
+                    oldSynth = newSynth;
+                    oldSettings = newSettings;
+                    if (!stale && newSfId == FLUID_FAILED) {
+                        RuntimeLogger::instance().logf("MidiSynth: failed to load SoundFont: %s", utf8Path.c_str());
+                        lastLoadOk = false;
+                        completedGeneration = gen;
+                        if (!is_synth_active_locked()) {
+                            migrate_mci_to_winmm_locked();
+                            migrate_streams_to_winmm_locked();
+                        }
+                    }
+                } else {
+                    const bool wasActive = is_synth_active_locked();
+                    oldSynth = synth;
+                    oldSettings = settings;
+                    synth = newSynth;
+                    settings = newSettings;
+                    sfontId = newSfId;
+                    activeSfPath = pathToLoad;
+                    activeSfName = file_basename(pathToLoad);
+                    fluid_synth_program_reset(synth);
+                    channelState.replay_to_fluid(synth);
+                    lastLoadOk = true;
+                    completedGeneration = gen;
+
+                    if (!wasActive) {
+                        migrate_mci_to_synth_locked();
+                        migrate_streams_to_synth_locked(lock);
+                    }
+                    audioWake.notify_all();
+                    RuntimeLogger::instance().logf("MidiSynth: active SoundFont -> %s (id=%d, hot=%d)",
+                                                   wide_to_utf8(activeSfName).c_str(), newSfId, wasActive ? 1 : 0);
+                }
+                loaderDoneCv.notify_all();
+            }
+
+            // Destroy replaced/aborted FluidSynth instance OFF-LOCK.
+            if (oldSynth) delete_fluid_synth(oldSynth);
+            if (oldSettings) delete_fluid_settings(oldSettings);
+        }
+    }
+
     void audio_loop() {
         if (headless) {
             LARGE_INTEGER freq{}, last{};
@@ -1022,7 +1162,7 @@ struct Engine {
         fmt.SubFormat = kSubtypeIeeeFloat;
 
         const DWORD streamFlags = AUDCLNT_STREAMFLAGS_EVENTCALLBACK | AUDCLNT_STREAMFLAGS_AUTOCONVERTPCM | AUDCLNT_STREAMFLAGS_SRC_DEFAULT_QUALITY;
-        constexpr REFERENCE_TIME kBufferDuration = 300000; // 30ms low-latency shared ring buffer
+        constexpr REFERENCE_TIME kBufferDuration = 300000;
         HRESULT hr = client->Initialize(AUDCLNT_SHAREMODE_SHARED, streamFlags, kBufferDuration, 0, &fmt.Format, nullptr);
         if (FAILED(hr)) {
             cleanup();
@@ -1044,7 +1184,6 @@ struct Engine {
             return false;
         }
 
-        // Prime buffer with silence before starting.
         BYTE* dst = nullptr;
         if (SUCCEEDED(render->GetBuffer(bufferFrames, &dst)) && dst) {
             std::memset(dst, 0, static_cast<size_t>(bufferFrames) * 2 * sizeof(float));
@@ -1062,13 +1201,13 @@ struct Engine {
             if (audioStop.load(std::memory_order_relaxed)) break;
             {
                 std::lock_guard lock(mu);
-                if (!is_synth_active_locked()) break; // switched back to Windows MIDI -> release audio endpoint cleanly
+                if (!is_synth_active_locked()) break;
             }
             if (w != WAIT_OBJECT_0 && w != WAIT_TIMEOUT) break;
 
             UINT32 padding = 0;
             hr = client->GetCurrentPadding(&padding);
-            if (FAILED(hr)) break; // e.g. AUDCLNT_E_DEVICE_INVALIDATED -> cleanly reopen
+            if (FAILED(hr)) break;
             const UINT32 avail = (bufferFrames > padding) ? (bufferFrames - padding) : 0;
             if (avail == 0) continue;
 
@@ -1150,11 +1289,19 @@ struct Engine {
         CloseHandle(ev);
     }
 
-    // Live hot-switch helper: transitions all open MCI & midiStream playback seamlessly between
-    // Windows MIDI <-> FluidSynth (or between two SoundFonts) without restarting the game.
+    void push_winmm_stream_volumes_locked() {
+        const float vol = masterVolume.load(std::memory_order_relaxed);
+        const bool isMuted = muted.load(std::memory_order_relaxed);
+        for (auto& [h, stPtr] : streams) {
+            if (!stPtr->usingSynth && stPtr->realHandle) {
+                channelState.push_cc7_to_winmm(reinterpret_cast<HMIDIOUT>(stPtr->realHandle), vol, isMuted);
+            }
+        }
+    }
+
     void migrate_mci_to_synth_locked();
     void migrate_mci_to_winmm_locked();
-    void migrate_streams_to_synth_locked();
+    void migrate_streams_to_synth_locked(std::unique_lock<std::mutex>& lock);
     void migrate_streams_to_winmm_locked();
 };
 
@@ -1163,37 +1310,81 @@ Engine& engine() {
     return g;
 }
 
+// WinMM callback thunk: dwInstance is ALWAYS the opaque HMIDISTRM gameHandle key (never raw pointer!),
+// looked up under e.mu so late WinMM callbacks after midi_stream_close can never UAF.
 void CALLBACK winmm_stream_thunk(HMIDIOUT, UINT msg, DWORD_PTR instance, DWORD_PTR param1, DWORD_PTR param2) {
-    auto* st = reinterpret_cast<StreamInstance*>(instance);
-    if (!st) return;
+    const auto gameHandle = reinterpret_cast<HMIDISTRM>(instance);
+    if (!gameHandle) return;
     auto& e = engine();
     PendingCallback cb;
     bool forward = false;
     {
         std::lock_guard lock(e.mu);
+        const auto stIt = e.streams.find(gameHandle);
+        if (stIt == e.streams.end()) return;
+        StreamInstance& st = *stIt->second;
+
         if (msg == MOM_DONE) {
-            auto* hdr = reinterpret_cast<LPMIDIHDR>(param1);
-            auto it = std::find(st->realInFlight.begin(), st->realInFlight.end(), hdr);
-            if (it != st->realInFlight.end()) st->realInFlight.erase(it);
-            if (st->switchingBackend) {
-                // Re-queue onto FluidSynth instead of reporting premature completion during live switch!
-                if (hdr) {
-                    hdr->dwFlags &= ~MHDR_DONE;
-                    hdr->dwFlags |= MHDR_INQUEUE;
-                    const size_t len = hdr->dwBytesRecorded ? hdr->dwBytesRecorded : hdr->dwBufferLength;
-                    st->synthQueue.push_back({hdr, 0, len, 0.0, false});
+            auto* realHdrPtr = reinterpret_cast<LPMIDIHDR>(param1);
+            std::unique_ptr<ShadowSubmission> finished;
+            LPMIDIHDR userHdr = nullptr;
+            for (auto it = st.realInFlight.begin(); it != st.realInFlight.end(); ++it) {
+                if (&(*it)->realHdr == realHdrPtr) {
+                    userHdr = (*it)->userHdr;
+                    finished = std::move(*it);
+                    st.realInFlight.erase(it);
+                    break;
+                }
+            }
+            if (st.switchingBackend) {
+                // Re-queue untouched userHdr onto FluidSynth; drop shadow header (unprepared by migrator/pump).
+                if (userHdr) {
+                    userHdr->dwFlags &= ~MHDR_DONE;
+                    userHdr->dwFlags |= MHDR_INQUEUE;
+                    const size_t len = userHdr->dwBytesRecorded ? userHdr->dwBytesRecorded : userHdr->dwBufferLength;
+                    st.synthQueue.push_back({userHdr, 0, len, 0.0, false});
+                }
+                if (finished) {
+                    // Hand finished shadow to callback pump to unprepare safely without notifying game.
+                    PendingCallback cleanupCb;
+                    cleanupCb.kind = PendingCallback::MidiStreamCb;
+                    cleanupCb.finishedShadow = std::move(finished);
+                    e.callbacks.push(std::move(cleanupCb));
                 }
                 return;
             }
-        }
-        if (st->userCallback && (msg == MOM_DONE || msg == MOM_POSITIONCB)) {
+            if (st.userCallback && userHdr) {
+                cb.kind = PendingCallback::MidiStreamCb;
+                cb.cbTarget = st.userCallback;
+                cb.cbInstance = st.userInstance;
+                cb.cbFlags = st.userFlags;
+                cb.hms = st.gameHandle;
+                cb.msg = MOM_DONE;
+                cb.param1 = reinterpret_cast<DWORD_PTR>(userHdr);
+                cb.param2 = param2;
+                cb.finishedShadow = std::move(finished);
+                forward = true;
+            } else if (finished) {
+                cb.kind = PendingCallback::MidiStreamCb;
+                cb.finishedShadow = std::move(finished);
+                forward = true;
+            }
+        } else if (msg == MOM_POSITIONCB && !st.switchingBackend && st.userCallback) {
+            auto* realHdrPtr = reinterpret_cast<LPMIDIHDR>(param1);
+            LPMIDIHDR userHdr = realHdrPtr;
+            for (const auto& sub : st.realInFlight) {
+                if (&sub->realHdr == realHdrPtr) {
+                    userHdr = sub->userHdr;
+                    break;
+                }
+            }
             cb.kind = PendingCallback::MidiStreamCb;
-            cb.cbTarget = st->userCallback;
-            cb.cbInstance = st->userInstance;
-            cb.cbFlags = st->userFlags;
-            cb.hms = st->gameHandle;
-            cb.msg = msg;
-            cb.param1 = param1;
+            cb.cbTarget = st.userCallback;
+            cb.cbInstance = st.userInstance;
+            cb.cbFlags = st.userFlags;
+            cb.hms = st.gameHandle;
+            cb.msg = MOM_POSITIONCB;
+            cb.param1 = reinterpret_cast<DWORD_PTR>(userHdr);
             cb.param2 = param2;
             forward = true;
         }
@@ -1268,43 +1459,60 @@ void Engine::migrate_mci_to_winmm_locked() {
     }
 }
 
-void Engine::migrate_streams_to_synth_locked() {
+void Engine::migrate_streams_to_synth_locked(std::unique_lock<std::mutex>& lock) {
     const auto realStop = sys_winmm<decltype(&midiStreamStop)>("midiStreamStop");
     const auto realReset = sys_winmm<decltype(&midiOutReset)>("midiOutReset");
     const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
     const auto realClose = sys_winmm<decltype(&midiStreamClose)>("midiStreamClose");
 
-    for (auto& [h, stPtr] : streams) {
-        StreamInstance& st = *stPtr;
+    // Snapshot keys BEFORE unlocking so concurrent midi_stream_close cannot invalidate iterators.
+    std::vector<HMIDISTRM> keys;
+    keys.reserve(streams.size());
+    for (const auto& [h, _] : streams) keys.push_back(h);
+
+    for (HMIDISTRM h : keys) {
+        const auto it = streams.find(h);
+        if (it == streams.end()) continue;
+        StreamInstance& st = *it->second;
         if (st.usingSynth) continue;
+
         st.switchingBackend = true;
         st.usingSynth = true;
         HMIDISTRM oldReal = st.realHandle;
         st.realHandle = nullptr;
-        std::vector<LPMIDIHDR> inflight = st.realInFlight;
+        std::vector<std::unique_ptr<ShadowSubmission>> inflight = std::move(st.realInFlight);
         st.realInFlight.clear();
 
         if (oldReal) {
-            // Release lock while resetting WinMM so winmm_stream_thunk doesn't deadlock on e.mu.
-            mu.unlock();
+            lock.unlock();
             if (realStop) realStop(oldReal);
             if (realReset) realReset(reinterpret_cast<HMIDIOUT>(oldReal));
-            for (LPMIDIHDR hdr : inflight) {
-                if (realUnprep) realUnprep(reinterpret_cast<HMIDIOUT>(oldReal), hdr, sizeof(MIDIHDR));
+            for (auto& sub : inflight) {
+                if (realUnprep && (sub->realHdr.dwFlags & MHDR_PREPARED)) {
+                    realUnprep(reinterpret_cast<HMIDIOUT>(oldReal), &sub->realHdr, sizeof(MIDIHDR));
+                }
             }
+            callbacks.wait_shadows_drained(oldReal);
             if (realClose) realClose(oldReal);
-            mu.lock();
+            lock.lock();
         }
-        st.switchingBackend = false;
-        // Re-ensure any buffers that weren't re-queued by thunk are still in synthQueue.
-        for (LPMIDIHDR hdr : inflight) {
+
+        // Re-lookup after relocking — skip safely if stream was closed while unlocked!
+        const auto itAfter = streams.find(h);
+        if (itAfter == streams.end()) continue;
+        StreamInstance& stAfter = *itAfter->second;
+        stAfter.switchingBackend = false;
+
+        for (auto& sub : inflight) {
+            LPMIDIHDR hdr = sub->userHdr;
+            if (!hdr) continue;
             bool present = false;
-            for (const auto& q : st.synthQueue) if (q.hdr == hdr) { present = true; break; }
+            for (const auto& q : stAfter.synthQueue) if (q.hdr == hdr) { present = true; break; }
             if (!present) {
                 hdr->dwFlags |= MHDR_PREPARED | MHDR_INQUEUE;
                 hdr->dwFlags &= ~MHDR_DONE;
                 const size_t len = hdr->dwBytesRecorded ? hdr->dwBytesRecorded : hdr->dwBufferLength;
-                st.synthQueue.push_back({hdr, 0, len, 0.0, false});
+                stAfter.synthQueue.push_back({hdr, 0, len, 0.0, false});
             }
         }
         channelState.replay_to_fluid(synth);
@@ -1320,6 +1528,9 @@ void Engine::migrate_streams_to_winmm_locked() {
     const auto realRestart = sys_winmm<decltype(&midiStreamRestart)>("midiStreamRestart");
     if (!realOpen || !realProp || !realPrep || !realOut || !realRestart) return;
 
+    const float vol = masterVolume.load(std::memory_order_relaxed);
+    const bool isMuted = muted.load(std::memory_order_relaxed);
+
     for (auto& [h, stPtr] : streams) {
         StreamInstance& st = *stPtr;
         if (!st.usingSynth) continue;
@@ -1327,8 +1538,9 @@ void Engine::migrate_streams_to_winmm_locked() {
 
         UINT devId = st.requestedDevice;
         HMIDISTRM realH = nullptr;
+        // Pass opaque gameHandle as dwInstance (never raw pointer!).
         if (realOpen(&realH, &devId, 1, reinterpret_cast<DWORD_PTR>(&winmm_stream_thunk),
-                     reinterpret_cast<DWORD_PTR>(&st), CALLBACK_FUNCTION) != MMSYSERR_NOERROR) {
+                     reinterpret_cast<DWORD_PTR>(st.gameHandle), CALLBACK_FUNCTION) != MMSYSERR_NOERROR) {
             continue;
         }
         st.realHandle = realH;
@@ -1338,15 +1550,26 @@ void Engine::migrate_streams_to_winmm_locked() {
         realProp(realH, reinterpret_cast<LPBYTE>(&td), MIDIPROP_SET | MIDIPROP_TIMEDIV);
         MIDIPROPTEMPO tp{sizeof(MIDIPROPTEMPO), st.tempoUs};
         realProp(realH, reinterpret_cast<LPBYTE>(&tp), MIDIPROP_SET | MIDIPROP_TEMPO);
-        channelState.replay_to_winmm(reinterpret_cast<HMIDIOUT>(realH));
+        channelState.replay_to_winmm(reinterpret_cast<HMIDIOUT>(realH), vol, isMuted);
 
         while (!st.synthQueue.empty()) {
             LPMIDIHDR hdr = st.synthQueue.front().hdr;
             st.synthQueue.pop_front();
-            hdr->dwFlags &= ~(MHDR_PREPARED | MHDR_INQUEUE | MHDR_DONE);
-            if (realPrep(reinterpret_cast<HMIDIOUT>(realH), hdr, sizeof(MIDIHDR)) == MMSYSERR_NOERROR) {
-                st.realInFlight.push_back(hdr);
-                realOut(realH, hdr, sizeof(MIDIHDR));
+            const size_t byteLen = hdr->dwBytesRecorded ? hdr->dwBytesRecorded : hdr->dwBufferLength;
+            auto sub = std::make_unique<ShadowSubmission>();
+            sub->userHdr = hdr;
+            sub->realStream = realH;
+            scale_midi_stream_events(reinterpret_cast<const uint8_t*>(hdr->lpData), byteLen, vol, isMuted,
+                                     channelState.volume, sub->scaledData);
+            sub->realHdr.lpData = reinterpret_cast<LPSTR>(sub->scaledData.data());
+            sub->realHdr.dwBufferLength = static_cast<DWORD>(sub->scaledData.size());
+            sub->realHdr.dwBytesRecorded = static_cast<DWORD>(sub->scaledData.size());
+            if (realPrep(reinterpret_cast<HMIDIOUT>(realH), &sub->realHdr, sizeof(MIDIHDR)) == MMSYSERR_NOERROR) {
+                MIDIHDR* rawPtr = &sub->realHdr;
+                st.realInFlight.push_back(std::move(sub));
+                if (realOut(realH, rawPtr, sizeof(MIDIHDR)) != MMSYSERR_NOERROR) {
+                    st.realInFlight.pop_back();
+                }
             }
         }
         if (st.running && !st.paused) realRestart(realH);
@@ -1383,6 +1606,39 @@ double mci_time_to_us(DWORD val, DWORD fmt) {
 } // namespace
 
 // ============================================================================
+// Pure Stream Scaling Helper (also directly unit-tested)
+// ============================================================================
+
+void scale_midi_stream_events(const uint8_t* src, size_t byteLen, float musicVol, bool isMuted,
+                              std::array<uint8_t, 16>& rawCc7, std::vector<uint8_t>& out) {
+    out.assign(src, src + byteLen);
+    for (size_t off = 0; off + 12 <= out.size();) {
+        uint32_t evWord = 0;
+        std::memcpy(&evWord, out.data() + off + 8, 4);
+        const bool isLong = (evWord & MEVT_F_LONG) != 0;
+        const uint8_t evType = static_cast<uint8_t>((evWord >> 24) & 0x7Fu);
+        const uint32_t evParm = evWord & 0x00FFFFFFu;
+        if (isLong) {
+            off += 12 + ((evParm + 3u) & ~size_t(3u));
+        } else {
+            if (evType == MEVT_SHORTMSG) {
+                const uint8_t status = static_cast<uint8_t>(evParm & 0xFFu);
+                const uint8_t d1 = static_cast<uint8_t>((evParm >> 8) & 0xFFu);
+                const uint8_t d2 = static_cast<uint8_t>((evParm >> 16) & 0xFFu);
+                if ((status & 0xF0u) == 0xB0u && (d1 & 0x7Fu) == 7u) {
+                    const uint8_t ch = status & 0x0Fu;
+                    rawCc7[ch] = d2 & 0x7Fu;
+                    const uint8_t scaled = scale_cc7_value(rawCc7[ch], musicVol, isMuted);
+                    const uint32_t newWord = (evWord & 0xFF00FFFFu) | (static_cast<uint32_t>(scaled) << 16);
+                    std::memcpy(out.data() + off + 8, &newWord, 4);
+                }
+            }
+            off += 12;
+        }
+    }
+}
+
+// ============================================================================
 // Public API
 // ============================================================================
 
@@ -1413,64 +1669,110 @@ std::vector<std::wstring> list_soundfonts(const std::wstring& gameDir) {
     return out;
 }
 
+// DllMain-safe: stores config only, zero threads, zero COM, zero file I/O.
 void init(const std::wstring& gameDir, bool headless) {
     auto& e = engine();
     std::lock_guard lock(e.mu);
-    if (e.initialized) return;
-    e.initialized = true;
-    e.headless = headless;
     e.gameDir = gameDir;
-    if (!gameDir.empty()) soundfont_dir(gameDir); // ensure <game_dir>\Soundfont\ exists on startup
+    e.headless = headless;
+    e.configured = true;
+}
+
+void start_runtime() {
+    auto& e = engine();
+    std::lock_guard lock(e.mu);
+    if (e.started) return;
+    e.started = true;
+    if (!e.gameDir.empty()) soundfont_dir(e.gameDir);
     e.callbacks.start();
     e.audioStop.store(false, std::memory_order_relaxed);
+    e.loaderStop.store(false, std::memory_order_relaxed);
     e.audioThread = std::thread([&e] { e.audio_loop(); });
-    RuntimeLogger::instance().logf("MidiSynth: FluidSynth %s initialized (headless=%d, sr=%d)", fluid_version_str(), headless ? 1 : 0, e.sampleRate);
+    e.loaderThread = std::thread([&e] { e.loader_loop(); });
+    if (e.hasPendingLoad) e.loaderCv.notify_one();
+    RuntimeLogger::instance().logf("MidiSynth: FluidSynth %s runtime started (headless=%d, sr=%d)",
+                                   fluid_version_str(), e.headless ? 1 : 0, e.sampleRate);
 }
 
 void shutdown() {
     auto& e = engine();
     {
         std::lock_guard lock(e.mu);
-        if (!e.initialized) return;
+        if (!e.started && !e.configured) return;
+        e.loaderStop.store(true, std::memory_order_relaxed);
         e.audioStop.store(true, std::memory_order_relaxed);
+        ++e.loadGeneration;
+        e.hasPendingLoad = false;
     }
+    e.loaderCv.notify_all();
+    e.loaderDoneCv.notify_all();
     e.audioWake.notify_all();
+    if (e.loaderThread.joinable()) e.loaderThread.join();
     if (e.audioThread.joinable()) e.audioThread.join();
     e.callbacks.stop();
 
     const auto realMciA = sys_winmm<decltype(&mciSendCommandA)>("mciSendCommandA");
     const auto realStop = sys_winmm<decltype(&midiStreamStop)>("midiStreamStop");
+    const auto realReset = sys_winmm<decltype(&midiOutReset)>("midiOutReset");
+    const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
     const auto realClose = sys_winmm<decltype(&midiStreamClose)>("midiStreamClose");
 
-    std::lock_guard lock(e.mu);
-    for (auto& [id, dev] : e.mciDevices) {
-        if (!dev.usingSynth && dev.realId && realMciA) {
+    std::vector<std::unique_ptr<StreamInstance>> oldStreams;
+    std::vector<MCIDEVICEID> oldRealMci;
+    {
+        std::lock_guard lock(e.mu);
+        for (auto& [id, dev] : e.mciDevices) {
+            if (!dev.usingSynth && dev.realId) oldRealMci.push_back(dev.realId);
+        }
+        e.mciDevices.clear();
+        e.realToGameMci.clear();
+        for (auto& [h, stPtr] : e.streams) {
+            stPtr->switchingBackend = true;
+            oldStreams.push_back(std::move(stPtr));
+        }
+        e.streams.clear();
+        e.destroy_fluid_locked();
+        e.activeSfName.clear();
+        e.activeSfPath.clear();
+        e.pendingSfPath.clear();
+        e.loadingInProgress = false;
+        e.started = false;
+        e.configured = false;
+    }
+
+    for (MCIDEVICEID rid : oldRealMci) {
+        if (realMciA) {
             MCI_GENERIC_PARMS gp{};
-            realMciA(dev.realId, MCI_STOP, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
-            realMciA(dev.realId, MCI_CLOSE, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+            realMciA(rid, MCI_STOP, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
+            realMciA(rid, MCI_CLOSE, MCI_WAIT, reinterpret_cast<DWORD_PTR>(&gp));
         }
     }
-    e.mciDevices.clear();
-    e.realToGameMci.clear();
-    for (auto& [h, stPtr] : e.streams) {
-        if (!stPtr->usingSynth && stPtr->realHandle) {
-            if (realStop) realStop(stPtr->realHandle);
-            if (realClose) realClose(stPtr->realHandle);
+    for (auto& st : oldStreams) {
+        if (!st->usingSynth && st->realHandle) {
+            if (realStop) realStop(st->realHandle);
+            if (realReset) realReset(reinterpret_cast<HMIDIOUT>(st->realHandle));
+            for (auto& sub : st->realInFlight) {
+                if (realUnprep && (sub->realHdr.dwFlags & MHDR_PREPARED)) {
+                    realUnprep(reinterpret_cast<HMIDIOUT>(st->realHandle), &sub->realHdr, sizeof(MIDIHDR));
+                }
+            }
+            if (realClose) realClose(st->realHandle);
         }
     }
-    e.streams.clear();
-    e.destroy_fluid_locked();
-    e.activeSfName.clear();
-    e.activeSfPath.clear();
-    e.initialized = false;
 }
 
 bool set_soundfont(const std::wstring& pathOrName) {
+    start_runtime();
     auto& e = engine();
-    std::lock_guard lock(e.mu);
+    std::unique_lock lock(e.mu);
 
     if (is_default_choice(pathOrName)) {
-        const bool wasActive = e.is_synth_active_locked();
+        const bool wasActive = e.is_synth_active_locked() || e.hasPendingLoad || e.loadingInProgress;
+        ++e.loadGeneration;
+        e.hasPendingLoad = false;
+        e.pendingSfPath.clear();
+        e.lastLoadOk = true;
+        e.completedGeneration = e.loadGeneration;
         if (e.synth && e.sfontId != FLUID_FAILED) {
             fluid_synth_all_sounds_off(e.synth, -1);
             fluid_synth_sfunload(e.synth, e.sfontId, 1);
@@ -1483,10 +1785,10 @@ bool set_soundfont(const std::wstring& pathOrName) {
             e.migrate_streams_to_winmm_locked();
             RuntimeLogger::instance().logf("MidiSynth: switched live to Windows MIDI (Default)");
         }
+        e.loaderDoneCv.notify_all();
         return true;
     }
 
-    // Resolve bare filename against <gameDir>\Soundfont\.
     std::wstring fullPath = pathOrName;
     const bool hasSep = fullPath.find(L'\\') != std::wstring::npos || fullPath.find(L'/') != std::wstring::npos || fullPath.find(L':') != std::wstring::npos;
     if (!hasSep && !e.gameDir.empty()) {
@@ -1495,6 +1797,11 @@ bool set_soundfont(const std::wstring& pathOrName) {
 
     if (GetFileAttributesW(fullPath.c_str()) == INVALID_FILE_ATTRIBUTES) {
         RuntimeLogger::instance().logf("MidiSynth: SoundFont not found: %s (falling back to Windows MIDI)", wide_to_utf8(fullPath).c_str());
+        ++e.loadGeneration;
+        e.hasPendingLoad = false;
+        e.pendingSfPath.clear();
+        e.lastLoadOk = false;
+        e.completedGeneration = e.loadGeneration;
         if (e.is_synth_active_locked()) {
             fluid_synth_all_sounds_off(e.synth, -1);
             fluid_synth_sfunload(e.synth, e.sfontId, 1);
@@ -1504,43 +1811,23 @@ bool set_soundfont(const std::wstring& pathOrName) {
             e.migrate_mci_to_winmm_locked();
             e.migrate_streams_to_winmm_locked();
         }
+        e.loaderDoneCv.notify_all();
         return false;
     }
 
-    if (e.is_synth_active_locked() && _wcsicmp(e.activeSfPath.c_str(), fullPath.c_str()) == 0) {
-        return true; // already active
+    if (!e.hasPendingLoad && !e.loadingInProgress && e.is_synth_active_locked() &&
+        _wcsicmp(e.activeSfPath.c_str(), fullPath.c_str()) == 0) {
+        return true;
+    }
+    if ((e.hasPendingLoad || e.loadingInProgress) && _wcsicmp(e.pendingSfPath.c_str(), fullPath.c_str()) == 0) {
+        return true;
     }
 
-    if (!e.ensure_fluid_locked()) return false;
-
-    const bool wasActive = e.is_synth_active_locked();
-    const int oldSfId = e.sfontId;
-    const std::string utf8Path = wide_to_utf8(fullPath);
-
-    // Load new SoundFont first (atomic swap on failure!).
-    const int newSfId = fluid_synth_sfload(e.synth, utf8Path.c_str(), 1);
-    if (newSfId == FLUID_FAILED) {
-        RuntimeLogger::instance().logf("MidiSynth: failed to load SoundFont: %s", utf8Path.c_str());
-        return false;
-    }
-
-    fluid_synth_all_sounds_off(e.synth, -1);
-    if (oldSfId != FLUID_FAILED) {
-        fluid_synth_sfunload(e.synth, oldSfId, 0);
-    }
-    e.sfontId = newSfId;
-    e.activeSfPath = fullPath;
-    e.activeSfName = file_basename(fullPath);
-    fluid_synth_program_reset(e.synth);
-    e.channelState.replay_to_fluid(e.synth);
-
-    if (!wasActive) {
-        e.migrate_mci_to_synth_locked();
-        e.migrate_streams_to_synth_locked();
-    }
-    e.audioWake.notify_all();
-
-    RuntimeLogger::instance().logf("MidiSynth: active SoundFont -> %s (id=%d, hot=%d)", wide_to_utf8(e.activeSfName).c_str(), newSfId, wasActive ? 1 : 0);
+    // Queue non-blocking background load; loader_loop creates a fresh FluidSynth instance off-lock and hot-swaps!
+    e.pendingSfPath = fullPath;
+    e.hasPendingLoad = true;
+    ++e.loadGeneration;
+    e.loaderCv.notify_one();
     return true;
 }
 
@@ -1561,11 +1848,17 @@ bool is_active() {
 }
 
 void set_volume(float volume) {
-    engine().masterVolume.store(std::clamp(volume, 0.0f, 1.0f), std::memory_order_relaxed);
+    auto& e = engine();
+    e.masterVolume.store(std::clamp(volume, 0.0f, 1.0f), std::memory_order_relaxed);
+    std::lock_guard lock(e.mu);
+    e.push_winmm_stream_volumes_locked();
 }
 
-void set_muted(bool muted) {
-    engine().muted.store(muted, std::memory_order_relaxed);
+void set_muted(bool isMuted) {
+    auto& e = engine();
+    e.muted.store(isMuted, std::memory_order_relaxed);
+    std::lock_guard lock(e.mu);
+    e.push_winmm_stream_volumes_locked();
 }
 
 void translate_mci_notify(LPARAM& lp) {
@@ -1592,8 +1885,9 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
                                               : std::wstring{};
 
         if (is_mci_sequencer_open(flags, &asked, resolvedPath)) {
+            start_runtime();
             std::lock_guard lock(e.mu);
-            const bool useSynth = e.is_synth_active_locked() || e.headless;
+            const bool useSynth = e.want_synth_locked() || e.headless;
             if (useSynth) {
                 SmfSong song;
                 if (!resolvedPath.empty() && !load_smf_file(resolvedPath, song)) {
@@ -1618,7 +1912,6 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
                 return 0;
             }
 
-            // Passthrough to Windows MCI with shadow tracking for live hot-switch!
             sound::watch_midi();
             std::wstring typeW, aliasW;
             const auto widen = [](LPCSTR& s, std::wstring& w) {
@@ -1664,14 +1957,12 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
         return realA ? realA(id, msg, flags, param) : MCIERR_DRIVER_INTERNAL;
     }
 
-    // Check whether `id` belongs to a tracked MIDI sequencer device.
     {
         std::lock_guard lock(e.mu);
         const auto it = e.mciDevices.find(id);
         if (it != e.mciDevices.end()) {
             MciDevice& dev = it->second;
             if (!dev.usingSynth) {
-                // Track passthrough state and translate device ID if hot-switched earlier.
                 const MCIDEVICEID targetId = dev.realId ? dev.realId : id;
                 if (msg == MCI_PLAY) {
                     auto* pp = reinterpret_cast<MCI_PLAY_PARMS*>(param);
@@ -1707,7 +1998,6 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
                 return realA ? realA(targetId, msg, flags, param) : 0;
             }
 
-            // Synthetic FluidSynth MCI sequencer handling.
             switch (msg) {
                 case MCI_SET: {
                     if (param && (flags & MCI_SET_TIME_FORMAT)) {
@@ -1836,6 +2126,7 @@ MCIERROR mci_send_command_a(MCIDEVICEID id, UINT msg, DWORD_PTR flags, DWORD_PTR
 
 MMRESULT midi_stream_open(LPHMIDISTRM out, LPUINT device, DWORD cMidi, DWORD_PTR callback, DWORD_PTR instance, DWORD flags) {
     if (!out || cMidi != 1) return MMSYSERR_INVALPARAM;
+    start_runtime();
     auto& e = engine();
     std::lock_guard lock(e.mu);
 
@@ -1846,7 +2137,7 @@ MMRESULT midi_stream_open(LPHMIDISTRM out, LPUINT device, DWORD cMidi, DWORD_PTR
     st->userFlags = flags;
     st->gameHandle = reinterpret_cast<HMIDISTRM>(kSyntheticStreamMagic + (e.nextStreamId++));
 
-    const bool useSynth = e.is_synth_active_locked() || e.headless;
+    const bool useSynth = e.want_synth_locked() || e.headless;
     if (useSynth) {
         st->usingSynth = true;
         e.reset_synth_locked();
@@ -1868,17 +2159,21 @@ MMRESULT midi_stream_open(LPHMIDISTRM out, LPUINT device, DWORD cMidi, DWORD_PTR
         return MMSYSERR_NOERROR;
     }
 
-    // Native Windows MIDI passthrough wrapped for seamless hot-switching.
     const auto realOpen = sys_winmm<decltype(&midiStreamOpen)>("midiStreamOpen");
     if (!realOpen) return MMSYSERR_NODRIVER;
     UINT devId = st->requestedDevice;
     HMIDISTRM realH = nullptr;
+    // Pass opaque gameHandle (never raw pointer!) as dwInstance so winmm_stream_thunk can safely lookup under lock.
     const MMRESULT r = realOpen(&realH, &devId, cMidi, reinterpret_cast<DWORD_PTR>(&winmm_stream_thunk),
-                                reinterpret_cast<DWORD_PTR>(st.get()), CALLBACK_FUNCTION);
+                                reinterpret_cast<DWORD_PTR>(st->gameHandle), CALLBACK_FUNCTION);
     if (r != MMSYSERR_NOERROR) return r;
     if (device) *device = devId;
     st->realHandle = realH;
     st->usingSynth = false;
+    e.channelState.reset();
+    e.channelState.push_cc7_to_winmm(reinterpret_cast<HMIDIOUT>(realH),
+                                     e.masterVolume.load(std::memory_order_relaxed),
+                                     e.muted.load(std::memory_order_relaxed));
     *out = st->gameHandle;
     HMIDISTRM h = st->gameHandle;
     e.streams[h] = std::move(st);
@@ -1906,15 +2201,24 @@ MMRESULT midi_stream_close(HMIDISTRM hms) {
             return realClose ? realClose(hms) : MMSYSERR_INVALHANDLE;
         }
         removed = std::move(it->second);
-        removed->switchingBackend = true; // suppress stale WinMM callbacks during close
+        removed->switchingBackend = true;
         e.streams.erase(it);
         if (removed->usingSynth && e.synth) fluid_synth_all_sounds_off(e.synth, -1);
     }
 
     if (!removed->usingSynth && removed->realHandle) {
         const auto realStop = sys_winmm<decltype(&midiStreamStop)>("midiStreamStop");
+        const auto realReset = sys_winmm<decltype(&midiOutReset)>("midiOutReset");
+        const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
         const auto realClose = sys_winmm<decltype(&midiStreamClose)>("midiStreamClose");
         if (realStop) realStop(removed->realHandle);
+        if (realReset) realReset(reinterpret_cast<HMIDIOUT>(removed->realHandle));
+        for (auto& sub : removed->realInFlight) {
+            if (realUnprep && (sub->realHdr.dwFlags & MHDR_PREPARED)) {
+                realUnprep(reinterpret_cast<HMIDIOUT>(removed->realHandle), &sub->realHdr, sizeof(MIDIHDR));
+            }
+        }
+        e.callbacks.wait_shadows_drained(removed->realHandle);
         if (realClose) realClose(removed->realHandle);
     }
     if (removed->userCallback) {
@@ -1969,11 +2273,8 @@ MMRESULT midi_out_prepare_header(HMIDIOUT hmo, LPMIDIHDR pmh, UINT cbmh) {
         const auto realPrep = sys_winmm<decltype(&midiOutPrepareHeader)>("midiOutPrepareHeader");
         return realPrep ? realPrep(hmo, pmh, cbmh) : MMSYSERR_INVALHANDLE;
     }
-    StreamInstance& st = *it->second;
-    if (!st.usingSynth && st.realHandle) {
-        const auto realPrep = sys_winmm<decltype(&midiOutPrepareHeader)>("midiOutPrepareHeader");
-        return realPrep ? realPrep(reinterpret_cast<HMIDIOUT>(st.realHandle), pmh, cbmh) : MMSYSERR_NOERROR;
-    }
+    // Both synth mode and WinMM shadow-submission mode keep the user header logically prepared
+    // without letting WinMM mutate the user's buffer pointers.
     pmh->dwFlags |= MHDR_PREPARED;
     return MMSYSERR_NOERROR;
 }
@@ -1986,11 +2287,6 @@ MMRESULT midi_out_unprepare_header(HMIDIOUT hmo, LPMIDIHDR pmh, UINT cbmh) {
     if (it == e.streams.end()) {
         const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
         return realUnprep ? realUnprep(hmo, pmh, cbmh) : MMSYSERR_INVALHANDLE;
-    }
-    StreamInstance& st = *it->second;
-    if (!st.usingSynth && st.realHandle) {
-        const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
-        return realUnprep ? realUnprep(reinterpret_cast<HMIDIOUT>(st.realHandle), pmh, cbmh) : MMSYSERR_NOERROR;
     }
     pmh->dwFlags &= ~MHDR_PREPARED;
     return MMSYSERR_NOERROR;
@@ -2009,7 +2305,8 @@ MMRESULT midi_stream_out(HMIDISTRM hms, LPMIDIHDR pmh, UINT cbmh) {
     const size_t byteLen = pmh->dwBytesRecorded ? pmh->dwBytesRecorded : pmh->dwBufferLength;
 
     if (!st.usingSynth && st.realHandle) {
-        // Observe channel state from outgoing WinMM stream events so live hot-switching has full state!
+        // Observe raw channel state (bank/program/CC/pitch/tempo) AND clone+scale CC#7 into a shadow header
+        // so volume & background mute work on ED5 MIDIStream + Windows MIDI (Default) without mutating pmh->lpData!
         const auto* base = reinterpret_cast<const uint8_t*>(pmh->lpData);
         for (size_t off = 0; off + 12 <= byteLen;) {
             uint32_t evWord = 0;
@@ -2030,11 +2327,36 @@ MMRESULT midi_stream_out(HMIDISTRM hms, LPMIDIHDR pmh, UINT cbmh) {
                 off += 12;
             }
         }
+
+        const auto realPrep = sys_winmm<decltype(&midiOutPrepareHeader)>("midiOutPrepareHeader");
+        const auto realUnprep = sys_winmm<decltype(&midiOutUnprepareHeader)>("midiOutUnprepareHeader");
         const auto realOut = sys_winmm<decltype(&midiStreamOut)>("midiStreamOut");
-        if (!realOut) return MMSYSERR_NODRIVER;
-        st.realInFlight.push_back(pmh);
-        const MMRESULT r = realOut(st.realHandle, pmh, cbmh);
-        if (r != MMSYSERR_NOERROR) st.realInFlight.pop_back();
+        if (!realPrep || !realOut) return MMSYSERR_NODRIVER;
+
+        const float vol = e.masterVolume.load(std::memory_order_relaxed);
+        const bool isMuted = e.muted.load(std::memory_order_relaxed);
+        auto sub = std::make_unique<ShadowSubmission>();
+        sub->userHdr = pmh;
+        sub->realStream = st.realHandle;
+        scale_midi_stream_events(base, byteLen, vol, isMuted, e.channelState.volume, sub->scaledData);
+        sub->realHdr.lpData = reinterpret_cast<LPSTR>(sub->scaledData.data());
+        sub->realHdr.dwBufferLength = static_cast<DWORD>(sub->scaledData.size());
+        sub->realHdr.dwBytesRecorded = static_cast<DWORD>(sub->scaledData.size());
+
+        const MMRESULT pr = realPrep(reinterpret_cast<HMIDIOUT>(st.realHandle), &sub->realHdr, sizeof(MIDIHDR));
+        if (pr != MMSYSERR_NOERROR) return pr;
+
+        pmh->dwFlags &= ~MHDR_DONE;
+        pmh->dwFlags |= MHDR_INQUEUE;
+        MIDIHDR* rawPtr = &sub->realHdr;
+        st.realInFlight.push_back(std::move(sub));
+        const MMRESULT r = realOut(st.realHandle, rawPtr, sizeof(MIDIHDR));
+        if (r != MMSYSERR_NOERROR) {
+            auto failed = std::move(st.realInFlight.back());
+            st.realInFlight.pop_back();
+            if (realUnprep) realUnprep(reinterpret_cast<HMIDIOUT>(st.realHandle), &failed->realHdr, sizeof(MIDIHDR));
+            pmh->dwFlags &= ~MHDR_INQUEUE;
+        }
         return r;
     }
 
@@ -2085,9 +2407,10 @@ MMRESULT midi_stream_pause(HMIDISTRM hms) {
 
 MMRESULT midi_stream_stop(HMIDISTRM hms) {
     auto& e = engine();
-    std::lock_guard lock(e.mu);
+    std::unique_lock lock(e.mu);
     auto it = e.streams.find(hms);
     if (it == e.streams.end()) {
+        lock.unlock();
         const auto realStop = sys_winmm<decltype(&midiStreamStop)>("midiStreamStop");
         return realStop ? realStop(hms) : MMSYSERR_INVALHANDLE;
     }
@@ -2117,10 +2440,10 @@ MMRESULT midi_stream_stop(HMIDISTRM hms) {
     }
     if (st.realHandle) {
         HMIDISTRM rh = st.realHandle;
-        e.mu.unlock();
+        lock.unlock();
         const auto realStop = sys_winmm<decltype(&midiStreamStop)>("midiStreamStop");
         const MMRESULT r = realStop ? realStop(rh) : MMSYSERR_NOERROR;
-        e.mu.lock();
+        lock.lock();
         return r;
     }
     return MMSYSERR_NOERROR;
@@ -2169,9 +2492,13 @@ MMRESULT midi_out_short_msg(HMIDIOUT hmo, DWORD dwMsg) {
 
     e.channelState.observe_short(status, d1, d2);
     if (st.realHandle) {
-        BYTE raw[3] = {status, d1, d2};
-        sound::scale_midi(raw, 3);
-        const DWORD scaled = raw[0] | (DWORD(raw[1]) << 8) | (DWORD(raw[2]) << 16);
+        uint8_t outD2 = d2;
+        if ((status & 0xF0u) == 0xB0u && (d1 & 0x7Fu) == 7u) {
+            outD2 = scale_cc7_value(d2 & 0x7Fu,
+                                    e.masterVolume.load(std::memory_order_relaxed),
+                                    e.muted.load(std::memory_order_relaxed));
+        }
+        const DWORD scaled = status | (DWORD(d1) << 8) | (DWORD(outD2) << 16);
         const auto realShort = sys_winmm<decltype(&midiOutShortMsg)>("midiOutShortMsg");
         return realShort ? realShort(reinterpret_cast<HMIDIOUT>(st.realHandle), scaled) : MMSYSERR_NOERROR;
     }
@@ -2202,9 +2529,10 @@ MMRESULT midi_out_long_msg(HMIDIOUT hmo, LPMIDIHDR pmh, UINT cbmh) {
 
 MMRESULT midi_out_reset(HMIDIOUT hmo) {
     auto& e = engine();
-    std::lock_guard lock(e.mu);
+    std::unique_lock lock(e.mu);
     auto it = e.streams.find(reinterpret_cast<HMIDISTRM>(hmo));
     if (it == e.streams.end()) {
+        lock.unlock();
         const auto realReset = sys_winmm<decltype(&midiOutReset)>("midiOutReset");
         return realReset ? realReset(hmo) : MMSYSERR_INVALHANDLE;
     }
@@ -2232,10 +2560,10 @@ MMRESULT midi_out_reset(HMIDIOUT hmo) {
     }
     if (st.realHandle) {
         HMIDISTRM rh = st.realHandle;
-        e.mu.unlock();
+        lock.unlock();
         const auto realReset = sys_winmm<decltype(&midiOutReset)>("midiOutReset");
         const MMRESULT r = realReset ? realReset(reinterpret_cast<HMIDIOUT>(rh)) : MMSYSERR_NOERROR;
-        e.mu.lock();
+        lock.lock();
         return r;
     }
     return MMSYSERR_NOERROR;
@@ -2267,8 +2595,24 @@ MMRESULT midi_out_get_volume(HMIDIOUT hmo, LPDWORD pdwVolume) {
 }
 
 // ============================================================================
-// Offline Renderer for Automated Unit Tests (Zero Audio Device Opened)
+// Offline Renderer & Sync Wait Helpers for Automated Unit Tests
 // ============================================================================
+
+bool wait_soundfont_for_tests(uint32_t timeoutMs) {
+    auto& e = engine();
+    std::unique_lock lock(e.mu);
+    const uint64_t target = e.loadGeneration;
+    const bool done = e.loaderDoneCv.wait_for(lock, std::chrono::milliseconds(timeoutMs), [&] {
+        return !e.hasPendingLoad && !e.loadingInProgress && e.completedGeneration >= target;
+    });
+    return done && e.lastLoadOk;
+}
+
+bool is_runtime_started_for_tests() {
+    auto& e = engine();
+    std::lock_guard lock(e.mu);
+    return e.started;
+}
 
 bool render_smf_for_test(const std::wstring& sf2Path, const uint8_t* smfData, size_t smfSize,
                          int sampleRate, int frames, std::vector<float>& outStereo) {
@@ -2278,17 +2622,8 @@ bool render_smf_for_test(const std::wstring& sf2Path, const uint8_t* smfData, si
     SmfSong song;
     if (!parse_smf_bytes(smfData, smfSize, song) || !song.valid) return false;
 
-    fluid_set_log_function(FLUID_INFO, nullptr, nullptr);
-    fluid_set_log_function(FLUID_DBG, nullptr, nullptr);
-
-    fluid_settings_t* settings = new_fluid_settings();
+    fluid_settings_t* settings = make_fluid_settings(sampleRate, 64);
     if (!settings) return false;
-    fluid_settings_setnum(settings, "synth.sample-rate", static_cast<double>(sampleRate));
-    fluid_settings_setint(settings, "synth.polyphony", 64);
-    fluid_settings_setnum(settings, "synth.gain", kDefaultGain);
-    fluid_settings_setint(settings, "synth.reverb.active", 1);
-    fluid_settings_setint(settings, "synth.chorus.active", 1);
-    fluid_settings_setint(settings, "synth.cpu-cores", 1);
 
     fluid_synth_t* synth = new_fluid_synth(settings);
     if (!synth) {

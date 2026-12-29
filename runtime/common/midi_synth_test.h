@@ -270,7 +270,54 @@ inline void check_midi_synth() {
     GAG_MIDI_TEST_CHECK(rmsL > 0.01 && rmsR > 0.01); // strong stereo synthesized audio
     GAG_MIDI_TEST_CHECK(tailEnergy > 1e-6);          // reverb / release tail present after Note Off
 
-    // 3. Headless MCI + midiStream* + live hot-switch lifecycle (100% muted, zero OS audio opened).
+    // 3. Deferred DllMain-safe init() + explicit start_runtime() + async non-blocking SoundFont switching.
+    const std::wstring lazyRoot = (fs::temp_directory_path() / L"gag_midi_lazy_init_test").wstring();
+    fs::remove_all(lazyRoot, ec);
+    fs::create_directories(lazyRoot, ec);
+    midi_synth::init(lazyRoot, true);
+    // DllMain-safe init() MUST NOT start threads or touch the filesystem!
+    GAG_MIDI_TEST_CHECK(!midi_synth::is_runtime_started_for_tests());
+    GAG_MIDI_TEST_CHECK(!fs::exists(lazyRoot + L"\\Soundfont"));
+    midi_synth::start_runtime();
+    GAG_MIDI_TEST_CHECK(midi_synth::is_runtime_started_for_tests());
+    GAG_MIDI_TEST_CHECK(fs::is_directory(lazyRoot + L"\\Soundfont"));
+    midi_synth::shutdown();
+    GAG_MIDI_TEST_CHECK(!midi_synth::is_runtime_started_for_tests());
+    fs::remove_all(lazyRoot, ec);
+
+    // 4. Pure WinMM midiStream CC#7 volume & mute scaling regression check (Must #7).
+    {
+        // 3 MIDIEVENTs: CC#7=100 on ch 2, NoteOn on ch 2 (must be untouched), CC#7=80 on ch 5.
+        uint32_t rawEv[9] = {
+            0, 0, (DWORD(MEVT_SHORTMSG) << 24) | 0x006407B2u,
+            10, 0, (DWORD(MEVT_SHORTMSG) << 24) | 0x007F3C92u,
+            20, 0, (DWORD(MEVT_SHORTMSG) << 24) | 0x005007B5u,
+        };
+        const std::vector<uint8_t> origBytes(reinterpret_cast<const uint8_t*>(rawEv),
+                                             reinterpret_cast<const uint8_t*>(rawEv) + sizeof(rawEv));
+        std::array<uint8_t, 16> rawCc7{};
+        rawCc7.fill(100);
+        std::vector<uint8_t> scaled;
+
+        // 0.25 music volume -> sqrt(0.25) = 0.5 -> CC#7 halved (100 -> 50, 80 -> 40); NoteOn untouched.
+        midi_synth::scale_midi_stream_events(origBytes.data(), origBytes.size(), 0.25f, false, rawCc7, scaled);
+        GAG_MIDI_TEST_CHECK(rawCc7[2] == 100 && rawCc7[5] == 80);
+        uint32_t outEv[9]{};
+        std::memcpy(outEv, scaled.data(), sizeof(outEv));
+        GAG_MIDI_TEST_CHECK(((outEv[2] >> 16) & 0xFFu) == 50u);
+        GAG_MIDI_TEST_CHECK(outEv[5] == rawEv[5]);
+        GAG_MIDI_TEST_CHECK(((outEv[8] >> 16) & 0xFFu) == 40u);
+
+        // Background mute -> CC#7 becomes 0 while rawCc7 still preserves song's raw values.
+        midi_synth::scale_midi_stream_events(origBytes.data(), origBytes.size(), 1.0f, true, rawCc7, scaled);
+        std::memcpy(outEv, scaled.data(), sizeof(outEv));
+        GAG_MIDI_TEST_CHECK(((outEv[2] >> 16) & 0xFFu) == 0u && ((outEv[8] >> 16) & 0xFFu) == 0u);
+        GAG_MIDI_TEST_CHECK(rawCc7[2] == 100 && rawCc7[5] == 80);
+        // Original buffer untouched.
+        GAG_MIDI_TEST_CHECK(std::memcmp(rawEv, origBytes.data(), sizeof(rawEv)) == 0);
+    }
+
+    // 5. Headless MCI + midiStream* + non-blocking live hot-switch lifecycle (100% muted, zero OS audio opened).
     const std::wstring midPath = root + L"\\test_track.mid";
     {
         std::ofstream mf(fs::path(midPath), std::ios::binary);
@@ -278,8 +325,10 @@ inline void check_midi_synth() {
     }
 
     midi_synth::init(root, true);
+    GAG_MIDI_TEST_CHECK(!midi_synth::is_runtime_started_for_tests());
     GAG_MIDI_TEST_CHECK(!midi_synth::is_active() && midi_synth::active_soundfont().empty());
     GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L"Alpha.sf2"));
+    GAG_MIDI_TEST_CHECK(midi_synth::wait_soundfont_for_tests());
     GAG_MIDI_TEST_CHECK(midi_synth::is_active() && midi_synth::active_soundfont() == L"Alpha.sf2");
     midi_synth::set_volume(0.75f);
     midi_synth::set_muted(false);
@@ -313,8 +362,11 @@ inline void check_midi_synth() {
     GAG_MIDI_TEST_CHECK(midi_synth::mci_send_command_a(devId, MCI_STATUS, MCI_STATUS_ITEM, reinterpret_cast<DWORD_PTR>(&statP)) == 0);
     GAG_MIDI_TEST_CHECK(statP.dwReturn > 0); // real-time playback position advanced
 
-    // Live hot-switch mid-playback from Alpha.sf2 -> beta.sf2
+    // Live non-blocking hot-switch mid-playback: rapid Alpha -> beta -> Alpha -> beta tests stale generation cancellation!
     GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L"beta.sf2"));
+    GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L"Alpha.sf2"));
+    GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L"beta.sf2"));
+    GAG_MIDI_TEST_CHECK(midi_synth::wait_soundfont_for_tests());
     GAG_MIDI_TEST_CHECK(midi_synth::is_active() && midi_synth::active_soundfont() == L"beta.sf2");
     statP.dwItem = MCI_STATUS_MODE;
     GAG_MIDI_TEST_CHECK(midi_synth::mci_send_command_a(devId, MCI_STATUS, MCI_STATUS_ITEM, reinterpret_cast<DWORD_PTR>(&statP)) == 0);
