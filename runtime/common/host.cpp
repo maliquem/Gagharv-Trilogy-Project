@@ -164,6 +164,7 @@ void apply_sound() {
 
 void start_sound_once() {
     if (g_soundStarted.exchange(true, std::memory_order_acq_rel)) return;
+    midi_synth::start_runtime();
     const std::lock_guard lock(g_screen);
     g_menu.set_soundfonts(scan_soundfonts_utf8());
     apply_sound();

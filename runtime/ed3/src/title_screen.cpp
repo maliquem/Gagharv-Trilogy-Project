@@ -535,6 +535,10 @@ bool title_active() {
     return menu_active();
 }
 
+bool ed3_midi_active() {
+    return var<int32_t>(kCfgBase) == 2;                  // 0=Wave, 2=Midi, 3=Silent
+}
+
 std::vector<GameOption> ed3_game_options() {
     std::vector<GameOption> opts;
     opts.push_back({

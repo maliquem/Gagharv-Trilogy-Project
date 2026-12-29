@@ -48,10 +48,12 @@ const Game kGame = {
     .save_folder = save_folder,
     .history = true,
     .title_layer = title_layer,
+    .title_active = title_active,
     .map_mouse = title_map_mouse,
     .pixel_viewport = pixel_viewport,
     .game_options = ed5_game_options,
     .sync_volumes = ed5_sync_volumes,
+    .midi_active = ed5_midi_active,
     .game_cursor = game_cursor,
 };
 

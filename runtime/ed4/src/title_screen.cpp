@@ -67,7 +67,6 @@ constexpr float kHitY0 = kFirstRowCy - kRowPitch * 0.5f;
 constexpr float kHitY1 = kHitY0 + kItemCount * kRowPitch;
 
 std::atomic<int> g_subActionDepth{0};
-std::atomic<int> g_rawMouseX{320}, g_rawMouseY{240};
 
 template <uint32_t kTarget>
 void __fastcall run_sub_action(void* self) {
@@ -175,8 +174,8 @@ bool title_active() {
     return active_title_menu() != nullptr;
 }
 
-POINT title_raw_mouse() {
-    return {g_rawMouseX.load(std::memory_order_relaxed), g_rawMouseY.load(std::memory_order_relaxed)};
+bool ed4_midi_active() {
+    return var<int32_t>(kBgmDeviceVar) == 1;             // 0=Wave, 1=Midi, 2=Silent
 }
 
 std::vector<GameOption> ed4_game_options() {
@@ -282,8 +281,6 @@ bool title_layer(TitleLayer& out) {
 
 bool title_map_mouse(int& x, int& y) {
     if (!active_title_menu()) return false;
-    g_rawMouseX.store(x, std::memory_order_relaxed);
-    g_rawMouseY.store(y, std::memory_order_relaxed);
     if (x >= static_cast<int>(kHitX0) && x <= static_cast<int>(kHitX1) &&
         y >= static_cast<int>(kHitY0) && y < static_cast<int>(kHitY1)) {
         const int row = std::clamp(static_cast<int>((y - kHitY0) / kRowPitch), 0, kItemCount - 1);

@@ -6,8 +6,8 @@ CODE OF OTHER AUTHORS INSIDE ddraw.dll AND winmm.dll
 3. libc++, libc++abi, libunwind and compiler-rt, of the LLVM project: Apache License 2.0 with LLVM Exceptions. The exception allows
    code that the compiler puts inside a program to be passed on without the text of the license. https://llvm.org/LICENSE.txt
 4. The CRT effect follows the CRT shader that Timothy Lottes placed in the public domain.
-5. FluidSynth 2.6.4 (MIDI SoundFont synthesizer): GNU Lesser General Public License v2.1 or later (LGPL-2.1-or-later).
-   https://www.fluidsynth.org/ — full license text in third_party/fluidsynth/LICENSE.
+5. FluidSynth 2.6.4 (MIDI SoundFont synthesizer): GNU Lesser General Public License v2.1 or later (LGPL-2.1-or-later),
+   included in full at the end of this file. https://www.fluidsynth.org/
 6. stb_vorbis (Ogg Vorbis decoder for SF3 SoundFonts), by Sean Barrett: Public Domain / MIT license.
    https://github.com/nothings/stb
 

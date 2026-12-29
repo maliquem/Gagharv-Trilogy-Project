@@ -49,15 +49,16 @@ RT or R2, LT or L2    mouse buttons          Back+Start, or Share+Options: setti
 RB or R1              faster, like Tab (@may_hurry@)
 
 SETTINGS MENU
-Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. There are also pages for:
+Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. Selecting "Option" on the title screen also opens this menu. There are also pages for:
 - General: also the picture profile. The game comes in Maximum; Original leaves the picture as it was.
   Paintings: the paintings, maps, title screens and the frame around the game in high resolution, or as they were. Characters and scenery stay in pixels.
   Sides of the 4:3 picture: what a wide monitor shows at the sides. Black; Blurred picture, the picture itself out of focus;
   Painted frame, as the game comes, the frame of the game carried on to the edge (black on the screens that have no frame).
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
+- CRT: scanlines, phosphor mask, bloom and curvature applied strictly to the pixel-art game window, keeping painted frames, HD art and HD text sharp.
 - Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.
-- Sound: volume of the music and of the effects, whether the game goes silent behind other windows (@music@),
+- Sound: BGM device (Wave / Midi / Silent), volume of the music and of the effects, whether the game goes silent behind other windows (@music@),
   and SoundFont selection for MIDI playback (place .sf2, .sf3, or .dls files in the "Soundfont" folder inside the game directory).
 - Game: fast forward in battles and talks (@may_hurry@), smooth motion, and target frame rate (Auto / 60 / 90 / 120 FPS, @highFps@).
 - Dialogue: what was said since the game was opened (@history@).

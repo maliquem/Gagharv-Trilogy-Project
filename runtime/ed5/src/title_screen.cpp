@@ -553,6 +553,11 @@ bool title_active() {
     return menu_active();
 }
 
+bool ed5_midi_active() {
+    const int m = var<int32_t>(kCfgBase);
+    return m == 2 || m == 3;                             // 2=Midi (MCI), 3=MIDIStream
+}
+
 std::vector<GameOption> ed5_game_options() {
     std::vector<GameOption> opts;
     opts.push_back({

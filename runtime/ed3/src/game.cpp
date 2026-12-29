@@ -50,10 +50,12 @@ const Game kGame = {
     .secondMenuKey = VK_F1,
     .history = true,
     .title_layer = title_layer,
+    .title_active = title_active,
     .map_mouse = title_map_mouse,
     .pixel_viewport = pixel_viewport,
     .game_options = ed3_game_options,
     .sync_volumes = ed3_sync_volumes,
+    .midi_active = ed3_midi_active,
     .game_cursor = game_cursor,
 };
 

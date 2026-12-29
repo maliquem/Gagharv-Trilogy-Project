@@ -85,16 +85,5 @@ void check_pace() {
         CHECK((lsp->bgra[0] >> 24) == 0);
         const uint8_t borderA = static_cast<uint8_t>(lsp->bgra[static_cast<size_t>(18) * ll.kCanvasW + 18] >> 24);
         CHECK(borderA >= 240);
-
-        const gag::title_ui::OptionLayout ol(5);
-        const std::vector<gag::title_ui::OptionRow> rows = {
-            {L"BGM Device", L"Midi", 0, 0, true, false},
-            {L"BGM Volume", L"8", 8, 9, true, false},
-            {L"Sound Effects", L"On", 0, 0, true, false},
-            {L"S.E. Volume", L"8", 8, 9, true, false},
-            {L"Back to Title", L"", 0, 0, false, true},
-        };
-        auto osp = gag::title_ui::render_option_modal(th, ol, 0, -1, 0, rows);
-        CHECK(osp && osp->w == ol.kCanvasW && osp->h == ol.kCanvasH && osp->bgra.size() == static_cast<size_t>(ol.kCanvasW) * ol.kCanvasH);
     }
 }

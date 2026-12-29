@@ -49,15 +49,16 @@ RT ou R2, LT ou L2    botões do mouse        Back+Start, ou Share+Options: menu
 RB ou R1              acelerar, como o Tab (@may_hurry@)
 
 MENU DE AJUSTES
-Janela, imagem, cores, CRT, teclas e controle. Tudo é guardado sozinho. O menu é em inglês. Há também páginas para:
+Janela, imagem, cores, CRT, teclas e controle. Tudo é guardado sozinho. O menu é em inglês; escolher "Option" na tela de título também abre este menu. Há também páginas para:
 - General: também o perfil de imagem. O jogo vem em Maximum; Original deixa a imagem como era.
   Paintings: as pinturas, os mapas, as telas de título e a moldura em volta do jogo em alta resolução, ou como eram. Personagens e cenários ficam em pixel.
   Sides of the 4:3 picture: o que aparece nos lados num monitor largo. Black é preto; Blurred picture, a própria imagem desfocada;
   Painted frame, que já vem ligada, a moldura do jogo continuada até a beira (preto nas telas que não têm moldura).
 - Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
+- CRT: scanlines, máscara de fósforo, brilho e curvatura aplicados apenas à janela de pixel-art do jogo, mantendo molduras pintadas, arte HD e texto HD nítidos.
 - Text: letras em alta resolução no lugar das do jogo, e o tamanho delas (@text@). Vêm desligadas.
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
-- Sound: volume da música e dos efeitos, se o jogo fica mudo atrás de outras janelas (@music@),
+- Sound: BGM device (Wave / Midi / Silent), volume da música e dos efeitos, se o jogo fica mudo atrás de outras janelas (@music@),
   e escolha de SoundFont para tocar no modo MIDI (coloque arquivos .sf2, .sf3 ou .dls na pasta "Soundfont", dentro da pasta do jogo).
 - Game: acelerar batalhas e falas (@may_hurry@), movimento suave e taxa de quadros (Auto / 60 / 90 / 120 FPS, @highFps@).
 - Dialogue: o que foi dito desde que o jogo abriu (@history@).

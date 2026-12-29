@@ -205,7 +205,15 @@ def ours(game):
 
 
 def text_file(name):
-    return (SETUP / name).read_text("utf-8") + (ROOT / "runtime/common/LICENSE-FSR1.txt").read_text("utf-8") if name == "LICENSES.txt" else manual(name)
+    if name != "LICENSES.txt":
+        return manual(name)
+    fs_sep = "\n\n" + "=" * 78 + "\n5. FLUIDSYNTH (LGPL-2.1-OR-LATER)\n" + "=" * 78 + "\n"
+    return (
+        (SETUP / name).read_text("utf-8")
+        + (ROOT / "runtime/common/LICENSE-FSR1.txt").read_text("utf-8")
+        + fs_sep
+        + (ROOT / "third_party/fluidsynth/LICENSE").read_text("utf-8")
+    )
 
 
 def pack(game, join):
