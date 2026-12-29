@@ -280,6 +280,8 @@ inline void check_midi_synth() {
     GAG_MIDI_TEST_CHECK(!fs::exists(lazyRoot + L"\\Soundfont"));
     midi_synth::start_runtime();
     GAG_MIDI_TEST_CHECK(midi_synth::is_runtime_started_for_tests());
+    // Audio thread MUST stay dormant (zero WASAPI / COM / threads) when SoundFont is empty!
+    GAG_MIDI_TEST_CHECK(!midi_synth::is_audio_thread_started_for_tests());
     GAG_MIDI_TEST_CHECK(fs::is_directory(lazyRoot + L"\\Soundfont"));
     midi_synth::shutdown();
     GAG_MIDI_TEST_CHECK(!midi_synth::is_runtime_started_for_tests());
@@ -420,6 +422,34 @@ inline void check_midi_synth() {
     GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L""));
     GAG_MIDI_TEST_CHECK(!midi_synth::is_active() && midi_synth::active_soundfont().empty());
     midi_synth::shutdown();
+
+    // 6. Wave 5 deadlock regression: exact ED3 (0x401F83) / ED5 (0x4048F3) headless=0 silent midiStreamOpen+Close probe!
+    // Plays ZERO notes (100% silent), verifies audio thread stays dormant and real WinMM MOM_OPEN never deadlocks e.mu!
+    {
+        midi_synth::init(root, false);
+        midi_synth::start_runtime();
+        GAG_MIDI_TEST_CHECK(midi_synth::set_soundfont(L""));
+        GAG_MIDI_TEST_CHECK(!midi_synth::is_audio_thread_started_for_tests());
+        midi_synth::set_muted(true);
+        midi_synth::set_volume(0.0f);
+
+        midi_synth_test_detail::StreamCbCounts probeCb;
+        HMIDISTRM probeH = nullptr;
+        UINT probeDev = MIDI_MAPPER;
+        const MMRESULT openRes = midi_synth::midi_stream_open(
+            &probeH, &probeDev, 1,
+            reinterpret_cast<DWORD_PTR>(&midi_synth_test_detail::test_stream_cb),
+            reinterpret_cast<DWORD_PTR>(&probeCb), CALLBACK_FUNCTION);
+        // On a PC with a MIDI device, openRes == MMSYSERR_NOERROR; on a headless VM without MIDI, MMSYSERR_NODRIVER is fine.
+        // Either way, it MUST return immediately without deadlocking on WinMM's synchronous MOM_OPEN callback!
+        if (openRes == MMSYSERR_NOERROR && probeH) {
+            midi_synth::set_volume(0.0f);
+            midi_synth::set_muted(true);
+            GAG_MIDI_TEST_CHECK(midi_synth::midi_stream_close(probeH) == MMSYSERR_NOERROR);
+        }
+        GAG_MIDI_TEST_CHECK(!midi_synth::is_audio_thread_started_for_tests());
+        midi_synth::shutdown();
+    }
 
     fs::remove_all(root, ec);
 }
