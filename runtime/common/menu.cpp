@@ -165,9 +165,12 @@ void sample_bilinear(const ThemePicture& pic, float u, float v, float shade, flo
     }
 }
 
-void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFrame& f, const RECT& r, float zoom, float shade = 1.0f) {
-    const auto xs = along(r.right - r.left, f.picture.w, f.left, f.right, zoom, f.tile), ys = along(r.bottom - r.top, f.picture.h, f.top, f.bottom, zoom, f.tile);
-    const int taps = zoom < 0.45f ? 3 : zoom < 0.8f ? 2 : 1;
+void draw_frame(uint32_t* points, uint8_t* opaque, int w, int h, const ThemeFrame& f, const RECT& r, float zoom, float shade = 1.0f, float maxCornerFracX = 0.0f) {
+    const float boxW = static_cast<float>(std::max(0L, r.right - r.left));
+    const float zoomX = maxCornerFracX > 0.0f ? std::min(zoom, boxW * maxCornerFracX / std::max(1.0f, static_cast<float>(f.left + f.right))) : zoom;
+    const auto xs = along(r.right - r.left, f.picture.w, f.left, f.right, zoomX, f.tile), ys = along(r.bottom - r.top, f.picture.h, f.top, f.bottom, zoom, f.tile);
+    const float minZoom = std::min(zoomX, zoom);
+    const int taps = minZoom < 0.45f ? 3 : minZoom < 0.8f ? 2 : 1;
     const float inv = 1.0f / (taps * taps);
     for (int y = std::max(0L, -r.top); y < static_cast<int>(ys.size()) && r.top + y < h; ++y) {
         const float vBase = ys[y].a + ys[y].t;
@@ -948,13 +951,14 @@ const std::vector<uint32_t>& Menu::render() {
     const HFONT big = font(20, look.titleWeight), normal = font(17, look.weight), small_ = font(14, look.smallWeight);
     const auto fill = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FillRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
     const auto frame = [&](const RECT& r, COLORREF c) { if (c == CLR_INVALID) return; SetDCBrushColor(dc, c); FrameRect(dc, &r, static_cast<HBRUSH>(GetStockObject(DC_BRUSH))); };
-    const auto text = [&](RECT r, const std::wstring& s, HFONT f, COLORREF c, UINT align) {
+    const auto text = [&](RECT r, const std::wstring& s, HFONT f, COLORREF c, UINT align, COLORREF fallbackShadow = CLR_INVALID) {
         SelectObject(dc, f);
         const UINT how = align | DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX | DT_END_ELLIPSIS;
-        if (look.shadow != CLR_INVALID) {
+        const COLORREF sh = look.shadow != CLR_INVALID ? look.shadow : fallbackShadow;
+        if (sh != CLR_INVALID) {
             RECT under = r;
             OffsetRect(&under, px(1), px(1));
-            SetTextColor(dc, look.shadow);
+            SetTextColor(dc, sh);
             DrawTextW(dc, s.c_str(), -1, &under, how);
         }
         SetTextColor(dc, c);
@@ -973,11 +977,11 @@ const std::vector<uint32_t>& Menu::render() {
         for (int y = std::max(0L, r.top); y < std::min<int>(h, r.bottom); ++y)
             std::copy(points + y * w + std::max(0L, r.left), points + y * w + std::min<int>(w, r.right), under.begin() + y * w + std::max(0L, r.left));
     };
-    const auto paste = [&](const ThemeFrame& f, const RECT& r, float shade = 1.0f) {
+    const auto paste = [&](const ThemeFrame& f, const RECT& r, float shade = 1.0f, float maxCornerFracX = 0.0f) {
         if (!f || !useAlphaBuf) return false;
         GdiFlush();
         const float z = f.refH > 0 ? std::max(0.05f, (r.bottom - r.top) / static_cast<float>(f.refH)) : baseZoom;
-        draw_frame(points, opaque.data(), w, h, f, r, z, shade);
+        draw_frame(points, opaque.data(), w, h, f, r, z, shade, maxCornerFracX);
         sync_under(r);
         return true;
     };
@@ -1014,13 +1018,14 @@ const std::vector<uint32_t>& Menu::render() {
         fill(r, bg);
         frame(r, (chosen || hover || pressed) ? look.lineChosen : look.line);
     };
+    constexpr float kTabCornerFracX = 0.34f; // keeps ornate wings/ribbons/scrolls intact while preserving ~66% dark center for labels
     const auto tab_button = [&](const RECT& r, bool active, bool hover, bool pressed) {
         const ThemeFrame* f = nullptr;
         float shade = 1.0f;
         if (active && look.tabFrameActive) { f = &look.tabFrameActive; shade = pressed ? 0.9f : 1.0f; }
         else if (hover && look.tabFrameHover) { f = &look.tabFrameHover; shade = pressed ? 0.86f : 1.0f; }
         else if (look.tabFrame) { f = &look.tabFrame; shade = pressed ? 0.85f : (hover || active) ? 1.18f : 1.0f; }
-        if (f && paste(*f, r, shade)) return true;
+        if (f && paste(*f, r, shade, kTabCornerFracX)) return true;
         button(r, active, hover, pressed, look.rowBack);
         return false;
     };
@@ -1036,25 +1041,41 @@ const std::vector<uint32_t>& Menu::render() {
         }
     }
     HFONT tabFont = nullptr;
+    const bool anyOrnateTabs = useAlphaBuf && (look.tabFrame || look.tabFrameActive || look.tabFrameHover);
+    int ornateTabPad = px(2);
+    if (anyOrnateTabs) {
+        const auto cap_of = [&](const ThemeFrame& f, const RECT& r) {
+            if (!f) return 0;
+            const float bw = static_cast<float>(std::max(0L, r.right - r.left));
+            const float z = f.refH > 0 ? std::max(0.05f, (r.bottom - r.top) / static_cast<float>(f.refH)) : baseZoom;
+            const float zx = std::min(z, bw * kTabCornerFracX / std::max(1.0f, static_cast<float>(f.left + f.right)));
+            const float edgeX = std::min(zx, bw / std::max(1.0f, static_cast<float>(f.left + f.right)));
+            return static_cast<int>(std::lround(std::max(f.left, f.right) * edgeX));
+        };
+        int maxCap = 0;
+        for (int t = 0; t < TabCount; ++t) {
+            if (!has(t)) continue;
+            maxCap = std::max({maxCap, cap_of(look.tabFrame, m_tabs[t]), cap_of(look.tabFrameActive, m_tabs[t]), cap_of(look.tabFrameHover, m_tabs[t])});
+        }
+        ornateTabPad = maxCap + px(2);
+    }
     {
         float tabSize = 17.0f;
-        const bool anyOrnateTabs = useAlphaBuf && (look.tabFrame || look.tabFrameActive || look.tabFrameHover);
-        const int tabPad = anyOrnateTabs ? px(6) : px(3);
         const auto fits_tabs = [&](HFONT f) {
             SelectObject(dc, f);
             for (int t = 0; t < TabCount; ++t) {
                 if (!has(t)) continue;
                 SIZE sz{};
                 GetTextExtentPoint32W(dc, kTabNames[t], static_cast<int>(wcslen(kTabNames[t])), &sz);
-                if (sz.cx > (m_tabs[t].right - m_tabs[t].left) - 2 * tabPad) return false;
+                if (sz.cx > (m_tabs[t].right - m_tabs[t].left) - 2 * ornateTabPad) return false;
             }
             return true;
         };
         if (!fits_tabs(normal)) {
-            while (tabSize > 11.0f) {
-                tabSize -= 1.0f;
+            while (tabSize > 10.5f) {
+                tabSize -= 0.5f;
                 HFONT cand = font(tabSize, look.weight);
-                if (fits_tabs(cand) || tabSize <= 11.0f) { tabFont = cand; break; }
+                if (fits_tabs(cand) || tabSize <= 10.5f) { tabFont = cand; break; }
                 DeleteObject(cand);
             }
         }
@@ -1063,8 +1084,8 @@ const std::vector<uint32_t>& Menu::render() {
         if (!has(t)) continue;
         const bool active = t == m_tab, hover = t == m_hoverTab, pressed = t == m_pressedTab;
         const bool ornate = tab_button(m_tabs[t], active, hover, pressed);
-        const RECT tr = ornate ? pad(m_tabs[t], 6) : pad(m_tabs[t], 2);
-        text(tr, kTabNames[t], tabFont ? tabFont : normal, (active || hover) ? look.tabChosen : look.tab, DT_CENTER);
+        const RECT tr = ornate ? RECT{m_tabs[t].left + ornateTabPad, m_tabs[t].top, m_tabs[t].right - ornateTabPad, m_tabs[t].bottom} : pad(m_tabs[t], 2);
+        text(tr, kTabNames[t], tabFont ? tabFont : normal, (active || hover) ? look.tabChosen : look.tab, DT_CENTER, ornate ? RGB(10, 8, 6) : CLR_INVALID);
     }
     if (tabFont) DeleteObject(tabFont);
     text(row_box(560, 12, 288, 36), m_gamepad ? L"Gamepad connected" : L"No gamepad found", small_, m_gamepad ? look.good : look.dim, DT_RIGHT);
