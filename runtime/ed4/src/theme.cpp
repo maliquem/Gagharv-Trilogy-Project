@@ -3,6 +3,8 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "host.h"
+#include "menu.h"
 
 #include <algorithm>
 #include <utility>
@@ -14,6 +16,24 @@ constexpr uint32_t kWindows = 0x4E26A0, kFrame = 0x1064C; // in it, the 8 pieces
 constexpr uint32_t kPointers = 0x1D22868 + 0x1F0;        // 30 pictures of 24x24 points, each with 24 lines of 24 bits that say what is clear and 24 colors
 constexpr int kPointer = 8;                              // the one of the menus
 constexpr uint32_t kGround = 0xEC120C09;                 // behind the text; the windows of the game let the map through as well
+
+void apply_chrome(MenuTheme& t) {
+    static bool loaded = false;
+    static MenuTheme cached;
+    if (!loaded && !game_dir().empty()) {
+        loaded = true;
+        load_menu_chrome(game_dir() + L"\\menu_art", cached, 92, 18, 92, 18, 96);
+    }
+    t.tabFrame = cached.tabFrame;
+    t.tabFrameHover = cached.tabFrameHover;
+    t.tabFrameActive = cached.tabFrameActive;
+    t.arrowLeft = cached.arrowLeft;
+    t.arrowLeftHover = cached.arrowLeftHover;
+    t.arrowLeftPressed = cached.arrowLeftPressed;
+    t.arrowRight = cached.arrowRight;
+    t.arrowRightHover = cached.arrowRightHover;
+    t.arrowRightPressed = cached.arrowRightPressed;
+}
 
 } // namespace
 
@@ -44,6 +64,8 @@ bool menu_theme(MenuTheme& t) {
     t = {};
     t.card = {std::move(whole), kSide + 1, kSide + 1, kSide + 1, kSide + 1};
     t.pointer = std::move(pointer);
+    t.pointerHotX = t.pointerHotY = 0;
+    apply_chrome(t);
     t.inset = {14, 14, 14, 14};
     t.font = L"Palatino Linotype";
     t.weight = t.titleWeight = FW_NORMAL;

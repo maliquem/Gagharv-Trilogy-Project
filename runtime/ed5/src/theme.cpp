@@ -3,6 +3,8 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "host.h"
+#include "menu.h"
 
 #include <algorithm>
 
@@ -16,6 +18,24 @@ constexpr uint32_t kGround = 0xEC14110D;                 // in place of the shad
 
 uint32_t color(uint8_t c) { return c == kClear ? 0 : c == kMiddle ? kGround : g_frameColors[c] | 0xFF000000u; }
 int light(uint32_t c) { return static_cast<int>((c & 255) + (c >> 8 & 255) + (c >> 16 & 255)); }
+
+void apply_chrome(MenuTheme& t) {
+    static bool loaded = false;
+    static MenuTheme cached;
+    if (!loaded && !game_dir().empty()) {
+        loaded = true;
+        load_menu_chrome(game_dir() + L"\\menu_art", cached, 78, 20, 78, 20, 96);
+    }
+    t.tabFrame = cached.tabFrame;
+    t.tabFrameHover = cached.tabFrameHover;
+    t.tabFrameActive = cached.tabFrameActive;
+    t.arrowLeft = cached.arrowLeft;
+    t.arrowLeftHover = cached.arrowLeftHover;
+    t.arrowLeftPressed = cached.arrowLeftPressed;
+    t.arrowRight = cached.arrowRight;
+    t.arrowRightHover = cached.arrowRightHover;
+    t.arrowRightPressed = cached.arrowRightPressed;
+}
 
 } // namespace
 
@@ -34,6 +54,8 @@ bool menu_theme(MenuTheme& t) {
     t = {};
     t.card = {std::move(whole), 13, 8, 13, 9, true};
     t.pointer = std::move(hand);
+    t.pointerHotX = t.pointerHotY = 0;
+    apply_chrome(t);
     t.inset = {10, 12, 10, 12};
     t.font = L"Palatino Linotype";
     t.weight = t.titleWeight = FW_NORMAL;

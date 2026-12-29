@@ -3,6 +3,8 @@
 
 #include "code_patch.h"
 #include "ddraw_com.h"
+#include "host.h"
+#include "menu.h"
 
 #include <algorithm>
 
@@ -22,6 +24,24 @@ ThemePicture picture(const uint8_t* from, int pitch, int w, int h) {
 // The colors of the windows of the game: a video brings its own, and a dark screen has none.
 bool interface_colors() { return (g_frameColors[0xF7] & 0xFFFFFF) == 0x885C3E && (g_frameColors[0xFA] & 0xFFFFFF) == 0xC09E73; }
 
+void apply_chrome(MenuTheme& t) {
+    static bool loaded = false;
+    static MenuTheme cached;
+    if (!loaded && !game_dir().empty()) {
+        loaded = true;
+        load_menu_chrome(game_dir() + L"\\menu_art", cached, 68, 18, 68, 18, 96);
+    }
+    t.tabFrame = cached.tabFrame;
+    t.tabFrameHover = cached.tabFrameHover;
+    t.tabFrameActive = cached.tabFrameActive;
+    t.arrowLeft = cached.arrowLeft;
+    t.arrowLeftHover = cached.arrowLeftHover;
+    t.arrowLeftPressed = cached.arrowLeftPressed;
+    t.arrowRight = cached.arrowRight;
+    t.arrowRightHover = cached.arrowRightHover;
+    t.arrowRightPressed = cached.arrowRightPressed;
+}
+
 } // namespace
 
 bool menu_theme(MenuTheme& t) {
@@ -32,6 +52,8 @@ bool menu_theme(MenuTheme& t) {
     t = {};
     t.card = {std::move(whole), 8, 12, 8, 12, true};
     t.pointer = picture(hand + 1, 28, 27, 24);           // the tip of its finger is the second point
+    t.pointerHotX = t.pointerHotY = 0;
+    apply_chrome(t);
     t.inset = {8, 14, 8, 14};
     t.font = L"Palatino Linotype";
     t.weight = t.titleWeight = FW_NORMAL;

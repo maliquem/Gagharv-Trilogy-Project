@@ -40,6 +40,7 @@ const Game kGame = {
     .labels = draw_labels,
     .may_hurry = may_hurry,
     .smooth = true,
+    .highFps = true,
     .music = [](DWORD flags, DWORD) { return !(flags & DSBCAPS_STATIC); }, // the effects are whole in memory; the music comes in pieces
     .without_interface = without_interface,
     .theme = menu_theme,

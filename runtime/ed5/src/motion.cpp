@@ -1,17 +1,21 @@
-// Smooth motion. The map and the figures go 2 points at each step of the game, 4 when they run, every 17 ms. Between two steps the map is drawn
-// again with all of them half way, by the drawing of the game itself, and they are put back before it goes on: neither its rules nor its pace see it.
+// Smooth motion. The map and the figures go 2 points at each step of the game, 4 when they run, every 17 ms.
+// At 120 FPS an interpolated frame is drawn half-way between steps; at 90 FPS a rational QPC slot scheduler emits an
+// interpolated frame at the exact slot fraction when a 90 Hz slot falls inside the step; at 60 FPS no extra frame is drawn.
+// All state is put back before the step goes on: neither its rules nor its pace see it.
 #include "motion.h"
 
 #include "code_patch.h"
 #include "half_way.h"
 #include "host.h"
 #include "pointers.h"
+#include "quick.h"
 
 #include <windows.h>
 
 #include <algorithm>
 #include <array>
 #include <chrono>
+#include <cmath>
 
 namespace gag {
 namespace {
@@ -51,11 +55,29 @@ bool still() {
 
 float since(Clock::time_point t) { return std::chrono::duration<float, std::milli>(Clock::now() - t).count(); }
 
+uint64_t real_us() {
+    static const LARGE_INTEGER freq = [] { LARGE_INTEGER f{}; QueryPerformanceFrequency(&f); return f; }();
+    static const int64_t base = [] { LARGE_INTEGER t{}; QueryPerformanceCounter(&t); return t.QuadPart; }();
+    LARGE_INTEGER t{};
+    QueryPerformanceCounter(&t);
+    const uint64_t dt = static_cast<uint64_t>(t.QuadPart - base);
+    const uint64_t f = static_cast<uint64_t>(freq.QuadPart);
+    return f ? (dt / f) * 1000000ull + (dt % f) * 1000000ull / f : 0;
+}
+
 Clock::time_point g_drawn;
 float g_cost = 0;                                        // of a picture, in ms, about
+float g_lastStepMs = 17.0f;
+StepScheduler g_sched;
+TurboGate g_turboGate;
 
 void __cdecl show() {
+    const uint64_t nowUs = real_us();
+    const int target = target_frame_rate();
+    // During 2x/3x turbo (battle/dialogue steps faster than ~12 ms), cap D3D11 presents to target_frame_rate() while keeping 2x/3x logic intact.
+    skip_frame(may_hurry() && g_lastStepMs > 0.0f && g_lastStepMs < 12.0f && !g_turboGate.allow(nowUs, target));
     fn<Draw>(kShow)();
+    g_sched.note_main(real_us(), smooth_motion() ? target : 60);
     g_cost += (std::min(since(g_drawn), 20.0f) - g_cost) / 16;
 }
 
@@ -68,9 +90,17 @@ void __cdecl draw_step() {
     const std::array of{var<uint32_t>(kDrawMap), var<uint32_t>(kPeople), var<uint32_t>(kMap), var<uint32_t>(kMapFrom), var<uint32_t>(kMapFrom + 4)};
     const float step = since(when);
     when = Clock::now();
+    g_lastStepMs = step;
     here.clear();
     each_place([](int& p) { here.push_back(p); });
-    if (smooth_motion() && of == last && time_for_two(step, g_cost) && still() && half_way(before, here, var<int>(0x6A6C20) == 2, between)) {
+    const int target = smooth_motion() ? target_frame_rate() : 60;
+    float frac = 0.5f;
+    uint64_t slotUs = 0;
+    const uint64_t startUs = real_us();
+    const bool turbo = may_hurry() && step > 0.0f && step < 12.0f;
+    if (target > 60 && !turbo && of == last && before != here && time_for_two(step, g_cost) && still() &&
+        g_sched.plan_extra(startUs, step, target, frac, slotUs) &&
+        at_fraction(before, here, frac, var<int>(0x6A6C20) == 2, between)) {
         put(between);
         const int left = var<int>(kMessageLeft);
         draw();
@@ -78,8 +108,16 @@ void __cdecl draw_step() {
         put(here);
         fn<Draw>(kDrawWindows)();
         fn<Draw>(kShow)();
-        const DWORD half = var<DWORD>(kBegan) + var<DWORD>(kLong) / 2;
-        for (int wait; (wait = static_cast<int>(half - var<DWORD(WINAPI*)()>(0x4AC2E4)())) > 0;) Sleep(wait > 2);
+        const DWORD limit = var<DWORD>(kBegan) + static_cast<DWORD>(std::lround(var<DWORD>(kLong) * frac));
+        for (;;) {
+            const int gameWait = static_cast<int>(limit - var<DWORD(WINAPI*)()>(0x4AC2E4)());
+            if (gameWait <= 0) break;
+            const uint64_t nowUs = real_us();
+            if (nowUs >= slotUs) break;
+            const uint64_t remUs = slotUs - nowUs;
+            if (remUs > 2500ull && gameWait > 2) Sleep(1);
+            else Sleep(0);
+        }
     }
     before.swap(here);
     last = of;

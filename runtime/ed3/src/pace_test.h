@@ -20,4 +20,35 @@ void check_pace() {
     CHECK(square_ms(kSteps, false, kSteps) == 128);      // as the game itself with "Detail" at its highest
     CHECK(next_step(1000, 500) == 1000 + kStep && next_step(1000, 1500) == 1000 + kStep); // after a pause
     CHECK(from(1000, 850) == 1000 && from(1000, 950) == 950);
+
+    // 60/90/120 FPS step selection preserves 64 ms/tile in all smooth modes.
+    CHECK(chosen_steps(false, 120, 4) == 4 && chosen_steps(false, 120, 8) == 8);
+    CHECK(chosen_steps(true, 60, 8) == kNormalSteps && square_ms(chosen_steps(true, 60, 8), true, 8) == 64);
+    CHECK(chosen_steps(true, 90, 4) == kSteps && chosen_steps(true, 120, 4) == kSteps);
+
+    // Real-clock PresentGate: 1 second of 8 ms steps (125 steps/s, 64 ms/tile) gated to 60/90/120 Hz.
+    // Note: ED3 steps are discrete 2px sub-steps every 8ms, so 90/120 Hz gate drops surplus intermediate draws while always showing tile end.
+    for (const int hz : {60, 90, 120}) {
+        PresentGate gate;
+        int shown = 0, lastShown = 0;
+        for (int s = 0; s < 125; ++s) {
+            const bool last = (s % kSteps) == (kSteps - 1);
+            const uint64_t tUs = 1000000ull + static_cast<uint64_t>(s) * 8000ull;
+            if (gate.allow(tUs, hz, last)) ++shown, lastShown += last;
+        }
+        CHECK(lastShown == 125 / kSteps);
+        CHECK(shown >= hz - 2 && shown <= hz + 2);
+    }
+
+    // 3x turbo (8000 / 3 = 2667 us real time per step, 375 steps/s): presented frames stay capped at targetHz while all tile ends show.
+    for (const int hz : {60, 90, 120}) {
+        PresentGate gate;
+        int shown = 0;
+        for (int s = 0; s < 375; ++s) {
+            const bool last = (s % kSteps) == (kSteps - 1);
+            const uint64_t tUs = 1000000ull + static_cast<uint64_t>(s) * 8000ull / 3ull;
+            if (gate.allow(tUs, hz, last)) ++shown;
+        }
+        CHECK(shown >= hz - 3 && shown <= hz + 3);
+    }
 }

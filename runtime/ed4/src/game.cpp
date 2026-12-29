@@ -45,6 +45,7 @@ const Game kGame = {
     .text = &kText,
     .may_hurry = may_hurry,
     .smooth = true,
+    .highFps = true,
     .music = [](DWORD flags, DWORD bytes) { return flags != 0x180 || bytes == 0x80000; }, // the game asks for one buffer for the music and one, smaller, for all the effects; other flags are the sound of a video
     .without_interface = without_interface,
     .theme = menu_theme,

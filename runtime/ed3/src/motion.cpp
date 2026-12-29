@@ -1,8 +1,8 @@
 // The pace of the game. Between two pictures it waits for the screen to be redrawn, 60 times a second, and this DLL never makes it wait: here
 // each picture is held for 16 ms by the clock of the game, as its own "Fixed Speed" does in the field and in battles. A picture there is no
 // time for is not shown. With that clock faster (may_hurry), the other waits also count from the end of the last one.
-// Smooth motion: the game crosses each square of 16 points in 1, 2, 4 or 8 steps, as "Detail" of its options says. Here they are always 8,
-// each at its own moment, and a square takes the same.
+// Smooth motion: the game crosses each square of 16 points in 1, 2, 4 or 8 steps, as "Detail" of its options says.
+// At 90/120 FPS it uses 8 steps (8 ms each = 64 ms/tile) and gates presentation to real wall-clock target_frame_rate(); at 60 FPS it uses 4 steps (16 ms each = 64 ms/tile).
 #include "motion.h"
 
 #include "code_patch.h"
@@ -21,10 +21,21 @@ constexpr uint32_t kUnfixed = 0x4409B3, kHold = 0x440A74, kHeld = 0x4CB0BC; // g
 constexpr uint32_t kScreen = 0x43E760, kScreenCall = 0x4409A5, kWaitFrom = 0x43EB43; // which screen is about to be shown; from when the other waits count
 constexpr uint32_t kDetail = 0x465C3C, kUntil = 0x4CAF64; // the option of the game; until when to wait
 int g_step = 0;                                          // of the square being crossed, or of the movement in a battle
+PresentGate g_present;
 
 int steps() { return *var<uint8_t*>(0x4C439C); }
 bool on() { return short_steps(steps(), smooth_motion(), var<int>(kDetail)); }
 DWORD now() { return var<DWORD(WINAPI*)()>(0x44E2B0)(); } // the clock of the game
+
+uint64_t real_us() {
+    static const LARGE_INTEGER freq = [] { LARGE_INTEGER f{}; QueryPerformanceFrequency(&f); return f; }();
+    static const int64_t base = [] { LARGE_INTEGER t{}; QueryPerformanceCounter(&t); return t.QuadPart; }();
+    LARGE_INTEGER t{};
+    QueryPerformanceCounter(&t);
+    const uint64_t dt = static_cast<uint64_t>(t.QuadPart - base);
+    const uint64_t f = static_cast<uint64_t>(freq.QuadPart);
+    return f ? (dt / f) * 1000000ull + (dt % f) * 1000000ull / f : 0;
+}
 
 DWORD __cdecl hold() { return from(now(), var<DWORD>(kHeld)) + kPicture; }
 DWORD __cdecl wait_from() { return hurried() ? from(now(), var<DWORD>(0x4CAF58)) : now(); }
@@ -49,19 +60,25 @@ void __cdecl pace() {
 
 void __cdecl wait() {
     const bool last = g_step == steps() - 1;             // always seen
-    if (!on()) skip_frame(!last && waiting(now(), var<DWORD>(kHeld)) && late(now(), var<DWORD>(kHeld)) >= kPicture); // the time of the next one has come
-    else {
-        var<DWORD>(kHeld) = 0;                           // each of the 8 pictures would be held for 16 ms
-        if (!last && late(now(), var<DWORD>(kUntil)) >= kStep) return skip_frame(true);
+    const int target = target_frame_rate();
+    if (!on()) {
+        bool skip = !last && waiting(now(), var<DWORD>(kHeld)) && late(now(), var<DWORD>(kHeld)) >= kPicture; // the time of the next one has come
+        if (!skip && hurried()) skip = !g_present.allow(real_us(), target, last);
+        skip_frame(skip);
+        fn<void(__cdecl*)()>(kWait)();
+        return;
     }
+    var<DWORD>(kHeld) = 0;                               // each of the 8 pictures would be held for 16 ms
+    if (!last && late(now(), var<DWORD>(kUntil)) >= kStep) return skip_frame(true);
     fn<void(__cdecl*)()>(kWait)();
+    skip_frame(!g_present.allow(real_us(), target, last));
 }
 
 } // namespace
 
 void choose_steps(uint8_t* person) {
     g_step = 0;
-    const uint8_t steps = smooth_motion() ? kSteps : static_cast<uint8_t>(var<int>(kDetail));
+    const uint8_t steps = chosen_steps(smooth_motion(), target_frame_rate(), var<int>(kDetail));
     uint8_t& now = *var<uint8_t*>(0x4C439C);
     if (now == steps) return;
     now = person[0x14] = steps;
