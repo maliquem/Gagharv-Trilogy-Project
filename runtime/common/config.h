@@ -43,6 +43,7 @@ struct Config {
     bool autosave = true;        // when the player comes to another map, where the game offers it
     float musicVolume = 1.0f, effectsVolume = 1.0f; // over the ones of the game, where the game says which sound is which
     bool soundBehind = false;    // also heard while another window is in front
+    std::string soundfont;       // filename (.sf2 / .sf3 / .dls) inside <game_dir>\Soundfont\; empty: Windows MIDI (Default)
     std::string discFolder;      // with the files of the DVD; relative to the game. Empty: DISC
     InputBindings controls = default_controls();
 };

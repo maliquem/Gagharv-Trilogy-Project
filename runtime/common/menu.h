@@ -8,6 +8,7 @@
 
 #include <cstdint>
 #include <deque>
+#include <functional>
 #include <string>
 #include <utility>
 #include <vector>
@@ -43,6 +44,10 @@ public:
 
     void set_saves(std::vector<Autosave> saves) { m_saves = std::move(saves); m_dirty = true; layout(); } // the newest first
     const Autosave* take_chosen() { return m_chosen < 0 ? nullptr : &m_saves[std::exchange(m_chosen, -1)]; } // the one to load now, once
+    // SoundFont filenames (.sf2 / .sf3) inside <game_dir>\Soundfont\. Index 0 in the dropdown is always Windows MIDI (Default).
+    void set_soundfonts(std::vector<std::string> files);
+    void set_soundfont_scanner(std::function<std::vector<std::string>()> fn) { m_scanSoundfonts = std::move(fn); }
+    bool dropdown_open() const { return m_dropOpen; }
 
     // Each returns true when the configuration changed.
     bool on_key(uint16_t vk, bool shift, bool repeated = false); // repeated: by Windows, with the key still held
@@ -76,6 +81,14 @@ private:
     bool bind_key(uint16_t vk);
     bool set_slider(int row, int x);
     void set_history_scroll(int y);
+    void refresh_soundfonts();
+    int soundfont_count() const { return 1 + static_cast<int>(m_soundfonts.size()); }
+    int current_soundfont_index() const;
+    void open_dropdown();
+    void close_dropdown();
+    bool choose_dropdown_item(int idx);
+    void set_dropdown_scroll(int y);
+    std::wstring soundfont_item_label(int idx) const;
     void set_crt_preset();                   // the values the chosen CRT preset comes with
     bool has_chrome_art() const;
     int profile() const;                     // the ready-made one the settings match now, or -1
@@ -114,6 +127,13 @@ private:
     std::deque<Speech> m_speeches;           // the newest last
     std::vector<Autosave> m_saves;
     int m_sure = -1, m_chosen = -1;          // the save asked for once, and twice
+    static constexpr int kSoundfontRow = 3;
+    static constexpr int kDropMaxVisible = 7;
+    std::vector<std::string> m_soundfonts;
+    std::function<std::vector<std::string>()> m_scanSoundfonts;
+    bool m_dropOpen = false, m_dropDragScroll = false;
+    int m_dropSel = 0, m_dropScroll = 0, m_dropHover = -1, m_dropLast = 0;
+    RECT m_dropBox{}, m_dropTrack{};
     std::vector<uint32_t> m_pixels;
 };
 

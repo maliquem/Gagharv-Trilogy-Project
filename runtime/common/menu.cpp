@@ -76,7 +76,7 @@ constexpr const wchar_t* kCrt[] = {
     L"Reset this page",
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
-constexpr const wchar_t* kSound[] = {L"Volume of the music", L"Volume of the effects", L"Behind other windows"};
+constexpr const wchar_t* kSound[] = {L"Volume of the music", L"Volume of the effects", L"Behind other windows", L"SoundFont"};
 constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key", L"Smooth motion", L"Frame rate"};
 constexpr const wchar_t* kAutosave = L"Automatic save when you change maps";
 constexpr const wchar_t* kResetControls = L"Reset the controls";
@@ -330,25 +330,103 @@ void Menu::clear_mouse_state() {
     m_hoverTrack = false;
     m_dragRow = -1;
     m_dragHistory = false;
+    m_dropDragScroll = false;
+    m_dropHover = -1;
     if (changed) m_dirty = true;
+}
+
+void Menu::set_soundfonts(std::vector<std::string> files) {
+    if (m_soundfonts == files) return;
+    m_soundfonts = std::move(files);
+    const int n = soundfont_count();
+    m_dropLast = std::max(0, n - kDropMaxVisible);
+    m_dropSel = std::clamp(m_dropSel, 0, n - 1);
+    m_dropScroll = std::clamp(m_dropScroll, 0, m_dropLast);
+    m_dirty = true;
+    layout();
+}
+
+void Menu::refresh_soundfonts() {
+    if (m_scanSoundfonts) set_soundfonts(m_scanSoundfonts());
+}
+
+int Menu::current_soundfont_index() const {
+    if (m_cfg.soundfont.empty()) return 0;
+    for (size_t i = 0; i < m_soundfonts.size(); ++i) {
+        if (_stricmp(m_soundfonts[i].c_str(), m_cfg.soundfont.c_str()) == 0) return static_cast<int>(i) + 1;
+    }
+    return -1;
+}
+
+std::wstring Menu::soundfont_item_label(int idx) const {
+    if (idx <= 0 || idx > static_cast<int>(m_soundfonts.size())) return L"Windows MIDI (Default)";
+    return utf8_to_wstring(m_soundfonts[idx - 1]);
+}
+
+void Menu::open_dropdown() {
+    refresh_soundfonts();
+    m_dropOpen = true;
+    m_dropHover = -1;
+    m_dropDragScroll = false;
+    const int cur = current_soundfont_index();
+    m_dropSel = cur >= 0 ? cur : 0;
+    m_dropLast = std::max(0, soundfont_count() - kDropMaxVisible);
+    if (m_dropSel < m_dropScroll) m_dropScroll = m_dropSel;
+    else if (m_dropSel >= m_dropScroll + kDropMaxVisible) m_dropScroll = m_dropSel - kDropMaxVisible + 1;
+    m_dropScroll = std::clamp(m_dropScroll, 0, m_dropLast);
+    m_dirty = true;
+    layout();
+}
+
+void Menu::close_dropdown() {
+    if (!m_dropOpen && !m_dropDragScroll && m_dropHover < 0) return;
+    m_dropOpen = false;
+    m_dropDragScroll = false;
+    m_dropHover = -1;
+    m_dirty = true;
+}
+
+bool Menu::choose_dropdown_item(int idx) {
+    const int n = soundfont_count();
+    if (idx < 0 || idx >= n) { close_dropdown(); return false; }
+    const std::string chosen = idx == 0 ? std::string{} : m_soundfonts[idx - 1];
+    const bool changed = chosen != m_cfg.soundfont;
+    m_cfg.soundfont = chosen;
+    close_dropdown();
+    return changed;
+}
+
+void Menu::set_dropdown_scroll(int y) {
+    if (!m_dropOpen || m_dropLast <= 0 || m_dropTrack.bottom <= m_dropTrack.top) return;
+    const int visible = std::min(kDropMaxVisible, soundfont_count());
+    const float all = static_cast<float>(m_dropTrack.bottom - m_dropTrack.top);
+    const float bar = std::max(20.0f * m_scale, all * visible / soundfont_count());
+    const float usable = std::max(1.0f, all - bar);
+    const float frac = std::clamp((y - m_dropTrack.top - bar * 0.5f) / usable, 0.0f, 1.0f);
+    const int target = std::clamp(static_cast<int>(std::lround(frac * m_dropLast)), 0, m_dropLast);
+    if (target != m_dropScroll) { m_dropScroll = target; m_dirty = true; }
 }
 
 void Menu::toggle() {
     m_open = !m_open;
     m_captureCol = m_sure = -1;
+    close_dropdown();
     clear_mouse_state();
     if (m_tab == History) m_row = kNewest;
+    if (m_open && m_tab == Sound) refresh_soundfonts();
     m_dirty = true;
     layout();
 }
 
 void Menu::open_tab(int tab) {
+    close_dropdown();
     m_tab = tab;
     m_row = tab == History ? kNewest : 0;
     m_col = 0;
     m_sure = -1;
     m_hoverRow = m_pressedRow = m_hoverArrow = m_pressedArrow = m_hoverSlot = m_dragRow = -1;
     m_hoverTrack = m_dragHistory = false;
+    if (m_tab == Sound) refresh_soundfonts();
     m_dirty = true;
     layout();
 }
@@ -409,6 +487,21 @@ void Menu::layout() {
             r.more = box(kCardW - 24 - 8 - 34, y + 6, 34, 32);
             r.track = box(544, y + 17, 200, 10);
         }
+    }
+    m_dropBox = {};
+    m_dropTrack = {};
+    if (m_tab == Sound && kSoundfontRow < row_count()) {
+        const Row& r = m_rows[kSoundfontRow];
+        const int count = soundfont_count();
+        const int visible = std::min(kDropMaxVisible, count);
+        m_dropLast = std::max(0, count - kDropMaxVisible);
+        m_dropScroll = std::clamp(m_dropScroll, 0, m_dropLast);
+        const int padY = px(4);
+        const int itemH = px(34);
+        const int boxH = visible * itemH + 2 * padY;
+        const int boxTop = r.all.bottom + px(2);
+        m_dropBox = {r.less.right + px(4), boxTop, r.more.left - px(4), boxTop + boxH};
+        if (m_dropLast > 0) m_dropTrack = {m_dropBox.right - px(12), m_dropBox.top + padY, m_dropBox.right - px(6), m_dropBox.bottom - padY};
     }
 }
 
@@ -476,7 +569,15 @@ std::wstring Menu::value(int row) const {
     }
     if (m_tab == Color && (row == 0 || row == kHdrRow)) return on(row ? m_cfg.hdr : m_cfg.color);
     if (m_tab == Text) return row == 0 ? on(m_cfg.hdText) : std::to_wstring(std::lround(m_cfg.textSize * 100)) + L"%";
-    if (m_tab == Sound && row == 2) return m_cfg.soundBehind ? L"Still heard" : L"Silent";
+    if (m_tab == Sound) {
+        if (row == 2) return m_cfg.soundBehind ? L"Still heard" : L"Silent";
+        if (row == kSoundfontRow) {
+            const wchar_t* chev = m_dropOpen ? L"  \u25B4" : L"  \u25BE";
+            if (m_cfg.soundfont.empty()) return std::wstring(L"Windows MIDI (Default)") + chev;
+            const bool found = current_soundfont_index() > 0;
+            return utf8_to_wstring(m_cfg.soundfont) + (found ? L"" : L" (missing)") + chev;
+        }
+    }
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
     if (m_tab == Play) {
         if (row == 0) return std::to_wstring(m_cfg.fastSpeed) + L"x";
@@ -522,7 +623,22 @@ bool Menu::step(int row, int dir) {
         return true;
     }
     if (m_tab == Text) return m_cfg.hdText = !m_cfg.hdText, true;
-    if (m_tab == Sound) return m_cfg.soundBehind = !m_cfg.soundBehind, true;
+    if (m_tab == Sound) {
+        if (row == kSoundfontRow) {
+            refresh_soundfonts();
+            const int n = soundfont_count();
+            if (n <= 1) {
+                const bool changed = !m_cfg.soundfont.empty();
+                m_cfg.soundfont.clear();
+                return changed;
+            }
+            const int cur = current_soundfont_index();
+            const int next = cur < 0 ? 0 : (cur + dir + n) % n;
+            m_cfg.soundfont = next == 0 ? std::string{} : m_soundfonts[next - 1];
+            return true;
+        }
+        return m_cfg.soundBehind = !m_cfg.soundBehind, true;
+    }
     if (m_tab == Saves) {
         if (row == 0) m_cfg.autosave = !m_cfg.autosave;
         return row == 0;
@@ -604,6 +720,11 @@ bool Menu::activate() {
         set_crt_preset();
         return true;
     }
+    if (m_tab == Sound && m_row == kSoundfontRow) {
+        if (m_dropOpen) return choose_dropdown_item(m_dropSel);
+        open_dropdown();
+        return false;
+    }
     float lo, hi;
     return !slider(m_row, lo, hi) && step(m_row, 1);
 }
@@ -672,6 +793,26 @@ bool Menu::on_nav(PadNavEvent ev) {
         if (ev == PadNavEvent::Cancel) m_captureCol = -1;
         return false;
     }
+    if (m_dropOpen) {
+        const int n = soundfont_count();
+        switch (ev) {
+            case PadNavEvent::Up:
+                m_dropSel = std::max(0, m_dropSel - 1);
+                if (m_dropSel < m_dropScroll) m_dropScroll = m_dropSel;
+                return false;
+            case PadNavEvent::Down:
+                m_dropSel = std::min(n - 1, m_dropSel + 1);
+                if (m_dropSel >= m_dropScroll + kDropMaxVisible) m_dropScroll = m_dropSel - kDropMaxVisible + 1;
+                return false;
+            case PadNavEvent::Confirm: return choose_dropdown_item(m_dropSel);
+            case PadNavEvent::Cancel: close_dropdown(); return false;
+            case PadNavEvent::PrevTab:
+            case PadNavEvent::NextTab:
+                close_dropdown();
+                for (int t = m_tab;;) if (has(t = (t + (ev == PadNavEvent::NextTab ? 1 : TabCount - 1)) % TabCount)) return open_tab(t), false;
+            default: return false;
+        }
+    }
     if (m_tab == History && (ev == PadNavEvent::Up || ev == PadNavEvent::Down)) return on_wheel(ev == PadNavEvent::Up ? -1 : 1);
     const int rows = row_count();
     switch (ev) {
@@ -721,6 +862,24 @@ bool Menu::on_mouse_move(int x, int y, bool leftDown) {
     if (m_captureCol >= 0) return false;
     x -= m_card.left;
     y -= m_card.top;
+    if (m_dropOpen) {
+        if (leftDown && m_dropDragScroll) { set_dropdown_scroll(y); return false; }
+        if (!leftDown) m_dropDragScroll = false;
+        const int oldHover = m_dropHover, oldSel = m_dropSel;
+        m_dropHover = -1;
+        if (inside(m_dropBox, x, y) && (m_dropLast <= 0 || x < m_dropTrack.left - 4)) {
+            const int padY = std::max(1, static_cast<int>(std::lround(4 * m_scale)));
+            const int itemH = std::max(1, static_cast<int>(std::lround(34 * m_scale)));
+            const int v = (y - m_dropBox.top - padY) / itemH;
+            const int visible = std::min(kDropMaxVisible, soundfont_count());
+            if (v >= 0 && v < visible) {
+                const int idx = m_dropScroll + v;
+                if (idx >= 0 && idx < soundfont_count()) m_dropHover = m_dropSel = idx;
+            }
+        }
+        if (oldHover != m_dropHover || oldSel != m_dropSel) m_dirty = true;
+        return false;
+    }
     if (leftDown && m_dragRow >= 0 && m_dragRow < row_count()) return set_slider(m_dragRow, x);
     if (leftDown && m_dragHistory) { set_history_scroll(y); return false; }
     if (!leftDown) { m_dragRow = -1; m_dragHistory = false; }
@@ -772,6 +931,25 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
         m_captureCol = -1;
         return false;
     }
+    if (m_dropOpen) {
+        if (vk == VK_RBUTTON) { close_dropdown(); return false; }
+        if (vk != VK_LBUTTON) return false;
+        if (m_dropLast > 0 && x >= m_dropTrack.left - 6 && x <= m_dropTrack.right + 6 && y >= m_dropTrack.top && y <= m_dropTrack.bottom) {
+            m_dropDragScroll = true;
+            set_dropdown_scroll(y);
+            return false;
+        }
+        if (inside(m_dropBox, x, y)) {
+            const int padY = std::max(1, static_cast<int>(std::lround(4 * m_scale)));
+            const int itemH = std::max(1, static_cast<int>(std::lround(34 * m_scale)));
+            const int v = (y - m_dropBox.top - padY) / itemH;
+            const int visible = std::min(kDropMaxVisible, soundfont_count());
+            if (v >= 0 && v < visible) return choose_dropdown_item(m_dropScroll + v);
+            return false;
+        }
+        close_dropdown();
+        return false;
+    }
     if (vk == VK_RBUTTON) {
         if (m_sure >= 0) { m_sure = -1; return false; }
         toggle();
@@ -820,16 +998,22 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
 
 bool Menu::on_mouse_up(uint16_t vk, int, int) {
     if (vk != VK_LBUTTON) return false;
-    const bool had = m_pressedClose || m_pressedTab >= 0 || m_pressedRow >= 0 || m_pressedArrow >= 0 || m_dragRow >= 0 || m_dragHistory;
+    const bool had = m_pressedClose || m_pressedTab >= 0 || m_pressedRow >= 0 || m_pressedArrow >= 0 || m_dragRow >= 0 || m_dragHistory || m_dropDragScroll;
     m_pressedClose = false;
     m_pressedTab = m_pressedRow = m_pressedArrow = m_dragRow = -1;
     m_dragHistory = false;
+    m_dropDragScroll = false;
     if (had) m_dirty = true;
     return false;
 }
 
 bool Menu::on_wheel(int dir) {
     if (m_captureCol >= 0) return false;
+    if (m_dropOpen) {
+        const int next = std::clamp(m_dropScroll + dir, 0, m_dropLast);
+        if (next != m_dropScroll) { m_dropScroll = next; m_dirty = true; }
+        return false;
+    }
     if (m_tab == History) {
         const int next = std::clamp(m_row + dir, 0, m_historyLast > 0 ? m_historyLast : kNewest);
         if (next != m_row) { m_row = next; m_dirty = true; }
@@ -1219,9 +1403,50 @@ const std::vector<uint32_t>& Menu::render() {
 
     if (m_tab == Saves && m_saves.empty()) text(row_box(24, 164, kCardW - 48, 120), L"No automatic save yet", normal, look.dim, DT_CENTER);
 
+    RECT solidDrop{};
+    if (m_dropOpen && m_tab == Sound && m_dropBox.right > m_dropBox.left && m_dropBox.bottom > m_dropBox.top) {
+        RECT sh = m_dropBox;
+        OffsetRect(&sh, px(3), px(3));
+        fill(sh, RGB(6, 4, 2));
+        fill(m_dropBox, look.field != CLR_INVALID ? look.field : RGB(18, 15, 12));
+        frame(m_dropBox, look.lineChosen);
+        const int padY = px(4), itemH = px(34);
+        const int rightLimit = m_dropLast > 0 ? m_dropTrack.left - px(4) : m_dropBox.right - px(4);
+        const int count = soundfont_count();
+        const int visible = std::min(kDropMaxVisible, count);
+        const int curIdx = current_soundfont_index();
+        for (int v = 0; v < visible; ++v) {
+            const int idx = m_dropScroll + v;
+            if (idx < 0 || idx >= count) break;
+            const RECT ir{m_dropBox.left + px(4), m_dropBox.top + padY + v * itemH, rightLimit, m_dropBox.top + padY + (v + 1) * itemH};
+            const bool sel = (idx == m_dropSel || idx == m_dropHover);
+            const bool active = (idx == curIdx);
+            if (sel) {
+                fill(ir, look.rowChosenBack);
+                frame(ir, look.lineChosen);
+            }
+            const std::wstring prefix = active ? L"\u2713 " : L"   ";
+            text(pad(ir, 8), prefix + soundfont_item_label(idx), normal, sel ? look.textChosen : active ? look.title : look.text, DT_LEFT, RGB(8, 6, 4));
+        }
+        if (m_dropLast > 0) {
+            const int all = m_dropTrack.bottom - m_dropTrack.top;
+            const int bar = std::max(px(20), all * visible / count);
+            fill(m_dropTrack, look.back);
+            frame(m_dropTrack, look.line);
+            const int thumbTop = m_dropTrack.top + (all - bar) * m_dropScroll / m_dropLast;
+            fill({m_dropTrack.left + 1, thumbTop, m_dropTrack.right - 1, thumbTop + bar}, look.bar);
+        }
+        solidDrop = {std::max(0L, m_dropBox.left), std::max(0L, m_dropBox.top), std::min<LONG>(w, sh.right), std::min<LONG>(h, sh.bottom)};
+    }
+
     std::wstring help;
     if (capturing_key()) help = L"Press the new key   \u2022   Delete: leave empty   \u2022   Esc: give up";
     else if (capturing_pad()) help = L"Press the new gamepad button   \u2022   Delete: leave empty   \u2022   Esc: give up";
+    else if (m_dropOpen) {
+        const std::wstring ok = m_sony ? L"Cross" : L"A", back = m_sony ? L"Circle" : L"B";
+        if (m_soundfonts.empty()) help = L"Put .sf2, .sf3 or .dls files in the Soundfont folder   \u2022   Esc / " + back + L": close";
+        else help = L"Up, Down / wheel: choose SoundFont   \u2022   Enter / " + ok + L": select   \u2022   Esc / " + back + L": cancel";
+    }
     else if (m_sure > 0) help = L"What was not saved will be lost. Once more to load it";
     else if (m_takenFrom >= 0) help = L"It was also used by \u201C" + label(m_takenFrom) + L"\u201D, which lost it";
     else if (!m_saved) help = L"The choices work now, but could not be saved: the folder of the game does not allow it";
@@ -1237,7 +1462,12 @@ const std::vector<uint32_t>& Menu::render() {
 
     GdiFlush();
     m_pixels.assign(points, points + static_cast<size_t>(w) * h);
-    if (useAlphaBuf) for (size_t i = 0; i < m_pixels.size(); ++i) m_pixels[i] = (m_pixels[i] & 0xFFFFFF) | (((m_pixels[i] ^ under[i]) & 0xFFFFFF) ? 0xFFu : opaque[i]) << 24;
+    if (useAlphaBuf) {
+        for (size_t i = 0; i < m_pixels.size(); ++i) m_pixels[i] = (m_pixels[i] & 0xFFFFFF) | (((m_pixels[i] ^ under[i]) & 0xFFFFFF) ? 0xFFu : opaque[i]) << 24;
+        for (int y = solidDrop.top; y < solidDrop.bottom; ++y)
+            for (int x = solidDrop.left; x < solidDrop.right; ++x)
+                m_pixels[static_cast<size_t>(y) * w + x] |= 0xFF000000u;
+    }
     else for (uint32_t& p : m_pixels) p = (p & 0xFFFFFF) | ((p & 0xFFFFFF) == ((look.back & 0xFF) << 16 | (look.back & 0xFF00) | (look.back >> 16)) ? 0xEC000000u : 0xFF000000u);
     SelectObject(dc, oldFont);
     SelectObject(dc, oldBmp);

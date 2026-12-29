@@ -17,6 +17,9 @@
 #if __has_include("movie_words.h")
 #include "movie_words.h"
 #endif
+#if __has_include("midi_synth_test.h")
+#include "midi_synth_test.h"
+#endif
 
 #include <windows.h>
 #include <mmsystem.h>
@@ -1020,6 +1023,71 @@ void check_menu_mouse_and_chrome() {
     CHECK(out[(5 * 1280 + 5) * 4 + 0] == 0 && out[(5 * 1280 + 5) * 4 + 1] == 0);
 }
 
+void check_soundfont_config_and_dropdown() {
+    CHECK(parse_config("").soundfont.empty());
+    CHECK(parse_config("soundfont=FluidR3_GM.sf2").soundfont == "FluidR3_GM.sf2");
+    CHECK(parse_config("soundfont=Roland SC-55 v2.sf3").soundfont == "Roland SC-55 v2.sf3");
+    Config c;
+    c.soundfont = "Timbres of Heaven.sf2";
+    const std::string ini = config_text(c);
+    CHECK(ini.find("soundfont=Timbres of Heaven.sf2\n") != std::string::npos);
+    CHECK(parse_config(ini).soundfont == c.soundfont);
+    c.soundfont.clear();
+    CHECK(parse_config(config_text(c)).soundfont.empty());
+
+    // Dropdown widget on Sound tab: scanner, keyboard nav/confirm/cancel, < > cycling, mouse hover/click/wheel/outside-close.
+    Menu m(c);
+    int scans = 0;
+    std::vector<std::string> files{"Alpha.sf2", "Beta.sf3", "Gamma.sf2", "Delta.sf2", "Epsilon.sf3", "Zeta.sf2", "Eta.sf2", "Theta.sf3"};
+    m.set_soundfont_scanner([&] { ++scans; return files; });
+    m.set_features({.sound = true});
+    m.set_screen(1280, 720, 1920, 1080, 96);
+    m.toggle();
+    // Tabs with only Sound enabled: General(0), Colors(1), CRT(2), Controls(3), Sound(4)
+    for (int i = 0; i < 4; ++i) m.on_key(VK_TAB, false);
+    CHECK(scans >= 1);
+    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false); // row 3: SoundFont
+    // Quick-cycle with < / > while closed
+    CHECK(m.on_key(VK_RIGHT, false) && c.soundfont == "Alpha.sf2");
+    CHECK(m.on_key(VK_LEFT, false) && c.soundfont.empty());
+    // Open dropdown with Enter
+    const int beforeOpen = scans;
+    CHECK(!m.on_key(VK_RETURN, false) && m.dropdown_open() && scans > beforeOpen);
+    const auto& openFrame = m.render();
+    CHECK(!openFrame.empty());
+    // Keyboard Esc cancels dropdown ONLY (keeps menu open)
+    CHECK(!m.on_key(VK_ESCAPE, false) && !m.dropdown_open() && m.is_open());
+    // Open again, navigate down 2 items (Default -> Alpha -> Beta), confirm with Enter
+    CHECK(!m.on_key(VK_RETURN, false) && m.dropdown_open());
+    m.on_key(VK_DOWN, false);
+    m.on_key(VK_DOWN, false);
+    CHECK(m.on_key(VK_RETURN, false) && c.soundfont == "Beta.sf3" && !m.dropdown_open());
+    // Open again, mouse wheel scrolls (8+1=9 items > 7 visible), right-click cancels without closing menu
+    m.on_key(VK_RETURN, false);
+    CHECK(m.dropdown_open());
+    m.render();
+    CHECK(!m.on_wheel(1) && m.needs_redraw());
+    m.render();
+    CHECK(!m.on_mouse_button(VK_RBUTTON, 10, 10) && !m.dropdown_open() && m.is_open());
+    // Click outside popup closes dropdown ONLY without closing menu
+    m.on_key(VK_RETURN, false);
+    CHECK(m.dropdown_open());
+    CHECK(!m.on_mouse_button(VK_LBUTTON, 2, 2) && !m.dropdown_open() && m.is_open());
+    // Click top visible slot inside popup: since m_dropScroll stayed at 1 after wheel(1), top slot selects "Alpha.sf2"!
+    m.on_key(VK_RETURN, false);
+    CHECK(m.dropdown_open());
+    const RECT card = m.card();
+    // At 1280x720 m_scale=1.0; row 3 bottom=306, popup top=308, padY=4, visible slot 0 y=312..346, x=538..850
+    m.on_mouse_move(card.left + 600, card.top + 328, false);
+    CHECK(m.on_mouse_button(VK_LBUTTON, card.left + 600, card.top + 328) && c.soundfont == "Alpha.sf2" && !m.dropdown_open());
+    // Reopen, scroll wheel back up to top, and click slot 0 -> "Windows MIDI (Default)" (empty string).
+    m.on_key(VK_RETURN, false);
+    CHECK(m.dropdown_open());
+    m.on_wheel(-1);
+    m.on_mouse_move(card.left + 600, card.top + 328, false);
+    CHECK(m.on_mouse_button(VK_LBUTTON, card.left + 600, card.top + 328) && c.soundfont.empty() && !m.dropdown_open());
+}
+
 // A file as tools/arte.py makes it, with a painting of indexes and one of colors: 200x150, the large copy in one color.
 void check_art(const std::wstring& folder) {
     using Microsoft::WRL::ComPtr;
@@ -1170,6 +1238,7 @@ int main(int argc, char** argv) {
     check_menu_keys();
     check_frame_rate_config_and_menu();
     check_menu_mouse_and_chrome();
+    check_soundfont_config_and_dropdown();
     std::vector<uint32_t> shown;
     int frames = 0;
     DirectDrawCallbacks cb;
@@ -1293,6 +1362,9 @@ int main(int argc, char** argv) {
 #endif
 #if __has_include("movie_words.h")
     check_movie_words();
+#endif
+#if __has_include("midi_synth_test.h")
+    check_midi_synth();
 #endif
     check_art_drawing();
     check_title_layer();

@@ -123,6 +123,7 @@ Config parse_config(const std::string& text) {
         else if (key == "music_volume") c.musicVolume = number(v, c.musicVolume, 0.0f, 1.0f);
         else if (key == "effects_volume") c.effectsVolume = number(v, c.effectsVolume, 0.0f, 1.0f);
         else if (key == "sound_behind_windows") c.soundBehind = number(v, c.soundBehind, 0, 1);
+        else if (key == "soundfont") c.soundfont = v;
         else if (key == "disc_folder") c.discFolder = v;
         else if (key == "stick_deadzone") c.stickDeadzone = number(v, c.stickDeadzone, 0.04f, 0.44f);
         else if (key == "pointer_speed") c.pointerSpeed = number(v, c.pointerSpeed, 0.2f, 2.2f);
@@ -153,7 +154,7 @@ std::string config_text(const Config& c) {
       << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[static_cast<int>(c.sides)] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
       << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nframe_rate=" << frame_rate_name(c.frameRate) << "\nautosave=" << c.autosave << "\n\n"
-      << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\n\n"
+      << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\nsoundfont=" << c.soundfont << "\n\n"
       << "[crt]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
       << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
       << "\ncrt_brightness=" << c.brightness << "\n\n[color]\ncolor_correction=" << c.color << "\ncolor_brightness=" << c.light
