@@ -1,5 +1,6 @@
 // Unified 5-item ED4 title screen (clean full-screen crimson backdrop + standardized centered logo + calligraphic 5-item menu).
-// Read-only detection of ED4's native TitleMenu window (vtable 0x4C7970); yields cleanly whenever native Load/Option modals open (openCount >= 2).
+// Detects ED4's native TitleMenu window (vtable 0x4C7970) and yields cleanly whenever native Load/Option/Continue/NewGame runs
+// (both via shown-window count == 1 AND RAII hooks on TitleMenu::onConfirm sub-action calls).
 #include "title_screen.h"
 
 #include "art.h"
@@ -7,6 +8,7 @@
 #include "host.h"
 
 #include <algorithm>
+#include <atomic>
 #include <cstddef>
 #include <cstdint>
 #include <string>
@@ -16,6 +18,10 @@ namespace {
 
 constexpr uint32_t kWindowsPtr = 0x4E26A0;
 constexpr uint32_t kTitleVtable = 0x4C7970;              // [0x4C7A08]=0x429FE0 (count=5), [0x4C7A0C]=0x429FF0 (hitboxes)
+constexpr uint32_t kContinueCall = 0x429F7F, kContinueFn = 0x42A040;
+constexpr uint32_t kLoadCall = 0x429F87, kLoadFn = 0x42A1E0;
+constexpr uint32_t kNewGameCall = 0x429F8F, kNewGameFn = 0x42A280;
+constexpr uint32_t kOptionCall = 0x429F97, kOptionFn = 0x42A400;
 constexpr int kItemCount = 5;                            // Continue, Load, New Game, Option, Exit
 
 // Same Window / Windows layout verified in layers.cpp:36-52.
@@ -33,12 +39,10 @@ static_assert(sizeof(Window) == 0x414 && offsetof(Window, routines) == 0x14);
 struct Windows {
     uint8_t head[0x10];
     int first;
-    int unused;
-    int openCount;                                       // +0x18: 1 = title menu alone; >=2 = Load or Option modal open
-    uint8_t pad[0x34 - 0x1C];
+    uint8_t pad[0x34 - 0x14];
     Window all[64];
 };
-static_assert(offsetof(Windows, first) == 0x10 && offsetof(Windows, openCount) == 0x18 && offsetof(Windows, all) == 0x34);
+static_assert(offsetof(Windows, first) == 0x10 && offsetof(Windows, all) == 0x34);
 
 // Standardized 640x480 layout matching ED3 and ED5 (same logo size/centering and 5-item proportions).
 constexpr float kLogoW = 240.0f;
@@ -50,6 +54,17 @@ constexpr float kItemCapMidFrac = 77.0f / 168.0f;
 constexpr float kHitX0 = 216.0f, kHitX1 = 424.0f;
 constexpr float kHitY0 = kFirstRowCy - kRowPitch * 0.5f;
 constexpr float kHitY1 = kHitY0 + kItemCount * kRowPitch;
+
+std::atomic<int> g_subActionDepth{0};
+
+template <uint32_t kTarget>
+void __fastcall run_sub_action(void* self) {
+    struct Guard {
+        Guard() { g_subActionDepth.fetch_add(1, std::memory_order_acq_rel); }
+        ~Guard() { g_subActionDepth.fetch_sub(1, std::memory_order_acq_rel); }
+    } guard;
+    fn<void(__thiscall*)(void*)>(kTarget)(self);
+}
 
 struct Assets {
     bool loaded = false;
@@ -80,18 +95,22 @@ void ensure_assets() {
     }
 }
 
-// Returns the active TitleMenu* (&w.routines) ONLY when the title menu is visible and no Load/Option modal is stacked above it.
+// Returns TitleMenu* (&w.routines) ONLY when no sub-action (Option/Load/Continue/NewGame) is running
+// and TitleMenu is the sole open visible window in list->all[].
 const uint8_t* active_title_menu() {
+    if (g_subActionDepth.load(std::memory_order_acquire) > 0) return nullptr;
     const Windows* const list = var<Windows*>(kWindowsPtr);
-    if (!list || list->openCount != 1) return nullptr;
+    if (!list) return nullptr;
     const auto* const expectedVtbl = reinterpret_cast<const uint32_t*>(at(kTitleVtable));
+    const uint8_t* title = nullptr;
+    int shownCount = 0;
     for (int i = list->first, n = 0; i >= 0 && i < 64 && n < 64; i = list->all[i].next, ++n) {
         const Window& w = list->all[i];
-        if (!w.closed && w.shown && w.routines == expectedVtbl) {
-            return reinterpret_cast<const uint8_t*>(&w.routines);
-        }
+        if (w.closed || !w.shown) continue;
+        ++shownCount;
+        if (w.routines == expectedVtbl) title = reinterpret_cast<const uint8_t*>(&w.routines);
     }
-    return nullptr;
+    return (shownCount == 1 && title) ? title : nullptr;
 }
 
 } // namespace
@@ -100,7 +119,18 @@ bool title_matches() {
     return var<uint32_t>(kTitleVtable + 0x98) == 0x429FE0 &&
            var<uint32_t>(kTitleVtable + 0x9C) == 0x429FF0 &&
            has_bytes(0x429FE0, {0xB8, 0x05, 0x00, 0x00, 0x00, 0xC3}) &&
-           has_bytes(0x429FF0, {0x56, 0x8B, 0x74, 0x24, 0x0C, 0x85, 0xF6, 0x7C});
+           has_bytes(0x429FF0, {0x56, 0x8B, 0x74, 0x24, 0x0C, 0x85, 0xF6, 0x7C}) &&
+           is_call(kContinueCall, kContinueFn) &&
+           is_call(kLoadCall, kLoadFn) &&
+           is_call(kNewGameCall, kNewGameFn) &&
+           is_call(kOptionCall, kOptionFn);
+}
+
+void watch_title() {
+    patch_call(kContinueCall, &run_sub_action<kContinueFn>);
+    patch_call(kLoadCall, &run_sub_action<kLoadFn>);
+    patch_call(kNewGameCall, &run_sub_action<kNewGameFn>);
+    patch_call(kOptionCall, &run_sub_action<kOptionFn>);
 }
 
 bool title_layer(TitleLayer& out) {
@@ -109,7 +139,10 @@ bool title_layer(TitleLayer& out) {
     ensure_assets();
     if (!g_assets.bg || !g_assets.itemNormal[0] || !g_assets.itemActive[0]) return false;
 
-    const int sel = std::clamp(*reinterpret_cast<const int32_t*>(menu + 0x54), 0, kItemCount - 1);
+    int sel = *reinterpret_cast<const int32_t*>(menu + 0x54);
+    if (sel < 0 || sel >= kItemCount) sel = *reinterpret_cast<const int32_t*>(menu + 0x3C);
+    sel = std::clamp(sel, 0, kItemCount - 1);
+
     out.active = true;
     out.backdrop = g_assets.bg;
     out.sprites.clear();

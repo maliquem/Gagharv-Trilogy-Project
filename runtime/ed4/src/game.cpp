@@ -41,6 +41,7 @@ const Game kGame = {
         watch_text();
         watch_labels();
         watch_field();
+        watch_title();
     },
     .owners = find_owners,
     .text = &kText,
