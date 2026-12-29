@@ -1,6 +1,7 @@
 // Part of self_test.cpp, which has CHECK.
 #pragma once
 #include "pace.h"
+#include "title_modal.h"
 
 // How long a square takes, with pictures that take 3 ms to draw.
 int square_ms(int steps, bool smooth, int detail) {
@@ -50,5 +51,50 @@ void check_pace() {
             if (gate.allow(tUs, hz, last)) ++shown;
         }
         CHECK(shown >= hz - 3 && shown <= hz + 3);
+    }
+
+    // Falcom ED3/ED5 stream cipher + translucent Load/Option modal rendering checks.
+    {
+        uint8_t plain[64]{}, cipher[64]{}, out[64]{};
+        for (int i = 0; i < 64; ++i) plain[i] = static_cast<uint8_t>(i * 7 + 13);
+        uint32_t a = 0x11, s = 0x39;
+        for (int i = 0; i < 64; ++i) {
+            a = a * 19u + 0x25u;
+            s = s * 13u + 0x39u;
+            cipher[i] = static_cast<uint8_t>(static_cast<uint8_t>(plain[i] + static_cast<uint8_t>(a >> 2)) ^ static_cast<uint8_t>(s >> 3));
+        }
+        gag::title_ui::decrypt_falcom_save(cipher, out, 64);
+        for (int i = 0; i < 64; ++i) CHECK(out[i] == plain[i]);
+
+        const gag::title_ui::Theme th{
+            RGB(26, 21, 17), RGB(16, 13, 11), RGB(214, 178, 107), RGB(142, 112, 66),
+            RGB(242, 206, 124), RGB(52, 40, 28), RGB(84, 62, 34), RGB(248, 240, 222),
+            RGB(214, 198, 168), RGB(128, 115, 96), RGB(236, 194, 104), RGB(64, 53, 40), 218
+        };
+        const gag::title_ui::LoadLayout ll;
+        std::array<bool, gag::title_ui::LoadLayout::kPageCount> has{};
+        has[0] = true;
+        std::vector<gag::title_ui::SaveSlotEntry> slots(10);
+        slots[0].badge = L"No. 01";
+        slots[0].title = L"Ch. 7 · Ghidona";
+        slots[0].stats = L"Lv 30  HP 999/999";
+        slots[0].dateStr = L"2026/12/29  00:45";
+        slots[0].valid = true;
+        auto lsp = gag::title_ui::render_load_modal(th, ll, 0, 0, -1, -1, false, has, slots);
+        CHECK(lsp && lsp->w == ll.kCanvasW && lsp->h == ll.kCanvasH && lsp->bgra.size() == static_cast<size_t>(ll.kCanvasW) * ll.kCanvasH);
+        CHECK((lsp->bgra[0] >> 24) == 0);
+        const uint8_t borderA = static_cast<uint8_t>(lsp->bgra[static_cast<size_t>(18) * ll.kCanvasW + 18] >> 24);
+        CHECK(borderA >= 240);
+
+        const gag::title_ui::OptionLayout ol(5);
+        const std::vector<gag::title_ui::OptionRow> rows = {
+            {L"BGM Device", L"Midi", 0, 0, true, false},
+            {L"BGM Volume", L"8", 8, 9, true, false},
+            {L"Sound Effects", L"On", 0, 0, true, false},
+            {L"S.E. Volume", L"8", 8, 9, true, false},
+            {L"Back to Title", L"", 0, 0, false, true},
+        };
+        auto osp = gag::title_ui::render_option_modal(th, ol, 0, -1, 0, rows);
+        CHECK(osp && osp->w == ol.kCanvasW && osp->h == ol.kCanvasH && osp->bgra.size() == static_cast<size_t>(ol.kCanvasW) * ol.kCanvasH);
     }
 }

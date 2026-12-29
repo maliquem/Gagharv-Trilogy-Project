@@ -9,6 +9,7 @@
 #include "quick.h"
 #include "text.h"
 #include "theme.h"
+#include "title_screen.h"
 
 namespace gag {
 
@@ -31,7 +32,7 @@ const Game kGame = {
     .discFile = "ED4_XP\\LIB\\PICTURE.DAT",
     .registryKey = "SOFTWARE\\FALCOM\\ED4_XP",
     .recognize = [] {
-        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && is_call(kLastSlashCall, kLastSlash) && layers_match() && text_matches() && labels_match() && quick_matches() && movies_match() && motion_matches();
+        return has_bytes(0x4A1B00, {0x8B, 0x44, 0x24, 0x04, 0x53, 0x56, 0xA3}) && has_bytes(0x4A1E80, {0x81, 0xEC, 0x20, 0x03, 0x00, 0x00, 0x53}) && has_bytes(0x492090, {0x8B, 0x44, 0x24, 0x04, 0x81, 0xEC}) && is_call(kLastSlashCall, kLastSlash) && layers_match() && text_matches() && labels_match() && quick_matches() && movies_match() && motion_matches() && title_matches();
     },
     .install = [] {
         patch_module_iat(GetModuleHandleW(nullptr), "KERNEL32.dll", "GetACP", reinterpret_cast<void*>(&Japanese), nullptr);
@@ -52,6 +53,8 @@ const Game kGame = {
     .save_folder = save_folder,
     .history = true,
     .film = movie_film,
+    .title_layer = title_layer,
+    .map_mouse = title_map_mouse,
 };
 
 } // namespace gag

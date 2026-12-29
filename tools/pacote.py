@@ -159,13 +159,16 @@ MENU_ART_COMMON = (
 )
 TITLE_ART_EXTRA = {
     "ed3": (
-        "title_bg.jpg", "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png",
-        *(f"title_item_{i}_{s}.png" for i in range(4) for s in ("normal", "active")),
+        "title_bg.jpg", "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png", "title_div.png",
+        *(f"title_item_{i}_{s}.png" for i in range(5) for s in ("normal", "active")),
     ),
-    "ed4": (),
+    "ed4": (
+        "title_bg.jpg", "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png", "title_div.png",
+        *(f"title_item_{i}_{s}.png" for i in range(5) for s in ("normal", "active")),
+    ),
     "ed5": (
         "title_logo.png", "title_pointer.png", "title_item_bg.png", "title_scrim.png", "title_div.png",
-        *(f"title_item_{i}_{s}.png" for i in range(4) for s in ("normal", "active")),
+        *(f"title_item_{i}_{s}.png" for i in range(5) for s in ("normal", "active")),
     ),
 }
 
@@ -185,6 +188,16 @@ def ours(game):
         if p.is_file():
             art_dst.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(p, art_dst / fname)
+    sf_dir = out / "Soundfont"
+    sf_dir.mkdir(parents=True, exist_ok=True)
+    (sf_dir / "README.txt").write_text(
+        "Place .sf2, .sf3, or .dls SoundFont files in this folder.\r\n"
+        "Then open the in-game settings menu (Home / F1) -> Sound -> SoundFont to select one for MIDI music.\r\n"
+        "\r\n"
+        "Coloque arquivos SoundFont (.sf2, .sf3 ou .dls) nesta pasta.\r\n"
+        "Depois abra o menu de ajustes (Home / F1) -> Sound -> SoundFont para escolher qual usar no modo MIDI.\r\n",
+        "utf-8-sig",
+    )
     for name in ("README.txt", "LEIA-ME.txt", "LICENSES.txt"):
         (out / name).write_text(text_file(name), "utf-8-sig", newline="\r\n")
     return sorted(p for p in out.rglob("*") if p.is_file())

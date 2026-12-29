@@ -57,7 +57,9 @@ Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. T
 - Colors: also HDR, when it is turned on in Windows for your monitor, and how bright the white of the game is in it.
 - Text: letters in high resolution instead of the ones of the game, and their size (@text@). They come turned off.
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.
-- Sound: volume of the music and of the effects, and whether the game goes silent behind other windows (@music@).
+- Sound: volume of the music and of the effects, whether the game goes silent behind other windows (@music@),
+  and SoundFont selection for MIDI playback (place .sf2, .sf3, or .dls files in the "Soundfont" folder inside the game directory).
+- Game: fast forward in battles and talks (@may_hurry@), smooth motion, and target frame rate (Auto / 60 / 90 / 120 FPS, @highFps@).
 - Dialogue: what was said since the game was opened (@history@).
 - Saves: the last five automatic saves (@save_folder@).
 

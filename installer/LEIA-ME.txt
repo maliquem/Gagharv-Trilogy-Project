@@ -57,7 +57,9 @@ Janela, imagem, cores, CRT, teclas e controle. Tudo é guardado sozinho. O menu 
 - Colors: também o HDR, quando ele está ligado no Windows para o seu monitor, e o brilho do branco do jogo nele.
 - Text: letras em alta resolução no lugar das do jogo, e o tamanho delas (@text@). Vêm desligadas.
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
-- Sound: volume da música e dos efeitos, e se o jogo fica mudo atrás de outras janelas (@music@).
+- Sound: volume da música e dos efeitos, se o jogo fica mudo atrás de outras janelas (@music@),
+  e escolha de SoundFont para tocar no modo MIDI (coloque arquivos .sf2, .sf3 ou .dls na pasta "Soundfont", dentro da pasta do jogo).
+- Game: acelerar batalhas e falas (@may_hurry@), movimento suave e taxa de quadros (Auto / 60 / 90 / 120 FPS, @highFps@).
 - Dialogue: o que foi dito desde que o jogo abriu (@history@).
 - Saves: os cinco últimos saves automáticos (@save_folder@).
 
