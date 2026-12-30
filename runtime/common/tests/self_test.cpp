@@ -1044,9 +1044,151 @@ void check_frame_rate_config_and_menu() {
     CHECK(!sm.take_pending_sfx(sfx)); // same row hover must not spam Move SFX
     sm.toggle();
     CHECK(sm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Cancel);
-    gagharv::ui_sfx::init(L".", true);
-    CHECK(gagharv::ui_sfx::loaded_ed5_count() >= 0 && gagharv::ui_sfx::loaded_ed5_count() <= 4);
+
+    // Wave 6 /analise #9: Real temp ED5_DT05.DAT test (valid 4-entry LB DAT with trailing sentinel, truncated, and corrupt variants).
+    const auto push_u16 = [](std::vector<uint8_t>& buf, uint16_t v) {
+        buf.push_back(static_cast<uint8_t>(v & 0xFF));
+        buf.push_back(static_cast<uint8_t>((v >> 8) & 0xFF));
+    };
+    const auto push_u32 = [](std::vector<uint8_t>& buf, uint32_t v) {
+        buf.push_back(static_cast<uint8_t>(v & 0xFF));
+        buf.push_back(static_cast<uint8_t>((v >> 8) & 0xFF));
+        buf.push_back(static_cast<uint8_t>((v >> 16) & 0xFF));
+        buf.push_back(static_cast<uint8_t>((v >> 24) & 0xFF));
+    };
+    const auto make_wav = [&](uint16_t channels, uint32_t sampleRate, uint16_t bitsPerSample, uint32_t frames) {
+        const uint16_t blockAlign = static_cast<uint16_t>(channels * (bitsPerSample / 8));
+        const uint32_t dataBytes = frames * blockAlign;
+        std::vector<uint8_t> w;
+        w.insert(w.end(), {'R', 'I', 'F', 'F'});
+        push_u32(w, 36 + dataBytes);
+        w.insert(w.end(), {'W', 'A', 'V', 'E', 'f', 'm', 't', ' '});
+        push_u32(w, 16);
+        push_u16(w, 1); // WAVE_FORMAT_PCM
+        push_u16(w, channels);
+        push_u32(w, sampleRate);
+        push_u32(w, sampleRate * blockAlign);
+        push_u16(w, blockAlign);
+        push_u16(w, bitsPerSample);
+        w.insert(w.end(), {'d', 'a', 't', 'a'});
+        push_u32(w, dataBytes);
+        w.resize(w.size() + dataBytes, bitsPerSample == 8 ? 128 : 0);
+        return w;
+    };
+    const auto write_bytes = [](const std::filesystem::path& p, const std::vector<uint8_t>& bytes) {
+        std::ofstream out(p, std::ios::binary | std::ios::trunc);
+        CHECK(out.good());
+        out.write(reinterpret_cast<const char*>(bytes.data()), static_cast<std::streamsize>(bytes.size()));
+        CHECK(out.good());
+    };
+
+    std::error_code ec;
+    const std::filesystem::path tmpDir = std::filesystem::temp_directory_path(ec) /
+        (L"gag_ui_sfx_test_" + std::to_wstring(GetCurrentProcessId()) + L"_" + std::to_wstring(GetTickCount64()));
+    std::filesystem::remove_all(tmpDir, ec);
+    CHECK(std::filesystem::create_directories(tmpDir, ec));
+    const std::filesystem::path datPath = tmpDir / L"ED5_DT05.DAT";
+
+    // Valid LB DAT: 4 entries including 22050 Hz 2ch 16-bit and 22050 Hz 1ch 8-bit, with entryCount + 1 offsets (trailing sentinel).
+    const std::vector<std::vector<uint8_t>> wavs = {
+        make_wav(2, 22050, 16, 64),
+        make_wav(1, 22050, 8, 64),
+        make_wav(1, 44100, 16, 48),
+        make_wav(1, 11025, 8, 32),
+    };
+    std::vector<uint8_t> validDat;
+    const char magic[8] = {'L', 'B', ' ', 'D', 'A', 'T', '\x1a', '\x00'};
+    validDat.insert(validDat.end(), magic, magic + 8);
+    push_u32(validDat, static_cast<uint32_t>(wavs.size()));
+    push_u32(validDat, 0);
+    uint32_t offset = 16u + static_cast<uint32_t>(wavs.size() + 1) * 4u;
+    for (const auto& w : wavs) {
+        push_u32(validDat, offset);
+        offset += static_cast<uint32_t>(w.size());
+    }
+    push_u32(validDat, offset); // trailing sentinel = end of last entry
+    for (const auto& w : wavs) validDat.insert(validDat.end(), w.begin(), w.end());
+    write_bytes(datPath, validDat);
+    gagharv::ui_sfx::init(tmpDir.wstring(), true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() == 4);
+    gagharv::ui_sfx::play(gagharv::ui_sfx::Sound::Move); // strictly muted in headless
     gagharv::ui_sfx::shutdown();
+
+    // Truncated LB DAT (short header & truncated payload) -> graceful fallback (0 loaded, no crash).
+    std::vector<uint8_t> truncHdr(validDat.begin(), validDat.begin() + 12);
+    write_bytes(datPath, truncHdr);
+    gagharv::ui_sfx::init(tmpDir.wstring(), true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() == 0);
+    gagharv::ui_sfx::play(gagharv::ui_sfx::Sound::Confirm);
+    gagharv::ui_sfx::shutdown();
+
+    std::vector<uint8_t> truncBody(validDat.begin(), validDat.begin() + 60);
+    write_bytes(datPath, truncBody);
+    gagharv::ui_sfx::init(tmpDir.wstring(), true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() == 0);
+    gagharv::ui_sfx::play(gagharv::ui_sfx::Sound::Cancel);
+    gagharv::ui_sfx::shutdown();
+
+    // Corrupt LB DAT (bad magic & valid magic with corrupt offsets pointing into header/garbage) -> 0 loaded, no crash.
+    std::vector<uint8_t> badMagic = validDat;
+    badMagic[0] = 'X';
+    write_bytes(datPath, badMagic);
+    gagharv::ui_sfx::init(tmpDir.wstring(), true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() == 0);
+    gagharv::ui_sfx::shutdown();
+
+    std::vector<uint8_t> badEntries = validDat;
+    for (size_t i = 36; i < badEntries.size(); ++i) badEntries[i] = 0xAA;
+    write_bytes(datPath, badEntries);
+    gagharv::ui_sfx::init(tmpDir.wstring(), true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() == 0);
+    gagharv::ui_sfx::play(gagharv::ui_sfx::Sound::Error);
+    gagharv::ui_sfx::shutdown();
+
+    std::filesystem::remove_all(tmpDir, ec);
+    CHECK(!std::filesystem::exists(tmpDir, ec));
+
+    // Wave 6 /analise #12: GameOption clamped slider emits no Move SFX; clicking outside capture slot emits Cancel.
+    int clampedOpt = 0;
+    Menu gm(sc);
+    gm.set_features({.sound = true});
+    gm.set_screen(1280, 720, 1920, 1080, 96);
+    gm.set_game_options({GameOption{
+        .tab = GameOptionTab::Sound,
+        .label = L"Message speed",
+        .value = [&] { return std::to_wstring(clampedOpt); },
+        .sliderMin = 0,
+        .sliderMax = 2,
+        .getInt = [&] { return clampedOpt; },
+        .setInt = [&](int v) { clampedOpt = v; },
+        .step = {},
+    }});
+    gm.toggle();
+    // General(0) -> Colors(1) -> CRT(2) -> Controls(3) -> Sound(4), then row 3 = injected GameOptionTab::Sound
+    for (int i = 0; i < 4; ++i) gm.on_key(VK_TAB, false);
+    for (int i = 0; i < 3; ++i) gm.on_key(VK_DOWN, false);
+    while (gm.take_pending_sfx(sfx)) {}
+    gm.on_key(VK_LEFT, false);
+    CHECK(clampedOpt == 0 && !gm.take_pending_sfx(sfx)); // clamped at min
+    gm.on_key(VK_RIGHT, false);
+    CHECK(clampedOpt == 1 && gm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Move);
+    gm.on_key(VK_RIGHT, false);
+    CHECK(clampedOpt == 2 && gm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Move);
+    gm.on_key(VK_RIGHT, false);
+    CHECK(clampedOpt == 2 && !gm.take_pending_sfx(sfx)); // clamped at max
+    // Cancel key capture by clicking outside the slot -> Cancel SFX.
+    Config cc;
+    Menu cm(cc);
+    cm.set_screen(1280, 720, 1920, 1080, 96);
+    cm.toggle();
+    cm.on_key(VK_TAB, false); // Colors
+    cm.on_key(VK_TAB, false); // CRT
+    cm.on_key(VK_TAB, false); // Controls
+    while (cm.take_pending_sfx(sfx)) {}
+    cm.on_key(VK_RETURN, false); // enter key capture
+    CHECK(cm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Confirm);
+    cm.on_mouse_button(VK_LBUTTON, 0, 0); // click outside capture slot
+    CHECK(cm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Cancel);
 }
 
 void check_menu_mouse_and_chrome() {

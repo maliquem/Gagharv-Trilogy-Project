@@ -34,9 +34,6 @@ struct Game {
     const hd::Look* text = nullptr;
     // The letters that belong to a picture of the game: takes them out of the frame and adds large ones. Called while the large letters are on.
     void (*labels)(uint32_t* frame, float scale, const hd::Look& look, std::vector<hd::Overlay>& out) = nullptr;
-    // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
-    // Called often, and by any thread. Null: the menu does not offer it.
-    bool (*may_hurry)() = nullptr; // legacy fallback; turbo now runs everywhere outside title/menu/FMV
     bool (*in_battle)() = nullptr; // true during active battle (selects Battle vs Other turbo speed)
     bool (*se_enabled)() = nullptr; // optional: game's native Sound effects On/Off toggle for UI SFX
     bool smooth = false;           // it asks smooth_motion() and moves that way: the menu then offers it

@@ -895,7 +895,15 @@ bool Menu::activate() {
         return false;
     }
     if (GameOption* opt = game_option_at(m_row)) {
-        if (opt->sliderMax <= opt->sliderMin && opt->step) { opt->step(1); m_dirty = true; emit_sfx(gagharv::ui_sfx::Sound::Move); }
+        if (opt->sliderMax <= opt->sliderMin && opt->step) {
+            const std::wstring beforeVal = opt->value ? opt->value() : std::wstring{};
+            const int beforeInt = opt->getInt ? opt->getInt() : 0;
+            opt->step(1);
+            const std::wstring afterVal = opt->value ? opt->value() : std::wstring{};
+            const int afterInt = opt->getInt ? opt->getInt() : 0;
+            m_dirty = true;
+            if (afterVal != beforeVal || afterInt != beforeInt) emit_sfx(gagharv::ui_sfx::Sound::Move);
+        }
         return false;
     }
     if (is_any_slider(m_row)) return false;
@@ -1009,8 +1017,13 @@ bool Menu::on_nav(PadNavEvent ev) {
             const int dir = ev == PadNavEvent::Right ? 1 : -1;
             if (m_tab != Controls) {
                 if (m_tab == Sound && m_row == soundfont_row() && !m_midiActive) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
+                const GameOption* opt = game_option_at(m_row);
+                const std::wstring beforeVal = (opt && opt->value) ? opt->value() : std::wstring{};
+                const int beforeInt = (opt && opt->getInt) ? opt->getInt() : 0;
                 const bool ch = step(m_row, dir);
-                if (ch || game_option_at(m_row)) emit_sfx(gagharv::ui_sfx::Sound::Move);
+                const std::wstring afterVal = (opt && opt->value) ? opt->value() : std::wstring{};
+                const int afterInt = (opt && opt->getInt) ? opt->getInt() : 0;
+                if (ch || (opt && (afterVal != beforeVal || afterInt != beforeInt))) emit_sfx(gagharv::ui_sfx::Sound::Move);
                 return ch;
             }
             m_col = (m_col + dir + 4) % 4;
@@ -1145,6 +1158,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
         const bool onSlot = m_tab == Controls && m_row < row_count() && inside(m_rows[m_row].slots[m_captureCol], x, y);
         if (capturing_key() && (onSlot || vk > VK_RBUTTON)) return bind_key(vk);
         m_captureCol = -1;
+        emit_sfx(gagharv::ui_sfx::Sound::Cancel);
         return false;
     }
     if (m_dropOpen) {
@@ -1201,8 +1215,18 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
             return false;
         }
         if (m_tab == Sound && i == soundfont_row() && !m_midiActive) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
-        if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; const bool ch = step(i, -1); if (ch || game_option_at(i)) emit_sfx(gagharv::ui_sfx::Sound::Move); return ch; }
-        if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; const bool ch = step(i, 1); if (ch || game_option_at(i)) emit_sfx(gagharv::ui_sfx::Sound::Move); return ch; }
+        auto step_row_with_sfx = [&](int row, int dir) {
+            const GameOption* opt = game_option_at(row);
+            const std::wstring beforeVal = (opt && opt->value) ? opt->value() : std::wstring{};
+            const int beforeInt = (opt && opt->getInt) ? opt->getInt() : 0;
+            const bool ch = step(row, dir);
+            const std::wstring afterVal = (opt && opt->value) ? opt->value() : std::wstring{};
+            const int afterInt = (opt && opt->getInt) ? opt->getInt() : 0;
+            if (ch || (opt && (afterVal != beforeVal || afterInt != beforeInt))) emit_sfx(gagharv::ui_sfx::Sound::Move);
+            return ch;
+        };
+        if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; return step_row_with_sfx(i, -1); }
+        if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; return step_row_with_sfx(i, 1); }
         if (is_any_slider(i)) {
             if (x >= r.track.left - 8 && x < r.track.right + 8) { m_dragRow = i; return set_slider(i, x); }
             return false;
