@@ -259,13 +259,14 @@ int load_ed5_dat(const std::wstring& path, std::array<PcmClip, kSoundCount>& cli
         uint8_t hdr[16]{};
         if (read_exact_at(h, 0, hdr, sizeof(hdr)) && std::memcmp(hdr, "LB DAT\x1a\x00", 8) == 0) {
             const uint32_t entryCount = read_u32_le(hdr + 8);
-            const uint64_t tableEnd = 16ULL + static_cast<uint64_t>(entryCount) * 4ULL;
+            const uint64_t offsetSlots = static_cast<uint64_t>(entryCount) + 1ULL;
+            const uint64_t tableEnd = 16ULL + offsetSlots * 4ULL; // 20 + 4 * entryCount (includes trailing sentinel)
             if (entryCount >= kSoundCount && entryCount <= 65536 && tableEnd <= fileSize) {
-                std::vector<uint8_t> tableBytes(static_cast<size_t>(entryCount) * 4U);
+                std::vector<uint8_t> tableBytes(static_cast<size_t>(offsetSlots) * 4U);
                 if (read_exact_at(h, 16, tableBytes.data(), tableBytes.size())) {
-                    std::vector<uint32_t> offs(entryCount);
-                    for (uint32_t i = 0; i < entryCount; ++i) {
-                        offs[i] = read_u32_le(tableBytes.data() + static_cast<size_t>(i) * 4U);
+                    std::vector<uint32_t> offs(static_cast<size_t>(offsetSlots));
+                    for (uint64_t i = 0; i < offsetSlots; ++i) {
+                        offs[static_cast<size_t>(i)] = read_u32_le(tableBytes.data() + static_cast<size_t>(i) * 4U);
                     }
 
                     std::vector<uint8_t> raw;
@@ -274,8 +275,8 @@ int load_ed5_dat(const std::wstring& path, std::array<PcmClip, kSoundCount>& cli
                         if (start < tableEnd || start >= fileSize) continue;
 
                         uint64_t end = fileSize;
-                        for (uint32_t j = 0; j < entryCount; ++j) {
-                            const uint64_t cand = offs[j];
+                        for (uint64_t j = 0; j < offsetSlots; ++j) {
+                            const uint64_t cand = offs[static_cast<size_t>(j)];
                             if (cand > start && cand < end) end = cand;
                         }
                         if (end <= start) continue;
@@ -535,6 +536,18 @@ void init(const std::wstring& gameDir, bool headless) {
     s.headless = headless;
     s.dsFailed = false;
     s.initialized = true;
+    // Eagerly warm up DirectSound8 & upload the 4 secondary buffers outside g_screen when non-headless
+    // so the 1st UI sound never stutters; if the audio device isn't ready yet, allow play() to retry lazily.
+    if (!s.headless) {
+        if (!ensure_dsound_locked(s)) {
+            s.dsFailed = false;
+        } else {
+            const LONG db = (s.audible && s.effects01 > 0.001f) ? linear_to_dsb_volume(s.effects01) : DSBVOLUME_MIN;
+            for (IDirectSoundBuffer* buf : s.buffers) {
+                if (buf) buf->SetVolume(db);
+            }
+        }
+    }
 }
 
 void set_volume(float effects01, bool audible) {
