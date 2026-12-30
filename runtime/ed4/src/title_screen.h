@@ -11,6 +11,7 @@ namespace gag {
 
 bool title_matches();
 void watch_title();
+void title_tick_sfx();
 bool title_active();
 bool ed4_midi_active();
 bool title_layer(TitleLayer& out);

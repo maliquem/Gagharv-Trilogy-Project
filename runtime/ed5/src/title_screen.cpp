@@ -439,11 +439,13 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
 
     title_ui::InputState input;
     input.reset(game_key_down, game_raw_mouse_pos());
+    bool wasMenuOpen = false;
     int result = 3;
 
     while (true) {
         if (!pump_and_present()) { result = 3; break; }
-        if (menu_is_open()) continue;
+        if (menu_is_open()) { wasMenuOpen = true; continue; }
+        if (wasMenuOpen) { wasMenuOpen = false; input.reset(game_key_down, game_raw_mouse_pos()); continue; }
 
         const auto ev = input.poll(game_key_down, game_raw_mouse_pos());
         if (ev.up) {

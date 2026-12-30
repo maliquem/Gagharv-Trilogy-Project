@@ -1,6 +1,6 @@
 // The pace of the game. Between two pictures it waits for the screen to be redrawn, 60 times a second, and this DLL never makes it wait: here
 // each picture is held for 16 ms by the clock of the game, as its own "Fixed Speed" does in the field and in battles. A picture there is no
-// time for is not shown. With that clock faster (may_hurry), the other waits also count from the end of the last one.
+// time for is not shown. With that clock faster (turbo_active), the other waits also count from the end of the last one.
 // Smooth motion: the game crosses each square of 16 points in 1, 2, 4 or 8 steps, as "Detail" of its options says.
 // At 90/120 FPS it uses 8 steps (8 ms each = 64 ms/tile) and gates presentation to real wall-clock target_frame_rate(); at 60 FPS it uses 4 steps (16 ms each = 64 ms/tile).
 #include "motion.h"
@@ -8,9 +8,10 @@
 #include "code_patch.h"
 #include "host.h"
 #include "pace.h"
-#include "quick.h"
 
 #include <windows.h>
+
+#include <utility>
 
 namespace gag {
 namespace {
@@ -21,6 +22,7 @@ constexpr uint32_t kUnfixed = 0x4409B3, kHold = 0x440A74, kHeld = 0x4CB0BC; // g
 constexpr uint32_t kScreen = 0x43E760, kScreenCall = 0x4409A5, kWaitFrom = 0x43EB43; // which screen is about to be shown; from when the other waits count
 constexpr uint32_t kDetail = 0x465C3C, kUntil = 0x4CAF64; // the option of the game; until when to wait
 int g_step = 0;                                          // of the square being crossed, or of the movement in a battle
+bool g_waitGated = false;                                // prevents screen() from double-gating a flip already gated by wait()
 PresentGate g_present;
 
 int steps() { return *var<uint8_t*>(0x4C439C); }
@@ -43,9 +45,14 @@ DWORD __cdecl wait_from() { return turbo_active() ? from(now(), var<DWORD>(0x4CA
 uint32_t __cdecl screen() {
     constexpr uint32_t kField = 1, kBattle = 2;
     const uint32_t s = fn<uint32_t(__cdecl*)()>(kScreen)();
-    if (s == kField || s == kBattle) return s;           // the game itself holds these
+    const bool wasGated = std::exchange(g_waitGated, false);
+    if (s == kField || s == kBattle) {
+        if (!wasGated && turbo_active()) skip_frame(!g_present.allow(real_us(), target_frame_rate(), false));
+        return s;                                        // the game itself holds these
+    }
     for (int by; (by = late(now(), var<DWORD>(kHeld))) < 0 && by >= -kPicture;) Sleep(1);
     var<DWORD>(kHeld) = hold();
+    if (!wasGated && turbo_active()) skip_frame(!g_present.allow(real_us(), target_frame_rate(), false));
     return s;
 }
 
@@ -62,6 +69,7 @@ void __cdecl wait() {
     const bool turbo = turbo_active();
     const bool last = g_step == steps() - 1;             // always seen at 1x
     const int target = target_frame_rate();
+    g_waitGated = true;
     if (!on()) {
         bool skip = !last && waiting(now(), var<DWORD>(kHeld), turbo) && late(now(), var<DWORD>(kHeld)) >= kPicture; // the time of the next one has come
         if (!skip && turbo) skip = !g_present.allow(real_us(), target, false);

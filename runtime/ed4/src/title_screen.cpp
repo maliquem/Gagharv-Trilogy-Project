@@ -35,7 +35,7 @@ constexpr uint32_t kLoadDialogCall = 0x42A1F5, kLoadDialogFn = 0x424D70;
 constexpr uint32_t kNewGameCall = 0x429F8F, kNewGameFn = 0x42A280;
 constexpr uint32_t kOptionCall = 0x429F97, kOptionFn = 0x42A400;
 constexpr uint32_t kExitCall = 0x429F9F, kExitFn = 0x42A4A0;
-constexpr uint32_t kNativeSeMoveFn = 0x48EF00, kNativeSeMoveCall = 0x429F64;
+constexpr uint32_t kSePlay = 0x476AD0, kNativeSeMovePlayCall = 0x48EF0C; // inside 0x48EF00 (0x7004 move SFX, covers all TitleMenu callers)
 constexpr uint32_t kNativeSeOkFn = 0x48EF40;
 constexpr uint32_t kNativeSeOkCalls[] = {0x42A116, 0x42A2A3, 0x42A4A0}; // Continue, New Game, Exit native confirm SE
 constexpr uint32_t kBgmPlayerObj = 0x1D22F30;
@@ -149,6 +149,11 @@ void play_se(gagharv::ui_sfx::Sound s) {
 }
 
 void __cdecl suppress_native_se() {}
+
+void __fastcall hook_native_move_se(void* sePlayer, void*, uint32_t id, int pan) {
+    if (title_active()) return;                          // suppress native 0x7004 on TitleMenu; in-game menus stay untouched
+    fn<void(__thiscall*)(void*, uint32_t, int)>(kSePlay)(sePlayer, id, pan);
+}
 
 void set_modal_sprite(std::shared_ptr<hd::Sprite> sp, float x, float y, float w, float h) {
     const std::lock_guard lock(g_modalMutex);
@@ -511,7 +516,7 @@ bool title_matches() {
            is_call(kNewGameCall, kNewGameFn) &&
            is_call(kOptionCall, kOptionFn) &&
            is_call(kExitCall, kExitFn) &&
-           is_call(kNativeSeMoveCall, kNativeSeMoveFn) &&
+           is_call(kNativeSeMovePlayCall, kSePlay) &&
            has_bytes(0x48EF00, {0x6A, 0x00, 0x68, 0x04, 0x70, 0x00, 0x00, 0xB9, 0xC0, 0x30, 0xD2, 0x01}) &&
            has_bytes(0x48EF40, {0x6A, 0x00, 0x68, 0x00, 0x70, 0x00, 0x00, 0xB9, 0xC0, 0x30, 0xD2, 0x01}) &&
            has_bytes(kPumpFrame, {0xA0, 0x0C, 0x2C, 0xD2, 0x01, 0x84, 0xC0}) &&
@@ -528,8 +533,23 @@ void watch_title() {
     patch_call(kNewGameCall, &run_sub_action<kNewGameFn>);
     patch_call(kOptionCall, &open_option_menu);
     patch_call(kExitCall, &run_sub_action<kExitFn>);
-    patch_call(kNativeSeMoveCall, &suppress_native_se);
+    patch_call(kNativeSeMovePlayCall, &hook_native_move_se);
     for (const uint32_t call : kNativeSeOkCalls) patch_call(call, &suppress_native_se);
+}
+
+void title_tick_sfx() {
+    const uint8_t* const menu = active_title_menu();
+    if (!menu) {
+        g_lastTitleSel.store(-1, std::memory_order_relaxed);
+        return;
+    }
+    int sel = *reinterpret_cast<const int32_t*>(menu + 0x54);
+    if (sel < 0 || sel >= kItemCount) sel = *reinterpret_cast<const int32_t*>(menu + 0x3C);
+    sel = std::clamp(sel, 0, kItemCount - 1);
+    const int prevSel = g_lastTitleSel.exchange(sel, std::memory_order_relaxed);
+    if (prevSel >= 0 && prevSel != sel && !menu_is_open()) {
+        play_se(gagharv::ui_sfx::Sound::Move);
+    }
 }
 
 bool title_active() {
@@ -618,20 +638,13 @@ bool title_layer(TitleLayer& out) {
     }
 
     const uint8_t* const menu = active_title_menu();
-    if (!menu) {
-        g_lastTitleSel.store(-1, std::memory_order_relaxed);
-        return false;
-    }
+    if (!menu) return false;
     ensure_assets();
     if (!g_assets.bg || !g_assets.itemNormal[0] || !g_assets.itemActive[0]) return false;
 
     int sel = *reinterpret_cast<const int32_t*>(menu + 0x54);
     if (sel < 0 || sel >= kItemCount) sel = *reinterpret_cast<const int32_t*>(menu + 0x3C);
     sel = std::clamp(sel, 0, kItemCount - 1);
-    const int prevSel = g_lastTitleSel.exchange(sel, std::memory_order_relaxed);
-    if (prevSel >= 0 && prevSel != sel && !menu_is_open()) {
-        play_se(gagharv::ui_sfx::Sound::Move);
-    }
 
     out.active = true;
     out.backdrop = g_assets.bg;

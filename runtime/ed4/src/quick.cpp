@@ -6,12 +6,10 @@
 #include "ed4_save.h"
 #include "entries.h"
 #include "host.h"
-#include "movie.h"
 #include "runtime_util.h"
 #include "seal.h"
 
 #include <algorithm>
-#include <atomic>
 #include <cerrno>
 #include <cstdio>
 #include <cstring>
@@ -33,16 +31,13 @@ constexpr uint32_t kPath = 0x492F30, kSavePath = 0x4930D2, kLoadPath = 0x4973E4;
 constexpr uint32_t kReadSlot = 0x4973A0;                 // world->readSlot(void* state, int slot)
 constexpr uint32_t kLastSlotVar = 0x1D22C2C, kSaveReg = 0x4A1850;
 constexpr uint32_t kLoad = 0x4979D0, kEmpty = 0x42CD30, kFadeMusic = 0x45CF00;
-constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8, kTitle = 0x424160, kTitleCall = 0x42D835;
+constexpr uint32_t kNewMap = 0x42D4C0, kNewMapCall = 0x42D9F8;
 constexpr uint32_t kLoadMap = 0x467380, kLoadMapCall = 0x42D478, kRoom = 0x4A0F40, kRead = 0x4A12D0; // the end of its own memory; and a file into it
-constexpr uint32_t kLists = 0x4E26A0;                    // the windows of the game: how many wait for a choice, at +0x18
 constexpr uint32_t kBattle = 0x4E1218;                    // the battle going on, or null
 constexpr size_t kAutoSize = 0x20000;                    // of an automatic save, with zeros after ours: those of the game have all sizes, up to some 20000 bytes
 
 Quick g_asked = Quick::None;
 bool g_arriving = false, g_save = false;                 // the player came to another map; and now can walk there
-bool g_inMenu = false, g_inTitle = false;
-std::atomic<bool> g_hurry = false;                       // the window's thread asks too, when it draws again a picture of the game
 bool g_ours = false, g_saved = false, g_whole = false;   // the next file is ours; the game got to the end of it; all of it is on the disc
 
 void __fastcall path_of(void* world, void*, char* path, int number) {
@@ -139,7 +134,6 @@ void load(void* world, bool automatic) {
 }
 
 bool __fastcall buttons(void* panel) {
-    g_inMenu = g_inTitle = false;                        // the game may leave both without going back to them
     const bool chosen = fn<bool(__thiscall*)(void*)>(kButtons)(panel);
     if (chosen) return true;
     g_asked = quick_asked();
@@ -166,17 +160,8 @@ void __fastcall load_map(void* scene, void*, int map, int entry) {
     fn<void(__thiscall*)(void*, int, int)>(kLoadMap)(scene, map, entry);
 }
 
-void __fastcall title(void* screen) {
-    g_inTitle = true;
-    g_hurry = false;                                     // the title does not ask in_time() of motion.cpp
-    fn<void(__thiscall*)(void*)>(kTitle)(screen);
-    g_inTitle = false;
-}
-
 void __fastcall field_menu(void* world) {
-    g_inMenu = true;
     fn<void(__thiscall*)(void*)>(kFieldMenu)(world);
-    g_inMenu = false;
     if (std::exchange(g_save, false)) save_arrival();
     const Quick asked = std::exchange(g_asked, Quick::None);
     if (asked == Quick::Save) save();
@@ -234,23 +219,13 @@ bool read_state_from_slot(void* world, void* state, int slot, const std::vector<
     return true;
 }
 
-// In a battle, or while something said is in the box of the talks. No scene here waits for a piece of music to end.
-void note_hurry() {
-    const uint8_t* const lists = var<uint8_t*>(kLists), * const world = var<uint8_t*>(kWorld);
-    if (g_inMenu || g_inTitle || !lists || !world || *reinterpret_cast<const int*>(lists + 0x18) > 0) return void(g_hurry = false);
-    const uint8_t* const box = *reinterpret_cast<const uint8_t* const*>(world + 0x3CA0);
-    g_hurry = var<void*>(kBattle) || (box && *reinterpret_cast<const int*>(box + 4) == 1 && *reinterpret_cast<void* const*>(box + 0x178));
-}
-
-bool may_hurry() { return g_hurry && !movie_showing(); }
-
 bool in_battle() { return var<void*>(kBattle) != nullptr; }
 
 bool quick_matches() {
     return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && has_bytes(kReadSlot, {0x64, 0xA1, 0x00, 0x00, 0x00, 0x00, 0x6A, 0xFF, 0x68, 0xBB, 0x42, 0x4C, 0x00}) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
-           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kLoadMapCall, kLoadMap) && is_call(0x46738E, kRoom) && is_call(0x46739D, kRead) && has_bytes(0x467421, {0x8D, 0x14, 0x49, 0x8D, 0x0C, 0x91, 0x8D, 0x7C, 0x48, 0x1C}) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
+           is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kLoadMapCall, kLoadMap) && is_call(0x46738E, kRoom) && is_call(0x46739D, kRead) && has_bytes(0x467421, {0x8D, 0x14, 0x49, 0x8D, 0x0C, 0x91, 0x8D, 0x7C, 0x48, 0x1C}) &&
            has_bytes(0x4011ED, {0x89, 0x35, 0x18, 0x12, 0x4E, 0x00}) && has_bytes(0x401CC4, {0xC7, 0x05, 0x18, 0x12, 0x4E, 0x00, 0x00, 0x00, 0x00, 0x00}) && has_bytes(0x402297, {0x89, 0x3D, 0x18, 0x12, 0x4E, 0x00}) &&
-           has_bytes(0x479BE0, {0x56, 0x8B, 0xF1, 0x83, 0x7E, 0x04, 0x01}) && has_bytes(0x479DC6, {0x89, 0x83, 0x78, 0x01, 0x00, 0x00}) && has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
+           has_bytes(kSaveCommand, {0x55, 0x8B, 0xEC, 0x6A, 0xFF, 0x68, 0xB0, 0x32});
 }
 
 void watch_field() {
@@ -262,7 +237,6 @@ void watch_field() {
     patch_call(kCloseCall, close_file);
     patch_call(kNewMapCall, new_map);
     patch_call(kLoadMapCall, load_map);
-    patch_call(kTitleCall, title);
 }
 
 } // namespace gag

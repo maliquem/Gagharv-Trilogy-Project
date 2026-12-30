@@ -45,7 +45,6 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
-    .may_hurry = may_hurry,
     .in_battle = in_battle,
     .smooth = true,
     .highFps = true,

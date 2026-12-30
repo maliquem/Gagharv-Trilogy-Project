@@ -33,8 +33,9 @@ std::atomic<bool> g_cursorShown{true};
 
 void __fastcall draw_cursor_hook(uint8_t* mouse, void*, void* screen, uint8_t show) {
     g_cursorShown.store(show != 0, std::memory_order_relaxed);
+    const int32_t shape = *reinterpret_cast<const int32_t*>(mouse + 0x1C8);
     const bool vis = *reinterpret_cast<const uint8_t*>(mouse + 0x158) != 0 && show != 0;
-    if (vis) {                                           // suppress ALL visible ED4 cursors (0..27: walk/dash/fast arrows + menu/battle)
+    if (vis && shape >= 0 && shape < 30) {               // suppress ALL visible ED4 cursors (0..29, matching 0x4DA880 & take_pointer_out)
         // Clear kept->shape in BOTH backbuffer slots (0x1F4 & 0x1F8) so all 6 callers of 0x42BDF0 restore are clean no-ops.
         for (int slot = 0; slot < 2; ++slot) {
             if (uint8_t* const kept = *reinterpret_cast<uint8_t**>(mouse + 0x1F4 + slot * 4)) {
@@ -253,7 +254,7 @@ GameCursor game_cursor() {
     const uint8_t* const mouse = at(kMouseObj);
     const bool vis = *reinterpret_cast<const uint8_t*>(mouse + 0x158) != 0 && g_cursorShown.load(std::memory_order_relaxed);
     const int32_t shape = *reinterpret_cast<const int32_t*>(mouse + 0x1C8);
-    if (!vis || shape < 0 || shape >= 28) return {};
+    if (!vis || shape < 0 || shape >= 30) return {};
     const POINT pt = game_raw_mouse_pos();
     return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
 }

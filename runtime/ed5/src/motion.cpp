@@ -8,7 +8,6 @@
 #include "half_way.h"
 #include "host.h"
 #include "pointers.h"
-#include "quick.h"
 
 #include <windows.h>
 

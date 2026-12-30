@@ -7,7 +7,7 @@
 #include "code_patch.h"
 #include "host.h"
 #include "pace.h"
-#include "quick.h"
+#include "title_screen.h"
 
 #include <windows.h>
 
@@ -48,6 +48,7 @@ void wait_due() {
 
 int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) {
     if (!time) return g_flip(screen, last, 0, rate, false); // the window's thread too comes here
+    title_tick_sfx();                                    // check TitleMenu sel changes on g_gameThread strictly outside g_screen
     const bool turbo = turbo_active();
     g_pace.show(now(), time, turbo);
     wait_due();
@@ -70,7 +71,6 @@ int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) 
 }
 
 int __cdecl in_time(void*, DWORD, uint32_t time, uint32_t, bool) {
-    note_hurry();
     const bool turbo = turbo_active();
     const int target = (!turbo && smooth_motion()) ? target_frame_rate() : 0;
     return g_pace.in_time(now(), time, target, turbo);

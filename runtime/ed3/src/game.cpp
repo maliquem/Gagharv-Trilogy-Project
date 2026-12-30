@@ -40,7 +40,6 @@ const Game kGame = {
     .owners = find_owners,
     .text = &kText,
     .labels = draw_labels,
-    .may_hurry = may_hurry,
     .in_battle = in_battle,
     .se_enabled = []() -> bool { return var<uint8_t>(0x465C30 + 16) != 0; },
     .smooth = true,

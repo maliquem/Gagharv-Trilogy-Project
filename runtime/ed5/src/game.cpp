@@ -39,7 +39,6 @@ const Game kGame = {
     },
     .owners = find_owners,
     .text = &kText,
-    .may_hurry = may_hurry,
     .in_battle = in_battle,
     .se_enabled = []() -> bool { return var<int32_t>(0x4D1514) != 0; },
     .smooth = true,
