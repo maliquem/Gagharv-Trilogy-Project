@@ -17,6 +17,7 @@
 #include "runtime_util.h"
 #include "sony_pad.h"
 #include "sound.h"
+#include "ui_sfx.h"
 
 #include <mmsystem.h>
 #include <shlobj.h>
@@ -117,7 +118,12 @@ bool g_appliedSoundfontSet = false;
 std::string g_appliedSoundfont;
 std::atomic<bool> g_menuOpen{false};
 std::atomic<bool> g_titleActive{false};
+std::atomic<bool> g_filmActive{false};
+std::atomic<bool> g_inBattleCache{false};
+std::atomic<bool> g_seEnabledCache{true};
+std::atomic<bool> g_appActive{true};
 std::atomic<bool> g_cursorActive{false};
+int g_lastCurHotX = 0, g_lastCurHotY = 0; // protected by g_screen
 std::atomic<bool> g_soundStarted{false};
 std::atomic<bool> g_volumesDirty{true};
 std::atomic<int> g_displayHz{60};
@@ -183,6 +189,7 @@ SoundSnapshot take_sound_snapshot() { // caller holds g_screen
 
 void commit_sound_snapshot(const SoundSnapshot& s) { // call WITHOUT holding g_screen
     sound::set(s.music, s.effects, s.behind);
+    gagharv::ui_sfx::set_volume(s.effects, !g_headless && (g_appActive.load(std::memory_order_relaxed) || s.behind));
     if (s.sfChanged) midi_synth::set_soundfont_utf8(s.soundfont);
     g_volumesDirty.store(true, std::memory_order_release);
 }
@@ -199,8 +206,11 @@ void apply_sound() {
 void start_sound_once() {
     if (g_soundStarted.exchange(true, std::memory_order_acq_rel)) return;
     midi_synth::start_runtime();
-    const std::lock_guard lock(g_screen);
-    g_menu.set_soundfonts(scan_soundfonts_utf8());
+    gagharv::ui_sfx::init(g_dirW, g_headless);
+    {
+        const std::lock_guard lock(g_screen);
+        g_menu.set_soundfonts(scan_soundfonts_utf8());
+    }
     apply_sound();
 }
 
@@ -215,6 +225,8 @@ void flush_config_if_dirty() { // caller holds g_screen
 void refresh_midi_active() { // call only on g_gameThread
     if (!in_game_thread()) return;
     const bool on = kGame.midi_active ? kGame.midi_active() : true;
+    const bool seOn = kGame.se_enabled ? kGame.se_enabled() : true;
+    g_seEnabledCache.store(seOn, std::memory_order_relaxed);
     const std::lock_guard lock(g_screen);
     g_menu.set_midi_active(on);
 }
@@ -355,7 +367,7 @@ void ensure_presenter() {
 // ---------------------------------------------------------------- settings menu (Home, F1 in some games, or Back+Start)
 
 std::wstring g_notice;                // a short line, for a moment
-bool g_fastShown = false;
+int g_fastShownMul10 = 10;
 
 void update_game_cursor() {
     if (!g_presenting || g_menu.is_open() || !in_game_thread()) return;
@@ -373,6 +385,8 @@ void update_game_cursor() {
     const Placement p = g_presenter.placement();
     const float targetPx = std::max(14.0f, gc.size * p.h / 480.0f);
     const auto& cur = g_menu.cursor_sprite(targetPx);
+    g_lastCurHotX = cur.hotX;
+    g_lastCurHotY = cur.hotY;
     const int wx = static_cast<int>(std::lround(p.x + (gc.x - p.srcX) * p.w / p.srcW));
     const int wy = static_cast<int>(std::lround(p.y + gc.y * p.h / 480.0f));
     g_presenter.set_cursor(&cur.bgra, wx - cur.hotX, wy - cur.hotY, cur.w, cur.h, cur.id);
@@ -405,9 +419,9 @@ void sync_menu_overlay() { // caller holds g_screen
     } else {
         g_menuRendered = false;
         update_game_cursor();
-        if (!g_notice.empty() || g_fastShown) {
+        if (!g_notice.empty() || g_fastShownMul10 > 10) {
             SIZE size{};
-            const auto& pixels = g_menu.render_note(!g_notice.empty() ? g_notice : L"\u00BB " + std::to_wstring(g_cfg.fastSpeed) + L"x", size);
+            const auto& pixels = g_menu.render_note(!g_notice.empty() ? g_notice : L"\u00BB " + utf8_to_wstring(format_turbo_mul10(g_fastShownMul10)) + L"x", size);
             const int left = !g_notice.empty() ? (c.left + c.right - size.cx) / 2 : c.left + c.right - size.cx - c.left / 8 - 8;
             g_presenter.set_menu(&pixels, left, std::max<int>(8, (c.top + c.bottom) / 40), size.cx, size.cy);
         } else g_presenter.set_menu(nullptr, 0, 0, 0, 0);
@@ -540,28 +554,38 @@ template <typename Input> void use_menu(Input input, bool deferSave = false) {
     if (wasOpen && !g_menu.is_open()) on_menu_closed();
     else if (!wasOpen && g_menu.is_open()) on_menu_opened();
     refresh_menu();
+    gagharv::ui_sfx::Sound sfx{};
+    const bool hasSfx = g_menu.take_pending_sfx(sfx);
+    lock.unlock();
+    if (hasSfx) play_ui_sfx(sfx);
 }
 
 bool g_menuAsked = false;              // from the thread of the window: it opens with the next picture of the game, which gives its look and the saves
 
 void toggle_menu(bool waited = false) {
-    const std::lock_guard lock(g_screen);
-    if (!g_menu.is_open() && !in_game_thread() && !waited) {
-        g_menuAsked = true;
-        return start_timer(kMenuTimer, 200);
+    gagharv::ui_sfx::Sound sfx{};
+    bool hasSfx = false;
+    {
+        const std::lock_guard lock(g_screen);
+        if (!g_menu.is_open() && !in_game_thread() && !waited) {
+            g_menuAsked = true;
+            return start_timer(kMenuTimer, 200);
+        }
+        g_menuAsked = false;
+        size_menu();
+        if (!g_menu.is_open() && in_game_thread()) {
+            if (kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
+            if (kGame.game_options) set_wrapped_game_options(kGame.game_options());
+            refresh_midi_active();
+        }
+        const bool wasOpen = g_menu.is_open();
+        g_menu.toggle();
+        if (!wasOpen && g_menu.is_open()) on_menu_opened();
+        else if (wasOpen && !g_menu.is_open()) on_menu_closed();
+        refresh_menu();
+        hasSfx = g_menu.take_pending_sfx(sfx);
     }
-    g_menuAsked = false;
-    size_menu();
-    if (!g_menu.is_open() && in_game_thread()) {
-        if (kGame.save_folder) g_menu.set_saves(read_autosaves(kGame.save_folder())); // if no picture came, they stay as they were
-        if (kGame.game_options) set_wrapped_game_options(kGame.game_options());
-        refresh_midi_active();
-    }
-    const bool wasOpen = g_menu.is_open();
-    g_menu.toggle();
-    if (!wasOpen && g_menu.is_open()) on_menu_opened();
-    else if (wasOpen && !g_menu.is_open()) on_menu_closed();
-    refresh_menu();
+    if (hasSfx) play_ui_sfx(sfx);
 }
 
 // ---------------------------------------------------------------- input state
@@ -612,9 +636,15 @@ constexpr int action_key(std::string_view id) {
 constexpr int kQuickKeys[] = {0, action_key("quick_save"), action_key("quick_load")}; // by Quick
 
 constexpr int kFastKey = action_key("speed");
+constexpr int kTurboUpKey = action_key("turbo_up");
+constexpr int kTurboDownKey = action_key("turbo_down");
 bool g_fastOn = false;                // by a press, when the key does not have to be held
 
-bool hurrying() { return kGame.may_hurry && kFastKey && !menu_is_open() && (g_cfg.fastHold ? action_down(kFastKey) : g_fastOn) && kGame.may_hurry(); }
+int active_turbo_mul10() {
+    if (menu_is_open() || g_titleActive.load(std::memory_order_relaxed) || g_filmActive.load(std::memory_order_relaxed)) return 10;
+    if (!kFastKey || !(g_cfg.fastHold ? action_down(kFastKey) : g_fastOn)) return 10;
+    return g_inBattleCache.load(std::memory_order_relaxed) ? g_cfg.fastSpeedBattle : g_cfg.fastSpeedField;
+}
 
 enum class Photo { None, Screen, Clean }; // Clean: without the interface
 constexpr int kPhotoKeys[] = {0, action_key("photo"), action_key("photo_clean")};
@@ -634,14 +664,45 @@ void watch_photo() {
 
 void watch_fast() {
     static bool was = false;
-    const bool now = kFastKey && !menu_is_open() && action_down(kFastKey);
+    const bool now = kFastKey && !menu_is_open() && !g_titleActive.load(std::memory_order_relaxed) && !g_filmActive.load(std::memory_order_relaxed) && action_down(kFastKey);
     if (now && !was) g_fastOn = !g_fastOn;
     was = now;
+}
+
+void watch_turbo_adjust() {
+    static bool wasUp = false, wasDown = false;
+    const bool allowed = !menu_is_open() && !g_titleActive.load(std::memory_order_relaxed) && !g_filmActive.load(std::memory_order_relaxed);
+    const bool downUp = allowed && kTurboUpKey && action_down(kTurboUpKey);
+    const bool downDn = allowed && kTurboDownKey && action_down(kTurboDownKey);
+    const int dir = (downUp && !wasUp) ? 1 : (downDn && !wasDown) ? -1 : 0;
+    wasUp = downUp;
+    wasDown = downDn;
+    if (!dir) return;
+    const bool battle = g_inBattleCache.load(std::memory_order_relaxed);
+    int& spd = battle ? g_cfg.fastSpeedBattle : g_cfg.fastSpeedField;
+    const int before = spd;
+    const bool wasOn = g_fastOn;
+    if (dir > 0) {
+        if (!g_cfg.fastHold && !g_fastOn) {
+            spd = spd <= 10 ? 15 : step_turbo_mul10(spd, 1, false);
+            g_fastOn = true;
+        } else {
+            spd = step_turbo_mul10(spd, 1, false);
+        }
+    } else {
+        spd = step_turbo_mul10(spd, -1, false);
+        if (!g_cfg.fastHold && spd <= 10) g_fastOn = false;
+    }
+    if (spd != before || g_fastOn != wasOn) save_config(ini_path(), g_cfg);
+    const std::wstring label = battle ? L"Battle turbo: " : L"Turbo: ";
+    const std::wstring val = utf8_to_wstring(format_turbo_mul10(spd)) + (spd <= 10 ? L"x (Off)" : L"x");
+    show_notice((label + val).c_str());
 }
 
 void watch_quick() {
     const std::lock_guard lock(g_screen);
     watch_fast();
+    watch_turbo_adjust();
     watch_photo();
     static bool was[std::size(kQuickKeys)];
     for (size_t q = 1; q < std::size(kQuickKeys); ++q) {
@@ -802,6 +863,17 @@ int WINAPI Hook_ShowCursor(BOOL show) {
     return ShowCursor(show);
 }
 
+HCURSOR WINAPI Hook_SetCursor(HCURSOR c) {
+    if ((menu_is_open() || g_cursorActive.load(std::memory_order_relaxed)) && !g_headless && g_hwnd) {
+        POINT pt{};
+        RECT rc{};
+        if (GetCursorPos(&pt) && ScreenToClient(g_hwnd, &pt) && GetClientRect(g_hwnd, &rc) && PtInRect(&rc, pt)) {
+            return SetCursor(nullptr);
+        }
+    }
+    return SetCursor(c);
+}
+
 BOOL WINAPI Hook_ClipCursor(const RECT* r) {
     g_gameClipActive = (r != nullptr);
     if (r) g_gameClipRect = *r;
@@ -882,6 +954,7 @@ void show_film(const Film& f) {
     g_presenter.set_crt_rect(nullptr);
     g_presenter.set_cursor(nullptr, 0, 0, 0, 0);
     g_titleActive.store(false, std::memory_order_relaxed);
+    g_filmActive.store(true, std::memory_order_relaxed);
     g_cursorActive.store(false, std::memory_order_relaxed);
     g_presenter.set_layer(picture.data(), size.cx, size.cy, {0, 0, size.cx, size.cy});
     g_presenter.submit(ground.data(), static_cast<int>(std::lround(kH * aspect)));
@@ -906,6 +979,7 @@ void give_art() {
 void show_frame(const uint32_t* bgra) {
     g_lastFrame.assign(bgra, bgra + kW * kH);
     if (Film f; g_presenting && kGame.film && kGame.film(f)) return show_film(f);
+    g_filmActive.store(false, std::memory_order_relaxed);
     if (kGame.owners && ((g_presenting && g_presenter.wants_owners()) || g_showLayers)) {
         static uint8_t owner[kW * kH];
         static uint32_t scenery[kW * kH];
@@ -1046,6 +1120,8 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
         } else {
             const auto soundBefore = std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont};
             const bool cfgChanged = g_menu.on_mouse_move(mx, my, (wp & MK_LBUTTON) != 0);
+            gagharv::ui_sfx::Sound sfx{};
+            const bool hasSfx = g_menu.take_pending_sfx(sfx);
             if (cfgChanged) {
                 if (soundBefore != std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont}) g_soundDirty = true;
                 g_configDirty = true; // defer save_config() while dragging a slider
@@ -1057,6 +1133,7 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
                 if (cfgChanged || g_menu.needs_redraw()) {
                     lock.unlock();
                     if (flushSnd) commit_sound_snapshot(sndSnap);
+                    if (hasSfx) play_ui_sfx(sfx);
                     use_menu([&] { return false; }, true);
                 } else if (g_presenting) {
                     const auto& cur = g_menu.cursor_sprite();
@@ -1065,9 +1142,11 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
                     g_presenter.draw();
                     lock.unlock();
                     if (flushSnd) commit_sound_snapshot(sndSnap);
+                    if (hasSfx) play_ui_sfx(sfx);
                 } else {
                     lock.unlock();
                     if (flushSnd) commit_sound_snapshot(sndSnap);
+                    if (hasSfx) play_ui_sfx(sfx);
                 }
             } else {
                 // Coalesce high-rate mouse moves & slider audio updates to display Hz so Hook_WndProc never stalls.
@@ -1076,6 +1155,8 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
                     g_menuPaintTimerArmed = true;
                     start_timer(kMenuPaintTimer, static_cast<UINT>(std::max(4, static_cast<int>(std::ceil(minMs)))));
                 }
+                lock.unlock();
+                if (hasSfx && !g_soundDirty) play_ui_sfx(sfx);
             }
         }
         return true; // strictly swallow all mouse input while menu is open
@@ -1098,6 +1179,14 @@ bool on_mouse(UINT msg, WPARAM wp, int mx, int my) {
             if (kGame.map_mouse(tx, ty)) at = {tx, ty};
         }
         move_pointer(at.x, at.y);
+        if (g_presenting && g_cursorActive.load(std::memory_order_relaxed)) {
+            const Placement p = g_presenter.placement();
+            const int rawX = g_rawMouseX.load(std::memory_order_relaxed);
+            const int rawY = g_rawMouseY.load(std::memory_order_relaxed);
+            const int wx = static_cast<int>(std::lround(p.x + (rawX - p.srcX) * p.w / p.srcW));
+            const int wy = static_cast<int>(std::lround(p.y + rawY * p.h / kH));
+            g_presenter.set_cursor_pos(wx - g_lastCurHotX, wy - g_lastCurHotY);
+        }
     }
     lock.unlock();
     if (!move && !g_hidden) { if (down) SetCapture(g_hwnd); else if (!anyHeld && GetCapture() == g_hwnd) ReleaseCapture(); }
@@ -1126,11 +1215,12 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             HCURSOR cur = nullptr;
             const bool menuOpen = menu_is_open();
             const bool gpuCursor = !menuOpen && g_cursorActive.load(std::memory_order_relaxed);
-            if (!menuOpen && !gpuCursor && g_titleActive.load(std::memory_order_relaxed)) {
+            const bool titleActive = g_titleActive.load(std::memory_order_relaxed);
+            if (!menuOpen && !gpuCursor && titleActive) {
                 const std::lock_guard lock(g_screen);
-                cur = g_menu.pointer(); // show themed hand over title overlay without touching game thread
+                if (!g_menu.has_hd_cursor()) cur = g_menu.pointer(); // hide OS cursor immediately when HD pointer is loaded
             }
-            SetCursor(cur); // overlay draws the crisp menu/HD pointer; the games draw directional ones
+            SetCursor(cur); // overlay draws the crisp menu/HD pointer everywhere
             return TRUE;
         }
         case WM_SIZE:
@@ -1191,7 +1281,11 @@ LRESULT CALLBACK Hook_WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         case WM_NCACTIVATE: // the third game darkens its picture on this one, even before it has a picture
         case WM_ACTIVATE:
         case WM_ACTIVATEAPP: // the games stop reading the keyboard when Windows says they are not in front; they get only the first "you are"
-            if (msg == WM_ACTIVATEAPP && lp != kFirstActivation) sound::set_front(wp);
+            if (msg == WM_ACTIVATEAPP && lp != kFirstActivation) {
+                g_appActive.store(wp != 0, std::memory_order_relaxed);
+                sound::set_front(wp);
+                gagharv::ui_sfx::set_volume(g_cfg.effectsVolume, !g_headless && (wp != 0 || g_cfg.soundBehind));
+            }
             if (msg == WM_ACTIVATEAPP && wp && lp == kFirstActivation) break;
             return DefWindowProcA(hwnd, msg, wp, lp);
         case WM_KEYDOWN:
@@ -1393,9 +1487,9 @@ DWORD WINAPI Hook_timeGetTime() {
     static const auto real = winmm<DWORD(WINAPI*)()>("timeGetTime");
     static std::mutex one;
     static GameClock clock{(winmm<MMRESULT(WINAPI*)(UINT)>("timeBeginPeriod")(1), real())};
-    const DWORD times = g_speed * (hurrying() ? g_cfg.fastSpeed : 1);
+    const DWORD mul10 = static_cast<DWORD>(g_speed) * static_cast<DWORD>(active_turbo_mul10());
     const std::lock_guard lock(one);
-    return clock.at(real(), times);
+    return clock.at_scaled(real(), mul10);
 }
 
 // SoundFont MIDI synthesizer + native Windows MIDI passthrough (silent when g_headless).
@@ -1472,6 +1566,7 @@ void hook_imports(HMODULE module) {
     GAG_HOOK("USER32.dll", ScreenToClient);
     GAG_HOOK("USER32.dll", GetCursorPos);
     GAG_HOOK("USER32.dll", SetCursorPos);
+    GAG_HOOK("USER32.dll", SetCursor);
     GAG_HOOK("USER32.dll", ShowCursor);
     GAG_HOOK("USER32.dll", ClipCursor);
     GAG_HOOK("USER32.dll", GetAsyncKeyState);
@@ -1544,7 +1639,7 @@ void install_runtime_hooks(HMODULE selfDll) {
     if (g_headless && GetEnvironmentVariableA("GAG_SPEED", speed, sizeof(speed))) g_speed = static_cast<DWORD>(std::clamp(std::atoi(speed), 1, 16));
     kGame.install();
     g_installed = true;
-    g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kGame.may_hurry && kFastKey, kGame.save_folder != nullptr, kGame.smooth, kGame.highFps, kGame.music != nullptr};
+    g_can = {kGame.owners != nullptr, kGame.text != nullptr, kGame.history, kFastKey != 0, kGame.save_folder != nullptr, kGame.smooth, kGame.highFps, kGame.music != nullptr};
     g_can.art = art::load(g_dirW + L"\\GAGART.DAT"); // tools/arte.py
     g_menu.set_features(g_can);
     hook_imports(g_code);
@@ -1566,11 +1661,20 @@ void closing() {
         flush_config_if_dirty();
     }
     midi_synth::shutdown();
+    gagharv::ui_sfx::shutdown();
     RuntimeLogger::instance().logf("Closing");
 }
 
 bool autosave_on() { return g_cfg.autosave; }
 bool smooth_motion() { return g_cfg.smooth; }
+bool turbo_active() { return active_turbo_mul10() > 10; }
+void play_ui_sfx(gagharv::ui_sfx::Sound s) {
+    if (g_headless) return;
+    if (g_cfg.effectsVolume <= 0.001f) return;
+    if (!g_appActive.load(std::memory_order_relaxed) && !g_cfg.soundBehind) return;
+    if (kGame.se_enabled && !(in_game_thread() ? kGame.se_enabled() : g_seEnabledCache.load(std::memory_order_relaxed))) return;
+    gagharv::ui_sfx::play(s);
+}
 int display_refresh_hz() { return g_displayHz.load(std::memory_order_relaxed); }
 int target_frame_rate() { return resolve_target_frame_rate(kGame.highFps, g_cfg.frameRate, g_cfg.smooth, display_refresh_hz()); }
 void skip_frame(bool skip) { g_skipFrame = skip; }
@@ -1680,10 +1784,12 @@ DirectDrawCallbacks get_ddraw_callbacks() {
         if (g_installed && kGame.sync_volumes && g_volumesDirty.exchange(false, std::memory_order_acq_rel)) {
             kGame.sync_volumes(g_cfg.musicVolume, g_cfg.effectsVolume);
         }
+        g_inBattleCache.store(kGame.in_battle ? kGame.in_battle() : false, std::memory_order_relaxed);
+        g_seEnabledCache.store(kGame.se_enabled ? kGame.se_enabled() : true, std::memory_order_relaxed);
         if (std::exchange(g_skipFrame, false)) return;
         const std::lock_guard lock(g_screen);
-        if (const bool fast = hurrying(); fast != g_fastShown || g_lookAsked || (!g_themeApplied && kGame.theme)) {
-            g_fastShown = fast, g_lookAsked = false;
+        if (const int mul10 = active_turbo_mul10(); mul10 != g_fastShownMul10 || g_lookAsked || (!g_themeApplied && kGame.theme)) {
+            g_fastShownMul10 = mul10, g_lookAsked = false;
             if (!g_menu.is_open()) size_menu(), refresh_menu();
         }
         if (g_menu.is_open() && (g_menuDrawPending || !g_menuRendered || g_menu.needs_redraw())) sync_menu_overlay();

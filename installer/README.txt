@@ -37,7 +37,8 @@ Home              settings menu of this version
 F1                the same menu (@secondMenuKey@)
 F11, Alt+Enter    window or full screen
 F5, F9            quick save, quick load (@quick_save@)
-Tab               hold to make battles and talks faster (@may_hurry@)
+Tab               turbo anywhere (battles, map, dialogues, cutscenes; hold or toggle)
+= / -             Turbo + / Turbo - (1x to 6x for current mode: Battle or Other)
 F12               photo of the screen (@photo@)
 F8                photo without the windows (@photo_clean@)
 All of them can be changed in the menu, page "Controls", except the ones for the menu and for the full screen.
@@ -46,7 +47,7 @@ GAMEPAD (Xbox, DualShock 4 or DualSense)
 Left stick or D-pad   walk                   A or Cross       talk, confirm
 Right stick           pointer                B or Circle      cancel, menu of the game
 RT or R2, LT or L2    mouse buttons          Back+Start, or Share+Options: settings menu
-RB or R1              faster, like Tab (@may_hurry@)
+RB or R1              turbo, like Tab
 
 SETTINGS MENU
 Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. Selecting "Option" on the title screen also opens this menu. There are also pages for:
@@ -60,7 +61,7 @@ Window, picture, colors, CRT, keys and gamepad. Everything is saved by itself. S
   Their font is the line text_font of gagharv_runtime.ini, in the game folder.
 - Sound: BGM device (Wave / Midi / Silent), volume of the music and of the effects, whether the game goes silent behind other windows (@music@),
   and SoundFont selection for MIDI playback (place .sf2, .sf3, or .dls files in the "Soundfont" folder inside the game directory).
-- Game: fast forward in battles and talks (@may_hurry@), smooth motion, and target frame rate (Auto / 60 / 90 / 120 FPS, @highFps@).
+- Game: separate Battle and Other turbo speeds (1x, 1.5x, 2x, 3x, 4x, 5x, 6x, usable anywhere outside title/movies), Turbo key mode (hold or toggle), smooth motion, and target frame rate (Auto / 60 / 90 / 120 FPS, @highFps@). Use = / - (remappable in Controls as Turbo + / Turbo -) to adjust speed on the fly.
 - Dialogue: what was said since the game was opened (@history@).
 - Saves: the last five automatic saves (@save_folder@).
 

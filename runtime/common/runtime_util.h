@@ -53,12 +53,19 @@ inline std::string ansi_path(const std::wstring& path) {
     return {};
 }
 
-// The clock of the game, in milliseconds. It may run faster for a while, and never goes back.
+// The clock of the game, in milliseconds. It may run faster (fixed-point tenths: 10 = 1x, 15 = 1.5x, 60 = 6x), and never goes back.
 struct GameClock {
     uint32_t last, shown = last;
-    uint32_t at(uint32_t now, uint32_t times) {
-        shown += (now - last) * times;
+    uint32_t rem = 0;
+    uint32_t at(uint32_t now, uint32_t times) { return at_scaled(now, times * 10u); }
+    uint32_t at_scaled(uint32_t now, uint32_t mul10) {
+        const uint32_t rawDt = now - last;
         last = now;
+        // Clamp huge OS suspend/alt-tab gaps while keeping normal gameplay and 6x frames exact.
+        const uint32_t dt = rawDt > 1000u ? 1000u : rawDt;
+        const uint64_t scaled = static_cast<uint64_t>(dt) * mul10 + rem;
+        shown += static_cast<uint32_t>(scaled / 10u);
+        rem = static_cast<uint32_t>(scaled % 10u);
         return shown;
     }
 };

@@ -37,7 +37,8 @@ Home              menu de ajustes desta versão
 F1                o mesmo menu (@secondMenuKey@)
 F11, Alt+Enter    janela ou tela cheia
 F5, F9            save rápido, carregar o save rápido (@quick_save@)
-Tab               segurar para acelerar batalhas e falas (@may_hurry@)
+Tab               turbo em qualquer tela (batalhas, mapa, diálogos, cenas; segurar ou alternar)
+= / -             Turbo + / Turbo - (1x a 6x no modo atual: Batalha ou Outros)
 F12               foto da tela (@photo@)
 F8                foto sem as janelas (@photo_clean@)
 Todas podem ser trocadas no menu, na página "Controls", menos as do menu e as da tela cheia.
@@ -46,7 +47,7 @@ CONTROLE (Xbox, DualShock 4 ou DualSense)
 Analógico esquerdo ou direcional   andar     A ou Cruz        falar, confirmar
 Analógico direito     ponteiro               B ou Círculo     cancelar, menu do jogo
 RT ou R2, LT ou L2    botões do mouse        Back+Start, ou Share+Options: menu de ajustes
-RB ou R1              acelerar, como o Tab (@may_hurry@)
+RB ou R1              turbo, como o Tab
 
 MENU DE AJUSTES
 Janela, imagem, cores, CRT, teclas e controle. Tudo é guardado sozinho. O menu é em inglês; escolher "Option" na tela de título também abre este menu. Há também páginas para:
@@ -60,7 +61,7 @@ Janela, imagem, cores, CRT, teclas e controle. Tudo é guardado sozinho. O menu 
   A fonte é a linha text_font do gagharv_runtime.ini, na pasta do jogo.
 - Sound: BGM device (Wave / Midi / Silent), volume da música e dos efeitos, se o jogo fica mudo atrás de outras janelas (@music@),
   e escolha de SoundFont para tocar no modo MIDI (coloque arquivos .sf2, .sf3 ou .dls na pasta "Soundfont", dentro da pasta do jogo).
-- Game: acelerar batalhas e falas (@may_hurry@), movimento suave e taxa de quadros (Auto / 60 / 90 / 120 FPS, @highFps@).
+- Game: velocidade de turbo separada para batalhas e para o resto (1x, 1.5x, 2x, 3x, 4x, 5x, 6x, em qualquer tela fora do título/vídeos), modo da tecla de turbo (segurar ou alternar), movimento suave e taxa de quadros (Auto / 60 / 90 / 120 FPS, @highFps@). Use = / - (remapeável em Controls como Turbo + / Turbo -) para ajustar em tempo real.
 - Dialogue: o que foi dito desde que o jogo abriu (@history@).
 - Saves: os cinco últimos saves automáticos (@save_folder@).
 

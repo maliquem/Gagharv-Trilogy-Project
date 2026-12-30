@@ -4,6 +4,7 @@
 #include "hd_text.h"
 #include "menu_theme.h"
 #include "presenter.h"
+#include "ui_sfx.h"
 
 #include <windows.h>
 
@@ -35,7 +36,9 @@ struct Game {
     void (*labels)(uint32_t* frame, float scale, const hd::Look& look, std::vector<hd::Overlay>& out) = nullptr;
     // Whether the player only watches now, as in a battle or a talk: the key "speed" of actions.h then makes the clock of the game run faster.
     // Called often, and by any thread. Null: the menu does not offer it.
-    bool (*may_hurry)() = nullptr;
+    bool (*may_hurry)() = nullptr; // legacy fallback; turbo now runs everywhere outside title/menu/FMV
+    bool (*in_battle)() = nullptr; // true during active battle (selects Battle vs Other turbo speed)
+    bool (*se_enabled)() = nullptr; // optional: game's native Sound effects On/Off toggle for UI SFX
     bool smooth = false;           // it asks smooth_motion() and moves that way: the menu then offers it
     bool highFps = false;          // it honors target_frame_rate() (60 / 90 / 120 FPS): the menu then offers Frame rate
     // Of a DirectSound buffer the game makes (DSBCAPS_*, bytes): music, or an effect. Null: the menu does not offer the volumes.
@@ -77,6 +80,8 @@ void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
 bool autosave_on();                    // the player wants them: ask it before making the bytes for autosave()
 bool smooth_motion();
+bool turbo_active();                   // true while turbo multiplier > 1x is actively speeding up gameplay
+void play_ui_sfx(gagharv::ui_sfx::Sound s); // plays unified ED5-style menu SFX respecting volume, focus, SE toggle, and headless mute
 int target_frame_rate();               // 60, 90, or 120 (resolved from config, smooth_motion, kGame.highFps, and monitor Hz)
 int display_refresh_hz();              // monitor refresh rate cached on startup and WM_DISPLAYCHANGE / monitor move
 void skip_frame(bool skip);            // the next one is not shown: another comes right after it

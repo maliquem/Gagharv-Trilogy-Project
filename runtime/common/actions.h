@@ -26,8 +26,10 @@ constexpr gag_common::ActionDef kActions[] = {
     {"speed", "Fast forward", VK_TAB, {{VK_TAB, 0}, {PadButton::RB, PadButton::None}}},
     {"photo", "Photo", VK_F12, {{VK_F12, 0}, {PadButton::None, PadButton::None}}},
     {"photo_clean", "Photo without the interface", VK_F8, {{VK_F8, 0}, {PadButton::None, PadButton::None}}},
-    {"quick_save", "Quick save", VK_F5, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the games have no use for the last five
+    {"quick_save", "Quick save", VK_F5, {{VK_F5, 0}, {PadButton::None, PadButton::None}}}, // answered by this DLL: the games have no use for the last seven
     {"quick_load", "Quick load", VK_F9, {{VK_F9, 0}, {PadButton::None, PadButton::None}}},
+    {"turbo_up", "Turbo +", VK_OEM_PLUS, {{VK_OEM_PLUS, 0}, {PadButton::None, PadButton::None}}},
+    {"turbo_down", "Turbo -", VK_OEM_MINUS, {{VK_OEM_MINUS, 0}, {PadButton::None, PadButton::None}}},
 };
 constexpr int kActionCount = static_cast<int>(std::size(kActions));
 static_assert(kActionCount <= static_cast<int>(gag_common::kMaxControlActions));

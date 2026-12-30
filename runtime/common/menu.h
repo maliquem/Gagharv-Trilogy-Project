@@ -3,6 +3,7 @@
 #include "autosave.h"
 #include "config.h"
 #include "menu_theme.h"
+#include "ui_sfx.h"
 
 #include <windows.h>
 
@@ -53,6 +54,8 @@ public:
     void set_game_options(std::vector<GameOption> opts);
     void set_midi_active(bool on);
     bool midi_active() const { return m_midiActive; }
+    bool has_hd_cursor() const { return static_cast<bool>(m_look.pointer); }
+    bool take_pending_sfx(gagharv::ui_sfx::Sound& out);
     bool dropdown_open() const { return m_dropOpen; }
     bool is_dragging() const { return m_dragRow >= 0 || m_dragHistory || m_dropDragScroll; }
 
@@ -99,6 +102,7 @@ private:
     int current_soundfont_index() const;
     void open_dropdown();
     void close_dropdown();
+    void emit_sfx(gagharv::ui_sfx::Sound s);
     bool choose_dropdown_item(int idx);
     void set_dropdown_scroll(int y);
     std::wstring soundfont_item_label(int idx) const;
@@ -124,6 +128,10 @@ private:
     int m_hoverSlot = -1;
     bool m_hoverTrack = false;
     int m_dragRow = -1;
+    int m_lastHoverKey = -1;
+    int m_lastSliderTick = -1;
+    bool m_hasPendingSfx = false;
+    gagharv::ui_sfx::Sound m_pendingSfx = gagharv::ui_sfx::Sound::Move;
     bool m_dragHistory = false;
     RECT m_historyTrack{};
     int m_historyLast = 0;

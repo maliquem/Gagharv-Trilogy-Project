@@ -36,7 +36,8 @@ struct Config {
     float light = 1.0f, contrast = 1.0f, saturation = 1.0f, gamma = 1.0f, warmth = 0.0f; // warmth: -1 cold, 1 warm
 
     float stickDeadzone = 0.24f, pointerSpeed = 1.0f;
-    int fastSpeed = 2;           // how many times faster, 2 or 3, where the game says it may
+    int fastSpeedBattle = 30;    // tenths: 10=1x, 15=1.5x, 20=2x, 30=3x, 40=4x, 50=5x, 60=6x (in battles)
+    int fastSpeedField = 20;     // tenths: map, dialogues, cutscenes, and menus
     bool fastHold = true;        // while the key is held; false: each press turns it on or off
     bool smooth = true;          // the figures and the map move in small, even steps, where the game says it can
     int frameRate = 0;           // 0: Auto (up to 120), or 60 / 90 / 120 FPS where the game supports highFps
@@ -50,6 +51,10 @@ struct Config {
 
 Config parse_config(const std::string& text);
 std::string config_text(const Config& cfg);
+constexpr int kTurboSteps10[] = {10, 15, 20, 30, 40, 50, 60};
+int snap_turbo_mul10(int mul10);
+int step_turbo_mul10(int mul10, int dir, bool wrap = false);
+std::string format_turbo_mul10(int mul10);
 int snap_frame_rate(int hz);
 int resolve_target_frame_rate(bool highFps, int cfgFrameRate, bool smoothOn, int displayHz);
 int query_monitor_refresh_hz();

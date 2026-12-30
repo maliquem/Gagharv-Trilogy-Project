@@ -677,6 +677,12 @@ void check_clock() {
     GameClock c{0xFFFFFFF0u};
     CHECK(c.at(0xFFFFFFF0u, 3) == 0xFFFFFFF0u && c.at(0x10, 1) == 0x10);      // Windows starts again from 0 every 49 days
     CHECK(c.at(0x20, 3) == 0x40 && c.at(0x20, 1) == 0x40 && c.at(0x25, 1) == 0x45); // back to normal: it goes on from where it was
+    // Wave 6: exact fixed-point tenths (1.5x and 6x) with zero drift and 1000ms suspend clamp.
+    GameClock frac{1000u};
+    for (uint32_t i = 1; i <= 10; ++i) frac.at_scaled(1000u + i * 10u, 15u);
+    CHECK(frac.shown == 1150u && frac.rem == 0u);
+    CHECK(frac.at_scaled(1110u, 60u) == 1210u);
+    CHECK(frac.at_scaled(6110u, 10u) == 2210u); // 5000ms gap clamped to 1000ms
 }
 
 void check_log(const std::wstring& folder) {
@@ -936,9 +942,10 @@ void check_menu_keys() {
     CHECK(m.is_open());
     m.set_features({.layers = true, .text = true, .smooth = true, .art = true});
     m.on_key(VK_UP, false);                              // the profiles
-    c.fastSpeed = 3;
+    c.fastSpeedBattle = 50;
+    c.fastSpeedField = 30;
     m.on_key(VK_RIGHT, false);                           // from Maximum, as the game comes. None of them touches the letters
-    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.sides == Sides::Black && c.fastSpeed == 3);
+    CHECK(c.textures == LayerFilter::Same && c.interfaceFilter == LayerFilter::Same && !c.hdText && !c.smooth && !c.art && c.sides == Sides::Black && c.fastSpeedBattle == 50 && c.fastSpeedField == 30);
     c.hdText = true;
     m.on_key(VK_RIGHT, false);
     CHECK(c.textures == LayerFilter::Sharp && c.interfaceFilter == LayerFilter::Same && c.hdText && c.smooth && c.art && c.sides == Sides::Art);
@@ -990,12 +997,56 @@ void check_frame_rate_config_and_menu() {
     CHECK(mc.smooth && mc.frameRate == 0);
     // Navigate to Game (Play) tab: General(0)->Colors(1)->CRT(2)->Controls(3)->Text(4)->Game(5)
     for (int i = 0; i < 5; ++i) m.on_key(VK_TAB, false);
-    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false); // row 3: Frame rate
+    // Wave 6: row 0 = Battle turbo speed, row 1 = Other turbo speed, row 2 = Turbo key, row 3 = Smooth motion, row 4 = Frame rate
+    CHECK(mc.fastSpeedBattle == 30 && mc.fastSpeedField == 20);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedBattle == 40);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedBattle == 50);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedBattle == 60);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedBattle == 10);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedBattle == 15);
+    m.on_key(VK_DOWN, false); // row 1: Other turbo speed
+    CHECK(m.on_key(VK_LEFT, false) && mc.fastSpeedField == 15);
+    CHECK(m.on_key(VK_RIGHT, false) && mc.fastSpeedField == 20);
+    for (int i = 0; i < 3; ++i) m.on_key(VK_DOWN, false); // row 4: Frame rate
     CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 60);
     CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 90);
     CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 120);
     CHECK(m.on_key(VK_RIGHT, false) && mc.frameRate == 0);
     CHECK(m.on_key(VK_LEFT, false) && mc.frameRate == 120);
+
+    // Wave 6: split turbo INI keys, backwards compat with legacy fast_speed, and Turbo +/- controls.
+    CHECK(parse_config("fast_speed_battle=6\nfast_speed_field=1.5").fastSpeedBattle == 60);
+    CHECK(parse_config("fast_speed_battle=6\nfast_speed_field=1.5").fastSpeedField == 15);
+    CHECK(parse_config("fast_speed_battle=6x\nfast_speed_field=4x").fastSpeedBattle == 60);
+    CHECK(parse_config("fast_speed=3").fastSpeedBattle == 30 && parse_config("fast_speed=3").fastSpeedField == 30);
+    const Config mixed = parse_config("fast_speed=3\nfast_speed_battle=6");
+    CHECK(mixed.fastSpeedBattle == 60 && mixed.fastSpeedField == 30);
+    CHECK(format_turbo_mul10(15) == "1.5" && format_turbo_mul10(60) == "6" && format_turbo_mul10(10) == "1");
+    CHECK(step_turbo_mul10(60, 1, false) == 60 && step_turbo_mul10(10, -1, false) == 10);
+    const std::string tSaved = config_text(mixed);
+    CHECK(tSaved.find("fast_speed_battle=6\n") != std::string::npos && tSaved.find("fast_speed_field=3\n") != std::string::npos);
+    CHECK(kActionCount == 16 && std::string(kActions[14].id) == "turbo_up" && std::string(kActions[15].id) == "turbo_down");
+
+    // Wave 6: Menu UI SFX emission + hover dedupe + headless ui_sfx load check.
+    gagharv::ui_sfx::Sound sfx{};
+    Config sc;
+    Menu sm(sc);
+    sm.set_features({.sound = true});
+    sm.set_screen(1280, 720, 1920, 1080, 96);
+    sm.toggle();
+    CHECK(sm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Confirm);
+    sm.on_key(VK_DOWN, false);
+    CHECK(sm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Move);
+    const RECT card = sm.card();
+    sm.on_mouse_move(card.left + 100, card.top + 125, false);
+    CHECK(sm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Move);
+    sm.on_mouse_move(card.left + 108, card.top + 126, false);
+    CHECK(!sm.take_pending_sfx(sfx)); // same row hover must not spam Move SFX
+    sm.toggle();
+    CHECK(sm.take_pending_sfx(sfx) && sfx == gagharv::ui_sfx::Sound::Cancel);
+    gagharv::ui_sfx::init(L".", true);
+    CHECK(gagharv::ui_sfx::loaded_ed5_count() >= 0 && gagharv::ui_sfx::loaded_ed5_count() <= 4);
+    gagharv::ui_sfx::shutdown();
 }
 
 void check_menu_mouse_and_chrome() {
@@ -1201,9 +1252,9 @@ void check_game_options_and_hd_cursor() {
     m.on_key(VK_ESCAPE, false);
     CHECK(!m.dropdown_open());
 
-    // Play tab (6): built-in 0..3, row 4 = Detail level
+    // Play tab (6): built-in 0..4, row 5 = Detail level
     m.on_key(VK_TAB, false);
-    for (int i = 0; i < 4; ++i) m.on_key(VK_DOWN, false);
+    for (int i = 0; i < 5; ++i) m.on_key(VK_DOWN, false);
     m.on_key(VK_RIGHT, false);
     CHECK(detail == 2);
 
@@ -1288,15 +1339,19 @@ void check_soundfont_config_and_dropdown() {
     m.on_mouse_move(card.left + 600, card.top + 328, false);
     CHECK(m.on_mouse_button(VK_LBUTTON, card.left + 600, card.top + 328) && c.soundfont.empty() && !m.dropdown_open());
 
-    // MIDI-mode off: SoundFont row renders dimmed "Only in Midi mode", ignores arrows/Enter/clicks, and preserves config.soundfont untouched.
+    // MIDI-mode off: SoundFont row renders dimmed "Only in Midi mode", ignores arrows/Enter/clicks, emits Error, and preserves config.soundfont untouched.
     c.soundfont = "Beta.sf3";
     m.on_key(VK_RETURN, false);
     CHECK(m.dropdown_open());
     m.set_midi_active(false);
     CHECK(!m.midi_active() && !m.dropdown_open());
+    gagharv::ui_sfx::Sound sfSfx{};
+    m.take_pending_sfx(sfSfx);
     CHECK(!m.on_key(VK_RIGHT, false) && c.soundfont == "Beta.sf3");
+    CHECK(m.take_pending_sfx(sfSfx) && sfSfx == gagharv::ui_sfx::Sound::Error);
     CHECK(!m.on_key(VK_LEFT, false) && c.soundfont == "Beta.sf3");
     CHECK(!m.on_key(VK_RETURN, false) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
+    CHECK(m.take_pending_sfx(sfSfx) && sfSfx == gagharv::ui_sfx::Sound::Error);
     // Click across row 3 (y=112+3*50=262..306) on < arrow, center, and > arrow: all no-op.
     CHECK(!m.on_mouse_button(VK_LBUTTON, card.left + 517, card.top + 284) && !m.dropdown_open() && c.soundfont == "Beta.sf3");
     CHECK(!m.on_mouse_button(VK_LBUTTON, card.left + 650, card.top + 284) && !m.dropdown_open() && c.soundfont == "Beta.sf3");

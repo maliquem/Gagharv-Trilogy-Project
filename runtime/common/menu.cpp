@@ -77,7 +77,7 @@ constexpr const wchar_t* kCrt[] = {
 };
 constexpr const wchar_t* kText[] = {L"Text in high resolution", L"Size of the letters"};
 constexpr const wchar_t* kSound[] = {L"Volume of the music", L"Volume of the effects", L"Behind other windows", L"SoundFont"};
-constexpr const wchar_t* kPlay[] = {L"Fast forward, in battles and talks", L"Fast forward key", L"Smooth motion", L"Frame rate"};
+constexpr const wchar_t* kPlay[] = {L"Battle turbo speed", L"Other turbo speed", L"Turbo key", L"Smooth motion", L"Frame rate"};
 constexpr const wchar_t* kAutosave = L"Automatic save when you change maps";
 constexpr const wchar_t* kResetControls = L"Reset the controls";
 
@@ -346,7 +346,7 @@ int Menu::row_count() const {
         case CrtTab: return static_cast<int>(std::size(kCrt));
         case Text: return static_cast<int>(std::size(kText)) + game_option_count(GameOptionTab::Text);
         case Sound: return static_cast<int>(std::size(kSound)) + game_option_count(GameOptionTab::Sound);
-        case Play: return 2 + static_cast<int>(m_can.smooth) + static_cast<int>(m_can.highFps) + game_option_count(GameOptionTab::Play);
+        case Play: return 3 + static_cast<int>(m_can.smooth) + static_cast<int>(m_can.highFps) + game_option_count(GameOptionTab::Play);
         case Saves: return 1 + static_cast<int>(m_saves.size());
         case History: return 1;
         default: return kActionCount + 1;
@@ -371,6 +371,8 @@ void Menu::clear_mouse_state() {
     m_hoverSlot = -1;
     m_hoverTrack = false;
     m_dragRow = -1;
+    m_lastHoverKey = -1;
+    m_lastSliderTick = -1;
     m_dragHistory = false;
     m_dropDragScroll = false;
     m_dropHover = -1;
@@ -402,7 +404,7 @@ GameOption* Menu::game_option_at(int row) {
         tab = GameOptionTab::Text;
         offset = row - base;
     } else if (m_tab == Play) {
-        const int base = 2 + static_cast<int>(m_can.smooth) + static_cast<int>(m_can.highFps);
+        const int base = 3 + static_cast<int>(m_can.smooth) + static_cast<int>(m_can.highFps);
         if (row < base) return nullptr;
         tab = GameOptionTab::Play;
         offset = row - base;
@@ -507,6 +509,20 @@ void Menu::set_dropdown_scroll(int y) {
     if (target != m_dropScroll) { m_dropScroll = target; m_dirty = true; }
 }
 
+void Menu::emit_sfx(gagharv::ui_sfx::Sound s) {
+    if (!m_hasPendingSfx || static_cast<uint8_t>(s) >= static_cast<uint8_t>(m_pendingSfx)) {
+        m_hasPendingSfx = true;
+        m_pendingSfx = s;
+    }
+}
+
+bool Menu::take_pending_sfx(gagharv::ui_sfx::Sound& out) {
+    if (!m_hasPendingSfx) return false;
+    out = m_pendingSfx;
+    m_hasPendingSfx = false;
+    return true;
+}
+
 void Menu::toggle() {
     m_open = !m_open;
     m_captureCol = m_sure = -1;
@@ -514,17 +530,21 @@ void Menu::toggle() {
     clear_mouse_state();
     if (m_tab == History) m_row = kNewest;
     if (m_open && m_tab == Sound) refresh_soundfonts();
+    emit_sfx(m_open ? gagharv::ui_sfx::Sound::Confirm : gagharv::ui_sfx::Sound::Cancel);
     m_dirty = true;
     layout();
 }
 
 void Menu::open_tab(int tab) {
+    if (tab != m_tab) emit_sfx(gagharv::ui_sfx::Sound::Move);
     close_dropdown();
     m_tab = tab;
     m_row = tab == History ? kNewest : 0;
     m_col = 0;
     m_sure = -1;
     m_hoverRow = m_pressedRow = m_hoverArrow = m_pressedArrow = m_hoverSlot = m_dragRow = -1;
+    m_lastHoverKey = -1;
+    m_lastSliderTick = -1;
     m_hoverTrack = m_dragHistory = false;
     if (m_tab == Sound) refresh_soundfonts();
     m_dirty = true;
@@ -665,7 +685,7 @@ std::wstring Menu::label(int row) const {
     if (m_tab == Text) return kText[row];
     if (m_tab == Sound) return row == soundfont_row() ? kSound[3] : kSound[row];
     if (m_tab == Play) {
-        if (row == 2 && !m_can.smooth) return kPlay[3];
+        if (row == 3 && !m_can.smooth) return kPlay[4];
         return kPlay[row];
     }
     if (m_tab == Saves) return row == 0 ? kAutosave : m_saves[row - 1].place;
@@ -705,9 +725,10 @@ std::wstring Menu::value(int row) const {
     }
     if (m_tab == Saves) return row == 0 ? on(m_cfg.autosave) : m_sure == row ? L"Again to load it" : L"Load";
     if (m_tab == Play) {
-        if (row == 0) return std::to_wstring(m_cfg.fastSpeed) + L"x";
-        if (row == 1) return m_cfg.fastHold ? L"While held" : L"On and off";
-        if (row == 2 && m_can.smooth) return on(m_cfg.smooth);
+        if (row == 0) return utf8_to_wstring(format_turbo_mul10(m_cfg.fastSpeedBattle)) + L"x";
+        if (row == 1) return utf8_to_wstring(format_turbo_mul10(m_cfg.fastSpeedField)) + L"x";
+        if (row == 2) return m_cfg.fastHold ? L"While held" : L"On and off";
+        if (row == 3 && m_can.smooth) return on(m_cfg.smooth);
         return kFrameRateNames[frame_rate_index(m_cfg.frameRate)];
     }
     if (m_tab == CrtTab && row == 0) return m_cfg.crt == Crt::Off ? on(false) : kCrtPresets[static_cast<int>(m_cfg.crt) - 1].name;
@@ -785,9 +806,10 @@ bool Menu::step(int row, int dir) {
         return row == 0;
     }
     if (m_tab == Play) {
-        if (row == 0) m_cfg.fastSpeed = 5 - m_cfg.fastSpeed;
-        else if (row == 1) m_cfg.fastHold = !m_cfg.fastHold;
-        else if (row == 2 && m_can.smooth) m_cfg.smooth = !m_cfg.smooth;
+        if (row == 0) m_cfg.fastSpeedBattle = step_turbo_mul10(m_cfg.fastSpeedBattle, dir, true);
+        else if (row == 1) m_cfg.fastSpeedField = step_turbo_mul10(m_cfg.fastSpeedField, dir, true);
+        else if (row == 2) m_cfg.fastHold = !m_cfg.fastHold;
+        else if (row == 3 && m_can.smooth) m_cfg.smooth = !m_cfg.smooth;
         else {
             constexpr int n = static_cast<int>(std::size(kFrameRates));
             m_cfg.frameRate = kFrameRates[(frame_rate_index(m_cfg.frameRate) + dir + n) % n];
@@ -841,12 +863,14 @@ bool Menu::step(int row, int dir) {
 
 bool Menu::activate() {
     if (m_tab == Controls) {
-        if (m_row == kActionCount) { m_cfg.controls = default_controls(); return true; }
+        if (m_row == kActionCount) { m_cfg.controls = default_controls(); emit_sfx(gagharv::ui_sfx::Sound::Confirm); return true; }
         m_captureCol = m_col;
+        emit_sfx(gagharv::ui_sfx::Sound::Confirm);
         return false;
     }
     if (m_tab == Saves && m_row > 0) {
         if (std::exchange(m_sure, m_row) == m_row) m_chosen = m_row - 1;
+        emit_sfx(gagharv::ui_sfx::Sound::Confirm);
         return false;
     }
     const bool reset = is_reset(m_row);
@@ -854,30 +878,38 @@ bool Menu::activate() {
     if (m_tab == Color && reset) {
         m_cfg.light = fresh.light; m_cfg.contrast = fresh.contrast; m_cfg.saturation = fresh.saturation;
         m_cfg.gamma = fresh.gamma; m_cfg.warmth = fresh.warmth;
+        emit_sfx(gagharv::ui_sfx::Sound::Confirm);
         return true;
     }
     if (m_tab == CrtTab && reset) {
         if (m_cfg.crt == Crt::Off) for (const auto key : kCrtKeys) m_cfg.*key = fresh.*key;
         set_crt_preset();
+        emit_sfx(gagharv::ui_sfx::Sound::Confirm);
         return true;
     }
     if (m_tab == Sound && m_row == soundfont_row()) {
-        if (!m_midiActive) return false;
-        if (m_dropOpen) return choose_dropdown_item(m_dropSel);
+        if (!m_midiActive) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
+        if (m_dropOpen) { emit_sfx(gagharv::ui_sfx::Sound::Confirm); return choose_dropdown_item(m_dropSel); }
         open_dropdown();
+        emit_sfx(gagharv::ui_sfx::Sound::Confirm);
         return false;
     }
     if (GameOption* opt = game_option_at(m_row)) {
-        if (opt->sliderMax <= opt->sliderMin && opt->step) { opt->step(1); m_dirty = true; }
+        if (opt->sliderMax <= opt->sliderMin && opt->step) { opt->step(1); m_dirty = true; emit_sfx(gagharv::ui_sfx::Sound::Move); }
         return false;
     }
-    return !is_any_slider(m_row) && step(m_row, 1);
+    if (is_any_slider(m_row)) return false;
+    const bool ch = step(m_row, 1);
+    if (ch) emit_sfx(gagharv::ui_sfx::Sound::Move);
+    return ch;
 }
 
 bool Menu::clear_slot() {
     if (m_tab != Controls || m_row >= kActionCount) return false;
     m_captureCol = -1;
-    return gag_common::clear_action_slot(m_cfg.controls, m_row, m_col);
+    const bool ch = gag_common::clear_action_slot(m_cfg.controls, m_row, m_col);
+    if (ch) emit_sfx(gagharv::ui_sfx::Sound::Cancel);
+    return ch;
 }
 
 // A key or button belongs to one action: the other one loses it, and the menu says so.
@@ -885,11 +917,12 @@ bool Menu::bind_key(uint16_t vk) {
     vk = gag_common::normalize_bind_vk(vk);
     const int slot = m_captureCol;
     m_captureCol = -1;
-    if (!gag_common::set_action_key_slot(m_cfg.controls, m_row, slot, vk)) return false;
+    if (!gag_common::set_action_key_slot(m_cfg.controls, m_row, slot, vk)) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
     for (int a = 0; a < kActionCount; ++a) {
         if (a == m_row) continue;
         for (uint16_t& k : m_cfg.controls.slots[a].keys) if (gag_common::normalize_bind_vk(k) == vk) { k = 0; m_takenFrom = a; }
     }
+    emit_sfx(gagharv::ui_sfx::Sound::Confirm);
     return true;
 }
 
@@ -903,6 +936,7 @@ bool Menu::on_pad_button(PadButton b) {
         if (a == m_row) continue;
         for (PadButton& p : m_cfg.controls.slots[a].pads) if (p == b) { p = PadButton::None; m_takenFrom = a; }
     }
+    emit_sfx(gagharv::ui_sfx::Sound::Confirm);
     return true;
 }
 
@@ -912,9 +946,10 @@ bool Menu::on_key(uint16_t vk, bool shift, bool repeated) {
     m_dirty = true;
     if (m_captureCol >= 0) {
         const bool bindsEsc = capturing_key() && kActions[m_row].origVk == VK_ESCAPE;
-        if (vk == VK_ESCAPE && !bindsEsc) { m_captureCol = -1; return false; }
+        if (vk == VK_ESCAPE && !bindsEsc) { m_captureCol = -1; emit_sfx(gagharv::ui_sfx::Sound::Cancel); return false; }
         if (vk == VK_DELETE || vk == VK_BACK) return clear_slot();
-        return capturing_key() && !gag_common::is_reserved_system_key(vk) && bind_key(vk);
+        if (!capturing_key() || gag_common::is_reserved_system_key(vk)) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
+        return bind_key(vk);
     }
     switch (vk) {
         case VK_ESCAPE: return on_nav(PadNavEvent::Cancel);
@@ -935,22 +970,28 @@ bool Menu::on_nav(PadNavEvent ev) {
     m_takenFrom = -1;
     m_dirty = true;
     if (m_captureCol >= 0) {
-        if (ev == PadNavEvent::Cancel) m_captureCol = -1;
+        if (ev == PadNavEvent::Cancel) { m_captureCol = -1; emit_sfx(gagharv::ui_sfx::Sound::Cancel); }
         return false;
     }
     if (m_dropOpen) {
         const int n = soundfont_count();
         switch (ev) {
-            case PadNavEvent::Up:
+            case PadNavEvent::Up: {
+                const int prev = m_dropSel;
                 m_dropSel = std::max(0, m_dropSel - 1);
                 if (m_dropSel < m_dropScroll) m_dropScroll = m_dropSel;
+                if (m_dropSel != prev) emit_sfx(gagharv::ui_sfx::Sound::Move);
                 return false;
-            case PadNavEvent::Down:
+            }
+            case PadNavEvent::Down: {
+                const int prev = m_dropSel;
                 m_dropSel = std::min(n - 1, m_dropSel + 1);
                 if (m_dropSel >= m_dropScroll + m_dropVisible) m_dropScroll = m_dropSel - m_dropVisible + 1;
+                if (m_dropSel != prev) emit_sfx(gagharv::ui_sfx::Sound::Move);
                 return false;
-            case PadNavEvent::Confirm: return choose_dropdown_item(m_dropSel);
-            case PadNavEvent::Cancel: close_dropdown(); return false;
+            }
+            case PadNavEvent::Confirm: emit_sfx(gagharv::ui_sfx::Sound::Confirm); return choose_dropdown_item(m_dropSel);
+            case PadNavEvent::Cancel: close_dropdown(); emit_sfx(gagharv::ui_sfx::Sound::Cancel); return false;
             case PadNavEvent::PrevTab:
             case PadNavEvent::NextTab:
                 close_dropdown();
@@ -961,13 +1002,19 @@ bool Menu::on_nav(PadNavEvent ev) {
     if (m_tab == History && (ev == PadNavEvent::Up || ev == PadNavEvent::Down)) return on_wheel(ev == PadNavEvent::Up ? -1 : 1);
     const int rows = row_count();
     switch (ev) {
-        case PadNavEvent::Up: m_sure = -1; m_row = (m_row + rows - 1) % rows; return false;
-        case PadNavEvent::Down: m_sure = -1; m_row = (m_row + 1) % rows; return false;
+        case PadNavEvent::Up: m_sure = -1; m_row = (m_row + rows - 1) % rows; emit_sfx(gagharv::ui_sfx::Sound::Move); return false;
+        case PadNavEvent::Down: m_sure = -1; m_row = (m_row + 1) % rows; emit_sfx(gagharv::ui_sfx::Sound::Move); return false;
         case PadNavEvent::Left:
         case PadNavEvent::Right: {
             const int dir = ev == PadNavEvent::Right ? 1 : -1;
-            if (m_tab != Controls) return step(m_row, dir);
+            if (m_tab != Controls) {
+                if (m_tab == Sound && m_row == soundfont_row() && !m_midiActive) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
+                const bool ch = step(m_row, dir);
+                if (ch || game_option_at(m_row)) emit_sfx(gagharv::ui_sfx::Sound::Move);
+                return ch;
+            }
             m_col = (m_col + dir + 4) % 4;
+            emit_sfx(gagharv::ui_sfx::Sound::Move);
             return false;
         }
         case PadNavEvent::Confirm: return activate();
@@ -988,7 +1035,7 @@ bool Menu::set_slider(int row, int x) {
         if (opt->sliderMax <= opt->sliderMin || !opt->getInt || !opt->setInt) return false;
         const int before = opt->getInt();
         const int next = std::clamp(opt->sliderMin + static_cast<int>(std::lround(at * (opt->sliderMax - opt->sliderMin))), opt->sliderMin, opt->sliderMax);
-        if (next != before) { opt->setInt(next); m_dirty = true; }
+        if (next != before) { opt->setInt(next); m_dirty = true; emit_sfx(gagharv::ui_sfx::Sound::Move); }
         return false; // persisted directly by game callback
     }
     float lo = 0, hi = 1;
@@ -996,7 +1043,11 @@ bool Menu::set_slider(int row, int x) {
     if (!v) return false;
     const float before = *v;
     *v = lo + (hi - lo) * std::round(at * 100) / 100; // so that the middle, which changes nothing, can be hit
-    if (*v != before) m_dirty = true;
+    if (*v != before) {
+        m_dirty = true;
+        const int tick = static_cast<int>(std::lround(at * 20.0f));
+        if (tick != m_lastSliderTick) { m_lastSliderTick = tick; emit_sfx(gagharv::ui_sfx::Sound::Move); }
+    }
     return *v != before;
 }
 
@@ -1030,11 +1081,14 @@ bool Menu::on_mouse_move(int x, int y, bool leftDown) {
             }
         }
         if (oldHover != m_dropHover || oldSel != m_dropSel) m_dirty = true;
+        const int hoverKey = m_dropHover >= 0 ? (0x30000 | m_dropHover) : -1;
+        if (hoverKey >= 0 && hoverKey != m_lastHoverKey) emit_sfx(gagharv::ui_sfx::Sound::Move);
+        m_lastHoverKey = hoverKey;
         return false;
     }
     if (leftDown && m_dragRow >= 0 && m_dragRow < row_count()) return set_slider(m_dragRow, x);
     if (leftDown && m_dragHistory) { set_history_scroll(y); return false; }
-    if (!leftDown) { m_dragRow = -1; m_dragHistory = false; }
+    if (!leftDown) { m_dragRow = -1; m_dragHistory = false; m_lastSliderTick = -1; }
 
     const bool oldClose = m_hoverClose;
     const int oldTab = m_hoverTab, oldRow = m_hoverRow, oldArrow = m_hoverArrow, oldSlot = m_hoverSlot, oldRowSel = m_row, oldColSel = m_col;
@@ -1069,6 +1123,16 @@ bool Menu::on_mouse_move(int x, int y, bool leftDown) {
     }
     if (oldClose != m_hoverClose || oldTab != m_hoverTab || oldRow != m_hoverRow || oldArrow != m_hoverArrow ||
         oldSlot != m_hoverSlot || oldTrack != m_hoverTrack || oldRowSel != m_row || oldColSel != m_col || changed) m_dirty = true;
+    if (!leftDown) {
+        const int hoverKey = m_hoverClose ? 0x40000
+                           : m_hoverTab >= 0 ? (0x10000 | m_hoverTab)
+                           : m_hoverSlot >= 0 ? (0x50000 | (m_hoverRow << 4) | m_hoverSlot)
+                           : m_hoverArrow >= 0 ? (0x24000 | (m_hoverRow << 2) | m_hoverArrow)
+                           : m_hoverRow >= 0 ? (0x20000 | m_hoverRow)
+                           : -1;
+        if (hoverKey >= 0 && hoverKey != m_lastHoverKey) emit_sfx(gagharv::ui_sfx::Sound::Move);
+        m_lastHoverKey = hoverKey;
+    }
     return changed;
 }
 
@@ -1084,7 +1148,7 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
         return false;
     }
     if (m_dropOpen) {
-        if (vk == VK_RBUTTON) { close_dropdown(); return false; }
+        if (vk == VK_RBUTTON) { close_dropdown(); emit_sfx(gagharv::ui_sfx::Sound::Cancel); return false; }
         if (vk != VK_LBUTTON) return false;
         if (m_dropLast > 0 && x >= m_dropTrack.left - 6 && x <= m_dropTrack.right + 6 && y >= m_dropTrack.top && y <= m_dropTrack.bottom) {
             m_dropDragScroll = true;
@@ -1096,20 +1160,22 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
             const int itemH = std::max(1, static_cast<int>(std::lround(34 * m_scale)));
             const int v = (y - m_dropBox.top - padY) / itemH;
             const int visible = std::max(1, std::min(m_dropVisible, soundfont_count()));
-            if (v >= 0 && v < visible) return choose_dropdown_item(m_dropScroll + v);
+            if (v >= 0 && v < visible) { emit_sfx(gagharv::ui_sfx::Sound::Confirm); return choose_dropdown_item(m_dropScroll + v); }
             return false;
         }
         close_dropdown();
+        emit_sfx(gagharv::ui_sfx::Sound::Cancel);
         return false;
     }
     if (vk == VK_RBUTTON) {
-        if (m_sure >= 0) { m_sure = -1; return false; }
+        if (m_sure >= 0) { m_sure = -1; emit_sfx(gagharv::ui_sfx::Sound::Cancel); return false; }
         toggle();
         return false;
     }
     if (vk != VK_LBUTTON) return false;
     m_pressedClose = false;
     m_pressedTab = m_pressedRow = m_pressedArrow = m_dragRow = -1;
+    m_lastSliderTick = -1;
     m_dragHistory = false;
     if (inside(m_close, x, y)) { m_pressedClose = true; toggle(); return false; }
     for (int t = 0; t < TabCount; ++t) {
@@ -1134,9 +1200,9 @@ bool Menu::on_mouse_button(uint16_t vk, int x, int y) {
             for (int c = 0; c < 4; ++c) if (inside(r.slots[c], x, y)) { m_col = m_hoverSlot = c; return activate(); }
             return false;
         }
-        if (m_tab == Sound && i == soundfont_row() && !m_midiActive) return false;
-        if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; return step(i, -1); }
-        if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; return step(i, 1); }
+        if (m_tab == Sound && i == soundfont_row() && !m_midiActive) { emit_sfx(gagharv::ui_sfx::Sound::Error); return false; }
+        if (r.less.right > r.less.left && inside(r.less, x, y)) { m_pressedRow = i; m_pressedArrow = 0; const bool ch = step(i, -1); if (ch || game_option_at(i)) emit_sfx(gagharv::ui_sfx::Sound::Move); return ch; }
+        if (r.more.right > r.more.left && inside(r.more, x, y)) { m_pressedRow = i; m_pressedArrow = 1; const bool ch = step(i, 1); if (ch || game_option_at(i)) emit_sfx(gagharv::ui_sfx::Sound::Move); return ch; }
         if (is_any_slider(i)) {
             if (x >= r.track.left - 8 && x < r.track.right + 8) { m_dragRow = i; return set_slider(i, x); }
             return false;
@@ -1153,6 +1219,7 @@ bool Menu::on_mouse_up(uint16_t vk, int, int) {
     const bool had = m_pressedClose || m_pressedTab >= 0 || m_pressedRow >= 0 || m_pressedArrow >= 0 || m_dragRow >= 0 || m_dragHistory || m_dropDragScroll;
     m_pressedClose = false;
     m_pressedTab = m_pressedRow = m_pressedArrow = m_dragRow = -1;
+    m_lastSliderTick = -1;
     m_dragHistory = false;
     m_dropDragScroll = false;
     if (had) m_dirty = true;
@@ -1163,18 +1230,21 @@ bool Menu::on_wheel(int dir) {
     if (m_captureCol >= 0) return false;
     if (m_dropOpen) {
         const int next = std::clamp(m_dropScroll + dir, 0, m_dropLast);
-        if (next != m_dropScroll) { m_dropScroll = next; m_dirty = true; }
+        if (next != m_dropScroll) { m_dropScroll = next; m_dirty = true; emit_sfx(gagharv::ui_sfx::Sound::Move); }
         return false;
     }
     if (m_tab == History) {
         const int next = std::clamp(m_row + dir, 0, m_historyLast > 0 ? m_historyLast : kNewest);
-        if (next != m_row) { m_row = next; m_dirty = true; }
+        if (next != m_row) { m_row = next; m_dirty = true; emit_sfx(gagharv::ui_sfx::Sound::Move); }
         return false;
     }
     const int rows = row_count();
     if (rows <= 0) return false;
     const int next = std::clamp(m_row + dir, 0, rows - 1);
-    if (next != m_row || m_sure >= 0) { m_sure = -1; m_row = next; m_dirty = true; }
+    if (next != m_row || m_sure >= 0) {
+        if (next != m_row) emit_sfx(gagharv::ui_sfx::Sound::Move);
+        m_sure = -1; m_row = next; m_dirty = true;
+    }
     return false;
 }
 

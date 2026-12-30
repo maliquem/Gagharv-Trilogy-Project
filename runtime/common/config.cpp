@@ -43,6 +43,41 @@ constexpr const char* kLayerFilters[] = {"same", "nearest", "sharp", "bicubic", 
 
 } // namespace
 
+int snap_turbo_mul10(int mul10) {
+    int best = kTurboSteps10[0];
+    int bestDiff = std::abs(mul10 - best);
+    for (const int s : kTurboSteps10) {
+        const int diff = std::abs(mul10 - s);
+        if (diff < bestDiff || (diff == bestDiff && s > best)) { best = s; bestDiff = diff; }
+    }
+    return best;
+}
+
+int step_turbo_mul10(int mul10, int dir, bool wrap) {
+    constexpr int n = static_cast<int>(std::size(kTurboSteps10));
+    const int snapped = snap_turbo_mul10(mul10);
+    int idx = 0;
+    for (int i = 0; i < n; ++i) if (kTurboSteps10[i] == snapped) { idx = i; break; }
+    if (wrap) return kTurboSteps10[(idx + dir + n) % n];
+    return kTurboSteps10[std::clamp(idx + dir, 0, n - 1)];
+}
+
+std::string format_turbo_mul10(int mul10) {
+    const int s = snap_turbo_mul10(mul10);
+    if (s % 10 == 0) return std::to_string(s / 10);
+    return std::to_string(s / 10) + "." + std::to_string(s % 10);
+}
+
+static int parse_turbo_mul10(const std::string& v, int fallback) {
+    std::string s = lower_ascii(trim_ascii(v));
+    if (!s.empty() && s.back() == 'x') s.pop_back();
+    if (s.empty()) return fallback;
+    char* end = nullptr;
+    const float f = std::strtof(s.c_str(), &end);
+    if (end == s.c_str() || !std::isfinite(f)) return fallback;
+    return snap_turbo_mul10(static_cast<int>(std::lround(std::clamp(f, 1.0f, 6.0f) * 10.0f)));
+}
+
 int snap_frame_rate(int hz) {
     if (hz <= 0) return 0;
     if (hz <= 75) return 60;
@@ -96,6 +131,8 @@ static const char* frame_rate_name(int hz) {
 
 Config parse_config(const std::string& text) {
     Config c;
+    bool sawBattle = false, sawField = false;
+    int legacyFast = 0;
     std::istringstream in(text);
     for (std::string line; std::getline(in, line);) {
         if (trim_ascii(line).starts_with(';')) continue; // only there: a folder may have one in its name
@@ -115,7 +152,9 @@ Config parse_config(const std::string& text) {
         else if (key == "hd_text") c.hdText = number(v, c.hdText, 0, 1);
         else if (key == "text_font") { if (!v.empty()) c.textFont = v; }
         else if (key == "text_size") c.textSize = number(v, c.textSize, 0.8f, 1.1f);
-        else if (key == "fast_speed") c.fastSpeed = number(v, c.fastSpeed, 2, 3);
+        else if (key == "fast_speed_battle") { c.fastSpeedBattle = parse_turbo_mul10(v, c.fastSpeedBattle); sawBattle = true; }
+        else if (key == "fast_speed_field") { c.fastSpeedField = parse_turbo_mul10(v, c.fastSpeedField); sawField = true; }
+        else if (key == "fast_speed") legacyFast = parse_turbo_mul10(v, 0);
         else if (key == "fast_key") c.fastHold = choice(v, !c.fastHold, kFastKeys) == 0;
         else if (key == "smooth_motion") c.smooth = number(v, c.smooth, 0, 1);
         else if (key == "frame_rate") c.frameRate = parse_frame_rate(v, c.frameRate);
@@ -142,6 +181,10 @@ Config parse_config(const std::string& text) {
         else if (key == "color_temperature") c.warmth = number(v, c.warmth, -1.0f, 1.0f);
         else gag_common::parse_controls_ini_kv(c.controls, kActions, kActionCount, key, v);
     }
+    if (legacyFast > 0) {
+        if (!sawBattle) c.fastSpeedBattle = legacyFast;
+        if (!sawField) c.fastSpeedField = legacyFast;
+    }
     return c;
 }
 
@@ -153,7 +196,8 @@ std::string config_text(const Config& c) {
       << "\nscreen_filter=" << kFilters[static_cast<int>(c.filter)] << "\ntextures_filter=" << kLayerFilters[static_cast<int>(c.textures)]
       << "\ninterface_filter=" << kLayerFilters[static_cast<int>(c.interfaceFilter)] << "\nscreen_sides=" << kSides[static_cast<int>(c.sides)] << "\nlarge_art=" << c.art << "\nhdr_output=" << c.hdr << "\nhdr_white=" << c.hdrWhite << "\n\n"
       << "; The font is one of Windows: Palatino Linotype, Constantia, Sitka Text...\n[text]\nhd_text=" << c.hdText << "\ntext_font=" << c.textFont << "\ntext_size=" << c.textSize << "\n\n"
-      << "[game]\nfast_speed=" << c.fastSpeed << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nframe_rate=" << frame_rate_name(c.frameRate) << "\nautosave=" << c.autosave << "\n\n"
+      << "[game]\nfast_speed_battle=" << format_turbo_mul10(c.fastSpeedBattle) << "\nfast_speed_field=" << format_turbo_mul10(c.fastSpeedField)
+      << "\nfast_key=" << kFastKeys[!c.fastHold] << "\nsmooth_motion=" << c.smooth << "\nframe_rate=" << frame_rate_name(c.frameRate) << "\nautosave=" << c.autosave << "\n\n"
       << "[sound]\nmusic_volume=" << c.musicVolume << "\neffects_volume=" << c.effectsVolume << "\nsound_behind_windows=" << c.soundBehind << "\nsoundfont=" << c.soundfont << "\n\n"
       << "[crt]\ncrt=" << kCrts[static_cast<int>(c.crt)] << "\ncrt_scanlines=" << c.scanlines << "\ncrt_mask=" << c.mask
       << "\ncrt_bloom=" << c.bloom << "\ncrt_sharpness=" << c.sharpness << "\ncrt_curvature=" << c.curvature
