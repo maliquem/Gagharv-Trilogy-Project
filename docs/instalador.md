@@ -1,7 +1,7 @@
 # Instalador dos três jogos
 
-## Estado (2026-12-28, `main`)
-- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 111,3 MB (sha256 `770e1276...`) com os três jogos, tradução revisada (3.012 falas + 71 telas poéticas/aberturas), pinturas em alta, molduras e `ED4OP1.ovl` reconstruído por placa limpa temporal. No pacote: ed3 45,5 MB, ed4 19,9 MB, ed5 45,9 MB.
+## Estado (2026-12-29, `main`)
+- `dist/LegendOfHeroes-Gagharv-English-Setup.exe`: 117,62 MB (sha256 `16333567...`) com os três jogos: 60/90/120 FPS, Turbo até 6× em qualquer situação com velocidades separadas para batalhas e resto + atalhos remapeáveis `Turbo +`/`Turbo -` (`=`/`-`), mouse em pixels nativos sem pulos automáticos e ponteiros HD inspirados no IV (`mouse_cursor.png`) substituindo todos os cursores antigos (mapa, menus, batalha e título), efeitos sonoros do V no título dos três jogos + menu F1/Home + modal Load (carregados em memória do `ED5_DT05.DAT` local com fallback procedural, zero bytes do jogo no pacote), ED3 sem flash do menu antigo na entrada/Load/Exit, menu F1/Home cacheado sem lag com `Palatino Linotype` e molduras/setas NB3, CRT aplicado só à janela de pixel art (`512×320` / `576×352` / `4:3`), títulos 5 itens padronizados com modal Load HD translúcido nos três jogos (III/IV/V) e `Option` → F1/Home (`BGM device`, `Sound effects`, `Message speed`, `Detail level`), FluidSynth 2.6.4 dormente até uso de SoundFont (SF2/SF3/DLS) na pasta `Soundfont`, tradução revisada, pinturas em alta, molduras e `ED4OP1.ovl` reconstruído por placa limpa temporal. No pacote: ed3 47,46 MB, ed4 22,84 MB, ed5 47,26 MB.
 - Próximo passo: arte nova ou texto mudado: `tools/arte.py`, `tools/pacote.py` e os testes de baixo.
 
 ## Pendências de outras áreas
