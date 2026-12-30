@@ -21,6 +21,20 @@ void check_pace() {
     CHECK(square_ms(kSteps, false, kSteps) == 128);      // as the game itself with "Detail" at its highest
     CHECK(next_step(1000, 500) == 1000 + kStep && next_step(1000, 1500) == 1000 + kStep); // after a pause
     CHECK(from(1000, 850) == 1000 && from(1000, 950) == 950);
+    // 6x turbo widened catch-up bounds (300 ms waiting / 256 ms next_step) so a single 16 ms real frame (~100 ms game time) keeps steady pacing.
+    CHECK(from(1000, 850, true) == 850 && from(1000, 650, true) == 1000);
+    CHECK(next_step(1000, 850, true) == 850 + kStep && next_step(1000, 700, true) == 1000 + kStep);
+
+    // 6x turbo (750 steps/s) without force-on-last caps cleanly to targetHz (incl. 60 Hz).
+    for (const int hz : {60, 90, 120}) {
+        PresentGate gate;
+        int shown = 0;
+        for (int s = 0; s < 750; ++s) {
+            const uint64_t tUs = 1000000ull + static_cast<uint64_t>(s) * 8000ull / 6ull;
+            if (gate.allow(tUs, hz, false)) ++shown;
+        }
+        CHECK(shown >= hz - 2 && shown <= hz + 2);
+    }
 
     // 60/90/120 FPS step selection preserves 64 ms/tile in all smooth modes.
     CHECK(chosen_steps(false, 120, 4) == 4 && chosen_steps(false, 120, 8) == 8);

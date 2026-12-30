@@ -26,8 +26,6 @@ Flip g_flip;
 Pace g_pace;
 TurboGate g_turboGate;
 bool g_smooth = false;
-DWORD g_lastGameMs = 0;
-uint64_t g_lastRealUs = 0;
 
 DWORD now() { return var<DWORD(WINAPI*)()>(0x4C6254)(); } // by the clock of the game
 
@@ -48,40 +46,20 @@ void wait_due() {
     }
 }
 
-bool turbo_active(DWORD gameMs, uint64_t nowUs) {
-    static bool active = false;
-    if (!may_hurry()) {
-        active = false;
-        g_lastGameMs = gameMs;
-        g_lastRealUs = nowUs;
-        return false;
-    }
-    const uint64_t dReal = nowUs - g_lastRealUs;
-    if (g_lastRealUs == 0 || dReal > 200000ull) {
-        active = false;
-        g_lastGameMs = gameMs;
-        g_lastRealUs = nowUs;
-        return false;
-    }
-    if (dReal >= 12000ull) {
-        const uint32_t dGame = gameMs - g_lastGameMs;
-        active = static_cast<uint64_t>(dGame) * 1000ull > dReal * 14ull / 10ull;
-        g_lastGameMs = gameMs;
-        g_lastRealUs = nowUs;
-    }
-    return active;
-}
-
 int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) {
     if (!time) return g_flip(screen, last, 0, rate, false); // the window's thread too comes here
-    g_pace.show(now(), time);
+    const bool turbo = turbo_active();
+    g_pace.show(now(), time, turbo);
     wait_due();
     const DWORD gameMs = now();
     const uint64_t nowUs = real_us();
     const int target = target_frame_rate();
-    skip_frame(turbo_active(gameMs, nowUs) && !g_turboGate.allow(nowUs, target));
+    skip_frame(turbo && !g_turboGate.allow(nowUs, target));
     const int ok = g_flip(screen, last, 0, rate, false);
-    if (smooth_motion()) {
+    if (turbo) {
+        g_smooth = var<bool>(kSync) = true;
+        var<int>(kRate) = 1;                             // 60 Hz ticks during 6x turbo (avoids 1440 ticks/s in 90 FPS mode)
+    } else if (smooth_motion()) {
         g_smooth = var<bool>(kSync) = true;
         var<int>(kRate) = g_pace.finest(gameMs) ? desired_rate(target) : 1;
     } else if (std::exchange(g_smooth, false)) {
@@ -93,8 +71,9 @@ int __cdecl flip(void* screen, DWORD* last, uint32_t time, uint32_t rate, bool) 
 
 int __cdecl in_time(void*, DWORD, uint32_t time, uint32_t, bool) {
     note_hurry();
-    const int target = smooth_motion() ? target_frame_rate() : 0;
-    return g_pace.in_time(now(), time, target);
+    const bool turbo = turbo_active();
+    const int target = (!turbo && smooth_motion()) ? target_frame_rate() : 0;
+    return g_pace.in_time(now(), time, target, turbo);
 }
 
 } // namespace

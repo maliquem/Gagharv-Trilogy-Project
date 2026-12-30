@@ -67,15 +67,14 @@ uint64_t real_us() {
 
 Clock::time_point g_drawn;
 float g_cost = 0;                                        // of a picture, in ms, about
-float g_lastStepMs = 17.0f;
 StepScheduler g_sched;
 TurboGate g_turboGate;
 
 void __cdecl show() {
     const uint64_t nowUs = real_us();
     const int target = target_frame_rate();
-    // During 2x/3x turbo (battle/dialogue steps faster than ~12 ms), cap D3D11 presents to target_frame_rate() while keeping 2x/3x logic intact.
-    skip_frame(may_hurry() && g_lastStepMs > 0.0f && g_lastStepMs < 12.0f && !g_turboGate.allow(nowUs, target));
+    // During 1.5x..6x turbo anywhere, cap D3D11 presents to target_frame_rate() while keeping full turbo logic intact.
+    skip_frame(turbo_active() && !g_turboGate.allow(nowUs, target));
     fn<Draw>(kShow)();
     g_sched.note_main(real_us(), smooth_motion() ? target : 60);
     g_cost += (std::min(since(g_drawn), 20.0f) - g_cost) / 16;
@@ -90,14 +89,13 @@ void __cdecl draw_step() {
     const std::array of{var<uint32_t>(kDrawMap), var<uint32_t>(kPeople), var<uint32_t>(kMap), var<uint32_t>(kMapFrom), var<uint32_t>(kMapFrom + 4)};
     const float step = since(when);
     when = Clock::now();
-    g_lastStepMs = step;
     here.clear();
     each_place([](int& p) { here.push_back(p); });
     const int target = smooth_motion() ? target_frame_rate() : 60;
     float frac = 0.5f;
     uint64_t slotUs = 0;
     const uint64_t startUs = real_us();
-    const bool turbo = may_hurry() && step > 0.0f && step < 12.0f;
+    const bool turbo = turbo_active();
     if (target > 60 && !turbo && of == last && before != here && time_for_two(step, g_cost) && still() &&
         g_sched.plan_extra(startUs, step, target, frac, slotUs) &&
         at_fraction(before, here, frac, var<int>(0x6A6C20) == 2, between)) {

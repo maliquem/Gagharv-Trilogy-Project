@@ -46,6 +46,7 @@ const Game kGame = {
     .owners = find_owners,
     .text = &kText,
     .may_hurry = may_hurry,
+    .in_battle = in_battle,
     .smooth = true,
     .highFps = true,
     .music = [](DWORD flags, DWORD bytes) { return flags != 0x180 || bytes == 0x80000; }, // the game asks for one buffer for the music and one, smaller, for all the effects; other flags are the sound of a video

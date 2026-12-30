@@ -37,8 +37,8 @@ uint64_t real_us() {
     return f ? (dt / f) * 1000000ull + (dt % f) * 1000000ull / f : 0;
 }
 
-DWORD __cdecl hold() { return from(now(), var<DWORD>(kHeld)) + kPicture; }
-DWORD __cdecl wait_from() { return hurried() ? from(now(), var<DWORD>(0x4CAF58)) : now(); }
+DWORD __cdecl hold() { return from(now(), var<DWORD>(kHeld), turbo_active()) + kPicture; }
+DWORD __cdecl wait_from() { return turbo_active() ? from(now(), var<DWORD>(0x4CAF58), true) : now(); }
 
 uint32_t __cdecl screen() {
     constexpr uint32_t kField = 1, kBattle = 2;
@@ -55,15 +55,16 @@ void __cdecl pace() {
         var<DWORD>(kHeld) += longer(steps());
         return fn<void(__cdecl*)()>(kPace)();
     }
-    var<DWORD>(kUntil) = next_step(now(), var<DWORD>(kUntil));
+    var<DWORD>(kUntil) = next_step(now(), var<DWORD>(kUntil), turbo_active());
 }
 
 void __cdecl wait() {
-    const bool last = g_step == steps() - 1;             // always seen
+    const bool turbo = turbo_active();
+    const bool last = g_step == steps() - 1;             // always seen at 1x
     const int target = target_frame_rate();
     if (!on()) {
-        bool skip = !last && waiting(now(), var<DWORD>(kHeld)) && late(now(), var<DWORD>(kHeld)) >= kPicture; // the time of the next one has come
-        if (!skip && hurried()) skip = !g_present.allow(real_us(), target, last);
+        bool skip = !last && waiting(now(), var<DWORD>(kHeld), turbo) && late(now(), var<DWORD>(kHeld)) >= kPicture; // the time of the next one has come
+        if (!skip && turbo) skip = !g_present.allow(real_us(), target, false);
         skip_frame(skip);
         fn<void(__cdecl*)()>(kWait)();
         return;
@@ -71,7 +72,7 @@ void __cdecl wait() {
     var<DWORD>(kHeld) = 0;                               // each of the 8 pictures would be held for 16 ms
     if (!last && late(now(), var<DWORD>(kUntil)) >= kStep) return skip_frame(true);
     fn<void(__cdecl*)()>(kWait)();
-    skip_frame(!g_present.allow(real_us(), target, last));
+    skip_frame(!g_present.allow(real_us(), target, !turbo && last));
 }
 
 } // namespace

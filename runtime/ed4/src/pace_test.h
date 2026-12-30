@@ -88,7 +88,21 @@ void check_pace() {
     for (uint32_t t = 1000; t < 5000; t += 5) CHECK(quick.in_time(t, 0, 90));
     CHECK(quick.finest(5000) && quick.tired == 0);
 
-    // 3x turbo present capping: 360 game flips/s capped cleanly to targetHz.
+    // 6x turbo safeguards: Pace::in_time(..., true) never triggers tired/slow fallback, and Pace::show(..., true) preserves 200 ms steps.
+    {
+        Pace turboPace;
+        turboPace.due = 1000;
+        for (int i = 0; i < 60; ++i) {
+            CHECK(!turboPace.in_time(1200 + static_cast<uint32_t>(i * 100), kCoarse, 0, true));
+        }
+        CHECK(!turboPace.slow && turboPace.tired == 0);
+        Pace wide;
+        wide.due = 1000;
+        wide.show(1200, kCoarse, true);
+        CHECK(wide.due == 1016);                         // 200 ms < 300 ms turbo cap -> no discontinuity reset
+    }
+
+    // 3x/6x turbo present capping: 360 game flips/s capped cleanly to targetHz.
     for (const int hz : {60, 90, 120}) {
         TurboGate gate;
         int shown = 0;

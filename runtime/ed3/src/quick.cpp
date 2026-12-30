@@ -118,7 +118,6 @@ template <int N> int __cdecl walk(void* person) {
     return fn<int(__cdecl*)(void*)>(kWalks[N].to)(person);
 }
 
-bool g_hurried = false;                                  // may_hurry() is asked by the clock itself, and only while the key is on
 bool g_songEnd = false;
 void __cdecl wait_song_end() {
     g_songEnd = true;
@@ -131,13 +130,16 @@ void __cdecl wait_song_end() {
 bool may_hurry() {
     constexpr uint32_t kField = 1, kBattle = 2, kList = 1, kTalk = 2, kNumber = 4;
     const uint32_t screen = var<uint32_t>(0x4CAEF8), mode = var<uint32_t>(0x4CAEFC);
-    return g_hurried = !g_songEnd && ((screen == kBattle && mode != kList && mode != kNumber) || (screen == kField && mode == kTalk));
+    return !g_songEnd && ((screen == kBattle && mode != kList && mode != kNumber) || (screen == kField && mode == kTalk));
+}
+
+bool in_battle() {
+    constexpr uint32_t kBattle = 2;
+    return var<uint32_t>(0x4CAEF8) == kBattle;
 }
 
 bool hurried() {
-    g_hurried = false;
-    var<DWORD(WINAPI*)()>(0x44E2B0)();
-    return g_hurried;
+    return turbo_active();
 }
 
 bool quick_matches() {

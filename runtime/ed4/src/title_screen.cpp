@@ -11,6 +11,7 @@
 #include "quick.h"
 #include "seal.h"
 #include "title_modal.h"
+#include "ui_sfx.h"
 
 #include <algorithm>
 #include <array>
@@ -33,6 +34,10 @@ constexpr uint32_t kLoadCall = 0x429F87, kLoadFn = 0x42A1E0;
 constexpr uint32_t kLoadDialogCall = 0x42A1F5, kLoadDialogFn = 0x424D70;
 constexpr uint32_t kNewGameCall = 0x429F8F, kNewGameFn = 0x42A280;
 constexpr uint32_t kOptionCall = 0x429F97, kOptionFn = 0x42A400;
+constexpr uint32_t kExitCall = 0x429F9F, kExitFn = 0x42A4A0;
+constexpr uint32_t kNativeSeMoveFn = 0x48EF00, kNativeSeMoveCall = 0x429F64;
+constexpr uint32_t kNativeSeOkFn = 0x48EF40;
+constexpr uint32_t kNativeSeOkCalls[] = {0x42A116, 0x42A2A3, 0x42A4A0}; // Continue, New Game, Exit native confirm SE
 constexpr uint32_t kBgmPlayerObj = 0x1D22F30;
 constexpr uint32_t kBgmDriverHandle = 0x1D24FA8;
 constexpr uint32_t kBgmStopFnPtr = 0x1D230A4;
@@ -42,8 +47,6 @@ constexpr uint32_t kSeVolVar = 0x1D22C38;                // 0..0x10000
 constexpr uint32_t kMsgWaitVar = 0x1D22C1C;              // 0..8 (MessageSpeed = 8 - MessageWait)
 constexpr uint32_t kLastSlotVar = 0x1D22C2C;             // last saved/loaded slot (0..79)
 constexpr uint32_t kSePlayerObj = 0x1D230C0;
-constexpr uint32_t kSePlay = 0x476AD0;                   // __thiscall(void* se, uint32_t id, int pan)
-constexpr uint32_t kSeOk = 0x7000, kSeCancel = 0x7002, kSeMove = 0x7004, kSeError = 0x7007, kSePage = 0x700D;
 constexpr uint32_t kFlipFnPtr = 0x1D24E44;
 constexpr uint32_t kScreenObjPtr = 0x1D24F88;
 constexpr uint32_t kLastTickVar = 0x1D22C18;
@@ -107,6 +110,7 @@ constexpr float kHitY1 = kHitY0 + kItemCount * kRowPitch;
 
 std::atomic<int> g_subActionDepth{0};
 std::atomic<bool> g_loadModalActive{false};
+std::atomic<int> g_lastTitleSel{-1};
 std::mutex g_modalMutex;
 std::shared_ptr<hd::Sprite> g_modalSprite;
 float g_modalX = 0, g_modalY = 0, g_modalW = 0, g_modalH = 0;
@@ -140,9 +144,11 @@ void ensure_assets() {
     }
 }
 
-void play_se(uint32_t id) {
-    fn<void(__thiscall*)(void*, uint32_t, int)>(kSePlay)(at(kSePlayerObj), id, 0);
+void play_se(gagharv::ui_sfx::Sound s) {
+    play_ui_sfx(s);
 }
+
+void __cdecl suppress_native_se() {}
 
 void set_modal_sprite(std::shared_ptr<hd::Sprite> sp, float x, float y, float w, float h) {
     const std::lock_guard lock(g_modalMutex);
@@ -329,7 +335,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
         const auto& slot = bank.pages[page][r];
         const auto& src = bank.sources[page][r];
         if (!slot.valid) {
-            play_se(kSeError);
+            play_se(gagharv::ui_sfx::Sound::Error);
             return false;
         }
         void* const world = var<void*>(kWorldPtr);
@@ -337,10 +343,10 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
                             ? read_state_from_slot(world, state, src.ed4Slot, nullptr)
                             : read_state_from_slot(world, state, 0, &src.unsealed);
         if (!ok) {
-            play_se(kSeError);
+            play_se(gagharv::ui_sfx::Sound::Error);
             return false;
         }
-        play_se(kSeOk);
+        play_se(gagharv::ui_sfx::Sound::Confirm);
         return true;
     };
 
@@ -367,22 +373,22 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
 
         const auto ev = input.poll(game_key_down, game_raw_mouse_pos());
         if (ev.cancel || ev.rclick) {
-            play_se(kSeCancel);
+            play_se(gagharv::ui_sfx::Sound::Cancel);
             if (ev.rclick) wait_key_release(VK_RBUTTON);
             return 0;
         }
-        if (ev.up) { selRow = (selRow + activeRows - 1) % activeRows; play_se(kSeMove); dirty = true; }
-        if (ev.down) { selRow = (selRow + 1) % activeRows; play_se(kSeMove); dirty = true; }
+        if (ev.up) { selRow = (selRow + activeRows - 1) % activeRows; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
+        if (ev.down) { selRow = (selRow + 1) % activeRows; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
         if (ev.left || ev.pgUp) {
             page = (page + title_ui::LoadLayout::kPageCount - 1) % title_ui::LoadLayout::kPageCount;
             selRow = std::min(selRow, (page < 10 ? kSlotsPerPage : 6) - 1);
-            play_se(kSePage);
+            play_se(gagharv::ui_sfx::Sound::Move);
             dirty = true;
         }
         if (ev.right || ev.pgDn) {
             page = (page + 1) % title_ui::LoadLayout::kPageCount;
             selRow = std::min(selRow, (page < 10 ? kSlotsPerPage : 6) - 1);
-            play_se(kSePage);
+            play_se(gagharv::ui_sfx::Sound::Move);
             dirty = true;
         }
 
@@ -394,8 +400,9 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
                 if (title_ui::detail::pt_in(lay.pageTabs[i], cp.x, cp.y)) nht = i;
             for (int i = 0; i < activeRows; ++i)
                 if (title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) nhr = i;
-            if (nhr >= 0 && nhr != selRow) { selRow = nhr; dirty = true; }
+            if (nhr >= 0 && nhr != selRow) { selRow = nhr; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
             if (nhr != hoverRow || nht != hoverTab || nhc != hoverClose) {
+                if ((nht >= 0 && nht != hoverTab) || (nhc && !hoverClose)) play_se(gagharv::ui_sfx::Sound::Move);
                 hoverRow = nhr;
                 hoverTab = nht;
                 hoverClose = nhc;
@@ -406,7 +413,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
         if (ev.lclick) {
             const POINT cp = title_ui::LoadLayout::to_canvas(ev.mouse.x, ev.mouse.y);
             if (title_ui::detail::pt_in(lay.closeBtn, cp.x, cp.y)) {
-                play_se(kSeCancel);
+                play_se(gagharv::ui_sfx::Sound::Cancel);
                 wait_key_release(VK_LBUTTON);
                 return 0;
             }
@@ -416,7 +423,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
                     if (page != i) {
                         page = i;
                         selRow = std::min(selRow, (page < 10 ? kSlotsPerPage : 6) - 1);
-                        play_se(kSePage);
+                        play_se(gagharv::ui_sfx::Sound::Move);
                         dirty = true;
                     }
                     handled = true;
@@ -442,6 +449,7 @@ uint8_t __cdecl run_load_dialog_hook(void* state) {
 
 template <uint32_t kTarget>
 void __fastcall run_sub_action(void* self) {
+    play_se(gagharv::ui_sfx::Sound::Confirm);
     struct Guard {
         Guard() { g_subActionDepth.fetch_add(1, std::memory_order_acq_rel); }
         ~Guard() { g_subActionDepth.fetch_sub(1, std::memory_order_acq_rel); }
@@ -450,7 +458,7 @@ void __fastcall run_sub_action(void* self) {
 }
 
 void __fastcall open_option_menu(void*) {
-    // Redirect ED4 Title "Option" directly to the unified F1/Home settings menu (which now hosts ED4's BGM device & Message speed).
+    // Redirect ED4 Title "Option" directly to the unified F1/Home settings menu (open_menu fires Confirm SFX).
     open_menu();
 }
 
@@ -492,6 +500,7 @@ const uint8_t* active_title_menu() {
 } // namespace
 
 bool title_matches() {
+    for (const uint32_t call : kNativeSeOkCalls) if (!is_call(call, kNativeSeOkFn)) return false;
     return var<uint32_t>(kTitleVtable + 0x98) == 0x429FE0 &&
            var<uint32_t>(kTitleVtable + 0x9C) == 0x429FF0 &&
            has_bytes(0x429FE0, {0xB8, 0x05, 0x00, 0x00, 0x00, 0xC3}) &&
@@ -501,7 +510,10 @@ bool title_matches() {
            is_call(kLoadDialogCall, kLoadDialogFn) &&
            is_call(kNewGameCall, kNewGameFn) &&
            is_call(kOptionCall, kOptionFn) &&
+           is_call(kExitCall, kExitFn) &&
+           is_call(kNativeSeMoveCall, kNativeSeMoveFn) &&
            has_bytes(0x48EF00, {0x6A, 0x00, 0x68, 0x04, 0x70, 0x00, 0x00, 0xB9, 0xC0, 0x30, 0xD2, 0x01}) &&
+           has_bytes(0x48EF40, {0x6A, 0x00, 0x68, 0x00, 0x70, 0x00, 0x00, 0xB9, 0xC0, 0x30, 0xD2, 0x01}) &&
            has_bytes(kPumpFrame, {0xA0, 0x0C, 0x2C, 0xD2, 0x01, 0x84, 0xC0}) &&
            has_bytes(kBgmStop, {0xA1, 0xA8, 0x4F, 0xD2, 0x01, 0x56}) &&
            has_bytes(kBgmSetVol, {0xA1, 0xA8, 0x4F, 0xD2, 0x01, 0x85, 0xC0}) &&
@@ -515,6 +527,9 @@ void watch_title() {
     patch_call(kLoadDialogCall, &run_load_dialog_hook);
     patch_call(kNewGameCall, &run_sub_action<kNewGameFn>);
     patch_call(kOptionCall, &open_option_menu);
+    patch_call(kExitCall, &run_sub_action<kExitFn>);
+    patch_call(kNativeSeMoveCall, &suppress_native_se);
+    for (const uint32_t call : kNativeSeOkCalls) patch_call(call, &suppress_native_se);
 }
 
 bool title_active() {
@@ -603,13 +618,20 @@ bool title_layer(TitleLayer& out) {
     }
 
     const uint8_t* const menu = active_title_menu();
-    if (!menu) return false;
+    if (!menu) {
+        g_lastTitleSel.store(-1, std::memory_order_relaxed);
+        return false;
+    }
     ensure_assets();
     if (!g_assets.bg || !g_assets.itemNormal[0] || !g_assets.itemActive[0]) return false;
 
     int sel = *reinterpret_cast<const int32_t*>(menu + 0x54);
     if (sel < 0 || sel >= kItemCount) sel = *reinterpret_cast<const int32_t*>(menu + 0x3C);
     sel = std::clamp(sel, 0, kItemCount - 1);
+    const int prevSel = g_lastTitleSel.exchange(sel, std::memory_order_relaxed);
+    if (prevSel >= 0 && prevSel != sel && !menu_is_open()) {
+        play_se(gagharv::ui_sfx::Sound::Move);
+    }
 
     out.active = true;
     out.backdrop = g_assets.bg;

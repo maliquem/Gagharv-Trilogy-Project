@@ -123,14 +123,11 @@ bool performing() {
     return piece >= 0 && piece < 130 && var<int>(kRepeats + piece * 12) == -1 && !fn<bool (__cdecl*)()>(kEnded)();
 }
 
-// The game counts each of its waits from the moment it asks for it, so what was late in one is lost. With the clock at 3 times a talk
-// lost almost half of its speed that way: then the next wait counts from the end of the last one.
-bool g_hurried = false;                                  // may_hurry() is asked by the clock itself, and only while the key is on
-
+// The game counts each of its waits from the moment it asks for it, so what was late in one is lost. With the clock up to 6x,
+// widen the catch-up window to 300 ms so a single ~16 ms real frame never drops momentum.
 template <uint32_t kFrom, uint32_t kLong> DWORD WINAPI wait_from() {
-    g_hurried = false;
     const DWORD now = var<DWORD(WINAPI*)()>(kClock)(), due = var<DWORD>(kFrom) + var<DWORD>(kLong);
-    return g_hurried && now - due < 100 ? due : now;     // more than that: it was not waiting
+    return turbo_active() && now - due < 300 ? due : now; // more than that: it was not waiting
 }
 struct Wait { uint32_t call; DWORD(WINAPI* from)(); };
 constinit Wait g_waits[] = {{0x498D08, wait_from<0x6BB5F4, 0x6BB628>}, {0x4991C7, wait_from<0x6BB5F4, 0x6BB628>}, {0x498E00, wait_from<0x6BB5F8, 0x6BB62C>}, {0x498F80, wait_from<0x6BB5FC, 0x6BB630>}};
@@ -141,7 +138,12 @@ bool may_hurry() {
     constexpr int kField = 1, kBattle = 2, kScene = 3, kPlain = 0x10, kTalk = 0x12; // others: the title and the games of cards; lists and questions
     const int screen = var<int>(0x6BB038), mode = var<int>(0x6BB03C);
     const bool talk = mode == kTalk && (screen == kField || screen == kBattle || screen == kScene);
-    return g_hurried = (talk || (screen == kBattle && mode == kPlain)) && !performing();
+    return (talk || (screen == kBattle && mode == kPlain)) && !performing();
+}
+
+bool in_battle() {
+    constexpr int kBattle = 2;
+    return var<int>(0x6BB038) == kBattle;
 }
 
 bool quick_matches() {

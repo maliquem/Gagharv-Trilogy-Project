@@ -9,6 +9,7 @@
 #include "quick.h"
 #include "text.h"
 #include "title_modal.h"
+#include "ui_sfx.h"
 
 #include <algorithm>
 #include <array>
@@ -28,7 +29,6 @@ constexpr uint32_t kContinuePrompt = 0x47AFE0, kContinuePromptCall = 0x450AAB;
 constexpr uint32_t kScreenVar = 0x6BB038;                // 5 = title screen (set at 0x450A67)
 constexpr uint32_t kFlipScreen = 0x49B4A0;
 constexpr uint32_t kPumpTick = 0x49D980;
-constexpr uint32_t kPlaySe = 0x425E30;                   // __cdecl(int id, int a, int b, int c)
 constexpr uint32_t kCfgBase = 0x4D1508;                  // +0x00 BGM, +0x04 BgmVol, +0x08 BgmVolCD, +0x0C SE, +0x10 SEVol
 constexpr uint32_t kCfgSave = 0x41C7B0;                  // __thiscall(void* cfg)
 constexpr uint32_t kBgmCurSong = 0x404B30;
@@ -118,8 +118,8 @@ bool assets_ready() {
     return g_assets.itemNormal[0] && g_assets.itemActive[0];
 }
 
-void play_se(int id) {
-    fn<void(__cdecl*)(int, int, int, int)>(kPlaySe)(id, 1, 0, 0);
+void play_se(gagharv::ui_sfx::Sound s) {
+    play_ui_sfx(s);
 }
 
 uint32_t quick_sum_of(const uint8_t* state) {
@@ -301,7 +301,8 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
         const std::lock_guard lock(g_uiMutex);
         g_mode = SubMode::Load;
     }
-    input.reset(game_key_down, game_mouse_pos());
+    input.reset(game_key_down, game_raw_mouse_pos());
+    bool wasMenuOpen = false;
 
     while (true) {
         if (dirty) {
@@ -311,17 +312,18 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
             dirty = false;
         }
         if (!pump_and_present()) return false;
-        if (menu_is_open()) continue;
+        if (menu_is_open()) { wasMenuOpen = true; continue; }
+        if (wasMenuOpen) { wasMenuOpen = false; input.reset(game_key_down, game_raw_mouse_pos()); continue; }
 
-        const auto ev = input.poll(game_key_down, game_mouse_pos());
+        const auto ev = input.poll(game_key_down, game_raw_mouse_pos());
         if (ev.cancel || ev.rclick) {
-            play_se(2);
+            play_se(gagharv::ui_sfx::Sound::Cancel);
             return false;
         }
-        if (ev.up) { selRow = (selRow + 9) % 10; play_se(0); dirty = true; }
-        if (ev.down) { selRow = (selRow + 1) % 10; play_se(0); dirty = true; }
-        if (ev.left || ev.pgUp) { page = (page + title_ui::LoadLayout::kPageCount - 1) % title_ui::LoadLayout::kPageCount; play_se(0); dirty = true; }
-        if (ev.right || ev.pgDn) { page = (page + 1) % title_ui::LoadLayout::kPageCount; play_se(0); dirty = true; }
+        if (ev.up) { selRow = (selRow + 9) % 10; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
+        if (ev.down) { selRow = (selRow + 1) % 10; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
+        if (ev.left || ev.pgUp) { page = (page + title_ui::LoadLayout::kPageCount - 1) % title_ui::LoadLayout::kPageCount; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
+        if (ev.right || ev.pgDn) { page = (page + 1) % title_ui::LoadLayout::kPageCount; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
 
         if (ev.mouseMoved) {
             const POINT cp = title_ui::LoadLayout::to_canvas(ev.mouse.x, ev.mouse.y);
@@ -331,8 +333,9 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
                 if (title_ui::detail::pt_in(lay.pageTabs[i], cp.x, cp.y)) nht = i;
             for (int i = 0; i < 10; ++i)
                 if (title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) nhr = i;
-            if (nhr >= 0 && nhr != selRow) { selRow = nhr; dirty = true; }
+            if (nhr >= 0 && nhr != selRow) { selRow = nhr; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
             if (nhr != hoverRow || nht != hoverTab || nhc != hoverClose) {
+                if ((nht >= 0 && nht != hoverTab) || (nhc && !hoverClose)) play_se(gagharv::ui_sfx::Sound::Move);
                 hoverRow = nhr;
                 hoverTab = nht;
                 hoverClose = nhc;
@@ -343,13 +346,13 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
         if (ev.lclick) {
             const POINT cp = title_ui::LoadLayout::to_canvas(ev.mouse.x, ev.mouse.y);
             if (title_ui::detail::pt_in(lay.closeBtn, cp.x, cp.y)) {
-                play_se(2);
+                play_se(gagharv::ui_sfx::Sound::Cancel);
                 return false;
             }
             bool handled = false;
             for (int i = 0; i < title_ui::LoadLayout::kPageCount; ++i) {
                 if (title_ui::detail::pt_in(lay.pageTabs[i], cp.x, cp.y)) {
-                    if (page != i) { page = i; play_se(0); dirty = true; }
+                    if (page != i) { page = i; play_se(gagharv::ui_sfx::Sound::Move); dirty = true; }
                     handled = true;
                     break;
                 }
@@ -357,14 +360,14 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
             if (!handled) {
                 for (int i = 0; i < 10; ++i) {
                     if (title_ui::detail::pt_in(lay.rows[i], cp.x, cp.y)) {
-                        selRow = i;
+                        if (selRow != i) { selRow = i; dirty = true; }
                         const auto& slot = bank.pages[page][selRow];
                         if (slot.valid) {
-                            play_se(1);
+                            play_se(gagharv::ui_sfx::Sound::Confirm);
                             outSave = slot.payload;
                             return true;
                         }
-                        play_se(3);
+                        play_se(gagharv::ui_sfx::Sound::Error);
                         break;
                     }
                 }
@@ -374,11 +377,11 @@ bool run_load_modal(title_ui::InputState& input, std::vector<uint8_t>& outSave) 
         if (ev.ok) {
             const auto& slot = bank.pages[page][selRow];
             if (slot.valid) {
-                play_se(1);
+                play_se(gagharv::ui_sfx::Sound::Confirm);
                 outSave = slot.payload;
                 return true;
             }
-            play_se(3);
+            play_se(gagharv::ui_sfx::Sound::Error);
         }
     }
 }
@@ -435,23 +438,23 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
     g_inModal.store(true, std::memory_order_release);
 
     title_ui::InputState input;
-    input.reset(game_key_down, game_mouse_pos());
+    input.reset(game_key_down, game_raw_mouse_pos());
     int result = 3;
 
     while (true) {
         if (!pump_and_present()) { result = 3; break; }
         if (menu_is_open()) continue;
 
-        const auto ev = input.poll(game_key_down, game_mouse_pos());
+        const auto ev = input.poll(game_key_down, game_raw_mouse_pos());
         if (ev.up) {
             const std::lock_guard lock(g_uiMutex);
             g_titleSel = (g_titleSel + kItemCount - 1) % kItemCount;
-            play_se(0);
+            play_se(gagharv::ui_sfx::Sound::Move);
         }
         if (ev.down) {
             const std::lock_guard lock(g_uiMutex);
             g_titleSel = (g_titleSel + 1) % kItemCount;
-            play_se(0);
+            play_se(gagharv::ui_sfx::Sound::Move);
         }
 
         int mouseRow = -1;
@@ -463,7 +466,7 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
             const std::lock_guard lock(g_uiMutex);
             if (g_titleSel != mouseRow) {
                 g_titleSel = mouseRow;
-                play_se(0);
+                play_se(gagharv::ui_sfx::Sound::Move);
             }
         }
 
@@ -482,14 +485,14 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
             if (bank.newest.valid && bank.newest.payload.size() == kSaveSize) {
                 g_pendingSave = bank.newest.payload;
                 g_hasPendingSave = true;
-                play_se(1);
+                play_se(gagharv::ui_sfx::Sound::Confirm);
                 result = 0;
                 break;
             }
-            play_se(3);
+            play_se(gagharv::ui_sfx::Sound::Error);
             show_notice(L"No save data found");
         } else if (chosen == 1) { // Load
-            play_se(1);
+            play_se(gagharv::ui_sfx::Sound::Confirm);
             std::vector<uint8_t> loaded;
             const bool picked = run_load_modal(input, loaded);
             {
@@ -497,7 +500,7 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
                 g_mode = SubMode::Title;
                 g_modalSprite.reset();
             }
-            input.reset(game_key_down, game_mouse_pos());
+            input.reset(game_key_down, game_raw_mouse_pos());
             if (picked && loaded.size() == kSaveSize) {
                 g_pendingSave = std::move(loaded);
                 g_hasPendingSave = true;
@@ -505,20 +508,19 @@ int __cdecl title_menu_run(void* obj, int a, int b, int c) {
                 break;
             }
         } else if (chosen == 2) { // New Game
-            play_se(1);
+            play_se(gagharv::ui_sfx::Sound::Confirm);
             result = 1;
             break;
-        } else if (chosen == 3) { // Option: open unified F1/Home settings menu
-            play_se(1);
+        } else if (chosen == 3) { // Option: open unified F1/Home settings menu (open_menu fires Confirm SFX)
             open_menu();
             bool quitRequested = false;
             while (menu_is_open()) {
                 if (!pump_and_present()) { quitRequested = true; break; }
             }
             if (quitRequested) { result = 3; break; }
-            input.reset(game_key_down, game_mouse_pos());
+            input.reset(game_key_down, game_raw_mouse_pos());
         } else if (chosen == 4) { // Exit
-            play_se(1);
+            play_se(gagharv::ui_sfx::Sound::Confirm);
             result = 3;
             break;
         }

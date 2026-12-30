@@ -26,15 +26,20 @@ constexpr uint32_t kFieldFigures = 0x420180, kFieldFiguresCall = 0x4235E1, kBatt
 constexpr uint32_t kEffects = 0x442510, kEffectsCall = 0x424539, kNumbers = 0x40CC20, kNumbersCall = 0x42453E, kMark = 0x40CC80, kMarkCall = 0x424543; // after the map of the battle
 constexpr uint32_t kEnemy = 0x451AB0, kEnemyEntry = 0x4ACABC; // draws the name and the health of an enemy; where its class keeps that
 constexpr uint32_t kDrawCursor = 0x465C10, kDrawCursorCall = 0x46621A;
-constexpr uint32_t kCursorShape = 0x609EDC, kCursorVisible = 0x609EE8; // shapes 8 & 9 = standard pointer / click hand
+constexpr uint32_t kCursorVisible = 0x609EE8;            // replace ALL visible ED5 cursor shapes with HD mouse_cursor.png
+constexpr uint32_t kSavedCursorTable = 0x609EEC;         // Saved[2] x 40 bytes; +0 = inPlace
 
 bool want_hd_cursor() {
-    const int32_t shape = var<int32_t>(kCursorShape);
-    return var<uint8_t>(kCursorVisible) != 0 && (shape == 8 || shape == 9);
+    return var<uint8_t>(kCursorVisible) != 0;
 }
 
 void __fastcall draw_cursor_hook(void* self, void*, int arg) {
-    if (want_hd_cursor()) return;                        // [self + 0xB4] stays 0 -> 0x465EE0 restore is a clean no-op
+    if (want_hd_cursor()) {
+        // Clear inPlace on both backbuffer slots so 0x465EE0 restore & take_pointer_out stay clean no-ops.
+        var<int32_t>(kSavedCursorTable) = 0;
+        var<int32_t>(kSavedCursorTable + 40) = 0;
+        return;
+    }
     fn<void(__thiscall*)(void*, int)>(kDrawCursor)(self, arg);
 }
 constexpr uint32_t kWindow = 0x451060, kWindowCalls[] = {0x45171F, 0x45183B, 0x4520C7, 0x4521F0, 0x452CFC, 0x452FCB, 0x45342F, 0x45382B, 0x453C67, 0x453FFD, 0x45427E,
@@ -302,7 +307,7 @@ bool pixel_viewport(RECT& out) {
 
 GameCursor game_cursor() {
     if (!title_active() && !want_hd_cursor()) return {};
-    const POINT pt = game_mouse_pos();
+    const POINT pt = game_raw_mouse_pos();
     return {true, static_cast<float>(pt.x), static_cast<float>(pt.y), 26.0f};
 }
 

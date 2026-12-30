@@ -29,19 +29,23 @@ struct Pace {
         rest %= 15360;
     }
 
-    void show(uint32_t now, uint32_t time) {             // then waits until late() is not less than 0
+    void show(uint32_t now, uint32_t time, bool turbo = false) { // then waits until late() is not less than 0
         next(time);
-        if (const int by = late(now); by > 100 || by < -100) due += by; // it was loading, or in another pace
+        const int cap = turbo ? 300 : 100;
+        if (const int by = late(now); by > cap || by < -cap) due += by; // it was loading, or in another pace
     }
 
     // Is there time to draw the next one? If not, the game goes through it without drawing.
     // When targetHz > 0 and smaller than the tick rate (15360 / time), decimate cleanly without counting as lag.
-    bool in_time(uint32_t now, uint32_t time, int targetHz = 0) {
+    // While turbo is active, never accumulate tired/slow (avoids 10 s slowdown after releasing 6x turbo).
+    bool in_time(uint32_t now, uint32_t time, int targetHz = 0, bool turbo = false) {
         if (!time) return true;
         const bool lag = late(now) * 15360 >= static_cast<int>(time * 1000);
         if (lag) {
-            tired += 8;
-            if (tired >= 200) slow = true, since = now, tired = 0; // 25 in a row: a single stop of 100 ms does not get there
+            if (!turbo) {
+                tired += 8;
+                if (tired >= 200) slow = true, since = now, tired = 0; // 25 in a row: a single stop of 100 ms does not get there
+            }
             next(time);
             return false;
         }

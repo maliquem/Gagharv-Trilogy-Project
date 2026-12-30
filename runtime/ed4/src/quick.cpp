@@ -244,6 +244,8 @@ void note_hurry() {
 
 bool may_hurry() { return g_hurry && !movie_showing(); }
 
+bool in_battle() { return var<void*>(kBattle) != nullptr; }
+
 bool quick_matches() {
     return is_call(kButtonsCall, kButtons) && is_call(kFieldMenuCall, kFieldMenu) && is_call(kSaveCall, kSave) && is_call(kSavePath, kPath) && is_call(kLoadPath, kPath) && has_bytes(kReadSlot, {0x64, 0xA1, 0x00, 0x00, 0x00, 0x00, 0x6A, 0xFF, 0x68, 0xBB, 0x42, 0x4C, 0x00}) && is_call(kCloseCall, kCloseFile) && has_bytes(kCloseFile + 9, {0xF6, 0x46, 0x0C, 0x40}) &&
            is_call(0x430E12, kEmpty) && is_call(0x430E23, kFadeMusic) && is_call(0x430E32, kLoad) && is_call(kNewMapCall, kNewMap) && is_call(kLoadMapCall, kLoadMap) && is_call(0x46738E, kRoom) && is_call(0x46739D, kRead) && has_bytes(0x467421, {0x8D, 0x14, 0x49, 0x8D, 0x0C, 0x91, 0x8D, 0x7C, 0x48, 0x1C}) && is_call(kTitleCall, kTitle) && has_bytes(0x46AB50, {0xA1, 0xA0, 0x26, 0x4E, 0x00, 0x8B, 0x48, 0x18}) &&
