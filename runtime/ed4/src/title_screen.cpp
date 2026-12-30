@@ -110,6 +110,7 @@ constexpr float kHitY1 = kHitY0 + kItemCount * kRowPitch;
 
 std::atomic<int> g_subActionDepth{0};
 std::atomic<bool> g_loadModalActive{false};
+std::atomic<bool> g_exitActive{false};
 std::atomic<int> g_lastTitleSel{-1};
 std::mutex g_modalMutex;
 std::shared_ptr<hd::Sprite> g_modalSprite;
@@ -462,6 +463,14 @@ void __fastcall run_sub_action(void* self) {
     fn<void(__thiscall*)(void*)>(kTarget)(self);
 }
 
+void __fastcall run_exit_action(void* self) {
+    play_se(gagharv::ui_sfx::Sound::Confirm);
+    // Keep g_exitActive latched true until process teardown: kExitFn (0x42A4A0) unconditionally
+    // fades out, sets quit, and returns before the final frames finish presenting.
+    g_exitActive.store(true, std::memory_order_release);
+    fn<void(__thiscall*)(void*)>(kExitFn)(self);
+}
+
 void __fastcall open_option_menu(void*) {
     // Redirect ED4 Title "Option" directly to the unified F1/Home settings menu (open_menu fires Confirm SFX).
     open_menu();
@@ -532,12 +541,13 @@ void watch_title() {
     patch_call(kLoadDialogCall, &run_load_dialog_hook);
     patch_call(kNewGameCall, &run_sub_action<kNewGameFn>);
     patch_call(kOptionCall, &open_option_menu);
-    patch_call(kExitCall, &run_sub_action<kExitFn>);
+    patch_call(kExitCall, &run_exit_action);
     patch_call(kNativeSeMovePlayCall, &hook_native_move_se);
     for (const uint32_t call : kNativeSeOkCalls) patch_call(call, &suppress_native_se);
 }
 
 void title_tick_sfx() {
+    if (g_exitActive.load(std::memory_order_acquire)) return;
     const uint8_t* const menu = active_title_menu();
     if (!menu) {
         g_lastTitleSel.store(-1, std::memory_order_relaxed);
@@ -553,7 +563,9 @@ void title_tick_sfx() {
 }
 
 bool title_active() {
-    return g_loadModalActive.load(std::memory_order_acquire) || active_title_menu() != nullptr;
+    return g_exitActive.load(std::memory_order_acquire) ||
+           g_loadModalActive.load(std::memory_order_acquire) ||
+           active_title_menu() != nullptr;
 }
 
 bool ed4_midi_active() {
@@ -617,6 +629,15 @@ void ed4_sync_volumes(float music01, float effects01) {
 }
 
 bool title_layer(TitleLayer& out) {
+    if (g_exitActive.load(std::memory_order_acquire)) {
+        ensure_assets();
+        if (!g_assets.bg) return false;
+        out.active = true;
+        out.backdrop = g_assets.bg;
+        out.sprites.clear();
+        return true;
+    }
+
     if (g_loadModalActive.load(std::memory_order_acquire)) {
         ensure_assets();
         if (!g_assets.bg) return false;
@@ -682,6 +703,11 @@ bool title_layer(TitleLayer& out) {
 }
 
 bool title_map_mouse(int& x, int& y) {
+    if (g_exitActive.load(std::memory_order_acquire)) {
+        x = 10;
+        y = 10;
+        return true;
+    }
     if (g_loadModalActive.load(std::memory_order_acquire)) return true; // keep exact 640x480 coords for the HD Load modal
     if (!active_title_menu()) return false;
     if (x >= static_cast<int>(kHitX0) && x <= static_cast<int>(kHitX1) &&
