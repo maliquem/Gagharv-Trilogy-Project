@@ -162,6 +162,15 @@ def put_script(file, entry, d, texts, far):
     return bytes(out)
 
 
+# Original Falcom bitmap glyphs with wrong height/width (size, char, top_y, rows) — replaces exact original cells.
+FIX_GLYPHS = (
+    (16, "w", 6, "##.#.##/#..#..#/#..#..#/#..#..#/#.#.#.#/#.#.#.#/.#...#./.#...#."),
+    (12, "r", 4, "##.##/.##.#/.#/.#/.#/###"),
+    (12, "s", 4, ".###/#...#/.##/...#/##..#/#.##"),
+    (14, "W", 1, "##.#.##/#..#..#/#..#..#/#..#..#/#.#.#.#/#.#.#.#/#.#.#.#/.#...#./.#...#./.#...#./.#...#."),
+)
+
+
 def put_font(d, size):
     """Desenha os sinais que faltam na letra pronta: 32 bytes por letra, 2 por linha, só o primeiro usado (0x479050)."""
     d = bytearray(d)
@@ -171,6 +180,13 @@ def put_font(d, size):
         if int(n) == size:
             assert not any(d[p:p + 32]) and int(top) + art.count("/") < size, row
             for y, x in enumerate(art.split("/"), int(top)):
+                d[p + 2 * y] = int(x.translate(str.maketrans(".#", "01")).ljust(8, "0"), 2)
+    for n, c, top, art in FIX_GLYPHS:
+        if n == size:
+            p = 32 * (ord(c) - 32)
+            assert top + art.count("/") < size, (n, c)
+            d[p:p + 32] = bytes(32)
+            for y, x in enumerate(art.split("/"), top):
                 d[p + 2 * y] = int(x.translate(str.maketrans(".#", "01")).ljust(8, "0"), 2)
     return bytes(d)
 
@@ -489,7 +505,23 @@ def check_menus():
     return len(low), max(low)[0]
 
 
+def check_fonts():
+    raw = lbdat.read(GAME / "LIB" / "SYSTEM.DAT")
+    for n, c, top, art in FIX_GLYPHS:
+        data = put_font(lbdat.unpack(raw[FONTS[n]])[0], n)
+        p = 32 * (ord(c) - 32)
+        rows = [data[p + 2 * y] for y in range(n)]
+        ys = [y for y, v in enumerate(rows) if v]
+        assert ys and ys[0] == top and ys[-1] == top + art.count("/"), (n, c, ys)
+        mask = 0
+        for v in rows:
+            mask |= v
+        if n == 14 and c == "W":
+            assert mask == 0xFE, f"14px W width mask {mask:#x}"
+
+
 def check():
+    check_fonts()
     check_pages()
     places, src, lim = manifest()["texts"], sources(), limits()
     assert set(places) == set(src), "manifesto e cenas não batem"

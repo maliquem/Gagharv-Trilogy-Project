@@ -16,7 +16,7 @@ using System.Threading;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("The Legend of Heroes III, IV and V - English version setup")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 class PatchError : Exception { public PatchError(string key, params object[] a) : base(string.Format(T.S(key), a)) { } }
 

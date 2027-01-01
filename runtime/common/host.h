@@ -76,6 +76,7 @@ Quick quick_asked();
 void autosave(const std::wstring& place, const void* state, size_t size);
 bool autosave_asked(void* state, size_t size); // false: it has another size
 bool autosave_on();                    // the player wants them: ask it before making the bytes for autosave()
+bool hd_text_enabled();                // true when HD proportional text replacement is active
 bool smooth_motion();
 bool turbo_active();                   // true while turbo multiplier > 1x is actively speeding up gameplay
 void play_ui_sfx(gagharv::ui_sfx::Sound s); // plays unified ED5-style menu SFX respecting volume, focus, SE toggle, and headless mute

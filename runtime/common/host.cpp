@@ -124,6 +124,7 @@ std::atomic<bool> g_inBattleCache{false};
 std::atomic<bool> g_seEnabledCache{true};
 std::atomic<float> g_effectsVolumeCache{1.0f};
 std::atomic<bool> g_soundBehindCache{false};
+std::atomic<bool> g_hdTextCache{false};
 std::atomic<bool> g_appActive{true};
 std::atomic<bool> g_cursorActive{false};
 int g_lastCurHotX = 0, g_lastCurHotY = 0; // protected by g_screen
@@ -313,6 +314,7 @@ void ensure_config() {
         else g_cfg = load_config(ini_path());
         g_effectsVolumeCache.store(g_cfg.effectsVolume, std::memory_order_relaxed);
         g_soundBehindCache.store(g_cfg.soundBehind, std::memory_order_relaxed);
+        g_hdTextCache.store(g_cfg.hdText, std::memory_order_relaxed);
         if (!g_headless) RuntimeLogger::instance().set_crash_message(L"The game stopped because of an error. The details are in " + RuntimeLogger::instance().log_path());
         if (fresh) save_config(ini_path(), g_cfg);
         g_displayHz = query_monitor_refresh_hz();
@@ -553,6 +555,7 @@ template <typename Input> void use_menu(Input input, bool deferSave = false) {
     const auto before = std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH};
     const auto soundBefore = std::tuple{g_cfg.musicVolume, g_cfg.effectsVolume, g_cfg.soundBehind, g_cfg.soundfont};
     if (input()) {
+        g_hdTextCache.store(g_cfg.hdText, std::memory_order_relaxed);
         if (before != std::array{static_cast<int>(g_cfg.fullscreen), g_cfg.windowW, g_cfg.windowH}) {
             lock.unlock();
             apply_window();
@@ -1731,6 +1734,7 @@ void closing() {
 }
 
 bool autosave_on() { return g_cfg.autosave; }
+bool hd_text_enabled() { return kGame.text && g_hdTextCache.load(std::memory_order_relaxed); }
 bool smooth_motion() { return g_cfg.smooth; }
 bool turbo_active() { return active_turbo_mul10() > 10; }
 void play_ui_sfx(gagharv::ui_sfx::Sound s) {

@@ -285,6 +285,9 @@ void check_lost_card() {
 #if __has_include("entries_test.h")
 #include "entries_test.h"
 #endif
+#if __has_include("bitmap_font_test.h")
+#include "bitmap_font_test.h"
+#endif
 
 #if __has_include("seal.h")
 void check_seal() {
@@ -1778,6 +1781,9 @@ int main(int argc, char** argv) {
 #endif
 #if __has_include("entries_test.h")
     check_entries();
+#endif
+#if __has_include("bitmap_font_test.h")
+    check_bitmap_font();
 #endif
 #if __has_include("movie_words.h")
     check_movie_words();

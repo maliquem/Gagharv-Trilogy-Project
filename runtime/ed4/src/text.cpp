@@ -2,6 +2,7 @@
 // text of this game goes letter by letter through one function. The Japanese letters, which the font does not have, stay as they are.
 #include "text.h"
 
+#include "bitmap_font.h"
 #include "code_patch.h"
 #include "hd_text.h"
 #include "host.h"
@@ -18,7 +19,21 @@ namespace {
 
 using hd::Align;
 
-struct Font { uint8_t unused[0x38]; int size; };         // the only one, 0x1D22F38; a letter is half as wide as it is tall
+struct Font {                                            // the only one, 0x1D22F38; a letter is half as wide as it is tall
+    uint8_t pad0[0x08];
+    uint8_t* tables;                                     // array indexed by (size - 8) * 8 bytes; entry + 4 is FontTable*
+    uint8_t pad1[0x2C];
+    int size;
+};
+struct FontTable {
+    uint8_t pad0[0x04];
+    int height;
+    int first;
+    int last;
+    uint8_t* data;                                       // 32 bytes per glyph, 2 bytes per row, first byte holds 8px mask
+};
+static_assert(offsetof(Font, tables) == 0x08 && offsetof(Font, size) == 0x38);
+static_assert(offsetof(FontTable, height) == 0x04 && offsetof(FontTable, first) == 0x08 && offsetof(FontTable, last) == 0x0C && offsetof(FontTable, data) == 0x10);
 struct Pen {                                             // writes a text with codes
     int color, size, left, top, x, y, line;
     const uint8_t* after;                                // of a name or a number put in the text: where the text goes on
@@ -27,6 +42,7 @@ struct Speech { uint8_t unused[0x174]; const uint8_t* name; }; // the box where 
 static_assert(offsetof(Pen, after) == 0x1C);
 
 constexpr uint32_t kLetter = 0x480840, kPlainLetter = 0x4808F9, kPenLetter = 0x480C05;
+constexpr uint32_t kFontObj = 0x1D22F38;
 constexpr uint32_t kPlain = 0x4808A0;                    // a text without codes
 constexpr uint32_t kStep = 0x480A30;                     // of a text with codes: up to its next letter, and that letter
 constexpr uint32_t kWhole = 0x480C70, kWholeStep = 0x480C88; // all of it
@@ -70,12 +86,90 @@ float room(Align align, const Locked& to, int x, int y) {
     return corner_of(to, corner) ? static_cast<float>(window_right(x + corner.x, y + corner.y)) : 0;
 }
 
+// Bitmap font fixes & proportional metrics when HD text is off (original Falcom SYSTEM.DAT tables 45/50/46).
+FontTable* font_table(const Font* font, int size) {
+    if (!font || !font->tables || bm::size_slot(size) < 0) return nullptr;
+    auto* table = *reinterpret_cast<FontTable* const*>(font->tables + size * 8 - 0x3C);
+    if (!table || !table->data || table->height != size || table->first > 0x20 || table->last < 0x7E) return nullptr;
+    return table;
+}
+
+const uint8_t* g_cachedTableData[3] = {};
+bm::GlyphMetrics g_metricsLut[3][96] = {};
+
+void ensure_bitmap_table(FontTable* table, int size) {
+    const int slot = bm::size_slot(size);
+    if (!table || slot < 0 || g_cachedTableData[slot] == table->data) return;
+    for (const auto& f : bm::kGlyphFixes) {
+        if (f.size != size || f.ch < table->first || f.ch > table->last) continue;
+        uint8_t* glyph = table->data + (f.ch - table->first) * 32;
+        bool same = true;
+        for (int y = 0; y < size; ++y) same &= (glyph[y * 2] == f.oldRows[y]);
+        if (!same) continue;
+        DWORD old = 0;
+        if (!VirtualProtect(glyph, size * 2, PAGE_READWRITE, &old)) continue;
+        for (int y = 0; y < size; ++y) glyph[y * 2] = f.newRows[y];
+        VirtualProtect(glyph, size * 2, old, &old);
+    }
+    for (int code = 0x20; code <= 0x7E; ++code) {
+        if (code == ' ') {
+            g_metricsLut[slot][code - 0x20] = {0, bm::space_width(size)};
+            continue;
+        }
+        const uint8_t* glyph = table->data + (code - table->first) * 32;
+        g_metricsLut[slot][code - 0x20] = bm::measure_glyph_rows(glyph, size, 2);
+    }
+    g_cachedTableData[slot] = table->data;
+}
+
+bm::GlyphMetrics bitmap_metrics(const Font* font, int size, int code, bool keepDigitWidth) {
+    const int mono = size / 2;
+    if (code > 255) return {0, size};
+    if (code == ' ') return {0, bm::space_width(size)};
+    if (code < 0x21 || code > 0x7E) return {0, mono};
+    if (keepDigitWidth && code >= '0' && code <= '9') return {0, mono};
+    FontTable* table = font_table(font, size);
+    if (!table) return {0, mono};
+    ensure_bitmap_table(table, size);
+    return g_metricsLut[bm::size_slot(size)][code - 0x20];
+}
+
+struct BitmapState {
+    bool inScope = false;
+    bool hd = false;
+    bool active = false;
+    Align align = Align::Flow;
+    bool trim = false;
+    bm::LineTracker track{};
+} g_bm;
+
+struct BitmapScope {
+    BitmapState prev;
+    BitmapScope(bool hdOn, bool propActive, Align align, int x, int y, int minX) : prev(g_bm) {
+        g_bm = {true, hdOn, propActive, align, false, {x, y, minX, 0, x}};
+    }
+    ~BitmapScope() { g_bm = prev; }
+};
+
 // The game skips the spaces: only hd_text.h hears of them.
 void __fastcall draw_letter(Font* font, void*, const Locked* to, int x, int y, int color, int code) {
+    if (g_bm.active && g_bm.trim) {
+        if (g_bm.align == Align::Columns && g_bm.track.spaces && y == g_bm.track.origY && code >= '0' && code <= '9') {
+            x = g_bm.track.origX;
+        } else if (code >= 0x21 && code <= 0x7E) {
+            const auto m = bitmap_metrics(font, font->size, code, g_bm.align == Align::Columns);
+            x -= bm::trim_left(m.left, x, g_bm.track.minX);
+        }
+    }
     const auto draw = [&] { if (code != ' ') fn<void(__thiscall*)(Font*, const Locked*, int, int, int, int)>(kLetter)(font, to, x, y, color, code); };
     const int size = font->size, step = code > 255 ? size : size / 2, wide = std::max(step, 8); // the shadow of a narrow one may fall in the next place
     POINT corner;
     if (!corner_of(*to, corner) || x < 0 || y < 0 || x + wide > to->w || y + size > to->h) return draw();
+    const bool hdOn = g_bm.inScope ? g_bm.hd : hd_text_enabled();
+    if (!hdOn) {
+        hd::forget(x + corner.x, y + corner.y, wide, size);
+        return draw();
+    }
     constexpr wchar_t kHyphen = 0x2010;                  // the same sign as '-', which the shared code joins in one line when there are many; here each one is told apart
     const wchar_t c = code == '-' && hd::has_letter(kHyphen) ? kHyphen : letter_of(code);
     if (!hd::has_letter(c)) {
@@ -92,30 +186,81 @@ void __fastcall draw_letter(Font* font, void*, const Locked* to, int x, int y, i
 }
 
 template <Align kAlign> void __fastcall draw_plain(Font* font, void*, const Locked* to, int x, int y, int color, const uint8_t* text) {
-    hd::begin(kAlign, {}, room(kAlign, *to, x, y), true);
+    const int size = font->size, mono = size / 2;
+    const bool hdOn = hd_text_enabled();
+    FontTable* const table = !hdOn ? font_table(font, size) : nullptr;
+    const bool prop = table != nullptr;
+    if (prop) {
+        ensure_bitmap_table(table, size);
+        if constexpr (kAlign == Align::Center) {
+            int origW = 0, propW = 0;
+            bool first = true;
+            for (const uint8_t* p = text; *p;) {
+                const int code = take(p);
+                const int origStep = code > 255 ? size : mono;
+                const auto m = bitmap_metrics(font, size, code, false);
+                origW += origStep;
+                propW += (first && code >= 0x21 && code <= 0x7E) ? bm::advance_after_trim(m, 0, mono) : m.adv;
+                first = false;
+            }
+            if (origW > propW) x += (origW - propW) / 2;
+        }
+    }
+    if (hdOn) hd::begin(kAlign, {}, room(kAlign, *to, x, y), true);
+    BitmapScope scope(hdOn, prop, kAlign, x, y, std::max(0, x));
+    g_bm.trim = prop;
     while (*text) {
         const int code = take(text);
-        draw_letter(font, nullptr, to, x, y, color, code);
-        x += code > 255 ? font->size : font->size / 2;
+        const int origStep = code > 255 ? size : mono;
+        if (!prop) {
+            draw_letter(font, nullptr, to, x, y, color, code);
+            x += origStep;
+            continue;
+        }
+        const auto m = bitmap_metrics(font, size, code, kAlign == Align::Columns);
+        const int drawX = (kAlign == Align::Columns && g_bm.track.spaces && code >= '0' && code <= '9') ? g_bm.track.origX : x;
+        draw_letter(font, nullptr, to, drawX, y, color, code);
+        x = g_bm.track.step_x(code, size, x, y, kAlign == Align::Columns, false, m);
     }
-    hd::end();
+    if (hdOn) hd::end();
 }
 
 const uint8_t* __fastcall step(Pen* pen, void*, const Locked* to, const uint8_t* text, char* inserted, int* letter) {
+    const bool mayProp = g_bm.active;
+    if (mayProp && (pen->y != g_bm.track.origY || pen->x < g_bm.track.lastX)) {
+        g_bm.track.reset_line(pen->x, pen->y);
+    }
+    g_bm.trim = mayProp;
+    const int beforeX = pen->x;
+    const int beforeY = pen->y;
     int code = 0;
     const uint8_t* const next = fn<const uint8_t*(__thiscall*)(Pen*, const Locked*, const uint8_t*, char*, int*)>(kStep)(pen, to, text, inserted, &code);
-    if (code == ' ') {
-        Font space{{}, pen->size};
-        draw_letter(&space, nullptr, to, pen->x - pen->size / 2, pen->y, pen->color, code);
+    g_bm.trim = false;
+    const int size = pen->size, mono = size / 2;
+    const bool prop = mayProp && bm::size_slot(size) >= 0;
+    if (code == ' ' && (!g_bm.inScope || g_bm.hd)) {
+        Font space{};
+        space.size = pen->size;
+        draw_letter(&space, nullptr, to, pen->x - mono, pen->y, pen->color, code);
+    }
+    if (prop && code) {
+        const auto* font = reinterpret_cast<const Font*>(kFontObj);
+        const int origStep = code > 255 ? size : mono;
+        const bool wrapped = (pen->y != beforeY || pen->x - origStep < beforeX);
+        const int drawnX = wrapped ? (pen->x - origStep) : beforeX;
+        const auto m = bitmap_metrics(font, size, code, g_bm.align == Align::Columns);
+        pen->x = g_bm.track.step_x(code, size, drawnX, pen->y, g_bm.align == Align::Columns, wrapped, m);
     }
     if (letter && code) *letter = code;
     return next;
 }
 
 template <Align kAlign> void __fastcall draw_whole(Pen* pen, void*, const Locked* to, const uint8_t* text) {
-    hd::begin(kAlign, L"", room(kAlign, *to, pen->x, pen->y), true);
+    const bool hdOn = hd_text_enabled();
+    if (hdOn) hd::begin(kAlign, L"", room(kAlign, *to, pen->x, pen->y), true);
+    BitmapScope scope(hdOn, !hdOn, kAlign, pen->x, pen->y, std::max(0, pen->left));
     fn<void(__thiscall*)(Pen*, const Locked*, const uint8_t*)>(kWhole)(pen, to, text);
-    hd::end();
+    if (hdOn) hd::end();
 }
 
 // "Lv%2d %-14s ": a longer name would push the date to where the game does not wipe it. Only here is it written shorter.
@@ -126,9 +271,12 @@ void __fastcall draw_save(Pen* pen, void*, const Locked* to, const uint8_t* text
         if (const size_t at = line.rfind(word); line.size() > kLine + 1 && at != line.npos) line.replace(at, line.npos, brief);
     }
     line.resize(kLine);
-    hd::begin(Align::Columns, L"0", room(Align::Columns, *to, pen->x, pen->y), true);
+    const bool hdOn = hd_text_enabled();
+    if (hdOn) hd::begin(Align::Columns, L"0", room(Align::Columns, *to, pen->x, pen->y), true);
+    BitmapScope scope(hdOn, !hdOn, Align::Columns, pen->x, pen->y, std::max(0, pen->left));
     fn<void(__thiscall*)(Pen*, const Locked*, const uint8_t*)>(kWhole)(pen, to, reinterpret_cast<const uint8_t*>((line + ' ').c_str()));
-    hd::end();
+    if (g_bm.active) pen->x = g_bm.track.origX;          // keep the save date aligned even when a 14-15 char place leaves only 1 trailing space
+    if (hdOn) hd::end();
 }
 
 Stats g_stats{};
@@ -166,9 +314,11 @@ std::wstring ahead_of(const Pen& pen, const uint8_t* text) {
 }
 
 const uint8_t* __fastcall draw_spoken_again(Pen* pen, void*, const Locked* to, const uint8_t* text, char* inserted, int* letter) {
-    hd::begin(Align::Flow, ahead_of(*pen, text), room(Align::Flow, *to, pen->x, pen->y));
+    const bool hdOn = hd_text_enabled();
+    if (hdOn) hd::begin(Align::Flow, ahead_of(*pen, text), room(Align::Flow, *to, pen->x, pen->y));
+    BitmapScope scope(hdOn, !hdOn, Align::Flow, pen->x, pen->y, std::max(0, pen->left));
     const uint8_t* const next = step(pen, nullptr, to, text, inserted, letter);
-    hd::end();
+    if (hdOn) hd::end();
     return next;
 }
 
@@ -260,7 +410,8 @@ bool text_matches() {
     for (const uint32_t call : kShadeCalls) if (!is_call(call, kShade)) return false;
     return is_call(kMixCall, kMix) && is_call(kPlainLetter, kLetter) && is_call(kPenLetter, kLetter) && has_bytes(kQuantity, {0x68}) && has_bytes(kPrice, {'%', '6', 'd', 'R', 'O', 'S', 'E', 0}) && has_bytes(kQuantityBox, {0x8D, 0x4C, 0x11, 0x3C}) && has_bytes(kAnswers, {0x83, 0xC0, 0x08, 0x03, 0xC8}) &&
            has_bytes(kStatChange, {0x68, 0xE4, 0xB4, 0x4D, 0x00}) && has_bytes(kStatArrow, {0x83, 0xC0, 0x30}) && has_bytes(kStatColumn, {0x83, 0xC2, 0x60}) && has_bytes(kStatLeft, {0x81, 0xE9, 0xBC, 0x00, 0x00, 0x00}) && has_bytes(kStatPlace, {0x81, 0xC1, 0xB4, 0x00, 0x00, 0x00}) && has_bytes(0x4808D1, {0xF6, 0x82, 0x61, 0x6F, 0xD2, 0x01, 0x04}) &&
-           has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01});
+           has_bytes(0x480860, {0x8D, 0x8C, 0x40, 0xC0, 0x00, 0x00, 0x00}) && has_bytes(0x48086B, {0xA1, 0xD8, 0x1E, 0x4E, 0x00}) && has_bytes(0x479E70, {0x8B, 0x44, 0x24, 0x04, 0x89, 0x81, 0x74, 0x01}) &&
+           has_bytes(0x42676D, {0x8B, 0x46, 0x08, 0x8B, 0x4C, 0xF8, 0xC4}) && has_bytes(0x479050, {0x8B, 0x51, 0x08, 0x8B, 0x44, 0x24, 0x08});
 }
 
 void watch_text() {
