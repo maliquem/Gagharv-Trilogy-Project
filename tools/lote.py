@@ -430,6 +430,22 @@ def teste():
     z = "{C14}Clanca{N}{C13}East: Pinsel, 268 milo{N}East: Fagott, 580 milo"
     assert placa("{C14}クランカ{N}{C13}東　ピンゼル　　268 ミロ{N}　　ファゴット　580 ミロ", "{C14}Clanca{N}{C13}East  Pinsel  268 milo{N}Fagott  580 milo") == z
     assert placa("東　あ　1 ミロ", z) == z and placa("あと985ミロ。", "Another 985 milo.") == "Another 985 milo."
+    from syntactic_wrap import classify_eol_token, has_orphan_eol, syntactic_wrap_words
+    assert classify_eol_token("the") == "func" and classify_eol_token('"The') == "func" and classify_eol_token("{C13}of") == "func"
+    assert classify_eol_token("Mr.") == "prefix" and classify_eol_token("Lord") == "prefix"
+    assert classify_eol_token("Lord,") == "" and classify_eol_token("in.") == "" and classify_eol_token('"the"') == ""
+    g_ln = ["We traveled across the", "wide ocean."]
+    dp_ln = syntactic_wrap_words("We traveled across the wide ocean.".split(" "), 24, 24, len, g_ln)
+    assert dp_ln == ["We traveled across", "the wide ocean."] and not has_orphan_eol(dp_ln)
+    g_tight = ["12345678901234567890 the", "123456789012345678901234"]
+    assert syntactic_wrap_words(" ".join(g_tight).split(" "), 24, 24, len, g_tight) == g_tight
+    s_oh = "Oh, but before that, Julio, listen to me a minute."
+    dp_oh = syntactic_wrap_words(s_oh.split(" "), 48, 48, len, ["Oh, but before that, Julio, listen to me a", "minute."])
+    assert dp_oh == ["Oh, but before that, Julio, listen to me", "a minute."] and not has_orphan_eol(dp_oh)
+    s_well = "Well, of course I am. It's been ages since it was just you and me, Forty, going all the way to Clanca."
+    g_well = ["Well, of course I am. It's been ages since it", "was just you and me, Forty, going all the way to", "Clanca."]
+    dp_well = syntactic_wrap_words(s_well.split(" "), 48, 48, len, g_well)
+    assert dp_well[0] == g_well[0] and all(len(ln.split()) > 1 and len(ln) > 12 for ln in dp_well[:-1]) and not has_orphan_eol(dp_well)
     print("ok")
 
 

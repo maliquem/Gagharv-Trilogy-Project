@@ -15,6 +15,7 @@ from game import GAME, PACKS, ROOT, XP, Exe, campo, join, largura, lbdat, load_a
 import images  # noqa: E402
 import imagens  # noqa: E402
 import lote  # noqa: E402
+from syntactic_wrap import has_orphan_eol, syntactic_wrap_words  # noqa: E402
 
 MANIFEST = ROOT / "traducao" / "ed5" / "extracted" / "manifest.json"
 WORK = 0x40000  # memória de leitura do motor, entrada comprimida (exe 0x42AD69)
@@ -51,15 +52,27 @@ def quebra(s, larg, col=0):
         if part in ("{N}", "{NEW}", "{CLR}"):
             col = 0
         elif col + largura(part) > larg:
+            first_col = col
             words = part.split(" ")
+            greedy_chunks = []
+            cur_line_parts = []
             for i, w in enumerate(words):
                 gap = " " * bool(i)
                 if (i or col) and w and col + largura(gap + w) > larg:
-                    gap, col = "{N}", 0
+                    greedy_chunks.append("".join(cur_line_parts))
+                    cur_line_parts = []
+                    gap, col = "", 0
                 if largura(w) > larg:
                     raise ValueError(f"palavra maior que a linha de {larg} letras: {w!r}")
-                out.append(gap + w)
+                cur_line_parts.append(gap + w)
                 col += largura(gap + w)
+            greedy_chunks.append("".join(cur_line_parts))
+            if first_col == 0 and len(greedy_chunks) > 1 and not part.startswith(" "):
+                dp_chunks = syntactic_wrap_words(words, larg, larg, largura, greedy_chunks)
+                out.append("{N}".join(dp_chunks))
+                col = largura(dp_chunks[-1])
+            else:
+                out.append("{N}".join(greedy_chunks))
             continue
         col += largura(part)
         out.append(part)
@@ -301,7 +314,7 @@ def check():
     t = monta(words, "あ{N}い", 48, None)[0]
     lines = t.split("{N}")
     assert len(lines) > 4 and max(map(largura, lines)) <= 48 and " ".join(lines) == words  # a 4ª linha com nome vira a página 2, no próprio motor
-    assert all(largura(a) + 1 + largura(b.split(" ")[0]) > 48 for a, b in zip(lines, lines[1:]))
+    assert not has_orphan_eol(lines)
     assert quebra("one two", 48, 43) == ("one{N}two", 3) and quebra("a{N}b", 48) == ("a{N}b", 1)
     assert monta("{C14}Sword{C15}Old.", "{C14}剣{N}{C15}古い。", 50, 4)[0] == "{C14}Sword{N}{C15}Old."
     assert monta("{NEW}{C14}Log{C13} One.", "{NEW}{C14}記録{N}{C13}一。", 48, None)[0] == "{NEW}{C14}Log{N}{C13}One."

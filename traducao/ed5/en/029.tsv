@@ -37,12 +37,12 @@ c5_m125_08_003	(Uh-oh, this one might be sharp...)
 c5_m125_08_004	(Our plan's flopped already, has it...?)
 c5_m125_08_005	Um, um, um, well, you see...
 c5_m125_08_006	What's the matter, lad? You seem rattled.
-c5_m125_08_007	{S28}Oh, what a sorry state of affairs!
+c5_m125_08_007	{S28}Oh, what a crying shame this is!
 c5_m125_08_008	Huh?
-c5_m125_08_009	Ohh... so very sorry.
+c5_m125_08_009	Ohhh... a crying shame indeed...
 c5_m125_08_010	Boo-hoo... sniff, sniff...
 c5_m125_08_011	And here we left our precious fields to rack and ruin and hurried all this way, hoping we could be of some use...
-c5_m125_08_012	And now you'll say you've no use for children and old folks, and send us packing with some smooth talk. Cough, cough...
+c5_m125_08_012	Only for you to say you've no use for children and old folks, and send us packing with smooth talk! Cough, cough...
 c5_m125_08_013	We came all this way because we wanted to be soldiers...
 c5_m125_08_014	Sniff, sniff... That's so cruel.
 c5_m125_08_015	It's just too mean.
@@ -59,7 +59,7 @@ c5_m125_08_025	(Don't let your guard down. That captain seems to have noticed so
 c5_m125_03_001	Ah, now you look a bit more like soldiers.
 c5_m125_03_002	What, there aren't enough uniforms?
 c5_m125_03_003	What with the resonance stone hunt and the experiments, we've had a rush of new recruits lately.
-c5_m125_03_004	Never mind. Having people in street clothes wandering about wrecks discipline. The rest of you will serve the victuals.
+c5_m125_03_004	No matter. Personnel in civilian attire wandering the halls undermines military order. The rest of you will serve the victuals.
 c5_m125_03_005	Vick... choo-alls?
 c5_m125_03_006	Victuals.
 c5_m125_03_007	You will hand out meals to the soldiers who cannot leave their posts.
@@ -70,7 +70,7 @@ c5_m125_03_011	I'll be at Resonance Stone Search Headquarters. Bring a meal to m
 c5_m125_03_012	Now that you understand, get down to the basement kitchen.
 c5_m125_03_013	On the double!
 c5_m125_03_014	Go to the barracks next door and get yourselves properly outfitted. After that, I'll give you your duties.
-c5_m125_03_015	Ah, it's you folks.
+c5_m125_03_015	Ah, there you are.
 c5_m125_03_016	So you're volunteering to be soldiers?
 c5_m125_03_017	Yes.
 c5_m125_03_018	Very good. In that case, you are admitted to the ranks.
@@ -154,13 +154,13 @@ c5_m125_04_023	Hey, hey. Where are you off to with no business? Hasn't the capta
 c5_m125_04_024	Why are you walking around here? Civilians stay indoors.
 c5_m125_05_001	Hey, recruit! The checkpoint isn't your post.
 c5_m125_05_002	Quit wandering around.
-c5_m125_05_003	Hey, civilians, quit hanging around! A special experiment's under way, and there's a ban on civilians going out.
+c5_m125_05_003	Hey, civilians, quit hanging around! A special experiment's underway, and you're all under curfew.
 c5_m125_05_004	Hang around like that and I'll arrest you.
 c5_m125_05_005	Hey, recruit! Look sharp! The civilians will walk all over you.
 c5_m125_05_006	A recruit, and you're lazing about? Go get some work from Captain Naresa.
 c5_m125_05_007	You're travelers, aren't you?
-c5_m125_05_008	If you don't want to get mixed up in trouble, stay quietly in your inn and don't set one foot outside until the experiment at the lake is over.
-c5_m125_05_009	Hmm, my, well, well. That's really something. You're no run-of-the-mill recruit.
+c5_m125_05_008	If you want to stay out of trouble, hole up at the inn and don't step outside until the lake experiment's over.
+c5_m125_05_009	Huh. Well, look at that. That's really something--you're no ordinary recruit.
 c5_m125_05_010	You got hold of a resonance stone!?
 c5_m125_05_011	That's incredible!
 c5_m125_05_012	Hurry and hand it to the captain!
@@ -172,19 +172,19 @@ c5_m125_05_017	Yeah, that's right.
 c5_m125_05_018	Thanks to that, we get sent down those dangerous holes, and the injured just keep piling up.
 c5_m125_05_019	How about we go get one?
 c5_m125_05_020	Hmph, we've been breaking our backs and can't manage it. Don't make me laugh.
-c5_m125_05_021	That cave underground has resonance stones hidden in it, so naturally it's got some nasty mud-flow traps. There are monsters, too. Go traipsing in there and you'll die.
+c5_m125_05_021	There's a reason those resonance stones stayed hidden down there--nasty mudflow traps, plus monsters. Wander in and you're dead.
 c5_m125_05_022	This area is off limits even to regular soldiers. Leave at once.
 c5_m125_05_023	So you're the recruit who fetched a resonance stone and asked to be jailer?
-c5_m125_05_024	Another accident at the resonance stone holes, I hear. Frightening business.
+c5_m125_05_024	Another accident at the resonance stone holes, I hear. Scary stuff.
 c5_m125_05_025	Heard about the beauty in the dungeon? A black-haired woman His Excellency Commander Zenon brought in. Why do you suppose they locked her up?
 c5_m125_05_026	So you're the recruit everyone's talking about. Well, do a good job of it.
 c5_m125_05_027	What kind of getup is that! You've gone slack! A soldier of Pukasas keeps his gear squared away!
 c5_m125_05_028	What are you doing in a place like this!
 c5_m125_05_029	Report to your jailer's duty at once.
 c5_m125_05_030	You're the new jailer? I've had word from His Excellency Commander Zenon. Get to your post at once.
-c5_m125_05_031	So you're the recruit who's been made the new jailer? Well, until there's official permission, you're not getting past me.
+c5_m125_05_031	You're the recruit assigned as the new jailer? Nobody gets past me without official clearance.
 c5_m125_05_032	Captain Naresa's so good-natured that every fiddly little job gets pushed on him.
-c5_m125_05_033	The resonance stone search and running the prison. On top of that, he's stuck training you recruits. If you feel sorry for him, don't make trouble.
+c5_m125_05_033	Hunting resonance stones, running the prison, and now training you recruits. If you feel sorry for him, don't make trouble.
 c5_m256_02_001	So this is the kitchen.
 c5_m256_02_002	Oh, here you are, recruits.
 c5_m256_02_003	Straight to it, then. Take the meals over there to Lord Necros and Commander Zenon.
@@ -265,21 +265,21 @@ c5_m256_01_002	(Don't let your guard down, Forte.)
 c5_m256_01_003	(Seems Commander Zenon is Emperor Lausen's right-hand man.){N}(I hear he's the one running the "Dark Sun" experiment.)
 c5_m256_01_004	(Look too nervous and they'll catch on. Go in nice and calm.)
 c5_m256_01_005	Whiiine.
-c5_m256_01_006	(How did Necros seem?{N}He and Zenon are most likely the ones{N}who cooked up this experiment.)
-c5_m256_01_007	(They're not men to take lightly.)
-c5_m256_01_008	(It seems Necros is in the castle. He's a sorcerer who serves as a sort of military adviser. He's the man who helped Breger with the Wooden Soldier Plan.)
+c5_m256_01_006	(How did Necros look? He and Zenon are almost certainly the ones behind this experiment.)
+c5_m256_01_007	(They are not men to take lightly.)
+c5_m256_01_008	(Necros is in the castle. He is a sorcerer who acts as military advisor--the same man who backed Breger's Wooden Soldier Plan.)
 c5_m256_01_009	(Don't let him see through you.)
 c5_m256_01_010	(That experiment facility on the lake is fishy.)
-c5_m256_01_011	(There's a mud lake on the south side of the capital, and the experiment facility's said to be across the plank walkway there. Who knows what they mean to test...)
+c5_m256_01_011	(There's a mud lake south of the capital, and the experiment facility's across the plank walkway. Wonder what they're testing...)
 c5_m256_01_012	(It's got a dangerous feel to it.)
-c5_m256_01_013	(Don't worry. Nobody'll find out, nobody'll find out!)
+c5_m256_01_013	(We're fiiine! They won't catch on, they won't catch on!)
 c5_m256_01_014	(Forty. Did you pick up anything useful?)
 c5_m256_01_015	(Forty. Did you take one to Resonance Stone Search Headquarters?)
-c5_m256_01_016	(It looks like Captain Naresa, the one who gave us orders, is in charge of it.)
+c5_m256_01_016	(Sounds like Captain Naresa--the one who gave us our orders--is in charge there.)
 c5_m256_01_017	(They've confirmed there are resonance stones in the caves underground. But the traps in there are so nasty they can't get the stones out.)
 c5_m256_01_018	(Be careful, Forty.)
 c5_m256_01_019	(I will.)
-c5_m256_01_020	I hear you said you'd fetch a resonance stone because you wanted to be a jailer? What's going on in that head of yours?
+c5_m256_01_020	Heard you offered to fetch a resonance stone just to be made jailer. What's got into that head of yours?
 c5_m256_01_021	Captain Naresa sure has his share of troubles.
 c5_m256_01_022	Good work. First job was tough, wasn't it?
 c5_m256_01_023	The cleaning up's done too, so you can knock off.

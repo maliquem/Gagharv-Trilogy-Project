@@ -1,0 +1,141 @@
+{
+  "game": "ed5",
+  "project_name": "The Legend of Heroes V: Cagesong of the Ocean",
+  "totals": {
+    "scenes": 1247,
+    "lines": 33283,
+    "aligned_coverage_pct": 100.0,
+    "voices": 539,
+    "glossary_locked": 1900,
+    "callbacks": 156
+  },
+  "triage_summary": {
+    "R1": 1242,
+    "R2": 5,
+    "R3": 0,
+    "total_triaged": 1247
+  },
+  "true_actionable_phase2": {
+    "hard_ascii_error_ids": [
+      "c0_m056_01_017"
+    ],
+    "contraction_violation_ids": [
+      "c0_m169_01_005", "c0_m169_01_008", "c0_m169_01_035",
+      "c0_m169_02_006", "c0_m169_02_011", "c0_m169_02_012",
+      "c2_m160_04_002", "c2_m160_04_006", "c2_m171_02_001",
+      "c2_m171_02_004", "c2_m172_01_031", "c2_m173_06_006",
+      "c2_m173_06_007", "c2_m173_06_011", "c2_m180_03_022",
+      "c2_m180_03_023", "c2_m180_03_029", "c3_m200_01_017",
+      "c3_m200_01_018", "c3_m201_01_024", "c3_m201_01_025",
+      "c3_m201_01_026", "c3_m201_01_029", "c3_m201_02_015",
+      "c3_m201_02_028", "c3_m201_02_030", "c3_m201_02_033",
+      "c3_m201_02_038", "c3_m201_05_008", "c2_m012_01_010",
+      "c2_m163_02_029", "c2_m181_01_007", "c2_m181_01_012",
+      "c3_m097_02_019", "c3_m097_02_020", "c3_m097_02_026",
+      "c3_m215_01_010", "c3_m215_01_034", "c3_m215_01_038",
+      "c3_m215_01_039", "c3_m215_02_001", "c3_m215_02_002",
+      "c3_m241_01_004", "c3_m241_01_005", "c3_m241_01_006",
+      "c5_m197_01_022", "c5_m218_02_013", "c5_m218_02_015",
+      "c5_m218_02_016", "c5_m218_03_005", "c0_m058_03_001",
+      "c0_m058_03_012", "c0_m058_04_004", "c0_m058_07_003",
+      "c0_m058_08_003", "c0_m058_08_006", "c0_m058_08_029",
+      "c0_m058_08_030", "c0_m058_09_007", "c2_m064_06_018",
+      "c0_m058_11_001", "c1_m031_07_023", "c1_m031_08_004",
+      "c1_m035_08_018", "c1_m035_11_001", "c1_m035_11_002",
+      "c1_m035_11_003", "c7_m140_23_001", "c7_m140_23_012",
+      "c7_m143_05_032", "c7_m143_05_034", "c7_m140_18_011"
+    ],
+    "real_glossary_fixes": [
+      {
+        "line_id": "c0_m104_07_015",
+        "issue": "Glossary term '高架水路' ('elevated aqueduct') drifted to 'raised channels' (also 'water bridge' in _012/_014)",
+        "fix_hint": "Change 'raised channels' to 'elevated aqueducts' (and align _012/_014 to 'elevated aqueduct')"
+      },
+      {
+        "line_id": "c4_m111_01_002",
+        "issue": "Glossary term '共鳴石' ('resonance stone') shortened to 'the stone' right after _001",
+        "fix_hint": "Clarify to 'the resonance stone' if natural in context"
+      }
+    ],
+    "real_numeric_fixes": [
+      {
+        "line_id": "c0_m240_01_003",
+        "issue": "Distance to Dogana mistranscribed as '816 milo' instead of Japanese '863 ミロ'",
+        "fix_hint": "Change '816 milo' to '863 milo'"
+      }
+    ],
+    "real_callback_fixes": [
+      {
+        "line_id": "c1_m004_19_035",
+        "issue": "Opera Act 6 Scene 3 line 3 drifted from locked cb_opera_035",
+        "fix_hint": "Restore locked wording: 'the sun in black flame we have sunk deep in the earth;'"
+      }
+    ],
+    "lote_warning_fixes": [
+      {"line_id": "c1_m037_07_004", "issue": "MANIA tic 'To think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c1_m037_06_012", "issue": "MANIA tic 'To think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c0_m054_04_001", "issue": "MANIA tic 'To think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c3_m201_03_013", "issue": "MANIA tic 'to think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c0_m208_03_010", "issue": "MANIA tic 'To think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c0_m208_04_004", "issue": "MANIA tic 'To think ...'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c3_m079_04_033", "issue": "MANIA tic 'Either way,'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c6_m270_04_023", "issue": "MANIA tic 'Either way,'", "fix_hint": "Recast to natural speech"},
+      {"line_id": "c3_m204_02_001", "issue": "MANIA tic 'What is it...'", "fix_hint": "Tighten phrasing"},
+      {"line_id": "c7_m143_02_028", "issue": "MANIA tic 'on earth'", "fix_hint": "Tighten phrasing"}
+    ],
+    "manual_break_orphan_ids": [
+      "c2_m148_05_016",
+      "c7_m146_01_032"
+    ],
+    "greedy_wrap_orphans_fixable_by_dp": 4474,
+    "vwf_overflow_verdict": "0 real hard pixel overflows (384px limit); 4,474 greedy-wrap orphans fixable deterministically via DP; 2 actionable manual-{N} orphans."
+  },
+  "phase1_target_scenes": [
+    {"scene_id": "c0_m024_02", "kind": "comedy", "why": "Game-opening rope snap and McBain/Forte 'Amateur!' volley."},
+    {"scene_id": "c0_m002_07", "kind": "comedy", "why": "McBain kissing Hester's cheek in joy and Forte's deadpan scold."},
+    {"scene_id": "c0_m002_13", "kind": "comedy", "why": "Hard-of-hearing Granny Zira misdirect ('hanging it out to dry') and shouting banter with McBain."},
+    {"scene_id": "c0_m058_17", "kind": "pun", "why": "Yuto's 'man-to-man promise' logic gag and 'Mister Bleater' (shitsuji/hitsuji butler/sheep) wordplay."},
+    {"scene_id": "c1_m004_02", "kind": "pun", "why": "Fan-girl kiss-the-wrong-man slapstick and Jiri's 'sitting duck' (kamo) scheming setup."},
+    {"scene_id": "c1_m023_07", "kind": "comedy", "why": "Shao & Rachel rescuing the troupe; sharpen Rachel's cocky beauty/dad jab and Shao's barker timing."},
+    {"scene_id": "c1_m032_02", "kind": "comedy", "why": "Naming quarrel over Rick (Rick / Gregorius / Pokotaro, 'Gregory-gorilla' pun)."},
+    {"scene_id": "c1_m034_04", "kind": "pun", "why": "Cantos composer-parody students and 'Little Walnut Doll' / 'Nutcracking Toy Soldier' title joke."},
+    {"scene_id": "c1_m035_07", "kind": "comedy", "why": "Teahouse hostage farce with Schubel's pepper-bomb sneezing interruptions."},
+    {"scene_id": "c0_m054_05", "kind": "poetry", "why": "Shao & Rachel's rhymed Embolin bakery street-patter, riddle buildup, and 'Bread-a-da-daaa!' flop."},
+    {"scene_id": "c0_m232_04", "kind": "comedy", "why": "Drunk Kanak's tavern flirtation and Una sulking over 'a bit more glamour'."},
+    {"scene_id": "c2_m173_04", "kind": "comedy", "why": "Eaton swooning over the Banquet steamer alongside Cyrano's 'Zero votes! For ME!' meltdown."},
+    {"scene_id": "c2_m182_01", "kind": "key_voice", "why": "Plastered Roland calling Forte 'Forty' in front of Galenno; sharpen tipsy rhythm and deadpan reaction."},
+    {"scene_id": "c3_m206_03", "kind": "pun", "why": "Drunk Numeros soldier misreading 'Stardust Cantata' as 'Can't-ata?' and drunkenly toasting himself."},
+    {"scene_id": "c5_m125_03", "kind": "pun", "why": "Captain Naresa's pompous 'victuals' vs Una's 'Vick... choo-alls?' word-mangle."},
+    {"scene_id": "c5_m125_08", "kind": "comedy", "why": "McBain's fake-farmer sob act bluffing Captain Naresa into enlisting the troupe."},
+    {"scene_id": "c6_m233_01", "kind": "pun", "why": "Thomas & Ramon trading literal 'catch your eye' / 'fit in my eye' joke while Myle deadpans."},
+    {"scene_id": "c9_m231_08", "kind": "pun", "why": "Radio-drama bar parody: Toride's katakana-ro/kanji-kuchi pun and Minami's 'hair away from genius' sting."}
+  ],
+  "phase3_target_scenes": [
+    {"scene_id": "c0_m054_15", "track": "R2", "speakers": ["マクベイン", "アルトス", "フォルト", "ウーナ", "エドガー"], "why": "R2 CRUTCH_REPETITION ('Honestly,' in _018) + bakery crew banter."},
+    {"scene_id": "c0_m104_08", "track": "R2", "speakers": ["ウーナ", "マシュー親方", "アルトス", "マクベイン"], "why": "R2 CRUTCH_REPETITION ('Honestly,' in _012) + Matthew/Altos/Una contrast."},
+    {"scene_id": "c2_m064_18", "track": "R2", "speakers": ["フォルト", "ウーナ", "アルトス", "ペニソラ兵士"], "why": "R2 CRUTCH_REPETITION ('Honestly,' in _020) + Mousse soldier/troupe contrast."},
+    {"scene_id": "c2_m064_19", "track": "R2", "speakers": ["クプレ", "旅人", "町の人"], "why": "R2 CRUTCH_REPETITION ('honestly,' in _004) + Mousse inn-tavern chatter."},
+    {"scene_id": "c3_m222_12", "track": "R2", "speakers": ["砂漠の交易商", "フォルト", "ウーナ", "アイーダ"], "why": "R2 CRUTCH_REPETITION ('That's right,' in _005) + trader/troupe exchange."},
+    {"scene_id": "c0_m039_03", "track": "crutch_mania", "speakers": ["Ａ"], "why": "Top mania count (4 warnings) in comic developer crayfish anecdote finale."},
+    {"scene_id": "c5_m125_05", "track": "crutch_mania", "speakers": ["ヌメロス兵士", "フォルト", "ウーナ"], "why": "Top mania cluster (4 warnings); soldier checkpoint phrasing."},
+    {"scene_id": "c3_m198_01", "track": "crutch_mania", "speakers": ["ヌメロス兵士", "フォルト", "ウーナ"], "why": "3 mania warnings + 'chill ran down my spine' cliché in _019."},
+    {"scene_id": "c5_m256_01", "track": "crutch_mania", "speakers": ["フォルト", "ウーナ", "マクベイン", "料理人"], "why": "3 mania warnings in castle-infiltration whispered banter."},
+    {"scene_id": "c0_m268_01", "track": "crutch_mania", "speakers": ["トーマス", "ルカ", "アヴィン", "マイル", "船乗り"], "why": "3 mania warnings; Planetos II crew vs Avin/Myle voice distinction."},
+    {"scene_id": "c7_m138_02", "track": "crutch_mania", "speakers": ["異界の老人", "フォルト", "ウーナ", "ミッシェル", "アヴィン"], "why": "3 mania warnings; old Otherworld fisherman vs Michel and Avin."},
+    {"scene_id": "c7_m143_08", "track": "crutch_mania", "speakers": ["レオーネ", "クアット", "ノーヴェ", "ツヴェル", "ミッシェル", "フォルト"], "why": "3 mania warnings; serene Leone vs curt/formal Otherworld assassins."},
+    {"scene_id": "c6_m234_02", "track": "crutch_mania", "speakers": ["アリア", "フォルト", "ウーナ", "デュオール"], "why": "4 mania warnings; tighten Luzark notes and sharpen Aria vs Duor vs Forte/Una."},
+    {"scene_id": "c1_m037_08", "track": "crutch_mania", "speakers": ["スイング団・下っ端", "フォルト", "ウーナ", "老婆の声"], "why": "3 mania warnings; underling pleading cadence and swap-shop song flow."},
+    {"scene_id": "c3_m087_02", "track": "voice_bleed", "speakers": ["アイーダ", "フォルト", "ウーナ", "マクベイン"], "why": "First appearance of Aida; separate breezy/fiery Aida from Una (cos=0.96) and Forte (cos=0.97)."},
+    {"scene_id": "c3_m217_02", "track": "voice_bleed", "speakers": ["アイーダ", "ロゼット", "ホルスト町長", "マクベイン", "フォルト", "ウーナ"], "why": "Rozet Workshop reunion; contrast Aida, Una, Forte, gruff Rozet, timid Mayor Holst."},
+    {"scene_id": "c4_m245_01", "track": "voice_bleed", "speakers": ["マクベイン", "フォルト", "ウーナ", "アイーダ", "衛兵"], "why": "Grimm Bridge tour; contrast Aida's concealed acrophobia vs Una and McBain."},
+    {"scene_id": "c4_m250_03", "track": "voice_bleed", "speakers": ["フロード", "アイーダ", "フォルト", "ウーナ", "マクベイン"], "why": "Froude 'swindler for justice' reveal; sharpen Froude vs Aida (cos=0.95) and Forte."},
+    {"scene_id": "c5_m196_07", "track": "voice_bleed", "speakers": ["アイーダ", "フォルト", "ウーナ", "マクベイン", "パルマン"], "why": "Aida putting on a brave face after Capri; halting/defiant Aida vs Una/Forte/Palman."},
+    {"scene_id": "c6_m257_09", "track": "voice_bleed", "speakers": ["アイーダ", "アリア", "パルマン", "フォルト", "ウーナ", "マクベイン"], "why": "Post-rescue parting; breezy-brave Aida, quiet Aria, formal Palman, Una/Forte."},
+    {"scene_id": "c2_m179_03", "track": "voice_bleed", "speakers": ["ローランド", "エリーゼ", "フォルト", "ウーナ"], "why": "Rytom confrontation; rough passionate Roland vs guarded bitter Elise."},
+    {"scene_id": "c2_m173_01", "track": "voice_bleed", "speakers": ["エリーゼ", "ウーナ", "マクベイン", "フォルト", "レイチェル"], "why": "Hurt-polite Elise vs earnest Una and seasoned McBain."},
+    {"scene_id": "c6_m132_09", "track": "voice_bleed", "speakers": ["アヴィン", "マイル", "フォルト", "ウーナ"], "why": "Blunt Avin and dry-ironic Myle against Forte and Una."},
+    {"scene_id": "c6_m013_01", "track": "voice_bleed", "speakers": ["アヴィン", "トーマス", "ミッシェル", "フォルト", "ウーナ"], "why": "Voyage aboard Planetos II (sync duplicate c0_m267!); Avin, Thomas, Michel, Forte."},
+    {"scene_id": "c2_m291_01", "track": "voice_bleed", "speakers": ["アルトス", "アリア", "パルマン", "アヴィン", "マイル", "デュオール", "マクベイン"], "why": "Post-climax ensemble; Altos vs Avin (cos=0.94), Aria vs Elise, Duor."},
+    {"scene_id": "c3_m201_03", "track": "voice_bleed", "speakers": ["アルトス", "バルタザール", "フォルト", "ウーナ", "マクベイン"], "why": "Theater rehearsal; modest Altos vs formal Balthazar and Forte."}
+  ]
+}

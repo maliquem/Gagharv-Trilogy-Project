@@ -17,18 +17,24 @@
 | お札流し | wish-slip floating |  | concept | jogo | - | rito; ed4 |
 | お菓子 | Sweets |  | item | jogo | - | item; ed5 |
 | お食事 | Meal |  | item | jogo | - | item; ed5 |
+| かすみの道 | Misty Path |  | location | jogo | - | ed4; lugar |
 | かんしゃく玉 | Cracker Ball |  | item | jogo | - | item; ed4 |
 | きつい女の声 | Shrill Woman |  | character | jogo | - | pessoa; gênero f; ed4 |
+| ご神体 | sacred statue |  | concept | jogo | - | ed4; termo |
 | さうんどちゃん | Soundy |  | concept | jogo | - | rótulo; ed4 |
 | すずかけ落とし | Sycamore Drop |  | skill | jogo | - | magia/golpe; ed4 |
+| せくしーぱんつ | Fancy Underpants |  | item | jogo | - | item; ed4; aprovado por ela |
 | ちびコンペファイア | Mini Compe Fire |  | skill | jogo | - | magia/golpe; ed4 |
 | ちょわ～(滅) | Hi-yah! |  | skill | jogo | - | magia/golpe; ed4 |
 | とれたてキャベツ | Fresh Cabbage |  | item | jogo | - | item; ed4 |
 | とれたてトマト | Fresh Tomato |  | item | jogo | - | item; ed4 |
 | ならず者 | Ruffian |  | creature | jogo | - | monstro; ed5 |
 | なわとびの縄 | Jump Rope |  | item | jogo | - | item; ed4 |
+| ぬいぐるみ捜索 | Stuffed Toy Search |  | concept | jogo | - | ed4; pedido da guilda |
+| ばるどす様 | Lord Baldoos |  | concept | jogo | - | ed4; fala infantil da Nita |
 | ひゃははは！　燃えろ！　砕けろ！ | Hyahaha! Burn! Shatter! |  | skill | jogo | - | magia/golpe; ed4 |
 | ひゃは！　蝕まれてしまえっ | Hyaha! Rot away! |  | skill | jogo | - | magia/golpe; ed4 |
+| ほえほえ鳥の羽 | Yap-Yap Bird Feather |  | item | jogo | - | item; ed4 |
 | もうひとつの大地 | one more land |  | location | jogo | - | See callbacks; no proper name in this game. |
 | もぎたてトマト | Fresh-Picked Tomato |  | item | jogo | - | item; ed4 |
 | ゆれる紫煙 | Drifting Smoke |  | title | jogo | - | obra; ed3 |
@@ -52,6 +58,7 @@
 | アシッドテンタクル | Acid Tentacle |  | skill | jogo | - | magia/golpe; ed4 |
 | アストラド | Astrado |  | character | jogo | - | pessoa; gênero f; ed4 |
 | アダン | Adan |  | character | jogo | - | pessoa; ed4 |
+| アッザム | Azzam |  | concept | jogo | - | ed4 |
 | アナベル女史 | Ms. Annabel |  | character | jogo | - | pessoa; gênero f; ed4 |
 | アノール街道 | Anor Road |  | location | jogo | - | lugar; ed4 |
 | アバリス | Abaris |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -115,6 +122,7 @@
 | ウリエル王妃 | Queen Uriel |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ウルト | Urt |  | location | jogo | - | ed4; o mapa diz Ourt; aldeia,lugar; ed4 |
 | ウルトの外れ | Outskirts of Urt |  | location | jogo | - | lugar; ed4 |
+| ウルト山道 | Urt Trail |  | location | jogo | - | ed4; lugar |
 | ウルト村 | Urt |  | location | jogo | - | ed4; vila; lugar; ed4 |
 | ウルマ婆さん | Granny Ulma |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ウロボロス | Ouroboros |  | creature | jogo | - | monstro; ed4 |
@@ -131,10 +139,11 @@
 | エスペランサー | Esperancer |  | item | jogo | - | comum; ed4 batiza a Elysion com este nome, "aquele que abre caminho para a esperança"; ed3 é a mesma espada; artefato,item; ed3,ed4 |
 | エスペリウス | Esperius |  | character | jogo | - | pessoa; gênero m; ed4 |
 | エスペリウスの霊 | Esperius's Spirit |  | character | jogo | - | pessoa; gênero m; ed4 |
+| エスペリウス先生 | Mentor Esperius |  | concept | jogo | - | ed4; tratamento |
 | エッダ | Edda |  | character | jogo | - | pessoa; gênero f; ed4 |
 | エメット | Emmet |  | character | jogo | - | pessoa; gênero f em ed4 e m em ed4; ed4 |
 | エメラルド | Emerald |  | item | jogo | - | item; ed5 |
-| エリス | Elise |  | character | jogo | - | pessoa; gênero f; ed4 |
+| エリス | Ellis |  | character | jogo | - | ed4; não é a Elise (エリーゼ) do V; pessoa; gênero f; ed4 |
 | エリュシオン | Elysion |  | item | jogo | - | ed4; espada,objeto,outro; ed4 |
 | エルカルゴ | Elcargo |  | creature | jogo | - | monstro,outro; ed4 |
 | エルシー | Elsie |  | character | jogo | - | pessoa; gênero f; ed4 |
@@ -155,7 +164,7 @@
 | エント | Ent |  | creature | jogo | - | monstro; ed4 |
 | エントの符 | Ent Tag |  | item | jogo | - | item; ed4 |
 | エンペラーソード | Emperor Sword |  | item | jogo | - | item; ed4 |
-| オオハマカゲス | Giant Shorekages |  | creature | jogo | - | monstro; ed4 |
+| オオハマカゲス | Giant Hamakages |  | creature | jogo | - | monstro; ed4 |
 | オキサイド・サークル | Oxide Circle |  | skill | jogo | - | magia/golpe; ed4 |
 | オキサイド・リング | Oxide Ring |  | skill | jogo | - | magia/golpe; ed4 |
 | オクトゥム | Octum |  | concept | jogo | - | ed4; deus das trevas; deus; gênero m; ed4 |
@@ -189,6 +198,7 @@
 | カップ | Cup |  | character | jogo | - | pessoa; gênero m; ed3 |
 | カテドラール | Cathedral |  | location | jogo | - | ed4; ruína-sede dos Apóstolos; sempre "the Cathedral"; lugar; ed4 |
 | カテドラール陥落 | the fall of the Cathedral |  | concept | jogo | - | Year 929. |
+| カデッシュ平原 | Kadesh Plain |  | location | jogo | - | ed4; lugar |
 | カトル | Quatre |  | character | jogo | - | pessoa,pessoa (figurante); gênero m; ed3,ed4 |
 | カナピア | Canapia |  | location | jogo | - | ed4; o mapa diz Kanaphia; lugar; ed4 |
 | カナピア島 | Canapia Island |  | location | jogo | - | ed4; lugar; ed4 |
@@ -209,6 +219,8 @@
 | カークシュタイン | Kirkstein |  | item | jogo | - | item; ed4 |
 | ガイア・クエイク | Gaia Quake |  | skill | jogo | - | magia/golpe; ed4 |
 | ガウェイン | Gawain |  | character | jogo | - | comum; pessoa; gênero m; ed4 |
+| ガウェイン卿 | Sir Gawain |  | concept | jogo | - | ed4; tratamento |
+| ガウェイン様 | Master Gawain |  | concept | jogo | - | ed4; tratamento |
 | ガガーブ | Gagharv |  | location | jogo | - | comum; grafia da Falcom e da Bandai; fenda,lugar,mundo; ed3,ed4,ed5 |
 | ガガーブ暦 | Gagharv Calendar |  | title | jogo | - | comum; em data: "Year 937 of the Gagharv Calendar" por extenso, "G.C. 937" em lápide e tabela; calendário,outro,titulo; ed3,ed4,ed5 |
 | ガストン | Gaston |  | character | jogo | - | pessoa; gênero m; ed5 |
@@ -254,8 +266,9 @@
 | クロスヘルム | Close Helm |  | item | jogo | - | item; ed4 |
 | クロッサスの羽 | Crossus Feather |  | item | jogo | - | item; ed4 |
 | クロワール | Croire |  | character | jogo | - | ed4; "crer" em francês, é o líder da Igreja; pessoa; gênero m; ed4 |
+| クロワール導師 | High Mentor Croire |  | character | jogo | - | ed4; pessoa; gênero m |
 | クロード | Claude |  | character | jogo | - | pessoa; gênero m; ed4 |
-| クローヌ | Clone |  | character | jogo | - | pessoa; gênero f; ed4 |
+| クローヌ | Clonne |  | character | jogo | - | ed4; pessoa; gênero f; pessoa; gênero f; ed4 |
 | クーン | Kuhn |  | character | jogo | - | ed4; "Coon" é ofensa em inglês; pessoa; gênero f; ed4 |
 | グスカ師範 | Master Guska |  | concept | jogo | - | rótulo; ed4 |
 | グラッツ | Gratz |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -321,7 +334,7 @@
 | シエラ婆さん | Granny Sierra |  | character | jogo | - | pessoa; gênero f; ed4 |
 | シオン | Sion |  | character | jogo | - | ed3 e ed4; pessoa; gênero f; ed3,ed4 |
 | シオン学長 | President Sion |  | character | jogo | - | pessoa; gênero m; ed4 |
-| シャインブレッド | Shine Bread |  | skill | jogo | - | magia; ed4,ed5 |
+| シャインブレッド | Shine Bullet |  | skill | jogo | - | magia; ed4,ed5 |
 | シャイン・ブレット | Shine Bullet |  | skill | jogo | - | magia/golpe; ed4 |
 | シャノン | Shannon |  | character | jogo | - | pessoa; gênero f; ed4 |
 | シャノンの母 | Shannon's Mother |  | character | jogo | - | pessoa; gênero f; ed4 |
@@ -329,7 +342,7 @@
 | シャムシール団 | Shamshir Gang |  | faction | jogo | - | organização; ed4 |
 | シャムシール団手下 | Shamshir Gang Member |  | concept | jogo | - | rótulo; ed4 |
 | シャリネ | Sharine |  | location | jogo | - | comum; palavra própria de Tirasweel, diferente de shrine (祠); conceito,instituição,lugar,titulo; ed3,ed4 |
-| シャロ | Charo |  | character | jogo | - | pessoa; ed4 |
+| シャロ | Charo |  | character | jogo | - | ed4; pessoa; gênero m (diz 僕); pessoa; ed4 |
 | シュゼット | Suzette |  | character | jogo | - | pessoa; gênero f; ed4 |
 | シュナ | Shuna |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ショートソード | Short Sword |  | item | jogo | - | item; ed4 |
@@ -492,10 +505,12 @@
 | トマホーク | Tomahawk |  | item | jogo | - | item; ed4 |
 | トリノ | Torino |  | character | jogo | - | pessoa; gênero m; ed4 |
 | トリーヌ | Torine |  | character | jogo | - | pessoa; gênero f; ed4,ed5 |
+| トルカス山道 | Torcas Trail |  | location | jogo | - | ed4; lugar |
 | トルカス廃道 | Abandoned Torcas Road |  | location | jogo | - | lugar; ed4 |
 | トルカス洞窟 | Torcas Cave |  | location | jogo | - | lugar; ed4 |
 | トルマリン | Tourmaline |  | title | jogo | - | personagem de livro; gênero m; ed4 |
 | トルマリン子爵 | Viscount Tourmaline |  | character | jogo | - | pessoa,pessoa (ficção); gênero m; ed3,ed4 |
+| トロッコ | ore cart |  | concept | jogo | - | ed4; termo |
 | トンキー | Tonkee |  | item | jogo | - | item; ed4 |
 | トーマス | Thomas |  | character | jogo | - | comum; pessoa; gênero m; ed4,ed5 |
 | トール | Thor |  | creature | jogo | - | monstro; ed4 |
@@ -505,6 +520,8 @@
 | ドゥルガー | Durga |  | concept | jogo | - | ed4; deus,espírito-deus; gênero f; ed4 |
 | ドゥルガーによる生命の秘蹟 | Durga's Sacrament of Life |  | title | jogo | - | obra; ed4 |
 | ドゥルガーの娘 | Daughter of Durga |  | title | jogo | - | ed4; outro,titulo,título; gênero f; ed4 |
+| ドゥルガーの理 | the law of Durga |  | concept | jogo | - | ed4; termo |
+| ドゥルガー様 | Lady Durga |  | concept | jogo | - | ed4; tratamento |
 | ドゥルガー神域 | Durga's Sanctuary |  | location | jogo | - | lugar; ed4 |
 | ドミナス橋 | Dominus Bridge |  | location | jogo | - | lugar; ed4 |
 | ドミニク | Dominique |  | character | jogo | - | pessoa; gênero f; ed4 |
@@ -512,6 +529,7 @@
 | ドラゴンブレス | Dragon Breath |  | skill | jogo | - | magia/golpe; ed4 |
 | ドルク | Dolk |  | character | jogo | - | pessoa; gênero m; ed4,ed5 |
 | ドークス | Dawkes |  | location | jogo | - | ed4; cidade,lugar; ed4 |
+| ドークス街道 | Dawkes Road |  | location | jogo | - | ed4; lugar |
 | ナイトシールド | Knight Shield |  | item | jogo | - | item; ed4 |
 | ナイトブリンガー | Nightbringer |  | item | jogo | - | item; ed4 |
 | ナイフ | Knife |  | item | jogo | - | item; ed4 |
@@ -528,6 +546,7 @@
 | ネフティスの御札 | Nephthys Wish Slip |  | item | jogo | - | ed4; item; ed4 |
 | ネフティスの淵 | Nephthys's Pool |  | location | jogo | - | lugar; ed4 |
 | ネフティスの祠 | Shrine of Nephthys |  | location | jogo | - | lugar; ed4 |
+| ネフティス様 | Lady Nephthys |  | concept | jogo | - | ed4; tratamento |
 | ネレイド | Nereid |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ノエル | Noelle |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ノサップ | Nosap |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -573,6 +592,8 @@
 | バルドゥスの剣 | Sword of Baldus |  | item | jogo | - | item; ed4 |
 | バルドゥスの声 | Voice of Baldus |  | character | jogo | - | pessoa; gênero m; ed4 |
 | バルドゥスの神宝 | Sacred Treasures of Baldus |  | title | jogo | - | ed4; obra,outro; ed4 |
+| バルドゥスの胴 | Body of Baldus |  | concept | jogo | - | ed4; termo |
+| バルドゥスの頭 | Head of Baldus |  | concept | jogo | - | ed4; termo |
 | バルドゥス僧兵団 | Warrior Monks of Baldus |  | faction | jogo | - | ed4; organização; ed4 |
 | バルドゥス教会 | Church of Baldus |  | faction | jogo | - | ed4; organização; ed4 |
 | バルハラ | Valhalla |  | location | jogo | - | lugar,lugar de livro; ed3,ed4 |
@@ -584,6 +605,7 @@
 | バンバン | Banban |  | character | jogo | - | animal,brinquedo,brinquedo/bicho,item,obra,pessoa; gênero m; ed3,ed4,ed5 |
 | バンパイアフィアー | Vampire Fear |  | skill | jogo | - | magia/golpe; ed4 |
 | バーテン | Bartender |  | character | jogo | - | pessoa; ed4 |
+| バーラク | Barak |  | concept | jogo | - | ed4; nome |
 | パイルウィップ | Pile Whip |  | item | jogo | - | item; ed4 |
 | パティ | Patty |  | character | jogo | - | pessoa; gênero f; ed4 |
 | パディ | Paddy |  | character | jogo | - | pessoa; gênero f; ed4 |
@@ -672,7 +694,7 @@
 | プレゴン山道 | Pregon Trail |  | location | jogo | - | lugar; ed4 |
 | プレゴン洞窟 | Pregon Cave |  | location | jogo | - | lugar; ed4 |
 | プレートメイル | Plate Mail |  | item | jogo | - | item; ed4 |
-| プロクル神官長 | Head Priest Procul |  | concept | jogo | - | rótulo; ed4 |
+| プロクル神官長 | Chief Priest Procul |  | concept | jogo | - | ed4; rótulo; rótulo; ed4 |
 | プロテクション | Protection |  | skill | jogo | - | magia/golpe; ed4 |
 | プロテクトオーブ | Protect Orb |  | item | jogo | - | item; ed4 |
 | プロテクトブーツ | Protect Boots |  | item | jogo | - | item; ed4 |
@@ -691,6 +713,7 @@
 | ベネキア修道院 | Benequia Convent |  | location | jogo | - | ed4; lugar; gênero f; ed4 |
 | ベヒモス | Behemoth |  | creature | jogo | - | monstro; ed4 |
 | ベヒモスの符 | Behemoth Tag |  | item | jogo | - | item; ed4 |
+| ベビーフェイス・マックス | Baby-Face Max |  | character | jogo | - | ed4; pessoa; gênero m |
 | ベリアス | Belias |  | character | jogo | - | ed4; pessoa; gênero m; ed4 |
 | ベリアスちょっぷ | Belias Chop |  | skill | jogo | - | magia/golpe; ed4 |
 | ベリアスの声 | Belias's Voice |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -739,6 +762,7 @@
 | マーニャ | Manya |  | character | jogo | - | pessoa; gênero f; ed4 |
 | マール | Marl |  | character | jogo | - | pessoa,pessoa (figurante); gênero f em ed5 e m em ed4; ed3,ed4,ed5 |
 | マーヴェルメイル | Marvel Mail |  | item | jogo | - | item; ed4 |
+| ミゼル | Misel |  | character | jogo | - | ed4; pessoa |
 | ミゼル夫人 | Mrs. Misel |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ミッシェル | Michel |  | character | jogo | - | comum; ed3 esconde: é ラップじいさん; pessoa; gênero m; ed4,ed5 |
 | ミッシェルの声 | Michel's Voice |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -766,10 +790,12 @@
 | ミレイユ | Mireille |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ミレイユ先生 | Professor Mireille |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ミロ | milo |  | character | jogo | - | comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5 |
+| ミロポスト | milepost |  | concept | jogo | - | ed3,ed4; placa de estrada |
 | ミーシャ | Misha |  | character | jogo | - | pessoa; gênero f em ed4 e m em ed5; ed4,ed5 |
 | ミーファ | Meefa |  | creature | jogo | - | ed4; criatura,outro; ed4 |
 | ミーファたち | Meefa |  | character | jogo | - | pessoa; ed4 |
 | ミーファの声 | Meefa's Voice |  | concept | jogo | - | rótulo; ed4 |
+| ミーファの森 | Meefa Forest |  | location | jogo | - | ed4; lugar |
 | ミーファの毛皮 | Meefa Pelt |  | item | jogo | - | item; ed4 |
 | ムーチェ | Mooche |  | character | jogo | - | pessoa; gênero m; ed4 |
 | ムーンイヤリング | Moon Earrings |  | item | jogo | - | item; ed4 |
@@ -921,7 +947,7 @@
 | ロベルス老人 | Old Robels |  | character | jogo | - | pessoa; gênero m; ed4 |
 | ロベール | Robert |  | character | jogo | - | pessoa; gênero m; ed4 |
 | ロミュ | Romy |  | character | jogo | - | pessoa; gênero f; ed4 |
-| ロラン | Roland |  | character | jogo | - | pessoa; gênero m; ed4 |
+| ロラン | Rolan |  | character | jogo | - | ed4; poeta; não é o Roland (ローランド) do V; pessoa; gênero m; ed4 |
 | ロレッタ | Loretta |  | character | jogo | - | pessoa; gênero f; ed4 |
 | ロングスマッシャー | Long Smasher |  | skill | jogo | - | magia/golpe; ed4 |
 | ロングソード | Long Sword |  | item | jogo | - | item; ed4 |
@@ -937,7 +963,9 @@
 | ヴァルクド | Valkud |  | location | jogo | - | ed4; o mapa diz Valkd; cidade,lugar; ed4 |
 | 一同 | Everyone |  | character | jogo | - | pessoa; ed4 |
 | 一撃必殺・ギガント・クロー | Lethal Blow: Gigant Claw |  | skill | jogo | - | magia/golpe; ed4 |
+| 一級剣士 | Swordsman of the First Rank |  | concept | jogo | - | ed4; termo |
 | 三賢者 | Three Sages |  | title | jogo | - | ed4; outro,título; ed4 |
+| 上級官吏登用試験 | Senior Civil Service Examination |  | concept | jogo | - | ed4; termo |
 | 下卑た声 | Coarse Voice |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 不思議な声 | Mysterious Voice |  | concept | jogo | - | rótulo; ed4 |
 | 不気味な声 | Eerie Voice |  | concept | jogo | - | rótulo; ed4 |
@@ -979,6 +1007,7 @@
 | 全完全回復 | Full Restoration |  | skill | jogo | - | magia/golpe; ed4 |
 | 兵士 | Soldier |  | character | jogo | - | pessoa; gênero m; ed3,ed4 |
 | 兵士たち | Soldiers |  | character | jogo | - | pessoa; ed5 |
+| 内海 | inland sea |  | concept | jogo | - | ed4; termo |
 | 円形の盾 | Round Shield |  | item | jogo | - | item; ed5 |
 | 再戦の時 | Rematch |  | title | jogo | - | obra; ed3 |
 | 冒険者 | adventurer |  | title | jogo | - |  |
@@ -1015,6 +1044,7 @@
 | 半身 | other half |  | concept | jogo | - | What Octum and Baldus call each other. |
 | 南 | Minami |  | character | jogo | - | pessoa; ed5 |
 | 南方海域漂流記 | Adrift in the Southern Seas |  | title | jogo | - | obra; ed4 |
+| 反魂術 | art of calling back souls |  | concept | jogo | - | ed4; termo |
 | 収穫祭 | Harvest Festival |  | concept | jogo | - | evento,outro; ed4 |
 | 受付係 | Receptionist |  | character | jogo | - | pessoa; ed4 |
 | 古代語 | ancient tongue |  | concept | jogo | - | termo; ed4 |
@@ -1042,11 +1072,15 @@
 | 商人バーラク | Barak |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 啓示 | revelation |  | concept | jogo | - | What the altar on the Isle of Truth gives. |
 | 喜捨 | alms |  | item | jogo | - | Matches 'Alms Box'. |
+| 喜捨目録 | Register of Alms |  | concept | jogo | - | ed4; termo |
 | 喜捨箱 | Alms Box |  | item | jogo | - | item; ed4 |
+| 喜捨集め | Alms Collecting |  | concept | jogo | - | ed4; pedido da guilda |
 | 噛み砕く | Crunch |  | skill | jogo | - | magia/golpe; ed4 |
 | 四精霊 | Four Spirits |  | concept | jogo | - | ed4; conceito,termo; ed4 |
 | 回復の指輪 | Ring of Recovery |  | item | jogo | - | item; ed4 |
 | 地下水道 | Sewers |  | location | jogo | - | lugar; ed4 |
+| 地下神殿 | underground temple |  | concept | jogo | - | ed5 |
+| 地脈 | ley line |  | concept | jogo | - | ed4 |
 | 地霊 | Earth Spirit |  | creature | jogo | - | monstro; ed4 |
 | 執事 | Butler |  | concept | jogo | - | rótulo; ed5 |
 | 執事ロナルド | Butler Ronald |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -1062,7 +1096,8 @@
 | 大地 | Earth |  | item | jogo | - | frase,item; ed5 |
 | 大地の祈り | Prayer of the Earth |  | skill | jogo | - | magia/golpe; ed4 |
 | 大型の盾 | Large Shield |  | item | jogo | - | item; ed3,ed5 |
-| 大峡谷 | Great Canyon |  | location | jogo | - | ed4; lugar; ed4 |
+| 大峡谷 | Great Canyon |  | location | jogo | - | ed4; lugar; lugar; ed4 |
+| 大渓谷 | Great Canyon |  | location | jogo | - | ed4; lugar |
 | 大激流 | Great Torrent |  | skill | jogo | - | magia/golpe; ed4 |
 | 大神官 | High Priest |  | title | jogo | - | conceito,titulo,título; ed3,ed4 |
 | 大神官の声 | High Priest's Voice |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -1070,8 +1105,10 @@
 | 大神官アバリス | High Priest Abaris |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 大聖堂 | Grand Basilica |  | location | jogo | - | comum; no ed4 não pode colidir com カテドラール; lugar; ed3,ed4 |
 | 大臣試験 | Minister's Exam |  | concept | jogo | - | outro; ed4 |
+| 天然ボケの杖 | Natural Airhead Staff |  | item | jogo | - | item; ed4; aprovado por ela |
 | 太い声 | Deep Voice |  | concept | jogo | - | rótulo; ed4 |
 | 太った魔道師 | Fat Mage |  | character | jogo | - | pessoa; gênero m; ed4 |
+| 夫婦ゲンカの仲裁 | Settling a Marital Quarrel |  | concept | jogo | - | ed4; pedido da guilda |
 | 奇剣ティアマト | Strange Sword Tiamat |  | item | jogo | - | item; ed4 |
 | 女 | Woman |  | character | jogo | - | pessoa; gênero f; ed3 |
 | 女の声 | Woman's Voice |  | character | jogo | - | pessoa; gênero f; ed3,ed4 |
@@ -1091,6 +1128,7 @@
 | 宝剣エルフィード | Treasured Sword Elfeed |  | item | jogo | - | item; ed4 |
 | 宝剣カシュナード | Treasured Sword Cashnard |  | item | jogo | - | item; ed4 |
 | 宝石採掘所 | Gem Quarry |  | location | jogo | - | lugar; ed4 |
+| 宝石採掘所の魔獣退治 | Gem Quarry Monster Extermination |  | concept | jogo | - | ed4; pedido da guilda |
 | 宝箱 | Chest |  | creature | jogo | - | monstro; ed5 |
 | 宝鞭エスプリ | Treasured Whip Esprit |  | item | jogo | - | item; ed4 |
 | 宮廷剣士 | Court Swordsman |  | concept | jogo | - | conceito; ed3 |
@@ -1102,8 +1140,8 @@
 | 封呪刀 | Spellseal Blade |  | skill | jogo | - | magia/golpe; ed4 |
 | 封盾アスタルテ | Seal Shield Astarte |  | item | jogo | - | item; ed4 |
 | 将軍 | General |  | character | jogo | - | pessoa; ed4 |
-| 導師 | Preceptor |  | title | jogo | - | título; ed4 |
-| 小川 | Ogawa |  | concept | jogo | - | meta; ed5 |
+| 導師 | High Mentor |  | character | jogo | - | ed4; mesma pessoa que 最高導師; título; ed4 |
+| 小川 | Ogawa |  | character | jogo | - | ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5 |
 | 小柄な少年 | Small Boy |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 小隊長 | Platoon Leader |  | concept | jogo | - | rótulo; ed4 |
 | 小隊長の声 | Platoon Leader's Voice |  | concept | jogo | - | rótulo; ed4 |
@@ -1128,9 +1166,11 @@
 | 常時回復 | Constant Regen |  | skill | jogo | - | magia/golpe; ed4 |
 | 幅広の剣 | Broadsword |  | item | jogo | - | item; ed3,ed5 |
 | 幕の内弁当 | Deluxe Boxed Lunch |  | item | jogo | - | item; ed4 |
+| 幻の民 | phantom people |  | concept | jogo | - | ed4; termo |
 | 庭師カピラ | Kapila the Gardener |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 影縫い | Shadow Stitch |  | skill | jogo | - | magia/golpe; ed4 |
 | 役人 | Official |  | character | jogo | - | pessoa; ed5 |
+| 御前試合 | tournament before the throne |  | concept | jogo | - | ed4; termo |
 | 御魂 | sacred soul |  | concept | jogo | - | termo; ed4 |
 | 復讐の刃 | Blade of Vengeance |  | title | jogo | - | obra; ed3 |
 | 心を開いて | Open Your Heart |  | title | jogo | - | item,obra; ed5 |
@@ -1153,11 +1193,13 @@
 | 手下の声 | Henchman's Voice |  | concept | jogo | - | rótulo; ed4 |
 | 手作りのお弁当 | Homemade Lunch |  | item | jogo | - | item; ed4 |
 | 手作り弁当 | Homemade Boxed Lunch |  | item | jogo | - | item; ed4 |
+| 手配魔獣 | bounty monster |  | concept | jogo | - | ed4; termo; the Guild has a bounty on it |
 | 技 | Skill |  | item | jogo | - | item; ed5 |
 | 技師ダルトン | Engineer Dalton |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 投擲カルゴ | Slinger Cargot |  | creature | jogo | - | monstro; ed4 |
 | 抗魔の呪符 | Warding Ofuda |  | item | jogo | - | item; ed4 |
 | 拡散ファイア攻撃 | Scatter Fire |  | skill | jogo | - | magia/golpe; ed4 |
+| 指圧術 | art of pressure points |  | concept | jogo | - | ed4; termo |
 | 操り人形 | puppet |  | concept | jogo | - | Lutice's image for herself. |
 | 放蕩イカ | Prodigal Squid |  | creature | jogo | - | monstro; ed4 |
 | 教典 | scripture |  | title | jogo | - | 'the scripture of Baldus'. |
@@ -1169,9 +1211,11 @@
 | 新兵ラビオ | Recruit Labio |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 新鮮野菜の簡単レシピ | Easy Recipes with Fresh Vegetables |  | title | jogo | - | obra; ed4 |
 | 旅人 | Traveler |  | character | jogo | - | pessoa; ed3 |
+| 日曜学校 | Sunday school |  | concept | jogo | - | ed4; termo |
 | 旧聖都街道 | Old Holy City Road |  | location | jogo | - | lugar; ed4 |
 | 昇降装置 | lift |  | item | jogo | - | Built by the Apostles over the Sealed Land. |
 | 春風のロンド | Spring Breeze Rondo |  | title | jogo | - | obra; ed4 |
+| 時を越える水晶玉 | Time-Leaping Crystal Ball |  | item | jogo | - | item; ed4 |
 | 時空間迷宮 | Space-Time Labyrinth |  | location | jogo | - | lugar; ed4 |
 | 最高導師 | High Mentor |  | title | jogo | - | ed4; título de クロワール; cargo,outro,titulo; gênero m; ed4 |
 | 最高導師エスペリウス | High Mentor Esperius |  | character | jogo | - | ed4; pessoa; gênero m; ed4 |
@@ -1184,6 +1228,7 @@
 | 村のみんな | Villagers |  | character | jogo | - | pessoa; ed4 |
 | 村の青年たち | Village Youths |  | concept | jogo | - | rótulo; ed4 |
 | 村人たち | Villagers |  | character | jogo | - | pessoa; ed4 |
+| 村長 | mayor |  | concept | jogo | - | ed3,ed4,ed5; mesma palavra nos três jogos |
 | 村長夫人 | Mayor's Wife |  | character | jogo | - | ed4; pessoa; gênero f; ed4 |
 | 束縛 | Binding |  | item | jogo | - | item; ed5 |
 | 束縛の呪符 | Binding Ofuda |  | item | jogo | - | item; ed4 |
@@ -1194,8 +1239,9 @@
 | 案内係 | Guide |  | character | jogo | - | pessoa; ed4 |
 | 森の一軒家 | House in the Woods |  | location | jogo | - | lugar; ed4 |
 | 業火の呪符 | Hellfire Ofuda |  | item | jogo | - | item; ed4 |
-| 楽士 | court musician |  | title | jogo | - | título; ed5 |
+| 楽士 | minstrel |  | title | jogo | - | ed5; título; ed5 |
 | 歌声 | Singing Voice |  | concept | jogo | - | rótulo; ed4 |
+| 歌姫 | diva |  | concept | jogo | - | termo; ed4 e ed5 |
 | 歌姫ディアナ | Diva Diana |  | character | jogo | - | pessoa; gênero f; ed4 |
 | 武力を司る右 | Right Hand Governing Might |  | creature | jogo | - | monstro; ed4 |
 | 武器屋 | Weapon Seller |  | concept | jogo | - | rótulo; ed5 |
@@ -1204,6 +1250,7 @@
 | 武器屋ヒルト | Hilt the Weaponsmith |  | concept | jogo | - | rótulo; ed4 |
 | 毒 | Poison |  | skill | jogo | - | magia/golpe; ed4 |
 | 毒の呪石 | Venom Hexstone |  | item | jogo | - | item; ed4 |
+| 毒トカゲ | poison lizards |  | concept | jogo | - | ed4; termo |
 | 毒消し草 | Antidote Herb |  | item | jogo | - | item; ed4 |
 | 毒混乱麻痺無効 | Poison/Confuse/Paralyze Immunity |  | skill | jogo | - | magia/golpe; ed4 |
 | 毒無効 | Poison Immunity |  | skill | jogo | - | magia/golpe; ed4 |
@@ -1231,9 +1278,11 @@
 | 泥濘 | Mire |  | item | jogo | - | item; ed5 |
 | 泥濘の呪符 | Mire Ofuda |  | item | jogo | - | item; ed4 |
 | 泥炭 | peat |  | item | jogo | - | item; ed3 |
+| 泥炭の沼 | peat pool |  | concept | jogo | - | ed3; termo |
 | 活性剤 | Stimulant |  | item | jogo | - | item; ed4 |
 | 流星の呪符 | Meteor Ofuda |  | item | jogo | - | item; ed4 |
 | 浄化 | Purify |  | skill | jogo | - | magia; ed3 |
+| 海に消えた古代人 | The Ancients Lost to the Sea |  | title | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 海の白鷲 | White Eagle of the Sea |  | title | jogo | - | ed4; apelido do Planetos; epíteto,titulo; ed4,ed5 |
 | 海の英雄 | Hero of the Seas |  | title | jogo | - | titulo; gênero m; ed4 |
 | 海賊 | Pirate |  | creature | jogo | - | monstro; ed5 |
@@ -1249,6 +1298,7 @@
 | 漿血コウモリ | Plasma Bat |  | creature | jogo | - | monstro; ed4 |
 | 火焔の呪符 | Flame Ofuda |  | item | jogo | - | item; ed4 |
 | 火竜の牙 | Fire Dragon Fang |  | item | jogo | - | item; ed4 |
+| 火酒 | firewater |  | concept | jogo | - | termo |
 | 灰色街 | Graytown |  | title | jogo | - | obra; ed3 |
 | 灼熱の魂 | Blazing Soul |  | item | jogo | - | item; ed4 |
 | 炎 | Flame |  | item | jogo | - | item; ed5 |
@@ -1313,11 +1363,14 @@
 | 癒しの光 | Healing Light |  | skill | jogo | - | magia/golpe; ed4 |
 | 白い花束 | White Bouquet |  | item | jogo | - | item; ed4 |
 | 白の輝石 | White Gem |  | item | jogo | - | item; ed4 |
+| 白魔法 | white magic |  | concept | jogo | - | ed4; termo |
 | 白魔法概論 | Outline of White Magic |  | title | jogo | - | livro; ed4 |
 | 的 | Mark |  | item | jogo | - | item; ed5 |
+| 皇太后 | Queen Dowager |  | concept | jogo | - | ed4 |
 | 盗賊 | Thief |  | character | jogo | - | pessoa; ed4 |
 | 監督 | Foreman |  | character | jogo | - | pessoa; ed5 |
 | 目標ヲ粉砕スル | Target Will Be Crushed |  | skill | jogo | - | magia/golpe; ed4 |
+| 直通エレベーター | Direct Elevator |  | concept | jogo | - | ed4 |
 | 真実の島 | Isle of Truth |  | location | jogo | - | ed4; lugar; ed4 |
 | 真珠石 | pearlstone |  | item | jogo | - | item; ed4 |
 | 真珠石の腕輪 | Pearlstone Bracelet |  | item | jogo | - | item; ed4 |
@@ -1336,6 +1389,8 @@
 | 瞑想のイアリング | Meditation Earrings |  | item | jogo | - | item; ed4 |
 | 知恵の賢者 | Sage of Wisdom |  | title | jogo | - | título; gênero m; ed4 |
 | 短剣 | Dagger |  | item | jogo | - | item; ed3 |
+| 砂金 | gold dust |  | concept | jogo | - | ed4; termo |
+| 砦 | fort |  | concept | jogo | - | ed3 |
 | 破門 | excommunication |  | concept | jogo | - | Verb: to cast out. Belias to Lutice: 'I cast you out of the Apostles of Octum.' |
 | 破魔の呪符 | Spellbreak Ofuda |  | item | jogo | - | item; ed4 |
 | 碧水カマキリ | Jadewater Mantis |  | creature | jogo | - | monstro; ed4 |
@@ -1360,7 +1415,7 @@
 | 神官デイビス | Priest Davis |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 神官ペルディ | Priest Perdi |  | concept | jogo | - | rótulo; ed4 |
 | 神官ルナール | Priest Renard |  | concept | jogo | - | rótulo; ed4 |
-| 神官長 | Chief Priest |  | title | jogo | - | título; ed3 |
+| 神官長 | Chief Priest |  | title | jogo | - | ed3,ed4; título; título; ed3 |
 | 神宝 | Sacred Treasure |  | item | jogo | - | ed4; item,objeto,termo; ed4 |
 | 神盾アルテッツァ | Divine Shield Altezza |  | item | jogo | - | item; ed4 |
 | 神聖文字 | Sacred Script |  | concept | jogo | - | conceito; ed4 |
@@ -1368,7 +1423,10 @@
 | 神速カリメ | Swift Calime |  | creature | jogo | - | monstro; ed4 |
 | 神鎧クリュプトン | Divine Armor Krypton |  | item | jogo | - | item; ed4 |
 | 祠の鍵 | Shrine Key |  | item | jogo | - | item; ed5 |
+| 禁呪 | forbidden arts |  | concept | jogo | - | ed4; termo |
+| 福引き | raffle |  | concept | jogo | - | ed4; termo |
 | 福引き券 | Raffle Ticket |  | item | jogo | - | item; ed4 |
+| 秘薬 | secret remedy |  | concept | jogo | - | ed3 |
 | 究極魔法・インフィニティ | Ultimate Magic: Infinity |  | skill | jogo | - | magia/golpe; ed4 |
 | 突き刺す | Skewer |  | skill | jogo | - | magia/golpe; ed4 |
 | 突撃鳥 | Charger Bird |  | creature | jogo | - | monstro; ed4 |
@@ -1406,8 +1464,9 @@
 | 精霊メビウス | Spirit Moebius |  | skill | jogo | - | magia/golpe; ed4 |
 | 精霊レヴィヤタン | Spirit Leviathan |  | skill | jogo | - | magia/golpe; ed4 |
 | 精霊神 | Spirit Goddess |  | concept | jogo | - | deus,outro; gênero f; ed4,ed5 |
-| 精霊神の巫女 | priestess of the spirit goddess |  | title | jogo | - | título; gênero f; ed4 |
+| 精霊神の巫女 | priestess of the Spirit Goddess |  | title | jogo | - | ed4; título; gênero f; ed4 |
 | 精霊神概説 | Outline of the Spirit Goddess |  | title | jogo | - | obra; ed4 |
+| 精霊魔法 | spirit magic |  | concept | jogo | - | ed4; termo |
 | 精霊魔法概論 | Outline of Spirit Magic |  | title | jogo | - | livro; ed4 |
 | 約束の日 | the promised day |  | concept | jogo | - | In the inscriptions. |
 | 紅いビー玉 | Red Marble |  | item | jogo | - | item; ed4 |
@@ -1417,11 +1476,14 @@
 | 緑の晶石 | Green Crystal |  | item | jogo | - | item; ed4 |
 | 緑の輝石 | Green Gem |  | item | jogo | - | item; ed4 |
 | 縛の呪石 | Binding Hexstone |  | item | jogo | - | item; ed4 |
+| 義勇兵 | volunteer soldier |  | concept | jogo | - | ed4; termo |
 | 老人の声 | Old Man's Voice |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 聖兜ミストラル | Holy Helm Mistral |  | item | jogo | - | item; ed4 |
 | 聖女の道 | Saint's Road |  | location | jogo | - | ed4; lugar; ed4 |
 | 聖槌フリュステン | Holy Hammer Frysten |  | item | jogo | - | item; ed4 |
+| 聖水 | holy water |  | concept | jogo | - | termo |
 | 聖盾エクレイル | Holy Shield Eclair |  | item | jogo | - | item; ed4 |
+| 聖都 | holy city |  | concept | jogo | - | ed4; minúscula; só a estrada é Holy City Road |
 | 聖都街道 | Holy City Road |  | location | jogo | - | lugar; ed4 |
 | 聖鎧リュミエール | Holy Armor Lumiere |  | item | jogo | - | item; ed4 |
 | 胸当て | Breastplate |  | item | jogo | - | item; ed5 |
@@ -1437,6 +1499,7 @@
 | 船乗りベンマ | Sailor Benma |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 船乗りポール | Sailor Paul |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 船員 | Crewman |  | concept | jogo | - | rótulo; ed5 |
+| 船員酒場 | sailors' tavern |  | location | jogo | - | ed4; lugar |
 | 船着場 | Landing |  | location | jogo | - | lugar; ed3 |
 | 船長 | Captain |  | concept | jogo | - | rótulo; ed5 |
 | 若い船乗り | Young Sailor |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -1462,8 +1525,8 @@
 | 親方 | Boss |  | creature | jogo | - | monstro; ed5 |
 | 観客 | Spectator |  | character | jogo | - | pessoa; ed4 |
 | 観客の声 | Crowd |  | character | jogo | - | pessoa; ed4 |
-| 詠唱のティアラ | Tiara of Chanting |  | item | jogo | - | item; ed4,ed5 |
-| 詩人ロラン | Roland the Poet |  | character | jogo | - | pessoa; gênero m; ed4 |
+| 詠唱のティアラ | Chanting Tiara |  | item | jogo | - | item; ed4,ed5 |
+| 詩人ロラン | Rolan the Poet |  | character | jogo | - | ed4; pessoa; gênero m; ed4 |
 | 認定試験 | qualifying exam |  | concept | jogo | - | The Guild's test for new adventurers. |
 | 誕生 | Birth |  | item | jogo | - | item; ed5 |
 | 誰かの声 | Someone's Voice |  | concept | jogo | - | rótulo; ed4 |
@@ -1473,6 +1536,7 @@
 | 護符 | charm |  | item | jogo | - | Magic charm, e.g. the one that unseals the shrine. |
 | 豪快ガニ | Bruiser Crab |  | creature | jogo | - | monstro; ed4 |
 | 賢者 | sage |  | title | jogo | - | titulo; ed3 |
+| 賢者のローブ | Sage's Robe |  | item | jogo | - | item; ed4 |
 | 賢者の館 | Sage's Manor |  | location | jogo | - | ed4; lugar; ed4 |
 | 賢者への手紙 | Letter to the Sage |  | item | jogo | - | item; ed4 |
 | 賢者ガウェイン | Sage Gawain |  | character | jogo | - | pessoa; gênero m; ed4 |
@@ -1489,6 +1553,7 @@
 | 身体構成物質・硬化 | Body Hardening |  | skill | jogo | - | magia/golpe; ed4 |
 | 転位門 | transfer gate |  | location | jogo | - | lugar,objeto,termo; ed4 |
 | 転位魔法 | transfer magic |  | skill | jogo | - | Matches 'transfer gate'. One spell: 'a transfer spell'. |
+| 輝水 | radiant water |  | concept | jogo | - | ed4 |
 | 輪廻の呪符 | Samsara Ofuda |  | item | jogo | - | item; ed4 |
 | 轟腕クラブ | Ironarm Crab |  | creature | jogo | - | ed4; monstro; monstro; ed4 |
 | 迅雷のダグラス | Douglas the Thunderbolt |  | title | jogo | - | epíteto,titulo; gênero m; ed4 |
@@ -1511,7 +1576,10 @@
 | 鉱夫 | Miner |  | character | jogo | - | pessoa; ed4 |
 | 鉱夫たち | Miners |  | character | jogo | - | pessoa; ed4 |
 | 銀色の小瓶 | Silver Vial |  | item | jogo | - | item; ed4 |
+| 銀鉱山 | silver mine |  | concept | jogo | - | ed4; termo |
 | 鏡 | Mirror |  | item | jogo | - | item; ed5 |
+| 鐘楼 | bell tower |  | concept | jogo | - | ed4 |
+| 鐘突き堂 | bell tower |  | concept | jogo | - | ed4 |
 | 長老 | Elder |  | character | jogo | - | pessoa; ed5 |
 | 長老への手紙 | Letter to the Elder |  | item | jogo | - | item; ed4 |
 | 門番 | Gatekeeper |  | character | jogo | - | pessoa; ed4 |
@@ -1522,6 +1590,7 @@
 | 闇の魔道師 | Dark Mage |  | concept | jogo | - | rótulo; ed4 |
 | 闇ニ穢ガレシ生命ノ水 | Waters of Life Defiled by Darkness |  | skill | jogo | - | magia/golpe; ed4 |
 | 闇ノ吐息 | Breath of Darkness |  | skill | jogo | - | magia/golpe; ed4 |
+| 闘技場 | arena |  | concept | jogo | - | ed3 |
 | 陽炎カリメ | Mirage Calime |  | creature | jogo | - | monstro; ed4 |
 | 隊長 | Captain |  | character | jogo | - | pessoa; ed5 |
 | 隠者 | Hermit |  | item | jogo | - | frase,item; ed5 |
@@ -1555,6 +1624,7 @@
 | 魂を削る | Soul Shave |  | skill | jogo | - | magia/golpe; ed4 |
 | 魔剣士 | Dark Swordsman |  | creature | jogo | - | monstro; ed4 |
 | 魔力 | magical power |  | concept | jogo | - |  |
+| 魔力を司る左 | Magic's Left Hand |  | skill | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 魔法大学校 | College of Magic |  | location | jogo | - | ed4; instituição,lugar,organização; ed4 |
 | 魔法高速詠唱 オキサイド・サークル | Quickcast Oxide Circle |  | skill | jogo | - | magia/golpe; ed4 |
 | 魔法高速詠唱 デス・クエイク | Quickcast Death Quake |  | skill | jogo | - | magia/golpe; ed4 |
@@ -1567,6 +1637,7 @@
 | 魔盾ワルクス | Demon Shield Walx |  | item | jogo | - | item; ed4 |
 | 魔道師 | Mage |  | creature | jogo | - | monstro; ed4 |
 | 魔鎧トライデント | Demon Armor Trident |  | item | jogo | - | item; ed4 |
+| 魔防 | Resist |  | concept | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 魔陣の呪符 | Circle Ofuda |  | item | jogo | - | item; ed4 |
 | 鳴き声 | Cry |  | character | jogo | - | pessoa; ed4 |
 | 麻痺無効 | Paralysis Immunity |  | skill | jogo | - | magia/golpe; ed4 |
@@ -1577,6 +1648,7 @@
 | 黄金酒 | Golden Liquor |  | item | jogo | - | item; ed4 |
 | 黒ク染マリシ大地ノ断末魔 | Death Cry of the Blackened Earth |  | skill | jogo | - | magia/golpe; ed4 |
 | 黒髪の少女 | Black-Haired Girl |  | character | jogo | - | pessoa; gênero f; ed4 |
+| 黒魔法 | black magic |  | concept | jogo | - | ed4; termo |
 | 黒魔法概論 | Outline of Black Magic |  | title | jogo | - | livro; ed4 |
 | １等引換券 | 1st Prize Voucher |  | item | jogo | - | item; ed4 |
 | １０等引換券 | 10th Prize Voucher |  | item | jogo | - | item; ed4 |

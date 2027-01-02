@@ -137,21 +137,21 @@ c3_038_ev01_029	You'll put Gran in a bad mood, so go somewhere else already.
 c3_038_ev01_030	Here you are. Spices, saffron, demi-glace sauce, yogurt. You can take the lot.
 c3_038_ev01_031	Thank you.
 c3_038_ev01_032	{x14}{LIMPA}{N}Julio got spices, saffron, demi-glace sauce, and yogurt.
-c3_038_ev01_033	Now, what would you like, I wonder?
+c3_038_ev01_033	What are you hoping to pick up today?
 c3_038_ev01_034	Welcome.
-c3_038_ev01_035	We carry all sorts of things here. Some may not look very useful at first glance, but there isn't one you'll be sorry to have.
+c3_038_ev01_035	We stock all sorts of goods here. A few might not look useful at first glance, but there isn't one you'll regret carrying.
 c3_038_ev01_036	Please, take a look at our goods.
 c3_038_ev02_001	What may I get for you?
-c3_038_ev02_002	{ITEM}, is it? That will be {PRECO}.
+c3_038_ev02_002	{ITEM}? That'll be {PRECO}, please.
 c3_038_ev02_003	What would you like us to take off your hands?
-c3_038_ev02_004	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c3_038_ev02_004	For {ITEM}, I can offer you {MEIO_PRECO}.
 c3_038_ev02_005	Changing money, is it? It comes to 15 pia to the goa. Will that do?
 c3_038_ev02_006	I shall pay you {NUM}.
 c3_038_ev02_007	That comes to {NUM} in all.
-c3_038_ev02_008	When you have saved up some lapica, please come again.
+c3_038_ev02_008	Once you've saved up some lapica, please stop by again.
 c3_038_ev02_009	Is there anything else you need?
 c3_038_ev02_010	Thank you very much.
-c3_038_ev02_011	If there's ever anything else, I hope you'll come to us.
+c3_038_ev02_011	If you ever need anything else, please come see us again.
 c3_038_ev02_012	Welcome. What can I get for you?
 c3_038_ev02_013	Do you sell spices or anything for cooking?
 c3_038_ev02_014	Oh, you're going to cook?
@@ -160,7 +160,7 @@ c3_038_ev02_016	Huh, really?
 c3_038_ev02_017	Welcome to the Chapel.
 c3_038_ev02_018	Who wishes to learn magic?
 c3_038_ev02_019	Which spell do you wish for?
-c3_038_ev02_020	{MAGIA}, is it? I shall grant it to you.
+c3_038_ev02_020	{MAGIA}, then? I shall grant it to you.
 c3_038_ev02_021	I pray that this spell will be of help to you on your journey.
 c3_038_ev02_022	Please come again.
 c3_038_ev02_023	Oh, what is it?
@@ -405,14 +405,14 @@ c3_054_ev01_028	Psst, psst, psst...
 c3_054_ev01_029	Hm, hm...
 c3_054_ev01_030	Very well, that should do.
 c3_054_ev01_031	Then that is what we shall do.
-c3_054_ev02_001	Thank you for waiting. The judges have reached their decision.
-c3_054_ev02_002	Now, Your Majesty, if you would be so good as to announce the results.
+c3_054_ev02_001	Thank you for your patience. The judges have reached their verdict.
+c3_054_ev02_002	Now, Your Majesty, if you would do us the honor of proclaiming the results.
 c3_054_ev02_003	Ahem.
-c3_054_ev02_004	Every dish was splendid. Judging them was very difficult, and to tell the truth, I wished to declare every one of you the winner.
+c3_054_ev02_004	Every dish was splendid. Judging them proved most difficult--frankly, I was sorely tempted to name every one of you the winner.
 c3_054_ev02_005	All right, Shara. I've got the loot, neat as you please.
 c3_054_ev02_006	So, how's the cooking contest going?
 c3_054_ev02_007	They're just about to announce it.
-c3_054_ev02_008	Hmm, I wonder who wins. Might as well stick around and hear it.
+c3_054_ev02_008	Huh, wonder who took first. Since we're here, might as well listen in.
 c3_054_ev02_009	I shall now announce second place, and then first.
 c3_054_ev02_010	In second place, for the
 c3_054_ev02_011	Borscht
@@ -434,16 +434,16 @@ c3_054_ev02_026	Hm... nah. Not really.
 c3_054_ev02_027	It's nothing like that.
 c3_054_ev02_028	{x14}{LIMPA}Goose was terribly eager to know how his own dish had fared, but he hid it from Shara, afraid she would call it unmanly.
 c3_054_ev02_029	And now, at last, I shall announce the winner.
-c3_054_ev02_030	The winner of the cooking contest hosted by the nation of Ambisch is...!{N}
+c3_054_ev02_030	The winner of the Kingdom of Ambisch's cooking contest is...!{N}
 c3_054_ev02_031	Chris, for her Beef Curry
 c3_054_ev02_032	Chris, for her Seafood Curry
 c3_054_ev02_033	Marthe, for her Bouillabaisse
 c3_054_ev02_034	.{N}Congratulations.
 c3_054_ev02_035	Clap clap clap clap clap clap...!
 c3_054_ev02_036	Thank you very much.
-c3_054_ev02_037	Congratulations.
+c3_054_ev02_037	My warmest congratulations.
 c3_054_ev02_038	Thank you very much.
-c3_054_ev02_039	So it's been decided, huh.
+c3_054_ev02_039	Guess that settles it, huh.
 c3_054_ev02_040	We're going. You've heard enough now, haven't you?
 c3_054_ev03_001	(Yes! That's yours truly for you.)
 c3_054_ev03_002	{x14}Goose savored his joy all by himself.
@@ -576,7 +576,7 @@ c3_055_ev02_018	You had better give yourselves up.
 c3_055_ev02_019	That's right, give back everything you stole.
 c3_055_ev02_020	Come on, deep down you're good people, aren't you?
 c3_055_ev02_021	We won't be too hard on you, so come on.
-c3_055_ev02_022	Hmph, what are we coming to, getting a lecture from a brat.
+c3_055_ev02_022	Hmph! What kind of thief takes a lecture from a brat?
 c3_055_ev02_023	Shara, don't you dare hand over the loot.
 c3_055_ev02_024	Huh? I don't have it.
 c3_055_ev02_025	What?
@@ -707,27 +707,27 @@ c3_044_np_035	I'm coming up with a secret marble move right now.
 c3_044_np_036	So don't bother me.
 c3_044_np_037	Hey, if it isn't my celery buddy, Julio.
 c3_044_np_038	You're looking well.
-c3_039_ev_001	Now, what would you like, I wonder?
+c3_039_ev_001	What are you hoping to pick up today?
 c3_039_ev_002	Welcome.
-c3_039_ev_003	We carry all sorts of things here. Some may not look very useful at first glance, but there isn't one you'll be sorry to have.
+c3_039_ev_003	We stock all sorts of goods here. A few might not look useful at first glance, but there isn't one you'll regret carrying.
 c3_039_ev_004	Please, take a look at our goods.
 c3_039_ev_005	What may I get for you?
-c3_039_ev_006	{ITEM}, is it? That will be {PRECO}.
+c3_039_ev_006	{ITEM}? That'll be {PRECO}, please.
 c3_039_ev_007	What would you like us to take off your hands?
-c3_039_ev_008	{ITEM}, is it? We can take that for {MEIO_PRECO}.
+c3_039_ev_008	For {ITEM}, I can offer you {MEIO_PRECO}.
 c3_039_ev_009	Changing money, is it? It comes to 15 pia to the goa. Will that do?
 c3_039_ev_010	I shall pay you {NUM}.
 c3_039_ev_011	That comes to {NUM} in all.
-c3_039_ev_012	When you have saved up some lapica, please come again.
+c3_039_ev_012	Once you've saved up some lapica, please stop by again.
 c3_039_ev_013	Is there anything else you need?
 c3_039_ev_014	Thank you very much.
 c3_039_ev_015	Come and see us any time, even if you don't need anything.
 c3_039_ev_016	Thank you very much.
-c3_039_ev_017	If there's ever anything else, I hope you'll come to us.
+c3_039_ev_017	If you ever need anything else, please come see us again.
 c3_039_ev_018	Welcome to the Chapel.
 c3_039_ev_019	Who wishes to learn magic?
 c3_039_ev_020	Which spell do you wish for?
-c3_039_ev_021	{MAGIA}, is it? I shall grant it to you.
+c3_039_ev_021	{MAGIA}, then? I shall grant it to you.
 c3_039_ev_022	I pray that this spell will be of help to you on your journey.
 c3_039_ev_023	Please come again.
 c3_039_ev_024	Well? Were you able to rest and enjoy yourselves in Ambisch?

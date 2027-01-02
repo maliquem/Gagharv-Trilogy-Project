@@ -133,7 +133,7 @@
 | オッペル | Oppel |  | character | jogo | - | pessoa (figurante); gênero m; ed3 |
 | オニール | O'Neil |  | character | jogo | - | pessoa; ed3 |
 | オヌール | Honneur |  | character | jogo | - | pessoa; gênero f; ed3 |
-| オネス | Ones |  | character | jogo | - | pessoa; gênero m; ed3 |
+| オネス | Onnes |  | character | jogo | - | ed3; pessoa; gênero m; "Ones" lê-se como palavra; pessoa; gênero m; ed3 |
 | オリビア | Olivia |  | character | jogo | - | pessoa; gênero f; ed3 |
 | オルク | Olk |  | character | jogo | - | pessoa (figurante); gênero m; ed3 |
 | オルテガ | Ortega |  | character | jogo | - | comum; o ed3 insinua que é Michel e não diz; nunca escrever; pessoa,pessoa/lenda; gênero m; ed3 |
@@ -210,6 +210,7 @@
 | キャプテン・トーマス | Captain Thomas |  | character | jogo | - | lenda,pessoa; gênero m; ed3,ed5 |
 | キャプテン・トーマスの大航海 | Captain Thomas's Great Voyage |  | title | jogo | - | obra; ed3 |
 | キャプテン・Ｒ・トーマス | Captain R. Thomas |  | character | jogo | - | pessoa/lenda; gênero m; ed3 |
+| キャラ | Woman |  | item | jogo | - | ed5; moradora de c5_m119; o original ficou com o nome provisório da equipe |
 | キャラックの親書 | Carrack's Letter |  | item | jogo | - | item; ed3 |
 | キャラック王 | King Carrack |  | character | jogo | - | pessoa,pessoa (figurante); gênero m; ed3 |
 | キュアクラブ | Cure Crab |  | creature | jogo | - | monstro; ed3 |
@@ -267,6 +268,7 @@
 | ケイルばあさん | Granny Kale |  | character | jogo | - | pessoa,pessoa (figurante); gênero f; ed3 |
 | ケビン | Kevin |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ケビンじいさん | Old Kevin |  | character | jogo | - | pessoa; gênero m; ed3 |
+| ケモノ道 | animal trail |  | concept | jogo | - | ed3 |
 | ケルケドル | Kerkedol |  | creature | jogo | - | monstro; ed3 |
 | ゲッペウス | Geppeus |  | character | jogo | - | pessoa/lenda; gênero m; ed3 |
 | ゲルド | Gerd |  | character | jogo | - | comum; nome nórdico; a Bandai usou Gueld; pessoa,pessoa/lenda; gênero f; ed3 |
@@ -291,6 +293,7 @@
 | ゴア | goa |  | character | jogo | - | conceito,moeda,pessoa,unidade de rapika; gênero m; ed3,ed5 |
 | ゴダル | Godal |  | character | jogo | - | ed3; pessoa; gênero m; ed3 |
 | ゴッチ | Gotch |  | character | jogo | - | pessoa; gênero m; ed3 |
+| ゴマの灰 | road sharper |  | concept | jogo | - | ed3; gíria antiga; termo |
 | ゴメリ | Gomeri |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ゴロガ | Goroga |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ゴンロ | Gonro |  | character | jogo | - | pessoa; gênero m; ed3 |
@@ -332,10 +335,10 @@
 | シュノ | Schno |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
 | シュラー | Schuller |  | character | jogo | - | pessoa (figurante); ed3 |
 | シュリンパス | Shrimpus |  | creature | jogo | - | monstro; ed3 |
-| シューベル | Schubel |  | character | jogo | - | pessoa; gênero m; ed3 |
+| シューベル | Shubel |  | character | jogo | - | ed3; não é o Schubel (シュベール) do V; pessoa; gênero m; ed3 |
 | シラフ | Siraf |  | character | jogo | - | pessoa; gênero m; ed3 |
 | シルフィング | Sylphing |  | title | jogo | - | espada de livro,item,outro; ed3,ed4 |
-| シンディ | Sandy |  | concept | jogo | - | erro de nome; gênero m; ed3 |
+| シンディ | Cindy |  | concept | jogo | - | ed3; nome errado que Ethos dá a Lodi; erro de nome; gênero m; ed3 |
 | シーア | Sia |  | character | jogo | - | pessoa (figurante); ed3 |
 | シールドサークル | Shield Circle |  | skill | jogo | - | magia; ed3 |
 | シールドローブ | Shield Robe |  | item | jogo | - | item; ed3 |
@@ -506,6 +509,7 @@
 | トルー | Torue |  | character | jogo | - | pessoa; gênero m; ed3 |
 | トレダ | Treda |  | character | jogo | - | pessoa; gênero m; ed3 |
 | トレッケ | Trekke |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
+| トロッコ | ore cart |  | concept | jogo | - | ed4; termo |
 | トロバ | Troba |  | character | jogo | - | ed3; de trovador; pessoa,pessoa (figurante); gênero m; ed3 |
 | トンジャ | Tonja |  | character | jogo | - | pessoa; gênero m; ed3 |
 | トーマス | Thomas |  | character | jogo | - | comum; pessoa; gênero m; ed4,ed5 |
@@ -616,7 +620,7 @@
 | ビシオ | Bisio |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
 | ビッグモス | Big Moth |  | creature | jogo | - | monstro; ed3 |
 | ビビアン | Vivian |  | character | jogo | - | pessoa; ed3 |
-| ビブル | Bible |  | character | jogo | - | pessoa; gênero m; ed3 |
+| ビブル | Bibul |  | character | jogo | - | ed3; pessoa; gênero m; "Bible" lê-se como a Bíblia; pessoa; gênero m; ed3 |
 | ビリエ | Billie |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
 | ビル | Bill |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ビンチ老人 | Old Vinci |  | character | jogo | - | pessoa; gênero m; ed3 |
@@ -689,6 +693,7 @@
 | ベロネ | Verone |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ベン | Ben |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ベーヌ | Vaine |  | character | jogo | - | pessoa (figurante); ed3 |
+| ベール | veil |  | concept | jogo | - | ed3 |
 | ペギー | Peggy |  | character | jogo | - | pessoa,pessoa (figurante); gênero f; ed3 |
 | ペスカ | Pesca |  | character | jogo | - | pessoa,pessoa (figurante); gênero m; ed3,ed4 |
 | ペスター | Pester |  | character | jogo | - | pessoa,pessoa (figurante); gênero m; ed3 |
@@ -759,6 +764,7 @@
 | ミリス | Milis |  | character | jogo | - | pessoa; gênero f; ed3 |
 | ミルト | Milt |  | character | jogo | - | pessoa; ed3 |
 | ミロ | milo |  | character | jogo | - | comum; distância; conceito,moeda/unidade,outro,pessoa,titulo,unidade; gênero m; ed3,ed4,ed5 |
+| ミロポスト | milepost |  | concept | jogo | - | ed3,ed4; placa de estrada |
 | ミンケ | Minke |  | character | jogo | - | pessoa; gênero f; ed3 |
 | ムトン | Mouton |  | character | jogo | - | pessoa; gênero m; ed3 |
 | メイア | Meia |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
@@ -786,6 +792,7 @@
 | モース | Morse |  | character | jogo | - | pessoa (figurante); ed3 |
 | モーナ | Mona |  | character | jogo | - | pessoa,pessoa (figurante); gênero f; ed3 |
 | モール | Maul |  | character | jogo | - | item,monstro,pessoa; gênero f; ed3,ed4,ed5 |
+| ヤグラ | watchtower |  | concept | jogo | - | ed3 |
 | ユウミ | Yumi |  | character | jogo | - | pessoa; gênero f; ed3 |
 | ユグム | Yugum |  | character | jogo | - | pessoa,pessoa (figurante); gênero m; ed3 |
 | ユッタ | Yutta |  | character | jogo | - | pessoa; gênero m; ed3 |
@@ -867,7 +874,7 @@
 | ルビー | Ruby |  | item | jogo | - | item; ed5 |
 | ルビーの杖 | Ruby Staff |  | item | jogo | - | item; ed3 |
 | ルピナス湖 | Lake Lupinus |  | location | jogo | - | ed3; o mapa diz Rupinas; lago,lugar; ed3 |
-| ルピナス湖のほとりで | By the Shores of Lake Lupinus |  | title | jogo | - | obra; ed3 |
+| ルピナス湖のほとりで | On the Shores of Lake Lupinus |  | title | jogo | - | ed3; livro; obra; ed3 |
 | ルング | Lung |  | character | jogo | - | pessoa,pessoa (figurante); ed3 |
 | ルード | Rood |  | location | jogo | - | ed3; o mapa diz Roudo; lugar; ed3 |
 | ルード城 | Rood Castle |  | location | jogo | - | ed3; castelo,lugar; ed3 |
@@ -924,7 +931,7 @@
 | 信心のお守り | Faith Charm |  | item | jogo | - | item; ed3 |
 | 倉庫番ビアノ | Warehouse Keeper Viano |  | character | jogo | - | pessoa; ed3 |
 | 僧兵 | warrior monk |  | character | jogo | - | comum; pessoa,rótulo; gênero m; ed3,ed4 |
-| 元締め | Ringleader |  | character | jogo | - | pessoa; ed5 |
+| 元締め | Boss |  | character | jogo | - | pessoa; ed5 |
 | 光 | Light |  | item | jogo | - | item; ed5 |
 | 光明の杖 | Radiant Staff |  | item | jogo | - | item; ed3 |
 | 入国係員 | Immigration Officer |  | character | jogo | - | pessoa; ed3 |
@@ -934,11 +941,13 @@
 | 兵士 | Soldier |  | character | jogo | - | pessoa; gênero m; ed3,ed4 |
 | 兵士たち | Soldiers |  | character | jogo | - | pessoa; ed5 |
 | 兵士の声 | Soldier's Voice |  | character | jogo | - | pessoa; ed5 |
+| 内海 | inland sea |  | concept | jogo | - | ed4; termo |
 | 再戦の時 | Rematch |  | title | jogo | - | obra; ed3 |
 | 冬至の路 | Solstice Path |  | location | jogo | - | lugar; ed3 |
 | 刻 | Time |  | item | jogo | - | item; ed5 |
 | 剣士教本 | Swordsman's Primer |  | title | jogo | - | obra; ed3 |
 | 副団長 | Vice Commander |  | character | jogo | - | pessoa; gênero m; ed3 |
+| 副都 | second capital |  | concept | jogo | - | ed3 |
 | 力 | Power |  | item | jogo | - | item; ed5 |
 | 北ヒーツ街道 | North Heats Road |  | location | jogo | - | lugar; ed3 |
 | 千年呪い | thousand-year curse |  | skill | jogo | - | magia; ed3 |
@@ -1017,12 +1026,13 @@
 | 宿酒場のキリム | Tavern Keeper Kilim |  | character | jogo | - | pessoa; ed3 |
 | 宿酒場のジャルテ | Tavern Keeper Jarte |  | character | jogo | - | pessoa; ed3 |
 | 宿酒場のドミンゴ | Tavern Keeper Domingo |  | character | jogo | - | pessoa; ed3 |
+| 寄生獣 | parasite beast |  | concept | jogo | - | ed3; termo |
 | 寄生獣バゼラー | parasite beast Bazeller |  | creature | jogo | - | criatura; ed3 |
 | 射手座のマント | Sagittarius Cloak |  | item | jogo | - | item; ed3 |
 | 小ねずみ | Little Rat |  | creature | jogo | - | monstro; ed3 |
 | 小型の剣 | Small Sword |  | item | jogo | - | item; ed3 |
 | 小型の盾 | Small Shield |  | item | jogo | - | item; ed3,ed5 |
-| 小川 | Ogawa |  | concept | jogo | - | meta; ed5 |
+| 小川 | Ogawa |  | character | jogo | - | ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5 |
 | 小林 | Kobayashi |  | item | jogo | - | equipe Falcom; ed3 |
 | 小林＆田村 | Kobayashi & Tamura |  | character | jogo | - | pessoa; ed3 |
 | 少年 | Boy |  | character | jogo | - | pessoa; ed5 |
@@ -1067,13 +1077,14 @@
 | 投網グモ | Net Spider |  | creature | jogo | - | monstro; ed3 |
 | 抗夫のベン | Miner Ben |  | character | jogo | - | pessoa; ed3 |
 | 抗夫のモック | Miner Mock |  | character | jogo | - | pessoa; ed3 |
-| 抗夫アイル | Miner Isle |  | character | jogo | - | pessoa; ed3 |
-| 抗夫ザイル | Miner Zyle |  | character | jogo | - | pessoa; ed3 |
+| 抗夫アイル | Miner Ail |  | character | jogo | - | ed3; pessoa; é o アイル; pessoa; ed3 |
+| 抗夫ザイル | Miner Zeil |  | character | jogo | - | ed3; pessoa; pessoa; ed3 |
 | 抗夫シラフ | Miner Siraf |  | character | jogo | - | pessoa; ed3 |
 | 抗夫テッド | Miner Ted |  | character | jogo | - | pessoa; ed3 |
 | 抗夫ボリー | Miner Bolly |  | character | jogo | - | pessoa; ed3 |
 | 抗夫ロブ | Miner Rob |  | character | jogo | - | pessoa; ed3 |
 | 支配人リバレ | Manager Ribale |  | character | jogo | - | pessoa; ed3 |
+| 料理コンテスト | cooking contest |  | concept | jogo | - | ed3 |
 | 料理長 | Head Chef |  | character | jogo | - | pessoa; ed5 |
 | 断ち切りの剣 | Sever Sword |  | item | jogo | - | item; ed3 |
 | 新津 | Niitsu |  | item | jogo | - | equipe Falcom; ed3 |
@@ -1083,6 +1094,7 @@
 | 早業の短剣 | Quickhand Dagger |  | item | jogo | - | item; ed3 |
 | 星を操る男 | man who commands the stars |  | concept | jogo | - | Last prophecy: Levas. |
 | 星占術師 | astrologer |  | title | jogo | - | Levas. |
+| 昼寝村長 | Napping Mayor |  | concept | jogo | - | ed3; apelido |
 | 時空停止 | Time Stop |  | skill | jogo | - | magia; ed3 |
 | 最後の予言 | last prophecy |  | concept | jogo | - | The one Durzel heard (c6_089_ev01). |
 | 月影のローブ | Moonlight Robe |  | item | jogo | - | item; ed3 |
@@ -1094,9 +1106,11 @@
 | 木綿のローブ | Cotton Robe |  | item | jogo | - | item; ed3 |
 | 村のみんな | Villagers |  | character | jogo | - | pessoa; ed4 |
 | 村人たち | Villagers |  | character | jogo | - | pessoa; ed4 |
+| 村長 | mayor |  | concept | jogo | - | ed3,ed4,ed5; mesma palavra nos três jogos |
 | 松村 | Matsumura |  | item | jogo | - | equipe Falcom; ed3 |
 | 松村＆石橋 | Matsumura & Ishibashi |  | character | jogo | - | pessoa; ed3 |
 | 板金の鎧 | Plate Armor |  | item | jogo | - | item; ed3 |
+| 格闘王 | Fighting King |  | concept | jogo | - | ed3 |
 | 案内係 | Guide |  | character | jogo | - | pessoa; ed4 |
 | 案内係コムン | Guide Comun |  | character | jogo | - | pessoa; ed3 |
 | 案内係ダニイ | Guide Danny |  | character | jogo | - | pessoa; ed3 |
@@ -1145,22 +1159,26 @@
 | 水晶湖 | Crystal Lake |  | location | jogo | - | lugar; ed3 |
 | 氷雪の槍 | Frost Spear |  | item | jogo | - | item; ed3 |
 | 泥炭 | peat |  | item | jogo | - | item; ed3 |
+| 泥炭の沼 | peat pool |  | concept | jogo | - | ed3; termo |
 | 流星の槍 | Meteor Spear |  | item | jogo | - | item; ed3 |
 | 浄化 | Purify |  | skill | jogo | - | magia; ed3 |
 | 浮遊魚 | Floating Fish |  | creature | jogo | - | monstro; ed3 |
+| 海原号 | Open Sea |  | item | jogo | - | ed3; navio |
 | 海獣ガルガ | Galga the sea beast |  | creature | jogo | - | criatura; ed3 |
 | 海賊 | Pirate |  | creature | jogo | - | monstro; ed5 |
+| 海賊島 | Pirate Island |  | location | jogo | - | ed3; lugar |
 | 海賊王ラモン | Ramon the Pirate King |  | creature | jogo | - | epíteto,lenda,monstro,título; gênero m; ed3,ed5 |
 | 海賊王ラモンの隠し財宝 | The Hidden Treasure of Ramon the Pirate King |  | title | jogo | - | comum; livro; obra; ed3 |
 | 渇きの砂漠 | Desert of Thirst |  | location | jogo | - | lugar; ed3 |
+| 渡し橋 | drawbridge |  | concept | jogo | - | ed3 |
 | 漁師 | Fisherman |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 漁師のペスカ | Fisherman Pesca |  | character | jogo | - | pessoa; ed3 |
 | 漁師エルノ | Fisherman Elno |  | character | jogo | - | pessoa; ed3 |
 | 漁師トバイ | Fisherman Tobai |  | character | jogo | - | pessoa; ed3 |
-| 漁師ビブル | Fisherman Bible |  | character | jogo | - | pessoa; ed3 |
+| 漁師ビブル | Fisherman Bibul |  | character | jogo | - | ed3; pessoa; pessoa; ed3 |
 | 漁師モルサ | Fisherman Morsa |  | character | jogo | - | pessoa; ed3 |
 | 漁師ユッタ | Fisherman Yutta |  | character | jogo | - | pessoa; ed3 |
-| 漁師ラバ | Fisherman Lava |  | character | jogo | - | pessoa; ed3 |
+| 漁師ラバ | Fisherman Raba |  | character | jogo | - | ed3; pessoa; pessoa; ed3 |
 | 漁師リック | Fisherman Rick |  | character | jogo | - | pessoa; ed3 |
 | 漁師ローア | Fisherman Roa |  | character | jogo | - | pessoa; ed3 |
 | 潮さいの道 | Surfsound Road |  | location | jogo | - | lugar; ed3 |
@@ -1172,6 +1190,7 @@
 | 炎の短剣 | Flame Dagger |  | item | jogo | - | item; ed3 |
 | 爆弾 | Bomb |  | skill | jogo | - | magia; ed3 |
 | 父の剣 | Her Father's Sword |  | title | jogo | - | obra; ed3 |
+| 牢名主 | cell boss |  | concept | jogo | - | ed3 |
 | 牢屋の鍵 | Jail Key |  | item | jogo | - | item; ed3 |
 | 犬 | Dog |  | character | jogo | - | pessoa; ed4 |
 | 猛毒フグ | Venom Puffer |  | creature | jogo | - | monstro; ed3 |
@@ -1194,6 +1213,7 @@
 | 異界の女 | woman of the Otherworld |  | concept | jogo | - | Last prophecy: Isabel. Keep the riddle until c7_042_ev01. |
 | 疾風の槍 | Gale Spear |  | item | jogo | - | item; ed3 |
 | 癒しの光 | Healing Light |  | skill | jogo | - | magia/golpe; ed4 |
+| 白い渡り鳥 | White Bird of Passage |  | concept | jogo | - | ed3 |
 | 白き魔女 | White Witch |  | character | jogo | - | comum; ゲルド; lenda,pessoa,título; gênero f; ed3 |
 | 白き魔女の言葉 | Words of the White Witch |  | title | jogo | - | obra; ed3 |
 | 白川 | Shirakawa |  | item | jogo | - | equipe Falcom; ed3 |
@@ -1202,6 +1222,7 @@
 | 皮のかたびら | Leather Shirt |  | item | jogo | - | item; ed3 |
 | 皮の鎧 | Leather Armor |  | item | jogo | - | item; ed3 |
 | 盗賊 | Thief |  | character | jogo | - | pessoa; ed4 |
+| 監理局 | Harbor Bureau |  | concept | jogo | - | ed3; órgão do porto; termo |
 | 看護婦エピーヌ | Nurse Epine |  | character | jogo | - | pessoa; ed3 |
 | 真空の剣 | Vacuum Sword |  | item | jogo | - | item; ed3 |
 | 真空グマ | Vacuum Bear |  | creature | jogo | - | monstro; ed3 |
@@ -1213,15 +1234,17 @@
 | 石橋 | Ishibashi |  | item | jogo | - | equipe Falcom; ed3 |
 | 砂漠の商人 | Desert Merchant |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 砂漠の黒豹 | Black Panther of the Desert |  | character | jogo | - | ed3; alcunha,pessoa; gênero f; ed3 |
+| 砦 | fort |  | concept | jogo | - | ed3 |
 | 社長 | Company President |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 神官アンテリ | Priest Anteri |  | character | jogo | - | pessoa; ed3 |
 | 神官クオーレ | Priest Cuore |  | character | jogo | - | pessoa; ed3 |
 | 神官フォルト | Priest Forte |  | character | jogo | - | pessoa; ed3 |
 | 神官プネウマ | Priest Pneuma |  | character | jogo | - | pessoa; ed3 |
 | 神官モース | Priest Morse |  | character | jogo | - | pessoa; ed3 |
-| 神官長 | Chief Priest |  | title | jogo | - | título; ed3 |
-| 神官長レゾン | Head Priest Raison |  | character | jogo | - | pessoa; ed3 |
-| 神官長レゾンの声 | Voice of Head Priest Raison |  | character | jogo | - | pessoa; ed3 |
+| 神官長 | Chief Priest |  | title | jogo | - | ed3,ed4; título; título; ed3 |
+| 神官長レゾン | Chief Priest Raison |  | character | jogo | - | ed3; pessoa; ed3 |
+| 神官長レゾンの声 | Voice of Chief Priest Raison |  | character | jogo | - | pessoa; ed3 |
+| 秘薬 | secret remedy |  | concept | jogo | - | ed3 |
 | 笠原 | Kasahara |  | item | jogo | - | equipe Falcom; ed3 |
 | 管理人パロ | Caretaker Palo |  | character | jogo | - | pessoa; ed3 |
 | 精霊 | spirits |  | faction | jogo | - | item,povo; ed3,ed5 |
@@ -1232,6 +1255,7 @@
 | 絹のローブ | Silk Robe |  | item | jogo | - | item; ed3 |
 | 緑の高原 | Green Highlands |  | location | jogo | - | lugar; ed3 |
 | 羊飼いムトン | Shepherd Mouton |  | character | jogo | - | pessoa; ed3 |
+| 義賊 | noble outlaw |  | concept | jogo | - | ed3 |
 | 聖獣 | sacred beast |  | creature | jogo | - | Algres of the Lost Woods; title of chapter 4. |
 | 腕の傷 | Wounded Arm |  | title | jogo | - | obra; ed3 |
 | 自動販売機 | Vending Machine |  | character | jogo | - | pessoa; ed3 |
@@ -1264,6 +1288,7 @@
 | 親衛隊長 | Captain of the Guard |  | concept | jogo | - | rótulo; ed5 |
 | 親衛隊長ラトレ | Guard Captain Latre |  | character | jogo | - | pessoa; ed3 |
 | 誕生 | Birth |  | item | jogo | - | item; ed5 |
+| 謁見室 | audience chamber |  | location | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 負の想念 | negative thought |  | skill | jogo | - | magia; ed5 |
 | 賢さの指輪 | Wisdom Ring |  | item | jogo | - | item; ed3 |
 | 賢者 | sage |  | title | jogo | - | titulo; ed3 |
@@ -1321,6 +1346,7 @@
 | 関所の兵士 | Checkpoint Soldier |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 闇 | Darkness |  | item | jogo | - | item; ed5 |
 | 闇縛り | Shadow Bind |  | skill | jogo | - | magia; ed3 |
+| 闘技場 | arena |  | concept | jogo | - | ed3 |
 | 陸生ペンギン | Land Penguin |  | creature | jogo | - | monstro; ed3 |
 | 陽炎の鎧 | Heat Haze Armor |  | item | jogo | - | item; ed3 |
 | 隊長 | Captain |  | character | jogo | - | pessoa; ed5 |
@@ -1344,9 +1370,10 @@
 | 魔獣 | monsters |  | creature | jogo | - | criatura; ed3 |
 | 魔道師 | Mage |  | creature | jogo | - | monstro; ed4 |
 | 魔道師の杖 | Mage's Staff |  | item | jogo | - | item; ed3 |
+| 魔防 | Resist |  | concept | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 鷹の爪号 | Hawk's Talon |  | item | jogo | - | navio; ed3 |
 | 麻のマント | Hemp Cloak |  | item | jogo | - | item; ed3 |
-| 黒き波を召喚する法 | Art of Summoning the Black Wave |  | title | jogo | - | obra; ed3 |
+| 黒き波を召喚する法 | The Rite of Summoning the Black Wave |  | title | jogo | - | obra; ed3 |
 | ２人の剣士 | Two Swordsmen |  | title | jogo | - | obra; ed3 |
 | ３人 | All Three |  | character | jogo | - | pessoa; ed5 |
 | Ａ | A |  | concept | jogo | - | rótulo; ed5 |

@@ -12,11 +12,13 @@ import sys
 from functools import lru_cache
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ed3fmt as F  # noqa: E402
 import extract as X  # noqa: E402
 import images  # noqa: E402
 import imagens  # noqa: E402
+from syntactic_wrap import syntactic_wrap_words  # noqa: E402
 
 COLS = 48   # colunas de 8 px da caixa de fala
 WIDE = {"ITEM": 16, "MAGIA": 16, "PRECO": 9, "MEIO_PRECO": 9, "NUM": 9}   # maior valor que o jogo põe no lugar da etiqueta
@@ -108,17 +110,24 @@ def wrap(text, cols, rows, at=(0, 0), pages=False):
     pages: o que passa da caixa vai para outra página, com o 02 do próprio jogo. -> (texto, at no fim)"""
     lines, (row, col) = [], at
     for line in text.split("{N}"):
-        while width(line) > cols - (0 if lines else col):
+        raw_seg = line
+        first_max = cols - (0 if lines else col)
+        seg_lines = []
+        while width(line) > cols - (0 if (lines or seg_lines) else col):
+            avail = cols - (0 if (lines or seg_lines) else col)
             cut = 0
             for m in re.finditer(r"(?<=[^ ]) +", line):
-                if width(line[:m.start()]) > cols - (0 if lines else col):
+                if width(line[:m.start()]) > avail:
                     break
                 cut = m.start()
-            if not cut and (lines or not col):
+            if not cut and (lines or seg_lines or not col):
                 raise ValueError(f"palavra maior que a linha de {cols} colunas: {line[:60]}")
-            lines.append(line[:cut])
+            seg_lines.append(line[:cut])
             line = line[cut:].lstrip(" ")
-        lines.append(line)
+        seg_lines.append(line)
+        if len(seg_lines) > 1 and "{LIMPA}" not in raw_seg and first_max > 0 and seg_lines[0]:
+            seg_lines = syntactic_wrap_words(raw_seg.split(" "), cols, first_max, width, seg_lines)
+        lines.extend(seg_lines)
     out = lines[0]
     if "{LIMPA}" in out:
         row, col, rows = 0, 0, 4 if pages else rows

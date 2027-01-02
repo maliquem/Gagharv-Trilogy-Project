@@ -59,9 +59,9 @@ The trilogy was localized into natural, literary English with a dedicated, multi
 2. **Series Bible & Cross-Trilogy Glossary (`traducao/serie/nomes.tsv`, `tools/biblia.py`):**
    - Before translating individual scenes, a unified terminology bible and character/place/item glossary was established across III, IV, and V so recurring motifs, names, spells, and lore stay consistent across the entire Gagharv trilogy.
 
-3. **GameTrans Literary Localization & Poetic Review:**
+3. **GameTrans Literary Localization, Poetic & Voice-Distinctiveness Review:**
    - Scripts were translated and then reviewed with **GameTrans** to eliminate stiff or telegraphic phrasing from the source text.
-   - A dedicated literary and poetic pass revised **3,012 dialogue lines across 1,187 scenes** and **71 poetic/opening screens** across all three games, unifying thematic motifs with zero lint errors and zero clipped-text warnings.
+   - A dedicated literary and poetic pass revised **3,012 dialogue lines across 1,187 scenes** and **71 poetic/opening screens** across all three games, followed in **v1.1.0** by a full four-phase editorial audit locking **1,334 character `VoiceProfile`s** and **4,944 glossary terms**, polishing **875 additional lines** across comedy, wordplay, poetry, and character voice distinctiveness via blind A/B spoken table-read judging, and integrating deterministic syntactic dynamic-programming line wrapping (`tools/syntactic_wrap.py`) so articles, prepositions, and honorific titles are never left orphaned at line ends — with zero lint errors and zero clipped-text warnings.
 
 4. **Crisp English Graphics & Fonts (`tools/desenha*.py`, `tools/imagens*.py`):**
    - Text-bearing graphics (titles, narration cards, chapter headings, map labels, credits, and UI elements) were re-lettered in English directly at final resolution. **English text is never passed through AI upscaling**, keeping every letter sharp against the high-resolution painted backgrounds.

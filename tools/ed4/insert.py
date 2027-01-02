@@ -15,6 +15,7 @@ import imagens  # noqa: E402
 import images  # noqa: E402
 import lbdat  # noqa: E402
 import script  # noqa: E402
+from syntactic_wrap import syntactic_wrap_words  # noqa: E402
 from extract import (EXES, FIGHTER_NAME, GAME, OUT, PLACE_NAME, TABLES, cstr, dialog_texts, dialogs,  # noqa: E402
                      exe_strings, plain, rich, sections, u16, u32, untag)
 
@@ -61,16 +62,20 @@ def wrap(s, box):
     """Texto -> linhas que cabem em box pontos; o {N} de quem traduziu fica onde está."""
     out = []
     for part in s.split("{N}"):
+        seg_lines = []
         line = None
         for w in part.split(" "):
             t = w if line is None else f"{line} {w}"
             if line and line.strip() and width(t) > box:
-                out.append(line.rstrip())
+                seg_lines.append(line.rstrip())
                 t = w
             line = t
-        out.append(line)
-    if wide := [x for x in out if width(x) > box]:
-        raise ValueError(f"não cabe na largura de {box} pontos: {wide[0]!r}")
+        seg_lines.append(line)
+        if wide := [x for x in seg_lines if width(x) > box]:
+            raise ValueError(f"não cabe na largura de {box} pontos: {wide[0]!r}")
+        if len(seg_lines) > 1 and "{G}" not in part and "{P}" not in part:
+            seg_lines = syntactic_wrap_words(part.split(" "), box, box, width, seg_lines)
+        out.extend(seg_lines)
     return out
 
 

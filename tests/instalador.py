@@ -89,7 +89,7 @@ def with_dirs(files):
 def installed(before, disc=False):
     """O que a pasta tem de ter: o original, por cima o que insert.py gerou, por cima o nosso; e o dado do DVD."""
     names = {k.lower(): k for k in before}
-    files = {f.relative_to(OUT).as_posix(): f for f in OUT.rglob("*") if f.is_file()} | {f.name: f for f in OURS.iterdir()}
+    files = {f.relative_to(OUT).as_posix(): f for f in OUT.rglob("*") if f.is_file() and f.suffix.lower() != ".avi"} | {f.relative_to(OURS).as_posix(): f for f in OURS.rglob("*") if f.is_file()}
     if disc:
         files["DISC/" + ONLY] = OPEN / ONLY
     return with_dirs({**before, **{names.get(k.lower(), k): tree(f.parent)[f.name] for k, f in files.items()}})

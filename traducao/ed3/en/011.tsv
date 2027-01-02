@@ -145,28 +145,28 @@ c3_037_ev02_001	{x14}Knox and Anne sat at the table, chatting happily over their
 c3_037_ev02_002	Good for Knox.
 c3_037_ev02_003	Anne doesn't seem to mind him at all. Those two might just work out.
 c3_037_ev02_004	Say, Chris. What was that thing we had to do?
-c3_037_ev02_005	What? You're only asking now? Honestly, Julio, you're so dense.
+c3_037_ev02_005	What? You're only asking now? Really, Julio, you're so dense.
 c3_037_ev02_006	It's their chance to be alone together.
 c3_037_ev02_007	We'd only be in the way.
 c3_037_ev02_008	Oh, I get it.
-c3_037_ev02_009	Now, what would you like, I wonder?
+c3_037_ev02_009	What are you hoping to pick up today?
 c3_037_ev02_010	Welcome.
-c3_037_ev02_011	We carry all sorts of things here. Some may not look very useful at first glance, but there isn't one you'll be sorry to have.
+c3_037_ev02_011	We stock all sorts of goods here. A few might not look useful at first glance, but there isn't one you'll regret carrying.
 c3_037_ev02_012	Please, take a look at our goods.
 c3_037_ev02_013	What may I get for you?
-c3_037_ev02_014	{ITEM}, is it? That will be {PRECO}.
+c3_037_ev02_014	{ITEM}? That'll be {PRECO}, please.
 c3_037_ev02_015	What would you like us to take off your hands?
-c3_037_ev02_016	{ITEM}, is it? We can take that for {MEIO_PRECO}.
-c3_037_ev02_017	Changing money, is it? It comes to 15 pia to the goa. Will that do?
-c3_037_ev02_018	I shall pay you {NUM}.
-c3_037_ev02_019	When you have saved up some lapica, please come again.
+c3_037_ev02_016	For {ITEM}, I can offer you {MEIO_PRECO}.
+c3_037_ev02_017	Changing money? The rate's 15 pia to the goa--is that all right?
+c3_037_ev02_018	Here's {NUM} for you.
+c3_037_ev02_019	Once you've saved up some lapica, please stop by again.
 c3_037_ev02_020	Is there anything else you need?
 c3_037_ev02_021	Thank you very much.
-c3_037_ev02_022	If there's ever anything else, I hope you'll come to us.
+c3_037_ev02_022	If you ever need anything else, please come see us again.
 c3_037_ev02_023	Welcome to the Chapel.
 c3_037_ev02_024	Who wishes to learn magic?
 c3_037_ev02_025	Which spell do you wish for?
-c3_037_ev02_026	{MAGIA}, is it? I shall grant it to you.
+c3_037_ev02_026	{MAGIA}, then? I shall grant it to you.
 c3_037_ev02_027	I pray that this spell will be of help to you on your journey.
 c3_037_ev02_028	Please come again.
 c3_037_ev02_029	{x14}Inside the item shop, Knox and Anne were chatting happily over their herbal tea.
@@ -227,8 +227,8 @@ c3_060_ev02_009	Please, Miss Chris. I beg of you.
 c3_060_ev02_010	Then I shall take you to Magisa's room at once.
 c3_060_ev02_011	{x14}Magisa lay asleep, her breathing labored.
 c3_060_ev02_012	Magisa looks like she's in pain...
-c3_060_ev02_013	Even for a Cando Master like Magisa, to use that much power at once... It is no wonder that she collapsed.
-c3_060_ev02_014	Miss Chris, please listen carefully. If you try to force her recovery, it is your own health that will suffer next.
+c3_060_ev02_013	Even for a Cando Master such as Magisa, it is no wonder she collapsed after expending so much power at once.
+c3_060_ev02_014	Miss Chris, please listen carefully. If you attempt to force her recovery, your own health will suffer in turn.
 c3_060_ev02_015	Picture in your heart a globe of healing, and then ease it gently into Magisa's body.
 c3_060_ev02_016	Once enough healing power enters her to set things in motion, her own energy should carry her the rest of the way.
 c3_060_ev02_017	I understand.

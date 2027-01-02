@@ -1,0 +1,133 @@
+{
+  "game": "ed4",
+  "project_name": "The Legend of Heroes IV: A Tear of Vermilion",
+  "totals": {
+    "scenes": 1015,
+    "lines": 28842,
+    "aligned_coverage_pct": 100.0,
+    "voices": 354,
+    "glossary_locked": 1666,
+    "callbacks": 112
+  },
+  "triage_summary": {
+    "R1": 1011,
+    "R2": 4,
+    "R3": 0,
+    "total_triaged": 1015
+  },
+  "true_actionable_phase2": {
+    "wooden_translationese_ids": [
+      "1_003_TN05100_16_014",
+      "1_026_TN26000_02_004"
+    ],
+    "contraction_violation_ids": [
+      "1_043_TN46000_06_032",
+      "1_048_TN54000_02_017",
+      "1_048_TN54000_05_009",
+      "1_215_CV17000_01_001",
+      "1_215_CV17000_01_030",
+      "1_220_RD35000_01_001",
+      "1_272_TN45001_05_025",
+      "1_272_TN45001_12_006",
+      "1_384_TN54100_01_013",
+      "2_162_TN06005_02_038"
+    ],
+    "real_glossary_fixes": [
+      {
+        "line_id": "2_111_RD11005_01_004",
+        "issue": "大渓谷 (Great Canyon) translated as 'the great chasm', colliding with Gagharv.",
+        "fix_hint": "Change 'the great chasm' to 'the Great Canyon'."
+      },
+      {
+        "line_id": "1_023_TN15000_03_026",
+        "issue": "エスペリウス先生 translated as 'Master Esperius' instead of locked glossary 'Mentor Esperius'.",
+        "fix_hint": "Change 'Master Esperius' to 'Mentor Esperius'."
+      },
+      {
+        "line_id": "itens_101",
+        "issue": "ブリザック (Brizack) omitted from item description despite 3x36 char budget.",
+        "fix_hint": "Restore 'of Brizack' ('Opens the door to Aiton Cave.{N}Borrowed from Lady Mirabeau{N}of Brizack.')."
+      }
+    ],
+    "real_numeric_fixes": [],
+    "real_callback_fixes": [],
+    "lote_warning_fixes": [
+      {
+        "line_id": "1_023_TN15000_09_025",
+        "issue": "Blacklist translationese 'cannot be helped' (mania warning).",
+        "fix_hint": "Rewrite idiomatically, e.g. '...I suppose there is nothing to be done for it.'"
+      },
+      {
+        "line_id": "1_023_TN15000_09_029",
+        "issue": "Blacklist translationese 'cannot be helped' (mania warning).",
+        "fix_hint": "Rewrite idiomatically, e.g. 'In that case, there is nothing to be done about it.'"
+      },
+      {
+        "line_id": "2_097_TN33015_01_004",
+        "issue": "Repeated 'Hee hee hee!' mania warning (1/3).",
+        "fix_hint": "Replace 'Hee hee hee!' with 'Heheheh!' or 'Heh heh heh!' for Garcia's greedy cackle."
+      },
+      {
+        "line_id": "2_097_TN33015_01_019",
+        "issue": "Repeated 'Hee hee hee!' mania warning (2/3).",
+        "fix_hint": "Replace 'Hee hee hee!' with 'Heheheh!' or 'Heh heh heh!'."
+      },
+      {
+        "line_id": "2_097_TN33015_01_025",
+        "issue": "Repeated 'Hee hee hee!' mania warning (3/3).",
+        "fix_hint": "Replace 'Hee hee hee!' with 'Heheheh!' or 'Heh heh heh!'."
+      }
+    ],
+    "manual_break_orphan_ids": [
+      "1_022_TN14000_02_036",
+      "1_063_TN25000_12_005",
+      "2_106_TN25005_07_005"
+    ],
+    "greedy_wrap_orphans_fixable_by_dp": 2637,
+    "vwf_overflow_verdict": "FALSE_POSITIVE: 0 real overflows. Flagged nomes_045 ('{C2}{MAGIA}{MAGIA}{MAGIA}', 480px vs 456px) is an untranslated control-tag passthrough (source == target)."
+  },
+  "phase1_target_scenes": [
+    {"scene_id": "1_002_TN05000_12", "kind": "pun", "why": "Calamus + Jamaney farce; sharpen comic desperation and Avin/Myle deadpan timing."},
+    {"scene_id": "1_004_TN05200_05", "kind": "comedy", "why": "Myle's fake flower-language gag + Marty's over-literal metaphor + Avin/Myle dry asides."},
+    {"scene_id": "1_005_TN05210_08", "kind": "poetry", "why": "Saphy Vol. 8 duel prose + old library poem echoing ed5 Healing Song; polish cadence without breaking cb_poem."},
+    {"scene_id": "1_007_TN05400_01", "kind": "poetry", "why": "Diana's Phildin song + mock-heroic Two Hawks ballad + Avin squirming; sharpen diva poise vs boyish banter."},
+    {"scene_id": "1_012_TN09000_08", "kind": "comedy", "why": "Shannon's melodramatic elopement setup + parents cheering + Avin/Myle bolting."},
+    {"scene_id": "1_015_TN12000_10", "kind": "poetry", "why": "Children's Spring Breeze Rondo + lively kid chatter (Chime/Ked/Pan) + Myle/Avin contrast."},
+    {"scene_id": "1_030_TN33000_09", "kind": "pun", "why": "Shady merchant's joke item menu (Yap-Yap Bird Feather, Natural Airhead Staff, Fancy Underpants)."},
+    {"scene_id": "1_030_TN33000_10", "kind": "pun", "why": "Shady merchant's Emperor's-New-Clothes patter + Aimel deadpanning the Sage's Robe embroidery."},
+    {"scene_id": "1_030_TN33000_14", "kind": "comedy", "why": "Myle & Aimel warm teasing interrupted by Shannon mistaking Aimel for Myle's sweetheart."},
+    {"scene_id": "1_031_TN34000_04", "kind": "comedy", "why": "Poet Roland's purple-prose clash with Baron Conrod + 'Her name's Rolan / That's MY name!' gag."},
+    {"scene_id": "1_034_TN37000_01", "kind": "comedy", "why": "Garcia grumbling + Risette's bitter/spicy/sweet menu joke + Avin's deadpan aside."},
+    {"scene_id": "1_040_TN42000_13", "kind": "key_voice", "why": "Diana's tragic ballad + Gawain & Diana's restrained old-acquaintance register."},
+    {"scene_id": "1_041_TN44000_02", "kind": "comedy", "why": "Lutice & Avin scheming to keep Shannon in Valkud + Michel's dry amusement."},
+    {"scene_id": "1_063_TN25000_04", "kind": "comedy", "why": "Drunk Prof. Magot's lofty excuses vs Eleanor's crisp classroom reprimand + Rael's aside."},
+    {"scene_id": "2_098_TN34005_02", "kind": "comedy", "why": "Lucias half-drawing on Roland ('nothing but your drawers'), Roland flirting with Lutice, Avin stepping into his arms."},
+    {"scene_id": "2_106_TN25005_02", "kind": "comedy", "why": "Matchmaking Manager's Wife cornering Lucias, Eleanor, and Avin + Lutice's dry 'How nice for you, Avin'."}
+  ],
+  "phase3_target_scenes": [
+    {"scene_id": "1_003_TN05100_16", "track": "R2", "speakers": ["兵士", "アヴィン", "マイル", "マーティ", "ミューズ"], "why": "HARD:WOODEN_TRANSLATIONESE _014 ('Thank you for your hard work.') + Muse haughty register."},
+    {"scene_id": "1_026_TN26000_02", "track": "R2", "speakers": ["工員", "マイル", "アヴィン"], "why": "HARD:WOODEN_TRANSLATIONESE _004 ('Thank you for your hard work.') + Myle/worker contrast."},
+    {"scene_id": "1_031_TN34000_02", "track": "R2", "speakers": ["マイル", "ジャマネー", "アヴィン", "コンロッド"], "why": "CRUTCH_REPETITION _028 ('that's right,') + Jamaney vs Conrod contrast."},
+    {"scene_id": "1_272_TN45001_12", "track": "R2", "speakers": ["最高導師クロワール", "アヴィン", "ルティス"], "why": "CRUTCH_REPETITION _029 ('I see.') + Croire contraction _006 + solemn register."},
+    {"scene_id": "2_097_TN33015_01", "track": "crutch_mania", "speakers": ["大商人ガルシア", "ルティス", "アヴィン"], "why": "3x MANIA 'Hee hee' on Garcia + deadpan Lutice/Avin asides."},
+    {"scene_id": "1_023_TN15000_09", "track": "crutch_mania", "speakers": ["アルチェム", "ダグラス", "アヴィン", "マイル"], "why": "2x MANIA/blacklist 'cannot be helped' + comic plush-cat search."},
+    {"scene_id": "0_059_OP00000_01", "track": "crutch_mania", "speakers": ["アイメル", "アヴィン"], "why": "MANIA 'Hee hee' _029 + child Aimel/Avin voice polish."},
+    {"scene_id": "1_366_TN12001_01", "track": "crutch_mania", "speakers": ["アヴィン", "ダグラス", "マイル"], "why": "MANIA 'either way' _027 + Water Match banter."},
+    {"scene_id": "1_017_TN13000_16", "track": "crutch_mania", "speakers": ["ダグラス", "アヴィン", "マイル"], "why": "MANIA 'on earth' _033 + New Bornn miasma arrival."},
+    {"scene_id": "1_040_TN42000_21", "track": "crutch_mania", "speakers": ["アヴィン", "シャノン", "ルティス"], "why": "MANIA 'can't forgive' _018 + grief/melodrama balance."},
+    {"scene_id": "1_155_TN24001_01", "track": "crutch_mania", "speakers": ["アヴィン", "ルティス", "工員"], "why": "MANIA 'on earth' _037 + urgent Gear attack voices."},
+    {"scene_id": "2_129_TN15005_05", "track": "crutch_mania", "speakers": ["マドラム", "邪神官ボルゲイド", "ファティマ"], "why": "MANIA 'is it...' _037 + Madram/Borgade/Fatima contrast."},
+    {"scene_id": "1_368_EV05100_03", "track": "crutch_mania", "speakers": ["ベリアス卿", "アヴィン", "マイル", "ルティス"], "why": "MANIA 'is it...' _003 + Belias formal poise vs Avin."},
+    {"scene_id": "1_002_TN05000_02", "track": "voice_bleed", "speakers": ["トリーヌ", "ミューズ", "マイル"], "why": "Sharpen Torine vs Muse/Myle."},
+    {"scene_id": "1_043_TN46000_02", "track": "voice_bleed", "speakers": ["Ｄｒ．バンドル", "アヴィン", "マイル", "賢者ガウェイン"], "why": "Sharpen Dr. Bandol's warm medical voice vs Myle/Gawain."},
+    {"scene_id": "2_131_TN55005_03", "track": "voice_bleed", "speakers": ["ウィニア", "賢者ガウェイン", "あやしい商人"], "why": "Separate Shady Merchant's slick cadence from Gawain/Winia."},
+    {"scene_id": "1_031_TN34000_11", "track": "voice_bleed", "speakers": ["アイメル", "アヴィン", "コンロッド男爵", "テレサ"], "why": "Sharpen Aimel vs Avin sibling contrast (cos=0.93)."},
+    {"scene_id": "1_177_RD12000_03", "track": "voice_bleed", "speakers": ["アルチェム", "アヴィン", "マイル", "ダグラス"], "why": "Separate Alchem's gentle cadence from Myle (cos=0.95)."},
+    {"scene_id": "2_125_TN13005_08", "track": "voice_bleed", "speakers": ["アルチェム", "ルティス", "アヴィン"], "why": "Separate Alchem vs Lutice (cos=0.97)."},
+    {"scene_id": "1_064_TN26010_01", "track": "voice_bleed", "speakers": ["ルカ", "カッセル工場長"], "why": "Sharpen young Luca's earnest tone vs Foreman Cassel."},
+    {"scene_id": "1_068_TN28010_08", "track": "voice_bleed", "speakers": ["エレノア", "ラエル", "アヴィン", "マイル"], "why": "Sharpen Eleanor's teacher poise vs Rael's cocky slang (cos=0.95)."},
+    {"scene_id": "1_043_TN46000_09", "track": "voice_bleed", "speakers": ["アロン", "アヴィン"], "why": "Differentiate Aron's ducal fanboy tone."},
+    {"scene_id": "2_375_TN07105_03", "track": "voice_bleed", "speakers": ["アロン", "マーティ", "ルティス", "ミューズ"], "why": "4-way register separation: Aron, Marty (cos=0.96), Lutice, Muse."},
+    {"scene_id": "1_049_TN48100_05", "track": "voice_bleed", "speakers": ["ルキアス", "ダグラス", "オスカー", "アヴィン", "ルティス"], "why": "Sharpen Lucias's clipped blade-talk vs Douglas's lazy drawl."}
+  ]
+}

@@ -61,6 +61,7 @@
 | アッパ－カット | Uppercut |  | skill | jogo | - | magia; ed5 |
 | アネッサ | Anessa |  | character | jogo | - | pessoa; gênero f; ed5 |
 | アハト | Acht |  | character | jogo | - | pessoa; ed5 |
+| アバロン | Avalon |  | character | jogo | - | pessoa; ed5 |
 | アヒノアム | Ahinoam |  | character | jogo | - | pessoa; ed5 |
 | アプロート | Aprote |  | location | jogo | - | lugar; ed5 |
 | アマディ | Amadi |  | character | jogo | - | ed5; pessoa; gênero m; ed5 |
@@ -111,11 +112,13 @@
 | ウィオリナ街道 | Wiolina Road |  | location | jogo | - | lugar; ed5 |
 | ウィック | Wick |  | character | jogo | - | pessoa; ed5 |
 | ウェイトレス | Waitress |  | concept | jogo | - | rótulo; gênero f; ed5 |
+| ウェル | Wel |  | character | jogo | - | pessoa; ed5 |
 | ウェンディ | Wendy |  | character | jogo | - | pessoa; gênero f; ed5 |
 | ウォータアーマー | Water Armor |  | item | jogo | - | item; ed5 |
 | ウォーハンマー | War Hammer |  | item | jogo | - | item; ed5 |
 | ウサ耳 | Bunny Ears |  | item | jogo | - | item; ed5 |
 | ウッドン | Woodon |  | creature | jogo | - | monstro; ed5 |
+| ウーダム | Udam |  | character | jogo | - | pessoa; ed5 |
 | ウーナ | Una |  | character | jogo | - | ed5; pessoa; gênero f; ed5 |
 | ウーナの母 | Una's Mother |  | concept | jogo | - | rótulo; gênero f; ed5 |
 | ウーナの父 | Una's Father |  | concept | jogo | - | rótulo; gênero m; ed5 |
@@ -142,6 +145,7 @@
 | エネド | Ened |  | location | jogo | - | lugar; ed5 |
 | エノラ | Enora |  | character | jogo | - | pessoa; gênero m; ed5 |
 | エポール | Epol |  | character | jogo | - | pessoa; gênero m; ed5 |
+| エムアール | Emar |  | character | jogo | - | pessoa; ed5 |
 | エメラルド | Emerald |  | item | jogo | - | item; ed5 |
 | エリム婆さん | Granny Erim |  | character | jogo | - | pessoa; ed5 |
 | エリーゼ | Elise |  | character | jogo | - | monstro,pessoa; gênero f; ed5 |
@@ -154,6 +158,7 @@
 | エレン | Ellen |  | character | jogo | - | pessoa; gênero f; ed5 |
 | エンジェリクボウ | Angelic Bow |  | item | jogo | - | item; ed5 |
 | エンボリン | Embolin |  | location | jogo | - | ed5; lugar; ed5 |
+| エンボリン城 | Embolin Castle |  | location | jogo | - | ed5; lugar |
 | エーシル | Acil |  | character | jogo | - | pessoa; ed5 |
 | エーデル | Edel |  | location | jogo | - | lugar; ed5 |
 | オアシス | Oasis |  | location | jogo | - | lugar; ed5 |
@@ -172,6 +177,7 @@
 | オルドス | Oldos |  | location | jogo | - | comum; país do ed3; grafia da Falcom; cidade-estado,lugar; ed3 |
 | オーア | Oa |  | character | jogo | - | pessoa; gênero f; ed5 |
 | オーア婆さん | Granny Ooa |  | character | jogo | - | pessoa; gênero f; ed5 |
+| オーエン | Owen |  | character | jogo | - | pessoa; ed5 |
 | オークロッド | Oak Rod |  | item | jogo | - | item; ed5 |
 | オーケストラ | orchestra |  | concept | jogo | - | termo; ed5 |
 | オースタン | Austan |  | location | jogo | - | ed5; lugar,região; ed5 |
@@ -196,19 +202,25 @@
 | カモノ | Kamono |  | creature | jogo | - | monstro; ed5 |
 | カラカルン | Karakarun |  | creature | jogo | - | monstro; ed5 |
 | カラタル | karataru |  | location | jogo | - | ed3; brincadeira de taberna, trocadilho com karaoke; costume,instrumento,lugar; ed3,ed5 |
+| カラト | Carat |  | character | jogo | - | pessoa; ed5 |
 | カラミティ | Calamity |  | creature | jogo | - | criatura; ed5 |
 | カラ樽 | empty barrel |  | concept | jogo | - | instrumento; ed5 |
 | カリオン | Carion |  | character | jogo | - | pessoa; gênero m; ed4 |
+| カリムン | Karimun |  | character | jogo | - | pessoa; ed5 |
 | カリラ | Carilla |  | character | jogo | - | pessoa; ed5 |
 | カルコ | Calco |  | character | jogo | - | pessoa; ed5 |
 | カルニコス | Carnicos |  | creature | jogo | - | monstro; ed5 |
+| カロナ | Carona |  | character | jogo | - | pessoa; ed5 |
 | カントス | Cantos |  | location | jogo | - | lugar; ed5 |
 | カントス音楽学校 | Cantos School of Music |  | location | jogo | - | ed5; lugar,organização; ed5 |
 | カヴァロ | Cavallo |  | location | jogo | - | ed5; lugar; ed5 |
 | カヴァロの歴史 | History of Cavallo |  | title | jogo | - | obra; ed5 |
 | カヴァロ・タイムズ | Cavallo Times |  | title | jogo | - | obra; ed5 |
+| カヴァロ七不思議 | Seven Wonders of Cavallo |  | concept | jogo | - | ed5 |
 | カヴァロ三重奏 | Cavallo Trio |  | faction | jogo | - | ed5; obra,organização; ed5 |
 | カヴァロ国際劇場 | Cavallo International Theater |  | faction | jogo | - | organização; ed5 |
+| カヴァロ市役所 | Cavallo City Hall |  | concept | jogo | - | ed5 |
+| カードの強さ | Card Rank |  | character | jogo | - | pessoa; ed5 |
 | カーボ | Carbo |  | character | jogo | - | pessoa; gênero m; ed5 |
 | カーミィ | Cammy |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ガイド | Guide |  | character | jogo | - | pessoa; ed5 |
@@ -239,7 +251,9 @@
 | キメラの研究 | Study of Chimeras |  | title | jogo | - | item,obra; ed5 |
 | キャズ | Kaz |  | character | jogo | - | pessoa; gênero m; ed5 |
 | キャッツアイ | Cat's Eye |  | item | jogo | - | item; ed5 |
+| キャバ | Caba |  | character | jogo | - | pessoa; ed5 |
 | キャプテン・トーマス | Captain Thomas |  | character | jogo | - | lenda,pessoa; gênero m; ed3,ed5 |
+| キャラ | Woman |  | item | jogo | - | ed5; moradora de c5_m119; o original ficou com o nome provisório da equipe |
 | キャリバー | Caliber |  | character | jogo | - | pessoa; ed5 |
 | キャンサー | Cancer |  | creature | jogo | - | monstro; ed5 |
 | キュアパラライズ | Cure Paralyze |  | skill | jogo | - | magia; ed5 |
@@ -254,6 +268,7 @@
 | キルニードル | Kill Needle |  | creature | jogo | - | monstro; ed5 |
 | キンブナ | Golden Carp |  | item | jogo | - | item; ed5 |
 | キート | Keet |  | character | jogo | - | pessoa; gênero f; ed5 |
+| キーボード | Keyboard |  | character | jogo | - | pessoa; ed5 |
 | ギメル | Gimel |  | character | jogo | - | pessoa; ed5 |
 | クォーターヒット | Quarter Hit |  | skill | jogo | - | magia; ed5 |
 | クサビ | Wedge |  | item | jogo | - | item; ed5 |
@@ -274,6 +289,7 @@
 | クルミを割る兵隊人形 | Nutcracking Toy Soldier |  | title | jogo | - | obra; ed5 |
 | クルミパン | walnut bread |  | item | jogo | - | item; ed5 |
 | クレイジェル | Clay Gel |  | creature | jogo | - | monstro; ed5 |
+| クレストン | Creston |  | character | jogo | - | pessoa; ed5 |
 | クレセントダガー | Crescent Dagger |  | item | jogo | - | item; ed5 |
 | クレーン係 | Crane Operator |  | character | jogo | - | pessoa; ed5 |
 | クロダイ | Black Porgy |  | item | jogo | - | item; ed5 |
@@ -285,6 +301,7 @@
 | クー | Koo |  | character | jogo | - | pessoa; ed5 |
 | クーン | Kuhn |  | character | jogo | - | ed4; "Coon" é ofensa em inglês; pessoa; gênero f; ed4 |
 | クーン婆さん | Granny Kuhn |  | character | jogo | - | pessoa; gênero f; ed5 |
+| グラシア | Gracia |  | character | jogo | - | pessoa; ed5 |
 | グラシノ | Grasino |  | character | jogo | - | pessoa; gênero m; ed5 |
 | グラバドル | Grabadol |  | location | jogo | - | ed5; capital de Brodain; lugar; ed5 |
 | グラバドル城 | Grabadol Castle |  | location | jogo | - | lugar; ed5 |
@@ -292,6 +309,7 @@
 | グラバドル城北壁 | Grabadol North Wall |  | location | jogo | - | lugar; ed5 |
 | グラバドル城地下 | Beneath Grabadol Castle |  | location | jogo | - | lugar; ed5 |
 | グランティス | Grantis |  | creature | jogo | - | espírito,monstro; ed5 |
+| グランド | Grand |  | character | jogo | - | pessoa; ed5 |
 | グランドスラム | Grand Slam |  | skill | jogo | - | magia; ed5 |
 | グランブル号 | Grumble |  | location | jogo | - | lugar,navio; ed5 |
 | グランブル号船長 | Captain of the Grumble |  | concept | jogo | - | rótulo; gênero m; ed5 |
@@ -299,6 +317,7 @@
 | グラート老人 | Old Grato |  | character | jogo | - | pessoa; ed5 |
 | グリシス洞窟 | Glicis Cave |  | location | jogo | - | ed5; de glissando; lugar; ed5 |
 | グリム橋 | Grimm Bridge |  | location | jogo | - | lugar; ed5 |
+| グリーン | Green |  | character | jogo | - | pessoa; ed5 |
 | グレイ | Gray |  | character | jogo | - | pessoa; gênero m; ed5 |
 | グレイスール | Graysur |  | location | jogo | - | ed5; lugar,região; ed5 |
 | グレイスール入国 | Graysur Entry Stamp |  | item | jogo | - | item; ed5 |
@@ -325,6 +344,7 @@
 | コルクス | Corx |  | character | jogo | - | pessoa; ed5 |
 | コルツ | Koltz |  | character | jogo | - | pessoa; ed5 |
 | コルブラント | Colbrand |  | item | jogo | - | item; ed5 |
+| コルン | Koln |  | character | jogo | - | pessoa; ed5 |
 | コレット | Colette |  | character | jogo | - | pessoa; gênero m; ed3 |
 | コンドルダガー | Condor Dagger |  | item | jogo | - | item; ed5 |
 | コンフュナックル | Confuse Knuckle |  | item | jogo | - | item; ed5 |
@@ -351,6 +371,7 @@
 | サンバール街道 | Sambar Road |  | location | jogo | - | lugar; ed5 |
 | サンフィッシュ号 | Sunfish |  | location | jogo | - | lugar; ed5 |
 | ザイン | Zain |  | character | jogo | - | pessoa; ed5 |
+| ザイース | Zais |  | character | jogo | - | pessoa; ed5 |
 | ザブ | Zab |  | character | jogo | - | ed5; monstro,pessoa; gênero m; ed5 |
 | シアナアーマー | Cyana Armor |  | item | jogo | - | item; ed5 |
 | シェイラ街道 | Sheila Road |  | location | jogo | - | lugar; ed5 |
@@ -369,7 +390,7 @@
 | シドール | Sidol |  | character | jogo | - | pessoa; gênero m; ed5 |
 | シナリオ進行さん | Mr. Scenario Skipper |  | character | jogo | - | pessoa; ed5 |
 | シノリ | Shinori |  | character | jogo | - | pessoa; ed5 |
-| シャインブレッド | Shine Bread |  | skill | jogo | - | magia; ed4,ed5 |
+| シャインブレッド | Shine Bullet |  | skill | jogo | - | magia; ed4,ed5 |
 | シャウトダガー | Shout Dagger |  | item | jogo | - | item; ed5 |
 | シャオ | Shao |  | character | jogo | - | ed5; pessoa; gênero m; ed5 |
 | シャオ一座 | Shao's Troupe |  | faction | jogo | - | organização; ed5 |
@@ -379,6 +400,7 @@
 | シャリネ | Sharine |  | location | jogo | - | comum; palavra própria de Tirasweel, diferente de shrine (祠); conceito,instituição,lugar,titulo; ed3,ed4 |
 | シャリン | Sharin |  | character | jogo | - | pessoa; ed5 |
 | シャルム | Charme |  | character | jogo | - | pessoa; gênero f; ed5 |
+| シャンド | Shand |  | character | jogo | - | pessoa; ed5 |
 | シャークハンマー | Shark Hammer |  | item | jogo | - | item; ed5 |
 | シュベール | Schubel |  | character | jogo | - | pessoa; gênero m; ed5 |
 | シュベール・エクスプロージョン | Schubel Explosion |  | concept | jogo | - | invenção; ed5 |
@@ -392,22 +414,28 @@
 | シルビア | Sylvia |  | character | jogo | - | pessoa; ed5 |
 | シレル | Sirel |  | character | jogo | - | pessoa; ed5 |
 | シン | Shin |  | character | jogo | - | pessoa; ed5 |
+| シンシア | Cynthia |  | character | jogo | - | pessoa; ed5 |
 | シーラス | Glass Eel |  | item | jogo | - | item; ed5 |
 | シーリン | Shirin |  | character | jogo | - | pessoa; ed5 |
 | ジェイク | Jake |  | character | jogo | - | pessoa; ed5 |
 | ジェイン | Jane |  | character | jogo | - | pessoa; ed5 |
+| ジェット | Jet |  | character | jogo | - | ed5; pessoa |
 | ジェント | gent |  | item | jogo | - | moeda; ed5 |
 | ジグ | Jig |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ジニーアーマー | Genie Armor |  | item | jogo | - | item; ed5 |
 | ジム | Jim |  | character | jogo | - | pessoa; gênero m; ed3 |
 | ジャック | Jack |  | character | jogo | - | pessoa; gênero m; ed3,ed4 |
 | ジャック・スレイド | Jack Slade |  | character | jogo | - | pessoa; gênero m; ed5 |
+| ジャブ | Jab |  | character | jogo | - | pessoa; ed5 |
 | ジャン | Jan |  | faction | jogo | - | cão do grupo; no ed3 ジャン é gente (Jean) |
 | ジャンケン | rock-paper-scissors |  | title | jogo | - | obra; ed3 |
+| ジャンプ | Jump |  | character | jogo | - | pessoa; ed5 |
 | ジャンプくん | Jump |  | concept | jogo | - | rótulo; ed5 |
+| ジャンプばあさん | Granny Jump |  | character | jogo | - | pessoa; ed5 |
 | ジャンプラッシュ | Jump Rush |  | skill | jogo | - | magia; ed5 |
 | ジャン＆リック | Jan & Rick |  | character | jogo | - | pessoa; ed5 |
 | ジュアン | Juan |  | character | jogo | - | pessoa; ed5 |
+| ジョイパッド | Gamepad |  | character | jogo | - | pessoa; ed5 |
 | ジョリィホルダー | Jolly Holder |  | item | jogo | - | item; ed5 |
 | ジョワ | Joie |  | character | jogo | - | pessoa,pessoa (figurante); gênero f; ed3 |
 | ジラフ | Giraffe |  | location | jogo | - | ed5; farol; lugar; ed5 |
@@ -429,6 +457,7 @@
 | スイング団頭 | Swing Chief |  | creature | jogo | - | monstro; ed5 |
 | スクルド | Skuld |  | character | jogo | - | pessoa; gênero m; ed5 |
 | スクルド爺さん | Old Skuld |  | character | jogo | - | pessoa; gênero m; ed5 |
+| スタレト | Stalet |  | character | jogo | - | pessoa; ed5 |
 | スタンリー | Stanley |  | character | jogo | - | pessoa; gênero m; ed5 |
 | スターサファイア | Star Sapphire |  | item | jogo | - | item; ed5 |
 | スターサファイヤ | Star Sapphire |  | item | jogo | - | item; ed5 |
@@ -437,10 +466,14 @@
 | ステップラッシュ | Step Rush |  | skill | jogo | - | magia; ed5 |
 | ストマック号 | Stomach |  | location | jogo | - | lugar,navio; ed5 |
 | ストライクヘッド | Strike Head |  | skill | jogo | - | magia; ed5 |
+| ストレート | Straight |  | character | jogo | - | pessoa; ed5 |
+| ストレートフラッシュ | Straight Flush |  | character | jogo | - | pessoa; ed5 |
 | ストーンブラスト | Stone Blast |  | skill | jogo | - | magia; ed5 |
 | スピンソーサー | Spin Saucer |  | item | jogo | - | item; ed4,ed5 |
+| スフラ | Sufra |  | character | jogo | - | pessoa; ed5 |
 | スプーンセット | Spoon Set |  | item | jogo | - | item; ed5 |
 | スモッグ | Smog |  | creature | jogo | - | monstro; ed5 |
+| スリンター | Slinter |  | character | jogo | - | pessoa; ed5 |
 | スリープ | Sleep |  | skill | jogo | - | magia,magia/golpe; ed3,ed4,ed5 |
 | スリープボウ | Sleep Bow |  | item | jogo | - | item; ed5 |
 | スレイド | Slade |  | character | jogo | - | alcunha,pessoa; gênero m; ed5 |
@@ -453,6 +486,7 @@
 | スーラ | Sura |  | character | jogo | - | pessoa; ed5 |
 | ズバン | Zuban |  | character | jogo | - | pessoa; gênero m; ed5 |
 | セジル | Cecil |  | character | jogo | - | pessoa; gênero m; ed5 |
+| セゼス | Sezes |  | character | jogo | - | pessoa; ed5 |
 | セッハ | Secha |  | character | jogo | - | ed5; pessoa; gênero m; ed5 |
 | セネカ | Seneca |  | character | jogo | - | pessoa; ed5 |
 | セラ | Sera |  | character | jogo | - | pessoa; gênero f; ed5 |
@@ -464,16 +498,22 @@
 | ゼクスト | Sext |  | character | jogo | - | pessoa; ed5 |
 | ゼノン | Zenon |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ゼノン司令 | Commander Zenon |  | character | jogo | - | pessoa; gênero m; ed5 |
+| ゼノン司令長官 | Commander-in-Chief Zenon |  | concept | jogo | - | ed5 |
+| ゼノン閣下 | His Excellency Zenon |  | concept | jogo | - | ed5 |
 | ソニィ | Sonny |  | character | jogo | - | pessoa; ed5 |
+| ソララ | Solara |  | character | jogo | - | pessoa; ed5 |
 | ソールコア | Soul Core |  | creature | jogo | - | monstro; ed5 |
 | ソーンハンマー | Thorn Hammer |  | item | jogo | - | item; ed5 |
+| ゾブリン | Zoblin |  | character | jogo | - | pessoa; ed5 |
 | ゾンビー | Zombie |  | creature | jogo | - | monstro; ed5 |
 | タイムストップ | Time Stop |  | skill | jogo | - | magia; ed5 |
 | タクト | Takt |  | character | jogo | - | pessoa; ed5 |
 | タスク | Tusk |  | character | jogo | - | pessoa; gênero m; ed5 |
 | タック | Tack |  | character | jogo | - | pessoa; gênero m; ed5 |
+| タッセル | Tassel |  | character | jogo | - | pessoa; ed5 |
 | タッソ | Tasso |  | character | jogo | - | pessoa; ed5 |
 | タビィ | Tabby |  | character | jogo | - | pessoa; gênero f; ed5 |
+| タビゲーニン | travelformers |  | concept | jogo | - | ed5; palavra inventada da Pina |
 | タム | Tam |  | character | jogo | - | pessoa; ed5 |
 | タルド | Tardo |  | character | jogo | - | pessoa; ed5 |
 | タング | Tang |  | character | jogo | - | pessoa; gênero m; ed5 |
@@ -498,6 +538,7 @@
 | チアナ | Tiana |  | character | jogo | - | pessoa; gênero f; ed3 |
 | チアナ婆さん | Granny Tiana |  | character | jogo | - | pessoa; gênero f; ed5 |
 | チアボイス | Cheer Voice |  | skill | jogo | - | magia; ed5 |
+| チェイス | Chase |  | character | jogo | - | pessoa; ed5 |
 | チェイスダガー | Chase Dagger |  | item | jogo | - | item; ed5 |
 | チェスト | Chest! |  | skill | jogo | - | magia; ed5 |
 | チェル | Chel |  | character | jogo | - | pessoa; gênero f; ed5 |
@@ -534,6 +575,7 @@
 | デスフラワー | Death Flower |  | creature | jogo | - | monstro; ed5 |
 | デスボアー | Death Boar |  | creature | jogo | - | monstro; ed5 |
 | デック | Deck |  | character | jogo | - | pessoa; gênero m; ed5 |
+| デバっくん | Debug Boy |  | character | jogo | - | pessoa; ed5 |
 | デミール | Demir |  | character | jogo | - | pessoa; gênero m; ed5 |
 | デミール市長 | Mayor Demir |  | character | jogo | - | pessoa,título; gênero m; ed5 |
 | デュオール | Duor |  | character | jogo | - | ed5; traidor só em c8_m314_01; pessoa; gênero m; ed5 |
@@ -574,6 +616,8 @@
 | ナレサ | Naresa |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ナレサ隊長 | Captain Naresa |  | character | jogo | - | pessoa; ed5 |
 | ナーシェ | Nashe |  | character | jogo | - | pessoa; ed5 |
+| ニコン | Nicon |  | character | jogo | - | pessoa; ed5 |
+| ニコンの母 | Nicon's Mother |  | character | jogo | - | pessoa; ed5 |
 | ニジマス | Rainbow Trout |  | item | jogo | - | item; ed5 |
 | ニセ・スレイド | Fake Slade |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ニセ操舵手 | Fake Helmsman |  | character | jogo | - | pessoa; ed5 |
@@ -589,6 +633,7 @@
 | ネクロス | Necros |  | character | jogo | - | ed5; monstro,pessoa; gênero m; ed5 |
 | ネクロスの笑い声 | Necros's Laughter |  | character | jogo | - | pessoa; ed5 |
 | ネモ | Nemo |  | character | jogo | - | pessoa; gênero m; ed5 |
+| ネモ船長 | Captain Nemo |  | character | jogo | - | pessoa; ed5 |
 | ネライディア | Neraidia |  | creature | jogo | - | ed5; espírito da água; espírito,monstro; ed5 |
 | ネランディア | Neraidia |  | concept | jogo | - | ed5; mesmo espírito, grafado errado no original |
 | ネリス | Neris |  | character | jogo | - | pessoa; gênero f; ed5 |
@@ -609,11 +654,13 @@
 | ハイパーハンマー | Hyper Hammer |  | item | jogo | - | item; ed5 |
 | ハイブーメラン | High Boomerang |  | item | jogo | - | item; ed5 |
 | ハイボルガー | High Volger |  | creature | jogo | - | monstro; ed5 |
+| ハスキー | Husky |  | character | jogo | - | pessoa; ed5 |
 | ハッピィホルダー | Happy Holder |  | item | jogo | - | item; ed5 |
 | ハリイアップ | Hurry Up |  | skill | jogo | - | magia; ed5 |
 | ハリケンダガー | Hurricane Dagger |  | item | jogo | - | item; ed5 |
 | ハリス | Harris |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ハードシェル | Hard Shell |  | creature | jogo | - | monstro; ed5 |
+| ハードップ | Hardop |  | character | jogo | - | pessoa; ed5 |
 | ハーレクイン | Harlequin |  | character | jogo | - | pessoa; ed5 |
 | バイオリン | violin |  | concept | jogo | - | instrumento; ed5 |
 | バイロダイン国 | Bairodyne |  | location | jogo | - | lugar; ed5 |
@@ -642,6 +689,7 @@
 | バーテン | Bartender |  | character | jogo | - | pessoa; ed4 |
 | パオ | Pao |  | character | jogo | - | pessoa; gênero m; ed5 |
 | パオ＆ダン | Pao & Dan |  | character | jogo | - | pessoa; ed5 |
+| パシャ | Pasha |  | character | jogo | - | pessoa; ed5 |
 | パット | Pat |  | character | jogo | - | pessoa; gênero m; ed5 |
 | パド | Pado |  | character | jogo | - | pessoa; gênero m; ed4,ed5 |
 | パナシアの薬 | Panacea Medicine |  | item | jogo | - | item; ed5 |
@@ -653,6 +701,7 @@
 | パン入り大袋 | Big Bag of Bread |  | item | jogo | - | item; ed5 |
 | パン屋のおじさん | Baker |  | character | jogo | - | pessoa; ed5 |
 | パン屋の店員 | Bakery Clerk |  | character | jogo | - | pessoa; ed5 |
+| パーカー | Parker |  | concept | jogo | - | ed5; mordomo de Egul |
 | パージ | Purge |  | character | jogo | - | pessoa; gênero f; ed5 |
 | パール | Pearl |  | item | jogo | - | item; ed5 |
 | ヒイラギの弓 | Holly Bow |  | item | jogo | - | item; ed5 |
@@ -663,6 +712,7 @@
 | ビオス | Bios |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ビオス大使 | Ambassador Bios |  | character | jogo | - | pessoa; ed5 |
 | ビオラリューム | Violarium |  | location | jogo | - | ed5; de viola; lugar,lugar/objeto,relíquia; ed5 |
+| ビスダ | Bisda |  | character | jogo | - | pessoa; ed5 |
 | ビゼア | Bizea |  | character | jogo | - | pessoa; ed5 |
 | ビゼア先生 | Mr. Bizea |  | character | jogo | - | pessoa; ed5 |
 | ビロードの小袋 | Velvet Pouch |  | item | jogo | - | item; ed5 |
@@ -701,11 +751,14 @@
 | フォルト＆ウーナ＆マクベイン | Forte, Una & McBain |  | concept | jogo | - | rótulo; ed5 |
 | フューア | Vier |  | character | jogo | - | pessoa; ed5 |
 | フライヤー | Flyer |  | creature | jogo | - | monstro; ed5 |
+| フラッシュ | Flush |  | character | jogo | - | pessoa; ed5 |
 | フラッシュダガー | Flash Dagger |  | item | jogo | - | item; ed5 |
 | フラン | Fran |  | character | jogo | - | pessoa; gênero m; ed5 |
+| フリオ | Fulio |  | concept | jogo | - | ed5; engraxate; não é o Julio (ジュリオ) do III |
 | フリップマント | Flip Cloak |  | item | jogo | - | item; ed5 |
 | フリーズソード | Freeze Sword |  | item | jogo | - | item; ed5 |
 | フリーズン | Freezon |  | creature | jogo | - | monstro; ed5 |
+| フルハウス | Full House |  | character | jogo | - | pessoa; ed5 |
 | フルムーンダガー | Full Moon Dagger |  | item | jogo | - | item; ed5 |
 | フレイムソード | Flame Sword |  | item | jogo | - | item; ed5 |
 | フレイルハンマー | Flail Hammer |  | item | jogo | - | item; ed5 |
@@ -758,10 +811,12 @@
 | プラネトス | Planetos |  | item | jogo | - | navio; ed5 |
 | プラネトスⅡ世号 | Planetos II |  | location | jogo | - | lugar,navio; ed5 |
 | プラネトス号 | Planetos |  | location | jogo | - | comum; navio; lugar,navio; ed3,ed4 |
+| プリス | Pris |  | character | jogo | - | pessoa; ed5 |
 | プリマ諸島 | Prima Islands |  | location | jogo | - | lugar; ed5 |
 | プリー | Pry |  | character | jogo | - | pessoa; gênero f; ed5 |
 | プレア | Prea |  | skill | jogo | - | magia,magia/golpe; ed4,ed5 |
 | プレアラ | Preala |  | skill | jogo | - | magia,magia/golpe; ed4,ed5 |
+| プレオ | Preo |  | character | jogo | - | pessoa; ed5 |
 | プレット | Plet |  | character | jogo | - | pessoa; gênero f; ed5 |
 | プープラ | Poupla |  | character | jogo | - | ed5; pessoa; gênero f; ed5 |
 | ヘイズ | Haze |  | skill | jogo | - | magia; ed5 |
@@ -806,6 +861,7 @@
 | ボツ | Unused |  | creature | jogo | - | monstro; ed5 |
 | ボムトータス | Bomb Turtle |  | creature | jogo | - | ed5; monstro; ed5 |
 | ボルカノン | Volcanon |  | creature | jogo | - | monstro; ed5 |
+| ボルケット | Borquet |  | concept | jogo | - | ed5; ex-prefeito de Cavallo |
 | ボーテ | Bote |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ボーンクロー | Bone Claw |  | creature | jogo | - | monstro; ed5 |
 | ボーンフライ | Bone Fly |  | creature | jogo | - | monstro; ed5 |
@@ -817,11 +873,13 @@
 | ポッポちゃん | Poppo |  | creature | jogo | - | criatura; ed5 |
 | ポモ | Pomo |  | character | jogo | - | pessoa; ed5 |
 | ポルカ | Polka |  | character | jogo | - | lugar,pessoa; gênero m; ed3,ed5 |
+| ポルカ港 | Polka Harbor |  | location | jogo | - | ed5; lugar |
 | ポルトン | Porton |  | character | jogo | - | pessoa; gênero m; ed5 |
 | マイスター | Guildmaster |  | character | jogo | - | cargo,outro,pessoa,titulo,título; gênero m; ed4 |
 | マイスター・ロゼット | Master Rozet |  | title | jogo | - | título; gênero m; ed5 |
 | マイル | Myle |  | character | jogo | - | ed4; "Mile" da Bandai colide com a unidade; pessoa; gênero m; ed4,ed5 |
 | マインドアイズ | Mind Eyes |  | skill | jogo | - | magia; ed5 |
+| マウス | Mouse |  | character | jogo | - | pessoa; ed5 |
 | マクベイン | McBain |  | character | jogo | - | ed5; pessoa; gênero m; ed5 |
 | マクベイン一座 | McBain Troupe |  | faction | jogo | - | ed5; organização; ed5 |
 | マグノリアの弩 | Magnolia Crossbow |  | item | jogo | - | item; ed5 |
@@ -830,9 +888,11 @@
 | マシューズ・ベーカリー | Matthew's Bakery |  | location | jogo | - | lugar,organização; ed5 |
 | マシュー親方 | Master Matthew |  | character | jogo | - | pessoa; gênero m; ed5 |
 | マジックシールド | Magic Shield |  | skill | jogo | - | magia,magia/golpe; ed4,ed5 |
+| マジュウ６ | Beast 6 |  | character | jogo | - | pessoa; ed5 |
 | マスター | Barkeep |  | character | jogo | - | pessoa; ed4 |
 | マチア | Matia |  | character | jogo | - | ed5; pessoa; gênero f; ed5 |
 | マック | Mac |  | concept | jogo | - | apelido; gênero m; ed5 |
+| マックじい | Gramps Mac |  | concept | jogo | - | ed5; como a menina Gena o chama |
 | マックじいさん | Old Mac |  | concept | jogo | - | apelido,tratamento; gênero m; ed5 |
 | マッドアイ | Mad Eye |  | creature | jogo | - | monstro; ed5 |
 | マッドン | Muddon |  | creature | jogo | - | monstro; ed5 |
@@ -848,7 +908,9 @@
 | マルバ | Malva |  | character | jogo | - | pessoa; gênero m; ed5 |
 | マルベリーロッド | Mulberry Rod |  | item | jogo | - | item; ed5 |
 | マンディ | Mundy |  | character | jogo | - | pessoa; ed5 |
+| マーク | Mark |  | character | jogo | - | pessoa; ed5 |
 | マール | Marl |  | character | jogo | - | pessoa,pessoa (figurante); gênero f em ed5 e m em ed4; ed3,ed4,ed5 |
+| ミカゲ石 | granite |  | concept | jogo | - | ed5 |
 | ミスター | Mister |  | character | jogo | - | pessoa; ed5 |
 | ミスト | Mist |  | skill | jogo | - | magia; ed5 |
 | ミストアイ | Mist Eye |  | creature | jogo | - | monstro; ed5 |
@@ -891,8 +953,10 @@
 | メルヘローズ | Melherose |  | location | jogo | - | ed5; lugar,país; ed5 |
 | メルヘローズ入国 | Melherose Entry Stamp |  | item | jogo | - | item; ed5 |
 | メルヘローズ出国 | Melherose Exit Stamp |  | item | jogo | - | item; ed5 |
+| メルヘローズ大使館 | Melherose embassy |  | concept | jogo | - | ed5 |
 | メルヴィール | Melvir |  | location | jogo | - | lugar; ed5 |
 | メルヴィール女王 | Queen Melvir |  | character | jogo | - | pessoa; gênero f; ed5 |
+| メルヴィール年譜 | Melvir Chronicle |  | title | jogo | - | ed5; obra |
 | モスキート | Mosquito |  | creature | jogo | - | monstro; ed5 |
 | モンキ | Monki |  | creature | jogo | - | monstro; ed5 |
 | モンチ | Monchi |  | creature | jogo | - | monstro; ed5 |
@@ -911,6 +975,7 @@
 | ユーニス | Yunis |  | character | jogo | - | pessoa; ed5 |
 | ユーフォリア | Euphoria |  | item | jogo | - | item; ed5 |
 | ライアン | Ryan |  | character | jogo | - | pessoa; gênero m; ed5 |
+| ライエル | Lyell |  | character | jogo | - | pessoa; ed5 |
 | ライトアーム | Right Arm |  | creature | jogo | - | monstro; ed5 |
 | ライトハンマー | Light Hammer |  | item | jogo | - | item; ed5 |
 | ラインラッシュ | Line Rush |  | skill | jogo | - | magia; ed5 |
@@ -920,11 +985,13 @@
 | ラウゼン皇帝 | Emperor Lausen |  | character | jogo | - | pessoa; ed5 |
 | ラウラナ | Laurana |  | character | jogo | - | pessoa; gênero f; ed5 |
 | ラウンドラッシュ | Round Rush |  | skill | jogo | - | magia; ed5 |
+| ラウーム | Raum |  | character | jogo | - | pessoa; ed5 |
 | ラキティの薬 | Rakity Medicine |  | item | jogo | - | item; ed5 |
 | ラク | Raku |  | character | jogo | - | pessoa; ed3 |
 | ラクシ | Lakshi |  | character | jogo | - | pessoa; ed5 |
 | ラクーンばあさん | Granny Raccoon |  | character | jogo | - | pessoa; ed5 |
 | ラコスパルマ | Lacos Palma |  | location | jogo | - | lugar; ed5 |
+| ラシャロン | Rasharon |  | character | jogo | - | pessoa; ed5 |
 | ラスカー | Lasker |  | character | jogo | - | pessoa; ed5 |
 | ラッキィホルダー | Lucky Holder |  | item | jogo | - | item; ed5 |
 | ラッシュダッシュ | Rush Dash |  | skill | jogo | - | magia; ed5 |
@@ -973,7 +1040,7 @@
 | リフレックス | Reflex |  | skill | jogo | - | magia; ed5 |
 | リフレッシュ | Refresh |  | skill | jogo | - | magia/golpe; ed4 |
 | リュトム | Rytom |  | location | jogo | - | ed5; de ritmo; lugar; ed5 |
-| リュトムパイ | Lytom Pie |  | item | jogo | - | item; ed5 |
+| リュトムパイ | Rytom Pie |  | item | jogo | - | item; ed5 |
 | リュトム島 | Rytom Island |  | location | jogo | - | ed5; lugar; ed5 |
 | リュミエール | Lumiere |  | creature | jogo | - | espírito,monstro; ed5 |
 | リル | lil |  | item | jogo | - | moeda; ed5 |
@@ -996,7 +1063,7 @@
 | ルザークⅡ世 | Luzark II |  | character | jogo | - | pessoa; gênero m; ed5 |
 | ルシル | Lucille |  | character | jogo | - | pessoa,pessoa (figurante); gênero f; ed3,ed5 |
 | ルッコ | Rucco |  | character | jogo | - | pessoa; ed5 |
-| ルナルド | Renard |  | character | jogo | - | pessoa; gênero m; ed5 |
+| ルナルド | Lunald |  | character | jogo | - | ed5; pessoa; gênero m; ed5 |
 | ルナルドじいさん | Grandpa Lunald |  | character | jogo | - | pessoa; ed5 |
 | ルナルドの息子 | Lunald's Son |  | character | jogo | - | pessoa; ed5 |
 | ルバ | Luba |  | character | jogo | - | pessoa; gênero m; ed5 |
@@ -1039,12 +1106,16 @@
 | レトラッド  出国 | Retlad Exit Stamp |  | item | jogo | - | item; ed5 |
 | レトラッド兵士 | Retlad Soldier |  | concept | jogo | - | rótulo; ed5 |
 | レナ | Lena |  | character | jogo | - | pessoa; gênero f; ed5 |
+| レノ | Reno |  | character | jogo | - | pessoa; ed5 |
 | レバス | Levas |  | character | jogo | - | ed3; pessoa; gênero m; ed3,ed5 |
 | レバス１３世 | Levas XIII |  | character | jogo | - | pessoa; gênero m; ed5 |
 | レバス１４世 | Levas XIV |  | character | jogo | - | pessoa; gênero m; ed5 |
 | レビス | Levis |  | character | jogo | - | pessoa; gênero m; ed5 |
 | レフトアーム | Left Arm |  | creature | jogo | - | monstro; ed5 |
+| レルフ | Relph |  | character | jogo | - | pessoa; ed5 |
+| レレレ娘 | Rerere Girl |  | character | jogo | - | pessoa; ed5 |
 | ロイック | Loic |  | character | jogo | - | pessoa; ed5 |
+| ロイヤルストレートフラッシュ | Royal Straight Flush |  | character | jogo | - | pessoa; ed5 |
 | ロイヤルハーブ | Royal Herb |  | item | jogo | - | item; ed5 |
 | ロカ | Roca |  | character | jogo | - | pessoa; ed5 |
 | ロザリア | Rosalia |  | character | jogo | - | pessoa; gênero f; ed5 |
@@ -1079,7 +1150,7 @@
 | 乗船券 | Boarding Ticket |  | item | jogo | - | item; ed5 |
 | 二叉の槍 | Bident |  | item | jogo | - | item; ed5 |
 | 井戸の底 | Bottom of the Well |  | location | jogo | - | lugar; ed5 |
-| 交換屋 | Trader |  | character | jogo | - | pessoa; ed5 |
+| 交換屋 | Trader |  | concept | jogo | - | ed5 |
 | 交易商 | Merchant |  | character | jogo | - | pessoa; ed5 |
 | 交易商コメルス | Commerce the Trader |  | character | jogo | - | pessoa; ed5 |
 | 人 | Person |  | character | jogo | - | pessoa; ed5 |
@@ -1133,7 +1204,7 @@
 | 人形の騎士・第１０巻　かすかな痛み | Puppet Knight, Vol. 10: A Faint Ache |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１１巻　魔人襲来 | Puppet Knight, Vol. 11: The Fiend Attacks |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１２巻　紅蓮の悪魔 | Puppet Knight, Vol. 12: The Crimson Devil |  | title | jogo | - | livro; ed5 |
-| 人形の騎士・第１３巻　別れの挨拶 | Puppet Knight, Vol. 13: A Parting Farewell |  | title | jogo | - | livro; ed5 |
+| 人形の騎士・第１３巻　別れの挨拶 | Puppet Knight, Vol. 13: Words of Farewell |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１４巻　欺瞞の代償 | Puppet Knight, Vol. 14: The Price of Deceit |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１５巻　ささやかな決意 | Puppet Knight, Vol. 15: A Small Resolve |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１６巻　公爵家別邸 | Puppet Knight, Vol. 16: The Duke's Villa |  | title | jogo | - | livro; ed5 |
@@ -1141,7 +1212,7 @@
 | 人形の騎士・第１８巻　赤と青の決戦 | Puppet Knight, Vol. 18: Red Against Blue |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第１９巻　灼熱の咆哮 | Puppet Knight, Vol. 19: The Scorching Roar |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第２巻　蒼騎士 | Puppet Knight, Vol. 2: The Azure Knight |  | title | jogo | - | livro; ed5 |
-| 人形の騎士・第２０巻　死闘の行方 | Puppet Knight, Vol. 20: Outcome of the Death Match |  | title | jogo | - | livro; ed5 |
+| 人形の騎士・第２０巻　死闘の行方 | Puppet Knight, Vol. 20: The Fight to the Finish |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第２１巻　傀儡師たちの思惑 | Puppet Knight, Vol. 21: The Puppet Masters' Designs |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第２２巻　大団円～ひとときの安らぎ | Puppet Knight, Vol. 22: Finale: A Moment of Peace |  | title | jogo | - | livro; ed5 |
 | 人形の騎士・第３巻　都の帰路にて | Puppet Knight, Vol. 3: On the Road Home from the Capital |  | title | jogo | - | livro; ed5 |
@@ -1153,6 +1224,7 @@
 | 人形の騎士・第９巻　小王宮の午後 | Puppet Knight, Vol. 9: Afternoon at the Lesser Palace |  | title | jogo | - | livro; ed5 |
 | 人形使いの弟子 | Puppeteer's Apprentice |  | title | jogo | - | livro; ed5 |
 | 伝令 | Messenger |  | character | jogo | - | pessoa; ed5 |
+| 伝声管 | speaking tube |  | concept | jogo | - | ed5 |
 | 伝票 | Delivery Slip |  | item | jogo | - | item; ed5 |
 | 侍女 | Lady-in-Waiting |  | character | jogo | - | pessoa; gênero f; ed3 |
 | 侍従 | Chamberlain |  | concept | jogo | - | rótulo; ed5 |
@@ -1162,7 +1234,7 @@
 | 元・スイング団 | Ex-Swing Gang |  | character | jogo | - | pessoa; ed5 |
 | 元・スイング団・下っ端 | Ex-Swing Gang Underling |  | character | jogo | - | pessoa; ed5 |
 | 元・スイング団・頭目 | Ex-Swing Gang Boss |  | character | jogo | - | pessoa; ed5 |
-| 元締め | Ringleader |  | character | jogo | - | pessoa; ed5 |
+| 元締め | Boss |  | character | jogo | - | pessoa; ed5 |
 | 先輩兵士 | Senior Soldier |  | character | jogo | - | pessoa; ed5 |
 | 先輩石工の声 | Senior Mason's Voice |  | character | jogo | - | pessoa; ed5 |
 | 光 | Light |  | item | jogo | - | item; ed5 |
@@ -1176,11 +1248,14 @@
 | 共鳴木人兵 | Echo Soldier |  | creature | jogo | - | ed5; monstro, 12 letras; monstro; ed5 |
 | 共鳴法 | resonance arts |  | concept | jogo | - | conceito; ed5 |
 | 共鳴石 | resonance stone |  | item | jogo | - | conceito,item,objeto; ed5 |
+| 共鳴石探索本部 | Resonance Stone Search Headquarters |  | location | jogo | - | ed5; lugar |
 | 共鳴魔法 | resonance magic |  | skill | jogo | - | conceito,magia; ed5 |
 | 兵士 | Soldier |  | character | jogo | - | pessoa; gênero m; ed3,ed4 |
 | 兵士たち | Soldiers |  | character | jogo | - | pessoa; ed5 |
 | 兵士の声 | Soldier's Voice |  | character | jogo | - | pessoa; ed5 |
 | 兵士の槍 | Soldier's Spear |  | item | jogo | - | item; ed5 |
+| 兵士駐屯所 | Garrison Post |  | location | jogo | - | ed5; lugar |
+| 内海 | inland sea |  | concept | jogo | - | ed4; termo |
 | 円形の盾 | Round Shield |  | item | jogo | - | item; ed5 |
 | 凍結サボテン | Frost Cactus |  | creature | jogo | - | monstro; ed5 |
 | 凧型の盾 | Kite Shield |  | item | jogo | - | item; ed5 |
@@ -1200,10 +1275,12 @@
 | 力の共鳴石 | Power Resonance Stone |  | item | jogo | - | item; ed5 |
 | 動物の声 | Animal's Cry |  | character | jogo | - | pessoa; ed5 |
 | 勝者のグローブ | Victor's Gloves |  | item | jogo | - | item; ed5 |
+| 化石の森 | Fossil Forest |  | location | jogo | - | ed5; lugar |
 | 化石樹の森 | Fossil Tree Forest |  | location | jogo | - | lugar; ed5 |
 | 十三工房 | Thirteen Workshops |  | concept | jogo | - | facção; ed5 |
 | 十字の弓 | Cross Bow |  | item | jogo | - | item; ed5 |
 | 千葉さん | Mr. Chiba |  | character | jogo | - | pessoa; gênero m; ed5 |
+| 千里眼 | second sight |  | concept | jogo | - | ed5 |
 | 南 | Minami |  | character | jogo | - | pessoa; ed5 |
 | 占星術師 | astrologer |  | concept | jogo | - | conceito; ed3 |
 | 厚革のグローブ | Thick Leather Gloves |  | item | jogo | - | item; ed5 |
@@ -1216,6 +1293,8 @@
 | 古代の剣 | Ancient Sword |  | item | jogo | - | item; ed3 |
 | 古代杉 | Ancient Cedar |  | title | jogo | - | obra; ed5 |
 | 古物商 | Antique Dealer |  | character | jogo | - | pessoa; ed5 |
+| 史実会 | Historical Society |  | concept | jogo | - | ed5 |
+| 司令長官 | Commander-in-Chief |  | concept | jogo | - | ed5 |
 | 司会者 | Emcee |  | character | jogo | - | pessoa; ed4 |
 | 司書 | Librarian |  | character | jogo | - | pessoa; ed4 |
 | 合鍵 | Spare Key |  | item | jogo | - | item; ed5 |
@@ -1223,6 +1302,7 @@
 | 吹雪の弓 | Blizzard Bow |  | item | jogo | - | item; ed5 |
 | 咆哮のグローブ | Roaring Gloves |  | item | jogo | - | item; ed5 |
 | 唐辛子 | Red Pepper |  | item | jogo | - | item; ed5 |
+| 噴水広場 | fountain plaza |  | concept | jogo | - | ed5 |
 | 回復Ⅰ | Heal I |  | skill | jogo | - | magia; ed3 |
 | 回復Ⅱ | Heal II |  | skill | jogo | - | magia; ed3 |
 | 国際劇場 | International Theater |  | location | jogo | - | lugar; ed5 |
@@ -1233,14 +1313,17 @@
 | 地×風 | Earth x Wind |  | skill | jogo | - | magia; ed5 |
 | 地下倉庫 | Underground Storeroom |  | location | jogo | - | lugar; ed5 |
 | 地下室の鍵 | Cellar Key |  | item | jogo | - | item; ed5 |
+| 地下水路 | underground waterway |  | concept | jogo | - | ed5; termo |
 | 地下水路跡 | Old Underground Canal |  | location | jogo | - | lugar; ed5 |
 | 地下水道 | Sewers |  | location | jogo | - | lugar; ed4 |
+| 地下神殿 | underground temple |  | concept | jogo | - | ed5 |
 | 地下遺跡 | Underground Ruins |  | location | jogo | - | lugar; ed5 |
 | 地法　グランドル | Earth: Grandol |  | skill | jogo | - | magia; ed5 |
 | 地法　ランドブル | Earth: Landbull |  | skill | jogo | - | magia; ed5 |
 | 地精　グランティス | Earth Spirit Grantis |  | skill | jogo | - | golpe; ed5 |
 | 地精グランティス | Earth Spirit Grantis |  | skill | jogo | - | magia; ed5 |
 | 執事 | Butler |  | concept | jogo | - | rótulo; ed5 |
+| 士官詰め所 | officers' room |  | location | jogo | - | ed5; lugar |
 | 声 | Voice |  | character | jogo | - | pessoa; ed4 |
 | 外交官 | Diplomat |  | concept | jogo | - | rótulo; ed5 |
 | 大使館の門衛 | Embassy Guard |  | character | jogo | - | pessoa; ed5 |
@@ -1250,8 +1333,8 @@
 | 大型の盾 | Large Shield |  | item | jogo | - | item; ed3,ed5 |
 | 大型木人兵 | Huge Soldier |  | creature | jogo | - | ed5; monstro, 12 letras; monstro; ed5 |
 | 大毒虫 | Giant Bug |  | creature | jogo | - | monstro; ed5 |
-| 大老 | Elder |  | title | jogo | - | título; gênero m; ed5 |
-| 大老邸門衛 | Elder's Gate Guard |  | character | jogo | - | pessoa; ed5 |
+| 大老 | Grand Elder |  | title | jogo | - | ed5; título; gênero m; ed5 |
+| 大老邸門衛 | Grand Elder's Gate Guard |  | character | jogo | - | ed5; pessoa |
 | 大蛇の背骨 | Great Serpent's Backbone |  | location | jogo | - | comum; a Falcom escreveu "the backbone of the Great Serpent" nos créditos do ed3; cordilheira,lugar; ed3,ed5 |
 | 天の回廊 | Sky Corridor |  | location | jogo | - | lugar; ed5 |
 | 天儀室 | Orrery Chamber |  | location | jogo | - | lugar; ed3 |
@@ -1268,6 +1351,7 @@
 | 女性の声 | Woman's Voice |  | character | jogo | - | pessoa; gênero f; ed4 |
 | 女性の悲鳴 | Woman's Scream |  | concept | jogo | - | rótulo; gênero f; ed5 |
 | 女性？ | Woman? |  | concept | jogo | - | rótulo; gênero f; ed5 |
+| 女王宮 | Queen's Palace |  | location | jogo | - | ed5; lugar |
 | 女王宮の衛兵 | Palace Guard |  | character | jogo | - | pessoa; ed5 |
 | 妖精の弓 | Fairy Bow |  | item | jogo | - | item; ed5 |
 | 娘 | Young Woman |  | character | jogo | - | pessoa; gênero f; ed4 |
@@ -1281,8 +1365,10 @@
 | 季節風街道 | Monsoon Road |  | location | jogo | - | lugar; ed5 |
 | 守衛 | Guard |  | character | jogo | - | pessoa; ed5 |
 | 守護の盾 | Guardian Shield |  | item | jogo | - | item; ed5 |
+| 安らぎの女神 | Goddess of Peace |  | concept | jogo | - | ed5 |
 | 宝石商 | Jeweler |  | character | jogo | - | pessoa; ed5 |
 | 宝箱 | Chest |  | creature | jogo | - | monstro; ed5 |
+| 実験施設 | experiment facility |  | location | jogo | - | ed5; lugar |
 | 害周波 | harmful frequency |  | skill | jogo | - | magia; ed5 |
 | 宿屋 | Innkeeper |  | concept | jogo | - | rótulo; ed5 |
 | 宿屋のワイリー | Wiley the Innkeeper |  | character | jogo | - | pessoa; gênero m; ed5 |
@@ -1292,7 +1378,7 @@
 | 将軍 | General |  | character | jogo | - | pessoa; ed4 |
 | 小型の盾 | Small Shield |  | item | jogo | - | item; ed3,ed5 |
 | 小太りの紳士 | Plump Gentleman |  | character | jogo | - | pessoa; ed5 |
-| 小川 | Ogawa |  | concept | jogo | - | meta; ed5 |
+| 小川 | Ogawa |  | character | jogo | - | ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira; meta; ed5 |
 | 小柄な少年 | Small Boy |  | character | jogo | - | pessoa; gênero m; ed4 |
 | 少女の声 | Girl's Voice |  | character | jogo | - | pessoa; gênero f; ed4 |
 | 少年 | Boy |  | character | jogo | - | pessoa; ed5 |
@@ -1305,6 +1391,7 @@
 | 巡礼 | pilgrimage |  | concept | jogo | - | conceito; ed3 |
 | 巣立ち | taking wing |  | concept | jogo | - | termo; ed4 |
 | 帆布の盾 | Canvas Shield |  | item | jogo | - | item; ed5 |
+| 師匠へ | To Master |  | character | jogo | - | pessoa; ed5 |
 | 常夜の地 | Land of Endless Night |  | location | jogo | - | lugar; ed5 |
 | 幅広の剣 | Broadsword |  | item | jogo | - | item; ed3,ed5 |
 | 幻のメロディー | Phantom Melody |  | title | jogo | - | ed5; música,obra; ed5 |
@@ -1335,7 +1422,7 @@
 | 戦士の剣 | Warrior's Sword |  | item | jogo | - | item; ed5 |
 | 戦士の盾 | Warrior's Shield |  | item | jogo | - | item; ed5 |
 | 戦士の鎧 | Warrior's Armor |  | item | jogo | - | item; ed5 |
-| 戦士シドール | Sidor the Warrior |  | character | jogo | - | pessoa; ed5 |
+| 戦士シドール | Sidol the Warrior |  | character | jogo | - | ed3; pessoa |
 | 戸惑い | Doubt |  | item | jogo | - | ed5; item; ed5 |
 | 戸惑い　ハリイアップ | Doubt: Hurry Up |  | skill | jogo | - | ed5; golpe; ed5 |
 | 戸惑いの共鳴石 | Doubt Resonance Stone |  | item | jogo | - | ed5; item; ed5 |
@@ -1358,6 +1445,7 @@
 | 旅芸人の盾 | Minstrel's Shield |  | item | jogo | - | item; ed5 |
 | 旅芸人の竹光 | Minstrel's Bamboo Sword |  | item | jogo | - | item; ed5 |
 | 旋風の弓 | Whirlwind Bow |  | item | jogo | - | item; ed5 |
+| 族長 | Chief |  | concept | jogo | - | ed5 |
 | 旧型木人兵 | Old Soldier |  | creature | jogo | - | ed5; monstro, 12 letras; monstro; ed5 |
 | 旧式木人兵 | Old Soldier |  | creature | jogo | - | ed5; monstro, 12 letras; monstro; ed5 |
 | 旧採石場 | Old Quarry |  | location | jogo | - | lugar; ed5 |
@@ -1368,10 +1456,12 @@
 | 書記官 | Clerk |  | character | jogo | - | pessoa; ed5 |
 | 木人 | Wooden Man |  | character | jogo | - | pessoa; ed5 |
 | 木人兵 | wooden soldier |  | creature | jogo | - | ed5; criatura,monstro; ed5 |
+| 木人兵計画 | Wooden Soldier Plan |  | concept | jogo | - | ed5 |
 | 木刀 | Wooden Sword |  | item | jogo | - | item; ed4,ed5 |
 | 木漏れ日の詩 | Song of Dappled Sunlight |  | item | jogo | - | item; ed5 |
 | 村のみんな | Villagers |  | character | jogo | - | pessoa; ed4 |
 | 村人たち | Villagers |  | character | jogo | - | pessoa; ed4 |
+| 村長 | mayor |  | concept | jogo | - | ed3,ed4,ed5; mesma palavra nos três jogos |
 | 束縛 | Binding |  | item | jogo | - | item; ed5 |
 | 束縛　バインド | Binding: Bind |  | skill | jogo | - | golpe; ed5 |
 | 束縛の共鳴石 | Binding Resonance Stone |  | item | jogo | - | item; ed5 |
@@ -1381,7 +1471,7 @@
 | 染料の袋 | Sack of Dye |  | item | jogo | - | item; ed5 |
 | 森と海のメモリア | Memoria of Forest and Sea |  | item | jogo | - | item; ed5 |
 | 森道 | Forest Path |  | location | jogo | - | lugar; ed5 |
-| 楽士 | court musician |  | title | jogo | - | título; ed5 |
+| 楽士 | minstrel |  | title | jogo | - | ed5; título; ed5 |
 | 楽士シラノ | Cyrano the Minstrel |  | character | jogo | - | pessoa; ed5 |
 | 楽士タイデル | Minstrel Tidel |  | character | jogo | - | pessoa; gênero m; ed5 |
 | 楽譜帳 | Music Book |  | item | jogo | - | item; ed5 |
@@ -1416,14 +1506,16 @@
 | 水底のメロディー | Melody of the Deep |  | title | jogo | - | ed5; livro de Leone e música perdida; item,obra,obra musical; ed5 |
 | 水底の子守歌 | Lullaby of the Deep |  | concept | jogo | - | ed5; música; ed5 |
 | 水底の民 | People of the Deep |  | faction | jogo | - | ed5; descendem do Blue People; povo; ed5 |
-| 水法　スパッシュ | Water: Spash |  | skill | jogo | - | magia; ed5 |
+| 水法　スパッシュ | Water: Splash |  | skill | jogo | - | magia; ed5 |
 | 水法　レイレイン | Water: Rayrain |  | skill | jogo | - | magia; ed5 |
 | 水玉リボン | Polka-Dot Ribbon |  | item | jogo | - | item; ed5 |
 | 水琴窟 | Water Harp Cave |  | location | jogo | - | lugar; ed5 |
 | 水精 | Water Spirit |  | creature | jogo | - | monstro; ed4 |
 | 水精　ネライディア | Water Spirit Neraidia |  | skill | jogo | - | golpe; ed5 |
 | 水精ネランディア | Water Spirit Neraidia |  | skill | jogo | - | magia; ed5 |
+| 水路管制室 | waterway control room |  | location | jogo | - | ed5; lugar |
 | 水門小屋 | Sluice Gate Hut |  | location | jogo | - | lugar; ed5 |
+| 水門番 | sluice keeper |  | concept | jogo | - | ed5; termo |
 | 氷精 | Ice Imp |  | creature | jogo | - | monstro; ed5 |
 | 沢辺 | Sawabe |  | character | jogo | - | pessoa; ed5 |
 | 泥湖の原生生物 | Native Life of the Mud Lake |  | title | jogo | - | ed5; livro; item,obra; ed5 |
@@ -1434,6 +1526,7 @@
 | 洞窟道 | Cave Path |  | location | jogo | - | lugar; ed5 |
 | 浄化 | Purify |  | skill | jogo | - | magia; ed3 |
 | 浄化のお守り | Purifying Charm |  | item | jogo | - | item; ed5 |
+| 海に消えた古代人 | The Ancients Lost to the Sea |  | title | jogo | - | ed5; obra |
 | 海の白鷲 | White Eagle of the Sea |  | title | jogo | - | ed4; apelido do Planetos; epíteto,titulo; ed4,ed5 |
 | 海底洞窟 | Seabed Cave |  | location | jogo | - | lugar; ed5 |
 | 海賊 | Pirate |  | creature | jogo | - | monstro; ed5 |
@@ -1444,6 +1537,7 @@
 | 海賊ライアン | Ryan the Pirate |  | character | jogo | - | pessoa; ed5 |
 | 海賊王ラモン | Ramon the Pirate King |  | creature | jogo | - | epíteto,lenda,monstro,título; gênero m; ed3,ed5 |
 | 海賊船 | Pirate Ship |  | location | jogo | - | lugar; ed5 |
+| 渡し橋 | drawbridge |  | concept | jogo | - | ed3 |
 | 渡航客＆招待客 | Passengers & Guests |  | character | jogo | - | pessoa; ed5 |
 | 湖底洞窟 | Lakebed Cave |  | location | jogo | - | lugar; ed5 |
 | 湖畔の祠 | Lakeside Shrine |  | location | jogo | - | lugar; ed5 |
@@ -1479,6 +1573,7 @@
 | 狂戦士の毛皮 | Berserker Pelt |  | item | jogo | - | item; ed5 |
 | 狙撃手の弓 | Sniper's Bow |  | item | jogo | - | item; ed5 |
 | 狩人の弓 | Hunter's Bow |  | item | jogo | - | item; ed5 |
+| 独奏会 | recital |  | concept | jogo | - | ed5; termo |
 | 狼爪グローブ | Wolf Claw Gloves |  | item | jogo | - | item; ed5 |
 | 王立図書館 | Royal Library |  | location | jogo | - | lugar; ed4 |
 | 王者のグローブ | Champion's Gloves |  | item | jogo | - | item; ed5 |
@@ -1535,6 +1630,7 @@
 | 砂漠猫 | Desert Cat |  | creature | jogo | - | monstro; ed5 |
 | 研究員 | Researcher |  | character | jogo | - | pessoa; ed5 |
 | 研究員たち | Researchers |  | character | jogo | - | pessoa; ed5 |
+| 砦 | fort |  | concept | jogo | - | ed3 |
 | 磁気ネックレス | Magnetic Necklace |  | item | jogo | - | item; ed5 |
 | 社長 | Company President |  | character | jogo | - | pessoa; gênero m; ed3 |
 | 祠の鍵 | Shrine Key |  | item | jogo | - | item; ed5 |
@@ -1549,6 +1645,7 @@
 | 突撃騎兵の槍 | Charger's Lance |  | item | jogo | - | item; ed5 |
 | 竜爪グローブ | Dragon Claw Gloves |  | item | jogo | - | item; ed5 |
 | 竜騎兵の槍 | Dragoon Lance |  | item | jogo | - | item; ed5 |
+| 第７師団 | Seventh Division |  | concept | jogo | - | ed5 |
 | 管理官 | Overseer |  | character | jogo | - | pessoa; ed5 |
 | 精霊 | spirits |  | faction | jogo | - | item,povo; ed3,ed5 |
 | 精霊の共鳴石 | Spirit Resonance Stone |  | item | jogo | - | item; ed5 |
@@ -1558,6 +1655,8 @@
 | 紳士 | Gentleman |  | character | jogo | - | pessoa; ed5 |
 | 組立て室の報告書 | Assembly Room Report |  | item | jogo | - | item; ed5 |
 | 編集員 | Editor |  | character | jogo | - | pessoa; ed5 |
+| 義勇兵 | volunteer soldier |  | concept | jogo | - | ed4; termo |
+| 老人Ｚ | Old Man Z |  | character | jogo | - | pessoa; ed5 |
 | 老婆の声 | Old Woman's Voice |  | character | jogo | - | pessoa; ed5 |
 | 聖水 | holy water |  | concept | jogo | - | termo |
 | 聞き覚えのある声 | Familiar Voice |  | character | jogo | - | pessoa; ed5 |
@@ -1571,6 +1670,7 @@
 | 船員 | Crewman |  | concept | jogo | - | rótulo; ed5 |
 | 船員全員 | Whole Crew |  | character | jogo | - | pessoa; ed5 |
 | 船着場 | Landing |  | location | jogo | - | lugar; ed3 |
+| 船舶協会 | Shipping Association |  | concept | jogo | - | ed5; termo |
 | 船長 | Captain |  | concept | jogo | - | rótulo; ed5 |
 | 若い隊長 | Young Captain |  | character | jogo | - | pessoa; ed5 |
 | 草原結界 | Prairie Barrier |  | location | jogo | - | lugar; ed5 |
@@ -1601,6 +1701,7 @@
 | 観客 | Spectator |  | character | jogo | - | pessoa; ed4 |
 | 観客のみんな | Audience |  | character | jogo | - | pessoa; ed5 |
 | 角つき兜 | Horned Helm |  | item | jogo | - | item; ed5 |
+| 討伐隊 | posse |  | concept | jogo | - | ed5 |
 | 討伐隊員 | Posse Member |  | character | jogo | - | pessoa; ed5 |
 | 記念コイン | Commemorative Coin |  | item | jogo | - | item; ed5 |
 | 詐欺師フロード | Froude the Swindler |  | title | jogo | - | ed5; série de livros; item; ed5 |
@@ -1629,14 +1730,16 @@
 | 詐欺師フロードの華麗なる冒険・第７巻 | Froude the Swindler's Splendid Adventures, Vol. 7 |  | title | jogo | - | livro; ed5 |
 | 詐欺師フロードの華麗なる冒険・第８巻 | Froude the Swindler's Splendid Adventures, Vol. 8 |  | title | jogo | - | livro; ed5 |
 | 詐欺師フロードの華麗なる冒険・第９巻 | Froude the Swindler's Splendid Adventures, Vol. 9 |  | title | jogo | - | livro; ed5 |
-| 詠唱のティアラ | Tiara of Chanting |  | item | jogo | - | item; ed4,ed5 |
+| 詠唱のティアラ | Chanting Tiara |  | item | jogo | - | item; ed4,ed5 |
 | 誕生 | Birth |  | item | jogo | - | item; ed5 |
 | 誕生の共鳴石 | Birth Resonance Stone |  | item | jogo | - | item; ed5 |
+| 誕生祭 | Birth Festival |  | concept | jogo | - | ed5 |
 | 語り部 | lorekeeper |  | title | jogo | - | título; ed5 |
 | 諸刃の剣 | Double-Edged Sword |  | item | jogo | - | item; ed5 |
+| 謁見室 | audience chamber |  | location | jogo | - | ed5; lugar |
 | 謎のおじさん | Mystery Man |  | character | jogo | - | pessoa; ed5 |
 | 謎のおねいさん | Mystery Lady |  | character | jogo | - | pessoa; ed5 |
-| 謎の紳士 | Mystery Gentleman |  | character | jogo | - | pessoa; ed5 |
+| 謎の紳士 | Mystery Gentleman |  | concept | jogo | - | ed5 |
 | 護人 | Keeper |  | title | jogo | - | ed4; titulo,título; ed4 |
 | 護衛兵 | Escort Soldier |  | concept | jogo | - | rótulo; ed5 |
 | 護身刀 | Guard Knife |  | item | jogo | - | item; ed5 |
@@ -1647,7 +1750,9 @@
 | 貫通の槍 | Piercing Spear |  | item | jogo | - | item; ed5 |
 | 資料管理官 | Archivist |  | concept | jogo | - | rótulo; ed5 |
 | 賢者 | sage |  | title | jogo | - | titulo; ed3 |
+| 賭けバトル | wager battle |  | concept | jogo | - | ed5 |
 | 赤の部族 | Red Tribe |  | faction | jogo | - | povo; ed4,ed5 |
+| 赤墨 | red ink |  | concept | jogo | - | ed5; termo |
 | 跳ねりす | Hop Squirrel |  | creature | jogo | - | monstro; ed5 |
 | 跳ねリス | Hop Squirrel |  | creature | jogo | - | monstro; ed5 |
 | 跳ね虫 | Hop Bug |  | creature | jogo | - | monstro; ed5 |
@@ -1658,11 +1763,14 @@
 | 通りすがりのおじさん | Passing Man |  | character | jogo | - | pessoa; ed5 |
 | 通りすがりのおねぃさん | Passing Lady |  | character | jogo | - | pessoa; ed5 |
 | 進行係 | Emcee |  | character | jogo | - | pessoa; ed5 |
+| 遊撃隊長 | Captain of the Mobile Corps |  | concept | jogo | - | ed5 |
 | 道具屋 | Item Seller |  | character | jogo | - | pessoa; ed5 |
 | 道具屋のおやじ | Item Seller |  | character | jogo | - | pessoa; ed5 |
+| 遠藤 | Endo |  | character | jogo | - | ed5; pessoa da equipe da Falcom, em mensagem de erro de brincadeira |
 | 遺跡 | Ruins |  | location | jogo | - | lugar; ed3 |
 | 部下 | Subordinate |  | character | jogo | - | pessoa; ed5 |
 | 部品室の報告書 | Parts Room Report |  | item | jogo | - | item; ed5 |
+| 郷土の資料 | Local Studies |  | concept | jogo | - | ed5 |
 | 都市管理官 | City Administrator |  | concept | jogo | - | rótulo; ed5 |
 | 酔い止めの薬 | Seasickness Medicine |  | item | jogo | - | item; ed3 |
 | 里の女 | Village Woman |  | concept | jogo | - | rótulo; gênero f; ed5 |
@@ -1689,6 +1797,7 @@
 | 鋲つき鎧 | Studded Armor |  | item | jogo | - | item; ed5 |
 | 鋼鉄の剣 | Steel Sword |  | item | jogo | - | item; ed5 |
 | 鍵盤の魔術師 | Magician of the Keys |  | title | jogo | - | título; ed5 |
+| 鍾乳洞 | limestone cave |  | concept | jogo | - | ed5 |
 | 鎖かたびら | Chain Mail |  | item | jogo | - | item; ed5 |
 | 鏡 | Mirror |  | item | jogo | - | item; ed5 |
 | 鏡　リフレックス | Mirror: Reflex |  | skill | jogo | - | golpe; ed5 |
@@ -1700,6 +1809,7 @@
 | 門番 | Gatekeeper |  | character | jogo | - | pessoa; ed4 |
 | 門衛 | Gate Guard |  | character | jogo | - | pessoa; ed5 |
 | 閃光の槍 | Flash Spear |  | item | jogo | - | item; ed5 |
+| 開かずの間 | sealed chamber |  | location | jogo | - | ed5; lugar |
 | 開発室の鍵 | Dev Room Key |  | item | jogo | - | item; ed5 |
 | 関所 | Checkpoint |  | location | jogo | - | lugar; ed5 |
 | 関所の兵士 | Checkpoint Soldier |  | character | jogo | - | pessoa; gênero m; ed3 |
@@ -1715,13 +1825,16 @@
 | 陽気な旅人 | Cheerful Traveler |  | item | jogo | - | item; ed5 |
 | 隊員たち | Troopers |  | character | jogo | - | pessoa; ed5 |
 | 隊長 | Captain |  | character | jogo | - | pessoa; ed5 |
+| 隠れ里 | hidden village |  | concept | jogo | - | ed5 |
 | 隠者 | Hermit |  | item | jogo | - | frase,item; ed5 |
 | 隠者　トランスパー | Hermit: Transpar |  | skill | jogo | - | golpe; ed5 |
+| 隠者たちの小夜曲 | Serenade of the Hermits |  | title | jogo | - | ed5; título do capítulo 3 |
 | 隠者の共鳴石 | Hermit Resonance Stone |  | item | jogo | - | item; ed5 |
 | 雄叫び | War Cry |  | character | jogo | - | pessoa; ed5 |
 | 雑貨屋 | Shopkeeper |  | character | jogo | - | pessoa; ed5; rótulo; ed5 |
 | 雷×闇 | Thunder x Dark |  | skill | jogo | - | magia; ed5 |
 | 雷の祠 | Thunder Shrine |  | location | jogo | - | lugar; ed5 |
+| 雷地帯 | lightning zone |  | concept | jogo | - | ed5 |
 | 雷撃槍 | Thunder Spear |  | item | jogo | - | item; ed5 |
 | 雷法　サンダラン | Thunder: Thunderan |  | skill | jogo | - | magia; ed5 |
 | 雷法　シャイニン | Thunder: Shinin |  | skill | jogo | - | magia; ed5 |
@@ -1738,7 +1851,7 @@
 | 青竜の槍 | Blue Dragon Spear |  | item | jogo | - | item; ed5 |
 | 革のグローブ | Leather Gloves |  | item | jogo | - | item; ed5 |
 | 革鎧 | Leather Armor |  | item | jogo | - | item; ed5 |
-| 靴磨きのフリオ | Julio the Shoeshine |  | character | jogo | - | pessoa; ed5 |
+| 靴磨きのフリオ | Fulio the Shoeshine |  | character | jogo | - | não é o Julio do III; pessoa; ed5 |
 | 頭目 | Ringleader |  | creature | jogo | - | monstro; ed5 |
 | 風 | Wind |  | item | jogo | - | item; ed5 |
 | 風×闇 | Wind x Dark |  | skill | jogo | - | magia; ed5 |
@@ -1758,6 +1871,7 @@
 | 騎士の剣 | Knight's Sword |  | item | jogo | - | item; ed5 |
 | 騎士の盾 | Knight's Shield |  | item | jogo | - | item; ed5 |
 | 騎士の鎧 | Knight's Armor |  | item | jogo | - | item; ed5 |
+| 高架水路 | elevated aqueduct |  | concept | jogo | - | ed5 |
 | 高速サボテン | Swift Cactus |  | creature | jogo | - | monstro; ed5 |
 | 魔女 | witches |  | faction | jogo | - | povo; gênero f; ed3 |
 | 魔女の島 | Witches' Isle |  | location | jogo | - | comum; ilha,lugar; ed3 |
@@ -1765,10 +1879,13 @@
 | 魔女の巡礼 | Witches' Pilgrimage |  | title | jogo | - | lenda,obra; ed3,ed5 |
 | 魔法で起きた魔王 | Demon King Woken by Magic |  | title | jogo | - | livro,obra; ed5 |
 | 魔法の地図 | magic map |  | item | jogo | - | item; ed5 |
+| 魔法禁止令 | Edict Banning Magic |  | concept | jogo | - | ed5 |
 | 魔獣 | monsters |  | creature | jogo | - | criatura; ed3 |
 | 魔獣の角 | Beast Horn |  | item | jogo | - | item; ed4 |
+| 魔獣対策本部 | Monster Response Headquarters |  | concept | jogo | - | ed5 |
 | 魔獣観察手帳 | Beast Observation Log |  | item | jogo | - | item; ed5 |
 | 魔王 | Demon King |  | concept | jogo | - | lenda; ed5 |
+| 魔防 | Resist |  | concept | jogo | - | nome comum da trilogia (nomes.tsv) |
 | 鳳凰の槍 | Phoenix Spear |  | item | jogo | - | item; ed5 |
 | 鳴り石 | Singing Stone |  | item | jogo | - | item; ed5 |
 | 鳴り石のかけら | Singing Stone Shard |  | item | jogo | - | item; ed5 |
@@ -1780,5 +1897,8 @@
 | 黒衣の老人 | Old Man in Black |  | character | jogo | - | pessoa; ed5 |
 | 黒装束の男たち | Men in Black |  | character | jogo | - | pessoa; ed5 |
 | １階の報告書 | First Floor Report |  | item | jogo | - | item; ed5 |
+| ３カード | Three of a Kind |  | character | jogo | - | pessoa; ed5 |
 | ３人 | All Three |  | character | jogo | - | pessoa; ed5 |
+| ４カード | Four of a Kind |  | character | jogo | - | pessoa; ed5 |
 | Ａ | A |  | concept | jogo | - | rótulo; ed5 |
+| ＨＦ６号型改 | HF-6 Modified |  | concept | jogo | - | ed5; invenção |

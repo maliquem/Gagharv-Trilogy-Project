@@ -1,0 +1,111 @@
+{
+  "game": "ed3",
+  "project_name": "The Legend of Heroes III: The White Witch",
+  "totals": {
+    "scenes": 843,
+    "lines": 19217,
+    "aligned_coverage_pct": 100.0,
+    "voices": 441,
+    "glossary_locked": 1378,
+    "callbacks": 97
+  },
+  "triage_summary": {
+    "R1": 840,
+    "R2": 3,
+    "R3": 0,
+    "total_triaged": 843
+  },
+  "true_actionable_phase2": {
+    "contraction_violation_ids": [
+      "c4_099_np_005",
+      "c4_099_np_008",
+      "c4_099_np_010",
+      "c4_099_np_013",
+      "c4_099_np_015",
+      "c4_099_np_016",
+      "c8_013_ev_001",
+      "c8_013_ev_002",
+      "c8_013_ev_006",
+      "c4_097_np02_033",
+      "c4_097_np02_034",
+      "c7_016_ev_003",
+      "c8_014_ev02_001",
+      "c8_026_ev01_023",
+      "c4_103_np_018",
+      "c4_103_np_022",
+      "c7_023_ev01_035",
+      "c7_041_np01_018",
+      "c7_041_np01_020",
+      "c7_041_np01_022",
+      "c7_041_np01_023",
+      "c4_041_ev_015",
+      "c4_041_ev_016",
+      "c4_041_np01_022",
+      "c4_059_ev_003",
+      "c4_047_ev01_003",
+      "c4_047_np02_003",
+      "c7_023_ev03_007"
+    ],
+    "real_glossary_fixes": [
+      {
+        "line_id": "c4_049_np01_008",
+        "issue": "Uses 'tower' for ヤグラ instead of glossary 'watchtower' (used in c5_105_np_016).",
+        "fix_hint": "Change 'up in the tower' to 'up in the watchtower'."
+      },
+      {
+        "line_id": "c1_013_np02_011",
+        "issue": "Drops 'Old Kevin' (ケビンおじいさん) into generic 'Thank you, sir.'",
+        "fix_hint": "Change 'Thank you, sir.' to 'Thank you, Old Kevin.'"
+      }
+    ],
+    "real_numeric_fixes": [],
+    "real_callback_fixes": [],
+    "lote_warning_fixes": [],
+    "manual_break_orphan_ids": [
+      "c0_071_np02_006",
+      "c5_105_ev03_001"
+    ],
+    "greedy_wrap_orphans_fixable_by_dp": 2526,
+    "vwf_overflow_verdict": "0 real hard overflows. All 26 flagged lines end with trailing {N} matching JA, stripped by tools/ed3/insert.py::fit() before wrap()."
+  },
+  "phase1_target_scenes": [
+    {"scene_id": "c6_065_ev", "kind": "pun", "why": "Nadje pun ('ナジェさんが、なじぇここに？' -> 'Nadje? I was not-je expecting you!') clunky; rework cleanly."},
+    {"scene_id": "c6_097_ev03", "kind": "pun", "why": "Dev room trash-sorting pun ('分別/フンベツ' -> 'Sort of what?') misfires in EN; also 'golden pedestal... not.'"},
+    {"scene_id": "c6_097_ev01", "kind": "poetry", "why": "Dev room enka ('A Man Travels Alone') and hula ('Hula Dancing All Night') parodies; rhythm and 'karataru' link."},
+    {"scene_id": "c6_097_np02", "kind": "pun", "why": "Dev room freezer pun ('冷凍庫に入れーとーこ' -> 'Ice idea! Get it?') and Nakano/Niitsu office banter."},
+    {"scene_id": "c4_078_np01", "kind": "pun", "why": "Haizen 'karataru' (karaoke + empty barrel) pun setup in 018-020 before Ronder explains in 024-026."},
+    {"scene_id": "c4_045_np", "kind": "pun", "why": "Sifur Lupad's salad/lettuce pun ('Let us have some lettuce... Get it?'), sync with c4_046_np_003."},
+    {"scene_id": "c4_047_np01", "kind": "pun", "why": "Sifur Lupad's post-reveal sage pun ('The sage takes the stage! Sage, stage... get it?')."},
+    {"scene_id": "c2_002_ev02", "kind": "pun", "why": "Torz Road tea-naming ('Ahhh-bal tea' for プハーブ茶 + Roulet's 'Royal Straight Flush!' banter)."},
+    {"scene_id": "c2_048_ev01", "kind": "pun", "why": "Darts, Old Citra's kithara pun ('Hip, hip, kitha-RAH!') setup->punchline flow."},
+    {"scene_id": "c6_076_np", "kind": "comedy", "why": "Badatt's mummy-hunter idiom ('ミイラとりがミイラ') literalism + Julio's deadpan misunderstanding."},
+    {"scene_id": "c6_008_ev", "kind": "pun", "why": "Desert signpost pun ('行ってミロ' -> 'Go see for yourself-milo') tacked-on suffix."},
+    {"scene_id": "c0_066_np01", "kind": "poetry", "why": "Garton's merry sailor song alignment with cb_sailor_song meter."},
+    {"scene_id": "c0_068_np", "kind": "poetry", "why": "Garton's sad song ('cb_old_scar' motif) lyric cadence."},
+    {"scene_id": "c1_054_tx01", "kind": "key_voice", "why": "Meeting Alf in Citta: high-energy Chris vs pompous starving Alf staring contest."},
+    {"scene_id": "c3_055_ev02", "kind": "comedy", "why": "Amdera Castle farce: Goose & Shara cornered with Chris's cooking scraps + 5-insult volley."}
+  ],
+  "phase3_target_scenes": [
+    {"scene_id": "c2_026_ev01", "track": "R2", "speakers": ["両替のマニー", "ディック", "クリス"], "why": "R2 CRUTCH_REPETITION ('You have no lapica, I see.' 4x) + shopkeeper formula."},
+    {"scene_id": "c4_046_ev02", "track": "R2", "speakers": ["道具屋のロレン", "ペブラ"], "why": "R2 CRUTCH_REPETITION ('You have no lapica, I see.' 4x) + Sifur shopkeeper variation."},
+    {"scene_id": "c4_047_ev01", "track": "R2", "speakers": ["シフールの賢者", "道具屋のロレン"], "why": "R2 CRUTCH_REPETITION (5x) + Sage of Sifur register."},
+    {"scene_id": "c7_012_ev", "track": "crutch_mania", "speakers": ["アリス", "フォルティアの兵士", "ジュリオ"], "why": "Monotony alert speaker 'アリス' (MATTR-100=0.36) + Dolphes soldier banter."},
+    {"scene_id": "c7_012_np01", "track": "crutch_mania", "speakers": ["アリス", "デルポ"], "why": "Monotony alert speaker 'アリス' + Delpo (Urgit voice-bleed pair, cos=0.88)."},
+    {"scene_id": "c3_037_ev02", "track": "crutch_mania", "speakers": ["ノックス", "アンヌ", "クリス"], "why": "Anne (voice-bleed vs Magisa cos=0.88) + Amdera shop/monotony context."},
+    {"scene_id": "c2_083_ev01", "track": "voice_bleed", "speakers": ["アルフ", "アルフレッド", "モリスン", "ローディ"], "why": "Top voice-bleed cluster: Alf/Alfred/Morrison (cos=0.96-0.97); royal reveal."},
+    {"scene_id": "c2_083_ev02", "track": "voice_bleed", "speakers": ["アルフレッド", "モリスン", "ローディ", "クリス"], "why": "Alfred vs Morrison vs Lodi formality shift (cos=0.97)."},
+    {"scene_id": "c2_090_ev", "track": "voice_bleed", "speakers": ["アルフレッド", "モリスン"], "why": "Alfred formal 3-part speech before troops vs Morrison."},
+    {"scene_id": "c4_020_ev02", "track": "voice_bleed", "speakers": ["シフールの賢者", "モリスン", "グース"], "why": "Fake Sage (Kazim) vs Morrison (cos=0.94-0.97) vs Goose."},
+    {"scene_id": "c4_041_ev", "track": "voice_bleed", "speakers": ["シフールの賢者", "グース", "クリス"], "why": "Real Sage homely cadence vs fake Sage (cos=0.94-0.95)."},
+    {"scene_id": "c3_054_ev02", "track": "voice_bleed", "speakers": ["ジョルノ", "アルフレッド", "グース"], "why": "Giorno vs Alf/Alfred voice-bleed (cos=0.90) + Goose eavesdropping."},
+    {"scene_id": "c8_025_ev", "track": "voice_bleed", "speakers": ["レバス", "デュルゼル", "ステラ"], "why": "Levas cold clinical arrogance vs Alf/formal cluster (cos=0.90) and terse Durzel."},
+    {"scene_id": "c8_080_ev01", "track": "voice_bleed", "speakers": ["レバス", "デュルゼル", "ジュリオ", "クリス"], "why": "Levas Orrery climax; sharpen Levas's lucid clinical voice vs Durzel."},
+    {"scene_id": "c6_075_ev03", "track": "voice_bleed", "speakers": ["ウルギット", "カンダタ", "バダット"], "why": "Urgit vs Badatt (cos=0.92) vs Kandata; separate merchant greed from brawler."},
+    {"scene_id": "c6_078_ev02", "track": "voice_bleed", "speakers": ["ウルギット", "カンダタ", "バダット"], "why": "Urgit/Kandata/Badatt confrontation; sharpen three rough/pompous voices."},
+    {"scene_id": "c6_080_ev01", "track": "voice_bleed", "speakers": ["ウルギット", "パシア", "バダット"], "why": "Urgit vs Pasha (cos=0.88) vs Badatt (cos=0.92)."},
+    {"scene_id": "c6_071_ev01", "track": "voice_bleed", "speakers": ["ナジェ", "ステラ", "バダット", "パシア"], "why": "Kandata/Shara/Nadje/Pasha cluster (cos=0.89) + Badatt's stammer shift."},
+    {"scene_id": "c5_087_ev01", "track": "voice_bleed", "speakers": ["エネトン王", "フィリー", "ジュリオ"], "why": "King Eneton vs Lodi (cos=0.93); sharpen Eneton's hesitant royal register."},
+    {"scene_id": "c2_050_ev", "track": "voice_bleed", "speakers": ["キタラ弾きのトロバ", "ローディ", "ルーレ"], "why": "Troba vs Roulet (cos=0.92) and Lodi; lyrical humility vs bluntness."},
+    {"scene_id": "c3_060_ev02", "track": "voice_bleed", "speakers": ["マギサ", "モリスン", "クリス"], "why": "Magisa vs Anne (cos=0.88) and Morrison; elder-mage warmth."}
+  ]
+}

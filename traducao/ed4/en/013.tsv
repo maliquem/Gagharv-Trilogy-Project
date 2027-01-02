@@ -135,12 +135,12 @@
 1_026_TN26000_02_001	Boy oh boy, once work's over, I'm having myself a drink!
 1_026_TN26000_02_002	Phew, I'm drenched in sweat.
 1_026_TN26000_02_003	A furnace is a delicate piece of equipment, though, so you've got to keep a close eye on it.
-1_026_TN26000_02_004	Thank you for your hard work.
+1_026_TN26000_02_004	That's tough work you're doing.
 1_026_TN26000_02_005	The manager asked us to come.{N}Is the furnace running all right?
 1_026_TN26000_02_006	Running like a dream.{N}Makes all this sweating worth it.
 1_026_TN26000_02_007	Furnace Number Two, all clear!
 1_026_TN26000_02_008	Furnace Number Two, all clear!
-1_026_TN26000_02_009	Whoops-a-daisy.{N}What brings you to a place like this?{N}It's dangerous to get close to the furnace, you know.
+1_026_TN26000_02_009	Whoa there.{N}What brings you to a place like this?{N}It's dangerous getting close to the furnace, you know.
 1_026_TN26000_02_010	Come to think of it, some shady-looking characters were here a while ago.{N}Weren't they hot, dressed like that?
 1_026_TN26000_02_011	Hey, hey, it's dangerous to get too close.{N}Touch the furnace and you'll get a lot worse than a little burn.
 1_026_TN26000_02_012	I know that. I'm not a kid.
@@ -207,11 +207,11 @@
 1_034_TN37000_01_003	I'm looking forward to it.
 1_034_TN37000_01_004	Hey now, you can't come back here.{N}Go around to the front of the counter.
 1_034_TN37000_01_005	Compared with Baloa, this place is the backwoods.{N}Not one beast cart to load the goods I've brought!
-1_034_TN37000_01_006	And there's no Adventurers' Guild, so I tried to hire an adventurer who'd been on the same ship, but he turned me down, saying he was already engaged.
+1_034_TN37000_01_006	There's no Adventurers' Guild here, either. I tried hiring an adventurer off the same ship, and he turned me down--said he already had a job.
 1_034_TN37000_01_007	Something about escorting an old man and his grandchild to the holy city.
 1_034_TN37000_01_008	Why are adventurers so pigheaded?{N}I offered three times the going rate in roze, and he still said no!
-1_034_TN37000_01_009	I suppose I shall just have to wait until another adventurer comes along.
-1_034_TN37000_01_010	Still... the menu at that eating house does give one an uneasy feeling.
+1_034_TN37000_01_009	I suppose I'll just have to wait until another adventurer comes along.
+1_034_TN37000_01_010	Still... one look at that diner's menu stirs up nothing but dread.
 1_034_TN37000_01_011	The Royal Army has a garrison in this town, but you could count the soldiers on the fingers of one hand.
 1_034_TN37000_01_012	And they're all raw recruits, so you can't really rely on them.
 1_034_TN37000_01_013	Still, if it ever came to it, the warrior monks of Valkud would come running, so we're not too worried.
@@ -223,7 +223,7 @@
 1_034_TN37000_01_019	Savor the harmony of bitter, spicy, and sweet!
 1_034_TN37000_01_020	You must be tired from your long journey.{N}Are you all on a pilgrimage to the holy city too?
 1_034_TN37000_01_021	We're headed for Valkud, all right.{N}Though not to go praying.
-1_034_TN37000_01_022	Is that so.{N}Lately, monsters have started showing up even on the Holy City Road.
+1_034_TN37000_01_022	Ah, I see.{N}Lately, monsters have started showing up even on the Holy City Road.
 1_034_TN37000_01_023	You've got a girl with you, so do be very careful.
 1_034_TN37000_01_024	(Good thing we could arrange a beast cart...)
 1_034_TN37000_01_025	You're looking for the Royal Army's unit commander?{N}I'd expect he's at the sailors' tavern.
@@ -603,39 +603,39 @@
 1_063_TN25000_09_024	Oh, and Manager Cassel has sent a reward for you.
 1_063_TN25000_09_025	{N}{C3}You received {NUM}.{C1}
 1_064_TN26010_01_001	...
-1_064_TN26010_01_002	{C3}{N}Luca is staring at the furnace, deep in troubled thought.{C1}
+1_064_TN26010_01_002	{C3}{N}Luca was staring at the furnace with a troubled look.{C1}
 1_064_TN26010_01_003	Luca... what's wrong?
 1_064_TN26010_01_004	Oh... Avin...{N}I thought you'd gone to Corna.
 1_064_TN26010_01_005	We're about to head there now, but...
 1_064_TN26010_01_006	Luca... are you really all right?{N}You seem sorta down, you know?
 1_064_TN26010_01_007	Oh, ahaha...{N}No, I'm not, honest!
-1_064_TN26010_01_008	Well then, I'd better go and check the furnaces!
+1_064_TN26010_01_008	Right, I've got to go check the furnaces!
 1_064_TN26010_01_009	I'm all right, really...
 1_064_TN26010_01_010	Avin, you should hurry on to Corna.
-1_064_TN26010_01_011	What!?{N}You've found Aimel? You're going to get her now?
-1_064_TN26010_01_012	Then the girl who went to Corna was the wrong one.{N}I'm sorry.
-1_064_TN26010_01_013	No, that's nothing you need to apologize for.{N}I'm really grateful to you, Luca.
+1_064_TN26010_01_011	What!?{N}You found Aimel? You're going to get her right now?
+1_064_TN26010_01_012	Then the girl who went to Corna wasn't her after all.{N}I'm really sorry about that.
+1_064_TN26010_01_013	Hey, you've got nothing to apologize for.{N}I really owe you one, Luca.
 1_064_TN26010_01_014	But... I couldn't do anything to help.
-1_064_TN26010_01_015	Never mind that, hurry and go see Aimel.{N}I'm sure she can't wait for you to come for her.
-1_064_TN26010_01_016	Hurry and go see Aimel.{N}I'm sure she can't wait for you to come for her.
+1_064_TN26010_01_015	Never mind me--please hurry and go see Aimel.{N}I'm sure she can't wait for you to come for her.
+1_064_TN26010_01_016	Please hurry and go see Aimel.{N}I'm sure she can't wait for you to come for her.
 1_064_TN26010_01_017	I hear a red-haired girl headed for Corna.{N}I hope it's Aimel...
 1_064_TN26010_01_018	I wonder what those masked men were really after...
-1_064_TN26010_01_019	All they do is threaten us into making rare metal, and they won't tell us anything else.{N}It's rather unnerving.
-1_064_TN26010_01_020	Avin, what an ordeal you've had.{N}I wonder who did such a thing, and why.
-1_064_TN26010_01_021	Still, what with those masked men...{N}it seems strange people have been coming and going in Gear lately.
-1_064_TN26010_01_022	Perhaps we ought to take on more guards.
+1_064_TN26010_01_019	All they do is threaten us into making rare metal and won't tell us a thing else.{N}It doesn't sit right with me.
+1_064_TN26010_01_020	You've had a rough time of it, Avin.{N}I wonder who'd do such a thing, and what they're after.
+1_064_TN26010_01_021	Still, what with those masked men and all...{N}we've had some odd characters coming and going in Gear lately.
+1_064_TN26010_01_022	Might be time we hired on a few more guards.
 1_064_TN26010_01_023	Huh?{N}Manager, where's Luca?
 1_064_TN26010_01_024	Ah, Luca's gone off to see how things are at the mine.
 1_064_TN26010_01_025	Got it. Then I'll come back later.{N}There's something I want to tell him.
-1_064_TN26010_01_026	Is that so?
-1_064_TN26010_01_027	You seem rather pleased.{N}Well, I'll just let Luca know you dropped by.
-1_064_TN26010_01_028	You seem rather pleased.{N}Well, I'll just let Luca know you dropped by.
-1_064_TN26010_01_029	Corna, eh...{N}It's cold there, but the fish is excellent.
-1_064_TN26010_01_030	If you go, you really must try it.
-1_064_TN26010_01_031	I'm sorry about this.{N}I'm counting on you to check the furnaces.
+1_064_TN26010_01_026	That right?
+1_064_TN26010_01_027	You sure look happy about something.{N}Well, I'll let Luca know you stopped by.
+1_064_TN26010_01_028	You sure look happy about something.{N}Well, I'll let Luca know you stopped by.
+1_064_TN26010_01_029	Corna, eh...{N}It's cold up there, all right, but the fish is first-rate.
+1_064_TN26010_01_030	If you're heading there, you've got to try some.
+1_064_TN26010_01_031	Sorry to put this on you.{N}I'm counting on you to check the furnaces.
 1_064_TN26010_01_032	I've been looking for someone I could trust with the bookkeeping, too...
-1_064_TN26010_01_033	They needn't be all that brilliant.{N}I just want someone who'll work hard.
-1_064_TN26010_01_034	Manager, we're done checking.{N}They say none of the furnaces has any problems.
+1_064_TN26010_01_033	They don't have to be a genius.{N}I just want someone who'll give it their all.
+1_064_TN26010_01_034	Manager, we're done checking.{N}They said every single furnace is fine.
 1_064_TN26010_01_035	Ah, much obliged.
 1_064_TN26010_01_036	We were just talking about you.
 1_064_TN26010_01_037	Avin! Myle!
@@ -816,7 +816,7 @@
 1_063_TN25000_12_002	Yes
 1_063_TN25000_12_003	No
 1_063_TN25000_12_004	{C2}<Cheese Omelet>{N}1. Beat the eggs well.{N}2. Add sugar, milk, and a pinch of salt and pepper.
-1_063_TN25000_12_005	{N}3. Butter a warmed frying pan and{N}pour in the seasoned eggs.{N}High heat burns them quickly, so adjust the heat as needed.
+1_063_TN25000_12_005	{N}3. Butter a warmed frying pan,{N}then pour in the seasoned eggs.{N}High heat burns them quickly, so adjust the heat as needed.
 1_063_TN25000_12_006	{N}4. Scatter small pieces of cheese{N}evenly over the eggs.
 1_063_TN25000_12_007	{N}5. Roll it up before the eggs set too firm{N}and slide it onto a plate.
 1_063_TN25000_12_008	{N}6. Add any sauce you like.{N}Enjoy while hot.

@@ -145,7 +145,7 @@ c2_m064_09_031	If you have shopping or other errands, please see to them first, 
 c2_m064_09_032	I see you already have your {ITEM}.
 c2_m064_09_033	The pier is crowded and dangerous, so please watch your step.
 c2_m064_09_034	Thank you for being so kind.
-c0_m058_03_001	If you hadn't sent Mr. McBain and the others, that monster might well have been the end of me.
+c0_m058_03_001	If you had not sent Mr. McBain and the others, that monster might well have been the end of me.
 c0_m058_03_002	You truly saved me. Thank you.
 c0_m058_03_003	Master... it is the greatest relief to see you safe.
 c0_m058_03_004	I am deeply in your debt, all of you.
@@ -156,7 +156,7 @@ c0_m058_03_008	No, no, you are perfectly right. But I could hardly leave the thi
 c0_m058_03_009	There are people who cannot earn their living while that road is blocked.
 c0_m058_03_010	Nor can I let travelers be needlessly exposed to danger.
 c0_m058_03_011	But... it seems I rather underestimated the monster on the Cave Path.
-c0_m058_03_012	Its blows are tremendous, strong enough to pierce armor. It's a sorry tale, but I had no choice but to retreat.
+c0_m058_03_012	Its blows are tremendous, strong enough to pierce armor. It is a sorry tale, but I had no choice save to retreat.
 c0_m058_03_013	And to make matters worse, on the way back to Dogana I was even bested by mere lesser monsters...
 c0_m058_03_014	Viscount... um, forgive my asking, but...
 c0_m058_03_015	why aren't the Peninsola soldiers doing anything?
@@ -196,7 +196,7 @@ c2_m064_10_020	The ferry's already in. Come on, hurry, hurry.
 c0_m058_04_001	So this is Leone's resonance stone.
 c0_m058_04_002	Leone entrusted it to my father, the previous viscount.
 c0_m058_04_003	"Though your spirit soar, let not your heart be shaken.{N}Only by enduring shall you play a mighty melody."
-c0_m058_04_004	Those are Leone's words, I'm told. I shall give you this "Endurance" resonance stone.
+c0_m058_04_004	Those are Leone's words, I am told. I shall give you this "Endurance" resonance stone.
 c0_m058_04_005	Um... it's true we're looking for resonance stones.
 c0_m058_04_006	We're really happy you'd give it to us, but... it's something precious to you, isn't it? Is it all right for us to take it?
 c0_m058_04_007	The girl's quite right, Viscount.
@@ -296,7 +296,7 @@ c0_m058_06_033	No, the Duke is the man who governs the city, so you may at least
 c0_m058_06_034	Hmm... wait just a moment.
 c0_m058_07_001	Master!
 c0_m058_07_002	You mustn't overdo it.
-c0_m058_07_003	I'm all right. Perhaps because I'm relieved you've beaten the monster, I feel a good deal better.
+c0_m058_07_003	I am quite well. Perhaps out of relief that you have beaten the monster, my body feels a good deal lighter.
 c0_m058_07_004	{C13}Viscount Egul penned a brief letter.
 c0_m058_07_005	Hand this to the gatekeeper at the castle and he should announce you to the Duke.
 c0_m058_07_006	{C14}{S28}  WARNING!{N}{N}{S20}CANT ADD {ITEM} (ERROR-241D.SRC)
@@ -463,13 +463,13 @@ c0_m054_02_039	You're going all the way back to Dogana?
 c0_m054_02_040	Since Duke Peninsola wouldn't take the letter we were trusted with, we'll have to give it back to Viscount Egul.
 c2_m064_18_001	Oh, Forte!
 c2_m064_18_002	The ferry's about to come in, so it looks like the passengers have gone to the pier.
-c2_m064_18_003	The bread was a big hit. They asked me to thank you all.
+c2_m064_18_003	Everyone was so grateful for the bread. They asked me to thank you all.
 c2_m064_18_004	I'm so glad.
 c2_m064_18_005	How did things go for you? Did the performance at the castle go well?
-c2_m064_18_006	Perfectly!
+c2_m064_18_006	It went great!
 c2_m064_18_007	{C13}Forte explained what had happened at the castle.
-c2_m064_18_008	I see... you really did great things. I hope the Duchy of Peninsola will settle down now and become a good country.
-c2_m064_18_009	Uh-oh. Looks like the ferry's in.
+c2_m064_18_008	I see... you really came through. I hope the Duchy of Peninsola can settle down now and become a better country.
+c2_m064_18_009	Hold everything! Looks like the ferry's in.
 c2_m064_18_010	If we don't hurry, we'll be left behind.
 c2_m064_18_011	I'll see you to the pier.
 c2_m064_18_012	All the units deployed on Rytom Island have been ordered home.
@@ -480,12 +480,12 @@ c2_m064_18_016	They said it was guard duty at a party, so I was hoping we might 
 c2_m064_18_017	That Riche fella's a tightwad.
 c2_m064_18_018	The boys who came from Dogana are heading straight back to the checkpoint, they say.
 c2_m064_18_019	The guard was thin around there for a while, so monsters came out and it was a real mess, I hear. Poor devils.
-c2_m064_18_020	Honestly, what a rotten assignment.
+c2_m064_18_020	What a rotten assignment that was.
 c2_m064_18_021	Getting things ready for a party is fine, but having a bunch of weird deckhands order us soldiers around... that sure got my goat...
 c2_m064_18_022	I'm really glad we got back.
-c2_m064_18_023	I hear our own Duke's pulling out of attending the party too.
+c2_m064_18_023	I hear our own Duke's backed out of the party too.
 c2_m064_18_024	Did he have a falling-out with Riche, I wonder?
-c0_m054_04_001	To think this bakery closed on account of Duke Peninsola...
+c0_m054_04_001	Hard to believe this bakery closed because of Duke Peninsola...
 c0_m054_04_002	I'm sure the Duke has changed a great deal from the man Viscount Egul used to know.
 c0_m054_04_003	It seems we'd better find out where Viscount Egul's heart lies.
 c0_m054_04_004	Now then, now then, now then. Good people of Embolin!
@@ -510,10 +510,10 @@ c0_m054_04_022	No, no, wait. Let's watch a little while first.
 c2_m064_19_001	There's no need to hold back with ruffians like that! Do give them a good, thorough thrashing!
 c2_m064_19_002	Thoughtless young men of that sort may require a little discipline.
 c2_m064_19_003	It would be for their own good, too.
-c2_m064_19_004	Oh, honestly, I've had it.
+c2_m064_19_004	Ugh, I've just about had it.
 c2_m064_19_005	Lately we can't get any cooking ingredients in at all, so I can't make half the menu.
 c2_m064_19_006	I can't serve meals, and the ships hardly ever come, you see.
-c2_m064_19_007	So we've fewer customers, and these days... there's nothing for me to do.
+c2_m064_19_007	So we have fewer customers, and these days... I've got nothing to do.
 c2_m064_19_008	I went to all the trouble of coming from Embolin to help out. Whatever will I do if they let me go?
 c2_m064_19_009	At this rate it won't be just this inn tavern. The whole economy of Mousse will go under.
 c2_m064_19_010	No, no, this is a crisis for the Duchy of Peninsola. Maybe I'll take it straight to His Grace.
@@ -522,29 +522,29 @@ c2_m064_19_012	Duke Peninsola has seen the error of his ways. Oh, thank goodness
 c2_m064_19_013	The deckhands at the port have been rougher than ever lately. They're practically pirates.
 c2_m064_19_014	No sooner does a ship come in than there's a big fight on the pier between passengers and deckhands, every time.
 c2_m064_19_015	If the Embolin soldiers don't crack down on them soon, somebody's going to get hurt.
-c2_m064_19_016	Is that right. So Duke Peninsola has promised to break with Riche, has he.
+c2_m064_19_016	You don't say. So Duke Peninsola promised to cut ties with Riche, huh?
 c2_m064_19_017	That'll be an end to the trouble at the port. Well, well, that's a load off my mind.
 c0_m054_05_001	Heeey, everyone, today we've got a very special treat!
-c0_m054_05_002	We're treating you to a splendid performance, absolutely free!
+c0_m054_05_002	We're playing you some splendid tunes, and every note is freeee!
 c0_m054_05_003	And why? Because this is a publicity show!
 c0_m054_05_004	A publicity show...?
 c0_m054_05_005	So some shop's treatin' us, huh.
 c0_m054_05_006	Right you are, you handsome fella.
-c0_m054_05_007	Aw, shucks, it's nothin'... (blush)
+c0_m054_05_007	Aw, shucks, I ain't THAT handsome... (blush)
 c0_m054_05_008	And you there, little miss...
 c0_m054_05_009	Me...?
 c0_m054_05_010	Yes, yes, you. You pretty thing.
 c0_m054_05_011	What is it, mister?
 c0_m054_05_012	What might your favorite food be, little miss?
 c0_m054_05_013	Um, well, let's see...
-c0_m054_05_014	What do you like? What do you like? What do you liiike? Meat, veggies, fish, fruit... A growing girl like you must find it hard to choose, eh?
+c0_m054_05_014	What do you like? What, oh what do you liiike?{N}Meat and greens, fish and fruit...{N}Hard for a growing girl to choose, am I right?
 c0_m054_05_015	Hmm... I love 'em all.
 c0_m054_05_016	Ah, not a picky eater at all! What a good girl you are, little miss!
 c0_m054_05_017	Being picky's no good, you know. This mister here drinks nothing but booze, and look how faaat he got.
 c0_m054_05_018	Oh my.
 c0_m054_05_019	Even so, there's a food he eats every single day without fail.
-c0_m054_05_020	Now, here's your question.
-c0_m054_05_021	You'll find it at breakfast, you'll find it at lunch, and even at supper it's part of the bunch! Now what food could it be?
+c0_m054_05_020	And now, a riddle for you!
+c0_m054_05_021	You eat it at breakfast, you eat it at lunch,{N}And even at supper it's there for a munch!{N}Now tell me--what food could it be?
 c0_m054_05_022	Hmm. What could it be?
 c0_m054_05_023	What, oh what, oh what can it be...!
 c0_m054_05_024	It's puffy and fluffy, as soft as down...
@@ -553,16 +553,16 @@ c0_m054_05_026	It's bread!
 c0_m054_05_027	{S28}Bread-a-da-daaa!
 c0_m054_05_028	You've got iiit!
 c0_m054_05_029	(They're not playing any music at all...)
-c0_m054_05_030	(But speaking of bakeries...)
+c0_m054_05_030	(Wait--if this show's for a bakery...)
 c0_m054_05_031	(Could it be Edgar's place...?)
 c0_m054_05_032	So eat lots and lots of tasty bread!
 c0_m054_05_033	When you're buying bread, it's Edgar's Bakery!
 c0_m054_05_034	Come visit Edgar's Bakery, everyone!
-c0_m054_05_035	What's this? The music itself isn't up to much.
-c0_m054_05_036	Uh, uh-oh...
+c0_m054_05_035	Is that it?{N}The actual playing isn't much to speak of.
+c0_m054_05_036	U-Uh, oh dear...
 c0_m054_05_037	The singin' was real good, though.
 c0_m054_05_038	...Thanks.
-c0_m054_05_039	The patter was amusing enough.
+c0_m054_05_039	The patter was amusing enough, mind you.
 c0_m054_05_040	Bye-byeee!
 c0_m054_06_001	...Gaaah...
 c0_m054_06_002	Mister... cheer up, all right?
@@ -727,10 +727,10 @@ c2_m064_21_009	Hooray!
 c2_m064_21_010	I hope Mousse gets really, really lively.
 c0_m058_08_001	Hello, Viscount Egul.
 c0_m058_08_002	How's your wound?
-c0_m058_08_003	Much better, thanks to you. But weren't you all headed for Embolin?
+c0_m058_08_003	Much better, thanks to you. Yet were you all not bound for Embolin?
 c0_m058_08_004	We did make it there, but we came back.
 c0_m058_08_005	{NEW}{C13}McBain told Egul about their meeting with Duke Peninsola in front of the castle.
-c0_m058_08_006	So that is what happened... I'm afraid you've had an unpleasant time of it.
+c0_m058_08_006	So that is what happened... I am afraid you have had an unpleasant time of it.
 c0_m058_08_007	About the letter you gave us: the way he was, even if we forced it on him, he wouldn't read it. We must give it back.
 c0_m058_08_008	I'm sorry we couldn't be of help.
 c0_m058_08_009	{C13}You returned the {ITEM}.
@@ -753,8 +753,8 @@ c0_m058_08_025	I don't know yet whether we can be of help, but we'll try going t
 c0_m058_08_026	What, we're going?
 c0_m058_08_027	If they won't let us into the castle, then our only course is to find our chance when Duke Peninsola goes out to Rytom Island.
 c0_m058_08_028	Thank you, Mr. McBain.
-c0_m058_08_029	Ah, that's it. In that case...
-c0_m058_08_030	I'm sorry to ask, but might you deliver this one for me this time?
+c0_m058_08_029	Ah, that is it. In that case...
+c0_m058_08_030	I am sorry to ask, but might you deliver this one for me this time?
 c2_m064_05_001	That's the last straw!
 c2_m064_05_002	Shut your trap!
 c2_m064_05_003	Quit your squawkin'!!
@@ -785,7 +785,7 @@ c0_m058_09_003	{C13}Forte opened the bag.
 c0_m058_09_004	Balls of colored glass glittered inside.
 c0_m058_09_005	Just marbles...?
 c0_m058_09_006	Yes, ordinary marbles.
-c0_m058_09_007	You played marbles too, didn't you?
+c0_m058_09_007	You played marbles too, did you not?
 c0_m058_09_008	Well, yeah, sure.
 c0_m058_09_009	Are they keepsakes?
 c0_m058_09_010	From when we were little, yes... If the Duke sees these and nothing changes, then the Duchy of Peninsola is finished.
